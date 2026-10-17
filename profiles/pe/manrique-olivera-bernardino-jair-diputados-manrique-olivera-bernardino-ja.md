@@ -8,6 +8,11 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Status:** sitting, on the source's current list
 - **Source id:** `diputados/manrique-olivera-bernardino-jair`
 
+## Length of service
+
+- **Terms in the source:** 2026-2031, ahora-nacion (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
 - Recorded at votes in the store: AN (first 5 August 2026, last 6 October 2026).
@@ -19,6 +24,12 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 | 7 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE PROHIBE LAS UNIONES DE HECHO INFANTILES Y ERRADICA SU IMPUNIDAD. | 00143-2026-2031-CD | author | marriage and family |
 | 13 Aug 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 230 DEL CODIGO PROCESAL PENAL, CON EL FIN DE AMPLIAR EL PLAZO DE INTERVENCIÓN DE LAS COMUN… | 00029-2026-2031-CD | author | free speech and civil liberties |
 | 5 Aug 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA PREVENIR Y SANCIONAR LA VIOLENCIA SEXUAL DIGITAL MEDIANTE INTELIGENCIA ARTIFICIAL | 00006-2026-2031-CD | author | sex-based rights, prostitution and trafficking |
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 14 of 17 recorded vote(s) (3 absent), 2026-08-05 to 2026-10-06.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

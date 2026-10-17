@@ -8,6 +8,11 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 - **Status:** sitting, on the source's current list
 - **Source id:** `diputados/gonzales-delgado-gabriel-robertino`
 
+## Length of service
+
+- **Terms in the source:** 2026-2031, juntos-por-el-peru (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
 - Recorded at votes in the store: JP (first 5 August 2026, last 6 October 2026).
@@ -19,6 +24,12 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 | 2 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE ESTABLECE MEDIDAS DE PROTECCIÓN Y UNA EDAD MÍNIMA PARA EL USO DE CUENTAS EN REDES SOCIALES POR NIÑAS, NIÑOS Y A… | 00498-2026-2031-CD | author | parental rights and education, free speech and civil liberties |
 | 18 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29719, PARA FORTALECER LA PREVENCIÓN, ATENCIÓN Y ERRADICACIÓN DEL CIBERACOSO E… | 00367-2026-2031-CD | author | free speech and civil liberties |
 | 10 Sep 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 29944, LEY DE LA REFORMA MAGISTERIAL PARA FORTALECER EL RÉGIMEN ADMINISTRATIVO DISCIPLINARIO DE… | 00195-2026-2031-CD | author | sex-based rights, prostitution and trafficking |
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 17 of 17 recorded vote(s), 2026-08-05 to 2026-10-06.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
