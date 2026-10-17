@@ -17,8 +17,8 @@ Every vote:
 |---|---|---|---|---|
 | 7 May 2026 | NO | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | ABSTENCION | Pachakutik (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
-| 10 Sep 2025 | NO | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… | organ donation, tier 1 |
-| 10 Sep 2025 | SI | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… | organ donation, tier 1 |
+| 10 Sep 2025 | NO | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against reconsidering, so the archiving of the organ donation reform bill stands (read by the free session judge) | organ donation, tier 1 |
+| 10 Sep 2025 | SI | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to shelve (archive) the bill reforming the organ, tissue and cell donation and transplant law, ending its progress (read by the free session judge) | organ donation, tier 1 |
 
 ## Notes
 

@@ -16,8 +16,8 @@ Every vote:
 |---|---|---|---|---|
 | 7 May 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | NO | not known (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
-| 10 Sep 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… | organ donation, tier 1 |
-| 10 Sep 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… | organ donation, tier 1 |
+| 10 Sep 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
+| 10 Sep 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against archiving the bill, so it stays alive (read by the free session judge) | organ donation, tier 1 |
 
 ## Notes
 

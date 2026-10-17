@@ -14,8 +14,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Sep 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… | organ donation, tier 1 |
-| 10 Sep 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… | organ donation, tier 1 |
+| 10 Sep 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
+| 10 Sep 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against archiving the bill, so it stays alive (read by the free session judge) | organ donation, tier 1 |
 
 ## Notes
 
