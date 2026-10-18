@@ -111,15 +111,27 @@
   "sha": "0123bb19e1a8c3731232518a71cac6d34b6b38ac90032a11c92f2f570a175f47",
   "title": "Proyecto de ley que modifica la Ley núm.137-03, del 07 de agosto de 2003, sobre Tráfico Ilícito de Migrantes y Trata de Personas.(DI)"
  },
+ "do-proyecto-de-ley-que-modifica-la-ley-num-329-98-d-04577-2024-2028-cd": {
+  "changelog": [
+   "2026-10-18 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6be16d8e5162495f44b9be27ab0ade1f7ec6d34547d8ac5dcd095d41a77d533d",
+  "generated": "2026-10-18",
+  "key": "04577-2024-2028-CD",
+  "ready": false,
+  "sha": "264eed5ee0f0ad00ea46d2cc96a0336db0b908e5569ce5035e9fd46537dd0794",
+  "title": "Proyecto de ley que modifica la Ley núm.329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación."
+ },
  "do-proyecto-de-ley-que-modifica-la-ley-num-329-98-d-06215-2024-2028-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-18 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "62c3e2b291400a3374ab55116e031e7b5cc61c8f4a1d190edac794f41268702a",
+  "content": "10e9e811bb004a5f8ad5d2008f540f74936b7b3736be0684d7e384c1ab7c1b5c",
   "generated": "2026-10-11",
   "key": "06215-2024-2028-CD",
   "ready": false,
-  "sha": "764c25d98db0f998f8c4efbafdcb410804800bb27c54043d51002f9619ee9875",
+  "sha": "880e690466127774b2c58321ee2e49419cd334b4b7785c2ed72ba4a96556926b",
   "title": "Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación."
  },
  "do-proyecto-de-ley-que-reconoce-el-derecho-preferen-06115-2024-2028-cd": {
@@ -166,6 +178,17 @@
   "ready": false,
   "sha": "66b5057b0435ec90ad928f5e53fc1aa473e853b6a37d66037a52b210d9868b89",
   "title": "Proyecto de ley sobre las garantías de libertad de expresión, libertad de prensa y prohibición de censura previa en la República Dominicana."
+ },
+ "do-proyecto-de-resolucion-de-la-camara-de-diputados-00677-2024-2028-cd": {
+  "changelog": [
+   "2026-10-18 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "3d2092ae7720e013d7d5fee03afb5da54f9be69fd30520ebd037fbc764552d1c",
+  "generated": "2026-10-18",
+  "key": "00677-2024-2028-CD",
+  "ready": false,
+  "sha": "16553a4b3324ca413b6658e529d291e8013223ed03e6ba21644cff745d449e1a",
+  "title": "Proyecto de resolución de la Cámara de Diputados mediante el cual solicita al Poder Ejecutivo la adhesión y firma de la declaración del consenso de Ginebra sobre la promoción de la salud de la mujer y el fortalecimiento de la familia."
  },
  "do-proyecto-de-resolucion-de-la-camara-de-diputados-05858-2024-2028-cd": {
   "changelog": [

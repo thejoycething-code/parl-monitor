@@ -33,13 +33,13 @@ Other
 
 ### 🔒 Background / Context
 
-What: Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Enviado a Comisión (last recorded event: 2026-08-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación. Who: [CAMPAIGNER: who brought it]. The decision lies with the Cámara de Diputados. Where it stands: Plazo vencido (last recorded event: 2026-08-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación. (06215-2024-2028-CD)
 - Who: [CAMPAIGNER: who brought it]; Cámara de Diputados
-- Stage: Enviado a Comisión (2026-08-27)
+- Stage: Plazo vencido (2026-08-27)
 - Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados: PRM 169, FP 31, PLD 12, PRSC 3, DXC 2, PLR 1, ALPAIS 1, PRD 1, PQDC 1, PCR 1, PPG 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -96,7 +96,7 @@ All members of the Cámara de Diputados (diputados).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-08-27: Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracció..., stage 'Enviado a Comisión'.
+2026-08-27: Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracció..., stage 'Plazo vencido'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -171,3 +171,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-18 tools/country_briefs.py refreshed by the builder

@@ -13,17 +13,26 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: FP (first 26 August 2024, last 3 December 2024).
+- Recorded at votes in the store: FP (first 26 August 2024, last 8 July 2025).
 
-## Votes on our ground (8)
+## Votes on our ground (17)
 
-Recorded positions (8): “SI” 7, “Ausente para esta votación” 1.
-By area (every vote): abortion: “SI” 1; religious freedom: “SI” 1; marriage and family: “SI” 1; prostitution and trafficking: “SI” 5, “Ausente para esta votación” 1.
+Recorded positions (17): “SI” 15, “Ausente para esta votación” 1, “No Voto” 1.
+By area (every vote): abortion: “SI” 8; religious freedom: “SI” 1; marriage and family: “SI” 2; prostitution and trafficking: “SI” 6, “Ausente para esta votación” 1, “No Voto” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 Jun 2025 | No Voto | FP (at the vote) | (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.29 de este día). Sometida a votación la solicitud del… | prostitution and trafficking |
+| 13 May 2025 | SI | FP (at the vote) | Sometido a votación el procedimiento solicitado por la diputada Estamy Rafaela Colón Tatis para que el proyecto de ley fuese remitido a est… | prostitution and trafficking |
+| 23 Apr 2025 | SI | FP (at the vote) | La diputada vicepresidenta en funciones de presidenta propuso y sometió a votación, por segunda vez, que el proyecto de ley fuese remitido… | abortion, tier 2 |
+| 23 Apr 2025 | SI | FP (at the vote) | La diputada vicepresidenta en funciones de presidenta propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la Co… | abortion, tier 2 |
+| 1 Apr 2025 | SI | FP (at the vote) | Sometido a votación el desapoderamiento de la Comisión Especial, para que fuese apoderada la Comisión Permanente de Relaciones Exteriores y… | abortion, marriage and family |
+| 19 Mar 2025 | SI | FP (at the vote) | El diputado presidente propuso y sometió a votación la conformación de una Comisión Bicameral para el estudio del proyecto de Código Penal… | abortion, tier 2 |
+| 18 Mar 2025 | SI | FP (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la Comisión Bicameral que estudia la… | abortion, tier 2 |
+| 13 Mar 2025 | SI | FP (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la misma Comisión Bicameral a la que… | abortion |
+| 13 Mar 2025 | SI | FP (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de una Comisión Bicameral. Nota de la R… | abortion |
 | 3 Dec 2024 | SI | FP (at the vote) | Votación 021 (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.25 de este día). El diputado presidente… | religious freedom |
 | 12 Nov 2024 | SI | FP (at the vote) | Sometida a votación la licencia por maternidad presentada por la diputada Daritza Felicidad Zapata Díaz. Nota de la Relatora-Taquígrafa Par… | abortion, marriage and family, tier 2 |
 | 23 Oct 2024 | Ausente para esta votación | FP (at the vote) | El diputado presidente propuso y sometió a votación las modificaciones introducidas por el Senado de la República al proyecto de ley, en ún… | prostitution and trafficking |
@@ -35,9 +44,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 9 of 12 recorded vote(s) (2 absent, 1 present, not voting), 2024-08-26 to 2024-12-03.
+- **Plenary votes** (derived): cast a vote in 19 of 28 recorded vote(s) (6 absent, 3 present, not voting), 2024-08-26 to 2025-07-08.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2025-01-09. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2025-07-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
