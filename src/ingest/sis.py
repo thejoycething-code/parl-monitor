@@ -152,6 +152,20 @@ def status_from_steps(procedure, summary, today):
     return "status not yet recorded"
 
 
+def apply_steps(extra, procedure, business_items, today):
+    """Fold the procedure record into an SI item's stored extra: its steps,
+    deadline, approvals, committee reports and a status read from them.
+    Returns (extra, deadline date or None) for the item's deadline column."""
+    summary = summarise_steps(business_items)
+    extra = dict(extra or {})
+    extra.update({"steps": summary["steps"], "deadline": summary["deadline"],
+                  "in_force": summary["in_force"], "approved": summary["approved"],
+                  "concluded": summary["concluded"], "committees": summary["committees"],
+                  "made": summary["made"] or extra.get("made"),
+                  "status": status_from_steps(procedure, summary, today)})
+    return extra, (summary["deadline"] or {}).get("date")
+
+
 def status_line(procedure, laid_date=None, commons_approved=None, made_date=None):
     """Where the instrument is in its journey, from recorded events only.
 
