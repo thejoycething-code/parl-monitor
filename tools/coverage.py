@@ -1272,6 +1272,9 @@ ON_DEMAND = {
     "Provinces backfill": "run by hand on the Mac Mini (jobs/prov-backfill.sh): "
                           "a province's earlier sessions or Hansard days, read "
                           "until nothing is owed; never the weekly's heartbeat.",
+    "SI steps backfill": "run by hand on the Mac Mini (jobs/si-steps-backfill.sh, "
+                         "18 October 2026): refreshes stored SIs from Parliament's "
+                         "procedure record; the Sunday pull keeps them current.",
     "Canada backfill": "run by hand on the Mac Mini (jobs/ca-backfill.sh): "
                        "earlier sessions, the Gazette, federal backfills and "
                        "repairs; the Tuesday weekly does the routine reads.",

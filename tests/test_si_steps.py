@@ -9,6 +9,7 @@ import json
 import os
 import sys
 import unittest
+import unittest.mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -80,6 +81,44 @@ class Partial(unittest.TestCase):
                          "Awaiting approval by both Houses")
         self.assertEqual(sis.status_from_steps("Made negative", s, "2026-10-18"),
                          "status not yet recorded")
+
+
+class RefreshStoredSIs(unittest.TestCase):
+    """tools/refresh_si_steps.py: the one-off for a week already pulled."""
+
+    def test_stored_si_is_brought_up_to_date(self):
+        import sqlite3
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import refresh_si_steps
+        from src import db
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        extra = {"procedure": "Draft affirmative", "status": "Laid 2026-05-20; Commons approved 2026-07-08; awaiting the Lords",
+                 "made": None, "text_link": "https://www.legislation.gov.uk/ukdsi/2026/9780348283426"}
+        conn.execute("INSERT INTO items (id, captured_at, source_feed, item_type, title, extra) "
+                     "VALUES ('si:G6pPGK1m', '2026-10-11', 'si', 'si', 'CWSA regs', ?)", (json.dumps(extra),))
+        client = unittest.mock.Mock()
+        client.get_json.return_value = _load("bi-draft-affirmative.json")
+        done, failed = refresh_si_steps.refresh(conn, client, "2026-10-18", log=lambda *_: None)
+        self.assertEqual((done, failed), (1, 0))
+        got = json.loads(conn.execute("SELECT extra FROM items").fetchone()[0])
+        self.assertEqual(got["status"], "Approved by both Houses; made 2026-07-16")
+        self.assertEqual(got["text_link"], extra["text_link"])          # what was there is kept
+        self.assertIn("G6pPGK1m/BusinessItems", client.get_json.call_args[0][0])
+
+    def test_a_failed_fetch_leaves_the_item_alone(self):
+        import sqlite3
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import refresh_si_steps
+        from src import db
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        conn.execute("INSERT INTO items (id, captured_at, source_feed, item_type, title, extra) "
+                     "VALUES ('si:X', '2026-10-11', 'si', 'si', 't', '{\"status\": \"old\"}')")
+        client = unittest.mock.Mock()
+        client.get_json.side_effect = IOError("refused")
+        self.assertEqual(refresh_si_steps.refresh(conn, client, "2026-10-18", log=lambda *_: None), (0, 1))
+        self.assertEqual(json.loads(conn.execute("SELECT extra FROM items").fetchone()[0]), {"status": "old"})
 
 
 if __name__ == "__main__":
