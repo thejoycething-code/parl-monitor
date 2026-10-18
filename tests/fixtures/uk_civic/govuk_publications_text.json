@@ -1,0 +1,131 @@
+{
+ "results": [
+  {
+   "content_store_document_type": "press_release",
+   "description": "Millions of women and girls in some of the world’s poorest counties will gain greater choice over whether and when to become pregnant due to new UK support.",
+   "link": "/government/news/new-uk-support-to-help-millions-of-women-gain-greater-choice-over-pregnancy-and-access-better-maternal-healthcare",
+   "organisations": [
+    {
+     "organisation_type": "ministerial_department",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "FCDO",
+     "content_id": "f9fcf3fe-2751-4dca-97ca-becaeceb4b26",
+     "link": "/government/organisations/foreign-commonwealth-development-office",
+     "parent_organisations": [],
+     "superseded_organisations": [
+      "foreign-commonwealth-office",
+      "department-for-international-development",
+      "stabilisation-unit"
+     ],
+     "analytics_identifier": "D1315",
+     "title": "Foreign, Commonwealth & Development Office",
+     "organisation_crest": "single-identity",
+     "organisation_brand": "foreign-commonwealth-development-office",
+     "child_organisations": [
+      "wilton-park",
+      "british-council",
+      "great-britain-china-centre",
+      "marshall-aid-commemoration-commission",
+      "westminster-foundation-for-democracy",
+      "government-communications-headquarters",
+      "secret-intelligence-service",
+      "commonwealth-scholarship-commission-in-the-uk",
+      "independent-commission-for-aid-impact",
+      "fcdo-services",
+      "preventing-sexual-violence-in-conflict-initiative",
+      "hm-government-communications-centre"
+     ],
+     "logo_formatted_title": "Foreign, Commonwealth<br/>&amp; Development Office",
+     "slug": "foreign-commonwealth-development-office",
+     "public_timestamp": "2026-06-18T12:25:20Z"
+    }
+   ],
+   "public_timestamp": "2026-09-24T09:10:00Z",
+   "title": "New UK support to help millions of women gain greater choice over pregnancy and access better maternal healthcare",
+   "index": "govuk",
+   "es_score": null,
+   "_id": "/government/news/new-uk-support-to-help-millions-of-women-gain-greater-choice-over-pregnancy-and-access-better-maternal-healthcare",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "content_store_document_type": "news_story",
+   "description": "APHA has detected Shamonda virus in cattle in Jersey and continues to work with UK and international partners to improve understanding of the spread and impact.",
+   "link": "/government/news/emerging-shamonda-virus-detected-in-jersey",
+   "organisations": [
+    {
+     "organisation_type": "executive_agency",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "APHA",
+     "content_id": "4ad67f14-6f9c-4fa4-80ab-687b6d81ea6f",
+     "link": "/government/organisations/animal-and-plant-health-agency",
+     "parent_organisations": [
+      "department-for-environment-food-rural-affairs",
+      "welsh-government",
+      "the-scottish-government"
+     ],
+     "superseded_organisations": [
+      "animal-health-and-veterinary-laboratories-agency",
+      "veterinary-laboratories-agency",
+      "animal-health",
+      "the-food-and-environment-research-agency"
+     ],
+     "analytics_identifier": "EA1079",
+     "title": "Animal and Plant Health Agency",
+     "organisation_crest": "single-identity",
+     "organisation_brand": "department-for-environment-food-rural-affairs",
+     "child_organisations": [],
+     "logo_formatted_title": "Animal &amp;<br/>Plant Health<br/>Agency",
+     "slug": "animal-and-plant-health-agency",
+     "public_timestamp": "2026-06-09T11:32:15Z"
+    }
+   ],
+   "public_timestamp": "2026-09-24T09:00:07Z",
+   "title": "Emerging Shamonda virus detected in Jersey",
+   "index": "govuk",
+   "es_score": null,
+   "_id": "/government/news/emerging-shamonda-virus-detected-in-jersey",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  },
+  {
+   "content_store_document_type": "guidance",
+   "description": "This document contains information about Japan to help His Majesty’s Passport Office staff process passport applications.",
+   "link": "/government/publications/japan-knowledge-base-profile",
+   "organisations": [
+    {
+     "organisation_type": "sub_organisation",
+     "organisation_state": "live",
+     "superseding_organisations": [],
+     "acronym": "HM Passport Office",
+     "content_id": "3a96a1e0-21e3-4aae-8e84-f90860ed3dbf",
+     "link": "/government/organisations/hm-passport-office",
+     "parent_organisations": [
+      "home-office"
+     ],
+     "superseded_organisations": [
+      "identity-and-passport-service"
+     ],
+     "analytics_identifier": "EA66",
+     "title": "HM Passport Office",
+     "organisation_crest": "ho",
+     "organisation_brand": "home-office",
+     "child_organisations": [],
+     "logo_formatted_title": "HM Passport<br/>Office",
+     "slug": "hm-passport-office",
+     "public_timestamp": "2024-07-17T16:06:02Z"
+    }
+   ],
+   "public_timestamp": "2026-09-22T13:13:04Z",
+   "title": "Japan: Knowledge Base profile",
+   "index": "govuk",
+   "es_score": null,
+   "_id": "/government/publications/japan-knowledge-base-profile",
+   "elasticsearch_type": "edition",
+   "document_type": "edition"
+  }
+ ],
+ "total": 3
+}

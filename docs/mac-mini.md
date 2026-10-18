@@ -1028,3 +1028,14 @@ Chris approved moving the brief narratives to the session judge. `tools/make_bri
 - **Strict on the way back:** one answer per id; marker lines only, each field once, no unknown or empty field; every field but `addressee` and `tim`; length limits; British spelling (unless the record uses the word); no em dashes, no markdown headings; the campaign name opens "Tell ", the Background carries its five labelled lines, RF#4 comments their Score and Backlash lines; a Background quotation of six words or more must be in the record, and TIM ids in the candidate list.
 - **Count:** `python3 tools/brief_narratives.py` prints the live briefs, how many show the placeholder (to backfill, or stuck because the subject has closed), and what is pending. On 16 October 2026 (store `12dfcd342515`): 55 live briefs, none showing the placeholder (the gate landed that day, before any brief run), nothing pending.
 - **Install on the Mini** (after the merge): `cp ops/launchd/net.citizengo.parlmonitor.brief-narratives.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.brief-narratives.plist`. First run by hand: `cd ~ && JOB_TIMEOUT=6000 ~/runner/parl-monitor/tools/mini_run.sh brief-narratives`.
+
+## GOV.UK backfill, by hand (18 October 2026, PR #233)
+
+After the GOV.UK collector began reading every department and each publication's text, one longer run puts the weeks before it on the store (the FCDO's 24 September CHOICES press release first). Not scheduled; the Sunday pull is the feed.
+
+    cd ~ && GOVUK_SINCE_DAYS=30 nohup ~/runner/parl-monitor/tools/mini_run.sh govuk-backfill \
+      >> ~/runner/logs/govuk-backfill.log 2>&1 &
+
+- **Cost:** about 3,000 Content API reads for 30 days, four at a time, 15 to 20 minutes. Keep it out of the overnight country-weekly window (about 00:00 to 05:00 UTC).
+- **Heartbeat name:** "GOV.UK backfill" (`tools/coverage.py` ON_DEMAND), never the Sunday pull's.
+- **Rerunning is safe:** upserts; a text already read and unchanged is skipped (`govuk_text_reads`).
