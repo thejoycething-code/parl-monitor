@@ -309,6 +309,18 @@ def main():
         print("issue pages: {0} written".format(len(issue_paths)))
     except Exception as exc:                                # noqa: BLE001
         print("issue pages: skipped ({0})".format(exc))
+    # The tracker app (Christopher, 2026-10-18): every tracked item in one
+    # full-page view, with calendar, RSS and CSV. Other parliaments come from
+    # the sidecar tools/make_country_votes.py writes.
+    from src import tracker_app as _tracker
+    try:
+        t_path, t_n, t_changed = _tracker.build(
+            os.path.join(ROOT, "partner_site"), pq_conn, datetime.date.today(),
+            _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")),
+            _tracker.load_country_sidecar())
+        print("tracker: {0} item(s), {1} change(s) -> {2}".format(t_n, t_changed, t_path))
+    except Exception as exc:                                # noqa: BLE001
+        print("tracker: skipped ({0})".format(exc))
     pq_conn.close()
     site = partner.build_site(os.path.join(ROOT, "partner_site"), week, partner_md, weeks,
                               pq_rows=pq_edition.pq_rows,
