@@ -1,35 +1,49 @@
 {
  "pl-poselski-projekt-ustawy-o-zmianie-ustawy-kodeks-10-611": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-18 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c86d06bbf13c2e198ca97350797fc9305010c2d91e0bc39fea78c173df2b47f5",
+  "content": "812bde60862dd45691cd80a70f483f4b98b7d4c78dd7a5a615066b3b817384c1",
   "generated": "2026-10-11",
   "key": "10/611",
   "ready": false,
-  "sha": "93db4f4c8945d2c86a198e38bd16cf6149cd724418d4dc447616079f68d9f0c3",
+  "sha": "b8f7731cec1b93f5ffaf9dda214a4d5db38979905bdbab833eca372f76a4003d",
   "title": "Poselski projekt ustawy o zmianie ustawy - Kodeks karny"
+ },
+ "pl-rozpatrzenie-i-zaopiniowanie-dla-komisji-finanso-kom-str-143": {
+  "changelog": [
+   "2026-10-18 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "063e4c055377e7a09407c6dde30d418914f4fe779992abc1e4741a2254916cf0",
+  "generated": "2026-10-18",
+  "key": "kom-STR-143",
+  "ready": false,
+  "sha": "6e1ad22c63c7c34c0982cebdc2a3a25c6f216c4289f5f0cebf9e5d660868dd6a",
+  "title": "Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:"
  },
  "pl-rzadowy-projekt-ustawy-o-statusie-osoby-najblizs-10-2110": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-18 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "057954f57437429ace992532cca8c501d41bdfd339002f3efa64b0803db485a5",
+  "content": "580f8f50363355fd9414177773d8c08cd982f9bd450b04f892c94c8d2466e4d1",
   "generated": "2026-10-11",
   "key": "10/2110",
   "ready": false,
-  "sha": "5057b2872c96f2fb8eea02ec25a9a028accc2210a284257acb97756adfe67ca5",
+  "sha": "c1eae4694001d1aa706d9ec7b12320211e7c07e62308deab2af7540079a1db09",
   "title": "Rządowy projekt ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-rzadowy-projekt-ustawy-przepisy-wprowadzajace-us-10-2111": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-18 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3c4524e07e8ee33d1359473f78cbe3f36b5ea655ef6742710fcd79b93b3397c7",
+  "content": "8ede2c9e22b7ee58038812cb83e9a4461edff1a0f75372c27ad4d771551d9502",
   "generated": "2026-10-11",
   "key": "10/2111",
   "ready": false,
-  "sha": "951414004945b6f277df11e780656702a7c2f9db74edb21d01d77c9f129b5a6f",
+  "sha": "6352268e957f822fabf52a9d22ac53f2d12d787f844026710e15b39124123589",
   "title": "Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-sprawozdanie-komisji-nadzwyczajnej-o-poselskim-p-67-13": {

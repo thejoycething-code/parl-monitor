@@ -7,14 +7,19 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Status:** sitting, on the source's current list
 - **Source id:** `10/309`
 
+## Length of service
+
+- **Serving since:** 19 October 2005 (Sejm; term 5, 6, 7, 8, 9, 10; PO / PO-KO / KP / PSL-TD; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
-- Recorded at votes in the store: PSL-TD (first 7 November 2025, last 8 October 2026).
+- Recorded at votes in the store: PSL-TD (first 15 May 2024, last 8 October 2026).
 
-## Votes on our ground (249)
+## Votes on our ground (363)
 
-Recorded positions (249): “NO” 111, “YES” 93, “ABSENT” 43, “ABSTAIN” 2.
-By area (every vote): abortion: “YES” 4, “NO” 2; sex-based rights: “YES” 4, “NO” 1; parental rights and education: “NO” 28, “YES” 28, “ABSENT” 23; free speech and civil liberties: “YES” 52, “NO” 39, “ABSENT” 5; religious freedom: “ABSENT” 2; marriage and family: “NO” 44, “ABSENT” 30, “YES” 8, “ABSTAIN” 2; watched only: “YES” 1.
+Recorded positions (363): “NO” 157, “YES” 144, “ABSENT” 60, “ABSTAIN” 2.
+By area (every vote): abortion: “YES” 6, “NO” 5; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 6, “NO” 5; parental rights and education: “YES” 50, “NO” 41, “ABSENT” 26; free speech and civil liberties: “YES” 69, “NO” 47, “ABSENT” 12; religious freedom: “ABSENT” 3, “NO” 1; marriage and family: “NO” 60, “ABSENT” 37, “YES” 17, “ABSTAIN” 2; watched only: “NO” 5, “YES” 2.
 
 The latest 20:
 
@@ -41,7 +46,13 @@ The latest 20:
 | 4 Sep 2026 | YES | PSL-TD (at the vote) | [poprawki nr 2, 5, 8, 11, 14, 17, 21 i 24; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=57) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | NO | PSL-TD (at the vote) | [poprawki nr 1, 4, 7, 10, 13, 16, 20 i 23; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=56) | free speech and civil liberties, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 2164 of 2382 recorded vote(s) (187 absent, 31 present, not voting), 2025-10-09 to 2026-10-08.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

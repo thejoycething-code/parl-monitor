@@ -7,14 +7,19 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Status:** sitting, on the source's current list
 - **Source id:** `10/36`
 
+## Length of service
+
+- **Serving since:** 13 November 2023 (Sejm; term 10; Polska2050; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
-- Recorded at votes in the store: Polska2050 (first 7 November 2025, last 8 October 2026).
+- Recorded at votes in the store: Polska2050-TD (first 15 May 2024, last 9 October 2025); Polska2050 (first 15 October 2025, last 8 October 2026).
 
-## Votes on our ground (249)
+## Votes on our ground (363)
 
-Recorded positions (249): “ABSENT” 149, “NO” 55, “YES” 45.
-By area (every vote): abortion: “YES” 4, “NO” 2; sex-based rights: “ABSENT” 5; parental rights and education: “ABSENT” 44, “NO” 26, “YES” 9; free speech and civil liberties: “ABSENT” 45, “YES” 28, “NO” 23; religious freedom: “NO” 1, “YES” 1; marriage and family: “ABSENT” 54, “NO” 19, “YES” 11; watched only: “ABSENT” 1.
+Recorded positions (363): “ABSENT” 198, “NO” 84, “YES” 81.
+By area (every vote): abortion: “YES” 6, “NO” 3, “ABSENT” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “ABSENT” 5, “NO” 4, “YES” 2; parental rights and education: “ABSENT” 62, “NO” 29, “YES” 26; free speech and civil liberties: “ABSENT” 66, “YES” 34, “NO” 28; religious freedom: “YES” 2, “ABSENT” 1, “NO” 1; marriage and family: “ABSENT” 61, “NO” 34, “YES” 21; watched only: “NO” 5, “ABSENT” 1, “YES” 1.
 
 The latest 20:
 
@@ -41,7 +46,19 @@ The latest 20:
 | 4 Sep 2026 | ABSENT | Polska2050 (at the vote) | [poprawki nr 2, 5, 8, 11, 14, 17, 21 i 24; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=57) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | ABSENT | Polska2050 (at the vote) | [poprawki nr 1, 4, 7, 10, 13, 16, 20 i 23; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=56) | free speech and civil liberties, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (2)
+
+- **Committees:** Komisja Gospodarki Morskiej i Żeglugi Śródlądowej (członek, since 24 April 2025); Komisja Polityki Senioralnej (członek, since 24 January 2025).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 1128 of 2382 recorded vote(s) (1241 absent, 13 present, not voting), 2025-10-09 to 2026-10-08.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

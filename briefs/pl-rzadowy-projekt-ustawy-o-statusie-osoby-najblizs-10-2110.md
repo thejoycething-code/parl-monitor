@@ -169,15 +169,15 @@ Left blank at build time (rulebook cell 35).
 - SIGN-OFF: bill direction `10/2110` = against is a DRAFT (O statusie osoby najbliższej (government): registered cohabitation contracts. Passed 29 May 2026 (230 to 198); the President asked the Sejm to reconsider it.). Confirm with `python3 tools/country_5ca.py --cc pl --confirm-direction 10/2110 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - Readings of this bill's watched or tier-1 votes: 12 on file, 0 confirmed, 12 waiting.
   - `pl-10-51-72` 2026-02-13 wniosek o odrzucenie projektu w pierwszym czytaniu.: draft
-  - `pl-10-58-1` 2026-05-27 wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o...: needs reading
+  - `pl-10-58-1` 2026-05-27 wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o...: draft
   - `pl-10-58-54` 2026-05-29 wniosek o odrzucenie w całości projektu.: draft
-  - `pl-10-58-55` 2026-05-29 poprawki nr 1-3, 6, 8-10, 13, 16-35, 37 i 40: needs reading
-  - `pl-10-58-56` 2026-05-29 poprawki nr 4-5, 7, 11, 14, 36 i 38: needs reading
-  - `pl-10-58-57` 2026-05-29 wniosek mniejszości 1: needs reading
-  - `pl-10-58-58` 2026-05-29 wniosek mniejszości 2: needs reading
+  - `pl-10-58-55` 2026-05-29 poprawki nr 1-3, 6, 8-10, 13, 16-35, 37 i 40: draft
+  - `pl-10-58-56` 2026-05-29 poprawki nr 4-5, 7, 11, 14, 36 i 38: draft
+  - `pl-10-58-57` 2026-05-29 wniosek mniejszości 1: draft
+  - `pl-10-58-58` 2026-05-29 wniosek mniejszości 2: draft
   - `pl-10-58-59` 2026-05-29 poprawka 12: needs reading
-  - `pl-10-58-60` 2026-05-29 poprawka 15: needs reading
-  - `pl-10-58-61` 2026-05-29 poprawka 39: needs reading
+  - `pl-10-58-60` 2026-05-29 poprawka 15: draft
+  - `pl-10-58-61` 2026-05-29 poprawka 39: draft
   - `pl-10-58-62` 2026-05-29 głosowanie nad całością projektu.: draft
   - `pl-10-65-10` 2026-09-17 głosowanie nad ponownym uchwaleniem ustawy: draft
 - Confirm in docs/5ca-pl-readings.md (tick, then `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME`).
@@ -195,3 +195,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-18 tools/country_briefs.py refreshed by the builder

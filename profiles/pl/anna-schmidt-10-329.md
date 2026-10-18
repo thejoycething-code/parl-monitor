@@ -7,14 +7,19 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Status:** sitting, on the source's current list
 - **Source id:** `10/329`
 
+## Length of service
+
+- **Serving since:** 12 November 2019 (Sejm; term 9, 10; PiS; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
-- Recorded at votes in the store: PiS (first 7 November 2025, last 8 October 2026).
+- Recorded at votes in the store: PiS (first 15 May 2024, last 8 October 2026).
 
-## Votes on our ground (249)
+## Votes on our ground (363)
 
-Recorded positions (249): “NO” 130, “YES” 69, “ABSTAIN” 44, “ABSENT” 6.
-By area (every vote): abortion: “NO” 4, “YES” 2; sex-based rights: “NO” 4, “YES” 1; parental rights and education: “YES” 37, “ABSTAIN” 23, “NO” 19; free speech and civil liberties: “NO” 47, “YES” 24, “ABSTAIN” 21, “ABSENT” 4; religious freedom: “NO” 1, “YES” 1; marriage and family: “NO” 61, “YES” 20, “ABSENT” 2, “ABSTAIN” 1; watched only: “NO” 1.
+Recorded positions (363): “NO” 181, “YES” 103, “ABSTAIN” 56, “ABSENT” 23.
+By area (every vote): abortion: “NO” 7, “YES” 4; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 8, “YES” 3; parental rights and education: “YES” 41, “NO” 40, “ABSTAIN” 34, “ABSENT” 2; free speech and civil liberties: “NO” 62, “YES” 30, “ABSTAIN” 21, “ABSENT” 15; religious freedom: “NO” 2, “YES” 2; marriage and family: “NO” 73, “YES” 36, “ABSENT” 5, “ABSTAIN” 2; watched only: “YES” 5, “ABSENT” 1, “NO” 1.
 
 The latest 20:
 
@@ -33,15 +38,27 @@ The latest 20:
 | 18 Sep 2026 | ABSTAIN | PiS (at the vote) | [wniosek mniejszości 1; on: Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym zmieniającej niektóre ustaw…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=89) | parental rights and education, tier 2 |
 | 18 Sep 2026 | NO | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 36 Sprawozdanie Krajowej Rady Radiofonii i Telewizji z działalności w 2025 roku oraz Informacja…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=145) | free speech and civil liberties, tier 2 |
 | 18 Sep 2026 | YES | PiS (at the vote) | [poprawka 1; on: Pkt. 36 Sprawozdanie Krajowej Rady Radiofonii i Telewizji z działalności w 2025 roku oraz Informacja o podstawowych problem…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=144) | free speech and civil liberties, tier 2 |
-| 17 Sep 2026 | NO | PiS (at the vote) | [głosowanie nad ponownym uchwaleniem ustawy; on: Pkt. 28 Sprawozdanie Komisji o wniosku Prezydenta Rzeczypospolitej Polskiej o ponowne rozpa…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=11) · **watched** | marriage and family, tier 1 |
-| 17 Sep 2026 | NO | PiS (at the vote) | [głosowanie nad ponownym uchwaleniem ustawy; on: Pkt. 27 Sprawozdanie Komisji o wniosku Prezydenta Rzeczypospolitej Polskiej o ponowne rozpa…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=10) · **watched** | marriage and family, tier 1 |
-| 4 Sep 2026 | NO | PiS (at the vote) | [poprawka 1; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną ora…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=63) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 17 Sep 2026 | NO | PiS (at the vote) | [głosowanie nad ponownym uchwaleniem ustawy; on: Pkt. 28 Sprawozdanie Komisji o wniosku Prezydenta Rzeczypospolitej Polskiej o ponowne rozpa…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=11) · **watched** · their vote meant: against passing it again, so the veto stands (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 17 Sep 2026 | NO | PiS (at the vote) | [głosowanie nad ponownym uchwaleniem ustawy; on: Pkt. 27 Sprawozdanie Komisji o wniosku Prezydenta Rzeczypospolitej Polskiej o ponowne rozpa…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=65&NrGlosowania=10) · **watched** · their vote meant: against passing it again, so the veto stands (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 4 Sep 2026 | NO | PiS (at the vote) | [poprawka 1; on: Pkt. 27 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną ora…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=63) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | NO | PiS (at the vote) | [poprawka 19; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocnienia nadzoru sądowego nad kon…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=59) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | YES | PiS (at the vote) | [poprawki nr 3, 6, 9, 12, 15, 18, 22 oraz 25-26; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu w…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=58) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | ABSTAIN | PiS (at the vote) | [poprawki nr 2, 5, 8, 11, 14, 17, 21 i 24; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=57) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | ABSTAIN | PiS (at the vote) | [poprawki nr 1, 4, 7, 10, 13, 16, 20 i 23; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=56) | free speech and civil liberties, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (2)
+
+- **Committees:** Komisja Administracji i Spraw Wewnętrznych (członek, since 19 December 2023); Komisja Łączności z Polakami za Granicą (członek, since 19 December 2023).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 2281 of 2382 recorded vote(s) (69 absent, 32 present, not voting), 2025-10-09 to 2026-10-08.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

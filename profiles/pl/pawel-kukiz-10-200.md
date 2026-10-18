@@ -7,14 +7,19 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Status:** sitting, on the source's current list
 - **Source id:** `10/200`
 
+## Length of service
+
+- **Serving since:** 12 November 2015 (Sejm; term 8, 9, 10; Kukiz15 / Demokracja; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
-- Recorded at votes in the store: Republikanie (first 7 November 2025, last 21 January 2026); Demokracja (first 23 January 2026, last 8 October 2026).
+- Recorded at votes in the store: Kukiz15 (first 15 May 2024, last 16 October 2024); Republikanie (first 18 October 2024, last 21 January 2026); Demokracja (first 23 January 2026, last 8 October 2026).
 
-## Votes on our ground (249)
+## Votes on our ground (363)
 
-Recorded positions (249): “ABSENT” 104, “NO” 77, “ABSTAIN” 37, “YES” 31.
-By area (every vote): abortion: “ABSENT” 5, “YES” 1; sex-based rights: “NO” 4, “YES” 1; parental rights and education: “ABSENT” 38, “YES” 18, “ABSTAIN” 13, “NO” 10; free speech and civil liberties: “ABSENT” 53, “NO” 20, “ABSTAIN” 16, “YES” 7; religious freedom: “ABSENT” 1, “ABSTAIN” 1; marriage and family: “NO” 47, “ABSTAIN” 14, “ABSENT” 12, “YES” 11; watched only: “ABSENT” 1.
+Recorded positions (363): “ABSENT” 135, “NO” 114, “YES” 60, “ABSTAIN” 54.
+By area (every vote): abortion: “ABSENT” 5, “NO” 3, “YES” 3; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 6, “NO” 4, “YES” 1; parental rights and education: “ABSENT” 42, “ABSTAIN” 26, “NO” 25, “YES” 24; free speech and civil liberties: “ABSENT” 65, “NO” 31, “ABSTAIN” 17, “YES” 15; religious freedom: “ABSENT” 1, “ABSTAIN” 1, “NO” 1, “YES” 1; marriage and family: “NO” 54, “ABSENT” 26, “YES” 21, “ABSTAIN” 15; watched only: “ABSENT” 2, “ABSTAIN” 2, “YES” 2, “NO” 1.
 
 The latest 20:
 
@@ -41,7 +46,19 @@ The latest 20:
 | 4 Sep 2026 | ABSENT | Demokracja (at the vote) | [poprawki nr 2, 5, 8, 11, 14, 17, 21 i 24; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=57) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | ABSENT | Demokracja (at the vote) | [poprawki nr 1, 4, 7, 10, 13, 16, 20 i 23; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=56) | free speech and civil liberties, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (2)
+
+- **Committees:** Komisja Mniejszości Narodowych i Etnicznych (członek, since 21 November 2023); Komisja Nadzwyczajna do spraw działań przeciwpowodziowych i usuwania skutków powodzi z roku 2024 (członek, since 26 September 2024).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 1265 of 2382 recorded vote(s) (1093 absent, 24 present, not voting), 2025-10-09 to 2026-10-08.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

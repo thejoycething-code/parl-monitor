@@ -1,0 +1,55 @@
+# Adam Andruszkiewicz
+
+Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Poland members](index.md).
+
+- **Party:** PiS; latest seen in the member list
+- **Constituency or region:** Białystok (24)
+- **Status:** not on the source's current list
+- **Source id:** `10/3`
+
+## Length of service
+
+- **Last period ended:** 7 August 2025
+- **Periods:** 12 November 2015 to 7 August 2025 (Sejm; term 8, 9, 10; niez. / PiS)
+- **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
+
+## Party history
+
+- Recorded at votes in the store: PiS (first 15 May 2024, last 5 August 2025).
+
+## Votes on our ground (96)
+
+Recorded positions (96): “NO” 37, “ABSENT” 33, “YES” 24, “ABSTAIN” 2.
+By area (every vote): abortion: “NO” 3, “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 4, “YES” 2; parental rights and education: “NO” 16, “ABSENT” 15, “YES” 4, “ABSTAIN” 1; free speech and civil liberties: “ABSENT” 14, “NO” 11, “YES” 6; religious freedom: “YES” 1; marriage and family: “NO” 7, “YES” 6, “ABSENT” 3, “ABSTAIN” 1; watched only: “YES” 5, “ABSENT” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagroże…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=144) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 17; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością n…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=143) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 16; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością n…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=142) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 14; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością n…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=141) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 13; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością n…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=140) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 11; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością n…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=139) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 10; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością n…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=138) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 8; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością na…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=137) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 7; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością na…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=136) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 5; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością na…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=135) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 4; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością na…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=134) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 2; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością na…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=133) | parental rights and education, tier 2 |
+| 5 Aug 2025 | ABSENT | PiS (at the vote) | [poprawka 1; on: Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością na…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=132) | parental rights and education, tier 2 |
+| 25 Jul 2025 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 24 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Karta Nauczyciela (druki…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=47) · bill's areas | parental rights and education, tier 2 |
+| 25 Jul 2025 | ABSENT | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o wyrażenie przez Sejm zgody na zatrzymanie i przymusowe doprowadzenie na posiedzenie Sejmowej Komisji Śl…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=30) | free speech and civil liberties, tier 2 |
+| 25 Jul 2025 | ABSENT | PiS (at the vote) | [wybór posła Macieja Tomczykiewicza jako oskarżyciela w postępowaniu przed Trybunałem Stanu; on: Pkt. 35 Sprawozdanie Komisji z prac nad wni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=28) | free speech and civil liberties, tier 2 |
+| 25 Jul 2025 | ABSENT | PiS (at the vote) | [głosowanie nad przyjęciem wniosku o pociągnięcie do odpowiedzialności przed Trybunałem Stanu Przewodniczącego Krajowej Rady Radiofonii i Te…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=39&NrGlosowania=27) | free speech and civil liberties, tier 2 |
+| 9 Jul 2025 | ABSENT | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 12 Sprawozdanie Komisji o poselskich projektach uchwał:- w sprawie niewprowadzania w życie prze…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=38&NrGlosowania=40) · **watched** · bill's areas | watched, tier 1 |
+| 9 Jul 2025 | YES | PiS (at the vote) | [wniosek mniejszości 4; on: Pkt. 12 Sprawozdanie Komisji o poselskich projektach uchwał:- w sprawie niewprowadzania w życie przepisów aktów…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=38&NrGlosowania=39) · **watched** · bill's areas · their vote meant: to adopt the committee minority's motion to 10/1043 (Resolution against implementing the EU Pact on Migration and Asylum (passed, M.P. 2025 poz. 683)) (by rule, from the vote's wording and the bill) | watched, tier 1 |
+| 9 Jul 2025 | YES | PiS (at the vote) | [wniosek mniejszości 3; on: Pkt. 12 Sprawozdanie Komisji o poselskich projektach uchwał:- w sprawie niewprowadzania w życie przepisów aktów…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=38&NrGlosowania=38) · **watched** · bill's areas · their vote meant: to adopt the committee minority's motion to 10/1043 (Resolution against implementing the EU Pact on Migration and Asylum (passed, M.P. 2025 poz. 683)) (by rule, from the vote's wording and the bill) | watched, tier 1 |
+
+76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The club the Sejm's vote record names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

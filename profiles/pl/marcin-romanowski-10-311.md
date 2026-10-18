@@ -7,14 +7,19 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Status:** sitting, on the source's current list
 - **Source id:** `10/311`
 
+## Length of service
+
+- **Serving since:** 13 November 2023 (Sejm; term 10; PiS; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
-- Recorded at votes in the store: PiS (first 7 November 2025, last 8 October 2026).
+- Recorded at votes in the store: PiS (first 15 May 2024, last 8 October 2026).
 
-## Votes on our ground (249)
+## Votes on our ground (363)
 
-Recorded positions (249): “ABSENT” 249.
-By area (every vote): abortion: “ABSENT” 6; sex-based rights: “ABSENT” 5; parental rights and education: “ABSENT” 79; free speech and civil liberties: “ABSENT” 96; religious freedom: “ABSENT” 2; marriage and family: “ABSENT” 84; watched only: “ABSENT” 1.
+Recorded positions (363): “ABSENT” 323, “NO” 24, “YES” 14, “ABSTAIN” 2.
+By area (every vote): abortion: “ABSENT” 8, “NO” 2, “YES” 1; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 11; parental rights and education: “ABSENT” 97, “NO” 16, “YES” 3, “ABSTAIN” 1; free speech and civil liberties: “ABSENT” 121, “YES” 4, “NO” 3; religious freedom: “ABSENT” 4; marriage and family: “ABSENT” 106, “YES” 6, “NO” 3, “ABSTAIN” 1; watched only: “ABSENT” 7.
 
 The latest 20:
 
@@ -41,7 +46,19 @@ The latest 20:
 | 4 Sep 2026 | ABSENT | PiS (at the vote) | [poprawki nr 2, 5, 8, 11, 14, 17, 21 i 24; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=57) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | ABSENT | PiS (at the vote) | [poprawki nr 1, 4, 7, 10, 13, 16, 20 i 23; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=56) | free speech and civil liberties, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (1)
+
+- **Committees:** Komisja Obrony Narodowej (członek, since 19 December 2023).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 0 of 2382 recorded vote(s) (2382 absent), 2025-10-09 to 2026-10-08.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -169,17 +169,17 @@ Left blank at build time (rulebook cell 35).
 - SIGN-OFF: bill direction `10/2111` = against is a DRAFT (Implementing act for 10/2110.). Confirm with `python3 tools/country_5ca.py --cc pl --confirm-direction 10/2111 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - Readings of this bill's watched or tier-1 votes: 44 on file, 0 confirmed, 44 waiting.
   - `pl-10-51-73` 2026-02-13 wniosek o odrzucenie projektu w pierwszym czytaniu.: draft
-  - `pl-10-58-2` 2026-05-27 wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o...: needs reading
-  - `pl-10-58-100` 2026-05-29 poprawka 66: needs reading
-  - `pl-10-58-101` 2026-05-29 poprawka 67: needs reading
-  - `pl-10-58-102` 2026-05-29 poprawka 68: needs reading
+  - `pl-10-58-2` 2026-05-27 wniosek o uzupełnienie porządku dziennego oraz wniosek o skrócenie terminu, o...: draft
+  - `pl-10-58-100` 2026-05-29 poprawka 66: draft
+  - `pl-10-58-101` 2026-05-29 poprawka 67: draft
+  - `pl-10-58-102` 2026-05-29 poprawka 68: draft
   - `pl-10-58-103` 2026-05-29 głosowanie nad całością projektu.: draft
   - `pl-10-58-63` 2026-05-29 wniosek o odrzucenie w całości projektu.: draft
-  - `pl-10-58-64` 2026-05-29 poprawki nr 1, 38 oraz 44-46: needs reading
-  - `pl-10-58-65` 2026-05-29 poprawka 2: needs reading
-  - `pl-10-58-66` 2026-05-29 poprawka nr 3, wniosek mniejszości nr 1: needs reading
-  - `pl-10-58-67` 2026-05-29 poprawka nr 4, wniosek mniejszości nr 2: needs reading
-  - `pl-10-58-68` 2026-05-29 poprawka nr 5, wniosek mniejszości nr 3: needs reading
+  - `pl-10-58-64` 2026-05-29 poprawki nr 1, 38 oraz 44-46: draft
+  - `pl-10-58-65` 2026-05-29 poprawka 2: draft
+  - `pl-10-58-66` 2026-05-29 poprawka nr 3, wniosek mniejszości nr 1: draft
+  - `pl-10-58-67` 2026-05-29 poprawka nr 4, wniosek mniejszości nr 2: draft
+  - `pl-10-58-68` 2026-05-29 poprawka nr 5, wniosek mniejszości nr 3: draft
   - and 32 more
 - Confirm in docs/5ca-pl-readings.md (tick, then `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME`).
 - Recorded votes on the bill (44), newest last:
@@ -196,3 +196,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-18 tools/country_briefs.py refreshed by the builder

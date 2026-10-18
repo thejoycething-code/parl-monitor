@@ -7,14 +7,19 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - **Status:** sitting, on the source's current list
 - **Source id:** `10/254`
 
+## Length of service
+
+- **Serving since:** 13 November 2023 (Sejm; term 10; Konfederacja; the current unbroken run of periods, as the source dates them)
+- **What the source covers:** every Sejm term with a member list in the API (from term 3, 20 October 1997). Service outside it is not in it, and nothing here says whether this is a first term.
+
 ## Party history
 
-- Recorded at votes in the store: Konfederacja (first 7 November 2025, last 8 October 2026).
+- Recorded at votes in the store: Konfederacja (first 15 May 2024, last 8 October 2026).
 
-## Votes on our ground (249)
+## Votes on our ground (363)
 
-Recorded positions (249): “NO” 107, “YES” 80, “ABSTAIN” 58, “ABSENT” 4.
-By area (every vote): abortion: “NO” 3, “YES” 2, “ABSTAIN” 1; sex-based rights: “ABSTAIN” 2, “NO” 2, “YES” 1; parental rights and education: “YES” 33, “NO” 24, “ABSTAIN” 21, “ABSENT” 1; free speech and civil liberties: “YES” 36, “ABSTAIN” 32, “NO” 28; religious freedom: “ABSTAIN” 1, “YES” 1; marriage and family: “NO” 57, “YES” 14, “ABSTAIN” 10, “ABSENT” 3; watched only: “NO” 1.
+Recorded positions (363): “NO” 149, “YES” 117, “ABSTAIN” 87, “ABSENT” 10.
+By area (every vote): abortion: “NO” 6, “YES” 4, “ABSTAIN” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 6, “YES” 3, “ABSTAIN” 2; parental rights and education: “YES” 42, “NO” 40, “ABSTAIN” 33, “ABSENT” 2; free speech and civil liberties: “YES” 48, “NO” 41, “ABSTAIN” 39; religious freedom: “YES” 2, “ABSTAIN” 1, “NO” 1; marriage and family: “NO” 66, “YES” 25, “ABSTAIN” 18, “ABSENT” 7; watched only: “ABSTAIN” 2, “NO” 2, “YES” 2, “ABSENT” 1.
 
 The latest 20:
 
@@ -41,7 +46,20 @@ The latest 20:
 | 4 Sep 2026 | NO | Konfederacja (at the vote) | [poprawki nr 2, 5, 8, 11, 14, 17, 21 i 24; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=57) | free speech and civil liberties, tier 2 |
 | 4 Sep 2026 | NO | Konfederacja (at the vote) | [poprawki nr 1, 4, 7, 10, 13, 16, 20 i 23; on: Pkt. 25 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustaw w celu wzmocni…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=64&NrGlosowania=56) | free speech and civil liberties, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (4)
+
+- **Committees:** Komisja do Spraw Energii, Klimatu i Aktywów Państwowych (zastępca przewodniczącego, since 21 November 2023); Komisja Nadzwyczajna do rozpatrzenia projektów ustaw dotyczących rynku pracy oraz cudzoziemców przebywających na terytorium Rzeczypospolitej Polskiej (zastępca przewodniczącego, since 24 January 2025); Komisja Rolnictwa i Rozwoju Wsi (członek, since 21 November 2023).
+- **Inquiries:** Komisja Śledcza do zbadania legalności, prawidłowości oraz celowości działań, a także występowania nadużyć, zaniedbań i zaniechań w zakresie legalizacji pobytu cudzoziemców na terytorium Rzeczypospolitej Polskiej w okresie od dnia 12 listopada 2019 r. do dnia 20 listopada 2023 r. (członek, since 21 December 2023).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 2226 of 2382 recorded vote(s) (122 absent, 34 present, not voting), 2025-10-09 to 2026-10-08.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Sejm's records list ABSENT and PRESENT (present, not voting)); the 365 days to 2026-10-08. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

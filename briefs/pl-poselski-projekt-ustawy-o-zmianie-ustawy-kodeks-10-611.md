@@ -167,6 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Subject: WATCHED `10/611`, https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=611, areas 1 (abortion).
 - Watchlist note: Kodeks karny: partial decriminalisation of abortion and of helping a woman to one. A motion to reject at first reading failed on 8 November 2024, 216 to 232.
 - Store takeaway: Legislative process 10/611, projekt ustawy; latest stage on 8 October 2026
+- Session judge: A bill to decriminalise abortion and assistance with it has passed first reading and is now in committee. This is the moment to lobby Polish MPs.
 - Key dates: introduced 2024-07-26; last recorded event 2026-10-08; next 2026-10-20 (official agenda, 9 days away).
 - Launch window: earliest 2026-10-14, latest 2026-10-02; delivery 2026-10-16. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: bill direction `10/611` = against is a DRAFT (Kodeks karny: partial decriminalisation of abortion and of helping a woman to one. A motion to reject at first reading failed on 8 November 2024, 216 to 232.). Confirm with `python3 tools/country_5ca.py --cc pl --confirm-direction 10/611 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
@@ -182,3 +183,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-18 tools/country_briefs.py refreshed by the builder
