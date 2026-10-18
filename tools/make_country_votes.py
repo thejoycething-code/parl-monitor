@@ -124,6 +124,9 @@ def main(argv=None):
     size = _write(timeline, cv.render_timelines(tls, args.date, sample=args.sample))
     print("country-votes: bill timelines, {0} watched bill(s) -> {1} ({2:,} bytes)".format(
         sum(len(t) for _c, _n, t in tls), timeline, size))
+    if not args.sample:             # the tracker app's other parliaments (src/tracker_app.py)
+        from src import tracker_app
+        tracker_app.write_country_sidecar(tls, args.date)
     if not any(d["readings"]["confirmed"] for d in datas):
         print("NO CONFIRMED READINGS: every page shows the record and labels nobody.")
     conn.close()

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SI tracker mockups</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Partner-site palette: #4285f4 / #FFFFFF / #EEEEEE / #52575C; tags #DB544F #55B159 #FFEBAD */
+:root { --blue:#4285f4; --ink:#52575C; --grey:#EEEEEE; --line:#DDE2E8; --red:#DB544F;
+        --green:#55B159; --amber:#FFEBAD; --soft:#F6F8FB; }
+* { box-sizing: border-box; }
+body { font: 16px/1.55 Roboto, -apple-system, "Segoe UI", sans-serif; color: var(--ink);
+       background: #FFF; max-width: 64rem; margin: 0 auto; padding: 0 1rem 3rem; }
+.masthead { display:flex; align-items:baseline; gap:.6rem; padding:1.1rem 0;
+            border-bottom:4px solid var(--blue); margin-bottom:1.2rem; }
+.masthead b { font-size:1.05rem; } .masthead span { opacity:.7; font-size:.9rem; }
+h1 { font-size:1.45rem; margin:.2rem 0 .3rem; }
+h2.opt { color:var(--blue); font-size:1.15rem; margin:2.6rem 0 .2rem; }
+.verdict { font-size:.88em; opacity:.85; margin:.1rem 0 1rem; max-width:48rem; }
+.needs { font-size:.8em; background:var(--soft); border-left:3px solid var(--blue);
+         padding:.45rem .7rem; margin:.8rem 0 0; border-radius:0 4px 4px 0; }
+.demo { border:1px dashed #C8D0DC; border-radius:6px; padding:1rem; }
+a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+.ex { font-size:.72em; font-weight:700; letter-spacing:.04em; color:#8A9097;
+      border:1px dashed #B8BEC5; border-radius:3px; padding:.02em .4em; vertical-align:.12em; }
+.small { font-size:.85em; } .muted { opacity:.75; }
+
+/* chips, shared with the live site */
+.proc { display:inline-block; font-size:.74em; font-weight:700; color:var(--blue);
+        border:1px solid var(--blue); border-radius:3px; padding:.06em .45em; white-space:nowrap; }
+.area { display:inline-block; font-size:.72em; font-weight:700; background:var(--grey);
+        border-radius:3px; padding:.08em .5em; white-space:nowrap; }
+.due { display:inline-block; font-weight:700; font-size:.8em; padding:.18em .6em;
+       border-radius:4px; white-space:nowrap; }
+.due.far { background:var(--grey); } .due.mid { background:var(--amber); }
+.due.soon { background:var(--red); color:#FFF; } .due.none { background:#FFF; border:1px solid var(--line); font-weight:500; }
+.pill { display:inline-block; font-size:.7em; font-weight:700; letter-spacing:.04em;
+        border-radius:999px; padding:.12em .65em; white-space:nowrap; }
+.pill.live { background:var(--blue); color:#FFF; } .pill.moved { background:var(--green); color:#FFF; }
+.pill.new { background:var(--red); color:#FFF; } .pill.done { background:var(--grey); }
+
+/* ---------- 1. SI cards ---------- */
+.filters { display:flex; flex-wrap:wrap; gap:.4rem; margin:0 0 .8rem; }
+.filters button { font:inherit; font-size:.82em; border:1px solid var(--line); background:#FFF;
+                  color:var(--ink); border-radius:999px; padding:.25em .8em; cursor:pointer; }
+.filters button.on { background:var(--blue); border-color:var(--blue); color:#FFF; }
+.card { border:1px solid var(--line); border-radius:6px; padding:.8rem .95rem; margin:.6rem 0;
+        display:grid; grid-template-columns:1fr auto; gap:.2rem 1rem; background:#FFF; }
+.card:hover { border-color:var(--blue); }
+.card[hidden] { display:none; }
+.card h3 { margin:0; font-size:1rem; font-weight:500; line-height:1.35; }
+.card .act { font-size:.84em; opacity:.85; }
+.card .why { font-size:.88em; margin:.3rem 0 .1rem; }
+.card .side { text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:.3rem; }
+.card .side .lbl { font-size:.7em; text-transform:uppercase; letter-spacing:.05em; opacity:.7; }
+.card .foot { grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:.4rem .9rem; align-items:center;
+              font-size:.8em; border-top:1px solid var(--grey); padding-top:.45rem; margin-top:.35rem; }
+.mini { display:flex; align-items:center; gap:0; }
+.mini i { width:.62rem; height:.62rem; border-radius:50%; border:2px solid #C8D0DC; background:#FFF; display:inline-block; }
+.mini i.d { background:var(--green); border-color:var(--green); }
+.mini i.n { border-color:var(--blue); border-width:3px; }
+.mini s { width:1rem; height:2px; background:#C8D0DC; display:inline-block; }
+.mini s.d { background:var(--green); }
+
+/* ---------- 2. detail page ---------- */
+.crumb { font-size:.82em; opacity:.8; margin-bottom:.3rem; }
+.dhead { display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; flex-wrap:wrap; }
+.dhead h3 { font-size:1.25rem; margin:0 0 .2rem; line-height:1.3; max-width:42rem; }
+.btn { font:inherit; font-size:.82em; font-weight:500; border:1px solid var(--blue); color:var(--blue);
+       background:#FFF; border-radius:4px; padding:.3em .8em; white-space:nowrap; cursor:pointer; }
+.strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr)); gap:.6rem 1rem;
+         background:var(--soft); border-radius:6px; padding:.75rem .9rem; margin:.8rem 0; }
+.strip div { font-size:.88em; } .strip .k { display:block; font-size:.68em; text-transform:uppercase;
+         letter-spacing:.06em; opacity:.7; }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) 17rem; gap:1.4rem; }
+.why-box { border-left:4px solid var(--blue); background:var(--grey); padding:.65rem .9rem;
+           border-radius:0 4px 4px 0; margin:.2rem 0 1rem; }
+.why-box b { color:var(--blue); }
+dl.facts { display:grid; grid-template-columns:10rem 1fr; margin:0 0 1rem; font-size:.92em; }
+dl.facts dt, dl.facts dd { margin:0; padding:.5rem 0; border-bottom:1px solid var(--grey); }
+dl.facts dt { font-weight:500; }
+h4.sec { font-size:.95rem; margin:1.3rem 0 .5rem; }
+/* timeline */
+.tl { position:relative; display:flex; justify-content:space-between; margin:.6rem 0 .3rem;
+      padding:2.6rem 0 2.4rem; overflow-x:auto; }
+.tl::before { content:""; position:absolute; left:.6rem; right:.6rem; top:3.2rem; height:3px; background:#C8D0DC; }
+.tl .fill { position:absolute; left:.6rem; top:3.2rem; height:3px; background:var(--green); }
+.tl .st { position:relative; flex:1; min-width:6.2rem; text-align:center; font-size:.74em; }
+.tl .st i { display:block; width:1.05rem; height:1.05rem; margin:0 auto; border-radius:50%;
+            border:3px solid #C8D0DC; background:#FFF; position:relative; z-index:1; }
+.tl .st.d i { background:var(--green); border-color:var(--green); }
+.tl .st.n i { border-color:var(--blue); box-shadow:0 0 0 4px #4285f433; }
+.tl .st .t { position:absolute; bottom:1.7rem; left:0; right:0; font-weight:500; line-height:1.2; padding:0 .2rem; }
+.tl .st .w { position:absolute; top:1.6rem; left:0; right:0; opacity:.8; }
+.tl .st.n .w { color:var(--blue); font-weight:700; opacity:1; }
+.call { border-radius:4px; padding:.55rem .8rem; margin:.45rem 0; font-size:.88em; }
+.call.warn { background:var(--amber); } .call.info { background:var(--soft); border:1px solid var(--line); }
+details.explain { border:1px solid var(--line); border-radius:6px; padding:.5rem .8rem; margin:1rem 0; font-size:.9em; }
+details.explain summary { cursor:pointer; font-weight:500; color:var(--blue); }
+.links a { display:inline-block; margin:.15rem .9rem .15rem 0; font-size:.9em; }
+.links a::before { content:"\2192\00a0"; }
+aside .box { border:1px solid var(--line); border-radius:6px; padding:.7rem .8rem; margin-bottom:.9rem; }
+aside h5 { margin:0 0 .45rem; font-size:.78em; text-transform:uppercase; letter-spacing:.06em; opacity:.8; }
+aside ul { list-style:none; padding:0; margin:0; }
+aside li { font-size:.85em; padding:.35rem 0; border-top:1px solid var(--grey); line-height:1.35; }
+aside li:first-child { border-top:0; }
+aside li .sub { display:block; font-size:.85em; opacity:.75; }
+.dot { display:inline-block; width:.6rem; height:.6rem; border-radius:50%; margin-right:.35rem; vertical-align:.05em; }
+
+/* ---------- 3. calendar ---------- */
+.calbar { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.6rem; align-items:center; margin-bottom:.7rem; }
+.legend { display:flex; flex-wrap:wrap; gap:.3rem .9rem; font-size:.78em; }
+.legend label { cursor:pointer; user-select:none; }
+.cal { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); border:1px solid var(--line);
+       border-radius:6px; overflow:hidden; }
+.cal .dow { background:var(--blue); color:#FFF; font-size:.72em; font-weight:500; padding:.3rem .45rem; }
+.cal .day { min-height:6.2rem; border-top:1px solid var(--line); border-left:1px solid var(--line);
+            padding:.25rem .3rem .4rem; font-size:.72em; background:#FFF; }
+.cal .day:nth-child(7n+1) { border-left:0; }
+.cal .day.we { background:#FAFAFB; } .cal .day.past { background:#F4F5F7; color:#9AA0A6; }
+.cal .day.today { box-shadow:inset 0 0 0 2px var(--blue); }
+.cal .day.recess { background:repeating-linear-gradient(135deg,#FFF,#FFF 6px,#F3F4F6 6px,#F3F4F6 12px); }
+.cal .num { font-weight:700; font-size:1.05em; display:flex; justify-content:space-between; }
+.cal .num em { font-style:normal; font-weight:500; font-size:.85em; opacity:.7; }
+.ev { display:block; border-radius:3px; padding:.12rem .3rem; margin-top:.2rem; line-height:1.25;
+      border-left:3px solid; background:var(--soft); color:var(--ink); }
+.ev.c { border-color:var(--green); } .ev.l { border-color:var(--red); }
+.ev.s { border-color:#E0B000; background:#FFF8DC; } .ev.k { border-color:var(--blue); }
+.ev.m { border-color:#8A9097; }
+.ev b { font-weight:700; }
+.past .ev { opacity:.6; }
+.agenda { display:none; }
+.agenda h5 { margin:1rem 0 .3rem; font-size:.85em; }
+.agenda .ev { font-size:.85em; padding:.35rem .5rem; }
+.subs { font-size:.8em; display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; }
+
+@media (max-width: 760px) {
+  .layout { grid-template-columns:minmax(0,1fr); }
+  .tl .st { min-width:5rem; }
+  dl.facts { grid-template-columns:1fr; } dl.facts dt { border-bottom:0; padding-bottom:0; }
+  .card { grid-template-columns:1fr; } .card .side { align-items:flex-start; text-align:left; flex-direction:row; flex-wrap:wrap; }
+  .cal { display:none; } .agenda { display:block; }
+}
+</style></head><body>
+
+<div class="masthead"><b>CitizenGO Parliamentary Monitor</b><span>Secondary legislation tracker: mockups, 18 October 2026</span></div>
+<h1>SI card, SI detail page and key-dates calendar</h1>
+<p class="verdict">Built after watching the Hansard Society SI Tracker demos. We copy what they get right (scrutiny clock, per-instrument timeline, linked consultation, calendar) and keep what only we do: the "why it matters" line, our issue areas, the link back to the watched bill, and votes. Real data: the CWSA regulations, the bills and the NI consultation are from the current edition. Anything tagged <span class="ex">EXAMPLE</span> is illustrative so you can see every state.</p>
+
+<!-- ======================================================= -->
+<h2 class="opt">1. SI cards (replaces the Secondary legislation table)</h2>
+<p class="verdict">One card per instrument. The right-hand column answers the only question most readers have: <b>how long is left?</b> Draft affirmatives have no clock, so they say what they are waiting for instead of inventing a date. Footer shows the journey as dots and the movement since last week.</p>
+<div class="demo" id="cards">
+  <div class="filters" role="group" aria-label="Filter instruments">
+    <button class="on" data-f="all">All live (3)</button>
+    <button data-f="soon">Deadline within 21 days</button>
+    <button data-f="parental">Parental rights and education</button>
+    <button data-f="abortion">Abortion</button>
+    <button data-f="concluded">Concluded</button>
+  </div>
+
+  <div class="card" data-tags="all parental">
+    <div>
+      <h3><a href="#detail">Children's Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026</a></h3>
+      <div class="act">Under the <a href="#">Children's Wellbeing and Schools Act 2026</a> &middot; <span class="proc">Draft affirmative</span> &middot; <span class="area">Parental rights and education</span></div>
+      <p class="why">The Act's first implementing regulations; further commencement regulations expected on the September order paper.</p>
+    </div>
+    <div class="side"><span class="lbl">Scrutiny</span><span class="due none">No clock: needs Lords approval</span><span class="small muted">Laid 20 May 2026</span></div>
+    <div class="foot">
+      <span class="mini" title="Laid, Commons approved, Lords approval, made, in force"><i class="d"></i><s class="d"></s><i class="d"></i><s></s><i class="n"></i><s></s><i></i><s></s><i></i></span>
+      <span>Commons approved 8 Jul, <a href="#">369 to 102</a>; awaiting the Lords</span>
+      <span class="pill done">no change</span>
+    </div>
+  </div>
+
+  <div class="card" data-tags="all soon abortion">
+    <div>
+      <h3><a href="#">Crime and Policing Act 2026 (Commencement No. 2) Regulations 2026</a> <span class="ex">EXAMPLE</span></h3>
+      <div class="act">Under the <a href="#">Crime and Policing Act 2026</a> &middot; <span class="proc">Made negative</span> &middot; <span class="area">Abortion</span></div>
+      <p class="why">Would commence the s.242 pardons scheme for past abortion convictions.</p>
+    </div>
+    <div class="side"><span class="lbl">Prayer period ends</span><span class="due soon">5 Nov &middot; 6 sitting days</span><span class="small muted">In force 1 Dec 2026</span></div>
+    <div class="foot">
+      <span class="mini"><i class="d"></i><s class="d"></s><i class="d"></i><s></s><i class="n"></i><s></s><i></i></span>
+      <span>Made 9 Oct; laid 12 Oct; no prayer motion tabled yet</span>
+      <span class="pill new">NEW</span>
+    </div>
+  </div>
+
+  <div class="card" data-tags="all parental">
+    <div>
+      <h3><a href="#">Education (Relationships and Sex Education) (Amendment) (England) Regulations 2026</a> <span class="ex">EXAMPLE</span></h3>
+      <div class="act">Under the <a href="#">Children and Social Work Act 2017</a> &middot; <span class="proc">Made negative</span> &middot; <span class="area">Parental rights and education</span></div>
+      <p class="why">Updates statutory RSE guidance duties; parental right-to-withdraw wording changes.</p>
+    </div>
+    <div class="side"><span class="lbl">Prayer period ends</span><span class="due mid">19 Nov &middot; 15 sitting days</span><span class="small muted">In force 1 Sep 2027</span></div>
+    <div class="foot">
+      <span class="mini"><i class="d"></i><s class="d"></s><i class="d"></i><s></s><i class="n"></i><s></s><i></i></span>
+      <span>Laid 1 Oct; <b>drawn to the special attention of the House by SLSC</b> (15 Oct)</span>
+      <span class="pill moved">moved</span>
+    </div>
+  </div>
+
+  <div class="card" data-tags="concluded abortion" hidden>
+    <div>
+      <h3><a href="#">Crime and Policing Act 2026 (Commencement No. 1) Regulations 2026</a> <span class="ex">EXAMPLE</span></h3>
+      <div class="act">Under the <a href="#">Crime and Policing Act 2026</a> &middot; <span class="proc">Made negative</span> &middot; <span class="area">Abortion</span></div>
+      <p class="why">Brought s.241 (abortion decriminalisation) into force at Royal Assent.</p>
+    </div>
+    <div class="side"><span class="lbl">Concluded</span><span class="due far">In force</span><span class="small muted">Prayer period ended 4 Sep</span></div>
+    <div class="foot"><span class="mini"><i class="d"></i><s class="d"></s><i class="d"></i><s class="d"></s><i class="d"></i></span><span>No prayer motion; concluded</span></div>
+  </div>
+  <div class="needs"><b>Data each card needs:</b> procedure for every SI type (today only draft affirmative is modelled in <code>sis.py status_line</code>), the scrutiny end date from the SI API, SLSC/JCSI flags, and our taxonomy area. The why-line already exists.</div>
+</div>
+
+<!-- ======================================================= -->
+<h2 class="opt" id="detail">2. SI detail page</h2>
+<p class="verdict">One page per instrument, linked from the card, the bill board and the calendar. Hansard's structure (fact strip, dates, timeline, committee callouts, papers, related items), plus our "why it matters" box at the top and the watched bill and our votes on the right. The procedure explainer replaces their separate glossary.</p>
+<div class="demo">
+  <div class="crumb"><a href="#">Secondary legislation</a> / Parental rights and education</div>
+  <div class="dhead">
+    <h3>Children's Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026</h3>
+    <div><button class="btn">Add to calendar (.ics)</button></div>
+  </div>
+  <div class="small"><span class="pill live">LIVE</span> &nbsp;Draft SI &middot; <a href="#">View on legislation.gov.uk</a> &middot; <a href="#">Parliament SI page</a></div>
+
+  <div class="strip">
+    <div><span class="k">Procedure</span><span class="proc">Draft affirmative</span></div>
+    <div><span class="k">Department</span>Department for Education</div>
+    <div><span class="k">Our area</span>Parental rights and education</div>
+    <div><span class="k">Session</span>2024-26</div>
+    <div><span class="k">Scrutiny</span><span class="due none">No clock: needs Lords approval</span></div>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div class="why-box"><b>Why it matters:</b> the Act's first implementing regulations. They set how new schools are established once the Act's academy and admissions changes start, and signal the timetable for the home education register regulations we are waiting for.</div>
+
+      <dl class="facts">
+        <dt>Purpose</dt><dd>Makes consequential amendments to secondary legislation so that the Act's new school-establishment routes work alongside existing rules. <a href="#">Explanatory memorandum</a></dd>
+        <dt>Laid</dt><dd>20 May 2026 (both Houses)</dd>
+        <dt>Commons approval</dt><dd>8 July 2026, division <a href="#">369 to 102</a> &middot; <a href="#">how MPs voted</a></dd>
+        <dt>Lords approval</dt><dd>Not yet scheduled. Usually tabled within 2 sitting weeks of Commons approval; now overdue on that pattern.</dd>
+        <dt>Comes into force</dt><dd>The day after it is made</dd>
+        <dt>Parent Act</dt><dd><a href="#">Children's Wellbeing and Schools Act 2026</a>, ss. 52 and 61 &middot; <a href="#">our record of the Bill</a></dd>
+        <dt>Territorial extent</dt><dd>England</dd>
+      </dl>
+
+      <h4 class="sec">Parliamentary activity</h4>
+      <div class="tl">
+        <span class="fill" style="width:52%"></span>
+        <div class="st d"><span class="t">Laid</span><i></i><span class="w">20 May</span></div>
+        <div class="st d"><span class="t">JCSI cleared</span><i></i><span class="w">10 Jun</span></div>
+        <div class="st d"><span class="t">SLSC report</span><i></i><span class="w">11 Jun</span></div>
+        <div class="st d"><span class="t">Commons approved</span><i></i><span class="w">8 Jul</span></div>
+        <div class="st n"><span class="t">Lords approval</span><i></i><span class="w">awaited</span></div>
+        <div class="st"><span class="t">Made</span><i></i><span class="w">&nbsp;</span></div>
+        <div class="st"><span class="t">In force</span><i></i><span class="w">&nbsp;</span></div>
+      </div>
+      <div class="call info">Secondary Legislation Scrutiny Committee: <b>not drawn to the special attention of the House</b>. Included in its 11 June report "for information". <a href="#">Report</a> <span class="ex">EXAMPLE</span></div>
+      <div class="call warn"><b>What to watch:</b> once the Lords motion is tabled it appears in the week-ahead and on the calendar. A regret or fatal motion here is the last parliamentary chance to raise concerns. <span class="ex">EXAMPLE</span></div>
+
+      <h4 class="sec">Papers and debates</h4>
+      <div class="links"><a href="#">Draft instrument</a><a href="#">Explanatory memorandum</a><a href="#">Commons Hansard, 8 Jul</a><a href="#">Division 369 to 102</a><a href="#">SLSC 14th report</a></div>
+
+      <details class="explain"><summary>How the draft affirmative procedure works</summary>
+        <p>The Government lays the draft before both Houses. It cannot be made until <b>both</b> Houses approve it by motion; there is no time limit, so it can sit for months. Committees (JCSI on the law, SLSC in the Lords on policy) report first. Either House can in theory reject it; the Lords very rarely does.</p>
+      </details>
+    </div>
+
+    <aside>
+      <div class="box"><h5>Linked on our board</h5><ul>
+        <li><span class="dot" style="background:var(--green)"></span><a href="#">Children's Wellbeing and Schools Act 2026</a><span class="sub">Royal Assent; implementation watch</span></li>
+      </ul></div>
+      <div class="box"><h5>Other SIs under this Act</h5><ul>
+        <li><span class="dot" style="background:var(--grey);border:1px solid #BBB"></span>Commencement No. 1 Regulations <span class="ex">EXAMPLE</span><span class="sub">Made, not laid (commencement)</span></li>
+        <li><span class="dot" style="background:var(--amber)"></span>Home Education (Registers) Regulations <span class="ex">EXAMPLE</span><span class="sub">Expected; consultation closed 4 Sep</span></li>
+      </ul></div>
+      <div class="box"><h5>Consultation that led here</h5><ul>
+        <li><span class="dot" style="background:var(--blue)"></span><a href="#">Establishing new schools: changes to the free school presumption</a> <span class="ex">EXAMPLE</span><span class="sub">DfE &middot; closed 28 Feb 2026 &middot; response published 30 Apr</span></li>
+      </ul></div>
+      <div class="box"><h5>In the editions</h5><ul>
+        <li><a href="#">12 Oct 2026</a> <span class="sub">Secondary legislation</span></li>
+        <li><a href="#">13 Jul 2026</a> <span class="sub">Votes: Commons approval</span></li>
+      </ul></div>
+    </aside>
+  </div>
+  <div class="needs"><b>Data the page needs:</b> SI API detail (committee consideration dates, procedure steps, business items), JCSI and SLSC report links, the instrument's sections under the parent Act (from legislation.gov.uk), and a consultation-to-SI match (gov.uk "response published" plus the Act name). The Act-to-bill link and the division already exist in the store.</div>
+</div>
+
+<!-- ======================================================= -->
+<h2 class="opt">3. Key-dates calendar</h2>
+<p class="verdict">Every dated item in one month grid: SI deadlines, approval debates, bill stages, consultation closes and committee meetings, coloured by House and type. Tick boxes filter by type. Without logins there is no personal watch-list, so the "watch" equivalent is the area filter plus an .ics feed per area that people add to Outlook or Google once. On phones it becomes a dated list.</p>
+<div class="demo" id="calendar">
+  <div class="calbar">
+    <div class="legend" id="legend">
+      <label><input type="checkbox" data-t="c" checked> <span class="ev c" style="display:inline;padding:0 .3rem">Commons</span></label>
+      <label><input type="checkbox" data-t="l" checked> <span class="ev l" style="display:inline;padding:0 .3rem">Lords</span></label>
+      <label><input type="checkbox" data-t="s" checked> <span class="ev s" style="display:inline;padding:0 .3rem">SI deadline</span></label>
+      <label><input type="checkbox" data-t="k" checked> <span class="ev k" style="display:inline;padding:0 .3rem">Consultation closes</span></label>
+      <label><input type="checkbox" data-t="m" checked> <span class="ev m" style="display:inline;padding:0 .3rem">Committee</span></label>
+    </div>
+    <div class="subs"><select aria-label="Area"><option>All our areas</option><option>Assisted dying</option><option>Abortion</option><option>Parental rights and education</option><option>Migration</option></select><button class="btn">Subscribe (.ics)</button></div>
+  </div>
+  <div class="cal" id="grid"></div>
+  <div class="agenda" id="agenda"></div>
+  <p class="small muted" style="margin:.6rem 0 0">Shaded days: no sitting (weekends, recess). Today outlined. Clicking an item opens its SI page, bill record or consultation.</p>
+  <div class="needs"><b>Data the calendar needs:</b> What's On (already stored, four-week window), bill next-key-dates (on the board), consultation close dates (stored), SI scrutiny ends (new), and the sitting calendar so we count sitting days and shade recess.</div>
+</div>
+
+<script>
+// Card filters
+document.querySelectorAll('#cards .filters button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('#cards .filters button').forEach(x => x.classList.toggle('on', x === b));
+  const f = b.dataset.f;
+  document.querySelectorAll('#cards .card').forEach(c => { c.hidden = !c.dataset.tags.split(' ').includes(f); });
+}));
+
+// Calendar: Mon 12 Oct to Sun 29 Nov 2026. x marks an EXAMPLE item.
+const EV = {
+  '2026-10-13': [['c','Immigration and Asylum Bill','Committee stage']],
+  '2026-10-14': [['c','Infants, Parents and Carers Bill','Committee stage']],
+  '2026-10-15': [['m','SLSC: RSE (Amendment) Regs drawn to attention','',1]],
+  '2026-10-21': [['m','JCSI meets: CPA Commencement No. 2','',1]],
+  '2026-10-27': [['l','Lords approval motion: CWSA Establishment of Schools Regs','',1]],
+  '2026-11-04': [['c','Prayer motion debate (if tabled): CPA Commencement No. 2','',1]],
+  '2026-11-05': [['s','Prayer period ends: CPA Commencement No. 2','',1]],
+  '2026-11-19': [['k','NI consultation closes: mobile phone-free schools',''],['s','Prayer period ends: RSE (Amendment) Regs','',1]],
+  '2026-11-27': [['c','Hospice Funding Bill','2nd reading']],
+};
+const today = '2026-10-18';
+const start = new Date(Date.UTC(2026, 9, 12));
+const grid = document.getElementById('grid'), agenda = document.getElementById('agenda');
+['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].forEach(d => grid.insertAdjacentHTML('beforeend', `<div class="dow">${d}</div>`));
+const fmt = d => d.toISOString().slice(0,10);
+const evHtml = e => `<a href="#" class="ev ${e[0]}" data-t="${e[0]}"><b>${e[1]}</b>${e[2] ? ': ' + e[2] : ''}${e[3] ? ' <span class="ex">EX</span>' : ''}</a>`;
+for (let i = 0; i < 49; i++) {
+  const d = new Date(start); d.setUTCDate(start.getUTCDate() + i);
+  const k = fmt(d), dow = i % 7, evs = EV[k] || [];
+  const cls = ['day', dow > 4 ? 'we' : '', k < today ? 'past' : '', k === today ? 'today' : ''].join(' ');
+  const mon = d.getUTCDate() === 1 || i === 0 ? `<em>${d.toLocaleString('en-GB',{month:'short',timeZone:'UTC'})}</em>` : '';
+  grid.insertAdjacentHTML('beforeend', `<div class="${cls}"><div class="num">${d.getUTCDate()}${mon}</div>${evs.map(evHtml).join('')}</div>`);
+  if (evs.length && k >= today) agenda.insertAdjacentHTML('beforeend',
+    `<h5>${d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})}</h5>${evs.map(evHtml).join('')}`);
+}
+document.querySelectorAll('#legend input').forEach(cb => cb.addEventListener('change', () => {
+  document.querySelectorAll(`#calendar .ev[data-t="${cb.dataset.t}"]`).forEach(e => e.style.display = cb.checked ? '' : 'none');
+}));
+</script>
+</body></html>
