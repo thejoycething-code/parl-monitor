@@ -127,6 +127,10 @@ ANNOUNCEMENT_TYPES = (
 # virus) and "euthanasia" of animals are not our ground in a text match.
 TEXT_SKIP_ORGANISATIONS = ("Animal and Plant Health Agency", "Veterinary Medicines Directorate")
 TEXT_MAX_CHARS = 60000
+# Flags are news: only a text match published in the last FLAG_DAYS is flagged, and each
+# run clears older flags (18 October 2026: the 30-day backfill had flagged 32 September
+# items; Chris: "just ones over the past week").
+FLAG_DAYS = 7
 TEXT_WORKERS = 4
 CONSULTATION_TYPES = ("open_consultation", "closed_consultation", "consultation_outcome")
 
@@ -185,10 +189,11 @@ class Doc:
         self.opening_date, self.extra_text = opening_date, extra_text or ""
         self.matched_in, self.excerpt = "heading", None
 
-    @property
-    def flagged(self):
-        """A text match in a document that announces something."""
-        return self.matched_in == "text" and self.doc_type in ANNOUNCEMENT_TYPES
+    def flagged(self, since):
+        """A text match in a document that announces something, published on or after
+        `since` (YYYY-MM-DD: the run's FLAG_DAYS cutoff)."""
+        return (self.matched_in == "text" and self.doc_type in ANNOUNCEMENT_TYPES
+                and (self.public_updated_at or "") >= since)
 
     @property
     def is_consultation(self):
@@ -361,6 +366,7 @@ class Sweep:
             since_days = SINCE_DAYS if have else FIRST_RUN_DAYS
         self.since = (today - datetime.timedelta(days=since_days)).isoformat()
         self.window = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
+        self.flag_since = (today - datetime.timedelta(days=FLAG_DAYS)).isoformat()
         self.gaps = []
         self.stats = {}
 
@@ -541,7 +547,7 @@ class Sweep:
             (d.base_path, d.title, d.doc_type, d.organisation, d.public_updated_at, d.closing_date, d.url,
              json.dumps(r.issue_areas), json.dumps(r.matched_terms + r.watchlist_hits), self.today_iso,
              self.today_iso, d.description[:1000], d.source, r.tier, d.opening_date, d.matched_in, d.excerpt,
-             1 if d.flagged else 0))
+             1 if d.flagged(self.flag_since) else 0))
 
     def run(self):
         docs = self.govuk() + self.ofcom() + self.nhs_england()
@@ -568,7 +574,12 @@ class Sweep:
         self.conn.commit()
         self.stats["fetched"], self.stats["matched"] = len(docs), len(kept)
         self.stats["text matches"] = sum(1 for d, _r in kept if d.matched_in == "text")
-        self.stats["flagged"] = sum(1 for d, _r in kept if d.flagged)
+        self.stats["flagged"] = sum(1 for d, _r in kept if d.flagged(self.flag_since))
+        # Flags older than the window, from earlier runs, are cleared.
+        self.stats["unflagged"] = self.conn.execute(
+            "UPDATE govuk_docs SET flagged = 0 WHERE flagged = 1 AND COALESCE(public_updated_at, '') < ?",
+            (self.flag_since,)).rowcount
+        self.conn.commit()
         uk_civic_store.record_run(self.conn, FEED, self.today_iso, not self.gaps, len(docs), len(kept),
                                   "; ".join(self.gaps)[:500] or None)
         return kept
