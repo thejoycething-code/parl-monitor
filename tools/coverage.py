@@ -1297,6 +1297,10 @@ ON_DEMAND = {
                                "(jobs/hu-karzat-backfill.sh): the 43rd term's "
                                "papers and votes to 28 August 2026 from karzat's "
                                "open data (HU7); a static source, never a feed.",
+    "GOV.UK backfill": "run by hand on the Mac Mini (jobs/govuk-backfill.sh, "
+                       "18 October 2026): tools/govuk_docs.py over a longer "
+                       "window after every department and the text read "
+                       "(PR #233); the Sunday pull is the feed.",
     "Store compact": "run by hand on the Mac Mini, once (jobs/store-compact.sh, "
                      "12 October 2026): the vote tables rebuilt WITHOUT ROWID "
                      "and the store vacuumed (docs/store-split-plan.md Stage 1); "
