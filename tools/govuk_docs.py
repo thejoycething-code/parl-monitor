@@ -56,8 +56,10 @@ heading test misses has its text read (details.body, and details.parts for
 multi-page guides; attachments such as PDFs are not opened) and matched
 passage by passage (src/filter.match_passages: a tier 1 term or a watchlist
 name in one passage, never terms scattered across a page). A match is
-stored with matched_in='text' and the passage as its excerpt. It is FLAGGED
-for the edition only when the document announces something (ANNOUNCEMENT_
+stored with matched_in='text' and the passage as its excerpt (since 18
+October 2026 the edition lists heading matches only: the daily Breakfast
+Briefing places text matches, under its own rules). It is FLAGGED only
+when the document announces something (ANNOUNCEMENT_
 TYPES: press releases, news, speeches, policy papers, funding calls...);
 reference pages (guidance, detailed guides) are stored but not flagged, as
 their text names our terms in passing (passport profiles listing surrogacy

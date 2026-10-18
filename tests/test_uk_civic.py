@@ -442,17 +442,18 @@ class GovukTextTests(unittest.TestCase):
             "parts": [{"title": "Part A", "body": "<ul><li>surrogacy</li></ul>"}]}})
         self.assertEqual(text.split("\n"), ["One.", "Two & three.", "Part A", "surrogacy"])
 
-    def test_edition_shows_the_flagged_passage_and_hides_reference_matches(self):
+    def test_edition_lists_heading_matches_only(self):
+        # 18 October 2026: text matches are the Breakfast Briefing's to place, not the
+        # edition's. CHOICES is stored (flagged) but the edition does not list it.
         from src import countdown as cd
-        conn, _sweep, _client, _rows = self._run()
+        conn, _sweep, _client, rows = self._run()
+        self.assertEqual(rows[self.CHOICES]["flagged"], 1)
         _r, pubs, _note = cd.govuk_from_store(conn, "2026-09-28")
         titles = [p["title"] for p in pubs]
-        self.assertTrue(titles[0].startswith("New UK support to help millions of women"))
+        self.assertFalse([t for t in titles if t.startswith("New UK support to help millions of women")])
         self.assertNotIn("Japan: Knowledge Base profile", titles)
-        md = cd.render_publications(pubs)
-        self.assertIn("  - Flagged, in the text: \"", md)
-        self.assertIn("abortion", md.split("Flagged, in the text:")[1].split("\n")[0].lower())
-        self.assertNotIn("\u2014", md)
+        md = cd.render_publications(pubs) or ""
+        self.assertNotIn("Flagged", md)
 
 
 class StoreTests(unittest.TestCase):
