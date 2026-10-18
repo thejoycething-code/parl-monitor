@@ -21,9 +21,11 @@ signatures. Watch list, notes and "since your last visit" are per browser
 (localStorage): the site has one shared passphrase and no accounts.
 
 Only what the edition would carry: items the judge scored 2 or 3, the live
-bills board, open petitions on our ground. Migration (area 11) is collated,
-never campaigned, and shown nowhere (partner.HIDDEN_AREAS): an item whose
-only area is 11 is left out.
+bills board, open petitions on our ground. Migration (area 11) follows the
+source it comes from (Christopher, 18 October 2026: "Show migration items in
+the tracker, matching what the weekly edition shows"): the UK board and the
+edition's items keep it, as the edition does; petitions follow the petitions
+page and other parliaments their editions, which leave it out.
 """
 
 from __future__ import annotations
@@ -67,9 +69,12 @@ def flag(cc):
     return "".join(chr(0x1F1E6 + ord(ch) - ord("a")) for ch in cc.lower())
 
 
-def _visible(areas):
+EDITION_HIDDEN = ()           # the weekly edition shows migration (area 11)
+
+
+def _visible(areas, hidden=HIDDEN_AREAS):
     """Area numbers minus the hidden ones; None when only hidden areas remain."""
-    shown = [a for a in areas if a not in HIDDEN_AREAS]
+    shown = [a for a in areas if a not in hidden]
     if areas and not shown:
         return None
     return shown
@@ -142,7 +147,7 @@ def collect_bills(conn, today, labels):
         r = dict(r)
         if r["status"] != "live" and (r["closed_edition"] or "") < since:
             continue
-        areas = _visible(issuepages._areas(r["areas"]))
+        areas = _visible(issuepages._areas(r["areas"]), EDITION_HIDDEN)
         if areas is None:
             continue
         nkd = r["next_key_date"] if re.match(r"\d{4}-\d{2}-\d{2}$", r["next_key_date"] or "") else None
@@ -233,7 +238,7 @@ def collect_items(conn, today, labels):
         feed = r["source_feed"]
         if feed not in FEED_TYPE:
             continue
-        areas = _visible(issuepages._areas(r["issue_areas"]))
+        areas = _visible(issuepages._areas(r["issue_areas"]), EDITION_HIDDEN)
         if areas is None:
             continue
         when = _date(r["deadline"]) or _date(r["event_date"]) or _date(r["captured_at"])
@@ -532,7 +537,7 @@ def build(site_dir, conn, today, labels, countries=(), snap_dir=SNAP_DIR, exclud
     items = collect(conn, today, labels, countries, excluded_petitions)
     since, prev = previous_snapshot(snap_dir, t)
     change_list = changes(items, prev)
-    meta = {"built": t, "since": since, "areas": sorted(set(labels.values()) - {labels.get(a) for a in HIDDEN_AREAS}),
+    meta = {"built": t, "since": since, "areas": sorted({a for it in items for a in it.get("areas") or []}),
             "countries": sorted({(it["cc"], it.get("country") or "United Kingdom") for it in items})}
     out = os.path.join(site_dir, "tracker")
     os.makedirs(out, exist_ok=True)

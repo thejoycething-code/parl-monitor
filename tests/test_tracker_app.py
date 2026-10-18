@@ -82,12 +82,14 @@ class Collect(unittest.TestCase):
         self.items = tracker_app.collect(_conn(), TODAY, LABELS, excluded_petitions=set())
         self.by = {i["id"]: i for i in self.items}
 
-    def test_migration_only_items_are_left_out(self):
-        self.assertNotIn("bill-4254", self.by)
-        self.assertNotIn("amendment-2", self.by)
+    def test_migration_shown_as_the_edition_shows_it(self):
+        # Christopher, 18 October 2026: match the weekly edition, which carries
+        # migration bills and amendments; petitions follow the petitions page.
+        self.assertIn("bill-4254", self.by)
+        self.assertEqual(self.by["bill-4254"]["areas"], ["Migration"])
+        self.assertIn("amendment-2", self.by)
         self.assertNotIn("pet-4", self.by)
-        self.assertIn("whatson-2026-10-22-1", self.by)          # 3 and 11: shown, under area 3 only
-        self.assertEqual(self.by["whatson-2026-10-22-1"]["areas"], ["3"])
+        self.assertEqual(self.by["whatson-2026-10-22-1"]["areas"], ["3", "Migration"])
 
     def test_edition_floor_and_window(self):
         self.assertNotIn("pq-1", self.by)                         # older than six months
@@ -168,7 +170,7 @@ class Build(unittest.TestCase):
         self.assertNotIn("/*TRACKER_DATA*/null", page)
         data = json.loads(re.search(r"const DATA = (.*?);\nconst ITEMS", page, re.S).group(1))
         self.assertEqual(len(data["items"]), n)
-        self.assertNotIn("Migration", data["meta"]["areas"])
+        self.assertIn("Migration", data["meta"]["areas"])
         self.assertTrue(os.path.exists(os.path.join(self.snaps, "items-2026-10-18.json")))
 
     def test_no_em_dashes_and_no_script_breakout(self):
