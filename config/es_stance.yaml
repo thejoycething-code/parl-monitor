@@ -187,7 +187,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-38-2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 15/122/000077 (PSOE bill amending the Penal Code to criminalise pimping in all its forms, an abolitionist): for passing it, with CitizenGO's position."
@@ -273,7 +276,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: general child-protection measure.)"
 
   - key: "congreso-15-46-12"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "PP motion on minors in the digital environment, point 12: More resources against crimes against minors online; protects children and supports parents, so adopting it is with us."
     amendment_source: "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-117.PDF"
@@ -454,7 +460,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: general child-protection measure.)"
 
   - key: "congreso-15-46-7"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "PP motion on minors in the digital environment, point 7: Cooperation with platforms to control minors' access; protects children and supports parents, so adopting it is with us."
     amendment_source: "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-117.PDF"
@@ -511,7 +520,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-49-8"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Sí on 15/162/000252 (Non-binding PSOE motion for a national pact against hate speech, a framework likely to jus): for passing it, against CitizenGO's position."
@@ -844,7 +856,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-107-2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 15/122/000164 (VOX bill toughening Penal Code penalties for forced marriage, protecting free consent to m): for passing it, with CitizenGO's position."
@@ -876,7 +891,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-109-7"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 15/162/000311 (Non-binding VOX motion in defence of freedom of expression, which supports CitizenGO's pos): for passing it, with CitizenGO's position."
@@ -893,7 +911,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-121-3"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Sí on 15/162/000496 (Non-binding PSOE motion condemning Hungary's ban on the Pride march, which Hungary grounds): for passing it, against CitizenGO's position."
@@ -910,7 +931,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-122-2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Sí on 15/122/000201 (PSOE bill amending the Penal Code to criminalise conversion therapies on sexual orientatio): for passing it, against CitizenGO's position."
@@ -927,7 +951,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-130-9"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 15/121/000052 (Government bill protecting minors in digital environments): for rejecting it, with CitizenGO's position."
@@ -1015,7 +1042,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-164-1"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Transactional text urges mandatory, gender- and diversity-focused comprehensive sex education under the abortion law, and combats critics as reactionary, overriding parents' role; adopting is against us."
     amendment_source: "https://www.congreso.es/enmiendas/atp/15_400_162_000597/e_0102639_n_000.pdf"
@@ -1036,7 +1066,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Read from scanned image; the original motion also read.)"
 
   - key: "congreso-15-166-2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 15/162/000717 (PP motion defending persecuted Christians worldwide and calling for international action a): for passing it, with CitizenGO's position."
@@ -1053,7 +1086,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-174-8"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 15/162/000753 (Non-binding PSOE motion to push global eradication of forced marriage, which protects free): for passing it, with CitizenGO's position."
@@ -1070,7 +1106,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-177-12"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Votación conjunta de las enmiendas a la totalidad de devolución al Proyecto de reforma del artículo 43 de la Constitución Española, presentadas por los Grupos Parlamentarios Popular en el Congreso y VOX."
     "on": "Debates de totalidad de iniciativas de reforma constitucional."
     dated: "2026-04-30"
@@ -1172,7 +1211,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-185-42"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Sí on 15/125/000014 (Catalan Parliament bill changing procedural law on the 'right to die with dignity', appare): for passing it, against CitizenGO's position."
@@ -1189,7 +1231,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-188-1"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Transactional text urges stricter obligations on social networks and AI detection against hate content in sport, which risks curbing lawful speech; adopting is against free speech."
     amendment_source: "https://www.congreso.es/enmiendas/atp/15_400_162_000783/e_0119123_n_000.pdf"
@@ -1210,7 +1255,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: aims at racism and misogyny but is broad on speech regulation.)"
 
   - key: "congreso-15-191-1"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Amendments from left groups to strengthen the conversion-practices criminal law (aid and housing for victims); they widen a bill that CitizenGO opposes, so adopting is against."
     amendment_source: "https://www.religiondigital.org/espana/sumar-compromis-erc-terapias-conversion_1_1458984.html"
@@ -1231,7 +1279,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: exact text of transactional amendment 2 not read; based on press reports of what the group amendments contained.)"
 
   - key: "congreso-15-191-14"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Transactional text promotes comprehensive affective-sexual education covering gender equality and sexual and gender diversity in schools, with only family information, not parental control."
     amendment_source: "https://www.congreso.es/enmiendas/atp/15_400_162_000796/e_0120771_n_000.pdf"
@@ -1252,7 +1303,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: partly teacher training and abuse prevention.)"
 
   - key: "congreso-15-191-15"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Sí on 15/173/000181 (Motion backing victims of conversion 'pseudotherapies' against LGBTIQ+ people, reinforcing): for passing it, against CitizenGO's position."
@@ -1269,7 +1323,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-191-2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Transactional amendment 3 adds state financial aid for victims of the new conversion-therapy offence; it strengthens a bill that criminalises conversion practices, so adoption is against us."
     amendment_source: "https://www.congreso.es/enmiendas/comisiones/15_320_122_000201/122-201_Enmiendas_transaccionales_rechazadas_en_Comision.pdf"
@@ -1290,7 +1347,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: victim-aid provision, direction inferred from the bill.)"
 
   - key: "congreso-15-191-21"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Sí on 15/122/000201 (PSOE bill amending the Penal Code to criminalise conversion therapies on sexual orientatio): for passing it, against CitizenGO's position."
@@ -1307,7 +1367,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-191-22"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Sí on 15/122/000201 (PSOE bill amending the Penal Code to criminalise conversion therapies on sexual orientatio): for passing it, against CitizenGO's position."
@@ -1341,7 +1404,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-191-4"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "PP amendment 28 limits the ban to coercive practices and expressly exempts voluntary spiritual or psychological accompaniment and consented counselling, protecting prayer and pastoral help."
     amendment_source: "https://www.congreso.es/enmiendas/comisiones/15_320_122_000201/122-201_Enmiendas_al_articulado.pdf"
@@ -1361,7 +1427,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-191-5"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "PP amendment 29 deletes the very broad administrative offence of promoting or practising conversion therapies irrespective of consent, to avoid overlap with a narrower criminal offence."
     amendment_source: "https://www.congreso.es/enmiendas/comisiones/15_320_122_000201/122-201_Enmiendas_al_articulado.pdf"
@@ -1382,7 +1451,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: removes a sanction but is framed as a coherence fix.)"
 
   - key: "congreso-15-191-6"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "PP amendment 31 requires the Government to bring a replacement for the Trans/LGTBI Act balancing it with child protection and women's rights and curbing abuse of the law."
     amendment_source: "https://www.congreso.es/enmiendas/comisiones/15_320_122_000201/122-201_Enmiendas_al_articulado.pdf"
@@ -1402,7 +1474,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "congreso-15-191-7"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Remaining PP amendments: replace gender identity terms, narrow the offence to coercive harmful practices and bar public funds to those convicted; mostly limiting, but one funding clause pulls the other way."
     amendment_source: "https://www.congreso.es/enmiendas/comisiones/15_320_122_000201/122-201_Enmiendas_al_articulado.pdf"
@@ -1562,3 +1637,34 @@ divisions:
     reason: "Procedural (Solicitud de la Comisión de Igualdad, de prórroga de seis meses del plazo para la conclusión de los trabajos de la Subco): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
     reasoning: "Area 7 (free speech and civil liberties). The wording reads as procedure (the timetable or the handling)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
+  - key: "congreso-15-185-3"
+    status: needs_reading
+    title: "Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social en relación con las mutualidades alternativas reguladas en sus dispo"
+    "on": "Dictámenes de Comisiones sobre iniciativas legislativas."
+    dated: "2026-06-11"
+    chamber: "congreso"
+    areas: [5, 11]
+    tier: 1
+    result: "Sí 54, No 260, Abstain 33"
+    lobbies: "Sí: GSUMAR 22, GMx 8, GJxCAT 7, GR 7, GEH Bildu 6, GV (EAJ-PNV) 4. No: GP 137, GS 121, GV (EAJ-PNV) 1, GSUMAR 1. Abstain: GVOX 33"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "congreso-15-185-6"
+    status: needs_reading
+    title: "Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley General de la Seguridad Social en relación con las mutualidades alternativas reguladas en sus dispo"
+    "on": "Dictámenes de Comisiones sobre iniciativas legislativas."
+    dated: "2026-06-11"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "Sí 19, No 294, Abstain 33"
+    lobbies: "Sí: GR 7, GEH Bildu 6, GMx 6. No: GP 136, GS 121, GSUMAR 23, GJxCAT 7, GV (EAJ-PNV) 5, GMx 2. Abstain: GVOX 33"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"

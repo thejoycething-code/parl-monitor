@@ -150,7 +150,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_141_013"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Questioni pregiudiziali di costituzionalità n. 1 GIANASSI FEDERICO (PD-IDP) ed altri e n. 2 MAGI RICCARDO (MISTO) e DELLA VEDOVA BENEDETTO (MISTO) - Votazione pregiudiziale PDL n. 0887"
     "on": "Modifica all'articolo 12 della legge 19 febbraio 2004, n. 40, in materia di perseguibilità del reato di surrogazione di maternità commesso all'estero da cittadino italiano"
     dated: "2023-07-18"
@@ -168,7 +171,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_002"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Deletes the article extending the surrogacy offence to Italians abroad, removing the bill's whole effect."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -189,7 +195,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_003"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces the article with a right to adopt for the intending parent of a child born of surrogacy or donor conception, replacing the ban's extension."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -210,7 +219,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_004"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces the article with status recognition for children of surrogacy and same-sex couples, removing the abroad offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -231,7 +243,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_005"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces the article with foreign surrogacy birth-act transcription, removing the universal surrogacy offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -252,7 +267,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_006"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces the article with automatic child status for same-sex parents' children, removing the bill's surrogacy provision."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -273,7 +291,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_007"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces the article with a provision applying Law 40 articles 8 and 9 (child status) in all cases, removing the abroad offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -294,7 +315,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_008"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Legalises 'solidarity' surrogacy and exempts it from the criminal ban, which is surrogacy liberalisation."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -315,7 +339,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_009"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Creates a gamete donation promotion regime with reimbursement and expands heterologous IVF access."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -336,7 +363,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_010"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Removes prison for surrogacy and gamete or embryo trade, leaving only a fine, gutting the offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -357,7 +387,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_011"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Excludes gamete or embryo donation with expense payments from the ban, expanding commercial IVF material supply."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -378,7 +411,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_012"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Gives children of foreign surrogacy the parents' status and removes the abroad offence, normalising surrogacy."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -416,7 +452,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_014"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Adds an adoption route for children born of surrogacy abroad, softening the consequence of the ban."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -437,7 +476,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_015"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Applies Law 40 child-status rules to all cases, softening the surrogacy offence for those abroad."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -458,7 +500,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_016"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Final vote on the article extending the surrogacy offence to Italian citizens acting abroad, as amended; adopting it is with CitizenGO."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -479,7 +524,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_017"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Court-ratified status recognition for children of surrogacy, normalising surrogacy abroad."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -500,7 +548,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_018"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Grants child status to children conceived abroad through surrogacy or donor conception, normalising them."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -521,7 +572,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_019"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Requires transcription of foreign birth certificates naming two mothers, expanding same-sex parenting recognition."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -542,7 +596,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_020"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Delays the law to 2029 and exempts existing conduct, hollowing out the surrogacy offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -563,7 +620,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_021"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Delays the law to 2028 and exempts existing conduct, hollowing out the surrogacy offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -584,7 +644,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_022"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Delays entry into force to 2024 with exemption for existing conduct, nullifying the offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -605,7 +668,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_023"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Delays the law's effect to 2028, postponing the surrogacy offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -626,7 +692,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_024"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Delays the law's effect to mid-2025, a transitional delay weakening the bill."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -647,7 +716,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_025"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Exempts all existing and preparatory surrogacy conduct from the new offence."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -668,7 +740,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_026"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging adoption routes for children born of surrogacy abroad or donor conception."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -689,7 +764,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_027"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging judicial recognition of children born of foreign surrogacy."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -710,7 +788,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_028"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging transcription of foreign birth certificates for assisted conception."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -731,7 +812,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_029"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging adoption access for same-sex couples."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -752,7 +836,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_030"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging expansion of heterologous IVF with paid gamete donation."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -773,7 +860,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_031"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging campaigns to encourage gamete donation."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -794,7 +884,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_032"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging gamete donation rules be aligned with tissue donation, expanding IVF supply."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -833,7 +926,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_034"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging the government to soften the extended surrogacy offence for its effects on children."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -854,7 +950,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_035"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging gamete donation campaigns, expanding heterologous IVF."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -875,7 +974,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_036"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Vote on the premises, which advocate expanding heterologous IVF and gamete donation."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -896,7 +998,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_037"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging adoption by singles and unmarried cohabitees."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -917,7 +1022,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_038"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging recognition of all surrogacy-born children, including by same-sex couples."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -956,7 +1064,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_040"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging status recognition for children of donor conception and surrogacy."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -977,7 +1088,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_041"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion urging recognition of same-sex couples' children and family law reform including equal marriage."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2"
@@ -998,7 +1112,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_147_042"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Maternità surrogata reato universale"
     "on": "Modifica all'articolo 12 della legge 19 febbraio 2004, n. 40, in materia di perseguibilità del reato di surrogazione di maternità commesso all'estero da cittadino italiano"
     dated: "2023-07-26"
@@ -1074,7 +1191,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-1"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Votazione questione pregiudiziale"
     "on": "Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero"
     dated: "2024-10-16"
@@ -1092,7 +1212,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-10"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429562-em.akn.xml"
     yea: -2
@@ -1113,7 +1236,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-11"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429563-em.akn.xml"
     yea: -2
@@ -1134,7 +1260,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-12"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429564-em.akn.xml"
     yea: -2
@@ -1155,7 +1284,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-13"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429566-em.akn.xml"
     yea: -2
@@ -1176,7 +1308,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-14"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429567-em.akn.xml"
     yea: -2
@@ -1197,7 +1332,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-15"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429568-em.akn.xml"
     yea: -2
@@ -1218,7 +1356,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-16"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429551-em.akn.xml"
     yea: -2
@@ -1239,7 +1380,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-17"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429573-em.akn.xml"
     yea: -2
@@ -1261,7 +1405,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Operative part vague; direction drawn from premises.)"
 
   - key: "senato-19-232-18"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429569-em.akn.xml"
     yea: -2
@@ -1282,7 +1429,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-19"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429570-em.akn.xml"
     yea: -2
@@ -1303,7 +1453,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429554-em.akn.xml"
     yea: -2
@@ -1324,7 +1477,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-20"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429571-em.akn.xml"
     yea: -2
@@ -1345,7 +1501,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-21"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429572-em.akn.xml"
     yea: -2
@@ -1367,7 +1526,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: technical framing.)"
 
   - key: "senato-19-232-22"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Article 1 of S.824 makes surrogacy committed abroad by an Italian citizen punishable in Italy, a universal-crime rule; adopting it is with CitizenGO."
     amendment_source: "https://www.senato.it/leg/19/BGT/Schede/Ddliter/testi/57364_testi.htm"
@@ -1389,7 +1551,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Article text not read directly (site blocked); based on the bill's known content, check.)"
 
   - key: "senato-19-232-23"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429553-em.akn.xml"
     yea: -2
@@ -1410,7 +1575,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-24"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Votazione finale"
     "on": "Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero"
     dated: "2024-10-16"
@@ -1428,7 +1596,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-3"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429555-em.akn.xml"
     yea: -2
@@ -1450,7 +1621,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Slavery/trafficking add-on is restrictive, but net effect weakens the bill.)"
 
   - key: "senato-19-232-4"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429556-em.akn.xml"
     yea: -2
@@ -1472,7 +1646,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Restrictive add-on, but net effect removes the bill's core.)"
 
   - key: "senato-19-232-5"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429557-em.akn.xml"
     yea: -2
@@ -1494,7 +1671,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Restrictive add-on, but net effect removes the bill's core.)"
 
   - key: "senato-19-232-6"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429558-em.akn.xml"
     yea: -2
@@ -1515,7 +1695,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-7"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429559-em.akn.xml"
     yea: -2
@@ -1536,7 +1719,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-8"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429560-em.akn.xml"
     yea: -2
@@ -1557,7 +1743,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-232-9"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00057364/emend/01429561-em.akn.xml"
     yea: -2
@@ -1655,7 +1844,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_563_005"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Deletes article 1, the core rule requiring prior written parental consent for sex education activities in schools, so adopting it removes parents' protection."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0563&tipo=documenti_seduta"
@@ -1675,7 +1867,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_564_001"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Removes the word prior from the consent requirement, so parents would not be asked before activities take place."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0564&tipo=documenti_seduta"
@@ -1695,7 +1890,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_565_001"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Deletes the consent requirement for enlarged-curriculum sexuality activities and the alternative activities for pupils whose parents refuse."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0565&tipo=documenti_seduta"
@@ -1732,7 +1930,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_002"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces alternative activities for opted-out pupils with lessons giving information on reproduction and sexuality, undermining parents' right to opt children out."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1769,7 +1970,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_004"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Makes the alternative activities for opted-out pupils about gender equality, gender identity and sexual orientation, pushing ideology onto children whose parents refuse."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1789,7 +1993,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_005"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "For schools with existing programmes, allows only a notice to families for three years instead of consent, weakening parental consent."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1809,7 +2016,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_006"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Allows a notice to families without prior written consent for any activity already in the school plan, gutting the consent requirement."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1829,7 +2039,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_007"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lets schools decide not to collect written consent and give only general information, weakening parental consent."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1849,7 +2062,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_008"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Exempts health service family clinic projects from consent rules and deletes the ban on sexuality activities in young children's schooling."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1869,7 +2085,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_009"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Deletes the ban on sexuality activities in nursery, primary and lower secondary schools, removing protection for young children."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1889,7 +2108,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_010"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces the ban with permission for age-appropriate sexuality activities in nursery and primary schools, removing a protection for young children."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1909,7 +2131,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_011"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Limits the ban on sexuality activities to nursery and primary, allowing them in lower secondary schools; approved, so it weakens the bill."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1930,7 +2155,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Adopted: weakens ban)"
 
   - key: "camera-vs19_576_012"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Final vote on article 1, the prior parental consent rule, as amended; the core of a bill that favours parents' rights, though lower secondary was freed from the ban."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1951,7 +2179,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Article amended by 1.1000 group (lower secondary opened))"
 
   - key: "camera-vs19_576_013"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Deletes article 2, which requires school board approval and selection criteria for external experts, removing a safeguard for parents."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -1988,7 +2219,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_015"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Final vote on article 2, requiring school board approval and selection criteria for external experts in school activities, a safeguard supporting parents."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2076,7 +2310,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_020"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Adds a transitional rule exempting sexuality activities already under way from the law, weakening parental consent."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2130,7 +2367,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_023"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to prioritise teacher training on affectivity, gender equality and anti-discrimination, promoting gender-focused education."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2151,7 +2391,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence)"
 
   - key: "camera-vs19_576_024"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion for a school plan on affectivity education and respect for differences, promoting gender-focused education beyond parental consent."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2172,7 +2415,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence)"
 
   - key: "camera-vs19_576_025"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to fund gender equality education projects under law 107/2015, expanding such teaching despite the bill."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2193,7 +2439,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence)"
 
   - key: "camera-vs19_576_026"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion for comprehensive sex education following WHO and UNESCO standards, against the bill's parental consent aims."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2213,7 +2462,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_027"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to delay the law until school year 2027/28 and protect existing projects, weakening parental consent."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2233,7 +2485,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_028"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to exempt schools already running sexuality programmes from the law, weakening parental consent."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2287,7 +2542,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_031"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to follow WHO and UNESCO standards and introduce sex education in every cycle including nursery and primary."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2324,7 +2582,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_033"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to protect regional and local sex education projects in all schools, countering the bill's restrictions."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2344,7 +2605,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_034"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to protect health service family clinic sex education projects in schools, countering the bill."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2364,7 +2628,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_035"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to revise the law so sex and affectivity education is not treated as an ideological risk, against the bill's aims."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2384,7 +2651,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_036"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to enable gender alias identities in all schools, with parental consent for minors, promoting self-ID in schools."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2405,7 +2675,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence; parental consent condition)"
 
   - key: "camera-vs19_576_037"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion to introduce compulsory sex and affectivity education in all school cycles, against the bill's aims."
     amendment_source: "https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta"
@@ -2425,7 +2698,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camera-vs19_576_038"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion: asks the government to allow middle schools to run sex education activities, undercutting the bill's parental consent requirement."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0576&nomefile=allegato_a&back_to=2"
@@ -2446,7 +2722,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: ODG text matched to number by document layout; check)"
 
   - key: "camera-vs19_576_039"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion: asks for alternative sex education content for pupils without parental consent, which dilutes the bill's parental consent safeguard."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0576&nomefile=allegato_a&back_to=2"
@@ -2467,7 +2746,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: ODG text matched to number by document layout; check)"
 
   - key: "camera-vs19_576_040"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion: asks that pupils who do not take part still get OMS-guideline sex education through alternative activities, diluting the parental consent rule."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0576&nomefile=allegato_a&back_to=2"
@@ -2488,7 +2770,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: ODG text matched to number by document layout; check)"
 
   - key: "camera-vs19_576_041"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Non-binding motion: asks that teacher-validated material not be a ground to refuse consent, weakening parents' ability to withhold consent."
     amendment_source: "https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0576&nomefile=allegato_a&back_to=2"
@@ -2508,7 +2793,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-423-1"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Votazione questione sospensiva"
     "on": "Disposizioni in materia di morte volontaria medicalmente assistita"
     dated: "2026-06-03"
@@ -2526,7 +2814,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-1"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Votazione questione pregiudiziale"
     "on": "Disposizioni in materia di consenso informato in ambito scolastico"
     dated: "2026-06-04"
@@ -2635,7 +2926,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-15"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503339-em.akn.xml"
     yea: -2
@@ -2656,7 +2950,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-16"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Votazione finale"
     "on": "Disposizioni in materia di consenso informato in ambito scolastico"
     dated: "2026-06-04"
@@ -2674,7 +2971,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503268-em.akn.xml"
     yea: -2
@@ -2696,7 +2996,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Split vote (1st part only); first part assumed to be the comma 1 consent-to-notice swap.)"
 
   - key: "senato-19-424-4"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503290-em.akn.xml"
     yea: -2
@@ -2718,7 +3021,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: does not remove consent itself.)"
 
   - key: "senato-19-424-5"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503292-em.akn.xml"
     yea: -2
@@ -2739,7 +3045,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-6"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503368-em.akn.xml"
     yea: -2
@@ -2760,7 +3069,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-7"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503198-em.akn.xml"
     yea: -2
@@ -2781,7 +3093,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-8"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503185-em.akn.xml"
     yea: -2
@@ -2802,7 +3117,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "senato-19-424-9"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_source: "https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503380-em.akn.xml"
     yea: -2
@@ -2836,3 +3154,1858 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 19/C.2788: CitizenGO's position on 'Ratifica ed esecuzione dell'Accordo tra il Governo della Repubblica Italiana e il Consiglio dei Ministri della Repubblica di Albania in mate' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camera-vs19_314_006"
+    status: needs_reading
+    title: "Risoluzione n. 6-00121, sul capoverso quinto della parte dispositiva, FARAONE DAVIDE (IVICRE) ed altri - Votazione Risoluzione 6_00121"
+    dated: "2024-06-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00121, sul capoverso quinto della parte dispositiva, FARAONE DAVIDE (IVICRE) ed altri - Votazione Risol'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_314_075"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1737/2 AURIEMMA CARMELA (M5S) - Votazione Ordine del giorno 9/1737/2 PDL n. 1737"
+    "on": "Istituzione della Giornata nazionale delle periferie urbane"
+    dated: "2024-06-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1737/2 AURIEMMA CARMELA (M5S) - Votazione Ordine del giorno 9/1737/2 PDL n. 1737'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_317_016"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1933/16 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/1933/16 DDL n. 1933"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 maggio 2024, n. 60, recante ulteriori disposizioni urgenti in materia di politiche di coesione"
+    dated: "2024-07-03"
+    chamber: "camera"
+    areas: [2]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1933/16 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/1933/16 DDL n. 1933'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_321_071"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1718/6 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/1718/6 DDL n. 1718"
+    "on": "Modifiche al codice penale, al codice di procedura penale, all'ordinamento giudiziario e al codice dell'ordinamento militare"
+    dated: "2024-07-09"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1718/6 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/1718/6 DDL n. 1718'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_326_013"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1902/19 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1902/19 DDL n. 1902"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 maggio 2024, n. 71, recante disposizioni urgenti in materia di sport, di sostegno didattico agli alunni con disabilità, per il regolare av"
+    dated: "2024-07-16"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1902/19 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1902/19 DDL n. 1902'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_326_061"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1902/80 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1902/80 DDL n. 1902"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 maggio 2024, n. 71, recante disposizioni urgenti in materia di sport, di sostegno didattico agli alunni con disabilità, per il regolare av"
+    dated: "2024-07-16"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1902/80 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1902/80 DDL n. 1902'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_328_019"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1896/36 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1896/36 DDL n. 1896"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 29 maggio 2024, n. 69, recante disposizioni urgenti in materia di semplificazione edilizia e urbanistica"
+    dated: "2024-07-18"
+    chamber: "camera"
+    areas: [2]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1896/36 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1896/36 DDL n. 1896'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_328_051"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1896/68 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1896/68 DDL n. 1896"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 29 maggio 2024, n. 69, recante disposizioni urgenti in materia di semplificazione edilizia e urbanistica"
+    dated: "2024-07-18"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1896/68 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1896/68 DDL n. 1896'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_331_097"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1975/53 SPORTIELLO GILDA (M5S)"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante misure urgenti per la riduzione dei tempi delle liste di attesa delle prestazioni sanitarie"
+    dated: "2024-07-23"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1975/53 SPORTIELLO GILDA (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_331_123"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1975/86, limitatamente al capoverso primo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante misure urgenti per la riduzione dei tempi delle liste di attesa delle prestazioni sanitarie"
+    dated: "2024-07-23"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1975/86, limitatamente al capoverso primo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_331_124"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1975/86, limitatamente al capoverso secondo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante misure urgenti per la riduzione dei tempi delle liste di attesa delle prestazioni sanitarie"
+    dated: "2024-07-23"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1975/86, limitatamente al capoverso secondo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_332_015"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1952/7 CAROTENUTO DARIO (M5S)"
+    "on": "Disposizioni per l'assestamento del bilancio dello Stato per l'anno finanziario 2024"
+    dated: "2024-07-24"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1952/7 CAROTENUTO DARIO (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_336_113"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1930/13 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/1930/13 DDL n. 1930"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante disposizioni urgenti sulle materie prime critiche di interesse strategico"
+    dated: "2024-07-30"
+    chamber: "camera"
+    areas: [2]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1930/13 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/1930/13 DDL n. 1930'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_337_074"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1691/39 ASCARI STEFANIA (M5S)"
+    "on": "Istituzione della filiera formativa tecnologico-professionale"
+    dated: "2024-07-31"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1691/39 ASCARI STEFANIA (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_005"
+    status: needs_reading
+    title: "Emendamento 34.4 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Emendamento 34.4 DDL n. 1660"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Emendamento 34.4 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Emendamento 34.4 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_047"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1660/13 RICHETTI MATTEO (APERRE) - Votazione Ordine del giorno 9/1660/13 DDL n. 1660"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1660/13 RICHETTI MATTEO (APERRE) - Votazione Ordine del giorno 9/1660/13 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_053"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1660/19 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/1660/19 DDL n. 1660"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1660/19 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/1660/19 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_090"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1660/57 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/1660/57 DDL n. 1660"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1660/57 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/1660/57 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_094"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1660/61 ZANELLA LUANA (AVS) - Votazione Ordine del giorno 9/1660/61 DDL n. 1660"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1660/61 ZANELLA LUANA (AVS) - Votazione Ordine del giorno 9/1660/61 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_098"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1660/65 FARAONE DAVIDE (IVICRE) - Votazione Ordine del giorno 9/1660/65 DDL n. 1660"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1660/65 FARAONE DAVIDE (IVICRE) - Votazione Ordine del giorno 9/1660/65 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_110"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1660/77 PASTORELLA GIULIA (APERRE)"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1660/77 PASTORELLA GIULIA (APERRE)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_349_111"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/1660/79 MORFINO DANIELA (M5S)"
+    "on": "Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario"
+    dated: "2024-09-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/1660/79 MORFINO DANIELA (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_002"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al primo capoverso, lettera a), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al primo capoverso, lettera a), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_003"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera b), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera b), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_004"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera c), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera c), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_005"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera d), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera d), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_006"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera e), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera e), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_007"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera f), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera f), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_008"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera g), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera g), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_009"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera h), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera h), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_010"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera i), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera i), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_011"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera l), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera l), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_012"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera m), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera m), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_013"
+    status: needs_reading
+    title: "Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera n), della parte dispositiva BAKKALI OUIDAD (PD-IDP), ZANELLA LUANA (AVS), MAGI RICCARDO (M-+EUR) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera n), della parte dispositiva BAKKALI O'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_014"
+    status: needs_reading
+    title: "Mozione n. 1-00320 BALDINO VITTORIA (M5S) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00320 BALDINO VITTORIA (M5S) ed altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_015"
+    status: needs_reading
+    title: "Mozione n. 1-00323, limitatamente al capoverso primo, lettera a), della parte dispositiva FARAONE DAVIDE (IVICRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00323, limitatamente al capoverso primo, lettera a), della parte dispositiva FARAONE DAVIDE (IVICRE) ed alt'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_016"
+    status: needs_reading
+    title: "Mozione n. 1-00323, limitatamente al capoverso primo, lettera b), della parte dispositiva FARAONE DAVIDE (IVICRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00323, limitatamente al capoverso primo, lettera b), della parte dispositiva FARAONE DAVIDE (IVICRE) ed alt'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_017"
+    status: needs_reading
+    title: "Mozione n. 1-00323, limitatamente al capoverso primo, lettera c), della parte dispositiva FARAONE DAVIDE (IVICRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00323, limitatamente al capoverso primo, lettera c), della parte dispositiva FARAONE DAVIDE (IVICRE) ed alt'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_018"
+    status: needs_reading
+    title: "Mozione n. 1-00323, limitatamente al capoverso primo, lettera d), della parte dispositiva FARAONE DAVIDE (IVICRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00323, limitatamente al capoverso primo, lettera d), della parte dispositiva FARAONE DAVIDE (IVICRE) ed alt'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_019"
+    status: needs_reading
+    title: "Mozione n. 1-00323, limitatamente al capoverso primo, lettera e), della parte dispositiva FARAONE DAVIDE (IVICRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00323, limitatamente al capoverso primo, lettera e), della parte dispositiva FARAONE DAVIDE (IVICRE) ed alt'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_020"
+    status: needs_reading
+    title: "Mozione n. 1-00323, limitatamente al capoverso primo, lettera f), della parte dispositiva FARAONE DAVIDE (IVICRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00323, limitatamente al capoverso primo, lettera f), della parte dispositiva FARAONE DAVIDE (IVICRE) ed alt'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_021"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera a), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera a), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_022"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera b), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera b), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_023"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera c), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera c), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_024"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera d), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera d), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_025"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera e), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera e), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_026"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera f), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera f), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_027"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera g), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera g), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_028"
+    status: needs_reading
+    title: "Mozione n. 1-00324, limitatamente al capoverso primo, lettera h), della parte dispositiva RICHETTI MATTEO (APERRE) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00324, limitatamente al capoverso primo, lettera h), della parte dispositiva RICHETTI MATTEO (APERRE) ed al'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_354_032"
+    status: needs_reading
+    title: "Mozione n. 1-00321 SASSO ROSSANO (LEGA), AMORESE ALESSANDRO (FDI), TASSINARI ROSARIA (FI-PPE), PISANO CALOGERO (NM-M) ed altri"
+    dated: "2024-09-25"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00321 SASSO ROSSANO (LEGA), AMORESE ALESSANDRO (FDI), TASSINARI ROSARIA (FI-PPE), PISANO CALOGERO (NM-M) ed'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_365_019"
+    status: needs_reading
+    title: "RIS 6-135 - CPV 1,5,8,9 DISP - Votazione Risoluzione 6_00135"
+    dated: "2024-10-15"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RIS 6-135 - CPV 1,5,8,9 DISP - Votazione Risoluzione 6_00135'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_367_004"
+    status: needs_reading
+    title: "MOZ 1-326 NF CPV 4 DISP - Votazione"
+    dated: "2024-10-17"
+    chamber: "camera"
+    areas: [5]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-326 NF CPV 4 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_367_013"
+    status: needs_reading
+    title: "MOZ 1-326 NF CPV 13 DISP - Votazione"
+    dated: "2024-10-17"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-326 NF CPV 13 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_383_001"
+    status: needs_reading
+    title: "MOZ 1-250 UNF RIF - Votazione"
+    dated: "2024-11-19"
+    chamber: "camera"
+    areas: [7, 11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-250 UNF RIF - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_003"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/4 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/2088-AR/4 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/4 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/2088-AR/4 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_004"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/5 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/2088-AR/5 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/5 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/2088-AR/5 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_010"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/11 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2088-AR/11 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/11 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2088-AR/11 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_024"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/27 RICCIARDI TONI (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/27 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/27 RICCIARDI TONI (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/27 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_030"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/33 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/33 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/33 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/33 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_038"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/41, come riformulato, BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/41, DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/41, come riformulato, BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/41,'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_040"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/43 DE LUCA PIERO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/43 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/43 DE LUCA PIERO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/43 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_041"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/44 SIMIANI MARCO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/44 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/44 SIMIANI MARCO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/44 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_048"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/51 DELL'OLIO GIANMAURO (M5S) - Votazione Ordine del giorno 9/2088-AR/51 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/51 DELL'OLIO GIANMAURO (M5S) - Votazione Ordine del giorno 9/2088-AR/51 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_052"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/55 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2088-AR/55 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/55 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2088-AR/55 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_054"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/57 SILVESTRI FRANCESCO (M5S) - Votazione Ordine del giorno 9/2088-AR/57 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/57 SILVESTRI FRANCESCO (M5S) - Votazione Ordine del giorno 9/2088-AR/57 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_058"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/61 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/2088-AR/61 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/61 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/2088-AR/61 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_059"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/62 CAPPELLETTI ENRICO (M5S) - Votazione Ordine del giorno 9/2088-AR/62 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/62 CAPPELLETTI ENRICO (M5S) - Votazione Ordine del giorno 9/2088-AR/62 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_061"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/64 SANTILLO AGOSTINO (M5S) - Votazione Ordine del giorno 9/2088-AR/64 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/64 SANTILLO AGOSTINO (M5S) - Votazione Ordine del giorno 9/2088-AR/64 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_062"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/65 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/2088-AR/65 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/65 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/2088-AR/65 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_063"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/66 PAVANELLI EMMA (M5S) - Votazione Ordine del giorno 9/2088-AR/66 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/66 PAVANELLI EMMA (M5S) - Votazione Ordine del giorno 9/2088-AR/66 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_065"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/68 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/2088-AR/68 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/68 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/2088-AR/68 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_066"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/69 TORTO DANIELA (M5S) - Votazione Ordine del giorno 9/2088-AR/69 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/69 TORTO DANIELA (M5S) - Votazione Ordine del giorno 9/2088-AR/69 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_069"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/72 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2088-AR/72 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/72 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2088-AR/72 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_079"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/82 IARIA ANTONINO (M5S) - Votazione Ordine del giorno 9/2088-AR/82 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/82 IARIA ANTONINO (M5S) - Votazione Ordine del giorno 9/2088-AR/82 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_080"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/83 SCUTELLA' ELISA (M5S) - Votazione Ordine del giorno 9/2088-AR/83 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/83 SCUTELLA' ELISA (M5S) - Votazione Ordine del giorno 9/2088-AR/83 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_081"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/84 FENU EMILIANO (M5S) - Votazione Ordine del giorno 9/2088-AR/84 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/84 FENU EMILIANO (M5S) - Votazione Ordine del giorno 9/2088-AR/84 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_082"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/85 SPORTIELLO GILDA (M5S) - Votazione Ordine del giorno 9/2088-AR/85 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/85 SPORTIELLO GILDA (M5S) - Votazione Ordine del giorno 9/2088-AR/85 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_085"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/88 GUBITOSA MICHELE (M5S) - Votazione Ordine del giorno 9/2088-AR/88 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/88 GUBITOSA MICHELE (M5S) - Votazione Ordine del giorno 9/2088-AR/88 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_086"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/89 RICCIARDI MARIANNA (M5S) - Votazione Ordine del giorno 9/2088-AR/89 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/89 RICCIARDI MARIANNA (M5S) - Votazione Ordine del giorno 9/2088-AR/89 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_087"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/90 FERRARA ANTONIO (M5S) - Votazione Ordine del giorno 9/2088-AR/90 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/90 FERRARA ANTONIO (M5S) - Votazione Ordine del giorno 9/2088-AR/90 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_387_091"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2088-AR/98 MAGI RICCARDO (M-+EUR) - Votazione Ordine del giorno 9/2088-AR/98 DDL n. 2088"
+    "on": "Conversione in legge del decreto-legge 11 ottobre 2024, n. 145, recante disposizioni urgenti in materia di ingresso in Italia di lavoratori stranieri, di tutela e assistenza alle vittime di caporalato"
+    dated: "2024-11-26"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2088-AR/98 MAGI RICCARDO (M-+EUR) - Votazione Ordine del giorno 9/2088-AR/98 DDL n. 2088'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_388_003"
+    status: needs_reading
+    title: "Mozione n. 1-00355, limitatamente al capoverso quarto della parte dispositiva, ASCARI STEFANIA (M5S) ed altri - Votazione Mozione 1_00355"
+    dated: "2024-11-27"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00355, limitatamente al capoverso quarto della parte dispositiva, ASCARI STEFANIA (M5S) ed altri - Votazion'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_399_015"
+    status: needs_reading
+    title: "Risoluzione n. 6-00143, limitatamente alla lettera a), per la parte non preclusa, del capoverso terzo della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - Votazione Risoluzione 6_00143"
+    dated: "2024-12-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00143, limitatamente alla lettera a), per la parte non preclusa, del capoverso terzo della parte dispos'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_399_016"
+    status: needs_reading
+    title: "Risoluzione n. 6-00143, limitatamente alla lettera b) del capoverso terzo della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - Votazione Risoluzione 6_00143"
+    dated: "2024-12-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00143, limitatamente alla lettera b) del capoverso terzo della parte dispositiva, SILVESTRI FRANCESCO ('): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_399_017"
+    status: needs_reading
+    title: "Risoluzione n. 6-00143, limitatamente alla lettera c) del capoverso terzo della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - Votazione Risoluzione 6_00143"
+    dated: "2024-12-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00143, limitatamente alla lettera c) del capoverso terzo della parte dispositiva, SILVESTRI FRANCESCO ('): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_399_018"
+    status: needs_reading
+    title: "Risoluzione n. 6-00143, limitatamente alla lettera d) del capoverso terzo della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - Votazione Risoluzione 6_00143"
+    dated: "2024-12-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00143, limitatamente alla lettera d) del capoverso terzo della parte dispositiva, SILVESTRI FRANCESCO ('): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_399_021"
+    status: needs_reading
+    title: "Risoluzione n. 6-00143, limitatamente alle restanti parti della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - Votazione Risoluzione 6_00143"
+    dated: "2024-12-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00143, limitatamente alle restanti parti della parte dispositiva, SILVESTRI FRANCESCO (M5S) ed altri - '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_399_028"
+    status: needs_reading
+    title: "Risoluzione n. 6-00145, limitatamente ai capoversi secondo, terzo, quarto, quinto, sesto, ottavo, decimo e dodicesimo della parte dispositiva, FARAONE DAVIDE (IVICRE) ed altri - Votazione Risoluzione 6_00145"
+    dated: "2024-12-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00145, limitatamente ai capoversi secondo, terzo, quarto, quinto, sesto, ottavo, decimo e dodicesimo de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_399_030"
+    status: needs_reading
+    title: "Risoluzione n. 6-00145, limitatamente alle restanti parti della parte dispositiva, FARAONE DAVIDE (IVICRE) ed altri - Votazione Risoluzione 6_00145"
+    dated: "2024-12-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00145, limitatamente alle restanti parti della parte dispositiva, FARAONE DAVIDE (IVICRE) ed altri - Vo'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_402_077"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2112-bis/65 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/2112-bis/65 DDL n. 2112-bis"
+    dated: "2024-12-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/65 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/2112-bis/65 DDL n. 2112-bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_402_096"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/2112-bis/84 DDL n. 2112-bis"
+    dated: "2024-12-20"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/2112-bis/84 DDL n. 2112-bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_402_109"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2112-bis/97 DDL n. 2112-bis"
+    dated: "2024-12-20"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2112-bis/97 DDL n. 2112-bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_402_117"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2112-bis/107 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2112-bis/107 DDL n. 2112-bis"
+    dated: "2024-12-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/107 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2112-bis/107 DDL n. 2112-bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_402_170"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2112-bis/219 PRESTIPINO PATRIZIA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/219 DDL n. 2112-bis"
+    dated: "2024-12-20"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/219 PRESTIPINO PATRIZIA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/219 DDL n. 211'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_402_172"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/203 DDL n. 2112-bis"
+    dated: "2024-12-20"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/203 DDL n. 2112-bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_413_030"
+    status: needs_reading
+    title: "Emendamento 7.6 ASCARI STEFANIA (M5S) - Votazione Emendamento 7.6 DDL n. 2196"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 29 novembre 2024, n. 178, recante misure urgenti in materia di giustizia"
+    dated: "2025-01-21"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Emendamento 7.6 ASCARI STEFANIA (M5S) - Votazione Emendamento 7.6 DDL n. 2196'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_414_028"
+    status: needs_reading
+    title: "Risoluzione n. 6-00158, limitatamente al capoverso ventisettesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Risoluzione 6_00158"
+    dated: "2025-01-22"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00158, limitatamente al capoverso ventisettesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed alt'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_414_029"
+    status: needs_reading
+    title: "Risoluzione n. 6-00158, limitatamente al capoverso trentesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Risoluzione 6_00158"
+    dated: "2025-01-22"
+    chamber: "camera"
+    areas: [2]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Risoluzione n. 6-00158, limitatamente al capoverso trentesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri -'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_422_013"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2183/76 CARAMIELLO ALESSANDRO (M5S) - Votazione Ordine del giorno 9/2183/76 DDL n. 2183"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 201, recante misure urgenti in materia di cultura"
+    dated: "2025-02-05"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2183/76 CARAMIELLO ALESSANDRO (M5S) - Votazione Ordine del giorno 9/2183/76 DDL n. 2183'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_422_047"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2183/111 FERRARA ANTONIO (M5S) - Votazione Ordine del giorno 9/2183/111 DDL n. 2183"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 201, recante misure urgenti in materia di cultura"
+    dated: "2025-02-05"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2183/111 FERRARA ANTONIO (M5S) - Votazione Ordine del giorno 9/2183/111 DDL n. 2183'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_423_017"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2183/137 BONETTI ELENA (APERRE) - Votazione Ordine del giorno 9/2183/137 DDL n. 2183"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 201, recante misure urgenti in materia di cultura"
+    dated: "2025-02-06"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2183/137 BONETTI ELENA (APERRE) - Votazione Ordine del giorno 9/2183/137 DDL n. 2183'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_426_034"
+    status: needs_reading
+    title: "Mozione n. 1-00391, ad eccezione dei capoversi terzo, sesto e decimo della parte dispositiva, BENZONI FABRIZIO (APERRE) ed altri - Votazione Mozione 1_00391"
+    dated: "2025-02-11"
+    chamber: "camera"
+    areas: [2]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00391, ad eccezione dei capoversi terzo, sesto e decimo della parte dispositiva, BENZONI FABRIZIO (APERRE) '): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_429_015"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2184/29 SILVESTRI FRANCESCO (M5S) - Votazione Ordine del giorno 9/2184/29 DDL n. 2184"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2024, n. 208, recante misure organizzative urgenti per fronteggiare situazioni di particolare emergenza, nonché per l'attuazione"
+    dated: "2025-02-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2184/29 SILVESTRI FRANCESCO (M5S) - Votazione Ordine del giorno 9/2184/29 DDL n. 2184'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_429_017"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2184/34 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/2184/34 DDL n. 2184"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2024, n. 208, recante misure organizzative urgenti per fronteggiare situazioni di particolare emergenza, nonché per l'attuazione"
+    dated: "2025-02-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2184/34 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/2184/34 DDL n. 2184'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_429_018"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2184/35 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/2184/35 DDL n. 2184"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2024, n. 208, recante misure organizzative urgenti per fronteggiare situazioni di particolare emergenza, nonché per l'attuazione"
+    dated: "2025-02-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2184/35 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/2184/35 DDL n. 2184'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_429_019"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2184/36 BARZOTTI VALENTINA (M5S) - Votazione Ordine del giorno 9/2184/36 DDL n. 2184"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2024, n. 208, recante misure organizzative urgenti per fronteggiare situazioni di particolare emergenza, nonché per l'attuazione"
+    dated: "2025-02-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2184/36 BARZOTTI VALENTINA (M5S) - Votazione Ordine del giorno 9/2184/36 DDL n. 2184'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_429_020"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2184/37 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/2184/37 DDL n. 2184"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2024, n. 208, recante misure organizzative urgenti per fronteggiare situazioni di particolare emergenza, nonché per l'attuazione"
+    dated: "2025-02-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2184/37 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/2184/37 DDL n. 2184'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_429_023"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2184/41 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2184/41 DDL n. 2184"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2024, n. 208, recante misure organizzative urgenti per fronteggiare situazioni di particolare emergenza, nonché per l'attuazione"
+    dated: "2025-02-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2184/41 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2184/41 DDL n. 2184'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_429_024"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2184/42 CANTONE LUCIANO (M5S) - Votazione Ordine del giorno 9/2184/42 DDL n. 2184"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 31 dicembre 2024, n. 208, recante misure organizzative urgenti per fronteggiare situazioni di particolare emergenza, nonché per l'attuazione"
+    dated: "2025-02-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2184/42 CANTONE LUCIANO (M5S) - Votazione Ordine del giorno 9/2184/42 DDL n. 2184'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_431_015"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2245/40 BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2245/40 DDL n. 2245"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202, recante disposizioni urgenti in materia di termini normativi"
+    dated: "2025-02-19"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2245/40 BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2245/40 DDL n. 2245'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_431_026"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2245/54 ALIFANO ENRICA (M5S) - Votazione Ordine del giorno 9/2245/54 DDL n. 2245"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202, recante disposizioni urgenti in materia di termini normativi"
+    dated: "2025-02-19"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2245/54 ALIFANO ENRICA (M5S) - Votazione Ordine del giorno 9/2245/54 DDL n. 2245'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_431_037"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2245/66 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/2245/66 DDL n. 2245"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202, recante disposizioni urgenti in materia di termini normativi"
+    dated: "2025-02-19"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2245/66 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/2245/66 DDL n. 2245'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_431_054"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2245/93 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2245/93 DDL n. 2245"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202, recante disposizioni urgenti in materia di termini normativi"
+    dated: "2025-02-19"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2245/93 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2245/93 DDL n. 2245'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_431_062"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2245/108 DI SANZO CHRISTIAN DIEGO (PD-IDP) - Votazione Ordine del giorno 9/2245/108 DDL n. 2245"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 202, recante disposizioni urgenti in materia di termini normativi"
+    dated: "2025-02-19"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2245/108 DI SANZO CHRISTIAN DIEGO (PD-IDP) - Votazione Ordine del giorno 9/2245/108 DDL n. 2245'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_450_078"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084"
+    "on": "Modifiche alla disciplina in materia di durata delle operazioni di intercettazione"
+    dated: "2025-03-19"
+    chamber: "camera"
+    areas: [12]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_460_003"
+    status: needs_reading
+    title: "Emendamento 2.1 ZARATTI FILIBERTO (AVS) - Votazione Emendamento 2.1 DDL n. 2139"
+    "on": "Misure in materia di ordinamento, organizzazione e funzionamento delle Forze di polizia, delle Forze armate nonché del Corpo nazionale dei vigili del fuoco"
+    dated: "2025-04-01"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Emendamento 2.1 ZARATTI FILIBERTO (AVS) - Votazione Emendamento 2.1 DDL n. 2139'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_495_009"
+    status: needs_reading
+    title: "MOZ 1-426 - Votazione"
+    dated: "2025-06-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-426 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_495_011"
+    status: needs_reading
+    title: "MOZ 1-457 - Votazione"
+    dated: "2025-06-17"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-457 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_495_014"
+    status: needs_reading
+    title: "MOZ 1-461 - Votazione"
+    dated: "2025-06-17"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-461 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_547_019"
+    status: needs_reading
+    title: "Emendamento 1.4 RICCIARDI TONI (PD-IDP) - Votazione Emendamento 1.4 DDL n. 2369"
+    "on": "Disposizioni per la revisione dei servizi per i cittadini e le imprese all'estero"
+    dated: "2025-10-14"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 37, AVS 8, IVICRE 5, M-ALT 1, NM-M-C 1. Contrario: FDI 72, LEGA 40, FI-PPE 30, NM-M-C 2. Abstain: APERRE 9, M-MIN 4, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Emendamento 1.4 RICCIARDI TONI (PD-IDP) - Votazione Emendamento 1.4 DDL n. 2369'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_547_035"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2369/6 PASTORELLA GIULIA (APERRE) - Votazione Ordine del giorno 9/2369/6 DDL n. 2369"
+    "on": "Disposizioni per la revisione dei servizi per i cittadini e le imprese all'estero"
+    dated: "2025-10-14"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 47, M5S 34, AVS 9, APERRE 7, IVICRE 5, M-ALT 2, M-+EUR 2, LEGA 1, NM-M-C 1. Contrario: FDI 75, LEGA 36, FI-PPE 23, NM-M-C 1. Abstain: M-MIN 2, FI-PPE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2369/6 PASTORELLA GIULIA (APERRE) - Votazione Ordine del giorno 9/2369/6 DDL n. 2369'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_547_037"
+    status: needs_reading
+    title: "Ordine del giorno n. 9/2369/9 MANZI IRENE (PD-IDP) - Votazione Ordine del giorno 9/2369/9 DDL n. 2369"
+    "on": "Disposizioni per la revisione dei servizi per i cittadini e le imprese all'estero"
+    dated: "2025-10-14"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 49, M5S 35, AVS 9, IVICRE 5, APERRE 5, M-+EUR 2, M-ALT 1, NM-M-C 1. Contrario: FDI 73, LEGA 39, FI-PPE 24, NM-M-C 1. Abstain: M-MIN 2, M-ALT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Ordine del giorno n. 9/2369/9 MANZI IRENE (PD-IDP) - Votazione Ordine del giorno 9/2369/9 DDL n. 2369'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_548_001"
+    status: needs_reading
+    title: "Mozione n. 1-00498 SCHLEIN ELLY (PD-IDP), FRATOIANNI NICOLA (AVS), BOSCHI MARIA ELENA (IVICRE), MAGI RICCARDO (M-+EUR) ed altri - Votazione Mozione 1_00498"
+    dated: "2025-10-15"
+    chamber: "camera"
+    areas: [11, 12]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 57, AVS 10, M-+EUR 3, IVICRE 3, M-ALT 1. Contrario: FDI 77, LEGA 38, FI-PPE 29, NM-M-C 3, M-ALT 2, M-MIN 2. Abstain: M5S 35, APERRE 8, M-MIN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00498 SCHLEIN ELLY (PD-IDP), FRATOIANNI NICOLA (AVS), BOSCHI MARIA ELENA (IVICRE), MAGI RICCARDO (M-+EUR) e'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_548_003"
+    status: needs_reading
+    title: "Mozione n. 1-00506, per la parte non preclusa, COLUCCI ALFONSO (M5S) ed altri - Votazione Mozione 1_00506"
+    dated: "2025-10-15"
+    chamber: "camera"
+    areas: [11, 12]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: M5S 37. Contrario: FDI 79, LEGA 39, FI-PPE 29, NM-M-C 4, M-+EUR 2, M-ALT 2, M-MIN 2. Abstain: PD-IDP 56, AVS 10, APERRE 8, IVICRE 4, M-MIN 1, M-+EUR 1, M-ALT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione n. 1-00506, per la parte non preclusa, COLUCCI ALFONSO (M5S) ed altri - Votazione Mozione 1_00506'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_582_002"
+    status: needs_reading
+    title: "MOZ 1-524 - Votazione"
+    dated: "2025-12-11"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Approvata"
+    lobbies: "Favorevole: FDI 80, LEGA 34, FI-PPE 24, NM-M-C 4, M-ALT 3. Contrario: PD-IDP 57, M5S 37, AVS 9, IVICRE 4, M-+EUR 1, M-ALT 1. Abstain: APERRE 4, M-MIN 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-524 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_582_004"
+    status: needs_reading
+    title: "MOZ 1-529 - Votazione"
+    dated: "2025-12-11"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 57, M5S 38, AVS 9, APERRE 4, IVICRE 4, M-MIN 4, M-ALT 3, M-+EUR 1. Contrario: FDI 80, LEGA 34, FI-PPE 24, NM-M-C 4, M-ALT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-529 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_618_001"
+    status: needs_reading
+    title: "MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione"
+    dated: "2026-02-18"
+    chamber: "camera"
+    areas: [4, 5, 6, 7, 12]
+    tier: 1
+    result: "Approvata"
+    lobbies: "Favorevole: FDI 77, PD-IDP 56, M5S 39, LEGA 35, FI-PPE 34, APERRE 7, AVS 7, NM-M-C 5, IVICRE 4, M-MIN 4, M-ALT 4, M-+EUR 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights), 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_618_002"
+    status: needs_reading
+    title: "MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione"
+    dated: "2026-02-18"
+    chamber: "camera"
+    areas: [4, 5, 6, 7, 12]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 56, M5S 39, APERRE 7, AVS 7, M-MIN 4, IVICRE 3, M-+EUR 2, M-ALT 2, FI-PPE 2, LEGA 1, NM-M-C 1. Contrario: FDI 79, LEGA 34, FI-PPE 32, NM-M-C 4, M-ALT 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights), 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_618_004"
+    status: needs_reading
+    title: "MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione"
+    dated: "2026-02-18"
+    chamber: "camera"
+    areas: [4, 5, 6, 7, 12]
+    tier: 1
+    result: "Approvata"
+    lobbies: "Favorevole: FDI 80, PD-IDP 57, M5S 39, LEGA 35, FI-PPE 34, APERRE 7, AVS 7, NM-M-C 5, IVICRE 4, M-MIN 4, M-ALT 4, M-+EUR 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights), 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_631_011"
+    status: needs_reading
+    title: "RIS 6-244 NO PREC NO CPV 2 E 5 DISP - Votazione Risoluzione 6_00244"
+    dated: "2026-03-11"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: PD-IDP 60, M5S 37, AVS 9. Contrario: FDI 104, LEGA 45, FI-PPE 41, APERRE 7, M-ALT 4, NM-M-C 3, M-MIN 2. Abstain: IVICRE 5, M-+EUR 2, M-MIN 2, M-ALT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RIS 6-244 NO PREC NO CPV 2 E 5 DISP - Votazione Risoluzione 6_00244'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_643_002"
+    status: needs_reading
+    title: "MOZ 1-565 - Votazione"
+    dated: "2026-04-14"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta"
+    lobbies: "Favorevole: APERRE 5, M-MIN 2. Contrario: FDI 76, LEGA 38, FI-PPE 35, M-ALT 3, NM-M-C 2. Abstain: PD-IDP 52, M5S 32, AVS 6, IVICRE 4, M-ALT 3, M-MIN 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-565 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_659_001"
+    status: needs_reading
+    title: "MOZ 1-534 NF NO CPV 9,17 DISP - Votazione"
+    dated: "2026-05-13"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 112, Contrario 148, Abstain 1"
+    lobbies: "Favorevole: PD-IDP 54, M5S 29, MISTO 9, AZ-PER-RE 8, AVS 7, IV-C-RE 5. Contrario: FDI 76, FI-PPE 36, LEGA 33, MISTO 2, NM(N-C-U-I)-M 1. Abstain: MISTO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-534 NF NO CPV 9,17 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_659_003"
+    status: needs_reading
+    title: "MOZ 1-534 NF CPV 17 DISP - Votazione"
+    dated: "2026-05-13"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 72, Contrario 177, Abstain 11"
+    lobbies: "Favorevole: PD-IDP 53, AZ-PER-RE 8, MISTO 6, IV-C-RE 5. Contrario: FDI 76, FI-PPE 36, LEGA 32, M5S 29, MISTO 3, NM(N-C-U-I)-M 1. Abstain: AVS 7, MISTO 3, PD-IDP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-534 NF CPV 17 DISP - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_659_006"
+    status: needs_reading
+    title: "MOZ 1-571 - Votazione"
+    dated: "2026-05-13"
+    chamber: "camera"
+    areas: [8, 9, 11]
+    tier: 1
+    result: "Approvata; Favorevole 151, Contrario 111, Abstain 1"
+    lobbies: "Favorevole: FDI 77, FI-PPE 33, LEGA 33, MISTO 7, NM(N-C-U-I)-M 1. Contrario: PD-IDP 54, M5S 30, AZ-PER-RE 8, AVS 7, IV-C-RE 5, MISTO 4, FI-PPE 3. Abstain: MISTO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-571 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom), 9 (marriage and family), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_683_009"
+    status: needs_reading
+    title: "MOZ 1-586 - Votazione"
+    dated: "2026-06-30"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 9, Contrario 261, Abstain 3"
+    lobbies: "Favorevole: AZ-PER-RE 7, FI-PPE 2. Contrario: FDI 82, PD-IDP 52, M5S 37, LEGA 35, FI-PPE 27, MISTO 13, AVS 8, IV-C-RE 4, NM(N-C-U-I)-M 3. Abstain: MISTO 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('MOZ 1-586 - Votazione'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camera-vs19_727_051"
+    status: needs_reading
+    title: "RIS 6-308 PARTE RESTANTE - Votazione Risoluzione 6_00308"
+    dated: "2026-10-14"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 17, Contrario 230, Abstain 54"
+    lobbies: "Favorevole: AZ-PER-RE 7, IV-C-RE 6, MISTO 4. Contrario: FDI 108, M5S 35, FI-PPE 33, LEGA 28, AVS 10, MISTO 9, NM(N-C-U-I)-M 6, ? 1. Abstain: PD-IDP 51, MISTO 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RIS 6-308 PARTE RESTANTE - Votazione Risoluzione 6_00308'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"

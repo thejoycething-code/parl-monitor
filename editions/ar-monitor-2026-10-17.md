@@ -53,7 +53,7 @@ _Senado and Cámara de Diputados de la Nación. Edition 2, covering 11 October 2
 
 - Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 20 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 
 ### Nearing lapse (Ley 13.640)

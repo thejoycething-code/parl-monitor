@@ -401,7 +401,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-33375"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -530,7 +533,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-33383"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -722,7 +728,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7253"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -849,7 +858,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7283"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -989,7 +1001,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-34363"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Majority recommends that voters accept the individual taxation initiative, which the bill_direction marks as against CitizenGO's pro-marriage stance; a Yes adopts that recommendation."
     amendment_source: "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026"
@@ -1066,7 +1081,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7406"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Council of States majority, following the National Council, recommends accepting the individual taxation initiative, which is against CitizenGO's pro-marriage stance; a Yes adopts that recommendation."
     amendment_source: "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026"
@@ -1089,7 +1107,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Recommendation vote; direction inferred from the bill-level call, decree text not read in full.)"
 
   - key: "nr-34676"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -1108,7 +1129,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-34677"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -1127,7 +1151,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7554"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -1146,7 +1173,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7555"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 24.026 (Replaces joint taxation of married couples with individual taxation, which family groups s): for passing it, against CitizenGO's position."
@@ -1165,7 +1195,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7645"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Ja on 25.3944 (Motion asking for a federal framework on assisted suicide with conditions, a procedure and): for passing it, with CitizenGO's position."
@@ -1184,7 +1217,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "sr-7646"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Ja on 25.3945 (Motion to record the number and circumstances of assisted suicides, including foreigners a): for passing it, with CitizenGO's position."
@@ -1361,7 +1397,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-35087"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Ja on 25.3945 (Motion to record the number and circumstances of assisted suicides, including foreigners a): for rejecting it, against CitizenGO's position."
@@ -1523,7 +1562,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "nr-36076"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Adopter le postulat"
     "on": "Besserer Schutz Minderjähriger vor Online-Pornografie mittels verbindlicher Altersverifikation (z. B. durch E-ID)"
     dated: "2026-04-29"

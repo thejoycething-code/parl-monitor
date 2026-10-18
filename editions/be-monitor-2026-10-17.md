@@ -4,22 +4,42 @@ _Chamber of Representatives. Edition 2, covering 11 October 2026 to 17 October 2
 
 *Sitting this week:* Chamber sitting (plenary Thu 22 Oct) · Commission de L'enfance, de la Jeunesse, de L'aide À la Jeunesse, des Maisons de Justice, de la Santé, des Droits des Femmes Et de L'egalité des Chances: on its agenda Mon 19, Tue 20 and Wed 21 Oct · Commission des Sports, de la Fonction Publique Et de la Simplification Administrative, des Médias Et de la Tutelle Sur Wallonie-bruxelles Enseignement: on its agenda Mon 19, Tue 20 and Wed 21 Oct · Commissie Voor Welzijn, Volksgezondheid, Gezin, Armoedebestrijding En Gelijke Kansen: on its agenda Sun 18, Tue 20, Wed 21, Thu 22 and Fri 23 Oct
 
+## Big dates
+
+> **BIG DATE** · **Tuesday 20 October** · CHAMBER · abortion · assisted dying · surrogacy and embryology
+>
+> **[Vraag van Irina De Knop (Anders.) over "Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid" (56019750C)](https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=2&date=2026-10-20)**, Commissie voor Gezondheid en Gelijke Kansen; also on the agenda: Vraag van Frieda Gijbels over "De toename van het aantal gevallen van euthanasie bij; Vraag van Jeroen Van Lysebettens over "Het donorschandaal en de Europese maatregelen"; Vraag van Sofie Merckx over "De internationale dag voor veilige abortus" and 5 more on our issues.
+>
+> *Context:* A draft law would extend euthanasia to people who can no longer consent. Questioned in committee on 20 October, this is a live trigger for lobbying against widening assisted dying.
+
+> **BIG DATE** · **Wednesday 21 October** · CHAMBER · religious freedom
+>
+> **[De grondwettelijke inbedding van het recht om over het eigen lichaam te beschikken (nrs. 895, 925, 1122 en 1266). (Rapporteurs: de dames Sophie Merckx en Caroline Désir en de heer Franky Demon).](https://www.lachambre.be/emeeting/?organ=comm_K220&status=final&number=2&date=2026-10-21)**, Commissie voor Grondwet en Institutionele Vernieuwing.
+>
+> *Context:* A Belgian constitutional committee hears a French deputy and campaigners on enshrining a right to bodily self-determination, which would entrench abortion rights, so this is a likely lobbying trigger.
+
+> **BIG DATE** · **Wednesday 21 October** · CHAMBER · sex-based rights · free speech and civil liberties
+>
+> **[Vraag van Dieter Keuten (VB) over "De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad" (56018760C)](https://www.lachambre.be/emeeting/?organ=comm_K010&status=final&number=1&date=2026-10-21)**, Commissie voor Buitenlandse Betrekkingen; also on the agenda: Vraag van Christophe Lacroix over "De verdere achteruitgang van de persvrijheid; Vraag van Christophe Lacroix (PS) over "De rechten van lgbtqia+'en in Turkije" (56019809C); Vraag van Sam Van Rooy over "De stand van zaken met betrekking tot het weren van een.
+>
+> *Context:* Belgium's abstention on Chat Control is questioned on 21 October. This is the live online safety overreach fight, and a chance to press Belgian MPs to oppose mass message scanning.
+
 ## This week · Sat 17 to Sun 25 October
 
 | When | Where | What | Issue |
 |---|---|---|---|
 | Tue 20 Oct | CHAMBER | [Vraag van Ayse Yigit (PVDA-PTB) over "Het uitblijven van een officiële telling van femicides" (56020051C)](https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-10-20), Commissie voor Gezondheid en Gelijke Kansen; also on the agenda: Vraag van Caroline Désir over "Het pakket voor een nieuwe start voor slachtoffers van; Vraag van Caroline Désir (PS) over "Seksisme op het werk" (56018903C); Vraag van Sam Van Rooy over "De vermeende tolerantie van Unia ten aanzien van antiblank and 4 more on our issues | sex-based rights · religious freedom |
-| Tue 20 Oct | CHAMBER | [Vraag van Dieter Keuten (VB) over "De DSA en de privacy" (56013341C)](https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=2&date=2026-10-20), Commissie voor Justitie | free speech and civil liberties |
-| Tue 20 Oct | CHAMBER | [Vraag van François De Smet (DéFI) over "Het inzetten van wijkagenten voor de controle op de inachtneming van de leerplicht" (56018552C)](https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=1&date=2026-10-20), Commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken (wijziging 2, 2026-10-16); also on the agenda: Vraag van Rajae Maouane over "Het bekladden van een moskee met een hakenkruis"; Vraag van Xavier Dubois over "De voortgang van het voorontwerp van wet betreffende de | parental rights and education · free speech and civil liberties · religious freedom |
-| Tue 20 Oct | CHAMBER | [Vraag van Frieda Gijbels (N-VA) over "De toename van het aantal gevallen van euthanasie bij patiënten met polypathologie" (56019937C)](https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=2&date=2026-10-20), Commissie voor Gezondheid en Gelijke Kansen; also on the agenda: Vraag van Irina De Knop over "Het voorontwerp van wet inzake euthanasie bij verworven; Vraag van Jeroen Van Lysebettens over "Het dalende aantal spermadonoren"; Vraag van Jeroen Van Lysebettens over "Het donorschandaal en de Europese maatregelen" and 5 more on our issues | abortion · assisted dying · surrogacy and embryology |
+| Tue 20 Oct | CHAMBER | [Vraag van Dieter Keuten (VB) over "De DSA en de privacy" (56013341C)](https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=2&date=2026-10-20), Commissie voor Justitie. *Vlaams Belang questions how the Digital Services Act affects privacy in the Justice committee on 20 October. It keeps online speech regulation in view and belongs in the weekly edition.* | free speech and civil liberties |
+| Tue 20 Oct | CHAMBER | [Vraag van François De Smet (DéFI) over "Het inzetten van wijkagenten voor de controle op de inachtneming van de leerplicht" (56018552C)](https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=1&date=2026-10-20), Commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken (wijziging 2, 2026-10-16); also on the agenda: Vraag van Rajae Maouane over "Het bekladden van een moskee met een hakenkruis"; Vraag van Xavier Dubois over "De voortgang van het voorontwerp van wet betreffende de. *Using neighbourhood police to check compulsory schooling could reach home educating families, so watch whether it hits parents' freedom to choose how their children are taught.* | parental rights and education · free speech and civil liberties · religious freedom |
+| **Tue 20 Oct · BIG DATE** | CHAMBER | **[Vraag van Irina De Knop (Anders.) over "Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid" (56019750C)](https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=2&date=2026-10-20)**, Commissie voor Gezondheid en Gelijke Kansen; also on the agenda: Vraag van Frieda Gijbels over "De toename van het aantal gevallen van euthanasie bij; Vraag van Jeroen Van Lysebettens over "Het donorschandaal en de Europese maatregelen"; Vraag van Sofie Merckx over "De internationale dag voor veilige abortus" and 5 more on our issues. *A draft law would extend euthanasia to people who can no longer consent. Questioned in committee on 20 October, this is a live trigger for lobbying against widening assisted dying.* | abortion · assisted dying · surrogacy and embryology |
 | Tue 20 Oct | COMMISSION DE L'ENFANCE, DE LA JEUNESSE, DE L'AIDE À LA JEUNESSE, DES MAISONS DE JUSTICE, DE LA SANTÉ, DES DROITS DES FEMMES ET DE L'EGALITÉ DES CHANCES | [Question orale de M. Hajib El Hajjaji : Mise en place d'un plan d'action de lutte contre l'islamophobie dans le cadre du plan interfédéral](https://www.pfwb.be/agendas/commissions-permanentes-2026-10-20-001864903), questions; also on the agenda: Question orale de Mme Anne Lambelin : Retard dans le recensement des féminicides en; Question orale de Mme Marisol Revelo Paredes | sex-based rights · free speech and civil liberties · marriage and family |
 | Tue 20 Oct | COMMISSION DES SPORTS, DE LA FONCTION PUBLIQUE ET DE LA SIMPLIFICATION ADMINISTRATIVE, DES MÉDIAS ET DE LA TUTELLE SUR WALLONIE-BRUXELLES ENSEIGNEMENT | [Question orale de Mme Sabine Roberty : Protection des mineurs en ligne et accès aux réseaux sociaux - suivi](https://www.pfwb.be/agendas/commissions-permanentes-2026-10-20-001864904), questions | free speech and civil liberties |
 | Tue 20 Oct | COMMISSIE VOOR WELZIJN, VOLKSGEZONDHEID, GEZIN, ARMOEDEBESTRIJDING EN GELIJKE KANSEN | [Vraag om uitleg van Katrien Schryvers aan Caroline Gennez, Vlaams minister van Welzijn en Armoedebestrijding, Cultuur en Gelijke Kansen](https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2078232), committee business | surrogacy and embryology |
-| Wed 21 Oct | CHAMBER | [Regeling van de werkzaamheden:](https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-10-21), Commissie voor Gezondheid en Gelijke Kansen (wijziging 1, 2026-10-16). *Watched: Euthanasia law of 28 May 2002: extends the advance euthanasia declaration (wilsverklaring) to people who have lost capacity, i.e. dementia.* | assisted dying |
-| Wed 21 Oct | CHAMBER | [De grondwettelijke inbedding van het recht om over het eigen lichaam te beschikken (nrs. 895, 925, 1122 en 1266). (Rapporteurs: de dames Sophie Merckx en Caroline Désir en de heer Franky Demon).](https://www.lachambre.be/emeeting/?organ=comm_K220&status=final&number=2&date=2026-10-21), Commissie voor Grondwet en Institutionele Vernieuwing | religious freedom |
-| Wed 21 Oct | CHAMBER | [Vraag van Christophe Lacroix (PS) over "De verdere achteruitgang van de persvrijheid in Turkije" (56020006C)](https://www.lachambre.be/emeeting/?organ=comm_K010&status=final&number=1&date=2026-10-21), Commissie voor Buitenlandse Betrekkingen; also on the agenda: Vraag van Dieter Keuten over "De onthouding van België bij de stemming; Vraag van Christophe Lacroix (PS) over "De rechten van lgbtqia+'en in Turkije" (56019809C); Vraag van Sam Van Rooy over "De stand van zaken met betrekking tot het weren van een | sex-based rights · free speech and civil liberties |
-| Wed 21 Oct | CHAMBER | [Vraag van Sofie Merckx (PVDA-PTB) over "De internationale dag voor het recht op abortus" (56019209C)](https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=2&date=2026-10-21), Commissie voor Justitie (wijziging 1, 2026-10-16) | abortion |
-| Thu 22 Oct | CHAMBER | [Voorstel tot instelling van een parlementaire onderzoekscommissie belast met onderzoek naar de gestructureerde illegale interlandelijke adoptie vanuit de Republiek Korea](https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-10-22), plenary | marriage and family |
+| Wed 21 Oct | CHAMBER | [Regeling van de werkzaamheden:](https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-10-21), Commissie voor Gezondheid en Gelijke Kansen (wijziging 1, 2026-10-16). *Cross-party bill to extend euthanasia declarations to people with dementia is on the Chamber's order of business. Worth tracking, though this is scheduling, not yet a vote.* | assisted dying |
+| **Wed 21 Oct · BIG DATE** | CHAMBER | **[De grondwettelijke inbedding van het recht om over het eigen lichaam te beschikken (nrs. 895, 925, 1122 en 1266). (Rapporteurs: de dames Sophie Merckx en Caroline Désir en de heer Franky Demon).](https://www.lachambre.be/emeeting/?organ=comm_K220&status=final&number=2&date=2026-10-21)**, Commissie voor Grondwet en Institutionele Vernieuwing. *A Belgian constitutional committee hears a French deputy and campaigners on enshrining a right to bodily self-determination, which would entrench abortion rights, so this is a likely lobbying trigger.* | religious freedom |
+| **Wed 21 Oct · BIG DATE** | CHAMBER | **[Vraag van Dieter Keuten (VB) over "De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad" (56018760C)](https://www.lachambre.be/emeeting/?organ=comm_K010&status=final&number=1&date=2026-10-21)**, Commissie voor Buitenlandse Betrekkingen; also on the agenda: Vraag van Christophe Lacroix over "De verdere achteruitgang van de persvrijheid; Vraag van Christophe Lacroix (PS) over "De rechten van lgbtqia+'en in Turkije" (56019809C); Vraag van Sam Van Rooy over "De stand van zaken met betrekking tot het weren van een. *Belgium's abstention on Chat Control is questioned on 21 October. This is the live online safety overreach fight, and a chance to press Belgian MPs to oppose mass message scanning.* | sex-based rights · free speech and civil liberties |
+| Wed 21 Oct | CHAMBER | [Vraag van Sofie Merckx (PVDA-PTB) over "De internationale dag voor het recht op abortus" (56019209C)](https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=2&date=2026-10-21), Commissie voor Justitie (wijziging 1, 2026-10-16). *The far left presses the Justice committee on abortion rights on 21 October. It shows the pro-abortion push on the Belgian agenda and belongs in the weekly edition.* | abortion |
+| Thu 22 Oct | CHAMBER | [Voorstel tot instelling van een parlementaire onderzoekscommissie belast met onderzoek naar de gestructureerde illegale interlandelijke adoptie vanuit de Republiek Korea](https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2026-10-22), plenary. *Belgium weighs an inquiry into illegal Korean adoptions and a child's right to identity and origins, a useful precedent on child trafficking and commercial pressure in family formation, so weekly edition material.* | marriage and family |
 
 ## Further afield · Mon 26 October to 20 December
 
@@ -97,7 +117,7 @@ _Chamber of Representatives. Edition 2, covering 11 October 2026 to 17 October 2
 
 ### In brief
 
-**2 item(s) on our ground**: 1 new item, 1 debate; none watched.
+**1 item(s) on our ground**: 1 new item; none watched.
 Plus **4 item(s) in the Communities and regions**: 2 new items, 2 stage moves; none watched (their own section below).
 
 ### New on our ground
@@ -107,17 +127,6 @@ Plus **4 item(s) in the Communities and regions**: 2 new items, 2 stage moves; n
   Dossier 56/1805.
   FR: *Proposition visant à instituer une commission d'enquête parlementaire sur les filières d'adoption internationale illégales en provenance de la République de Corée (1960-2005), la responsabilité des autorités publiques belges, le rôle des organismes agréés et la garantie du droit inaliénable à l'ide…*
   [Source](https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&language=fr&cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&legislat=56&dossierID=1805)
-
-### Said in the chamber
-
-- **Debate** · debate-63e3250f1aba · 15 Oct · free speech and civil liberties, prostitution and trafficking · tier 1
-  *(debate title not published)*
-  4 speeches on our ground, each matched in its own words: François De Smet, Nabil Boukili, Maaike De Vreese, Khalil Aouasti.
-  François De Smet (DéFI): “Il ne s'agit même pas ici de politique. Il s'agit de liberté académique, et c'est un volet qu'on ne souligne pas assez. Nos universités ont le droit de choisir leurs étudiants et leurs chercheurs. Les recteurs et rectrices de tout le pays ont parlé...”
-  Nabil Boukili (PVDA-PTB): “...besproken dat erop neerkomt dat de studenten zich ertoe zouden verbinden geen asielaanvraag of aanvraag tot gezinshereniging in te dienen en dat tevens voorziet in de oprichting van een taskforce, onder leiding van de minister van Asiel en...”
-  Maaike De Vreese (N-VA): “...hebben bepaalde lokale machtshebbers de situatie op het terrein volledig laten ontsporen. Ze hebben een voedingsbodem gecreëerd voor georganiseerde criminaliteit, drugshandel en mensenhandel, waarbij rivaliserende bendes het tegen elkaar opnemen.”
-  Khalil Aouasti (PS): “...a pour résultat unique que ce qui devait constituer une simple procédure administrative devient un symbole pour les réactionnaires. Et ce symbole a aujourd'hui plus de valeur que la dignité humaine, que la liberté académique ou simplement que la paix.”
-  [Source](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html)
 
 ### Watchlist
 
@@ -148,7 +157,7 @@ The community and regional parliaments' own documents on our ground: education, 
 
 - Countdown: the tables read the latest agenda run (country_agenda), 12 row(s) on our ground or watched to Sun 20 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Big dates are rows the free session judge scored 3 (0 of 12 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (8 of 12 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 17 October 2026.
 - Dossier pages carry no history, so there are no stage moves; new dossiers are those deposited in the week.
@@ -163,6 +172,6 @@ The community and regional parliaments' own documents on our ground: education, 
 - Raad van de Vlaamse Gemeenschapscommissie not read: the VGC council publishes regulations and minutes as PDFs on vgc.be only; not built yet.
 - Of the community and regional parliaments only the Flemish Parliament publishes its recorded votes as data; the others print them in PDF reports, not read. Titles are classified with taxonomy-nl (Dutch) and taxonomy-fr (French) for Belgium.
 - Week ahead (the Chamber's eMeeting agenda service): read 17 October 2026, 690 point(s), 29 on our ground or watched; the agenda reaches 22 October 2026; next sitting 22 October 2026.
-- **Left out by the noise filters** (config/edition-noise-be.yaml, config/edition-mute-be.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-be.yaml, config/edition-mute-be.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

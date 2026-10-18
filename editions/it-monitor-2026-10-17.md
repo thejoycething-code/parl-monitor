@@ -19,8 +19,8 @@ _Senato and Camera dei Deputati. Edition 3, covering 13 October 2026 to 17 Octob
 | When | Where | What | Issue |
 |---|---|---|---|
 | Tue 27 Oct | CAMERA | [Seguito dell’esame della proposta di legge n. 218 e abbinate - Interventi per la prevenzione e la lotta contro il virus dell’immunodeficienza umana, la sindrome da immunodeficienza acquisita](https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261014), Camera, Assembly | sex-based rights |
-| Fri 30 Oct | CAMERA | [Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso](https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261014), Camera, Assembly | religious freedom |
-| Tue 8 Dec | DEADLINE | Legge di iniziativa popolare (art. 71 Costituzione), [PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002), referendum or popular initiative closes | marriage and family · surrogacy and embryology |
+| Fri 30 Oct | CAMERA | [Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso](https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261014), Camera, Assembly. *Criminal code changes against religious fundamentalism reach the Camera floor on 30 October. Check how the offence is defined, because vague wording could catch ordinary religious practice and expression.* | religious freedom |
+| Tue 8 Dec | DEADLINE | Legge di iniziativa popolare (art. 71 Costituzione), [PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002), referendum or popular initiative closes. *Opposition-led signature drive to open assisted reproduction under Law 40 to single women and female couples, closing 8 December. It challenges Italy's family model and belongs in the weekly edition.* | marriage and family · surrogacy and embryology |
 | Sat 12 Dec | DEADLINE | Legge di iniziativa popolare (art. 71 Costituzione), [Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002), referendum or popular initiative closes | marriage and family |
 
 ## Petitions
@@ -116,7 +116,7 @@ None of the 28 watched item(s) moved in this edition's period.
 
 - Countdown: the tables read the latest agenda run (country_agenda), 9 row(s) on our ground or watched to Sun 20 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Big dates are rows the free session judge scored 3 (0 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (4 of 9 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 17 October 2026.
 - Bills of both chambers and every recorded vote come from dati.senato.it; the Camera's votes from Openpolis (IT2: dati.camera.it as backup is a later phase).

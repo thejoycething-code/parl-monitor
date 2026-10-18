@@ -4,6 +4,14 @@ _Sejm. Edition 2, covering 12 October 2026 to 18 October 2026. Weekly, to Chris 
 
 *Sitting this week:* Sejm sitting (plenary Tue 20, Wed 21, Thu 22 and Fri 23 Oct)
 
+## Big dates
+
+> **BIG DATE** · **Tuesday 20 October** · SEJM · abortion
+>
+> **[Rozpatrzenie poprawek zgłoszonych w czasie drugiego czytania do projektu ustawy o zmianie ustawy - Kodeks karny (druki nr 611 i 3202).](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=NPC)**, Komisja Nadzwyczajna do rozpatrzenia projektów ustaw dotyczących prawa do przerywania ciąży.
+>
+> *Context:* Second-reading amendments to both abortion bills are before the special committee, so the bills are moving to a final vote. This is the moment to lobby MPs.
+
 ## This week · Sun 18 to Sun 25 October
 
 | When | Where | What | Issue |
@@ -11,18 +19,18 @@ _Sejm. Edition 2, covering 12 October 2026 to 18 October 2026. Weekly, to Chris 
 | Sun 18 Oct | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy - Prawo ochrony środowiska](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3172), consultation closes | religious freedom |
 | Tue 20 Oct | SEJM | [Rozpatrzenie uchwały Senatu w sprawie ustawy o wychowaniu patriotycznym (druk nr 3211).](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=ENM), Komisja Edukacji i Nauki | parental rights and education |
 | Tue 20 Oct | SEJM | [Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 3150) w zakresie:](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=MNE), Komisja Mniejszości Narodowych i Etnicznych, then Thu 22 Oct | religious freedom |
-| Tue 20 Oct | SEJM | [Rozpatrzenie poprawek zgłoszonych w czasie drugiego czytania do projektu ustawy o zmianie ustawy - Kodeks karny (druki nr 611 i 3202).](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=NPC), Komisja Nadzwyczajna do rozpatrzenia projektów ustaw dotyczących prawa do przerywania ciąży. *Watched: Kodeks karny: partial decriminalisation of abortion and of helping a woman to one.* | abortion |
+| **Tue 20 Oct · BIG DATE** | SEJM | **[Rozpatrzenie poprawek zgłoszonych w czasie drugiego czytania do projektu ustawy o zmianie ustawy - Kodeks karny (druki nr 611 i 3202).](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=NPC)**, Komisja Nadzwyczajna do rozpatrzenia projektów ustaw dotyczących prawa do przerywania ciąży. *Second-reading amendments to both abortion bills are before the special committee, so the bills are moving to a final vote. This is the moment to lobby MPs.* | abortion |
 | Tue 20 Oct | SEJM | [Zmiany w składzie osobowym Podkomisji stałej do spraw problemów osób starszych z obszarów wiejskich.](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=PSN), Komisja Polityki Senioralnej | marriage and family |
 | Wed 21 Oct | SEJM | [Rozpatrzenie poprawek do projektu stanowiska Komisji Śledczej do zbadania legalności, prawidłowości oraz celowości czynności operacyjno-rozpoznawczych podejmowanych m.in. z wykorzystaniem oprogramowania Pegasus przez](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=SKP), Komisja Śledcza do zbadania legalności, prawidłowości oraz celowości czynności operacyjno-rozpoznawczych podejmowanych m.in. z wykorzystaniem oprogramowania Pegasus przez członków Rady Ministrów, służby specjalne, Policję, organy kontroli skarbowej oraz celno-skarbowej, organy powołane do ścigania przestępstw i prokuraturę w okresie od dnia 16 listopada 2015 r. do dnia 20 listopada 2023 r. | free speech and civil liberties |
-| Wed 21 Oct | SEJM | [Rozpatrzenie informacji na temat niebezpiecznych zachowań dzieci i młodzieży, w tym aktów przemocy zagrażających życiu i zdrowiu - skali i charakteru zjawiska](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=DIM), Komisja do Spraw Dzieci i Młodzieży | free speech and civil liberties |
-| Wed 21 Oct | SEJM | [Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=STR), Komisja Samorządu Terytorialnego i Polityki Regionalnej. *Watched: Citizens' bill (passed, Dz.U. 2023 poz. 2730): state-funded IVF programme.* | surrogacy and embryology |
+| Wed 21 Oct | SEJM | [Rozpatrzenie informacji na temat niebezpiecznych zachowań dzieci i młodzieży, w tym aktów przemocy zagrażających życiu i zdrowiu - skali i charakteru zjawiska](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=DIM), Komisja do Spraw Dzieci i Młodzieży. *A Sejm committee hears ministers and the security agency on youth violence and susceptibility to disinformation, so watch for online safety and speech measures framed as child protection.* | free speech and civil liberties |
+| Wed 21 Oct | SEJM | [Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=STR), Komisja Samorządu Terytorialnego i Polityki Regionalnej | surrogacy and embryology |
 | Fri 23 Oct | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy o finansach publicznych oraz ustawy - Prawo oświatowe](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3206), consultation closes | parental rights and education |
 
 ## Further afield · Mon 26 October to 20 December
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Sat 7 Nov | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy - Kodeks karny](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F33663%2F2026), consultation closes | free speech and civil liberties |
+| Sat 7 Nov | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy - Kodeks karny](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F33663%2F2026), consultation closes. *Poland is consulting until 7 November on criminalising AI-made pornographic deepfakes, an online safety measure to check for overbroad wording before the window closes.* | free speech and civil liberties |
 
 ## Consultations
 
@@ -129,7 +137,7 @@ None of the 46 watched item(s) moved in this edition's period.
 
 - Countdown: the tables read the latest agenda run (country_agenda), 10 row(s) on our ground or watched to Sun 20 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Big dates are rows the free session judge scored 3 (0 of 10 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (7 of 10 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 18 October 2026.
 - The Senate is not collected (PL2: the gap is accepted).

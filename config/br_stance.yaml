@@ -124,7 +124,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camara-2351506-104"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385; Não: 93; Abstenção: 7; Total: 485."
     "on": "Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI."
     dated: "2026-05-28"
@@ -143,7 +146,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "camara-2351506-108"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Vote keeps the PEC text extending church tax immunity to creches, therapeutic communities, monasteries, seminaries and social work, rejecting the PT-led move to strike it; protects religious bodies."
     amendment_source: "https://dadosabertos.camara.leg.br/api/v2/votacoes/2351506-108"
@@ -166,7 +172,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Yes keeps the text (the destaque to delete it failed).)"
 
   - key: "camara-2351506-112"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Vote keeps the PEC wording giving tax immunity to social-assistance and other non-profit activities of churches, rejecting the PT-led move to strike it; protects religious bodies."
     amendment_source: "https://dadosabertos.camara.leg.br/api/v2/votacoes/2351506-112"
@@ -189,7 +198,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Yes keeps the text (the destaque to delete it failed).)"
 
   - key: "camara-2351506-115"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Vote keeps the PEC wording extending church tax immunity to other non-profit activities, rejecting the PT-led move to strike it; protects religious bodies."
     amendment_source: "https://dadosabertos.camara.leg.br/api/v2/votacoes/2351506-115"
@@ -212,7 +224,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Yes keeps the text (the destaque to delete it failed).)"
 
   - key: "camara-2351506-122"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 5, de 2023. Sim: 368; Não: 96; Abstenção: 7; Total: 471."
     "on": "Acrescenta § 4º-A ao art. 150 da Constituição Federal, para dispor sobre a imunidade tributária de que tratam as suas alíneas “b” e “c” do inciso VI."
     dated: "2026-05-28"

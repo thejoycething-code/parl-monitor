@@ -211,3 +211,290 @@ divisions:
     read_first: "An amendment, an article or one point ('Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para a'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 7 (free speech and civil liberties). Amendment read; which side is ours is unclear: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-41413"
+    status: needs_reading
+    title: "Boletín N° 17142-05 Votación Separada de la Partida 05 MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA Capítulo 35 Servicio Nacional de Migraciones Programa 01 Servicio Nacional de Migraciones"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2025"
+    dated: "2024-11-12"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 69, En contra 56, Abstain 6"
+    lobbies: "Afirmativo: ? 38, FA 10, IND 7, PC 5, PS 5, LIBERAL 1, DEM 1, DC 1, PAH 1. En contra: ? 26, UDI 8, PREP 7, RN 6, IND 6, PSC 2, PPD 1. Abstain: ? 4, EVOP 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17142-05 Votación Separada de la Partida 05 MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA Capítulo 35 Servicio '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-42602"
+    status: needs_reading
+    title: "Boletín N° 17142-05 Indicación N° 63 del Ejecutivo Part 05 - Cap 10 - Prog 01 - Sub 24 - Item 01 En uso de mis facultades constitucionales, vengo en formular al proyecto de Ley de Presupuestos del Sector Público para el año 2025, la modific"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2025"
+    dated: "2024-11-12"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 59, En contra 59, Abstain 15"
+    lobbies: "Afirmativo: ? 33, FA 10, PC 5, PS 3, IND 3, UDI 1, PPD 1, DC 1, PAH 1, EVOP 1. En contra: ? 30, IND 9, UDI 7, PREP 7, RN 4, PSC 2. Abstain: ? 8, PS 2, RN 2, LIBERAL 1, DEM 1, IND 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 17142-05 Indicación N° 63 del Ejecutivo Part 05 - Cap 10 - Prog 01 - Sub 24 - Item 01 En uso de mis facultade'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-42604"
+    status: needs_reading
+    title: "Boletín N° 17142-05 Indicación N° 71 del diputado Longton Andrés a la Part 05 - Cap 10 - Prog 01 Para incorporar una glosa nueva común al Programa, del siguiente tenor: &quot;Todo proceso de regularización extraordinaria de extranjeros en s"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2025"
+    dated: "2024-11-12"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 78, En contra 46, Abstain 8"
+    lobbies: "Afirmativo: ? 41, IND 10, PREP 7, UDI 6, RN 6, PS 3, LIBERAL 2, PSC 2, DEM 1. En contra: ? 24, FA 10, PC 5, IND 4, PS 1, PPD 1, PAH 1. Abstain: ? 4, PS 1, DC 1, EVOP 1, UDI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 17142-05 Indicación N° 71 del diputado Longton Andrés a la Part 05 - Cap 10 - Prog 01 Para incorporar una glo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-42265"
+    status: needs_reading
+    title: "Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la partida 16, Ministerio de Salud: &quot;El Ministerio de Salud no podrá financiar gastos relacionados con la adquisición, prescripció"
+    "on": "Ley de Presupuestos para el Sector Público correspondiente al año 2025"
+    dated: "2024-11-14"
+    chamber: "camara"
+    areas: [3]
+    tier: 1
+    result: "Aprobado; Afirmativo 65, En contra 45, Abstain 7"
+    lobbies: "Afirmativo: ? 34, UDI 7, IND 7, PREP 7, RN 4, PSC 3, DEM 1, DC 1, EVOP 1. En contra: ? 22, FA 8, PC 5, IND 4, PS 3, PPD 1, PAH 1, LIBERAL 1. Abstain: ? 6, FA 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 17142-05 Indicaciones N° 6.1; 6.2 y 6.3 Part 16 Para incorporar la siguiente glosa asociada a la partida 16, '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 3 (gender medicine and children)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-42723"
+    status: needs_reading
+    title: "Boletín N° 16836-06 Votación general del nuevo inciso cuarto del artículo 134 de la ley N°21.325, de Migración y Extranjería, incorporado por el literal b) del numeral 3 del artículo 1 del proyecto de ley; y el numeral 4 del referido artícu"
+    "on": "Modifica la ley N° 21.325 para perfeccionar el procedimiento de expulsión administrativa"
+    dated: "2024-12-10"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 118, En contra 0, Abstain 12"
+    lobbies: "Afirmativo: ? 65, IND 14, FA 8, PS 6, PREP 6, UDI 5, RN 4, PSC 3, LIBERAL 2, DEM 1, PPD 1, DC 1, EVOP 1, FRVS 1. Abstain: ? 6, PC 4, PH 1, PAH 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 16836-06 Votación general del nuevo inciso cuarto del artículo 134 de la ley N°21.325, de Migración y Extranj'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-52887"
+    status: needs_reading
+    title: "Boletín N° 16132-06 Letra a) del numeral 1) del artículo 1 del proyecto, en los términos aprobados por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, cuya votación separada ha sido solicitada por el diputado J"
+    "on": "Consagra funciones en materia de prevención social, situacional y comunitaria del delito, y de apoyo y asistencia a víctimas, a los gobiernos regionales"
+    dated: "2025-03-18"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 112, En contra 20, Abstain 4"
+    lobbies: "Afirmativo: ? 61, IND 12, FA 8, RN 5, PS 5, UDI 5, PC 4, PSC 3, LIBERAL 2, PH 1, DEM 1, PPD 1, DC 1, PAH 1, EVOP 1, FRVS 1. En contra: ? 9, PREP 7, IND 3, UDI 1. Abstain: ? 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 16132-06 Letra a) del numeral 1) del artículo 1 del proyecto, en los términos aprobados por la Comisión de Go'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-84419"
+    status: needs_reading
+    title: "Boletín N° 13105-06 Numeral 1) del artículo único del proyecto, en los términos propuestos por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, en su segundo informe, cuya votación separada ha sido solicitada po"
+    "on": "Modifica la ley N°18.700, orgánica constitucional de Votaciones Populares y Escrutinios, para sancionar el incumplimiento de la obligación de sufragar, con las excepciones que indica"
+    dated: "2025-09-02"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 78, En contra 20, Abstain 29"
+    lobbies: "Afirmativo: ? 44, UDI 7, PREP 7, IND 6, RN 6, PSC 3, PH 1, DEM 1, EVOP 1, PNL 1, FRVS 1. En contra: ? 7, IND 7, FA 4, LIBERAL 2. Abstain: ? 15, PC 5, PS 5, PPD 1, FA 1, PAH 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 13105-06 Numeral 1) del artículo único del proyecto, en los términos propuestos por la Comisión de Gobierno I'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-84421"
+    status: needs_reading
+    title: "Boletín N° 13105-06 Inciso primero del artículo 139 bis introducido por el numeral 2) del artículo único del proyecto, en los términos propuestos por la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, tanto en su"
+    "on": "Modifica la ley N°18.700, orgánica constitucional de Votaciones Populares y Escrutinios, para sancionar el incumplimiento de la obligación de sufragar, con las excepciones que indica"
+    dated: "2025-09-02"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 75, En contra 47, Abstain 14"
+    lobbies: "Afirmativo: ? 43, UDI 7, PREP 7, RN 6, IND 5, PSC 3, PH 1, DEM 1, EVOP 1, PNL 1. En contra: ? 20, IND 10, FA 7, PC 5, LIBERAL 2, PPD 1, PAH 1, FRVS 1. Abstain: ? 8, PS 6"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 13105-06 Inciso primero del artículo 139 bis introducido por el numeral 2) del artículo único del proyecto, e'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-84422"
+    status: needs_reading
+    title: "Boletín N° 13105-06 Admisibilidad de una indicación presentada en la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización que tiene por objeto incorporar un nuevo artículo 139 ter."
+    "on": "Modifica la ley N°18.700, orgánica constitucional de Votaciones Populares y Escrutinios, para sancionar el incumplimiento de la obligación de sufragar, con las excepciones que indica"
+    dated: "2025-09-02"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 57, En contra 72, Abstain 10"
+    lobbies: "Afirmativo: ? 29, IND 9, PS 6, PC 4, FA 4, LIBERAL 2, PPD 1, PAH 1, FRVS 1. En contra: ? 39, UDI 7, PREP 7, RN 6, IND 5, PSC 3, PH 1, DEM 1, EVOP 1, FA 1, PNL 1. Abstain: ? 5, FA 3, IND 1, PC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 13105-06 Admisibilidad de una indicación presentada en la Comisión de Gobierno Interior, Nacionalidad, Ciudad'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-84423"
+    status: needs_reading
+    title: "Boletín N° 13105-06 Admisibilidad de una indicación presentada en la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, para reemplazar el inciso primero del artículo 66 de la Ley N°18.700, Orgánica Constitucional de"
+    "on": "Modifica la ley N°18.700, orgánica constitucional de Votaciones Populares y Escrutinios, para sancionar el incumplimiento de la obligación de sufragar, con las excepciones que indica"
+    dated: "2025-09-02"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 10, En contra 113, Abstain 16"
+    lobbies: "Afirmativo: ? 4, IND 2, PH 1, PPD 1, LIBERAL 1, PS 1. En contra: ? 62, IND 10, UDI 7, FA 7, PREP 7, RN 6, PC 5, PSC 3, DEM 1, PS 1, PAH 1, EVOP 1, PNL 1, FRVS 1. Abstain: ? 7, PS 4, IND 3, LIBERAL 1, FA 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 13105-06 Admisibilidad de una indicación presentada en la Comisión de Gobierno Interior, Nacionalidad, Ciudad'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-84424"
+    status: needs_reading
+    title: "Boletín N° 13105-06 Admisibilidad de una indicación presentada en la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización, para reemplazar el inciso primero del artículo 68 de la Ley N°18.700."
+    "on": "Modifica la ley N°18.700, orgánica constitucional de Votaciones Populares y Escrutinios, para sancionar el incumplimiento de la obligación de sufragar, con las excepciones que indica"
+    dated: "2025-09-02"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 13, En contra 111, Abstain 15"
+    lobbies: "Afirmativo: ? 7, IND 3, PS 2, PH 1. En contra: ? 60, IND 9, UDI 7, FA 7, PREP 7, RN 6, PC 5, PSC 3, DEM 1, PS 1, PPD 1, PAH 1, EVOP 1, PNL 1, FRVS 1. Abstain: ? 6, PS 3, IND 3, LIBERAL 2, FA 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Boletín N° 13105-06 Admisibilidad de una indicación presentada en la Comisión de Gobierno Interior, Nacionalidad, Ciudad'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86326"
+    status: needs_reading
+    title: "Boletín N° 17870-05 de la diputada Flores Camila Part 03 - Cap 01 - Prog 01 PARA AGREGAR UNA GLOSA NUEVA, DEL SIGUIENTE TENOR: \"A más tardar al día 31 de marzo de 2026 la Corte Suprema informará a las comisiones de Derechos Humanos, Naciona"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-17"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Rechazado; Afirmativo 41, En contra 43, Abstain 5"
+    lobbies: "Afirmativo: ? 18, PREP 7, UDI 5, IND 4, RN 3, PSC 3, EVOP 1. En contra: ? 20, FA 6, PC 5, PS 5, IND 4, PPD 1, PAH 1, FRVS 1. Abstain: ? 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 de la diputada Flores Camila Part 03 - Cap 01 - Prog 01 PARA AGREGAR UNA GLOSA NUEVA, DEL SIGUIENTE '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86344"
+    status: needs_reading
+    title: "Boletín N° 17870-05 de la diputada Flores Camila Part 10 - Cap 03 - Prog 01 PARA AGREGAR UNA GLOSA NUEVA, DEL SIGUIENTE TENOR: \"El Servicio Médico Legal infomará trimestralmente a las Comisiones de Derechos Humanos, Nacionalidad y Ciudadaní"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-17"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 50, En contra 44, Abstain 4"
+    lobbies: "Afirmativo: ? 22, PREP 7, IND 6, UDI 5, RN 4, PSC 3, LIBERAL 1, DEM 1, EVOP 1. En contra: ? 21, FA 8, PC 5, PS 4, IND 3, PPD 1, DC 1, PAH 1. Abstain: IND 2, ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 de la diputada Flores Camila Part 10 - Cap 03 - Prog 01 PARA AGREGAR UNA GLOSA NUEVA, DEL SIGUIENTE '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86383"
+    status: needs_reading
+    title: "Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Trimestralmente, se informará a la Comisión Especial Mixta de Presupuestos, a la Comisión de Familia, Infancia y Adolescencia del Senado y a la Co"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-18"
+    chamber: "camara"
+    areas: [3, 5]
+    tier: 1
+    result: "Aprobado; Afirmativo 57, En contra 43, Abstain 1"
+    lobbies: "Afirmativo: ? 29, PREP 7, IND 6, UDI 5, RN 5, PSC 2, DEM 1, PNL 1, EVOP 1. En contra: ? 17, FA 9, PC 5, PS 5, IND 4, LIBERAL 2, PAH 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Trimestralmente, se inform'): read the question put, then write yea/nay."
+    reasoning: "Area 3 (gender medicine and children), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86384"
+    status: needs_reading
+    title: "Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Semestralmente, se deberá informar a la Comisión Especial Mixta de Presupuestos de las acciones realizadas en el marco del Programa de Apoyo a la"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-18"
+    chamber: "camara"
+    areas: [3, 5, 6]
+    tier: 1
+    result: "Rechazado; Afirmativo 50, En contra 47, Abstain 5"
+    lobbies: "Afirmativo: ? 26, PREP 7, IND 5, RN 5, UDI 3, PSC 2, PNL 1, EVOP 1. En contra: ? 20, FA 9, PC 5, PS 5, IND 4, LIBERAL 1, DEM 1, DC 1, PAH 1. Abstain: ? 4, LIBERAL 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Romero Agustín Part 21 - Cap 10 - Prog 02 - Sub 24 - Item 03 Semestralmente, se deberá '): read the question put, then write yea/nay."
+    reasoning: "Area 3 (gender medicine and children), 5 (sex-based rights), 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86417"
+    status: needs_reading
+    title: "Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente tenor: \"Artículo xx.- Prohíbase durante el año presupuestario 2026 con cargo a los recursos de esta ley, la implementacion o ejecuc"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-18"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 71, En contra 51, Abstain 9"
+    lobbies: "Afirmativo: ? 34, IND 9, PREP 8, UDI 7, RN 6, PSC 3, DEM 1, PNL 1, DC 1, EVOP 1. En contra: ? 23, FA 9, PC 5, PS 5, IND 5, LIBERAL 2, PPD 1, PAH 1. Abstain: ? 7, PS 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente tenor: \"Art'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86430"
+    status: draft
+    title: "Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente tenor: \"Artículo xx.- \"\"En el proceso de Admisión Escolar correspondiente al año 2027, el Ministerio de Educación deberá ejecutar l"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-18"
+    chamber: "camara"
+    areas: [11]
+    tier: 1
+    result: "Aprobado; Afirmativo 73, En contra 50, Abstain 7"
+    lobbies: "Afirmativo: ? 37, PREP 8, UDI 7, IND 7, RN 6, PSC 3, PS 2, DEM 1, PNL 1, EVOP 1. En contra: ? 23, FA 9, IND 6, PC 5, PS 4, LIBERAL 1, PPD 1, PAH 1. Abstain: ? 4, DC 1, LIBERAL 1, IND 1"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente tenor: \"Art): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 11 (migration). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86440"
+    status: needs_reading
+    title: "Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente tenor: \"Art. xx.- Los órganos del Estado, por intermedio de sus respectivas jefaturas, deberán informar de manera consolidada a la"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-18"
+    chamber: "camara"
+    areas: [7]
+    tier: 1
+    result: "Aprobado; Afirmativo 80, En contra 38, Abstain 2"
+    lobbies: "Afirmativo: ? 43, IND 7, PREP 7, UDI 6, RN 6, PS 4, PSC 2, DEM 1, PPD 1, PNL 1, DC 1, EVOP 1. En contra: ? 15, FA 9, IND 6, PC 5, LIBERAL 2, PAH 1. Abstain: ? 1, IND 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 del diputado Sauerbaum Frank Artículo NUEVO Para agregar un nuevo artículo del siguiente tenor: \"Art'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "camara-86576"
+    status: needs_reading
+    title: "Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 112 “Programa de Apoyo a la Identidad de Género” del ítem 03 del Subtítulo 24 Programa 02 del Capítulo 10 de la Partida 21, cuya votación separada ha sido"
+    "on": "Ley de Presupuestos del Sector Público correspondiente al año 2026"
+    dated: "2025-11-25"
+    chamber: "camara"
+    areas: [5]
+    tier: 1
+    result: "Aprobado; Afirmativo 61, En contra 57, Abstain 3"
+    lobbies: "Afirmativo: ? 32, PREP 8, RN 6, UDI 5, IND 4, PSC 3, PNL 2, DEM 1. En contra: ? 28, IND 8, FA 7, PC 5, PS 4, LIBERAL 2, PPD 1, DC 1, PAH 1. Abstain: ? 1, IND 1, EVOP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Boletín N° 17870-05 Modificación introducida por el Senado que rechaza la asignación 112 “Programa de Apoyo a la Identid'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"

@@ -174,7 +174,10 @@ divisions:
 
   # --- drafted 2026-10-10 by tools/country_5ca.py (rules, no AI) ---
   - key: "XXVIII/UEA/26@XXVIII/NRSITZ/15#73"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Unselbständiger Entschließungsantrag"
     "on": "Schutz der biologischen Geschlechter vor woker Genderideologie"
     dated: "2025-03-27"
@@ -193,7 +196,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/UEA/106@XXVIII/NRSITZ/37#175"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Unselbständiger Entschließungsantrag"
     "on": "Umwandlung von Eingetragener Partnerschaft in Ehe ermöglichen!"
     dated: "2025-07-10"
@@ -212,7 +218,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/UEA/117@XXVIII/NRSITZ/39#85"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Dafür on XXVIII/UEA/117 (Motion for a headscarf ban for pupils in Austrian schools): for passing it, with CitizenGO's position."
@@ -278,7 +287,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/UEA/158@XXVIII/NRSITZ/57#37.2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Dafür on XXVIII/UEA/158 (Motion for a headscarf ban for female teachers and school staff): for passing it, with CitizenGO's position."
@@ -311,7 +323,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/UEA/177@XXVIII/NRSITZ/73#76.2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Dafür on XXVIII/UEA/177 (Motion demanding buffer zones against pro-life activists near abortion facilities): for passing it, against CitizenGO's position."
@@ -398,7 +413,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/A/504@XXVIII/NRSITZ/87#106"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen"
     "on": "Schluss mit Gender-Ideologie an Schulen!"
     dated: "2026-07-07"
@@ -452,7 +470,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/I/525@XXVIII/NRSITZ/87#210"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Dafür on XXVIII/I/525 (Lets assisted-suicide declarations be renewed for five years by a simplified doctor's conf): for passing it, against CitizenGO's position."
@@ -471,7 +492,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "XXVIII/I/525@XXVIII/NRSITZ/87#210+2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Dafür on XXVIII/I/525 (Lets assisted-suicide declarations be renewed for five years by a simplified doctor's conf): for passing it, against CitizenGO's position."
@@ -510,7 +534,10 @@ divisions:
 
   # --- drafted 2026-10-11 by tools/country_5ca.py (rules, no AI) ---
   - key: "XXVIII/UEA/139@XXVIII/NRSITZ/44#214.2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Dafür on XXVIII/UEA/139 (Motion requiring participation in women's sport by biological sex): for passing it, with CitizenGO's position."
@@ -528,7 +555,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "XXVIII/A/506@XXVIII/NRSITZ/81#112.2"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Dafür on XXVIII/A/506 (Motion requiring participation in women's sport by biological sex): for rejecting it, against CitizenGO's position."
@@ -546,7 +576,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "XXVIII/A/507@XXVIII/NRSITZ/81#112.1"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Dafür on XXVIII/A/507 (Motion requiring participation in women's sport by biological sex): for rejecting it, against CitizenGO's position."
@@ -562,3 +595,964 @@ divisions:
     vote_kind: "reject"
     reasoning: "Area 5 (sex-based rights). Bill direction on file for XXVIII/A/507 (CONFIRMED): passing it is WITH us -- Motion requiring participation in women's sport by biological sex; passing it protects sex-based rights, so taking note of the negative report rejects a measure CitizenGO backs. This vote is a motion to reject the text (the sides are swapped), so Dafür is against us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
+
+  # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
+  - key: "XXVII/UEA/42@XXVII/NRSITZ/12#Seite_0127.html"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Achtung, Schutz und Gewährleistung der Presse- und Meinungsfreiheit in Europa"
+    dated: "2020-02-27"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 18, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/42: CitizenGO's position on 'Achtung, Schutz und Gewährleistung der Presse- und Meinungsfreiheit in Europa' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/476@XXVII/NRSITZ/27#Seite_0198.html"
+    status: needs_reading
+    title: "Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen"
+    "on": "Meinungsfreiheit statt schleichender Zensur"
+    dated: "2020-04-28"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 18, GRÜNE 13. Dagegen: FPÖ 20, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for XXVII/A/476: CitizenGO's position on 'Meinungsfreiheit statt schleichender Zensur' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/223@XXVII/NRSITZ/36#TEXTOBJ_219711"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "3. Geschlechtseintrag – VfGH-Erkenntnis endlich umsetzen!"
+    dated: "2020-06-17"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 18, NEOS 8. Dagegen: ÖVP 42, FPÖ 20, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/223: CitizenGO's position on '3. Geschlechtseintrag – VfGH-Erkenntnis endlich umsetzen!' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/721@XXVII/NRSITZ/45#Seite_0278.html"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit"
+    dated: "2020-07-08"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 18, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/721: CitizenGO's position on 'Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/721@XXVII/NRSITZ/45#Seite_0278.html+2"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit"
+    dated: "2020-07-08"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 18, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/721: CitizenGO's position on 'Sonderbeauftragter der Europäischen Kommission für Religionsfreiheit' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/724@XXVII/NRSITZ/47#TEXTOBJ_223045"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Maßnahmen zur Bekämpfung des Menschenhandels"
+    dated: "2020-07-09"
+    chamber: "NR"
+    areas: [12]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 18, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/724: CitizenGO's position on 'Maßnahmen zur Bekämpfung des Menschenhandels' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/724@XXVII/NRSITZ/47#TEXTOBJ_223045+2"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Maßnahmen zur Bekämpfung des Menschenhandels"
+    dated: "2020-07-09"
+    chamber: "NR"
+    areas: [12]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 18, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/724: CitizenGO's position on 'Maßnahmen zur Bekämpfung des Menschenhandels' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/AEA/25@XXVII/NRSITZ/47#TEXTOBJ_223045"
+    status: needs_reading
+    title: "Antrag"
+    "on": "illegaler Organhandel in China"
+    dated: "2020-07-09"
+    chamber: "NR"
+    areas: [13]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 18, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/927@XXVII/NRSITZ/64#TEXTOBJ_230253"
+    status: needs_reading
+    title: "Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen"
+    "on": "Sicherstellung einer weltanschaulich neutralen Sexualerziehung"
+    dated: "2020-11-20"
+    chamber: "NR"
+    areas: [6]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 18, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for XXVII/A/927: CitizenGO's position on 'Sicherstellung einer weltanschaulich neutralen Sexualerziehung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/AA/91@XXVII/NRSITZ/69#TEXTOBJ_231604"
+    status: needs_reading
+    title: "Antrag"
+    "on": "Kommunikationsplattformen-Gesetz und KommAustria-Gesetz"
+    dated: "2020-12-10"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, GRÜNE 13. Dagegen: FPÖ 20, SPÖ 18, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/463@XXVII/NRSITZ/69#RU_231547"
+    status: needs_reading
+    title: "Abänderungsantrag der Abgeordneten Eva-Maria Himmelbauer, BSc, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-91)"
+    "on": "Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung"
+    dated: "2020-12-10"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, GRÜNE 13. Dagegen: FPÖ 20, SPÖ 18, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Eva-Maria Himmelbauer, BSc, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/463@XXVII/NRSITZ/69#TEXTOBJ_231604"
+    status: needs_reading
+    title: "Gesetzesvorschlag in zweiter Lesung"
+    "on": "Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung"
+    dated: "2020-12-10"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, GRÜNE 13. Dagegen: FPÖ 20, SPÖ 18, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/463: CitizenGO's position on 'Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/463@XXVII/NRSITZ/69#TEXTOBJ_231604+2"
+    status: needs_reading
+    title: "Gesetzesvorschlag in dritter Lesung"
+    "on": "Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung"
+    dated: "2020-12-10"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, GRÜNE 13. Dagegen: FPÖ 20, SPÖ 18, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/463: CitizenGO's position on 'Kommunikationsplattformen-Gesetz; KommAustria-Gesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/385@XXVII/NRSITZ/69#TEXTOBJ_231604"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Begleitmaßnahmen zur tatsächlichen Wirksamkeit der Rechtsmittel bezüglich \"Hass im Netz\" für Kinder und Jugendliche"
+    dated: "2020-12-10"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: FPÖ 20, SPÖ 18, NEOS 8. Dagegen: ÖVP 42, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/385: CitizenGO's position on 'Begleitmaßnahmen zur tatsächlichen Wirksamkeit der Rechtsmittel bezüglich \"Hass im Netz\" für Kinder und Jugendliche' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/466@XXVII/NRSITZ/85#TEXTOBJ_237798"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Blutspende-Diskriminierung von schwulen und bisexuellen Männern, sowie Transgenderpersonen endlich beenden!"
+    dated: "2021-02-24"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: FPÖ 20, SPÖ 19, NEOS 8. Dagegen: ÖVP 42, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/466: CitizenGO's position on 'Blutspende-Diskriminierung von schwulen und bisexuellen Männern, sowie Transgenderpersonen endlich beenden!' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/BI/31@XXVII/NRSITZ/89#TEXTOBJ_240227"
+    status: needs_reading
+    title: "Antrag, den Ausschussbericht zur Kenntnis zu nehmen"
+    "on": "Fakten helfen! Für eine bundesweite anonymisierte Statistik über Schwangerschaftsabbrüche und die anonyme Erforschung der Motive dafür"
+    dated: "2021-03-24"
+    chamber: "NR"
+    areas: [1]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 19, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag, den Ausschussbericht zur Kenntnis zu nehmen'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/BI/7@XXVII/NRSITZ/89#TEXTOBJ_240227"
+    status: needs_reading
+    title: "Antrag, den Ausschussbericht zur Kenntnis zu nehmen"
+    "on": "Abtreibungsverbot in Österreich - Verhandlungsgegenstand gem. § 21 Abs. 1a GOG"
+    dated: "2021-03-24"
+    chamber: "NR"
+    areas: [1]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, FPÖ 20, SPÖ 19, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag, den Ausschussbericht zur Kenntnis zu nehmen'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/496@XXVII/NRSITZ/91#TEXTOBJ_240814"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Erstellung einer Statistik über Kinderehen in Österreich"
+    dated: "2021-03-25"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: FPÖ 20, NEOS 8. Dagegen: ÖVP 42, SPÖ 19, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/496: CitizenGO's position on 'Erstellung einer Statistik über Kinderehen in Österreich' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/1600@XXVII/NRSITZ/111#RU_247710"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag der Abgeordneten Nico Marchetti, Dr. Ewa Ernst-Dziedzic, Kolleginnen und Kollegen betreffend Schutz der LGBTIQ-Rechte in Europa (557/UEA)"
+    "on": "Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen"
+    dated: "2021-06-16"
+    chamber: "NR"
+    areas: [4]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/1600: CitizenGO's position on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 4 (conversion practices). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/1600@XXVII/NRSITZ/111#RU_247730"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag der Abgeordneten Mag. Yannick Shetty, Kolleginnen und Kollegen betreffend Angriffe auf LGBTIQ-Rechte in Ungarn aufs Schärfste verurteilen (558/UEA)"
+    "on": "Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen"
+    dated: "2021-06-16"
+    chamber: "NR"
+    areas: [4]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 21, NEOS 8. Dagegen: ÖVP 42, FPÖ 20, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/1600: CitizenGO's position on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 4 (conversion practices). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/1600@XXVII/NRSITZ/111#Seite_0229.html"
+    status: needs_reading
+    title: "Abstimmung über die dem Auschussbericht beigedruckten Entschließung 63/AEA"
+    "on": "Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen"
+    dated: "2021-06-16"
+    chamber: "NR"
+    areas: [4]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 21, FPÖ 20, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Abstimmung über die dem Auschussbericht beigedruckten Entschließung 63/AEA'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/1600@XXVII/NRSITZ/111#TEXTOBJ_247941"
+    status: needs_reading
+    title: "Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen"
+    "on": "Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen"
+    dated: "2021-06-16"
+    chamber: "NR"
+    areas: [4]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, GRÜNE 13. Dagegen: SPÖ 21, FPÖ 20, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for XXVII/A/1600: CitizenGO's position on 'Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 4 (conversion practices). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/898@NR/2021-06-16#1"
+    status: needs_reading
+    title: "Abstimmung über die dem Auschussbericht beigedruckten Entschließung 63/AEA"
+    "on": "Konversionstherapien stoppen – einstimmigen Entschließungsantrag aus 2019 endlich umsetzen"
+    dated: "2021-06-16"
+    chamber: "NR"
+    areas: [4]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 21, FPÖ 20, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Abstimmung über die dem Auschussbericht beigedruckten Entschließung 63/AEA'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/850@XXVII/NRSITZ/115#RU_249608"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag der Abgeordneten Mag. Jörg Leichtfried, Kolleginnen und Kollegen betreffend Schutz personenbezogener Daten/Religionsatlas/Gleichbehandlung aller Religionsgemeinschaften (575/UEA)"
+    "on": "Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung"
+    dated: "2021-07-07"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 21. Dagegen: ÖVP 42, FPÖ 20, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/850: CitizenGO's position on 'Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/850@XXVII/NRSITZ/115#TEXTOBJ_249829"
+    status: needs_reading
+    title: "Gesetzesvorschlag in zweiter Lesung"
+    "on": "Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung"
+    dated: "2021-07-07"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/850: CitizenGO's position on 'Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/850@XXVII/NRSITZ/115#TEXTOBJ_249829+2"
+    status: needs_reading
+    title: "Gesetzesvorschlag in dritter Lesung"
+    "on": "Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung"
+    dated: "2021-07-07"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/850: CitizenGO's position on 'Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/850@BR/BRSITZ/929#TEXTOBJ_251587"
+    status: needs_reading
+    title: "Antrag, keinen Einspruch zu erheben"
+    "on": "Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung"
+    dated: "2021-07-15"
+    chamber: "BR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 7, SPÖ 2. Dagegen: FPÖ 6 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/850: CitizenGO's position on 'Bundesgesetz über die Rechtspersönlichkeit von religiösen Bekenntnisgemeinschaften, Islamgesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/706@XXVII/NRSITZ/131#TEXTOBJ_256603"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Angriff auf Meinungsfreiheit und LGTBIQ-Rechte in Polen"
+    dated: "2021-11-19"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 42, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/706: CitizenGO's position on 'Angriff auf Meinungsfreiheit und LGTBIQ-Rechte in Polen' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/AA/204@XXVII/NRSITZ/137#TEXTOBJ_259177"
+    status: needs_reading
+    title: "Antrag"
+    "on": "Sterbeverfügungsgesetz, Suchtmittelgesetz und Strafgesetzbuch"
+    dated: "2021-12-16"
+    chamber: "NR"
+    areas: [2]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/1177@XXVII/NRSITZ/137#RU_259075"
+    status: needs_reading
+    title: "Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-204)"
+    "on": "Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung"
+    dated: "2021-12-16"
+    chamber: "NR"
+    areas: [2]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-204'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/1177@XXVII/NRSITZ/137#TEXTOBJ_259177"
+    status: needs_reading
+    title: "Gesetzesvorschlag in zweiter Lesung"
+    "on": "Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung"
+    dated: "2021-12-16"
+    chamber: "NR"
+    areas: [2]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/1177: CitizenGO's position on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 2 (assisted dying). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/1177@XXVII/NRSITZ/137#TEXTOBJ_259177+2"
+    status: needs_reading
+    title: "Gesetzesvorschlag in dritter Lesung"
+    "on": "Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung"
+    dated: "2021-12-16"
+    chamber: "NR"
+    areas: [2]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 21, GRÜNE 13, NEOS 8. Dagegen: FPÖ 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/1177: CitizenGO's position on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 2 (assisted dying). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/1177@BR/BRSITZ/936#TEXTOBJ_259712"
+    status: needs_reading
+    title: "Antrag, keinen Einspruch zu erheben"
+    "on": "Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung"
+    dated: "2021-12-22"
+    chamber: "BR"
+    areas: [2]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 10, SPÖ 2. Dagegen: FPÖ 7 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/1177: CitizenGO's position on 'Sterbeverfügungsgesetz; Suchtmittelgesetz, Strafgesetzbuch, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 2 (assisted dying). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/943@XXVII/NRSITZ/139#Seite_0298.html"
+    status: needs_reading
+    title: "Antrag der Abgeordneten Mag. Meri Disoski, Nico Marchetti, Kolleginnen und Kollegen auf Rückverweisung an den Gleichbehandlungsausschuss (800/GO)"
+    "on": "\"Konversionstherapien stoppen\" – einstimmige Entschließung von 2019 endlich umsetzen"
+    dated: "2022-01-20"
+    chamber: "NR"
+    areas: [4]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, GRÜNE 13. Dagegen: SPÖ 21, FPÖ 20, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag der Abgeordneten Mag. Meri Disoski, Nico Marchetti, Kolleginnen und Kollegen auf Rückverweisung an den Gleichbeha'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/PET/60@NR/2022-10-13#1"
+    status: needs_reading
+    title: "Antrag, den Ausschussbericht zur Kenntnis zu nehmen"
+    "on": "Stoppt Femizide. Endlich ein Ende der Gewalt gegen Frauen"
+    dated: "2022-10-13"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, GRÜNE 13. Dagegen: SPÖ 21, FPÖ 20, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag, den Ausschussbericht zur Kenntnis zu nehmen'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/2824@XXVII/NRSITZ/191#RU_286853"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag der Abgeordneten Dr. Susanne Fürst, Kolleginnen und Kollegen betreffend Auftreten gegen Christenverfolgung (989/UEA)"
+    "on": "Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung"
+    dated: "2022-12-15"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 22, FPÖ 21, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/2824: CitizenGO's position on 'Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/2824@XXVII/NRSITZ/191#TEXTOBJ_286874"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung"
+    dated: "2022-12-15"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 22, GRÜNE 13, NEOS 8. Dagegen: FPÖ 21 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/2824: CitizenGO's position on 'Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/2824@XXVII/NRSITZ/191#TEXTOBJ_286874+2"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung"
+    dated: "2022-12-15"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 22, GRÜNE 13, NEOS 8. Dagegen: FPÖ 21 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/2824: CitizenGO's position on 'Schutz ethnischer, kultureller und religiöser Minderheiten vor Verfolgung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/985@XXVII/NRSITZ/191#TEXTOBJ_287070"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Gewalt gegen Frauen – Forderung einer einheitlichen Definition des Begriffs \"Femizid\" zur verbesserten kriminalstatistischen Erfassung und Prävention von geschlechtsmotivierten Frauenmorden"
+    dated: "2022-12-15"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 22, FPÖ 21, NEOS 8. Dagegen: ÖVP 43, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/985: CitizenGO's position on 'Gewalt gegen Frauen – Forderung einer einheitlichen Definition des Begriffs \"Femizid\" zur verbesserten kriminalstatistischen Erfassung und P' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/989@XXVII/NRSITZ/191#TEXTOBJ_286874"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Auftreten gegen Christenverfolgung"
+    dated: "2022-12-15"
+    chamber: "NR"
+    areas: [8]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 22, FPÖ 21, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/989: CitizenGO's position on 'Auftreten gegen Christenverfolgung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "BR/UEA-BR/613@BR/BRSITZ/948#TEXTOBJ_287353"
+    status: needs_reading
+    title: "Antrag"
+    "on": "Gewalt gegen Frauen - Forderung einer einheitlichen Definition des Begriffs \"Femizid\" zur verbesserten kriminalsatistischen Erfassung und Prävention von geschlechtsmotivierten Frauenmorden"
+    dated: "2022-12-20"
+    chamber: "BR"
+    areas: [5]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: FPÖ 7, SPÖ 3. Dagegen: ÖVP 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/1023@XXVII/NRSITZ/202#TEXTOBJ_291396"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "endlich qualitätsvolle sexuelle Bildung garantieren"
+    dated: "2023-03-01"
+    chamber: "NR"
+    areas: [6]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 22, NEOS 8. Dagegen: ÖVP 43, FPÖ 21, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/1023: CitizenGO's position on 'endlich qualitätsvolle sexuelle Bildung garantieren' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/1024@XXVII/NRSITZ/202#TEXTOBJ_291396"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Konversionstherapien stoppen"
+    dated: "2023-03-01"
+    chamber: "NR"
+    areas: [4]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 22, FPÖ 21, NEOS 8. Dagegen: ÖVP 43, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/1024: CitizenGO's position on 'Konversionstherapien stoppen' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 4 (conversion practices). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/1910@XXVII/NRSITZ/222#TEXTOBJ_300254"
+    status: needs_reading
+    title: "Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen"
+    "on": "ORF ohne Genderideologie"
+    dated: "2023-07-05"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 43, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "reject"
+    read_first: "A motion to reject the text (the sides are swapped), but no bill direction is on file for XXVII/A/1910: CitizenGO's position on 'ORF ohne Genderideologie' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/AA/350@XXVII/NRSITZ/241#TEXTOBJ_310825"
+    status: needs_reading
+    title: "Antrag"
+    "on": "Meldegesetz 1991, Personenstandsgesetz 2013 und Namensänderungsgesetz"
+    dated: "2023-11-24"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, GRÜNE 13. Dagegen: FPÖ 23, SPÖ 23, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/2202@XXVII/NRSITZ/241#RU_310845"
+    status: needs_reading
+    title: "Abänderungsantrag der Abgeordneten Dr. Christian Stocker, Mag. Georg Bürstmayr, Kolleginnen und Kollegen (AA-350)"
+    "on": "Meldegesetz, Personenstandsgesetz u.a., Änderung"
+    dated: "2023-11-24"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, GRÜNE 13. Dagegen: FPÖ 23, SPÖ 23, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Dr. Christian Stocker, Mag. Georg Bürstmayr, Kolleginnen und Kollegen (AA-350)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/2202@XXVII/NRSITZ/241#TEXTOBJ_310825"
+    status: needs_reading
+    title: "Gesetzesvorschlag in zweiter Lesung"
+    "on": "Meldegesetz, Personenstandsgesetz u.a., Änderung"
+    dated: "2023-11-24"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, GRÜNE 13. Dagegen: FPÖ 23, SPÖ 23, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/2202: CitizenGO's position on 'Meldegesetz, Personenstandsgesetz u.a., Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/2202@XXVII/NRSITZ/241#TEXTOBJ_310825+2"
+    status: needs_reading
+    title: "Gesetzesvorschlag in dritter Lesung"
+    "on": "Meldegesetz, Personenstandsgesetz u.a., Änderung"
+    dated: "2023-11-24"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, GRÜNE 13. Dagegen: FPÖ 23, SPÖ 23, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/2202: CitizenGO's position on 'Meldegesetz, Personenstandsgesetz u.a., Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/2202@BR/BRSITZ/960#TEXTOBJ_311435"
+    status: needs_reading
+    title: "Antrag, keinen Einspruch zu erheben"
+    "on": "Meldegesetz, Personenstandsgesetz u.a., Änderung"
+    dated: "2023-12-07"
+    chamber: "BR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 17. Dagegen: FPÖ 9, SPÖ 7 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/2202: CitizenGO's position on 'Meldegesetz, Personenstandsgesetz u.a., Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/3754@XXVII/NRSITZ/247#RU_313394"
+    status: needs_reading
+    title: "Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-364)"
+    "on": "Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-364'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/3754@XXVII/NRSITZ/247#TEXTOBJ_313919"
+    status: needs_reading
+    title: "Gesetzesvorschlag in zweiter Lesung"
+    "on": "Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/3754: CitizenGO's position on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/3754@XXVII/NRSITZ/247#TEXTOBJ_313919+2"
+    status: needs_reading
+    title: "Gesetzesvorschlag in dritter Lesung"
+    "on": "Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "angenommen; Dafür 129, Dagegen 25"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/3754: CitizenGO's position on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/3755@XXVII/NRSITZ/247#TEXTOBJ_313433"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Einrichtung eines zentralen Registers über Samen- und Eizellspenden"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, FPÖ 23, GRÜNE 13, NEOS 8. Dagegen: SPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/3755: CitizenGO's position on 'Einrichtung eines zentralen Registers über Samen- und Eizellspenden' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/3755@XXVII/NRSITZ/247#TEXTOBJ_313433+2"
+    status: needs_reading
+    title: "Entschließungsantrag"
+    "on": "Einrichtung eines zentralen Registers über Samen- und Eizellspenden"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, FPÖ 23, GRÜNE 13, NEOS 8. Dagegen: SPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/3755: CitizenGO's position on 'Einrichtung eines zentralen Registers über Samen- und Eizellspenden' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/AA/364@XXVII/NRSITZ/247#TEXTOBJ_313433"
+    status: needs_reading
+    title: "Antrag"
+    "on": "Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [10]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/2354@XXVII/NRSITZ/247#TEXTOBJ_313433"
+    status: needs_reading
+    title: "Gesetzesvorschlag in zweiter Lesung"
+    "on": "Personenstandsgesetz, Änderung"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/2354: CitizenGO's position on 'Personenstandsgesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/2354@XXVII/NRSITZ/247#TEXTOBJ_313433+2"
+    status: needs_reading
+    title: "Gesetzesvorschlag in dritter Lesung"
+    "on": "Personenstandsgesetz, Änderung"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8. Dagegen: FPÖ 23 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/2354: CitizenGO's position on 'Personenstandsgesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/1176@XXVII/NRSITZ/247#TEXTOBJ_313917"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Den Digital Services Act in der Praxis zum Leben erwecken"
+    dated: "2023-12-15"
+    chamber: "NR"
+    areas: [7]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 23. Dagegen: ÖVP 44, FPÖ 23, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/1176: CitizenGO's position on 'Den Digital Services Act in der Praxis zum Leben erwecken' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "BR/UEA-BR/677@BR/BRSITZ/961#TEXTOBJ_314189"
+    status: needs_reading
+    title: "Antrag"
+    "on": "Den Digital Services Act in der Praxis zum Leben erwecken"
+    dated: "2023-12-20"
+    chamber: "BR"
+    areas: [7]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 7. Dagegen: ÖVP 17, FPÖ 9 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/3754@BR/BRSITZ/961#TEXTOBJ_314345"
+    status: needs_reading
+    title: "Antrag, keinen Einspruch zu erheben"
+    "on": "Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023"
+    dated: "2023-12-20"
+    chamber: "BR"
+    areas: [10]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 17, SPÖ 7. Dagegen: FPÖ 9 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/A/3754: CitizenGO's position on 'Abstammungsrechts-Anpassungsgesetz 2023 – AbAG 2023' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/I/2354@BR/BRSITZ/961#TEXTOBJ_314345"
+    status: needs_reading
+    title: "Antrag, keinen Einspruch zu erheben"
+    "on": "Personenstandsgesetz, Änderung"
+    dated: "2023-12-20"
+    chamber: "BR"
+    areas: [5]
+    tier: 1
+    result: "angenommen"
+    lobbies: "Dafür: ÖVP 17, SPÖ 7. Dagegen: FPÖ 9 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/I/2354: CitizenGO's position on 'Personenstandsgesetz, Änderung' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/A/2265@XXVII/NRSITZ/249#TEXTOBJ_315320"
+    status: draft
+    title: "Antrag der Abgeordneten Henrike Brandstötter auf Fristsetzung zur Berichterstattung durch den Gleichbehandlungsausschuss (1475/GO)"
+    "on": "Gewalt gegen Frauen – Unabhängige staatliche Koordinierungsstelle im Kampf gegen Femizide im BKA einrichten"
+    dated: "2024-01-31"
+    chamber: "NR"
+    areas: [5]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 23, NEOS 8. Dagegen: ÖVP 44, FPÖ 23, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "procedural"
+    placeable: false
+    reason: "Procedural (Antrag der Abgeordneten Henrike Brandstötter auf Fristsetzung zur Berichterstattung durch den Gleichbehandlungsausschuss): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
+    reasoning: "Area 5 (sex-based rights). The wording reads as procedure (the timetable or the handling)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/1219@XXVII/NRSITZ/259#TEXTOBJ_322050"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Verbot von Off-Label-Verschreibung von \"Pubertätsblockern\""
+    dated: "2024-04-17"
+    chamber: "NR"
+    areas: [3]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: FPÖ 23. Dagegen: ÖVP 44, SPÖ 23, GRÜNE 13, NEOS 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/1219: CitizenGO's position on 'Verbot von Off-Label-Verschreibung von \"Pubertätsblockern\"' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 3 (gender medicine and children). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "XXVII/UEA/1237@XXVII/NRSITZ/266#TEXTOBJ_325496"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Kindergrundsicherung – Jedes Kind hat das Recht auf ein Aufwachsen ohne finanzielle Sorgen!"
+    dated: "2024-06-12"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: SPÖ 23, NEOS 8. Dagegen: ÖVP 44, FPÖ 23, GRÜNE 13 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVII/UEA/1237: CitizenGO's position on 'Kindergrundsicherung – Jedes Kind hat das Recht auf ein Aufwachsen ohne finanzielle Sorgen!' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"

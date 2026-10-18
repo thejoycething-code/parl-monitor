@@ -1,0 +1,1211 @@
+{
+ "members": {
+  "ackar-kresimir-11-saziv": {
+   "file": "f0cc1e42ea4aa360.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/A%C4%8Dkar%2C%20Kre%C5%A1imir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ackar-kresimir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "fa42a4ccba3cb176759b24c28cbc296a5eb8e00be18b1c5f6e8517c4cbb1667f",
+   "bytes": 7316
+  },
+  "ahmetovic-mirela-11-saziv": {
+   "file": "74e38be7372e8584.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ahmetovi%C4%87%2C%20Mirela.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ahmetovic-mirela-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "2776732cc8ed735c3f13cc782f61452f184f02477288cb3ec346a974b92cfee1",
+   "bytes": 7250
+  },
+  "antolic-vupora-barbara-11-saziv": {
+   "file": "4651dc46cdcd2ec4.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Antoli%C4%87%20Vupora%2C%20Barbara.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/antolic-vupora-barbara-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "70abf8584e63798204c904cb247b8bac74b99fa52cee89db090f69e0a6f265be",
+   "bytes": 7242
+  },
+  "augustan-pentek-jasenka-11-saziv": {
+   "file": "b53a3a094b71731d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Augu%C5%A1tan-Pentek%2C%20Jasenka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/augustan-pentek-jasenka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "745556b219b613790616aa9f2ef4bb557d3fc4a6a2c7ad073637273844d928d3",
+   "bytes": 7422
+  },
+  "babic-ante-11-saziv-0": {
+   "file": "8e947b836aec3b44.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Babi%C4%87%2C%20Ante.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/babic-ante-11-saziv-0",
+   "fetched": "2026-10-18",
+   "sha256": "6cab1efbf29eb54fb88e15722144b3daf9caf1e64ae56b26d8de661f1a7d1c9f",
+   "bytes": 7204
+  },
+  "bakic-damir-11-saziv": {
+   "file": "a6c99198c567e58f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Baki%C4%87%2C%20Damir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bakic-damir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "0684a04674cfa06b2020bfe8aeb34143335fb18798a8af83987970b4ddd2bbc8",
+   "bytes": 7008
+  },
+  "baksa-ivica-11-saziv": {
+   "file": "02a6f38e743abd7e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Baksa%2C%20Ivica.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/baksa-ivica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "69bebe02821c1f63a8c48019a0e2dc0b000fa168ab4a2a2c266dfdf1d50d3a9a",
+   "bytes": 7045
+  },
+  "ban-vlahek-boska-11-saziv": {
+   "file": "2827a22f70059e80.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ban%20Vlahek%2C%20Bo%C5%A1ka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ban-vlahek-boska-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "c2d60325c6004a77e99079b53e9569eb7aee9e37f8012ef2ee428368a34df83f",
+   "bytes": 7381
+  },
+  "baradic-nikolina-11-saziv": {
+   "file": "d426c0467c27e342.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Baradi%C4%87%2C%20Nikolina.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/baradic-nikolina-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "6ae92ac957291e2f98f2221367ec95e9b19beaa59aa54209e229a8af30ab3e28",
+   "bytes": 6841
+  },
+  "barbaric-nevenko-11-saziv": {
+   "file": "ed9d9f10e8aa71a5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-09-20/122702/Barbaric%2C%2BNevenko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/barbaric-nevenko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "21b82c50d5d4e565c7aa203d0968ff5c25eb4c81488ab7f6d529b8b9c23217ac",
+   "bytes": 3542
+  },
+  "barbir-damir-11-saziv": {
+   "file": "13bd1ccf609eb776.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-10-28/125802/Barbir_Damir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/barbir-damir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "efe1a67942d22c3ccda615dd135b405839479b65e7db9b9c15f3f45a86dbf9a8",
+   "bytes": 3606
+  },
+  "baricevic-danica-11-saziv": {
+   "file": "c68ca18df75c34ad.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bari%C4%8Devi%C4%87%2C%20Danica.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/baricevic-danica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "53e97c6a5d6bf7e0ec39df9e7b7e73fac933ac3a180a74e1d24ca0e086c08cf7",
+   "bytes": 7048
+  },
+  "bauk-arsen-11-saziv": {
+   "file": "1757b5fb2e328ff2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bauk%2C%20Arsen.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bauk-arsen-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "0b8a1e22cc3cf46ded2cfaa1f92330df08b7657c5852dd855d890d0e39f989a3",
+   "bytes": 7082
+  },
+  "bedekovic-vesna-11-saziv": {
+   "file": "25a5f5f24fb51766.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bedekovi%C4%87%2C%20Vesna.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bedekovic-vesna-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "61e5b3f904e9707ec40a9f5b7c7b5e42418a61cbeb9ae8e567dd1b18941d850e",
+   "bytes": 7095
+  },
+  "bencic-sandra-11-saziv": {
+   "file": "a1390c3f6f83a47c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ben%C4%8Di%C4%87%2C%20Sandra.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bencic-sandra-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4b22088fb7a76aebf28e45fcc3dc044ec63b0d3261c990e7b312e6aafb1e70d5",
+   "bytes": 7286
+  },
+  "bilek-vladimir-11-saziv": {
+   "file": "97d5a4557a637a9a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bilek%2C%20Vladimir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bilek-vladimir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "f0466dcb1313d0bb5bbb6470aedd9ea509230be1ccb9688776599f1e1cf2be3f",
+   "bytes": 7068
+  },
+  "bilic-dubravko-11-saziv": {
+   "file": "20f59b7765ab2669.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bili%C4%87%2C%20Dubravko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bilic-dubravko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "62cba12cd28869524da30fadacae15fcb022e8d545ae50b094e275e711413c0e",
+   "bytes": 7109
+  },
+  "biloglav-damir-11-saziv": {
+   "file": "e17d1fab58ce05d7.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Biloglav%2C%20Damir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/biloglav-damir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "e51dae80e50b19dfec9975d8ec36ab7c490ec757f2876b8b81f2812542a09c08",
+   "bytes": 7019
+  },
+  "bjezancevic-sanja-11-saziv": {
+   "file": "a059f8d1e0555174.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bje%C5%BEan%C4%8Devi%C4%87%2C%20Sanja.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bjezancevic-sanja-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "57a1a4446044670a7a2dcaeca6b19ef5c2a6c66d898de335598a0c3f8b239953",
+   "bytes": 7422
+  },
+  "blazanovic-danijela-11-saziv": {
+   "file": "21b769d9d7aacdf0.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bla%C5%BEanovi%C4%87%2C%20Danijela.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/blazanovic-danijela-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "5c7d0f0785b04cd0008d1fa7b08cccd3648174dd1c1d49a905621e96960a8698",
+   "bytes": 6834
+  },
+  "blazevic-anamarija-11-saziv": {
+   "file": "052b21b30588f3d6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bla%C5%BEevi%C4%87%2C%20Anamarija.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/blazevic-anamarija-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "19741159f163a2acd79a25a920a349f641ab8aaf42c44ce9f91432fbc107e4e3",
+   "bytes": 7581
+  },
+  "blazina-maria-11-saziv": {
+   "file": "9e395c2a89c7f2ce.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-09-26/115102/Bla%C5%BEina%20Maria.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/blazina-maria-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "e8fe739d2e9815c1a58cc1d37910352f7ffc0bdf980f964122f68ec4dbab75e3",
+   "bytes": 3759
+  },
+  "boric-josip-11-saziv": {
+   "file": "696062a76b44693d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bori%C4%87%2C%20Josip.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/boric-josip-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "7f08808e3589a4818d5be63fbc7b0c40c9ea8f6a7c05995cee759d6de6c5cde8",
+   "bytes": 7274
+  },
+  "boric-rada-11-saziv": {
+   "file": "fe27a2eb86408d16.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bori%C4%87%2C%20Rada.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/boric-rada-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "b2a197303219e238e99d32bca2ba6e9e7241b761ccb13e8580eae003cbff38ea",
+   "bytes": 7498
+  },
+  "budalic-ivan-11-saziv": {
+   "file": "d8a16ce481b68ba2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Budali%C4%87%2C%20Ivan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/budalic-ivan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "42237d9ae7b4313a6516a0cc7ac11794aecfa8f35c14e9282f5cf453bf267262",
+   "bytes": 7200
+  },
+  "bugarin-ivan-11-saziv": {
+   "file": "1985dc9e3029e84a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bugarin%2C%20Ivan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bugarin-ivan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "2a185d1b54d2b82c247e7630aa242a6589aa828e320082229988869a05e85d24",
+   "bytes": 7171
+  },
+  "bulj-miro-11-saziv": {
+   "file": "f0a56c0112245df9.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bulj%2C%20Miro.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/bulj-miro-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4eb9b1bbae2643d096bc9ae166d9ba9bc1e1ef5df14e7ef9d3a1f2370eb7fcea",
+   "bytes": 7184
+  },
+  "buric-majda-11-saziv": {
+   "file": "1e0dd977076ece89.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Buri%C4%87%2C%20Majda.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/buric-majda-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "6e5928b54e31ae17317fabd49ab9849d900133db626e58aec8ac2096e7eb7929",
+   "bytes": 7149
+  },
+  "busic-zdravka-11-saziv": {
+   "file": "9a19a03c142e8e85.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Bu%C5%A1i%C4%87%2C%20Zdravka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/busic-zdravka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "470f8c927d4c0edc6adc6a3e5218288e3ab0606dad8c52e0ae0e7b8d79614732",
+   "bytes": 7497
+  },
+  "cabaj-kresimir-11-saziv": {
+   "file": "feb0fbc0f9718b4d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/abaj%2C%20Kre%C5%A1imir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/cabaj-kresimir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "79067912c9dfc4dc654c82714bebfbba425b5dff9f1198500d4c8aad5f0b130d",
+   "bytes": 7171
+  },
+  "corva-marin-11-saziv": {
+   "file": "a68f6a4f2c0c971f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-06-30/114902/Corva%2CMarin.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/corva-marin-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "dc0902576efae49f59b4fa9f12ed994fee733a5f982f974bb568d91e16ac57da",
+   "bytes": 3577
+  },
+  "cosic-pero-11-saziv": {
+   "file": "56e423a0ab167a08.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/osi%C4%87%2C%20Pero.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/cosic-pero-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "3031e6927abf8e9af2c157ad6394e1d2f8e64466fd1fe3c5b23e08064520fb9b",
+   "bytes": 7255
+  },
+  "curis-krok-anita-11-saziv": {
+   "file": "3078c451a3093217.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Curi%C5%A1%20Krok%2C%20Anita.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/curis-krok-anita-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4d0c1fe203993d7092e45adfd189a501d7ddde2e1a6be6b6ae66b99b2af1a203",
+   "bytes": 6982
+  },
+  "dabo-ivan-11-saziv": {
+   "file": "b9fda08d0e0775e7.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Dabo%2C%20Ivan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dabo-ivan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "6429a74b2e99043fa5497b1896e47dc79081b20f15faaef9fb905df999be7bf2",
+   "bytes": 7098
+  },
+  "dabro-josip-11-saziv": {
+   "file": "4279d9759b0e88d4.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Dabro_Josip_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dabro-josip-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ae44b7908d16d03fa3aedbd07c2adf8ff79f496522e2d082f3a2d2b38469f427",
+   "bytes": 3556
+  },
+  "dakic-josip-11-saziv": {
+   "file": "fc00fb9147333453.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/aki%C4%87%2C%20Josip.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dakic-josip-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "b19429215e79f062e2cb4020b75613834f4c2527caedaab2f2a5d16c8e4c3706",
+   "bytes": 7022
+  },
+  "deur-ante-11-saziv": {
+   "file": "23f15b012c9ccc46.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Deur%2C%20Ante.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/deur-ante-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ba291bbc6f35bfc9e42c5b8bb562fcdd860047e0c57459ab6bb6b7ebd5a61532",
+   "bytes": 6949
+  },
+  "domitrovic-dalibor-11-saziv": {
+   "file": "6fe6a9a16ebd9ea1.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Domitrovi%C4%87%2C%20Dalibor.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/domitrovic-dalibor-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "501695bfc5d23be5f2095294ae2e9a8d7c887797247c1b7f3ee74e4cf3f91e97",
+   "bytes": 6929
+  },
+  "dragic-irena-11-saziv": {
+   "file": "5f0e17b61880b8d0.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Dragi%C4%87%2C%20Irena.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dragic-irena-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "f17108caac83a7871e2f18a66adadb1dfc0d1e61d8a94e9a5ed4d0755ea1e489",
+   "bytes": 7317
+  },
+  "dujic-sasa-11-saziv": {
+   "file": "6483ab9137ba405b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-11-25/103612/Duji%C4%87%2C%20Sa%C5%A1a.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/dujic-sasa-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "e9340967d71be170766634e1725cd150cfce4bcb4a009f4c8f2e2e15a498379c",
+   "bytes": 7035
+  },
+  "frankovic-mato-11-saziv": {
+   "file": "dfd04f0d99cbdc8f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Frankovi%C4%87%2C%20Mato.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/frankovic-mato-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ef7605bc0c1ff9b9597daca68457aa9ea2e8521d42b56fb36c33e19d4428cfc8",
+   "bytes": 7165
+  },
+  "gabricevic-veselko-11-saziv": {
+   "file": "c3ca7fa070bf33d2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Gabri%C4%8Devi%C4%87%2C%20Veselko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/gabricevic-veselko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "36c02aa1cb4ef49b01e7e9449f00a4683346fc3d2087d28c3889fc978e55850a",
+   "bytes": 7147
+  },
+  "glasovac-sabina-11-saziv": {
+   "file": "a0677815a9bc15f8.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Glasovac%2C%20Sabina.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/glasovac-sabina-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "90140299e8be5c6deca74408b54a67668fe2d0ec9eb200eb9bd87f3ef9d483a6",
+   "bytes": 7215
+  },
+  "glavic-zeljko-11-saziv": {
+   "file": "27b278f9018d9bab.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Glavi%C4%87%2C%20%C5%BDeljko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/glavic-zeljko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "c3aa7fa95b86c86ea36471b9d2eeb8a9aaf6a020f4d9de52960c4cdde0f93b35",
+   "bytes": 6953
+  },
+  "gregurovic-zoran-11-saziv": {
+   "file": "a8bec6202a49287a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Gregurovi%C4%87%2C%20Zoran.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/gregurovic-zoran-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "59a237083faf01676e89d476f892b9cefb5fa85ad324bacfef587d0cac15b042",
+   "bytes": 7205
+  },
+  "grmoja-nikola-11-saziv": {
+   "file": "95471190f5638539.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Grmoja%2C%20Nikola.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/grmoja-nikola-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "7dee94900bb9c8ade20410a91e4d8d37f0e9b04941841b7199aa1b0f6d48808e",
+   "bytes": 7327
+  },
+  "hajdas-doncic-sinisa-11-saziv": {
+   "file": "cee3ead71bd38d5b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Hajda%C5%A1%20Don%C4%8Di%C4%87%2C%20Sini%C5%A1a.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hajdas-doncic-sinisa-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ab741683b159b0c33bfed4c5d62516ae8116ff4c846e820151a13114be4f763b",
+   "bytes": 7083
+  },
+  "herman-mislav-11-saziv": {
+   "file": "a70fba511a0f123a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Herman%2C%20Mislav.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/herman-mislav-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "db3618a9bf914baff1b4417d6528ca6d41de991385ae24337e816863e4bdda02",
+   "bytes": 7097
+  },
+  "hodzic-armin-11-saziv": {
+   "file": "7c300c4623bf204c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Hod%C5%BEi%C4%87%2C%20Armin.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hodzic-armin-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "28453f41f642de538b46a953b05d3d175b129a7e41f0e59ac05fe53500700049",
+   "bytes": 7233
+  },
+  "hrebak-dario-11-saziv": {
+   "file": "aefa7747be17eec2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Hrebak%2C%20Dario.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/hrebak-dario-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "8a74155fc4eee28a82de3566db5498ce46c8adc287918ad3ea9d93eafdc6c88e",
+   "bytes": 7192
+  },
+  "ikic-banicek-kristina-11-saziv": {
+   "file": "3d66a59a56a11762.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Iki%C4%87%20Bani%C4%8Dek%2C%20Kristina.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ikic-banicek-kristina-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "2a8f7b590cbacc4ed07e4cddad9b8bcb01b257f3e825cfc71848cfd43bfb5aa1",
+   "bytes": 7265
+  },
+  "jandrokovic-gordan-11-saziv": {
+   "file": "3718c484d1a13716.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/gordan_jandrokovic_10_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jandrokovic-gordan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "24dcb588a24e978127e024a8bb36ffd598a869aca33bf87c6edffaddaa1992fa",
+   "bytes": 3120
+  },
+  "jankovics-robert-11-saziv": {
+   "file": "f2c7f55abb993af8.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Jankovics%2C%20Robert.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jankovics-robert-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "5c15652b3b858a0e8bb189d20c5fa1350f4f03b9b15a8fc73083e809217c1944",
+   "bytes": 7064
+  },
+  "jembrih-ljubica-11-saziv": {
+   "file": "7fef35e598034c70.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Jembrih%2C%20Ljubica.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jembrih-ljubica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "602259cdf8d968f8a26508ba59578c33424fdef4e8a32ef7b541b838188f11ec",
+   "bytes": 7404
+  },
+  "josic-tomislav-11-saziv": {
+   "file": "c6d4ebe4c1b7df04.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Josi%C4%87%2C%20Tomislav.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/josic-tomislav-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "7405f19dd13234cf685f39126a42a87fb298055b8eb2ae34dd6fba84700faf1b",
+   "bytes": 7037
+  },
+  "jurcevic-josip-11-saziv": {
+   "file": "af4df976f4e218ca.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Jur%C4%8Devi%C4%87%2C%20Josip.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/jurcevic-josip-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "8dd397acc35cae1ef2090559b2ad2569d440da9721caf2547531626cd93b11e8",
+   "bytes": 7082
+  },
+  "juricev-martincev-branka-11-saziv": {
+   "file": "5dd102e8732a86ac.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Juri%C4%8Dev-Martin%C4%8Dev%2C%20Branka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/juricev-martincev-branka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "15b17e82fe287d4d7a20d0674aea6417eacafc79dcd1cfb2b7e4d0fcbd26dfd3",
+   "bytes": 7319
+  },
+  "kajtazi-veljko-11-saziv": {
+   "file": "7c0d37d687024a46.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kajtazi%2C%20Veljko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kajtazi-veljko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "e1b5c8ddf6c1b7f963884b9535001475e458374291855a0f78e66dc42e3a95c6",
+   "bytes": 7141
+  },
+  "kaniski-goran-11-saziv": {
+   "file": "3f4847678a8795fd.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kani%C5%A1ki%2C%20Goran.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kaniski-goran-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "3b6546e17e8465bab2892a0c09d793663140c078c4b80c05de4799a5bfd9d30d",
+   "bytes": 7205
+  },
+  "katicic-krunoslav-11-saziv": {
+   "file": "2c01362fe87d5c21.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kati%C4%8Di%C4%87%2C%20Krunoslav.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/katicic-krunoslav-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "761d3bff2a952e8bbc2e31e5d199e2bb4f77c7219f1ca5a25aa0e6c6b35f15aa",
+   "bytes": 7071
+  },
+  "kekin-ivana-11-saziv": {
+   "file": "25517b568476338e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kekin%2C%20Ivana.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kekin-ivana-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "32b369201aaaa2acb91bae32371e1e5e97c422e60e8988cab5b90ee51ce371d5",
+   "bytes": 7376
+  },
+  "klaric-tomislav-11-saziv": {
+   "file": "95c72cef4ca03a7d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Klari%C4%87%2C%20Tomislav.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/klaric-tomislav-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "d5796224faee6dec71712e11b0cb7393d7074a8013078d8783cc82e756481c90",
+   "bytes": 7233
+  },
+  "klasic-darko-11-saziv": {
+   "file": "53afbb6102a5e53d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Klasi%C4%87%2C%20Darko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/klasic-darko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "9bfad70d769f2035ed1cca67d4d37c994c00451952edb5d0cead4985811543fa",
+   "bytes": 6988
+  },
+  "kliman-anton-11-saziv": {
+   "file": "0d5fc7a3aaeed83b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kliman%2C%20Anton.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kliman-anton-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "702b2907f82bfd264fe9b1ca5ff91cf9b60e75c7871ca60a10f0e81be9623071",
+   "bytes": 7103
+  },
+  "kolarek-ljubomir-11-saziv": {
+   "file": "67d87c82448efe64.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kolarek%2C%20Ljubomir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kolarek-ljubomir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "8c69bfd5bf00e1107abcd04107efd5923854b6176dab30da75f6f0ae8d4d2220",
+   "bytes": 6949
+  },
+  "komadina-zlatko-11-saziv": {
+   "file": "14546ff5c84212d7.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-06-16/144001/Komadina%2C%20Zlatko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/komadina-zlatko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "aa232be895d5e58071409738e56e1f7e07b48d15a00ec59c7b167b9e3b0ebd3b",
+   "bytes": 3323
+  },
+  "komes-magdalena-11-saziv": {
+   "file": "66e7571a8ced23ba.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Komes%2C%20Magdalena.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/komes-magdalena-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "1d121d96dd441b4d38eade711e54b60044b59ed1a1575316f6f6d8a2986a3149",
+   "bytes": 7228
+  },
+  "kordic-martin-11-saziv": {
+   "file": "125b36adbf7fc78e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-11-21/104902/Kordic%2CMartin.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kordic-martin-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "fb2f0a767be5833b072412754d684004ee4aabe4d9af0e0188974c4e95b8e3b3",
+   "bytes": 3305
+  },
+  "kralj-denis-11-saziv": {
+   "file": "a29685e6c301d54a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-06-06/125602/Kralj_Denis_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kralj-denis-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "63c9c460670824675d56bd79585eaf28c43901457a4617183d7d8c0b6f7adab5",
+   "bytes": 3574
+  },
+  "kricka-marko-11-saziv": {
+   "file": "9b36b2eed6d2dafe.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kri%C4%8Dka%2C%20Marko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kricka-marko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "a52adb69470c6daddda2bb97f2d32643822117ae94fb5134d69231bdd3d3435f",
+   "bytes": 7227
+  },
+  "krpan-sandra-11-saziv": {
+   "file": "4d31549c06e582ce.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Krpan%2C%20Sandra.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/krpan-sandra-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "007ee1ca72ca25bba24e690e69c372e416c7bd7a5122aed2727975af753785a0",
+   "bytes": 6984
+  },
+  "krsticevic-miso-11-saziv": {
+   "file": "97e1f6a3b471dc98.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Krsti%C4%8Devi%C4%87%2C%20Mi%C5%A1o.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/krsticevic-miso-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "c443bb0b11d6dcf88e351ebd0925645e4cf05b72f6f63c35514ebf07b1c24a37",
+   "bytes": 7047
+  },
+  "krstulovic-opara-andro-11-saziv": {
+   "file": "c5ef2b059ba28fef.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Krstulovi%C4%87%20Opara%2C%20Andro.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/krstulovic-opara-andro-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "bf4fca82344d8626f616594e658e6cf44e4c4353f89e51f6c641e7cca8398245",
+   "bytes": 6792
+  },
+  "kujundzic-ante-11-saziv": {
+   "file": "e13817b7644de17e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kujund%C5%BEi%C4%87%2C%20Ante.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kujundzic-ante-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "559ef246ffbef0c44894716b094a0400b17bb3ce68851fba2b5fc34270889b4a",
+   "bytes": 7162
+  },
+  "kukavica-ivica-11-saziv": {
+   "file": "1183bd6c9e6f7ec9.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kukavica%2C%20Ivica.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/kukavica-ivica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "16494a1579336364c773827613778d1f0125746ef53047c110ae2c307e9c3a73",
+   "bytes": 6943
+  },
+  "lackovic-zeljko-11-saziv": {
+   "file": "76d20642df3b2697.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Lackovi%C4%87%2C%20%C5%BDeljko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lackovic-zeljko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "6eedea07c632d6fdad21178c01cfc3656a72c58188cc730bf9ea1c3b57b2cdd4",
+   "bytes": 7123
+  },
+  "lalovac-boris-11-saziv": {
+   "file": "1d624d7db2a78e0e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Lalovac%2C%20Boris.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lalovac-boris-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "0116f46e808eacbf25250dcdb2ff4fdcde01a6f7b94a2b2d9f43fca88965feeb",
+   "bytes": 7142
+  },
+  "ledenko-ivica-11-saziv": {
+   "file": "0ff9284050f39268.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-09-08/100501/Ivica_Ledenko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ledenko-ivica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "43e3ba7c888b90bf3ea2e8c57fa1ec76c273a16b7ce07565754339f6b9a09c34",
+   "bytes": 3611
+  },
+  "lipovac-pehar-dubravka-11-saziv": {
+   "file": "4c55f73fe9e7adad.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Lipovac%20Pehar%2C%20Dubravka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lipovac-pehar-dubravka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "dec5b317d92245be5c6bb3378b3fe02be88768e19583b1dbdbb22ea4795a252e",
+   "bytes": 7130
+  },
+  "lugaric-marija-11-saziv": {
+   "file": "6a4338c5470d84fc.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Lugari%C4%87%2C%20Marija.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lugaric-marija-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "36167572e6afe1869ff6a42dc0765a369135a2e7cb404c26dee40f5fb3261b60",
+   "bytes": 7134
+  },
+  "lukacic-ljubica-11-saziv": {
+   "file": "eb888c941de8353c.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Luka%C4%8Di%C4%87%2C%20Ljubica.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/lukacic-ljubica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ac6574ff5536a6cb1b4d24fbc3ce524f98ab4dcd2dbaae506fa3d804c03a2387",
+   "bytes": 6848
+  },
+  "maduna-sanda-livia-11-saziv": {
+   "file": "df0f0090d6199e91.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Maduna%2C%20Sanda%20Livia.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/maduna-sanda-livia-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "37b4a24367ddc499695ceb818268f62b29b44167654ff36d473bf08d01536b37",
+   "bytes": 6894
+  },
+  "malenica-ivan-11-saziv": {
+   "file": "02cf196305547f97.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Malenica%2C%20Ivan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/malenica-ivan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "608f7dd29a899973badd4365de67bc8327344e2c230cc5ee5949de503ea69510",
+   "bytes": 7275
+  },
+  "mandaric-marin-11-saziv": {
+   "file": "b986d3fc31fa1567.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Mandari%C4%87%2C%20Marin.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mandaric-marin-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "401135606c4f4288d7bcfa9772a467217361cd7a1329c9a23a56c6d34e59bdd3",
+   "bytes": 7114
+  },
+  "mandic-damir-11-saziv": {
+   "file": "c81bae7c199752ca.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Mandi%C4%87%2C%20Damir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mandic-damir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4ee57e81924eb4905e1a07b0969b12e5b3279237021d0059fa6a574bbeb14aa1",
+   "bytes": 6993
+  },
+  "markovic-ivana-11-saziv": {
+   "file": "b2322777a919ed18.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Markovi%C4%87%2C%20Ivana.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/markovic-ivana-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "8b76b9739098d891cd586574758c0a3ca29510a2c98153b66f0479bbc8906a0a",
+   "bytes": 7090
+  },
+  "markovic-miroslav-11-saziv": {
+   "file": "e163ad59beb50bf9.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Markovi%C4%87%2C%20Miroslav.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/markovic-miroslav-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "728e496b2345696ca23404e04e94c5d38c7f3ced11e2ff47e1372f164afc2160",
+   "bytes": 7212
+  },
+  "mazar-nikola-11-saziv": {
+   "file": "fa0a9209a8df7012.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ma%C5%BEar%2C%20Nikola.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mazar-nikola-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "2ef9aa67154d1f4164252c1c2509d025f7d0dfef6ae5be48a2c82cdab945dd78",
+   "bytes": 7084
+  },
+  "mesic-ivica-11-saziv": {
+   "file": "05079de0623c6377.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Mesic_Ivica.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mesic-ivica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "a49a1534d7d0fb2371f90c85eaf3f123f4352665d7764c866fb9d1b711354c5a",
+   "bytes": 3595
+  },
+  "milan-dalibor-11-saziv": {
+   "file": "916b81d13df6d8c2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Milan%2C%20Dalibor.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/milan-dalibor-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "b58a5f900c7b393cb755806e371c5dfa0f3123a2f7f2a31eb1f9054ed0e8d6da",
+   "bytes": 7238
+  },
+  "miletic-marin-11-saziv": {
+   "file": "6964476a3b6f88e2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Mileti%C4%87%2C%20Marin.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/miletic-marin-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "de7cc24d5b40a22e24f061fd641c36b735ac924d8b5a3896f50a612a41c2fe0f",
+   "bytes": 7124
+  },
+  "milinkovic-mario-11-saziv": {
+   "file": "63116aa36024cc50.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Milinkovi%C4%87%2C%20Mario.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/milinkovic-mario-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "d8b939b188f5d408c12adeb0bcb5da4e81756952cb4808992d9dc6005b390403",
+   "bytes": 7171
+  },
+  "milos-anteo-11-saziv": {
+   "file": "205bf0b5a36b7198.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-01-30/083302/Milos_Anteo.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/milos-anteo-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "44d4fe33c0c3589c834569d9442b04f1a971b00aa9303e533f6551b1fa239393",
+   "bytes": 3491
+  },
+  "milos-jelena-11-saziv": {
+   "file": "4429faa7342941cb.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Milo%C5%A1%2C%20Jelena.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/milos-jelena-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "e12241cfb0edda272a5d030480534e4fd3697e79a77e95a2cbcdb601225996d9",
+   "bytes": 7332
+  },
+  "misic-predrag-11-saziv": {
+   "file": "d931eb846c5f99ca.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-09-25/102003/Misic_Predrag.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/misic-predrag-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "09447c675488b9904913d0febd122f6aa01289440e2750ce6d7491649c9244cb",
+   "bytes": 3597
+  },
+  "mlinaric-stipo-11-saziv": {
+   "file": "893ff6fba0b00ad3.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Mlinari%C4%87%2C%20Stipo.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mlinaric-stipo-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ff334f94dbecebcef8710f89d04424f207f517389b84bbff49155e5ee39439d8",
+   "bytes": 7204
+  },
+  "mostarac-matej-11-saziv": {
+   "file": "33e9d550b5c9bb25.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-06-06/124804/Mostarac_Matej_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mostarac-matej-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "2d302af5f411504f3e49d69cd21cc8ff585b7c0febd66e7d17d746cf31aafd8e",
+   "bytes": 3415
+  },
+  "mrak-taritas-anka-11-saziv": {
+   "file": "135d88fe5ca3213e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Mrak-Tarita%C5%A1%2C%20Anka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/mrak-taritas-anka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "44805b93d76051fee8ab0ce8a1b7f3e69691af0fd0ec43c60d967602fbce5cb2",
+   "bytes": 7130
+  },
+  "novak-dubravka-11-saziv": {
+   "file": "1e0027fc87ac3e59.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Novak%2C%20Dubravka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/novak-dubravka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "d679ad9241e8848a56b27d96bca636c2c9483a0da9ce4444fc99a65370305abf",
+   "bytes": 6902
+  },
+  "oreskovic-dalija-11-saziv": {
+   "file": "0f5aec5f06fa4175.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ore%C5%A1kovi%C4%87%2C%20Dalija.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/oreskovic-dalija-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "bc567c61ab0a032143571838cae736235957324e1b1fee8a51de3360b6ffb1bd",
+   "bytes": 7273
+  },
+  "ostojic-ranko-11-saziv": {
+   "file": "6aabd906bbcdab08.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ostoji%C4%87%2C%20Ranko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ostojic-ranko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "a9352750386462f381d19fb65a48f90b6a2a8f64284cfab8f6a731970f128c24",
+   "bytes": 7014
+  },
+  "ostrogovic-josip-11-saziv": {
+   "file": "d10ef413b61e080f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ostrogovi%C4%87%2C%20Josip.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ostrogovic-josip-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4e846f74aa8f4a3e6f634ee242cae73c503fb3870d20514098eda0feb655880c",
+   "bytes": 7161
+  },
+  "paus-dalibor-11-saziv": {
+   "file": "ea01469554b1fe9e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Paus%2C%20Dalibor.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/paus-dalibor-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "6d8944a4b1d363f4aa4d410b2c95c91bb680d086e67e18485aa5e019820dc4f0",
+   "bytes": 7299
+  },
+  "pavic-marko-11-saziv": {
+   "file": "ac1ecf79850a68e5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Pavi%C4%87%2C%20Marko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pavic-marko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "17886821b08a265fb8b91fad4cce15649efe4969d159e0d132b3a2c63a709a4c",
+   "bytes": 7221
+  },
+  "penava-ivan-11-saziv": {
+   "file": "64c51b4d81f5b2b4.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Penava%2C%20Ivan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/penava-ivan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "497dc40326bfd8803129c1d18a9a94b26b1d8b1042937e00b99318e9014622c4",
+   "bytes": 7158
+  },
+  "peternel-igor-11-saziv": {
+   "file": "cf45210252f30c89.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-04-20/163301/Peternel_Igor.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/peternel-igor-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "c74f165aed833be7541783881bc2301ad6382f982d74429c867448b109f8585c",
+   "bytes": 3642
+  },
+  "petir-marijana-11-saziv": {
+   "file": "e4848dd8ac442dae.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Petir%2C%20Marijana.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/petir-marijana-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "090c77b2c122a88f7813f1b8ffe8d77433ea0eb30fa1e3a6564470c42a48bc63",
+   "bytes": 7525
+  },
+  "petrov-bozo-11-saziv": {
+   "file": "bf65fa8f356caefc.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Petrov%2C%20Bo%C5%BEo.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/petrov-bozo-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "b9d49535d4d3497b99ef99d9b55b9df75fc72ac155270595575d313ca0d5af22",
+   "bytes": 7251
+  },
+  "piletic-marin-11-saziv": {
+   "file": "61fa18e70a887c97.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-03-03/110302/Piletic_Marin_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/piletic-marin-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "f0bd4ec2215b13993e06da35de14fa0bf4a322068223cd577eb4809ee52fd716",
+   "bytes": 3498
+  },
+  "pilizota-boris-11-saziv": {
+   "file": "53f9853fc6c1dbc9.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Pili%C5%BEota%2C%20Boris.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pilizota-boris-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "db93320c46705552d88b55d682a654b2826b68a0cfd47235a1b7a3db3e1ffb68",
+   "bytes": 7091
+  },
+  "polovic-drazenka-11-saziv": {
+   "file": "fc8ebbb9dae06444.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Polovi%C4%87%2C%20Dra%C5%BEenka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/polovic-drazenka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4dafdb43079ceb297323487294f6efc97edc69ac8d040e987af344bc3aa927dc",
+   "bytes": 6981
+  },
+  "puljak-marijana-11-saziv": {
+   "file": "924da13fe1f24ff9.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Puljak%2C%20Marijana.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/puljak-marijana-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "eecc1358a710b1fea86988b39e3f310e76f1b843aaaafe8c56c3d97144cd70ce",
+   "bytes": 7482
+  },
+  "pupovac-milorad-11-saziv": {
+   "file": "933a6ee82f7de1ad.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Pupovac%2C%20Milorad.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pupovac-milorad-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "99e37bb1696e78f17c778317900aee336aa285ad28752128cb4bbcbf0eef8676",
+   "bytes": 7135
+  },
+  "pusic-dario-11-saziv": {
+   "file": "c7b0e6b0ff35f9cb.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Pu%C5%A1i%C4%87%2C%20Dario.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/pusic-dario-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "c9ffca654f3ce1ae82e9e30e0b7f673fcbac6aef718cb42b942ff500cefd8d82",
+   "bytes": 7268
+  },
+  "puz-kukuljan-ana-11-saziv": {
+   "file": "614f2ea47e0ca05e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Pu%C5%BE%20Kukuljan%2C%20Ana.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/puz-kukuljan-ana-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4cedf8193941292b10bd79da9ca189dbf189bc6cab5373b21b476bbb407bdea9",
+   "bytes": 7057
+  },
+  "racan-ivan-11-saziv": {
+   "file": "598ac5a5bb03dd5f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ra%C4%8Dan%2C%20Ivan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/racan-ivan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "a11d744f49913c0d803bcf140998bf901400573406b23653266e30d7e5af1c7f",
+   "bytes": 7000
+  },
+  "radic-ivan-11-saziv": {
+   "file": "db483f06b25f27fb.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Radi%C4%87%2C%20Ivan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/radic-ivan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4ffadd2e263eed4aacbe57e764044d316eb77e1c3940408d7768fbe4bd44a260",
+   "bytes": 7115
+  },
+  "radin-furio-11-saziv": {
+   "file": "cbc9b9aa3853037e.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Radin%2C%20Furio.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/radin-furio-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ef78869003a9f740b34df9895e7ae7e9e008ca9b11c90ec28207434d82235e96",
+   "bytes": 7067
+  },
+  "radojcic-dusica-11-saziv": {
+   "file": "596b5688f3c7ba65.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Radoj%C4%8Di%C4%87%2C%20Du%C5%A1ica.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/radojcic-dusica-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "0c4c841763105aba9feae2b59f678a951a07938f6e79ecf200d11c1f05494b52",
+   "bytes": 6953
+  },
+  "radolovic-sanja-11-saziv": {
+   "file": "5e5e47eea5dfa12a.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Radolovi%C4%87%2C%20Sanja.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/radolovic-sanja-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "85df15acd793aff3beac69d008a2f6202dbdb730b882d4897158d78536d869df",
+   "bytes": 7295
+  },
+  "raspudic-nino-11-saziv": {
+   "file": "c8f833bbfa7b1aac.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Raspudi%C4%87%2C%20Nino.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/raspudic-nino-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "cfa943b066536712b71ef9c6fdfdf8891369fa40e47bf7852b63b134a30ce5b9",
+   "bytes": 7115
+  },
+  "raukar-gamulin-ursa-11-saziv": {
+   "file": "86dd25945ba9072f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Raukar-Gamulin%2C%20Ur%C5%A1a.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/raukar-gamulin-ursa-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "69b40bb17f66db64fa1248e1cc39c3e2db89a7c10a6c757fa6d9e8ae8cfd6962",
+   "bytes": 7201
+  },
+  "reiner-zeljko-11-saziv": {
+   "file": "59d68704b40ce275.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Reiner%2C%20%C5%BDeljko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/reiner-zeljko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "3b227d8dc63618549cd8709bade9dd7b3fba6805d0f978d3806ff15a714ac364",
+   "bytes": 7079
+  },
+  "restovic-tonci-11-saziv": {
+   "file": "b73ac57326bec985.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Restovi%C4%87%2C%20Ton%C4%8Di.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/restovic-tonci-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "aaf815b17968d2c826d6dc1cf3ea3527fd4494a0173e59c3e096cb6873f17ab6",
+   "bytes": 7313
+  },
+  "ribaric-majanovic-ivana-11-saziv": {
+   "file": "d022553f1f81e5d6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Ribari%C4%87%20Majanovi%C4%87%2C%20Ivana.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/ribaric-majanovic-ivana-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "1cf8df093ca0011c5ad00f41070620e5ea998915068de43008cad4e198ee0c91",
+   "bytes": 3203
+  },
+  "salopek-andelka-11-saziv": {
+   "file": "bc5cb2e7af59a106.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Salopek_Andjelka.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/salopek-andelka-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "ef3b16ca07b09bf6364b8ab805501ff37d60dccb7d8460cc5bcb721a94726f77",
+   "bytes": 3500
+  },
+  "sanader-ante-11-saziv": {
+   "file": "9a19c97cd3f701ee.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Sanader%2C%20Ante.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sanader-ante-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "10d14b8bfd92cf6cc348879a43d7cca08932d245c41948283a3d9b7ff5cdfebd",
+   "bytes": 7033
+  },
+  "saslin-stipan-11-saziv": {
+   "file": "318b8aaaf10b814b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-05-23/114602/Saslin_Stipan_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/saslin-stipan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "d15984fd2b47eac1f31a120ac45d4d73a7bcd5db0c8a5d059db6d0a2f721c867",
+   "bytes": 3647
+  },
+  "selak-raspudic-marija-11-saziv": {
+   "file": "236acad0217f37f6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Selak%20Raspudi%C4%87%2C%20Marija.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/selak-raspudic-marija-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "052fde711fb12b606991bc284137a26adb4293dd85c1079b93b000f72ffdad18",
+   "bytes": 7498
+  },
+  "simic-petar-11-saziv": {
+   "file": "af815c47ed0c4873.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-09-20/131103/Simic_Petar_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/simic-petar-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4156d9e7a78dca0575065853eaf2f7c444d3ae4c7ec81ec2e54fe45d25d970d3",
+   "bytes": 3822
+  },
+  "simrak-maksimilijan-11-saziv": {
+   "file": "16e47657b24abe6b.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/imrak%2C%20Maksimilijan.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/simrak-maksimilijan-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "23f08d8979a5603f44c14e36f207f390d92e81ec504fc6438f5833ce69fda9e0",
+   "bytes": 7219
+  },
+  "sobota-darko-11-saziv": {
+   "file": "42a269eddeb18045.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Sobota%2C%20Darko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sobota-darko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "19f65bf2ee86106d35ad04f9412f600446d6bcc1a29ffa5cb65dbe981022a9fe",
+   "bytes": 7233
+  },
+  "sokolic-tanja-11-saziv": {
+   "file": "3848d33f090fc8f5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Sokoli%C4%87%2C%20Tanja.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/sokolic-tanja-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "44e5d96dc583c00820f86ef3394340177ca70f584f95955d5ae63087c77457b9",
+   "bytes": 7331
+  },
+  "stromar-predrag-11-saziv": {
+   "file": "bf58aa5c73b9b3d6.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/tromar%2C%20Predrag.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/stromar-predrag-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "88223d4bf16e5e95a2741a8f84fcff4d0ef5c59fb6f21c809cd3fc85a0fd75ba",
+   "bytes": 7133
+  },
+  "suta-tomislav-11-saziv": {
+   "file": "4ab7d29d24d0edc2.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/uta%2C%20Tomislav.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/suta-tomislav-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "8c535cf2ebe90505d560db1eb1f824dbc5510929994d8022d5d4918af43485be",
+   "bytes": 7342
+  },
+  "totgergeli-miro-11-saziv": {
+   "file": "b0638459422cc5b5.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Totgergeli%2C%20Miro.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/totgergeli-miro-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "043b94ee80b80fffa869e28c5464499a739d5526cefc3a78d670be32c3922016",
+   "bytes": 7166
+  },
+  "troskot-zvonimir-11-saziv": {
+   "file": "3ee539a1ed65b60f.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Troskot%2C%20Zvonimir.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/troskot-zvonimir-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "b0c90086f7af35ec30adf116c485ce1fc36a9fb7768c4370982a363825150d29",
+   "bytes": 7161
+  },
+  "turk-zeljko-11-saziv": {
+   "file": "ecd0a03bc1979bfe.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Turk_Zeljko.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/turk-zeljko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "4fe437f33152e38ce383aea8473332438a1d7e805c8f11f88a165622e9d3b08a",
+   "bytes": 3522
+  },
+  "vlasic-iljkic-martina-11-saziv": {
+   "file": "b23611f596b93918.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Vlasic_Iljkic_Martina_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vlasic-iljkic-martina-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "88f014b3ffa8cb87c8399e45a4222a17d14b02edbb2adcac3c3a0fdd14146daa",
+   "bytes": 3537
+  },
+  "vojnic-jasna-11-saziv": {
+   "file": "f5eb11a6bc1d99f0.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Vojni%C4%87%2C%20Jasna.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vojnic-jasna-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "c6562883d12deefe13bf7c63e0d5bf61f0eb8019981a6e321ce29a31d6ffd2c1",
+   "bytes": 7482
+  },
+  "vrhovski-marija-11-saziv": {
+   "file": "0bd9af1fb2d8d5e1.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-09-17/111501/marija_vrhovski.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vrhovski-marija-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "055409bd10444640fdefb88b8b2cfd6280705454ffc8587c7a81b5fdab41f34d",
+   "bytes": 3878
+  },
+  "vucemilovic-vesna-11-saziv": {
+   "file": "7dd90f2553f585c3.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Vu%C4%8Demilovi%C4%87%2C%20Vesna.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vucemilovic-vesna-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "714c719defc8e2ab55f153999ead2271dbb25e2bead1bad360eaac46658b352c",
+   "bytes": 7065
+  },
+  "vukusic-mate-11-saziv": {
+   "file": "a248b01661d42122.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Vuku%C5%A1i%C4%87%2C%20Mate.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vukusic-mate-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "33576e5f3a176db2a7724058373d5ac0f833ac558fd8869b4b6d9e4dd7000692",
+   "bytes": 6973
+  },
+  "vuletic-darko-11-saziv": {
+   "file": "5d13ca04287ee20d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-04-01/120202/Vuletic_Darko_web.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/vuletic-darko-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "dd842b961d135a5b543e147336635c1f840aaf6ca39fb64602509cba73567c6b",
+   "bytes": 3498
+  },
+  "zadro-tomislav-11-saziv": {
+   "file": "36787493112da4ef.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-06-06/123803/Zadro_Tomislav_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zadro-tomislav-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "02193ac754a77e1a5a0a1e5279481ba263d3ba62844d5510a730bb7f3fb904a4",
+   "bytes": 3757
+  },
+  "zekanovic-hrvoje-11-saziv": {
+   "file": "a674c90d588592fc.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Zekanovi%C4%87%2C%20Hrvoje.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zekanovic-hrvoje-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "0bcc161a8dea3a7b40f12f6df26d212be7c347aa399ab93de3f4fce8473ea638",
+   "bytes": 7028
+  },
+  "zelic-ivo-11-saziv": {
+   "file": "1657487cc24dca53.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2025-05-23/120802/Zelic_Ivo_11.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zelic-ivo-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "b33329bc27727a02bbb8b3d88fed55f1e0ae6f85676e75fdc97ff714044226cf",
+   "bytes": 3812
+  },
+  "zivkovic-marin-11-saziv": {
+   "file": "1849b176dac04208.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Zivkovic_Marin.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zivkovic-marin-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "f10f044aab2c72afe31d8d4043dab366870f2260ec505f979d963498e0a6ea7d",
+   "bytes": 3651
+  },
+  "zmajlovic-mihael-11-saziv": {
+   "file": "c3b529f66a215f9d.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Zmajlovi%C4%87%2C%20Mihael.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zmajlovic-mihael-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "3e1a249ba6795d2251862b8744c9cda0d8e3fb7e558503f2559e10dd58258fc0",
+   "bytes": 7052
+  },
+  "zurovec-dario-11-saziv": {
+   "file": "db81aa0a261c4562.jpg",
+   "image_url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Zurovec%2C%20Dario.jpeg",
+   "page_url": "https://www.sabor.hr/hr/zastupnici/zurovec-dario-11-saziv",
+   "fetched": "2026-10-18",
+   "sha256": "6452446697f091d42cf38122c224a91b1474b6484e3c37ecdfcf2f5d4d5c33a0",
+   "bytes": 7059
+  }
+ },
+ "missing": {},
+ "country": "hr",
+ "legislature": "Hrvatski sabor",
+ "licence_class": "attribution",
+ "licence": "may be downloaded without permission, source cited, unaltered",
+ "terms_url": "https://www.sabor.hr/hr/pravne-napomene",
+ "credit": "Hrvatski sabor (source cited, reproduced unaltered, shown at thumbnail size)"
+}

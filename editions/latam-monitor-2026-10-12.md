@@ -2,21 +2,21 @@
 
 _Edition 1, covering 12 September 2026 to 12 October 2026. Monthly, to Chris by DM; watched and tier-1 items also arrive as instant alerts between editions._
 
-> **How to read this edition.** Each country's items come from its own store, classified by the shared Spanish taxonomy (taxonomy-es v0.2, country-tagged terms, approved without a native read, X4) and the country's watchlist. The AI judge is off (X16), so nothing has been read for relevance by a model: items are ordered by tier (watched and tier 1 first) and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Migration is matched and stored but not shown. Procedural votes, the patterns in config/latam-noise.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Each country's items come from its own store, classified by the shared Spanish taxonomy (taxonomy-es v0.5, country-tagged terms, approved without a native read, X4) and the country's watchlist. The AI judge is off (X16), so nothing has been read for relevance by a model: items are ordered by tier (watched and tier 1 first) and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and party splits are the record; whether a vote helped or hurt is a human call and is never made here. Migration is matched and stored but not shown. Procedural votes, the patterns in config/latam-noise.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 >
-> **The session judge.** 57 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
+> **The session judge.** 62 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. Items without a score are ordered by tier as above.
 
 ## This month
 
-**57 item(s) on our ground in 8 countries**, 8 of them watched.
+**62 item(s) on our ground in 8 countries**, 9 of them watched.
 
 | Country | On our ground | Watched |
 |---|---|---|
+| [Peru](#peru) | 12 new bills, 2 regional norms | 3 |
 | [Dominican Republic](#dominican-republic) | 4 new bills, 8 stage moves | 1 |
-| [Peru](#peru) | 11 new bills | 2 |
 | [Honduras](#honduras) | 2 agenda items, 6 press items | 3 |
+| [Chile](#chile) | 5 new bills, 2 recorded votes | - |
 | [Uruguay](#uruguay) | 7 pedidos | - |
-| [Chile](#chile) | 5 new bills | - |
 | [Colombia](#colombia) | 1 new bill, 4 petitions and consultations | - |
 | [Panama](#panama) | 5 stage moves | - |
 | [Bolivia](#bolivia) | 4 register updates | 2 |
@@ -26,7 +26,7 @@ _Edition 1, covering 12 September 2026 to 12 October 2026. Monthly, to Chris by 
 
 ## Dominican Republic
 
-_Congreso Nacional. 4 new bills, 8 stage moves. Store last read 11 October 2026._
+_Congreso Nacional. 4 new bills, 8 stage moves. Store last read 18 October 2026._
 
 - **New bill** · 06417-2024-2028-CD · 5 Oct · religious freedom · tier 1 · **watched**
   *Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades religiosas.*
@@ -34,7 +34,7 @@ _Congreso Nacional. 4 new bills, 8 stage moves. Store last read 11 October 2026.
   _Judge 3/3: A new religious freedom bill would also create a national register of religious bodies. Registration terms decide whether churches gain protection or face state control, so the text needs scrutiny now._
 - **Stage move** · 06215-2024-2028-CD · 17 Sep · organ donation · tier 1
   *Proyecto de ley que modifica la Ley núm. 329-98, del 11 de agosto de 1998, que regula la donación y legado, extracción, conservación e intercambio para trasplante de órganos y tejidos humanos y su reglamento de aplicación.*
-  Moved: “Enviado a Comisión”.
+  Moved: “Plazo vencido”.
   _Judge 3/3: This bill amends the Dominican Republic's core organ donation law and is now in committee. Read the text for consent changes and trafficking safeguards. It is the second such bill in weeks._
 - **New bill** · 06359-2024-2028-CD · 17 Sep · surrogacy and embryology · tier 1
   *Proyecto de ley de técnicas de reproducción humana asistida de la República Dominicana.*
@@ -50,7 +50,7 @@ _Congreso Nacional. 4 new bills, 8 stage moves. Store last read 11 October 2026.
   _Judge 2/3: A new Civil Code bill now sits in committee. Civil codes define marriage, filiation and family law, so the text needs checking for changes on marriage, surrogacy or parental authority._
 - **Stage move** · 06310-2024-2028-CD · 23 Sep · marriage and family · tier 2
   *Proyecto de ley orgánica de adopciones de la República Dominicana.*
-  Moved: “Enviado a Comisión”.
+  Moved: “Plazo vencido”.
   _Judge 2/3: An organic adoption law is now in committee. Adoption rules decide who may adopt and on what family terms, so the weekly edition should track who is eligible and how the text defines family._
 - **Stage move** · 05681-2024-2028-CD · 30 Sep · parental rights and education · tier 2
   *Proyecto de ley que garantiza la enseñanza permanente de la educación moral y cívica en el sistema educativo preuniversitario de la República Dominicana.*
@@ -79,7 +79,7 @@ _Congreso Nacional. 4 new bills, 8 stage moves. Store last read 11 October 2026.
 
 ## Chile
 
-_Congreso Nacional. 5 new bills. Store last read 11 October 2026._
+_Congreso Nacional. 5 new bills, 2 recorded votes. Store last read 15 October 2026._
 
 - **New bill** · 18698-07 · 30 Sep · parental rights and education · tier 1
   *Extiende el recurso de protección al derecho preferente y el deber de los padres de educar a sus hijos*
@@ -89,6 +89,18 @@ _Congreso Nacional. 5 new bills. Store last read 11 October 2026._
   *Modifica el Código Penal para sancionar la muerte del nonato con ocasión de los crímenes y simples delitos que se indican cometidos en contra de la mujer embarazada*
   Status: “En tramitación”.
   _Judge 3/3: A new Chilean bill punishes the death of the unborn when caused by crimes against a pregnant woman. It recognises the unborn child in criminal law, a direct pro-life reference point._
+- **Recorded vote** · camara-90286 · 6 Oct · prostitution and trafficking · tier 2
+  *Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Penal, añadido por al artículo 1, numeral 2, del proyecto, del siguiente tenor: “Estará exento de responsabilidad penal quien realice las conductas descritas en este artículo con la exclusiva finalidad de auxiliar a la persona migrante frente a un peligro para su…*
+  Tally: 46 for, 82 against, 9 abstaining; result as recorded: “Rechazado”
+  By party (for-against): IND 13-12, PREP 0-23, PDG 0-14, UDI 0-11, FA 10-0, RN 0-10, PS 8-0, PNL 0-7, PC 6-0, DC 4-0, EVOP 0-2, PCCH 0-2, PL 2-0, unknown 1-0, FRVS 0-1, PPD 1-0, PR 1-0
+  155 member positions stored.
+- **Recorded vote** · camara-90141 · 23 Sep · free speech and civil liberties · tier 1
+  *Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso final nuevo al artículo 268 septies del Código Penal, del siguiente tenor: ‘No constituirán los delitos previstos en este artículo las interrupciones u obstaculizaciones transitorias que se produzcan con ocasión del ejercicio legítimo y pacífico de los derechos…*
+  _Judge 1/3: Chile's Chamber rejected a protest and strike carve-out from a road obstruction offence, which is public order policy that only brushes expression rights and is background for the Latam monitor._
+  Meaning: **Afirmativo** = to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…”; **En contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  Tally: 63 for, 70 against, 1 abstaining; result as recorded: “Rechazado”
+  By party (for-against): PREP 0-24, IND 13-9, PDG 11-2, UDI 0-12, FA 11-0, RN 0-10, PNL 0-8, PS 8-0, DC 6-0, PC 6-0, PPD 3-0, EVOP 0-2, PCCH 0-2, PL 2-0, unknown 1-0, DEM 0-1, PAH 1-0, PR 1-0
+  155 member positions stored.
 - **New bill** · 18717-07 · 7 Oct · sex-based rights · tier 2
   *Modifica diversos cuerpos legales, con el objeto de asegurar la investigación oportuna de la violencia de género y otorgar protección a las víctimas*
   Status: “En tramitación”.
@@ -104,7 +116,7 @@ _Congreso Nacional. 5 new bills. Store last read 11 October 2026._
 
 ## Panama
 
-_Asamblea Nacional. 5 stage moves. Store last read 11 October 2026._
+_Asamblea Nacional. 5 stage moves. Store last read 17 October 2026._
 
 - **Stage move** · Ficha 7936 · 7 Oct · organ donation · tier 1
   *QUE ESTABLECE EL MARCO REGULATORIO DE LAS ACTIVIDADES RELACIONADAS CON LA OBTENCION Y UTILIZACION CLINICA CON FINES TERAPEUTICOS DE COMPONENTES ANATOMICOS*
@@ -134,7 +146,7 @@ _Asamblea Nacional. 5 stage moves. Store last read 11 October 2026._
 
 ## Peru
 
-_Congreso de la República. 11 new bills. Store last read 10 October 2026._
+_Congreso de la República. 12 new bills, 2 regional norms. Store last read 17 October 2026._
 
 - **New bill** · 00522-2026-2031-CD · 6 Oct · parental rights and education · tier 2 · **watched**
   *PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL PACTO ENTRE EL ESTADO, LA ESCUELA Y LA FAMILIA PARA EL FORTALECIMIENTO INTEGRAL DEL NIÑO, NIÑA Y ADOLESCENTE.*
@@ -152,6 +164,9 @@ _Congreso de la República. 11 new bills. Store last read 10 October 2026._
   *ACTUALIZACIÓN DE CONFORMIDAD CON LA SEGUNDA DISPOSICIÓN COMPLEMENTARIA TRANSITORIA DEL REGLAMENTO DEL CONGRESO - (ANTES PL 04610/2022-CR - CONGRESO). PROPOSICIÓN LEGISLATIVA QUE ESTABLECE EL SÁBADO DÍA NO LABORABLE COMPENSABLE A FAVOR DEL TRABAJADOR QUE PERTENECIENTE A UNA CONFESIÓN RELIGIOSA CUYO DÍA DE DESCANSO O DE GUARDAR COINCIDA CON AQUEL.*
   Status: “EN COMISIÓN”.
   _Judge 2/3: Peru's Congress is considering a compensable Saturday rest day for workers whose faith requires it. A concrete workplace protection for religious practice, so it belongs in the weekly edition._
+- **New bill** · 00571-2026-2031-CD · 12 Oct · marriage and family · tier 2
+  *PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL FIN DE OPTIMIZAR Y FORTALECER LA PROTECCIÓN DE LOS DATOS PERSONALES EN LAS ADOPCIONES DE NIÑOS Y ADOLESCENTES.*
+  Status: “EN COMISIÓN”.
 - **New bill** · 00506-2026-2031-CD · 5 Oct · assisted dying · tier 2
   *PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE RECONOCE EL DERECHO A LA ATENCIÓN PRIORITARIA Y DIGNA EN SALUD DE LAS PERSONAS CON ENFERMEDADES TERMINALES, ONCOLÓGICAS O CATASTRÓFICAS.*
   Status: “EN COMISIÓN”.
@@ -181,9 +196,26 @@ _Congreso de la República. 11 new bills. Store last read 10 October 2026._
   Status: “Archivado de Plano”.
   _Judge 1/3: A declaratory bill on child sexual violence policy was archived outright. No action follows, so it is background only, though it shows how the issue is framed in Peru's Congress._
 
+### Regional governments and Lima Metropolitana
+
+_2 regional norms. Council acts and decrees on our ground, from the official gazette and the institutions' gob.pe pages._
+
+- **Regional norm** · arequipa/ordenanza/561-2026 · 25 Sep · marriage and family · tier 1 · **watched**
+  *Créase la Mesa Regional para la Prevención y Atención de los matrimonios y las uniones infantiles tempranas forzadas (MUITF) en la región Arequipa. Este órgano tiene por objeto coordinar, articular...*
+  Watched: Arequipa: a regional board on child and early forced marriages and unions (MUITF).
+  _Judge 1/3: A regional coordination board on forced child marriage in Arequipa. It is administrative and local, with no change to marriage law, so it is background only._
+  Regional ordinance, Gobierno Regional de Arequipa: Ordenanza Regional N.° 561-AREQUIPA; listed on gob.pe, not yet seen in El Peruano.
+  Text (PDF): https://cdn.www.gob.pe/uploads/document/file/10723610/8668283-or-561-2026.pdf
+  [Source](https://www.gob.pe/institucion/regionarequipa/normas-legales/8668283-561-arequipa)
+- **Regional norm** · tumbes/ordenanza/15-2026 · 28 Sep · marriage and family · tier 2
+  *DECLARAR de Necesidad Pública e Interés Regional, la Promoción del Fortalecimiento de las Familias y la Conciliación de la Vida Familiar y el Trabajo en el departamento de Tumbes - FORFAT, como ins...*
+  Regional ordinance, Gobierno Regional de Tumbes: Ordenanza Regional N.° 015_2026-GRT-CR-CD; listed on gob.pe, not yet seen in El Peruano.
+  Text (PDF): https://cdn.www.gob.pe/uploads/document/file/10702869/8654451-ordenanza_regional_015_2026.pdf
+  [Source](https://www.gob.pe/institucion/regiontumbes/normas-legales/8654451-015_2026-grt-cr-cd)
+
 ## Honduras
 
-_Congreso Nacional. 2 agenda items, 6 press items. Store last read 11 October 2026._
+_Congreso Nacional. 2 agenda items, 6 press items. Store last read 18 October 2026._
 
 - **Congress press item** · press-6abaea5ef53d0bb2d82a8da4 · 28 Sep · parental rights and education · tier 1 · **watched**
   *Agenda legislativa suma iniciativas para educación, salud y abastecimiento de agua*
@@ -218,7 +250,7 @@ _Congreso Nacional. 2 agenda items, 6 press items. Store last read 11 October 20
 
 ## Uruguay
 
-_Asamblea General. 7 pedidos. Store last read 11 October 2026._
+_Asamblea General. 7 pedidos. Store last read 18 October 2026._
 
 - **Pedido de informes** · L50/07799 · 29 Sep · gender medicine and children · tier 1
   *FUNDAMENTOS CIENTÍFICOS, NORMATIVOS Y PROTOCOLOS RELATIVOS AL BLOQUEO PUBERAL Y A LA HORMONIZACIÓN EN PERSONAS MENORES DE EDAD*
@@ -265,7 +297,7 @@ _Asamblea General. 7 pedidos. Store last read 11 October 2026._
 
 ## Bolivia
 
-_Asamblea Legislativa Plurinacional. 4 register updates. Store last read 11 October 2026._
+_Asamblea Legislativa Plurinacional. 4 register updates. Store last read 18 October 2026._
 
 - **Updated on the register** · PL 790/2025-2026 CD · 18 Sep · organ donation · tier 1 · **watched**
   *PROYECTO DE LEY "PARA EL FOMENTO, REGULACIÓN Y CONTROL DE LA DONACIÓN Y TRASPLANTE DE ÓRGANOS, TEJIDOS Y CÉLULAS EN BOLIVIA”*
@@ -290,7 +322,7 @@ _Asamblea Legislativa Plurinacional. 4 register updates. Store last read 11 Octo
 
 ## Colombia
 
-_Congreso de la República. 1 new bill, 4 petitions and consultations. Store last read 11 October 2026._
+_Congreso de la República. 1 new bill, 4 petitions and consultations. Store last read 15 October 2026._
 
 - **Petition or consultation** · sucop:PN-2026-33698 · 7 Oct · free speech and civil liberties · tier 1
   *Protocolo y/o guía para la protección de la libertad de prensa frente a actos de censura por parte de servidores públicos en el departamento de Boyacá*
@@ -318,7 +350,7 @@ _Congreso de la República. 1 new bill, 4 petitions and consultations. Store las
   [Source](https://www.sucop.gov.co/entidades/gobernacionboyaca/Normativa?IDNorma=33613)
 - **Petition or consultation** · sucop:PN-2026-33498 · 29 Sep · sex-based rights, prostitution and trafficking · tier 2
   *“Por el cual se reglamenta la Ley 2137 de 2021 en lo relacionado con la organización, funcionamiento e implementación del Sistema Nacional de Alertas Tempranas para la Prevención de la Violencia Sexual contra Niñas, Niños, Adolescentes y Mujeres y se dictan otras disposiciones.”*
-  Status: “En consulta pública”.
+  Status: “En análisis de los comentarios; 1.0 comentarios”.
   _Judge 1/3: A Colombian draft decree on an early warning system against sexual violence towards children and women, closing 14 October. Child protection detail with little bearing on our areas._
   Dates: opened 29 September 2026, closes 14 October 2026.
   In its own words: “Organización, funcionamiento, implementación, coordinación, seguimiento y evaluación del Sistema Nacional de Alertas Tempranas para la Prevención de la Violencia Sexual contra Niñas, Niños, Adolescentes y Mujeres (SNAT); su estructura de coordinación interins…”
@@ -335,23 +367,23 @@ _Congreso de la República. 1 new bill, 4 petitions and consultations. Store las
 _Asamblea Nacional. No recorded votes are published and the bill register stopped in 2022, so this is a keyword note on the Assembly's Legislativa news feed (tools/ve_news.py), not a parliamentary section (VE1-VE3)._
 
 - **Watched by hand: Reform of the Ley Constitucional contra el Odio.** Status as of 9 October 2026, by hand: “Special committee of 11 deputies drafting the reform; no text published”. 3 news item(s) this month mention it.
-- 20 news item(s) read this month; 6 on our ground:
+- 20 news item(s) read this month; 5 on our ground:
 
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputado-nicol… · 9 Oct · free speech and civil liberties · tier 1 · **watched**
   *Diputado Nicolás Maduro: Reforma de Ley contra el Odio corregirá errores y fijará reglas claras*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: The Assembly's reform of Venezuela's hate speech law is advancing, and a legislator is promising clearer rules. Speech limits in a state with a record of censorship are worth monitoring._
   [Source](https://www.asambleanacional.gob.ve/noticias/diputado-nicolas-maduro-reforma-de-ley-contra-el-odio-corregira-errores-y-fijara-reglas-claras)
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputado-pedro… · 6 Oct · parental rights and education, free speech and civil liberties · tier 1 · **watched**
   *Diputado Pedro Infante: Ley contra el Odio será ajustada al espíritu del momento político actual*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: The Assembly's first vice-president says the hate law will be adjusted to the political moment, which signals a politically driven rewrite. Watch for speech restrictions and any education curriculum duties._
   [Source](https://www.asambleanacional.gob.ve/noticias/diputado-pedro-infante-ley-contra-el-odio-sera-ajustada-al-espiritu-del-momento-politico-actual)
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/diputado-jorge… · 30 Sep · free speech and civil liberties · tier 1 · **watched**
   *Diputado Jorge Arreaza propone debate plural para la reforma de Ley contra el Odio*
   Watched: Reform of the Ley Constitucional contra el Odio, por la Convivencia Pacífica y la Tolerancia (2017), the law used to prosecute journalists and social-media users.
+  _Judge 2/3: A ruling-party deputy proposes a plural debate on reforming the hate law. It shows the reform process is open, so there may be room to press for narrower speech limits._
   [Source](https://www.asambleanacional.gob.ve/noticias/diputado-jorge-arreaza-propone-debate-plural-para-la-reforma-de-ley-contra-el-odio)
-- **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/an-designara-n… · 26 Sep · free speech and civil liberties · tier 1
-  *Legislativo designará nuevo Comité de Postulaciones Judiciales en próxima sesión ordinaria*
-  [Source](https://www.asambleanacional.gob.ve/noticias/an-designara-nuevo-comite-de-postulaciones-judiciales-en-proxima-sesion-ordinaria)
 - **Assembly news item** · https://www.asambleanacional.gob.ve/noticias/reglamento-de-… · 9 Oct · sex-based rights · tier 2
   *Reglamento de Ley del Derecho de las Mujeres a una Vida libre de Violencia espera su aprobación*
   [Source](https://www.asambleanacional.gob.ve/noticias/reglamento-de-ley-del-derecho-de-las-mujeres-a-una-vida-libre-de-violencia-espera-su-aprobacion)
@@ -367,22 +399,23 @@ _No parliamentary section (NI1). La Gaceta, the official gazette, is read for re
 
 ## Coverage
 
-- **Colombia:** store last read 11 October 2026.
-- **Chile:** store last read 11 October 2026.
-- **Peru:** store last read 10 October 2026.
-- **Ecuador:** store last read 10 October 2026.
-- **Bolivia:** store last read 11 October 2026.
-- **Uruguay:** store last read 11 October 2026.
-- **Guatemala:** no rows in this store yet.
-- **Panama:** store last read 11 October 2026.
-- **Honduras:** store last read 11 October 2026.
-- **El Salvador:** store last read 11 October 2026.
-- **Dominican Republic:** store last read 11 October 2026.
+- **Colombia:** store last read 15 October 2026.
+- **Chile:** store last read 15 October 2026.
+- **Peru:** store last read 17 October 2026.
+- **Ecuador:** store last read 17 October 2026.
+- **Bolivia:** store last read 18 October 2026.
+- **Uruguay:** store last read 18 October 2026.
+- **Guatemala:** store last read 17 October 2026.
+- **Panama:** store last read 17 October 2026.
+- **Honduras:** store last read 18 October 2026.
+- **El Salvador:** store last read 18 October 2026.
+- **Dominican Republic:** store last read 18 October 2026.
 - **Costa Rica, Paraguay:** no collector (CR1, PY1).
 - **Venezuela:** the Legislativa news feed, monthly; votes, bills and agendas are not published in a readable form (docs/venezuela-scope.md).
 - **Nicaragua:** La Gaceta only, monthly; the Assembly's votes are not followed (NI1).
 - **Guatemala** is collected fortnightly on GitHub (X9), so a month holds two pulls.
+- **Peru's regions** (PE4): the 25 regional governments' and Lima Metropolitana's ordenanzas, acuerdos and decretos, from El Peruano's Normas Legales and gob.pe, read weekly with the Peru collector; last read 17 October 2026, 1314 norm(s) held.
 - Stage moves for Colombia, Chile, Peru, Ecuador, Guatemala, Uruguay and El Salvador come from the alert pass, which sees a watched bill's status change between collections; their stores keep no change dates.
-- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Peru 1 (1 item the judge scored 0); Bolivia 1 (1 item the judge scored 0); Uruguay 1 (1 item the judge scored 0); Panama 1 (1 item the judge scored 0); Honduras 2 (2 items the judge scored 0); El Salvador 2 (2 items the judge scored 0); Dominican Republic 1 (1 excluded title); Nicaragua 2 (2 items without the required context).
+- **Left out by the noise filters** (config/latam-noise.yaml, config/latam-mute.yaml; never a watched item): Peru 1 (1 item the judge scored 0); Bolivia 1 (1 item the judge scored 0); Uruguay 1 (1 item the judge scored 0); Panama 1 (1 item the judge scored 0); Honduras 2 (2 items the judge scored 0); El Salvador 2 (2 items the judge scored 0); Dominican Republic 1 (1 excluded title); Venezuela 1 (1 item the judge scored 0); Nicaragua 2 (2 items without the required context).
 - Specification and decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 
