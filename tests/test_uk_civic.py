@@ -255,8 +255,8 @@ class GovukClient:
         raise _fail(url)
 
 
-def _gsweep(conn, client, since_days=30):
-    return govuk_docs.Sweep(client, conn, TAX, WL, TODAY, log=lambda *a: None, since_days=since_days)
+def _gsweep(conn, client, since_days=30, today=TODAY):
+    return govuk_docs.Sweep(client, conn, TAX, WL, today, log=lambda *a: None, since_days=since_days)
 
 
 class GovukParsingTests(unittest.TestCase):
@@ -361,10 +361,12 @@ class GovukTextTests(unittest.TestCase):
 
     CHOICES = ("/government/news/new-uk-support-to-help-millions-of-women-gain-greater-choice-over-pregnancy-"
                "and-access-better-maternal-healthcare")
+    # The Sunday after CHOICES (24 September 2026): inside its FLAG_DAYS window.
+    THEN = datetime.date(2026, 9, 27)
 
-    def _run(self):
+    def _run(self, today=None):
         conn, client = _store(), GovukClient()
-        sweep = _gsweep(conn, client)
+        sweep = _gsweep(conn, client, today=today or self.THEN)
         sweep.run()
         return conn, sweep, client, {r["base_path"]: r for r in conn.execute("SELECT * FROM govuk_docs")}
 
@@ -404,7 +406,7 @@ class GovukTextTests(unittest.TestCase):
         conn, sweep, client, rows = self._run()
         first = len(client.text_reads)
         again = GovukClient()
-        _gsweep(conn, again).run()
+        _gsweep(conn, again, today=self.THEN).run()
         self.assertEqual(again.text_reads, [])
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM govuk_text_reads").fetchone()[0], first)
         self.assertEqual(conn.execute("SELECT flagged FROM govuk_docs WHERE base_path = ?",
@@ -412,10 +414,26 @@ class GovukTextTests(unittest.TestCase):
 
     def test_unreadable_texts_are_one_gap_line(self):
         conn, client = _store(), GovukClient(fail=("/api/content/government/news/",))
-        sweep = _gsweep(conn, client)
+        sweep = _gsweep(conn, client, today=self.THEN)
         sweep.run()
         lines = [g for g in sweep.gaps if "publication text" in g]
         self.assertEqual(len(lines), 1)
+
+    def test_only_the_past_week_is_flagged(self):
+        # Read on 18 October, CHOICES (24 September) is stored as a text match but not flagged.
+        _conn, sweep, _client, rows = self._run(today=TODAY)
+        r = rows[self.CHOICES]
+        self.assertEqual((r["matched_in"], r["flagged"]), ("text", 0))
+        self.assertEqual(sweep.stats["flagged"], 0)
+
+    def test_a_later_run_clears_flags_older_than_the_week(self):
+        conn, _sweep, _client, rows = self._run()
+        self.assertEqual(rows[self.CHOICES]["flagged"], 1)
+        later = _gsweep(conn, GovukClient(), today=TODAY)
+        later.run()
+        self.assertEqual(conn.execute("SELECT flagged FROM govuk_docs WHERE base_path = ?",
+                                      (self.CHOICES,)).fetchone()[0], 0)
+        self.assertGreaterEqual(later.stats["unflagged"], 1)
 
     def test_content_text_reads_body_and_guide_parts_by_paragraph(self):
         text = govuk_docs.parse_content_text({"details": {
@@ -427,8 +445,7 @@ class GovukTextTests(unittest.TestCase):
     def test_edition_shows_the_flagged_passage_and_hides_reference_matches(self):
         from src import countdown as cd
         conn, _sweep, _client, _rows = self._run()
-        conn.execute("UPDATE govuk_docs SET public_updated_at = '2026-10-15'")
-        _r, pubs, _note = cd.govuk_from_store(conn, "2026-10-19")
+        _r, pubs, _note = cd.govuk_from_store(conn, "2026-09-28")
         titles = [p["title"] for p in pubs]
         self.assertTrue(titles[0].startswith("New UK support to help millions of women"))
         self.assertNotIn("Japan: Knowledge Base profile", titles)
