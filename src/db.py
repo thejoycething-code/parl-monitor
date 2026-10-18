@@ -1838,6 +1838,7 @@ TABLES = (
     "uk_petitions",
     "uk_petition_counts",
     "govuk_docs",
+    "govuk_text_reads",     # texts read for a match (18 October 2026)
     "uk_civic_runs",
     "atl_reads",
     # The Netherlands' Tweede Kamer (tools/nl_rollcalls.py), created by

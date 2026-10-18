@@ -84,6 +84,15 @@ SCHEMA = (
         tier               INTEGER,
         opening_date       TEXT
     )""",
+    # Every publication text tools/govuk_docs.py has read, matched or not, so
+    # the next run (its 14-day window overlaps the last) re-reads a page only
+    # when gov.uk has updated it.
+    """CREATE TABLE IF NOT EXISTS govuk_text_reads (
+        base_path          TEXT PRIMARY KEY,
+        public_updated_at  TEXT,
+        read_on            TEXT NOT NULL,
+        matched            INTEGER NOT NULL
+    )""",
     """CREATE TABLE IF NOT EXISTS uk_civic_runs (
         source     TEXT NOT NULL,           -- 'uk_petitions:open', 'govuk:search', ...
         run_date   TEXT NOT NULL,
@@ -97,7 +106,12 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS govuk_docs_type ON govuk_docs (doc_type, public_updated_at)",
 )
 
-ADDED_COLUMNS = ()
+# 18 October 2026: text matches (tools/govuk_docs.py, READING THE TEXT).
+ADDED_COLUMNS = (
+    ("govuk_docs", "matched_in", "TEXT"),     # 'heading' (title/description) or 'text' (the body)
+    ("govuk_docs", "excerpt", "TEXT"),        # the matching passage, for a text match
+    ("govuk_docs", "flagged", "INTEGER"),     # 1: a text match in an announcement, shown in the edition
+)
 
 
 def ensure_schema(conn):

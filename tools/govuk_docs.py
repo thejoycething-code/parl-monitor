@@ -16,11 +16,16 @@ run time (src/robots_guard.guard). Four reads:
   1. every open consultation, any department (43 on 16 October 2026);
   2. consultations that closed in the last WINDOW_DAYS, any department
      (filter_end_date), and consultation outcomes published in that window;
-  3. publications of the organisations in ORGANISATIONS, of the types in
+  3. publications of EVERY department and body, of the types in
      PUBLICATION_TYPES, published in the last --since-days (14; 35 on a
-     store with no row yet);
+     store with no row yet). Until 18 October 2026 this read named 17
+     organisations, and the FCDO was not one: its 24 September 2026 press
+     release on the GBP 254m CHOICES programme ("safe abortion products ...
+     across 54 countries") never reached the edition;
   4. the Content API for a consultation on our ground whose search record
-     has no closing date.
+     has no closing date;
+  5. the Content API for the text of every publication in (3) whose title
+     and description are not on our ground (READING THE TEXT, below).
 
 Two regulator routes land in the same table (source says which), for the
 regulators the older feed (src/ingest/regulators.py) declared 403:
@@ -43,6 +48,29 @@ description (+ NHS England's own categories). Precision gate: a consultation
 is kept on any match; a publication needs tier 1 or a watchlist name, as
 tier-2 vocabulary in descriptions ("children", "schools") would otherwise
 admit much of the Department for Education's output.
+
+READING THE TEXT (18 October 2026). A title and summary can hide the
+point: CHOICES' press release says "greater choice over pregnancy" up top
+and "safe abortion products" only in its body. So each publication the
+heading test misses has its text read (details.body, and details.parts for
+multi-page guides; attachments such as PDFs are not opened) and matched
+passage by passage (src/filter.match_passages: a tier 1 term or a watchlist
+name in one passage, never terms scattered across a page). A match is
+stored with matched_in='text' and the passage as its excerpt. It is FLAGGED
+for the edition only when the document announces something (ANNOUNCEMENT_
+TYPES: press releases, news, speeches, policy papers, funding calls...);
+reference pages (guidance, detailed guides) are stored but not flagged, as
+their text names our terms in passing (passport profiles listing surrogacy
+and civil partnership rules; vets' guidance on euthanasia). In the week of
+20 to 27 September 2026 this read 745 publications and added 20 text
+matches, 8 of them announcements, CHOICES and the bereavement-leave press
+release (miscarriage, stillbirth, surrogacy) among them. Texts are read
+without a raw-archive copy (archive=False, as for Holyrood's year dumps):
+the Content API serves them canonically by path, and about 1,500 a run
+would add tens of MB a week to the committed raw tree; what matters (the
+excerpt, the terms) is in the store. govuk_text_reads remembers each text
+read, so a page is read again only when gov.uk updates it (the 14-day
+window would otherwise read every text twice).
 
 FAILING LOUD. Every read that failed is a [gap] line and a gaps row for the
 coming edition, and the exit status is 1.
@@ -77,35 +105,29 @@ FIRST_RUN_DAYS = 35
 PAGE = 500
 MAX_RESULTS = 5000
 
-# The departments and bodies whose publications we read (consultations are
-# read from every department). Slugs checked against www.gov.uk/api/
-# organisations/<slug> on 16 October 2026.
-ORGANISATIONS = (
-    "department-of-health-and-social-care",
-    "department-for-education",
-    "home-office",
-    "ministry-of-justice",
-    "government-equalities-office",
-    "office-for-equality-and-opportunity",
-    "department-for-science-innovation-and-technology",
-    "cabinet-office",
-    "nhs-england",
-    "northern-ireland-office",
-    "office-of-the-secretary-of-state-for-scotland",
-    "office-of-the-secretary-of-state-for-wales",
-    "scotland-office",
-    "wales-office",
-    # Regulators' gov.uk pages (the alternative route for the 403 hosts)
-    "equality-and-human-rights-commission",
-    "ofcom",
-    "human-fertilisation-and-embryology-authority",
-)
+# Publications are read from every department and body (18 October 2026;
+# until then from a list of 17, which left out the FCDO). Of these types:
 PUBLICATION_TYPES = (
     "policy_paper", "guidance", "statutory_guidance", "detailed_guide", "official_statistics",
     "national_statistics", "research", "independent_report", "impact_assessment", "corporate_report",
     "press_release", "news_story", "speech", "correspondence", "decision", "notice",
     "closed_consultation", "consultation_outcome", "open_consultation",
+    # FCDO's overseas news and its grant calls (P4HER, 2 October 2026:
+    # sexual and reproductive health and rights grants in South Africa)
+    "world_news_story", "international_development_fund",
 )
+# A match found only in the text is flagged for the edition when the
+# document announces something; the other types are reference pages.
+ANNOUNCEMENT_TYPES = (
+    "press_release", "news_story", "world_news_story", "speech", "policy_paper", "correspondence",
+    "decision", "notice", "independent_report", "international_development_fund", "consultation_outcome",
+    "open_consultation", "closed_consultation",
+)
+# Animal health: "abortions" in cattle (APHA, 24 September 2026, Shamonda
+# virus) and "euthanasia" of animals are not our ground in a text match.
+TEXT_SKIP_ORGANISATIONS = ("Animal and Plant Health Agency", "Veterinary Medicines Directorate")
+TEXT_MAX_CHARS = 60000
+TEXT_WORKERS = 4
 CONSULTATION_TYPES = ("open_consultation", "closed_consultation", "consultation_outcome")
 
 OFCOM_LIST = "https://www.ofcom.org.uk/consultations-and-statements"
@@ -117,6 +139,7 @@ NHSE_MAX_PAGES = 10
 MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july",
                                        "august", "september", "october", "november", "december"], 1)}
 _TAG = re.compile(r"<[^>]+>")
+_BLOCK = re.compile(r"</?(?:p|h[1-6]|li|ul|ol|div|section|blockquote|tr|br)\b[^>]*>", re.I)
 
 
 def edition_week(today):
@@ -152,7 +175,7 @@ def _long_date(text):
 
 class Doc:
     __slots__ = ("base_path", "title", "doc_type", "organisation", "public_updated_at", "closing_date", "url",
-                 "description", "source", "opening_date", "extra_text")
+                 "description", "source", "opening_date", "extra_text", "matched_in", "excerpt")
 
     def __init__(self, base_path, title, doc_type, organisation, public_updated_at, url, description="",
                  closing_date=None, source="govuk", opening_date=None, extra_text=""):
@@ -160,6 +183,12 @@ class Doc:
         self.organisation, self.public_updated_at, self.url = organisation, public_updated_at, url
         self.description, self.closing_date, self.source = description or "", closing_date, source
         self.opening_date, self.extra_text = opening_date, extra_text or ""
+        self.matched_in, self.excerpt = "heading", None
+
+    @property
+    def flagged(self):
+        """A text match in a document that announces something."""
+        return self.matched_in == "text" and self.doc_type in ANNOUNCEMENT_TYPES
 
     @property
     def is_consultation(self):
@@ -194,6 +223,51 @@ def parse_content(payload):
     """(closing_date, opening_date) from a Content API consultation."""
     d = payload.get("details") or {}
     return (d.get("closing_date") or "")[:10] or None, (d.get("opening_date") or "")[:10] or None
+
+
+def _html_paragraphs(fragment):
+    """Text with one line per paragraph (src/filter.split_passages splits on lines)."""
+    lines = (_text(x) for x in _BLOCK.split(fragment or ""))
+    return "\n".join(x for x in lines if x)
+
+
+def _body_html(body):
+    """details.body is HTML, or a list of {content_type, content} renderings."""
+    if isinstance(body, list):
+        for b in body:
+            if isinstance(b, dict) and b.get("content_type") == "text/html":
+                return b.get("content") or ""
+        return ""
+    return body if isinstance(body, str) else ""
+
+
+def parse_content_text(payload):
+    """The readable text of a Content API document: details.body, then the
+    body of each part of a multi-page guide. One line per paragraph."""
+    d = payload.get("details") or {}
+    chunks = [_body_html(d.get("body"))]
+    for part in d.get("parts") or []:
+        if isinstance(part, dict):
+            chunks.append("<h2>{0}</h2>".format(html.escape(part.get("title") or "")))
+            chunks.append(_body_html(part.get("body")))
+    return _html_paragraphs("\n".join(chunks))[:TEXT_MAX_CHARS]
+
+
+class TextMatch:
+    """A filter result built from the text's qualifying passages."""
+
+    def __init__(self, matches):
+        areas, terms, self.excerpt = filt.aggregate_passages(matches)
+        self.issue_areas = areas
+        wl = []
+        for m in matches:
+            for w in m.result.watchlist_hits:
+                if w not in wl:
+                    wl.append(w)
+        self.watchlist_hits = wl
+        self.matched_terms = [t for t in terms if t not in wl]
+        self.tier = 1 if any(m.result.tier == 1 for m in matches) else min(
+            (m.result.tier for m in matches if m.result.tier), default=None)
 
 
 # --- Ofcom ------------------------------------------------------------------
@@ -320,13 +394,15 @@ class Sweep:
                                       ("filter_end_date", "from:" + self.window)]),
             ("consultation-outcomes", [("filter_content_store_document_type", "consultation_outcome"),
                                        ("filter_public_timestamp", "from:" + self.window)]),
-            ("publications", [("filter_organisations", o) for o in ORGANISATIONS]
-             + [("filter_content_store_document_type", t) for t in PUBLICATION_TYPES]
+            ("publications", [("filter_content_store_document_type", t) for t in PUBLICATION_TYPES]
              + [("filter_public_timestamp", "from:" + self.since)]),
         ]
+        self.publication_paths = set()
         for label, params in reads:
             for d in self.search(label, params):
                 docs.setdefault(d.base_path, d)
+                if label == "publications":
+                    self.publication_paths.add(d.base_path)
         return list(docs.values())
 
     def ofcom(self):
@@ -393,6 +469,49 @@ class Sweep:
             return r
         return None
 
+    def wants_text(self, d):
+        """A gov.uk publication the heading test missed, not read already in
+        this version, and not from an animal-health body."""
+        if d.source != "govuk" or d.base_path not in self.publication_paths:
+            return False
+        if any(o in (d.organisation or "") for o in TEXT_SKIP_ORGANISATIONS):
+            return False
+        seen = self.conn.execute("SELECT public_updated_at FROM govuk_text_reads WHERE base_path = ?",
+                                 (d.base_path,)).fetchone()
+        return not (seen and seen[0] == d.public_updated_at)    # unchanged: its match is stored already
+
+    def fetch_texts(self, docs):
+        """{base_path: payload | FetchError}, TEXT_WORKERS at a time (the
+        client's per-host throttle and concurrency cap still apply). About
+        1.3 s a read from the laptop on 18 October 2026: one at a time, a
+        week's ~750 took 16 minutes."""
+        from concurrent.futures import ThreadPoolExecutor
+
+        def one(d):
+            try:
+                return self.client.get_json(CONTENT.format(urllib.parse.quote(d.base_path)), FEED,
+                                            "text-" + d.base_path.strip("/").replace("/", "-")[:60], archive=False)
+            except FetchError as exc:
+                return exc
+
+        with ThreadPoolExecutor(max_workers=TEXT_WORKERS) as pool:
+            return {d.base_path: p for d, p in zip(docs, pool.map(one, docs))}
+
+    def in_the_text(self, d, payload):
+        """Match a publication's text passage by passage. -> TextMatch or None."""
+        if isinstance(payload, FetchError):
+            self.text_failures.append("{0} ({1})".format(d.base_path, str(payload)[:60]))
+            return None
+        self.stats["texts"] = self.stats.get("texts", 0) + 1
+        matches = filt.match_passages(self.tax, self.wl, parse_content_text(payload))
+        self.conn.execute("INSERT OR REPLACE INTO govuk_text_reads (base_path, public_updated_at, read_on, matched) "
+                          "VALUES (?,?,?,?)", (d.base_path, d.public_updated_at, self.today_iso, 1 if matches else 0))
+        if not matches:
+            return None
+        r = TextMatch(matches)
+        d.matched_in, d.excerpt = "text", r.excerpt
+        return r
+
     def enrich(self, d):
         """Closing dates the listing lacks: Content API (gov.uk), the page (Ofcom)."""
         try:
@@ -409,30 +528,47 @@ class Sweep:
     def store(self, d, r):
         self.conn.execute(
             "INSERT INTO govuk_docs (base_path, title, doc_type, organisation, public_updated_at, closing_date, url, "
-            "areas, matched_terms, first_seen, last_seen, description, source, tier, opening_date) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(base_path) DO UPDATE SET title=excluded.title, "
+            "areas, matched_terms, first_seen, last_seen, description, source, tier, opening_date, "
+            "matched_in, excerpt, flagged) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(base_path) DO UPDATE SET title=excluded.title, "
             "doc_type=excluded.doc_type, organisation=excluded.organisation, "
             "public_updated_at=excluded.public_updated_at, "
             "closing_date=COALESCE(excluded.closing_date, govuk_docs.closing_date), url=excluded.url, "
             "areas=excluded.areas, matched_terms=excluded.matched_terms, last_seen=excluded.last_seen, "
             "description=excluded.description, source=excluded.source, tier=excluded.tier, "
-            "opening_date=COALESCE(excluded.opening_date, govuk_docs.opening_date)",
+            "opening_date=COALESCE(excluded.opening_date, govuk_docs.opening_date), "
+            "matched_in=excluded.matched_in, excerpt=excluded.excerpt, flagged=excluded.flagged",
             (d.base_path, d.title, d.doc_type, d.organisation, d.public_updated_at, d.closing_date, d.url,
              json.dumps(r.issue_areas), json.dumps(r.matched_terms + r.watchlist_hits), self.today_iso,
-             self.today_iso, d.description[:1000], d.source, r.tier, d.opening_date))
+             self.today_iso, d.description[:1000], d.source, r.tier, d.opening_date, d.matched_in, d.excerpt,
+             1 if d.flagged else 0))
 
     def run(self):
         docs = self.govuk() + self.ofcom() + self.nhs_england()
-        kept = []
+        kept, self.text_failures, unread = [], [], []
         for d in docs:
             r = self.on_our_ground(d)
             if r is not None:
                 kept.append((d, r))
+            elif self.wants_text(d):
+                unread.append(d)
+        texts = self.fetch_texts(unread)
+        for d in unread:
+            r = self.in_the_text(d, texts[d.base_path])
+            if r is not None:
+                kept.append((d, r))
+        if self.text_failures:
+            # One line, not one per page: a GOV.UK outage would otherwise
+            # print hundreds.
+            self.gap("{0} publication text(s) unreadable, e.g. {1}".format(
+                len(self.text_failures), "; ".join(self.text_failures[:3])))
         for d, r in kept:
             self.enrich(d)
             self.store(d, r)
         self.conn.commit()
         self.stats["fetched"], self.stats["matched"] = len(docs), len(kept)
+        self.stats["text matches"] = sum(1 for d, _r in kept if d.matched_in == "text")
+        self.stats["flagged"] = sum(1 for d, _r in kept if d.flagged)
         uk_civic_store.record_run(self.conn, FEED, self.today_iso, not self.gaps, len(docs), len(kept),
                                   "; ".join(self.gaps)[:500] or None)
         return kept

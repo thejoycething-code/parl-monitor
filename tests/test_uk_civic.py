@@ -203,18 +203,36 @@ class GovukClient:
         self.closed = closed if closed is not None else _json("govuk_closed_consultations.json")
         self.fail = fail
         self.urls = []
+        self.text_reads = []
 
     def _maybe_fail(self, url):
         if any(f in url for f in self.fail):
             raise _fail(url)
 
+    TEXTS = {"/government/news/new-uk-support-to-help-millions-of-women-gain-greater-choice-over-pregnancy-"
+             "and-access-better-maternal-healthcare": "govuk_content_text_choices.json",
+             "/government/news/emerging-shamonda-virus-detected-in-jersey": "govuk_content_text_apha.json",
+             "/government/publications/japan-knowledge-base-profile": "govuk_content_text_passport.json"}
+
     def get_json(self, url, feed, slug, archive=True):
         self.urls.append(url)
         self._maybe_fail(url)
         if url.startswith(govuk_docs.CONTENT.format("")):
-            return _json("govuk_content_tying_the_knot.json")
-        if "filter_organisations=" in url:
-            return _json("govuk_publications.json")
+            path = url[len(govuk_docs.CONTENT.format("")):]
+            if path in self.TEXTS:
+                self.text_reads.append((path, archive))
+                return _json(self.TEXTS[path])
+            if "/consultations/" in path:
+                return _json("govuk_content_tying_the_knot.json")
+            self.text_reads.append((path, archive))
+            return {"details": {"body": "<p>Nothing on our ground.</p>"}}
+        if "filter_content_store_document_type=press_release" in url:
+            # every department's publications: the 16 October capture plus
+            # three captured on 18 October for the text read
+            pubs = copy.deepcopy(_json("govuk_publications.json"))
+            pubs["results"] += _json("govuk_publications_text.json")["results"]
+            pubs["total"] = len(pubs["results"])
+            return pubs
         if "closed_consultation" in url and "filter_end_date" in url:
             return self.closed
         return {"results": [], "total": 0}
@@ -298,7 +316,8 @@ class GovukSweepTests(unittest.TestCase):
 
     def test_publications_need_tier_one_or_the_watchlist(self):
         _conn, _sweep, _client, rows = self._run()
-        pubs = [r for r in rows.values() if r["source"] == "govuk" and r["doc_type"] not in govuk_docs.CONSULTATION_TYPES]
+        pubs = [r for r in rows.values() if r["source"] == "govuk" and r["doc_type"] not in govuk_docs.CONSULTATION_TYPES
+                and r["matched_in"] == "heading"]      # text matches: GovukTextTests
         self.assertTrue(pubs)
         for r in pubs:
             f = filt.filter_item(TAX, WL, r["title"], r["description"])
@@ -315,7 +334,8 @@ class GovukSweepTests(unittest.TestCase):
         self.assertEqual(ttk["closing_date"], "2026-09-24")
 
     def test_failures_are_gap_lines(self):
-        conn, sweep, _client, rows = self._run(GovukClient(fail=("filter_organisations=", govuk_docs.OFCOM_LIST)))
+        conn, sweep, _client, rows = self._run(GovukClient(fail=("filter_content_store_document_type=press_release",
+                                                                govuk_docs.OFCOM_LIST)))
         self.assertTrue([g for g in sweep.gaps if "publications" in g])
         self.assertTrue([g for g in sweep.gaps if g.startswith("Ofcom")])
         self.assertTrue(rows)                       # the rest still lands
@@ -327,13 +347,95 @@ class GovukSweepTests(unittest.TestCase):
         _conn, _sweep, client, _rows = self._run()
         searches = [u for u in client.urls if u.startswith(govuk_docs.SEARCH)]
         self.assertEqual(len(searches), 4)
-        pubs = next(u for u in searches if "filter_organisations=" in u)
-        for slug in ("department-of-health-and-social-care", "department-for-education", "home-office",
-                     "ministry-of-justice", "government-equalities-office", "office-for-equality-and-opportunity",
-                     "department-for-science-innovation-and-technology", "cabinet-office", "nhs-england",
-                     "northern-ireland-office", "office-of-the-secretary-of-state-for-scotland",
-                     "office-of-the-secretary-of-state-for-wales"):
-            self.assertIn("filter_organisations=" + slug, pubs)
+        pubs = next(u for u in searches if "filter_content_store_document_type=press_release" in u)
+        # every department since 18 October 2026: no organisation filter (it
+        # left out the FCDO, and with it the CHOICES announcement)
+        self.assertFalse([u for u in searches if "filter_organisations=" in u])
+        for t in govuk_docs.PUBLICATION_TYPES:
+            self.assertIn("filter_content_store_document_type=" + t, pubs)
+        self.assertIn("world_news_story", govuk_docs.PUBLICATION_TYPES)
+
+
+class GovukTextTests(unittest.TestCase):
+    """READING THE TEXT (18 October 2026): the CHOICES regression."""
+
+    CHOICES = ("/government/news/new-uk-support-to-help-millions-of-women-gain-greater-choice-over-pregnancy-"
+               "and-access-better-maternal-healthcare")
+
+    def _run(self):
+        conn, client = _store(), GovukClient()
+        sweep = _gsweep(conn, client)
+        sweep.run()
+        return conn, sweep, client, {r["base_path"]: r for r in conn.execute("SELECT * FROM govuk_docs")}
+
+    def test_choices_heading_alone_is_not_our_ground(self):
+        d = json.loads(json.dumps(_json("govuk_publications_text.json")["results"][0]))
+        r = filt.filter_item(TAX, WL, d["title"], d["description"])
+        self.assertFalse(r.matched())       # why the heading test missed it
+
+    def test_choices_is_found_in_the_text_and_flagged(self):
+        _conn, sweep, _client, rows = self._run()
+        self.assertEqual(sweep.gaps, [])
+        r = rows[self.CHOICES]
+        self.assertEqual((r["matched_in"], r["flagged"], r["tier"]), ("text", 1, 1))
+        self.assertEqual(r["organisation"], "Foreign, Commonwealth & Development Office")
+        self.assertIn("abortion", json.loads(r["matched_terms"]))
+        self.assertIn("abortion", r["excerpt"].lower())
+        self.assertIn(1, json.loads(r["areas"]))
+
+    def test_reference_text_match_is_stored_not_flagged(self):
+        _conn, _sweep, _client, rows = self._run()
+        r = rows["/government/publications/japan-knowledge-base-profile"]
+        self.assertEqual((r["matched_in"], r["flagged"]), ("text", 0))
+
+    def test_animal_health_text_is_not_read(self):
+        _conn, _sweep, client, rows = self._run()
+        self.assertNotIn("/government/news/emerging-shamonda-virus-detected-in-jersey", rows)
+        self.assertFalse([p for p, _a in client.text_reads if "shamonda" in p])
+
+    def test_texts_are_read_without_archiving_and_heading_matches_are_not_reread(self):
+        _conn, _sweep, client, rows = self._run()
+        self.assertTrue(client.text_reads)
+        self.assertTrue(all(a is False for _p, a in client.text_reads))
+        heading = {p for p, r in rows.items() if r["matched_in"] == "heading"}
+        self.assertFalse(heading & {p for p, _a in client.text_reads})
+
+    def test_an_unchanged_text_is_not_read_twice(self):
+        conn, sweep, client, rows = self._run()
+        first = len(client.text_reads)
+        again = GovukClient()
+        _gsweep(conn, again).run()
+        self.assertEqual(again.text_reads, [])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM govuk_text_reads").fetchone()[0], first)
+        self.assertEqual(conn.execute("SELECT flagged FROM govuk_docs WHERE base_path = ?",
+                                      (self.CHOICES,)).fetchone()[0], 1)     # the stored match stands
+
+    def test_unreadable_texts_are_one_gap_line(self):
+        conn, client = _store(), GovukClient(fail=("/api/content/government/news/",))
+        sweep = _gsweep(conn, client)
+        sweep.run()
+        lines = [g for g in sweep.gaps if "publication text" in g]
+        self.assertEqual(len(lines), 1)
+
+    def test_content_text_reads_body_and_guide_parts_by_paragraph(self):
+        text = govuk_docs.parse_content_text({"details": {
+            "body": [{"content_type": "text/govspeak", "content": "x"},
+                     {"content_type": "text/html", "content": "<p>One.</p><p>Two &amp; three.</p>"}],
+            "parts": [{"title": "Part A", "body": "<ul><li>surrogacy</li></ul>"}]}})
+        self.assertEqual(text.split("\n"), ["One.", "Two & three.", "Part A", "surrogacy"])
+
+    def test_edition_shows_the_flagged_passage_and_hides_reference_matches(self):
+        from src import countdown as cd
+        conn, _sweep, _client, _rows = self._run()
+        conn.execute("UPDATE govuk_docs SET public_updated_at = '2026-10-15'")
+        _r, pubs, _note = cd.govuk_from_store(conn, "2026-10-19")
+        titles = [p["title"] for p in pubs]
+        self.assertTrue(titles[0].startswith("New UK support to help millions of women"))
+        self.assertNotIn("Japan: Knowledge Base profile", titles)
+        md = cd.render_publications(pubs)
+        self.assertIn("  - Flagged, in the text: \"", md)
+        self.assertIn("abortion", md.split("Flagged, in the text:")[1].split("\n")[0].lower())
+        self.assertNotIn("\u2014", md)
 
 
 class StoreTests(unittest.TestCase):
@@ -346,7 +448,7 @@ class StoreTests(unittest.TestCase):
         cols = [r[1] for r in conn.execute("PRAGMA table_info(govuk_docs)")]
         self.assertEqual(cols[:11], ["base_path", "title", "doc_type", "organisation", "public_updated_at",
                                      "closing_date", "url", "areas", "matched_terms", "first_seen", "last_seen"])
-        for t in ("uk_petitions", "govuk_docs", "uk_petition_counts", "uk_civic_runs"):
+        for t in ("uk_petitions", "govuk_docs", "uk_petition_counts", "uk_civic_runs", "govuk_text_reads"):
             self.assertIn(t, db.TABLES)
 
 
