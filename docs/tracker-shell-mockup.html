@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Monitor app shell mockup</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Partner-site palette: #4285f4 / #FFFFFF / #EEEEEE / #52575C; tags #DB544F #55B159 #FFEBAD */
+:root { --blue:#4285f4; --ink:#52575C; --grey:#EEEEEE; --line:#DDE2E8; --red:#DB544F;
+        --green:#55B159; --amber:#FFEBAD; --soft:#F6F8FB; --side:#3A3F44; --side2:#30353A; }
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:#F3F5F8; }
+a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+button { font:inherit; }
+.ex { font-size:.66em; font-weight:700; letter-spacing:.04em; color:#8A9097; border:1px dashed #B8BEC5;
+      border-radius:3px; padding:0 .35em; vertical-align:.15em; white-space:nowrap; }
+
+/* ---------- shell ---------- */
+.app { display:grid; grid-template-columns:15.5rem minmax(0,1fr); min-height:100vh; }
+.side { background:var(--side); color:#E8EAED; display:flex; flex-direction:column; position:sticky; top:0;
+        height:100vh; overflow-y:auto; }
+.brand { padding:1rem 1rem .8rem; border-bottom:1px solid #ffffff14; }
+.brand b { display:block; font-size:1.02rem; color:#FFF; }
+.brand span { font-size:.75em; opacity:.7; }
+.country { margin:.8rem 1rem .4rem; position:relative; }
+.country select { width:100%; background:var(--side2); color:#FFF; border:1px solid #ffffff22; border-radius:4px;
+                  padding:.4rem .5rem; font:inherit; font-size:.88em; }
+.nav { padding:.3rem 0 1rem; }
+.nav h6 { margin:1rem 1rem .25rem; font-size:.66rem; letter-spacing:.09em; text-transform:uppercase; opacity:.55; font-weight:500; }
+.nav a { display:flex; justify-content:space-between; align-items:center; color:#E8EAED; padding:.38rem 1rem;
+         font-size:.9em; border-left:3px solid transparent; }
+.nav a:hover { background:#ffffff0d; text-decoration:none; }
+.nav a.on { background:#ffffff14; border-left-color:var(--blue); color:#FFF; font-weight:500; }
+.nav .n { font-size:.72em; background:#ffffff1f; border-radius:999px; padding:0 .5em; }
+.nav .n.hot { background:var(--red); color:#FFF; }
+.side .foot { margin-top:auto; padding:.8rem 1rem 1rem; font-size:.78em; border-top:1px solid #ffffff14; }
+.side .foot a { color:#C9CDD2; display:block; padding:.12rem 0; }
+
+.main { min-width:0; }
+.top { position:sticky; top:0; z-index:5; background:#FFF; border-bottom:1px solid var(--line);
+       display:flex; align-items:center; gap:.8rem; padding:.55rem 1.3rem; }
+.burger { display:none; background:none; border:0; font-size:1.3rem; color:var(--ink); cursor:pointer; }
+.search { flex:1; max-width:34rem; position:relative; }
+.search input { width:100%; border:1px solid var(--line); border-radius:6px; padding:.45rem .7rem .45rem 2rem;
+                font:inherit; font-size:.9em; background:var(--soft); }
+.search::before { content:"\1F50E"; position:absolute; left:.6rem; top:.42rem; font-size:.8em; opacity:.5; }
+.search kbd { position:absolute; right:.5rem; top:.45rem; font-size:.7em; border:1px solid var(--line);
+              border-radius:3px; padding:0 .3em; background:#FFF; opacity:.7; }
+.top .spacer { flex:1; }
+.topbtn { border:1px solid var(--line); background:#FFF; border-radius:6px; padding:.35rem .7rem; font-size:.85em;
+          color:var(--ink); cursor:pointer; white-space:nowrap; position:relative; }
+.topbtn .badge { position:absolute; top:-.4rem; right:-.4rem; background:var(--red); color:#FFF; font-size:.68em;
+                 border-radius:999px; padding:0 .4em; font-weight:700; }
+.page { padding:1.3rem 1.5rem 3rem; max-width:78rem; }
+.page h1 { font-size:1.4rem; margin:0 0 .15rem; }
+.page .sub { opacity:.8; margin:0 0 1.1rem; font-size:.92em; }
+.view { display:none; } .view.on { display:block; }
+.note { font-size:.8em; background:#FFF; border-left:3px solid var(--blue); padding:.5rem .8rem; margin:1.2rem 0 0;
+        border-radius:0 4px 4px 0; max-width:60rem; }
+
+/* ---------- chips ---------- */
+.type { display:inline-block; font-size:.66em; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
+        border-radius:3px; padding:.1em .45em; white-space:nowrap; color:#FFF; }
+.t-bill{background:#4285f4}.t-si{background:#7B61C9}.t-consult{background:#1C8C8C}.t-pet{background:#E08A1E}
+.t-amend{background:#3B6FD1}.t-vote{background:#52575C}.t-pq{background:#8A9097}.t-debate{background:#55B159}.t-edm{background:#B85C9E}
+.area { display:inline-block; font-size:.7em; font-weight:500; background:var(--grey); border-radius:3px;
+        padding:.06em .45em; white-space:nowrap; }
+.due { display:inline-block; font-weight:700; font-size:.78em; padding:.15em .55em; border-radius:4px; white-space:nowrap; }
+.due.far{background:var(--grey)} .due.mid{background:var(--amber)} .due.soon{background:var(--red);color:#FFF}
+.due.none{background:#FFF;border:1px solid var(--line);font-weight:500}
+.mv { font-size:.68em; font-weight:700; letter-spacing:.04em; border-radius:999px; padding:.08em .55em; white-space:nowrap; }
+.mv.new{background:var(--red);color:#FFF}.mv.moved{background:var(--green);color:#FFF}.mv.same{background:var(--grey)}
+.star { background:none; border:0; cursor:pointer; font-size:1.05rem; color:#B8BEC5; padding:0 .1rem; line-height:1; }
+.star.on { color:#E0B000; }
+.flag { font-size:.95em; }
+.pos { font-size:.66em; font-weight:900; letter-spacing:.05em; border-radius:3px; padding:.1em .45em; border:1.5px solid; white-space:nowrap; }
+.pos.oppose { color:var(--red); border-color:var(--red); } .pos.support { color:#2E7D32; border-color:var(--green); } .pos.watch { color:#8A6D00; border-color:#E0B000; }
+.ai { font-size:.74em; opacity:.8; margin-top:.35rem; display:flex; gap:.4rem; align-items:center; flex-wrap:wrap; }
+.ai button { border:1px solid var(--line); background:#FFF; border-radius:999px; padding:0 .55em; font-size:.95em; cursor:pointer; color:var(--ink); }
+.vstrip { display:flex; height:1.1rem; border-radius:3px; overflow:hidden; margin:.3rem 0; font-size:.68em; color:#FFF; font-weight:700; }
+.vstrip span { display:flex; align-items:center; justify-content:center; white-space:nowrap; overflow:hidden; }
+
+/* ---------- dashboard ---------- */
+.grid { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:1rem; }
+.panel { background:#FFF; border:1px solid var(--line); border-radius:8px; padding:.9rem 1rem; }
+.panel h3 { margin:0 0 .6rem; font-size:.95rem; display:flex; justify-content:space-between; align-items:baseline; }
+.panel h3 a { font-size:.78em; font-weight:400; }
+.span8{grid-column:span 8}.span4{grid-column:span 4}.span6{grid-column:span 6}.span12{grid-column:span 12}
+.stats { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.8rem; grid-column:span 12; }
+.stat { background:#FFF; border:1px solid var(--line); border-radius:8px; padding:.7rem .9rem; }
+.stat b { display:block; font-size:1.5rem; line-height:1.1; color:var(--ink); }
+.stat span { font-size:.78em; opacity:.8; }
+.stat.alert b { color:var(--red); }
+.feed { list-style:none; margin:0; padding:0; }
+.feed li { display:grid; grid-template-columns:4.2rem minmax(0,1fr); gap:.6rem; padding:.55rem 0; border-top:1px solid var(--grey); font-size:.88em; }
+.feed li:first-child { border-top:0; }
+.feed .when { font-size:.8em; opacity:.7; padding-top:.1rem; }
+.feed .what b { font-weight:500; }
+.feed .chg { display:block; font-size:.86em; margin-top:.1rem; }
+.feed .chg del { opacity:.6; } .feed .chg ins { text-decoration:none; font-weight:700; color:#2E7D32; }
+.agenda { list-style:none; margin:0; padding:0; }
+.agenda li { display:flex; gap:.7rem; padding:.45rem 0; border-top:1px solid var(--grey); font-size:.86em; }
+.agenda li:first-child { border-top:0; }
+.agenda .d { min-width:2.8rem; text-align:center; line-height:1.1; }
+.agenda .d b { display:block; font-size:1.15rem; } .agenda .d span { font-size:.72em; text-transform:uppercase; opacity:.75; }
+.bar { height:.45rem; background:var(--grey); border-radius:999px; overflow:hidden; margin:.25rem 0 .1rem; }
+.bar i { display:block; height:100%; background:#E08A1E; }
+
+/* ---------- tracker list ---------- */
+.toolbar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-bottom:.8rem; }
+.chips { display:flex; flex-wrap:wrap; gap:.35rem; }
+.chips button { border:1px solid var(--line); background:#FFF; color:var(--ink); border-radius:999px; padding:.22em .75em;
+                font-size:.8em; cursor:pointer; }
+.chips button.on { background:var(--ink); border-color:var(--ink); color:#FFF; }
+.toolbar select { border:1px solid var(--line); border-radius:6px; padding:.3rem .4rem; font:inherit; font-size:.84em; background:#FFF; }
+.toolbar .right { margin-left:auto; display:flex; gap:.4rem; }
+.row { background:#FFF; border:1px solid var(--line); border-radius:8px; padding:.7rem .9rem; margin:.5rem 0;
+       display:grid; grid-template-columns:1.6rem minmax(0,1fr) 11rem 9rem; gap:.2rem .9rem; align-items:start; cursor:pointer; }
+.row:hover { border-color:var(--blue); }
+.row h4 { margin:.05rem 0 .1rem; font-size:.97rem; font-weight:500; line-height:1.3; }
+.row .meta { font-size:.8em; display:flex; flex-wrap:wrap; gap:.3rem .5rem; align-items:center; }
+.row .why { font-size:.85em; margin:.25rem 0 0; opacity:.92; }
+.row .col { font-size:.8em; }
+.row .col .k { display:block; font-size:.72em; text-transform:uppercase; letter-spacing:.05em; opacity:.65; }
+.row[hidden] { display:none; }
+
+/* ---------- detail ---------- */
+.dwrap { display:grid; grid-template-columns:minmax(0,1fr) 18rem; gap:1.2rem; }
+.crumb { font-size:.8em; opacity:.8; margin-bottom:.4rem; }
+.dtitle { display:flex; gap:1rem; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; }
+.dtitle h1 { max-width:46rem; line-height:1.25; }
+.actions { display:flex; gap:.4rem; flex-wrap:wrap; }
+.btn { border:1px solid var(--blue); color:var(--blue); background:#FFF; border-radius:5px; padding:.3em .75em;
+       font-size:.82em; cursor:pointer; white-space:nowrap; }
+.btn.primary { background:var(--blue); color:#FFF; }
+.strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(9rem,1fr)); gap:.6rem 1rem; background:#FFF;
+         border:1px solid var(--line); border-radius:8px; padding:.75rem .9rem; margin:.8rem 0; }
+.strip div { font-size:.88em; } .strip .k { display:block; font-size:.66em; text-transform:uppercase; letter-spacing:.06em; opacity:.65; }
+.tabs { display:flex; gap:.2rem; border-bottom:1px solid var(--line); margin:1rem 0 .8rem; overflow-x:auto; }
+.tabs button { border:0; background:none; padding:.5rem .8rem; cursor:pointer; color:var(--ink); font-size:.88em;
+               border-bottom:3px solid transparent; white-space:nowrap; }
+.tabs button.on { border-bottom-color:var(--blue); color:var(--blue); font-weight:500; }
+.tabp { display:none; } .tabp.on { display:block; }
+.whybox { border-left:4px solid var(--blue); background:#FFF; padding:.65rem .9rem; border-radius:0 6px 6px 0; margin:.2rem 0 1rem; }
+.whybox b { color:var(--blue); }
+dl.facts { display:grid; grid-template-columns:10rem minmax(0,1fr); margin:0 0 1rem; font-size:.9em; background:#FFF;
+           border:1px solid var(--line); border-radius:8px; padding:.2rem .9rem; }
+dl.facts dt, dl.facts dd { margin:0; padding:.5rem 0; border-bottom:1px solid var(--grey); }
+dl.facts dt { font-weight:500; } dl.facts dt:nth-last-of-type(1), dl.facts dd:last-of-type { border-bottom:0; }
+.tl { position:relative; display:flex; justify-content:space-between; padding:2.5rem 0 2.3rem; overflow-x:auto;
+      background:#FFF; border:1px solid var(--line); border-radius:8px; margin-bottom:.8rem; }
+.tl .line { position:absolute; left:1.5rem; right:1.5rem; top:3.1rem; height:3px; background:#C8D0DC; }
+.tl .fill { position:absolute; left:1.5rem; top:3.1rem; height:3px; background:var(--green); }
+.tl .st { position:relative; flex:1; min-width:5.6rem; text-align:center; font-size:.72em; }
+.tl .st i { display:block; width:1rem; height:1rem; margin:0 auto; border-radius:50%; border:3px solid #C8D0DC; background:#FFF; position:relative; z-index:1; }
+.tl .st.d i { background:var(--green); border-color:var(--green); }
+.tl .st.n i { border-color:var(--blue); box-shadow:0 0 0 4px #4285f433; }
+.tl .st .t { position:absolute; bottom:1.6rem; left:0; right:0; font-weight:500; line-height:1.15; padding:0 .15rem; }
+.tl .st .w { position:absolute; top:1.5rem; left:0; right:0; opacity:.8; }
+.tl .st.n .w { color:var(--blue); font-weight:700; opacity:1; }
+.call { border-radius:6px; padding:.55rem .8rem; margin:.45rem 0; font-size:.87em; }
+.call.warn { background:var(--amber); } .call.info { background:#FFF; border:1px solid var(--line); }
+table.t { width:100%; border-collapse:collapse; font-size:.86em; background:#FFF; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+table.t th, table.t td { text-align:left; padding:.45rem .6rem; border-bottom:1px solid var(--grey); vertical-align:top; }
+table.t th { background:var(--soft); font-weight:500; font-size:.9em; }
+.hist { list-style:none; margin:0; padding:0; border-left:2px solid var(--line); margin-left:.4rem; }
+.hist li { position:relative; padding:.1rem 0 .8rem 1rem; font-size:.87em; }
+.hist li::before { content:""; position:absolute; left:-.42rem; top:.4rem; width:.7rem; height:.7rem; border-radius:50%; background:#FFF; border:2px solid var(--blue); }
+.hist .w { font-size:.8em; opacity:.7; display:block; }
+aside .box { background:#FFF; border:1px solid var(--line); border-radius:8px; padding:.7rem .85rem; margin-bottom:.8rem; }
+aside h5 { margin:0 0 .4rem; font-size:.7rem; text-transform:uppercase; letter-spacing:.07em; opacity:.75; }
+aside ul { list-style:none; margin:0; padding:0; }
+aside li { font-size:.84em; padding:.35rem 0; border-top:1px solid var(--grey); line-height:1.35; }
+aside li:first-child { border-top:0; }
+aside li .s { display:block; font-size:.86em; opacity:.75; }
+.notes textarea { width:100%; min-height:4.5rem; border:1px solid var(--line); border-radius:6px; padding:.4rem; font:inherit; font-size:.85em; }
+
+/* ---------- calendar ---------- */
+.cal { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); background:#FFF; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.cal .dow { background:var(--soft); font-size:.72em; font-weight:500; padding:.35rem .45rem; border-bottom:1px solid var(--line); }
+.cal .day { min-height:6.4rem; border-top:1px solid var(--grey); border-left:1px solid var(--grey); padding:.25rem .3rem .4rem; font-size:.72em; }
+.cal .day:nth-child(7n+1) { border-left:0; }
+.cal .day.we { background:#FAFAFB; } .cal .day.past { background:#F6F7F9; color:#9AA0A6; }
+.cal .day.today { box-shadow:inset 0 0 0 2px var(--blue); }
+.cal .num { font-weight:700; display:flex; justify-content:space-between; } .cal .num em { font-style:normal; font-weight:500; opacity:.7; }
+.ev { display:block; border-radius:3px; padding:.12rem .3rem; margin-top:.2rem; line-height:1.25; background:var(--soft);
+      color:var(--ink); border-left:3px solid #8A9097; }
+.ev.c{border-color:var(--green)} .ev.l{border-color:var(--red)} .ev.s{border-color:#7B61C9}
+.ev.k{border-color:#1C8C8C} .ev.p{border-color:#E08A1E} .ev.f{border-color:#4285f4}
+.past .ev { opacity:.6; }
+.listcal { display:none; }
+
+/* ---------- mobile ---------- */
+@media (max-width: 900px) {
+  .app { grid-template-columns:minmax(0,1fr); }
+  .side { position:fixed; left:0; top:0; bottom:0; width:16rem; z-index:20; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .burger { display:block; }
+  .top { padding:.5rem .8rem; } .top .hide-s { display:none; }
+  .page { padding:1rem .9rem 3rem; }
+  .span8,.span4,.span6 { grid-column:span 12; }
+  .stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .row { grid-template-columns:1.4rem minmax(0,1fr); } .row .col { grid-column:2; }
+  .dwrap { grid-template-columns:minmax(0,1fr); }
+  dl.facts { grid-template-columns:minmax(0,1fr); } dl.facts dt { border-bottom:0; padding-bottom:0; }
+  .cal { display:none; } .listcal { display:block; }
+}
+</style></head><body>
+<div class="app">
+
+<!-- ================= SIDEBAR ================= -->
+<nav class="side" id="side" aria-label="Main">
+  <div class="brand"><b>Parliamentary Monitor</b><span>CitizenGO partner edition &middot; updated Sun 18 Oct</span></div>
+  <div class="country"><select aria-label="Parliament">
+    <option>&#127468;&#127463; United Kingdom (Westminster)</option><option>&#127468;&#127463; Scotland, Wales, NI</option>
+    <option>&#127466;&#127482; European Union</option><option>&#127482;&#127475; United Nations</option>
+    <option>&#127462;&#127481; Austria</option><option>&#127465;&#127466; Germany</option><option>&#127477;&#127473; Poland</option>
+    <option>&#127470;&#127466; Ireland</option><option>&#127462;&#127482; Australia</option><option>All 30 parliaments</option>
+  </select></div>
+  <div class="nav" id="nav">
+    <a href="#home" class="on">This week <span class="n hot">7 new</span></a>
+    <a href="#calendar">Calendar</a>
+    <a href="#watch">Watch list <span class="n" id="watchCount">3</span></a>
+    <h6>Tracker</h6>
+    <a href="#tracker" data-type="all">Everything we track <span class="n">142</span></a>
+    <a href="#tracker" data-type="bill">Bills <span class="n">23</span></a>
+    <a href="#tracker" data-type="amend">Amendments <span class="n">18</span></a>
+    <a href="#tracker" data-type="si">Secondary legislation <span class="n">4</span></a>
+    <a href="#tracker" data-type="consult">Consultations <span class="n">9</span></a>
+    <a href="#tracker" data-type="pet">Petitions <span class="n">31</span></a>
+    <a href="#tracker" data-type="debate">Debates and statements <span class="n">12</span></a>
+    <a href="#tracker" data-type="pq">Written questions <span class="n">40</span></a>
+    <a href="#tracker" data-type="edm">Early day motions <span class="n">5</span></a>
+    <h6>People and votes</h6>
+    <a href="#">Votes and divisions</a>
+    <a href="#">How did my MP vote?</a>
+    <a href="#">Parliamentarians (5CA)</a>
+    <h6>Our issues</h6>
+    <a href="#">Assisted dying</a><a href="#">Abortion</a><a href="#">Parental rights and education</a><a href="#">Migration</a><a href="#">All 12 areas</a>
+    <h6>Editions</h6>
+    <a href="#">Monday edition, 12 Oct</a><a href="#">Archive</a>
+  </div>
+  <div class="foot">
+    <a href="#">How Parliament works (guides)</a><a href="#">Glossary</a><a href="#">Coverage gaps this week</a><a href="#">Subscribe: email, Slack, .ics, RSS</a>
+  </div>
+</nav>
+
+<!-- ================= MAIN ================= -->
+<div class="main">
+  <header class="top">
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button>
+    <div class="search"><input placeholder="Search everything: &quot;assisted dying&quot; AND Lords" aria-label="Search"><kbd>/</kbd></div>
+    <span class="spacer"></span>
+    <button class="topbtn hide-s" onclick="location.hash='#home'">Since your last visit<span class="badge">7</span></button>
+    <button class="topbtn hide-s">Export briefing (PDF)</button>
+  </header>
+
+  <div class="page">
+
+  <!-- ================= THIS WEEK ================= -->
+  <section class="view on" id="v-home">
+    <h1>This week in Westminster</h1>
+    <p class="sub">Week beginning Monday 19 October 2026. Everything we track, ranked by what needs attention.</p>
+    <div class="grid">
+      <div class="stats">
+        <div class="stat alert"><b>3</b><span>deadlines in the next 21 days</span></div>
+        <div class="stat"><b>11</b><span>sittings on our issues this week</span></div>
+        <div class="stat"><b>7</b><span>items changed since your last visit</span></div>
+        <div class="stat"><b>2</b><span>new amendments on watched bills</span></div>
+        <div class="stat"><b>+350</b><span>fastest petition this week</span></div>
+      </div>
+
+      <div class="panel span8">
+        <h3>Since your last visit <span class="small" style="font-weight:400;font-size:.75em;opacity:.7">Thu 15 Oct, remembered on this device</span></h3>
+        <ul class="feed">
+          <li><span class="when">Mon 12</span><span class="what"><span class="type t-amend">Amendment</span> <b><a href="#item/nc5">NC5, Immigration and Asylum Bill</a></b> tabled by Anna Turley
+            <span class="chg">Would widen deportation powers over Commonwealth and Irish residents. <ins>New</ins></span></span></li>
+          <li><span class="when">Mon 12</span><span class="what"><span class="type t-debate">Debate</span> <b>General debate on Baby Loss Awareness Week</b>, Commons
+            <span class="chg">Announced business, not matched by keywords; now caught by taxonomy v1.22.</span></span></li>
+          <li><span class="when">Tue 13</span><span class="what"><span class="type t-bill">Bill</span> <b><a href="#item/courts">Courts and Tribunals Bill</a></b>
+            <span class="chg">Stage: <del>Committee</del> &rarr; <ins>Remaining stages (Commons)</ins></span></span></li>
+          <li><span class="when">Fri 16</span><span class="what"><span class="type t-pet">Petition</span> <b>Fund free lifelong NHS prescriptions for organ transplant recipients</b>
+            <span class="chg">Signatures <del>2,025</del> &rarr; <ins>2,375</ins> (+350, fastest on our ground)</span></span></li>
+          <li><span class="when">Fri 16</span><span class="what"><span class="type t-si">SI</span> <b><a href="#item/cwsa">CWSA 2026 (Establishment of Schools) Regulations</a></b>
+            <span class="chg">Lords approval motion <ins>still not tabled</ins>, 14 sitting weeks after Commons approval</span></span></li>
+        </ul>
+      </div>
+
+      <div class="panel span4">
+        <h3>Next 14 days <a href="#calendar">Calendar</a></h3>
+        <ul class="agenda">
+          <li><span class="d"><span>Tue</span><b>20</b></span><span><span class="type t-bill">Bill</span> Immigration and Asylum Bill, Committee <span class="ex">EXAMPLE</span></span></li>
+          <li><span class="d"><span>Wed</span><b>21</b></span><span><span class="type t-bill">Bill</span> Infants, Parents and Carers Bill, Committee <span class="ex">EXAMPLE</span></span></li>
+          <li><span class="d"><span>Tue</span><b>27</b></span><span><span class="type t-si">SI</span> Lords approval motion, CWSA Regulations <span class="ex">EXAMPLE</span></span></li>
+          <li><span class="d"><span>Thu</span><b>29</b></span><span><span class="type t-pq">Questions</span> Health and Social Care orals <span class="ex">EXAMPLE</span></span></li>
+          <li><span class="d"><span>Mon</span><b>2</b></span><span><span class="type t-debate">Debate</span> Petitions Committee debate <span class="ex">EXAMPLE</span></span></li>
+        </ul>
+      </div>
+
+      <div class="panel span6">
+        <h3>Deadlines <a href="#tracker">All</a></h3>
+        <table class="t">
+          <tr><th>Closes</th><th>Item</th><th></th></tr>
+          <tr><td>13 Nov</td><td><span class="type t-pet">Petition</span> Men's mental health in RSE guidance<br><span class="small" style="opacity:.75">3,118 of 10,000 for a Government response</span></td><td><span class="due mid">26 days</span></td></tr>
+          <tr><td>19 Nov</td><td><span class="type t-consult">Consultation</span> Mobile phone-free schools (NI)</td><td><span class="due mid">32 days</span></td></tr>
+          <tr><td>5 Nov</td><td><span class="type t-si">SI</span> CPA 2026 Commencement No. 2: prayer period ends <span class="ex">EXAMPLE</span></td><td><span class="due soon">6 sitting days</span></td></tr>
+        </table>
+      </div>
+
+      <div class="panel span6">
+        <h3>Petitions on the move <a href="#tracker" data-type="pet">All 31</a></h3>
+        <div style="font-size:.86em">
+          <div><b>Free lifelong NHS prescriptions for transplant recipients</b> <span class="mv moved">+350</span>
+            <div class="bar"><i style="width:23.75%"></i></div><span style="font-size:.8em;opacity:.75">2,375 of 10,000 to a Government response</span></div>
+          <div style="margin-top:.6rem"><b>Mandatory 15-year minimum sentence for child sexual offences</b> <span class="mv moved">+92</span>
+            <div class="bar"><i style="width:11.7%"></i></div><span style="font-size:.8em;opacity:.75">11,674 of 100,000 to a debate; Government responded 3 Jul</span></div>
+          <div style="margin-top:.6rem"><b>Reform deportation law for serious violent and sexual offenders</b> <span class="mv moved">+36</span>
+            <div class="bar"><i style="width:6%"></i></div><span style="font-size:.8em;opacity:.75">605 of 10,000 to a Government response</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="note"><b>No accounts needed:</b> "since your last visit", the watch list (star) and notes live in this browser only. A shared team watch list could sit in a small store behind the existing passphrase. Every panel is built from data the store already holds, except SI deadlines.</p>
+  </section>
+
+  <!-- ================= TRACKER LIST ================= -->
+  <section class="view" id="v-tracker">
+    <h1 id="trackerTitle">Everything we track</h1>
+    <p class="sub">One list for every item type. Filter, then star what you want on your watch list.</p>
+    <div class="toolbar">
+      <div class="chips" id="typeChips">
+        <button data-type="all" class="on">All</button><button data-type="bill">Bills</button><button data-type="amend">Amendments</button>
+        <button data-type="si">SIs</button><button data-type="consult">Consultations</button><button data-type="pet">Petitions</button>
+        <button data-type="debate">Debates</button><button data-type="pq">Questions</button><button data-type="foreign">Other parliaments</button>
+      </div>
+      <div class="right">
+        <select aria-label="Area"><option>All areas</option><option>Assisted dying</option><option>Abortion</option><option>Parental rights and education</option><option>Migration</option></select>
+        <select aria-label="Sort"><option>Sort: next key date</option><option>Last moved</option><option>Priority</option></select>
+        <button class="btn">CSV</button>
+      </div>
+    </div>
+    <div id="rows"></div>
+  </section>
+
+  <!-- ================= WATCH LIST ================= -->
+  <section class="view" id="v-watch">
+    <h1>Watch list</h1>
+    <p class="sub">Starred items, kept in this browser. Download as .ics to put every key date in your own calendar.</p>
+    <div class="toolbar"><div class="right" style="margin-left:0"><button class="btn primary">Add all dates to my calendar (.ics)</button><button class="btn">CSV</button></div></div>
+    <div id="watchRows"></div>
+  </section>
+
+  <!-- ================= DETAIL ================= -->
+  <section class="view" id="v-item"><div id="detail"></div></section>
+
+  <!-- ================= CALENDAR ================= -->
+  <section class="view" id="v-calendar">
+    <h1>Calendar</h1>
+    <p class="sub">Every dated item we track: sittings, bill stages, SI deadlines, consultation and petition closes, and other parliaments.</p>
+    <div class="toolbar">
+      <div class="chips" id="calChips">
+        <button data-t="c" class="on">Commons</button><button data-t="l" class="on">Lords</button><button data-t="s" class="on">SI deadlines</button>
+        <button data-t="k" class="on">Consultations</button><button data-t="p" class="on">Petitions</button><button data-t="f" class="on">Other parliaments</button>
+      </div>
+      <div class="right"><select><option>All areas</option><option>Assisted dying</option></select><button class="btn">Watch list only</button><button class="btn primary">Subscribe (.ics)</button></div>
+    </div>
+    <div class="cal" id="grid"></div>
+    <div class="listcal" id="listcal"></div>
+  </section>
+
+  </div>
+</div>
+</div>
+
+<script>
+// ---------- data: real items from the 12 Oct edition unless ex:1 ----------
+const AREAS = {ad:'Assisted dying', ab:'Abortion', pr:'Parental rights and education', mg:'Migration', gm:'Gender medicine children', od:'Organ donation'};
+const ITEMS = [
+ {id:'ta', pos:'oppose', type:'bill', title:'Terminally Ill Adults (End of Life) Bill', area:'ad', where:'Commons', stage:'2nd reading', next:'TBA', nextLbl:'Date to be announced', mv:'same', prio:1,
+  why:'The assisted suicide bill; our core opposition priority this session.'},
+ {id:'ia', pos:'watch', type:'bill', title:'Immigration and Asylum Bill', area:'mg', where:'Commons', stage:'Committee stage', next:'2026-10-20', nextLbl:'Committee sitting', mv:'moved', ex:0,
+  why:'Government migration bill in committee; watch amendments touching family life, religious conversion claims and free speech.'},
+ {id:'courts', pos:'oppose', type:'bill', title:'Courts and Tribunals Bill', area:'pr', where:'Commons', stage:'Remaining stages', next:'2026-10-13', nextLbl:'Report and third reading', mv:'moved',
+  why:'Clause 17 repeals the Children Act presumption of parental involvement.'},
+ {id:'hf', pos:'support', type:'bill', title:'Hospice Funding Bill', area:'ad', where:'Commons', stage:'2nd reading', next:'2026-11-27', nextLbl:'Second reading', mv:'same',
+  why:'Palliative care funding; the positive alternative to assisted suicide.'},
+ {id:'nc5', pos:'watch', type:'amend', title:'NC5: deportation of certain Commonwealth and Irish citizens', parent:'Immigration and Asylum Bill', area:'mg', where:'Commons', stage:'Tabled, not yet reached', next:'2026-10-20', nextLbl:'Committee sitting', mv:'new', by:'Anna Turley',
+  why:'Would widen deportation powers over Commonwealth and Irish residents, affecting family life of long-term residents.'},
+ {id:'cwsa', pos:'watch', type:'si', title:"Children's Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026", area:'pr', where:'Both Houses', stage:'Awaiting Lords approval', next:'TBA', nextLbl:'Lords motion not tabled', mv:'same',
+  why:"The Act's first implementing regulations; further commencement regulations expected."},
+ {id:'ni', pos:'watch', type:'consult', title:'Measures to support mobile phone-free schools in Northern Ireland', area:'pr', where:'NI Department of Education', stage:'Open', next:'2026-11-19', nextLbl:'Closes', mv:'same',
+  why:'Open consultation on our ground: school phone policy and parental voice.'},
+ {id:'pt1', pos:'support', type:'pet', title:'Fund free lifelong NHS prescriptions for organ transplant recipients', area:'od', where:'Westminster e-petition', stage:'2,375 signatures (+350)', next:'2027-02-21', nextLbl:'Closes', mv:'moved',
+  why:'Fastest-moving petition on our ground; 7,625 to a Government response.'},
+ {id:'pt2', pos:'watch', type:'pet', title:"Add specific content on men's mental health to RSE and health guidance", area:'pr', where:'Westminster e-petition', stage:'3,118 signatures (+129)', next:'2026-11-13', nextLbl:'Closes', mv:'moved',
+  why:'6,882 to a Government response before it closes.'},
+ {id:'bl', pos:'support', type:'debate', title:'General debate on Baby Loss Awareness Week', area:'ab', where:'Commons chamber', stage:'Held 12 Oct', next:'2026-10-12', nextLbl:'Debated', mv:'new',
+  why:'Announced business our keywords missed; taxonomy v1.22 now adds "baby loss" and "pregnancy loss".'},
+ {id:'pq1', pos:'support', type:'pq', title:'Gender dysphoria: puberty suppressing hormones (enforcement of SI 2024/1319)', area:'gm', where:'Lords, asked by Baroness Maclean of Redditch', stage:'Answered 28 Sep', next:'2026-09-28', nextLbl:'Answered', mv:'same',
+  why:'Asks how many breaches of the puberty blocker sales ban have been investigated.'},
+ {id:'at', pos:'oppose', type:'bill', foreign:'&#127462;&#127481; Austria', title:'Sterbeverfügungsgesetz-Novelle 2026', area:'ad', where:'Nationalrat', stage:'Passed third reading 7 Jul', next:'2026-07-15', nextLbl:'Bundesrat: no objection', mv:'same',
+  why:'Amends the assisted dying (Sterbeverfügung) law; passed both chambers in July.'},
+];
+const watched = new Set(JSON.parse((()=>{try{return localStorage.getItem('pm-watch')}catch(e){return null}})() || '["ta","ia","cwsa"]'));
+const save = () => { try { localStorage.setItem('pm-watch', JSON.stringify([...watched])); } catch(e){} document.getElementById('watchCount').textContent = watched.size; };
+const TYPE = {bill:['Bill','t-bill'], amend:['Amendment','t-amend'], si:['SI','t-si'], consult:['Consultation','t-consult'], pet:['Petition','t-pet'], debate:['Debate','t-debate'], pq:['Question','t-pq'], edm:['EDM','t-edm']};
+const TODAY = '2026-10-18';
+const fmtD = s => s === 'TBA' ? 'TBA' : new Date(s + 'T12:00Z').toLocaleDateString('en-GB', {day:'numeric', month:'short', year: s.slice(0,4) === '2026' ? undefined : 'numeric'});
+function dueChip(it){
+  if (it.next === 'TBA') return '<span class="due none">TBA</span>';
+  const d = Math.round((new Date(it.next) - new Date(TODAY)) / 864e5);
+  if (d < 0) return `<span class="due far">${fmtD(it.next)}</span>`;
+  return `<span class="due ${d <= 8 ? 'soon' : d <= 21 ? 'mid' : 'far'}">${fmtD(it.next)} &middot; ${d} days</span>`;
+}
+function rowHtml(it){
+  const [tl, tc] = TYPE[it.type];
+  return `<div class="row" data-type="${it.type}" data-foreign="${it.foreign ? 1 : 0}" onclick="if(!event.target.closest('.star'))location.hash='#item/${it.id}'">
+    <button class="star ${watched.has(it.id) ? 'on' : ''}" data-id="${it.id}" aria-label="Watch">&#9733;</button>
+    <div><div class="meta"><span class="pos ${it.pos}">${it.pos.toUpperCase()}</span><span class="type ${tc}">${tl}</span>${it.foreign ? `<span class="flag">${it.foreign}</span>` : ''}<span class="area">${AREAS[it.area]}</span>${it.mv !== 'same' ? `<span class="mv ${it.mv}">${it.mv === 'new' ? 'NEW' : 'moved'}</span>` : ''}</div>
+      <h4>${it.title}</h4>${it.parent ? `<div class="meta">to the ${it.parent}${it.by ? ', moved by ' + it.by : ''}</div>` : ''}<p class="why">${it.why}</p></div>
+    <div class="col"><span class="k">Where it stands</span>${it.where}<br><b>${it.stage}</b></div>
+    <div class="col"><span class="k">${it.nextLbl}</span>${dueChip(it)}</div></div>`;
+}
+function renderRows(type){
+  const list = ITEMS.filter(it => type === 'all' || (type === 'foreign' ? it.foreign : it.type === type && !it.foreign));
+  document.getElementById('rows').innerHTML = list.map(rowHtml).join('') || '<p>Nothing in this mockup for that type yet.</p>';
+  document.querySelectorAll('#typeChips button').forEach(b => b.classList.toggle('on', b.dataset.type === type));
+  const names = {all:'Everything we track', bill:'Bills', amend:'Amendments', si:'Secondary legislation', consult:'Consultations', pet:'Petitions', debate:'Debates and statements', pq:'Written questions', edm:'Early day motions', foreign:'Other parliaments'};
+  document.getElementById('trackerTitle').textContent = names[type];
+}
+function renderWatch(){ document.getElementById('watchRows').innerHTML = ITEMS.filter(i => watched.has(i.id)).map(rowHtml).join('') || '<p>Star an item to add it here.</p>'; }
+document.addEventListener('click', e => {
+  const s = e.target.closest('.star'); if (!s) return;
+  const id = s.dataset.id; watched.has(id) ? watched.delete(id) : watched.add(id); save();
+  document.querySelectorAll(`.star[data-id="${id}"]`).forEach(x => x.classList.toggle('on', watched.has(id)));
+});
+document.querySelectorAll('#typeChips button').forEach(b => b.onclick = () => renderRows(b.dataset.type));
+
+// ---------- detail pages: one template, type-specific content ----------
+const DETAIL = {
+ ia: {crumb:'Bills / Migration', strip:[['Type','<span class="type t-bill">Bill</span> Government bill'],['Current stage','Commons, Committee stage'],['Next key date','20 Oct, committee sitting <span class="ex">EXAMPLE</span>'],['Our area','Migration'],['Priority','<span class="mv new" style="background:#FFEBAD;color:#52575C">WATCH</span>']],
+  why:'Government migration bill in committee. We watch amendments touching family life, religious conversion claims and free speech.',
+  tl:[['1st reading','d','Jun'],['2nd reading','d','Jul'],['Committee','n','now'],['Report',''],['3rd reading',''],['Lords',''],['Royal Assent','']], fill:36,
+  calls:[['warn','<b>2 new amendments on our ground</b> tabled since the last edition (NC5, NC6). Neither reached yet.']],
+  tabs:{Amendments:`<table class="t"><tr><th>No.</th><th>Moved by</th><th>What it does</th><th>Status</th></tr>
+    <tr><td><a href="#item/nc5">NC5</a></td><td>Anna Turley</td><td>Lets the Home Secretary override the s.7(1)(b) Immigration Act 1971 deportation exemption for certain Commonwealth and Irish citizens.</td><td><span class="mv new">NEW</span> tabled, not yet reached</td></tr>
+    <tr><td>NC6</td><td>Tom Gordon</td><td>Requires the Government to open negotiations on UK participation in the EU Migration and Asylum Pact.</td><td><span class="mv new">NEW</span> tabled, not yet reached</td></tr></table>`,
+   Votes:'<p class="small">No divisions at committee yet. Second reading division and how each MP voted would sit here, linked to <a href="#">How did my MP vote?</a></p>',
+   Debates:'<div class="links small"><a href="#">Second reading, Hansard</a> &middot; <a href="#">Public Bill Committee sittings</a> &middot; <a href="#">Written evidence</a></div>',
+   History:`<ul class="hist"><li><span class="w">12 Oct 2026</span>NC5 and NC6 tabled</li><li><span class="w">Jul 2026</span>Second reading agreed <span class="ex">EXAMPLE</span></li><li><span class="w">Jun 2026</span>First reading, added to our board</li></ul>`},
+  related:[['On the same ground',['<span class="type t-pet">Petition</span> Reform deportation law for serious violent and sexual offenders <span class="s">605 signatures, +36 this week</span>','<span class="type t-edm">EDM</span> Protest rights and immigration policy <span class="s">Tabled this month</span>']],['Parliamentarians to watch',['Anna Turley (Lab) <span class="s">Mover of NC5 &middot; 5CA: on record</span>','Tom Gordon (LD) <span class="s">Mover of NC6</span>']],['In the editions',['<a href="#">12 Oct 2026</a> <span class="s">Votes and amendments</span>']]]},
+ cwsa: {crumb:'Secondary legislation / Parental rights and education', strip:[['Type','<span class="type t-si">SI</span> Draft affirmative'],['Department','Education'],['Scrutiny','<span class="due none">No clock: needs Lords approval</span>'],['Our area','Parental rights and education'],['Parent Act','<a href="#">CWSA 2026</a>']],
+  why:"The Act's first implementing regulations. They signal the timetable for the home education register regulations we are waiting for.",
+  tl:[['Laid','d','20 May'],['JCSI','d','10 Jun'],['SLSC','d','11 Jun'],['Commons approved','d','8 Jul'],['Lords approval','n','awaited'],['Made',''],['In force','']], fill:58,
+  calls:[['info','SLSC: <b>not drawn to the special attention of the House</b>. <span class="ex">EXAMPLE</span>'],['warn','Lords motion not tabled 14 sitting weeks after Commons approval; usually within 2.']],
+  tabs:{Votes:'<p class="small">Commons approval, 8 Jul 2026: <b>369 to 102</b>. <a href="#">How each MP voted</a></p><div class="small">Ayes by party <span class="ex">EXAMPLE SPLIT</span></div><div class="vstrip"><span style="flex:330;background:#DB544F">Lab 330</span><span style="flex:39;background:#E0B000">LD 39</span></div><div class="small">Noes by party</div><div class="vstrip"><span style="flex:84;background:#4285f4">Con 84</span><span style="flex:18;background:#52575C">Other 18</span></div><p class="small">Rebels: 3 Labour MPs voted no. <a href="#">Who</a></p>', Papers:'<div class="links small"><a href="#">Draft instrument</a> &middot; <a href="#">Explanatory memorandum</a> &middot; <a href="#">Commons Hansard</a></div>', History:'<ul class="hist"><li><span class="w">8 Jul 2026</span>Commons approved, 369 to 102</li><li><span class="w">20 May 2026</span>Laid before both Houses</li></ul>'},
+  related:[['Linked on our board',['<span class="type t-bill">Act</span> Children\'s Wellbeing and Schools Act 2026 <span class="s">Royal Assent; implementation watch</span>']],['Consultation that led here',['<span class="type t-consult">Consultation</span> Establishing new schools <span class="ex">EXAMPLE</span><span class="s">Closed 28 Feb; response 30 Apr</span>']]]},
+ pt1: {crumb:'Petitions / Organ donation', strip:[['Type','<span class="type t-pet">Petition</span> Westminster e-petition'],['Signatures','2,375 (+350 this week)'],['Next threshold','10,000: Government response'],['Closes','21 Feb 2027'],['Our area','Organ donation']],
+  why:'The fastest-moving petition on our ground this week. At this pace it reaches a Government response in about five months, before it closes.',
+  bar:[2375,10000,100000],
+  calls:[['info','Projection from the last four weeks: 10,000 around mid-March 2027, after the 21 Feb close. <span class="ex">EXAMPLE</span>']],
+  tabs:{'Weekly movement':'<p class="small">Sparkline of weekly signatures would sit here (the store keeps a weekly reading).</p>', 'By constituency':'<p class="small">Map of signatures by constituency from the petitions API, with the MP for each seat linked.</p>'},
+  related:[['Related',['<span class="type t-pq">Question</span> Written questions on transplant prescriptions <span class="ex">EXAMPLE</span>']]]},
+ at: {crumb:'Other parliaments / Austria / Assisted dying', strip:[['Type','<span class="type t-bill">Bill</span> &#127462;&#127481; Regierungsvorlage XXVIII/I/525'],['Status','Passed both chambers'],['Last event','15 Jul 2026, Bundesrat: no objection'],['Our area','Assisted dying'],['Source','<a href="#">parlament.gv.at</a>']],
+  why:'Amends Austria\'s Sterbeverfügung (assisted dying) law. Passed in July; watch for the implementing regulations and the 2027 review.',
+  tl:[['Introduced','d','10 Jun'],['2nd reading','d','7 Jul'],['3rd reading','d','7 Jul'],['Bundesrat','d','15 Jul'],['In force','n','pending']], fill:75,
+  calls:[['info','Tallies are not in the store for these votes (recorded as angenommen, carried). Party positions shown where the record gives them.']],
+  tabs:{Votes:'<table class="t"><tr><th>Date</th><th>Vote</th><th>Result</th></tr><tr><td>7 Jul</td><td>Amendment AA-78 (Jachs, Yildirim, Wotschke)</td><td>carried</td></tr><tr><td>7 Jul</td><td>Second reading</td><td>carried</td></tr><tr><td>7 Jul</td><td>Third reading</td><td>carried</td></tr><tr><td>15 Jul</td><td>Bundesrat: no objection</td><td>carried</td></tr></table>'},
+  related:[['Same issue elsewhere',['&#127468;&#127463; Terminally Ill Adults (End of Life) Bill <span class="s">Commons, 2nd reading TBA</span>','&#127462;&#127481; Verbesserung der Sterbeverfügung <span class="s">Introduced 23 Sep 2026</span>']]]},
+};
+function renderDetail(id){
+  const it = ITEMS.find(i => i.id === id) || ITEMS[1];
+  const d = DETAIL[it.id] || {crumb:TYPE[it.type][0], strip:[['Type', `<span class="type ${TYPE[it.type][1]}">${TYPE[it.type][0]}</span>`],['Where', it.where],['Status', it.stage],['Our area', AREAS[it.area]]], why:it.why, tabs:{History:'<p class="small">Activity log for this item.</p>'}, related:[]};
+  const tabs = Object.keys(d.tabs);
+  document.getElementById('detail').innerHTML = `
+  <div class="dwrap"><div>
+    <div class="crumb"><a href="#tracker">Tracker</a> / ${d.crumb}</div>
+    <div class="dtitle"><h1>${it.title}</h1>
+      <div class="actions"><button class="star btn ${watched.has(it.id) ? 'on' : ''}" data-id="${it.id}">&#9733; Watch</button><button class="btn">Dates to calendar</button><button class="btn">Share</button><button class="btn">Briefing PDF</button></div></div>
+    <div class="strip">${d.strip.map(([k,v]) => `<div><span class="k">${k}</span>${v}</div>`).join('')}</div>
+    <div class="whybox"><span class="pos ${it.pos}" style="float:right">${it.pos.toUpperCase()}</span><b>Why it matters:</b> ${d.why}<div class="ai">&#9881; Drafted by the session judge, checked before publishing. Was this right? <button>Yes</button><button>Sort of</button><button>No</button></div></div>
+    ${d.tl ? `<div class="tl"><span class="line"></span><span class="fill" style="width:calc((100% - 3rem) * ${d.fill / 100})"></span>${d.tl.map(([t,c,w]) => `<div class="st ${c || ''}"><span class="t">${t}</span><i></i><span class="w">${w || '&nbsp;'}</span></div>`).join('')}</div>` : ''}
+    ${d.bar ? `<div class="panel" style="margin-bottom:.8rem"><div class="small"><b>${d.bar[0].toLocaleString('en-GB')}</b> signatures</div><div class="bar" style="height:.7rem"><i style="width:${d.bar[0] / d.bar[2] * 100}%"></i></div><div class="small" style="display:flex;justify-content:space-between;opacity:.75"><span>0</span><span style="margin-left:${d.bar[1] / d.bar[2] * 100 - 8}%">10,000 response</span><span>100,000 debate</span></div></div>` : ''}
+    ${(d.calls || []).map(([c,t]) => `<div class="call ${c}">${t}</div>`).join('')}
+    <div class="tabs">${tabs.map((t,i) => `<button class="${i ? '' : 'on'}" data-tab="${i}">${t}</button>`).join('')}</div>
+    ${tabs.map((t,i) => `<div class="tabp ${i ? '' : 'on'}" data-tab="${i}">${d.tabs[t]}</div>`).join('')}
+  </div>
+  <aside>
+    ${d.related.map(([h, li]) => `<div class="box"><h5>${h}</h5><ul>${li.map(x => `<li>${x}</li>`).join('')}</ul></div>`).join('')}
+    <div class="box notes"><h5>Team notes</h5><textarea placeholder="Notes on this item. Kept in this browser in the mockup; shared behind the passphrase if built."></textarea></div>
+    <div class="box"><h5>Get told when this moves</h5><ul><li>Slack: post to #campaigns-en-gb</li><li>Email digest (weekly)</li><li>RSS for this item</li></ul></div>
+  </aside></div>`;
+  document.querySelectorAll('#detail .tabs button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#detail [data-tab]').forEach(x => x.classList.toggle('on', x.dataset.tab === b.dataset.tab));
+  });
+}
+
+// ---------- calendar ----------
+const EV = {
+ '2026-10-12':[['c','Baby Loss Awareness Week debate']], '2026-10-13':[['c','Courts and Tribunals Bill, remaining stages']],
+ '2026-10-14':[['c','Infants, Parents and Carers Bill, Committee']], '2026-10-20':[['c','Immigration and Asylum Bill, Committee',1]],
+ '2026-10-21':[['f','&#127466;&#127482; EP plenary vote on our ground',1]], '2026-10-27':[['l','Lords approval: CWSA Regulations',1]],
+ '2026-11-05':[['s','Prayer period ends: CPA Commencement No. 2',1]], '2026-11-13':[['p',"Petition closes: men's mental health in RSE"]],
+ '2026-11-19':[['k','Consultation closes: NI phone-free schools']], '2026-11-27':[['c','Hospice Funding Bill, 2nd reading']],
+ '2026-11-11':[['f','&#127462;&#127481; Nationalrat sitting, Sterbeverfügung review',1]],
+};
+(function(){
+  const g = document.getElementById('grid'), L = document.getElementById('listcal'), start = new Date(Date.UTC(2026,9,12));
+  ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].forEach(d => g.insertAdjacentHTML('beforeend', `<div class="dow">${d}</div>`));
+  const ev = e => `<a href="#tracker" class="ev ${e[0]}" data-t="${e[0]}">${e[1]}${e[2] ? ' <span class="ex">EX</span>' : ''}</a>`;
+  for (let i = 0; i < 49; i++) {
+    const d = new Date(start); d.setUTCDate(start.getUTCDate() + i);
+    const k = d.toISOString().slice(0,10), es = EV[k] || [];
+    const mon = (d.getUTCDate() === 1 || i === 0) ? `<em>${d.toLocaleString('en-GB',{month:'short',timeZone:'UTC'})}</em>` : '';
+    g.insertAdjacentHTML('beforeend', `<div class="day ${i%7>4?'we':''} ${k<TODAY?'past':''} ${k===TODAY?'today':''}"><div class="num">${d.getUTCDate()}${mon}</div>${es.map(ev).join('')}</div>`);
+    if (es.length && k >= TODAY) L.insertAdjacentHTML('beforeend', `<h4 style="margin:.9rem 0 .2rem;font-size:.85em">${d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})}</h4>${es.map(ev).join('')}`);
+  }
+  document.querySelectorAll('#calChips button').forEach(b => b.onclick = () => {
+    b.classList.toggle('on');
+    document.querySelectorAll(`#v-calendar .ev[data-t="${b.dataset.t}"]`).forEach(x => x.style.display = b.classList.contains('on') ? '' : 'none');
+  });
+})();
+
+// ---------- router ----------
+function route(){
+  const h = location.hash || '#home', [v, arg] = h.slice(1).split('/');
+  const view = ['home','tracker','watch','item','calendar'].includes(v) ? v : 'home';
+  document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + view));
+  if (view === 'tracker') renderRows(sessionType || 'all');
+  if (view === 'watch') renderWatch();
+  if (view === 'item') renderDetail(arg);
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + view && (view !== 'tracker' || (a.dataset.type || 'all') === (sessionType || 'all'))));
+  document.getElementById('side').classList.remove('open'); window.scrollTo(0,0);
+}
+let sessionType = 'all';
+document.querySelectorAll('[data-type]').forEach(a => { if (a.tagName === 'A') a.addEventListener('click', () => { sessionType = a.dataset.type; if (location.hash === '#tracker') route(); }); });
+document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') { e.preventDefault(); document.querySelector('.search input').focus(); } });
+window.addEventListener('hashchange', route); save(); route();
+</script>
+</body></html>

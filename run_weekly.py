@@ -904,8 +904,19 @@ def ingest_all(client, conn, tax, wl, week_start, week_end):
                                           approved,
                                           si.paper_made_date.isoformat() if si.paper_made_date else None),
             }
+            try:                    # the procedure record; the detail's dates can lag by months
+                summary = sis.summarise_steps(sis.fetch_business_items(client, si.id))
+                extra.update({"steps": summary["steps"], "deadline": summary["deadline"],
+                              "in_force": summary["in_force"], "approved": summary["approved"],
+                              "concluded": summary["concluded"], "committees": summary["committees"],
+                              "made": summary["made"] or extra["made"],
+                              "status": sis.status_from_steps(si.procedure, summary,
+                                                              datetime.date.today().isoformat())})
+            except Exception as exc:                        # noqa: BLE001
+                record_gap(conn, edition, "si-steps", "{0}: {1}".format(si.id, exc)[:200])
             store_item(conn, "si:" + str(si.id), "si", "si", si.name, detail.tracker_url, r,
                        event_date=si.laid_date.isoformat() if si.laid_date else None,
+                       deadline=(extra.get("deadline") or {}).get("date"),
                        extra=extra)
 
     def _whatson():

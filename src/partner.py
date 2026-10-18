@@ -521,7 +521,8 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
     title = "Parliamentary Monitor (partner edition) - w/c {0}".format(week)
     page = to_html(partner_markdown, title)
 
-    nav = ('<nav><a href="/mp-votes.html">How did my MP vote?</a> | '
+    nav = ('<nav><a href="/tracker/"><strong>Tracker: everything we follow</strong></a> | '
+           '<a href="/mp-votes.html">How did my MP vote?</a> | '
            '<a href="/5ca-sheets.html">5CA sheets</a> | '
            '<a href="/5ca-peers.html">5CA peers</a> | '
            '<a href="/5ca-matrix.html">Cross-issue matrix</a> | '

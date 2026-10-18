@@ -9,6 +9,7 @@ consequential regulations (that is how implementation gets tracked).
 from __future__ import annotations
 
 import datetime
+import re
 from dataclasses import dataclass
 from urllib.parse import quote
 
@@ -74,6 +75,81 @@ def fetch_si_detail(client, si_id):
 def fetch_sis(client, name, take=25):
     url = "{0}?Name={1}&Take={2}".format(SI_API, quote(name), take)
     return parse_response(client.get_json(url, "si", "search-{0}".format(name)))
+
+
+def fetch_business_items(client, si_id):
+    """Every recorded step of the instrument's journey, Parliament's own.
+
+    The detail record can lag by months (the CWSA regulations' paperMadeDate
+    was still null in September although they were made on 16 July 2026);
+    the business items are the procedure record itself, and they carry the
+    scrutiny deadline as a dated step ("Objection period ends"), so nothing
+    has to be counted in sitting days here.
+    """
+    url = "{0}/{1}/BusinessItems".format(SI_API, si_id)
+    return client.get_json(url, "si", "steps-{0}".format(si_id)) or []
+
+
+_PERIOD_END = re.compile(r"^(Objection|Approval|Scrutiny) period ends$")
+
+
+def summarise_steps(business_items):
+    """Business items -> the facts the tracker shows, in date order.
+
+    {steps: [{date, houses, steps, link}], deadline: {date, kind} | None,
+     made, in_force, approved: {house: date}, concluded, committees: [..]}
+    """
+    rows = []
+    for b in business_items or []:
+        when = (b.get("itemDate") or "")[:10] or None
+        rows.append({"date": when, "houses": b.get("houses") or [],
+                     "steps": [s for s in (b.get("steps") or []) if s], "link": b.get("link")})
+    rows.sort(key=lambda r: r["date"] or "9999")
+    out = {"steps": rows, "deadline": None, "made": None, "in_force": None,
+           "approved": {}, "concluded": None, "committees": []}
+    for r in rows:
+        for s in r["steps"]:
+            m = _PERIOD_END.match(s)
+            if m:
+                out["deadline"] = {"date": r["date"], "kind": m.group(1).lower()}
+            elif s == "Instrument made (signed into law)":
+                out["made"] = r["date"]
+            elif s == "Instrument comes into force as law":
+                out["in_force"] = r["date"]
+            elif s == "Instrument approved":
+                for h in r["houses"] or ["Commons"]:
+                    out["approved"][h] = r["date"]
+            elif s.startswith("Procedure concluded"):
+                out["concluded"] = r["date"]
+            elif "special attention" in s or s.startswith("No comment by"):
+                out["committees"].append({"date": r["date"], "text": s, "link": r["link"],
+                                          "flagged": not s.startswith(("Not drawn", "No comment"))})
+    return out
+
+
+def status_from_steps(procedure, summary, today):
+    """Where the instrument is, read from its recorded steps only. today: ISO date."""
+    proc = (procedure or "").lower()
+    approved = summary.get("approved") or {}
+    if summary.get("concluded"):
+        if approved and summary.get("made"):
+            return "Approved by both Houses; made {0}".format(summary["made"])
+        return "Procedure concluded {0}".format(summary["concluded"])
+    dl = summary.get("deadline")
+    if dl and dl["date"] and dl["date"] >= today:
+        return "{0} period ends {1}".format(dl["kind"].capitalize(), dl["date"])
+    if "affirmative" in proc:
+        if approved.get("Commons") and not approved.get("Lords"):
+            return "Commons approved {0}; awaiting the Lords".format(approved["Commons"])
+        if approved.get("Lords") and not approved.get("Commons"):
+            return "Lords approved {0}; awaiting the Commons".format(approved["Lords"])
+        if not approved:
+            return "Awaiting approval by both Houses"
+    if dl and dl["date"]:
+        return "{0} period ended {1}".format(dl["kind"].capitalize(), dl["date"])
+    if summary.get("made"):
+        return "Made {0}".format(summary["made"])
+    return "status not yet recorded"
 
 
 def status_line(procedure, laid_date=None, commons_approved=None, made_date=None):
