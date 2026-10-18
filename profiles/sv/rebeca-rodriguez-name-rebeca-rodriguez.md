@@ -5,10 +5,10 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (3)
+## Votes on our ground (8)
 
-Recorded positions (3): “SI” 3.
-By area (every vote): free speech and civil liberties: “SI” 2; marriage and family: “SI” 1.
+Recorded positions (8): “SI” 8.
+By area (every vote): sex-based rights: “SI” 1; free speech and civil liberties: “SI” 6; marriage and family: “SI” 1.
 
 Every vote:
 
@@ -17,6 +17,11 @@ Every vote:
 | 28 Jul 2026 | SI | PCN (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B22FD7A3-1007-4445-8AF4-56F0A1B2B6EC.pdf) | free speech and civil liberties, tier 2 |
 | 28 Jul 2026 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/222FAE41-79F2-4AEB-827E-1BF6C4A93B8C.pdf) | free speech and civil liberties, tier 2 |
 | 7 May 2026 | SI | PCN (at the vote) | [COMISION DE NIÑEZ E INTEGRACION SOCIAL DICTAMEN #34 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Sal…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/852EC018-B0F9-4E59-9040-645A3F846ABC.pdf) | marriage and family, tier 2 |
+| 29 Apr 2026 | SI | PCN (at the vote) | [PIEZA 2A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/745F1A57-EAD3-490C-AB3A-C58BEB8C16F2.pdf) | free speech and civil liberties, tier 2 |
+| 29 Apr 2026 | SI | PCN (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/54D3594F-2B00-497B-B37F-7CF4A4A156FF.pdf) | free speech and civil liberties, tier 2 |
+| 26 Mar 2026 | SI | PCN (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/EB410CEB-AAD8-41AD-8B53-174F6787BBA6.pdf) | free speech and civil liberties, tier 2 |
+| 26 Mar 2026 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/41524C47-2215-4717-8922-2E204A74B861.pdf) | free speech and civil liberties, tier 2 |
+| 26 Mar 2026 | SI | PCN (at the vote) | [COMISION POLITICA DICTAMEN #15 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Just…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/15D3A87B-7DDF-4890-9052-F8AE9ADCCD0A.pdf) | sex-based rights, tier 2 |
 
 ## Notes
 

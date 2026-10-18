@@ -9,19 +9,17 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 15 October 2025, last 7 October 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 14 October 2026).
 
-## Votes on our ground (11)
+## Votes on our ground (18)
 
-Recorded positions (11): “SI” 10, “No Votado” 1.
-By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 9, “No Votado” 1.
+Recorded positions (18): “SI” 17, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 15, “No Votado” 1; marriage and family: “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4D2805F8-64C1-4961-9DC1-12623980F132.pdf) | free speech and civil liberties, tier 2 |
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3A5F1D02-A4EB-42F0-B607-86906E8E4638.pdf) | free speech and civil liberties, tier 2 |
 | 9 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CD11AFD8-7EB3-479C-90D9-B3BD832FB026.pdf) | free speech and civil liberties, tier 2 |
 | 26 Aug 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B729159B-6CAE-4E42-B7F7-AED2853433FE.pdf) | free speech and civil liberties, tier 2 |
@@ -31,6 +29,15 @@ Every vote:
 | 24 Jun 2026 | No Votado | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/13380660-D1AE-44BE-A803-7E01528FFFED.pdf) | free speech and civil liberties, tier 2 |
 | 27 May 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/D59C2328-F1A4-4256-9BAB-47690B953B90.pdf) | free speech and civil liberties, tier 2 |
 | 27 May 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/56D40ECA-1730-4B7F-9D81-3A704BC56B80.pdf) | free speech and civil liberties, tier 2 |
+| 24 Feb 2026 | SI | NUEVAS IDEAS (at the vote) | [Pieza 2A Dispensa de Tramites: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B9BC037B-E275-4AE9-BF91-7D191400212C.pdf) | free speech and civil liberties, tier 2 |
+| 24 Feb 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1B80455A-A907-4560-94D0-83D51A6C3EFB.pdf) | free speech and civil liberties, tier 2 |
+| 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/8225EAD2-9A3F-4549-B709-8085F0EB2D50.pdf) | free speech and civil liberties, tier 2 |
+| 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2075D82B-64B8-4078-914E-5A3C9EFA71E7.pdf) | free speech and civil liberties, tier 2 |
+| 23 Dec 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6C87D735-74B2-4E4B-B05E-37A6175DD8DE.pdf) | free speech and civil liberties, tier 2 |
+| 23 Dec 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/137FD4A8-5475-497F-B000-BC7907F2EB83.pdf) | free speech and civil liberties, tier 2 |
+| 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) | free speech and civil liberties, tier 2 |
+| 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) | free speech and civil liberties, tier 2 |
+| 18 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
 
 ## Notes
 

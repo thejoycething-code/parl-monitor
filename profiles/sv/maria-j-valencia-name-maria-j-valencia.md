@@ -14,8 +14,8 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4D2805F8-64C1-4961-9DC1-12623980F132.pdf) | free speech and civil liberties, tier 2 |
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3A5F1D02-A4EB-42F0-B607-86906E8E4638.pdf) | free speech and civil liberties, tier 2 |
+| 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/8225EAD2-9A3F-4549-B709-8085F0EB2D50.pdf) | free speech and civil liberties, tier 2 |
+| 29 Jan 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2075D82B-64B8-4078-914E-5A3C9EFA71E7.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

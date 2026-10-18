@@ -5,18 +5,17 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (3)
+## Votes on our ground (2)
 
-Recorded positions (3): “SI” 3.
-By area (every vote): free speech and civil liberties: “SI” 3.
+Recorded positions (2): “SI” 2.
+By area (every vote): free speech and civil liberties: “SI” 1; marriage and family: “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4D2805F8-64C1-4961-9DC1-12623980F132.pdf) | free speech and civil liberties, tier 2 |
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3A5F1D02-A4EB-42F0-B607-86906E8E4638.pdf) | free speech and civil liberties, tier 2 |
 | 28 Jul 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/222FAE41-79F2-4AEB-827E-1BF6C4A93B8C.pdf) | free speech and civil liberties, tier 2 |
+| 18 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
 
 ## Notes
 

@@ -5,17 +5,15 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (5)
+## Votes on our ground (3)
 
-Recorded positions (5): “SI” 5.
-By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 4.
+Recorded positions (3): “SI” 3.
+By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4D2805F8-64C1-4961-9DC1-12623980F132.pdf) | free speech and civil liberties, tier 2 |
-| 17 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3A5F1D02-A4EB-42F0-B607-86906E8E4638.pdf) | free speech and civil liberties, tier 2 |
 | 9 Sep 2026 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #256 FAVORABLE: a la iniciativa del presidente de la República por medio del minis…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DA184906-F98B-4B28-80FF-0C7E00269FD5.pdf) | abortion, tier 2 |
 | 24 Jun 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1 A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/CB0978F6-FA2C-4A80-B313-689893A34E53.pdf) | free speech and civil liberties, tier 2 |
 | 24 Jun 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/13380660-D1AE-44BE-A803-7E01528FFFED.pdf) | free speech and civil liberties, tier 2 |
