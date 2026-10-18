@@ -86,6 +86,29 @@ ASSET_LIMIT = 2 * 1024 ** 3          # GitHub's ceiling for one release asset
 GZ_PLAN_BYTES = 750_000_000          # build the split code (Stage 2)
 GZ_WARN_BYTES = 1024 ** 3            # 1.0 GiB, the trigger: split now (Stage 3)
 CHUNK = 1 << 20
+# Pulling (18 October 2026). GitHub serves a release asset at about 160 KB/s
+# PER CONNECTION to the Mini (measured: a second connection got 120 KB/s
+# while the first held 166), so the 440 MB store took 45 minutes as one
+# stream. A pull now (1) downloads nothing when the working store already is
+# the published one -- the Mini's usual case, since it publishes most stores
+# itself -- and (2) otherwise fetches the asset in PULL_PARTS byte ranges at
+# once, each resumed where it stopped, and falls back to the single stream.
+# DB_STATE_FORCE_PULL=1 downloads regardless; DB_STATE_PARTS sets the count.
+PULL_PARTS = 8
+PART_ATTEMPTS = 4
+PART_TIMEOUT = 120
+# The laptop's pull from the Mini (18 October 2026, Christopher: "let's do
+# this where possible and simple to do"). The Mini publishes most stores and
+# keeps the working copy, so on the home network the laptop takes it from
+# there with rsync over SSH: only the changed parts move, against a clone of
+# the laptop's own copy, and nothing goes through GitHub. Used when
+# DB_STATE_MIRROR names an rsync source (host:path), or by default when
+# ~/.ssh/config defines `Host mini` and this is neither GitHub Actions nor
+# the Mini itself. The copy must hash to the sidecar's sha -- the Mini's
+# store mid-job does not -- or the pull goes to GitHub as before.
+MIRROR_HOST = "mini"
+MIRROR_PATH = "runner/parl-monitor/data/parl-monitor.db"     # relative to the Mini's home
+MIRROR_TIMEOUT = 15 * 60
 
 
 def sha256(path):
@@ -352,8 +375,191 @@ def asset_age(asset, now=None):
     return (now - when).total_seconds()
 
 
+def already_current(db=None, sidecar=None, pulled=None, log=print):
+    """True when the working store IS the store the sidecar names, so a pull
+    has nothing to fetch. The record of what this copy holds (the last line
+    of .store-pulled) must name it AND the bytes must hash to it: a job that
+    changed the store and failed to publish leaves a store that hashes to
+    something else, and that one is replaced as before."""
+    db, sidecar, pulled = db or DB, sidecar or SIDECAR, pulled or PULLED
+    if os.environ.get("DB_STATE_FORCE_PULL") or not os.path.exists(db):
+        return False
+    try:
+        with open(sidecar, encoding="utf-8") as handle:
+            want = (json.load(handle) or {}).get("sha256")
+        with open(pulled, encoding="utf-8") as handle:
+            held = [ln.strip() for ln in handle if ln.strip()]
+    except (OSError, ValueError):
+        return False
+    if not want or not held or held[-1] != want:
+        return False
+    started = time.time()
+    if sha256(db) != want:
+        log("  the working store does not hash to its record: pulling the published one")
+        return False
+    log("store already current (sha {0}, checked in {1:.0f}s): nothing to download."
+        .format(want[:12], time.time() - started))
+    return True
+
+
+def split_ranges(size, parts):
+    """[(first, last)] inclusive byte ranges covering size bytes in `parts`
+    near-equal pieces (fewer when the file is small)."""
+    if size <= 0:
+        return []
+    parts = max(1, min(parts, size // CHUNK or 1))
+    step = -(-size // parts)
+    return [(start, min(start + step, size) - 1) for start in range(0, size, step)]
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def asset_location(asset, tok=None):
+    """Where the asset's bytes are served now. With a token the API URL is
+    asked for its redirect and the signed location returned, so the token
+    never travels to the storage host (it refuses a second credential);
+    without one, the public download URL. Asked afresh for every attempt:
+    the signed location expires."""
+    if not tok:
+        return asset["browser_download_url"]
+    opener = urllib.request.build_opener(_NoRedirect)
+    req = _request(asset["url"], tok, headers={"Accept": "application/octet-stream"})
+    try:
+        with opener.open(req, timeout=60) as resp:     # served directly: no redirect
+            return resp.geturl()
+    except urllib.error.HTTPError as exc:
+        if exc.code in (301, 302, 303, 307, 308) and exc.headers.get("Location"):
+            return exc.headers["Location"]
+        raise
+
+
+def _fetch_range(locate, dest, first, last, done, attempts=PART_ATTEMPTS, timeout=PART_TIMEOUT):
+    """Write bytes first..last of the asset into dest at the same offsets,
+    resuming from where a dropped attempt stopped. done[0] counts bytes."""
+    pos = first
+    error = None
+    for attempt in range(attempts):
+        if pos > last:
+            return
+        try:
+            req = urllib.request.Request(locate())
+            req.add_header("Range", "bytes={0}-{1}".format(pos, last))
+            with urllib.request.urlopen(req, timeout=timeout) as resp, \
+                    open(dest, "r+b") as out:
+                if resp.status != 206:
+                    raise IOError("range not honoured (HTTP {0})".format(resp.status))
+                out.seek(pos)
+                while pos <= last:
+                    block = resp.read(min(CHUNK, last - pos + 1))
+                    if not block:
+                        break
+                    out.write(block)
+                    pos += len(block)
+                    done[0] += len(block)
+        except Exception as exc:                      # noqa: BLE001 -- retried, then raised
+            error = exc
+            time.sleep(min(2 ** attempt, 10))
+    if pos <= last:
+        raise IOError("bytes {0}-{1}: {2}".format(pos, last, error))
+
+
+def parallel_download(locate, size, dest, parts=None, log=print, every=60):
+    """Fetch an asset of `size` bytes into dest in parallel byte ranges.
+    Returns True when every byte arrived; the caller verifies the sha."""
+    import concurrent.futures
+    parts = parts or int(os.environ.get("DB_STATE_PARTS") or PULL_PARTS)
+    ranges = split_ranges(size, parts)
+    with open(dest, "wb") as out:
+        out.truncate(size)
+    counters = [[0] for _ in ranges]
+    started = time.time()
+    with concurrent.futures.ThreadPoolExecutor(max_workers=len(ranges)) as pool:
+        futures = [pool.submit(_fetch_range, locate, dest, a, b, c)
+                   for (a, b), c in zip(ranges, counters)]
+        while True:
+            _finished, pending = concurrent.futures.wait(futures, timeout=every)
+            if not pending:
+                break
+            log("  {0:.0f} of {1:.0f} MB in {2:.0f}s".format(
+                sum(c[0] for c in counters) / 1e6, size / 1e6, time.time() - started))
+        for f in futures:
+            f.result()                                # raise the first part that failed
+    took = max(time.time() - started, 0.001)
+    if os.path.getsize(dest) != size:
+        raise IOError("downloaded {0} bytes, expected {1}".format(os.path.getsize(dest), size))
+    log("  downloaded {0:.0f} MB in {1:.0f}s over {2} connections ({3:.1f} MB/s)".format(
+        size / 1e6, took, len(ranges), size / 1e6 / took))
+    return True
+
+
+def mirror_source(environ=None, ssh_config=None, runner_home=None):
+    """The rsync source to try before GitHub, or None."""
+    environ = os.environ if environ is None else environ
+    if environ.get("DB_STATE_MIRROR"):
+        return None if environ["DB_STATE_MIRROR"] == "off" else environ["DB_STATE_MIRROR"]
+    if environ.get("GITHUB_ACTIONS"):
+        return None
+    runner_home = runner_home or os.path.expanduser("~")
+    if os.path.exists(os.path.join(runner_home, MIRROR_PATH)):
+        return None                                   # this is the Mini: it IS the mirror
+    ssh_config = ssh_config or os.path.expanduser("~/.ssh/config")
+    try:
+        with open(ssh_config, encoding="utf-8") as handle:
+            hosts = {w for ln in handle if ln.strip().lower().startswith("host ")
+                     for w in ln.split()[1:]}
+    except OSError:
+        return None
+    return "{0}:{1}".format(MIRROR_HOST, MIRROR_PATH) if MIRROR_HOST in hosts else None
+
+
+def pull_from_mirror(source, db=None, sidecar=None, pulled=None, log=print, run=None):
+    """Copy the store from `source` (host:path) over SSH, sending only what
+    changed, then install it only if it hashes to the sidecar's sha.
+    True when installed; False sends the pull on to GitHub."""
+    db, sidecar, pulled = db or DB, sidecar or SIDECAR, pulled or PULLED
+    run = run or subprocess.run
+    try:
+        with open(sidecar, encoding="utf-8") as handle:
+            want = (json.load(handle) or {}).get("sha256")
+    except (OSError, ValueError):
+        want = None
+    if not want:
+        return False
+    got_path = db + ".download"
+    started = time.time()
+    try:
+        if os.path.exists(db):                        # the base rsync compares against
+            run(["cp", "-c", db, got_path], check=True, capture_output=True, timeout=600)
+        out = run(["rsync", "-t", "-e", "ssh -o BatchMode=yes -o ConnectTimeout=5",
+                   source, got_path], capture_output=True, text=True, timeout=MIRROR_TIMEOUT)
+    except Exception as exc:                          # noqa: BLE001 -- GitHub remains
+        log("  mirror {0} not used: {1}".format(source, str(exc)[:200]))
+        return False
+    if out.returncode:
+        log("  mirror {0} not reachable ({1}); pulling from GitHub".format(
+            source, (out.stderr or "").strip().splitlines()[-1:] or out.returncode))
+        return False
+    got = sha256(got_path)
+    if got != want:
+        log("  mirror {0} holds {1}, not the published {2} (a job may be running there); "
+            "pulling from GitHub".format(source, got[:12], want[:12]))
+        os.remove(got_path)
+        return False
+    log("  copied from {0} in {1:.0f}s".format(source, time.time() - started))
+    return install_download(got_path, db=db, sidecar=sidecar, pulled=pulled, log=log,
+                            got_sha=got) == 0
+
+
 def pull():
     install_merge_driver()
+    if already_current():
+        return 0
+    source = mirror_source()
+    if source and pull_from_mirror(source):
+        return 0
     tok = token()
     # The download lands BESIDE the working store and replaces it only once
     # verified. 14 Sept 2026: a refused download had already overwritten the
@@ -422,7 +628,22 @@ def pull():
 
     compressed = name.startswith(GZ_ASSET)
     dest = got_path + ".gz" if compressed else got_path
-    if have_gh():
+    asset = assets.get(name) or {}
+    fetched = False
+    if asset.get("size") and (asset.get("url") or asset.get("browser_download_url")):
+        try:
+            fetched = parallel_download(lambda: asset_location(asset, tok), asset["size"], dest)
+        except Exception as exc:                      # noqa: BLE001 -- the single stream remains
+            print("  parallel download failed ({0}); falling back to one stream".format(
+                str(exc)[:200]))
+    if fetched:
+        if restore and not _rename_asset(name, restore):
+            print("  could not rename {0} back to {1}".format(name, restore))
+            return 1
+        if restore:
+            print("  recovered: {0} is published again. The sidecar in the repo "
+                  "may name a store that was never uploaded -- check it.".format(restore))
+    elif have_gh():
         out = subprocess.run(
             ["gh", "release", "download", TAG, "--repo", REPO,
              "--pattern", name, "--output", dest, "--clobber"],

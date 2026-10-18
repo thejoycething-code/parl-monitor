@@ -113,7 +113,7 @@ class WiringTests(unittest.TestCase):
     def test_pull_installs_the_driver_and_push_stamps_the_time(self):
         src = open(os.path.join(ROOT, "tools", "db_state.py"), encoding="utf-8").read()
         self.assertIn("merge.db-sidecar.driver", src)
-        self.assertLess(src.index("def pull():"), src.index("install_merge_driver()\n    tok = token()"))
+        self.assertIn("def pull():\n    install_merge_driver()\n", src)   # first, even when nothing downloads
         self.assertIn('"published_utc"', src)
 
 
