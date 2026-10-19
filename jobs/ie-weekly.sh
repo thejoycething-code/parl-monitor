@@ -137,6 +137,13 @@ TODAY=$(date +%Y-%m-%d)
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh ie
+# The shared agenda (tools/country_agenda.py ie, src/agendas/ie.py, 19 October
+# 2026): maps what tools/ie_schedule.py stored into country_agenda, the
+# countdown layout's sitting-days line and This week / Further afield tables.
+# After that step, before the edition. A failure is a [gap]; the edition
+# renders from the last run.
+python3 tools/country_agenda.py ie | tee "$LOG_DIR/ie-agenda.log" \
+  || echo "  [gap] the shared agenda step failed for ie"
 if git ls-files --error-unmatch "editions/ie-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/ie_monitor.py --edition | tee "$LOG_DIR/ie-monitor.log"

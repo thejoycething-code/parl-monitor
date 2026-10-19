@@ -47,6 +47,18 @@ weeks after), one row per point on our ground or watched, tagged HOUSE,
 SENATE or JOINT COMMITTEE. Every other section is unchanged; with no agenda
 read the two sections are left out and the edition is exactly as before.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout, in full). render_edition is now src/monitor_countdown.
+assemble over render_classic: the sitting-days line, big dates, This week
+and Further afield through src/country_countdown.timeline (the same
+agenda, plus Canada Gazette comment periods closing inside eight weeks as
+GOVT rows, src/editions/ca.comment_rows, and the provinces' agendas from
+regional_agenda), then Petitions, then Reference (the bills board, Top
+lines, Dates that matter, the divisions, the bills, debate, committees, the
+Gazette, the Supreme Court, 5CA status, Coverage). The two classic tables
+above (week_ahead_section) are dropped from the assembled edition. A
+rewrite from a store with an older agenda run keeps the edition on disk.
+
 A SESSION ENDS. The current session is the newest in the store. A bill of an
 earlier session that never had Royal Assent fell at that session's
 prorogation or dissolution whatever its stored status says (the hard rule:
@@ -866,7 +878,9 @@ def week_ahead_section(conn, today, names):
     return [oneline(x) for x in out], note
 
 
-def render_edition(conn, today):
+def render_classic(conn, today):
+    """The edition as it was before the full countdown layout (19 October
+    2026); render_edition re-assembles it."""
     conn.row_factory = sqlite3.Row
     ca_store.ensure_schema(conn)
     names = area_names()
@@ -1095,6 +1109,33 @@ def last_bill_division(conn, r):
     return day_of(row[0]) if row and row[0] else None
 
 
+REFERENCE_ORDER = ("Top lines", "Dates that matter", "Divisions", "Bills that moved", "New bills",
+                   "Live bills", "Royal Assent", "Fallen", "Debate", "Committees", "Canada Gazette",
+                   "Supreme Court", "5CA status")
+PROMOTE = (("Petitions", None),)
+DROPPED = ("This week", "Further afield")
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import ca as ca_edition
+    return mc.build(conn, ca_edition.COUNTRY, today)
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT above)."""
+    from src import monitor_countdown as mc
+    from src.agendas import ca as ca_agenda
+    from src.editions import ca as ca_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    conn.row_factory = sqlite3.Row
+    notes = mc.notes(conn, ca_edition.COUNTRY, today, cdn, ca_agenda.SOURCE)
+    return mc.assemble(render_classic(conn, today), cdn, today, ca_edition.COUNTRY,
+                       promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
+                       note_lines=notes)
+
+
 def dm_summary(conn, today, path=None):
     """The week in one Slack message, to Christopher alone."""
     conn.row_factory = sqlite3.Row
@@ -1129,6 +1170,12 @@ def dm_summary(conn, today, path=None):
             "*[{0}]* ".format(best(g)) if best(g) is not None else "", g[0]["petition_id"],
             len(g), sum(p["signatures"] or 0 for p in g),
             "\n   _{0}_".format(clip(why, 160)) if why else ""))
+    try:                                    # the countdown's lines (19 October 2026)
+        from src import monitor_countdown as mc
+        lines += mc.dm_lines(countdown(conn, today), today)
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
+    conn.row_factory = sqlite3.Row
     lines.append("_Areas from taxonomy v{0}; Canadian terms not yet reviewed by a Canadian "
                  "campaigner. No verdicts: results and splits only._".format(taxonomy_version()))
     if path:
@@ -1153,10 +1200,9 @@ def main():
         print(text)
         return 0
     if args.edition:
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(text + "\n")
-        print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
+        from src import monitor_countdown as mc
+        if mc.write_guarded(conn, "ca", path, text):
+            print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
                                                      text.count("\n") + 1))
     if args.dm:
         from src import publish

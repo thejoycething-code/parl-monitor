@@ -35,6 +35,10 @@ rc=0
   python3 tools/eu_speeches.py
   python3 tools/eu_meps_enrich.py
   python3 tools/eu_triage.py
+  # The shared agenda (tools/country_agenda.py eu, src/agendas/eu.py, 19 October
+  # 2026): maps eu_agenda and eu_committees into country_agenda for the
+  # countdown tables, before the edition. A failure is a [gap], never the run's.
+  python3 tools/country_agenda.py eu || echo "  [gap] the shared agenda step failed for eu"
   python3 tools/eu_monitor.py --edition --dm
   python3 tools/make_eu_tracker.py
   python3 tools/make_eu_5ca.py
