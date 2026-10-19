@@ -1,0 +1,901 @@
+{
+ "expected": {
+  "dail/34/2026-03-25/vote_69": {
+   "applied": [],
+   "areas": [
+    2
+   ],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-25/debate/main",
+    "dbsect_45"
+   ],
+   "status": "ok"
+  },
+  "dail/34/2026-09-23/vote_196": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_26"
+   ],
+   "status": "ok"
+  },
+  "dail/34/2026-09-23/vote_197": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_26"
+   ],
+   "status": "ok"
+  },
+  "dail/34/2026-09-23/vote_200": {
+   "applied": [],
+   "areas": null,
+   "gap": "could not read amendment text (dail/34/2026-09-23/vote_200: 0 amendment in dbsect_44; which was put is not said)",
+   "ledger": false,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_44"
+   ],
+   "status": "unreadable"
+  },
+  "dail/34/2026-09-23/vote_202": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_53"
+   ],
+   "status": "ok"
+  },
+  "dail/34/2026-09-23/vote_203": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_53"
+   ],
+   "status": "ok"
+  },
+  "dail/34/2026-09-23/vote_204": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_53"
+   ],
+   "status": "ok"
+  },
+  "seanad/27/2025-11-19/vote_1": {
+   "applied": [
+    11
+   ],
+   "areas": [
+    11
+   ],
+   "gap": null,
+   "ledger": true,
+   "refs": [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-11-19/debate/main",
+    "dbsect_11"
+   ],
+   "status": "ok"
+  }
+ },
+ "rows": {
+  "dail/34/2026-03-25/vote_69": {
+   "amendment_text": "",
+   "areas": "[]",
+   "chamber": "dail",
+   "date": "2026-03-25",
+   "debate_section": "dbsect_45",
+   "debate_title": "Cancer Services: Motion (Resumed) [Private Members]",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-25/debate/main",
+   "key": "dail/34/2026-03-25/vote_69",
+   "outcome": "Carried",
+   "subject": "Amendment put:",
+   "title": "Cancer Services: Motion (Resumed) [Private Members]: Amendment put:",
+   "vote_id": "vote_69"
+  },
+  "dail/34/2026-09-23/vote_196": {
+   "amendment_text": "",
+   "areas": "[]",
+   "chamber": "dail",
+   "date": "2026-09-23",
+   "debate_section": "dbsect_26",
+   "debate_title": "Neutrality and Triple Lock: Motion (Resumed) [Private Members]",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+   "key": "dail/34/2026-09-23/vote_196",
+   "outcome": "Carried",
+   "subject": "Amendment put:",
+   "title": "Neutrality and Triple Lock: Motion (Resumed) [Private Members]: Amendment put:",
+   "vote_id": "vote_196"
+  },
+  "dail/34/2026-09-23/vote_197": {
+   "amendment_text": null,
+   "areas": "[]",
+   "chamber": "dail",
+   "date": "2026-09-23",
+   "debate_section": "dbsect_26",
+   "debate_title": "Neutrality and Triple Lock: Motion (Resumed) [Private Members]",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+   "key": "dail/34/2026-09-23/vote_197",
+   "outcome": "Carried",
+   "subject": "Question put: \"That the motion, as amended, be agreed to\"",
+   "title": "Neutrality and Triple Lock: Motion (Resumed) [Private Members]: Question put: \"That the motion, as amended, be agreed to\"",
+   "vote_id": "vote_197"
+  },
+  "dail/34/2026-09-23/vote_200": {
+   "amendment_text": "",
+   "areas": "[]",
+   "chamber": "dail",
+   "date": "2026-09-23",
+   "debate_section": "dbsect_44",
+   "debate_title": "Home Heating Oil (Emergency Mineral Oil Tax Reduction) Bill 2026: Second Stage (Resumed) [Private Members]",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+   "key": "dail/34/2026-09-23/vote_200",
+   "outcome": "Carried",
+   "subject": "Amendment put:",
+   "title": "Home Heating Oil (Emergency Mineral Oil Tax Reduction) Bill 2026: Second Stage (Resumed) [Private Members]: Amendment put:",
+   "vote_id": "vote_200"
+  },
+  "dail/34/2026-09-23/vote_202": {
+   "amendment_text": "",
+   "areas": "[]",
+   "chamber": "dail",
+   "date": "2026-09-23",
+   "debate_section": "dbsect_53",
+   "debate_title": "Fuel, Energy and Carbon Tax Relief: Motion (Resumed) [Private Members]",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+   "key": "dail/34/2026-09-23/vote_202",
+   "outcome": "Lost",
+   "subject": "Amendment to amendment put:",
+   "title": "Fuel, Energy and Carbon Tax Relief: Motion (Resumed) [Private Members]: Amendment to amendment put:",
+   "vote_id": "vote_202"
+  },
+  "dail/34/2026-09-23/vote_203": {
+   "amendment_text": "",
+   "areas": "[]",
+   "chamber": "dail",
+   "date": "2026-09-23",
+   "debate_section": "dbsect_53",
+   "debate_title": "Fuel, Energy and Carbon Tax Relief: Motion (Resumed) [Private Members]",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+   "key": "dail/34/2026-09-23/vote_203",
+   "outcome": "Carried",
+   "subject": "Amendment put:",
+   "title": "Fuel, Energy and Carbon Tax Relief: Motion (Resumed) [Private Members]: Amendment put:",
+   "vote_id": "vote_203"
+  },
+  "dail/34/2026-09-23/vote_204": {
+   "amendment_text": null,
+   "areas": "[]",
+   "chamber": "dail",
+   "date": "2026-09-23",
+   "debate_section": "dbsect_53",
+   "debate_title": "Fuel, Energy and Carbon Tax Relief: Motion (Resumed) [Private Members]",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+   "key": "dail/34/2026-09-23/vote_204",
+   "outcome": "Carried",
+   "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+   "title": "Fuel, Energy and Carbon Tax Relief: Motion (Resumed) [Private Members]: Question put: \"That the motion, as amended, be agreed to.\"",
+   "vote_id": "vote_204"
+  },
+  "seanad/27/2025-11-19/vote_1": {
+   "amendment_text": null,
+   "areas": "[11]",
+   "chamber": "seanad",
+   "date": "2025-11-19",
+   "debate_section": "dbsect_11",
+   "debate_title": "Migration: Motion",
+   "debate_uri": "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-11-19/debate/main",
+   "key": "seanad/27/2025-11-19/vote_1",
+   "outcome": "Carried",
+   "subject": "Question put: \"That the motion be agreed to.\"",
+   "title": "Migration: Motion: Question put: \"That the motion be agreed to.\"",
+   "vote_id": "vote_1"
+  }
+ },
+ "state": {
+  "carried": [
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-10-07/debate/main",
+    "dbsect_12",
+    [
+     "seanad/27/2026-10-07/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-30/debate/main",
+    "dbsect_34",
+    [
+     "dail/34/2026-09-30/vote_210"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-30/debate/main",
+    "dbsect_43",
+    [
+     "dail/34/2026-09-30/vote_212"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_26",
+    [
+     "dail/34/2026-09-23/vote_196"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_35",
+    [
+     "dail/34/2026-09-23/vote_198"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_44",
+    [
+     "dail/34/2026-09-23/vote_200"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/main",
+    "dbsect_53",
+    [
+     "dail/34/2026-09-23/vote_203"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-15/debate/main",
+    "dbsect_39",
+    [
+     "dail/34/2026-07-15/vote_189"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-07-15/debate/main",
+    "dbsect_23",
+    [
+     "seanad/27/2026-07-15/vote_4"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-08/debate/main",
+    "dbsect_26",
+    [
+     "dail/34/2026-07-08/vote_173"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-08/debate/main",
+    "dbsect_48",
+    [
+     "dail/34/2026-07-08/vote_177"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-08/debate/main",
+    "dbsect_53",
+    [
+     "dail/34/2026-07-08/vote_178"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-07-08/debate/main",
+    "dbsect_62",
+    [
+     "dail/34/2026-07-08/vote_181"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-24/debate/main",
+    "dbsect_41",
+    [
+     "dail/34/2026-06-24/vote_157"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-17/debate/main",
+    "dbsect_72",
+    [
+     "dail/34/2026-06-17/vote_150"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-10/debate/main",
+    "dbsect_45",
+    [
+     "dail/34/2026-06-10/vote_134"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-10/debate/main",
+    "dbsect_54",
+    [
+     "dail/34/2026-06-10/vote_136"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-05-27/debate/main",
+    "dbsect_47",
+    [
+     "dail/34/2026-05-27/vote_127"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-05-27/debate/main",
+    "dbsect_14",
+    [
+     "seanad/27/2026-05-27/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-05-20/debate/main",
+    "dbsect_36",
+    [
+     "dail/34/2026-05-20/vote_116"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-05-20/debate/main",
+    "dbsect_45",
+    [
+     "dail/34/2026-05-20/vote_119"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-05-13/debate/main",
+    "dbsect_35",
+    [
+     "dail/34/2026-05-13/vote_103"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-05-13/debate/main",
+    "dbsect_44",
+    [
+     "dail/34/2026-05-13/vote_107"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-04-29/debate/main",
+    "dbsect_18",
+    [
+     "dail/34/2026-04-29/vote_95"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-04-22/debate/main",
+    "dbsect_21",
+    [
+     "dail/34/2026-04-22/vote_92"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-04-15/debate/main",
+    "dbsect_18",
+    [
+     "dail/34/2026-04-15/vote_80",
+     "dail/34/2026-04-15/vote_81"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-04-15/debate/main",
+    "dbsect_46",
+    [
+     "dail/34/2026-04-15/vote_86"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-04-15/debate/main",
+    "dbsect_55",
+    [
+     "dail/34/2026-04-15/vote_88"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-25/debate/main",
+    "dbsect_27",
+    [
+     "dail/34/2026-03-25/vote_65"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-25/debate/main",
+    "dbsect_36",
+    [
+     "dail/34/2026-03-25/vote_67"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-25/debate/main",
+    "dbsect_45",
+    [
+     "dail/34/2026-03-25/vote_69"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-25/debate/main",
+    "dbsect_54",
+    [
+     "dail/34/2026-03-25/vote_71"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-04/debate/main",
+    "dbsect_25",
+    [
+     "dail/34/2026-03-04/vote_58"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-02-25/debate/main",
+    "dbsect_40",
+    [
+     "dail/34/2026-02-25/vote_54"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-02-25/debate/main",
+    "dbsect_16",
+    [
+     "seanad/27/2026-02-25/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-02-18/debate/main",
+    "dbsect_62",
+    [
+     "dail/34/2026-02-18/vote_44"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-02-11/debate/main",
+    "dbsect_14",
+    [
+     "dail/34/2026-02-11/vote_22"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-02-11/debate/main",
+    "dbsect_39",
+    [
+     "dail/34/2026-02-11/vote_27"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-02-11/debate/main",
+    "dbsect_44",
+    [
+     "dail/34/2026-02-11/vote_28"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-02-11/debate/main",
+    "dbsect_53",
+    [
+     "dail/34/2026-02-11/vote_30"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2026-02-11/debate/main",
+    "dbsect_12",
+    [
+     "seanad/27/2026-02-11/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-01-28/debate/main",
+    "dbsect_28",
+    [
+     "dail/34/2026-01-28/vote_18"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-01-21/debate/main",
+    "dbsect_26",
+    [
+     "dail/34/2026-01-21/vote_10"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-01-21/debate/main",
+    "dbsect_21",
+    [
+     "dail/34/2026-01-21/vote_9"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-01-14/debate/main",
+    "dbsect_17",
+    [
+     "dail/34/2026-01-14/vote_3"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-01-14/debate/main",
+    "dbsect_30",
+    [
+     "dail/34/2026-01-14/vote_5"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-12-10/debate/main",
+    "dbsect_39",
+    [
+     "seanad/27/2025-12-10/vote_8"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-12-03/debate/main",
+    "dbsect_45",
+    [
+     "dail/34/2025-12-03/vote_188"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-12-03/debate/main",
+    "dbsect_59",
+    [
+     "dail/34/2025-12-03/vote_191"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-11-26/debate/main",
+    "dbsect_59",
+    [
+     "dail/34/2025-11-26/vote_178"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-11-19/debate/main",
+    "dbsect_30",
+    [
+     "dail/34/2025-11-19/vote_164"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-11-05/debate/main",
+    "dbsect_36",
+    [
+     "dail/34/2025-11-05/vote_158"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-10-22/debate/main",
+    "dbsect_23",
+    [
+     "seanad/27/2025-10-22/vote_2"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-10-21/debate/main",
+    "dbsect_23",
+    [
+     "dail/34/2025-10-21/vote_154"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-10-21/debate/main",
+    "dbsect_16",
+    [
+     "seanad/27/2025-10-21/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-10-15/debate/main",
+    "dbsect_13",
+    [
+     "dail/34/2025-10-15/vote_147"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-10-15/debate/main",
+    "dbsect_30",
+    [
+     "dail/34/2025-10-15/vote_149"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-09-24/debate/main",
+    "dbsect_17",
+    [
+     "dail/34/2025-09-24/vote_134"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-09-24/debate/main",
+    "dbsect_26",
+    [
+     "dail/34/2025-09-24/vote_136"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-09-24/debate/main",
+    "dbsect_35",
+    [
+     "dail/34/2025-09-24/vote_138"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-07-16/debate/main",
+    "dbsect_19",
+    [
+     "dail/34/2025-07-16/vote_128"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-07-16/debate/main",
+    "dbsect_37",
+    [
+     "dail/34/2025-07-16/vote_130"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-07-15/debate/main",
+    "dbsect_15",
+    [
+     "seanad/27/2025-07-15/vote_4"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-07-09/debate/main",
+    "dbsect_69",
+    [
+     "dail/34/2025-07-09/vote_121"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-07-09/debate/main",
+    "dbsect_78",
+    [
+     "dail/34/2025-07-09/vote_124"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-07-09/debate/main",
+    "dbsect_13",
+    [
+     "seanad/27/2025-07-09/vote_2"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-07-02/debate/main",
+    "dbsect_43",
+    [
+     "dail/34/2025-07-02/vote_104"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-07-02/debate/main",
+    "dbsect_48",
+    [
+     "dail/34/2025-07-02/vote_106"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-07-02/debate/main",
+    "dbsect_61",
+    [
+     "dail/34/2025-07-02/vote_108"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-06-25/debate/main",
+    "dbsect_38",
+    [
+     "dail/34/2025-06-25/vote_95"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-06-25/debate/main",
+    "dbsect_43",
+    [
+     "dail/34/2025-06-25/vote_96"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-06-25/debate/main",
+    "dbsect_22",
+    [
+     "seanad/27/2025-06-25/vote_5"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-06-18/debate/main",
+    "dbsect_43",
+    [
+     "dail/34/2025-06-18/vote_87"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-06-18/debate/main",
+    "dbsect_48",
+    [
+     "dail/34/2025-06-18/vote_88"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-06-11/debate/main",
+    "dbsect_26",
+    [
+     "dail/34/2025-06-11/vote_75"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-06-11/debate/main",
+    "dbsect_39",
+    [
+     "dail/34/2025-06-11/vote_77"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-05-28/debate/main",
+    "dbsect_20",
+    [
+     "dail/34/2025-05-28/vote_68"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-05-28/debate/main",
+    "dbsect_17",
+    [
+     "seanad/27/2025-05-28/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-05-21/debate/main",
+    "dbsect_11",
+    [
+     "seanad/27/2025-05-21/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-05-14/debate/main",
+    "dbsect_16",
+    [
+     "dail/34/2025-05-14/vote_56"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-05-14/debate/main",
+    "dbsect_25",
+    [
+     "dail/34/2025-05-14/vote_58"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-05-14/debate/main",
+    "dbsect_34",
+    [
+     "dail/34/2025-05-14/vote_60"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-04-30/debate/main",
+    "dbsect_27",
+    [
+     "dail/34/2025-04-30/vote_50"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-04-30/debate/main",
+    "dbsect_32",
+    [
+     "dail/34/2025-04-30/vote_51"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-04-09/debate/main",
+    "dbsect_25",
+    [
+     "dail/34/2025-04-09/vote_45"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-04-02/debate/main",
+    "dbsect_33",
+    [
+     "dail/34/2025-04-02/vote_39"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-04-02/debate/main",
+    "dbsect_38",
+    [
+     "dail/34/2025-04-02/vote_40"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-03-26/debate/main",
+    "dbsect_24",
+    [
+     "dail/34/2025-03-26/vote_31"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-03-26/debate/main",
+    "dbsect_33",
+    [
+     "dail/34/2025-03-26/vote_33"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-03-26/debate/main",
+    "dbsect_9",
+    [
+     "seanad/27/2025-03-26/vote_1"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-03-05/debate/main",
+    "dbsect_14",
+    [
+     "dail/34/2025-03-05/vote_23"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-03-05/debate/main",
+    "dbsect_23",
+    [
+     "dail/34/2025-03-05/vote_26"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-02-19/debate/main",
+    "dbsect_20",
+    [
+     "dail/34/2025-02-19/vote_17"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-02-19/debate/main",
+    "dbsect_29",
+    [
+     "dail/34/2025-02-19/vote_19"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-02-12/debate/main",
+    "dbsect_31",
+    [
+     "dail/34/2025-02-12/vote_10"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-02-12/debate/main",
+    "dbsect_40",
+    [
+     "dail/34/2025-02-12/vote_12"
+    ]
+   ],
+   [
+    "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2025-02-12/debate/main",
+    "dbsect_45",
+    [
+     "dail/34/2025-02-12/vote_13"
+    ]
+   ]
+  ]
+ },
+ "urls": {
+  "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-03-25/debate/mul@/main.xml": "ce02f0052af8",
+  "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-09-23/debate/mul@/main.xml": "09a439e8eb40",
+  "https://data.oireachtas.ie/akn/ie/debateRecord/seanad/2025-11-19/debate/mul@/main.xml": "0e6748ba476d"
+ }
+}

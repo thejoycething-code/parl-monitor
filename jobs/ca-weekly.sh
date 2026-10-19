@@ -65,6 +65,21 @@ python3 tools/ca_committee_reports.py --session 45-1 --budget-seconds "$(bash to
 python3 tools/ca_courts.py || rc=1
 python3 tools/ca_petitions.py --limit 300 || rc=1
 python3 tools/ca_gazette.py || rc=1
+# What a vote is ON, not just its subject (19 October 2026, tools/amendment_text.py,
+# src/amendtext_ca.py): for Commons divisions on a motion or amendment (an
+# opposition motion, a report stage motion, a reasoned amendment ...) the
+# motion's words from the vote's own page or the Journals, and for Senate
+# amendments and motions the Journals of the Senate; a tier-1 term in what the
+# motion says adds its areas to the vote (amendment_text). After the
+# collectors, because it re-applies every cached match their upserts reset.
+# New reads within its budget (each Commons vote page is about 700 KB); the
+# rest wait a week. Exit 3 is "read with gaps"; any other failure is a [gap]
+# line, never the run's.
+r=0
+python3 tools/amendment_text.py --cc ca --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS" 1200)" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+fi
 python3 tools/ca_triage.py --limit 2000 --budget-seconds 1200 || rc=1
 
 # The 5CA sheets (tools/ca_5ca.py, data/5ca/ca-5ca-*.csv): offline, from the

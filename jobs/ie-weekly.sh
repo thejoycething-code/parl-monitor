@@ -63,6 +63,20 @@ if ! grep -q "  store: " "$LOG"; then
 fi
 [ "$rc" -ne 0 ] && echo "ie-weekly: finished with gaps (exit $rc); going on with what it stored"
 
+# What a vote is ON, not just its question (19 October 2026, tools/amendment_text.py,
+# src/amendtext_ie.py): for divisions on a motion, and amendment votes whose
+# mover the collector did not find (a deferred division), the motion's or
+# amendment's own words from the division's debate section; a tier-1 term in
+# its operative words adds its areas to the vote (amendment_text, own_areas).
+# After the collector, because it re-applies every cached match the collector's
+# upsert reset. At most 5 minutes; the rest wait a week. Its failure is a
+# [gap] line, never the run's.
+r=0
+python3 tools/amendment_text.py --cc ie --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 2100)" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+fi
+
 # Phase 2 (9 October 2026): the week ahead, parliamentary questions and debate
 # speeches, before the judge (which scores questions and speeches) and the
 # edition (its Coming up, Questions and Debate sections). Their gaps are

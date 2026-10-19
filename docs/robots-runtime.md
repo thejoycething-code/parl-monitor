@@ -381,6 +381,11 @@ stored this week.
 
 | Collector | Host | Kind | Wrapped | Note |
 |---|---|---|---|---|
+| amendtext_ca (via tools/amendment_text.py, 19 October 2026) | www.ourcommons.ca/members/en/votes/, www.ourcommons.ca/DocumentViewer/, sencanada.ca/en/in-the-chamber/votes/details/, sencanada.ca/en/content/sen/chamber/ | scraper | yes | vote pages and Journals; allowed (ourcommons.ca disallows only /Embed/, /ErrorPage/, /ParlDataWidgets/, /PublicationSearch/, /Search/; sencanada.ca's robots.txt is empty) |
+| amendtext_ie (via tools/amendment_text.py, 19 October 2026) | data.oireachtas.ie | API | API | debate records (Akoma Ntoso XML) |
+| amendtext_au (via tools/amendment_text.py, 19 October 2026) | data.openaustralia.org.au | API | API | day files, 1 s apart; amendment sheets, Journals and Votes and Proceedings are on www.aph.gov.au / parlinfo.aph.gov.au (403 to robots.txt itself, WAF): a gap per vote, never worked around |
+| amendtext_us (via tools/amendment_text.py, 19 October 2026) | api.congress.gov | API | API | keyed (congress_api_key as an X-Api-Key header, never in a URL) |
+| amendtext_us | www.congress.gov/<congress>/crec/, www.congress.gov/<congress>/crpt/ | scraper | yes | Congressional Record and Rules report text; allowed, Crawl-delay 2 |
 | attendance (via country_attendance) | dadosabertos.camara.leg.br, data.assemblee-nationale.fr, gegevensmagazijn, opendata.camara.cl | API | API | |
 | attendance | www.parlamento.pt | scraper | yes | plenary attendance pages; allowed |
 | chamber_store (main) | see tools/*_chamber.py | | yes | the shared client of every chamber collector |
