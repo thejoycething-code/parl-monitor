@@ -111,7 +111,7 @@ class CollectTests(unittest.TestCase):
         self.conn = db.init_db(db.connect(":memory:"))
         self.client = FakeClient()
         self.listed, self.kept, self.gaps = G.collect(self.conn, "de", self.client, TODAY,
-                                                      log=lambda *a: None)
+                                                      read_text=False, log=lambda *a: None)
 
     def row(self, doc_id):
         r = self.conn.execute("SELECT * FROM gov_docs WHERE cc='de' AND doc_id=?", (doc_id,)).fetchone()

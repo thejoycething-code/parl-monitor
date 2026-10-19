@@ -894,7 +894,7 @@ def publications(conn, country, since, today):
         return [], GOV_DOCS_NOTE
     out = []
     for r in _select(conn, "gov_docs", ("doc_id", "title", "doc_type", "body", "published", "closing_date",
-                                        "url", "areas", "matched_terms"),
+                                        "url", "areas", "matched_terms", "matched_in", "excerpt"),
                      "WHERE cc = ? AND substr(published,1,10) > ? AND substr(published,1,10) <= ?",
                      (country.cc, since, today)):
         areas = ce.areas_of(r["areas"])
@@ -904,7 +904,11 @@ def publications(conn, country, since, today):
             continue
         out.append({"title": ce.clean(r["title"]), "url": r["url"], "type": ce.clean(r["doc_type"]).replace("_", " "),
                     "body": ce.clean(r["body"]), "date": (r["published"] or "")[:10], "areas": areas,
-                    "weight": len(_loads(r["matched_terms"]))})
+                    "weight": len(_loads(r["matched_terms"])),
+                    # A text match (src/gov_docs READING THE TEXT): the title says
+                    # nothing, so the edition quotes the passage that matched.
+                    "excerpt": ce.clean(r["excerpt"]).replace("\u2014", "-")
+                    if (r["matched_in"] or "") == "text" and r["excerpt"] else None})
     out.sort(key=lambda p: p["date"], reverse=True)
     out.sort(key=lambda p: -p["weight"])
     if not out:
@@ -924,6 +928,8 @@ def render_publications(pubs, country):
         out.append("- {0} · {1}{2} · {3}".format(cd.day_label(p["date"])[4:] if p["date"] else "undated",
                                                  title, " ({0})".format(", ".join(bits)) if bits else "",
                                                  _issue(p["areas"])))
+        if p.get("excerpt"):
+            out.append("  - In the text: \"{0}\"".format(p["excerpt"]))
     out.append("")
     return "\n".join(out)
 

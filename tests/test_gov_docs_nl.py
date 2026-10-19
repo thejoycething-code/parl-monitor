@@ -90,7 +90,7 @@ class CollectTests(unittest.TestCase):
     def test_collect(self):
         conn = db.init_db(db.connect(":memory:"))
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "nl", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "nl", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         rows = {r["doc_id"]: dict(r) for r in conn.execute("SELECT * FROM gov_docs WHERE cc='nl'")}
         # Kamerbrieven on our ground: tier 1 only (publications)

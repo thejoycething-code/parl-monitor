@@ -85,7 +85,7 @@ class CollectTests(unittest.TestCase):
         load_petitions(self.conn, [MADE_UP])
         self.client = FakeClient(FIX)
         self.listed, self.kept, self.gaps = G.collect(self.conn, "at", self.client, TODAY,
-                                                      log=lambda *a: None)
+                                                      read_text=False, log=lambda *a: None)
 
     def row(self, doc_id):
         r = self.conn.execute("SELECT * FROM gov_docs WHERE cc='at' AND doc_id=?", (doc_id,)).fetchone()

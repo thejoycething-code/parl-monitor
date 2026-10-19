@@ -71,7 +71,7 @@ class CollectTests(unittest.TestCase):
         conn = db.init_db(db.connect(":memory:"))
         load_petitions(conn, "ar", "country_petitions-cp.json")
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "ar", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "ar", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         # five weekday listings (12 to 16 October); then the wanted avisos of the 13th, laws
         # and decrees first: the law, its decree, the health ministry's resolution, ANMAT's

@@ -1615,6 +1615,16 @@ CREATE TABLE IF NOT EXISTS gov_docs (
   PRIMARY KEY (cc, doc_id)
 );
 CREATE INDEX IF NOT EXISTS gov_docs_close ON gov_docs (cc, closing_date);
+-- Every page src/gov_docs.py has read for a text match (18 October 2026),
+-- matched or not, so a document is read again only when its date changes.
+CREATE TABLE IF NOT EXISTS gov_doc_text_reads (
+  cc TEXT NOT NULL,
+  doc_id TEXT NOT NULL,
+  published TEXT,
+  read_on TEXT NOT NULL,
+  matched INTEGER NOT NULL,
+  PRIMARY KEY (cc, doc_id)
+);
 CREATE TABLE IF NOT EXISTS gov_doc_runs (
   cc TEXT NOT NULL,
   source TEXT NOT NULL,
@@ -2133,6 +2143,7 @@ TABLES = (
     # but the UK (tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026).
     "gov_docs",
     "gov_doc_runs",
+    "gov_doc_text_reads",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",
@@ -2304,6 +2315,10 @@ def init_db(conn):
     sp_cols = {r[1] for r in conn.execute("PRAGMA table_info(de_speeches)")}
     if sp_cols and "text" not in sp_cols:
         conn.execute("ALTER TABLE de_speeches ADD COLUMN text TEXT")
+    gd_cols = {r[1] for r in conn.execute("PRAGMA table_info(gov_docs)")}
+    for column in ("matched_in", "excerpt"):            # text matches, 18 October 2026
+        if gd_cols and column not in gd_cols:
+            conn.execute("ALTER TABLE gov_docs ADD COLUMN {0} TEXT".format(column))
     ev_cols = {r[1] for r in conn.execute("PRAGMA table_info(mp_events)")}
     if "areas" not in ev_cols:
         conn.execute("ALTER TABLE mp_events ADD COLUMN areas TEXT")

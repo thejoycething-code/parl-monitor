@@ -95,7 +95,7 @@ class CollectTest(unittest.TestCase):
     def test_collect(self):
         client = FakeClient()
         conn = db.init_db(db.connect(":memory:"))
-        listed, kept, gaps = G.collect(conn, "sk", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "sk", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         filters = [req for url, req in client.asked if req is not None]
         self.assertEqual(filters[0], {"datumZmenyOd": "2026-07-16"})
