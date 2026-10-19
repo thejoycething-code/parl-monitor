@@ -567,7 +567,9 @@ def _bills(sec):
         "".join(rows)), link=("/tracker/#tracker/bill", "Tracker →"))
 
 
-_ASKED = re.compile(r"^\*\*\[(.+?)\*\* - (.*?) asked (.*?), answered (.*)$")
+# "tabled" (19 October 2026): a country question the store holds no answer for yet
+# (src/country_home.py); the UK edition always says "answered".
+_ASKED = re.compile(r"^\*\*\[(.+?)\*\* - (.*?) asked (.*?), (answered|tabled) (.*)$")
 _GROUP = re.compile(r"^\*\*([^*\[]+)\*\* \((\d+) questions?\)$")
 
 
@@ -624,7 +626,7 @@ def _ministers(sec, key_sec=None, pq_areas=None):
         a = _ASKED.match(line)
         if a and cur is not None:
             links = re.findall(r"\[([^\]]+)\]\(([^)]+)\)", "[" + a.group(1))
-            q = {"links": links, "who": a.group(2), "dept": a.group(3), "when": a.group(4),
+            q = {"links": links, "who": a.group(2), "dept": a.group(3), "when": a.group(5), "verb": a.group(4),
                  "asked": [], "answer": "", "answer_note": "", "why": ""}
             cur["qs"].append(q)
             continue
@@ -675,10 +677,11 @@ def _ministers(sec, key_sec=None, pq_areas=None):
                       "".join("<p>{0}</p>".format(md(x)) for x in q["asked"]),
                       " ({0})".format(e(q["answer_note"])) if q["answer_note"] else "", md(q["answer"])) if q["asked"] or q["answer"] else ""
             cards.append(
-                '<div class="qa{0}"><div class="qa-top">{1}<a href="{2}">{3}</a><span class="qa-d">answered {4}</span></div>'
+                '<div class="qa{0}"><div class="qa-top">{1}<a href="{2}">{3}</a><span class="qa-d">{8} {4}</span></div>'
                 '{5}{6}{7}</div>'.format(
                     " is-key" if q.get("key") else "", badge, e(q["links"][0][1]) if q["links"] else "#", e(title),
-                    e(q["when"]), who, '<div class="qa-why">{0}</div>'.format(md(q["why"])) if q["why"] else "", qa))
+                    e(q["when"]), who, '<div class="qa-why">{0}</div>'.format(md(q["why"])) if q["why"] else "", qa,
+                    e(q.get("verb") or "answered")))
         nk = sum(1 for q in g["qs"] if q.get("key"))
         blocks.append('<details class="qg"{0}><summary><b>{1}</b><span>{2} question{3}{4}</span></summary>{5}</details>'.format(
             " open" if k == 0 else "", e(g["area"]), g["n"], "" if g["n"] == 1 else "s",
@@ -732,10 +735,14 @@ def _timeline(bigs, start):
             nodes.append('<div class="tl-node" style="left:{0:.1f}%"><i></i><span>{1}</span></div>'.format(
                 4 + 92 * max((d - start).days, 0) / span, e("{0} {1} {2}".format(d.strftime("%a"), d.day, d.strftime("%b")))))
         ctx = re.sub(r"^the last .*? (?:was|were) ", "", b["context"]) if b["context"] else ""
+        # A country big date with no recorded vote to cite carries the judge's
+        # why-line instead (src/country_home.py marks it): never "Last vote".
+        why = re.match(r"^Why it matters:\s*", ctx)
+        label, ctx = ("Why it matters:", ctx[why.end():]) if why else ("Last vote:", ctx)
         cards.append('<div class="tl-card"><div class="tl-top">{0}<span class="cdn" data-date="{1}">{2}</span></div>'
                      '<b>{3}</b>{4}{5}</div>'.format(
                          place(b["where"]) if b["where"] else "", iso, e(b["when"]), md(b["body"]), _chips(b["issue"]),
-                         '<div class="ctx2"><b>Last vote:</b> {0}</div>'.format(md(ctx)) if ctx else ""))
+                         '<div class="ctx2"><b>{1}</b> {0}</div>'.format(md(ctx), label) if ctx else ""))
     line = ""
     if nodes:
         line = ('<div class="tl" data-start="{0}" data-end="{1}"><div class="tl-line"></div>'
@@ -932,13 +939,19 @@ def _source(url):
     return (host or "Other"), "src-oth"
 
 
-def _statements_and_publications(pubs, statements, extra, year, shown=2):
+# The card's words for the UK. A country edition (src/country_home.py) passes
+# its own: its publications are not "Government and NHS", nor all from the week.
+PUBS_WORDS = {"group": "Government and NHS, on our issues", "sub": "From the last week, each with its source."}
+
+
+def _statements_and_publications(pubs, statements, extra, year, shown=2, words=None):
     """Ministerial statements, news releases and guidance in one card, each
     with its source (Christopher, 2026-10-19: "Group with news releases and
     included source. Merge to one card"). Since 19 October 2026 (proposal 6
     of docs/home-ui-mockups.html): statements to Parliament first, in the
     Breakfast Briefing's issue order with Migration last; then publications,
     newest first, the first `shown` open and the rest behind one tap."""
+    words = dict(PUBS_WORDS, **(words or {}))
     pub_rows, st_rows = [], []
     for it in (pubs or {}).get("items", []):
         m = _PUB.match(it)
@@ -990,11 +1003,11 @@ def _statements_and_publications(pubs, statements, extra, year, shown=2):
         parts.append('<div class="grp">Statements to Parliament</div>' + "".join(row(r) for r in st_rows))
     if pub_rows:
         rest = pub_rows[shown:]
-        parts.append('<div class="grp">Government and NHS, on our issues</div>' + "".join(row(r) for r in pub_rows[:shown]) + (
+        parts.append('<div class="grp">{0}</div>'.format(e(words["group"])) + "".join(row(r) for r in pub_rows[:shown]) + (
             '<details class="more"><summary>{0} more publication{1}</summary>{2}</details>'.format(
                 len(rest), "" if len(rest) == 1 else "s", "".join(row(r) for r in rest)) if rest else ""))
     return ('<div class="card"><h2>Statements and publications <a href="/tracker/#tracker/statement">All →</a></h2>'
-            '<p class="sub">From the last week, each with its source.</p>{0}</div>').format("".join(parts))
+            '<p class="sub">{1}</p>{0}</div>').format("".join(parts), e(words["sub"]))
 
 
 def _what_changed(doc, extra):
@@ -1027,19 +1040,33 @@ def _what_changed(doc, extra):
                         pair[0] - pair[1], md(r[0]), pair[0])))
     bills = [r for r in rows if isinstance(r, str)]
     pets = [r[1] for r in sorted((r for r in rows if not isinstance(r, str)), key=lambda x: -x[0])[:3]]
-    if not bills and not pets:
+    return what_changed_card(bills + pets)
+
+
+def what_changed_card(rows, sub=None):
+    """The card around rows already drawn ('<div><span class="chg ...">');
+    "" when there are none. A country edition's rows come from its tracker
+    snapshots (src/country_home.py)."""
+    if not rows:
         return ""
-    return '<div class="card"><h2>What changed since last Monday</h2><div class="lst">{0}</div></div>'.format(
-        "".join(bills + pets))
+    return '<div class="card"><h2>What changed since last Monday</h2>{1}<div class="lst">{0}</div></div>'.format(
+        "".join(rows), '<p class="sub">{0}</p>'.format(e(sub)) if sub else "")
 
 
 _RANK = {"with us, strongly": 0, "against us, strongly": 0, "against us": 1, "with us": 2}
 
 
-def _people(sec, members=None):
+# The card's words for the UK. A country edition's five come from its 5CA
+# sheets, not this week's debates (src/country_home.py), and say so.
+PEOPLE_WORDS = {"link": "/5ca.html", "sub": "The five clearest voices this week, strongest first, from debates on our ground.",
+                "more": "/tracker/#tracker/all", "more_text": "All {0} who spoke this week →"}
+
+
+def _people(sec, members=None, words=None):
     """The five clearest voices this week, strongest first, with their
     photos (Christopher, 2026-10-19: "Limit ... to 5 and include photos")."""
     members = members or {}
+    words = dict(PEOPLE_WORDS, **(words or {}))
     found = []
     for t in sec["tables"]:
         hi = [h.lower() for h in t["head"]]
@@ -1075,10 +1102,11 @@ def _people(sec, members=None):
                     '<small>{5}</small><p>{6}</p></div></div>'.format(
                         face, e(link.group(1)) if link else "#", e(name), cls, e(direction), e(meta),
                         md(r[d + 1]) if d + 1 < len(r) else ""))
-    return ('<div class="card"><h2>{0} <a href="/5ca.html">5CA →</a></h2>'
-            '<p class="sub">The five clearest voices this week, strongest first, from debates on our ground.</p>{1}'
-            '<p class="sub" style="margin:.5rem 0 0"><a href="/tracker/#tracker/all">All {2} who spoke this week →</a></p></div>').format(
-                e(sec["name"]), "".join(rows), len(found))
+    return ('<div class="card"><h2>{0} <a href="{3}">5CA →</a></h2>'
+            '<p class="sub">{4}</p>{1}'
+            '<p class="sub" style="margin:.5rem 0 0"><a href="{5}">{2}</a></p></div>').format(
+                e(sec["name"]), "".join(rows), e(words["more_text"].format(len(found))), e(words["link"]),
+                e(words["sub"]), e(words["more"]))
 
 
 # Section name (lower case, prefix) -> (renderer, column). Since 19 October
@@ -1094,6 +1122,14 @@ SKIP = ("big dates", "reference", "coverage notes", "recorded votes", "votes and
         "amendments to watched", "secondary legislation", "petitions", "this week",
         "bills we track", "active bills board", "government publications", "statements and announcements",
         "parliamentarians on our issues")
+
+
+def _not_sitting(line):
+    """A sitting-line part that says the chamber does not sit: the UK's
+    "in recess"; a country's "no plenary on the published agenda" or
+    "nothing on the published agenda" (src/country_countdown.sitting_line)."""
+    low = line.lower()
+    return "recess" in low or "no plenary" in low or "nothing on the published" in low
 
 
 def render(doc, counts=None, built=None, extra=None):
@@ -1132,12 +1168,16 @@ def render(doc, counts=None, built=None, extra=None):
     # balance the two (docs/home-ui-mockups.html, proposal 3).
     order = ["calendar", "what changed", "statements", "decisions needed", "key questions"]
     side.append(("calendar", _calendar(doc, start)))
-    side.append(("what changed", _what_changed(doc, extra)))
+    # A country edition (src/country_home.py) hands over its own "what changed"
+    # rows and the words for its publications and 5CA cards; the UK, none.
+    side.append(("what changed", what_changed_card(extra["changed"], extra.get("changed_sub"))
+                 if extra.get("changed") is not None else _what_changed(doc, extra)))
     side.append(("statements", _statements_and_publications(
         named.get("government publications"), named.get("statements and announcements"), extra.get("statements"),
-        start.year if start else datetime.date.today().year)))
+        start.year if start else datetime.date.today().year, words=extra.get("pubs_words"))))
     if "parliamentarians on our issues" in named:
-        main.append(("parliamentarians", _people(named["parliamentarians on our issues"], extra.get("members"))))
+        main.append(("parliamentarians", _people(named["parliamentarians on our issues"], extra.get("members"),
+                                                 words=extra.get("people_words"))))
     side.sort(key=lambda kv: next((i for i, k in enumerate(order) if kv[0].startswith(k)), len(order)))
     # Main column: further afield straight after this week (which runs full
     # width above), then the written answers, the parliamentarians, then
@@ -1150,7 +1190,7 @@ def render(doc, counts=None, built=None, extra=None):
         headline = "{0} big date{1} this week".format(words.get(len(bigs), str(len(bigs))), "" if len(bigs) == 1 else "s")
     else:
         headline = "This week in Parliament"
-    sitting = "".join('<span class="{0}">{1}</span>'.format("off" if "recess" in s.lower() else "", md(s)) for s in doc["sitting"])
+    sitting = "".join('<span class="{0}">{1}</span>'.format("off" if _not_sitting(s) else "", md(s)) for s in doc["sitting"])
     with open(TEMPLATE, encoding="utf-8") as handle:
         page = handle.read()
     edition_line = "Week of {0}".format(doc["date"]) if doc["date"] else "This week"
