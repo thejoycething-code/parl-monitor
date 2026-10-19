@@ -73,6 +73,13 @@ python3 tools/ca_5ca.py --all || echo "  [gap] the 5CA sheets failed; last week'
 # agenda table under cc='ca', robots.txt asked at run time. Before the
 # edition, which renders it. A failure is a [gap] line; last week's read stands.
 python3 tools/country_agenda.py ca || echo "  [gap] the week-ahead agenda step failed"
+# Member intelligence (tools/member_intel.py ca, src/member_registers.py,
+# 19 October 2026): the Ethics Commissioner's public registry (disclosure
+# summaries, sponsored travel, gifts) for MPs, about 35 requests, never
+# archived (the summaries carry spouses' sections, skipped at parse time).
+# Before the profiles, which show it. A failure is a [gap] line.
+python3 tools/member_intel.py ca \
+  || echo "  [gap] member-intel: ca not fully read; last week's rows kept"
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ca/
 # rewritten from the store just collected; never posted or DMed. A failure
 # is a [gap] line and never costs the store.

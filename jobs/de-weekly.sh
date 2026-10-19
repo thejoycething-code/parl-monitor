@@ -93,7 +93,9 @@ python3 tools/make_de_votes.py \
 # Member intelligence (tools/member_intel.py, src/member_intel.fetch_de):
 # every Bundestag committee's members from the Bundestag's own committee
 # pages (about 80 requests, robots.txt asked); last week's rows stand on a
-# failure. Nebentätigkeiten stay off (DE_SIDEJOBS) until Chris decides.
+# failure. Since 19 October 2026 also the Nebentätigkeiten from
+# abgeordnetenwatch's API (written permission, #229; 2.5 s apart, #196; a few
+# requests); DE_SIDEJOBS=0 switches them off.
 python3 tools/member_intel.py de \
   || echo "  [gap] member-intel: de not fully read; last week's rows kept"
 # Member profiles (tools/member_profiles.py): profiles/de/, this term's

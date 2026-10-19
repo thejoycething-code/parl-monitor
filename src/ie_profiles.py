@@ -49,6 +49,14 @@ signed, so today the page labels nobody.
 COMPACT VOTES. Positions are one string per division, one character per member
 in `members` order: Y Ta, N Nil, A Staon (a recorded abstention), O any other
 recorded answer, '.' not on that division.
+
+DECLARED INTERESTS AND THE PARTY LINE (additive, 19 October 2026, branch
+country-member-records): `interests` carries each member's entries in the
+Register of Members' Interests (src/member_registers.py, mi_interests source
+'ie-register': own entries only, any naming a relative never stored), and
+each division's `against` lists the members whose Tá or Níl went against
+their party's majority on it, DERIVED from the roll call by
+src/party_line.py (no whip is published).
 """
 
 from __future__ import annotations
@@ -174,8 +182,11 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         vs = votes[d["division_key"]]
         codes = ["."] * len(listed)
         parties = {}
+        line_rows = []
         for pid, (position, party) in vs.items():
             code = POS_CODE.get(position or "", "O")
+            if pid in index:
+                line_rows.append((index[pid], party, code))
             if pid in index:
                 codes[index[pid]] = code
             p = parties.setdefault(party or "?", {"Y": 0, "N": 0, "A": 0, "O": 0})
@@ -198,6 +209,7 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
             "outcome": d["outcome"], "ta": d["ta"], "nil": d["nil"], "staon": d["staon"],
             "areas": d["_areas"], "parties": parties, "url": division_url(d),
             "pos": "".join(codes), "reading": reading,
+            "against": derived_against(line_rows),
         }
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
@@ -273,6 +285,8 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
                     "where": s["committee"] or HOUSE.get(s["chamber"], s["chamber"]),
                     "title": _clip(s["section_title"], 140), "url": s["url"]})
 
+    interests = member_interests(conn, index)
+
     out_place = {}
     for pid, per in (placements or {}).items():
         if pid in index and per:
@@ -288,8 +302,37 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         "questions": questions,
         "speeches": speeches,
         "placements": out_place,
+        "interests": interests,
         "readings": {"divisions_signed": sum(1 for d in out_divs if d["reading"] == "signed"),
                      "divisions_awaiting": sum(1 for d in out_divs
                                                if d["reading"] == "awaiting sign-off"),
                      "file": r5.file_counts(entries, bill_entries)},
     }
+
+
+def derived_against(rows):
+    """Member indexes whose Y or N went against their party's majority on the
+    division, DERIVED from the roll call (src/party_line.py: parties of three
+    or more Yes/No votes, ties and members with no group line left out). The
+    party is the one the vote record names."""
+    from src import party_line as pl
+    return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))
+
+
+def member_interests(conn, index):
+    """{memberCode: {"declared", "url", "period", "items": [[category, text, note]]}}
+    from the Register of Members' Interests (src/member_registers.py, source
+    'ie-register' in mi_interests): the member's own items only (family
+    items are never stored), matched to a memberCode at collection."""
+    if not _table(conn, "mi_interests"):
+        return {}
+    out = {}
+    for r in conn.execute("SELECT member_key, category, text, role, start, end, declared, url "
+                          "FROM mi_interests WHERE cc='ie' AND source='ie-register' AND "
+                          "member_key IS NOT NULL ORDER BY rowid"):
+        if r["member_key"] not in index:
+            continue
+        rec = out.setdefault(r["member_key"], {"declared": r["declared"], "url": r["url"],
+                                               "period": [r["start"], r["end"]], "items": []})
+        rec["items"].append([r["category"], _clip(r["text"], 300), _clip(r["role"], 200)])
+    return out

@@ -62,9 +62,10 @@ parliament's own open data, no key, no login, nothing behind a bot check):
       as data: its open-data downloads (MdB-Stammdaten) carry neither, and
       its biography XML sits under /xml/, which robots.txt disallows. The
       Nebentätigkeiten exist as data only at abgeordnetenwatch (sidejobs,
-      CC0); that reader is built and OFF (DE_SIDEJOBS=1) until Chris
-      decides, because its robots.txt disallows /api/v2/ and the decision
-      of 13 October 2026 covers only the votes and profiles already read.
+      CC0); read since 19 October 2026 (Chris's decision; built off on 16
+      October) under abgeordnetenwatch's written permission for /api/v2/
+      (robots_guard.PERMISSIONS, #229), 2.5 s between requests (#196).
+      DE_SIDEJOBS=0 switches it off.
 
 NOT BUILT, and why (docs/country-parity-handover.md has the table):
   * Austria's interests: the Unvereinbarkeits register is HTML per member;
@@ -183,7 +184,27 @@ ADDED_COLUMNS = (("mi_interests", "declared", "TEXT"), ("mi_interests", "url", "
 
 # The register's name for a source, where a profile names it beside the
 # declaration date and link.
-SOURCE_NAMES = {"fr-hatvp": "HATVP"}
+SOURCE_NAMES = {"fr-hatvp": "HATVP", "ie-register": "Register of Members' Interests",
+                "ca-disclosure": "Conflict of Interest and Ethics Commissioner",
+                "ca-travel": "Conflict of Interest and Ethics Commissioner",
+                "ca-gifts": "Conflict of Interest and Ethics Commissioner",
+                "de-nebentaetigkeiten": "abgeordnetenwatch.de (Nebentätigkeiten)"}
+
+# A profile's line under the interests table, per source ({date}: the latest
+# declaration date of the member's rows), 19 October 2026. A source in
+# ROW_LINKED has a statement per row: each row links its own.
+SOURCE_LINES = {
+    "ie-register": "From the Register of Members' Interests published on {date} (Ethics in "
+                   "Public Office Acts); the member's own entries, entries naming a relative "
+                   "never stored",
+    "ca-disclosure": "From the disclosure summary the Conflict of Interest and Ethics "
+                     "Commissioner made public on {date} (Conflict of Interest Code for "
+                     "Members of the House of Commons); spouses' and dependants' sections "
+                     "never stored",
+    "de-nebentaetigkeiten": "Nebentätigkeiten as the Bundestag publishes them, compiled by "
+                            "abgeordnetenwatch.de (CC0); latest change recorded {date}",
+}
+ROW_LINKED = {"ca-travel", "ca-gifts"}
 
 TABLES = ("mi_groups", "mi_interests", "mi_runs", "mi_downloads")
 
@@ -679,15 +700,18 @@ DE_MEMBERS_URL = re.compile(r'data-dataloader-url="(/ajax/member/de/ausschuesse/
 DE_TITLE = re.compile(r"<title>\s*(.*?)\s*(?:-\s*Deutscher Bundestag)?\s*</title>", re.S)
 DE_ROLE = {"ordentliche mitglieder": "ordentliches Mitglied",
            "stellvertretende mitglieder": "stellvertretendes Mitglied"}
-# abgeordnetenwatch's sidejobs (Nebentätigkeiten as data, CC0): OFF until
-# Chris says yes (DE_SIDEJOBS=1). Its robots.txt disallows /api/v2/; the
-# written permission of 16 October 2026 (robots_guard.PERMISSIONS) covers
-# votes, MP profiles and daily vote briefs. Sidejobs stay OFF by Chris's
-# decision of the same day.
+# abgeordnetenwatch's sidejobs (Nebentätigkeiten as data, CC0). Built OFF on
+# 16 October 2026; ON since 19 October 2026 at Chris's request (branch
+# country-member-records): the written permission of 16 October 2026
+# (robots_guard.PERMISSIONS, #229) covers the API prefix and MP profiles, of
+# which the Nebentätigkeiten are a part. DE_SIDEJOBS=0 switches it off.
+# A page of 1,000 a request, 2.5 s apart (#196): well inside "at most 1
+# request per second, 30 per minute".
 DE_SIDEJOBS = ("https://www.abgeordnetenwatch.de/api/v2/sidejobs?"
                "mandates%5Bentity.parliament_period%5D={0}&range_start={1}&range_end={2}")
 DE_PERIOD = "161"
 DE_PAGE = 1000
+DE_SIDEJOBS_GAP = 2.5
 
 
 def de_committee_links(markup):
@@ -768,13 +792,28 @@ def de_keys(conn):
     return {k: v[0] for k, v in got.items() if len(v) == 1}
 
 
-def parse_de_sidejobs(reply):
+def de_mandates(conn):
+    """Every current-term Bundestag mandate id in the store (de_members)."""
+    try:
+        return {str(r[0]) for r in conn.execute(
+            "SELECT person_id FROM de_members WHERE parliament='5' AND legislature=?",
+            (DE_PERIOD,))}
+    except sqlite3.Error:
+        return set()
+
+
+def parse_de_sidejobs(reply, keep=None):
     """mi_interests rows from abgeordnetenwatch's sidejobs: the member's own
     declared activity (label, organisation), the published income level
-    where there is one, the date it was last changed. Never anyone else's."""
+    where there is one, the date it was last changed. Never anyone else's.
+    A sidejob lists every mandate of its holder (earlier terms too); `keep`,
+    the current term's mandate ids, keeps one row per sidejob (19 October
+    2026: 6,888 rows for 4,677 sidejobs without it)."""
     out = []
     for d in (reply or {}).get("data") or []:
         for mandate in d.get("mandates") or []:
+            if keep and str(mandate.get("id")) not in keep:
+                continue
             org = (d.get("sidejob_organization") or {}).get("label")
             text = clean(d.get("label"))
             if org:
@@ -793,8 +832,8 @@ def parse_de_sidejobs(reply):
 def fetch_de(conn, client, today, log=print, **_):
     """Germany: every Bundestag committee's members from the Bundestag's own
     committee pages (the index, each committee's page, its members
-    fragment: about 75 requests, robots.txt asked through the guard); and,
-    only with DE_SIDEJOBS=1, the Nebentätigkeiten from abgeordnetenwatch."""
+    fragment: about 75 requests, robots.txt asked through the guard); and
+    the Nebentätigkeiten from abgeordnetenwatch (off with DE_SIDEJOBS=0)."""
     from src.robots_guard import guard
     g = guard(client, FEED)
     keys = de_keys(conn)
@@ -814,20 +853,28 @@ def fetch_de(conn, client, today, log=print, **_):
         "member list on {3}".format(len(rows), read, sum(1 for r in rows if r["member_key"]),
                                    ", ".join(missing) or "none"))
     out = {"de-ausschuesse": (rows, [], True, "{0} bodies read".format(read))}
-    if os.environ.get("DE_SIDEJOBS") == "1":
-        raw = getattr(client, "_client", client)
-        if getattr(raw, "set_host_throttle", None):
-            raw.set_host_throttle("www.abgeordnetenwatch.de", 2.5)
+    if os.environ.get("DE_SIDEJOBS", "1") != "0":
+        # Through the guard: robots_guard.PERMISSIONS holds abgeordnetenwatch's
+        # written permission for /api/v2/ (16 October 2026), so no robots.txt
+        # read; its fair-use limit (at most 1 request a second, 30 a minute)
+        # is kept by the 2.5 s host throttle of #196.
+        if getattr(client, "set_host_throttle", None):
+            client.set_host_throttle("www.abgeordnetenwatch.de", DE_SIDEJOBS_GAP)
         ints, start = [], 0
+        current = de_mandates(conn)
         while True:
-            got = raw.get_json(DE_SIDEJOBS.format(DE_PERIOD, start, DE_PAGE), FEED,
-                               "de-sidejobs-{0}".format(start))
-            ints += parse_de_sidejobs(got)
+            got = g.get_json(DE_SIDEJOBS.format(DE_PERIOD, start, DE_PAGE), FEED,
+                             "de-sidejobs-{0}".format(start))
+            ints += parse_de_sidejobs(got, keep=set(keys.values()) | current)
             total = (((got or {}).get("meta") or {}).get("result") or {}).get("total") or 0
             start += DE_PAGE
             if start >= total or not (got or {}).get("data"):
                 break
-        log("  de: {0} Nebentätigkeit(en) from abgeordnetenwatch".format(len(ints)))
+        from src import member_registers as mr
+        kept = mr.keep(ints)
+        log("  de: {0} Nebentätigkeit(en) from abgeordnetenwatch, {1} naming a relative "
+            "dropped".format(len(kept), len(ints) - len(kept)))
+        ints = kept
         out["de-nebentaetigkeiten"] = ([], ints, True, "abgeordnetenwatch sidejobs (CC0)")
     return out
 
@@ -987,8 +1034,20 @@ def fetch_at(conn, client, today, log=print, **_):
     return {"at-ausschuesse": (rows, [], True, None)}
 
 
+def fetch_ie(conn, client, today, log=print, **kw):
+    """Ireland's Register of Members' Interests (src/member_registers.py)."""
+    from src import member_registers as mr
+    return mr.fetch_ie(conn, client, today, log=log, **kw)
+
+
+def fetch_ca(conn, client, today, log=print, **kw):
+    """Canada's Ethics Commissioner's public registry (src/member_registers.py)."""
+    from src import member_registers as mr
+    return mr.fetch_ca(conn, client, today, log=log, **kw)
+
+
 FETCHERS = {"br": fetch_br, "nl": fetch_nl, "ch": fetch_ch, "pl": fetch_pl, "fr": fetch_fr,
-            "it": fetch_it, "at": fetch_at, "de": fetch_de}
+            "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca}
 COUNTRIES = tuple(FETCHERS)
 
 
