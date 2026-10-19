@@ -522,7 +522,12 @@ def senate_sitting_url(conn, sitting_key):
     return row[0] if row and row[0] else "https://sencanada.ca/en/in-the-chamber/debates/"
 
 
+SPEECH_WHYLINES = 3         # members' lines under one debate (src/country_whylines.py)
+
+
 def debate_section(conn, since, today, names):
+    from src import country_whylines
+    said = country_whylines.load(conn, "ca")
     found = speeches_week(conn, since, today)
     groups, order = {}, []
     for r in found:
@@ -567,6 +572,20 @@ def debate_section(conn, since, today, names):
             " ({0})".format(", ".join("{0} {1}".format(p, n) for p, n in sorted(
                 parties.items(), key=lambda x: -x[1]))) if parties else "",
             names_of(areas, names)))
+        # What each member argued, in one line each, where the session judge
+        # has written it (the 5CA card's line, 19 October 2026); else nothing.
+        shown = 0
+        for sp in g:
+            line = said.get(country_whylines.item_key("ca", "speech", sp["speech_id"]))
+            if line and shown < SPEECH_WHYLINES:
+                lines[-1] += "\n  - {0}{1}: {2}".format(
+                    clip((sp["speaker"] or "?").split(" (")[0], 40),
+                    " ({0})".format(PARTY_SHORT.get(sp["party"], sp["party"])) if sp["party"] else "",
+                    line)
+                shown += 1
+    if any("\n  - " in ln for ln in lines[:SPEECH_LINES]):
+        out[2] = out[2].rstrip("*") + (" Under a debate, one line per member says what they argued, where "
+                                       "the free session judge has read the speech.*")
     out += lines[:SPEECH_LINES]
     if len(lines) > SPEECH_LINES:
         out.append("- and {0} more debate(s).".format(len(lines) - SPEECH_LINES))
@@ -848,11 +867,28 @@ JOINT_HOSTS = ("www.parl.ca/",)
 def agenda_rows(conn, today):
     """The latest agenda run's points on our ground or watched, dated today or
     later, as src/countdown.py Rows; [] when no agenda was read."""
-    from src import agenda, countdown, latam
+    from src import countdown
+    rows = [row for row, _r in agenda_points(conn, today)]
+    # Secondary legislation (19 October 2026, src/secondary_leg.py): a Canada
+    # Gazette Part I proposal's comment period closing is a GOVT deadline row.
+    far = (datetime.date.fromisoformat(today) + datetime.timedelta(days=70)).isoformat()
+    for row in secondary_leg.countdown_rows(conn, "ca", today, far):
+        row.title = clip(row.title, 160)
+        rows.append(row)
+    return countdown.dedupe(rows)
+
+
+def agenda_points(conn, today):
+    """[(Row, country_agenda record)] behind agenda_rows, before the dedupe:
+    the record gives the session judge's queue its id ('ca:agenda:<item_id>',
+    tools/country_whylines.py). A row's note is the judge's why-line
+    (src/country_whylines.py, 19 October 2026) when written, else none."""
+    from src import agenda, countdown, country_whylines, latam
     run = agenda.latest_run(conn, "ca")
     if not run:
         return []
     wl = latam.watchlist("ca")
+    said = country_whylines.load(conn, "ca")
     out = []
     for r in rows(conn, "SELECT * FROM country_agenda WHERE cc = 'ca' AND last_seen = ? "
                         "AND date >= ? ORDER BY date, time, item_id", (run[0], today)):
@@ -881,16 +917,12 @@ def agenda_rows(conn, today):
             detail.append("watched: " + ", ".join(k.split("/", 1)[-1] for k in watched[:3]))
         hm = r["time"] or ""
         clock = int(hm[:2]) * 60 + int(hm[3:5]) if re.match(r"\d{2}:\d{2}", hm) else 24 * 60 + 1
-        out.append(countdown.Row(date=r["date"], where=where, title=clip(title, 160),
-                                 url=r["url"], detail=oneline("; ".join(detail)) or None,
-                                 areas=areas, clock=clock))
-    # Secondary legislation (19 October 2026, src/secondary_leg.py): a Canada
-    # Gazette Part I proposal's comment period closing is a GOVT deadline row.
-    far = (datetime.date.fromisoformat(today) + datetime.timedelta(days=70)).isoformat()
-    for row in secondary_leg.countdown_rows(conn, "ca", today, far):
-        row.title = clip(row.title, 160)
-        out.append(row)
-    return countdown.dedupe(out)
+        out.append((countdown.Row(date=r["date"], where=where, title=clip(title, 160),
+                                  url=r["url"], detail=oneline("; ".join(detail)) or None,
+                                  areas=areas, clock=clock,
+                                  note=said.get(country_whylines.item_key("ca", "agenda", r["item_id"]))),
+                    r))
+    return out
 
 
 def week_ahead_section(conn, today, names):

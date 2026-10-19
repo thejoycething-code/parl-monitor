@@ -21,7 +21,8 @@
 # heartbeat is its own ("Editions session judge", tools/coverage.py
 # ON_DEMAND), and a failure DMs through mini_run.sh.
 #
-# Order: score; rewrite in place the editions of the countries scored today
+# Order: score; the vote meanings and the why-lines (THE WHY-LINES, below);
+# rewrite in place the editions of the countries scored today
 # (the latest edition of each, within its cadence; the Latam edition when
 # under a week old), with ONE DM to Chris only when the scores changed what
 # leads an edition already sent; the Latam alert pass for every country, so
@@ -142,6 +143,16 @@ else
   else
     echo "vote meanings: the scores used the week's $MAX session items; the meanings wait a week"
   fi
+  # THE WHY-LINES (19 October 2026; src/country_whylines.py): the short
+  # English lines the UK home and edition carry, for the countdown editions,
+  # Germany and Canada: a row's why-line, a key question's two-sentence
+  # summary, a speech's "what they argued" (the 5CA card). A budget of their
+  # own (COUNTRY_WHYLINES_MAX, 60 a week, 20 to a session), after the scores
+  # and meanings so they never starve the editions' own judge; before the
+  # rewrite, so this week's editions carry them, and well before the Monday
+  # publish (04:00), which draws the country home pages from those editions.
+  SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import country_whylines; print(country_whylines.PROMPT)')" \
+    bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-60}" 20 || rc=1
 fi
 
 if [ -z "$gap" ]; then
