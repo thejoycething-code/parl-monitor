@@ -398,10 +398,21 @@ def render_edition(conn, today):
     if pqs_:
         lines.append("## Written questions on our ground")
         lines.append("")
+        from src import pq_answers
         for r in pqs_:
             lines.append("- **{0}** {1} - {2}".format(
                 r["date"], r["asker_name"] or "?",
                 (r["title"] or "").replace("|", "/")))
+            # The answer in one line (src/pq_answers_eu.py): who answered,
+            # when, one sentence verbatim; never the answer itself.
+            try:
+                ans = conn.execute("SELECT * FROM pq_answers WHERE cc='eu' AND question_key=?",
+                                   (r["identifier"],)).fetchone()
+            except Exception:
+                ans = None
+            if ans:
+                lines.append("  - {0} {1}".format(pq_answers.edition_line(dict(ans)),
+                                                  ans["url"] or ""))
         lines.append("")
     # Citizens' initiatives (2026-09-02): ECIs on our ground with their
     # signature counts -- a hostile ECI crossing one million validated

@@ -34,6 +34,17 @@ COMPACT VOTES. Positions are one string per division, one character per
 member in `members` order: Y Yea, N Nay, P Present, V Not Voting, O any other
 recorded answer, '.' not on
 that roll call (a different chamber, or not yet or no longer a member).
+
+THE PARTY LINE (additive, 19 October 2026, branch country-member-records):
+each roll call's `against` lists the members whose Yea or Nay went against
+their party's majority on it, DERIVED from the roll call by
+src/party_line.py (no whip is published; independents, 'I', never counted).
+FINANCIAL DISCLOSURES (Chris's decision of 20 October 2026): `disclosures`
+carries each House Member's own entries from their latest annual report
+(src/us_disclosures.py; spouse's, dependent child's and joint entries never
+stored) and `fd_notice` the 5 U.S.C. 13107(c) notice the member view prints
+above them. Senators' reports are not read (the Senate's site requires
+accepting its terms every session).
 """
 
 from __future__ import annotations
@@ -43,6 +54,7 @@ import json
 
 from src import readings5ca as r5
 from src.partner import HIDDEN_AREAS
+from src.us_disclosures import NOTICE as FD_NOTICE
 
 POS_CODE = {"Yea": "Y", "Nay": "N", "Present": "P", "Not Voting": "V"}
 # Anything else (a name in a Speaker election) is 'O', shown as recorded: never
@@ -256,10 +268,12 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         vs = votes[d["division_key"]]
         codes = ["."] * len(listed)
         parties = {}
+        line_rows = []
         for pid, (position, party, _state) in vs.items():
             code = POS_CODE.get(position or "", "O")
             if pid in index:
                 codes[index[pid]] = code
+                line_rows.append((index[pid], party, code))
             p = parties.setdefault(party or "?", {"Y": 0, "N": 0, "P": 0, "V": 0, "O": 0})
             p[code] += 1
         reading, direction = reading_of(entries.get(d["division_key"]))
@@ -275,7 +289,7 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
             "present": d["present"], "not_voting": d["not_voting"],
             "areas": d["_areas"], "parties": parties, "url": division_url(d),
             "bill_url": bill_url(d["bill_key"]), "pos": "".join(codes),
-            "reading": reading,
+            "reading": reading, "against": derived_against(line_rows),
         }
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
@@ -332,8 +346,52 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         "member_bills": member_bills,
         "speeches": {pid: s for pid, s in speeches.items() if pid in index},
         "placements": out_place,
+        "disclosures": member_disclosures(conn, index),
+        "fd_notice": FD_NOTICE,
         "readings": {"divisions_signed": signed,
                      "divisions_awaiting": sum(1 for d in out_divs
                                                if d["reading"] == "awaiting sign-off"),
                      "file": r5.file_counts(entries, bill_entries)},
     }
+
+
+def derived_against(rows):
+    """Member indexes whose Y or N went against their party's majority on the
+    roll call, DERIVED from it (src/party_line.py: parties of three or more
+    Yes/No votes, ties and members with no group line left out). The party
+    is the one the Clerk's or the Senate's record names at the vote."""
+    from src import party_line as pl
+    # 'I' is the Clerk's code for independents: no group line to break.
+    rows = [(i, None if (party or "").strip().upper() in ("I", "ID") else party, c)
+            for i, party, c in rows]
+    return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))
+
+
+def member_disclosures(conn, index):
+    """{bioguide: {"filed", "url", "year", "note", "items": [[category, text, detail]]}}
+    from the House Members' financial disclosure reports (src/us_disclosures.py,
+    mi_interests source 'us-fd'): the Member's own entries only. Every page
+    that shows them carries us_disclosures.NOTICE (5 U.S.C. 13107(c))."""
+    try:
+        conn.execute("SELECT 1 FROM mi_interests LIMIT 1")
+    except Exception:
+        return {}
+    out = {}
+    for r in conn.execute("SELECT member_key, category, text, role, start, end, declared, url "
+                          "FROM mi_interests WHERE cc='us' AND source='us-fd' AND member_key "
+                          "IS NOT NULL ORDER BY rowid"):
+        if r["member_key"] not in index:
+            continue
+        rec = out.setdefault(r["member_key"], {"filed": r["declared"], "url": r["url"],
+                                               "year": (r["start"] or "")[:4], "note": None,
+                                               "items": []})
+        if r["category"] == "Report filed":
+            rec["note"] = r["role"]
+            continue
+        detail = r["role"] or ""
+        if r["category"].startswith("Schedule H") and r["start"]:
+            detail = "{0} to {1}{2}".format(r["start"], r["end"] or "?",
+                                           ": " + detail if detail else "")
+        rec["items"].append([r["category"], " ".join((r["text"] or "").split())[:300],
+                             detail[:200]])
+    return out

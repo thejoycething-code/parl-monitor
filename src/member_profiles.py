@@ -92,6 +92,23 @@ it (basis DERIVED_DAY), and an as-listed party (X6) becomes the party on the
 day where a dated group spell covers it. Countries without those rows render
 exactly as before.
 
+PARTY LINE, DERIVED (additive, 19 October 2026, src/party_line.py, branch
+country-member-records): the UK reads the whips per division; no parliament
+here publishes one but Brazil. So for every other Spec the line is DERIVED
+from the roll call: the side most of the party's Yes/No voters took on that
+vote (parties of three or more, ties and the non-attached left out), for
+recorded positions whose party is the party at the vote (Germany, whose
+store keeps only the latest Fraktion, by the listed Fraktion: Spec
+`listed_line`, labelled). Each vote row marks "against their party's
+majority", the votes section counts with and against, and the index lists
+the members who went against their party on our ground. A free vote looks
+the same as a rebellion; the notes say so. Brazil keeps its published
+orientação. Declared interests gained Germany's Nebentätigkeiten and
+Canada's Ethics Commissioner registry the same day (src/member_intel.py,
+src/member_registers.py), one source line each under the table; Germany's
+co-signed Drucksachen (de_authorship, the EDM signatures' analogue) are its
+authored items, its Anfragen its questions.
+
 WORDS SINCE THE LAST VOTE (optional, additive, 11 October 2026,
 src/country_since_vote.py): `build(..., since_vote=True)` (tools/member_profiles.py
 --since-vote) gives each profile of NL, CH, AT, FR and BE (and, from 11 October
@@ -319,6 +336,7 @@ class Spec:
     vote_note: Optional[Callable] = None # fn(vote) -> a short note for its table row
     position_words: Optional[dict] = None  # a source's position CODES, spelt out beside them
     party_line: Optional[Callable] = None  # fn(conn) -> fn(division, party) -> (bloc, orientation)
+    listed_line: bool = False            # derive the party line from the as-listed party (DE)
 
 
 def sql_positions(sql):
@@ -582,6 +600,39 @@ def party_line_counts(votes):
     return out
 
 
+def party_line_counts_derived(votes):
+    """{'with': n, 'against': n} over the votes with a derived party line."""
+    from src import party_line as pl
+    return pl.counts(votes)
+
+
+DE_AUTHORSHIP_ROLE = {"signers": "co-signed (the signature block)",
+                      "cover": "named on the cover with the Fraktion",
+                      "activity": "named by DIP"}
+
+
+def _de_authorship(arts, verb):
+    """Germany (19 October 2026, the UK's EDM signatures' analogue): the
+    Drucksachen of this Bundestag on our ground a member put their name to
+    (de_authorship: the signature block of a group motion or bill, the cover
+    line of a Fraktion paper, or DIP's own list), joined to the Vorgang's
+    stored areas; a Vorgang the judge scored 0 is left out. Names resolve
+    through the Roster (one listed member or none)."""
+    marks = ",".join("'{0}'".format(a) for a in arts)
+
+    def run(conn, wl):
+        return _authored_rows(
+            conn, wl, "SELECT a.vorgang_id AS key, COALESCE(a.datum, v.datum) AS date, "
+                      "COALESCE(v.titel, a.titel) AS title, v.areas, v.tier, a.author, a.art, "
+                      "a.source FROM de_authorship a JOIN de_vorgaenge v USING (vorgang_id) "
+                      "WHERE a.wahlperiode = '21' AND a.art IN ({0}) AND (v.triage_score IS "
+                      "NULL OR v.triage_score != 0)".format(marks),
+            names=lambda r: [r["author"]],
+            role=lambda r: "{0}: {1}".format(r["art"], DE_AUTHORSHIP_ROLE.get(r["source"], verb)),
+            url=lambda r: "https://dip.bundestag.de/vorgang/-/{0}".format(r["key"]))
+    return run
+
+
 def _ca_authored(conn, wl):
     """Canada: bills on our ground with the sponsor's PersonId (LEGISinfo's
     detail record; tools/ca_rollcalls.fill_sponsors), House members only."""
@@ -684,6 +735,13 @@ SPECS = {
                       "MAX(CAST(legislature AS INTEGER)) FROM de_members WHERE parliament = '5')"),
         basis="as_listed",
         listed_label="the Fraktion at the member's latest recorded vote, X6",
+        # No whip is published: the party line is derived from each roll
+        # call by the listed Fraktion (de_votes keeps no party), 19 October 2026.
+        listed_line=True,
+        authored=_de_authorship(("Antrag", "Gesetzentwurf", "Entschließungsantrag",
+                                 "Änderungsantrag"), "author"),
+        questions=_de_authorship(("Kleine Anfrage", "Große Anfrage", "Schriftliche Frage",
+                                  "Mündliche Frage"), "asked"),
         extra="SELECT person_id, 'Seat won', mandate_won FROM de_members WHERE parliament = '5' "
               "UNION ALL SELECT person_id, 'Electoral list', CASE WHEN instr(electoral_list, "
               "' (Bundestag') > 0 THEN substr(electoral_list, 1, instr(electoral_list, "
@@ -966,6 +1024,7 @@ def build(conn, cc, today, config_dir=None, since_vote=False):
     items = vote_items(conn, cc, today, config_dir) if spec.positions else []
     for it in items:
         div = it.get("division") or it["key"]
+        div_rows = []
         for p in positions_of(conn, spec, div, service):
             m = ros.resolve(p.get("member_id"), p.get("name"))
             if m is None:
@@ -975,14 +1034,17 @@ def build(conn, cc, today, config_dir=None, since_vote=False):
             recorded = labels.get(str(p.get("party")), p.get("party"))
             party, basis = party_of(spec, ctx, m, it["date"], ce.clean(recorded) or None,
                                     p.get("derived"), p.get("basis"))
-            m.votes.append({
+            v = {
                 "date": it["date"], "title": it["title"], "key": it["key"], "division": div,
                 "position": ce.clean(p.get("position")) or "(no position recorded)",
                 "party": party, "basis": basis, "derived": bool(p.get("derived")),
                 "areas": it["areas"], "tier": it["tier"], "watched": it["watched"],
                 "url": it["url"], "takeaway": it.get("takeaway"), "own": it.get("own"),
                 "group_title": it.get("group_title"), "judge": it.get("judge"),
-                "judge_why": it.get("judge_why"), "meaning": it.get("meaning")})
+                "judge_why": it.get("judge_why"), "meaning": it.get("meaning")}
+            m.votes.append(v)
+            div_rows.append(v)
+        attach_derived_line(spec, div_rows)
     if spec.vote_parties:
         for mid, name, party, first, last in _rows(conn, spec.vote_parties):
             m = ros.resolve(mid, name, make_stub=False)
@@ -1035,6 +1097,35 @@ def party_of(spec, ctx, m, date, recorded, derived, row_basis=None):
     if spec.basis == "derived":
         return m.party, spec.listed_label
     return recorded or m.party, spec.listed_label
+
+
+def line_basis_ok(spec, basis):
+    """True when a vote's party claim may carry a derived party line: the
+    party at the vote (the record's, or a sourced history or dated spell on
+    the day); for a Spec with `listed_line`, the as-listed party too."""
+    b = basis or ""
+    if b == AT_VOTE or b.startswith("on the day"):
+        return True
+    return bool(spec.listed_line) and b == spec.listed_label
+
+
+def attach_derived_line(spec, rows):
+    """The party line DERIVED from one division's roll call (src/party_line.py)
+    onto each vote dict: `derived_line` 'with' or 'against' the majority of
+    the member's party, `party_majority` 'yea' or 'nay'. Not for a country
+    with a published whip line (Brazil), never for a derived (X5) position."""
+    if spec.party_line or not rows:
+        return
+    from src import party_line as pl
+    side = pl.side_for(spec.cc)
+    counted = [v for v in rows if not v["derived"] and v["party"]
+               and line_basis_ok(spec, v["basis"])]
+    line = pl.majorities([(id(v), v["party"], v["position"]) for v in counted], side)
+    for v in counted:
+        s_ = side(v["position"])
+        if v["party"] in line and s_ in ("yea", "nay"):
+            v["party_majority"] = line[v["party"]]
+            v["derived_line"] = "with" if s_ == line[v["party"]] else "against"
 
 
 def service_context(conn, cc, ros):
@@ -1226,6 +1317,8 @@ def vote_row(spec, v):
     line = party_line_mark(v)
     if line:
         marks.append(line)
+    if v.get("derived_line") == "against":
+        marks.append("**against their party's majority** (derived from the roll call)")
     meant = meaning_of(spec, v)
     if meant:
         marks.append(meant)
@@ -1347,6 +1440,13 @@ def render_member(data, m, sample=False):
                            sum(lines.values()), ", ".join(
                                "{0} {1}".format(k, lines[k]) for k in
                                ("followed", "differed", "free vote", "other") if k in lines)))
+        derived_lines = party_line_counts_derived(m.votes)
+        if derived_lines:
+            out.append("Party line, DERIVED from the roll call (no whip is published: the side "
+                       "most of their party's members who voted Yes or No took) on {0} vote(s): "
+                       "with their party's majority {1}, against it {2}.".format(
+                           sum(derived_lines.values()), derived_lines.get("with", 0),
+                           derived_lines.get("against", 0)))
         out += ["", "{0}:".format("Every vote" if len(m.votes) <= MAX_VOTES_SHOWN else
                                   "The latest {0}".format(MAX_VOTES_SHOWN)), "",
                 "| Date | Position | Party at the vote | Vote | Areas |",
@@ -1471,6 +1571,10 @@ def render_intel(m):
                 "| Category | Interest | Function | Paid | Period |", "|---|---|---|---|---|"]
         for i in m.interests[:MAX_INTERESTS_SHOWN]:
             text = md(i["text"])
+            if i.get("source") in mi.ROW_LINKED and i.get("url"):
+                text += " ([statement]({0}){1})".format(
+                    i["url"], ", made public " + date_long(i["declared"]) if i.get("declared")
+                    else "")
             if i.get("flag"):
                 text = "**{0}** (on our ground: {1})".format(text, md(i["flag"][1]))
             period = " to ".join(x for x in (i.get("start"), i.get("end") or
@@ -1482,15 +1586,31 @@ def render_intel(m):
             out += ["", "{0} more in the register.".format(len(m.interests) - MAX_INTERESTS_SHOWN)]
         # A dated declaration with its register page (France's HATVP, additive
         # 11 October 2026): the date it was lodged and the link, once each.
-        for source, declared, url in sorted({(i.get("source") or "", i.get("declared") or "",
-                                              i.get("url") or "") for i in m.interests
-                                             if i.get("declared") or i.get("url")}):
+        # Since 19 October 2026 one line per source, in that source's words
+        # (member_intel.SOURCE_LINES); a source whose every row is its own
+        # statement (Canada's travel and gifts) links each row instead.
+        by_source = {}
+        for i in m.interests:
+            if i.get("declared") or i.get("url"):
+                by_source.setdefault(i.get("source") or "", []).append(i)
+        for source, rows in sorted(by_source.items()):
+            if source in mi.ROW_LINKED:
+                continue
+            declared = max((i.get("declared") or "" for i in rows), default="")
+            urls = sorted({i.get("url") for i in rows if i.get("url")})
+            url = urls[0] if len(urls) == 1 else None
             who = mi.SOURCE_NAMES.get(source, "the register")
-            line = "From the declaration lodged with the {0}".format(who)
-            if declared:
-                line += " on {0}".format(date_long(declared))
-            if url:
-                line += "; [the {0}'s page for this member]({1})".format(who, url)
+            words = mi.SOURCE_LINES.get(source)
+            if words:
+                line = words.format(date=date_long(declared) if declared else "a date not given")
+                if url:
+                    line += "; [the source's page]({0})".format(url)
+            else:
+                line = "From the declaration lodged with the {0}".format(who)
+                if declared:
+                    line += " on {0}".format(date_long(declared))
+                if url:
+                    line += "; [the {0}'s page for this member]({1})".format(who, url)
             out += ["", line + "."]
         out += ["", "The register's own words; nothing here is a judgement of the interest.", ""]
     return out
@@ -1515,6 +1635,32 @@ def render_flagged(data, written):
         what = "declared interest" if field_ == "interests" else e["kind"].replace("_", "-")
         out.append("- **{0}** ({1}; {2}; {3} member(s)): {4}.".format(
             md(name), what, md(e["why"]), len(names), listed))
+    return out + [""]
+
+
+def render_rebels(data, written):
+    """The index's list of members who voted against their party's derived
+    majority on our ground, most often first (src/party_line.py)."""
+    rows = []
+    for m in data["members"].values():
+        against = [v for v in m.votes if v.get("derived_line") == "against"]
+        if against:
+            rows.append((m, against, sum(1 for v in m.votes if v.get("derived_line"))))
+    if not rows:
+        return []
+    rows.sort(key=lambda r: (-len(r[1]), fold(r[0].name)))
+    out = ["## Votes against their party's majority on our ground", "",
+           "DERIVED from each roll call, as the UK's whip lists are read: a party's line is the "
+           "side most of its members who voted Yes or No took (parties of three or more, ties "
+           "left out, members with no group line never counted). A free vote or an allowed "
+           "split looks the same, so this is a record to read, never a verdict.", "",
+           "| Member | Party | Against | Of votes with a line | Latest |", "|---|---|---|---|---|"]
+    for m, against, n in rows:
+        name = "[{0}]({1})".format(md(m.name), written[m.key]) if m.key in written else md(m.name)
+        last = against[0]
+        out.append("| {0} | {1} | {2} | {3} | {4} {5}: {6} |".format(
+            name, md(last["party"]) or "", len(against), n, ce.short_date(last["date"]),
+            (last["date"] or "")[:4], md(ce.clip(last["title"] or "", 80))))
     return out + [""]
 
 
@@ -1549,6 +1695,17 @@ def notes(data):
            "or as a person wrote it in config/vote-meanings-{0}.yaml (which wins); it is what "
            "the vote did, never whose side it was on.".format(data["cc"])]
     out += list(spec.notes)
+    if not spec.party_line and any(v.get("derived_line") for m in data["members"].values()
+                                   for v in m.votes):
+        out.append("Party line: no whip line is published here, so it is DERIVED from each roll "
+                   "call (src/party_line.py): the side most of the party's members who voted Yes "
+                   "or No took, for parties of three or more on that vote, ties left out, "
+                   "members with no group line never counted{0}. 'Against their party's "
+                   "majority' marks a recorded Yes or No the other way; a free vote or an allowed "
+                   "split looks the same.".format(
+                       "; the party is the one listed for the member (X6), so a member who "
+                       "changed group is read by their latest" if spec.listed_line else
+                       "; only where the party is the party at the vote"))
     service = data.get("service") or {}
     if service.get("runs"):
         out.append("Length of service: the parliament's own record of each member's periods "
@@ -1581,7 +1738,17 @@ def notes(data):
                                    "interests and activities (open data, Licence Ouverte), the "
                                    "member's own items only; spouses' and collaborators' "
                                    "activities are never read."
-                                   if "fr-hatvp" in (intel.get("sources") or "") else ""))
+                                   if "fr-hatvp" in (intel.get("sources") or "") else "")
+                   + (" Declared interests in Germany: the Nebentätigkeiten MPs must report "
+                      "to the Bundestag, as abgeordnetenwatch.de's API publishes them (CC0), "
+                      "read under its written permission of 16 October 2026."
+                      if "de-nebentaetigkeiten" in (intel.get("sources") or "") else "")
+                   + (" Declared interests in Canada: the Conflict of Interest and Ethics "
+                      "Commissioner's public registry (disclosure summaries, sponsored travel, "
+                      "gifts), the member's own items only; spouses' and dependants' sections, "
+                      "and any item naming a relative, are never stored. Senators' declarations "
+                      "(the Senate Ethics Officer) are not read."
+                      if "ca-disclosure" in (intel.get("sources") or "") else ""))
     att_info = data.get("attendance")
     if att_info:
         bits = []
@@ -1639,7 +1806,7 @@ def render_index(data, written, sample=False):
         out.append("| {0} | {1} | {2} | {3} | {7}{4} | {5} | {6} |".format(
             name, md(m.party) or "", md(m.chamber) or "", md(m.region) or "",
             len(m.votes) or "", len(m.authored) or "", len(m.questions) or "", cell))
-    out += [""] + render_flagged(data, written)
+    out += [""] + render_rebels(data, written) + render_flagged(data, written)
     out += ["## Notes", ""] + ["- " + n for n in notes(data)]
     return "\n".join(out).rstrip() + "\n"
 

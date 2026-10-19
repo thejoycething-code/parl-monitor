@@ -63,6 +63,7 @@ import re
 
 from src import countdown as cd
 from src import country_edition as ce
+from src import country_whylines
 from src import edition_judge
 
 # Countries whose own adapter emits questions (the rest store theirs in the
@@ -164,6 +165,7 @@ class CRow(cd.Row):
     item: dict = None
     watched: bool = False
     board_keys: list = None     # every key of a folded meeting's points (the board's Next)
+    why: str = None             # the session judge's why-line (src/country_whylines.py), or None
 
     @property
     def when(self):
@@ -414,6 +416,9 @@ def timeline(conn, country, today, wl, config_dir=None, dropped=None):
     kept, judged_out = edition_judge.split(edition_judge.annotate(conn, kept, scores))
     if dropped is not None:
         dropped.extend(out + judged_out)
+    lines = country_whylines.load(conn, country.cc)
+    for it in kept:
+        it["whyline"] = lines.get(edition_judge.item_id(it))
     rows = [row_of(it, wl) for it in kept]
     rows = fold(dedupe(rows), today)
     mark_big(rows, today)
@@ -421,8 +426,13 @@ def timeline(conn, country, today, wl, config_dir=None, dropped=None):
 
 
 def row_of(it, wl):
+    """A CRow from a forward item. Its note is the why-line the session
+    judge wrote for it (src/country_whylines.py, 19 October 2026) when there
+    is one, else the scoring judge's why-line, else the watchlist's reason."""
     why = None
-    if it.get("judge") is not None:
+    if it.get("whyline"):
+        why = it["whyline"]
+    elif it.get("judge") is not None:
         why = ce.clean(it.get("judge_why")) or None
     elif it["watched"]:
         w = ce.why_watched(it, wl)
@@ -435,7 +445,7 @@ def row_of(it, wl):
                 kind="deadline" if it.get("deadline") else "event",
                 extra_md=it.get("extra"), session=it.get("session"),
                 when_text=it.get("running_label"), keys=list(it.get("keys") or []), item=it,
-                watched=bool(it["watched"]))
+                watched=bool(it["watched"]), why=it.get("whyline") or None)
 
 
 def _title_cut(title, limit=MAX_TITLE):
@@ -525,6 +535,11 @@ def fold(rows, today):
             first.also.append(r.date)
         if (r.score or -1) > (first.score if first.score is not None else -1):
             first.score, first.note = r.score, r.note or first.note
+            first.why = r.why or first.why
+        if not first.why and r.why:                   # a later sitting's why-line, if the first has none
+            first.why = r.why
+        if first.why:
+            first.note = first.why
         first.watched = first.watched or r.watched
     return out
 
@@ -596,6 +611,17 @@ def context_for(row, votes, year):
                 text += " ([vote]({0}))".format(v["url"])
             return text
     return row.note
+
+
+def big_context(row, votes, year):
+    """A big date's Context: the last recorded vote (context_for). When the
+    row has a session why-line (src/country_whylines.py) and no vote, there
+    is no Context: the why-line prints as its own "Why it matters" line
+    (src/countdown.render_big_dates), never as a vote."""
+    ctx = context_for(row, votes, year)
+    if row.why and ctx == row.note:
+        return None
+    return ctx
 
 
 # --- the sitting-days line ------------------------------------------------------
@@ -753,6 +779,8 @@ def key_questions(conn, country, today, config_dir=None, limit=KEY_QUESTIONS_MAX
     kept, _ = edition_judge.split(edition_judge.annotate(conn, kept))
     from src import edition_review
     kept, _ = edition_review.apply(kept, review)       # an item cut in review stays out
+    from src import pq_answers
+    pq_answers.annotate(conn, country.cc, kept)        # the government's answer, where read
     table = "{0}_questions".format(country.cc)
     have = _table(conn, table)
     qs = []
@@ -775,13 +803,27 @@ def key_questions(conn, country, today, config_dir=None, limit=KEY_QUESTIONS_MAX
             c = {"date": it["date"], "asker": asker, "party": ce.clean(meta.get("party")),
                  "addressee": ce.clean(meta.get("addressee")), "answered": meta.get("answered"),
                  "score": s, "url": it.get("url"), "why": ce.clean(it.get("judge_why")) or None,
-                 "areas": list(it["areas"]), "refs": [], "titles": [], "where": chamber_tag(country.cc, "")}
+                 "areas": list(it["areas"]), "refs": [], "titles": [], "where": chamber_tag(country.cc, ""),
+                 "answer": None, "texts": []}
             index[k] = c
             clusters.append(c)
+        if c["answer"] is None and it.get("answer"):
+            c["answer"] = it["answer"]
         c["refs"].append(it["key"])
         t = _title_cut(it["title"], 160)
         if t and t not in c["titles"]:
             c["titles"].append(t)
+        for x in (it.get("body"), it.get("takeaway")):
+            x = ce.clean(x)
+            if x and x not in c["texts"]:
+                c["texts"].append(x)
+    # The session judge's two-sentence line (src/country_whylines.py), when
+    # written, in place of the scoring judge's why-line.
+    lines = country_whylines.load(conn, country.cc)
+    for c in clusters:
+        line = country_whylines.question_line(lines, country.cc, c["refs"])
+        if line:
+            c["why"], c["whyline"] = line, True
     clusters.sort(key=lambda c: c["date"] or "", reverse=True)
     clusters.sort(key=lambda c: -c["score"])
     return clusters[:limit]
@@ -808,13 +850,27 @@ def render_key_questions(rows):
             asked = [a.strip() for a in c["addressee"].split(";") if a.strip()]
             bits.append("to " + asked[0] + (" and {0} more".format(len(asked) - 1) if len(asked) > 1 else ""))
         ans = c.get("answered") or ""
-        if re.match(r"\d{4}-\d{2}-\d{2}", ans):
+        given = c.get("answer") or {}
+        if given.get("status") in ("answered", "partial") and given.get("key_line"):
+            # One sentence of the answer, verbatim (src/pq_answers.py): never the answer.
+            when = given.get("answered") or (ans if re.match(r"\d{4}-\d{2}-\d{2}", ans) else "")
+            bits.append("answered{0}{1}: “{2}”".format(
+                " " + cd.day_label(when[:10])[4:] if when else "",
+                " by " + ce.clip(given["ministry"], 80) if given.get("ministry") else "",
+                ce.clip(given["key_line"], 244)))
+        elif given.get("status") == "unanswered" and given.get("due"):
+            bits.append("no answer yet, due " + cd.day_label(given["due"][:10])[4:])
+        elif given.get("status") == "withdrawn":
+            bits.append("withdrawn")
+        elif re.match(r"\d{4}-\d{2}-\d{2}", ans):
             bits.append("answered " + cd.day_label(ans)[4:])
         elif ans and ans != "untracked":
             bits.append("answered")
         if c["why"]:
             bits.append(c["why"].rstrip(".") + ".")
         last = "; ".join(bits[:-1]) + ("; " if len(bits) > 1 else "") + bits[-1] if bits else "-"
+        if c.get("whyline"):                # the session judge's line already says who was asked and the answer
+            last = c["why"].rstrip(".") + "."
         out.append("| {0} | {1} | {2} | {3} |".format(
             cd.day_label(c["date"]), c["where"], q.replace("|", "/"), last.replace("|", "/")))
     out.append("")
@@ -1054,7 +1110,7 @@ def render(conn, country, today, since=None, sample=False, config_dir=None, dire
     if big:
         votes = votes_for_context(conn, country, today, wl)
         for r in big:
-            r.context = context_for(r, votes, ws.year)
+            r.context = big_context(r, votes, ws.year)
     line, missing = sitting_line(conn, country, today, rows)
 
     out = list(parts["header"])

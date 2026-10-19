@@ -37,7 +37,13 @@ QUESTIONS are short: the question's title and, where the source gives it, its
 subject index and summary, through src/filter.filter_item (tier 1 or 2). The
 ANSWER never lends an area (a minister's words are not the asker's ground) and
 is never pasted into an edition: the row keeps at most whether and when it
-was answered.
+was answered. Since 19 October 2026 the question's full text and the
+government's answer are read for the questions on our ground by
+src/pq_answers.py (tools/pq_answers.py, a reader per country), which stores
+both whole in pq_answers, may add to a row the areas whose tier-1 term is in
+the QUESTION's own words (src/amendtext.gated; the answer still lends none),
+and puts one line under the question in the edition: who answered, when, and
+one sentence of the answer.
 
 IN THE EDITION (src/country_edition.py, kinds "speech" and "question"):
 speeches are grouped by debate, one entry per debate in the window (its days
@@ -69,14 +75,17 @@ COUNTRIES = {
     "fr": ("speeches", "questions"),
     "br": ("questions", "speeches"),
     "pt": ("questions",),
-    "be": ("speeches",),
+    "be": ("speeches", "questions"),   # written questions since 19 October 2026 (tools/be_chamber.py)
     # Remaining speech coverage (11 October 2026, branch gaps-speeches):
     # Croatia (the Sabor's transcripts), Slovakia (the NR SR's debate
     # record), and speeches added to Poland (the Sejm's per-statement
     # transcripts) and Brazil (the Câmara's plenary speeches). Additive:
     # each country's existing feed keeps its tables and its step order.
-    "hr": ("speeches",),
+    "hr": ("speeches", "questions"),      # questions: e-Doc cards (19 October 2026)
     "sk": ("speeches",),
+    # Canada: House of Commons written questions only (19 October 2026,
+    # tools/ca_chamber.py); Canada's speeches are ca_speeches (tools/ca_hansard.py).
+    "ca": ("questions",),
 }
 
 
@@ -91,6 +100,7 @@ FIRST_RUN_FROM = "2026-09-01"
 
 SPEECH_CAP = 20000          # a whole speech, as Germany keeps (src/stance.py reads it)
 EXCERPT = 260
+WHYLINE_EXCERPT = 120       # the excerpt kept beside a speech's English line
 MAX_SPEAKERS = 6            # speakers named under one debate in the edition
 QUESTION_TEXT_CAP = 2000
 
@@ -468,6 +478,10 @@ def edition_items(conn, cc, since, until, wl):
     from src import country_edition as ce
     if cc in LEGACY:
         return []
+    from src import country_whylines
+    # The session judge's English line on what each member argued (the 5CA
+    # card's line, src/country_whylines.py, 19 October 2026), when written.
+    said = country_whylines.load(conn, cc)
     out = []
     groups = {}
     for r in ce.rows(conn, "SELECT * FROM {0}_speeches WHERE {1} ORDER BY date, speech_id"
@@ -489,6 +503,12 @@ def edition_items(conn, cc, since, until, wl):
                 names.append(n)
         lines = []
         for r in rs[:MAX_SPEAKERS]:
+            line = said.get(country_whylines.item_key(cc, "speech", r["speech_id"]))
+            if line:
+                lines.append("{0}{1}: {2} (“{3}”)".format(
+                    _speaker(r), " ({0})".format(ce.short_date(r["date"])) if len(days) > 1 else "",
+                    line.rstrip("."), ce.clip(ce.clean(r["excerpt"]), WHYLINE_EXCERPT)))
+                continue
             lines.append("{0}{1}: “{2}”".format(
                 _speaker(r), " ({0})".format(ce.short_date(r["date"])) if len(days) > 1 else "",
                 ce.clip(ce.clean(r["excerpt"]), EXCERPT)))

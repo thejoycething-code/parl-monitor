@@ -202,6 +202,20 @@ python3 tools/us_rollcalls.py --congress "$CONGRESS" --budget-seconds 2700 "${SE
   | tee "$LOG/us-rollcalls.log" \
   || echo "  [gap] Congress step ended with gaps; what it stored stands"
 
+# What an amendment vote is ON (19 October 2026, tools/amendment_text.py,
+# src/amendtext_us.py): each amendment's stated purpose and its text in the
+# Congressional Record (Congress.gov API, the repo's congress_api_key), and the
+# Rules Committee's summary of each amendment of an en bloc; a tier-1 term in
+# the stated purpose adds its areas to the vote (amendment_text, own_areas).
+# After the collector, because it re-applies every cached match its upsert
+# reset. At most 10 minutes; the rest wait a week. Its failure is a [gap]
+# line, never the run's.
+r=0
+python3 tools/amendment_text.py --cc us --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+fi
+
 # The week ahead, after the bills (its rows join us_bills for areas) and
 # before the edition that prints it. Non-zero means a gap, recorded in the
 # store and said in the edition; it never stops the week's edition.
@@ -362,6 +376,17 @@ fi
 # until one is signed every sheet is an evidence list and says so.
 python3 tools/us_5ca.py --all | tee "$LOG/us-5ca.log" \
   || echo "  [gap] the 5CA sheets failed; last week's stand"
+
+# House Members' financial disclosures (tools/member_intel.py us,
+# src/us_disclosures.py; Chris's decision of 20 October 2026): the Clerk's
+# bulk index, then each sitting Member's latest annual report PDF not read
+# before, within the budget (the rest next week, a [gap] line). The Member's
+# own entries only (SP, DC and JT rows dropped); PDFs never archived. The
+# Senate's eFD is not read (terms accepted each session). Before the vote
+# tracker, which shows them with the 5 U.S.C. 13107(c) notice.
+US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
+  python3 tools/member_intel.py us | tee "$LOG/us-member-intel.log" \
+  || echo "  [gap] member-intel: us not fully read; last run's rows kept"
 
 # The vote tracker and member profiles (tools/make_us_votes.py ->
 # partner_site/us-votes.html and docs/us-votes.html): offline, from the same

@@ -214,6 +214,36 @@ CREATE TABLE IF NOT EXISTS amendment_text (
   matched_at TEXT,
   PRIMARY KEY (cc, division_key)
 ) WITHOUT ROWID;
+-- The government's answer to a COUNTRY's parliamentary question
+-- (src/pq_answers.py, src/pq_answers_<cc>.py, 19 October 2026): the country
+-- analogue of the UK's question text and answer (tools/backfill_pq_text.py).
+-- One row per question on our ground read successfully; the question's and
+-- the answer's texts kept whole so a taxonomy change re-matches offline.
+-- areas are what the tier-1 gate (src/amendtext.gated) let the question row
+-- take from the question's own words; answer_areas are the answer's beyond
+-- them, review only (a minister's words are not the asker's ground).
+CREATE TABLE IF NOT EXISTS pq_answers (
+  cc TEXT NOT NULL,
+  question_key TEXT NOT NULL,     -- the country edition's item key for the question
+  status TEXT NOT NULL,           -- answered | unanswered | partial | withdrawn
+  question_text TEXT,             -- the question as tabled, whole
+  answer_text TEXT,               -- the answer, whole (NULL while unanswered)
+  answered TEXT,                  -- ISO date of the (latest) answer
+  due TEXT,                       -- ISO date the answer is due, where the source says
+  ministry TEXT,                  -- the answering ministry or office, as printed
+  answered_by TEXT,               -- the minister who signed, as printed
+  asker TEXT,                     -- as printed
+  asker_id TEXT,                  -- the country member table's id (the reader's member_table)
+  asker_linked INTEGER,           -- 1: asker_id is in the member table; 0: not (yet)
+  url TEXT, refs TEXT, language TEXT,
+  key_line TEXT,                  -- ONE sentence of the answer, verbatim: what the edition shows
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  answer_areas TEXT, answer_terms TEXT,
+  fetched_at TEXT NOT NULL,       -- when the texts were read
+  checked_at TEXT,                -- when the source was last asked
+  reader_version TEXT,
+  PRIMARY KEY (cc, question_key)
+) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS cv_votes (
   division_id INTEGER NOT NULL,
   member_id INTEGER NOT NULL,
@@ -1191,6 +1221,22 @@ CREATE TABLE IF NOT EXISTS vote_meanings (
   made_on TEXT,
   PRIMARY KEY (cc, division_key)
 );
+CREATE TABLE IF NOT EXISTS country_whylines (
+  -- The short lines the country editions and their staff home pages carry
+  -- (src/country_whylines.py, tools/country_whylines.py; 19 October 2026):
+  -- a countdown row's why-line, a key question's two-sentence summary, a
+  -- speech's "what they argued" (the 5CA card), written in English by the
+  -- free session judge (Claude Code on the Mac Mini, no API spend). Keyed
+  -- '<cc>:<kind>:<key>'; line '' when the judge answered UNCLEAR. An item
+  -- without a row renders as before.
+  item TEXT PRIMARY KEY,
+  cc TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  line TEXT NOT NULL,
+  source_sha TEXT,
+  model TEXT NOT NULL,
+  written_at TEXT
+);
 CREATE TABLE IF NOT EXISTS pull_log (
   -- Which long backfills have been completed, so a one-off deep pull is not
   -- silently redone. tools/pull_interests.py writes it under the marker
@@ -1752,6 +1798,7 @@ TABLES = (
     "cv_votes",
     "clause_text",
     "amendment_text",
+    "pq_answers",
     "mp_alignment",
     "mp_defiance",
     "mp_events",
@@ -2180,6 +2227,13 @@ TABLES = (
     "hr_record_reads",
     "sk_speeches",
     "sk_record_reads",
+    # Written questions, for the government's answers (19 October 2026,
+    # src/pq_answers.py): Belgium's and Croatia's added to their chamber
+    # collectors, and Canada's Order Paper questions (tools/ca_chamber.py).
+    "be_questions",
+    "hr_questions",
+    "ca_questions",
+    "ca_record_reads",
     # The new countries' week ahead (tools/country_agenda.py), one table for
     # every country keyed (cc, item_id), created by src/agenda.ensure_schema
     # -- declared from day one.
@@ -2215,6 +2269,7 @@ TABLES = (
     "prov_scores",
     "edition_scores",
     "vote_meanings",
+    "country_whylines",
     "ca_judgments",
     "ca_leave",
     "de_members",

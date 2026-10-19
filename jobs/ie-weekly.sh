@@ -63,6 +63,20 @@ if ! grep -q "  store: " "$LOG"; then
 fi
 [ "$rc" -ne 0 ] && echo "ie-weekly: finished with gaps (exit $rc); going on with what it stored"
 
+# What a vote is ON, not just its question (19 October 2026, tools/amendment_text.py,
+# src/amendtext_ie.py): for divisions on a motion, and amendment votes whose
+# mover the collector did not find (a deferred division), the motion's or
+# amendment's own words from the division's debate section; a tier-1 term in
+# its operative words adds its areas to the vote (amendment_text, own_areas).
+# After the collector, because it re-applies every cached match the collector's
+# upsert reset. At most 5 minutes; the rest wait a week. Its failure is a
+# [gap] line, never the run's.
+r=0
+python3 tools/amendment_text.py --cc ie --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 2100)" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+fi
+
 # Phase 2 (9 October 2026): the week ahead, parliamentary questions and debate
 # speeches, before the judge (which scores questions and speeches) and the
 # edition (its Coming up, Questions and Debate sections). Their gaps are
@@ -102,6 +116,15 @@ if [ "$Q_BUDGET" -ge 60 ]; then
 else
   echo "  [gap] questions skipped: ${Q_BUDGET}s left in the job's budget" | tee "$LOG_DIR/ie-questions.log"
 fi
+# The answers' full text (19 October 2026, src/pq_answers_ie.py): the week's
+# questions are written by ie_questions.py itself; this drains the older ones
+# on our ground (one sitting day a request) and re-applies every stored
+# answer's gated areas after a --reclassify. At most five minutes, never fatal.
+A_BUDGET="$(budget_left 300)"
+if [ "$A_BUDGET" -ge 60 ]; then
+  python3 tools/pq_answers.py --cc ie --budget-seconds "$A_BUDGET" | tee "$LOG_DIR/ie-pq-answers.log" \
+    || echo "  [gap] the answers step ended with gaps; stored answers stand"
+fi
 D_BUDGET="${IE_DEBATES_BUDGET:-$(budget_left "$D_MAX")}"
 if [ "$D_BUDGET" -ge 60 ]; then
   python3 tools/ie_debates.py --budget-seconds "$D_BUDGET" | tee "$LOG_DIR/ie-debates.log" \
@@ -120,6 +143,14 @@ fi
 # never a lost week.
 python3 tools/ie_5ca.py --all | tee "$LOG_DIR/ie-5ca.log" \
   || echo "  [gap] the 5CA sheets failed; last week's stand"
+
+# The Register of Members' Interests (tools/member_intel.py ie,
+# src/member_registers.py, 19 October 2026): each House's newest register PDF
+# from data.oireachtas.ie (two requests, never archived: the family rule),
+# members' own items into mi_interests; the vote tracker below shows them.
+# A failure is a [gap] line; last run's rows stand.
+python3 tools/member_intel.py ie | tee "$LOG_DIR/ie-member-intel.log" \
+  || echo "  [gap] member-intel: ie not fully read; last run's rows kept"
 
 # The vote tracker and member profiles (tools/make_ie_votes.py ->
 # partner_site/ie-votes.html and docs/ie-votes.html): offline, from the same
