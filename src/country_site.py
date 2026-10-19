@@ -1,0 +1,674 @@
+"""Country editions on the staff site, behind a switch that is off.
+
+Christopher, 19 October 2026: the staff site (src/home_page.py, the
+dashboard home; src/tracker_app.py, the tracker; the vote pages) was made
+UK-only that morning (PR #245, "Tracker: UK edition only, no Slack
+mentions"). He then asked for the country equivalents to be built but not
+shown until he turns them on. This module is that: every country edition
+gets the UK's three tracker pages, in the UK's layout, drawn by the UK's own
+renderers, and none of it reaches the site until the switch says so.
+
+THE SWITCH. The environment variable TRACKER_COUNTRIES:
+
+  unset, "", "0", "off", "no", "false", "none"   off (the default)
+  "all", "1", "on", "yes", "true"                every country edition
+  "ca,de,ie"                                     those editions only
+
+Off, nothing here writes a file and every hook returns what the UK site had
+before this module existed, so the deployed site is byte for byte what it
+was (tests/test_country_site.py proves it over every committed page). The
+hooks are three, all in src/home_page.py and all no-ops while off:
+
+  switcher_groups()  the sidebar's edition switcher: a country that is on
+                     moves into "Full monitor" with a link to /<code>/;
+  page_edition()     which edition's sidebar a page gets: /<code>/... and the
+                     country's own vote and issue pages get the country's;
+  build_all()        called by run_monday.py after the UK home page.
+
+WHAT A COUNTRY EDITION GETS, under partner_site/<code>/:
+
+  index.html       the dashboard home: the country's latest edition
+                   (editions/<code>-monitor-<date>.md) drawn by
+                   home_page.render, so the cards, the big dates timeline,
+                   the calendar and the bills board are the UK's. The
+                   fifteen countdown editions and Germany already carry the
+                   UK's This week / Further afield tables (built from the
+                   country countdown rows, src/country_countdown.py); for an
+                   edition in the older layout (Canada, Ireland, the US,
+                   Australia, the EU, Latin America) those two tables are
+                   made here from the tracker's dated items and the
+                   edition's own "Dates that matter", so the calendar is
+                   never empty for want of a heading.
+  edition.html     the edition itself (partner.redact, partner.to_html), as
+                   the UK's /edition.html.
+  tracker/         the tracker app (tracker_app.render and its feeds: the
+                   calendar, RSS and CSV), fed from the country tables that
+                   already exist: watched bills and their dated events
+                   (country_votes.timelines, through the sidecar
+                   data/tracker/country-timelines.json that
+                   tools/make_country_votes.py writes, or live from the
+                   store), the countdown rows (agenda, regional_agenda,
+                   gov_docs consultations, petition deadlines:
+                   country_countdown.timeline) and gov_docs publications.
+                   Where none of those holds a country's bills, the edition's
+                   own bills table stands in, and the build says so.
+
+The vote tracker is the country's existing page (partner_site/<cc>-votes.html,
+tools/make_country_votes.py and the per-country tools): the country's sidebar
+links it, and the switch gives it the country's sidebar.
+
+REUSE, NOT COPIES. Pages are drawn by home_page.render and tracker_app.render
+and then given the country's sidebar (home_page.sidebar with an edition) and
+the country's paths (/tracker/ becomes /<code>/tracker/). The few strings
+rewritten are checked by the tests, so a change to the UK template that
+moves them fails loudly rather than drawing a country page with UK links.
+
+No Slack mentions anywhere (removed from the site in #245), and nothing here
+posts anything: it writes files under the site directory, and snapshots for
+"what changed" under data/tracker/countries/<code>/. Read only on the store.
+Migration (area 11) stays hidden, as in every country edition.
+"""
+
+from __future__ import annotations
+
+import datetime
+import glob
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import traceback
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EDITIONS_DIR = os.path.join(ROOT, "editions")
+SNAP_DIR = os.path.join(ROOT, "data", "tracker", "countries")
+SWITCH = "TRACKER_COUNTRIES"
+OFF = ("", "0", "off", "no", "false", "none")
+ALL = ("all", "1", "on", "yes", "true")
+WINDOW_DAYS = 183               # gov_docs publications: the tracker's window (tracker_app.WINDOW_DAYS)
+HIDDEN = (11,)                  # migration, hidden in every country edition
+
+# The Latin America edition covers the countries without an edition of their own.
+LATAM = ("co", "cl", "pe", "ec", "bo", "uy", "gt", "pa", "hn", "sv", "do")
+
+# The vote page each edition's sidebar links: the per-country pages the
+# partner site already carries (19 October 2026). Argentina has none yet
+# (its store holds no member-level votes we can reach), so its sidebar
+# links the all-countries tracker instead.
+VOTE_PAGES = {cc: "/{0}-votes.html".format(cc) for cc in (
+    "at", "au", "be", "br", "ca", "ch", "de", "es", "eu", "fr", "hr", "hu", "ie", "it",
+    "mx", "nl", "pl", "pt", "sk", "us")}
+VOTE_PAGES["latam"] = "/votes-countries.html"
+ISSUE_PAGES = {"de": "/de-issues.html"}
+
+
+# ---------------------------------------------------------------- the switch
+
+def codes():
+    """Every country edition in the sidebar's switcher, in its order."""
+    from src import home_page
+    return tuple(code for _group, rows in home_page.COUNTRIES for code, _n, status, _h in rows
+                 if status == "dev")
+
+
+def selected(value=None):
+    """The editions the switch turns on, in switcher order; () when off.
+    `value` stands in for the environment variable (tests, the build tool)."""
+    raw = os.environ.get(SWITCH, "") if value is None else value
+    raw = (raw or "").strip().lower()
+    if raw in OFF:
+        return ()
+    known = codes()
+    if raw in ALL:
+        return known
+    asked = {c.strip() for c in re.split(r"[,\s]+", raw) if c.strip()}
+    return tuple(c for c in known if c in asked)
+
+
+def name_of(code):
+    from src import home_page
+    for _group, rows in home_page.COUNTRIES:
+        for c, name, _s, _h in rows:
+            if c == code:
+                return name
+    return code.upper()
+
+
+def edition(code):
+    """The sidebar's description of a country edition: {code, name, base, tools}.
+    Tools are (icon, label, href, count key, soon), as home_page.TOOLS."""
+    base = "/{0}/".format(code)
+    tools = [("✓", "How did they vote?", VOTE_PAGES.get(code, "/votes-countries.html"), None, False),
+             ("▤", "This week's edition", base + "edition.html", None, False)]
+    if code in ISSUE_PAGES:
+        tools.append(("◎", "Issue pages", ISSUE_PAGES[code], None, False))
+    tools += [("≣", "Votes in every country", "/votes-countries.html", None, False),
+              ("⇢", "Bill timelines", "/bill-timelines.html", None, False),
+              ("◐", "5CA: other countries", "/5ca-countries.html", None, False)]
+    if tools[0][2] == "/votes-countries.html":         # Latin America, Argentina: no page of their own
+        tools = [t for t in tools if t[1] != "Votes in every country"]
+    return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools)}
+
+
+# ---------------------------------------------------------------- hooks (home_page)
+
+def switcher_groups(groups, value=None):
+    """The edition switcher's groups. Off: `groups` itself, untouched. On: the
+    editions switched on join "Full monitor", each linking to /<code>/."""
+    on = selected(value)
+    if not on:
+        return groups
+    out = []
+    for k, (title, rows) in enumerate(groups):
+        keep = tuple(r for r in rows if r[0] not in on)
+        if k == 0:
+            keep = keep + tuple((code, name, "live", "/{0}/".format(code))
+                                for _t, rs in groups for code, name, _s, _h in rs if code in on)
+        if keep:
+            out.append((title, keep))
+    return tuple(out)
+
+
+_VOTES_PAGE = re.compile(r"^([a-z]{2})-votes\.html$")
+
+
+def page_edition(path, active=None, value=None):
+    """(active link, edition or None) for a page at `path` on the site. Off,
+    always (active, None): every page keeps the UK sidebar."""
+    on = selected(value)
+    if not on:
+        return active, None
+    path = (path or "").lstrip("/")
+    head = path.split("/", 1)[0]
+    if "/" in path and head in on:
+        return ("/" + path if path.endswith("edition.html") else active), edition(head)
+    m = _VOTES_PAGE.match(path)
+    if m:
+        cc = m.group(1)
+        if cc in on:
+            return "/" + path, edition(cc)
+        if cc in LATAM and "latam" in on:
+            return active, edition("latam")
+    if re.match(r"^de-issues?(-.*)?\.html$", path) and "de" in on:
+        return ISSUE_PAGES["de"], edition("de")
+    return active, None
+
+
+# ---------------------------------------------------------------- the edition
+
+def latest_edition(code, directory=None):
+    """(date, markdown) of the country's latest real edition, or (None, None).
+    Samples (SAMPLE EDITION) are left out, as country_edition.editions does."""
+    directory = directory or EDITIONS_DIR
+    best = None
+    for f in sorted(glob.glob(os.path.join(directory, "{0}-monitor-*.md".format(code)))):
+        m = re.search(r"-monitor-(\d{4}-\d{2}-\d{2})\.md$", f)
+        if not m:
+            continue
+        with open(f, encoding="utf-8") as handle:
+            text = handle.read()
+        if "SAMPLE EDITION" in text[:3000]:
+            continue
+        best = (m.group(1), text)
+    return best or (None, None)
+
+
+_SLACK = re.compile(r"\s*[^.;>\s][^.;>]*\bslack\b[^.;]*[.;]?", re.I)
+
+
+def no_slack(markdown):
+    """The edition without its sentences about Slack: the site never mentions
+    it (removed in #245). The EU edition's notice says "no Slack", for one."""
+    out = []
+    for line in (markdown or "").splitlines():
+        if re.search(r"\bslack\b", line, re.I):
+            line = re.sub(r"^(>?)\s+", r"\1 " if line.startswith(">") else "", _SLACK.sub("", line)).rstrip()
+            if not line.strip(" >*_-"):
+                continue
+        out.append(line)
+    return "\n".join(out) + ("\n" if (markdown or "").endswith("\n") else "")
+
+
+def _long_day(iso):
+    d = datetime.date.fromisoformat(iso)
+    return "{0} {1} {2}".format(d.strftime("%A"), d.day, d.strftime("%B %Y"))
+
+
+def _row_day(iso):
+    d = datetime.date.fromisoformat(iso)
+    return "{0} {1} {2}".format(d.strftime("%a"), d.day, d.strftime("%b"))
+
+
+def _cell(text):
+    return (text or "").replace("|", "/").replace("\n", " ").strip()
+
+
+def doc_for(markdown, edition_date, items, today):
+    """The parsed edition (home_page.parse), made ready for home_page.render:
+    its date (a country edition's header is not the UK's), its header lines
+    as a card, and This week / Further afield tables when it has none."""
+    from src import country_countdown as ccd, home_page
+    lines = (markdown or "").splitlines()
+    cut = next((k for k, line in enumerate(lines) if line.startswith("## ")), len(lines))
+    head, keep = [], [line for line in lines[:cut] if line.startswith(("# ", "*Sitting this week:*"))]
+    for line in lines[1:cut]:                         # a country header is not the UK's: shown as a card
+        line = line.strip()
+        if not line or line.startswith("*Sitting this week:*"):
+            continue
+        if line.startswith("###"):
+            line = "**{0}**".format(line.lstrip("# ").strip())
+        head.append(line.lstrip("> ").strip().strip("_") if line.startswith((">", "_")) else line)
+    doc = home_page.parse("\n".join(keep + lines[cut:]))
+    if not doc.get("date") and edition_date:
+        doc["date"] = _long_day(edition_date)
+    if head:
+        doc["sections"].insert(0, {"level": 2, "name": "About this edition", "intro": [], "tables": [],
+                                   "items": [], "quotes": [], "paras": head})
+    for sec in doc["sections"]:                       # the older layouts' "Coverage" is the UK's notes
+        if sec["name"].lower() == "coverage":
+            sec["name"] = "Coverage notes"
+    # The older layouts' "Live bills" is the UK's bills board.
+    if not any(s["name"].lower().startswith(("bills we track", "active bills board")) for s in doc["sections"]):
+        live = next((s for s in doc["sections"] if s["name"].lower().startswith("live bills") and s["tables"]), None)
+        if live is not None:
+            live["name"] = "Bills we track" + live["name"][len("Live bills"):]
+    names = [s["name"].lower() for s in doc["sections"]]
+    if any(n.startswith(("this week", "further afield")) for n in names):
+        return doc
+    start = today if isinstance(today, datetime.date) else datetime.date.fromisoformat(today)
+    _ws, we, fs, he = ccd.windows(start.isoformat())
+    rows = []
+    for it in items:
+        if it.get("next") and start.isoformat() <= it["next"] <= he.isoformat():
+            what = "[{0}]({1})".format(_cell(it["title"]), it["url"]) if it.get("url") else _cell(it["title"])
+            if it["type"] == "bill" and it.get("next_label"):         # the bill's coming event
+                what += ", " + _cell(it["next_label"])
+            rows.append((it["next"], (it.get("where") or it.get("country") or "").upper(), what,
+                         " · ".join(a.lower() for a in it.get("areas") or [])))
+    for sec in doc["sections"]:                       # "Dates that matter": **YYYY-MM-DD** bullets
+        if sec["name"].lower().startswith("dates that matter"):
+            for line in sec["items"]:
+                m = re.match(r"^\*\*(\d{4}-\d{2}-\d{2})\*\*[^:]*:\s*(.*)$", line)
+                if m and start.isoformat() <= m.group(1) <= he.isoformat():
+                    rows.append((m.group(1), "DATE", _cell(re.split(r"(?<=[.])\s", m.group(2))[0]), ""))
+    rows = sorted(set(rows))
+    at = 1 if head else 0
+    for label, lo, hi in (("This week · {0}".format(ccd.cd.span_label(start, we)), start, we),
+                          ("Further afield · {0}".format(ccd.cd.span_label(fs, he, long=True)), fs, he)):
+        mine = [r for r in rows if lo.isoformat() <= r[0] <= hi.isoformat()]
+        sec = {"level": 2, "name": label, "intro": [], "items": [], "quotes": [], "tables": [],
+               "paras": [] if mine else ["*Nothing dated on our issues in this window.*"]}
+        if mine:
+            sec["tables"].append({"head": ["When", "Where", "What", "Issue"],
+                                  "rows": [[_row_day(r[0]), r[1], r[2], r[3]] for r in mine]})
+        doc["sections"].insert(at, sec)
+        at += 1
+    return doc
+
+
+# ---------------------------------------------------------------- tracker items
+
+def _key(*parts):
+    return hashlib.sha1("|".join(str(p or "") for p in parts).encode("utf-8")).hexdigest()[:10]
+
+
+def _labels(areas, labels):
+    return [labels.get(a, str(a)) for a in areas if isinstance(a, int) and a not in HIDDEN]
+
+
+def members(code):
+    return LATAM if code == "latam" else (code,)
+
+
+def _cc_name(cc):
+    try:
+        from src import member_profiles as mp
+        return mp.country_name(cc)
+    except Exception:                                       # noqa: BLE001
+        return name_of(cc)
+
+
+def bill_items(conn, code, today, labels, sidecar, gaps):
+    """Watched bills with their dated events: the sidecar, else the store."""
+    from src import tracker_app
+    per = []
+    for cc in members(code):
+        if cc in sidecar:
+            name, bills = sidecar[cc]
+            per.append((cc, name, bills))
+            continue
+        if conn is None:
+            continue
+        try:
+            from src import country_votes as cv
+            bills = cv.timelines(conn, cc, today.isoformat())
+            conn.row_factory = sqlite3.Row
+            if bills:
+                per.append((cc, _cc_name(cc), bills))
+        except Exception:                                   # noqa: BLE001
+            conn.row_factory = sqlite3.Row
+            gaps.append("{0}: watched bills not read from the store ({1})".format(cc, traceback.format_exc(limit=1).strip().splitlines()[-1]))
+    return tracker_app.country_items(per, today, labels)
+
+
+def countdown_items(conn, code, today, labels, gaps):
+    """The country countdown rows (src/country_countdown.timeline), as items."""
+    from src import country_countdown as ccd, country_edition as ce
+    out = []
+    t = today.isoformat()
+    for cc in members(code):
+        if conn is None or not os.path.exists(os.path.join(ROOT, "src", "editions", "{0}.py".format(cc))):
+            continue
+        try:
+            country = ce.adapter(cc)
+            wl = ce.watchlist_of(country)
+            rows = ccd.timeline(conn, country, t, wl)
+        except Exception:                                   # noqa: BLE001
+            gaps.append("{0}: countdown rows not read ({1})".format(cc, traceback.format_exc(limit=1).strip().splitlines()[-1]))
+            continue
+        finally:
+            conn.row_factory = sqlite3.Row
+        name = country.name
+        for r in rows:
+            it = r.item or {}
+            detail = r.detail or ""
+            kind = "pet" if it.get("petition_id") and "consultation" not in detail else \
+                ("consult" if "consultation" in detail else "event")
+            where = (r.where or "").title()
+            out.append({
+                "id": "{0}-row-{1}".format(cc, _key(r.date, r.where, r.title)), "type": kind, "cc": cc,
+                "country": name, "title": r.title, "url": r.url, "areas": _labels(r.areas, labels),
+                "why": r.note, "where": where, "stage": detail.capitalize() if detail else "",
+                "next": r.date if r.date and r.date >= t else None,
+                "next_label": ("Closes" if r.kind == "deadline" or "closes" in detail else
+                               "Big date" if r.big else "Date") if r.date else (r.when_text or "Pending"),
+                "date": r.date, "keys": [str(k) for k in r.keys or []],
+                "facts": [["Where", where], ["What", detail], ["When", r.when], ["Context", r.context]],
+                "timeline": [], "events": [], "callouts": [],
+                "links": [{"text": "Source", "url": r.url}] if r.url else []})
+    return out
+
+
+def publication_items(conn, code, today, labels):
+    """gov_docs on our ground from the tracker's window: publications as
+    statements, consultations with their closing date."""
+    if conn is None:
+        return []
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='gov_docs'").fetchone():
+        return []
+    have = {r[1] for r in conn.execute("PRAGMA table_info(gov_docs)")}
+    cols = ("doc_id", "cc", "title", "doc_type", "body", "published", "closing_date", "url", "areas")
+    sel = ", ".join(c if c in have else "NULL AS {0}".format(c) for c in cols)
+    ccs = members(code)
+    since = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
+    t = today.isoformat()
+    out = []
+    for r in conn.execute("SELECT {0} FROM gov_docs WHERE cc IN ({1}) AND substr(published,1,10) >= ?".format(
+            sel, ",".join("?" * len(ccs))), ccs + (since,)):
+        doc_id, cc, title, doc_type, body, published, closing, url, areas = r
+        nums = [int(x) for x in re.findall(r"\d+", areas or "")]
+        shown = _labels(nums, labels)
+        if not shown:
+            continue
+        consult = "consult" in (doc_type or "").lower()
+        closing = (closing or "")[:10] or None
+        out.append({
+            "id": "{0}-doc-{1}".format(cc, _key(doc_id, url)), "type": "consult" if consult else "statement",
+            "cc": cc, "country": _cc_name(cc), "title": (title or "").strip() or "(no title published)",
+            "url": url, "areas": shown, "why": None, "where": (body or "Government").strip(),
+            "stage": ("Open" if (closing or "") >= t else "Closed {0}".format(closing)) if consult and closing
+            else (doc_type or "publication").replace("_", " ").capitalize(),
+            "next": closing if consult and closing and closing >= t else None,
+            "next_label": "Closes" if consult else "Published",
+            "date": (published or "")[:10] or None, "keys": [],
+            "facts": [["Published by", body], ["Type", (doc_type or "").replace("_", " ")],
+                      ["Published", (published or "")[:10]], ["Closes", closing]],
+            "timeline": [], "events": [], "callouts": [],
+            "links": [{"text": "Document", "url": url}] if url else []})
+    return out
+
+
+def edition_bill_items(doc, code, labels_by_name):
+    """The edition's own bills tables, when no store table holds the
+    country's bills (the older layouts: "Live bills", "Bills that moved")."""
+    from src import home_page
+    out, seen = [], set()
+    for sec in doc["sections"]:
+        low = sec["name"].lower()
+        if not (low.startswith(("live bills", "bills that moved", "new bills", "bills we track",
+                                "active bills board", "dossier board"))):
+            continue
+        for t in sec["tables"]:
+            hi = [h.lower() for h in t["head"]]
+            if not hi or not any(w in hi[0] for w in ("bill", "dossier")):
+                continue
+            col = lambda *names: next((hi.index(n) for n in names if n in hi), None)  # noqa: E731
+            s, a, w, nx = col("stage"), col("areas", "issue"), col("where"), col("next")
+            for r in t["rows"]:
+                title = home_page.strip_md(r[0])
+                link = re.search(r"\]\((https?://[^)\s]+)\)", r[0])
+                if not title or title in seen:
+                    continue
+                seen.add(title)
+                stage = home_page.strip_md(r[s]) if s is not None and s < len(r) else ""
+                areas = [x.strip() for x in re.split(r"[·,;]", home_page.strip_md(r[a]))] if a is not None and a < len(r) else []
+                areas = [labels_by_name.get(x.lower(), x[:1].upper() + x[1:]) for x in areas if x and x != "-"]
+                nxt = home_page.strip_md(r[nx]) if nx is not None and nx < len(r) else ""
+                m = re.match(r"^(\d{4}-\d{2}-\d{2})", nxt)
+                out.append({
+                    "id": "{0}-ed-{1}".format(code, _key(title)), "type": "bill", "cc": code, "country": name_of(code),
+                    "title": title, "url": link.group(1) if link else None, "areas": areas, "why": None,
+                    "where": home_page.strip_md(r[w]) if w is not None and w < len(r) else name_of(code),
+                    "stage": stage, "next": m.group(1) if m else None,
+                    "next_label": nxt if nxt and nxt not in ("-", "none set") else "Date to be announced",
+                    "date": None, "keys": [], "facts": [["Stage", stage], ["From", "this week's edition"]],
+                    "timeline": [], "events": [], "callouts": [],
+                    "links": [{"text": "Bill page", "url": link.group(1)}] if link else []})
+    return out
+
+
+def link_rows(items):
+    """Countdown rows to the watched bill they name, and back."""
+    bills = {}
+    for it in items:
+        if it["type"] == "bill":
+            key = it["id"].split("-", 1)[1] if "-" in it["id"] else it["id"]
+            bills[(it["cc"], key)] = it
+    for it in items:
+        it.setdefault("related", [])
+        for k in it.get("keys") or []:
+            b = bills.get((it["cc"], re.sub(r"[^A-Za-z0-9_-]+", "-", k)))
+            if b is not None and it is not b and b["id"] not in it["related"]:
+                it["related"].append(b["id"])
+                b.setdefault("related", []).append(it["id"])
+
+
+def collect(conn, code, today, labels, sidecar, doc=None, gaps=None):
+    """Every tracker item of a country edition, normalised as
+    tracker_app.collect normalises the UK's."""
+    from src import tracker_app
+    gaps = [] if gaps is None else gaps
+    items = bill_items(conn, code, today, labels, sidecar, gaps)
+    if not items and doc is not None:
+        by_name = {v.lower(): v for v in labels.values()}
+        items = edition_bill_items(doc, code, by_name)
+        if items:
+            gaps.append("{0}: no store table holds its watched bills; the board is the edition's own bills table".format(code))
+    items += countdown_items(conn, code, today, labels, gaps)
+    items += publication_items(conn, code, today, labels)
+    seen, out = set(), []
+    for it in items:
+        if it["id"] in seen:
+            continue
+        seen.add(it["id"])
+        it.setdefault("moved", "same")
+        it.setdefault("callouts", [])
+        it["flag"] = tracker_app.flag(it["cc"])
+        it["facts"] = [[k, v] for k, v in it.get("facts") or [] if v]
+        out.append(it)
+    link_rows(out)
+    return out
+
+
+# ---------------------------------------------------------------- pages
+
+_NAV = re.compile(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', re.S)
+
+# The UK pages' own paths, and what a country page uses instead. Each pair is
+# checked against the UK template by the tests.
+TRACKER_SWAPS = (
+    ("const isUK = i => i.cc === 'uk';", "const isUK = i => true;"),
+    ("i.cc !== 'uk' ? (i.flag", "i.cc !== '{code}' ? (i.flag"),
+)
+
+
+def _paths(page, code):
+    base = "/{0}/".format(code)
+    for q in ('"', "'", "`"):
+        page = page.replace(q + "/tracker/", q + base + "tracker/")
+    page = page.replace('href="/questions.html"', 'href="{0}edition.html"'.format(base))
+    page = page.replace('href="/5ca.html"', 'href="/5ca-countries.html"')
+    return page
+
+
+def _with_sidebar(page, side):
+    m = _NAV.search(page)
+    return page[:m.start()] + side + page[m.end():] if m else page
+
+
+def home(code, doc, counts, built):
+    """The dashboard home of a country edition: home_page.render's page, the
+    country's sidebar and paths."""
+    from src import home_page
+    page = home_page.render(doc, counts, built, {})
+    page = _paths(page, code)
+    return _with_sidebar(page, home_page.sidebar("home", counts, built, edition(code)))
+
+
+def tracker_page(code, items, change_list, meta):
+    from src import home_page, tracker_app
+    page = tracker_app.render(items, change_list, meta)
+    for old, new in TRACKER_SWAPS:
+        page = page.replace(old, new.format(code=code))
+    page = _paths(page, code)
+    return _with_sidebar(page, home_page.sidebar("/{0}/tracker/#tracker/all".format(code),
+                                                 {"tracked": len(items)}, meta.get("built"), edition(code)))
+
+
+def edition_page(code, markdown, edition_date):
+    from src import home_page, partner
+    title = "{0} Monitor - {1}".format(name_of(code), edition_date)
+    page = partner.to_html(partner.redact(markdown), title)
+    return home_page.wrap(page, "{0}/edition.html".format(code))
+
+
+def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=None,
+                  built=None, editions_dir=None):
+    """Write partner_site/<code>/: the home, the edition and the tracker.
+    Returns {code, files, items, changes, gaps}. Writes nothing for an
+    edition the switch has not turned on."""
+    from src import tracker_app
+    if code not in selected():
+        return {"code": code, "files": [], "items": 0, "changes": 0, "gaps": ["switched off"]}
+    sidecar = {} if sidecar is None else sidecar
+    gaps = []
+    date, markdown = latest_edition(code, editions_dir)
+    markdown = no_slack(markdown) if markdown else markdown
+    doc = None
+    if markdown:
+        from src import home_page
+        doc = home_page.parse(markdown)
+    else:
+        gaps.append("{0}: no edition in editions/ yet".format(code))
+    items = collect(conn, code, today, labels, sidecar, doc, gaps)
+    t = today.isoformat()
+    snap_dir = snap_dir or os.path.join(SNAP_DIR, code)
+    since, prev = tracker_app.previous_snapshot(snap_dir, t)
+    change_list = tracker_app.changes(items, prev)
+    meta = {"built": t, "since": since, "areas": sorted({a for it in items for a in it.get("areas") or []}),
+            "countries": sorted({(it["cc"], it.get("country") or name_of(code)) for it in items})}
+    base = os.path.join(site_dir, code)
+    out = os.path.join(base, "tracker")
+    os.makedirs(out, exist_ok=True)
+    built = built or today.strftime("%a %d %b %Y").replace(" 0", " ")
+    files = {
+        os.path.join(out, "index.html"): tracker_page(code, items, change_list, meta),
+        os.path.join(out, "calendar.ics"): tracker_app.to_ics(items, t, today.strftime("%Y%m%dT060000Z")),
+        os.path.join(out, "feed.xml"): tracker_app.to_rss(
+            items, change_list, t, base="https://parliamentary-monitor.vercel.app/{0}/tracker/".format(code)),
+        os.path.join(out, "items.csv"): tracker_app.to_csv(items),
+    }
+    if markdown:
+        hdoc = doc_for(markdown, date, items, today)
+        files[os.path.join(base, "index.html")] = home(code, hdoc, {"tracked": len(items)}, built)
+        files[os.path.join(base, "edition.html")] = edition_page(code, markdown, date)
+    for path, text in files.items():
+        with open(path, "w", encoding="utf-8", newline="") as handle:
+            handle.write(text)
+    os.makedirs(snap_dir, exist_ok=True)
+    with open(os.path.join(snap_dir, "items-{0}.json".format(t)), "w", encoding="utf-8") as handle:
+        json.dump(tracker_app.snapshot(items), handle, ensure_ascii=False, sort_keys=True, indent=0)
+    old = sorted(n for n in os.listdir(snap_dir) if re.match(r"items-\d{4}-\d{2}-\d{2}\.json$", n))
+    for name in old[:-tracker_app.KEEP_SNAPSHOTS]:
+        os.remove(os.path.join(snap_dir, name))
+    return {"code": code, "files": sorted(files), "items": len(items), "changes": len(change_list),
+            "gaps": gaps, "edition": date}
+
+
+_SWITCHER = re.compile(r'<details class="edition">.*?</details>', re.S)
+UK_OWN_SIDEBAR = ("index.html", "home.html", os.path.join("tracker", "index.html"))
+
+
+def refresh_switcher(site_dir):
+    """The UK pages that draw their own sidebar (the home page and the tracker,
+    which tools/wrap_site.py leaves alone) get the switcher with the editions
+    that are on, so a site built mid-week links them without waiting for the
+    Monday publish. Off: touches nothing. Returns the pages changed."""
+    if not selected():
+        return []
+    from src import home_page
+    fresh = _SWITCHER.search(home_page.side_head()).group(0)
+    changed = []
+    for rel in UK_OWN_SIDEBAR:
+        path = os.path.join(site_dir, rel)
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8") as handle:
+            page = handle.read()
+        out = _SWITCHER.sub(lambda _m: fresh, page, count=1)
+        if out != page:
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write(out)
+            changed.append(rel)
+    return changed
+
+
+def build_all(site_dir, conn, today, labels, snap_root=None, editions_dir=None, built=None):
+    """Every edition the switch turns on (the environment's TRACKER_COUNTRIES).
+    Off: writes nothing, returns []."""
+    on = selected()
+    if not on:
+        return []
+    from src import tracker_app
+    sidecar = {cc: (name, bills) for cc, name, bills in tracker_app.load_country_sidecar()}
+    out = []
+    for code in on:
+        try:
+            out.append(build_edition(site_dir, conn, code, today, labels, sidecar,
+                                     os.path.join(snap_root or SNAP_DIR, code), built, editions_dir))
+        except Exception:                                   # noqa: BLE001
+            traceback.print_exc()
+            out.append({"code": code, "files": [], "items": 0, "changes": 0,
+                        "gaps": ["{0}: build failed".format(code)]})
+    refresh_switcher(site_dir)
+    return out
+
+
+def summary_lines(results):
+    lines = []
+    for r in results:
+        lines.append("country site {0}: {1} item(s), {2} change(s), edition {3}, {4} file(s)".format(
+            r["code"], r["items"], r["changes"], r.get("edition") or "none", len(r["files"])))
+        lines += ["  [gap] {0}".format(g) for g in r["gaps"]]
+    return lines
