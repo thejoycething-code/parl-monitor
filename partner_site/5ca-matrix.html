@@ -126,12 +126,25 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   </details>
   <div class="nav">
     <a href="/" class=""><span class="nic">◉</span>This week</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a><a href="/tracker/#tracker/all" class=""><span class="nic">≡</span>Everything we track</a>
-    <h6>Tools</h6><a href="/mp-votes.html" class=""><span class="nic">✓</span>How did your MP vote?</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA tracker</a><a href="/5ca-sheets.html" class="on"><span class="nic">▤</span>5CA sheets and matrix</a><a href="/issues.html" class=""><span class="nic">◎</span>Issue pages</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><span class="off"><span class="nic">✦</span>Debate packs<span class="soon">SOON</span></span>
+    <h6>Tools</h6><a href="/mp-votes.html" class=""><span class="nic">✓</span>How did your MP vote?</a><a href="/5ca.html" class="on"><span class="nic">◐</span>5CA</a><a href="/issues.html" class=""><span class="nic">◎</span>Issue pages</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><span class="off"><span class="nic">✦</span>Debate packs<span class="soon">SOON</span></span>
   </div>
   <div class="foot">CitizenGO staff only</div>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><div class="cgo-page">
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--fca-bar--><style>
+.fca-bar { position:sticky; top:0; z-index:40; display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap;
+  padding:.6rem 2rem; background:#fffffff2; backdrop-filter:blur(6px); border-bottom:1px solid #E3E8F0;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.fca-bar a { text-decoration:none; }
+.fca-bar .t { font-size:1.05rem; font-weight:900; color:#2B2F33; }
+.fca-bar .tabs { display:flex; gap:.3rem; }
+.fca-bar .tabs a { border-radius:9px; padding:.4rem .8rem; font-weight:700; font-size:.86rem; color:#52575C; }
+.fca-bar .tabs a:hover { background:#F4F7FC; }
+.fca-bar .tabs a.on { background:#EEF4FF; color:#4285f4; }
+.fca-bar .seg { margin-left:auto; display:inline-flex; background:#fff; border:1px solid #D6E4FD; border-radius:999px; padding:3px; }
+.fca-bar .seg a { border-radius:999px; padding:.3rem 1rem; font-weight:700; font-size:.82rem; color:#4285f4; }
+.fca-bar .seg a.on { background:#4285f4; color:#fff; }
+@media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }</style><div class="fca-bar" role="navigation" aria-label="5CA views"><span class="t">5CA</span><div class="tabs"><a href="/5ca.html" class="">▥ By issue</a><a href="/5ca-matrix.html" class="on">▦ Matrix</a></div><div class="seg"><a href="/5ca-matrix.html" class="on">MPs</a><a href="/5ca-peers-matrix.html" class="">Peers</a></div></div><!--/fca-bar--><div class="cgo-page">
 <h1>Cross-issue matrix <span style="font-weight:400;font-size:.7em">all campaign areas at once</span></h1>
-<p class="banner"><strong>Coalition partner edition.</strong> Every placement is derived from a member's own votes, speeches, motions and questions in the public record. The gradient is CitizenGO's campaign assessment, not the member's stated position, and is a working draft. Please do not circulate beyond your organisation.</p>
+<p class="banner"><strong>CitizenGO staff edition.</strong> Every placement is derived from a member's own votes, speeches, motions and questions in the public record. The gradient is CitizenGO's campaign assessment, not the member's stated position, and is a working draft. Please do not circulate.</p>
 
 <div class="bar">
   <input type="search" id="q" placeholder="Name, constituency, party or postcode" autocomplete="off">
