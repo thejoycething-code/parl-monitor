@@ -1,6 +1,7 @@
 """Partner edition redaction: names out, tags kept, internal machinery dropped."""
 
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -89,9 +90,90 @@ class RedactTests(unittest.TestCase):
         self.assertIn("MP intelligence", out)
         self.assertNotIn("Zuzana", out)
 
-    def test_banner_and_gaps_footer_present(self):
-        self.assertIn("Coalition partner edition", self.out)
+    def test_staff_note_and_gaps_footer_present(self):
+        self.assertIn("CitizenGO staff edition", self.out)
+        self.assertNotIn("Coalition partner edition", self.out)
+        self.assertNotIn("beyond your organisation", self.out)
         self.assertIn("Coverage gaps this edition", self.out)
+
+
+EDITION_10 = """# Parliamentary Monitor
+### Edition 10 · Monday 19 October 2026 · Westminster, Holyrood, the Senedd and Northern Ireland
+
+*Sitting this week:* Commons and Lords sitting · Holyrood in recess until Sun 25 Oct
+
+## Big dates
+
+> **BIG DATE** · **Monday 19 October** · NI ASSEMBLY · Conversion practices
+>
+> **Extension of Committee Stage: Conversion Practices Bill**, plenary.
+>
+> *Context:* the last Assembly vote on this bill was at Second Stage on 28 September.
+
+> **BIG DATE** · **Thursday 22 October** · LORDS · Gender medicine (children)
+>
+> **[Age of consent to puberty blockers](https://whatson.parliament.uk/event/cal56747)**, short debate.
+
+## This week
+
+| When | Where | What | Issue |
+|---|---|---|---|
+| Mon 19 Oct | LORDS | [Citizenship teaching](https://whatson.parliament.uk/event/cal56542). *Touches curriculum content.* | Migration |
+
+*Senedd: forward business not collected yet.*
+"""
+
+
+class Edition10Tests(unittest.TestCase):
+    """The Edition 10+ markdown: Big dates blockquotes and single-star italics."""
+
+    def setUp(self):
+        self.html = partner.to_html(partner.redact(EDITION_10), "t")
+
+    def test_no_stray_quote_markers(self):
+        body = self.html.split("<body>", 1)[1]
+        self.assertNotIn("<p>&gt;", body)
+        self.assertNotIn("<p>></p>", body)
+        self.assertNotIn("&gt; ", body)
+
+    def test_each_big_date_is_one_box_with_its_paragraphs(self):
+        boxes = re.findall(r'<blockquote class="banner">(.*?)</blockquote>', self.html, re.S)
+        # The staff note, then the two Big dates.
+        self.assertEqual(len(boxes), 3)
+        self.assertIn("CitizenGO staff edition", boxes[0])
+        self.assertEqual(boxes[1].count("<p>"), 3)
+        self.assertIn("<strong>BIG DATE</strong>", boxes[1])
+        self.assertIn("<em>Context:</em> the last Assembly vote", boxes[1])
+        self.assertEqual(boxes[2].count("<p>"), 2)
+        self.assertIn('<a href="https://whatson.parliament.uk/event/cal56747">', boxes[2])
+
+    def test_sitting_line_italic_not_literal(self):
+        self.assertIn("<p><em>Sitting this week:</em> Commons and Lords sitting", self.html)
+        self.assertNotIn("*Sitting", self.html)
+
+    def test_italics_in_table_cells(self):
+        self.assertIn("<em>Touches curriculum content.</em>", self.html)
+
+    def test_whole_line_italic_stays_a_key_line(self):
+        self.assertIn('<p class="key">Senedd: forward business not collected yet.</p>', self.html)
+
+    def test_bold_is_not_read_as_italic(self):
+        self.assertNotIn("<em>*", self.html)
+        self.assertNotIn("*</em>", self.html)
+
+    def test_the_real_19_october_edition(self):
+        path = os.path.join(ROOT, "editions", "parliamentary-monitor-2026-10-19.md")
+        if not os.path.exists(path):
+            self.skipTest("edition not in this checkout")
+        with open(path, encoding="utf-8") as handle:
+            html = partner.to_html(partner.redact(handle.read()), "t")
+        body = html.split("<body>", 1)[1]
+        self.assertNotIn("<p>&gt;", body)
+        self.assertNotIn("*Sitting this week:*", body)
+        self.assertIn("<em>Sitting this week:</em>", body)
+        boxes = re.findall(r'<blockquote class="banner">(.*?)</blockquote>', body, re.S)
+        self.assertEqual(sum("<strong>BIG DATE</strong>" in b for b in boxes), 3)
+        self.assertTrue(all("<em>Context:</em>" in b for b in boxes if "BIG DATE" in b))
 
 
 class SiteTests(unittest.TestCase):
