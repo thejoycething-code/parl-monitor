@@ -91,6 +91,7 @@ FIRST_RUN_FROM = "2026-09-01"
 
 SPEECH_CAP = 20000          # a whole speech, as Germany keeps (src/stance.py reads it)
 EXCERPT = 260
+WHYLINE_EXCERPT = 120       # the excerpt kept beside a speech's English line
 MAX_SPEAKERS = 6            # speakers named under one debate in the edition
 QUESTION_TEXT_CAP = 2000
 
@@ -468,6 +469,10 @@ def edition_items(conn, cc, since, until, wl):
     from src import country_edition as ce
     if cc in LEGACY:
         return []
+    from src import country_whylines
+    # The session judge's English line on what each member argued (the 5CA
+    # card's line, src/country_whylines.py, 19 October 2026), when written.
+    said = country_whylines.load(conn, cc)
     out = []
     groups = {}
     for r in ce.rows(conn, "SELECT * FROM {0}_speeches WHERE {1} ORDER BY date, speech_id"
@@ -489,6 +494,12 @@ def edition_items(conn, cc, since, until, wl):
                 names.append(n)
         lines = []
         for r in rs[:MAX_SPEAKERS]:
+            line = said.get(country_whylines.item_key(cc, "speech", r["speech_id"]))
+            if line:
+                lines.append("{0}{1}: {2} (“{3}”)".format(
+                    _speaker(r), " ({0})".format(ce.short_date(r["date"])) if len(days) > 1 else "",
+                    line.rstrip("."), ce.clip(ce.clean(r["excerpt"]), WHYLINE_EXCERPT)))
+                continue
             lines.append("{0}{1}: “{2}”".format(
                 _speaker(r), " ({0})".format(ce.short_date(r["date"])) if len(days) > 1 else "",
                 ce.clip(ce.clean(r["excerpt"]), EXCERPT)))
