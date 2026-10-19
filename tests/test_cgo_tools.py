@@ -159,6 +159,18 @@ class WrapSite(unittest.TestCase):
         self.assertIn("body[data-cgo] .masthead { display:none; }", once)
         self.assertEqual(home_page.wrap(once, "issue-abortion.html"), once)
 
+    def test_an_old_sidebar_is_brought_up_to_date(self):
+        once = home_page.wrap(self.PAGE, "issue-abortion.html")
+        old = once.replace('<div class="foot">', '<a href="/edition.html">This week\'s edition (as in Slack)</a>'
+                           '<div class="foot">Built Mon 12 Oct 2026 · ', 1)
+        fresh = home_page.wrap(old, "issue-abortion.html")
+        self.assertNotIn("/edition.html", fresh)
+        self.assertNotIn("Slack", fresh)
+        self.assertIn("Built Mon 12 Oct 2026 · ", fresh)
+        self.assertIn('<a href="/issues.html" class="on">', fresh)
+        self.assertEqual(fresh.count('id="side"'), 1)
+        self.assertEqual(home_page.wrap(fresh, "issue-abortion.html"), fresh)
+
     def test_pages_with_their_own_sidebar_are_left_alone(self):
         tracker = '<html><body><nav class="side" id="side"></nav></body></html>'
         self.assertEqual(home_page.wrap(tracker, "tracker/index.html"), tracker)

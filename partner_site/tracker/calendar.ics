@@ -443,42 +443,4 @@ CATEGORIES:Parental rights education
 DESCRIPTION:217\,682 signatures
 URL:https://petition.parliament.uk/petitions/757233
 END:VEVENT
-BEGIN:VEVENT
-UID:be-56-183-20261021@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:Commissie voor Gezondheid en Gelijke Kansen (wijziging 1\, 20: Proposition de loi modifiant la loi du 28 mai 2002 relative à l'euthanasie en vue d'étendre la déclaration anticipée d'euthanasie aux personnes devenues incapables d'exprimer leur volonté
-CATEGORIES:Assisted dying
-DESCRIPTION:Commissie voor Gezondheid en Gelijke Kansen (wijziging 1\, 2026-10-16): Regeling 
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-10-31-20261021@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:Komisja Samorządu Terytorialnego i Polityki Regionalnej: Roz: Obywatelski projekt ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:Prezydent podpisał ustawę
-URL:https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=31
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-10-611-20261020@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:Komisja Nadzwyczajna do rozpatrzenia projektów ustaw dotyczą: Poselski projekt ustawy o zmianie ustawy - Kodeks karny
-CATEGORIES:Abortion
-DESCRIPTION:Praca w komisjach po I czytaniu
-END:VEVENT
-BEGIN:VEVENT
-UID:pl-10-223-20261020@parl-monitor
-DTSTAMP:20261019T060000Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:Komisja Nadzwyczajna do rozpatrzenia projektów ustaw dotyczą: Poselski projekt ustawy o zmianie ustawy o planowaniu rodziny\, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży
-CATEGORIES:Abortion
-DESCRIPTION:Praca w komisjach po I czytaniu
-URL:https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=223
-END:VEVENT
 END:VCALENDAR
