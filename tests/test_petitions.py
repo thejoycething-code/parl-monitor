@@ -234,7 +234,7 @@ class CompanionPageTests(unittest.TestCase):
         self.assertNotIn("Stale petition", html)
         partner.build_site(out, "2026-09-07", "# Parliamentary Monitor\n\n## Top lines\n\n- x\n", ["2026-09-07"])
         self.assertIn('<a href="/petitions.html">E-petitions on our ground</a>',
-                      open(os.path.join(out, "index.html"), encoding="utf-8").read())
+                      open(os.path.join(out, "edition.html"), encoding="utf-8").read())
 
     def test_no_petitions_means_no_page_not_a_crash(self):
         import tempfile

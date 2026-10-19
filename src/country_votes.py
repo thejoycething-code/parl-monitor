@@ -482,7 +482,7 @@ th{{color:#20242a;font-weight:500}}
 .kind.stage{{background:#8a6d1f}}
 small{{color:#8a9097}}
 </style></head><body>
-<p><a href="/index.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></p>
+<p><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></p>
 """
 
 
