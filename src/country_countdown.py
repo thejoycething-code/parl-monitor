@@ -779,6 +779,8 @@ def key_questions(conn, country, today, config_dir=None, limit=KEY_QUESTIONS_MAX
     kept, _ = edition_judge.split(edition_judge.annotate(conn, kept))
     from src import edition_review
     kept, _ = edition_review.apply(kept, review)       # an item cut in review stays out
+    from src import pq_answers
+    pq_answers.annotate(conn, country.cc, kept)        # the government's answer, where read
     table = "{0}_questions".format(country.cc)
     have = _table(conn, table)
     qs = []
@@ -802,9 +804,11 @@ def key_questions(conn, country, today, config_dir=None, limit=KEY_QUESTIONS_MAX
                  "addressee": ce.clean(meta.get("addressee")), "answered": meta.get("answered"),
                  "score": s, "url": it.get("url"), "why": ce.clean(it.get("judge_why")) or None,
                  "areas": list(it["areas"]), "refs": [], "titles": [], "where": chamber_tag(country.cc, ""),
-                 "texts": []}
+                 "answer": None, "texts": []}
             index[k] = c
             clusters.append(c)
+        if c["answer"] is None and it.get("answer"):
+            c["answer"] = it["answer"]
         c["refs"].append(it["key"])
         t = _title_cut(it["title"], 160)
         if t and t not in c["titles"]:
@@ -846,7 +850,19 @@ def render_key_questions(rows):
             asked = [a.strip() for a in c["addressee"].split(";") if a.strip()]
             bits.append("to " + asked[0] + (" and {0} more".format(len(asked) - 1) if len(asked) > 1 else ""))
         ans = c.get("answered") or ""
-        if re.match(r"\d{4}-\d{2}-\d{2}", ans):
+        given = c.get("answer") or {}
+        if given.get("status") in ("answered", "partial") and given.get("key_line"):
+            # One sentence of the answer, verbatim (src/pq_answers.py): never the answer.
+            when = given.get("answered") or (ans if re.match(r"\d{4}-\d{2}-\d{2}", ans) else "")
+            bits.append("answered{0}{1}: “{2}”".format(
+                " " + cd.day_label(when[:10])[4:] if when else "",
+                " by " + ce.clip(given["ministry"], 80) if given.get("ministry") else "",
+                ce.clip(given["key_line"], 244)))
+        elif given.get("status") == "unanswered" and given.get("due"):
+            bits.append("no answer yet, due " + cd.day_label(given["due"][:10])[4:])
+        elif given.get("status") == "withdrawn":
+            bits.append("withdrawn")
+        elif re.match(r"\d{4}-\d{2}-\d{2}", ans):
             bits.append("answered " + cd.day_label(ans)[4:])
         elif ans and ans != "untracked":
             bits.append("answered")

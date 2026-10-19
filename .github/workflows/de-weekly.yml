@@ -153,6 +153,12 @@ jobs:
         # title or operative words adds its areas to the vote. Exit 3 means
         # gaps were recorded, not a failure.
         run: python3 tools/amendment_text.py --cc de --budget-seconds 300 || [ $? -eq 3 ]
+      - name: Read the government's answers to our questions
+        # tools/pq_answers.py, src/pq_answers_de.py (19 October 2026): the
+        # question's and the Antwort's DIP text, stored whole; a tier-1 term in
+        # the question's own words adds its areas (the answer never does).
+        # Exit 3 means gaps were recorded, not a failure.
+        run: python3 tools/pq_answers.py --cc de --budget-seconds 300 || [ $? -eq 3 ]
       - name: Collect committee reports and laid papers
         # A Beschlussempfehlung is the committee telling the House what to do
         # with a bill, BEFORE the vote. The 60-day window is deliberate: DIP

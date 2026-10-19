@@ -37,6 +37,12 @@ python3 tools/ca_rollcalls.py --session 45-1 || rc=1
 python3 tools/ca_senate.py --session 45-1 || rc=1
 python3 tools/ca_hansard.py --session 45-1 || rc=1
 python3 tools/ca_senate_debates.py --session 45-1 --budget-seconds 900 || rc=1
+# Written questions and the government's answers (19 October 2026,
+# tools/ca_chamber.py, tools/pq_answers.py, src/pq_answers_ca.py): the House's
+# Written Questions pages for questions on our ground, then their responses'
+# status, date and institution. Time-boxed, never fatal, skipped on GitHub
+# (tools/chamber_step.sh); the next run's lookback reads what this one did not.
+bash tools/chamber_step.sh ca "$SECONDS"
 # Committee evidence (tools/ca_committees.py): House and joint committee
 # meetings of the key nine, members' interventions to ca_speeches, witnesses
 # only to ca_testimony. Budget-aware since 12 October 2026: at most 20
