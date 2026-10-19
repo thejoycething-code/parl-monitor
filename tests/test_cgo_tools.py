@@ -171,6 +171,40 @@ class FcaChamber(unittest.TestCase):
         shutil.rmtree(tmp)
 
 
+class FcaMatrix(unittest.TestCase):
+    """Christopher, 20 October 2026: question tabs over member cards
+    (Everyone first), a focus issue in alphabetical order, Cards / Table;
+    strong and leaning distinct, 0 yellow, no evidence grey."""
+
+    def setUp(self):
+        with open(os.path.join(ROOT, "templates", "fca_matrix.html"), encoding="utf-8") as handle:
+            self.t = handle.read()
+
+    def test_tab_order_and_default(self):
+        order = re.findall(r'^  \["(\w+)", "([^"]+)"', self.t, re.M)
+        self.assertEqual([k for k, _ in order], ["all", "allies", "opp", "mixed", "none"])
+        self.assertEqual(order[0][1], "Everyone")
+        self.assertIn('let group = "all"', self.t)
+
+    def test_issues_alphabetical_and_both_views(self):
+        self.assertIn("localeCompare(DATA.areas[y])", self.t)
+        self.assertIn('data-v="cards">▦ Cards', self.t)
+        self.assertIn('data-v="table">☰ Table', self.t)
+
+    def test_colours_tell_strength_and_mixed_apart(self):
+        self.assertIn('const FILL = ["#1B7F3B","#DDF1DE","#FBD85D","#FBE1DF","#B80000"];', self.t)
+        self.assertIn("inset 0 0 0 2px", self.t)          # leaning: outlined, so it differs from strong when faded
+        self.assertIn('const NONE = "#C9CED6";', self.t)
+
+    def test_the_builder_uses_the_template(self):
+        src = open(os.path.join(ROOT, "tools", "make_5ca_matrix.py"), encoding="utf-8").read()
+        self.assertIn('TEMPLATE = os.path.join(ROOT, "templates", "fca_matrix.html")', src)
+        self.assertNotIn('PAGE = """', src)
+        page = open(os.path.join(ROOT, "partner_site", "5ca-matrix.html"), encoding="utf-8").read()
+        self.assertNotRegex(page, r"__[A-Z_]+__")
+        self.assertIn('class="fca-bar"', page)
+
+
 class FcaPage(unittest.TestCase):
     def setUp(self):
         self.tool = _tool("make_5ca_tracker")
