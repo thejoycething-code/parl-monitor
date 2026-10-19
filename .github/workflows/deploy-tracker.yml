@@ -35,7 +35,11 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # 45, not 20 (19 October 2026): the suite passed 7,400 tests and its gate
+    # alone took over 15 minutes on a runner, so the job hit 20 and was
+    # cancelled before deploying -- the Monday 19 October deploy and the next
+    # one too. The site had not been redeployed since 7 October.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
         with:
