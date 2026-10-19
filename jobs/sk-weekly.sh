@@ -67,6 +67,11 @@ fi
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh sk
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh sk
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   # The weekly edition (src/country_edition.py, tools/sk_monitor.py), to Chris
   # alone by DM, archived to editions/. Once a day: an edition already

@@ -12,24 +12,26 @@
  },
  "nl-igj-jaarrapportage-2025-wet-afbreking-zwangersch-2026p16709": {
   "changelog": [
-   "2026-10-15 tools/country_briefs.py drafted every cell"
+   "2026-10-15 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8d4287ab269880c66685ef3fd52cf547147d88c489fb7da7ef3994b942b99fd3",
+  "content": "e460d0ec098468d6301c8753a8738e412c39007615d3df5c632601f4114a3751",
   "generated": "2026-10-15",
   "key": "2026P16709",
   "ready": false,
-  "sha": "e85eb7866dbd4a0d021392a7338b7b0d4759eeb03fee7cd9473404330f69efcd",
+  "sha": "ec89e2e7389906eb2f0567b54e595abaeb4ce7fc7c597504a46dfc91eb060308",
   "title": "IGJ Jaarrapportage 2025 Wet afbreking zwangerschap (Wafz)"
  },
  "nl-kabinetsreactie-advies-gezondheidsraad-transgend-2026p16916": {
   "changelog": [
-   "2026-10-15 tools/country_briefs.py drafted every cell"
+   "2026-10-15 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ec8fb4b72662d158b7050a2a5fb987746479b1dcd532f7f953aeb8800ed76838",
+  "content": "5118e211827c41a32965ad9ad15218bf09da285419e8170fdb38322c0010b770",
   "generated": "2026-10-15",
   "key": "2026P16916",
   "ready": false,
-  "sha": "ddee26a226a9e282b755fbf1bb532ba85d8e97e0d5c38d80f97da4057e188247",
+  "sha": "37510f28d5a668ec273210f41b31bf18f08f1b087d5cfae79f396ec4876935cd",
   "title": "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren"
  },
  "nl-kabinetsreactie-op-onderzoeksresultaten-rise-ond-2026p16107": {
@@ -42,5 +44,16 @@
   "ready": false,
   "sha": "84626a16a96e149504d534a744fd6e8f57a8029cfa0c0379b91fdadfdf9a325b",
   "title": "Kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie"
+ },
+ "nl-moties-ingediend-bij-het-tweeminutendebat-maximu-2026p17127": {
+  "changelog": [
+   "2026-10-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "26168aa2bdaa3fd4608bf4fbc95913c0f28d1db146ced65479a24ac30c53c1b1",
+  "generated": "2026-10-19",
+  "key": "2026P17127",
+  "ready": false,
+  "sha": "5798ac75c7db06cfe659498ddb35a809bcaf850d24fb51897353c3a17dfc0b29",
+  "title": "Moties ingediend bij het tweeminutendebat Maximumaantal kinderen per spermadonor volgens het CBO-advies"
  }
 }

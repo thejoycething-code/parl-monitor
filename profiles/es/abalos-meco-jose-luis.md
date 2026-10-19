@@ -20,10 +20,10 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (21 April
 
 - Recorded at votes in the store: GS (first 19 September 2023, last 22 February 2024); GMx (first 27 February 2024, last 27 January 2026).
 
-## Votes on our ground (63)
+## Votes on our ground (65)
 
-Recorded positions (63): “No” 21, “Abstención” 15, “Sí” 14, “No vota” 13.
-By area (every vote): abortion: “No vota” 2; assisted dying: “No vota” 1; conversion practices: “No vota” 1; sex-based rights: “No” 15, “No vota” 5, “Sí” 4; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No vota” 4, “Sí” 3, “No” 2; marriage and family: “Sí” 5, “No” 2, “No vota” 1; prostitution and trafficking: “No” 3, “No vota” 1, “Sí” 1; organ donation: “No vota” 1, “Sí” 1.
+Recorded positions (65): “No” 23, “Abstención” 15, “Sí” 14, “No vota” 13.
+By area (every vote): abortion: “No vota” 2; assisted dying: “No vota” 1; conversion practices: “No vota” 1; sex-based rights: “No” 16, “No vota” 5, “Sí” 4; parental rights and education: “Abstención” 15, “No” 1; free speech and civil liberties: “No vota” 4, “No” 3, “Sí” 3; marriage and family: “Sí” 5, “No” 2, “No vota” 1; prostitution and trafficking: “No” 3, “No vota” 1, “Sí” 1; organ donation: “No vota” 1, “Sí” 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 8 May 2025 | No | GMx (at the vote) | [Proposición no de Ley del Grupo Parlamentario VOX, en defensa de la libertad de expresión.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/05/2025) · their vote meant: voted against adopting the VOX group's motion in defence of freedom of expression (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 6 May 2025 | No | GMx (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=06/05/2025) · their vote meant: voted against taking up that VOX bill on tougher penalties for forced marriage (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

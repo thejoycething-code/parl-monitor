@@ -50,16 +50,21 @@ OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-sheets.html"),
            os.path.join(ROOT, "docs", "5ca-sheets.html"))
 PEERS_OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-peers.html"),
                  os.path.join(ROOT, "docs", "5ca-peers.html"))
+# The Chamber tab of the staff site's 5CA (Christopher, 19 October 2026): the
+# hemicycle with party tiles, one control bar and a Share menu. Staff site only.
+CHAMBER_OUTPUTS = {"Commons": os.path.join(ROOT, "partner_site", "5ca-chamber.html"),
+                   "Lords": os.path.join(ROOT, "partner_site", "5ca-peers-chamber.html")}
+CHAMBER_TEMPLATE = os.path.join(ROOT, "templates", "fca_chamber.html")
 
 # A change counts if its changed_at is AFTER today minus this many days: the
 # page is built on Mondays, so last Monday's changes fall just outside.
 SINCE_DAYS = 7
 
 BANNER_PARTNER = (
-    "<strong>Coalition partner edition.</strong> Every placement is derived from a member's "
+    "<strong>CitizenGO staff edition.</strong> Every placement is derived from a member's "
     "own votes, speeches, motions and questions in the public record. The gradient is "
     "CitizenGO's campaign assessment, not the member's stated position, and is a working "
-    "draft. Please do not circulate beyond your organisation.")
+    "draft. Please do not circulate.")
 BANNER_INTERNAL = (
     "<strong>Internal.</strong> CitizenGO's own placements for named parliamentarians, "
     "derived from the evidence ledger. Suggestions for a campaigner to confirm.")
@@ -614,6 +619,26 @@ def build_datasets(members, placements, reasons, moves, since):
     return internal, partner
 
 
+def write_chamber(house, options, stamp, dataset):
+    """The Chamber tab: every member as a seat, five column tiles with each
+    column's party mix, and Present / download / copy. The partner dataset
+    (no confidence, flags or moves) is all it needs."""
+    with open(CHAMBER_TEMPLATE, encoding="utf-8") as handle:
+        page = handle.read()
+    day = datetime.date.fromisoformat(stamp)
+    monday = day - datetime.timedelta(days=day.weekday())      # "week of" the Monday
+    page = (page.replace("__BANNER__", BANNER_PARTNER)
+                .replace("__HOUSE_LABEL__", "MPs" if house == "Commons" else "Peers")
+                .replace("__HOUSE__", house)
+                .replace("__AREA_OPTIONS__", options)
+                .replace("__STAMP__", "{0} {1}".format(monday.day, monday.strftime("%B %Y")))
+                .replace("__DATASET__", dataset.replace("</", "<\\/")))
+    path = CHAMBER_OUTPUTS[house]
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(page)
+    return path
+
+
 def main():
     conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
     cfg = stance.load_overrides(os.path.join(ROOT, "config", "stance_overrides.yaml"))
@@ -706,6 +731,7 @@ def main():
                       .replace("__DATASET__", dataset))
           with open(path, "w", encoding="utf-8") as handle:
               handle.write(page)
+      write_chamber(house, options, today, dataset_partner)
       n_moves = sum(len(v) for v in moves.values())
       made.append("{0}: {1} areas, {2} members, {3} moves since {4}".format(
           house, len(areas), len(members), n_moves, since))

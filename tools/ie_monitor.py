@@ -48,6 +48,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
@@ -698,6 +699,7 @@ def render_edition(conn, today):
     # Coverage
     n = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731
     out += ["", "## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "ie"),
             "- **Collected:** {0} bills with any event since the Dáil first met ({1} alive, "
             "{2} on our ground), {3} Dáil, {4} Seanad and {5} committee divisions with every "
             "member's vote and party at the vote, {6} amendment divisions read against the "
@@ -715,7 +717,9 @@ def render_edition(conn, today):
                 coverage_line(conn, "debates-", "member speech(es)")),
             "- **Not yet collected:** committee hearings' witnesses (members' words in committee "
             "are read), bill text (PDF only), gov.ie consultations (refused from the laptop), "
-            "statutory instruments and Iris Oifigiúil (its robots.txt forbids collection).",
+            "Iris Oifigiúil (its robots.txt forbids collection); statutory instruments are in the "
+            "secondary legislation line above, without their laying or annulment (the "
+            "Oireachtas laid-documents list is refused by robots.txt).",
             "- **Migration** is matched and stored but not shown, as in every edition here.",
             "- Specification and decisions: [docs/ireland-scope.md]({0}docs/ireland-scope.md).".format(
                 REPO), ""]

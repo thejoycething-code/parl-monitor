@@ -336,6 +336,17 @@ def main():
         print("home page: {0}".format(h_path))
     except Exception as exc:                                # noqa: BLE001
         print("home page: skipped ({0})".format(exc))
+    # The country editions' home, edition and tracker pages (src/country_site.py,
+    # 19 October 2026): built only when TRACKER_COUNTRIES turns them on. Off,
+    # the default, this writes nothing and prints nothing.
+    from src import country_site as _country_site
+    try:
+        for line in _country_site.summary_lines(_country_site.build_all(
+                os.path.join(ROOT, "partner_site"), pq_conn, datetime.date.today(),
+                _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))):
+            print(line)
+    except Exception as exc:                                # noqa: BLE001
+        print("country site: skipped ({0})".format(exc))
     pq_conn.close()
     site = partner.build_site(os.path.join(ROOT, "partner_site"), week, partner_md, weeks,
                               pq_rows=pq_edition.pq_rows,

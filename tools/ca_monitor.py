@@ -70,6 +70,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import ca_store, db  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
@@ -823,7 +824,14 @@ def agenda_rows(conn, today):
     """The latest agenda run's points on our ground or watched, dated today or
     later, as src/countdown.py Rows; [] when no agenda was read."""
     from src import countdown
-    return countdown.dedupe([row for row, _r in agenda_points(conn, today)])
+    rows = [row for row, _r in agenda_points(conn, today)]
+    # Secondary legislation (19 October 2026, src/secondary_leg.py): a Canada
+    # Gazette Part I proposal's comment period closing is a GOVT deadline row.
+    far = (datetime.date.fromisoformat(today) + datetime.timedelta(days=70)).isoformat()
+    for row in secondary_leg.countdown_rows(conn, "ca", today, far):
+        row.title = clip(row.title, 160)
+        rows.append(row)
+    return countdown.dedupe(rows)
 
 
 def agenda_points(conn, today):
@@ -1077,6 +1085,7 @@ def render_edition(conn, today):
 
     # Coverage
     out += ["## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "ca"),
             "- **Collected:** {0} House and {1} Senate divisions ({2} on our ground, members' "
             "votes with their caucus at the vote), {3} bills ({4} this session), {5} House and "
             "{6} Senate sittings read, {7} committee meetings read, House and Senate ({8} witness "

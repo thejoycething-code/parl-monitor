@@ -20,10 +20,10 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (9 April 
 
 - Recorded at votes in the store: GS (first 9 April 2024, last 22 January 2025).
 
-## Votes on our ground (32)
+## Votes on our ground (33)
 
-Recorded positions (32): “Abstención” 15, “Sí” 13, “No” 4.
-By area (every vote): abortion: “Sí” 1; assisted dying: “Sí” 1; sex-based rights: “Sí” 4; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 3, “No” 2; marriage and family: “Sí” 2; prostitution and trafficking: “Sí” 2, “No” 1; organ donation: “No” 1, “Sí” 1.
+Recorded positions (33): “Abstención” 15, “Sí” 13, “No” 5.
+By area (every vote): abortion: “Sí” 1; assisted dying: “Sí” 1; sex-based rights: “Sí” 4, “No” 1; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 3, “No” 2; marriage and family: “Sí” 2; prostitution and trafficking: “Sí” 2, “No” 1; organ donation: “No” 1, “Sí” 1.
 
 The latest 20:
 
@@ -39,6 +39,7 @@ The latest 20:
 | 16 Oct 2024 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre lucha contra la violencia de género en el ámbito digital. Se vota en los té…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/10/2024) | sex-based rights, tier 2 |
 | 24 Sep 2024 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Mixto, Orgánica para el impulso de la aplicación de la Ley Orgánica 10/2022, de 6 de septiembre,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/09/2024) | sex-based rights, tier 2 |
 | 11 Sep 2024 | Sí | GS (at the vote) | [Propuesta de la Comisión de Igualdad, de creación de una Subcomisión relativa a la lucha contra los discursos de odio.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/09/2024) · their vote meant: to set up a subcommittee, proposed by the Equality Committee, to work on combating hate speech (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 23 Jul 2024 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmiendas 76, 80, 81, 83 y 94. Proyecto de Ley básica de bomberos f…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2024) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 25 Jun 2024 | No | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica de modificación de la Ley Orgánica 6/1985, de 1 de julio, del P…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2024) | prostitution and trafficking, tier 2 |
 | 20 Jun 2024 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre un Acuerdo de País contra los Discursos de Odio.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024) · their vote meant: to adopt the Socialist group's non-binding motion calling for a national agreement against hate speech (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 20 Jun 2024 | Sí | GS (at the vote) | [Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024) | marriage and family, tier 2 |
@@ -48,9 +49,8 @@ The latest 20:
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 3. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los meno…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 4. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los meno…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 | 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 5. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los meno…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
-| 13 Jun 2024 | Abstención | GS (at the vote) | [Votación separada por puntos. Punto 6. Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, para la protección de los meno…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=13/06/2024) | parental rights and education, tier 1 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
