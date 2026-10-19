@@ -1757,6 +1757,16 @@ the text and matches the country's own taxonomy over it.
   on the Mini, `AMENDTEXT_CC="nl fr it de pt es"`, rerun until nothing is
   left; coverage `ON_DEMAND` "Amendment text backfill"). No reclassify is
   needed: the step applies its own matches.
+- **Brazil** (19 October 2026, branch `amendtext-latam`, `src/amendtext_br.py`):
+  Câmara emenda and destaque votes through the Câmara's open-data API
+  (votação detail -> `objetosPossiveis` -> the EMP/EMC/EMA's signed PDF; an
+  MPV's emendas from the Senate's record) and Senate emenda votes through
+  `/dadosabertos/processo/emenda`. Live: 332 votes, 320 read, 12 gaps, 3 past
+  the gate, none new. The other Latam parliaments were measured and have no
+  legitimate source of the voted text (Chile's resolutions behind Cloudflare,
+  Guatemala's and the Dominican Republic's amendments read aloud, Mexico's
+  reservas unnumbered): docs/brazil-scope.md, "Amendment text, the other
+  Latam parliaments".
 
 ## Government consultations and publications: gov_docs (16 October 2026, branch `country-govdocs`)
 

@@ -616,3 +616,77 @@ Reader: `src/gov_doc_sources/br.py`, tests `tests/test_gov_docs_br.py`, fixtures
 **Measured, live run 16 October 2026** (scratch store; the laptop store held no `bp` rows, so the petitions step's `bp` source was run into the scratch store first): legislation 151 listed in the window, 3 on our ground, all area 14 (gambling); Brasil Participativo 61 listed, 0 on our ground. About 30 s.
 
 **Examples (on our ground)**: Medida Provisória nº 1.394 de 25/09/2026, "Proíbe a exploração, a oferta, a intermediação e a publicidade de loterias de apostas de quota fixa..." (law, Presidência da República); Decreto nº 13.128 de 28/09/2026, the committee policing illegal fixed-odds betting (regulation); Lei nº 15.480 de 30/07/2026 (law; betting receipts for the Federal Police fund).
+
+## Amendment text: what an emenda vote is ON (19 October 2026, branch `amendtext-latam`)
+
+The country amendment-text design (`src/amendtext.py`, `tools/amendment_text.py`;
+see docs/country-parity-handover.md, "What a vote is ON") extended to Brazil,
+the first Latin American reader: `src/amendtext_br.py`, a step of
+`jobs/br-weekly.sh` after the collector (the GitHub backup runs the same
+script), `tools/amendment_text.py --cc br`.
+
+**What it reads.** A Câmara vote whose description names an emenda ("Rejeitada
+a Emenda de Plenário nº 85") or is a destaque ("Mantido o texto.", "Rejeitado o
+Destaque."), and a Senate vote on "Emenda nº N" to the bill it is recorded
+under. The link is by the chambers' own identifiers only: the votação detail
+(`/api/v2/votacoes/<id>`: the chair's opening words, `descUltimaAberturaVotacao`,
+and `objetosPossiveis`, the proposições that could be put at that sitting) gives
+the one EMP / EMC / EMA / EMS of that number, whose `urlInteiroTeor` PDF is read;
+a Câmara vote on an emenda to a medida provisória falls back to the Congress's
+emendas in the Senate's record of the MPV; a Senate vote uses
+`/dadosabertos/processo/emenda?codigoMateria=` (the code stored on the bill, or
+`/processo?sigla&numero&ano`). A destaque keeps the chair's words as a text,
+whose purpose is only what they quote ("da expressão "..."").
+
+**Not read** (whole texts or blocks, read with the bill): Subemenda Substitutiva
+Global, Substitutivo, a Senate "Emenda nº N (Substitutivo)", "Emendas ...
+ressalvados os destaques", Proposta de Emenda à Constituição votes.
+
+**Purpose for the ledger gate:** the emenda's operative words, from its LAST
+heading before the JUSTIFICAÇÃO (a Câmara paper prints a cover with the bill's
+ementa first), 350 characters, plus the JUSTIFICAÇÃO's opening, 300 (the
+Spanish reader's rule). Taxonomy-pt for `br`, the collector's own.
+
+**Measured live on the scratch store (sha 6875186d5594, 19 October 2026).**
+357 stored votes named a text at first; after excluding the substitutes and a
+request that only cited an emenda, 332: 302 Câmara (about 110 emenda votes,
+193 destaques) and 30 Senate. All were fetched in one 16-minute run (the
+Câmara's API answers slowly: about 3 s a vote, handshake timeouts retried):
+**320 read, 12 gaps**, every gap a real one: Emendas do Senado Federal voted in
+the Câmara (EMS are not among the Câmara's objects and the Senate's own list
+numbers its amendments differently), "Emenda nº N" with no kind and no match,
+and a committee emenda to an MPV whose number appears twice in the Congress's
+list. Of the 133 emendas read, 122 have a purpose; of the 193 destaques, 42
+quote words. No paper was image-only.
+
+**Result: 24 matched in the text, 3 passed the gate, none gained an area it
+lacked** (Senate emendas 139 and 147 and Câmara EMP 34 to PL 3626/2023, the
+betting law, already area 14). Brazil's nominal emenda votes in this
+legislature are mostly fiscal, and the bill already lends the area where an
+emenda is on our ground. The 21 gated to review only include the honest
+borderline cases the gate is for: EMP 1 to PL 6256/2019 (simple language in
+public administration, 2023-12-05) bans "new forms of gender inflection" in
+its operative words and names "linguagem neutra" only deep in the
+justification, so it stays review only; "censura" in EMP 1 to PRC 86/2025 is
+the Chamber's disciplinary "censura escrita"; "inseminação artificial" in EMP
+7 to PL 5809/2025 is cattle husbandry. `tools/amendment_text.py --cc br
+--report` lists them.
+
+**Cost each week:** the new votes only (a vote is read once; gaps are retried),
+within 300 s. The backlog: run `jobs/amendtext-backfill.sh` once with
+`AMENDTEXT_CC=br` (about 16 minutes).
+
+## Amendment text, the other Latam parliaments (19 October 2026)
+
+Measured on the same store, for every Latam country whose roll calls are
+stored (Bolivia, Honduras and Panama store none):
+
+| Country | Votes naming a separate text | Legitimate machine-readable source of it? |
+|---|---|---|
+| Chile | Cámara indicaciones (about 1,400 votes): the open data already carries the indicación's own words (`cl_divisions.text`), matched by the collector. 544 Proyectos de Resolución and 56 Proyectos de Acuerdo carry only "Proyecto de Resolución N° 72" | **Gap.** The resolution's text is published only on www.camara.cl, which answers our requests with a Cloudflare 403 challenge (never worked around); opendata.camara.cl's services have no resolutions operation (WSLegislativo, WSSala, WSComun probed). A request to the Cámara is drafted for Chris |
+| Guatemala | 610 of 2,667 votes are "APROBACIÓN DE ENMIENDA POR ADICIÓN ..." | **Gap.** The Congreso publishes no amendment documents; the only record is the session diary, a PDF (robots.txt disallows *.pdf) on a host that refuses the laptop (Incapsula) |
+| Dominican Republic | 182 "modificaciones, leídas por Secretaría, propuestas por los diputados ..." | **Gap.** Read aloud in the sitting; no document or number to link by |
+| Mexico | "en lo particular los artículos reservados": the reservas are named by no number | **Gap.** No identifier in the vote record; the reservas appear only in the Diario de los Debates |
+| Argentina | Senate "EN PARTICULAR" votes on a Título or Artículo of the bill | Not an amendment: the bill's own words, which the bill's classification already reads |
+| Peru | about 25 of 51 votes are on mociones (admission, texto sustitutorio) | Not built: the vote's subject is the motion's own summary ("QUE PROPONE CONFORMAR LA COMISIÓN ...") |
+| Colombia, Ecuador, El Salvador, Uruguay | Colombia's questions name only the bill; Ecuador's `proposal` already describes the motion or resolution in its own words; El Salvador's votes are on dictámenes and piezas already linked; Uruguay's Diario votes carry no member positions | Nothing to read |
