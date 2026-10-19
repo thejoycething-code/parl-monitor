@@ -56,10 +56,10 @@ PEERS_OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-peers.html"),
 SINCE_DAYS = 7
 
 BANNER_PARTNER = (
-    "<strong>Coalition partner edition.</strong> Every placement is derived from a member's "
+    "<strong>CitizenGO staff edition.</strong> Every placement is derived from a member's "
     "own votes, speeches, motions and questions in the public record. The gradient is "
     "CitizenGO's campaign assessment, not the member's stated position, and is a working "
-    "draft. Please do not circulate beyond your organisation.")
+    "draft. Please do not circulate.")
 BANNER_INTERNAL = (
     "<strong>Internal.</strong> CitizenGO's own placements for named parliamentarians, "
     "derived from the evidence ledger. Suggestions for a campaigner to confirm.")

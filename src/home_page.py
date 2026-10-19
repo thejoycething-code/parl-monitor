@@ -54,8 +54,7 @@ STATUS_WORD = {"live": "LIVE", "dev": "SOON", "plan": "PLANNED"}
 # (icon, label, href, count key or None, soon)
 TOOLS = (
     ("✓", "How did your MP vote?", "/mp-votes.html", None, False),
-    ("◐", "5CA tracker", "/5ca.html", None, False),
-    ("▤", "5CA sheets and matrix", "/5ca-sheets.html", None, False),
+    ("◐", "5CA", "/5ca.html", None, False),      # By issue and Matrix, MPs and peers: the page's own toolbar
     ("◎", "Issue pages", "/issues.html", "issues", False),
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
@@ -242,8 +241,8 @@ def shell(active, counts=None, built=None):
 
 # Which sidebar link is "on" for a page the shell wraps, by its path on the site.
 ACTIVE = (
-    (r"^mp-votes\.html$", "/mp-votes.html"), (r"^5ca\.html$", "/5ca.html"),
-    (r"^5ca-", "/5ca-sheets.html"), (r"^(de-)?issues?(-.*)?\.html$", "/issues.html"),
+    (r"^mp-votes\.html$", "/mp-votes.html"), (r"^5ca(-.*)?\.html$", "/5ca.html"),
+    (r"^(de-)?issues?(-.*)?\.html$", "/issues.html"),
     (r"^petitions\.html$", "/petitions.html"), (r"^questions\.html$", "/questions.html"),
 
 )
@@ -269,7 +268,7 @@ def wrap(page, path):
     """Put a page built elsewhere into the shared sidebar. A page that already
     has it gets the current sidebar in place, so wrapping twice is harmless."""
     if 'id="side"' in page and ("data-cgo" in page or 'class="cgo-app"' in page):
-        return _refresh(page, path)                     # ours: bring the sidebar up to date
+        return fca_bar(_refresh(page, path), path)      # ours: bring the sidebar up to date
     if "cgo-app" in page or 'id="side"' in page:       # its own sidebar (the tracker, the home page)
         return page
     top, bottom = shell(active_for(path))
@@ -283,7 +282,47 @@ def wrap(page, path):
         page = top + '<div class="cgo-page">' + page
     end = page.rfind("</body>")
     tail = "</div>" + bottom
-    return page[:end] + tail + page[end:] if end >= 0 else page + tail
+    return fca_bar(page[:end] + tail + page[end:] if end >= 0 else page + tail, path)
+
+
+# The 5CA's four views under one sidebar link, switched by a toolbar that
+# stays at the top of the page (Christopher, 19 October 2026, option 2 of
+# docs/5ca-nav-mockups/). path -> (House, view).
+FCA_VIEWS = {"5ca.html": ("c", "i"), "5ca-matrix.html": ("c", "m"),
+             "5ca-peers.html": ("l", "i"), "5ca-peers-matrix.html": ("l", "m")}
+_FCA_PATH = {v: k for k, v in FCA_VIEWS.items()}
+_FCA_BAR = re.compile(r"<!--fca-bar-->.*?<!--/fca-bar-->", re.S)
+FCA_CSS = """
+.fca-bar { position:sticky; top:0; z-index:40; display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap;
+  padding:.6rem 2rem; background:#fffffff2; backdrop-filter:blur(6px); border-bottom:1px solid #E3E8F0;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.fca-bar a { text-decoration:none; }
+.fca-bar .t { font-size:1.05rem; font-weight:900; color:#2B2F33; }
+.fca-bar .tabs { display:flex; gap:.3rem; }
+.fca-bar .tabs a { border-radius:9px; padding:.4rem .8rem; font-weight:700; font-size:.86rem; color:#52575C; }
+.fca-bar .tabs a:hover { background:#F4F7FC; }
+.fca-bar .tabs a.on { background:#EEF4FF; color:#4285f4; }
+.fca-bar .seg { margin-left:auto; display:inline-flex; background:#fff; border:1px solid #D6E4FD; border-radius:999px; padding:3px; }
+.fca-bar .seg a { border-radius:999px; padding:.3rem 1rem; font-weight:700; font-size:.82rem; color:#4285f4; }
+.fca-bar .seg a.on { background:#4285f4; color:#fff; }
+@media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }"""
+
+
+def fca_bar(page, path):
+    """Put the 5CA toolbar (By issue · Matrix, MPs / Peers) at the top of a
+    5CA view, replacing any earlier one; other pages are returned as they are."""
+    view = FCA_VIEWS.get(path)
+    if not view or '<div class="cgo-main">' not in page:
+        return page
+    house, kind = view
+    tab = lambda k, label, icon: '<a href="/{0}" class="{1}">{2} {3}</a>'.format(
+        _FCA_PATH[(house, k)], "on" if kind == k else "", icon, label)
+    seg = lambda h, label: '<a href="/{0}" class="{1}">{2}</a>'.format(_FCA_PATH[(h, kind)], "on" if house == h else "", label)
+    bar = ('<!--fca-bar--><style>{0}</style><div class="fca-bar" role="navigation" aria-label="5CA views">'
+           '<span class="t">5CA</span><div class="tabs">{1}{2}</div><div class="seg">{3}{4}</div></div><!--/fca-bar-->').format(
+               FCA_CSS, tab("i", "By issue", "▥"), tab("m", "Matrix", "▦"), seg("c", "MPs"), seg("l", "Peers"))
+    page = _FCA_BAR.sub("", page)
+    return page.replace('<div class="cgo-main">', '<div class="cgo-main">' + bar, 1)
 
 
 _NAV = re.compile(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', re.S)

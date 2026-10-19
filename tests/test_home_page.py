@@ -264,7 +264,7 @@ class Render(unittest.TestCase):
 
     def test_sidebar_tools_and_countries(self):
         page = self._page("2026-10-19")
-        for href in ("/mp-votes.html", "/5ca.html", "/5ca-sheets.html", "/issues.html", "/petitions.html",
+        for href in ("/mp-votes.html", "/5ca.html", "/issues.html", "/petitions.html",
                      "/questions.html", "/tracker/#calendar"):
             self.assertIn('href="{0}"'.format(href), page)
         # Christopher, 19 October 2026: no editions, no Slack, and the UK
