@@ -492,6 +492,22 @@ MOVEMENT_NOTE = (
     "stood still.*")
 
 
+def _answer_line(conn, vorgang_id):
+    """The Bundesregierung's answer to a question, as one line: who answered,
+    when, and the answer's key sentence verbatim (src/pq_answers.py,
+    tools/pq_answers.py --cc de); '-' while nothing is stored."""
+    from src import pq_answers
+    try:
+        r = conn.execute("SELECT * FROM pq_answers WHERE cc='de' AND question_key=?",
+                         (str(vorgang_id),)).fetchone()
+    except sqlite3.Error:                               # a store before pq_answers
+        return "-"
+    if r is None:
+        return "-"
+    cols = [d[0] for d in conn.execute("SELECT * FROM pq_answers LIMIT 0").description]
+    return oneline(pq_answers.edition_line(dict(zip(cols, r)))).replace("|", "/")
+
+
 def of_type(rows, types):
     return [r for r in rows if (r["vorgangstyp"] or "") in types]
 
@@ -1334,16 +1350,17 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
                      "below; the rest are counted by type.*")
         lines.append("")
         if top_qs:
-            lines.append("| Question | Type | Areas | Stage | Why it matters |")
-            lines.append("|---|---|---|---|---|")
+            lines.append("| Question | Type | Areas | Stage | Why it matters | Answer |")
+            lines.append("|---|---|---|---|---|---|")
             for r in top_qs[:12]:
-                lines.append("| [{0}]({1}) | {2} | {3} | {4} | {5} |".format(
+                lines.append("| [{0}]({1}) | {2} | {3} | {4} | {5} | {6} |".format(
                     oneline(r["titel"] or "?").replace("|", "/"),
                     _dip(r["vorgang_id"], r["titel"]),
                     (r["vorgangstyp"] or "?").replace("|", "/"),
                     _areas(r, names) or "?",
                     (r["stand"] or "?").replace("|", "/"),
-                    _why(r).strip().replace("|", "/") or "-"))
+                    _why(r).strip().replace("|", "/") or "-",
+                    _answer_line(conn, r["vorgang_id"])))
             lines.append("")
             if len(top_qs) > 12:
                 lines.append("_...and {0} more scored 3._".format(

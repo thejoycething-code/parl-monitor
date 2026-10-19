@@ -86,6 +86,7 @@ FALLEN_SECTION_DAYS = 60      # a new session lists the last one's falls this lo
 LATEST_GROUPS = 6             # a quiet month still shows the latest divisions
 SPEECH_LINES = 15
 PETITION_LINES = 12
+QUESTION_LINES = 12        # written questions listed (tools/ca_chamber.py)
 SHOW_SCORE = 2                # a scored petition or judgment is shown at this or above
 
 # Fixed dates and what each means. The statutory ones say so.
@@ -729,6 +730,49 @@ def petition_section(conn, since, today, names):
     return out + [""], groups, best
 
 
+def question_section(conn, since, today, names):
+    """House of Commons written questions on our ground asked or answered
+    this week (tools/ca_chamber.py), one entry each, with the government's
+    response in one line (src/pq_answers.edition_line): who responded and
+    when, or the date it is due. Never the response itself."""
+    from src import pq_answers
+    try:
+        found = [r for r in rows(conn, "SELECT * FROM ca_questions WHERE (date > ? AND date <= ?) "
+                                       "OR (answered > ? AND answered <= ?) ORDER BY date DESC, "
+                                       "question_id DESC", (since, today, since, today))
+                 if visible(r["areas"])]
+    except sqlite3.Error:
+        return []
+    if not found:
+        return []
+    out = ["## Written questions ({0} on our ground, asked or answered this week)".format(
+        len(found)), "",
+           "*Questions on the Order Paper, in the member's own words; the government has 45 days "
+           "to respond. The response's text is on the House's Written Questions site.*", ""]
+    answers = _has_answers(conn)
+    for r in found[:QUESTION_LINES]:
+        ans = conn.execute("SELECT a.*, m.party AS party FROM pq_answers a LEFT JOIN ca_members m "
+                           "ON m.person_id = a.asker_id WHERE a.cc='ca' AND a.question_key=?",
+                           (r["question_id"],)).fetchone() if answers else None
+        line = pq_answers.edition_line(dict(ans)) if ans else (
+            "Answered on {0}.".format(long_date(r["answered"])) if r["answered"] else "No answer yet.")
+        out.append("- [{0}]({1}) **{2}**{3}, {4}: {5} *{6}* *Areas: {7}.*".format(
+            r["question_id"].split("/")[-1].upper(), r["url"], oneline(r["asker"]) or "?",
+            " ({0})".format(ans["party"]) if ans and ans["party"] else "", r["date"],
+            clip(r["title"], 170), line, names_of(visible(r["areas"]), names)))
+    if len(found) > QUESTION_LINES:
+        out.append("- and {0} more.".format(len(found) - QUESTION_LINES))
+    return out + [""]
+
+
+def _has_answers(conn):
+    try:
+        conn.execute("SELECT 1 FROM pq_answers LIMIT 1")
+        return True
+    except sqlite3.Error:
+        return False
+
+
 def gazette_section(conn, since, today, names):
     week = [r for r in rows(conn, "SELECT * FROM ca_gazette_items WHERE date > ? AND date <= ? "
                                   "ORDER BY date DESC", (since, today)) if visible(r["areas"])]
@@ -919,6 +963,7 @@ def render_edition(conn, today):
                         "(parliament = ? AND session < ?)", (parl, parl, sess))), default=None)]
 
     petition_lines, pet_groups, pet_best = petition_section(conn, since, today, names)
+    question_lines = question_section(conn, since, today, names)
     gazette_lines, comment = gazette_section(conn, since, today, names)
     court_lines, judgments, leave = courts_section(conn, since, today, names)
     debate_lines = debate_section(conn, since, today, names)
@@ -1048,7 +1093,7 @@ def render_edition(conn, today):
         out.append("*None.*")
     out.append("")
 
-    out += debate_lines + committee_lines + petition_lines + gazette_lines + court_lines
+    out += debate_lines + committee_lines + question_lines + petition_lines + gazette_lines + court_lines
     out += five_ca_section(conn, today, parl, sess, stance, bill_stance, names)
 
     # Coverage
@@ -1079,9 +1124,9 @@ def render_edition(conn, today):
             "sitting or two of a week can arrive next week; the Supreme Court's pages stop at "
             "Lexum's bot check and resume next run.",
             ("- **Not collected:** the full House Order Paper (only the next sitting's Projected "
-             "Order of Business), written questions, bill texts (PDF), provincial legislatures "
+             "Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures "
              "and courts (CanLII needs a key)." if ahead_note else
-             "- **Not collected:** the sitting calendar, the Order Paper and written questions, "
+             "- **Not collected:** the sitting calendar, the Order Paper, the text of written-question responses, "
              "bill texts (PDF), provincial legislatures and courts (CanLII needs a key)."),
             "- **Unscored:** divisions, bills, speeches, testimony and the Gazette; the judge "
             "scores petitions and Supreme Court judgments only.",

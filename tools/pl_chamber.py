@@ -89,7 +89,9 @@ def parse(rec, kind, roster):
     asker = first[0] if first else ("deputy {0}".format(signers[0]) if signers else None)
     if asker and len(signers) > 1:
         asker = "{0} and {1} other(s)".format(asker, len(signers) - 1)
-    replies = [r for r in rec.get("replies") or [] if r.get("receiptDate")]
+    # A delay notice ('prolongation') is not an answer (19 October 2026).
+    replies = [r for r in rec.get("replies") or [] if r.get("receiptDate")
+               and not r.get("prolongation")]
     link = next((l.get("href") for l in rec.get("links") or []
                  if l.get("rel") == "web-description"), None)
     return {"question_id": "{0} {1}/{2}".format("I" if kind == "interpellation" else "Z",

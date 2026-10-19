@@ -31,4 +31,20 @@ if [ "$budget" -le 60 ]; then
 fi
 python3 "tools/${cc}_chamber.py" --budget-seconds "$budget" \
   || echo "  [gap] ${cc}-chamber exited $? (see the gaps table); the store and edition go on"
+# The government's answers to the questions on our ground (19 October 2026,
+# tools/pq_answers.py, src/pq_answers_<cc>.py): after the collector, because it
+# re-applies every stored answer's gated areas the collector's upsert reset;
+# newest first within what is left, at most five minutes; the rest next week.
+if [ -f "src/pq_answers_${cc}.py" ]; then
+  budget=$(bash tools/collector_budget.sh 300 "$((spent + SECONDS))")
+  if [ "$budget" -le 60 ]; then
+    echo "  [gap] ${cc}-pq-answers: no time left this run; stored answers stand, the next run reads"
+  else
+    r=0
+    python3 tools/pq_answers.py --cc "$cc" --budget-seconds "$budget" || r=$?
+    if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+      echo "  [gap] ${cc}-pq-answers exited $r; last week's reads stand"
+    fi
+  fi
+fi
 exit 0

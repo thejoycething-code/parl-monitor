@@ -46,6 +46,10 @@ rc=0
   # What a roll call is ON (16 October 2026, tools/amendment_text.py, src/amendtext_de.py):
   # the Drucksache's DIP text; exit 3 (gaps recorded) is not a failure.
   python3 tools/amendment_text.py --cc de --budget-seconds 300 || [ $? -eq 3 ]
+  # The government's answers to the questions on our ground (19 October 2026,
+  # tools/pq_answers.py, src/pq_answers_de.py): the Antwort Drucksache's DIP text;
+  # newest first within five minutes, the rest next week; exit 3 is gaps recorded.
+  python3 tools/pq_answers.py --cc de --budget-seconds 300 || [ $? -eq 3 ]
   python3 tools/de_committees.py
   python3 tools/de_profiles.py
   python3 tools/de_triage.py

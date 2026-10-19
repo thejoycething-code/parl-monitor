@@ -37,7 +37,13 @@ QUESTIONS are short: the question's title and, where the source gives it, its
 subject index and summary, through src/filter.filter_item (tier 1 or 2). The
 ANSWER never lends an area (a minister's words are not the asker's ground) and
 is never pasted into an edition: the row keeps at most whether and when it
-was answered.
+was answered. Since 19 October 2026 the question's full text and the
+government's answer are read for the questions on our ground by
+src/pq_answers.py (tools/pq_answers.py, a reader per country), which stores
+both whole in pq_answers, may add to a row the areas whose tier-1 term is in
+the QUESTION's own words (src/amendtext.gated; the answer still lends none),
+and puts one line under the question in the edition: who answered, when, and
+one sentence of the answer.
 
 IN THE EDITION (src/country_edition.py, kinds "speech" and "question"):
 speeches are grouped by debate, one entry per debate in the window (its days
@@ -69,14 +75,17 @@ COUNTRIES = {
     "fr": ("speeches", "questions"),
     "br": ("questions", "speeches"),
     "pt": ("questions",),
-    "be": ("speeches",),
+    "be": ("speeches", "questions"),   # written questions since 19 October 2026 (tools/be_chamber.py)
     # Remaining speech coverage (11 October 2026, branch gaps-speeches):
     # Croatia (the Sabor's transcripts), Slovakia (the NR SR's debate
     # record), and speeches added to Poland (the Sejm's per-statement
     # transcripts) and Brazil (the Câmara's plenary speeches). Additive:
     # each country's existing feed keeps its tables and its step order.
-    "hr": ("speeches",),
+    "hr": ("speeches", "questions"),      # questions: e-Doc cards (19 October 2026)
     "sk": ("speeches",),
+    # Canada: House of Commons written questions only (19 October 2026,
+    # tools/ca_chamber.py); Canada's speeches are ca_speeches (tools/ca_hansard.py).
+    "ca": ("questions",),
 }
 
 

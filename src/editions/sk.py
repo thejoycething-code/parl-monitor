@@ -253,6 +253,15 @@ def interpellations(conn, since, until, wl):
                 CC, kind, "int:{0}".format(r["int_id"]), r[col], r["subject"],
                 ce.areas_of(r["areas"]), r["tier"], False, status=r["state"],
                 terms=r["matched_terms"], takeaway=sentence(take)))
+    # The answer's line (src/pq_answers.py) under an "answer" item too: the
+    # shared annotate() adds it to "question" items only (19 October 2026).
+    from src import pq_answers
+    answers = [it for it in out if it["kind"] == "answer"]
+    for it in answers:
+        it["kind"] = "question"
+    pq_answers.annotate(conn, CC, answers)
+    for it in answers:
+        it["kind"] = "answer"
     return out
 
 

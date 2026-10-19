@@ -102,6 +102,15 @@ if [ "$Q_BUDGET" -ge 60 ]; then
 else
   echo "  [gap] questions skipped: ${Q_BUDGET}s left in the job's budget" | tee "$LOG_DIR/ie-questions.log"
 fi
+# The answers' full text (19 October 2026, src/pq_answers_ie.py): the week's
+# questions are written by ie_questions.py itself; this drains the older ones
+# on our ground (one sitting day a request) and re-applies every stored
+# answer's gated areas after a --reclassify. At most five minutes, never fatal.
+A_BUDGET="$(budget_left 300)"
+if [ "$A_BUDGET" -ge 60 ]; then
+  python3 tools/pq_answers.py --cc ie --budget-seconds "$A_BUDGET" | tee "$LOG_DIR/ie-pq-answers.log" \
+    || echo "  [gap] the answers step ended with gaps; stored answers stand"
+fi
 D_BUDGET="${IE_DEBATES_BUDGET:-$(budget_left "$D_MAX")}"
 if [ "$D_BUDGET" -ge 60 ]; then
   python3 tools/ie_debates.py --budget-seconds "$D_BUDGET" | tee "$LOG_DIR/ie-debates.log" \
