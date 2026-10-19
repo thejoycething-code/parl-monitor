@@ -338,6 +338,7 @@ function renderMember(id){
   };
   const SHOW = 12;
   const sp = (DATA.speeches || {})[m.id];
+  const fd = (DATA.disclosures || {})[m.id];
   const nS = bills.filter(b => b[1] === "S").length, nC = bills.length - nS,
         nW = bills.filter(b => b[3]).length;
   document.getElementById("main").innerHTML = `
@@ -373,6 +374,19 @@ function renderMember(id){
       <ul class="lines">${sp.latest.map(s => `<li><span class="d">${fmtD(s.date)}</span>${
         s.url ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}</li>`).join("")}</ul>`
       : '<p class="secnote">None recorded on our ground.</p>'}
+
+    <h2 class="sec">Financial disclosure: ${fd ? (fd.items.length + " entr" + (fd.items.length === 1 ? "y" : "ies")) : "not read"}</h2>
+    <p class="secnote fdnotice"><b>${esc(DATA.fd_notice || "")}</b></p>
+    ${fd ? `<p class="secnote">From the Member's annual report for ${esc(fd.year)}, filed with the Clerk of the House
+      ${fmtD(fd.filed)}: the Member's own entries, verbatim (spouse's, dependent child's and joint entries are
+      never stored; transactions are not read). ${fd.url ? `<a href="${esc(fd.url)}" rel="noopener">The report (PDF)</a>.` : ""}
+      ${fd.note ? esc(fd.note) + "." : ""}</p>
+      <ul class="lines">${fd.items.slice(0, SHOW).map(([cat, text, detail]) => `<li><b>${esc(cat)}:</b> ${esc(text)}${
+        detail ? `<br><small>${esc(detail)}</small>` : ""}</li>`).join("")}</ul>
+      ${fd.items.length > SHOW ? `<details><summary>${fd.items.length - SHOW} more</summary><ul class="lines">${
+        fd.items.slice(SHOW).map(([cat, text, detail]) => `<li><b>${esc(cat)}:</b> ${esc(text)}${
+        detail ? `<br><small>${esc(detail)}</small>` : ""}</li>`).join("")}</ul></details>` : ""}`
+      : `<p class="secnote">${m.chamber === "senate" ? "Senators' reports are not read: the Senate's site requires accepting its terms of use every session, which is not automated." : "No House annual report read for this Member yet."}</p>`}
 
     <p class="note">Positions come from the Clerk's and the Senate's roll calls; sponsorships from
     Congress.gov's bill status files. A roll call without a signed reading shows how the member

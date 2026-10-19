@@ -188,7 +188,8 @@ SOURCE_NAMES = {"fr-hatvp": "HATVP", "ie-register": "Register of Members' Intere
                 "ca-disclosure": "Conflict of Interest and Ethics Commissioner",
                 "ca-travel": "Conflict of Interest and Ethics Commissioner",
                 "ca-gifts": "Conflict of Interest and Ethics Commissioner",
-                "de-nebentaetigkeiten": "abgeordnetenwatch.de (Nebentätigkeiten)"}
+                "de-nebentaetigkeiten": "abgeordnetenwatch.de (Nebentätigkeiten)",
+                "us-fd": "Clerk of the House (financial disclosure reports)"}
 
 # A profile's line under the interests table, per source ({date}: the latest
 # declaration date of the member's rows), 19 October 2026. A source in
@@ -204,6 +205,11 @@ SOURCE_LINES = {
     "de-nebentaetigkeiten": "Nebentätigkeiten as the Bundestag publishes them, compiled by "
                             "abgeordnetenwatch.de (CC0); latest change recorded {date}",
 }
+SOURCE_LINES["us-fd"] = ("From the annual financial disclosure report filed with the Clerk of "
+                         "the House on {date}; the Member's own entries (spouse's, dependent "
+                         "child's and joint entries never stored). Financial disclosure data: by "
+                         "law (5 U.S.C. 13107(c)) not for any commercial use or for soliciting "
+                         "money for any political, charitable or other purpose")
 ROW_LINKED = {"ca-travel", "ca-gifts"}
 
 TABLES = ("mi_groups", "mi_interests", "mi_runs", "mi_downloads")
@@ -1046,8 +1052,15 @@ def fetch_ca(conn, client, today, log=print, **kw):
     return mr.fetch_ca(conn, client, today, log=log, **kw)
 
 
+def fetch_us(conn, client, today, log=print, **kw):
+    """US House Members' financial disclosures (src/us_disclosures.py)."""
+    from src import us_disclosures as fd
+    return fd.fetch_us(conn, client, today, log=log, **kw)
+
+
 FETCHERS = {"br": fetch_br, "nl": fetch_nl, "ch": fetch_ch, "pl": fetch_pl, "fr": fetch_fr,
-            "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca}
+            "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca,
+            "us": fetch_us}
 COUNTRIES = tuple(FETCHERS)
 
 

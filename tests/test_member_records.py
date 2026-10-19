@@ -347,5 +347,182 @@ class IrishPageInterestsTests(unittest.TestCase):
         self.assertEqual(got["Ciaran-Ahern.D.2024"]["declared"], "2026-02-25")
 
 
+US_REPORT = """Filing Type: Annual Report
+S\x00\x00\x00 A: A\x00\x00 "U\x00" I\x00
+Asset Owner Value of Asset Income Type(s) Income Tx. >
+$1,000?
+Alta Vista Credit Union [BA] $1,001 - $15,000Interest $1 -
+$200
+AAA Universal Life Insurance [WU] JT $15,001 - $50,000Tax-Deferred
+TIAA CREF \u21d2
+CREF Stock Account - R2 (QCSTPX) [MF]
+SP $15,001 - $50,000Tax-Deferred
+Child savings account \u21d2
+Iadvisor 529 Age 18+ [OT]
+$1,001 - $15,000
+Dependent's trust \u21d2 DC $1,001 - $15,000 Tax-Deferred
+Filing ID #10076409
+Vanguard 500 Index Fd (VFIAX) [MF]
+VanEck High Yield Muni ETF (HYD)JT $250,001 - Dividends $5,001 - [EF]
+Edward Jones Acct \u21d2
+Pacem Defense LLC, 100% Interest [OL]
+$500,001 -
+$1,000,000
+L\x00\x00 : Perry, FL, US
+D\x00\x00 : manufactures lethal munitions
+S\x00\x00\x00 B: T\x00
+Owner Date Tx. Type Amount
+SP Apple Inc. 01/02/2025 P $1,001 - $15,000
+S\x00\x00\x00 C: E\x00 I\x00
+Source Type Amount
+University of Redlands spouse salary N/A
+San Bernardino Water District dependent child salary N/A
+State of Missouri Defined benefit pension, House and Senate
+Service $13,941.00
+S\x00\x00\x00 D: L\x00
+Owner Creditor Date Incurred Type Amount of
+Liability
+JT RoundPoint Mortgage Servicing
+Corporation
+October 2012 Residential Home Mortgage $250,001 -
+$500,000
+U.S. Department of Education January 2009 Student Loan $50,001 - $100,000
+S\x00\x00\x00 E: P\x00
+Position Name of Organization
+Board Member Jazz District Renaissance Corporation
+S\x00\x00\x00 H: T\x00
+Trip Details Inclusions
+Source Start
+Date
+End Date Itinerary Days at Own
+Exp.
+Lodging? Food? Family?
+American Israel
+Education Foundation
+08/06/202508/14/2025Los Angeles, CA -
+Jerusalem, Israel - Los
+Angeles, CA
+0
+Y Y Y
+The Aspen Institute, Inc.05/26/202505/31/2025Los Angeles, CA -
+Malaga, Spain - Los Angeles, CA
+S\x00\x00\x00 A\x00\x00 B I\x00 V\x00 D\x00
+TIAA CREF (Owner: SP)
+E\x00\x00\x00\x00\x00 S\x00, D\x00
+Exemption: Have you excluded from this report any other assets of a spouse or dependent child
+"""
+
+US_INDEX = b"""<?xml version="1.0" encoding="utf-8"?>
+<FinancialDisclosure>
+<Member><Last>Aguilar</Last><First>Pete</First><FilingType>O</FilingType><StateDst>CA33</StateDst>
+<Year>2025</Year><FilingDate>5/12/2026</FilingDate><DocID>100</DocID></Member>
+<Member><Last>Aguilar</Last><First>Pete</First><FilingType>A</FilingType><StateDst>CA33</StateDst>
+<Year>2025</Year><FilingDate>8/13/2026</FilingDate><DocID>101</DocID></Member>
+<Member><Last>Aguilar</Last><First>Pete</First><FilingType>P</FilingType><StateDst>CA33</StateDst>
+<Year>2025</Year><FilingDate>9/13/2026</FilingDate><DocID>102</DocID></Member>
+<Member><Last>Hopeful</Last><First>Ann</First><FilingType>C</FilingType><StateDst>CA34</StateDst>
+<Year>2025</Year><FilingDate>9/13/2026</FilingDate><DocID>103</DocID></Member>
+<Member><Last>Begich</Last><First>Nick</First><FilingType>O</FilingType><StateDst>AK00</StateDst>
+<Year>2025</Year><FilingDate>5/13/2026</FilingDate><DocID>104</DocID></Member>
+</FinancialDisclosure>"""
+
+
+class USDisclosureTests(unittest.TestCase):
+    REPORT = {"first": "Pete", "last": "Aguilar", "year": "2025", "doc": "101",
+              "filed": "2026-08-13", "type": "A", "state_dst": "CA33"}
+
+    def rows(self):
+        from src import us_disclosures as fd
+        return fd.parse_report(US_REPORT.replace("\x00", " "), self.REPORT, "A000371",
+                               "https://disclosures-clerk.house.gov/x.pdf")
+
+    def test_own_entries_by_schedule(self):
+        got = [(r["category"].split(":")[0], r["text"], r["role"]) for r in self.rows()]
+        self.assertEqual(got[0], ("Report filed", "Amended annual report for 2025", None))
+        self.assertIn(("Schedule A", "Alta Vista Credit Union [BA]", "value $1,001 - $15,000"), got)
+        self.assertIn(("Schedule A", "Edward Jones Acct \u21d2 Pacem Defense LLC, 100% Interest [OL]",
+                       "value $500,001 - $1,000,000"), got)
+        self.assertIn(("Schedule C", "State of Missouri Defined benefit pension, House and Senate "
+                       "Service $13,941.00", None), got)
+        self.assertIn(("Schedule D", "U.S. Department of Education January 2009 Student Loan "
+                       "$50,001 - $100,000", None), got)
+        self.assertIn(("Schedule E", "Board Member Jazz District Renaissance Corporation", None), got)
+        trips = [r for r in self.rows() if r["category"].startswith("Schedule H")]
+        self.assertEqual([(t["text"], t["start"], t["end"], t["role"]) for t in trips], [
+            ("American Israel Education Foundation", "2025-08-06", "2025-08-14",
+             "Los Angeles, CA - Jerusalem, Israel - Los Angeles, CA"),
+            ("The Aspen Institute, Inc.", "2025-05-26", "2025-05-31",
+             "Los Angeles, CA - Malaga, Spain - Los Angeles, CA")])
+        self.assertTrue(all(r["declared"] == "2026-08-13" and r["member_key"] == "A000371"
+                            for r in self.rows()))
+
+    def test_spouse_dependent_and_joint_entries_are_never_returned(self):
+        blob = " ".join(str(v) for r in self.rows() for v in r.values())
+        # 'Vanguard 500' is the asset whose 'DC' owner the form printed before a
+        # page break, on its parent's line.
+        for word in ("AAA Universal", "CREF Stock", "Iadvisor", "Dependent", "Redlands", "Vanguard", "VanEck",
+                     "San Bernardino", "RoundPoint", "Apple", "spouse", "Owner: SP", "Exemption"):
+            self.assertNotIn(word, blob)
+        self.assertFalse([r for r in self.rows() if r["category"].startswith("Schedule B")])
+
+    def test_a_scan_is_listed_as_filed_and_not_read(self):
+        from src import us_disclosures as fd
+        rows = fd.parse_report("", self.REPORT)
+        self.assertEqual(len(rows), 1)
+        self.assertIn("paper filing", rows[0]["role"])
+
+    def test_index_latest_annual_report_per_member_and_matching(self):
+        from src import us_disclosures as fd
+        got = fd.latest_reports(fd.parse_index(US_INDEX))
+        self.assertEqual(sorted(r["doc"] for r in got), ["101", "104"])
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE us_members (bioguide, name, state, district, chamber)")
+        conn.executemany("INSERT INTO us_members VALUES (?,?,?,?,?)", [
+            ("A000371", "Pete Aguilar", "CA", "33", "house"),
+            ("B001323", "Nicholas J. Begich III", "AK", "AL", "house"),
+            ("P000619", "Mary Sattler Peltola", "AK", "0", "house")])
+        keys = fd.house_keys(conn)
+        self.assertEqual({r["doc"]: fd.match(r, keys) for r in got},
+                         {"101": "A000371", "104": "B001323"})
+
+    def test_pdfs_never_archived_and_senate_never_asked(self):
+        from unittest import mock
+        from src import us_disclosures as fd
+        calls = []
+        import io
+        import zipfile
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr("2025FD.xml", US_INDEX)
+
+        class Client:
+            def get_bytes(self, url, feed, slug, archive=True, **kw):
+                calls.append((url, archive))
+                return buf.getvalue() if url.endswith(".zip") else b"%PDF"
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE us_members (bioguide, name, state, district, chamber)")
+        conn.execute("INSERT INTO us_members VALUES ('A000371', 'Pete Aguilar', 'CA', '33', 'house')")
+        logs = []
+        with mock.patch("src.robots_guard.guard", lambda c, feed, **kw: c), \
+                mock.patch.object(fd, "report_text", lambda raw: US_REPORT.replace("\x00", " ")):
+            got = fd.fetch_us(conn, Client(), "2026-10-20", log=logs.append)
+        pdfs = [(u, a) for u, a in calls if u.endswith(".pdf")]
+        self.assertEqual(pdfs, [(fd.PDF.format("2025", "101"), False)])
+        self.assertFalse([u for u, _ in calls if "senate" in u])
+        self.assertTrue(any("terms of use every session" in line for line in logs))
+        self.assertGreater(len(got[fd.SOURCE][1]), 5)
+
+    def test_the_notice_is_on_every_page_that_shows_the_data(self):
+        from src import us_disclosures as fd
+        self.assertEqual(fd.NOTICE, "Financial disclosure data: by law (5 U.S.C. 13107(c)) not "
+                         "for any commercial use or for soliciting money for any political, "
+                         "charitable or other purpose.")
+        tpl = open(os.path.join(ROOT, "templates", "us-votes.html"), encoding="utf-8").read()
+        self.assertIn("DATA.fd_notice", tpl)
+        self.assertIn(fd.NOTICE.rstrip("."), mi.SOURCE_LINES["us-fd"])
+        from src import us_profiles
+        self.assertEqual(us_profiles.FD_NOTICE, fd.NOTICE)
+
+
 if __name__ == "__main__":
     unittest.main()
