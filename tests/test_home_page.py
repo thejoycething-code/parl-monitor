@@ -78,7 +78,7 @@ class Render(unittest.TestCase):
         self.assertEqual(a, sorted(a))
         main = order("<h2>Further afield", "<h2>What ministers were asked")
         self.assertEqual(main, sorted(main))
-        side = order("<h2>What changed", 'class="decide"', "<h2>Statements and publications", "<h2>Key questions",
+        side = order('class="card cal"', "<h2>What changed", 'class="decide"', "<h2>Statements and publications", "<h2>Key questions",
                      "<h2>Parliamentarians")
         self.assertEqual(side, sorted(side))
         self.assertIn("Coverage notes", page)
@@ -99,6 +99,41 @@ class Render(unittest.TestCase):
         self.assertIn("<b>Suella Braverman (Reform UK, Fareham and Waterlooville)</b> asked <b>Home Office</b>", page)
         self.assertIn("<span>Answered (one reply to all 6)</span>", page)
         self.assertIn("Surrogacy: Reform, Child Rearing: Surrogacy, Surrogacy", page)
+
+    def test_question_topics_follow_the_breakfast_briefing_with_migration_last(self):
+        page = self._page("2026-10-19")
+        topics = re.findall(r'<details class="qg"[^>]*><summary><b>([^<]+)</b>', page)
+        self.assertEqual(topics, ["Free speech, privacy and civil liberties", "Sex based rights",
+                                  "Surrogacy embryology", "Migration"])
+        self.assertIn('<details class="qg" open><summary><b>Free speech', page)   # the first group opens
+
+    def test_calendar_heads_the_right_column(self):
+        page = self._page("2026-10-19")
+        side = page.split('<div class="grid">', 1)[1].split('<div class="col">')[2]
+        self.assertTrue(side.startswith('<div class="card cal">'), side[:80])
+        self.assertIn("<b>October 2026</b>", page)
+        self.assertIn("<b>December 2026</b>", page)            # the furthest date (Fri 4 Dec)
+        self.assertEqual(page.count('class="cal-m"'), 3)
+        # Big dates are red days; other business is a dot; quiet days are not buttons.
+        for day in ("2026-10-19", "2026-10-22", "2026-10-27"):
+            self.assertIn('class="cal-d hot" data-date="{0}"'.format(day), page)
+        self.assertIn('class="cal-d has" data-date="2026-10-21"', page)
+        self.assertIn('<span class="cal-d" data-date="2026-10-20">20</span>', page)
+        self.assertIn('<a href="/tracker/#calendar">Full calendar →</a>', page)
+
+    def test_calendar_events_merge_big_dates_with_table_rows(self):
+        doc = home_page.parse(partner.redact(_edition("2026-10-19")))
+        evs = home_page.calendar_events(doc, home_page.edition_day(doc["date"]))
+        days = [ev["date"].isoformat() for ev in evs]
+        self.assertEqual(days, sorted(days))
+        self.assertEqual(sum(ev["big"] for ev in evs), 3)        # one row per big date, not two
+        ofcom = next(ev for ev in evs if ev["where"] == "OFCOM")
+        self.assertTrue(ofcom["title"].startswith("Call for Evidence"))   # the linked thing, not "Ofcom"
+        self.assertTrue(ofcom["url"].startswith("https://"))
+        self.assertFalse(any(ev["title"].lower().startswith("all week") for ev in evs))
+
+    def test_no_calendar_without_dates(self):
+        self.assertEqual(home_page._calendar({"sections": []}, None), "")
 
     def test_what_changed_and_the_merged_card_from_the_edition_alone(self):
         page = self._page("2026-10-19")

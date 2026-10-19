@@ -176,6 +176,38 @@ class Edition10Tests(unittest.TestCase):
         self.assertTrue(all("<em>Context:</em>" in b for b in boxes if "BIG DATE" in b))
 
 
+class TopicOrderTests(unittest.TestCase):
+    """Question topics in the Breakfast Briefing's order, Migration last."""
+
+    def test_briefing_order_migration_last(self):
+        labels = ["Migration", "Abortion", "Freedom of religion", "Sex based rights",
+                  "Free speech, privacy and civil liberties", "Marriage family", "Prostitution, trafficking and sexual exploitation",
+                  "Parental rights education", "Gender medicine (children)", "Assisted dying"]
+        self.assertEqual(sorted(labels, key=partner.topic_rank), [
+            "Freedom of religion", "Free speech, privacy and civil liberties", "Marriage family",
+            "Parental rights education", "Gender medicine (children)", "Sex based rights", "Abortion",
+            "Assisted dying", "Prostitution, trafficking and sexual exploitation", "Migration"])
+
+    def test_unknown_topic_sits_above_migration(self):
+        self.assertLess(partner.topic_rank("Something new"), partner.topic_rank("Migration"))
+        self.assertGreater(partner.topic_rank("Something new"), partner.topic_rank("Organ donation and transplant ethics"))
+
+    def test_questions_page_groups_in_that_order(self):
+        rows = [{"area": 11, "area_label": "Migration"}] * 5 + [{"area": 1, "area_label": "Abortion"}] + \
+               [{"area": 8, "area_label": "Freedom of religion"}] * 2
+        orig = partner._question_row
+        partner._question_row = lambda r: "| row |"
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                path = partner.build_questions_page(tmp, "2026-10-19", rows)
+                with open(path, encoding="utf-8") as handle:
+                    page = handle.read()
+        finally:
+            partner._question_row = orig
+        heads = re.findall(r"<h2>([^<(]+) \(", page)
+        self.assertEqual(heads, ["Freedom of religion", "Abortion", "Migration"])
+
+
 class SiteTests(unittest.TestCase):
     def test_html_renders_table_links_and_auth_scaffold(self):
         html = partner.to_html(partner.redact(EDITION), "Test title")

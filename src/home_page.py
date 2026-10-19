@@ -26,7 +26,7 @@ import html
 import os
 import re
 
-from src.partner import _inline
+from src.partner import _inline, topic_rank
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATE = os.path.join(ROOT, "templates", "home_page.html")
@@ -490,6 +490,7 @@ def _ministers(sec):
         lead = " ".join(sec["intro"]) or "Written answers on our issues."
         return _card(sec["name"], '<p class="para">{0}</p>'.format(md(lead)),
                      link=("/questions.html", "Read them all →"))
+    groups.sort(key=lambda g: topic_rank(g["area"]))   # stable: the edition's order within a rank
     blocks = []
     for k, g in enumerate(groups):
         cards = []
@@ -566,6 +567,91 @@ def _timeline(bigs, start):
     return ('<div class="card bigwrap"><h2>Big dates <a href="/tracker/#calendar">Calendar →</a></h2>'
             '<p class="sub">The headline events of the next fortnight.</p>{0}<div class="tl-cards">{1}</div></div>').format(
                 line, "".join(cards))
+
+
+# ---------------------------------------------------------------- calendar module
+
+def calendar_events(doc, start):
+    """Every dated row the edition carries (this week, further afield, big
+    dates) as {date, where, title, big, issue}, one per date and title."""
+    seen, out = set(), []
+    def add(when, where, what, issue, big):
+        d = _when_date(strip_md(when), start)
+        what = re.sub(r"\s\*[^*]+\*\s*$", "", what)
+        link = re.search(r"\[((?:[^\[\]]|\[[^\]]*\])+)\]\(([^)\s]+)\)", what)   # the thing itself, when linked
+        title = strip_md(link.group(1) if link else what.split(", ")[0]).strip()
+        if not d or not title or (d, title) in seen:
+            return
+        seen.add((d, title))
+        out.append({"date": d, "where": strip_md(where), "title": title, "big": big, "issue": strip_md(issue),
+                    "url": link.group(2) if link else None})
+    for sec in doc["sections"]:
+        low = sec["name"].lower()
+        if low.startswith("big dates"):
+            for b in big_dates(sec):
+                add(b["when"], b["where"], b["body"], b["issue"], True)
+        elif low.startswith(("this week", "further afield")):
+            for t in sec["tables"]:
+                if [h.lower() for h in t["head"][:3]] != ["when", "where", "what"]:
+                    continue
+                for r in t["rows"]:
+                    if len(r) >= 3:
+                        add(r[0], r[1], r[2], r[3] if len(r) > 3 else "", "BIG DATE" in r[0])
+    for ev in out:          # a row marked BIG DATE in the table is the big date itself
+        ev["big"] = ev["big"] or any(o["big"] and o["date"] == ev["date"] for o in out if o["title"] == ev["title"])
+    return sorted(out, key=lambda ev: (ev["date"], not ev["big"], ev["title"]))
+
+
+def _calendar(doc, start):
+    """The right column's calendar (Christopher, 19 October 2026: "add a
+    calendar module back to the right hand side bar at the top"): a month
+    grid from the edition's dated rows, a dot on each day with business and
+    red for a big date, then the days' business below it. Clicking a day
+    shows that day's business; today is marked in the browser, as the big
+    dates timeline is. Without script, every month and the full list show."""
+    if start is None:
+        return ""
+    events = calendar_events(doc, start)
+    if not events:
+        return ""
+    by_day = {}
+    for ev in events:
+        by_day.setdefault(ev["date"], []).append(ev)
+    first = start.replace(day=1)
+    last = max(by_day)
+    months, m = [], first
+    while m <= last and len(months) < 3:
+        months.append(m)
+        m = (m.replace(day=28) + datetime.timedelta(days=4)).replace(day=1)
+    grids = []
+    for k, m in enumerate(months):
+        nxt = (m.replace(day=28) + datetime.timedelta(days=4)).replace(day=1)
+        cells = ['<span class="cal-h">{0}</span>'.format(d) for d in "MTWTFSS"]
+        cells += ['<span></span>'] * m.weekday()
+        d = m
+        while d < nxt:
+            evs = by_day.get(d, [])
+            cls = "hot" if any(x["big"] for x in evs) else ("has" if evs else "")
+            tip = "; ".join("{0}: {1}".format(x["where"], x["title"]) for x in evs)
+            if evs:
+                cells.append('<button type="button" class="cal-d {0}" data-date="{1}" title="{2}">{3}</button>'.format(
+                    cls, d.isoformat(), e(tip), d.day))
+            else:
+                cells.append('<span class="cal-d" data-date="{0}">{1}</span>'.format(d.isoformat(), d.day))
+            d += datetime.timedelta(days=1)
+        grids.append('<div class="cal-m" data-i="{0}"><div class="cal-top"><button type="button" class="cal-nav" data-step="-1" aria-label="Previous month">&#8249;</button>'
+                     '<b>{1}</b><button type="button" class="cal-nav" data-step="1" aria-label="Next month">&#8250;</button></div>'
+                     '<div class="cal-g">{2}</div></div>'.format(k, e(m.strftime("%B %Y")), "".join(cells)))
+    rows = "".join(
+        '<div class="cal-ev{0}" data-date="{1}"><span class="d">{2}</span><span>{3} {4}</span></div>'.format(
+            " hot" if ev["big"] else "", ev["date"].isoformat(),
+            e("{0} {1} {2}".format(ev["date"].strftime("%a"), ev["date"].day, ev["date"].strftime("%b"))),
+            place(ev["where"]) if ev["where"] else "",
+            '<a href="{0}">{1}</a>'.format(e(ev["url"]), e(ev["title"])) if ev["url"] else e(ev["title"])) for ev in events)
+    return ('<div class="card cal"><h2>Calendar <a href="/tracker/#calendar">Full calendar →</a></h2>'
+            '<p class="sub"><i class="cal-k has"></i>business <i class="cal-k hot"></i>big date · from this edition</p>'
+            '{0}<div class="cal-list"><div class="cal-lh"><b>Coming up</b><button type="button" class="cal-all" hidden>Show all</button></div>{1}</div></div>').format(
+                "".join(grids), rows)
 
 
 # ---------------------------------------------------------------- store enrichment
@@ -815,9 +901,10 @@ def render(doc, counts=None, built=None, extra=None):
                 break
         else:
             main.append((low, _generic(sec)))
-    # The right column, top to bottom: what changed, decisions, statements and
+    # The right column, top to bottom: the calendar, what changed, decisions, statements and
     # publications, key questions, parliamentarians (Christopher's order).
-    order = ["what changed", "decisions needed", "statements", "key questions", "parliamentarians"]
+    order = ["calendar", "what changed", "decisions needed", "statements", "key questions", "parliamentarians"]
+    side.append(("calendar", _calendar(doc, start)))
     side.append(("what changed", _what_changed(doc, extra)))
     side.append(("statements", _statements_and_publications(
         named.get("government publications"), named.get("statements and announcements"), extra.get("statements"),
