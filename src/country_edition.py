@@ -1090,8 +1090,11 @@ def render_classic(conn, country, today, since=None, sample=False, config_dir=No
     out += ["- " + clean(c) for c in country.coverage]
     out += ["- " + clean(c) for c in chamber_store.coverage_lines(conn, country.cc, since, until)]
     out += ["- " + clean(c) for c in petitions.coverage_lines(conn, country.cc, since, until)]
-    from src import secondary_leg
-    out += ["- " + clean(c) for c in secondary_leg.coverage_lines(conn, country.cc)]
+    if country.layout != "countdown":
+        # The countdown prints it among its own coverage notes, which every
+        # countdown edition carries (country_countdown.countdown_notes).
+        from src import secondary_leg
+        out += ["- " + clean(c) for c in secondary_leg.coverage_lines(conn, country.cc)]
     for _, _, _, cover in extras:
         out += ["- " + clean(c) for c in cover]
     if country.ahead_note:

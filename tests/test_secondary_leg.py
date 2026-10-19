@@ -164,6 +164,22 @@ class USTests(unittest.TestCase):
         self.assertEqual(steps, ["proposed", "comment_closes", "final", "registered", "in_force", "motion"])
 
 
+    def test_same_day_rule_is_not_the_final_and_old_resolutions_do_not_attach(self):
+        rows = [self.fr("2026-20277", "Proposed Rule", "Federal Scholarship Tax Credit", "2026-10-02", [],
+                        close="2026-12-01"),
+                self.fr("2026-20264", "Rule", "Federal Scholarship Tax Credit", "2026-10-02", [])]
+        insts = us.build_fr(rows)
+        self.assertEqual(sorted(insts), ["fr:2026-20264", "fr:2026-20277"])
+        old = [{"bill_key": "118/hjres/31", "bill_type": "hjres", "congress": 118, "number": 31,
+                "title": 'Providing for congressional disapproval under chapter 8 of title 5 of the rule '
+                         'relating to "Federal Scholarship Tax Credit".', "introduced": "2023-02-07",
+                "sponsor_name": None, "law": None, "latest_action_at": None, "areas": "[]",
+                "matched_terms": "[]", "tier": None}]
+        self.assertEqual(us.attach_cra(insts, old), (0, 1))
+        self.assertEqual(us.docket_key("Docket No. CMS-1851-F"), "CMS-1851")
+        self.assertEqual(us.docket_key("DOCKET DOT-OST-2021-0093"), "DOT-OST-2021-0093")
+
+
 class CATests(unittest.TestCase):
     def row(self, key, part, title, date, section="Proposed Regulations", reg=None, until=None):
         return {"item_key": key, "part": part, "date": date, "section": section, "department": "Health",

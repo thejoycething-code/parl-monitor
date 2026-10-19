@@ -376,6 +376,11 @@ DEADLINE_WORDS = {"comment_closes": "comment period closes",
                   "scrutiny_deadline": "disallowance period closes"}
 
 
+def no_dash(text):
+    """Editions carry no em dashes (CLAUDE.md); the Gazette's titles do."""
+    return (text or "").replace("\u2014", "-").replace("\u2013", "-")
+
+
 def deadline_words(step, house=None):
     """'comment period closes', 'Senate disallowance period closes'."""
     return ("{0} ".format(house) if house else "") + DEADLINE_WORDS[step]
@@ -535,7 +540,7 @@ def countdown_rows(conn, cc, start, end):
     for r in deadline_rows(conn, cc, start, end):
         scrutiny = r["deadline_step"] == "scrutiny_deadline"
         out.append(countdown.Row(date=r["deadline_date"], where=(r["house"] or "DEADLINE").upper()
-                                 if scrutiny else "GOVT", title=r["title"], url=r["url"],
+                                 if scrutiny else "GOVT", title=no_dash(r["title"]), url=r["url"],
                                  detail=deadline_words(r["deadline_step"]),
                                  note=one_line(r["body"]) or None, areas=latam.areas_of(r["areas"]),
                                  kind="deadline"))

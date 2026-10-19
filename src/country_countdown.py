@@ -327,7 +327,7 @@ def secondary_leg_items(conn, cc, today, until, wl):
         refs = _loads(r["refs"])
         watch = [k for k in _loads(r["watch_keys"]) + refs if k in wl]
         it = ce.item(cc, "agenda", "sl:{0}:{1}:{2}".format(r["inst_id"], r["deadline_step"], r["house"]),
-                     r["deadline_date"], r["title"], ce.areas_of(r["areas"]), r["tier"], bool(watch),
+                     r["deadline_date"], secondary_leg.no_dash(r["title"]), ce.areas_of(r["areas"]), r["tier"], bool(watch),
                      status=r["status"], url=r["url"], terms=r["matched_terms"],
                      watch_key=watch[0] if watch else None)
         scrutiny = r["deadline_step"] == "scrutiny_deadline"
@@ -981,7 +981,8 @@ def render_secondary_leg(conn, country, since, today, limit=SECONDARY_LEG_MAX):
            "*Regulations and decrees on our issues that moved in this edition's window, followed "
            "through their stages (titles verbatim; deadlines are rows of the tables above).*", ""]
     for r in got[:limit]:
-        title = "[{0}]({1})".format(r["title"], r["url"]) if r.get("url") else r["title"]
+        name = secondary_leg.no_dash(r["title"])
+        title = "[{0}]({1})".format(name, r["url"]) if r.get("url") else name
         bits = [x for x in (ce.clean(r["kind"]), ce.clean(r["body"])) if x]
         out.append("- {0}{1} · {2} · {3}".format(title, " ({0})".format(", ".join(bits)) if bits else "",
                                                ce.clean(r["status"]) or "status not yet recorded",
@@ -1132,6 +1133,8 @@ def countdown_notes(conn, country, today, rows, gone, missing, pub_note, kq):
     notes += attribution_notes(rows)
     if pub_note:
         notes.append(pub_note)
+    from src import secondary_leg
+    notes += secondary_leg.coverage_lines(conn, country.cc)
     if gone:
         notes.append("Left out of the tables: {0}.".format(ce.dropped_text(gone)))
     judged = sum(1 for r in rows if r.score is not None)

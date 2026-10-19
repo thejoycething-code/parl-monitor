@@ -65,7 +65,7 @@ def main(argv=None):
         far = (datetime.date.fromisoformat(today) + datetime.timedelta(days=366)).isoformat()
         for cc in args.cc:
             for r in SL.deadline_rows(conn, cc, today, far):
-                print("{0} {1} {2} [{3}] {4} ({5}) {6}".format(
+                print("{0} {1} {2} {3} {4} ({5}) {6}".format(
                     cc, r["deadline_date"], r["what"], r["areas"], r["title"][:90], r["body"] or "",
                     r["url"] or ""))
         conn.close()

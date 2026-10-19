@@ -17,10 +17,12 @@ THE FEDERAL REGISTER (code 'fr'), from us_fr_documents
     keyed on the earliest proposal: a later proposal (a reopened or
     extended comment period) adds its own comment deadline, a rule adds a
     'final' step naming its document number, a correction joins too. A
-    document with no docket printed is linked only on an IDENTICAL title
-    from the same agencies (seen 19 October 2026: the Children and Families
-    Administration's "Reducing Bureaucracy and Burden for Family Assistance
-    Programs", proposed in May, final in September, no docket on either).
+    document whose docket matches nothing earlier is linked only on an
+    IDENTICAL title from the same agencies (seen 19 October 2026: the
+    Children and Families Administration's "Reducing Bureaucracy and Burden
+    for Family Assistance Programs", proposed in May, final in September, no
+    docket on either; the VA's "Reproductive Health Services", proposed in
+    August 2025 with no docket, final in December under VA-2025-VHA-0073).
 
 Presidential documents (executive orders, proclamations) are not secondary
 legislation under a scrutiny procedure; they stay with gov_docs
@@ -68,7 +70,7 @@ def fold(title):
     return " ".join(re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).split())
 
 
-_DOCKET_PREFIX = re.compile(r"^(?:docket\s+(?:no\.?|number|id)\s*:?\s*)", re.I)
+_DOCKET_PREFIX = re.compile(r"^(?:docket(?:\s+(?:no\.?|number|id))?\s*:?\s*)", re.I)
 # CMS suffixes its docket by stage: CMS-1851-P (proposed), -F (final), -CN
 # (correction notice), -IFC (interim final), -FC (final with comment).
 _STAGE_SUFFIX = re.compile(r"-(?:P|F|CN|IFC|FC|PN|NC)\d?$", re.I)
@@ -92,10 +94,9 @@ def build_fr(rows):
             continue
         url = r["html_url"] or FR + r["document_number"]
         dockets = list(dict.fromkeys(k for k in (docket_key(d) for d in SL.loads(r["docket_ids"])) if k))
-        # No docket printed: the identical title from the same agencies.
-        tkey = (fold(r["title"]), r["agencies"] or "") if not dockets else None
-        linked = next((by_docket[d] for d in dockets if d in by_docket), None) \
-            or (by_title.get(tkey) if tkey else None)
+        # No shared docket: the identical title from the same agencies.
+        tkey = (fold(r["title"]), r["agencies"] or "")
+        linked = next((by_docket[d] for d in dockets if d in by_docket), None) or by_title.get(tkey)
         if r["doc_type"] == "Proposed Rule":
             steps = [SL.step("proposed", r["publication_date"], detail=r["action"], url=url)]
             if r["comments_close_on"]:
@@ -114,17 +115,31 @@ def build_fr(rows):
             out[inst["inst_id"]] = inst
             for d in dockets:
                 by_docket.setdefault(d, inst["inst_id"])
-            if tkey:
-                by_title.setdefault(tkey, inst["inst_id"])
+            by_title.setdefault(tkey, inst["inst_id"])
             continue
         steps = [SL.step("registered", r["publication_date"], detail=r["action"], url=url)]
         if r["effective_on"]:
             steps.append(SL.step("in_force", r["effective_on"], url=url))
+        proposed_on = min((x["date"] for x in out[linked]["steps"] if x["step"] == "proposed"),
+                          default=None) if linked else None
+        if linked and proposed_on and (r["publication_date"] or "") <= proposed_on:
+            # A rule published with (or before) its proposal is not its final
+            # instrument: the IRS publishes temporary regulations and the
+            # proposal that cross-references them on one day (19 October
+            # 2026: "Federal Scholarship Tax Credit", 2026-20264 and -20277).
+            linked = None
         if linked:
             inst = out[linked]
+            # The first rule on a proposal is its final instrument; a later
+            # one (a correction, a delay) adds its own steps only.
+            first = not any(x["step"] in ("final", "registered") for x in inst["steps"])
             final = [SL.step("final", r["publication_date"], detail=r["document_number"], url=url)] \
-                if inst["kind"] == "Proposed Rule" else []      # a correction to a final rule adds no 'final'
+                if first and inst["kind"] == "Proposed Rule" else []
+            if first:
+                inst["kind"] = "Rule"
             inst["steps"] += final + steps
+            for d in dockets:
+                by_docket.setdefault(d, linked)
             inst["refs"].append(r["document_number"])
             inst["areas"] = sorted(set(inst["areas"]) | {int(a) for a in SL.loads(r["areas"])})
             inst["fold_titles"] = inst.get("fold_titles", []) + [fold(r["title"])]
@@ -136,8 +151,7 @@ def build_fr(rows):
         out[inst["inst_id"]] = inst
         for d in dockets:
             by_docket.setdefault(d, inst["inst_id"])
-        if tkey:
-            by_title.setdefault(tkey, inst["inst_id"])
+        by_title.setdefault(tkey, inst["inst_id"])
     for inst in out.values():
         inst.setdefault("fold_titles", []).append(fold(inst["title"]))
     return out
@@ -172,6 +186,12 @@ def attach_cra(insts, bills):
         if r["law"]:
             steps.append(SL.step("disallowed", r["latest_action_at"], detail=r["law"], url=url))
         target = by_title.get(fold(quoted)) if quoted else None
+        # A resolution can only be about a rule already published: the VA's
+        # 2022 "Reproductive Health Services" rule drew resolutions in 2023
+        # (118th Congress) that are not about its 2025 namesake.
+        if target and min((x["date"] for x in insts[target]["steps"] if x["date"]), default="9999") \
+                > (r["introduced"] or ""):
+            target = None
         if target:
             insts[target]["steps"] += steps
             insts[target]["refs"].append(r["bill_key"])
