@@ -106,6 +106,39 @@ class MpVotePage(unittest.TestCase):
         self.assertIn("Members API", page)                          # the portrait credit stays
 
 
+class FcaToolbar(unittest.TestCase):
+    """Christopher, 19 October 2026: one 5CA sidebar link; the page's sticky
+    toolbar switches By issue / Matrix and MPs / Peers."""
+
+    PAGE = ('<!doctype html><html><head></head><body><div class="banner">x</div><h1>Cross-issue matrix</h1></body></html>')
+
+    def test_one_5ca_link_in_the_sidebar(self):
+        side = home_page.sidebar("/5ca.html")
+        self.assertIn('<span class="nic">◐</span>5CA</a>', side)
+        self.assertNotIn("5ca-sheets.html", side)
+        self.assertNotIn("5CA sheets and matrix", side)
+
+    def test_each_view_gets_the_toolbar_with_its_own_tab_on(self):
+        page = home_page.wrap(self.PAGE, "5ca-peers-matrix.html")
+        self.assertEqual(page.count('class="fca-bar"'), 1)
+        self.assertIn('<a href="/5ca-peers.html" class="">▥ By issue</a>', page)
+        self.assertIn('<a href="/5ca-peers-matrix.html" class="on">▦ Matrix</a>', page)
+        self.assertIn('<a href="/5ca-matrix.html" class="">MPs</a>', page)          # same view, other House
+        self.assertIn('<a href="/5ca-peers-matrix.html" class="on">Peers</a>', page)
+        self.assertIn('<a href="/5ca.html" class="on">', page)                      # the sidebar link is lit
+        self.assertLess(page.index('<div class="cgo-main">'), page.index('class="fca-bar"'))
+        self.assertEqual(home_page.wrap(page, "5ca-peers-matrix.html"), page)
+
+    def test_the_tracker_built_with_its_shell_gets_it_too_and_other_pages_do_not(self):
+        top, bottom = home_page.shell("/5ca.html")
+        built = "<html><body>" + top + "<h1>Where MPs stand</h1>" + bottom + "</body></html>"
+        page = home_page.wrap(built, "5ca.html")
+        self.assertIn('<a href="/5ca.html" class="on">▥ By issue</a>', page)
+        self.assertIn('<a href="/5ca-peers.html" class="">Peers</a>', page)
+        self.assertNotIn("fca-bar", home_page.wrap(self.PAGE, "5ca-sheets.html"))
+        self.assertNotIn("fca-bar", home_page.wrap(self.PAGE, "issues.html"))
+
+
 class FcaPage(unittest.TestCase):
     def setUp(self):
         self.tool = _tool("make_5ca_tracker")
@@ -176,7 +209,7 @@ class WrapSite(unittest.TestCase):
         self.assertEqual(home_page.wrap(tracker, "tracker/index.html"), tracker)
 
     def test_active_links(self):
-        for path, href in (("5ca-peers.html", "/5ca-sheets.html"), ("5ca.html", "/5ca.html"),
+        for path, href in (("5ca-peers.html", "/5ca.html"), ("5ca.html", "/5ca.html"), ("5ca-matrix.html", "/5ca.html"),
                            ("de-issue-abortion.html", "/issues.html"), ("petitions.html", "/petitions.html")):
             self.assertEqual(home_page.active_for(path), href, path)
         # No sidebar link for these since 19 October 2026 (UK focus, no editions).
