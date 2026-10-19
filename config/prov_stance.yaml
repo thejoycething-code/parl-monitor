@@ -7863,7 +7863,12 @@ divisions:
     # Alliance 1 Nay. The government amendment it would have added to (RHAs to
     # check Canada Health Act compliance) and the motion as amended passed on
     # voice.
-    yea: -1
+    # AMENDED 16 October 2026 by Greg Tomchyshyn (Canada reviewer), Yea -1 to
+    # -2, in the round 1 call with Christopher (card R1-015, Jean-Claude
+    # D'Amours): "when it comes to life issues, I can say with certainty" that
+    # urging public money for abortion in private clinics is a double
+    # negative. The Nay stays +1.
+    yea: -2
     why_yea: "Voted to urge public funding of abortion outside hospitals, including in private clinics."
     nay: 1
     why_nay: "Voted against urging public funding of abortion in private clinics (+1: a Nay also carried the government whip)."

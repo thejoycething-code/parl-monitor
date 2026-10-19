@@ -178,6 +178,28 @@ class SheetTests(unittest.TestCase):
         rows, *_ = p5.build_rows(self.conn, "ab", 3, draft, {})
         self.assertTrue(all(r["column"] == "0" for r in rows))
 
+    def test_a_member_amendment_wins_over_the_record_and_says_so(self):
+        reading = {self.key: {"key": self.key, "yea": 2, "nay": -2, "why_yea": "t", "why_nay": "t"}}
+        amend = {("ab", "0814", 3): {"column": "0", "by": "Greg Tomchyshyn", "dated": "2026-10-16",
+                                     "why": "Keeps changing party."}}
+        rows, *_ = p5.build_rows(self.conn, "ab", 3, reading, {}, amendments=amend)
+        smith = [r for r in rows if r["key"] == "0814"][0]
+        self.assertEqual(smith["column"], "0")
+        self.assertEqual(smith["based_on"], "reviewer amendment")
+        self.assertTrue(smith["comments"][0].startswith(
+            "AMENDED to 0 by Greg Tomchyshyn, 2026-10-16 (the record gave ++): Keeps changing party."))
+        lagrange = [r for r in rows if r["key"] == "0924"][0]
+        self.assertEqual(lagrange["column"], "++")                       # nobody else moves
+        rows, *_ = p5.build_rows(self.conn, "bc", 3, reading, {}, amendments=amend)
+        self.assertFalse(any(r["key"] == "0814" and r["column"] == "0" and r["based_on"] == "reviewer amendment"
+                             for r in rows))                              # keyed by province too
+
+    def test_the_shipped_member_amendments_are_well_formed(self):
+        amendments = p5.load_member_amendments()
+        self.assertIn(("bc", "52", 3), amendments)                        # Milobar, Greg 16 Oct
+        for e in amendments.values():
+            self.assertTrue(e.get("by") and e.get("dated") and e.get("why") and e.get("source"))
+
     def test_a_division_on_two_bills_names_both_on_the_sheet(self):
         """prov_division_bills (2 October 2026): one question deciding two
         bills is shown under both, never as if it decided only the primary."""

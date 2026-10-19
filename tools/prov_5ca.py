@@ -62,6 +62,7 @@ sys.path.insert(0, ROOT)
 from src import db, intel, prov_names as pn, prov_store as ps, stance  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "prov_stance.yaml")
+MEMBER_AMEND_PATH = os.path.join(ROOT, "config", "prov_member_amendments.yaml")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
 HEADER = ["Decision-Maker", "++", "+", "0", "-", "--", "Target (Y/N)",
           "Based on", "Confidence", "Evidence items", "Profile", "Comments", "Party", "Riding"]
@@ -77,6 +78,25 @@ def load_stance(path=STANCE_PATH, section="divisions"):
     with open(path, encoding="utf-8") as handle:
         cfg = yaml.safe_load(handle) or {}
     return {str(e["key"]): e for e in (cfg.get(section) or []) if e.get("key")}
+
+
+def load_member_amendments(path=MEMBER_AMEND_PATH):
+    """{(prov, member_key, area): entry}: a reviewer's column for one member on
+    one area, where the reason is the member, not a vote (config/
+    prov_member_amendments.yaml). A reason that is a vote amends the reading
+    in prov_stance.yaml instead, so every member who cast it moves together."""
+    import yaml
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as handle:
+        cfg = yaml.safe_load(handle) or {}
+    out = {}
+    for e in cfg.get("amendments") or []:
+        if e.get("column") not in stance.COLUMNS:
+            raise ValueError("member amendment {0}/{1}: column must be one of {2}".format(
+                e.get("prov"), e.get("member"), stance.COLUMNS))
+        out[(str(e["prov"]), str(e["member"]), int(e["area"]))] = e
+    return out
 
 
 def status(entry):
@@ -116,8 +136,10 @@ def _in_area(areas, area):
     return area in json.loads(areas or "[]")
 
 
-def build_rows(conn, prov, area, entries, bill_entries):
-    members = {r["member_key"]: dict(r) for r in conn.execute(
+def build_rows(conn, prov, area, entries, bill_entries, amendments=None):
+    if amendments is None:
+        amendments = load_member_amendments()
+    members ={r["member_key"]: dict(r) for r in conn.execute(
         "SELECT * FROM prov_members WHERE prov=?", (prov,))}
     resolver = pn.Resolver.from_conn(conn, prov)
     # A reading may state the areas it belongs to (3 October 2026): the
@@ -217,6 +239,13 @@ def build_rows(conn, prov, area, entries, bill_entries):
             based, confidence = "no confirmed reading", "n/a (evidence only)"
         else:
             based, confidence, comments = "no evidence", "", ["No recorded activity on this area"]
+        amended = amendments.get((prov, str(key), area))
+        if amended:
+            comments.insert(0, "AMENDED to {0} by {1}, {2} (the record gave {3}): {4}".format(
+                amended["column"], amended["by"], amended["dated"], column,
+                " ".join(str(amended.get("why") or "").split())))
+            column, capped = amended["column"], False
+            based, confidence = "reviewer amendment", "human judgement ({0})".format(amended["by"])
         rows.append({"key": key, "column": column, "capped": capped, "sitting": sitting,
                      "decision_maker": "{0} ({1}){2}{3}".format(
                          m["name"] or key, m["party"] or "?", " - " + m["riding"] if m["riding"] else "",
