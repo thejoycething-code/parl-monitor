@@ -31,6 +31,9 @@ cd "$(dirname "$0")/.."
 # workflow's name; on the Mac Mini there is no GITHUB_WORKFLOW, so name it.
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Monday publish}"
 export PYTHONUNBUFFERED=1
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+export TRACKER_COUNTRIES="${TRACKER_COUNTRIES-all}"
 python3 tools/raw_state.py --pull || exit 1
 python3 tools/backfill_pq_links.py || exit 1
 
