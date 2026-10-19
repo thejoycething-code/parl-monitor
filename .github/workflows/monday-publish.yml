@@ -30,6 +30,11 @@ on:
 permissions:
   contents: write
 
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+env:
+  TRACKER_COUNTRIES: all
+
 concurrency:
   group: parl-monitor-state
   cancel-in-progress: false
