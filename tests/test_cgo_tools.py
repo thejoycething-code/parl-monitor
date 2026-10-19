@@ -139,6 +139,38 @@ class FcaToolbar(unittest.TestCase):
         self.assertNotIn("fca-bar", home_page.wrap(self.PAGE, "issues.html"))
 
 
+class FcaChamber(unittest.TestCase):
+    """Christopher, 19 October 2026: a Chamber tab with party tiles, one
+    control bar and a Share menu (docs/cgo-5ca-chamber-controls.html, 1)."""
+
+    def test_the_toolbar_has_three_views_and_the_chamber_is_lit_on_its_page(self):
+        page = home_page.wrap('<html><head></head><body><p>x</p></body></html>', "5ca-peers-chamber.html")
+        self.assertIn('<a href="/5ca-peers.html" class="">▥ By issue</a>', page)
+        self.assertIn('<a href="/5ca-peers-matrix.html" class="">▦ Matrix</a>', page)
+        self.assertIn('<a href="/5ca-peers-chamber.html" class="on">◠ Chamber</a>', page)
+        self.assertIn('<a href="/5ca-chamber.html" class="">MPs</a>', page)
+        self.assertEqual(home_page.active_for("5ca-chamber.html"), "/5ca.html")
+
+    def test_the_chamber_page(self):
+        tool = _tool("make_5ca_web")
+        tmp = tempfile.mkdtemp()
+        tool.CHAMBER_OUTPUTS = {"Commons": os.path.join(tmp, "c.html"), "Lords": os.path.join(tmp, "l.html")}
+        data = json.dumps({"members": [{"i": 1, "n": "A <b>Peer</b></script>", "p": "Crossbench", "s": "Life peer"}],
+                           "placements": {"2": {"1": [0, 3, -1, -1]}}})
+        page = open(tool.write_chamber("Lords", '<option value="2">Assisted dying</option>', "2026-10-19", data),
+                    encoding="utf-8").read()
+        self.assertNotRegex(page, r"__[A-Z_]+__")
+        self.assertIn('const HOUSE = "Lords";', page)
+        self.assertIn("5CA, week of 19 October 2026", page)
+        self.assertIn("CitizenGO staff edition", page)
+        for act in ('data-act="present"', 'data-act="png"', 'data-act="svg"', 'data-act="copy"', 'data-act="link"'):
+            self.assertIn(act, page)
+        self.assertIn('data-arr="party">Party</button>', page)
+        self.assertNotIn("</script>\",", page)                     # the dataset cannot close the script
+        self.assertNotIn("House of Lords · 5CA", page)              # the subtitle line was dropped
+        shutil.rmtree(tmp)
+
+
 class FcaPage(unittest.TestCase):
     def setUp(self):
         self.tool = _tool("make_5ca_tracker")

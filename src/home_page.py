@@ -290,9 +290,10 @@ def wrap(page, path):
 
 # The 5CA's four views under one sidebar link, switched by a toolbar that
 # stays at the top of the page (Christopher, 19 October 2026, option 2 of
-# docs/5ca-nav-mockups/). path -> (House, view).
-FCA_VIEWS = {"5ca.html": ("c", "i"), "5ca-matrix.html": ("c", "m"),
-             "5ca-peers.html": ("l", "i"), "5ca-peers-matrix.html": ("l", "m")}
+# docs/5ca-nav-mockups/), and since the same day a third view, the Chamber
+# (docs/cgo-5ca-chamber-controls.html). path -> (House, view).
+FCA_VIEWS = {"5ca.html": ("c", "i"), "5ca-matrix.html": ("c", "m"), "5ca-chamber.html": ("c", "ch"),
+             "5ca-peers.html": ("l", "i"), "5ca-peers-matrix.html": ("l", "m"), "5ca-peers-chamber.html": ("l", "ch")}
 _FCA_PATH = {v: k for k, v in FCA_VIEWS.items()}
 _FCA_BAR = re.compile(r"<!--fca-bar-->.*?<!--/fca-bar-->", re.S)
 FCA_CSS = """
@@ -323,7 +324,7 @@ def fca_bar(page, path):
     seg = lambda h, label: '<a href="/{0}" class="{1}">{2}</a>'.format(_FCA_PATH[(h, kind)], "on" if house == h else "", label)
     bar = ('<!--fca-bar--><style>{0}</style><div class="fca-bar" role="navigation" aria-label="5CA views">'
            '<span class="t">5CA</span><div class="tabs">{1}{2}</div><div class="seg">{3}{4}</div></div><!--/fca-bar-->').format(
-               FCA_CSS, tab("i", "By issue", "▥"), tab("m", "Matrix", "▦"), seg("c", "MPs"), seg("l", "Peers"))
+               FCA_CSS, tab("i", "By issue", "▥"), tab("m", "Matrix", "▦") + tab("ch", "Chamber", "◠"), seg("c", "MPs"), seg("l", "Peers"))
     page = _FCA_BAR.sub("", page)
     return page.replace('<div class="cgo-main">', '<div class="cgo-main">' + bar, 1)
 
