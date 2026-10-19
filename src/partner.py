@@ -544,6 +544,11 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
         handle.write(index)
     with open(os.path.join(site_dir, "archive", "{0}.html".format(week)), "w", encoding="utf-8") as handle:
         handle.write(page)
+    with open(os.path.join(site_dir, "archive", "index.html"), "w", encoding="utf-8") as handle:
+        handle.write(to_html("# Edition archive\n\n" + "\n".join(
+            "- [Week commencing {0}](/archive/{0}.html)".format(w) for w in sorted(archive_weeks, reverse=True)),
+            "Edition archive").replace("</h1>", '</h1>\n<nav><a href="/">This week</a> | '
+                                       '<a href="/edition.html">This week\'s edition</a></nav>', 1))
     _write_scaffold(site_dir)
     write_home(site_dir)
     return os.path.join(site_dir, "edition.html")
@@ -554,9 +559,12 @@ def write_home(site_dir):
     "It should be the home of the parliamentary monitor"); the week's
     edition is /edition.html. When the tracker was not built, the edition is
     the home page instead, so the site never loses its front page."""
-    tracker = os.path.join(site_dir, "tracker", "index.html")
-    source = tracker if os.path.exists(tracker) else os.path.join(site_dir, "edition.html")
-    if os.path.exists(source):
+    # Since 19 October 2026 the home page is the week's edition as a dashboard
+    # (src/home_page.py, home.html); then the tracker app; then the edition.
+    source = next((p for p in (os.path.join(site_dir, "home.html"),
+                               os.path.join(site_dir, "tracker", "index.html"),
+                               os.path.join(site_dir, "edition.html")) if os.path.exists(p)), None)
+    if source:
         shutil.copyfile(source, os.path.join(site_dir, "index.html"))
     return source
 
