@@ -40,14 +40,6 @@ class Parse(unittest.TestCase):
         self.assertIn("puberty blockers", bigs[1]["body"])
         self.assertIn("108 to 357", bigs[1]["context"])
 
-    def test_recorded_votes_keep_the_bill_for_every_vote(self):
-        sec = next(s for s in self.doc["sections"] if s["name"] == "Recorded votes")
-        found = [v for it in sec["items"] for v in home_page.votes(it)]
-        self.assertEqual(len(found), 4)
-        am18 = next(v for v in found if v["label"].endswith("Amendment 18"))
-        self.assertTrue(am18["label"].startswith("Courts and Tribunals Bill"))
-        self.assertEqual((am18["ayes"], am18["noes"], am18["result"]), (89, 312, "rejected"))
-
     def test_tables(self):
         sec = next(s for s in self.doc["sections"] if s["name"].startswith("This week"))
         self.assertEqual(sec["tables"][0]["head"][:3], ["When", "Where", "What"])
@@ -70,23 +62,106 @@ class Render(unittest.TestCase):
         page = self._page("2026-10-19")
         self.assertNotIn("{{", page)
         self.assertIn("Three big dates this week", page)
-        self.assertIn("Edition 10 · Monday 19 October 2026", page)
-        for title in ("This week · Mon 19 to Sun 25 October", "Recorded votes", "Bills we track, all legislatures",
-                      "Petitions", "Key questions", "Decisions needed", "Further afield", "Government publications",
-                      "Parliamentarians on our issues", "Secondary legislation"):
+        self.assertIn("Week of Monday 19 October 2026", page)
+        for title in ("Big dates", "This week · Mon 19 to Sun 25 October", "Further afield",
+                      "What ministers were asked, and what they said", "Courts", "Early day motions",
+                      "What changed since last Monday", "Decisions needed", "Statements and publications",
+                      "Key questions", "Parliamentarians on our issues", "Bills we track, all legislatures"):
             self.assertIn(title, page, title)
-        self.assertIn("Approved by both Houses; made 2026-07-16", page)
-        # Further afield follows This week in the main column (Christopher, 19 October 2026).
-        self.assertLess(page.index("<h2>This week"), page.index("<h2>Further afield"))
-        self.assertLess(page.index("<h2>Further afield"), page.index("<h2>Recorded votes"))
+        # Left off the home page since Christopher's markup, 19 October 2026.
+        for gone in ("<h2>Recorded votes", "<h2>Amendments to watched", "<h2>Secondary legislation",
+                     "<h2>Petitions", "<h2>Government publications", "<h2>Statements and announcements"):
+            self.assertNotIn(gone, page, gone)
+        order = lambda *hs: [page.index(h) for h in hs]
+        # Timeline, then This week full width, then the two columns, then Bills at the bottom.
+        a = order("<h2>Big dates", "<h2>This week", '<div class="grid">', "<h2>Bills we track")
+        self.assertEqual(a, sorted(a))
+        main = order("<h2>Further afield", "<h2>What ministers were asked")
+        self.assertEqual(main, sorted(main))
+        side = order("<h2>What changed", 'class="decide"', "<h2>Statements and publications", "<h2>Key questions",
+                     "<h2>Parliamentarians")
+        self.assertEqual(side, sorted(side))
         self.assertIn("Coverage notes", page)
-        self.assertNotIn("https://www.gov.uk/guidance/crime-and-policing-act-2026-offences-relating-to-pornography</div>", page)
+
+    def test_big_dates_timeline(self):
+        page = self._page("2026-10-19")
+        self.assertIn('<div class="tl" data-start="2026-10-19" data-end="2026-10-27">', page)
+        self.assertEqual(page.count('class="tl-node"'), 3)
+        self.assertEqual(re.findall(r'class="cdn" data-date="([\d-]+)"', page), ["2026-10-19", "2026-10-22", "2026-10-27"])
+        self.assertIn("<b>Last vote:</b> at Second Stage on 28 September.", page)
+        self.assertIn('<span class="ichip">Marriage and family</span>', page)
+
+    def test_written_answers_are_grouped_and_expanded(self):
+        page = self._page("2026-10-19")
+        self.assertEqual(page.count('class="qa"'), 8)
+        self.assertIn("<b>Migration</b><span>4 questions</span>", page)
+        self.assertIn("<b>Sex based rights</b><span>1 question</span>", page)
+        self.assertIn("<b>Suella Braverman (Reform UK, Fareham and Waterlooville)</b> asked <b>Home Office</b>", page)
+        self.assertIn("<span>Answered (one reply to all 6)</span>", page)
+        self.assertIn("Surrogacy: Reform, Child Rearing: Surrogacy, Surrogacy", page)
+
+    def test_what_changed_and_the_merged_card_from_the_edition_alone(self):
+        page = self._page("2026-10-19")
+        changed = page[page.index("<h2>What changed"):page.index('class="decide"')]
+        self.assertEqual(changed.count('class="chg new"'), 2)       # Courts and Tribunals, Health
+        self.assertEqual(changed.count('class="chg up"'), 3)        # three bills moved
+        self.assertIn("now at <b>Commons, Report stage</b>", changed)
+        merged = page[page.index("<h2>Statements and publications"):page.index("<h2>Key questions")]
+        self.assertEqual(merged.count('class="sp"'), 8)            # 5 publications + 3 statements as written
+        self.assertIn('<span class="src src-nhs">NHS England</span>', merged)
+        self.assertIn('<span class="src src-gov">GOV.UK</span>', merged)
+
+    def test_parliamentarians_top_five_with_photos(self):
+        doc = home_page.parse(_edition("2026-10-19"))
+        page = home_page.render(doc, extra={"members": {"Lord Blencathra": 497, "Chris Philp": 4503}})
+        people = page[page.index("<h2>Parliamentarians"):]
+        self.assertEqual(people.count('class="pp-row"'), 5)
+        names = re.findall(r'<div class="pp-b"><a href="[^"]*">([^<]+)</a>', people)
+        self.assertEqual(names, ["Lord Blencathra", "Aphra Brandreth", "Chris Philp", "Blake Stephenson",
+                                 "Markus Campbell-Savours"])            # strongest first, and the one voice against us
+        self.assertIn("/api/Members/497/Thumbnail", people)
+        self.assertIn('<span class="av with">AB</span>', people)    # no id: initials
+        self.assertIn("All 19 who spoke this week", people)
+
+    def test_the_store_adds_houses_and_petition_movement(self):
+        import sqlite3
+        db = os.path.join(self.dir, "store.db")
+        conn = sqlite3.connect(db)
+        conn.executescript("""
+            CREATE TABLE items (title, url, event_date, why_it_matters, issue_areas, item_type, tier);
+            CREATE TABLE petition_snapshots (petition_id, captured_at, signatures);
+            CREATE TABLE members (id, name);
+        """)
+        why = ("A ministerial statement on how stillborn babies were historically buried and cremated. It touches "
+               "the dignity owed to unborn and newborn life, a pro-life concern worth a digest line.")
+        conn.executemany("INSERT INTO items VALUES (?,?,?,?,?,?,?)", [
+            ("WMS (Lords): Historical Stillbirth Burials and Cremations", None, "2026-10-14", why, "[1]", "statement", 2),
+            ("WMS (Commons): Historical Stillbirth Burials and Cremations", None, "2026-10-13", why, "[1]", "statement", 2),
+            ("WMS (Commons): Not in the edition", None, "2026-10-13", "Something else.", "[1]", "statement", 2)])
+        conn.executemany("INSERT INTO petition_snapshots VALUES (?,?,?)",
+                         [(781598, "2026-10-11", 40300), (781598, "2026-10-18", 43514)])
+        conn.execute("INSERT INTO members VALUES (5241, 'Aphra Brandreth')")
+        conn.commit()
+        conn.close()
+        path = home_page.build(self.dir, _edition("2026-10-19"), db=db)
+        with open(path, encoding="utf-8") as handle:
+            page = handle.read()
+        self.assertIn("Written statement, Commons 13 Oct and Lords 14 Oct", page)
+        self.assertNotIn("Not in the edition", page)
+        self.assertIn('<span class="chg up">+3,214</span>', page)
+        self.assertIn("/api/Members/5241/Thumbnail", page)
+        self.assertEqual(home_page.enrich(os.path.join(self.dir, "missing.db"), {})["statements"], [])
 
     def test_sidebar_tools_and_countries(self):
         page = self._page("2026-10-19")
         for href in ("/mp-votes.html", "/5ca.html", "/5ca-sheets.html", "/issues.html", "/petitions.html",
-                     "/questions.html", "/bill-timelines.html", "/edition.html", "/archive/", "/tracker/#calendar"):
+                     "/questions.html", "/tracker/#calendar"):
             self.assertIn('href="{0}"'.format(href), page)
+        # Christopher, 19 October 2026: no editions, no Slack, and the UK
+        # edition is Westminster and the devolved legislatures only.
+        for gone in ('href="/edition.html"', 'href="/archive/"', 'href="/bill-timelines.html"',
+                     'href="/votes-countries.html"', "Slack", "Edition 10"):
+            self.assertNotIn(gone, page, gone)
         self.assertIn("United Kingdom", page)
         self.assertIn('class="st live">LIVE', page)
         self.assertIn("Germany", page)

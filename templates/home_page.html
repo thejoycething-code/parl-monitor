@@ -159,30 +159,104 @@ ul.plain { margin:.2rem 0; padding-left:1.1rem; font-size:.86rem; } ul.plain li 
 blockquote { margin:.5rem 0; padding:.5rem .8rem; border-left:4px solid var(--blue); background:#F4F7FC; border-radius:0 8px 8px 0; font-size:.86rem; }
 .decide ul { margin:.3rem 0 0; padding-left:1.1rem; font-size:.86rem; color:#5E4600; }
 .dt { min-height:2.6rem; }
+details.reveal > summary { cursor:pointer; list-style:none; font-size:.82rem; font-weight:700; color:var(--blue); padding:.5rem 0 .2rem; }
+details.reveal > summary::-webkit-details-marker { display:none; }
 a.search { display:block; text-decoration:none; } a.search:hover { text-decoration:none; background:#ffffff33; }
 .topline .btn:hover { text-decoration:none; background:#ffffff1f; }
+
+/* ---------- v4 home (Christopher's markup, 19 October 2026) ---------- */
+.full { margin-top:1rem; } .full:empty { display:none; }
+.bigwrap .sub { margin-bottom:.8rem; }
+.tl { position:relative; height:3.6rem; margin:0 .5rem .6rem; }
+.tl-line { position:absolute; left:0; right:0; top:1.1rem; height:3px; background:linear-gradient(90deg,var(--blue),var(--red)); border-radius:3px; }
+.tl-today { position:absolute; top:0; transform:translateX(-50%); font-size:.66rem; font-weight:900; color:var(--blue); text-transform:uppercase; }
+.tl-node { position:absolute; top:.55rem; transform:translateX(-50%); text-align:center; }
+.tl-node i { display:block; width:1.2rem; height:1.2rem; margin:0 auto; border-radius:50%; background:#fff; border:4px solid var(--red); }
+.tl-node span { display:block; margin-top:.3rem; font-size:.72rem; font-weight:900; color:var(--head); white-space:nowrap; }
+.tl-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); gap:.8rem; }
+.tl-card { background:var(--bg); border-radius:12px; padding:.8rem .9rem; }
+.tl-card > b { display:block; color:var(--head); margin:.35rem 0; font-size:.92rem; line-height:1.3; }
+.tl-top { display:flex; align-items:center; gap:.5rem; }
+.cdn { margin-left:auto; font-size:.72rem; font-weight:900; color:var(--red); text-transform:uppercase; letter-spacing:.05em; white-space:nowrap; }
+.cdn.past { color:#8A9097; }
+.ichip { display:inline-block; font-size:.7rem; font-weight:700; color:var(--blue); background:#EEF4FF; border-radius:999px; padding:.1rem .55rem; margin:0 .3rem .25rem 0; }
+.ctx2 { font-size:.8rem; margin-top:.35rem; } .ctx2 b { font-weight:700; }
+.lst > div { padding:.45rem 0; border-top:1px solid var(--line); font-size:.86rem; } .lst > div:first-child { border-top:0; }
+.chg { font-size:.62rem; font-weight:700; border-radius:5px; padding:.08rem .38rem; background:#E6F0FF; color:var(--blue); margin-right:.3rem; }
+.chg.new { background:#FDECEB; color:var(--red); } .chg.up { background:#E6F4EA; color:var(--green-d); }
+.spf { display:flex; flex-wrap:wrap; gap:.3rem; margin-bottom:.4rem; }
+.spf button { border:1px solid #D6E4FD; background:#EEF4FF; color:var(--blue); border-radius:999px; padding:.2rem .7rem; font:700 .74rem Roboto,sans-serif; cursor:pointer; }
+.spf button.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+.sp { padding:.6rem 0; border-top:1px solid var(--line); font-size:.86rem; } .sp:first-of-type { border-top:0; }
+.sp-top { display:flex; align-items:center; gap:.45rem; margin-bottom:.2rem; }
+.sp-kind { font-size:.72rem; color:#8A9097; } .sp-d { margin-left:auto; font-size:.72rem; font-weight:700; color:#8A9097; white-space:nowrap; }
+.src { font-size:.62rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; border-radius:5px; padding:.08rem .4rem; color:#fff; white-space:nowrap; }
+.src-parl { background:#2E7D4F; } .src-gov { background:#1D70B8; } .src-nhs { background:#005EB8; } .src-oth { background:#8A9097; }
+.sp a { font-weight:500; } .sp-why { font-size:.8rem; margin-top:.2rem; } .sp .meta { font-size:.72rem; opacity:.75; margin-top:.15rem; }
+.qg { border-top:1px solid var(--line); }
+.qg > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:.5rem; padding:.65rem 0; }
+.qg > summary::-webkit-details-marker { display:none; }
+.qg > summary b { color:var(--head); }
+.qg > summary span { font-size:.72rem; font-weight:700; background:#EEF4FF; color:var(--blue); border-radius:999px; padding:.05rem .5rem; }
+.qg > summary::after { content:"▾"; margin-left:auto; color:var(--blue); } .qg[open] > summary::after { content:"▴"; }
+.qa { background:var(--bg); border-radius:12px; padding:.7rem .85rem; margin:0 0 .6rem; }
+.qa-top { display:flex; gap:.6rem; align-items:baseline; } .qa-top a { font-weight:700; }
+.qa-d { margin-left:auto; font-size:.72rem; color:#8A9097; white-space:nowrap; }
+.qa-who { font-size:.78rem; margin:.15rem 0 .35rem; } .qa-who b { font-weight:500; color:var(--head); }
+.qa-why { font-size:.86rem; color:var(--head); border-left:3px solid var(--red); padding-left:.55rem; }
+.qa details summary { cursor:pointer; font-size:.76rem; font-weight:700; color:var(--blue); margin-top:.45rem; }
+.qa-q, .qa-a { font-size:.8rem; margin-top:.4rem; } .qa-q p { margin:.1rem 0; }
+.qa-q span, .qa-a span { display:block; font-size:.64rem; font-weight:900; text-transform:uppercase; letter-spacing:.06em; color:#8A9097; }
+.pp-row { display:grid; grid-template-columns:3rem minmax(0,1fr); gap:.7rem; align-items:start; padding:.6rem 0; border-top:1px solid var(--line); }
+.pp-row:first-of-type { border-top:0; }
+.pp-row .ph, .pp-row .av { width:3rem; height:3rem; border-radius:50%; object-fit:cover; object-position:50% 20%; background:var(--line); }
+.pp-b a { font-weight:700; } .pp-b small { display:block; font-size:.72rem; color:#8A9097; } .pp-b p { margin:.2rem 0 0; font-size:.8rem; }
+.pp-b .st2 { display:inline-block; margin-left:.2rem; font-weight:900; font-size:.68rem; border-radius:999px; padding:.1rem .5rem; vertical-align:.1em; }
 </style></head><body>
 <div class="app">
 {{SIDEBAR}}
 <div class="main">
   <header class="hero">
     <div class="topline"><button class="burger" onclick="document.getElementById('side').classList.toggle('open')" aria-label="Menu">&#9776;</button>
-      <a class="search" href="/tracker/#tracker/all">Search bills, members, votes, questions ...</a><a class="btn" href="/edition.html">This week's edition &#8599;</a></div>
+      <a class="search" href="/tracker/#tracker/all">Search bills, members, votes, questions ...</a></div>
     <div class="ed">{{EDITION_LINE}}</div>
     <h1>{{HEADLINE}}</h1>
     <div class="sitting">{{SITTING}}</div>
   </header>
   <div class="wrap">
     {{BIGS}}
+    <div class="full">{{THIS_WEEK}}</div>
     <div class="grid">
       <div class="col">{{MAIN}}</div>
       <div class="col">{{SIDE}}</div>
     </div>
+    <div class="full">{{BOTTOM}}</div>
     {{COVERAGE}}
   </div>
 </div>
 </div>
 <script>
 document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+
+// Big dates: countdowns and the today marker, worked out on the day the page is read.
+(function () {
+  const day = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  document.querySelectorAll('.cdn[data-date]').forEach(el => {
+    if (!el.dataset.date) return;
+    const n = Math.round((day(el.dataset.date) - now) / 864e5);
+    el.textContent = n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n > 1 ? 'in ' + n + ' days' : 'Passed';
+    el.classList.toggle('past', n < 0);
+  });
+  const tl = document.querySelector('.tl[data-start]'), mark = tl && tl.querySelector('.tl-today');
+  if (mark) {
+    const a = day(tl.dataset.start), b = day(tl.dataset.end), f = (now - a) / ((b - a) || 1);
+    if (f >= 0 && f <= 1) { mark.style.left = (4 + 92 * f) + '%'; mark.hidden = false; }
+  }
+  document.querySelectorAll('.spf button').forEach(btn => btn.onclick = () => {
+    btn.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === btn));
+    btn.closest('.card').querySelectorAll('.sp').forEach(r => { r.hidden = !!btn.dataset.src && r.dataset.src !== btn.dataset.src; });
+  });
+})();
 </script>
 </body></html>
