@@ -345,8 +345,14 @@ divisions:
     dated: 2026-06-04
     result: "Adopted 45-13-2"
     lobbies: "Yea: ISG 26, PSG 9, CSG 5, GRO 4, Non-aff 1. Nay: C 7, ISG 4, CSG 2"
-    yea: -1
-    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b) (-1: the whole bill)."
+    # AMENDED 16 October 2026 by Greg Tomchyshyn (Canada reviewer), Yea -1 to
+    # -2, in the round 1 call with Christopher (card R1-005, Senator Tony
+    # Dean): passing C-9 took out a religious-freedom defence lawyers had long
+    # relied on, so a Yea is a double negative on freedom of religion. The Nay
+    # stays +1. The Commons third reading (commons-45-1-93) still reads -1: not
+    # reviewed yet.
+    yea: -2
+    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b), a long-standing protection for good-faith religious expression."
     nay: 1
     why_nay: "Voted against passing C-9, which repeals the religious-texts defence (+1: the whole bill, not the clause)."
   - key: senate-45-1-700344
