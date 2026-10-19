@@ -7,8 +7,10 @@ including priority tags and why-lines, with the internal layer removed:
     those names inside prose ("Campaign live under Zuzana" -> "the team");
   * section 11 (MP intelligence notes) dropped entirely: it references the
     internal profiling machinery and is not partner material;
-  * a partner banner replaces nothing else -- gaps footer stays (honesty
-    travels well).
+  * a short note goes under the title -- gaps footer stays (honesty
+    travels well). Since 19 October 2026 the site is CitizenGO's own staff
+    site (a partner layer comes later), so the note is a staff note
+    (STAFF_NOTE), in line with home_page and make_5ca_tracker's BANNER_STAFF.
 
 The site is static HTML behind a shared passphrase (Vercel edge middleware,
 PARTNER_PASSPHRASE env var, fail-closed).
@@ -26,9 +28,9 @@ MP_SECTION = re.compile(r"\n## (?:\d+\. )?(?:MP intelligence notes|Parliamentari
                         r".*?(?=\n## |\n---)", re.S)
 EMPTY_PARENS = re.compile(r" \(\s*\)")
 
-BANNER = ("> **Coalition partner edition**, prepared by CitizenGO UK from Parliament's "
-          "open data feeds. Priority tags reflect CitizenGO's own campaign assessment. "
-          "Please do not circulate beyond your organisation.\n")
+STAFF_NOTE = ("> **CitizenGO staff edition**, prepared from Parliament's open data feeds. "
+              "Priority tags reflect CitizenGO's own campaign assessment. "
+              "Please do not circulate.\n")
 
 
 def owner_names(markdown):
@@ -66,10 +68,10 @@ def redact(markdown, extra_names=()):
                 continue
             out = re.sub(r"\bunder %s\b" % re.escape(token), "under the team", out)
             out = re.sub(r"\b%s\b" % re.escape(token), "the team", out)
-    # Banner goes after the H1 + subtitle.
+    # The staff note goes after the H1 + subtitle.
     lines = out.splitlines()
     lines.insert(2, "")
-    lines.insert(3, BANNER.rstrip())
+    lines.insert(3, STAFF_NOTE.rstrip())
     return "\n".join(lines) + ("\n" if not out.endswith("\n") else "")
 
 
@@ -80,6 +82,9 @@ def redact(markdown, extra_names=()):
 _INLINE_LINK = re.compile(
     r"\[((?:[^\[\]]|\[[^\]]*\])+)\]\(((?:https?://|/|[\w.-]+\.html)[^)\s]*)\)")
 _BOLD = re.compile(r"\*\*([^*]+)\*\*")
+# Single-star italics, as home_page.md: "*Sitting this week:*", "*Context:*".
+_ITALIC = re.compile(r"(?<![*\w])\*([^*\n]+)\*(?![*\w])")
+_KEY_LINE = re.compile(r"^\*([^*]+)\*$")
 
 
 def _inline(text):
@@ -96,6 +101,11 @@ def _inline(text):
         text = text.replace("<strong>%s</strong>" % kind,
                             '<span class="kind %s">%s</span>' % (cls, kind.upper()))
     return text
+
+
+def _inline_em(text):
+    """_inline plus single-star italics (the Edition 10 markdown)."""
+    return _ITALIC.sub(r"<em>\1</em>", _inline(text))
 
 
 _DAYS = re.compile(r"(\d+) days")
@@ -130,13 +140,27 @@ def _due_chip(cell_html):
 
 
 def to_html(markdown, title):
-    body, table, in_list = [], [], False
+    body, table, quote, in_list = [], [], [], False
 
     def close_list():
         nonlocal in_list
         if in_list:
             body.append("</ul>")
             in_list = False
+
+    def flush_quote():
+        """A run of "> " lines is one box; a bare ">" separates its paragraphs
+        (the Big dates boxes). A one-line quote is the staff note."""
+        paras, cur = [], []
+        for text in quote + [""]:
+            if text:
+                cur.append(text)
+            elif cur:
+                paras.append(" ".join(cur)); cur = []
+        if paras:
+            body.append('<blockquote class="banner">%s</blockquote>' % "".join(
+                "<p>%s</p>" % _inline_em(p) for p in paras))
+        quote.clear()
 
     def flush_table():
         if not table:
@@ -145,9 +169,9 @@ def to_html(markdown, title):
         headers = table[0]
         is_deadline_table = headers and headers[-1].strip().lower() == "closes"
         is_si_table = headers and headers[0].strip().lower() == "instrument"
-        body.append("<tr>" + "".join("<th>%s</th>" % _inline(c) for c in headers) + "</tr>")
+        body.append("<tr>" + "".join("<th>%s</th>" % _inline_em(c) for c in headers) + "</tr>")
         for row in table[2:]:  # skip separator row
-            cells = [_inline(c) for c in row]
+            cells = [_inline_em(c) for c in row]
             if is_deadline_table and cells:
                 cells[-1] = _due_chip(cells[-1])
             if is_si_table and len(cells) >= 2:
@@ -158,6 +182,11 @@ def to_html(markdown, title):
 
     for line in markdown.splitlines():
         stripped = line.strip()
+        if stripped == ">" or stripped.startswith("> "):
+            close_list(); flush_table()
+            quote.append(stripped[2:].strip())
+            continue
+        flush_quote()
         if stripped.startswith("|"):
             close_list()
             table.append([c.strip() for c in stripped.strip("|").split("|")])
@@ -167,23 +196,22 @@ def to_html(markdown, title):
             close_list()
             continue
         if stripped.startswith("### "):
-            close_list(); body.append("<h3>%s</h3>" % _inline(stripped[4:]))
+            close_list(); body.append("<h3>%s</h3>" % _inline_em(stripped[4:]))
         elif stripped.startswith("## "):
-            close_list(); body.append("<h2>%s</h2>" % _inline(stripped[3:]))
+            close_list(); body.append("<h2>%s</h2>" % _inline_em(stripped[3:]))
         elif stripped.startswith("# "):
-            close_list(); body.append("<h1>%s</h1>" % _inline(stripped[2:]))
-        elif stripped.startswith("> "):
-            close_list(); body.append('<p class="banner">%s</p>' % _inline(stripped[2:]))
+            close_list(); body.append("<h1>%s</h1>" % _inline_em(stripped[2:]))
         elif stripped.startswith("- "):
             if not in_list:
                 body.append("<ul>"); in_list = True
-            body.append("<li>%s</li>" % _inline(stripped[2:]))
+            body.append("<li>%s</li>" % _inline_em(stripped[2:]))
         elif stripped == "---":
             close_list(); body.append("<hr>")
-        elif stripped.startswith("*") and stripped.endswith("*") and not stripped.startswith("**"):
-            close_list(); body.append('<p class="key">%s</p>' % _inline(stripped.strip("*")))
+        elif _KEY_LINE.match(stripped):
+            close_list(); body.append('<p class="key">%s</p>' % _inline(stripped[1:-1]))
         else:
-            close_list(); body.append("<p>%s</p>" % _inline(stripped))
+            close_list(); body.append("<p>%s</p>" % _inline_em(stripped))
+    flush_quote()
     flush_table()
     close_list()
 
@@ -210,7 +238,8 @@ h1 {{ font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4re
 h2 {{ font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }}
 h3 {{ font-weight: 500; color: #52575C; }}
 .banner {{ background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
-           border-radius: 0 4px 4px 0; }}
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }}
+.banner p {{ margin: .35rem 0; }}
 .key {{ font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }}
 .tag {{ display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
         padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }}
@@ -520,7 +549,7 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
     then the home page (write_home)."""
     os.makedirs(os.path.join(site_dir, "archive"), exist_ok=True)
     build_questions_page(site_dir, week, pq_rows or [], background=pq_background)
-    title = "Parliamentary Monitor (partner edition) - w/c {0}".format(week)
+    title = "Parliamentary Monitor - w/c {0}".format(week)
     page = to_html(partner_markdown, title)
 
     nav = ('<nav><a href="/"><strong>Tracker: everything we follow</strong></a> | '
@@ -601,7 +630,7 @@ button { margin-top:.7rem; width:100%; padding:.6rem; font:inherit; font-weight:
 </style></head><body>
 <div class="card">
 <h1>Parliamentary Monitor</h1>
-<p>Coalition partner edition, prepared by CitizenGO UK. Please enter the password you were given.</p>
+<p>CitizenGO staff edition. Please enter the password you were given.</p>
 ${retry ? '<p class="err">That password was not recognised.</p>' : ''}
 <form method="POST">
 <input type="password" name="password" placeholder="Password" autofocus autocomplete="current-password">
