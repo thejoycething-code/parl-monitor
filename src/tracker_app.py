@@ -528,7 +528,8 @@ def render(items, change_list, meta):
         page = handle.read()
     payload = json.dumps({"items": items, "changes": change_list, "meta": meta},
                          ensure_ascii=False, sort_keys=True).replace("</", "<\\/")
-    return page.replace("/*TRACKER_DATA*/null", payload)
+    from src.home_page import side_head          # the sidebar's top, shared with the home page
+    return page.replace("/*TRACKER_DATA*/null", payload).replace("<!--SIDEHEAD-->", side_head())
 
 
 def build(site_dir, conn, today, labels, countries=(), snap_dir=SNAP_DIR, excluded_petitions=None):
