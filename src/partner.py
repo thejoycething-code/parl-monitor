@@ -544,14 +544,20 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
         handle.write(index)
     with open(os.path.join(site_dir, "archive", "{0}.html".format(week)), "w", encoding="utf-8") as handle:
         handle.write(page)
+    write_archive_index(site_dir, archive_weeks)
+    _write_scaffold(site_dir)
+    write_home(site_dir)
+    return os.path.join(site_dir, "edition.html")
+
+
+def write_archive_index(site_dir, archive_weeks):
+    """archive/index.html: every edition, newest first (the sidebar's Archive link)."""
+    os.makedirs(os.path.join(site_dir, "archive"), exist_ok=True)
     with open(os.path.join(site_dir, "archive", "index.html"), "w", encoding="utf-8") as handle:
         handle.write(to_html("# Edition archive\n\n" + "\n".join(
             "- [Week commencing {0}](/archive/{0}.html)".format(w) for w in sorted(archive_weeks, reverse=True)),
             "Edition archive").replace("</h1>", '</h1>\n<nav><a href="/">This week</a> | '
                                        '<a href="/edition.html">This week\'s edition</a></nav>', 1))
-    _write_scaffold(site_dir)
-    write_home(site_dir)
-    return os.path.join(site_dir, "edition.html")
 
 
 def write_home(site_dir):
