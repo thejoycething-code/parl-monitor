@@ -26,6 +26,7 @@ import html
 import os
 import re
 
+from src import country_site
 from src.partner import _inline, topic_rank
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -233,9 +234,10 @@ document.addEventListener('click', e => { const d = document.querySelector('.edi
 </script>"""
 
 
-def shell(active, counts=None, built=None):
-    """(open, close) HTML that wraps a tool page's body in the shared sidebar."""
-    return ('<div class="cgo-app">' + sidebar(active, counts, built) +
+def shell(active, counts=None, built=None, edition=None):
+    """(open, close) HTML that wraps a tool page's body in the shared sidebar
+    (a country edition's sidebar when `edition` is given: src/country_site.py)."""
+    return ('<div class="cgo-app">' + sidebar(active, counts, built, edition) +
             '<button class="cgo-burger" aria-label="Menu" onclick="document.getElementById(\'side\').classList.toggle(\'open\')">&#9776;</button>'
             '<div class="cgo-main">', '</div></div>' + SHELL_SCRIPT)
 
@@ -272,7 +274,8 @@ def wrap(page, path):
         return _refresh(page, path)                     # ours: bring the sidebar up to date
     if "cgo-app" in page or 'id="side"' in page:       # its own sidebar (the tracker, the home page)
         return page
-    top, bottom = shell(active_for(path))
+    active, edition = country_site.page_edition(path, active_for(path))
+    top, bottom = shell(active, edition=edition)
     css = "<style>" + sidebar_css() + WRAP_CSS + "</style>"
     page = page.replace("</head>", css + "</head>", 1) if "</head>" in page else css + page
     m = re.search(r"<body\b[^>]*>", page)
@@ -297,15 +300,18 @@ def _refresh(page, path):
     if not m:
         return page
     built = re.search(r'<div class="foot">Built (.*?) · ', m.group(0))
-    fresh = sidebar(active_for(path), built=html.unescape(built.group(1)) if built else None)
+    active, edition = country_site.page_edition(path, active_for(path))
+    fresh = sidebar(active, built=html.unescape(built.group(1)) if built else None, edition=edition)
     return page[:m.start()] + fresh + page[m.end():]
 
 
-def side_head():
+def side_head(edition=None):
     """Logo and the edition switcher: the top of every page's sidebar
-    (the home page and the tracker views)."""
+    (the home page and the tracker views). The country editions join the
+    switcher only when TRACKER_COUNTRIES turns them on (src/country_site.py);
+    switched off, this is the UK edition's switcher unchanged."""
     menu = []
-    for group, rows in COUNTRIES:
+    for group, rows in country_site.switcher_groups(COUNTRIES):
         menu.append("<h6>{0}</h6>".format(e(group)))
         for code, name, status, href in rows:
             menu.append('<{0} {1}class="{2}">{3} {4} <span class="st {5}">{6}</span></{0}>'.format(
@@ -313,13 +319,15 @@ def side_head():
                 "" if status == "live" else "dim", flag(code), e(name), status, STATUS_WORD[status]))
     return """<div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
   <details class="edition">
-    <summary><span class="flag">{0}</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <summary><span class="flag">{0}</span><span><b>{2}</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
     <div class="menu">{1}</div>
-  </details>""".format(flag("gb"), "".join(menu))
+  </details>""".format(flag(edition["code"] if edition else "gb"), "".join(menu),
+                       e(edition["name"]) if edition else "United Kingdom")
 
 
-def sidebar(active="home", counts=None, built=None):
+def sidebar(active="home", counts=None, built=None, edition=None):
     counts = counts or {}
+    base = edition["base"] if edition else "/"          # a country edition's pages live under /<code>/
     def nav(icon, label, href, n=None, on=False, soon=False):
         on = on or (href is not None and href == active)
         tail = '<span class="soon">SOON</span>' if soon else ('<span class="n">{0}</span>'.format(e(n)) if n else "")
@@ -328,7 +336,7 @@ def sidebar(active="home", counts=None, built=None):
             tag, 'href="{0}" '.format(e(href)) if href else "", "on" if on else ("off" if soon else ""),
             icon, e(label), tail)
     tools = "".join(nav(i, label, href, counts.get(key) if key else None, soon=soon)
-                    for i, label, href, key, soon in TOOLS)
+                    for i, label, href, key, soon in (edition["tools"] if edition else TOOLS))
     return """<nav class="side" id="side" aria-label="Main">
   {head}
   <div class="nav">
@@ -337,10 +345,10 @@ def sidebar(active="home", counts=None, built=None):
   </div>
   <div class="foot">{built}CitizenGO staff only</div>
 </nav>""".format(
-        head=side_head(),
-        home=nav("◉", "This week", "/", None, active == "home"),
-        cal=nav("▦", "Calendar", "/tracker/#calendar", None, active == "calendar"),
-        track=nav("≡", "Everything we track", "/tracker/#tracker/all", counts.get("tracked"), active == "tracker"),
+        head=side_head(edition),
+        home=nav("◉", "This week", base, None, active == "home"),
+        cal=nav("▦", "Calendar", base + "tracker/#calendar", None, active == "calendar"),
+        track=nav("≡", "Everything we track", base + "tracker/#tracker/all", counts.get("tracked"), active == "tracker"),
         tools=tools,
         built="Built {0} · ".format(e(built)) if built else "")
 
