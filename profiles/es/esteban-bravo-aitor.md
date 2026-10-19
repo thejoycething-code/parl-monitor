@@ -20,10 +20,10 @@ Group spells, as the source dates them: Grupo Parlamentario Vasco (EAJ-PNV) (13 
 
 - Recorded at votes in the store: GV (EAJ-PNV) (first 19 September 2023, last 26 March 2025).
 
-## Votes on our ground (43)
+## Votes on our ground (44)
 
-Recorded positions (43): “Abstención” 18, “No” 13, “Sí” 12.
-By area (every vote): abortion: “Sí” 1; assisted dying: “No” 1; sex-based rights: “No” 4, “Sí” 4, “Abstención” 3; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 4, “No” 2; marriage and family: “No” 2, “Sí” 2; prostitution and trafficking: “No” 3, “Sí” 1; organ donation: “No” 1, “Sí” 1.
+Recorded positions (44): “Abstención” 18, “No” 14, “Sí” 12.
+By area (every vote): abortion: “Sí” 1; assisted dying: “No” 1; sex-based rights: “No” 5, “Sí” 4, “Abstención” 3; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 4, “No” 2; marriage and family: “No” 2, “Sí” 2; prostitution and trafficking: “No” 3, “Sí” 1; organ donation: “No” 1, “Sí” 1.
 
 The latest 20:
 
@@ -47,10 +47,10 @@ The latest 20:
 | 16 Oct 2024 | Sí | GV (EAJ-PNV) (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre lucha contra la violencia de género en el ámbito digital. Se vota en los té…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=16/10/2024) | sex-based rights, tier 2 |
 | 24 Sep 2024 | Abstención | GV (EAJ-PNV) (at the vote) | [Proposición de Ley del Grupo Parlamentario Mixto, Orgánica para el impulso de la aplicación de la Ley Orgánica 10/2022, de 6 de septiembre,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=24/09/2024) | sex-based rights, tier 2 |
 | 11 Sep 2024 | Sí | GV (EAJ-PNV) (at the vote) | [Propuesta de la Comisión de Igualdad, de creación de una Subcomisión relativa a la lucha contra los discursos de odio.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=11/09/2024) · their vote meant: to set up a subcommittee, proposed by the Equality Committee, to work on combating hate speech (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 23 Jul 2024 | No | GV (EAJ-PNV) (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmiendas 76, 80, 81, 83 y 94. Proyecto de Ley básica de bomberos f…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=23/07/2024) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 25 Jun 2024 | No | GV (EAJ-PNV) (at the vote) | [Proposición de Ley del Grupo Parlamentario Popular en el Congreso, Orgánica de modificación de la Ley Orgánica 6/1985, de 1 de julio, del P…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=25/06/2024) | prostitution and trafficking, tier 2 |
-| 20 Jun 2024 | Sí | GV (EAJ-PNV) (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, sobre un Acuerdo de País contra los Discursos de Odio.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=20/06/2024) · their vote meant: to adopt the Socialist group's non-binding motion calling for a national agreement against hate speech (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

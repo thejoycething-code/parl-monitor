@@ -20,10 +20,10 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (23 May 2
 
 - Recorded at votes in the store: GS (first 19 September 2023, last 28 May 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (71)
 
-Recorded positions (69): “Sí” 19, “Abstención” 17, “No vota” 17, “No” 16.
-By area (every vote): abortion: “Sí” 3, “No vota” 1; assisted dying: “Sí” 1; conversion practices: “No vota” 1; sex-based rights: “No vota” 10, “No” 7, “Sí” 6, “Abstención” 1; parental rights and education: “Abstención” 15, “No” 1, “Sí” 1; free speech and civil liberties: “Sí” 6, “No” 4; religious freedom: “Abstención” 1, “No” 1; marriage and family: “No vota” 5, “Sí” 3, “No” 1; prostitution and trafficking: “No” 2, “No vota” 2, “Sí” 2; organ donation: “No” 1, “No vota” 1.
+Recorded positions (71): “Sí” 19, “No” 18, “Abstención” 17, “No vota” 17.
+By area (every vote): abortion: “Sí” 3, “No vota” 1; assisted dying: “Sí” 1; conversion practices: “No vota” 1; sex-based rights: “No vota” 10, “No” 8, “Sí” 6, “Abstención” 1; parental rights and education: “Abstención” 15, “No” 1, “Sí” 1; free speech and civil liberties: “Sí” 6, “No” 5; religious freedom: “Abstención” 1, “No” 1; marriage and family: “No vota” 5, “Sí” 3, “No” 1; prostitution and trafficking: “No” 2, “No vota” 2, “Sí” 2; organ donation: “No” 1, “No vota” 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Sep 2025 | No | GS (at the vote) | [Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánica para la protección de las personas menores de edad en los…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/09/2025) · their vote meant: against sending it back, so the bill protecting minors in digital environments goes on to the next stage (read by the free session judge) | parental rights and education, free speech and civil liberties, tier 1 |
 | 9 Sep 2025 | No vota | GS (at the vote) | [Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refund…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2025) | marriage and family, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
