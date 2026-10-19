@@ -22,15 +22,25 @@ button { margin-top:.7rem; width:100%; padding:.6rem; font:inherit; font-weight:
 </style></head><body>
 <div class="card">
 <h1>Parliamentary Monitor</h1>
-<p>Coalition partner edition, prepared by CitizenGO UK. Please enter the password you were given.</p>
+<p>CitizenGO staff edition. Please enter the password you were given.</p>
 ${retry ? '<p class="err">That password was not recognised.</p>' : ''}
 <form method="POST">
 <input type="password" name="password" placeholder="Password" autofocus autocomplete="current-password">
-<button type="submit">Open the briefing</button>
+<button type="submit">Open the monitor</button>
 </form>
 </div></body></html>`;
 
+// The site's address since 19 October 2026; the old one forwards here,
+// path and query kept, before the password box.
+const HOME = "parliamentary-monitor.vercel.app";
+const OLD = ["parl-monitor-partner.vercel.app"];
+
 export default async function middleware(request) {
+  const url = new URL(request.url);
+  if (OLD.includes(url.hostname)) {
+    url.hostname = HOME;
+    return Response.redirect(url.toString(), 308);
+  }
   const phrase = process.env.PARTNER_PASSPHRASE;
   if (!phrase) {
     return new Response("Access is not configured.", { status: 503 });
