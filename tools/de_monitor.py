@@ -783,8 +783,14 @@ def render_edition(conn, today, review=None, draft_until=None, write=True):
     if not write:
         return text
     path = os.path.join(ROOT, "editions", "de-monitor-{0}.md".format(today))
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(text)
+    # Never a rewrite that goes backwards (19 October 2026): the edition of
+    # 18 October, built by GitHub's backup weekly from a fresh agenda run whose
+    # store then failed to publish, was re-rendered on the Monday by the Mini's
+    # session judge from a store without that run, and its tables went blank.
+    # An edition built from a newer agenda run than this store holds stands
+    # (src/monitor_countdown.stale_rewrite); the job logs a [gap].
+    from src import monitor_countdown as mc
+    mc.write_guarded(conn, "de", path, text)
     return path
 
 
@@ -1097,8 +1103,10 @@ def countdown_notes(conn, today, cdn, pub_note, kq):
              "sittings), {0} row(s) on our ground to {1}{2}. The committee feed's publication "
              "dates (de_agenda) no longer make the week ahead.".format(
                  len(rows), cd.day_label(he.isoformat()),
-                 "; agenda read {0}".format(cd.day_label(run[0])) if run else
+                 "; agenda read {0} (agenda run {1})".format(cd.day_label(run[0]), run[0]) if run else
                  "; no agenda run is stored yet, so the tables hold only petition deadlines")]
+    if run and run[5]:
+        notes.append("The agenda's own state: {0}.".format(oneline(run[5]).rstrip(".")))
     if cdn["missing"]:
         notes.append("Sitting days: no published calendar read for {0}, so the line leaves it out."
                      .format(" or ".join(cdn["missing"])))
