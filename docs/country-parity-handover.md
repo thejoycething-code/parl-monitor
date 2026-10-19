@@ -1811,6 +1811,76 @@ the text and matches the country's own taxonomy over it.
   reservas unnumbered): docs/brazil-scope.md, "Amendment text, the other
   Latam parliaments".
 
+## Amendment and motion text for Canada, Ireland, Australia and the US (19 October 2026, branch `amendtext-anglo`)
+
+The same design as the six countries above (`src/amendtext.py`, the per-area
+ledger gate, the weekly re-apply), with four readers registered in
+`tools/amendment_text.py`. Measured on a scratch copy of the store (sha
+6875186d5594); "gained" means the gate added an area the vote did not carry.
+
+- **Canada** (`src/amendtext_ca.py`): Commons divisions on an opposition
+  motion or its amendments, a report stage motion, a private member's or
+  government motion, an Address in Reply or budget amendment, a motion on
+  Senate amendments, or a reading vote whose subject ends "(amendment)",
+  "(reasoned amendment)", "(hoist)": the "Motion Text" block of the vote's own
+  page on ourcommons.ca, else the Journals that page links (the "That ..."
+  above "(Division No. N"). Senate amendments and motions: the Journals of the
+  Senate the vote page links, the Nth recorded vote of the day matched by
+  sencanada.ca vote ID order AND its printed tallies. Purpose: the whole
+  motion. Applied to `ca_divisions`. 1,729
+  votes name a text (40-3 to 45-1); 1,716 read, 13 gaps (Senate Journals
+  whose vote count or tallies do not match the store, a vote page that timed
+  out); 100 matched, 9 passed the gate, **6 gained an area**: the Carter v.
+  Canada opposition motion (assisted dying, 2015), the laicity motion of 24
+  September 2025 (freedom of religion), the Cuba motion and the net
+  neutrality motion M-168 (free speech), a C-299 report stage amendment
+  ("parental rights", a custody wording: check it) and an illegal border
+  crossings motion (migration, hidden). About 2 s a vote (each Commons page
+  is about 700 KB), so the backlog is the backfill job's.
+- **Ireland** (`src/amendtext_ie.py`): divisions on a motion, and amendment
+  votes whose mover `tools/ie_rollcalls.py` did not find (deferred divisions),
+  read from the division's own debate section (data.oireachtas.ie XML): the
+  mover's "I move:" paragraphs, or the Clerk's reprint in a "(Resumed)"
+  section ("The following motion was moved by ...", "Debate resumed on
+  amendment No. 1: ..."). "That the motion, as amended" is read as the
+  carried amendment (its words alone if it replaced every word after
+  "That"). Purpose: the operative words ("calls on", "agrees", "condemns"
+  ...), else the opening. Applied to `ie_divisions` areas AND own_areas
+  (`src/ie_profiles.py` places through own_areas). 229 votes name a text;
+  187 read, 42 gaps (two or more amendments or motions in one section and no
+  number to tell them apart; a bill's deferred amendment never reprinted);
+  20 matched, 1 passed the gate (area 11, hidden), 0 gained an area.
+- **Australia** (`src/amendtext_au.py`): the Chair's question and the motion or
+  amendment moved, IN FULL, from the same OpenAustralia day file (the
+  collector keeps 600 and 2,500 characters), by the division's own number.
+  Purpose: a second reading amendment's or motion's operative words, else its
+  opening; a bill amendment's opening. Applied to `au_divisions` areas and
+  own_areas. 3,080 divisions name a text; 2,525 read; 555 gaps: 385 whose
+  motion or amendment was moved on another day (no mover in the section; not
+  joined by heading) and 170 whose sheet is printed only on aph.gov.au, which
+  refuses us (APH emailed 9 October 2026, no answer). 244 matched, 34 passed
+  the gate, 0 gained: the collector already matched these texts, ungated.
+- **United States** (`src/amendtext_us.py`): every roll call with an
+  `amendment_key`. The Congress.gov API (the repo's `congress_api_key`, as a
+  header) for the description and purpose, the Congressional Record printing
+  on www.congress.gov (robots.txt asked, Crawl-delay 2), and for a House en
+  bloc the Rules Committee report's "SUMMARY OF THE AMENDMENTS ... MADE IN
+  ORDER", item by item (Part A/B as the description names). Purpose:
+  description and purpose, unless they name nothing ("To improve the bill.",
+  "In the nature of a substitute."). Applied to `us_divisions` areas and
+  own_areas. 807 roll calls name an amendment; 802 read, 5 gaps (API 5xx,
+  retried next run); 112 matched, 25 passed the gate, 0 gained: the
+  collector already matches the same purposes. New: the 22 placeholder and
+  substitute amendments' Record text and the en bloc members' summaries,
+  for review.
+- **Weeklies**: a step in `jobs/{ca,ie,au,us}-weekly.sh` after the collector
+  (budgets 600/300/300/600 s through `tools/collector_budget.sh`), and in
+  `.github/workflows/ca-weekly.yml` (IE, AU and US workflows run their job
+  scripts). `jobs/amendtext-backfill.sh` now defaults to all ten countries.
+- **Taxonomy left alone.** "medical assistance in dying" and MAiD are tier 2
+  (area 2), so the Senate's C-7 amendments and the Commons' C-62 motions read
+  here go to review, not to the vote: a decision for Chris.
+
 ## Government consultations and publications: gov_docs (16 October 2026, branch `country-govdocs`)
 
 UK parity for GOV.UK's consultations and publications (tools/govuk_docs.py)

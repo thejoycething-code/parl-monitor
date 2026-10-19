@@ -1,0 +1,61 @@
+{
+    "amendment": {
+        "actions": {
+            "count": 7,
+            "url": "https://api.congress.gov/v3/amendment/118/hamdt/223/actions?format=json"
+        },
+        "amendedBill": {
+            "congress": 118,
+            "number": "2670",
+            "originChamber": "House",
+            "originChamberCode": "H",
+            "title": "National Defense Authorization Act for Fiscal Year 2024",
+            "type": "HR",
+            "updateDateIncludingText": "2026-09-08",
+            "url": "https://api.congress.gov/v3/bill/118/hr/2670?format=json"
+        },
+        "chamber": "House of Representatives",
+        "congress": 118,
+        "description": "An amendment numbered 10 printed in House Report 118-142 to prohibit TRICARE from covering and the Department of Defense from furnishing sex reassignment surgeries and gender hormone treatments for transgender individuals.",
+        "latestAction": {
+            "actionDate": "2023-07-13",
+            "actionTime": "17:36:37",
+            "links": [
+                {
+                    "name": "Roll no. 301",
+                    "url": "https://www.congress.gov/votes/house/118-1/301"
+                }
+            ],
+            "text": "On agreeing to the Rosendale amendment (A008) Agreed to by recorded vote: 222 - 211 (Roll no. 301)."
+        },
+        "number": "223",
+        "purpose": "Amendment prohibits TRICARE from covering and the Department of Defense from furnishing sex reassignment surgeries and gender hormone treatments for transgender individuals.",
+        "sponsors": [
+            {
+                "bioguideId": "R000103",
+                "district": 2,
+                "firstName": "Matthew",
+                "fullName": "Rep. Rosendale Sr., Matthew M. [R-MT-2]",
+                "lastName": "Rosendale",
+                "middleName": "M.",
+                "party": "R",
+                "state": "MT",
+                "url": "https://api.congress.gov/v3/member/R000103?format=json"
+            }
+        ],
+        "submittedDate": "2023-07-13T04:00:00Z",
+        "textVersions": {
+            "count": 1,
+            "url": "https://api.congress.gov/v3/amendment/118/hamdt/223/text?format=json"
+        },
+        "type": "HAMDT",
+        "updateDate": "2025-05-13T11:06:16Z"
+    },
+    "request": {
+        "amendmentNumber": "223",
+        "amendmentType": "hamdt",
+        "congress": "118",
+        "contentType": "application/json",
+        "format": "json"
+    }
+}

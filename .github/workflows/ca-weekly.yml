@@ -361,6 +361,16 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && inputs.retag
         run: python3 tools/ca_retag.py | tee /tmp/ca-retag.log
 
+      - name: What each vote is on (motion and amendment text)
+        # tools/amendment_text.py, src/amendtext_ca.py (19 October 2026): the
+        # motion's words for Commons divisions on a motion or amendment, and
+        # the Journals of the Senate for its amendments and motions; a tier-1
+        # term in the motion adds its areas to the vote. After the collectors
+        # and any retag, because it re-applies every cached match. Exit 3 is
+        # "read with gaps" and does not fail the step.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/amendment_text.py --cc ca --budget-seconds 600 || [ $? -eq 3 ]
+
       - name: Judge petitions on our ground (newest first, on a clock)
         # AFTER every collector, so this week's new petitions are in the queue.
         # PAID AI OFF (16 October 2026): no API key reaches GitHub's runners, so

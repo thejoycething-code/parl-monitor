@@ -58,6 +58,10 @@ def make_reader(cc, client=None, log=print):
     return mod.make_reader(client)
 
 
+# The English-speaking parliaments (19 October 2026): src/amendtext_{ca,ie,au,us}.py.
+COUNTRIES += ("ca", "ie", "au", "us")
+
+
 def report(outcomes, cc, names=None, out=sys.stdout):
     names = names or {}
     flagged = [o for o in outcomes if o.ledger]
