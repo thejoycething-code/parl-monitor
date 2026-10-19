@@ -434,6 +434,39 @@ def build_petitions_page(site_dir, conn, area_labels=None):
     return path
 
 
+# Question topics in the Breakfast Briefing's order (Christopher, 19 October
+# 2026: "always place in the same order as my breakfast briefing with
+# migration bottom"). The briefing's sections (breakfast-briefing compose.py
+# ORDER) mapped onto areas by its action_desk.SECTION_AREAS: Religious
+# Freedom, Free Speech, Marriage, Family & Education, Gender, Identity &
+# Sexuality, Life. Prostitution has no briefing section and sits last but
+# one; Migration is always last. Keyed on normalised area names, so
+# "Gender medicine (children)" and "Gender medicine children" match.
+TOPIC_ORDER = (8, 7, 9, 6, 3, 4, 5, 1, 2, 10, 13, 12, 11)
+_TOPIC_NAMES = {
+    8: "freedom of religion", 7: "free speech privacy and civil liberties", 9: "marriage family",
+    6: "parental rights education", 3: "gender medicine children", 4: "conversion practices",
+    5: "sex based rights", 1: "abortion", 2: "assisted dying", 10: "surrogacy embryology",
+    13: "organ donation and transplant ethics", 12: "prostitution trafficking and sexual exploitation",
+    11: "migration",
+}
+
+
+def _norm_topic(label):
+    return " ".join(re.sub(r"[^a-z]+", " ", (label or "").lower().replace("&", " and ")).split())
+
+
+def topic_rank(label):
+    """Sort key for a question-topic heading: the briefing's order, an
+    unknown topic just above Migration, Migration last."""
+    n = _norm_topic(label)
+    for i, area in enumerate(TOPIC_ORDER):
+        name = _TOPIC_NAMES[area]
+        if n and (n == name or n.startswith(name) or name.startswith(n)):
+            return i if area != 11 else len(TOPIC_ORDER) + 1
+    return len(TOPIC_ORDER)
+
+
 def _question_row(r):
     """One row of the questions table. Shared by the digest rows and the
     background rows, which built it twice identically and could drift.
@@ -480,7 +513,7 @@ def build_questions_page(site_dir, week, pq_rows, area_labels=None, background=N
               "The question as asked | The answer given |",
               "|---|---|---|---|---|---|---|")
     blocks = []
-    for label in sorted(grouped, key=lambda k: (-len(grouped[k]), k)):
+    for label in sorted(grouped, key=lambda k: (topic_rank(k), k)):
         rows = grouped[label]
         blocks.append("## {0} ({1})\n".format(label, len(rows)))
         blocks.extend(header)       # every table repeats its header
