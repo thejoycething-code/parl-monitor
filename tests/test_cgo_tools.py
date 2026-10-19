@@ -1,0 +1,194 @@
+"""The MP vote page and the 5CA in the staff site's shared sidebar
+(Christopher, 19 October 2026: "Proceed with these changes" to
+docs/cgo-tools-mockups.html)."""
+
+import csv
+import importlib.util
+import json
+import os
+import re
+import shutil
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import home_page  # noqa: E402
+
+
+def _tool(name):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, "tools", name + ".py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+HEAD = ["Decision-Maker", "++", "+", "0", "-", "--", "Target (Y/N)", "Based on", "Confidence",
+        "Evidence items", "Profile", "Comments", "Actual vote", "Evaluate"]
+NAMES = {2: "Assisted dying", 6: "Parental rights education", 3: "Gender medicine children"}
+
+
+def _sheet(path, rows):
+    with open(path, "w", encoding="utf-8", newline="") as handle:
+        w = csv.writer(handle)
+        w.writerow(HEAD)
+        for name, col, conf, n, mid in rows:
+            w.writerow([name] + ["1" if c == col else "" for c in ("++", "+", "0", "-", "--")] +
+                       ["", "", conf, n, "mp-votes.html#mp-{0}".format(mid) if mid else "", "", "", ""])
+
+
+class SharedSidebar(unittest.TestCase):
+    def test_a_tool_link_is_marked_active(self):
+        side = home_page.sidebar("/mp-votes.html")
+        self.assertEqual(side.count('class="on"'), 1)
+        self.assertIn('<a href="/mp-votes.html" class="on">', side)
+
+    def test_css_is_scoped_to_the_sidebar(self):
+        css = home_page.sidebar_css()
+        self.assertNotIn(":root", css)                  # a host page's own --line is left alone
+        self.assertIn(".side, .cgo-burger {", css)
+        self.assertIn(".side .logo", css)               # guards against the MP page's .logo rule
+
+    def test_icons_do_not_reuse_the_mp_pages_class(self):
+        self.assertIn('class="nic"', home_page.sidebar())
+        self.assertNotIn('class="ic"', home_page.sidebar())
+
+    def test_shell_wraps_a_page(self):
+        top, bottom = home_page.shell("/5ca.html")
+        self.assertIn('<div class="cgo-app">', top)
+        self.assertIn("United Kingdom", top)
+        self.assertTrue(bottom.startswith("</div></div>"))
+
+
+class MpVotePage(unittest.TestCase):
+    def setUp(self):
+        self.mvt = _tool("make_vote_tracker")
+        self.dir = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.dir)
+
+    def test_placements_from_the_newest_sheet_per_issue(self):
+        _sheet(os.path.join(self.dir, "5ca-assisted-dying-2026-10-12.csv"),
+               [("Rachael Maskell (Labour, York Central)", "--", "thin", "3", 4471)])
+        _sheet(os.path.join(self.dir, "5ca-assisted-dying-2026-10-19.csv"),
+               [("Rachael Maskell (Labour, York Central)", "++", "strong (decided by a free vote)", "30", 4471),
+                ("Totals - 650 decision-makers", "-", "", "", None)])
+        _sheet(os.path.join(self.dir, "5ca-parental-rights-education-2026-10-19.csv"),
+               [("Rachael Maskell (Labour, York Central)", "--", "strong", "12", 4471),
+                ("Nobody (Labour, Nowhere)", "0", "", "0", 1)])
+        _sheet(os.path.join(self.dir, "5ca-gender-medicine-children-2026-10-19.csv"),
+               [("Rachael Maskell (Labour, York Central)", "0", "thin", "2", 4471)])
+        _sheet(os.path.join(self.dir, "5ca-assisted-dying-peers-2026-10-19.csv"),
+               [("A Peer (Crossbench, Life peer)", "++", "strong", "5", 9)])
+        _sheet(os.path.join(self.dir, "5ca-prostitution-2026-08-04.csv"),        # an issue no longer in the taxonomy
+               [("Rachael Maskell (Labour, York Central)", "++", "thin", "1", 4471)])
+        got = self.mvt.fca_placements(self.dir, NAMES)
+        self.assertEqual(got["4471"], [["Assisted dying", "++", "strong"],
+                                        ["Gender medicine children", "0", "thin"],
+                                        ["Parental rights education", "--", "strong"]])
+        self.assertNotIn("1", got)            # no evidence, no chip
+        self.assertNotIn("9", got)            # peers' sheets are not the Commons
+
+    def test_the_page_carries_the_sidebar_and_the_5ca_row(self):
+        with open(os.path.join(ROOT, "templates", "vote-tracker.html"), encoding="utf-8") as handle:
+            template = handle.read()
+        page = self.mvt.render_page(template, {"divisions": [], "generated": "2026-10-19 13:00 local",
+                                               "fca": {"4471": [["Assisted dying", "++", "strong"]]}})
+        for marker in ("/*__SHELL_CSS__*/", "<!--__SHELL_OPEN__-->", "<!--__SHELL_CLOSE__-->", "__DATASET__"):
+            self.assertNotIn(marker, page)
+        self.assertIn('<a href="/mp-votes.html" class="on">', page)
+        self.assertIn("function fcaRow(m)", page)
+        self.assertIn("${fcaRow(m)}", page)
+        self.assertIn(".cgo-main .topbar{display:none}", page)
+        self.assertIn("Members API", page)                          # the portrait credit stays
+
+
+class FcaPage(unittest.TestCase):
+    def setUp(self):
+        self.tool = _tool("make_5ca_tracker")
+
+    def test_member_rows(self):
+        self.assertEqual(self.tool.split_member("Danny Kruger (Reform UK, East Wiltshire)"),
+                         ("Danny Kruger", "Reform UK", "East Wiltshire"))
+        self.assertEqual(self.tool.split_member("Rachael Maskell (Labour (Co-op), York Central)"),
+                         ("Rachael Maskell", "Labour (Co-op)", "York Central"))
+        self.assertEqual(self.tool.member({"decision_maker": "Kim Leadbeater (Labour, Spen Valley)",
+                                           "member_id": 4923, "confidence": "strong"}),
+                         ["4923", "Kim Leadbeater", "Labour", "Spen Valley", "strong"])
+
+    def _data(self):
+        return {"week": "2026-10-19", "areas": [{
+            "key": 2, "name": "Assisted dying", "slug": "assisted-dying", "total": 3, "with_evidence": 2,
+            "conflicts": 0, "counts": {"++": 1, "--": 1, "0": 1}, "delta": "No change since last week.",
+            "confidence": {"strong": 2},
+            "columns": {"++": [["4858", "Danny Kruger", "Reform UK", "East Wiltshire", "strong"]], "+": [], "-": [],
+                        "--": [["4923", "Kim <b>Leadbeater</b></script>", "Labour", "Spen Valley", "strong"]],
+                        "0": [["1", "Someone", "Labour", "Somewhere", ""]]},
+            "targets": [["1", "Someone", "Labour", "Somewhere", ""]], "set_aside": 0}]}
+
+    def test_staff_page_has_the_sidebar_and_the_internal_copy_does_not(self):
+        staff = self.tool.render(self._data(), self.tool.BANNER_STAFF, "2026-10-19", "<span>x</span>", "2026-10-19", True)
+        internal = self.tool.render(self._data(), self.tool.BANNER_INTERNAL, "2026-10-19", "", "2026-10-19", False)
+        for page in (staff, internal):
+            self.assertNotRegex(page, r"__[A-Z_]+__")
+            self.assertNotIn("</script><", page.split("const DATA = ")[1].split(";\nconst COLS")[0])
+            data = json.loads(page.split("const DATA = ")[1].split(";\nconst COLS")[0].replace("<\\/", "</"))
+            self.assertEqual(data["areas"][0]["counts"]["++"], 1)
+        self.assertIn('<a href="/5ca.html" class="on">', staff)
+        self.assertNotIn("cgo-app", internal)
+        self.assertIn("working draft", staff)
+        self.assertNotIn("—", staff)
+
+
+class WrapSite(unittest.TestCase):
+    """Christopher, 19 October 2026: "I need each page linked to load with the
+    same persistent sidebar with icons." """
+
+    PAGE = ('<!doctype html><html><head><style>body{max-width:62rem;margin:0 auto}</style></head>'
+            '<body class="x"><div class="masthead">old</div><h1>Issues</h1></body></html>')
+
+    def test_a_page_gets_the_sidebar_once(self):
+        once = home_page.wrap(self.PAGE, "issue-abortion.html")
+        self.assertEqual(once.count('id="side"'), 1)
+        self.assertIn('<a href="/issues.html" class="on">', once)
+        self.assertIn('<body class="x" data-cgo>', once)
+        self.assertIn('<div class="cgo-page"><div class="masthead">', once)
+        self.assertIn("body[data-cgo] .masthead { display:none; }", once)
+        self.assertEqual(home_page.wrap(once, "issue-abortion.html"), once)
+
+    def test_pages_with_their_own_sidebar_are_left_alone(self):
+        tracker = '<html><body><nav class="side" id="side"></nav></body></html>'
+        self.assertEqual(home_page.wrap(tracker, "tracker/index.html"), tracker)
+
+    def test_active_links(self):
+        for path, href in (("pl-votes.html", "/votes-countries.html"), ("5ca-peers.html", "/5ca-sheets.html"),
+                           ("5ca.html", "/5ca.html"), ("archive/2026-10-12.html", "/archive/"),
+                           ("de-issue-abortion.html", "/issues.html"), ("edition.html", "/edition.html")):
+            self.assertEqual(home_page.active_for(path), href, path)
+        self.assertIsNone(home_page.active_for("something-else.html"))
+
+    def test_the_whole_site(self):
+        site = tempfile.mkdtemp()
+        os.makedirs(os.path.join(site, "archive"))
+        for rel in ("issues.html", "archive/2026-10-12.html"):
+            with open(os.path.join(site, rel), "w", encoding="utf-8") as handle:
+                handle.write(self.PAGE)
+        tool = _tool("wrap_site")
+        self.assertEqual(tool.wrap_site(site), (2, 0))
+        self.assertEqual(tool.wrap_site(site), (0, 2))
+        shutil.rmtree(site)
+
+    def test_the_deploy_and_the_monday_publish_wrap(self):
+        with open(os.path.join(ROOT, ".github", "workflows", "deploy-tracker.yml"), encoding="utf-8") as handle:
+            wf = handle.read()
+        self.assertLess(wf.index("tools/wrap_site.py partner_site"), wf.index("vercel@latest deploy partner_site"))
+        with open(os.path.join(ROOT, "run_monday.py"), encoding="utf-8") as handle:
+            run = handle.read()
+        self.assertLess(run.index("make_5ca_tracker.py"), run.index('"wrap_site.py"'))
+
+
+if __name__ == "__main__":
+    unittest.main()
