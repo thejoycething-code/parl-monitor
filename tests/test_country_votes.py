@@ -291,6 +291,14 @@ class Tool(Base):
         stale = os.path.join(site, "hr-votes.html")
         open(stale, "w").close()
         from tools import make_country_votes as tool
+        from src import tracker_app
+        def _sidecar():
+            try:
+                with open(tracker_app.COUNTRY_SIDECAR, "rb") as handle:
+                    return handle.read()
+            except OSError:
+                return None
+        before = _sidecar()
         old = (cv.c5.CONFIG, mp.watchlist)
         try:
             cv.c5.CONFIG = self.cfg
@@ -304,6 +312,8 @@ class Tool(Base):
         self.assertFalse(os.path.exists(stale))
         self.assertEqual(sorted(os.listdir(site)),
                          ["bill-timelines.html", "pl-votes.html", "votes-countries.html"])
+        # A scratch site never writes the real tracker sidecar (it did, 19 Oct 2026).
+        self.assertEqual(_sidecar(), before)
 
 
 if __name__ == "__main__":

@@ -975,6 +975,7 @@ class FreshPrevPullTests(unittest.TestCase):
             out = json.dumps({"assets": list(assets.values())}) if cmd[1] == "api" else ""
             return mock.Mock(returncode=0, stdout=out, stderr="")
         with mock.patch.multiple(db_state, install_merge_driver=lambda: None, have_gh=lambda: True,
+                                 already_current=lambda: False,    # never this machine's real store
                                  token=lambda: None, prefers_gz=lambda: True,
                                  _rename_asset=lambda a, b, tok=None: renamed.append((a, b)) or True,
                                  install_compressed=lambda *a, **k: 0), \

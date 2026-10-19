@@ -124,7 +124,9 @@ def main(argv=None):
     size = _write(timeline, cv.render_timelines(tls, args.date, sample=args.sample))
     print("country-votes: bill timelines, {0} watched bill(s) -> {1} ({2:,} bytes)".format(
         sum(len(t) for _c, _n, t in tls), timeline, size))
-    if not args.sample:             # the tracker app's other parliaments (src/tracker_app.py)
+    # The tracker app's other parliaments (src/tracker_app.py): written only by
+    # a real run into partner_site/, never by a sample or a test's scratch site.
+    if not args.sample and os.path.abspath(args.out) == os.path.join(ROOT, "partner_site"):
         from src import tracker_app
         tracker_app.write_country_sidecar(tls, args.date)
     if not any(d["readings"]["confirmed"] for d in datas):

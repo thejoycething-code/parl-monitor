@@ -133,7 +133,7 @@ class SiteTests(unittest.TestCase):
     def test_build_site_writes_index_archive_and_middleware(self):
         tmp = tempfile.mkdtemp()
         partner.build_site(tmp, "2026-08-10", partner.redact(EDITION), ["2026-08-10", "2026-08-03"])
-        self.assertTrue(os.path.exists(os.path.join(tmp, "index.html")))
+        self.assertTrue(os.path.exists(os.path.join(tmp, "edition.html")))
         self.assertTrue(os.path.exists(os.path.join(tmp, "archive", "2026-08-10.html")))
         with open(os.path.join(tmp, "middleware.js")) as handle:
             middleware = handle.read()
@@ -144,8 +144,25 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("WWW-Authenticate", middleware)
         self.assertIn('type="password"', middleware)
         self.assertIn("503", middleware)
-        index = open(os.path.join(tmp, "index.html")).read()
-        self.assertIn('href="/archive/2026-08-03.html"', index)
+        with open(os.path.join(tmp, "edition.html")) as handle:
+            edition = handle.read()
+        self.assertIn('href="/archive/2026-08-03.html"', edition)
+        # No tracker built: the edition is the home page, so / never 404s.
+        with open(os.path.join(tmp, "index.html")) as handle:
+            self.assertEqual(handle.read(), edition)
+
+    def test_the_tracker_is_the_home_page(self):
+        # Christopher, 19 October 2026: "It should be the home of the
+        # parliamentary monitor". The edition moves to /edition.html.
+        tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(tmp, "tracker"))
+        with open(os.path.join(tmp, "tracker", "index.html"), "w") as handle:
+            handle.write("<title>tracker</title>")
+        partner.build_site(tmp, "2026-08-10", partner.redact(EDITION), ["2026-08-10"])
+        with open(os.path.join(tmp, "index.html")) as handle:
+            self.assertEqual(handle.read(), "<title>tracker</title>")
+        with open(os.path.join(tmp, "edition.html")) as handle:
+            self.assertIn('<a href="/"><strong>Tracker', handle.read())
 
 
 if __name__ == "__main__":
