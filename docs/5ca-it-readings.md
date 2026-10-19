@@ -1,39 +1,14 @@
 # Italy 5CA: readings to sign
 
-Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched and tier-1 votes, by rules, never by a model. **Nothing here places anyone until a named person confirms it.**
+Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched and tier-1 votes, by rules, never by a model. **Nothing here places anyone until it is confirmed**: automatically on Chris's delegation when every check passes (11 October 2026, `--auto-confirm`), otherwise by a named person.
+
+**To amend any reading** (a signer for it in `config/stance_signers.yaml`): `python3 tools/country_5ca.py --cc it --amend KEY --yea N --nay N --by NAME --why "..."`, or `--take-out` instead of the values to put it out of play. An amended reading is never touched by the automation again.
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc it --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/it_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 9 proposed, 1 procedural (evidence only), 127 need reading, 0 confirmed.
+Counts: 2 proposed, 13 procedural (evidence only), 44 need reading, 106 confirmed (106 automatically). 108 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
-
-### [ ] `senato-19-424-16` Votazione finale
-
-- **When / result:** 2026-06-04; Senato; approvato; Favorevole 78, Contrario 38
-- **On:** Disposizioni in materia di consenso informato in ambito scolastico
-- **Lobbies:** Favorevole: FdI 49, LSP-PSd'Az 15, FI-BP-PPE 12, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 2. Contrario: PD-IDP 18, M5S 13, Misto 3, IV-CR 3, Aut (SVP-PATT, Cb) 1
-- Meaning: **Favorevole** = to pass the text “Disposizioni in materia di consenso informato in ambito scolastico” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Favorevole +2 (Voted Favorevole on 19/S.1735 (The same bill at the Senate, presented 4 December 2025; the Senate's record says 'appr): for passing it, with CitizenGO's position.); Contrario -2 (Voted Contrario on 19/S.1735 (The same bill at the Senate, presented 4 December 2025; the Senate's record says 'appr): against passing it, against CitizenGO's position.)
-- **Reasoning:** Area 6 (parental rights and education). Bill direction on file for 19/S.1735 (a draft): passing it is WITH us -- The same bill at the Senate, presented 4 December 2025; the Senate's record says 'appr. definit. Legge'. This vote is a vote on the whole text or the motion itself, so Favorevole is with us.
-
-### [ ] `senato-19-424-1` Votazione questione pregiudiziale
-
-- **When / result:** 2026-06-04; Senato; respinto; Favorevole 45, Contrario 74, Abstain 4
-- **On:** Disposizioni in materia di consenso informato in ambito scolastico
-- **Lobbies:** Favorevole: PD-IDP 23, M5S 18, Misto 2, Aut (SVP-PATT, Cb) 2. Contrario: FdI 47, LSP-PSd'Az 17, FI-BP-PPE 7, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 3. Abstain: IV-CR 4
-- Meaning: **Favorevole** = to reject the text “Disposizioni in materia di consenso informato in ambito scolastico” outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Favorevole -2 (Voted Favorevole on 19/S.1735 (The same bill at the Senate, presented 4 December 2025; the Senate's record says 'appr): for rejecting it, against CitizenGO's position.); Contrario +2 (Voted Contrario on 19/S.1735 (The same bill at the Senate, presented 4 December 2025; the Senate's record says 'appr): against rejecting it, with CitizenGO's position.)
-- **Reasoning:** Area 6 (parental rights and education). Bill direction on file for 19/S.1735 (a draft): passing it is WITH us -- The same bill at the Senate, presented 4 December 2025; the Senate's record says 'appr. definit. Legge'. This vote is a motion to reject the text (the sides are swapped), so Favorevole is against us.
-
-### [ ] `senato-19-423-1` Votazione questione sospensiva
-
-- **When / result:** 2026-06-03; Senato; approvato; Favorevole 88, Contrario 59
-- **On:** Disposizioni in materia di morte volontaria medicalmente assistita
-- **Lobbies:** Favorevole: FdI 49, LSP-PSd'Az 19, FI-BP-PPE 13, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 7. Contrario: PD-IDP 27, M5S 20, IV-CR 6, Aut (SVP-PATT, Cb) 4, Misto 2
-- Meaning: **Favorevole** = to reject 19/S.104 (Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start of the legislature) outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Favorevole +2 (Voted Favorevole on 19/S.104 (Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start ): for rejecting it, with CitizenGO's position.); Contrario -2 (Voted Contrario on 19/S.104 (Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start ): against rejecting it, against CitizenGO's position.)
-- **Reasoning:** Area 2 (assisted dying). Bill direction on file for 19/S.104 (a draft): passing it is AGAINST us -- Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start of the legislature. This vote is a motion to reject the text (the sides are swapped), so Favorevole is with us.
 
 ### [ ] `camera-vs19_563_004` DDL 2423-A E AB - Q PREG MERITO N 1 - Votazione
 
@@ -42,6 +17,7 @@ Counts: 9 proposed, 1 procedural (evidence only), 127 need reading, 0 confirmed.
 - Meaning: **Favorevole** = to reject 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Favorevole -2 (Voted Favorevole on 19/C.2423 (Consenso informato in ambito scolastico: parents' prior consent to sex and relationships e): for rejecting it, against CitizenGO's position.); Contrario +2 (Voted Contrario on 19/C.2423 (Consenso informato in ambito scolastico: parents' prior consent to sex and relationships e): against rejecting it, with CitizenGO's position.)
 - **Reasoning:** Area 6 (parental rights and education). Bill direction on file for 19/C.2423 (a draft): passing it is WITH us -- Consenso informato in ambito scolastico: parents' prior consent to sex and relationships education in schools, the government bill (Valditara). Camera reading, approved. This vote is a motion to reject the text (the sides are swapped), so Favorevole is against us.
+- **Auto-check:** left for a person: not placeable (no recorded tally)
 
 ### [ ] `camera-vs19_563_003` DDL 2423-A E AB - Q PREG COST 1,2,3 - Votazione
 
@@ -50,304 +26,810 @@ Counts: 9 proposed, 1 procedural (evidence only), 127 need reading, 0 confirmed.
 - Meaning: **Favorevole** = to reject 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 - **Proposed direction:** Favorevole -2 (Voted Favorevole on 19/C.2423 (Consenso informato in ambito scolastico: parents' prior consent to sex and relationships e): for rejecting it, against CitizenGO's position.); Contrario +2 (Voted Contrario on 19/C.2423 (Consenso informato in ambito scolastico: parents' prior consent to sex and relationships e): against rejecting it, with CitizenGO's position.)
 - **Reasoning:** Area 6 (parental rights and education). Bill direction on file for 19/C.2423 (a draft): passing it is WITH us -- Consenso informato in ambito scolastico: parents' prior consent to sex and relationships education in schools, the government bill (Valditara). Camera reading, approved. This vote is a motion to reject the text (the sides are swapped), so Favorevole is against us.
-
-### [ ] `senato-19-232-24` Votazione finale
-
-- **When / result:** 2024-10-16; Senato; approvato; Favorevole 84, Contrario 58
-- **On:** Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero
-- **Lobbies:** Favorevole: FdI 52, LSP-PSd'Az 16, FI-BP-PPE 11, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 4, Misto 1. Contrario: PD-IDP 23, M5S 20, Misto 5, IV-CR 5, Aut (SVP-PATT, Cb) 5
-- Meaning: **Favorevole** = to pass the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Favorevole +2 (Voted Favorevole on 19/S.824 (The same bill at the Senate): for passing it, with CitizenGO's position.); Contrario -2 (Voted Contrario on 19/S.824 (The same bill at the Senate): against passing it, against CitizenGO's position.)
-- **Reasoning:** Area 10 (surrogacy and embryology). Bill direction on file for 19/S.824 (a draft): passing it is WITH us -- The same bill at the Senate; became law ('appr. definit. Legge'). This vote is a vote on the whole text or the motion itself, so Favorevole is with us.
-
-### [ ] `senato-19-232-1` Votazione questione pregiudiziale
-
-- **When / result:** 2024-10-16; Senato; respinto; Favorevole 65, Contrario 87
-- **On:** Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero
-- **Lobbies:** Favorevole: PD-IDP 30, M5S 23, IV-CR 5, Misto 4, Aut (SVP-PATT, Cb) 3. Contrario: FdI 50, LSP-PSd'Az 18, FI-BP-PPE 13, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 5, Misto 1
-- Meaning: **Favorevole** = to reject the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…” outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Favorevole -2 (Voted Favorevole on 19/S.824 (The same bill at the Senate): for rejecting it, against CitizenGO's position.); Contrario +2 (Voted Contrario on 19/S.824 (The same bill at the Senate): against rejecting it, with CitizenGO's position.)
-- **Reasoning:** Area 10 (surrogacy and embryology). Bill direction on file for 19/S.824 (a draft): passing it is WITH us -- The same bill at the Senate; became law ('appr. definit. Legge'). This vote is a motion to reject the text (the sides are swapped), so Favorevole is against us.
-
-### [ ] `camera-vs19_147_042` Maternità surrogata reato universale
-
-- **When / result:** 2023-07-26; Camera; Approvata; Favorevole 166, Contrario 109, Abstain 4
-- **On:** Modifica all'articolo 12 della legge 19 febbraio 2004, n. 40, in materia di perseguibilità del reato di surrogazione di maternità commesso all'estero da cittadino italiano
-- **Lobbies:** Favorevole: FDI 92, LEGA 37, FI-PPE 24, NM(N-C-U-I)-M 7, AZ-PER-RE 5, MISTO 1. Contrario: PD-IDP 51, M5S 33, AVS 10, MISTO 8, AZ-PER-RE 7. Abstain: AZ-PER-RE 4
-- Meaning: **Favorevole** = to pass 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023) as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Favorevole +2 (Voted Favorevole on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023. Its): for passing it, with CitizenGO's position.); Contrario -2 (Voted Contrario on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023. Its): against passing it, against CitizenGO's position.)
-- **Reasoning:** Area 10 (surrogacy and embryology). Bill direction on file for 19/C.887 (a draft): passing it is WITH us -- Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023. Its title names only article 12 of Law 40/2004. This vote is a vote on the whole text or the motion itself, so Favorevole is with us.
-
-### [ ] `camera-vs19_141_013` Questioni pregiudiziali di costituzionalità n. 1 GIANASSI FEDERICO (PD-IDP) ed altri e n. 2 MAGI RICCARDO (MISTO) e DELLA VEDOVA BENEDETTO (MISTO) - Votazione p
-
-- **When / result:** 2023-07-18; Camera; Respinta; Favorevole 124, Contrario 187, Abstain 8
-- **On:** Modifica all'articolo 12 della legge 19 febbraio 2004, n. 40, in materia di perseguibilità del reato di surrogazione di maternità commesso all'estero da cittadino italiano
-- **Lobbies:** Favorevole: PD-IDP 60, M5S 40, AZ-PER-RE 9, AVS 9, MISTO 6. Contrario: FDI 97, LEGA 48, FI-PPE 28, NM(N-C-U-I)-M 9, AZ-PER-RE 3, MISTO 2. Abstain: AZ-PER-RE 7, MISTO 1
-- Meaning: **Favorevole** = to reject 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023) outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
-- **Proposed direction:** Favorevole -2 (Voted Favorevole on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023. Its): for rejecting it, against CitizenGO's position.); Contrario +2 (Voted Contrario on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023. Its): against rejecting it, with CitizenGO's position.)
-- **Reasoning:** Area 10 (surrogacy and embryology). Bill direction on file for 19/C.887 (a draft): passing it is WITH us -- Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023. Its title names only article 12 of Law 40/2004. This vote is a motion to reject the text (the sides are swapped), so Favorevole is against us.
+- **Auto-check:** left for a person: not placeable (no recorded tally)
 
 ## Procedural (evidence only once confirmed)
 
-### [ ] `camera-vs19_345_082` Dichiarazione di urgenza della proposta di legge n. 617: Modifiche alla legge 5 febbraio 1992, n. 91, recante nuove norme sulla cittadinanza - Votazione PDL n. 
+### [ ] `senato-19-424-14` Articolo 3
 
-- 2024-09-12; Procedural (Dichiarazione di urgenza della proposta di legge n. 617: Modifiche alla legge 5 febbraio 1992, n. 91, recante nuove norm): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
-- Meaning: **Favorevole** = to speed up the handling of the text “Modifiche alla legge 5 febbraio 1992, n. 91, recante nuove norme sulla cittadinanza” (urgency or a shorter deadline); **Contrario** = against speeding it up. _(by rule, from the vote's wording and the bill)_
+- 2026-06-04; Not scored (amendment reading, 2026-10-12): Approves Article 3, the financial invariance clause stating the law creates no new public costs; purely budgetary.
+- Meaning: **Favorevole** = approved article 3 of the school informed-consent bill as drafted; **Contrario** = rejected article 3 of the school informed-consent bill. _(read by the free session judge)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `senato-19-424-13` Em. 3.3, D'Elia e altri
+
+- 2026-06-04; Not scored (amendment reading, 2026-10-12): Replaces the no-new-costs clause with EUR 5 million a year for alternative activities for pupils opted out; funding detail with no CitizenGO stake.
+- Meaning: **Favorevole** = adopted amendment 3.3 to article 3 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving article 3 of the school informed-consent bill as drafted. _(read by the free session judge)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `senato-19-424-12` Emm. 3.1 e 3.2
+
+- 2026-06-04; Not scored (amendment reading, 2026-10-12): Deletes Article 3, the no-new-costs financial clause; a budgetary point with no direct effect on parental consent.
+- Meaning: **Favorevole** = adopted amendments 3.1 and 3.2, voted together, changing article 3 of the school informed-consent bill; **Contrario** = rejected those two amendments, leaving article 3 of the school informed-consent bill as drafted. _(read by the free session judge)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_032` ODG 9/2423-A E ABB/14 - Votazione Ordine del giorno 9/2423-A E ABB/14
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Non-binding motion for teacher training funds and staffing for classroom supervision; resourcing, no clear stake.
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_029` ODG 9/2423-A E ABB/11 - Votazione Ordine del giorno 9/2423-A E ABB/11
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Non-binding motion for monitoring of sexuality education activities with civil society; reporting only, no clear stake.
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_022` ODG 9/2423-A E ABB/3 - Votazione Ordine del giorno 9/2423-A E ABB/3
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Non-binding motion asking for funds for school staff to implement the law; no clear stake.
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_021` ODG 9/2423-A E ABB/2 - Votazione Ordine del giorno 9/2423-A E ABB/2
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Non-binding motion asking for guidelines on curricular activities and alternative activities; implementation detail with no clear stake.
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_019` ART AGG 3.02 - Votazione
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Adds a monitoring and evaluation article on sex and relationships education; reporting provision with no clear effect on consent.
+- Meaning: **Favorevole** = adopted additional article 3.02 to the school informed-consent bill (parental consent for school sex education); the record does not give its text; **Contrario** = rejected that additional article, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_018` ARTICOLO 3 - Votazione Articolo 3
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Final vote on article 3, the financial neutrality clause; no CitizenGO stake.
+- Meaning: **Favorevole** = to adopt article 3 of 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_017` EM 3.6 - Votazione
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Replaces the neutrality clause with EUR 5 million a year for alternative activities; a funding provision with no clear stake.
+- Meaning: **Favorevole** = to adopt amendment 3 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_016` EM 3.3 - Votazione
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Deletes article 3, the financial neutrality clause; no CitizenGO stake.
+- Meaning: **Favorevole** = to adopt amendment 3 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_014` EM 2.26 - Votazione
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Requires the school board to set expert selection criteria yearly before the school year starts; a procedural tweak to a safeguard, no clear stake.
+- Meaning: **Favorevole** = to adopt amendment 2 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+### [ ] `camera-vs19_576_001` DDL 2423-A E ABB - EM 1.144 - Votazione
+
+- 2025-12-02; Not scored (amendment reading, 2026-10-12): Drops the words on schools using their own flexibility to provide alternative activities; a drafting change with no clear effect on parental consent.
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 
 ## Needs reading (no box: write the values first)
 
-- `camera-vs19_702_053` 2026-08-03 Ratifica accordo di cooperazione con l'Albania su diversi temi tra cui l'immigrazione [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19/C.2788: CitizenGO's position on 'Ratifica ed esecuzione dell'Accordo tra il Governo della Repubblica Italiana e il Consiglio dei Mini
-  - Meaning: **Favorevole** = to pass the text “Ratifica ed esecuzione dell'Accordo tra il Governo della Repubblica Italiana e il…” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-9` 2026-06-04 ODG G2.102, Maiorino e altri [amendment]: An amendment, an article or one point ('ODG G2.102, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G2.102 (a non-binding motion) on the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-8` 2026-06-04 ODG G1.1, De Cristofaro e altri [amendment]: An amendment, an article or one point ('ODG G1.1, De Cristofaro e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.1 (a non-binding motion) on the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-7` 2026-06-04 Em. 1.75, De Cristofaro e altri [amendment]: An amendment, an article or one point ('Em. 1.75, De Cristofaro e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.75 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-6` 2026-06-04 Em. 1.106, Maiorino e altri [amendment]: An amendment, an article or one point ('Em. 1.106, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.106 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-5` 2026-06-04 Em. 1.55, D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 1.55, D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.55 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-4` 2026-06-04 Em. 1.53, D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 1.53, D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.53 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-2` 2026-06-04 Em. 1.23 (1a parte) , D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 1.23 (1a parte) , D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.23 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-15` 2026-06-04 Em. 3.0.1, D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 3.0.1, D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 3.0.1 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-14` 2026-06-04 Articolo 3 [amendment]: An amendment, an article or one point ('Articolo 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt article 3 of the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-13` 2026-06-04 Em. 3.3, D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 3.3, D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 3.3 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-424-12` 2026-06-04 Emm. 3.1 e 3.2 [amendment]: An amendment, an article or one point ('Emm. 3.1 e 3.2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 3.1 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_683_009` 2026-06-30 MOZ 1-586 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-586 - Votazione'): read the question put, then write yea/nay.
 - `senato-19-424-11` 2026-06-04 Em. 2.0.104, Maiorino e altri [amendment]: An amendment, an article or one point ('Em. 2.0.104, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 2.0.104 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+  - **Read, side unclear:** Off the bill's subject; may be better not_scored. (text: https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503375-em.akn.xml)
+  - Meaning: **Favorevole** = adopted amendment 2.0.104 to the school informed-consent bill, an opposition amendment adding new text after article 2; **Contrario** = rejected that amendment, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
 - `senato-19-424-10` 2026-06-04 Em. 2.0.2 (1a parte) , D'Elia e altri [amendment]: An amendment, an article or one point ('Em. 2.0.2 (1a parte) , D'Elia e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 2.0.2 to the text “Disposizioni in materia di consenso informato in ambito scolastico”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_041` 2025-12-02 ODG 9/2423-A E ABB/25 - Votazione Ordine del giorno 9/2423-A E ABB/25 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/25 - Votazione Ordine del giorno 9/2423-A E ABB/25'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_040` 2025-12-02 ODG 9/2423-A E ABB/24 - Votazione Ordine del giorno 9/2423-A E ABB/24 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/24 - Votazione Ordine del giorno 9/2423-A E ABB/24'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_039` 2025-12-02 ODG 9/2423-A E ABB/23 - Votazione Ordine del giorno 9/2423-A E ABB/23 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/23 - Votazione Ordine del giorno 9/2423-A E ABB/23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_038` 2025-12-02 ODG 9/2423-A E ABB/22 - Votazione Ordine del giorno 9/2423-A E ABB/22 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/22 - Votazione Ordine del giorno 9/2423-A E ABB/22'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_037` 2025-12-02 ODG 9/2423-A E ABB/21 - Votazione Ordine del giorno 9/2423-A E ABB/21 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/21 - Votazione Ordine del giorno 9/2423-A E ABB/21'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_036` 2025-12-02 ODG 9/2423-A E ABB/20 - Votazione Ordine del giorno 9/2423-A E ABB/20 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/20 - Votazione Ordine del giorno 9/2423-A E ABB/20'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_035` 2025-12-02 ODG 9/2423-A E ABB/19 - Votazione Ordine del giorno 9/2423-A E ABB/19 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/19 - Votazione Ordine del giorno 9/2423-A E ABB/19'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_034` 2025-12-02 ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_033` 2025-12-02 ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_032` 2025-12-02 ODG 9/2423-A E ABB/14 - Votazione Ordine del giorno 9/2423-A E ABB/14 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/14 - Votazione Ordine del giorno 9/2423-A E ABB/14'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_031` 2025-12-02 ODG 9/2423-A E ABB/13 - Votazione Ordine del giorno 9/2423-A E ABB/13 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/13 - Votazione Ordine del giorno 9/2423-A E ABB/13'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+  - **Read, side unclear:** Split vote (1st part only). (text: https://github.com/SenatoDellaRepubblica/AkomaNtosoBulkData/blob/master/Leg19/Atto00059761/emend/01503336-em.akn.xml)
+  - Meaning: **Favorevole** = adopted the first part of amendment 2.0.2 to the school informed-consent bill, an opposition amendment adding new text after article 2; **Contrario** = rejected that amendment, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
+- `camera-vs19_659_006` 2026-05-13 MOZ 1-571 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-571 - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_618_004` 2026-02-18 MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_618_002` 2026-02-18 MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_618_001` 2026-02-18 MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_582_004` 2025-12-11 MOZ 1-529 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-529 - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_582_002` 2025-12-11 MOZ 1-524 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-524 - Votazione'): read the question put, then write yea/nay.
 - `camera-vs19_576_030` 2025-12-02 ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - **Read, side unclear:** Check (text: https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta)
   - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_029` 2025-12-02 ODG 9/2423-A E ABB/11 - Votazione Ordine del giorno 9/2423-A E ABB/11 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/11 - Votazione Ordine del giorno 9/2423-A E ABB/11'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_028` 2025-12-02 ODG 9/2423-A E ABB/10 - Votazione Ordine del giorno 9/2423-A E ABB/10 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/10 - Votazione Ordine del giorno 9/2423-A E ABB/10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_027` 2025-12-02 ODG 9/2423-A E ABB/9 - Votazione Ordine del giorno 9/2423-A E ABB/9 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/9 - Votazione Ordine del giorno 9/2423-A E ABB/9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_026` 2025-12-02 ODG 9/2423-A E ABB/8 - Votazione Ordine del giorno 9/2423-A E ABB/8 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/8 - Votazione Ordine del giorno 9/2423-A E ABB/8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_025` 2025-12-02 ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_024` 2025-12-02 ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_023` 2025-12-02 ODG 9/2423-A E ABB/4 - Votazione Ordine del giorno 9/2423-A E ABB/4 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/4 - Votazione Ordine del giorno 9/2423-A E ABB/4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_022` 2025-12-02 ODG 9/2423-A E ABB/3 - Votazione Ordine del giorno 9/2423-A E ABB/3 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/3 - Votazione Ordine del giorno 9/2423-A E ABB/3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_021` 2025-12-02 ODG 9/2423-A E ABB/2 - Votazione Ordine del giorno 9/2423-A E ABB/2 [amendment]: An amendment, an article or one point ('ODG 9/2423-A E ABB/2 - Votazione Ordine del giorno 9/2423-A E ABB/2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_020` 2025-12-02 ART AGG 3.05 - Votazione [amendment]: An amendment, an article or one point ('ART AGG 3.05 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the amendment or part put to the vote (“ART AGG 3.05 - Votazione”) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_019` 2025-12-02 ART AGG 3.02 - Votazione [amendment]: An amendment, an article or one point ('ART AGG 3.02 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the amendment or part put to the vote (“ART AGG 3.02 - Votazione”) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_018` 2025-12-02 ARTICOLO 3 - Votazione Articolo 3 [amendment]: An amendment, an article or one point ('ARTICOLO 3 - Votazione Articolo 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt article 3 of 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_017` 2025-12-02 EM 3.6 - Votazione [amendment]: An amendment, an article or one point ('EM 3.6 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 3 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_016` 2025-12-02 EM 3.3 - Votazione [amendment]: An amendment, an article or one point ('EM 3.3 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 3 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_015` 2025-12-02 ARTICOLO 2 - Votazione Articolo 2 [amendment]: An amendment, an article or one point ('ARTICOLO 2 - Votazione Articolo 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt article 2 of 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_014` 2025-12-02 EM 2.26 - Votazione [amendment]: An amendment, an article or one point ('EM 2.26 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 2 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_013` 2025-12-02 EM 2.2, 2.4 - Votazione [amendment]: An amendment, an article or one point ('EM 2.2, 2.4 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 2 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_012` 2025-12-02 ARTICOLO 1 - Votazione Articolo 1 [amendment]: An amendment, an article or one point ('ARTICOLO 1 - Votazione Articolo 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt article 1 of 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_011` 2025-12-02 EM 1.1000, 1.1001, 1.1002, 1.1005 - Votazione [amendment]: An amendment, an article or one point ('EM 1.1000, 1.1001, 1.1002, 1.1005 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_010` 2025-12-02 EM 1.173 - Votazione [amendment]: An amendment, an article or one point ('EM 1.173 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_009` 2025-12-02 EM 1.171, 1.172 - Votazione [amendment]: An amendment, an article or one point ('EM 1.171, 1.172 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_008` 2025-12-02 EM 1.1011 - Votazione [amendment]: An amendment, an article or one point ('EM 1.1011 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_007` 2025-12-02 EM 1.187 - Votazione [amendment]: An amendment, an article or one point ('EM 1.187 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_006` 2025-12-02 EM 1.164 - Votazione [amendment]: An amendment, an article or one point ('EM 1.164 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_005` 2025-12-02 EM 1.158 - Votazione [amendment]: An amendment, an article or one point ('EM 1.158 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_004` 2025-12-02 EM 1.149 - Votazione [amendment]: An amendment, an article or one point ('EM 1.149 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_576_003` 2025-12-02 EM 1.145 - Votazione [amendment]: An amendment, an article or one point ('EM 1.145 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - **Read, side unclear:** Check (text: https://www.camera.it/leg19/410?idSeduta=0576&tipo=documenti_seduta)
   - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_002` 2025-12-02 EM 1.1006 - Votazione [amendment]: An amendment, an article or one point ('EM 1.1006 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_576_001` 2025-12-02 DDL 2423-A E ABB - EM 1.144 - Votazione [amendment]: An amendment, an article or one point ('DDL 2423-A E ABB - EM 1.144 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_565_001` 2025-11-13 DDL 2423-A E AB - EM 1.134 - Votazione [amendment]: An amendment, an article or one point ('DDL 2423-A E AB - EM 1.134 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_564_001` 2025-11-12 DDL 2423-A E AB - EM 1.38 - Votazione [amendment]: An amendment, an article or one point ('DDL 2423-A E AB - EM 1.38 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_563_005` 2025-11-11 DDL 2423-A E AB - EM 1.3, 1.5 - Votazione [amendment]: An amendment, an article or one point ('DDL 2423-A E AB - EM 1.3, 1.5 - Votazione'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_482_086` 2025-05-20 Conversione decreto cittadinanza italiana [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19/C.2402: CitizenGO's position on 'Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante disposizion
-  - Meaning: **Favorevole** = to pass the text “Conversione in legge, con modificazioni, del decreto-legge 28 marzo 2025, n. 36, recante…” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_388_001` 2024-11-27 Conversione decreto lavoratori stranieri, caporalato, flussi migratori [final]: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Conversione decreto lavoratori stranieri, caporalato, flussi migratori' needs a human reading. Add a
-  - Meaning: **Favorevole** = to pass the text “Conversione decreto lavoratori stranieri, caporalato, flussi migratori” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_387_092` 2024-11-26 Fiducia conversione decreto lavoratori stranieri, caporalato, flussi migratori [other]: The kind of vote could not be read from its wording ('Fiducia conversione decreto lavoratori stranieri, caporalato, flussi migratori'): read the question put, then write yea/nay.
-- `senato-19-232-9` 2024-10-16 Em. 1.13, Bilotti e altri [amendment]: An amendment, an article or one point ('Em. 1.13, Bilotti e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.13 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-8` 2024-10-16 Em. 1.12, Maiorino e altri [amendment]: An amendment, an article or one point ('Em. 1.12, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.12 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-7` 2024-10-16 Em. 1.11, Castellone e altri [amendment]: An amendment, an article or one point ('Em. 1.11, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.11 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-6` 2024-10-16 Em. 1.10, Bilotti e altri [amendment]: An amendment, an article or one point ('Em. 1.10, Bilotti e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.10 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-5` 2024-10-16 Em. 1.9, Castellone e altri [amendment]: An amendment, an article or one point ('Em. 1.9, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.9 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-4` 2024-10-16 Em. 1.8, Castellone e altri [amendment]: An amendment, an article or one point ('Em. 1.8, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.8 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-3` 2024-10-16 Em. 1.7, Lopreiato e altri [amendment]: An amendment, an article or one point ('Em. 1.7, Lopreiato e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.7 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-23` 2024-10-16 Em. 1.0.1, Scalfarotto [amendment]: An amendment, an article or one point ('Em. 1.0.1, Scalfarotto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.0.1 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-22` 2024-10-16 Articolo 1 [amendment]: An amendment, an article or one point ('Articolo 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt article 1 of the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-21` 2024-10-16 ODG G1.109, Maiorino e altri [amendment]: An amendment, an article or one point ('ODG G1.109, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.109 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-20` 2024-10-16 ODG G1.108, Castellone e altri [amendment]: An amendment, an article or one point ('ODG G1.108, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.108 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-2` 2024-10-16 Emm. 1.1, 1.2, 1.3, 1.4 e 1.100 [amendment]: An amendment, an article or one point ('Emm. 1.1, 1.2, 1.3, 1.4 e 1.100'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.1 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-19` 2024-10-16 ODG G1.107, Castellone e altri [amendment]: An amendment, an article or one point ('ODG G1.107, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.107 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-18` 2024-10-16 ODG G1.106, Castellone e altri [amendment]: An amendment, an article or one point ('ODG G1.106, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.106 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-17` 2024-10-16 ODG G1.105, Maiorino e altri [amendment]: An amendment, an article or one point ('ODG G1.105, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.105 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-16` 2024-10-16 ODG G1.104, Scalfarotto [amendment]: An amendment, an article or one point ('ODG G1.104, Scalfarotto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.104 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-15` 2024-10-16 ODG G1.102, Maiorino e altri [amendment]: An amendment, an article or one point ('ODG G1.102, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.102 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-14` 2024-10-16 ODG G1.101, Maiorino e altri [amendment]: An amendment, an article or one point ('ODG G1.101, Maiorino e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.101 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-13` 2024-10-16 ODG G1.100, Castellone e altri [amendment]: An amendment, an article or one point ('ODG G1.100, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt the order of the day G1.100 (a non-binding motion) on the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-12` 2024-10-16 Em. 1.17, Bilotti e altri [amendment]: An amendment, an article or one point ('Em. 1.17, Bilotti e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.17 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-11` 2024-10-16 Em. 1.16, Castellone e altri [amendment]: An amendment, an article or one point ('Em. 1.16, Castellone e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.16 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `senato-19-232-10` 2024-10-16 Em. 1.15, Lopreiato e altri [amendment]: An amendment, an article or one point ('Em. 1.15, Lopreiato e altri'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.15 to the text “Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_232_068` 2024-01-24 Ratifica accordo Italia-Albania in tema di immigrazione [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19/C.1620: CitizenGO's position on 'Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il Consiglio dei mi
-  - Meaning: **Favorevole** = to pass the text “Ratifica ed esecuzione del Protocollo tra il Governo della Repubblica italiana e il…” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_204_047` 2023-11-28 Conversione decreto immigrazione e sicurezza [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 19/C.1458: CitizenGO's position on 'Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133, recante disposizi
-  - Meaning: **Favorevole** = to pass the text “Conversione in legge, con modificazioni, del decreto-legge 5 ottobre 2023, n. 133…” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_203_034` 2023-11-27 Fiducia conversione decreto immigrazione e sicurezza [other]: The kind of vote could not be read from its wording ('Fiducia conversione decreto immigrazione e sicurezza'): read the question put, then write yea/nay.
-- `camera-vs19_147_041` 2023-07-26 Ordine del giorno n. 9/887 E ABB./19 ZAN ALESSANDRO (PD-IDP) - Votazione Ordine del giorno 9/887 E ABB./19 PDL [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./19 ZAN ALESSANDRO (PD-IDP) - Votazione Ordine del giorno 9/887 E ABB./19 PDL n. 0887'): which side is ours depends on its text, which the store do
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_040` 2023-07-26 Ordine del giorno n. 9/887 E ABB./18 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/887 E ABB./18  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./18 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/887 E ABB./18 PDL n. 088'): which side is ours depends on its text, which the store 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_548_003` 2025-10-15 Mozione n. 1-00506, per la parte non preclusa, COLUCCI ALFONSO (M5S) ed altri - Votazione Mozione 1_00506 [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00506, per la parte non preclusa, COLUCCI ALFONSO (M5S) ed altri - Votazione Mozione 1_00506'): read the question put, then write yea/nay.
+- `camera-vs19_548_001` 2025-10-15 Mozione n. 1-00498 SCHLEIN ELLY (PD-IDP), FRATOIANNI NICOLA (AVS), BOSCHI MARIA ELENA (IVICRE), MAGI RICCARDO  [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00498 SCHLEIN ELLY (PD-IDP), FRATOIANNI NICOLA (AVS), BOSCHI MARIA ELENA (IVICRE), MAGI RICCARDO (M-+EUR) e'): read the question put, then write yea/nay.
+- `camera-vs19_495_011` 2025-06-17 MOZ 1-457 - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-457 - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_450_078` 2025-03-19 Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/2084/20 DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/2084/20 PDL n. 2084'): which side is ours depends on its text, which the store does not hol
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche alla disciplina in materia di durata delle operazioni di intercettazione”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_426_034` 2025-02-11 Mozione n. 1-00391, ad eccezione dei capoversi terzo, sesto e decimo della parte dispositiva, BENZONI FABRIZIO [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00391, ad eccezione dei capoversi terzo, sesto e decimo della parte dispositiva, BENZONI FABRIZIO (APERRE) '): read the question put, then write yea/nay.
+- `camera-vs19_422_013` 2025-02-05 Ordine del giorno n. 9/2183/76 CARAMIELLO ALESSANDRO (M5S) - Votazione Ordine del giorno 9/2183/76 DDL n. 2183 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/2183/76 CARAMIELLO ALESSANDRO (M5S) - Votazione Ordine del giorno 9/2183/76 DDL n. 2183'): which side is ours depends on its text, which the store does not h
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 27 dicembre 2024, n. 201…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_414_029` 2025-01-22 Risoluzione n. 6-00158, limitatamente al capoverso trentesimo della parte dispositiva, D'ORSO VALENTINA (M5S)  [other]: The kind of vote could not be read from its wording ('Risoluzione n. 6-00158, limitatamente al capoverso trentesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri -'): read the question put, then write yea/nay.
+- `camera-vs19_414_028` 2025-01-22 Risoluzione n. 6-00158, limitatamente al capoverso ventisettesimo della parte dispositiva, D'ORSO VALENTINA (M [other]: The kind of vote could not be read from its wording ('Risoluzione n. 6-00158, limitatamente al capoverso ventisettesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed alt'): read the question put, then write yea/nay.
+- `camera-vs19_413_030` 2025-01-21 Emendamento 7.6 ASCARI STEFANIA (M5S) - Votazione Emendamento 7.6 DDL n. 2196 [amendment]: An amendment, an article or one point ('Emendamento 7.6 ASCARI STEFANIA (M5S) - Votazione Emendamento 7.6 DDL n. 2196'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt amendment 7.6 to the text “Conversione in legge, con modificazioni, del decreto-legge 29 novembre 2024, n. 178…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_402_172` 2024-12-20 Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/203 DDL n.  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/203 DDL n. 2112-bis'): which side is ours depends on its text, which the store do
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_402_109` 2024-12-20 Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2112-bis/97 DDL n. 21 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2112-bis/97 DDL n. 2112-bis'): which side is ours depends on its text, which the store does
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_402_096` 2024-12-20 Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/2112-bis/84 DDL n. 21 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/2112-bis/84 DDL n. 2112-bis'): which side is ours depends on its text, which the store does
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_388_003` 2024-11-27 Mozione n. 1-00355, limitatamente al capoverso quarto della parte dispositiva, ASCARI STEFANIA (M5S) ed altri  [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00355, limitatamente al capoverso quarto della parte dispositiva, ASCARI STEFANIA (M5S) ed altri - Votazion'): read the question put, then write yea/nay.
+- `camera-vs19_383_001` 2024-11-19 MOZ 1-250 UNF RIF - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-250 UNF RIF - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_367_013` 2024-10-17 MOZ 1-326 NF CPV 13 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-326 NF CPV 13 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_367_004` 2024-10-17 MOZ 1-326 NF CPV 4 DISP - Votazione [other]: The kind of vote could not be read from its wording ('MOZ 1-326 NF CPV 4 DISP - Votazione'): read the question put, then write yea/nay.
+- `camera-vs19_354_032` 2024-09-25 Mozione n. 1-00321 SASSO ROSSANO (LEGA), AMORESE ALESSANDRO (FDI), TASSINARI ROSARIA (FI-PPE), PISANO CALOGERO [other]: The kind of vote could not be read from its wording ('Mozione n. 1-00321 SASSO ROSSANO (LEGA), AMORESE ALESSANDRO (FDI), TASSINARI ROSARIA (FI-PPE), PISANO CALOGERO (NM-M) ed'): read the question put, then write yea/nay.
+- `camera-vs19_349_110` 2024-09-18 Ordine del giorno n. 9/1660/77 PASTORELLA GIULIA (APERRE) [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1660/77 PASTORELLA GIULIA (APERRE)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_349_090` 2024-09-18 Ordine del giorno n. 9/1660/57 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/1660/57 DDL n. 1660 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1660/57 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/1660/57 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Re
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_349_005` 2024-09-18 Emendamento 34.4 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Emendamento 34.4 DDL n. 1660 [amendment]: An amendment, an article or one point ('Emendamento 34.4 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Emendamento 34.4 DDL n. 1660'): which side is ours depends on its text, which the store does not hold. Read it, then wri
+  - Meaning: **Favorevole** = to adopt amendment 34.4 to the text “Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio…”; **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_337_074` 2024-07-31 Ordine del giorno n. 9/1691/39 ASCARI STEFANIA (M5S) [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1691/39 ASCARI STEFANIA (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Istituzione della filiera formativa tecnologico-professionale”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_336_113` 2024-07-30 Ordine del giorno n. 9/1930/13 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/1930/13 DDL n. 1930 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1930/13 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/1930/13 DDL n. 1930'): which side is ours depends on its text, which the store does not hold. Re
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_331_124` 2024-07-23 Ordine del giorno n. 9/1975/86, limitatamente al capoverso secondo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD- [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1975/86, limitatamente al capoverso secondo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)'): which side is ours depends on its text, which the store does n
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_331_123` 2024-07-23 Ordine del giorno n. 9/1975/86, limitatamente al capoverso primo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-ID [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1975/86, limitatamente al capoverso primo dell'impegno, QUARTAPELLE PROCOPIO LIA (PD-IDP)'): which side is ours depends on its text, which the store does not
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_331_097` 2024-07-23 Ordine del giorno n. 9/1975/53 SPORTIELLO GILDA (M5S) [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1975/53 SPORTIELLO GILDA (M5S)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 giugno 2024, n. 73, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_328_051` 2024-07-18 Ordine del giorno n. 9/1896/68 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1896/68 DDL n. 1896 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1896/68 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1896/68 DDL n. 1896'): which side is ours depends on its text, which the store does not hold. 
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 maggio 2024, n. 69, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_328_019` 2024-07-18 Ordine del giorno n. 9/1896/36 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1896/36 DDL n. 1896 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1896/36 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1896/36 DDL n. 1896'): which side is ours depends on its text, which the store does not hold. 
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 29 maggio 2024, n. 69, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_326_013` 2024-07-16 Ordine del giorno n. 9/1902/19 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1902/19 DDL n. 1902 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1902/19 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1902/19 DDL n. 1902'): which side is ours depends on its text, which the store does not hold. R
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 31 maggio 2024, n. 71, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_321_071` 2024-07-09 Ordine del giorno n. 9/1718/6 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/1718/6 DDL n. 1718 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1718/6 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/1718/6 DDL n. 1718'): which side is ours depends on its text, which the store does not hold. Read i
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifiche al codice penale, al codice di procedura penale, all'ordinamento giudiziario e…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_317_016` 2024-07-03 Ordine del giorno n. 9/1933/16 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/1933/16 DDL n. 1933 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/1933/16 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/1933/16 DDL n. 1933'): which side is ours depends on its text, which the store does not ho
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 7 maggio 2024, n. 60, recante…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_147_039` 2023-07-26 Ordine del giorno n. 9/887 E ABB./17, come riformulato, CARFAGNA MARIA ROSARIA (AIV-RE) - Votazione Ordine del [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./17, come riformulato, CARFAGNA MARIA ROSARIA (AIV-RE) - Votazione Ordine del giorno 9/'): which side is ours depends on its text, which the store 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_038` 2023-07-26 Ordine del giorno n. 9/887 E ABB./12 GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/887 E ABB./12 PDL  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./12 GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/887 E ABB./12 PDL n. 0887'): which side is ours depends on its text, which the store doe
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_037` 2023-07-26 Ordine del giorno n. 9/887 E ABB./11 GRIMALDI MARCO (AVS) - Votazione Ordine del giorno 9/887 E ABB./11 PDL n. [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./11 GRIMALDI MARCO (AVS) - Votazione Ordine del giorno 9/887 E ABB./11 PDL n. 0887'): which side is ours depends on its text, which the store does 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_036` 2023-07-26 Ordine del giorno n. 9/887 E ABB./10, sulle premesse, PICCOLOTTI ELISABETTA (AVS) - Votazione Ordine del giorn [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./10, sulle premesse, PICCOLOTTI ELISABETTA (AVS) - Votazione Ordine del giorno 9/887 E '): which side is ours depends on its text, which the store 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_035` 2023-07-26 Ordine del giorno n. 9/887 E ABB./10, sulla parte dispositiva, PICCOLOTTI ELISABETTA (AVS) - Votazione Ordine  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./10, sulla parte dispositiva, PICCOLOTTI ELISABETTA (AVS) - Votazione Ordine del giorno'): which side is ours depends on its text, which the store 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_034` 2023-07-26 Ordine del giorno n. 9/887 E ABB./9 MAGI RICCARDO (MISTO) - Votazione Ordine del giorno 9/887 E ABB./9 PDL n.  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./9 MAGI RICCARDO (MISTO) - Votazione Ordine del giorno 9/887 E ABB./9 PDL n. 0887'): which side is ours depends on its text, which the store does n
+  - **Read, side unclear:** Reformulated text; person should check. (text: https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2)
   - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_147_033` 2023-07-26 Ordine del giorno n. 9/887 E ABB./8 DI LAURO CARMEN (M5S) - Votazione Ordine del giorno 9/887 E ABB./8 PDL n.  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./8 DI LAURO CARMEN (M5S) - Votazione Ordine del giorno 9/887 E ABB./8 PDL n. 0887'): which side is ours depends on its text, which the store does n
+  - **Read, side unclear:** Vague non-binding motion on non-discrimination of children regardless of parents' status; could mean either surrogacy-status recognition or general welfare. (text: https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2)
   - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_032` 2023-07-26 Ordine del giorno n. 9/887 E ABB./7 SPORTIELLO GILDA (M5S) - Votazione Ordine del giorno 9/887 E ABB./7 PDL n. [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./7 SPORTIELLO GILDA (M5S) - Votazione Ordine del giorno 9/887 E ABB./7 PDL n. 0887'): which side is ours depends on its text, which the store does 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_031` 2023-07-26 Ordine del giorno n. 9/887 E ABB./6 RICCIARDI MARIANNA (M5S) - Votazione Ordine del giorno 9/887 E ABB./6 PDL  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./6 RICCIARDI MARIANNA (M5S) - Votazione Ordine del giorno 9/887 E ABB./6 PDL n. 0887'): which side is ours depends on its text, which the store doe
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_030` 2023-07-26 Ordine del giorno n. 9/887 E ABB./5 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/887 E ABB./5 PDL n.  [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./5 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/887 E ABB./5 PDL n. 0887'): which side is ours depends on its text, which the store does n
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_029` 2023-07-26 Ordine del giorno n. 9/887 E ABB./4 APPENDINO CHIARA (M5S) - Votazione Ordine del giorno 9/887 E ABB./4 PDL n. [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./4 APPENDINO CHIARA (M5S) - Votazione Ordine del giorno 9/887 E ABB./4 PDL n. 0887'): which side is ours depends on its text, which the store does 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_028` 2023-07-26 Ordine del giorno n. 9/887 E ABB./3 GIULIANO CARLA (M5S) - Votazione Ordine del giorno 9/887 E ABB./3 PDL n. 0 [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./3 GIULIANO CARLA (M5S) - Votazione Ordine del giorno 9/887 E ABB./3 PDL n. 0887'): which side is ours depends on its text, which the store does no
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_027` 2023-07-26 Ordine del giorno n. 9/887 E ABB./2 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/887 E ABB./2 PDL n. [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./2 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/887 E ABB./2 PDL n. 0887'): which side is ours depends on its text, which the store does 
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_026` 2023-07-26 Ordine del giorno n. 9/887 E ABB./1 ORRICO ANNA LAURA (M5S) - Votazione Ordine del giorno 9/887 E ABB./1 PDL n [amendment]: An amendment, an article or one point ('Ordine del giorno n. 9/887 E ABB./1 ORRICO ANNA LAURA (M5S) - Votazione Ordine del giorno 9/887 E ABB./1 PDL n. 0887'): which side is ours depends on its text, which the store does
-  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_025` 2023-07-26 Articolo aggiuntivo 1.01004 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01004 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01004 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01004 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, t
-  - Meaning: **Favorevole** = to adopt amendment 1.01004 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_024` 2023-07-26 Articolo aggiuntivo 1.01006 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01006 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01006 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01006 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, t
-  - Meaning: **Favorevole** = to adopt amendment 1.01006 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_023` 2023-07-26 Articolo aggiuntivo 1.01008 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01008 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01008 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01008 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, t
-  - Meaning: **Favorevole** = to adopt amendment 1.01008 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_022` 2023-07-26 Articolo aggiuntivo 1.01014 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01014 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01014 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01014 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, t
-  - Meaning: **Favorevole** = to adopt amendment 1.01014 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_021` 2023-07-26 Articolo aggiuntivo 1.01011 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01011 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01011 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01011 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, t
-  - Meaning: **Favorevole** = to adopt amendment 1.01011 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_020` 2023-07-26 Articolo aggiuntivo 1.01015 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01015 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01015 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01015 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, t
-  - Meaning: **Favorevole** = to adopt amendment 1.01015 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_019` 2023-07-26 Articolo aggiuntivo 1.03 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.03 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.03 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.03 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then wri
-  - Meaning: **Favorevole** = to adopt amendment 1.03 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_018` 2023-07-26 Articolo aggiuntivo 1.02 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.02 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.02 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.02 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then wri
-  - Meaning: **Favorevole** = to adopt amendment 1.02 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_017` 2023-07-26 Articolo aggiuntivo 1.01 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.01 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo aggiuntivo 1.01 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.01 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then wri
-  - Meaning: **Favorevole** = to adopt amendment 1.01 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_016` 2023-07-26 Articolo 1 - Votazione Articolo 1 PDL n. 0887 [amendment]: An amendment, an article or one point ('Articolo 1 - Votazione Articolo 1 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt article 1 of 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_015` 2023-07-26 Emendamento 1.16 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.16 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.16 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.16 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-  - Meaning: **Favorevole** = to adopt amendment 1.16 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_014` 2023-07-26 Emendamento 1.15 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.15 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.15 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.15 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/n
-  - Meaning: **Favorevole** = to adopt amendment 1.15 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `camera-vs19_147_013` 2023-07-26 Emendamento 1.1008 MONTARULI AUGUSTA (FDI) - Votazione Emendamento 1.1008 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.1008 MONTARULI AUGUSTA (FDI) - Votazione Emendamento 1.1008 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write 
+  - **Read, side unclear:** Majority amendment; check whether it weakens the bill. (text: https://www.camera.it/leg19/1008?idLegislatura=19&sezione=documenti&tipoDoc=assemblea_file&idSeduta=0147&nomefile=allegato_a&back_to=2)
   - Meaning: **Favorevole** = to adopt amendment 1.1008 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_012` 2023-07-26 Emendamento 1.1010 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1010 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.1010 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1010 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write ye
-  - Meaning: **Favorevole** = to adopt amendment 1.1010 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_011` 2023-07-26 Emendamento 1.14 QUARTINI ANDREA (M5S) - Votazione Emendamento 1.14 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.14 QUARTINI ANDREA (M5S) - Votazione Emendamento 1.14 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/na
-  - Meaning: **Favorevole** = to adopt amendment 1.14 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_010` 2023-07-26 Emendamento 1.1013 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1013 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.1013 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1013 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write ye
-  - Meaning: **Favorevole** = to adopt amendment 1.1013 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_009` 2023-07-26 Emendamento 1.9 QUARTINI ANDREA (M5S) - Votazione Emendamento 1.9 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.9 QUARTINI ANDREA (M5S) - Votazione Emendamento 1.9 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
-  - Meaning: **Favorevole** = to adopt amendment 1.9 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_008` 2023-07-26 Emendamento 1.1023 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1023 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.1023 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1023 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write ye
-  - Meaning: **Favorevole** = to adopt amendment 1.1023 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_007` 2023-07-26 Emendamento 1.8 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.8 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.8 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.8 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay
-  - Meaning: **Favorevole** = to adopt amendment 1.8 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_006` 2023-07-26 Emendamento 1.1027 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1027 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.1027 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1027 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write 
-  - Meaning: **Favorevole** = to adopt amendment 1.1027 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_005` 2023-07-26 Emendamento 1.1026 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1026 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.1026 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1026 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write 
-  - Meaning: **Favorevole** = to adopt amendment 1.1026 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_004` 2023-07-26 Emendamento 1.1025 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1025 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.1025 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1025 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write 
-  - Meaning: **Favorevole** = to adopt amendment 1.1025 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_003` 2023-07-26 Emendamento 1.7 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.7 PDL n. 0887 [amendment]: An amendment, an article or one point ('Emendamento 1.7 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.7 PDL n. 0887'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay
-  - Meaning: **Favorevole** = to adopt amendment 1.7 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_147_002` 2023-07-26 Identici emendamenti 1.2 D'ORSO VALENTINA (M5S), 1.1001 GRIMALDI MARCO (AVS) e 1.1024 ZAN ALESSANDRO (PD-IDP)  [amendment]: An amendment, an article or one point ('Identici emendamenti 1.2 D'ORSO VALENTINA (M5S), 1.1001 GRIMALDI MARCO (AVS) e 1.1024 ZAN ALESSANDRO (PD-IDP) - Votazion'): which side is ours depends on its text, which the store 
-  - Meaning: **Favorevole** = to adopt amendment 1.2 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- `camera-vs19_052_001` 2023-02-15 Conversione decreto flussi migratori [final]: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Conversione decreto flussi migratori' needs a human reading. Add a `bill_directions` line or write y
-  - Meaning: **Favorevole** = to pass the text “Conversione decreto flussi migratori” as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+## Confirmed
+
+### [x] `senato-19-424-9` ODG G2.102, Maiorino e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted order of the day G2.102, a non-binding motion setting out how the Senate wants the school informed-consent bill applied; **Contrario** = rejected that non-binding motion on the school informed-consent bill. _(read by the free session judge)_
+
+### [x] `senato-19-424-8` ODG G1.1, De Cristofaro e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted order of the day G1.1, a non-binding motion setting out how the Senate wants the school informed-consent bill applied; **Contrario** = rejected that non-binding motion on the school informed-consent bill. _(read by the free session judge)_
+
+### [x] `senato-19-424-7` Em. 1.75, De Cristofaro e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted amendment 1.75, an opposition amendment changing article 1 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving article 1 of the school informed-consent bill as drafted. _(read by the free session judge)_
+
+### [x] `senato-19-424-6` Em. 1.106, Maiorino e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted amendment 1.106, an opposition amendment changing article 1 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving article 1 of the school informed-consent bill as drafted. _(read by the free session judge)_
+
+### [x] `senato-19-424-5` Em. 1.55, D'Elia e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted amendment 1.55, an opposition amendment changing article 1 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving article 1 of the school informed-consent bill as drafted. _(read by the free session judge)_
+
+### [x] `senato-19-424-4` Em. 1.53, D'Elia e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted amendment 1.53, an opposition amendment changing article 1 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving article 1 of the school informed-consent bill as drafted. _(read by the free session judge)_
+
+### [x] `senato-19-424-2` Em. 1.23 (1a parte) , D'Elia e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted the first part of amendment 1.23, an opposition amendment changing article 1 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving article 1 of the school informed-consent bill as drafted. _(read by the free session judge)_
+
+### [x] `senato-19-424-16` Votazione finale
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = passed the school informed-consent bill, requiring parental consent for school sex education activities, as a whole at its final Senate vote; **Contrario** = voted against passing the school informed-consent bill as a whole. _(read by the free session judge)_
+
+### [x] `senato-19-424-15` Em. 3.0.1, D'Elia e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted amendment 3.0.1, an opposition amendment adding new text after article 3 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
+
+### [x] `senato-19-424-1` Votazione questione pregiudiziale
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = threw out the school informed-consent bill (parental consent for school sex education) outright on a preliminary objection, before debating its articles; **Contrario** = refused to throw the bill out, so it went on to be debated article by article. _(read by the free session judge)_
+
+### [x] `senato-19-423-1` Votazione questione sospensiva
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to reject 19/S.104 (Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start of the legislature) outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_041` ODG 9/2423-A E ABB/25 - Votazione Ordine del giorno 9/2423-A E ABB/25
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_040` ODG 9/2423-A E ABB/24 - Votazione Ordine del giorno 9/2423-A E ABB/24
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_039` ODG 9/2423-A E ABB/23 - Votazione Ordine del giorno 9/2423-A E ABB/23
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_038` ODG 9/2423-A E ABB/22 - Votazione Ordine del giorno 9/2423-A E ABB/22
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_037` ODG 9/2423-A E ABB/21 - Votazione Ordine del giorno 9/2423-A E ABB/21
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_036` ODG 9/2423-A E ABB/20 - Votazione Ordine del giorno 9/2423-A E ABB/20
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_035` ODG 9/2423-A E ABB/19 - Votazione Ordine del giorno 9/2423-A E ABB/19
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_034` ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_033` ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_031` ODG 9/2423-A E ABB/13 - Votazione Ordine del giorno 9/2423-A E ABB/13
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_028` ODG 9/2423-A E ABB/10 - Votazione Ordine del giorno 9/2423-A E ABB/10
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_027` ODG 9/2423-A E ABB/9 - Votazione Ordine del giorno 9/2423-A E ABB/9
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_026` ODG 9/2423-A E ABB/8 - Votazione Ordine del giorno 9/2423-A E ABB/8
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_025` ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_024` ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_023` ODG 9/2423-A E ABB/4 - Votazione Ordine del giorno 9/2423-A E ABB/4
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_020` ART AGG 3.05 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted additional article 3.05 to the school informed-consent bill (parental consent for school sex education); the record does not give its text; **Contrario** = rejected that additional article, leaving the school informed-consent bill as drafted. _(read by the free session judge)_
+
+### [x] `camera-vs19_576_015` ARTICOLO 2 - Votazione Articolo 2
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt article 2 of 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_013` EM 2.2, 2.4 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 2 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_012` ARTICOLO 1 - Votazione Articolo 1
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt article 1 of 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_011` EM 1.1000, 1.1001, 1.1002, 1.1005 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_010` EM 1.173 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_009` EM 1.171, 1.172 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_008` EM 1.1011 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_007` EM 1.187 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_006` EM 1.164 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_005` EM 1.158 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_004` EM 1.149 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_576_002` EM 1.1006 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_565_001` DDL 2423-A E AB - EM 1.134 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_564_001` DDL 2423-A E AB - EM 1.38 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_563_005` DDL 2423-A E AB - EM 1.3, 1.5 - Votazione
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1 to 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `senato-19-232-9` Em. 1.13, Bilotti e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.13, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-8` Em. 1.12, Maiorino e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.12, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.12, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-7` Em. 1.11, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.11, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.11, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-6` Em. 1.10, Bilotti e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.10, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.10, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-5` Em. 1.9, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.9, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.9, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-4` Em. 1.8, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.8, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.8, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-3` Em. 1.7, Lopreiato e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.7, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.7, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-24` Votazione finale
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to pass, as a whole, the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against passing that bill. _(read by the free session judge)_
+
+### [x] `senato-19-232-23` Em. 1.0.1, Scalfarotto
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.0.1, an addition to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.0.1, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-22` Articolo 1
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to approve article 1 of the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against approving article 1 of that bill. _(read by the free session judge)_
+
+### [x] `senato-19-232-21` ODG G1.109, Maiorino e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.109, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.109. _(read by the free session judge)_
+
+### [x] `senato-19-232-20` ODG G1.108, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.108, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.108. _(read by the free session judge)_
+
+### [x] `senato-19-232-2` Emm. 1.1, 1.2, 1.3, 1.4 e 1.100
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the group of amendments 1.1 to 1.4 and 1.100 to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting those amendments, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-19` ODG G1.107, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.107, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.107. _(read by the free session judge)_
+
+### [x] `senato-19-232-18` ODG G1.106, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.106, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.106. _(read by the free session judge)_
+
+### [x] `senato-19-232-17` ODG G1.105, Maiorino e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.105, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.105. _(read by the free session judge)_
+
+### [x] `senato-19-232-16` ODG G1.104, Scalfarotto
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.104, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.104. _(read by the free session judge)_
+
+### [x] `senato-19-232-15` ODG G1.102, Maiorino e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.102, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.102. _(read by the free session judge)_
+
+### [x] `senato-19-232-14` ODG G1.101, Maiorino e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.101, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.101. _(read by the free session judge)_
+
+### [x] `senato-19-232-13` ODG G1.100, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt order of the day G1.100, a non-binding motion attached to the bill making surrogacy carried out abroad a criminal offence; **Contrario** = against adopting order of the day G1.100. _(read by the free session judge)_
+
+### [x] `senato-19-232-12` Em. 1.17, Bilotti e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.17, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.17, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-11` Em. 1.16, Castellone e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.16, a change to the bill that makes surrogacy carried out abroad a criminal offence; **Contrario** = against adopting amendment 1.16, leaving the bill's text as it stood. _(read by the free session judge)_
+
+### [x] `senato-19-232-10` Em. 1.15, Lopreiato e altri
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = adopted amendment 1.15, an opposition amendment changing the bill that makes surrogacy carried out abroad a crime; **Contrario** = rejected that amendment, leaving the surrogacy-abroad bill as drafted. _(read by the free session judge)_
+
+### [x] `senato-19-232-1` Votazione questione pregiudiziale
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = threw out the bill making surrogacy carried out abroad a crime outright on a preliminary objection, before debating its articles; **Contrario** = refused to throw the bill out, so it went on to be debated article by article. _(read by the free session judge)_
+
+### [x] `camera-vs19_147_042` Maternità surrogata reato universale
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to pass 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023) as a whole; **Contrario** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_041` Ordine del giorno n. 9/887 E ABB./19 ZAN ALESSANDRO (PD-IDP) - Votazione Ordine del giorno 9/887 E ABB./19 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_040` Ordine del giorno n. 9/887 E ABB./18 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/887 E ABB./18 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_038` Ordine del giorno n. 9/887 E ABB./12 GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/887 E ABB./12 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_037` Ordine del giorno n. 9/887 E ABB./11 GRIMALDI MARCO (AVS) - Votazione Ordine del giorno 9/887 E ABB./11 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_036` Ordine del giorno n. 9/887 E ABB./10, sulle premesse, PICCOLOTTI ELISABETTA (AVS) - Votazione Ordine del giorno 9/887 E ABB./10, PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_035` Ordine del giorno n. 9/887 E ABB./10, sulla parte dispositiva, PICCOLOTTI ELISABETTA (AVS) - Votazione Ordine del giorno 9/887 E ABB./10, PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_034` Ordine del giorno n. 9/887 E ABB./9 MAGI RICCARDO (MISTO) - Votazione Ordine del giorno 9/887 E ABB./9 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_032` Ordine del giorno n. 9/887 E ABB./7 SPORTIELLO GILDA (M5S) - Votazione Ordine del giorno 9/887 E ABB./7 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_031` Ordine del giorno n. 9/887 E ABB./6 RICCIARDI MARIANNA (M5S) - Votazione Ordine del giorno 9/887 E ABB./6 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_030` Ordine del giorno n. 9/887 E ABB./5 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/887 E ABB./5 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_029` Ordine del giorno n. 9/887 E ABB./4 APPENDINO CHIARA (M5S) - Votazione Ordine del giorno 9/887 E ABB./4 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_028` Ordine del giorno n. 9/887 E ABB./3 GIULIANO CARLA (M5S) - Votazione Ordine del giorno 9/887 E ABB./3 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_027` Ordine del giorno n. 9/887 E ABB./2 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/887 E ABB./2 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_026` Ordine del giorno n. 9/887 E ABB./1 ORRICO ANNA LAURA (M5S) - Votazione Ordine del giorno 9/887 E ABB./1 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_025` Articolo aggiuntivo 1.01004 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01004 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.01004 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_024` Articolo aggiuntivo 1.01006 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01006 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.01006 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_023` Articolo aggiuntivo 1.01008 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01008 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.01008 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_022` Articolo aggiuntivo 1.01014 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01014 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.01014 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_021` Articolo aggiuntivo 1.01011 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01011 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.01011 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_020` Articolo aggiuntivo 1.01015 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.01015 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.01015 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_019` Articolo aggiuntivo 1.03 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.03 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.03 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_018` Articolo aggiuntivo 1.02 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.02 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.02 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_017` Articolo aggiuntivo 1.01 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.01 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.01 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_016` Articolo 1 - Votazione Articolo 1 PDL n. 0887
+
+- Favorevole +2 / Contrario -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt article 1 of 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_015` Emendamento 1.16 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.16 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.16 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_014` Emendamento 1.15 D'ORSO VALENTINA (M5S) - Votazione Emendamento 1.15 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.15 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_012` Emendamento 1.1010 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1010 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.1010 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_011` Emendamento 1.14 QUARTINI ANDREA (M5S) - Votazione Emendamento 1.14 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.14 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_010` Emendamento 1.1013 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1013 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.1013 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_009` Emendamento 1.9 QUARTINI ANDREA (M5S) - Votazione Emendamento 1.9 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.9 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_008` Emendamento 1.1023 MAGI RICCARDO (MISTO) - Votazione Emendamento 1.1023 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.1023 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_007` Emendamento 1.8 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.8 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.8 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_006` Emendamento 1.1027 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1027 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.1027 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_005` Emendamento 1.1026 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1026 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.1026 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_004` Emendamento 1.1025 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.1025 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.1025 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_003` Emendamento 1.7 APPENDINO CHIARA (M5S) - Votazione Emendamento 1.7 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.7 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_147_002` Identici emendamenti 1.2 D'ORSO VALENTINA (M5S), 1.1001 GRIMALDI MARCO (AVS) e 1.1024 ZAN ALESSANDRO (PD-IDP) - Votazione Emendamento 1.2 PDL n. 0887
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to adopt amendment 1.2 to 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023); **Contrario** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+
+### [x] `camera-vs19_141_013` Questioni pregiudiziali di costituzionalità n. 1 GIANASSI FEDERICO (PD-IDP) ed altri e n. 2 MAGI RICCARDO (MISTO) e DELLA VEDOVA BENEDETTO (MISTO) - Votazione p
+
+- Favorevole -2 / Contrario +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-18 (auto-checks v1 (2026-10-11))
+- Meaning: **Favorevole** = to reject 19/C.887 (Surrogacy as a universal crime (reato universale), Camera reading, voted 26 July 2023) outright at this stage (a motion to reject); **Contrario** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+
+## Collated only (an area excluded from the 5CA; places nobody, needs no one)
+
+- `camera-vs19_727_051` 2026-10-14 RIS 6-308 PARTE RESTANTE - Votazione Risoluzione 6_00308
+- `camera-vs19_702_053` 2026-08-03 Ratifica accordo di cooperazione con l'Albania su diversi temi tra cui l'immigrazione
+- `camera-vs19_659_003` 2026-05-13 MOZ 1-534 NF CPV 17 DISP - Votazione
+- `camera-vs19_659_001` 2026-05-13 MOZ 1-534 NF NO CPV 9,17 DISP - Votazione
+- `camera-vs19_643_002` 2026-04-14 MOZ 1-565 - Votazione
+- `camera-vs19_631_011` 2026-03-11 RIS 6-244 NO PREC NO CPV 2 E 5 DISP - Votazione Risoluzione 6_00244
+- `camera-vs19_547_037` 2025-10-14 Ordine del giorno n. 9/2369/9 MANZI IRENE (PD-IDP) - Votazione Ordine del giorno 9/2369/9 DDL n. 2369
+- `camera-vs19_547_035` 2025-10-14 Ordine del giorno n. 9/2369/6 PASTORELLA GIULIA (APERRE) - Votazione Ordine del giorno 9/2369/6 DDL n. 2369
+- `camera-vs19_547_019` 2025-10-14 Emendamento 1.4 RICCIARDI TONI (PD-IDP) - Votazione Emendamento 1.4 DDL n. 2369
+- `camera-vs19_495_014` 2025-06-17 MOZ 1-461 - Votazione
+- `camera-vs19_495_009` 2025-06-17 MOZ 1-426 - Votazione
+- `camera-vs19_482_086` 2025-05-20 Conversione decreto cittadinanza italiana
+- `camera-vs19_460_003` 2025-04-01 Emendamento 2.1 ZARATTI FILIBERTO (AVS) - Votazione Emendamento 2.1 DDL n. 2139
+- `camera-vs19_431_062` 2025-02-19 Ordine del giorno n. 9/2245/108 DI SANZO CHRISTIAN DIEGO (PD-IDP) - Votazione Ordine del giorno 9/2245/108 DDL
+- `camera-vs19_431_054` 2025-02-19 Ordine del giorno n. 9/2245/93 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2245/93 DDL n. 2245
+- `camera-vs19_431_037` 2025-02-19 Ordine del giorno n. 9/2245/66 CASO ANTONIO (M5S) - Votazione Ordine del giorno 9/2245/66 DDL n. 2245
+- `camera-vs19_431_026` 2025-02-19 Ordine del giorno n. 9/2245/54 ALIFANO ENRICA (M5S) - Votazione Ordine del giorno 9/2245/54 DDL n. 2245
+- `camera-vs19_431_015` 2025-02-19 Ordine del giorno n. 9/2245/40 BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2245/40 DDL n. 2245
+- `camera-vs19_429_024` 2025-02-17 Ordine del giorno n. 9/2184/42 CANTONE LUCIANO (M5S) - Votazione Ordine del giorno 9/2184/42 DDL n. 2184
+- `camera-vs19_429_023` 2025-02-17 Ordine del giorno n. 9/2184/41 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2184/41 DDL n. 2184
+- `camera-vs19_429_020` 2025-02-17 Ordine del giorno n. 9/2184/37 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/2184/37 DDL n. 2184
+- `camera-vs19_429_019` 2025-02-17 Ordine del giorno n. 9/2184/36 BARZOTTI VALENTINA (M5S) - Votazione Ordine del giorno 9/2184/36 DDL n. 2184
+- `camera-vs19_429_018` 2025-02-17 Ordine del giorno n. 9/2184/35 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/2184/35 DDL n. 2184
+- `camera-vs19_429_017` 2025-02-17 Ordine del giorno n. 9/2184/34 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/2184/34 DDL n. 2184
+- `camera-vs19_429_015` 2025-02-17 Ordine del giorno n. 9/2184/29 SILVESTRI FRANCESCO (M5S) - Votazione Ordine del giorno 9/2184/29 DDL n. 2184
+- `camera-vs19_423_017` 2025-02-06 Ordine del giorno n. 9/2183/137 BONETTI ELENA (APERRE) - Votazione Ordine del giorno 9/2183/137 DDL n. 2183
+- `camera-vs19_422_047` 2025-02-05 Ordine del giorno n. 9/2183/111 FERRARA ANTONIO (M5S) - Votazione Ordine del giorno 9/2183/111 DDL n. 2183
+- `camera-vs19_402_170` 2024-12-20 Ordine del giorno n. 9/2112-bis/219 PRESTIPINO PATRIZIA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/219 
+- `camera-vs19_402_117` 2024-12-20 Ordine del giorno n. 9/2112-bis/107 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2112-bis/107 DDL n.
+- `camera-vs19_402_077` 2024-12-20 Ordine del giorno n. 9/2112-bis/65 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/2112-bis/65 DDL n. 21
+- `camera-vs19_399_030` 2024-12-17 Risoluzione n. 6-00145, limitatamente alle restanti parti della parte dispositiva, FARAONE DAVIDE (IVICRE) ed 
+- `camera-vs19_399_028` 2024-12-17 Risoluzione n. 6-00145, limitatamente ai capoversi secondo, terzo, quarto, quinto, sesto, ottavo, decimo e dod
+- `camera-vs19_399_021` 2024-12-17 Risoluzione n. 6-00143, limitatamente alle restanti parti della parte dispositiva, SILVESTRI FRANCESCO (M5S) e
+- `camera-vs19_399_018` 2024-12-17 Risoluzione n. 6-00143, limitatamente alla lettera d) del capoverso terzo della parte dispositiva, SILVESTRI F
+- `camera-vs19_399_017` 2024-12-17 Risoluzione n. 6-00143, limitatamente alla lettera c) del capoverso terzo della parte dispositiva, SILVESTRI F
+- `camera-vs19_399_016` 2024-12-17 Risoluzione n. 6-00143, limitatamente alla lettera b) del capoverso terzo della parte dispositiva, SILVESTRI F
+- `camera-vs19_399_015` 2024-12-17 Risoluzione n. 6-00143, limitatamente alla lettera a), per la parte non preclusa, del capoverso terzo della pa
+- `camera-vs19_388_001` 2024-11-27 Conversione decreto lavoratori stranieri, caporalato, flussi migratori
+- `camera-vs19_387_092` 2024-11-26 Fiducia conversione decreto lavoratori stranieri, caporalato, flussi migratori
+- `camera-vs19_387_091` 2024-11-26 Ordine del giorno n. 9/2088-AR/98 MAGI RICCARDO (M-+EUR) - Votazione Ordine del giorno 9/2088-AR/98 DDL n. 208
+- `camera-vs19_387_087` 2024-11-26 Ordine del giorno n. 9/2088-AR/90 FERRARA ANTONIO (M5S) - Votazione Ordine del giorno 9/2088-AR/90 DDL n. 2088
+- `camera-vs19_387_086` 2024-11-26 Ordine del giorno n. 9/2088-AR/89 RICCIARDI MARIANNA (M5S) - Votazione Ordine del giorno 9/2088-AR/89 DDL n. 2
+- `camera-vs19_387_085` 2024-11-26 Ordine del giorno n. 9/2088-AR/88 GUBITOSA MICHELE (M5S) - Votazione Ordine del giorno 9/2088-AR/88 DDL n. 208
+- `camera-vs19_387_082` 2024-11-26 Ordine del giorno n. 9/2088-AR/85 SPORTIELLO GILDA (M5S) - Votazione Ordine del giorno 9/2088-AR/85 DDL n. 208
+- `camera-vs19_387_081` 2024-11-26 Ordine del giorno n. 9/2088-AR/84 FENU EMILIANO (M5S) - Votazione Ordine del giorno 9/2088-AR/84 DDL n. 2088
+- `camera-vs19_387_080` 2024-11-26 Ordine del giorno n. 9/2088-AR/83 SCUTELLA' ELISA (M5S) - Votazione Ordine del giorno 9/2088-AR/83 DDL n. 2088
+- `camera-vs19_387_079` 2024-11-26 Ordine del giorno n. 9/2088-AR/82 IARIA ANTONINO (M5S) - Votazione Ordine del giorno 9/2088-AR/82 DDL n. 2088
+- `camera-vs19_387_069` 2024-11-26 Ordine del giorno n. 9/2088-AR/72 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2088-AR/72 DDL n. 2088
+- `camera-vs19_387_066` 2024-11-26 Ordine del giorno n. 9/2088-AR/69 TORTO DANIELA (M5S) - Votazione Ordine del giorno 9/2088-AR/69 DDL n. 2088
+- `camera-vs19_387_065` 2024-11-26 Ordine del giorno n. 9/2088-AR/68 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/2088-AR/68 DDL n. 2088
+- `camera-vs19_387_063` 2024-11-26 Ordine del giorno n. 9/2088-AR/66 PAVANELLI EMMA (M5S) - Votazione Ordine del giorno 9/2088-AR/66 DDL n. 2088
+- `camera-vs19_387_062` 2024-11-26 Ordine del giorno n. 9/2088-AR/65 PELLEGRINI MARCO (M5S) - Votazione Ordine del giorno 9/2088-AR/65 DDL n. 208
+- `camera-vs19_387_061` 2024-11-26 Ordine del giorno n. 9/2088-AR/64 SANTILLO AGOSTINO (M5S) - Votazione Ordine del giorno 9/2088-AR/64 DDL n. 20
+- `camera-vs19_387_059` 2024-11-26 Ordine del giorno n. 9/2088-AR/62 CAPPELLETTI ENRICO (M5S) - Votazione Ordine del giorno 9/2088-AR/62 DDL n. 2
+- `camera-vs19_387_058` 2024-11-26 Ordine del giorno n. 9/2088-AR/61 COLUCCI ALFONSO (M5S) - Votazione Ordine del giorno 9/2088-AR/61 DDL n. 2088
+- `camera-vs19_387_054` 2024-11-26 Ordine del giorno n. 9/2088-AR/57 SILVESTRI FRANCESCO (M5S) - Votazione Ordine del giorno 9/2088-AR/57 DDL n. 
+- `camera-vs19_387_052` 2024-11-26 Ordine del giorno n. 9/2088-AR/55 CAROTENUTO DARIO (M5S) - Votazione Ordine del giorno 9/2088-AR/55 DDL n. 208
+- `camera-vs19_387_048` 2024-11-26 Ordine del giorno n. 9/2088-AR/51 DELL'OLIO GIANMAURO (M5S) - Votazione Ordine del giorno 9/2088-AR/51 DDL n. 
+- `camera-vs19_387_041` 2024-11-26 Ordine del giorno n. 9/2088-AR/44 SIMIANI MARCO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/44 DDL n. 208
+- `camera-vs19_387_040` 2024-11-26 Ordine del giorno n. 9/2088-AR/43 DE LUCA PIERO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/43 DDL n. 208
+- `camera-vs19_387_038` 2024-11-26 Ordine del giorno n. 9/2088-AR/41, come riformulato, BAKKALI OUIDAD (PD-IDP) - Votazione Ordine del giorno 9/2
+- `camera-vs19_387_030` 2024-11-26 Ordine del giorno n. 9/2088-AR/33 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/33 DDL n.
+- `camera-vs19_387_024` 2024-11-26 Ordine del giorno n. 9/2088-AR/27 RICCIARDI TONI (PD-IDP) - Votazione Ordine del giorno 9/2088-AR/27 DDL n. 20
+- `camera-vs19_387_010` 2024-11-26 Ordine del giorno n. 9/2088-AR/11 ONORI FEDERICA (APERRE) - Votazione Ordine del giorno 9/2088-AR/11 DDL n. 20
+- `camera-vs19_387_004` 2024-11-26 Ordine del giorno n. 9/2088-AR/5 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/2088-AR/5 DDL n. 2088
+- `camera-vs19_387_003` 2024-11-26 Ordine del giorno n. 9/2088-AR/4 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/2088-AR/4 DDL
+- `camera-vs19_365_019` 2024-10-15 RIS 6-135 - CPV 1,5,8,9 DISP - Votazione Risoluzione 6_00135
+- `camera-vs19_354_028` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera h), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_027` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera g), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_026` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera f), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_025` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera e), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_024` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera d), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_023` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera c), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_022` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera b), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_021` 2024-09-25 Mozione n. 1-00324, limitatamente al capoverso primo, lettera a), della parte dispositiva RICHETTI MATTEO (APE
+- `camera-vs19_354_020` 2024-09-25 Mozione n. 1-00323, limitatamente al capoverso primo, lettera f), della parte dispositiva FARAONE DAVIDE (IVIC
+- `camera-vs19_354_019` 2024-09-25 Mozione n. 1-00323, limitatamente al capoverso primo, lettera e), della parte dispositiva FARAONE DAVIDE (IVIC
+- `camera-vs19_354_018` 2024-09-25 Mozione n. 1-00323, limitatamente al capoverso primo, lettera d), della parte dispositiva FARAONE DAVIDE (IVIC
+- `camera-vs19_354_017` 2024-09-25 Mozione n. 1-00323, limitatamente al capoverso primo, lettera c), della parte dispositiva FARAONE DAVIDE (IVIC
+- `camera-vs19_354_016` 2024-09-25 Mozione n. 1-00323, limitatamente al capoverso primo, lettera b), della parte dispositiva FARAONE DAVIDE (IVIC
+- `camera-vs19_354_015` 2024-09-25 Mozione n. 1-00323, limitatamente al capoverso primo, lettera a), della parte dispositiva FARAONE DAVIDE (IVIC
+- `camera-vs19_354_014` 2024-09-25 Mozione n. 1-00320 BALDINO VITTORIA (M5S) ed altri
+- `camera-vs19_354_013` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera n), della parte dispositiva
+- `camera-vs19_354_012` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera m), della parte dispositiva
+- `camera-vs19_354_011` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera l), della parte dispositiva
+- `camera-vs19_354_010` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera i), della parte dispositiva
+- `camera-vs19_354_009` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera h), della parte dispositiva
+- `camera-vs19_354_008` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera g), della parte dispositiva
+- `camera-vs19_354_007` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera f), della parte dispositiva
+- `camera-vs19_354_006` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera e), della parte dispositiva
+- `camera-vs19_354_005` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera d), della parte dispositiva
+- `camera-vs19_354_004` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera c), della parte dispositiva
+- `camera-vs19_354_003` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al capoverso primo, lettera b), della parte dispositiva
+- `camera-vs19_354_002` 2024-09-25 Mozione n. 1-00314 (Nuova formulazione), limitatamente al primo capoverso, lettera a), della parte dispositiva
+- `camera-vs19_349_111` 2024-09-18 Ordine del giorno n. 9/1660/79 MORFINO DANIELA (M5S)
+- `camera-vs19_349_098` 2024-09-18 Ordine del giorno n. 9/1660/65 FARAONE DAVIDE (IVICRE) - Votazione Ordine del giorno 9/1660/65 DDL n. 1660
+- `camera-vs19_349_094` 2024-09-18 Ordine del giorno n. 9/1660/61 ZANELLA LUANA (AVS) - Votazione Ordine del giorno 9/1660/61 DDL n. 1660
+- `camera-vs19_349_053` 2024-09-18 Ordine del giorno n. 9/1660/19 BALDINO VITTORIA (M5S) - Votazione Ordine del giorno 9/1660/19 DDL n. 1660
+- `camera-vs19_349_047` 2024-09-18 Ordine del giorno n. 9/1660/13 RICHETTI MATTEO (APERRE) - Votazione Ordine del giorno 9/1660/13 DDL n. 1660
+- `camera-vs19_345_082` 2024-09-12 Dichiarazione di urgenza della proposta di legge n. 617: Modifiche alla legge 5 febbraio 1992, n. 91, recante 
+- `camera-vs19_332_015` 2024-07-24 Ordine del giorno n. 9/1952/7 CAROTENUTO DARIO (M5S)
+- `camera-vs19_326_061` 2024-07-16 Ordine del giorno n. 9/1902/80 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1902/80 DDL n. 1902
+- `camera-vs19_314_075` 2024-06-26 Ordine del giorno n. 9/1737/2 AURIEMMA CARMELA (M5S) - Votazione Ordine del giorno 9/1737/2 PDL n. 1737
+- `camera-vs19_314_006` 2024-06-26 Risoluzione n. 6-00121, sul capoverso quinto della parte dispositiva, FARAONE DAVIDE (IVICRE) ed altri - Votaz
+- `camera-vs19_232_068` 2024-01-24 Ratifica accordo Italia-Albania in tema di immigrazione
+- `camera-vs19_204_047` 2023-11-28 Conversione decreto immigrazione e sicurezza
+- `camera-vs19_203_034` 2023-11-27 Fiducia conversione decreto immigrazione e sicurezza
+- `camera-vs19_052_001` 2023-02-15 Conversione decreto flussi migratori
 
 ## Bill directions on file (inputs to the drafts; they place nobody)
 
@@ -357,9 +839,9 @@ Counts: 9 proposed, 1 procedural (evidence only), 127 need reading, 0 confirmed.
 - `19/C.1825` against: Constitutional bill (Sportiello): a right to abortion in article 32 of the Constitution. (draft)
 - `19/S.1597` against: Disposizioni in materia di aiuto medico alla morte volontaria: a popular-initiative bill, presented 15 July 2025, in committee. 'Aiuto medico' is a phrase the first draft of the terms missed. (draft)
 - `19/S.104` against: Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start of the legislature. (draft)
-- `19/C.2575` with: Appropriatezza prescrittiva dei farmaci per la disforia di genere: the government bill (Schillaci, Roccella) on puberty-blocking drugs for minors, presented 11 August 2025, in committee. (draft)
+- `19/C.2575` with: Appropriatezza prescrittiva dei farmaci per la disforia di genere: the government bill (Schillaci, Roccella) on puberty-blocking drugs for minors, presented 11 August 2025, in committee. (confirmed)
 - `19/C.401` against: Discrimination and violence on grounds of sex, gender, sexual orientation and gender identity (Zan and others): the ddl Zan re-presented, with its speech implications. (draft)
-- `19/C.402` against: Ban on conversion therapy for minors (Zan): terapie volte alla conversione dell'orientamento sessuale. (draft)
+- `19/C.402` against: Ban on conversion therapy for minors (Zan): terapie volte alla conversione dell'orientamento sessuale. (confirmed)
 - `19/C.2423` with: Consenso informato in ambito scolastico: parents' prior consent to sex and relationships education in schools, the government bill (Valditara). Camera reading, approved. (draft)
 - `19/S.1735` with: The same bill at the Senate, presented 4 December 2025; the Senate's record says 'appr. definit. Legge'. (draft)
 - `19/C.1885` with: Bans curriculum objectives founded on 'teorie del gender' (Ravetto and others). Assigned, not examined. (draft)

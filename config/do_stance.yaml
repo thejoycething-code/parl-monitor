@@ -57,7 +57,10 @@ divisions:
 
   # --- drafted 2026-10-10 by tools/country_5ca.py (rules, no AI) ---
   - key: "cd/21441"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 03715-2024-2028-CD (Merged bicameral-commission bill that became the new Penal Code (Law 74-25), keeping abort): for passing it, with CitizenGO's position."
@@ -631,7 +634,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "cd/21509"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Adds a paragraph to article 184 stating its provisions apply without prejudice to freedom (apparently of religion or expression), a protective clause; text truncated."
     amendment_source: "https://www.diputadosrd.gob.do/sil/"
@@ -654,7 +660,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Question text truncated at 'libe...'; full text not read, check.)"
 
   - key: "cd/21510"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Second vote on the same article 184 paragraph protecting freedom (apparently religious) alongside the discrimination offence; text truncated."
     amendment_source: "https://www.diputadosrd.gob.do/sil/"
@@ -743,7 +752,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "cd/21515"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Sí on 03715-2024-2028-CD (Merged bicameral-commission bill that became the new Penal Code (Law 74-25), keeping abort): for passing it, with CitizenGO's position."
@@ -795,7 +807,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "cd/21556"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Deletes article 189 on prostitution, removing the offence; this weakens anti-trafficking and anti-prostitution provisions, so adopting it is against CitizenGO."
     amendment_source: "https://www.diputadosrd.gob.do/sil/"
@@ -1400,7 +1415,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "cd/22531"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Widens the circumstances making procuring (proxenetismo) aggravated, including recruiting victims abroad, use of communication networks, several offenders and premises for sexual exploitation; tougher anti-trafficking measures are with CitizenGO."
     amendment_source: "https://www.diariolibre.com/politica/congreso-nacional/2026/07/20/proyecto-codigo-penal-y-modificacion-ley-74-25/3605438"

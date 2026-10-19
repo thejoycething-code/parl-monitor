@@ -189,7 +189,10 @@ divisions:
 
   # --- drafted 2026-10-10 by tools/country_5ca.py (rules, no AI) ---
   - key: "pl-10-1-31"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 13 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (druk nr 31)"
     dated: "2023-11-28"
@@ -226,7 +229,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-1-37"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Minority motion limiting publicly funded IVF to married couples, which narrows the bill's expansion of state-funded IVF and supports marriage."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/69/69.pdf"
@@ -247,7 +253,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-1-38"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Bans freezing of embryos except in force majeure and requires transfer or embryo adoption by a married couple, protecting embryos and limiting IVF practice."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/69/69.pdf"
@@ -287,7 +296,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-1-40"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad całością projektu."
     "on": "Pkt. 22 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (druki nr 31 i 69)"
     dated: "2023-11-29"
@@ -306,7 +318,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-6-15"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 7 Pierwsze czytanie obywatelskiego projektu ustawy Tak dla rodziny, nie dla gender (druk nr 25) - kontynuacja"
     dated: "2024-02-22"
@@ -324,7 +339,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-6-16"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 8 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 24 lipca 2015 r. - Prawo o zgromadzeniach oraz niektórych innych ustaw (druk nr 26) - kontynuacja"
     dated: "2024-02-22"
@@ -342,7 +360,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-15-8"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie w całości projektu."
     "on": "Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 176 i 477)"
     dated: "2024-07-12"
@@ -360,7 +381,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-15-9"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad całością projektu."
     "on": "Pkt. 1 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 176 i 477)"
     dated: "2024-07-12"
@@ -484,7 +508,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-21-38"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 7 Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 611)"
     dated: "2024-11-08"
@@ -551,7 +578,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-25-12"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 9 Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 876)"
     dated: "2024-12-20"
@@ -569,7 +599,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-30-12"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie w całości projektu."
     "on": "Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 876, 984 i 984-A)"
     dated: "2025-03-06"
@@ -587,7 +620,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-30-13"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Amendments 1, 4 and 10 add gender identity to hate crime sentencing, violence and public insult offences, expanding speech-restricting and self-ID-based categories."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/984-A/984-A.pdf"
@@ -609,7 +645,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Combined vote of three amendments)"
 
   - key: "pl-10-30-14"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Amendments 2, 5 and 11 keep sex and sexual orientation, without gender identity, in the hate crime and insult offences; narrower than 1/4/10 but still extends speech-restricting provisions."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/984-A/984-A.pdf"
@@ -631,7 +670,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence; same as bill text on orientation)"
 
   - key: "pl-10-30-15"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Adds gender identity, health status, disability and developmental disorders to the incitement offence in article 256, widening a speech-restricting provision."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/984-A/984-A.pdf"
@@ -652,7 +694,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-30-16"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad całością projektu."
     "on": "Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 876, 984 i 984-A)"
     dated: "2025-03-06"
@@ -775,7 +820,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-41-30"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 41 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy o systemie oświaty oraz ustawy - Prawo oświatowe (druk nr 1603)"
     dated: "2025-09-26"
@@ -793,7 +841,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-43-70"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 20 Pierwsze czytanie rządowego projektu ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną oraz niektórych innych ustaw (druk nr 1757)"
     dated: "2025-10-17"
@@ -811,7 +862,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-47"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie w całości projektu."
     "on": "Pkt. 14 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną oraz niektórych innych ustaw (druki nr 1757, 1922 i 1922-A)"
     dated: "2025-11-21"
@@ -882,7 +936,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-51"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Limits blocking orders on incitement and praise to public incitement offences under art. 255 of the criminal code, narrowing the censorship power in a bill CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -904,7 +961,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: narrows scope, but amendment 4 alone only re-words one head of blocking power.)"
 
   - key: "pl-10-45-52"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Lets users challenge platform restrictions on wider grounds, including conflict with Polish law and the terms of service, strengthening redress against content removal."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -925,7 +985,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-53"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "KO version adds an express freedom-of-expression ground for users to have platform restrictions reversed by the authority, giving some speech protection in a bill CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -947,7 +1010,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence: narrower than the Konfederacja version and mostly procedural.)"
 
   - key: "pl-10-45-54"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Gives users a longer window (at least 12 months after a restriction is lifted) to challenge platform restrictions, strengthening redress for removed speech."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -986,7 +1052,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-56"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Replaces the existing warning list with a register of domains that internet providers must block within 48 hours, creating a stronger domain-blocking censorship mechanism."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -1026,7 +1095,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-58"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Requires a court to rule on objections to immediately enforceable blocking decisions within 48 hours or the immediate enforcement is suspended, a safeguard for online speech."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -1119,7 +1191,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-63"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Deletes state subsidies for trusted flaggers (and the paired cross-references), reducing public funding of reporting of content for removal."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -1303,7 +1378,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-73"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Removes immediate enforceability of decisions finding a platform in breach, including orders to block content, softening the enforcement machinery of a bill CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -1361,7 +1439,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-76"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Deletes fines on third parties and employees who fail to supply information to the regulator, removing a coercive power of the DSA enforcement regime."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/1922-A/1922-A.pdf"
@@ -1437,7 +1518,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-45-80"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad całością projektu."
     "on": "Pkt. 14 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną oraz niektórych innych ustaw (druki nr 1757, 1922 i 1922-A)"
     dated: "2025-11-21"
@@ -1455,7 +1539,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-48-41"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Adds copyright holders to those who may apply for blocking orders against online content, widening the censorship mechanism."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2069/2069.pdf"
@@ -1574,7 +1661,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-48-47"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Bars immediate enforceability of content-blocking decisions and removes related court-stay wording, a safeguard against swift censorship."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2069/2069.pdf"
@@ -1761,7 +1851,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-50-105"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 10/2121 (Government bill allowing out-of-court divorce before a registrar for couples without minor): for rejecting it, with CitizenGO's position."
@@ -1778,7 +1871,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-51-72"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 24 Pierwsze czytanie rządowego projektu ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (druk nr 2110)"
     dated: "2026-02-13"
@@ -1796,7 +1892,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-51-73"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 25 Pierwsze czytanie rządowego projektu ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (druk nr 2111)"
     dated: "2026-02-13"
@@ -1877,7 +1976,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-53-62"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 10/2121 (Government bill allowing out-of-court divorce before a registrar for couples without minor): for rejecting it, with CitizenGO's position."
@@ -1928,7 +2030,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-53-65"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "KO amendment postpones entry into force of the non-court divorce law to 1 January 2027, delaying a bill that eases divorce, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2233-A/2233-A.pdf"
@@ -1949,7 +2054,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Delay only; check weight before sign-off.)"
 
   - key: "pl-10-53-66"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Za on 10/2121 (Government bill allowing out-of-court divorce before a registrar for couples without minor): for passing it, against CitizenGO's position."
@@ -1984,7 +2092,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-74"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "PiS amendment adding freedom of conscience and religion to the freedoms the anti-SLAPP protection covers, protecting religious speakers from abusive suits, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2005,7 +2116,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-75"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "KO amendment adding freedom of conscience and religion to the freedoms covered by the anti-SLAPP protection, protecting religious speakers from abusive suits, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2045,7 +2159,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-77"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Lewica amendment bars public authorities from suing for reputation protection over participation in public debate, strengthening free-speech protection, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2102,7 +2219,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-80"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "KO amendment rewriting article 5 with factors for courts to identify suits aimed at suppressing public debate, strengthening protection for speakers, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2124,7 +2244,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Redraft of an existing article; original text not compared.)"
 
   - key: "pl-10-57-81"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Lewica amendment putting the burden on the claimant to show grounds and unlawfulness, strengthening protection for speakers against abusive suits, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2164,7 +2287,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-83"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Lewica amendment makes the court apply the abuse indicators when judging whether a claim is manifestly unfounded, strengthening protection for speakers, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2185,7 +2311,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-84"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Lewica amendment requires the claimant to substantiate the claim when the defendant seeks dismissal as manifestly unfounded, strengthening protection for speakers, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2242,7 +2371,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-87"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "KO amendment lets participating non-governmental organisations as well as the defendant apply under article 13, widening protection for speakers, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2542-A/2542-A.pdf"
@@ -2318,7 +2450,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-57-91"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 10/2488 (Government anti-SLAPP bill protecting journalists, activists, NGOs and scientists from abu): for passing it, with CitizenGO's position."
@@ -2370,7 +2505,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-100"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends the cohabitation-agreement party to soldiers' study-abroad cost reimbursements, widening the benefits of the new status."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2392,7 +2530,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence.)"
 
   - key: "pl-10-58-101"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment gives parties to a cohabitation agreement the same work-permit exemption as spouses of Poles, widening recognition of the new status."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2414,7 +2555,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence.)"
 
   - key: "pl-10-58-102"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends the status to the psychologists law, treating cohabitation-agreement parties like spouses."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2436,7 +2580,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Medium confidence.)"
 
   - key: "pl-10-58-103"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad całością projektu."
     "on": "Pkt. 6 Sprawozdanie Komisji o rządowym projekcie ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (druki nr 2111, 2594 i 2594-A)"
     dated: "2026-05-29"
@@ -2472,7 +2619,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-131"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Senate amendment obliging the claimant to state grounds when the defendant seeks dismissal as manifestly unfounded, strengthening the anti-SLAPP defence for speakers, which CitizenGO supports."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2584/2584-uchwała.docx"
@@ -2529,7 +2679,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-54"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie w całości projektu."
     "on": "Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (druki nr 2110, 2593 i 2593-A)"
     dated: "2026-05-29"
@@ -2547,7 +2700,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-55"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem package renames the bill \"civil partnerships\", moves procedure to registry offices and builds marriage-like property and dissolution rules, strengthening the thrust of a bill CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2593-A/2593-A.pdf"
@@ -2568,7 +2724,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-56"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem package replaces notaries with registrars for concluding the cohabitation agreement, making formal recognition of non-marital unions easier."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2593-A/2593-A.pdf"
@@ -2589,7 +2748,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-57"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Minority motion limiting the agreement to an adult man and a woman, preserving the conjugal-pair basis and excluding same-sex couples."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2593/2593.pdf"
@@ -2611,7 +2773,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Check that the bill text has no other opening.)"
 
   - key: "pl-10-58-58"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Minority motion lets partners take a shared or combined surname and register it, giving the union marriage-like effects."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2593/2593.pdf"
@@ -2687,7 +2852,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-62"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad całością projektu."
     "on": "Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (druki nr 2110, 2593 i 2593-A)"
     dated: "2026-05-29"
@@ -2705,7 +2873,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-63"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie w całości projektu."
     "on": "Pkt. 6 Sprawozdanie Komisji o rządowym projekcie ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (druki nr 2111, 2594 i 2594-A)"
     dated: "2026-05-29"
@@ -2723,7 +2894,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-64"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem package renames the bill and the status \"civil partnership\" throughout and adds registry consequences, moving the scheme towards marriage-equivalent partnerships."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2744,7 +2918,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-65"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends the partner-contract status to the right to refuse to testify as a witness, aligning partners with spouses and deepening the bill, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2765,7 +2942,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-66"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem minority amendment gives a parent's partner a share in the daily care and upbringing of the child, treating the partnership like a family unit, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2786,7 +2966,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-67"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem minority amendment lets one partner adopt the other partner's minor child with the effects of joint adoption, a step towards same-sex parenting, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2807,7 +2990,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-68"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem minority amendment gives partners statutory inheritance and compulsory-share rights equal to spouses, further assimilating partnership to marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2828,7 +3014,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-69"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment makes a partner's debts enforceable against shared property as for spouses, extending marriage-style rules to the partnership the bill creates, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2849,7 +3038,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-70"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners to the closest tax group (spouse equivalents) for inheritance and gift tax, assimilating partnership to marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2870,7 +3062,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-71"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Package of Lewica amendments adding partners to police, border guard, fire service and other housing and family benefit provisions alongside spouses, widening recognition CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2891,7 +3086,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-72"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends a spouse-based rule on farm work credit to partner-contract parties, aligning partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2912,7 +3110,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-73"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners to Border Guard housing and family-benefit rules on the same footing as spouses, widening partnership recognition, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2933,7 +3134,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-74"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners to Border Guard family-member provisions (article 24 housing and benefits), extending spousal equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2954,7 +3158,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-75"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendments add partners to the Treasury-guaranteed insurance and audit-exclusion rules alongside spouses, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -2975,7 +3182,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-76"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners alongside spouses to judicial disqualification and recusal rules, equating the partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3015,7 +3225,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-78"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment amends the public offering law so partners are treated like spouses in disclosure rules, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3036,7 +3249,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-79"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendments add partners alongside spouses to officer and soldier care-leave rules, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3057,7 +3273,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-80"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendments add partners alongside spouses to subordination bans in research institutes and the National Freedom Institute, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3097,7 +3316,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-82"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners to the sign language law definition of family members alongside spouses, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3118,7 +3340,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-83"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem package creating a civil-status register of partners and partner certificates, administratively embedding the partnership alongside marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3140,7 +3365,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Part of a Razem package renaming the status as registered partnership.)"
 
   - key: "pl-10-58-84"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Razem amendment adds partnership data and registration to the population register, institutionalising the partnership like marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3162,7 +3390,10 @@ divisions:
     amendment_accepted: "Christopher Joyce, 12 Oct 2026: accepted as drafted (was flagged: Part of a Razem package renaming the status as registered partnership.)"
 
   - key: "pl-10-58-85"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners alongside spouses to a conflict-of-interest exclusion rule in article 173, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3183,7 +3414,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-86"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment treats a partner as a widow or widower for anti-communist opposition activist benefits, extending spousal status to partners, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3204,7 +3438,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-87"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment excludes a former partner from a death-in-service payment as for a divorced spouse, equating partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3225,7 +3462,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-88"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment recognises partners in the education law (single parenthood definition and family members), extending family status to partnerships, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3246,7 +3486,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-89"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners alongside spouses to anti-doping examination conflict rules, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3267,7 +3510,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-90"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners alongside spouses to a family-relationship rule in article 197, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3288,7 +3534,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-91"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners to the extraordinary complaint rule on annulled marriages, equating the partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3309,7 +3558,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-92"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendments add partners to officer holiday gratification and travel rules alongside spouses, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3330,7 +3582,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-93"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends the pension-scheme (PPK) division rules on divorce to dissolved partner contracts, equating partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3351,7 +3606,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-94"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends PPK rules on division of savings on dissolution to partners, equating partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3372,7 +3630,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-95"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment gives a surviving partner the same PPK transfer as a spouse, equating partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3393,7 +3654,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-96"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends mortgage-borrower protections to partners alongside spouses, equating partnership with marriage, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3414,7 +3678,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-97"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners to professional soldiers' study abroad and family rules alongside spouses, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3435,7 +3702,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-98"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment extends soldier training-cost and related rules to partners alongside spouses, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3456,7 +3726,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-58-99"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "against"
     amendment_why: "Lewica amendment adds partners' parents and farm work to soldier service-length rules like those of spouses, extending marriage equivalence, which CitizenGO opposes."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2594-A/2594-A.pdf"
@@ -3477,7 +3750,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-61-40"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 14 Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks pracy (druk nr 2623) - kontynuacja"
     dated: "2026-07-03"
@@ -3585,7 +3861,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-63-34"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Gives Polish users an explicit right to sue platforms in Polish courts and bars terms that block claims, helping people challenge unfair content removal, so it softens the censorship-leaning bill."
     amendment_source: "https://api.sejm.gov.pl/sejm/term10/prints/2815-A/2815-A.pdf"
@@ -3625,7 +3904,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-63-36"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad całością projektu."
     "on": "Pkt. 9 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną oraz niektórych innych ustaw (druki nr 2694, 2815 i 2815-A)"
     dated: "2026-07-31"
@@ -3676,7 +3958,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-65-10"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad ponownym uchwaleniem ustawy"
     "on": "Pkt. 27 Sprawozdanie Komisji o wniosku Prezydenta Rzeczypospolitej Polskiej o ponowne rozpatrzenie ustawy z dnia 29 maja 2026 r. o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu (dru"
     dated: "2026-09-17"
@@ -3694,7 +3979,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "pl-10-65-11"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "głosowanie nad ponownym uchwaleniem ustawy"
     "on": "Pkt. 28 Sprawozdanie Komisji o wniosku Prezydenta Rzeczypospolitej Polskiej o ponowne rozpatrzenie ustawy z dnia 29 maja 2026 r. - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku"
     dated: "2026-09-17"
@@ -3713,7 +4001,10 @@ divisions:
 
   # --- drafted 2026-10-11 by tools/country_5ca.py (rules, no AI) ---
   - key: "pl-10-9-28"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu z druku nr 176 w pierwszym czytaniu."
     "on": "Pkt. 10., 11., 12. i 13 Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 176)Pierwsze czytanie poselskiego projektu ustawy o bezpiecznym przerywaniu ciąży (druk n"
     dated: "2024-04-12"
@@ -3731,7 +4022,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "pl-10-9-29"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu z druku nr 177 w pierwszym czytaniu."
     "on": "Pkt. 10., 11., 12. i 13 Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 176)Pierwsze czytanie poselskiego projektu ustawy o bezpiecznym przerywaniu ciąży (druk n"
     dated: "2024-04-12"
@@ -3749,7 +4043,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "pl-10-9-30"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu z druku nr 223 w pierwszym czytaniu."
     "on": "Pkt. 10., 11., 12. i 13 Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 176)Pierwsze czytanie poselskiego projektu ustawy o bezpiecznym przerywaniu ciąży (druk n"
     dated: "2024-04-12"
@@ -3767,7 +4064,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "pl-10-9-31"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu z druku nr 224 w pierwszym czytaniu."
     "on": "Pkt. 10., 11., 12. i 13 Pierwsze czytanie poselskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 176)Pierwsze czytanie poselskiego projektu ustawy o bezpiecznym przerywaniu ciąży (druk n"
     dated: "2024-04-12"
@@ -3816,7 +4116,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
 
   - key: "pl-10-10-19"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "wniosek o odrzucenie projektu w pierwszym czytaniu."
     "on": "Pkt. 10 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 29)"
     dated: "2024-04-26"

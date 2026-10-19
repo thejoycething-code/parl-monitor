@@ -38,3 +38,64 @@
 bill_directions: []
 
 divisions:
+
+  # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sv-85F4BF17-4ECD-4B0B-80BC-4A7D1A030355"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #60 FAVORABL: a la iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la Ley Especial de Migraci"
+    "on": "a la iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Justicia, en el sentido se reforme la Ley Especial de Migración y de Extranjería, a fin de adecuar la norma"
+    dated: "2026-03-17"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 57, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, PCN 2, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOBIERNO DICTAMEN #60 FAVORABL: a la iniciativa del presidente de '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "sv-D85C342E-AB6A-4A8B-841C-B58CFEDE413C"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOB DICTAMEN #72 FAVORABLE: a la iniciativa del presidente de la República, por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho Ministerial, en el sentido"
+    "on": "a la iniciativa del presidente de la República, por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho Ministerial, en el sentido se ratifique el “Acuerdo Marco para el Es"
+    dated: "2026-07-22"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 60, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, ARENA 2, PCN 2, VAMOS 1, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR LEGISLACION Y GOB DICTAMEN #72 FAVORABLE: a la iniciativa del presidente de la R'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "sv-028B4C53-8D42-4D81-93A5-FCB161430083"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOBIERNO DICTAMEN #74 FAVORABLE: a la iniciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho, del Ministerio de Re"
+    "on": "a la iniciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho, del Ministerio de Relaciones Exteriores, en el sentido se conceda pe"
+    dated: "2026-08-14"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 57, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 52, ARENA 2, VAMOS 1, PDC 1, PCN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOBIERNO DICTAMEN #74 FAVORABLE: a la iniciativa del presidente d'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "sv-34ACD6CB-9C7B-48A9-8A68-43D4635891C3"
+    status: needs_reading
+    title: "COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOBIERNO DICTAMEN #75 FAVORABLE: a la iniciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho, del Ministerio de Re"
+    "on": "a la iniciativa del presidente de la República por medio de la viceministra de Diáspora y Movilidad Humana, Encargada del Despacho, del Ministerio de Relaciones Exteriores, en el sentido se conceda pe"
+    dated: "2026-08-14"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 59, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 54, ARENA 2, VAMOS 1, PDC 1, PCN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOBIERNO DICTAMEN #75 FAVORABLE: a la iniciativa del presidente d'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"

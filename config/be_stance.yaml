@@ -213,7 +213,10 @@ divisions:
 
   # --- drafted 2026-10-10 by tools/country_5ca.py (rules, no AI) ---
   - key: "56/95/21"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende de objectieve neutraliteit van de personeelsleden van het federaal openbaar ambt, waarbij het hun verb"
     "on": "Wetsvoorstel betreffende de objectieve neutraliteit van de personeelsleden van het federaal openbaar ambt, waarbij het hun verboden is bij de uitoefening van hun ambt zichtbare tekens van een geloofs-"
     dated: "2026-02-26"
@@ -231,7 +234,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56/131/27"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwillige zwangerschapsafbreking (40/1-2)"
     "on": "Ontwerp tot wijziging van de regelgeving met betrekking tot de vrijwillige zwangerschapsafbreking."
     dated: "2026-06-25"

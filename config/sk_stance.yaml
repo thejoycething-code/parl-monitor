@@ -137,7 +137,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "55317"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/393 (PS bill easing church registration (first tier at 150 members instead of 50,000) and addin): for passing it, with CitizenGO's position."
@@ -154,7 +157,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "55364"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/266 (Krátky's draft resolution rejecting the European Parliament's April 2024 call to put a rig): for passing it, with CitizenGO's position."
@@ -171,7 +177,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "55399"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/511 (Government amendment raising and indexing state funding of churches and religious societie): for passing it, with CitizenGO's position."
@@ -252,7 +261,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "55671"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/511 (Government amendment raising and indexing state funding of churches and religious societie): for passing it, with CitizenGO's position."
@@ -270,7 +282,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56254"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - prvé čítanie. (Zlúčená rozprava o tlačiach č. 733 a č. 712.) Hlasovanie o tom, aby bol návrh zákona"
     "on": "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov"
     dated: "2025-04-09"
@@ -304,7 +319,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56356"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/593 (Záborská and Vašečka bill cutting the abortion-on-request limit from 12 to 8 weeks, to the): for passing it, with CitizenGO's position."
@@ -355,7 +373,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56672"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/843 (Záborská and Vašečka resolution rejecting EU funding of 'abortion tourism' and defending m): for passing it, with CitizenGO's position."
@@ -373,7 +394,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56684"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - druhé čítanie. Hlasovanie o návrhu posl. Dostál - nepokračovať v rokovaní o návrhu zákona."
     "on": "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov"
     dated: "2025-06-17"
@@ -425,7 +449,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56687"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Package adds a constitutional ban on surrogacy, defines parents as mother and father, recognises only biological male and female sex, but also deletes parents' right to decide on extra-curricular education."
     amendment_source: "https://www.nrsr.sk/web/Dynamic/Download.aspx?DocID=567689"
@@ -483,7 +510,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56690"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     amendment_direction: "with"
     amendment_why: "Adds a constitutional right to conscientious objection, with details for law or treaty, aimed at health and school staff, including on sex education; strengthens religious freedom and conscience."
     amendment_source: "https://www.nrsr.sk/web/Dynamic/Download.aspx?DocID=567686"
@@ -540,7 +570,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "56965"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     title: "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov (tlač 733) - tretie čítanie. Hlasovanie o ústavnom zákone ako o celku."
     "on": "Vládny návrh ústavného zákona, ktorým sa mení a dopĺňa Ústava Slovenskej republiky č. 460/1992 Zb. v znení neskorších predpisov"
     dated: "2025-09-26"
@@ -626,7 +659,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "57919"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/1254 (Puškárová's amendment raising minimum child maintenance from 30% to 100% of the child's su): for passing it, with CitizenGO's position."
@@ -660,7 +696,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "57935"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: -2
     nay: 2
     why_yea: "Voted Za on 9/1218 (PS bill guaranteeing children a 'childhood without violence', banning corporal punishment ): for passing it, against CitizenGO's position."
@@ -852,7 +891,10 @@ divisions:
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
 
   - key: "58272"
-    status: draft
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
     yea: 2
     nay: -2
     why_yea: "Voted Za on 9/1254 (Puškárová's amendment raising minimum child maintenance from 30% to 100% of the child's su): for passing it, with CitizenGO's position."

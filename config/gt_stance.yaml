@@ -71,3 +71,100 @@ bill_directions:
     drafted: "Claude, 10 October 2026, from config/watchlist-gt.yaml"
 
 divisions:
+
+  # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
+  - key: "gt-49415"
+    status: needs_reading
+    title: "APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607"
+    dated: "2025-08-12"
+    chamber: "congreso"
+    areas: [8]
+    tier: 2
+    watched: "6607"
+    result: "A favor 114, En contra 24"
+    lobbies: "A favor: VAMOS 36, UNE 17, CABAL 13, INDEPENDIENTE 11, VALOR 8, TODOS 6, VIVA 6, CREO 3, BIEN 3, VOS 2, VICTORIA 2, AZUL 2, PU 1, NOSOTROS 1, CAMBIO 1, ELEFANTE 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "gt-49416"
+    status: needs_reading
+    title: "APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607"
+    dated: "2025-08-12"
+    chamber: "congreso"
+    areas: [8]
+    tier: 2
+    watched: "6607"
+    result: "A favor 111, En contra 27"
+    lobbies: "A favor: VAMOS 35, UNE 17, CABAL 11, INDEPENDIENTE 11, VALOR 8, TODOS 6, VIVA 6, CREO 3, BIEN 3, VOS 2, VICTORIA 2, AZUL 2, PU 1, NOSOTROS 1, CAMBIO 1, ELEFANTE 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('APROBACIÓN EN ÚNICO DEBATE DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA 6607'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "gt-49417"
+    status: needs_reading
+    title: "APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORADA DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607"
+    dated: "2025-08-12"
+    chamber: "congreso"
+    areas: [8]
+    tier: 2
+    watched: "6607"
+    result: "A favor 112, En contra 29"
+    lobbies: "A favor: VAMOS 35, UNE 19, CABAL 12, INDEPENDIENTE 10, VALOR 8, TODOS 6, VIVA 6, ELEFANTE 2, VOS 2, VICTORIA 2, CREO 2, AZUL 2, BIEN 2, PU 1, NOSOTROS 1, WINAQ-URNG- MAIZ 1, CAMBIO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('APROBACIÓN DEL TÍTULO I QUE CONTIENE LOS CAPÍTULOS I Y II Y LOS ARTÍCULOS DEL 1 AL 4 INCLUSIVE CON LA ENMIENDA INCORPORA'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). The bill's direction (6607: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "gt-49418"
+    status: needs_reading
+    title: "APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607"
+    dated: "2025-08-12"
+    chamber: "congreso"
+    areas: [8]
+    tier: 2
+    watched: "6607"
+    result: "A favor 114, En contra 26"
+    lobbies: "A favor: VAMOS 36, UNE 18, CABAL 12, INDEPENDIENTE 11, VALOR 8, TODOS 6, VIVA 6, CREO 3, BIEN 3, ELEFANTE 2, VOS 2, VICTORIA 2, AZUL 2, PU 1, NOSOTROS 1, CAMBIO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 4 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). The bill's direction (6607: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "gt-49419"
+    status: needs_reading
+    title: "APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607"
+    dated: "2025-08-12"
+    chamber: "congreso"
+    areas: [8]
+    tier: 2
+    watched: "6607"
+    result: "A favor 109, En contra 31"
+    lobbies: "A favor: VAMOS 33, UNE 19, CABAL 12, INDEPENDIENTE 9, VALOR 8, TODOS 6, VIVA 6, BIEN 3, ELEFANTE 2, VICTORIA 2, CREO 2, AZUL 2, PU 1, NOSOTROS 1, VOS 1, CAMBIO 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('APROBACIÓN DEL PREÁMBULO DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "gt-49420"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-18"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "APROBACIÓN DE LA REDACCIÓN FINAL DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 6607"
+    dated: "2025-08-12"
+    chamber: "congreso"
+    areas: [8]
+    tier: 2
+    watched: "6607"
+    result: "A favor 110, En contra 32"
+    lobbies: "A favor: VAMOS 36, UNE 17, CABAL 13, VALOR 8, INDEPENDIENTE 8, TODOS 6, VIVA 6, CREO 3, ELEFANTE 2, VOS 2, VICTORIA 2, AZUL 2, NOSOTROS 1, WINAQ-URNG- MAIZ 1, CAMBIO 1, ? 1, BIEN 1"
+    vote_kind: "final"
+    yea: 2
+    why_yea: "Voted A favor on 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legi): for passing it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted En contra on 6607 (Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legi): against passing it, against CitizenGO's position."
+    reasoning: "Area 8 (religious freedom). Bill direction on file for 6607 (a draft): passing it is WITH us -- Day of the Bible, first Saturday of August (plenary 12 August 2025; voted on in the X legislature). This vote is a vote on the whole text or the motion itself, so A favor is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"

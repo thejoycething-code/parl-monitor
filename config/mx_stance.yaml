@@ -160,3 +160,74 @@ divisions:
     vote_kind: "final"
     reasoning: "Area 12 (prostitution and trafficking). Bill direction on file for 66/1952 (CONFIRMED): passing it is WITH us -- Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in the tourism sector. This vote is a vote on the whole text or the motion itself, so A favor is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-18 by tools/country_5ca.py (rules, no AI) ---
+  - key: "dip-66-280"
+    status: needs_reading
+    title: "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATERIA DE PROTECCIÓN A ENTORNOS DIGITALES, CIBERACOSO, VIOLENCIA DIGITAL Y PROTECCIÓN DE DATOS PERSONALE"
+    dated: "2026-04-29"
+    chamber: "diputados"
+    areas: [5, 6, 7, 9]
+    tier: 1
+    result: "A favor 449, En contra 0"
+    lobbies: "A favor: MORENA 231, PAN 61, PVEM 57, PT 45, PRI 31, MC 23, IND 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 66/1483, 66/2154, 66/2201, 66/2325, 66/2373, 66/2374, 66/2480, 66/2854, 66/3023, 66/3324, 66/4155, 66/4421, 66/4448, 66/4555, 66/4668, 66/4721, 66/4791, 66/4799, 66/4935, 66/4941, 66/5005, 66/5007, 66/5022, 66/5124, 66/5140, 66/5146, 66/5148, 66/5149, 66/5187, 66/5188, 66/5227, 66/5234: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATER' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education), 7 (free speech and civil liberties), 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "dip-66-281"
+    status: needs_reading
+    title: "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 18 Y 52 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR CON LA MODIFICACIÓN ACEPTADA POR LA ASAMBLEA)"
+    dated: "2026-04-29"
+    chamber: "diputados"
+    areas: [11]
+    tier: 1
+    result: "A favor 457, En contra 0"
+    lobbies: "A favor: MORENA 235, PAN 62, PVEM 59, PT 46, PRI 33, MC 21, IND 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 66/2566, 66/2586, 66/3120: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 18 Y 52 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR CON LA MODIFICACIÓ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "dip-66-283"
+    status: needs_reading
+    title: "DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PERSONAS Y PARA LA PROTECCIÓN Y ASISTENCIA"
+    dated: "2026-04-29"
+    chamber: "diputados"
+    areas: [12]
+    tier: 1
+    result: "A favor 455, En contra 0"
+    lobbies: "A favor: MORENA 232, PAN 63, PVEM 58, PT 44, PRI 35, MC 22, IND 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR,' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "dip-66-298"
+    status: needs_reading
+    title: "DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE NACIONALIDAD ÚNICA PARA EL EJERCICIO DE LA TITULARIDAD DE LOS PODERES EJECUTIVOS FEDERAL Y LOCALE"
+    dated: "2026-09-22"
+    chamber: "diputados"
+    areas: [11]
+    tier: 1
+    result: "A favor 344, En contra 116, Abstain 1"
+    lobbies: "A favor: MORENA 242, PVEM 54, PT 47, IND 1. En contra: PAN 59, PRI 31, MC 26. Abstain: PVEM 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  - key: "dip-66-299"
+    status: needs_reading
+    title: "DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATERIA DE NACIONALIDAD ÚNICA PARA EL EJERCICIO DE LA TITULARIDAD DE LOS PODERES EJECUTIVOS FEDERAL Y LOCALE"
+    dated: "2026-09-22"
+    chamber: "diputados"
+    areas: [11]
+    tier: 1
+    result: "A favor 334, En contra 109, Abstain 1"
+    lobbies: "A favor: MORENA 239, PVEM 53, PT 42. En contra: PAN 57, PRI 28, MC 24. Abstain: IND 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('DECRETO POR EL QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 82, 116 Y 122 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS ME'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"

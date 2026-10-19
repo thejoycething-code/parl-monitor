@@ -59,36 +59,21 @@ _Assemblée nationale and Sénat. Edition 2, covering 11 October 2026 to 17 Octo
 | DLR5L17N53187 | - | none set | free speech and civil liberties | Protect minors from the risks of social networks (ppl25-304): the under-15 social media rule and age checks. | no change |
 | DLR5L17N53403 | - | none set | sex-based rights | Droits des personnes LGBTQIA+, intersex children and 'reconnaissance du genre a l'etat civil'. | no change |
 
-> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**4 item(s) on our ground**: 2 recorded votes, 2 new items; none watched.
+**2 item(s) on our ground**: 2 new items; none watched.
 
 Leading:
-- Recorded vote: *Projet de loi de finances pour 2027* (prostitution and trafficking)
 - New item: *Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une déma…* (surrogacy and embryology)
-
-### Recorded votes
-
-- **2 recorded votes on one item** · 15 Oct to 15 Oct · free speech and civil liberties, prostitution and trafficking
-  *Projet de loi de finances pour 2027*
-  - **Latest vote** (15 Oct): *l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).*
-    Assemblée nationale, scrutin 8806, on dossier DLR5L17N54629
-    Meaning: **Pour** = to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-    Tally: 62 for, 68 against, 4 abstaining (scrutin public ordinaire); result as recorded: “rejeté”
-    By group (for-against, then abstaining where any): RN 58-0, LFI-NFP 0-29, SOC 0-10-1, EPR 0-10, ECOS 0-7, DR 0-4-1, DEM 0-4, UDDPLR 4-0, LIOT 0-3, HOR 0-0-2, GDR 0-1
-    136 member positions stored. Groups as at the vote.
-    [Source](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806)
-  - 15 Oct: *l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).* 41 for, 21 against, 33 abstaining (scrutin public ordinaire); result as recorded: “adopté”
-    Assemblée nationale, scrutin 8782, on dossier DLR5L17N54629.
-    Meaning: **Pour** = to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…”; **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ### New on our ground
 
 - **New item** · DLR5L17N55079 · 13 Oct · surrogacy and embryology · tier 1
   *Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation*
   Proposition de loi ordinaire; latest act on 13 October 2026. Status: “Renvoi en commission au fond”.
+  _Judge 2/3: A new French bill would allow embryo screening for aneuploidies in IVF, widening embryo selection, and it now sits in committee for the embryology watch._
   [Source](https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e)
 - **New item** · DLR5L17N55060 · 12 Oct · sex-based rights · tier 2
   *Proposition de loi créant un dispositif d'accompagnateur vigilant au bénéfice des victimes de violences conjugales*
@@ -103,7 +88,7 @@ None of the 7 watched item(s) moved in this edition's period.
 
 - Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 20 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 17 October 2026.
 - Dossiers, scrutins and deputies come from the Assemblée nationale's open data (the weekly zips are archived, FR3).
 - The Sénat (FR5) comes from data.senat.fr's Dosleg dump, read at most weekly and only when it changed; it records no outcome word, so Senate votes show their counts and the majority required.
@@ -111,6 +96,6 @@ None of the 7 watched item(s) moved in this edition's period.
 - The aide à mourir decrees (FR4) have no collector yet: the week ahead carries a standing note from config/watchlist-fr.yaml until one exists.
 - Petitions and consultations: Assemblée nationale e-petitions: read 17 October 2026, 1930 listed, 70 on our ground (20 listing page(s), open petitions; pages read only when the listed words match); Sénat e-petitions: read 17 October 2026, 98 listed, 2 on our ground (1 listing page(s), open petitions).
 - Week ahead (the Assemblée nationale's open data, Agenda.json.zip): read 17 October 2026, 224 point(s), 3 on our ground or watched; the agenda reaches 1 December 2026; next sitting 19 October 2026.
-- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): 2 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

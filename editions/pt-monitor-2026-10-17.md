@@ -84,7 +84,7 @@ _Assembleia da República. Edition 3, covering 12 October 2026 to 17 October 202
 | XVII/R/557 | - | none set | prostitution and trafficking | National plan to help women leave prostitution. | no change |
 | XVII/R/897 | - | none set | surrogacy and embryology | IL resolution calling on the Government to regulate surrogacy (gestacao de substituicao) under the existing law. | no change |
 
-> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 3 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -92,7 +92,6 @@ _Assembleia da República. Edition 3, covering 12 October 2026 to 17 October 202
 
 Leading:
 - Stage move: *Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006…* (surrogacy and embryology, watched)
-- Stage move: *Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de enc…* (surrogacy and embryology)
 - Stage move: *Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmet…* (surrogacy and embryology)
 
 ### Stage moves
@@ -100,14 +99,12 @@ Leading:
 - **Stage move** · XVII/J/623 · 15 Oct · surrogacy and embryology · tier 1 · **watched**
   *Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho*
   Projeto de Lei 623/XVII; by PSD; latest phase on 15 October 2026. Status: “Discussão generalidade”. Watched: Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006.
+  _Judge 2/3: Governing party's bill reshapes the council overseeing assisted procreation and amends Lei 32/2006, which also governs surrogacy. It is at general debate, so check what the statute changes._
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786)
-- **Stage move** · XVII/R/1294 · 15 Oct · surrogacy and embryology · tier 1
-  *Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de centros de PMA*
-  Projeto de Resolução 1294/XVII; by L; latest phase on 15 October 2026. Status: “Apreciação”.
-  [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312)
 - **Stage move** · XVII/R/727 · 15 Oct · surrogacy and embryology · tier 1
   *Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida*
   Projeto de Resolução 727/XVII; by CH; latest phase on 15 October 2026. Status: “Apreciação”.
+  _Judge 2/3: A Chega resolution backs wider public access to assisted reproduction and a stronger public gamete bank. A non-binding but notable cross-party signal on fertility policy, so it belongs in the weekly edition._
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395)
 - **Stage move** · XVII/J/176 · 15 Oct · marriage and family · tier 2
   *Alargamento da Licença Parental Inicial*
@@ -121,6 +118,11 @@ Leading:
   *Recomenda ao Governo a promoção do aumento da taxa de natalidade com base na tributação fiscal e parafiscal e nas prestações socias*
   Projeto de Resolução 1082/XVII; by CH; latest phase on 15 October 2026. Status: “Resolução (Publicação DAR)”.
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356946)
+- **Stage move** · XVII/R/1294 · 15 Oct · surrogacy and embryology · tier 1
+  *Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em caso de encerramento súbito de centros de PMA*
+  Projeto de Resolução 1294/XVII; by L; latest phase on 15 October 2026. Status: “Apreciação”.
+  _Judge 1/3: A non-binding Livre resolution on regulator powers when fertility clinics close suddenly. It is consumer protection in assisted reproduction, so it is background only for the embryology watch._
+  [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312)
 
 ### Watchlist
 
@@ -130,7 +132,7 @@ Leading:
 
 - Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 20 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 17 October 2026.
 - Initiatives, votes and deputies come from the Assembleia's open data (Iniciativas and InformacaoBase, XVII legislature).
 - Constitutional court: the Tribunal Constitucional's acórdãos of the Plenário and the Secções, read slowly (it rate-limits), on their opening and dispositivo.
