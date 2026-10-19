@@ -1340,8 +1340,54 @@ def render_page(template, dataset):
     else:
         signoff = ("Every summary on this page has been checked against Hansard "
                    "and the official division record, and signed off editorially.")
+    # The staff site's shared sidebar (src/home_page.py, 19 October 2026).
+    from src import home_page
+    shell_open, shell_close = home_page.shell("/mp-votes.html", built=dataset.get("generated"))
     return (template.replace("__DATASET__", json.dumps(dataset, separators=(",", ":")))
-                    .replace("__SIGNOFF__", signoff))
+                    .replace("__SIGNOFF__", signoff)
+                    .replace("/*__SHELL_CSS__*/", home_page.sidebar_css())
+                    .replace("<!--__SHELL_OPEN__-->", shell_open)
+                    .replace("<!--__SHELL_CLOSE__-->", shell_close))
+
+
+FCA_FILE = re.compile(r"^5ca-([a-z-]+)-(\d{4}-\d{2}-\d{2})\.csv$")
+FCA_ORDER = {"++": 0, "+": 1, "0": 2, "-": 3, "--": 4}
+
+
+def fca_placements(fca_dir=None, area_names=None):
+    """{member id: [[issue, column, confidence], ...]} from the newest Commons
+    5CA sheet per current issue (data/5ca/5ca-<issue>-<date>.csv), for the
+    "Where they stand" row on each MP's card (Christopher, 19 October 2026).
+    Peers' and evaluation sheets are left out; a sheet whose issue is no
+    longer in the taxonomy is ignored. Members with no evidence on an issue
+    are not listed for it."""
+    import csv
+    fca_dir = fca_dir or os.path.join(ROOT, "data", "5ca")
+    if area_names is None:
+        from src import intel
+        area_names = intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    labels = {slug(n): n for n in area_names.values()}
+    newest = {}
+    for name in os.listdir(fca_dir) if os.path.isdir(fca_dir) else []:
+        m = FCA_FILE.match(name)
+        if not m or m.group(1) not in labels:
+            continue
+        if m.group(2) > newest.get(m.group(1), ("", ""))[0]:
+            newest[m.group(1)] = (m.group(2), name)
+    out = {}
+    for key, (_date, name) in sorted(newest.items()):
+        with open(os.path.join(fca_dir, name), encoding="utf-8", newline="") as handle:
+            for row in csv.DictReader(handle):
+                mid = re.search(r"#mp-(\d+)", row.get("Profile") or "")
+                col = next((c for c in ("++", "+", "0", "-", "--") if (row.get(c) or "").strip()), None)
+                if not mid or not col or (col == "0" and not (row.get("Evidence items") or "").strip("0 ")):
+                    continue
+                conf = (row.get("Confidence") or "").split(" ")[0]
+                out.setdefault(mid.group(1), []).append([labels[key], col, conf])
+    for rows in out.values():
+        rows.sort(key=lambda r: (FCA_ORDER[r[1]], r[0]))
+    return out
 
 
 def main():
@@ -1364,6 +1410,7 @@ def main():
         print("no archived payload for division(s) {0}: they are omitted. Capture "
               "them by running the divisions backfill, then rebuild.".format(missing))
 
+    dataset["fca"] = fca_placements()
     with open(TEMPLATE, encoding="utf-8") as handle:
         template = handle.read()
     # Verdicts are PUBLIC (Christopher, 2026-08-24, reversing his 2026-08-12
