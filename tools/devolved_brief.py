@@ -66,7 +66,7 @@ LABEL = {"scotland": "Holyrood", "wales": "Senedd", "ni": "Assembly"}
 CHAMBER = {"scotland": "Scottish Parliament", "wales": "Senedd Cymru",
            "ni": "Northern Ireland Assembly"}
 PAGE = {"scotland": "msp-votes.html", "wales": "ms-votes.html", "ni": "mla-votes.html"}
-SITE = "https://parl-monitor-partner.vercel.app/"
+SITE = "https://parliamentary-monitor.vercel.app/"
 STANCE_FILE = {"scotland": "config/sp_stance.yaml", "wales": "config/sd_stance.yaml",
                "ni": "config/ni_stance.yaml"}
 # The chamber's own words for the two lobbies, and the stance-file keys.

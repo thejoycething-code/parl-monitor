@@ -226,6 +226,10 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("WWW-Authenticate", middleware)
         self.assertIn('type="password"', middleware)
         self.assertIn("503", middleware)
+        # The old address forwards to the new one, before the password box (19 October 2026).
+        self.assertIn('const HOME = "parliamentary-monitor.vercel.app";', middleware)
+        self.assertIn('const OLD = ["parl-monitor-partner.vercel.app"];', middleware)
+        self.assertLess(middleware.index("Response.redirect(url.toString(), 308)"), middleware.index("PARTNER_PASSPHRASE;"))
         with open(os.path.join(tmp, "edition.html")) as handle:
             edition = handle.read()
         self.assertIn('href="/archive/2026-08-03.html"', edition)

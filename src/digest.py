@@ -543,7 +543,7 @@ def render_deadlines(edition):
 
 # Absolute by default so the link works from a Slack canvas and an Asana task
 # as well as from the partner site itself; settings.partner_site_url overrides.
-COMPANION_URL = "https://parl-monitor-partner.vercel.app/questions.html"
+COMPANION_URL = "https://parliamentary-monitor.vercel.app/questions.html"
 
 QUESTIONS_HEADING = "What ministers were asked - and what they said"
 
