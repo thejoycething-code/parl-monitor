@@ -73,9 +73,8 @@ RF4_RULES = {
              "and EUR raised (one-time + first monthly, email attributed) "
              "each get a 0-10 band against the list's own benchmark for the "
              "same topic (the sub-topic when it has five or more campaigns): "
-             "audience 2 from the median, 3 from p75, 4 from p90; money 2 "
-             "from p25, 3 from the median, 4 from p75, 5 from p90; doubling "
-             "steps above. Weighted 85/15 for acquisition (30/70 "
+             "audience and money alike 2 from p25, 3 from the median, 4 "
+             "from p75, 5 from p90; doubling steps above. Weighted 85/15 for acquisition (30/70 "
              "fundraising, 50/50 other) and rounded. Plan and Evaluate use "
              "matching definitions; source coverage still limits the "
              "comparison."),
@@ -608,7 +607,7 @@ def rf1_benchmark(conn, today=None, areas=None):
         money = []
     for key, rows, value, pcts in (
             ("net", audience, lambda r: (r[0] or 0) + (r[1] or 0),
-             (50, 75, 90)),
+             (25, 50, 75, 90)),
             ("money", money, lambda r: r[0], (25, 50, 75, 90))):
         vals, scope, n_sub, n_topic = _cohort(rows, areas, value)
         out["cohort"][key] = {"scope": scope, "sub": n_sub, "topic": n_topic}
@@ -658,7 +657,10 @@ def rf1_band(value, bench, steps):
     return score, "{0} is {1} = {2}".format(fmt(int(value)), where, score)
 
 
-AUDIENCE_STEPS = [(50, 2), (75, 3), (90, 4)]
+# Audience shares money's ladder (Christopher, 19 October 2026, "option
+# 1"): a median campaign scores 3, so 2,500 audience additions on EN GB
+# (about P65) is a band 3 campaign. Previously P50 to P75 was band 2.
+AUDIENCE_STEPS = [(25, 2), (50, 3), (75, 4), (90, 5)]
 MONEY_STEPS = [(25, 2), (50, 3), (75, 4), (90, 5)]
 
 
@@ -896,8 +898,8 @@ def rf1_comment(conn, areas, purpose="Acquisition", today=None,
     lines.append(
         "EN GB benchmark (windows as above): audience {0}; € raised "
         "{1}".format(
-            "median {0} | p75 {1} | p90 {2} (n={3})".format(
-                fmt(nb[50]), fmt(nb[75]), fmt(nb[90]), nb["n"])
+            "p25 {0} | median {1} | p75 {2} | p90 {3} (n={4})".format(
+                fmt(nb[25]), fmt(nb[50]), fmt(nb[75]), fmt(nb[90]), nb["n"])
             if nb else "NOT HELD",
             "p25 {0} | median {1} | p75 {2} | p90 {3} (n={4})".format(
                 *[fmt(int(mb_[p])) for p in (25, 50, 75, 90)], mb_["n"])
@@ -984,10 +986,10 @@ def rf1_expectation(conn, areas, today=None, fig=None):
     fresh = " " + freshness_text(fig)
     if nb:
         audience = ("Lifetime, all sources, before unsubscribes (never "
-                    "subtracted): median {0}, p75 {1}, p90 {2} (n={3}). "
-                    "This is the figure RF#1 is scored on. {4}".format(
-                        fmt(nb[50]), fmt(nb[75]), fmt(nb[90]), nb["n"],
-                        where))
+                    "subtracted): p25 {0}, median {1}, p75 {2}, p90 {3} "
+                    "(n={4}). This is the figure RF#1 is scored on. {5}"
+                    .format(fmt(nb[25]), fmt(nb[50]), fmt(nb[75]),
+                            fmt(nb[90]), nb["n"], where))
     else:
         audience = thin
     if mb_:

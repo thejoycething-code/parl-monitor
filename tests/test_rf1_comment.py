@@ -55,14 +55,16 @@ def store(perf, looker=()):
 
 
 class BandTests(unittest.TestCase):
-    NET = {50: 1692, 75: 3117, 90: 6578, "n": 102}
+    NET = {25: 714, 50: 1692, 75: 3117, 90: 6578, "n": 102}
     MONEY = {25: 605, 50: 1417, 75: 2035, 90: 3249, "n": 89}
 
     def test_audience_bands(self):
         band = lambda v: mb.rf1_band(v, self.NET, mb.AUDIENCE_STEPS)[0]
-        self.assertEqual([band(0), band(100), band(1692), band(3117),
-                          band(6578), band(13156), band(26312)],
-                         [0, 1, 2, 3, 4, 5, 6])
+        # Option 1 (Christopher, 19 October 2026): the money ladder, so
+        # 2,500 (about P65 on EN GB) is band 3.
+        self.assertEqual([band(0), band(100), band(714), band(1692),
+                          band(2500), band(3117), band(6578), band(13156)],
+                         [0, 1, 2, 3, 3, 4, 5, 6])
 
     def test_money_bands(self):
         band = lambda v: mb.rf1_band(v, self.MONEY, mb.MONEY_STEPS)[0]
@@ -76,7 +78,7 @@ class BandTests(unittest.TestCase):
     def test_reason_names_the_interval(self):
         _, why = mb.rf1_band(2841, self.NET, mb.AUDIENCE_STEPS)
         self.assertEqual(why, "2,841 is between the median (1,692) and p75 "
-                              "(3,117) = 2")
+                              "(3,117) = 3")
 
 
 class CommentTests(unittest.TestCase):
@@ -123,8 +125,8 @@ class CommentTests(unittest.TestCase):
         self.assertIn("RF#1 = 85% x", score_line)
         self.assertIn("rounded to {0}".format(score), score_line)
         # The cohort's own medians against its own bands: an ordinary
-        # campaign, so 2 on both inputs.
-        self.assertEqual(score, 2)
+        # campaign, 3 on both inputs since option 1 (19 October 2026).
+        self.assertEqual(score, 3)
         self.assertTrue(any(ln.startswith("Channels:") for ln in lines))
         self.assertFalse(any(ln.startswith("* ") for ln in lines))
 
