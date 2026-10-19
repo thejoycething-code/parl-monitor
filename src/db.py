@@ -1635,6 +1635,58 @@ CREATE TABLE IF NOT EXISTS gov_doc_runs (
   note TEXT,                      -- the gaps, or the source's own note
   PRIMARY KEY (cc, source, run_date)
 );
+-- Secondary legislation on our ground, every country edition but the UK
+-- (whose SIs are items rows with their steps in extra): one shared design,
+-- src/secondary_leg.py, one adapter per country
+-- (src/secondary_leg_sources/<cc>.py), 19 October 2026. A step of a
+-- DEADLINE_STEPS kind (comment_closes, scrutiny_deadline) is a DEADLINE row
+-- in the country countdown (secondary_leg.deadline_rows).
+CREATE TABLE IF NOT EXISTS sec_leg (
+  cc TEXT NOT NULL,
+  inst_id TEXT NOT NULL,          -- '<source>:<the source's own id>'
+  title TEXT NOT NULL,            -- verbatim, native language
+  kind TEXT,                      -- the source's own word: 'Legislative instrument', 'SOR', 'Proposed Rule'
+  body TEXT,                      -- the department, agency or maker, as printed
+  url TEXT,
+  procedure TEXT,                 -- the scrutiny route in words; NULL where none exists
+  stage TEXT,                     -- the latest step (secondary_leg.STAGE_ORDER)
+  stage_date TEXT,
+  deadline TEXT,                  -- the soonest deadline step still ahead
+  deadline_kind TEXT,             -- comment_closes / scrutiny_deadline
+  status TEXT,                    -- a line read from the steps only
+  areas TEXT,                     -- JSON list (the underlying collector's classification)
+  matched_terms TEXT,
+  tier INTEGER,
+  watch_keys TEXT,
+  refs TEXT,                      -- JSON: the ids it was built from (gov_docs, gazette, docket)
+  source TEXT,
+  first_seen TEXT NOT NULL,
+  last_seen TEXT NOT NULL,
+  PRIMARY KEY (cc, inst_id)
+);
+CREATE TABLE IF NOT EXISTS sec_leg_steps (
+  cc TEXT NOT NULL,
+  inst_id TEXT NOT NULL,
+  step TEXT NOT NULL,             -- secondary_leg.STEPS
+  date TEXT NOT NULL,             -- ISO; '' when no source printed one
+  house TEXT NOT NULL DEFAULT '', -- 'House', 'Senate', ... ; '' for none
+  detail TEXT,                    -- the source's own words
+  url TEXT,
+  source TEXT,
+  first_seen TEXT,
+  PRIMARY KEY (cc, inst_id, step, date, house)
+);
+CREATE INDEX IF NOT EXISTS sec_leg_steps_date ON sec_leg_steps (cc, step, date);
+CREATE TABLE IF NOT EXISTS sec_leg_runs (
+  cc TEXT NOT NULL,
+  source TEXT NOT NULL,
+  run_date TEXT NOT NULL,
+  ok INTEGER NOT NULL,
+  listed INTEGER,
+  kept INTEGER,
+  note TEXT,
+  PRIMARY KEY (cc, source, run_date)
+);
 """
 
 def record_gap(conn, feed, detail, edition=None):
@@ -2144,6 +2196,11 @@ TABLES = (
     "gov_docs",
     "gov_doc_runs",
     "gov_doc_text_reads",
+    # Secondary legislation for every country edition but the UK
+    # (tools/country_secondary_leg.py, src/secondary_leg.py, 19 October 2026).
+    "sec_leg",
+    "sec_leg_steps",
+    "sec_leg_runs",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",

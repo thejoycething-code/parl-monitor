@@ -42,7 +42,10 @@ ahead where the source publishes that far), the adapter's
 `timeline_extra` hook (France's scheduled dossier acts, Croatia's session
 agenda), the regional parliaments' forward agendas (`regional_agenda`,
 another collector; read when present), gov_docs consultations and
-country_petitions closing dates. Every row is an edition item of kind
+country_petitions closing dates, and (19 October 2026) secondary
+legislation's comment and disallowance periods (src/secondary_leg.py
+deadline_rows: a draft regulation's comment period closing, a House's last
+day to disallow an instrument). Every row is an edition item of kind
 "agenda" (forward_items), so the session judge reads it with the watched
 bill's why-line (tools/edition_judge.py) exactly as the UK judge reads
 What's On rows with the board's "why we track it".
@@ -311,6 +314,31 @@ def gov_consultation_items(conn, cc, today, until):
     return out
 
 
+def secondary_leg_items(conn, cc, today, until, wl):
+    """Secondary-legislation deadlines (src/secondary_leg.py, 19 October 2026)
+    from today to `until`: a draft regulation's comment period and a House's
+    disallowance period, GOVT rows (or the regulator's tag) for a comment
+    period, the House for a disallowance period. An instrument whose comment
+    period is also a gov_docs consultation row prints once (dedupe on its
+    gov_docs id, which the instrument carries in refs)."""
+    from src import secondary_leg
+    out = []
+    for r in secondary_leg.deadline_rows(conn, cc, today, until):
+        refs = _loads(r["refs"])
+        watch = [k for k in _loads(r["watch_keys"]) + refs if k in wl]
+        it = ce.item(cc, "agenda", "sl:{0}:{1}:{2}".format(r["inst_id"], r["deadline_step"], r["house"]),
+                     r["deadline_date"], secondary_leg.no_dash(r["title"]), ce.areas_of(r["areas"]), r["tier"], bool(watch),
+                     status=r["status"], url=r["url"], terms=r["matched_terms"],
+                     watch_key=watch[0] if watch else None)
+        scrutiny = r["deadline_step"] == "scrutiny_deadline"
+        it.update(where=(r["house"] or DEADLINE).upper() if scrutiny else govt_tag(r["body"]),
+                  detail=secondary_leg.deadline_words(r["deadline_step"]),
+                  extra=ce.clean(r["body"]) or None, keys=refs, deadline=True,
+                  gov_doc_ids=["gov:" + x for x in refs])
+        out.append(it)
+    return out
+
+
 def petition_deadline_items(conn, cc, today, until, wl):
     """country_petitions closing today to `until`, on our ground or watched:
     a consultation is a GOVT row ("consultation closes"), a petition, an
@@ -353,7 +381,11 @@ def forward_items(conn, country, today, wl, until=None):
             it.setdefault("keys", [k for k in (it.get("watch_key"), it["key"]) if k])
             got.append(it)
     got += regional_items(conn, cc, today, until)
-    got += gov_consultation_items(conn, cc, today, until)
+    gov = gov_consultation_items(conn, cc, today, until)
+    got += gov
+    shown = {it["key"] for it in gov}
+    got += [it for it in secondary_leg_items(conn, cc, today, until, wl)
+            if not shown.intersection(it.get("gov_doc_ids") or ())]
     got += petition_deadline_items(conn, cc, today, until, wl)
     for it in got:
         if not it.get("takeaway"):
@@ -934,6 +966,33 @@ def render_publications(pubs, country):
     return "\n".join(out)
 
 
+SECONDARY_LEG_MAX = 6
+
+
+def render_secondary_leg(conn, country, since, today, limit=SECONDARY_LEG_MAX):
+    """'Secondary legislation': instruments on our ground (src/secondary_leg.py)
+    that moved a step in the edition's window, each with its status read from
+    its steps; None when nothing moved. Their deadlines are rows of the tables."""
+    from src import secondary_leg
+    got = secondary_leg.recent_rows(conn, country.cc, since, today, limit=limit + 1)
+    if not got:
+        return None
+    out = ["## Secondary legislation", "",
+           "*Regulations and decrees on our issues that moved in this edition's window, followed "
+           "through their stages (titles verbatim; deadlines are rows of the tables above).*", ""]
+    for r in got[:limit]:
+        name = secondary_leg.no_dash(r["title"])
+        title = "[{0}]({1})".format(name, r["url"]) if r.get("url") else name
+        bits = [x for x in (ce.clean(r["kind"]), ce.clean(r["body"])) if x]
+        out.append("- {0}{1} · {2} · {3}".format(title, " ({0})".format(", ".join(bits)) if bits else "",
+                                               ce.clean(r["status"]) or "status not yet recorded",
+                                               _issue(ce.areas_of(r["areas"]))))
+    if len(got) > limit:
+        out += ["", "*More in the store (sec_leg).*"]
+    out.append("")
+    return "\n".join(out)
+
+
 # --- the bills board -------------------------------------------------------------
 
 def render_board(wl, rows, got):
@@ -1032,6 +1091,9 @@ def render(conn, country, today, since=None, sample=False, config_dir=None, dire
     block = render_publications(pubs, country)
     if block:
         out.append(block)
+    block = render_secondary_leg(conn, country, parts["since"], today)
+    if block:
+        out.append(block)
 
     out += ["## Reference", ""]
     board = render_board(wl, rows, got)
@@ -1071,6 +1133,8 @@ def countdown_notes(conn, country, today, rows, gone, missing, pub_note, kq):
     notes += attribution_notes(rows)
     if pub_note:
         notes.append(pub_note)
+    from src import secondary_leg
+    notes += secondary_leg.coverage_lines(conn, country.cc)
     if gone:
         notes.append("Left out of the tables: {0}.".format(ce.dropped_text(gone)))
     judged = sum(1 for r in rows if r.score is not None)

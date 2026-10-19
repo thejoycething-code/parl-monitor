@@ -54,6 +54,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
@@ -620,6 +621,7 @@ def render_edition(conn, today):
 
     n = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731
     out += ["", "## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "au"),
             "- **Collected:** {0} bills of the {1}th Parliament ({2} on our ground, {3} became "
             "Acts), {4} House and {5} Senate divisions with every member's vote and the Senate's "
             "pairs, from {6} Hansard sitting-day files. Last pull: {7}.".format(
