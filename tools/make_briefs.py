@@ -510,6 +510,35 @@ MIN_LOOKER_SIGNATURES = 3000
 # change in practice, in which case the cutoff should move, not be deleted.
 MONEY_COMPLETE_BEFORE = "2026-02-01"
 
+# Live figures (tools/looker_live.py, 19 October 2026): Bluebook 3.0 carries
+# complete money for campaigns launched from EN GB's 3.0 start, so with live
+# rows held the money window runs to today: the hand export before
+# MONEY_COMPLETE_BEFORE, live 3.0 from BLUEBOOK3_START.
+LIVE_SOURCE = "Looker live (petitions_signatures_3_0)"
+LIVE_MONEY_BOUND = "bluebook-3.0-live"
+BLUEBOOK3_START = "2026-02-17"
+# Set by main() when it tries the live pull: None (not tried), or
+# {"ok": bool, "why": str}. The brief says which figures it used.
+LIVE_STATUS = None
+
+
+def _live_money(conn):
+    try:
+        return bool(conn.execute(
+            "SELECT 1 FROM looker_campaigns WHERE bound = ? LIMIT 1",
+            (LIVE_MONEY_BOUND,)).fetchone())
+    except Exception:
+        return False
+
+
+def money_window(conn, today):
+    """(first, last) start dates of the money cohort."""
+    if _live_money(conn):
+        return _months_back(today, BENCHMARK_MONTHS), today.isoformat()
+    end = (datetime.date.fromisoformat(MONEY_COMPLETE_BEFORE)
+           - datetime.timedelta(days=1)).isoformat()
+    return _months_back(MONEY_COMPLETE_BEFORE, BENCHMARK_MONTHS), end
+
 
 def _quartile(values, pct):
     ordered = sorted(values)
@@ -596,13 +625,15 @@ def rf1_benchmark(conn, today=None, areas=None):
             (MIN_LOOKER_SIGNATURES, _months_back(today, BENCHMARK_MONTHS)))]
     except Exception:
         audience = []
+    m0, m1 = money_window(conn, today)
     try:
         money = [(r[1], r) for r in conn.execute(
             "SELECT otd_eur + md_eur, areas FROM looker_campaigns "
             "WHERE list_name = 'EN_GB' AND signatures >= ? "
-            "AND start_date < ? AND start_date >= ?",
-            (MIN_LOOKER_SIGNATURES, MONEY_COMPLETE_BEFORE,
-             _months_back(MONEY_COMPLETE_BEFORE, BENCHMARK_MONTHS)))]
+            "AND start_date >= ? AND start_date <= ? "
+            "AND (start_date < ? OR bound = ?)",
+            (MIN_LOOKER_SIGNATURES, m0, m1, MONEY_COMPLETE_BEFORE,
+             LIVE_MONEY_BOUND))]
     except Exception:
         money = []
     for key, rows, value, pcts in (
@@ -685,11 +716,12 @@ def rf1_comparables(conn, areas, today=None, scope="sub-topic",
     money = {}
     try:
         for r in conn.execute(
-                "SELECT area_source, otd_eur, md_eur, start_date FROM "
+                "SELECT area_source, otd_eur, md_eur, start_date, bound FROM "
                 "looker_campaigns WHERE list_name = 'EN_GB' AND signatures "
                 ">= ?", (MIN_LOOKER_SIGNATURES,)):
             m = re.search(r"petition-id join \((\d+)\)", r[0] or "")
-            if m and (r[3] or "") < MONEY_COMPLETE_BEFORE:
+            if m and ((r[3] or "") < MONEY_COMPLETE_BEFORE
+                      or r[4] == LIVE_MONEY_BOUND):
                 money[int(m.group(1))] = (money.get(int(m.group(1)), 0)
                                           + (r[1] or 0) + (r[2] or 0))
     except Exception:
@@ -737,17 +769,18 @@ STALE_DAYS = 35
 
 
 def _freshness(conn, today):
-    """(last logged ISO date, days old) for campaign_performance, or
-    (None, None) when nothing is logged."""
+    """(last logged ISO date, days old, that row's source) for
+    campaign_performance, or (None, None, None) when nothing is logged."""
     try:
         row = conn.execute(
-            "SELECT MAX(logged_at) FROM campaign_performance").fetchone()
+            "SELECT logged_at, source FROM campaign_performance "
+            "ORDER BY logged_at DESC LIMIT 1").fetchone()
     except Exception:
-        return None, None
+        return None, None, None
     if not row or not row[0]:
-        return None, None
+        return None, None, None
     logged = datetime.date.fromisoformat(row[0][:10])
-    return logged.isoformat(), (today - logged).days
+    return logged.isoformat(), (today - logged).days, row[1]
 
 
 def rf1_figures(conn, areas, today=None):
@@ -774,9 +807,7 @@ def rf1_figures(conn, areas, today=None):
         out["n"] = len(vals)
         return out
 
-    logged, age = _freshness(conn, today)
-    money_end = (datetime.date.fromisoformat(MONEY_COMPLETE_BEFORE)
-                 - datetime.timedelta(days=1)).isoformat()
+    logged, age, source = _freshness(conn, today)
     return {
         "bench": bench, "scope": scope,
         "comps": (cohort[:MAX_COMPARABLES] if cohort else
@@ -787,16 +818,41 @@ def rf1_figures(conn, areas, today=None):
         "eur": mb_.get("median") if mb_ else None,
         "audience_window": (_months_back(today, BENCHMARK_MONTHS),
                             today.isoformat()),
-        "money_window": (_months_back(MONEY_COMPLETE_BEFORE,
-                                      BENCHMARK_MONTHS), money_end),
-        "logged": logged, "age": age,
+        "money_window": money_window(conn, today),
+        "money_live": _live_money(conn),
+        "logged": logged, "age": age, "live": source == LIVE_SOURCE,
     }
+
+
+def money_basis_text(fig):
+    """Where the € cohort's figures come from, and why its window is what
+    it is."""
+    if fig.get("money_live"):
+        return ("\u20ac comes from the hand export for campaigns started "
+                "before {0} and from live Bluebook 3.0 for campaigns launched "
+                "from {1}; campaigns started between the two have no "
+                "complete donation record.".format(MONEY_COMPLETE_BEFORE,
+                                                   BLUEBOOK3_START))
+    return ("The \u20ac window ends earlier because donation attribution "
+            "in the hand export is incomplete from {0}: later campaigns "
+            "count for audience but not for \u20ac.".format(
+                MONEY_COMPLETE_BEFORE))
 
 
 def windows_text(fig):
     """The two cohort windows, each with its own dates."""
     coh = fig["bench"]["cohort"]
     nb, mb_ = fig["bench"]["net"], fig["bench"]["money"]
+    if fig.get("money_live"):
+        return ("Benchmark cohort (EN GB, signatures >= {0}): audience from "
+                "campaigns launched {1} to {2}, {3}; \u20ac from campaigns "
+                "started {4} to {5}, {6}. {7}".format(
+                    "{:,}".format(MIN_LOOKER_SIGNATURES),
+                    fig["audience_window"][0], fig["audience_window"][1],
+                    _cohort_text(coh["net"], nb.get("n", 0)),
+                    fig["money_window"][0], fig["money_window"][1],
+                    _cohort_text(coh["money"], mb_.get("n", 0)),
+                    money_basis_text(fig)))
     return ("Benchmark cohort (EN GB, signatures >= {0}): audience from "
             "campaigns launched {1} to {2}, {3}; € from campaigns "
             "started {4} to {5}, {6}. The € window ends earlier because "
@@ -811,13 +867,24 @@ def windows_text(fig):
 
 
 def freshness_text(fig):
-    """When the campaign results were last logged, and what staleness does."""
+    """Where the campaign results came from and when, and what staleness
+    does. Live figures (tools/looker_live.py) say so; a live pull that
+    failed in this run says why the stored figures were used."""
+    failed = ""
+    if LIVE_STATUS and not LIVE_STATUS.get("ok"):
+        failed = (" The live Looker pull failed in this run ({0}), so the "
+                  "stored figures are used.".format(LIVE_STATUS.get("why")))
+    if fig["logged"] and fig.get("live") and fig["age"] <= 1:
+        return ("Data freshness: live from Looker (Petitions Signatures "
+                "3.0, lifetime, all sources), pulled {0}.".format(
+                    fig["logged"]))
     if not fig["logged"]:
         return ("Data freshness: campaign results carry no logged date, so "
                 "the audience cohort cannot be dated. Treat it as "
                 "unverified.")
     text = ("Data freshness: campaign results last logged {0} ({1} days "
-            "before this brief).".format(fig["logged"], fig["age"]))
+            "before this brief).{2}".format(fig["logged"], fig["age"],
+                                          failed))
     if fig["age"] > STALE_DAYS:
         text += (" STALE: campaigns launched since {0} are missing and "
                  "campaigns still running then are understated, so the "
@@ -995,13 +1062,11 @@ def rf1_expectation(conn, areas, today=None, fig=None):
     if mb_:
         money = ("One-time + first monthly donations, email attributed "
                  "(Looker): p25 {0}, median {1}, p75 {2}, p90 {3} "
-                 "(n={4}), campaigns started {5} to {6}, {7}. Donation "
-                 "attribution is incomplete from {8}, so later campaigns "
-                 "are not in this figure.".format(
+                 "(n={4}), campaigns started {5} to {6}, {7}. {8}".format(
                      *[fmt(int(mb_[p])) for p in (25, 50, 75, 90)],
                      mb_["n"], m0, m1,
                      _cohort_text(coh["money"], mb_["n"]),
-                     MONEY_COMPLETE_BEFORE))
+                     money_basis_text(fig)))
     else:
         money = ("NOT HELD: no usable € cohort among EN GB campaigns "
                  "started {0} to {1} (one-time + first monthly, email "
@@ -2077,6 +2142,30 @@ def resolve_slug(wanted, subs, logged):
                   "so read one from brief_log or run --list.".format(wanted))
 
 
+def refresh_live(timeout=900):
+    """Run tools/looker_live.sh and record the outcome in LIVE_STATUS."""
+    global LIVE_STATUS
+    import subprocess
+    try:
+        done = subprocess.run(
+            [os.path.join(ROOT, "tools", "looker_live.sh")],
+            capture_output=True, text=True, timeout=timeout)
+        out = (done.stdout + done.stderr).strip()
+        rc = done.returncode
+    except (OSError, subprocess.TimeoutExpired) as exc:
+        out, rc = str(exc), -1
+    last = out.splitlines()[-1] if out else "no output"
+    for line in out.splitlines():
+        print("  " + line)
+    if rc == 0:
+        LIVE_STATUS = {"ok": True, "why": last}
+    else:
+        why = {3: "Looker unreachable: Claude Code is not available or not "
+                  "signed in here",
+               4: "the pull was refused: " + last}.get(rc, last)
+        LIVE_STATUS = {"ok": False, "why": why}
+
+
 def main():
     force = None
     if "--force" in sys.argv:
@@ -2148,6 +2237,11 @@ def main():
             print("briefs: nothing new")
         return 0
 
+    # Live figures first, whenever Looker is reachable (Christopher, 19
+    # October 2026). A failed pull stores nothing; the briefs then use the
+    # stored figures and say why. --no-live (or BRIEFS_LIVE=0) skips it.
+    if "--no-live" not in sys.argv and os.environ.get("BRIEFS_LIVE") != "0":
+        refresh_live()
     os.makedirs(BRIEFS_DIR, exist_ok=True)
     made = []
     for s in todo:
