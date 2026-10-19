@@ -326,9 +326,10 @@ class FortnightlyTests(unittest.TestCase):
     """X9 (Chris, 10 October 2026): Guatemala runs every second week, in even
     ISO weeks; a hand dispatch always runs."""
 
-    def _run_sh(self, env_extra):
+    def _run_sh(self, env_extra, week=None):
         import subprocess
-        env = {k: v for k, v in os.environ.items() if k != "GITHUB_ACTIONS"}
+        env = {k: v for k, v in os.environ.items()
+               if k not in ("GITHUB_ACTIONS", "GT_FORCE")}
         env.update(env_extra)
         # Stop before the collector: a fake python3 on PATH records the call.
         tmp = tempfile.mkdtemp()
@@ -344,6 +345,15 @@ class FortnightlyTests(unittest.TestCase):
             with open(path, "w") as fh:
                 fh.write(body)
             os.chmod(path, 0o755)
+        if week is not None:
+            # Pin the ISO week the gate reads (`date -u +%V`); every other
+            # date call goes to the real one. Without this the test reasoned
+            # about whatever week it happened to run in.
+            path = os.path.join(tmp, "date")
+            with open(path, "w") as fh:
+                fh.write('#!/bin/sh\nif [ "$1" = "-u" ] && [ "$2" = "+%V" ]; then '
+                         'echo {0:02d}; exit 0; fi\nexec /bin/date "$@"\n'.format(week))
+            os.chmod(path, 0o755)
         env["PATH"] = tmp + os.pathsep + env.get("PATH", "")
         return subprocess.run(["bash", os.path.join(ROOT, "jobs", "gt-weekly.sh")],
                               env=env, capture_output=True, text=True)
@@ -355,17 +365,20 @@ class FortnightlyTests(unittest.TestCase):
         self.assertIn("$((10#$WEEK % 2)) -ne 0", yml)
 
     def test_the_mini_skips_an_odd_week_unless_forced(self):
-        import datetime as dt
-        odd = dt.date.today().isocalendar()[1] % 2 == 1
-        res = self._run_sh({})
-        if odd:
-            self.assertEqual(res.returncode, 0)
-            self.assertIn("fortnightly", res.stdout)
+        # Week 9 checks the leading-zero case (10#09, not octal).
+        for week in (43, 9):
+            res = self._run_sh({}, week=week)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertIn("ISO week {0:02d} is odd".format(week), res.stdout)
             self.assertNotIn("CALLED", res.stdout)
-        else:
+            forced = self._run_sh({"GT_FORCE": "true"}, week=week)
+            self.assertIn("CALLED", forced.stdout)
+
+    def test_the_mini_runs_an_even_week(self):
+        for week in (42, 8):
+            res = self._run_sh({}, week=week)
+            self.assertNotIn("fortnightly", res.stdout)
             self.assertIn("CALLED", res.stdout)
-        forced = self._run_sh({"GT_FORCE": "true"})
-        self.assertIn("CALLED", forced.stdout)
 
 
     def test_a_challenged_mini_hands_the_work_to_github(self):
