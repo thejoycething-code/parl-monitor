@@ -272,7 +272,7 @@ function renderList(){
 }
 
 // --- the member profile ----------------------------------------------------------
-function voteRow(d, code){
+function voteRow(d, code, mi){
   let cls = "X", word = POSWORD[code], sub = "", sent = "";
   if (code === "Y" || code === "N"){
     cls = "N";
@@ -299,7 +299,16 @@ function voteRow(d, code){
       <div class="sent"><b>${esc(d.question)}</b>${d.amendment ? " · " + esc(d.amendment) : ""}${
         d.motion ? ": " + esc(d.motion) : ""}</div>
       ${sent ? `<div class="whyline">${esc(sent)}</div>` : ""}
+      ${mi != null && (d.against || []).includes(mi) ? `<div class="whyline">Against their party's majority on this vote (derived from the roll call: no whip is published).</div>` : ""}
     </div></div>`;
+}
+
+function partyLine(mine, m){
+  const n = mine.filter(d => (d.against || []).includes(m.i)).length;
+  return `<p class="secnote">Party line, DERIVED from each roll call (no whip is published): the side
+    most of the party's members who voted Yes or No took, for parties of three or more, ties left out.
+    Against their party's majority on ${n} of these ${mine.length} vote(s). A free vote or an allowed
+    split looks the same: a record, never a verdict.</p>`;
 }
 
 function renderMember(id){
@@ -348,7 +357,8 @@ function renderMember(id){
     <h2 class="sec">Recorded votes on our ground: ${mine.length}</h2>
     <p class="secnote">The member's position and the motion put. A vote shows as good or bad only
       under a signed reading.</p>
-    ${mine.map(d => voteRow(d, d.pos[m.i])).join("") || '<p class="note">No recorded vote on a roll call we track.</p>'}
+    ${partyLine(mine, m)}
+    ${mine.map(d => voteRow(d, d.pos[m.i], m.i)).join("") || '<p class="note">No recorded vote on a roll call we track.</p>'}
 
     <h2 class="sec">Bills on our ground: ${nS} sponsored, ${nC} cosponsored${nW ? `, ${nW} withdrawn` : ""}</h2>
     <p class="secnote">Bills whose text or record matched an issue we track, newest first. A withdrawn

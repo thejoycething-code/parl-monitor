@@ -34,6 +34,12 @@ COMPACT VOTES. Positions are one string per division, one character per
 member in `members` order: Y Yea, N Nay, P Present, V Not Voting, O any other
 recorded answer, '.' not on
 that roll call (a different chamber, or not yet or no longer a member).
+
+THE PARTY LINE (additive, 19 October 2026, branch country-member-records):
+each roll call's `against` lists the members whose Yea or Nay went against
+their party's majority on it, DERIVED from the roll call by
+src/party_line.py (no whip is published; independents, 'I', never counted).
+Financial disclosures are not read (5 U.S.C. 13107(c); a decision for Chris).
 """
 
 from __future__ import annotations
@@ -256,10 +262,12 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         vs = votes[d["division_key"]]
         codes = ["."] * len(listed)
         parties = {}
+        line_rows = []
         for pid, (position, party, _state) in vs.items():
             code = POS_CODE.get(position or "", "O")
             if pid in index:
                 codes[index[pid]] = code
+                line_rows.append((index[pid], party, code))
             p = parties.setdefault(party or "?", {"Y": 0, "N": 0, "P": 0, "V": 0, "O": 0})
             p[code] += 1
         reading, direction = reading_of(entries.get(d["division_key"]))
@@ -275,7 +283,7 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
             "present": d["present"], "not_voting": d["not_voting"],
             "areas": d["_areas"], "parties": parties, "url": division_url(d),
             "bill_url": bill_url(d["bill_key"]), "pos": "".join(codes),
-            "reading": reading,
+            "reading": reading, "against": derived_against(line_rows),
         }
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
@@ -337,3 +345,15 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
                                                if d["reading"] == "awaiting sign-off"),
                      "file": r5.file_counts(entries, bill_entries)},
     }
+
+
+def derived_against(rows):
+    """Member indexes whose Y or N went against their party's majority on the
+    roll call, DERIVED from it (src/party_line.py: parties of three or more
+    Yes/No votes, ties and members with no group line left out). The party
+    is the one the Clerk's or the Senate's record names at the vote."""
+    from src import party_line as pl
+    # 'I' is the Clerk's code for independents: no group line to break.
+    rows = [(i, None if (party or "").strip().upper() in ("I", "ID") else party, c)
+            for i, party, c in rows]
+    return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))
