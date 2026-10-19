@@ -80,8 +80,78 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 40px;font
 @media(max-width:560px){.vrow{flex-direction:column}.vbox{flex:none;width:100%}
 .hero h1{font-size:29px}}
 </style>
-</head>
-<body>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head>
+<body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+  <div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
+  <details class="edition">
+    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><h6>Weekly edition now, monitor in development</h6><span class="dim">🇪🇺 European Union <span class="st dev">SOON</span></span><span class="dim">🇮🇪 Ireland <span class="st dev">SOON</span></span><span class="dim">🇺🇸 United States <span class="st dev">SOON</span></span><span class="dim">🇦🇺 Australia <span class="st dev">SOON</span></span><span class="dim">🇨🇦 Canada <span class="st dev">SOON</span></span><span class="dim">🇩🇪 Germany <span class="st dev">SOON</span></span><span class="dim">🇫🇷 France <span class="st dev">SOON</span></span><span class="dim">🇪🇸 Spain <span class="st dev">SOON</span></span><span class="dim">🇮🇹 Italy <span class="st dev">SOON</span></span><span class="dim">🇵🇱 Poland <span class="st dev">SOON</span></span><span class="dim">🇵🇹 Portugal <span class="st dev">SOON</span></span><span class="dim">🇳🇱 Netherlands <span class="st dev">SOON</span></span><span class="dim">🇧🇪 Belgium <span class="st dev">SOON</span></span><span class="dim">🇦🇹 Austria <span class="st dev">SOON</span></span><span class="dim">🇨🇭 Switzerland <span class="st dev">SOON</span></span><span class="dim">🇭🇷 Croatia <span class="st dev">SOON</span></span><span class="dim">🇭🇺 Hungary <span class="st dev">SOON</span></span><span class="dim">🇸🇰 Slovakia <span class="st dev">SOON</span></span><span class="dim">🇲🇽 Mexico <span class="st dev">SOON</span></span><span class="dim">🇧🇷 Brazil <span class="st dev">SOON</span></span><span class="dim">🇦🇷 Argentina <span class="st dev">SOON</span></span><span class="dim">🌎 Rest of Latin America <span class="st dev">SOON</span></span><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/" class=""><span class="nic">◉</span>This week</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a><a href="/tracker/#tracker/all" class=""><span class="nic">≡</span>Everything we track</a>
+    <h6>Tools</h6><a href="/mp-votes.html" class=""><span class="nic">✓</span>How did your MP vote?</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA tracker</a><a href="/5ca-sheets.html" class=""><span class="nic">▤</span>5CA sheets and matrix</a><a href="/issues.html" class=""><span class="nic">◎</span>Issue pages</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/bill-timelines.html" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/votes-countries.html" class="on"><span class="nic">◍</span>Votes in other countries</a><span class="off"><span class="nic">✦</span>Debate packs<span class="soon">SOON</span></span>
+    <h6>Editions</h6><a href="/edition.html" class=""><span class="nic">✉</span>This week&#x27;s edition (as in Slack)</a><a href="/archive/" class=""><span class="nic">◷</span>Archive</a>
+  </div>
+  <div class="foot">CitizenGO staff only</div>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><div class="cgo-page">
 <header><div class="wrap">
   <div class="brand">GO <span>CITIZEN</span></div>
   <div class="tag">VOTING RECORDS · BUNDESTAG</div>
@@ -283,5 +353,7 @@ q.addEventListener("blur", () => setTimeout(() => dd.classList.remove("open"), 1
 const h = location.hash.match(/^#mdb-(.+)$/);
 if (h && DATA.members.some(m => m.id === h[1])) renderMember(h[1]); else renderEmpty();
 </script>
-</body>
+</div></div></div><script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script></body>
 </html>

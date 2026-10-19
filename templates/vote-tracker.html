@@ -576,9 +576,24 @@ details.journey > .passage{border-bottom:none;border-radius:0}
   .bandheroside{flex-direction:row;align-items:center;gap:12px}
   .bigdate{min-width:0}
 }
+
+/* ---------- staff site shell (19 Oct 2026): the shared sidebar replaces the top bar ---------- */
+.cgo-main .topbar{display:none}
+/* "Where they stand" 5CA row on each MP's card */
+.stance{padding:12px 28px 14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;border-bottom:1px solid var(--line)}
+.stance .sk{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b9098;margin-right:6px}
+.stance a{margin-left:auto;font-size:12.5px;font-weight:500;color:var(--blue-deep)}
+.sc5{border-radius:5px;padding:3px 9px;font-weight:700;font-size:11.5px;letter-spacing:.02em}
+.sc5.pp,.sc5.p{background:#E9F6EA;color:#2E7D32;border:1px solid #BFE3C2}
+.sc5.mm,.sc5.m{background:#FCEBEA;color:#B23A35;border:1px solid #F3C4C1}
+.sc5.z{background:#F2F3F5;color:#8b9098}
+.sc5 i{font-style:normal;font-weight:400;opacity:.75}
+@media(max-width:640px){.stance{padding-left:18px;padding-right:18px}}
+/*__SHELL_CSS__*/
 </style>
 </head>
 <body>
+<!--__SHELL_OPEN__-->
 
 <div class="topbar">
   <div class="wrap">
@@ -1233,6 +1248,21 @@ function renderEmpty(){
 }
 
 /* ---------- MP card ---------- */
+/* "Where they stand": the member's 5CA placement on each issue, from the
+   week's Commons 5CA sheets (DATA.fca; Christopher, 19 October 2026). Green
+   and red pale chips, labelled, so a placement never reads as a vote. */
+function fcaRow(m){
+  const rows = (DATA.fca || {})[String(m.id)];
+  if (!rows || !rows.length) return "";
+  const cls = {"++":"pp", "+":"p", "0":"z", "-":"m", "--":"mm"};
+  const sign = c => c.replace("--", "\u2212\u2212").replace(/^-$/, "\u2212");
+  const zero = rows.filter(r => r[1] === "0").map(r => r[0]);
+  const chips = rows.filter(r => r[1] !== "0").map(r =>
+    `<span class="sc5 ${cls[r[1]]}" title="${esc(r[0])}: ${esc(r[2] || "")} placement">${sign(r[1])} ${esc(r[0])}${r[2] === "thin" ? " <i>thin</i>" : ""}</span>`).join("");
+  return `<div class="stance"><span class="sk">Where they stand &middot; 5CA</span>${chips}${
+    zero.length ? `<span class="sc5 z">0 ${esc(zero.join(" \u00b7 "))}</span>` : ""}<a href="/5ca.html">Open the 5CA &rarr;</a></div>`;
+}
+
 function renderMP(id){
   const m = byId[id]; if(!m) return;
   // Which divisions are THIS member's to show (Christopher, 2026-08-31:
@@ -1855,6 +1885,7 @@ function renderMP(id){
     ${isPeer(m) && !took ? "" :
       `<div class="card-summary">Took part in <b>${took} of ${mineDivs.length}</b> tracked divisions${verdictLine ? " &middot; " + verdictLine : ""}${
         rebelled ? ` &middot; <span class="rebelsum">rebelled against their party's whip in ${rebelled}</span>` : ""}</div>`}
+    ${fcaRow(m)}
     ${band}
     ${band && rows ? `<div class="recdivider"><span>The record — ${mineDivs.length} division${mineDivs.length === 1 ? "" : "s"}, ${recSpan}</span></div>` : ""}
     ${rows}
@@ -1947,5 +1978,6 @@ document.getElementById("home").addEventListener("click", e=>{e.preventDefault()
 const h = location.hash.match(/^#mp-(\d+)$/);
 if (h && byId[+h[1]]) renderMP(+h[1]); else renderEmpty();
 </script>
+<!--__SHELL_CLOSE__-->
 </body>
 </html>

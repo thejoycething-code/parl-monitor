@@ -216,6 +216,98 @@ def place(where):
     return '<span class="pill {0}">{1}</span>'.format(PLACE.get(w, "p-gov"), e(w))
 
 
+SIDEBAR_MOBILE = """
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}"""
+
+
+def sidebar_css():
+    """The sidebar's styles (and the palette they use), lifted from the home
+    page template so a tool page built elsewhere -- the MP vote page, the 5CA
+    -- carries exactly the same sidebar."""
+    with open(TEMPLATE, encoding="utf-8") as handle:
+        t = handle.read()
+    # The palette is scoped to the sidebar, so a page's own variables (the MP
+    # vote page has its own --line) are untouched.
+    root = t[t.index(":root"):t.index("}", t.index(":root")) + 1].replace(":root", ".side, .cgo-burger", 1)
+    side = t[t.index("/* ---------- sidebar ---------- */"):t.index("/* ---------- main ---------- */")]
+    return root + "\n" + side + """
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+""" + SIDEBAR_MOBILE
+
+
+SHELL_SCRIPT = """<script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+</script>"""
+
+
+def shell(active, counts=None, built=None):
+    """(open, close) HTML that wraps a tool page's body in the shared sidebar."""
+    return ('<div class="cgo-app">' + sidebar(active, counts, built) +
+            '<button class="cgo-burger" aria-label="Menu" onclick="document.getElementById(\'side\').classList.toggle(\'open\')">&#9776;</button>'
+            '<div class="cgo-main">', '</div></div>' + SHELL_SCRIPT)
+
+
+# Which sidebar link is "on" for a page the shell wraps, by its path on the site.
+ACTIVE = (
+    (r"^mp-votes\.html$", "/mp-votes.html"), (r"^5ca\.html$", "/5ca.html"),
+    (r"^5ca-", "/5ca-sheets.html"), (r"^(de-)?issues?(-.*)?\.html$", "/issues.html"),
+    (r"^petitions\.html$", "/petitions.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^bill-timelines\.html$", "/bill-timelines.html"), (r"-votes\.html$|^votes-countries\.html$", "/votes-countries.html"),
+    (r"^edition\.html$", "/edition.html"), (r"^archive/", "/archive/"),
+)
+WRAP_CSS = """
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+"""
+
+
+def active_for(path):
+    """The sidebar link a site path belongs under ('issue-abortion.html' -> '/issues.html')."""
+    for pattern, href in ACTIVE:
+        if re.search(pattern, path):
+            return href
+    return None
+
+
+def wrap(page, path):
+    """Put a page built elsewhere into the shared sidebar. A page that already
+    has it is returned unchanged, so wrapping twice is harmless."""
+    if "cgo-app" in page or 'id="side"' in page:       # has the sidebar (or its own, as the tracker)
+        return page
+    top, bottom = shell(active_for(path))
+    css = "<style>" + sidebar_css() + WRAP_CSS + "</style>"
+    page = page.replace("</head>", css + "</head>", 1) if "</head>" in page else css + page
+    m = re.search(r"<body\b[^>]*>", page)
+    if m:
+        tag = m.group(0)[:-1] + " data-cgo>"
+        page = page[:m.start()] + tag + top + '<div class="cgo-page">' + page[m.end():]
+    else:
+        page = top + '<div class="cgo-page">' + page
+    end = page.rfind("</body>")
+    tail = "</div>" + bottom
+    return page[:end] + tail + page[end:] if end >= 0 else page + tail
+
+
 def side_head():
     """Logo and the edition switcher: the top of every page's sidebar
     (the home page and the tracker views)."""
@@ -236,9 +328,10 @@ def side_head():
 def sidebar(active="home", counts=None, built=None):
     counts = counts or {}
     def nav(icon, label, href, n=None, on=False, soon=False):
+        on = on or (href is not None and href == active)
         tail = '<span class="soon">SOON</span>' if soon else ('<span class="n">{0}</span>'.format(e(n)) if n else "")
         tag = "a" if href else "span"
-        return '<{0} {1}class="{2}"><span class="ic">{3}</span>{4}{5}</{0}>'.format(
+        return '<{0} {1}class="{2}"><span class="nic">{3}</span>{4}{5}</{0}>'.format(
             tag, 'href="{0}" '.format(e(href)) if href else "", "on" if on else ("off" if soon else ""),
             icon, e(label), tail)
     tools = "".join(nav(i, label, href, counts.get(key) if key else None, soon=soon)

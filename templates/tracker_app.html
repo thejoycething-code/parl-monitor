@@ -41,7 +41,7 @@ button, input, select, textarea { font:inherit; color:inherit; }
 .nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
 .nav a:hover { background:#F4F7FC; text-decoration:none; }
 .nav a.on { background:var(--blue); color:#fff; font-weight:700; }
-.nav a .ic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
 .nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
 .nav a.on .n { background:#ffffff33; color:#fff; }
 .nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
@@ -185,25 +185,19 @@ aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); bord
   .dwrap { grid-template-columns:minmax(0,1fr); }
   .cal { display:none; } .listcal { display:block; }
 }
+/*__SHELL_CSS__*/
 @media print { .side, .top, .actions, .star, aside .notes { display:none !important; } .app { display:block; } body { background:#FFF; } }
 </style></head><body>
 <div class="app">
-<nav class="side" id="side" aria-label="Main">
-  <!--SIDEHEAD-->
-  <div class="nav" id="nav"></div>
-  <div class="foot">
-    <a href="/edition.html">This week's edition</a>
-    <a href="/tracker/calendar.ics">Calendar feed (.ics)</a>
-    <a href="/tracker/feed.xml">What changed (RSS)</a>
-    <a href="/tracker/items.csv">Everything as CSV</a>
-  </div>
-</nav>
+<!--SIDEBAR-->
 <div class="main">
   <header class="top">
     <button class="burger" aria-label="Menu" id="burger">&#9776;</button>
     <div class="search"><input id="q" type="search" placeholder="Search everything we track" aria-label="Search"><kbd>/</kbd></div>
     <span class="spacer"></span>
     <a class="topbtn hide-s" href="#home" id="sinceBtn">What changed</a>
+    <a class="topbtn hide-s" href="#watch">Watch list</a>
+    <a class="topbtn hide-s" href="/tracker/calendar.ics" title="Calendar feed for Outlook or Google">Calendar feed</a>
     <button class="topbtn hide-s" onclick="window.print()">Print or save PDF</button>
   </header>
   <div class="page">
@@ -244,24 +238,12 @@ const tag = i => i.priority ? `<span class="tag ${esc(i.priority)}">${esc(i.prio
 
 // ---------- sidebar ----------
 function renderNav(view, type) {
-  const count = t => ITEMS.filter(i => (t === 'all' || (t === 'foreign' ? !isUK(i) : isUK(i) && i.type === t))).length;
-  const present = Object.keys(TYPES).filter(t => count(t));
-  const link = (href, label, n, on, hot) => `<a href="${href}" class="${on ? 'on' : ''}">${label}${n != null ? `<span class="n ${hot ? 'hot' : ''}">${n}</span>` : ''}</a>`;
-  const nchg = DATA.changes.length;
-  document.getElementById('nav').innerHTML =
-    link('/', 'This week') +
-    link('#home', 'What changed', nchg ? nchg : null, view === 'home', nchg) +
-    link('#calendar', 'Calendar', null, view === 'calendar') +
-    link('#watch', 'Watch list', watched.size, view === 'watch') +
-    '<h6>Tracker</h6>' + link('#tracker/all', 'Everything we track', count('all'), view === 'tracker' && type === 'all') +
-    present.map(t => link('#tracker/' + t, TYPES[t][1], count(t), view === 'tracker' && type === t)).join('') +
-    (count('foreign') ? link('#tracker/foreign', 'Other parliaments', count('foreign'), view === 'tracker' && type === 'foreign') : '') +
-    '<h6>Tools</h6>' + link('/mp-votes.html', 'How did your MP vote?') + link('/5ca.html', '5CA tracker') +
-    link('/5ca-sheets.html', '5CA sheets and matrix') + link('/issues.html', 'Issue pages') +
-    link('/petitions.html', 'Petitions') + link('/questions.html', 'Questions and answers') +
-    link('/bill-timelines.html', 'Bill timelines') + link('/votes-countries.html', 'Votes in other countries') +
-    '<h6>Our issues</h6>' + DATA.meta.areas.map(a => link('#tracker/all/' + encodeURIComponent(a), esc(a), null, false)).join('') +
-    '<h6>Editions</h6>' + link('/edition.html', "This week's edition (as in Slack)") + link('/archive/', 'Archive');
+  // The sidebar is the site's shared one (src/home_page.py); here it only
+  // marks where you are: the calendar, or everything we track.
+  document.querySelectorAll('#side .nav a').forEach(a => {
+    const h = a.getAttribute('href');
+    a.classList.toggle('on', view === 'calendar' ? h === '/tracker/#calendar' : h === '/tracker/#tracker/all');
+  });
 }
 
 // ---------- rows ----------
