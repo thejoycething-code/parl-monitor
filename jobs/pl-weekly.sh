@@ -49,10 +49,25 @@ rc=0
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The third argument keeps the sejmiki's 5 minutes (below) out of it.
-python3 tools/pl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 600)" || rc=$?
+python3 tools/pl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
 # What was said and asked in the chamber (tools/pl_chamber.py, parity layer 5):
 # time-boxed to what is left of the hour, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh pl "$SECONDS"
+# What a vote is ON, not just its title (19 October 2026, tools/amendment_text.py):
+# for votes that only name an amendment, minority proposal or motion, the Sejm API's committee reports (wnioski mniejszości), additional reports (poprawki) and Senate resolutions (src/amendtext_pl.py),
+# matched with the country's taxonomy; a tier-1 term in the text's purpose adds its
+# areas to the vote (amendment_text). After the collector and any reclassify,
+# because it re-applies every cached match the collector's upsert reset. New
+# reads within its budget; the rest wait a week (the backlog is read by
+# jobs/amendtext-backfill.sh, AMENDTEXT_CC="pl"). Its failure (exit other
+# than 0 or 3) is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc pl --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
 # The voivodeship assemblies (tools/pl_regions.py, docs/poland-regions-scope.md,
 # 13 October 2026): the sixteen sejmiki's acts from fifteen voivodeship
 # journals (two JSON requests each) and thirteen sejmiki's own registers of
