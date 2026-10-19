@@ -485,19 +485,48 @@ class MemberIntelTests(unittest.TestCase):
         self.assertNotIn("max muster", keys)
         self.assertNotIn("old member", keys)
 
-    def test_the_nebentaetigkeiten_stay_off_without_chris(self):
+    def _de_client(self, sidejobs=None):
         index = '<a href="/ausschuesse/a13_x">x</a>'
         page = ('<title>Ausschuss X - Deutscher Bundestag</title>'
                 'data-dataloader-url="/ajax/member/de/ausschuesse/a13_x/1-1"')
-        client = FakeClient([("/ajax/member/", _read("committee-members-a13.html")),
-                             ("/ausschuesse/a13_x", page), ("/ausschuesse", index)])
+        routes = [("/ajax/member/", _read("committee-members-a13.html")),
+                  ("/ausschuesse/a13_x", page), ("/ausschuesse", index)]
+        if sidejobs is not None:
+            routes.insert(0, ("abgeordnetenwatch.de/api/v2/sidejobs", sidejobs))
+        return FakeClient(routes)
+
+    def test_the_nebentaetigkeiten_switch_off_with_de_sidejobs_0(self):
+        client = self._de_client()
         conn = _store()
-        with mock.patch.dict(os.environ, {}, clear=False):
-            os.environ.pop("DE_SIDEJOBS", None)
+        with mock.patch.dict(os.environ, {"DE_SIDEJOBS": "0"}):
             with mock.patch("src.robots_guard.guard", lambda c, feed, **kw: c):
                 got = mi.fetch_de(conn, client, TODAY, log=lambda *_a: None)
         self.assertEqual(set(got), {"de-ausschuesse"})
         self.assertFalse(any("abgeordnetenwatch" in u for u in client.calls))
+
+    def test_the_nebentaetigkeiten_are_read_by_default_through_the_guard(self):
+        # Chris's decision of 19 October 2026: on, under the written permission.
+        reply = {"meta": {"result": {"total": 1}}, "data": [
+            {"label": "Rechtsanwalt", "income_level": None, "data_change_date": "2026-10-01",
+             "mandates": [{"id": 68814, "label": "Henning Rehbaum (Bundestag 2025 - 2029)"}]}]}
+        client = self._de_client(sidejobs=reply)
+        conn = _store()
+        guarded = []
+        with mock.patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("DE_SIDEJOBS", None)
+            with mock.patch("src.robots_guard.guard",
+                            lambda c, feed, **kw: guarded.append(c) or c):
+                got = mi.fetch_de(conn, client, TODAY, log=lambda *_a: None)
+        self.assertEqual(set(got), {"de-ausschuesse", "de-nebentaetigkeiten"})
+        self.assertEqual(len(got["de-nebentaetigkeiten"][1]), 1)
+        self.assertEqual(sum(1 for u in client.calls if "sidejobs" in u), 1)
+        self.assertTrue(guarded)
+        self.assertEqual(client.throttles.get("www.abgeordnetenwatch.de"), mi.DE_SIDEJOBS_GAP)
+
+    def test_the_sidejobs_api_is_under_the_written_permission(self):
+        from src import robots_guard
+        self.assertIsNotNone(robots_guard.permission_for(mi.DE_SIDEJOBS.format("161", 0, 1000)))
+        self.assertGreaterEqual(mi.DE_SIDEJOBS_GAP, 2.0)   # #196: 30 a minute at most
 
     def test_sidejobs_are_the_members_own_items(self):
         reply = {"data": [{"label": "Mitglied des Aufsichtsrates", "job_title_extra": "Einkommen 2025",

@@ -130,6 +130,14 @@ fi
 python3 tools/ie_5ca.py --all | tee "$LOG_DIR/ie-5ca.log" \
   || echo "  [gap] the 5CA sheets failed; last week's stand"
 
+# The Register of Members' Interests (tools/member_intel.py ie,
+# src/member_registers.py, 19 October 2026): each House's newest register PDF
+# from data.oireachtas.ie (two requests, never archived: the family rule),
+# members' own items into mi_interests; the vote tracker below shows them.
+# A failure is a [gap] line; last run's rows stand.
+python3 tools/member_intel.py ie | tee "$LOG_DIR/ie-member-intel.log" \
+  || echo "  [gap] member-intel: ie not fully read; last run's rows kept"
+
 # The vote tracker and member profiles (tools/make_ie_votes.py ->
 # partner_site/ie-votes.html and docs/ie-votes.html): offline, from the same
 # store, seconds, AFTER the 5CA step because profiles show 5CA placements and

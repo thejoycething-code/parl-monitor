@@ -387,6 +387,14 @@ jobs:
         run: |
           python3 tools/country_agenda.py ca | tee /tmp/ca-agenda.log \
             || echo "  [gap] the week-ahead agenda step failed" | tee -a /tmp/ca-agenda.log
+      - name: Member intelligence (the Ethics Commissioner's registry)
+        # tools/member_intel.py ca, as jobs/ca-weekly.sh runs it (19 October
+        # 2026): MPs' disclosure summaries, sponsored travel and gifts, never
+        # archived; before the profiles. A failure is a [gap] line.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/member_intel.py ca | tee /tmp/ca-member-intel.log \
+            || echo "  [gap] member-intel: ca not fully read; last week's rows kept" | tee -a /tmp/ca-member-intel.log
       - name: Member profiles (profiles/ca/)
         # tools/member_profiles.py ca through the reader adapter src/editions/ca.py;
         # committed with the state below. Never posted.

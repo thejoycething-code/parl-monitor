@@ -257,7 +257,7 @@ function renderList(){
 }
 
 // --- the member profile ----------------------------------------------------------
-function voteRow(d, code){
+function voteRow(d, code, mi){
   let cls = "X", word = POSWORD[code], sub = "", sent = "";
   if (code === "Y" || code === "N"){
     cls = "N";
@@ -284,7 +284,16 @@ function voteRow(d, code){
         d.ayes ?? "?"}-${d.noes ?? "?"}${d.url ? ` · <a href="${esc(d.url)}" rel="noopener">Hansard</a>` : ""}</div>
       <div class="sent"><b>${esc(d.question || "")}</b>${d.motion ? " " + esc(d.motion) : ""}</div>
       ${sent ? `<div class="whyline">${esc(sent)}</div>` : ""}
+      ${mi != null && (d.against || []).includes(mi) ? `<div class="whyline">Against their party's majority on this vote (derived from the roll call: no whip is published).</div>` : ""}
     </div></div>`;
+}
+
+function partyLine(mine, m){
+  const n = mine.filter(d => (d.against || []).includes(m.i)).length;
+  return `<p class="secnote">Party line, DERIVED from each roll call (no whip is published): the side
+    most of the party's members who voted Yes or No took, for parties of three or more, ties left out.
+    Against their party's majority on ${n} of these ${mine.length} vote(s). A free vote or an allowed
+    split looks the same: a record, never a verdict.</p>`;
 }
 
 function renderMember(id){
@@ -317,7 +326,8 @@ function renderMember(id){
     <h2 class="sec">Recorded votes on our ground: ${mine.length}</h2>
     <p class="secnote">The member's Aye, No or pair and the question put. A vote shows as good or bad
       only under a signed reading; a pair never does.</p>
-    ${mine.map(d => voteRow(d, d.pos[m.i])).join("") || '<p class="note">No recorded vote on a division we track.</p>'}
+    ${partyLine(mine, m)}
+    ${mine.map(d => voteRow(d, d.pos[m.i], m.i)).join("") || '<p class="note">No recorded vote on a division we track.</p>'}
 
     <h2 class="sec">Speeches, motions and notices on our ground: ${sp ? sp.count : 0}</h2>
     ${sp ? `<p class="secnote">${esc(kinds)}. The latest ${sp.latest.length}, from Hansard. They show
