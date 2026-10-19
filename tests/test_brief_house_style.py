@@ -136,6 +136,7 @@ class SourcesTests(unittest.TestCase):
         src = open(os.path.join(ROOT, "tools", "make_briefs.py"),
                    encoding="utf-8").read()
         self.assertNotIn("parl-monitor-partner", src)
+        self.assertNotIn("parliamentary-monitor.vercel.app", src)
 
 
 class DeliveryDateTests(unittest.TestCase):

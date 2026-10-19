@@ -138,7 +138,8 @@ DOCUMENTED_APIS = (
     "https://query.wikidata.org/sparql",
     "https://api.github.com/",
     "https://raw.githubusercontent.com/",
-    "https://parl-monitor-partner.vercel.app/",
+    "https://parliamentary-monitor.vercel.app/",
+    "https://parl-monitor-partner.vercel.app/",          # the old address, now a redirect (19 October 2026)
 )
 
 

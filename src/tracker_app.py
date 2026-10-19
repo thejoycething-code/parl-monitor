@@ -480,7 +480,7 @@ def to_ics(items, today, stamp):
     return "\r\n".join(lines) + "\r\n"
 
 
-def to_rss(items, change_list, today, base="https://parl-monitor-partner.vercel.app/tracker/"):
+def to_rss(items, change_list, today, base="https://parliamentary-monitor.vercel.app/tracker/"):
     by_id = {it["id"]: it for it in items}
     words = {"new": "New", "stage": "Moved", "date": "Date changed", "signatures": "Signatures", "gone": "Left the tracker"}
     entries = []
