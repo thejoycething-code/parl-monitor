@@ -117,12 +117,6 @@ def against(rows, side, min_group=MIN_GROUP, line=None):
     return out
 
 
-def mark(v):
-    """A vote dict's state against the derived line: 'with', 'against', or
-    None (no line: small, tied or no party; abstained or absent)."""
-    return v.get("derived_line")
-
-
 def counts(votes):
     """{'with': n, 'against': n} over the votes that carry a derived line."""
     out = {}
