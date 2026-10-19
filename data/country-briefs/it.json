@@ -1,13 +1,14 @@
 {
  "it-delega-al-governo-per-l-introduzione-dell-educaz-19-s-1334": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0caed959dbefdfd81c53aefec0432626f96c36fb5260f7b92a27ba58ef3ee2ea",
+  "content": "bd71d7f02dce634b4b0030985ae0e694235c9767f04c87d74d796ac27f63d4a0",
   "generated": "2026-10-17",
   "key": "19/S.1334",
   "ready": false,
-  "sha": "a28fcad7e7f271164530bace14d7064f277d8053777b6fea53c61d36de7fdc9e",
+  "sha": "05e7e8537dcf023b7ae0d898aeb251bb8a1aeba7597efcd509cd470ed72b2abe",
   "title": "Delega al Governo per l'introduzione dell'educazione alla relazione e ai sentimenti nelle istituzioni scolastiche di ogni ordine e grado"
  },
  "it-discussione-sulle-linee-generali-della-proposta-20261014-10-2": {
@@ -23,103 +24,112 @@
  },
  "it-disposizioni-finalizzate-all-introduzione-di-per-19-s-979": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "758bd9358685d9e197cf775fbec7720f9776f1a232c20368e5b59bd8bf2b7efb",
+  "content": "54c32066993ff30fcf9530e0d9c9b5e8d93d7a9b12e66b19810d824bcf8c086e",
   "generated": "2026-10-17",
   "key": "19/S.979",
   "ready": false,
-  "sha": "f0e6c06515184c3816ef5d7038ed9348a4932bf33afa324a8b420937f9ddf2de",
+  "sha": "0c46574e4db7acb84c14407d05626144fe23fe5c780abc8a69bc7a1b97d3a414",
   "title": "Disposizioni finalizzate all'introduzione di percorsi di educazione all'affettività e di educazione sessuale nell'ambito del sistema nazionale di istruzione"
  },
  "it-disposizioni-in-materia-di-prevenzione-dell-infe-19-s-2057": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "037b9344baa90d4905d29cc5dfd8fb0377ed93b7e9a9765fadc9eaa67e6df196",
+  "content": "75562950f3241c9f5460dc9e4c74d428993bca57e82b321e658f7165ad9d2554",
   "generated": "2026-10-12",
   "key": "19/S.2057",
   "ready": false,
-  "sha": "4af4964299f6c40eede137070bb22abb0869e6d5e90ea337411c50eeba30c89e",
+  "sha": "b5d8d4322cec4fd56a82c9bb82dd53f51ea0a59672174b84cc90e744a97599ba",
   "title": "Disposizioni in materia di prevenzione dell'infertilità e di preservazione della fertilità femminile"
  },
  "it-disposizioni-per-agevolare-l-accesso-alle-presta-19-c-3105": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-17 tools/country_briefs.py refreshed by the builder"
+   "2026-10-17 tools/country_briefs.py refreshed by the builder",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e2af2e5c4299b72ad3369d3a20aba5358255a8dcc8b1d6b774cd84d5d4d3d20c",
+  "content": "3fddfc27cc13f7cd6d8396051e2ba3a656d6100957b210b3697d7a41a79a9b76",
   "generated": "2026-10-12",
   "key": "19/C.3105",
   "ready": false,
-  "sha": "c8444e95e65240c16b0b29223a0eb2e99b2cf9726f8cf68360400baa4e584581",
+  "sha": "544cb8d24b4642c2840c8bb1741f341f728c31157d207bc8aa0f8151b7df898e",
   "title": "Disposizioni per agevolare l'accesso alle prestazioni sanitarie di crioconservazione degli ovociti a scopo precauzionale"
  },
  "it-disposizioni-per-la-promozione-dell-accesso-alle-19-c-3084": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-17 tools/country_briefs.py refreshed by the builder"
+   "2026-10-17 tools/country_briefs.py refreshed by the builder",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8356bef18511893c45adbbda1e795fc19fe9c4d5c8080b71fffc8171d2c2767a",
+  "content": "98a1c90d1480e6373b0270c8f9631b1d7ecc1dc1c65263a3d5e388ea0dc3fd0d",
   "generated": "2026-10-12",
   "key": "19/C.3084",
   "ready": false,
-  "sha": "a4c799091d30d4a5e455847e2bb4e6c84496f05f74def1fd2cee3bca80c7ba27",
+  "sha": "8bd3ef61b540fc6ee5676f0d2fc11f7cc1992c2d1dd1f1b03ca6861f10c1e7a6",
   "title": "Disposizioni per la promozione dell'accesso alle tecniche di preservazione della fertilità per fini sociali"
  },
  "it-introduzione-dell-educazione-all-affettivita-e-a-19-s-294": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "48e4ba0649c126bf0d7944c74691fc707902f1890bafcc5d47e5a396fef8353e",
+  "content": "ac9dc815916cf45ce0d9850ba1ed68a0f6550a460115beb961bc2742e9986f0a",
   "generated": "2026-10-12",
   "key": "19/S.294",
   "ready": false,
-  "sha": "9d0710f8679452c744fdd5cbafb29671647ca3ce6d4e31c8f619451ab96d0b65",
+  "sha": "4d12a6e3d2ddb2ac3eca46c416b7fe9e313fab60004d246ff322ec2b794b83d6",
   "title": "Introduzione dell'educazione all'affettività e al rispetto delle differenze nelle attività didattiche delle scuole del sistema nazionale di istruzione"
  },
  "it-introduzione-dell-educazione-sentimentale-sessua-19-s-943": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4825be51e56b1436c8fe6211f3ffa82e3e222b1b214241dbb8caca0594a5f436",
+  "content": "b5e7028bb3a7135376466c6e01405d93dd79ff06bc345a4ac2932dfc2bbce283",
   "generated": "2026-10-12",
   "key": "19/S.943",
   "ready": false,
-  "sha": "86b9742b1e432934d848ea26e8caa74c7374c41cbb081c48427d1e0a9901d944",
+  "sha": "a685708d56b4b64c7395133a38e668bfcfce1724f40309a0eada7ba990b3dbf4",
   "title": "Introduzione dell'educazione sentimentale, sessuale e affettiva nelle scuole"
  },
  "it-introduzione-dell-insegnamento-dell-educazione-e-19-s-579": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "73d950b2bbe6d1e3566618530271591a98844c4c398debd818179d1eda78dbc3",
+  "content": "d71480e4712382a7d2379668aa1fdb650a1d50b9f39501e8bb9d74612c82f3bf",
   "generated": "2026-10-12",
   "key": "19/S.579",
   "ready": false,
-  "sha": "0905a974b872455bccecb31984adbac4c398a3d1e1fe25e0c4d37ed26d4e7c76",
+  "sha": "e737d5401d7da71fab63b6492089b7f159b77abb43a3fdbe33764d0d640f1d5b",
   "title": "Introduzione dell'insegnamento dell'educazione emotivo-sentimentale nei programmi scolastici del sistema educativo di istruzione e di formazione, al fine di contrastare il fenomeno del femminicidio"
  },
  "it-introduzione-dell-insegnamento-scolastico-dell-e-19-s-1394": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "451aa998fcfec453456ba244781b478dc333390d78e89a8ccc2f3d7cb1e1a795",
+  "content": "6cbec69fa6897b06a16b6b74b3cfcc64280681866644884c0202d4e1314f3219",
   "generated": "2026-10-17",
   "key": "19/S.1394",
   "ready": false,
-  "sha": "0af23373343214efe6d71df75f053dead111b52be6d9155ad8d0536172692a28",
+  "sha": "44ad80e03f4cddcfee1e2dbebb22ea159b4b224701526d74ba556c90a445213e",
   "title": "Introduzione dell'insegnamento scolastico dell'educazione sentimentale in tutte le scuole di ogni ordine e grado, statali, private e paritarie"
  },
  "it-modifica-alla-legge-20-agosto-2019-n-92-in-mater-19-s-1064": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "81db71dabd3cf0012138f16d32573a76af8fcd30ca90feacd9e679833830776d",
+  "content": "0cd95a069980b88e49c403e61d384ed032413f8b6de35ee621c330124ac6bc4d",
   "generated": "2026-10-17",
   "key": "19/S.1064",
   "ready": false,
-  "sha": "0ebc8a22b83f072a9aad7918f6993d9f70adf200394b432b348f7dd28428759f",
+  "sha": "e3051777bb9665d310c61c2d55d2d4f59fbe9e59e43bf6f70578bfd9613b7468",
   "title": "Modifica alla legge 20 agosto 2019, n. 92, in materia di introduzione dell'educazione all'emotività, all'affettività e alla sessualità nell'ambito dell'insegnamento trasversale dell'educazione civica"
  },
  "it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003": {

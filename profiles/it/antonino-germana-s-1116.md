@@ -14,7 +14,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 - LSP-PSd'Az: 18 October 2022 to 7 November 2022 (the Senate's group spells)
 - LSP-PSd'Az: 8 November 2022 to now (the Senate's group spells)
 - LSP-PSd'Az: 25 February 2025 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 24 November 2022, last 7 October 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 24 November 2022, last 13 October 2026).
 
 ## Votes on our ground (62)
 
@@ -50,7 +50,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 252 of 384 recorded vote(s) (85 excused or on leave, 47 present, not voting), 2026-02-04 to 2026-10-07.
+- **Plenary votes** (derived): cast a vote in 288 of 433 recorded vote(s) (85 excused or on leave, 60 present, not voting), 2025-10-15 to 2026-10-13.
 
 Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
