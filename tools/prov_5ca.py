@@ -99,6 +99,22 @@ def load_member_amendments(path=MEMBER_AMEND_PATH):
     return out
 
 
+def load_party_caps(path=MEMBER_AMEND_PATH):
+    """{(prov, party): entry}: the strongest column a reviewer allows any
+    member of that party, on every area (party_caps in the same file)."""
+    import yaml
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as handle:
+        cfg = yaml.safe_load(handle) or {}
+    out = {}
+    for e in cfg.get("party_caps") or []:
+        if e.get("max") not in ("+", "0"):
+            raise ValueError("party cap {0}/{1}: max must be + or 0".format(e.get("prov"), e.get("party")))
+        out[(str(e["prov"]), str(e["party"]))] = e
+    return out
+
+
 def status(entry):
     """'confirmed', 'draft', 'unplaceable', 'unread' or 'none' (as tools/ca_5ca.py)."""
     if not entry:
@@ -136,9 +152,11 @@ def _in_area(areas, area):
     return area in json.loads(areas or "[]")
 
 
-def build_rows(conn, prov, area, entries, bill_entries, amendments=None):
+def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_caps=None):
     if amendments is None:
         amendments = load_member_amendments()
+    if party_caps is None:
+        party_caps = load_party_caps()
     members ={r["member_key"]: dict(r) for r in conn.execute(
         "SELECT * FROM prov_members WHERE prov=?", (prov,))}
     resolver = pn.Resolver.from_conn(conn, prov)
@@ -239,6 +257,12 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None):
             based, confidence = "no confirmed reading", "n/a (evidence only)"
         else:
             based, confidence, comments = "no evidence", "", ["No recorded activity on this area"]
+        cap = party_caps.get((prov, m["party"] or ""))
+        if cap and column == "++":
+            comments = [c for c in comments if not c.startswith("CAPPED at +:")]
+            comments.insert(0, "CAPPED at {0} by party rule ({1}, {2}): {3}".format(
+                cap["max"], cap["by"], cap["dated"], " ".join(str(cap.get("why") or "").split())))
+            column, capped = cap["max"], True
         amended = amendments.get((prov, str(key), area))
         if amended:
             comments.insert(0, "AMENDED to {0} by {1}, {2} (the record gave {3}): {4}".format(

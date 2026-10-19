@@ -105,7 +105,9 @@ class TaxonomySyncTests(unittest.TestCase):
         # areas 3 and 5, boilerplate vetoed; tests/test_v126_terms.py.
         # v1.27 (16 October 2026): Canada's 2SLGBTQI+ family as guarded,
         # vetoed tier-2 stems in areas 3 and 5; tests/test_v127_terms.py.
-        self.assertEqual(version, "1.27")
+        # v1.28 (19 October 2026): "forced conversion*" vetoed by parking,
+        # "conversion therapy" and "Indian Act"; tests/test_v128_terms.py.
+        self.assertEqual(version, "1.28")
         self.assertEqual(len(areas), 13)
         # v1.7 (17 Sept 2026): ePrivacy at tier 1. The Parliament's second
         # reading on the chat-control derogation ran to 28 roll calls on

@@ -35,6 +35,13 @@
 #                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #                         >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
+#                       on-v128  taxonomy v1.28: the Ontario Hansard day of 9 March
+#                                2020 re-read, so the GO Transit speech's tags are
+#                                re-derived; then Ontario's 5CA sheets.
+#                       cd ~ && ONE_OFF=on-v128 MINUTES=20 JOB_TIMEOUT=2400 \
+#                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
+#                         >> ~/runner/logs/prov-backfill.log 2>&1 &
+#
 # A day or session read badly stays owed and is read again by the next run.
 # Runs under the Mini's lock, so it queues behind (and holds up) the
 # scheduled jobs: start long ones when the calendar is quiet.
@@ -45,8 +52,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|on-closure) ;;
-  *) echo "ONE_OFF must be nb-56-4 or on-closure, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|on-closure|on-v128) ;;
+  *) echo "ONE_OFF must be nb-56-4, on-closure or on-v128, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -75,6 +82,15 @@ if [ "${ONE_OFF:-}" = "nb-56-4" ]; then
   python3 tools/prov_speeches.py --prov mb --session 43-1 --since 2024-05-10 --until 2024-05-10 \
     --budget-seconds 300 || rc=1
   set -- nb nl mb
+elif [ "${ONE_OFF:-}" = "on-v128" ]; then
+  # Taxonomy v1.28 (19 October 2026): "forced conversion*" is vetoed by
+  # parking, so Catherine Fife's GO Transit speech of 9 March 2020 leaves
+  # freedom of religion. Re-reading the day re-tags its speeches; then
+  # Ontario's 5CA sheets.
+  echo "one-off on-v128: Ontario Hansard of 9 March 2020 re-read"
+  python3 tools/prov_speeches.py --prov on --session 42-1 --since 2020-03-09 --until 2020-03-09 \
+    --refresh --budget-seconds 600 || rc=1
+  set -- on
 elif [ "${ONE_OFF:-}" = "on-closure" ]; then
   # The days come from the store BEFORE the re-read, when a closure's question
   # still carries its "Motion for closure on" line. A day not reached within
