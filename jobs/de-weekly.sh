@@ -1,5 +1,7 @@
 #!/bin/bash
 # Germany weekly on the Mac Mini (tools/mini_run.sh de-weekly, Sundays 20:00 London).
+#     DE_RECLASSIFY=true    re-derive stored roll calls' areas and re-gate their
+#                           amendment text first (one-off, after a taxonomy or gate change)
 # .github/workflows/de-weekly.yml is the backup and skips itself when this has run
 # (mini-check).
 #
@@ -20,6 +22,16 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Germany weekly}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
+
+# DE_RECLASSIFY=true (20 October 2026): re-derive every stored roll call's
+# areas offline (tools/de_rollcalls.py --reclassify), then re-gate every read
+# Drucksache text against them (tools/amendment_text.py --limit 0, from the
+# cache), in that order: the per-area gate (#230) reads the vote's own areas,
+# so the NIPT polls 6727/6715 come out right only after the reclassify.
+if [ "${DE_RECLASSIFY:-}" = "true" ]; then
+  python3 tools/de_rollcalls.py --reclassify || exit 1
+  python3 tools/amendment_text.py --cc de --limit 0 || [ $? -eq 3 ] || exit 1
+fi
 
 rc=0
 (

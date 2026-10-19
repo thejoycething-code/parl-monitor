@@ -35,7 +35,16 @@ def _commands(text):
     """The python3 tools/run_* invocations, in order, ignoring the fetches
     (each caller fetches the store its own way) and comments."""
     out = []
+    skipping = False
     for line in text.splitlines():
+        # A hand-only switch (`if [ "${XX_RECLASSIFY:-}" = "true" ]; then ... fi`)
+        # is the job's counterpart of a workflow's dispatch-only step.
+        if re.match(r'\s*if \[ "\$\{[A-Z]+_RECLASSIFY:-\}" = "true" \]; then', line):
+            skipping = True
+            continue
+        if skipping:
+            skipping = line.strip() != "fi"
+            continue
         line = line.split("#", 1)[0]
         for m in re.finditer(r"python3 ((?:tools/)?[\w]+\.py(?: -{0,2}[\w-]+)?)", line):
             cmd = m.group(1)
