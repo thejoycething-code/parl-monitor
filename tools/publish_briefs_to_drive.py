@@ -194,8 +194,8 @@ def parse_brief_csv(rows):
             section = None
             continue
         if key.startswith("RF#"):
-            # (comment, Plan score): RF#1 may carry a computed Plan score
-            # (12 October 2026); the others are blank.
+            # (comment, Plan score): any row may carry a suggested score
+            # (campaign-brief-filler 0.1.2); a row without one is blank.
             rf4[key] = (row[3] if len(row) > 3 else "",
                         row[2] if len(row) > 2 else "")
             continue
