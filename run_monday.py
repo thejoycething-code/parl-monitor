@@ -321,6 +321,19 @@ def main():
         print("tracker: {0} item(s), {1} change(s) -> {2}".format(t_n, t_changed, t_path))
     except Exception as exc:                                # noqa: BLE001
         print("tracker: skipped ({0})".format(exc))
+        t_n = None
+    # The staff site's home page (Christopher, 2026-10-19): this edition as a
+    # dashboard; partner.build_site makes it index.html.
+    from src import home_page as _home
+    try:
+        h_path = _home.build(os.path.join(ROOT, "partner_site"), partner_md,
+                             counts={"tracked": t_n, "archive": len(weeks), "issues": len(
+                                 [a for a in _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
+                                  if a not in partner.HIDDEN_AREAS])},
+                             built=datetime.date.today().strftime("%a %d %b %Y").replace(" 0", " "))
+        print("home page: {0}".format(h_path))
+    except Exception as exc:                                # noqa: BLE001
+        print("home page: skipped ({0})".format(exc))
     pq_conn.close()
     site = partner.build_site(os.path.join(ROOT, "partner_site"), week, partner_md, weeks,
                               pq_rows=pq_edition.pq_rows,

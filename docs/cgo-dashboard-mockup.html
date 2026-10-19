@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CGO monitor dashboard</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Campaign direction (docs/cgo-app-mockups.html, 3) with a left sidebar; content mirrors the
+   weekly Slack monitor, Edition 10, Monday 19 October 2026 (editions/parliamentary-monitor-2026-10-19.md). */
+:root { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+.app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .ic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
+/* ---------- main ---------- */
+.main { min-width:0; }
+.hero { background:var(--blue); color:#fff; padding:1.3rem 2rem 4.6rem; }
+.topline { display:flex; align-items:center; gap:.8rem; }
+.search { flex:1; max-width:30rem; background:#ffffff26; border:1px solid #ffffff40; border-radius:999px; padding:.45rem .9rem; font-size:.85rem; color:#ffffffD9; }
+.topline .btn { margin-left:auto; border:1px solid #ffffff66; color:#fff; border-radius:999px; padding:.35rem .9rem; font-size:.8rem; font-weight:700; }
+.hero .ed { margin-top:1.4rem; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; opacity:.85; }
+.hero h1 { font-size:2rem; font-weight:900; margin:.25rem 0 .8rem; letter-spacing:-.01em; line-height:1.15; max-width:52rem; }
+.sitting { display:flex; flex-wrap:wrap; gap:.4rem; }
+.sitting span { background:#ffffff26; border-radius:999px; padding:.2rem .7rem; font-size:.78rem; }
+.sitting span b { font-weight:700; }
+.sitting span.off { background:#00000026; }
+.wrap { padding:0 2rem 3rem; margin-top:-3.3rem; }
+.bigs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.big { background:var(--card); border-radius:16px; padding:1.05rem 1.15rem 1.1rem; box-shadow:0 6px 20px #4285f41f; border-top:5px solid var(--red); display:flex; flex-direction:column; }
+.big .when { font-size:.72rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:var(--red); }
+.big .where { display:inline-block; margin-left:.3rem; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .5rem; vertical-align:.1em; }
+.big b { display:block; color:var(--head); font-size:1rem; line-height:1.3; margin:.4rem 0 .45rem; }
+.big p { margin:0; font-size:.84rem; }
+.big .ctx { margin-top:auto; padding-top:.6rem; font-size:.78rem; border-top:1px solid var(--line); }
+.big .iss { display:inline-block; margin-top:.5rem; font-size:.7rem; font-weight:700; color:var(--blue); }
+.grid { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); gap:1rem; margin-top:1rem; align-items:start; }
+.col { display:flex; flex-direction:column; gap:1rem; min-width:0; }
+.card { background:var(--card); border-radius:16px; padding:1.15rem 1.25rem; min-width:0; }
+.card h2 { font-size:1.05rem; font-weight:900; color:var(--head); margin:0 0 .25rem; display:flex; justify-content:space-between; align-items:baseline; gap:.6rem; }
+.card h2 a { font-size:.78rem; font-weight:500; white-space:nowrap; }
+.card .sub { font-size:.8rem; opacity:.8; margin:0 0 .7rem; }
+.pill { display:inline-block; font-size:.64rem; font-weight:700; border-radius:999px; padding:.06rem .5rem; white-space:nowrap; }
+.p-c { background:#E6F4EA; color:var(--green-d); } .p-l { background:#FCE8E6; color:#C0392B; } .p-ni { background:#EEE6FB; color:#6A3FC2; }
+.p-jc { background:#E8F0FE; color:var(--blue-d); } .p-of { background:#FFF6D6; color:var(--amber-d); } .p-gov { background:#EEF1F6; color:var(--ink); }
+.issue { font-size:.72rem; color:var(--blue); font-weight:500; }
+.day { display:grid; grid-template-columns:3.1rem minmax(0,1fr); gap:.85rem; padding:.65rem 0; border-top:1px solid var(--line); }
+.day:first-of-type { border-top:0; }
+.dt { text-align:center; background:#EEF4FF; border-radius:10px; padding:.3rem 0; color:var(--blue); font-weight:900; line-height:1.1; align-self:start; }
+.dt small { display:block; font-weight:500; font-size:.64rem; text-transform:uppercase; }
+.dt.bigd { background:var(--red); color:#fff; }
+.ev { font-size:.88rem; color:var(--head); padding:.15rem 0; }
+.ev .why { display:block; font-size:.8rem; color:var(--ink); margin-top:.1rem; }
+.later { display:grid; grid-template-columns:4.6rem minmax(0,1fr); gap:.6rem; padding:.45rem 0; border-top:1px solid var(--line); font-size:.85rem; }
+.later .d { font-weight:700; color:var(--head); font-size:.8rem; }
+.vote { padding:.7rem 0; border-top:1px solid var(--line); }
+.vote:first-of-type { border-top:0; }
+.vote .t { font-size:.88rem; color:var(--head); display:flex; justify-content:space-between; gap:.6rem; }
+.vote .t b { white-space:nowrap; }
+.vbar { display:flex; height:.65rem; border-radius:999px; overflow:hidden; margin:.35rem 0 .2rem; background:#EEF1F6; }
+.vbar i { display:block; }
+.vote .meta { font-size:.74rem; opacity:.8; display:flex; justify-content:space-between; }
+.bills { width:100%; border-collapse:collapse; font-size:.84rem; }
+.bills th { text-align:left; font-size:.68rem; letter-spacing:.06em; text-transform:uppercase; color:#8A9097; font-weight:700; padding:.3rem .4rem; border-bottom:1px solid var(--line); }
+.bills td { padding:.55rem .4rem; border-bottom:1px solid var(--line); vertical-align:top; }
+.bills td b { color:var(--head); font-weight:500; }
+.bills .lg { font-size:.7rem; opacity:.75; display:block; }
+.mv { font-size:.64rem; font-weight:900; border-radius:999px; padding:.06rem .5rem; white-space:nowrap; }
+.mv.new { background:var(--red); color:#fff; } .mv.up { background:#E6F4EA; color:var(--green-d); } .mv.same { background:#EEF1F6; color:#8A9097; }
+.decide { background:#FFF6D6; border:1px solid #F5DE8A; border-radius:16px; padding:1rem 1.15rem; }
+.decide h2 { font-size:.95rem; margin:0 0 .35rem; color:#7A5800; font-weight:900; }
+.decide p { margin:0; font-size:.85rem; color:#5E4600; }
+.pet { padding:.6rem 0; border-top:1px solid var(--line); font-size:.86rem; }
+.pet:first-of-type { border-top:0; }
+.pet b { color:var(--head); font-weight:500; display:block; }
+.meter { height:.5rem; background:#EEF1F6; border-radius:999px; overflow:hidden; margin:.35rem 0 .15rem; position:relative; }
+.meter i { display:block; height:100%; background:var(--blue); border-radius:999px; }
+.meter u { position:absolute; top:-2px; bottom:-2px; width:2px; background:#2B2F33; }
+.pet .meta { font-size:.74rem; opacity:.8; display:flex; justify-content:space-between; }
+.q { padding:.6rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.q:first-of-type { border-top:0; }
+.q .who { font-size:.74rem; opacity:.8; }
+.q b { color:var(--head); font-weight:500; display:block; margin:.1rem 0; }
+.face { display:flex; align-items:center; gap:.7rem; padding:.55rem 0; border-top:1px solid var(--line); font-size:.85rem; }
+.face:first-of-type { border-top:0; }
+.av { width:2.4rem; height:2.4rem; flex:none; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:900; color:#fff; font-size:.8rem; }
+.face small { display:block; font-size:.74rem; opacity:.8; }
+.face .st2 { margin-left:auto; font-weight:900; font-size:.72rem; border-radius:999px; padding:.15rem .6rem; white-space:nowrap; }
+.pub { padding:.45rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.pub:first-of-type { border-top:0; }
+.pub .meta { font-size:.72rem; opacity:.75; }
+.am { display:flex; gap:.6rem; padding:.55rem 0; border-top:1px solid var(--line); font-size:.84rem; }
+.am:first-of-type { border-top:0; }
+.am .lbl { flex:none; font-weight:900; color:var(--blue); width:3.4rem; }
+.am .who { font-size:.74rem; opacity:.8; }
+.si { display:flex; gap:.8rem; align-items:center; font-size:.84rem; }
+.si .badge { flex:none; background:#F0ECFB; color:var(--violet); font-weight:900; border-radius:12px; padding:.5rem .6rem; font-size:.75rem; text-align:center; line-height:1.1; }
+.cov { font-size:.76rem; opacity:.8; margin-top:1rem; padding:0 .2rem; }
+.cov li { margin:.15rem 0; }
+.burger { display:none; }
+
+@media (max-width: 980px) {
+  .app { grid-template-columns:minmax(0,1fr); }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:40; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .burger { display:block; background:none; border:0; color:#fff; font-size:1.4rem; cursor:pointer; padding:0; }
+  .hero { padding:1rem 1rem 4.2rem; } .hero h1 { font-size:1.5rem; } .topline .btn { display:none; }
+  .wrap { padding:0 1rem 2rem; }
+  .bigs, .grid { grid-template-columns:minmax(0,1fr); }
+  .bills .hide-s { display:none; }
+}
+</style></head><body>
+<div class="app">
+
+<!-- =================== SIDEBAR =================== -->
+<nav class="side" id="side" aria-label="Main">
+  <div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
+
+  <details class="edition">
+    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>● Live edition</small></span><span class="car">▾</span></summary>
+    <div class="menu">
+      <h6>Full monitor</h6>
+      <a href="#">🇬🇧 United Kingdom <span class="st live">LIVE</span></a>
+      <h6>Weekly edition now · monitor in development</h6>
+      <a href="#" class="dim">🇪🇺 European Union <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇮🇪 Ireland <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇺🇸 United States <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇦🇺 Australia <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇨🇦 Canada <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇩🇪 Germany <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇫🇷 France <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇪🇸 Spain <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇮🇹 Italy <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇵🇱 Poland <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇵🇹 Portugal <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇳🇱 Netherlands <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇧🇪 Belgium <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇦🇹 Austria <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇨🇭 Switzerland <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇭🇷 Croatia <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇭🇺 Hungary <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇸🇰 Slovakia <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇲🇽 Mexico <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇧🇷 Brazil <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🇦🇷 Argentina <span class="st dev">SOON</span></a>
+      <a href="#" class="dim">🌎 Rest of Latin America (11) <span class="st dev">SOON</span></a>
+      <h6>Planned</h6>
+      <a href="#" class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></a>
+      <a href="#" class="dim">🌍 Africa <span class="st plan">2027</span></a>
+    </div>
+  </details>
+
+  <div class="nav">
+    <a href="#" class="on"><span class="ic">◉</span>This week <span class="n">Ed. 10</span></a>
+    <a href="#"><span class="ic">▦</span>Calendar</a>
+    <a href="#"><span class="ic">≡</span>Everything we track <span class="n">456</span></a>
+    <h6>Tools</h6>
+    <a href="#"><span class="ic">✓</span>How did your MP vote?</a>
+    <a href="#"><span class="ic">◐</span>5CA tracker</a>
+    <a href="#"><span class="ic">▤</span>5CA sheets and matrix</a>
+    <a href="#"><span class="ic">◎</span>Issue pages <span class="n">13</span></a>
+    <a href="#"><span class="ic">✎</span>Petitions <span class="n">15</span></a>
+    <a href="#"><span class="ic">?</span>Questions and answers</a>
+    <a href="#"><span class="ic">⇢</span>Bill timelines</a>
+    <a href="#"><span class="ic">◍</span>Debate packs <span class="soon">SOON</span></a>
+    <h6>Editions</h6>
+    <a href="#"><span class="ic">✉</span>Edition 10 (as posted to Slack)</a>
+    <a href="#"><span class="ic">◷</span>Archive <span class="n">13</span></a>
+  </div>
+  <div class="foot">Built Mon 19 Oct 2026, 04:00 · CitizenGO staff only</div>
+</nav>
+
+<!-- =================== MAIN =================== -->
+<div class="main">
+  <header class="hero">
+    <div class="topline"><button class="burger" onclick="document.getElementById('side').classList.toggle('open')" aria-label="Menu">☰</button>
+      <div class="search">Search bills, members, votes, questions ...</div><a class="btn" href="#">Post to Slack ↗</a></div>
+    <div class="ed">Edition 10 · Monday 19 October 2026</div>
+    <h1>Three big dates: NI conversion practices, puberty blockers in the Lords, and the Courts Bill's second reading.</h1>
+    <div class="sitting">
+      <span><b>Commons and Lords</b> sitting</span>
+      <span class="off"><b>Holyrood</b> in recess until Sun 25 Oct</span>
+      <span><b>Senedd</b> Plenary Tue 20 and Wed 21</span>
+      <span><b>NI Assembly</b> sitting, recess from Sat 24</span>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <!-- Big dates -->
+    <div class="bigs">
+      <div class="big"><span class="when">Today, Mon 19 Oct <span class="where p-ni">NI ASSEMBLY</span></span>
+        <b>Extension of Committee Stage: Conversion Practices (Criminalisation) Bill</b>
+        <p>Plenary motion to extend the committee's time on the bill.</p>
+        <span class="iss">Conversion practices</span>
+        <div class="ctx">Last Assembly vote: Second Stage, 28 September.</div></div>
+      <div class="big" style="border-top-color:#F2B10C"><span class="when" style="color:#B07F00">Thu 22 Oct <span class="where p-l">LORDS</span></span>
+        <b><a href="#">Age to consent to puberty blockers and cross-sex hormones</a></b>
+        <p>Short debate, Baroness Deech. Goes to the heart of paediatric transition safeguards.</p>
+        <span class="iss">Gender medicine (children)</span>
+        <div class="ctx">Last Commons vote: Health Bill NC142, 108–357, 8 September.</div></div>
+      <div class="big" style="border-top-color:var(--blue)"><span class="when" style="color:var(--blue)">Tue 27 Oct <span class="where p-l">LORDS</span></span>
+        <b><a href="#">Courts and Tribunals Bill, second reading</a></b>
+        <p>Clause 17 would repeal the presumption of both parents' involvement: the moment to brief peers.</p>
+        <span class="iss">Parental rights · Marriage and family</span>
+        <div class="ctx">Commons third reading carried 301–193, 13 October.</div></div>
+    </div>
+
+    <div class="grid">
+      <div class="col">
+        <!-- This week -->
+        <div class="card"><h2>This week · Mon 19 to Sun 25 October <a href="#">Calendar →</a></h2>
+          <div class="day"><span class="dt bigd"><small>Mon</small>19</span><div>
+            <div class="ev"><span class="pill p-ni">NI ASSEMBLY</span> <b>Conversion Practices (Criminalisation) Bill</b>, committee stage extension</div>
+            <div class="ev"><span class="pill p-jc">JOINT CTTEE</span> <a href="#">Draft Conversion Practices Bill</a>, private meeting<span class="why">Sets the committee's direction on therapy, parental and religious freedom: watch for its evidence calls.</span></div>
+            <div class="ev"><span class="pill p-l">LORDS</span> <a href="#">Teaching of citizenship</a>, short debate, Lord Norton of Louth</div></div></div>
+          <div class="day"><span class="dt"><small>Wed</small>21</span><div>
+            <div class="ev"><span class="pill p-ni">NI ASSEMBLY</span> Marriage and Civil Partnership Bill, GRO briefing, Committee for Finance</div></div></div>
+          <div class="day"><span class="dt bigd"><small>Thu</small>22</span><div>
+            <div class="ev"><span class="pill p-l">LORDS</span> <b><a href="#">Consent age for puberty blockers and cross-sex hormones</a></b>, Baroness Deech</div>
+            <div class="ev"><span class="pill p-ni">NI ASSEMBLY</span> Conversion Practices Bill: delegated powers advice; Convention rights briefing</div></div></div>
+          <div class="day"><span class="dt"><small>All</small>wk</span><div>
+            <div class="ev"><span class="pill p-c">COMMONS</span> <a href="#">Immigration and Asylum Bill</a> (5 amendments tabled) and <a href="#">Child-like Sexual Abuse Dolls (Offences) Bill</a>, both in committee</div></div></div>
+          <p class="sub" style="margin:.6rem 0 0">Senedd: forward business not collected yet.</p>
+        </div>
+
+        <!-- Recorded votes -->
+        <div class="card"><h2>Recorded votes · last week <a href="#">How did your MP vote? →</a></h2>
+          <p class="sub">Divisions on our issues, Mon 12 to Sun 18 October. Which way a vote went for us is a human call.</p>
+          <div class="vote"><div class="t"><span>Tue 13 · Courts and Tribunals Bill: <a href="#">Third Reading</a></span><b>Carried 301–193</b></div>
+            <div class="vbar"><i style="width:61%;background:var(--blue)"></i><i style="width:39%;background:#B8C0CA"></i></div><div class="meta"><span>Ayes 301</span><span>Noes 193</span></div></div>
+          <div class="vote"><div class="t"><span>Tue 13 · Report: <a href="#">New Clause 25</a></span><b>Rejected 189–306</b></div>
+            <div class="vbar"><i style="width:38%;background:var(--blue)"></i><i style="width:62%;background:#B8C0CA"></i></div><div class="meta"><span>Ayes 189</span><span>Noes 306</span></div></div>
+          <div class="vote"><div class="t"><span>Tue 13 · Report: <a href="#">Amendment 1</a></span><b>Rejected 196–304</b></div>
+            <div class="vbar"><i style="width:39%;background:var(--blue)"></i><i style="width:61%;background:#B8C0CA"></i></div><div class="meta"><span>Ayes 196</span><span>Noes 304</span></div></div>
+          <div class="vote"><div class="t"><span>Tue 13 · Report: <a href="#">Amendment 18</a></span><b>Rejected 89–312</b></div>
+            <div class="vbar"><i style="width:22%;background:var(--blue)"></i><i style="width:78%;background:#B8C0CA"></i></div><div class="meta"><span>Ayes 89</span><span>Noes 312</span></div></div>
+        </div>
+
+        <!-- Bills -->
+        <div class="card"><h2>Bills we track · all legislatures <a href="#">All 15 →</a></h2>
+          <table class="bills">
+            <tr><th>Bill</th><th class="hide-s">Stage</th><th>Next</th><th></th></tr>
+            <tr><td><b><a href="#">Immigration and Asylum Bill</a></b><span class="lg">Westminster · Migration</span></td><td class="hide-s">Commons, committee</td><td>Tue 20 Oct</td><td><span class="mv up">▲ moved</span></td></tr>
+            <tr><td><b><a href="#">Child-like Sexual Abuse Dolls (Offences) Bill</a></b><span class="lg">Westminster · Parental rights</span></td><td class="hide-s">Commons, committee</td><td>Wed 21 Oct</td><td><span class="mv up">▲ moved</span></td></tr>
+            <tr><td><b><a href="#">Courts and Tribunals Bill</a></b><span class="lg">Westminster · Parental rights, Marriage</span></td><td class="hide-s">Lords, 2nd reading</td><td>Tue 27 Oct</td><td><span class="mv new">NEW</span></td></tr>
+            <tr><td><b><a href="#">Health Bill</a></b><span class="lg">Westminster · Gender medicine, Sex-based rights</span></td><td class="hide-s">Lords, committee</td><td>Wed 28 Oct</td><td><span class="mv new">NEW</span></td></tr>
+            <tr><td><b><a href="#">Hospice Funding Bill</a></b><span class="lg">Westminster · Assisted dying</span></td><td class="hide-s">Commons, 2nd reading</td><td>Fri 27 Nov</td><td><span class="mv same">no change</span></td></tr>
+            <tr><td><b>Conversion Practices (Criminalisation) Bill</b><span class="lg">NI Assembly · Conversion practices</span></td><td class="hide-s">Committee</td><td>Mon 19 Oct</td><td><span class="mv same">no change</span></td></tr>
+            <tr><td><b>Assisted Dying for Terminally Ill Adults (Scotland) Bill</b><span class="lg">Holyrood · Assisted dying</span></td><td class="hide-s">Stage 3, 17 Mar 2026</td><td>none set</td><td><span class="mv same">no change</span></td></tr>
+          </table>
+        </div>
+
+        <!-- Amendments -->
+        <div class="card"><h2>Amendments to watched bills <a href="#">All 10 →</a></h2>
+          <p class="sub">Tabled or decided since the last edition, on our ground.</p>
+          <div class="am"><span class="lbl">NC142</span><div><b style="color:var(--head);font-weight:500">Health Bill · Dr Caroline Johnson</b><div>Puberty blockers for under-18s. Peers can table it again on 28 October: mobilise supporters to press the Lords.</div></div></div>
+          <div class="am"><span class="lbl">NC143</span><div><b style="color:var(--head);font-weight:500">Health Bill · Dr Caroline Johnson</b><div>Single-sex NHS facilities for staff and patients; can be tabled again in the Lords on 28 October.</div></div></div>
+          <div class="am"><span class="lbl">Am.</span><div><b style="color:var(--head);font-weight:500">Health Bill · Lord Hunt of Kings Heath</b><div>Review of the Organ Donation (Deemed Consent) Act 2019: a rare opening to challenge opt-out donation.</div></div></div>
+          <div class="am"><span class="lbl">NC66</span><div><b style="color:var(--head);font-weight:500">Immigration and Asylum Bill · Alicia Kearns</b><div>Forced-marriage convictions as grounds for automatic deportation.</div></div></div>
+        </div>
+
+        <!-- Secondary legislation -->
+        <div class="card"><h2>Secondary legislation</h2>
+          <div class="si"><span class="badge">SI<br>made</span><div><a href="#">Children's Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026</a><div style="font-size:.78rem;opacity:.85">Draft affirmative · Approved by both Houses; made 16 July 2026 · Commons 369–102</div></div></div>
+        </div>
+      </div>
+
+      <div class="col">
+        <!-- Decisions needed -->
+        <div class="decide"><h2>Decision needed</h2><p><b>Immigration and Asylum Bill: NC66</b> is an open decision this week but has no owner or date yet.</p></div>
+
+        <!-- Petitions -->
+        <div class="card"><h2>Petitions <a href="#">All on our ground →</a></h2>
+          <div class="pet"><b><a href="#">Do not ban social media for under 16s</a></b>
+            <div class="meter"><i style="width:100%;background:var(--green)"></i></div>
+            <div class="meta"><span>217,682</span><span>Westminster Hall debate, Mon 2 Nov</span></div></div>
+          <div class="pet"><b><a href="#">Ban children &amp; their likeness being used to promote pornography</a></b>
+            <div class="meter"><i style="width:43.7%"></i><u style="left:10%"></u></div>
+            <div class="meta"><span>43,689 · +3,214 this week</span><span>Government responds</span></div></div>
+          <div class="pet"><b><a href="#">Disapprove the draft Equality Act 2010 guidance</a></b>
+            <div class="meter"><i style="width:27.7%"></i><u style="left:10%"></u></div>
+            <div class="meta"><span>27,688</span><span>Responded 18 Aug</span></div></div>
+        </div>
+
+        <!-- Further afield -->
+        <div class="card"><h2>Further afield <a href="#">To 20 Dec →</a></h2>
+          <div class="later"><span class="d">Tue 27 Oct</span><span><span class="pill p-c">COMMONS</span> Immigration and Asylum Bill committee, then 29 Oct, 3 Nov</span></div>
+          <div class="later"><span class="d">Wed 28 Oct</span><span><span class="pill p-l">LORDS</span> <b>Health Bill committee day 1</b>: the lobbying window for NC142 and NC143</span></div>
+          <div class="later"><span class="d">Thu 29 Oct</span><span><span class="pill p-l">LORDS</span> Ofcom's register and the Online Safety Act, oral questions</span></div>
+          <div class="later"><span class="d">Mon 2 Nov</span><span><span class="pill p-c">COMMONS</span> Petition debate: do not ban social media for under 16s</span></div>
+          <div class="later"><span class="d">Wed 4 Nov</span><span><span class="pill p-of">OFCOM</span> A Safer Life Online for Women and Girls: evidence closes</span></div>
+          <div class="later"><span class="d">Thu 19 Nov</span><span><span class="pill p-gov">NI GOVT</span> Mobile phone-free schools consultation closes</span></div>
+          <div class="later"><span class="d">Fri 27 Nov</span><span><span class="pill p-c">COMMONS</span> Hospice Funding Bill, second reading</span></div>
+          <div class="later"><span class="d">Fri 4 Dec</span><span><span class="pill p-c">COMMONS</span> RSE (Further Education Sector) Bill, second reading</span></div>
+        </div>
+
+        <!-- Key questions -->
+        <div class="card"><h2>Key questions <a href="#">All Q&amp;A →</a></h2>
+          <div class="q"><span class="who">Fri 2 Oct · Lords · Baroness Maclean of Redditch</span><b><a href="#">HL3710–HL3714: hormone treatments and clinics</a></b>Reveals gaps letting overseas prescribers supply puberty blockers to UK children.</div>
+          <div class="q"><span class="who">Mon 28 Sep · Lords · Baroness Maclean of Redditch</span><b><a href="#">HL3452, HL3453: puberty blocker import ban</a></b>Zero enforcement action despite reported breaches.</div>
+          <div class="q"><span class="who">Tue 13 Oct · Commons · Mike Wood</span><b><a href="#">Civil servants: LGBT+ guidance</a></b>Government won't publish the new model trans guidance; an FOI or follow-up question is worth considering.</div>
+        </div>
+
+        <!-- Parliamentarians -->
+        <div class="card"><h2>Parliamentarians on our issues <a href="#">5CA →</a></h2>
+          <div class="face"><span class="av" style="background:var(--green-d)">BS</span><span><b style="color:var(--head);font-weight:500">Blake Stephenson</b><small>Conservative · Immigration and Asylum Bill, 13 Oct</small></span><span class="st2" style="background:#E6F4EA;color:var(--green-d)">With us</span></div>
+          <div class="face"><span class="av" style="background:#8A9097">SB</span><span><b style="color:var(--head);font-weight:500">Siân Berry</b><small>Green · same sitting</small></span><span class="st2" style="background:#EEF1F6;color:var(--ink)">Unclear</span></div>
+          <div class="face"><span class="av" style="background:#C0392B">MC</span><span><b style="color:var(--head);font-weight:500">Markus Campbell-Savours</b><small>Labour · ending online anonymity, 12 Oct</small></span><span class="st2" style="background:#FCE8E6;color:#C0392B">Against us</span></div>
+        </div>
+
+        <!-- Publications -->
+        <div class="card"><h2>Government publications</h2>
+          <div class="pub"><a href="#">Crime and Policing Act 2026: offences relating to pornography</a><div class="meta">16 Oct · Ministry of Justice · Abortion, Free speech</div></div>
+          <div class="pub"><a href="#">Guidance on NHS staff facilities</a><div class="meta">15 Oct · NHS England · Sex-based rights</div></div>
+          <div class="pub"><a href="#">Making or supplying purported intimate image generators</a><div class="meta">15 Oct · Home Office · Free speech</div></div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="cov"><li><b>Coverage notes:</b> Ofcom consultations listing refused (403); EHRC and GMC refuse every request; Senedd forward business not collected yet.</li></ul>
+  </div>
+</div>
+</div>
+<script>
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d.open && !d.contains(e.target)) d.open = false; });
+</script>
+</body></html>

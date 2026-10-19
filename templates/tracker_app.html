@@ -9,26 +9,47 @@
 <style>
 /* CitizenGO palette: #4285f4 / #FFFFFF / #EEEEEE / #52575C; tags #DB544F #55B159 #FFEBAD.
    Built by src/tracker_app.py from templates/tracker_app.html; mockup docs/tracker-shell-mockup.html. */
-:root { --blue:#4285f4; --ink:#52575C; --grey:#EEEEEE; --line:#DDE2E8; --red:#DB544F;
+:root { --sidebg:#FFFFFF; --head:#2B2F33; --green-d:#2E8B3A; --amber-d:#B07F00; --line2:#EEF1F6; --blue:#4285f4; --ink:#52575C; --grey:#EEEEEE; --line:#DDE2E8; --red:#DB544F;
         --green:#55B159; --amber:#FFEBAD; --soft:#F6F8FB; --side:#3A3F44; --side2:#30353A; --bg:#F3F5F8; --card:#FFFFFF; }
 * { box-sizing:border-box; }
 html, body { margin:0; }
 body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
 a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
 button, input, select, textarea { font:inherit; color:inherit; }
-.app { display:grid; grid-template-columns:15.5rem minmax(0,1fr); min-height:100vh; }
-.side { background:var(--side); color:#E8EAED; display:flex; flex-direction:column; position:sticky; top:0; height:100vh; overflow-y:auto; }
-.brand { padding:1rem 1rem .8rem; border-bottom:1px solid #ffffff14; }
-.brand b { display:block; font-size:1.02rem; color:#FFF; } .brand span { font-size:.75em; opacity:.7; }
-.nav { padding:.3rem 0 1rem; }
-.nav h6 { margin:1rem 1rem .25rem; font-size:.66rem; letter-spacing:.09em; text-transform:uppercase; opacity:.55; font-weight:500; }
-.nav a { display:flex; justify-content:space-between; align-items:center; gap:.5rem; color:#E8EAED; padding:.36rem 1rem; font-size:.9em; border-left:3px solid transparent; }
-.nav a:hover { background:#ffffff0d; text-decoration:none; }
-.nav a.on { background:#ffffff14; border-left-color:var(--blue); color:#FFF; font-weight:500; }
-.nav .n { font-size:.72em; background:#ffffff1f; border-radius:999px; padding:0 .5em; }
+.app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* ---------- sidebar ---------- */
+.side { background:var(--sidebg); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .ic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
 .nav .n.hot { background:var(--red); color:#FFF; }
-.side .foot { margin-top:auto; padding:.8rem 1rem 1rem; font-size:.78em; border-top:1px solid #ffffff14; }
-.side .foot a { color:#C9CDD2; display:block; padding:.12rem 0; }
+.side .foot a { display:block; padding:.12rem 0; }
+
 .main { min-width:0; }
 .top { position:sticky; top:0; z-index:5; background:#FFF; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.7rem; padding:.55rem 1.3rem; }
 .burger { display:none; background:none; border:0; font-size:1.3rem; cursor:pointer; }
@@ -153,7 +174,7 @@ aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); bord
 .note { font-size:.8em; background:var(--card); border-left:3px solid var(--blue); padding:.5rem .8rem; margin:1.2rem 0 0; border-radius:0 4px 4px 0; max-width:60rem; }
 @media (max-width: 900px) {
   .app { grid-template-columns:minmax(0,1fr); }
-  .side { position:fixed; left:0; top:0; bottom:0; width:16rem; z-index:20; transform:translateX(-100%); transition:transform .2s; }
+  .side { position:fixed; left:0; top:0; bottom:0; width:17rem; z-index:20; transform:translateX(-100%); transition:transform .2s; }
   .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
   .burger { display:block; }
   .top { padding:.5rem .8rem; } .hide-s { display:none; }
@@ -168,7 +189,7 @@ aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); bord
 </style></head><body>
 <div class="app">
 <nav class="side" id="side" aria-label="Main">
-  <div class="brand"><b>Parliamentary Monitor</b><span id="built"></span></div>
+  <!--SIDEHEAD-->
   <div class="nav" id="nav"></div>
   <div class="foot">
     <a href="/edition.html">This week's edition</a>
@@ -228,17 +249,19 @@ function renderNav(view, type) {
   const link = (href, label, n, on, hot) => `<a href="${href}" class="${on ? 'on' : ''}">${label}${n != null ? `<span class="n ${hot ? 'hot' : ''}">${n}</span>` : ''}</a>`;
   const nchg = DATA.changes.length;
   document.getElementById('nav').innerHTML =
-    link('#home', 'This week', nchg ? nchg + ' changes' : null, view === 'home', nchg) +
+    link('/', 'This week') +
+    link('#home', 'What changed', nchg ? nchg : null, view === 'home', nchg) +
     link('#calendar', 'Calendar', null, view === 'calendar') +
     link('#watch', 'Watch list', watched.size, view === 'watch') +
     '<h6>Tracker</h6>' + link('#tracker/all', 'Everything we track', count('all'), view === 'tracker' && type === 'all') +
     present.map(t => link('#tracker/' + t, TYPES[t][1], count(t), view === 'tracker' && type === t)).join('') +
     (count('foreign') ? link('#tracker/foreign', 'Other parliaments', count('foreign'), view === 'tracker' && type === 'foreign') : '') +
-    '<h6>People and votes</h6>' + link('/mp-votes.html', 'How did my MP vote?') + link('/5ca.html', 'Parliamentarians (5CA)') +
-    link('/votes-countries.html', 'Votes in other countries') + link('/bill-timelines.html', 'Bill timelines') +
+    '<h6>Tools</h6>' + link('/mp-votes.html', 'How did your MP vote?') + link('/5ca.html', '5CA tracker') +
+    link('/5ca-sheets.html', '5CA sheets and matrix') + link('/issues.html', 'Issue pages') +
+    link('/petitions.html', 'Petitions') + link('/questions.html', 'Questions and answers') +
+    link('/bill-timelines.html', 'Bill timelines') + link('/votes-countries.html', 'Votes in other countries') +
     '<h6>Our issues</h6>' + DATA.meta.areas.map(a => link('#tracker/all/' + encodeURIComponent(a), esc(a), null, false)).join('') +
-    link('/issues.html', 'Issue pages') + '<h6>Editions</h6>' + link('/edition.html', "This week's edition") +
-    link('/questions.html', 'Questions and answers') + link('/petitions.html', 'All petitions');
+    '<h6>Editions</h6>' + link('/edition.html', "This week's edition (as in Slack)") + link('/archive/', 'Archive');
 }
 
 // ---------- rows ----------
@@ -445,9 +468,10 @@ document.addEventListener('click', e => {
 });
 const q = document.getElementById('q');
 q.addEventListener('input', () => { F.q = q.value.trim(); if (!location.hash.startsWith('#tracker')) location.hash = '#tracker/all'; else renderTracker(); });
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
 document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); } });
 document.getElementById('burger').onclick = () => document.getElementById('side').classList.toggle('open');
-document.getElementById('built').textContent = 'Partner edition, built ' + fmtD(TODAY, true);
+const builtEl = document.getElementById('built'); if (builtEl) builtEl.textContent = 'Built ' + fmtD(TODAY, true);
 window.addEventListener('hashchange', route);
 route();
 store.set('pm-last-built', TODAY);
