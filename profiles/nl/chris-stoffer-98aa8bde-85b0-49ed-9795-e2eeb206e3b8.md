@@ -12,17 +12,19 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: SGP (11 April 2018 to now).
 
-## Votes on our ground (712)
+## Votes on our ground (729)
 
 Recorded positions (21): “Niet deelgenomen” 8, “Tegen” 8, “Voor” 5.
-DERIVED positions (691, from the group's vote, X5; not recorded per member): “Voor” 431, “Tegen” 260.
-By area (every vote): abortion: “Voor” 38, “Tegen” 35, “Niet deelgenomen” 2; assisted dying: “Voor” 33, “Tegen” 6; gender medicine and children: “Tegen” 13, “Voor” 8; conversion practices: “Tegen” 3, “Voor” 3; sex-based rights: “Tegen” 54, “Voor” 32; parental rights and education: “Voor” 47, “Tegen” 33; free speech and civil liberties: “Voor” 65, “Tegen” 35; religious freedom: “Tegen” 49, “Voor” 39; marriage and family: “Voor” 57, “Tegen” 28; surrogacy and embryology: “Voor” 28, “Tegen” 12, “Niet deelgenomen” 7; prostitution and trafficking: “Voor” 100, “Tegen” 19; organ donation: “Voor” 7, “Tegen” 2.
+DERIVED positions (708, from the group's vote, X5; not recorded per member): “Voor” 444, “Tegen” 264.
+By area (every vote): abortion: “Voor” 39, “Tegen” 36, “Niet deelgenomen” 2; assisted dying: “Voor” 33, “Tegen” 6; gender medicine and children: “Tegen” 13, “Voor” 9; conversion practices: “Tegen” 3, “Voor” 3; sex-based rights: “Tegen” 55, “Voor” 33; parental rights and education: “Voor” 48, “Tegen” 33; free speech and civil liberties: “Voor” 70, “Tegen” 37; religious freedom: “Tegen” 50, “Voor” 42; marriage and family: “Voor” 60, “Tegen” 28; surrogacy and embryology: “Voor” 28, “Tegen” 12, “Niet deelgenomen” 7; prostitution and trafficking: “Voor” 101, “Tegen” 19; organ donation: “Voor” 7, “Tegen” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Gewijzigde motie van het lid Dassen over bij de Europese Commissie aandringen op stevigere handhaving van de DSA (t.v.v. 21501-20-2434)](https://www.tweedekamer.nl/zoeken?qry=2026Z22281) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Dassen over bij de Europese Commissie aandringen op…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Gewijzigde motie van het lid Martens-America over gezichtsbedekkende kleding bij demonstraties vaker niet toestaan (t.v.v. 34324-47)](https://www.tweedekamer.nl/zoeken?qry=2026Z22012) | free speech and civil liberties, religious freedom, tier 2 |
+| 13 Oct 2026 | Tegen (DERIVED) | SGP (group's vote on the day, X5) | [Amendement van het lid El Abassi over expliciteren dat overtuigingen niet kwalificeren als gedragingen noch dat daaraan bij de beoordeling…](https://www.tweedekamer.nl/zoeken?qry=2026Z21974) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 13 Oct 2026 | Tegen (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van Baarle over het verbranden van de koran en andere heilige boeken strafbaar stellen](https://www.tweedekamer.nl/zoeken?qry=2026Z21303) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Tegen (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van Baarle over pro-Palestinademonstraties niet beknotten](https://www.tweedekamer.nl/zoeken?qry=2026Z21301) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Clemminck over een protocol voor het identificeren van personen die worden verdacht van strafbare feiten en het veiligste…](https://www.tweedekamer.nl/zoeken?qry=2026Z21298) · bill's areas | free speech and civil liberties, tier 2 |
@@ -34,16 +36,14 @@ The latest 20:
 | 13 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van der Plas over waarborgen dat de bevoegdheid tot bestuurlijke verplaatsing geen vervanging wordt voor strafrechtelijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z21289) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van der Plas over bij vernielingen tijdens demonstraties de schade op de veroorzakers verhalen](https://www.tweedekamer.nl/zoeken?qry=2026Z21288) · bill's areas | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | Tegen | SGP (at the vote) | [Motie van het lid Piri c.s. over aanstaande zondag de regenboogvlag boven het Kamergebouw hijsen](https://www.tweedekamer.nl/zoeken?qry=2026Z21728) · **watched** · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
-| 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van…](https://www.tweedekamer.nl/zoeken?qry=2026Z21153) · their vote meant: to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van…](https://www.tweedekamer.nl/zoeken?qry=2026Z21153) · their vote meant: to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 27 over het schrappen van 'oogmerk' als bestandde…](https://www.tweedekamer.nl/zoeken?qry=2026Z21007) · their vote meant: to adopt an amendment removing the element of intent ("oogmerk") from the legal definition of human trafficking in the bill (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 24 over het trapsgewijs verhogen van de leeftijd…](https://www.tweedekamer.nl/zoeken?qry=2026Z21006) · their vote meant: to adopt an amendment raising the minimum age for prostitution in steps from 18 to 21 (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Tegen (DERIVED) | SGP (group's vote on the day, X5) | [Motie van de leden Kröger en Vliegenthart over de beschikbaarheid van abortuszorg en noodanticonceptie waarborgen in conflictgebieden](https://www.tweedekamer.nl/zoeken?qry=2026Z20841) · their vote meant: against adopting that motion (read by the free session judge) | abortion, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: to adopt a motion stating that, for some children, home education is the most suitable form of education, in the debate on inclusive education (read by the free session judge) | parental rights and education, tier 1 |
-| 6 Oct 2026 | Tegen (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Clemminck over een representatief vervolgonderzoek naar de samenhang tussen religieuze achtergrond en lhbti-opvattingen o…](https://www.tweedekamer.nl/zoeken?qry=2026Z20616) | sex-based rights, tier 2 |
-| 6 Oct 2026 | Tegen (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Ergin over bij de aanpak van lhbti-discriminatie geen religie of bevolkingsgroep als oorzaak, risicogroep of afzonderlijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z20614) | sex-based rights, tier 2 |
 
-692 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+709 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 
@@ -62,16 +62,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Infrastructuur en Waterstaat**: took part in 10 of 31 debate(s), 2025-12-18 to 2026-10-13.
+- **vaste commissie voor Infrastructuur en Waterstaat**: took part in 10 of 32 debate(s), 2025-12-18 to 2026-10-15.
 - **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 1 of 25 debate(s) as a substitute (Plv. lid), 2026-02-02 to 2026-10-07.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 24 debate(s) as a substitute (Plv. lid), 2025-11-27 to 2026-10-14.
 - **vaste commissie voor Financiën**: took part in 5 of 21 debate(s) as a substitute (Plv. lid), 2025-11-17 to 2026-10-14.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 6 of 21 debate(s), 2025-12-15 to 2026-10-14.
-- **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 18 debate(s) as a substitute (Plv. lid), 2025-12-17 to 2026-09-23.
+- **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 19 debate(s) as a substitute (Plv. lid), 2025-12-17 to 2026-10-14.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 6 of 16 debate(s), 2025-12-09 to 2026-10-08.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 5 of 14 debate(s), 2026-03-12 to 2026-10-08.
 - **vaste commissie voor Defensie**: took part in 0 of 11 debate(s) as a substitute (Plv. lid), 2025-11-26 to 2026-10-01.
-- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 10 debate(s), 2026-01-14 to 2026-10-14.
+- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 11 debate(s), 2026-01-14 to 2026-10-15.
 - **vaste commissie voor Digitale Zaken**: took part in 0 of 9 debate(s), 2026-01-29 to 2026-09-30.
 - **vaste commissie voor Economische Zaken**: took part in 0 of 5 debate(s), 2026-03-19 to 2026-10-06.
 - 1 more body(ies) in the store.
