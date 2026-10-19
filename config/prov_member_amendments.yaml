@@ -25,3 +25,18 @@ amendments:
       Conservatives), and his only placing vote is a first reading, which lets
       a bill be introduced without saying he backs it.
     source: "Canada round 1 review, card R1-003, coffee chat with Christopher on 16 October 2026 (Gemini transcript, 00:22:27-00:25:06)"
+
+# A party a reviewer never places at ++, on any area: a member of it whose
+# record gives ++ is shown at `max` instead, and the row says why. A member
+# amendment above still wins over the cap.
+party_caps:
+  - prov: "on"
+    party: PC
+    max: "+"
+    by: Greg Tomchyshyn
+    dated: 2026-10-16
+    why: >
+      Greg: "with the Ontario PC party, a Progressive Conservative, I would
+      never give any of them a plus-plus." A good record on one issue does not
+      make a member of this party one who will vote with us.
+    source: "Canada round 1 review, card R1-001 (Sylvia Jones), coffee chat with Christopher on 16 October 2026 (Gemini transcript, 00:17:29)"

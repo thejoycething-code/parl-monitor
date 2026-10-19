@@ -194,6 +194,24 @@ class SheetTests(unittest.TestCase):
         self.assertFalse(any(r["key"] == "0814" and r["column"] == "0" and r["based_on"] == "reviewer amendment"
                              for r in rows))                              # keyed by province too
 
+    def test_a_party_cap_holds_its_members_below_double_plus(self):
+        reading = {self.key: {"key": self.key, "yea": 2, "nay": -2, "why_yea": "t", "why_nay": "t"}}
+        rows, *_ = p5.build_rows(self.conn, "ab", 3, reading, {}, amendments={}, party_caps={})
+        party = [r for r in rows if r["key"] == "0814"][0]["party"]     # the row's party is the cap's key
+        caps ={("ab", party): {"max": "+", "by": "Greg Tomchyshyn", "dated": "2026-10-16", "why": "Never ++."}}
+        rows, *_ = p5.build_rows(self.conn, "ab", 3, reading, {}, amendments={}, party_caps=caps)
+        smith = [r for r in rows if r["key"] == "0814"][0]
+        self.assertEqual(smith["column"], "+")
+        self.assertTrue(smith["comments"][0].startswith("CAPPED at + by party rule (Greg Tomchyshyn"))
+        notley = [r for r in rows if r["key"] == "0791"][0]
+        self.assertEqual(notley["column"], "--")                         # the cap never touches the minus side
+        amend = {("ab", "0814", 3): {"column": "++", "by": "Greg Tomchyshyn", "dated": "2026-10-16", "why": "t"}}
+        rows, *_ = p5.build_rows(self.conn, "ab", 3, reading, {}, amendments=amend, party_caps=caps)
+        self.assertEqual([r for r in rows if r["key"] == "0814"][0]["column"], "++")   # a member amendment wins
+
+    def test_the_shipped_party_caps(self):
+        self.assertEqual(p5.load_party_caps()[("on", "PC")]["max"], "+")  # Greg, 16 Oct: no Ontario PC at ++
+
     def test_the_shipped_member_amendments_are_well_formed(self):
         amendments = p5.load_member_amendments()
         self.assertIn(("bc", "52", 3), amendments)                        # Milobar, Greg 16 Oct

@@ -261,8 +261,12 @@ divisions:
     dated: 2026-03-25
     result: "Agreed 186-137"
     lobbies: "Yea: Liberal 164, Bloc 22. Nay: Conservative 131, NDP 5, Green 1"
-    yea: -1
-    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b) (-1: the whole bill)."
+    # AMENDED 19 October 2026, Yea -1 to -2 (Christopher: "Make it a --"), to
+    # match the Senate third reading (senate-45-1-700362) as Greg amended it
+    # on 16 October: passing C-9 took out a religious-freedom defence lawyers
+    # had long relied on. The Nay stays +1.
+    yea: -2
+    why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b), a long-standing protection for good-faith religious expression."
     nay: 1
     why_nay: "Voted against passing C-9, which repeals the religious-texts defence (+1: the whole bill, not the clause)."
   - key: commons-45-1-92
@@ -349,8 +353,7 @@ divisions:
     # -2, in the round 1 call with Christopher (card R1-005, Senator Tony
     # Dean): passing C-9 took out a religious-freedom defence lawyers had long
     # relied on, so a Yea is a double negative on freedom of religion. The Nay
-    # stays +1. The Commons third reading (commons-45-1-93) still reads -1: not
-    # reviewed yet.
+    # stays +1. The Commons third reading (commons-45-1-93) follows, 19 October.
     yea: -2
     why_yea: "Voted to pass C-9, repealing the religious-texts defence in s.319(3)(b), a long-standing protection for good-faith religious expression."
     nay: 1
