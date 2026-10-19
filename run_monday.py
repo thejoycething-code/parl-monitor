@@ -331,7 +331,8 @@ def main():
                              counts={"tracked": t_n, "archive": len(weeks), "issues": len(
                                  [a for a in _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
                                   if a not in partner.HIDDEN_AREAS])},
-                             built=datetime.date.today().strftime("%a %d %b %Y").replace(" 0", " "))
+                             built=datetime.date.today().strftime("%a %d %b %Y").replace(" 0", " "),
+                             db=os.path.join(ROOT, "data", "parl-monitor.db"))
         print("home page: {0}".format(h_path))
     except Exception as exc:                                # noqa: BLE001
         print("home page: skipped ({0})".format(exc))
