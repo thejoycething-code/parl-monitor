@@ -171,7 +171,7 @@ aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); bord
   <div class="brand"><b>Parliamentary Monitor</b><span id="built"></span></div>
   <div class="nav" id="nav"></div>
   <div class="foot">
-    <a href="/index.html">This week's edition</a>
+    <a href="/edition.html">This week's edition</a>
     <a href="/tracker/calendar.ics">Calendar feed (.ics)</a>
     <a href="/tracker/feed.xml">What changed (RSS)</a>
     <a href="/tracker/items.csv">Everything as CSV</a>
@@ -237,7 +237,7 @@ function renderNav(view, type) {
     '<h6>People and votes</h6>' + link('/mp-votes.html', 'How did my MP vote?') + link('/5ca.html', 'Parliamentarians (5CA)') +
     link('/votes-countries.html', 'Votes in other countries') + link('/bill-timelines.html', 'Bill timelines') +
     '<h6>Our issues</h6>' + DATA.meta.areas.map(a => link('#tracker/all/' + encodeURIComponent(a), esc(a), null, false)).join('') +
-    link('/issues.html', 'Issue pages') + '<h6>Editions</h6>' + link('/index.html', "This week's edition") +
+    link('/issues.html', 'Issue pages') + '<h6>Editions</h6>' + link('/edition.html', "This week's edition") +
     link('/questions.html', 'Questions and answers') + link('/petitions.html', 'All petitions');
 }
 

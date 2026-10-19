@@ -55,7 +55,7 @@ class CollectTests(unittest.TestCase):
         conn = db.init_db(db.connect(":memory:"))
         load_petitions(conn, "br", "country_petitions-bp.json")
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "br", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "br", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         self.assertEqual(len(client.urls), len(br.TYPES))
         rows = {r["doc_id"]: dict(r) for r in conn.execute("SELECT * FROM gov_docs WHERE cc='br'")}

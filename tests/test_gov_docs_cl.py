@@ -66,7 +66,7 @@ class CollectTests(unittest.TestCase):
     def test_walks_back_and_stores_nothing_off_our_ground(self):
         conn = db.init_db(db.connect(":memory:"))
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "cl", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "cl", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         self.assertIn(cl.EDITION.format("15-10-2026", 44574), client.urls)
         # after 44574 the fake answers empty pages: four earlier dates and the same date, then stop

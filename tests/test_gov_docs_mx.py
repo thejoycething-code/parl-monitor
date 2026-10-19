@@ -80,7 +80,7 @@ class CollectTests(unittest.TestCase):
     def test_collect(self):
         conn = db.init_db(db.connect(":memory:"))
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "mx", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "mx", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         self.assertEqual(len([u for u in client.urls if "/notas/nota/" not in u]), mx.DAYS)
         self.assertIn(mx.NOTE.format(5800053), client.urls)

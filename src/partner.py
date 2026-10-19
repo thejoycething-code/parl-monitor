@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import html as html_lib
 import os
+import shutil
 import re
 
 OWNER_FIELD = re.compile(r";?\s*Owner: [^);\n]+")
@@ -515,13 +516,14 @@ def countries_5ca_nav(site_dir):
 
 
 def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq_background=None):
-    """Write index.html (latest) + archive/<week>.html + auth middleware."""
+    """Write edition.html (latest) + archive/<week>.html + auth middleware,
+    then the home page (write_home)."""
     os.makedirs(os.path.join(site_dir, "archive"), exist_ok=True)
     build_questions_page(site_dir, week, pq_rows or [], background=pq_background)
     title = "Parliamentary Monitor (partner edition) - w/c {0}".format(week)
     page = to_html(partner_markdown, title)
 
-    nav = ('<nav><a href="/tracker/"><strong>Tracker: everything we follow</strong></a> | '
+    nav = ('<nav><a href="/"><strong>Tracker: everything we follow</strong></a> | '
            '<a href="/mp-votes.html">How did my MP vote?</a> | '
            '<a href="/5ca-sheets.html">5CA sheets</a> | '
            '<a href="/5ca-peers.html">5CA peers</a> | '
@@ -538,12 +540,25 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
                       for w in sorted(archive_weeks, reverse=True)) + "</nav>")
     index = page.replace("</h1>", "</h1>\n" + nav, 1)
 
-    with open(os.path.join(site_dir, "index.html"), "w", encoding="utf-8") as handle:
+    with open(os.path.join(site_dir, "edition.html"), "w", encoding="utf-8") as handle:
         handle.write(index)
     with open(os.path.join(site_dir, "archive", "{0}.html".format(week)), "w", encoding="utf-8") as handle:
         handle.write(page)
     _write_scaffold(site_dir)
-    return os.path.join(site_dir, "index.html")
+    write_home(site_dir)
+    return os.path.join(site_dir, "edition.html")
+
+
+def write_home(site_dir):
+    """The site's home page is the tracker app (Christopher, 19 October 2026:
+    "It should be the home of the parliamentary monitor"); the week's
+    edition is /edition.html. When the tracker was not built, the edition is
+    the home page instead, so the site never loses its front page."""
+    tracker = os.path.join(site_dir, "tracker", "index.html")
+    source = tracker if os.path.exists(tracker) else os.path.join(site_dir, "edition.html")
+    if os.path.exists(source):
+        shutil.copyfile(source, os.path.join(site_dir, "index.html"))
+    return source
 
 
 def _write_scaffold(site_dir):

@@ -151,6 +151,147 @@ class CollectTests(unittest.TestCase):
             self.assertTrue(G.taxonomies(cc, mod=mod), cc)
 
 
+class PageClient:
+    """get_text from a dict of pages; records every URL and its archive flag."""
+
+    def __init__(self, pages):
+        self.pages, self.asked = pages, []
+
+    def get_text(self, url, feed, slug, archive=True):
+        from src.http import FetchError
+        self.asked.append((url, archive))
+        if url not in self.pages:
+            raise FetchError(url, feed, slug, 3, "HTTP Error 404")
+        return self.pages[url]
+
+
+CHOICES_PAGE = (
+    "<html><head><script>var x = 'abortion';</script></head><body>"
+    "<nav><a href='/'>Home</a> <a>Abortion statistics and other menu links here</a></nav>"
+    "<main><h1>New support to help millions of women gain greater choice over pregnancy</h1>"
+    "<p>New investment will help avert 14 million unintended pregnancies and prevent maternal deaths.</p>"
+    "<p>Access to high-quality contraceptives and safe abortion products will be expanded for millions "
+    "more women across 54 countries, including conflict zones.</p></main>"
+    "<footer>Cookies, accessibility statement and other footer text about abortion</footer></body></html>")
+
+
+class TextReadTests(unittest.TestCase):
+    """READING THE TEXT (18 October 2026): the CHOICES blind spot, every country."""
+
+    def _fetch(self, entries):
+        return lambda client, today, log: G.fetched(entries)
+
+    def _entries(self):
+        return [
+            G.entry("x", "choices", "New support to help millions of women gain greater choice over pregnancy",
+                    "press_release", published="2026-10-14", url="https://e/choices"),
+            G.entry("x", "trade", "Trade minister visits partners", "press_release",
+                    published="2026-10-14", url="https://e/trade"),
+            G.entry("x", "pdf", "Annual report", "report", published="2026-10-14", url="https://e/r.pdf"),
+        ]
+
+    def _pages(self):
+        return {"https://e/choices": CHOICES_PAGE,
+                "https://e/trade": "<main><p>The minister met trade partners to discuss tariffs and ports.</p></main>"}
+
+    def test_page_text_keeps_main_and_drops_scripts_navigation_and_footer(self):
+        t = G.page_text(CHOICES_PAGE)
+        self.assertIn("safe abortion products", t)
+        self.assertNotIn("var x", t)
+        self.assertNotIn("menu links", t)
+        self.assertNotIn("footer text", t)
+
+    def test_a_title_miss_found_in_the_text_is_stored_with_its_passage(self):
+        conn, client = store(), PageClient(self._pages())
+        listed, kept, _gaps = G.collect(conn, "zz", client, TODAY, log=lambda *a: None,
+                                        mod=fake_module(self._fetch(self._entries())))
+        self.assertEqual((listed, kept), (3, 1))
+        row = conn.execute("SELECT * FROM gov_docs").fetchone()
+        self.assertEqual((row["doc_id"], row["matched_in"], row["tier"]), ("x:choices", "text", 1))
+        self.assertIn("safe abortion products", row["excerpt"])
+        self.assertIn(1, json.loads(row["areas"]))
+        # PDFs are not opened; pages are read without a raw-archive copy
+        self.assertNotIn("https://e/r.pdf", [u for u, _a in client.asked])
+        self.assertTrue(all(a is False for _u, a in client.asked))
+
+    def test_a_page_is_read_once_until_its_date_changes(self):
+        conn = store()
+        first = PageClient(self._pages())
+        G.collect(conn, "zz", first, TODAY, log=lambda *a: None, mod=fake_module(self._fetch(self._entries())))
+        again = PageClient(self._pages())
+        G.collect(conn, "zz", again, TODAY, log=lambda *a: None, mod=fake_module(self._fetch(self._entries())))
+        self.assertEqual(again.asked, [])
+        self.assertEqual(conn.execute("SELECT matched_in FROM gov_docs WHERE doc_id='x:choices'").fetchone()[0],
+                         "text")
+        moved = self._entries()
+        moved[1] = dict(moved[1], published="2026-10-15")
+        later = PageClient(self._pages())
+        G.collect(conn, "zz", later, TODAY, log=lambda *a: None, mod=fake_module(self._fetch(moved)))
+        self.assertEqual([u for u, _a in later.asked], ["https://e/trade"])
+
+    def test_a_failed_page_is_tried_again_and_costs_nothing_else(self):
+        conn = store()
+        G.collect(conn, "zz", PageClient({}), TODAY, log=lambda *a: None,
+                  mod=fake_module(self._fetch(self._entries())))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gov_doc_text_reads").fetchone()[0], 0)
+        G.collect(conn, "zz", PageClient(self._pages()), TODAY, log=lambda *a: None,
+                  mod=fake_module(self._fetch(self._entries())))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gov_docs").fetchone()[0], 1)
+
+    def test_heading_matches_and_mirrors_are_not_read(self):
+        conn, client = store(), PageClient(self._pages())
+        e = G.entry("x", "a", "Consultation on assisted dying for terminally ill adults", "consultation",
+                    published="2026-10-01", closing_date="2026-11-20", url="https://e/a")
+        G.collect(conn, "zz", client, TODAY, log=lambda *a: None, mod=fake_module(self._fetch([e])))
+        self.assertEqual(client.asked, [])
+        self.assertEqual(conn.execute("SELECT matched_in FROM gov_docs").fetchone()[0], "heading")
+        mirror = types.SimpleNamespace(CC="zz", TAXONOMIES=(("taxonomy.yaml", None),), SOURCES=(
+            G.Source(code="m", name="Mirror", mirror=lambda conn, cc, today: G.fetched(self._entries())),))
+        G.collect(conn, "zz", client, TODAY, log=lambda *a: None, mod=mirror)
+        self.assertEqual(client.asked, [])
+
+    def test_reads_are_capped_newest_first(self):
+        many = [G.entry("x", "n%03d" % i, "Trade minister visits partner %d" % i, "press_release",
+                        published="2026-10-%02d" % (1 + i % 15), url="https://e/n%d" % i) for i in range(90)]
+        conn, client = store(), PageClient({})
+        G.collect(conn, "zz", client, TODAY, log=lambda *a: None, mod=fake_module(self._fetch(many)))
+        self.assertEqual(len(client.asked), G.TEXT_READS_PER_SOURCE)
+
+    def test_laws_listing_pages_and_skip_terms_are_not_text_matches(self):
+        page = "<main><p>Access to high-quality contraceptives and safe abortion products will be expanded.</p></main>"
+        entries = [
+            G.entry("x", "law", "Act on public procurement", "law", published="2026-10-14", url="https://e/law"),
+            G.entry("x", "c1", "Consultation on water quality", "consultation", published="2026-10-14",
+                    closing_date="2026-11-30", url="https://e/list"),
+            G.entry("x", "c2", "Consultation on noise limits", "consultation", published="2026-10-14",
+                    closing_date="2026-11-30", url="https://e/list"),
+        ]
+        conn, client = store(), PageClient({"https://e/law": page, "https://e/list": page})
+        G.collect(conn, "zz", client, TODAY, log=lambda *a: None, mod=fake_module(self._fetch(entries)))
+        self.assertEqual(client.asked, [])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM gov_docs").fetchone()[0], 0)
+        self.assertEqual(G.TEXT_SKIP_TERMS & {"transition"}, {"transition"})
+
+    def test_reads_stop_at_the_time_budget(self):
+        entries = [{"doc_id": "x:%d" % i, "url": "https://e/%d" % i} for i in range(20)]
+        client = PageClient({})
+        self.assertEqual(G.read_texts(client, "zz-govdocs-x", entries, budget=-1), {})
+        self.assertEqual(client.asked, [])                  # nothing started past the budget
+        self.assertEqual(len(G.read_texts(client, "zz-govdocs-x", entries, budget=60)), 20)
+
+    def test_the_country_edition_quotes_the_passage(self):
+        from src import country_countdown as ccd
+        conn = store()
+        G.collect(conn, "zz", PageClient(self._pages()), TODAY, log=lambda *a: None,
+                  mod=fake_module(self._fetch(self._entries())))
+        country = types.SimpleNamespace(cc="zz", name="Testland")
+        pubs, _note = ccd.publications(conn, country, "2026-10-09", TODAY)
+        md = ccd.render_publications(pubs, country)
+        self.assertIn("New support to help millions of women", md)
+        self.assertIn('  - In the text: "', md)
+        self.assertIn("safe abortion products", md)
+
+
 class RendererContractTests(unittest.TestCase):
     """The names the country countdown reads (keep them stable)."""
 

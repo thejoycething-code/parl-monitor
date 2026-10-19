@@ -964,7 +964,6 @@ def render_key_questions(rows, names=None):
 
 PETITIONS_MAX = 6
 PUBLICATIONS_MAX = 5
-FLAGGED_MAX = 5             # text matches in announcements (govuk_docs.flagged), on top
 PUBLICATIONS_DAYS = 7
 PETITIONS_NOTE = "UK Parliament petitions: not collected yet (uk_petitions)."
 GOVUK_NOTE = "UK Government consultations and publications: not collected yet (govuk_docs)."
@@ -1101,10 +1100,10 @@ def govuk_from_store(conn, week_commencing):
     for r in _select(conn, "govuk_docs", ("base_path", "title", "doc_type", "organisation", "public_updated_at",
                                           "closing_date", "url", "areas", "matched_terms", "source",
                                           "matched_in", "excerpt", "flagged")):
-        # A match found only in a document's text is shown when it was
-        # flagged (an announcement); reference pages stay in the store.
-        in_text = (r["matched_in"] or "heading") == "text"
-        if in_text and not r["flagged"]:
+        # A match found only in a document's text is not shown (18 October
+        # 2026, Chris: the daily Breakfast Briefing places those, under its
+        # own rules); the edition lists heading matches only.
+        if (r["matched_in"] or "heading") == "text":
             continue
         areas = _areas(r["areas"], hidden=PETITION_HIDDEN)
         if not areas:
@@ -1134,14 +1133,10 @@ def govuk_from_store(conn, week_commencing):
                 terms = []
             pubs.append({"title": _clean(r["title"]), "url": url, "type": kind.replace("_", " "),
                          "organisation": _clean(r["organisation"]), "date": updated, "areas": areas,
-                         "weight": len(terms), "excerpt": _clean(r["excerpt"]).replace("\u2014", "-") if in_text else None})
+                         "weight": len(terms)})
     pubs.sort(key=lambda p: p["date"], reverse=True)
     pubs.sort(key=lambda p: -p["weight"])
-    # Flagged text matches first (the point is in the text, not the title),
-    # then the heading matches; each block keeps its own cap.
-    flagged = [p for p in pubs if p["excerpt"]][:FLAGGED_MAX]
-    heading = [p for p in pubs if not p["excerpt"]][:PUBLICATIONS_MAX]
-    return rows, flagged + heading, None
+    return rows, pubs[:PUBLICATIONS_MAX], None
 
 
 def render_publications(pubs):
@@ -1158,9 +1153,6 @@ def render_publications(pubs):
         out.append("- {0} · {1}{2} · {3}".format(day_label(p["date"])[4:], title,
                                                  " ({0})".format(", ".join(bits)) if bits else "",
                                                  issue_label(p["areas"]) or "-"))
-        if p.get("excerpt"):
-            # Flagged: our issue is in the text, not the title. Quote it.
-            out.append("  - Flagged, in the text: \"{0}\"".format(p["excerpt"]))
     out.append("")
     return "\n".join(out)
 

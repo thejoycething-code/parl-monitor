@@ -69,7 +69,7 @@ class CollectTests(unittest.TestCase):
     def test_collect(self):
         conn = db.init_db(db.connect(":memory:"))
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "ie", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "ie", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         pages = [u for u in client.urls if u.endswith("/made/en/html")]
         self.assertEqual(sorted(pages), [ie.SI_PAGE.format(2026, n) for n in (350, 351, 352)])
