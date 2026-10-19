@@ -101,6 +101,22 @@ VOTE_PAGES = {cc: "/{0}-votes.html".format(cc) for cc in (
     "mx", "nl", "pl", "pt", "sk", "us")}
 VOTE_PAGES["latam"] = "/votes-countries.html"
 ISSUE_PAGES = {"de": "/de-issues.html"}
+FIVECA_COUNTRIES = os.path.join(ROOT, "partner_site", "5ca-countries.html")
+_FIVECA_ANCHORS = None
+
+
+def fiveca_page(code):
+    """The country's 5CA tracker: its section of /5ca-countries.html (the
+    `cc-<code>` anchor tools/make_country_5ca_web.py writes) where that page
+    has one, else the page's top."""
+    global _FIVECA_ANCHORS
+    if _FIVECA_ANCHORS is None:
+        try:
+            with open(FIVECA_COUNTRIES, encoding="utf-8") as handle:
+                _FIVECA_ANCHORS = set(re.findall(r'id="cc-([a-z]+)"', handle.read()))
+        except OSError:
+            _FIVECA_ANCHORS = set()
+    return "/5ca-countries.html" + ("#cc-{0}".format(code) if code in _FIVECA_ANCHORS else "")
 
 
 # ---------------------------------------------------------------- the switch
@@ -137,15 +153,20 @@ def name_of(code):
 
 def edition(code):
     """The sidebar's description of a country edition: {code, name, base, tools}.
-    Tools are (icon, label, href, count key, soon), as home_page.TOOLS."""
+    Tools are (icon, label, href, count key, soon), as home_page.TOOLS: the
+    UK's tools where the country has the page (19 October 2026, the country
+    home sections, src/country_home.py): How did they vote, the 5CA tracker
+    (its section of the all-countries page), Issue pages (Germany). No
+    country has its own petitions, Q&A, 5CA sheets or debate packs page yet,
+    so those are left out rather than linked to the UK's."""
     base = "/{0}/".format(code)
     tools = [("✓", "How did they vote?", VOTE_PAGES.get(code, "/votes-countries.html"), None, False),
+             ("◐", "5CA tracker", fiveca_page(code), None, False),
              ("▤", "This week's edition", base + "edition.html", None, False)]
     if code in ISSUE_PAGES:
         tools.append(("◎", "Issue pages", ISSUE_PAGES[code], None, False))
     tools += [("≣", "Votes in every country", "/votes-countries.html", None, False),
-              ("⇢", "Bill timelines", "/bill-timelines.html", None, False),
-              ("◐", "5CA: other countries", "/5ca-countries.html", None, False)]
+              ("⇢", "Bill timelines", "/bill-timelines.html", None, False)]
     if tools[0][2] == "/votes-countries.html":         # Latin America, Argentina: no page of their own
         tools = [t for t in tools if t[1] != "Votes in every country"]
     return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools)}
@@ -537,11 +558,11 @@ def _with_sidebar(page, side):
     return page[:m.start()] + side + page[m.end():] if m else page
 
 
-def home(code, doc, counts, built):
+def home(code, doc, counts, built, extra=None):
     """The dashboard home of a country edition: home_page.render's page, the
-    country's sidebar and paths."""
+    country's sidebar and paths. `extra` is src/country_home.enrich's."""
     from src import home_page
-    page = home_page.render(doc, counts, built, {})
+    page = home_page.render(doc, counts, built, extra or {})
     page = _paths(page, code)
     return _with_sidebar(page, home_page.sidebar("home", counts, built, edition(code)))
 
@@ -599,9 +620,12 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
             items, change_list, t, base="https://parliamentary-monitor.vercel.app/{0}/tracker/".format(code)),
         os.path.join(out, "items.csv"): tracker_app.to_csv(items),
     }
+    report = {}
     if markdown:
+        from src import country_home
         hdoc = doc_for(markdown, date, items, today)
-        files[os.path.join(base, "index.html")] = home(code, hdoc, {"tracked": len(items)}, built)
+        hdoc, extra, report = country_home.enrich(hdoc, conn, code, today, labels, items, change_list, since)
+        files[os.path.join(base, "index.html")] = home(code, hdoc, {"tracked": len(items)}, built, extra)
         files[os.path.join(base, "edition.html")] = edition_page(code, markdown, date)
     for path, text in files.items():
         with open(path, "w", encoding="utf-8", newline="") as handle:
@@ -613,7 +637,7 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     for name in old[:-tracker_app.KEEP_SNAPSHOTS]:
         os.remove(os.path.join(snap_dir, name))
     return {"code": code, "files": sorted(files), "items": len(items), "changes": len(change_list),
-            "gaps": gaps, "edition": date}
+            "gaps": gaps, "edition": date, "home": report}
 
 
 _SWITCHER = re.compile(r'<details class="edition">.*?</details>', re.S)
@@ -671,4 +695,7 @@ def summary_lines(results):
         lines.append("country site {0}: {1} item(s), {2} change(s), edition {3}, {4} file(s)".format(
             r["code"], r["items"], r["changes"], r.get("edition") or "none", len(r["files"])))
         lines += ["  [gap] {0}".format(g) for g in r["gaps"]]
+        if r.get("home"):
+            from src import country_home
+            lines += ["  " + x for x in country_home.report_lines(r["code"], r["home"])]
     return lines

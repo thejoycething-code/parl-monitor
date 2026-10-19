@@ -215,7 +215,7 @@ class Pages(unittest.TestCase):
         self.assertIn("This week · Mon 19 to Sun 25 October", page)
         self.assertIn("Further afield", page)
         self.assertIn("House: report stage", page)                     # an upcoming event of a watched bill
-        self.assertIn("Bills we track (9)", page)                       # "Live bills" as the UK's board
+        self.assertIn("Bills we track, all legislatures", page)       # "Live bills" as the UK board
         self.assertIn("Week of Tuesday 13 October 2026", page)
 
     def test_tracker(self):
