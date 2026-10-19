@@ -16,19 +16,17 @@ Group spells, as the source dates them: NI (14 April 2026 to 14 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 28 April 2026, last 16 October 2026).
+- Recorded at votes in the store: RN (first 28 April 2026, last 19 October 2026).
 
-## Votes on our ground (124)
+## Votes on our ground (122)
 
-Recorded positions (124): “pour” 108, “contre” 15, “abstention” 1.
-By area (every vote): assisted dying: “pour” 105, “contre” 15; free speech and civil liberties: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “abstention” 1; organ donation: “pour” 1.
+Recorded positions (122): “pour” 107, “contre” 15.
+By area (every vote): assisted dying: “pour” 105, “contre” 15; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | abstention | RN (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +45,10 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 355 de Mme Corneloup à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7563) · **watched** · their vote meant: to adopt amendment 355 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · their vote meant: to adopt amendment 754 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · their vote meant: to adopt amendment 43 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · their vote meant: to adopt amendment 42 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · their vote meant: to adopt amendment 41 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+102 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -59,7 +59,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 56 of 71 sitting(s), 2026-05-12 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 56 of 72 sitting(s), 2026-05-12 to 2026-10-19.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2026-04-15 to 2026-05-06.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

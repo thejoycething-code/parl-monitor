@@ -17,19 +17,17 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 16 October 2026).
+- Recorded at votes in the store: EPR (first 14 October 2024, last 19 October 2026).
 
-## Votes on our ground (79)
+## Votes on our ground (87)
 
-Recorded positions (79): “contre” 56, “pour” 21, “abstention” 2.
-By area (every vote): assisted dying: “contre” 23, “pour” 8, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 6, “pour” 1; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1.
+Recorded positions (87): “contre” 64, “pour” 21, “abstention” 2.
+By area (every vote): assisted dying: “contre” 23, “pour” 8, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 29, “pour” 7; religious freedom: “pour” 1; marriage and family: “contre” 11; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | EPR (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | contre | EPR (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -40,7 +38,7 @@ The latest 20:
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5192) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 101 de M. Delaporte à l'article 6 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5190) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'amendement n° 112 de Mme Genetet de suppression de l'article 4 bis de la proposition de loi visant à protéger les mineurs des risques aux…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5188) · **watched** · their vote meant: to adopt amendment 112 (to delete the provision) to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 79 de Mme Belluco de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5186) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 64 de M. Gustave après l'article 3 bis de la proposition de loi visant à protéger les mineurs des risques auxquels les expo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5185) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -48,8 +46,10 @@ The latest 20:
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'amendement n° 65 de M. Gustave après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5183) · **watched** · their vote meant: to adopt amendment 65 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 93 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5182) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 98 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5181) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 94 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5179) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -75,7 +75,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 282 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 283 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 1 of 44 sitting(s) (4 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 4 of 5 sitting(s), 2024-11-27 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 5 sitting(s), 2024-09-25 to 2025-03-05.

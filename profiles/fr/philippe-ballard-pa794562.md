@@ -19,16 +19,15 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 15 October 2024, last 16 October 2026).
 
-## Votes on our ground (223)
+## Votes on our ground (222)
 
-Recorded positions (223): “pour” 148, “contre” 64, “abstention” 11.
-By area (every vote): abortion: “pour” 2; assisted dying: “pour” 142, “contre” 24, “abstention” 10; religious freedom: “contre” 7, “pour” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1.
+Recorded positions (222): “pour” 148, “contre” 64, “abstention” 10.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 142, “contre” 24, “abstention” 10; religious freedom: “contre” 7, “pour” 1; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | abstention | RN (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -48,8 +47,9 @@ The latest 20:
 | 25 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 4 de M. Valletoux à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5724) · **watched** · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | RN (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 8 de M. Hetzel à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5722) · **watched** · their vote meant: to adopt amendment 8 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-203 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+202 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

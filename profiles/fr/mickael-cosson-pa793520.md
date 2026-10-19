@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (121)
 

@@ -19,17 +19,15 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (449)
+## Votes on our ground (447)
 
-Recorded positions (449): “contre” 327, “pour” 115, “abstention” 7.
-By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 320, “pour” 94, “abstention” 6; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 15, “contre” 4; surrogacy and embryology: “contre” 2; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “pour” 1.
+Recorded positions (447): “contre” 326, “pour” 114, “abstention” 7.
+By area (every vote): abortion: “pour” 2; assisted dying: “contre” 320, “pour” 94, “abstention” 6; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 15, “contre” 2; prostitution and trafficking: “abstention” 1, “contre” 1; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · their vote meant: to adopt amendment 684 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas | prostitution and trafficking, tier 1 |
@@ -48,8 +46,10 @@ The latest 20:
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 156 de Mme Hamelet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7549) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 751 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7548) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1058 de M. Pilato à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7547) · **watched** · their vote meant: to adopt amendment 1058 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1057 de M. Pilato à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7546) · **watched** · their vote meant: to adopt amendment 1057 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1269 de M. Bernhardt et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7545) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-429 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+427 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (23)
 

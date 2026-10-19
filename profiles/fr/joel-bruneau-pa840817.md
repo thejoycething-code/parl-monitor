@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 14 October 2024, last 16 October 2026).
+- Recorded at votes in the store: LIOT (first 14 October 2024, last 19 October 2026).
 
 ## Votes on our ground (211)
 
 Recorded positions (211): “pour” 107, “contre” 97, “abstention” 7.
-By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “pour” 92, “contre” 56, “abstention” 7; sex-based rights: “pour” 2; parental rights and education: “contre” 4, “pour” 2; free speech and civil liberties: “contre” 28, “pour” 7; religious freedom: “contre” 14, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 2.
+By area (every vote): abortion: “pour” 3; assisted dying: “pour” 92, “contre” 56, “abstention” 7; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 28, “pour” 7; religious freedom: “contre” 13, “pour” 1; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 

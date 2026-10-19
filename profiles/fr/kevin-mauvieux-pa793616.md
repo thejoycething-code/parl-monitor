@@ -17,19 +17,17 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 14 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
-## Votes on our ground (385)
+## Votes on our ground (383)
 
-Recorded positions (385): “pour” 287, “contre” 87, “abstention” 11.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 280, “contre” 52, “abstention” 10; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 20; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Recorded positions (383): “pour” 285, “contre” 87, “abstention” 11.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 280, “contre” 52, “abstention” 10; sex-based rights: “contre” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 20; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | RN (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
@@ -48,8 +46,10 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 725 de Mme Colin-Oesterlé et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7564) · **watched** · their vote meant: to adopt amendment 725 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 355 de Mme Corneloup à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7563) · **watched** · their vote meant: to adopt amendment 355 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 754 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7562) · **watched** · their vote meant: to adopt amendment 754 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · their vote meant: to adopt amendment 43 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · their vote meant: to adopt amendment 42 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-365 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+363 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 147 of 305 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 147 of 306 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 12 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 5 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des affaires européennes**: attended 4 of 5 sitting(s), 2026-02-18 to 2026-10-14.

@@ -17,19 +17,17 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 14 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 14 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (115)
+## Votes on our ground (113)
 
-Recorded positions (115): “pour” 66, “contre” 26, “abstention” 23.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 63, “abstention” 23, “contre” 23; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
+Recorded positions (113): “pour” 66, “contre” 24, “abstention” 23.
+By area (every vote): abortion: “contre” 1; assisted dying: “pour” 63, “abstention” 23, “contre” 23; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | DEM (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | contre | DEM (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -45,11 +43,13 @@ The latest 20:
 | 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 115 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7481) · **watched** | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 1370 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7480) · **watched** · their vote meant: to adopt amendment 1370 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7479) · **watched** · their vote meant: to adopt amendment 27 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 23 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7478) · **watched** · their vote meant: to adopt amendment 320 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, surrogacy and embryology, tier 1 |
+| 23 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7478) · **watched** · their vote meant: to adopt amendment 320 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** · their vote meant: to adopt amendment 1281 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | DEM (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+93 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (33)
 
@@ -113,7 +113,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 175 of 301 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 175 of 302 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 43 of 47 sitting(s) (4 excused or with a reason given), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 10 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.

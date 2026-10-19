@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (20 July 2007 to 23 July 2007); UMP (
 ## Votes on our ground (115)
 
 Recorded positions (115): “pour” 76, “contre” 30, “abstention” 9.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 74, “contre” 30, “abstention” 9; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; surrogacy and embryology: “pour” 1.
+By area (every vote): assisted dying: “pour” 74, “contre” 30, “abstention” 9; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1.
 
 The latest 20:
 

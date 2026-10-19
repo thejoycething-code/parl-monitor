@@ -21,7 +21,7 @@ Group spells, as the source dates them: EPR (27 February 2026 to now).
 ## Votes on our ground (111)
 
 Recorded positions (111): “contre” 103, “pour” 8.
-By area (every vote): assisted dying: “contre” 103, “pour” 6; free speech and civil liberties: “pour” 2; surrogacy and embryology: “contre” 2; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 103, “pour” 6; free speech and civil liberties: “pour” 2; organ donation: “contre” 1.
 
 The latest 20:
 

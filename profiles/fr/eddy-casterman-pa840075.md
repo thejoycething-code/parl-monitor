@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 15 October 2026); PO0 (first 7 April 2025, last 16 April 2026).
 
-## Votes on our ground (332)
+## Votes on our ground (339)
 
-Recorded positions (332): “pour” 233, “contre” 95, “abstention” 4.
-By area (every vote): abortion: “pour” 2; assisted dying: “pour” 229, “contre” 48, “abstention” 4; religious freedom: “contre” 14, “pour” 4; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
+Recorded positions (339): “pour” 239, “contre” 96, “abstention” 4.
+By area (every vote): assisted dying: “pour” 229, “contre” 48, “abstention” 4; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 34, “pour” 7; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 424 de Mme Gruet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7632) · **watched** · their vote meant: to adopt amendment 424 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 193 de M. Le Fur et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7630) · **watched** · their vote meant: to adopt amendment 193 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-312 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+319 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

@@ -19,17 +19,15 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 16 October 2026).
 
-## Votes on our ground (555)
+## Votes on our ground (554)
 
-Recorded positions (555): “contre” 419, “pour” 113, “abstention” 23.
-By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “contre” 417, “pour” 104, “abstention” 19; parental rights and education: “abstention” 1; free speech and civil liberties: “abstention” 4, “contre” 2, “pour” 2; religious freedom: “contre” 2; surrogacy and embryology: “pour” 4, “contre” 2; prostitution and trafficking: “pour” 2, “contre” 1.
+Recorded positions (554): “contre” 418, “pour” 113, “abstention” 23.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 417, “pour” 104, “abstention” 19; free speech and civil liberties: “abstention” 4, “pour” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 4; prostitution and trafficking: “contre” 1, “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: to adopt amendment 1274 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -48,8 +46,10 @@ The latest 20:
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 839 de M. Trébuchet à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7589) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 892 de M. Juvin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7588) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 891 de M. Juvin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7587) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1089 de M. Bentz à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7586) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 155 de Mme Hamelet et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7585) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-535 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+534 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (18)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 116 of 263 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 116 of 264 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 3 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 15 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission des affaires étrangères**: attended 7 of 10 sitting(s), 2025-04-09 to 2026-06-03.

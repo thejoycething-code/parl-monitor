@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 ## Votes on our ground (134)
 
 Recorded positions (134): “pour” 65, “contre” 61, “abstention” 8.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 52, “contre” 22, “abstention” 7; sex-based rights: “pour” 1; parental rights and education: “contre” 4, “pour” 3; free speech and civil liberties: “contre” 26, “pour” 10, “abstention” 1; religious freedom: “contre” 13.
+By area (every vote): abortion: “pour” 3; assisted dying: “pour” 52, “contre” 22, “abstention” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 9, “abstention” 1; religious freedom: “contre” 13.
 
 The latest 20:
 

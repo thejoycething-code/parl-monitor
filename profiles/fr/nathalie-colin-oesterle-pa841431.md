@@ -18,16 +18,15 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 - Recorded at votes in the store: HOR (first 9 October 2024, last 15 October 2026).
 
-## Votes on our ground (332)
+## Votes on our ground (331)
 
-Recorded positions (332): “contre” 155, “pour” 135, “abstention” 42.
-By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 144, “pour” 132, “abstention” 40; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “contre” 10; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 2, “abstention” 1; organ donation: “abstention” 1.
+Recorded positions (331): “contre” 155, “pour” 135, “abstention” 41.
+By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 144, “pour” 132, “abstention” 40; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 10; marriage and family: “contre” 1, “pour” 1; organ donation: “abstention” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | abstention | HOR (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | HOR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +46,9 @@ The latest 20:
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 356 de Mme Corneloup à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7542) · **watched** · their vote meant: to adopt amendment 356 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 1129 de Mme Pollet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7541) · **watched** · their vote meant: to adopt amendment 1129 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 1294 de Mme Loir à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7540) · **watched** · their vote meant: to adopt amendment 1294 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 37 de M. Hetzel et les amendements identiques suivants à l’article 4 de la proposition de loi relative au droit à l’aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7539) · **watched** · their vote meant: to adopt amendment 37 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-312 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+311 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

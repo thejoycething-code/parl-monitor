@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 ## Votes on our ground (287)
 
 Recorded positions (287): “pour” 186, “contre” 84, “abstention” 17.
-By area (every vote): abortion: “pour” 4; assisted dying: “pour” 165, “contre” 34, “abstention” 14; sex-based rights: “pour” 1; parental rights and education: “pour” 3, “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 18, “pour” 16, “abstention” 3; religious freedom: “pour” 1; marriage and family: “contre” 32, “pour” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 165, “contre” 34, “abstention” 14; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 18, “pour” 15, “abstention” 3; marriage and family: “contre” 32, “pour” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 

@@ -22,7 +22,7 @@ Group spells, as the source dates them: NC (7 July 2008 to 19 June 2012); UDI (2
 ## Votes on our ground (210)
 
 Recorded positions (210): “pour” 97, “contre” 80, “abstention” 33.
-By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 93, “contre” 56, “abstention” 29; parental rights and education: “contre” 4, “abstention” 1; free speech and civil liberties: “contre” 23, “pour” 5, “abstention” 3; marriage and family: “contre” 1; surrogacy and embryology: “pour” 2; organ donation: “pour” 1.
+By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 93, “contre” 56, “abstention” 29; free speech and civil liberties: “contre” 23, “pour” 4, “abstention” 3; marriage and family: “contre” 1; organ donation: “pour” 1.
 
 The latest 20:
 

@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 - Recorded at votes in the store: DR (first 22 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (59)
+## Votes on our ground (68)
 
-Recorded positions (59): “contre” 43, “pour” 16.
-By area (every vote): assisted dying: “contre” 8, “pour” 7; sex-based rights: “pour” 1; parental rights and education: “contre” 5, “pour” 1; free speech and civil liberties: “contre” 26, “pour” 7; religious freedom: “contre” 9, “pour” 1.
+Recorded positions (68): “contre” 46, “pour” 21, “abstention” 1.
+By area (every vote): assisted dying: “contre” 8, “pour” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 7; religious freedom: “contre” 9, “pour” 1; marriage and family: “pour” 5, “contre” 3, “abstention” 1.
 
 The latest 20:
 
@@ -43,13 +43,13 @@ The latest 20:
 | 26 Jan 2026 | pour | DR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5192) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 101 de M. Delaporte à l'article 6 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5190) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 112 de Mme Genetet de suppression de l'article 4 bis de la proposition de loi visant à protéger les mineurs des risques aux…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5188) · **watched** · their vote meant: to adopt amendment 112 (to delete the provision) to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 16 de M. Arenas de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des risq…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5187) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 79 de Mme Belluco de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5186) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 64 de M. Gustave après l'article 3 bis de la proposition de loi visant à protéger les mineurs des risques auxquels les expo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5185) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

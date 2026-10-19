@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (91)
+## Votes on our ground (101)
 
-Recorded positions (91): “contre” 46, “pour” 45.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 41, “pour” 14; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 21, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Recorded positions (101): “pour” 52, “contre” 49.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 41, “pour” 14; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 28, “contre” 4; prostitution and trafficking: “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 25 Feb 2026 | contre | GDR (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | GDR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

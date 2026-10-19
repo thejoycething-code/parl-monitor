@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (543)
 
 Recorded positions (543): “contre” 467, “pour” 72, “abstention” 4.
-By area (every vote): abortion: “contre” 8, “pour” 3; assisted dying: “contre” 433, “pour” 53, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 8, “pour” 2; free speech and civil liberties: “contre” 30, “pour” 8; religious freedom: “contre” 1; marriage and family: “contre” 1; surrogacy and embryology: “contre” 3, “pour” 3; prostitution and trafficking: “pour” 2, “abstention” 1; organ donation: “contre” 2.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 433, “pour” 53, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 8; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2, “abstention” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, assisted dying, tier 1 |
+| 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 523 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

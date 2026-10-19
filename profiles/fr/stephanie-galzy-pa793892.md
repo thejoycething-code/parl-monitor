@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## Votes on our ground (204)
 
 Recorded positions (204): “pour” 98, “contre” 64, “abstention” 42.
-By area (every vote): assisted dying: “pour” 96, “contre” 51, “abstention” 42; free speech and civil liberties: “contre” 1; religious freedom: “contre” 13, “pour” 1; prostitution and trafficking: “pour” 1.
+By area (every vote): assisted dying: “pour” 96, “contre” 51, “abstention” 42; religious freedom: “contre” 13, “pour” 1; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -76,7 +76,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 55 of 159 sitting(s) (39 excused or with a reason given), 2025-09-30 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 55 of 160 sitting(s) (39 excused or with a reason given), 2025-09-30 to 2026-10-19.
 - **Commission de la défense nationale et des forces armées**: attended 45 of 90 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-10-15 to 2026-09-29.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

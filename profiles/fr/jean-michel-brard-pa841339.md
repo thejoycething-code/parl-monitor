@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 13 October 2026).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 19 October 2026).
 
 ## Votes on our ground (214)
 
 Recorded positions (214): “pour” 144, “contre” 69, “abstention” 1.
-By area (every vote): assisted dying: “pour” 139, “contre” 52, “abstention” 1; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 16, “pour” 1; surrogacy and embryology: “pour” 3.
+By area (every vote): assisted dying: “pour” 139, “contre” 52, “abstention” 1; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 16, “pour” 1; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 

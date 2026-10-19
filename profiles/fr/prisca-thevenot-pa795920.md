@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - Recorded at votes in the store: EPR (first 9 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (350)
+## Votes on our ground (360)
 
-Recorded positions (350): “contre” 254, “pour” 91, “abstention” 5.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 206, “pour” 75, “abstention” 5; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 6, “pour” 2; free speech and civil liberties: “contre” 26, “pour” 7; religious freedom: “contre” 5; marriage and family: “contre” 14, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1.
+Recorded positions (360): “contre” 262, “pour” 92, “abstention” 6.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 206, “pour” 75, “abstention” 5; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 26, “pour” 7; religious freedom: “contre” 5; marriage and family: “contre” 22, “pour” 2, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 271 de Mme Dubré-Chirat et les amendements identiques suivants à l'article 9 de la proposition de loi relative au droit à l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7751) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 928 de M. Juvin à l'article 9 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7750) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-330 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+340 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 
 - Recorded at votes in the store: DR (first 22 October 2024, last 13 October 2026).
 
-## Votes on our ground (358)
+## Votes on our ground (367)
 
-Recorded positions (358): “pour” 294, “contre” 60, “abstention” 4.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 292, “contre” 46, “abstention” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 4; surrogacy and embryology: “pour” 3; organ donation: “pour” 2, “contre” 1.
+Recorded positions (367): “pour” 299, “contre” 63, “abstention” 5.
+By area (every vote): assisted dying: “pour” 292, “contre” 46, “abstention” 4; religious freedom: “contre” 14, “pour” 2; marriage and family: “pour” 5, “contre” 3, “abstention” 1; organ donation: “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 920 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7711) · **watched** · their vote meant: to adopt amendment 920 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 334 de M. Renault à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7710) · **watched** · their vote meant: to adopt amendment 334 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-338 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

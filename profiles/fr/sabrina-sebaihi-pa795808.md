@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (124)
+## Votes on our ground (133)
 
-Recorded positions (124): “pour” 85, “contre” 34, “abstention” 5.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 25, “pour” 16, “abstention” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 6, “contre” 1; free speech and civil liberties: “pour” 23, “contre” 6, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “pour” 3.
+Recorded positions (133): “pour” 91, “contre” 37, “abstention” 5.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 25, “pour” 16, “abstention” 3; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 23, “contre” 6, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 40, “contre” 4; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 17 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 146 de Mme Firmin Le Bodo de suppression de l'article 7 de la proposition de loi visant à garantir l'égal accès de tous à l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5462) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 48 de Mme Loir et l'amendement identique suivant à l'article 6 bis (supprimé) de la proposition de loi visant à garantir l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5461) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 

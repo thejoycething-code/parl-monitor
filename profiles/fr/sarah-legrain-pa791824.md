@@ -17,18 +17,17 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026).
 
 ## Votes on our ground (794)
 
-Recorded positions (794): “contre” 547, “pour” 228, “abstention” 19.
-By area (every vote): abortion: “pour” 5, “abstention” 3, “contre” 3; assisted dying: “contre” 529, “pour” 149, “abstention” 16; parental rights and education: “pour” 6, “contre” 4; free speech and civil liberties: “pour” 23, “contre” 15, “abstention” 2; religious freedom: “pour” 15, “contre” 4; marriage and family: “pour” 32, “contre” 1; surrogacy and embryology: “contre” 4, “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “contre” 3, “pour” 1.
+Recorded positions (794): “contre” 546, “pour” 229, “abstention” 19.
+By area (every vote): abortion: “pour” 5; assisted dying: “contre” 529, “pour” 149, “abstention” 16; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 23, “contre” 13, “abstention” 2; religious freedom: “pour” 15, “contre” 1; marriage and family: “pour” 33, “contre” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “contre” 2, “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 9 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · their vote meant: to adopt amendment 684 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -47,7 +46,8 @@ The latest 20:
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** · their vote meant: to adopt amendment 1362 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** | abortion, assisted dying, tier 1 |
+| 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** | assisted dying, tier 1 |
+| 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** | assisted dying, tier 1 |
 
 774 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

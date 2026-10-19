@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (430)
+## Votes on our ground (438)
 
-Recorded positions (430): “contre” 275, “pour” 144, “abstention” 11.
-By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 260, “pour” 105, “abstention” 9; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 4, “contre” 3; free speech and civil liberties: “pour” 22, “contre” 12, “abstention” 2; religious freedom: “pour” 13, “contre” 3; surrogacy and embryology: “contre” 1.
+Recorded positions (438): “contre” 278, “pour” 149, “abstention” 11.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 260, “pour” 105, “abstention” 9; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 22, “contre” 11, “abstention” 2; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 5, “contre” 3.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1269 de M. Bernhardt et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7545) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 229 de Mme Lorho et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7544) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-410 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+418 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

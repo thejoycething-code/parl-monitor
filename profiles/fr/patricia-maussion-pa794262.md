@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (27 April 2026 to 28 April 2026); Dem
 ## Votes on our ground (40)
 
 Recorded positions (40): “abstention” 34, “contre” 5, “pour” 1.
-By area (every vote): assisted dying: “abstention” 34, “contre” 5; free speech and civil liberties: “pour” 1; surrogacy and embryology: “abstention” 1; organ donation: “contre” 1.
+By area (every vote): assisted dying: “abstention” 34, “contre” 5; free speech and civil liberties: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -44,7 +44,7 @@ The latest 20:
 | 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 115 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7481) · **watched** | assisted dying, tier 1 |
 | 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 1370 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7480) · **watched** | assisted dying, tier 1 |
 | 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 27 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7479) · **watched** | assisted dying, tier 1 |
-| 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7478) · **watched** | assisted dying, surrogacy and embryology, tier 1 |
+| 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 320 de Mme Corneloup à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7478) · **watched** | assisted dying, tier 1 |
 | 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 1281 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7477) · **watched** | assisted dying, tier 1 |
 | 23 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** | assisted dying, tier 1 |
 

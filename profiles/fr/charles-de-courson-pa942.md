@@ -17,19 +17,17 @@ Group spells, as the source dates them: UDF (25 June 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 14 October 2024, last 16 October 2026).
+- Recorded at votes in the store: LIOT (first 14 October 2024, last 19 October 2026).
 
-## Votes on our ground (89)
+## Votes on our ground (87)
 
-Recorded positions (89): “contre” 49, “pour” 40.
-By area (every vote): assisted dying: “contre” 48, “pour” 38; free speech and civil liberties: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1.
+Recorded positions (87): “contre” 48, “pour” 39.
+By area (every vote): assisted dying: “contre” 48, “pour” 38; free speech and civil liberties: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LIOT (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | pour | LIOT (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -48,8 +46,10 @@ The latest 20:
 | 23 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 677 de Mme Battistel à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7469) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 641 de M. Monnet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7468) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 675 de Mme Battistel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7467) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 798 de Mme Dupont et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7466) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 270 de Mme Dubré-Chirat et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7465) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 202 of 297 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 202 of 298 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 38 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires économiques**: attended 7 of 9 sitting(s), 2025-04-30 to 2026-09-22.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.

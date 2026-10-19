@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); GDR (1
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 16 October 2026).
 
-## Votes on our ground (7)
+## Votes on our ground (15)
 
-Recorded positions (7): “pour” 7.
-By area (every vote): assisted dying: “pour” 6; free speech and civil liberties: “pour” 1.
+Recorded positions (15): “pour” 12, “contre” 3.
+By area (every vote): assisted dying: “pour” 6; free speech and civil liberties: “pour” 1; marriage and family: “pour” 5, “contre” 3.
 
 Every vote:
 
@@ -32,6 +32,14 @@ Every vote:
 | 30 Jun 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 5 Jun 2025 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | GDR (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | GDR (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | GDR (at the vote) | [l'amendement n° 46 de M. Michoux à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2269) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | GDR (at the vote) | [l'amendement n° 36 de Mme Missoffe à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2267) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | GDR (at the vote) | [l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2266) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | GDR (at the vote) | [l'amendement n° 44 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2265) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | GDR (at the vote) | [l'amendement n° 43 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2264) | marriage and family, tier 2 |
 | 27 May 2025 | pour | GDR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | GDR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
@@ -58,7 +66,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 98 of 277 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 98 of 278 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 28 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission des affaires européennes**: attended 10 of 61 sitting(s), 2024-11-20 to 2026-10-14.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.

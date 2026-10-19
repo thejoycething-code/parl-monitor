@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 17 November 2025, last 16 October 2026).
+- Recorded at votes in the store: LIOT (first 17 November 2025, last 19 October 2026).
 
 ## Votes on our ground (630)
 
 Recorded positions (630): “contre” 547, “pour” 78, “abstention” 5.
-By area (every vote): abortion: “contre” 7, “pour” 1; assisted dying: “contre” 545, “pour” 75, “abstention” 5; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 3; surrogacy and embryology: “contre” 4; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 3.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 545, “pour” 75, “abstention” 5; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 2.
 
 The latest 20:
 
@@ -44,9 +44,9 @@ The latest 20:
 | 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, assisted dying, tier 1 |
-| 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, assisted dying, tier 1 |
-| 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, assisted dying, tier 1 |
+| 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | contre | LIOT (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 610 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

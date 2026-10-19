@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 ## Votes on our ground (408)
 
 Recorded positions (408): “contre” 341, “pour” 66, “abstention” 1.
-By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 307, “pour” 51, “abstention” 1; parental rights and education: “contre” 7, “pour” 2; free speech and civil liberties: “contre” 31, “pour” 7; religious freedom: “contre” 5; surrogacy and embryology: “contre” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 307, “pour” 51, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 
 The latest 20:
 

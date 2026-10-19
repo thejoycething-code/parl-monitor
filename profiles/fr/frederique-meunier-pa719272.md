@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## Votes on our ground (231)
 
 Recorded positions (231): “contre” 175, “pour” 52, “abstention” 4.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 163, “pour” 50, “abstention” 4; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 13, “pour” 1.
+By area (every vote): assisted dying: “contre” 163, “pour” 50, “abstention” 4; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 1.
 
 The latest 20:
 

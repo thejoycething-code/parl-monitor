@@ -17,12 +17,12 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 15 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 19 October 2026).
 
 ## Votes on our ground (256)
 
 Recorded positions (256): “contre” 196, “pour” 54, “abstention” 6.
-By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “contre” 194, “pour” 46, “abstention” 5; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 4, “contre” 3; marriage and family: “pour” 1; surrogacy and embryology: “contre” 3; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 194, “pour” 46, “abstention” 5; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 4, “contre” 2; marriage and family: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -77,7 +77,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 100 of 278 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 100 of 279 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2024-11-20 to 2026-05-20.
 - **Commission des affaires économiques**: attended 2 of 5 sitting(s), 2025-11-12 to 2026-09-22.

@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - Recorded at votes in the store: DEM (first 9 October 2024, last 14 October 2026).
 
-## Votes on our ground (99)
+## Votes on our ground (106)
 
-Recorded positions (99): “contre” 73, “pour” 23, “abstention” 3.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 49, “pour” 15; parental rights and education: “contre” 5, “pour” 2; free speech and civil liberties: “contre” 23, “pour” 5, “abstention” 3; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 2.
+Recorded positions (106): “contre” 79, “pour” 23, “abstention” 4.
+By area (every vote): assisted dying: “contre” 49, “pour” 15; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 23, “pour” 5, “abstention” 3; marriage and family: “contre” 6, “abstention” 1; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 23 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 1371 de Mme Tabarot et l'amendement identique suivant à l'article 14 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5668) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 209 de Mme Dogor-Such et l'amendement identique suivant à l'article 14 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5667) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 

@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); SOC (1
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (249)
+## Votes on our ground (257)
 
-Recorded positions (249): “contre” 179, “pour” 70.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 179, “pour” 53; marriage and family: “pour” 16.
+Recorded positions (257): “contre” 183, “pour” 74.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 179, “pour” 53; marriage and family: “pour” 20, “contre” 4.
 
 The latest 20:
 
@@ -46,9 +46,9 @@ The latest 20:
 | 26 Jun 2025 | pour | SOC (at the vote) | [le sous-amendement n° 175 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2711) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | SOC (at the vote) | [le sous-amendement n° 174 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2710) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | SOC (at the vote) | [l'amendement de suppression n° 1 de M. Christophle et les amendements identiques suivants à l'article 1er A de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2709) | marriage and family, tier 2 |
-| 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 5 Jun 2025 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+237 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

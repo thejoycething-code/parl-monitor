@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: EPR (first 22 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (788)
+## Votes on our ground (792)
 
-Recorded positions (788): “pour” 525, “contre” 237, “abstention” 26.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 513, “contre” 169, “abstention” 25; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 8; free speech and civil liberties: “contre” 31, “pour” 6, “abstention” 1; religious freedom: “contre” 11, “pour” 3; marriage and family: “contre” 23, “pour” 2; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 1; organ donation: “pour” 3.
+Recorded positions (792): “pour” 525, “contre” 241, “abstention” 26.
+By area (every vote): abortion: “contre” 2; assisted dying: “pour” 513, “contre” 169, “abstention” 25; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 31, “pour” 6, “abstention” 1; religious freedom: “contre” 11; marriage and family: “contre” 27, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 651 de Mme de Maistre à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7715) · **watched** · their vote meant: to adopt amendment 651 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 171 de M. Valletoux et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7714) · **watched** · their vote meant: to adopt amendment 171 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+772 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (25)
 

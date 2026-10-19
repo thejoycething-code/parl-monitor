@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 16 October 2026).
 
-## Votes on our ground (111)
+## Votes on our ground (112)
 
-Recorded positions (111): “contre” 84, “pour” 26, “abstention” 1.
-By area (every vote): assisted dying: “contre” 83, “pour” 22; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 2, “pour” 2; marriage and family: “pour” 2; surrogacy and embryology: “contre” 1; organ donation: “contre” 1.
+Recorded positions (112): “contre” 84, “pour” 27, “abstention” 1.
+By area (every vote): assisted dying: “contre” 83, “pour” 22; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 3; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 434 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7652) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 435 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7651) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (27)
 

@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (274)
+## Votes on our ground (281)
 
-Recorded positions (274): “contre” 203, “pour” 61, “abstention” 10.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 203, “pour” 58, “abstention” 8; free speech and civil liberties: “abstention” 1; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 3, “pour” 1.
+Recorded positions (281): “contre” 205, “pour” 65, “abstention” 11.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 203, “pour” 58, “abstention” 8; free speech and civil liberties: “abstention” 1; marriage and family: “pour” 4, “contre” 2, “abstention” 1; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 2, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 27 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 483 de Mme Gruet et l'amendement identique suivant à l'article 11 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7781) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | GDR (at the vote) | [l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7780) · **watched** · their vote meant: to adopt article 10 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+261 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

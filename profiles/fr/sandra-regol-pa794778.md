@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (504)
+## Votes on our ground (513)
 
-Recorded positions (504): “contre” 317, “pour” 167, “abstention” 20.
-By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 305, “pour” 100, “abstention” 17; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 4, “contre” 3; free speech and civil liberties: “pour” 27, “contre” 7, “abstention” 3; religious freedom: “pour” 11, “contre” 3; marriage and family: “pour” 18, “contre” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Recorded positions (513): “contre” 321, “pour” 172, “abstention” 20.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 305, “pour” 100, “abstention” 17; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 27, “contre” 7, “abstention” 3; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 23, “contre” 6; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 652 de M. Monnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7552) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1157 de M. Lenoir à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7551) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-484 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+493 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 

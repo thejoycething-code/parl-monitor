@@ -16,19 +16,17 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (169)
+## Votes on our ground (168)
 
-Recorded positions (169): “contre” 99, “pour” 69, “abstention” 1.
-By area (every vote): assisted dying: “contre” 95, “pour” 31, “abstention” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 9, “contre” 2; marriage and family: “pour” 28; prostitution and trafficking: “pour” 1.
+Recorded positions (168): “contre” 98, “pour” 69, “abstention” 1.
+By area (every vote): assisted dying: “contre” 95, “pour” 31, “abstention” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 9, “contre” 2; marriage and family: “pour” 29.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +45,10 @@ The latest 20:
 | 17 Feb 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 2 de Mme Dombre Coste et les amendements identiques suivants à l'article premier de la proposition de loi visant à garantir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5441) · **watched** · their vote meant: to adopt amendment 2 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 37 de Mme Loir à l'article premier de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5440) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 22 Jan 2026 | contre | LFI-NFP (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
+| 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 18 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5105) | religious freedom, tier 2 |
+| 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 7 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5104) | religious freedom, tier 2 |
 
-149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -72,7 +72,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 154 of 283 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 154 of 284 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 0 of 47 sitting(s), 2025-03-26 to 2025-07-10.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 46 sitting(s), 2026-01-22 to 2026-05-21.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 37 sitting(s), 2026-03-25 to 2026-06-17.

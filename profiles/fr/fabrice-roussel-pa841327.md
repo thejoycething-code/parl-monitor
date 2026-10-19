@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## Votes on our ground (343)
 
 Recorded positions (343): “contre” 258, “pour” 67, “abstention” 18.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 258, “pour” 63, “abstention” 17; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 2; organ donation: “contre” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 258, “pour” 63, “abstention” 17; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 1; marriage and family: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 

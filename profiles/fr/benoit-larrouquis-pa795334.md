@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## Votes on our ground (52)
 
 Recorded positions (52): “contre” 35, “pour” 17.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 10, “contre” 4; parental rights and education: “contre” 5, “pour” 1; free speech and civil liberties: “contre” 30, “pour” 7.
+By area (every vote): abortion: “contre” 1; assisted dying: “pour” 10, “contre” 4; free speech and civil liberties: “contre” 30, “pour” 7.
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5192) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 101 de M. Delaporte à l'article 6 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5190) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'amendement n° 112 de Mme Genetet de suppression de l'article 4 bis de la proposition de loi visant à protéger les mineurs des risques aux…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5188) · **watched** · their vote meant: to adopt amendment 112 (to delete the provision) to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

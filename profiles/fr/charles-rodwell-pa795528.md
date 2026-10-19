@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## Votes on our ground (216)
 
 Recorded positions (216): “contre” 129, “pour” 78, “abstention” 9.
-By area (every vote): assisted dying: “pour” 69, “contre” 63, “abstention” 8; parental rights and education: “contre” 7, “pour” 2; free speech and civil liberties: “contre” 28, “pour” 6, “abstention” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 21, “pour” 1; surrogacy and embryology: “contre” 1.
+By area (every vote): assisted dying: “pour” 69, “contre” 63, “abstention” 8; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 28, “pour” 6, “abstention” 1; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 21, “pour” 1; surrogacy and embryology: “contre” 1.
 
 The latest 20:
 
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 288 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 91 of 289 sitting(s) (27 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 56 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 3 of 20 sitting(s), 2025-07-02 to 2025-12-10.

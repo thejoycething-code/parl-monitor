@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (592)
+## Votes on our ground (602)
 
-Recorded positions (592): “contre” 428, “pour” 154, “abstention” 10.
-By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 412, “pour” 110, “abstention” 7; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 3, “pour” 3; free speech and civil liberties: “pour” 20, “contre” 13, “abstention” 3; religious freedom: “pour” 15, “contre” 3; surrogacy and embryology: “contre” 3, “pour” 3; organ donation: “contre” 1, “pour” 1.
+Recorded positions (602): “contre” 431, “pour” 160, “abstention” 11.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 412, “pour” 110, “abstention” 7; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 12, “abstention” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 6, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; organ donation: “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-572 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+582 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

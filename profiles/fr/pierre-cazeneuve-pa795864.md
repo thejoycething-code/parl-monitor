@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (174)
+## Votes on our ground (181)
 
-Recorded positions (174): “contre” 140, “pour” 30, “abstention” 4.
-By area (every vote): abortion: “pour” 2; assisted dying: “contre” 80, “pour” 17, “abstention” 4; parental rights and education: “contre” 5, “pour” 1; free speech and civil liberties: “contre” 27, “pour” 6; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 23, “pour” 2; prostitution and trafficking: “pour” 2.
+Recorded positions (181): “contre” 147, “pour” 30, “abstention” 4.
+By area (every vote): abortion: “pour” 2; assisted dying: “contre” 80, “pour” 17, “abstention” 4; free speech and civil liberties: “contre” 27, “pour” 6; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 30, “pour” 2; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 63 de Mme Dogor-Such et l'amendement identique suivant à l'article 14 de la proposition de loi visant à garantir l'égal acc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5496) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 122 de Mme Mansouri à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5495) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+161 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 46 of 138 sitting(s), 2024-10-18 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 46 of 139 sitting(s), 2024-10-18 to 2026-10-19.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 30 of 58 sitting(s), 2024-07-20 to 2025-10-15.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 20 sitting(s), 2025-02-19 to 2026-07-16.

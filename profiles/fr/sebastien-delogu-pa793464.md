@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## Votes on our ground (187)
 
 Recorded positions (187): “contre” 145, “pour” 37, “abstention” 5.
-By area (every vote): abortion: “abstention” 3; assisted dying: “contre” 139, “pour” 26, “abstention” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 8, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 139, “pour” 26, “abstention” 4; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2; religious freedom: “pour” 8, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -46,8 +46,8 @@ The latest 20:
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** · their vote meant: to adopt amendment 1362 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** | abortion, assisted dying, tier 1 |
-| 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** | abortion, assisted dying, tier 1 |
+| 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** | assisted dying, tier 1 |
+| 27 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** | assisted dying, tier 1 |
 
 167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

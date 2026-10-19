@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (112)
 
 Recorded positions (112): “contre” 61, “pour” 51.
-By area (every vote): assisted dying: “contre” 60, “pour” 33; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 16; surrogacy and embryology: “contre” 1.
+By area (every vote): assisted dying: “contre” 60, “pour” 33; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 16.
 
 The latest 20:
 

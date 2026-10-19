@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (344)
+## Votes on our ground (346)
 
-Recorded positions (344): “contre” 170, “pour” 92, “nonVotant” 72, “abstention” 10.
-By area (every vote): assisted dying: “contre” 161, “nonVotant” 72, “pour” 59, “abstention” 4; sex-based rights: “abstention” 1, “pour” 1; parental rights and education: “contre” 4, “pour” 3; free speech and civil liberties: “pour” 24, “contre” 7, “abstention” 5; religious freedom: “pour” 8, “contre” 2; surrogacy and embryology: “contre” 2; organ donation: “contre” 1.
+Recorded positions (346): “contre” 171, “pour” 93, “nonVotant” 72, “abstention” 10.
+By area (every vote): assisted dying: “contre” 161, “nonVotant” 72, “pour” 59, “abstention” 4; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “pour” 24, “contre” 7, “abstention” 5; religious freedom: “pour” 8, “contre” 2; marriage and family: “contre” 1, “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1129 de Mme Pollet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7541) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 1294 de Mme Loir à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7540) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-324 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+326 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

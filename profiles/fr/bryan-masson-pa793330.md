@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 22 October 2024, last 25 February 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (44)
+## Votes on our ground (52)
 
-Recorded positions (44): “contre” 16, “abstention” 15, “pour” 13.
-By area (every vote): assisted dying: “contre” 15, “abstention” 14, “pour” 13; sex-based rights: “abstention” 1; marriage and family: “contre” 1.
+Recorded positions (52): “contre” 19, “pour” 18, “abstention” 15.
+By area (every vote): assisted dying: “contre” 15, “abstention” 14, “pour” 13; sex-based rights: “abstention” 1; marriage and family: “pour” 5, “contre” 4.
 
 The latest 20:
 
@@ -30,6 +30,14 @@ The latest 20:
 | 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [l'amendement de suppression n° 1 de M. Christophle et les amendements identiques suivants à l'article 1er A de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2709) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | RN (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 46 de M. Michoux à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2269) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | RN (at the vote) | [l'amendement n° 27 de M. Boyard à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2268) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 44 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2265) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 43 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2264) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | RN (at the vote) | [l'amendement n° 26 de M. Bénard à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2263) | marriage and family, tier 2 |
 | 27 May 2025 | pour | RN (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | RN (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 22 May 2025 | contre | RN (at the vote) | [l'amendement n° 2153 de Mme Erodi à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1947) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -39,16 +47,8 @@ The latest 20:
 | 21 May 2025 | pour | RN (at the vote) | [l'amendement n° 609 de Mme Dogor-Such à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1934) · **watched** · their vote meant: to adopt amendment 609 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | contre | RN (at the vote) | [l'amendement n° 1547 de M. Verny à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1933) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 2119 de Mme Leboucher à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1927) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 1799 de Mme Battistel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1926) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 339 de Mme Runel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1925) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 1803 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1924) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 1458 de Mme Colin-Oesterlé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1923) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | contre | RN (at the vote) | [l'amendement n° 2007 de M. Trébuchet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1922) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 2516 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1921) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | abstention | RN (at the vote) | [l'amendement n° 2440 de M. Michoux à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1919) · **watched** | assisted dying, tier 1 |
-| 21 May 2025 | contre | RN (at the vote) | [l'amendement n° 338 de Mme Runel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1918) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

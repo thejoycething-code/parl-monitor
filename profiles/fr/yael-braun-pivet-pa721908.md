@@ -17,19 +17,17 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (1232)
+## Votes on our ground (1240)
 
-Recorded positions (1232): “nonVotant” 1213, “contre” 10, “pour” 9.
-By area (every vote): abortion: “nonVotant” 9, “contre” 2; assisted dying: “nonVotant” 1100, “contre” 10, “pour” 9; sex-based rights: “nonVotant” 3; parental rights and education: “nonVotant” 10; free speech and civil liberties: “nonVotant” 41; religious freedom: “nonVotant” 20; marriage and family: “nonVotant” 36; surrogacy and embryology: “nonVotant” 8; prostitution and trafficking: “nonVotant” 5; organ donation: “nonVotant” 4.
+Recorded positions (1240): “nonVotant” 1221, “contre” 10, “pour” 9.
+By area (every vote): abortion: “nonVotant” 5; assisted dying: “nonVotant” 1100, “contre” 10, “pour” 9; sex-based rights: “nonVotant” 3; parental rights and education: “nonVotant” 3; free speech and civil liberties: “nonVotant” 39; religious freedom: “nonVotant” 17; marriage and family: “nonVotant” 46; surrogacy and embryology: “nonVotant” 4; prostitution and trafficking: “nonVotant” 4; organ donation: “nonVotant” 3.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas | free speech and civil liberties, tier 1 |
@@ -48,8 +46,10 @@ The latest 20:
 | 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7812) · **watched** | assisted dying, tier 1 |
 | 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7811) · **watched** | assisted dying, tier 1 |
 | 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** | assisted dying, tier 1 |
+| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** | assisted dying, tier 1 |
+| 27 Jun 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 1362 de M. Clouet de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7808) · **watched** | assisted dying, tier 1 |
 
-1212 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1220 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 89 sitting(s) (78 excused or with a reason given), 2025-11-17 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 90 sitting(s) (79 excused or with a reason given), 2025-11-17 to 2026-10-19.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 50 sitting(s) (39 excused or with a reason given), 2024-07-20 to 2025-10-15.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s) (15 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 13 sitting(s) (13 excused or with a reason given), 2024-10-16 to 2025-11-04.

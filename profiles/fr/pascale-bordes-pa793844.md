@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 7 April 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (226)
+## Votes on our ground (234)
 
-Recorded positions (226): “pour” 146, “contre” 68, “abstention” 12.
-By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 141, “contre” 34, “abstention” 11; sex-based rights: “abstention” 1, “pour” 1; marriage and family: “contre” 33, “pour” 2.
+Recorded positions (234): “pour” 152, “contre” 70, “abstention” 12.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 141, “contre” 34, “abstention” 11; sex-based rights: “abstention” 1, “pour” 1; marriage and family: “contre” 35, “pour” 8.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 195 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2730) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | RN (at the vote) | [le sous-amendement n° 194 de M. Piquemal à l'amendement n° 27 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2729) | marriage and family, tier 2 |
 
-206 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

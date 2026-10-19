@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## Votes on our ground (140)
 
 Recorded positions (140): “contre” 116, “pour” 22, “abstention” 2.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 104, “pour” 18, “abstention” 2; parental rights and education: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 10, “pour” 3; organ donation: “contre” 1.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 104, “pour” 18, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 10, “pour” 3.
 
 The latest 20:
 

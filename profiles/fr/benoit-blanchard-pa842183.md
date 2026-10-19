@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 ## Votes on our ground (356)
 
 Recorded positions (356): “pour” 202, “contre” 124, “abstention” 30.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 194, “contre” 101, “abstention” 30; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 4; religious freedom: “contre” 16, “pour” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
+By area (every vote): assisted dying: “pour” 194, “contre” 101, “abstention” 30; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 3; religious freedom: “contre” 16, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
 
 The latest 20:
 

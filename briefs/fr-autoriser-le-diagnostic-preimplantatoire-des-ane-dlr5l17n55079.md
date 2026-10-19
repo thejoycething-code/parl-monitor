@@ -162,6 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the FR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `DLR5L17N55079`, https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e, areas 10 (surrogacy and embryology).
 - Store takeaway: Proposition de loi ordinaire; latest act on 13 October 2026
+- Session judge: A new French bill would allow embryo screening for aneuploidies in IVF, widening embryo selection, and it now sits in committee for the embryology watch.
 - Key dates: introduced 2026-10-13; last recorded event 2026-10-13; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `DLR5L17N55079`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction DLR5L17N55079 --by NAME`.
@@ -173,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-19 tools/country_briefs.py refreshed by the builder

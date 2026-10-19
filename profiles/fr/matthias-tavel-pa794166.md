@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## Votes on our ground (372)
 
 Recorded positions (372): “contre” 280, “pour” 88, “abstention” 4.
-By area (every vote): assisted dying: “contre” 279, “pour” 86, “abstention” 4; free speech and civil liberties: “contre” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2.
+By area (every vote): assisted dying: “contre” 279, “pour” 86, “abstention” 4; free speech and civil liberties: “contre” 1; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 

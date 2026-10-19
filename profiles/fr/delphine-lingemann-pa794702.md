@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 15 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (331)
 
 Recorded positions (331): “contre” 228, “pour” 94, “abstention” 9.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 202, “pour” 83, “abstention” 7; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 4, “abstention” 1; free speech and civil liberties: “contre” 25, “pour” 8, “abstention” 2; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 202, “pour” 83, “abstention” 7; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 24, “pour” 8, “abstention” 2; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 

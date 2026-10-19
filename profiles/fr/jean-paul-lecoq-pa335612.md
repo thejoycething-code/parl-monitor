@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); GDR (
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 14 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 19 October 2026).
 
-## Votes on our ground (148)
+## Votes on our ground (156)
 
-Recorded positions (148): “contre” 77, “pour” 70, “abstention” 1.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 74, “pour” 31; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 9, “abstention” 1, “contre” 1; marriage and family: “pour” 26, “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1.
+Recorded positions (156): “contre” 80, “pour” 75, “abstention” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 74, “pour” 31; free speech and civil liberties: “pour” 9, “abstention” 1, “contre” 1; marriage and family: “pour” 31, “contre” 4; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1.
 
 The latest 20:
 
@@ -43,13 +43,13 @@ The latest 20:
 | 25 Feb 2026 | pour | GDR (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | GDR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: to adopt amendment 83 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: to adopt amendment 9 (to delete the provision) to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: to adopt amendment 9 (to delete the provision) to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | GDR (at the vote) | [l'amendement n° 112 de Mme Genetet de suppression de l'article 4 bis de la proposition de loi visant à protéger les mineurs des risques aux…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5188) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 79 de Mme Belluco de rétablissement de l'article 4 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5186) · **watched** · their vote meant: to adopt amendment 79 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 64 de M. Gustave après l'article 3 bis de la proposition de loi visant à protéger les mineurs des risques auxquels les expo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5185) · **watched** · their vote meant: to adopt amendment 64 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 66 de M. Gustave après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5184) · **watched** · their vote meant: to adopt amendment 66 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+136 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 

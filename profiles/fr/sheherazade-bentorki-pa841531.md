@@ -16,19 +16,17 @@ Group spells, as the source dates them: NI (8 April 2026 to 8 April 2026); LFI-N
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 16 October 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 19 October 2026).
 
-## Votes on our ground (6)
+## Votes on our ground (4)
 
-Recorded positions (6): “contre” 4, “pour” 2.
-By area (every vote): parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2; prostitution and trafficking: “contre” 1, “pour” 1.
+Recorded positions (4): “contre” 3, “pour” 1.
+By area (every vote): parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; prostitution and trafficking: “contre” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 1 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
@@ -43,7 +41,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 53 of 76 sitting(s), 2026-04-09 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 53 of 77 sitting(s), 2026-04-09 to 2026-10-19.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 12 of 41 sitting(s), 2026-06-17 to 2026-10-14.
 - **Commission des affaires économiques**: attended 5 of 5 sitting(s), 2026-09-16 to 2026-09-22.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-10-16 to 2026-10-16.

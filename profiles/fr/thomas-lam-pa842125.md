@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 - Recorded at votes in the store: HOR (first 14 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (539)
+## Votes on our ground (543)
 
-Recorded positions (539): “pour” 231, “contre” 183, “abstention” 125.
-By area (every vote): abortion: “pour” 6; assisted dying: “pour” 211, “abstention” 124, “contre” 113; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 22, “pour” 9, “abstention” 1; religious freedom: “contre” 13, “pour” 3; marriage and family: “contre” 34, “pour” 2; surrogacy and embryology: “pour” 5, “abstention” 1; prostitution and trafficking: “pour” 1.
+Recorded positions (543): “pour” 231, “contre” 187, “abstention” 125.
+By area (every vote): abortion: “pour” 3; assisted dying: “pour” 211, “abstention” 124, “contre” 113; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 22, “pour” 8, “abstention” 1; religious freedom: “contre” 13, “pour” 1; marriage and family: “contre” 38, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -40,7 +40,7 @@ The latest 20:
 | 24 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 1107 de Mme Simonnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7521) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | HOR (at the vote) | [l'amendement n° 800 de Mme Sandrine Rousseau à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7520) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | abstention | HOR (at the vote) | [l'amendement n° 1156 de M. Lenoir et l'amendement identique suiant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7519) · **watched** | assisted dying, tier 1 |
-| 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 750 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7518) · **watched** · their vote meant: to adopt amendment 750 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, surrogacy and embryology, tier 1 |
+| 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 750 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7518) · **watched** · their vote meant: to adopt amendment 750 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | abstention | HOR (at the vote) | [l'amendement n° 400 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7517) · **watched** | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 398 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7516) · **watched** · their vote meant: to adopt amendment 398 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 397 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7515) · **watched** · their vote meant: to adopt amendment 397 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -48,7 +48,7 @@ The latest 20:
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 38 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7513) · **watched** · their vote meant: to adopt amendment 38 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | HOR (at the vote) | [l'amendement n° 34 de M. Hetzel et les amendements identiques de suppression de l’article 4 de la proposition de loi relative au droit à l’…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7512) · **watched** · their vote meant: to adopt amendment 34 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-519 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+523 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

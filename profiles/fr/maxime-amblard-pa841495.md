@@ -18,17 +18,15 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 16 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (105)
+## Votes on our ground (103)
 
-Recorded positions (105): “contre” 66, “pour” 33, “abstention” 6.
-By area (every vote): assisted dying: “pour” 29, “contre” 25, “abstention” 3; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 7; marriage and family: “contre” 33, “pour” 1; prostitution and trafficking: “pour” 2, “abstention” 1.
+Recorded positions (103): “contre” 66, “pour” 32, “abstention” 5.
+By area (every vote): assisted dying: “pour” 29, “contre” 25, “abstention” 3; sex-based rights: “abstention” 2, “contre” 1; religious freedom: “contre” 7; marriage and family: “contre” 33, “pour” 1; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | abstention | RN (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: to adopt amendment 1274 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +45,10 @@ The latest 20:
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 11 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5103) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 8 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5100) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 6 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5099) | religious freedom, tier 2 |
+| 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 5 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5098) | religious freedom, tier 2 |
+| 22 Jan 2026 | contre | RN (at the vote) | [l'amendement n° 19 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5092) | religious freedom, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

@@ -22,7 +22,7 @@ Group spells, as the source dates them: SRC (4 July 2014 to 17 July 2015); NI (2
 ## Votes on our ground (159)
 
 Recorded positions (159): “contre” 122, “pour” 35, “abstention” 2.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 122, “pour” 32, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 122, “pour” 32, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1.
 
 The latest 20:
 

@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 115 of 275 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 115 of 276 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-10-19.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 4 of 12 sitting(s), 2024-07-20 to 2026-05-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 8 sitting(s), 2024-10-09 to 2026-06-10.

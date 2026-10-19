@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (187)
+## Votes on our ground (197)
 
-Recorded positions (187): “pour” 95, “contre” 87, “abstention” 5.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 75, “pour” 21, “abstention” 2; parental rights and education: “pour” 5, “contre” 3; free speech and civil liberties: “pour” 27, “contre” 9, “abstention” 2; religious freedom: “pour” 8, “contre” 2, “abstention” 1; marriage and family: “pour” 34, “contre” 1; prostitution and trafficking: “pour” 1.
+Recorded positions (197): “pour” 102, “contre” 90, “abstention” 5.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 75, “pour” 21, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 27, “contre” 8, “abstention” 2; religious freedom: “pour” 8, “contre” 2, “abstention” 1; marriage and family: “pour” 41, “contre” 4; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 24 Feb 2026 | pour | ECOS (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5717) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | ECOS (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5716) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (25)
 

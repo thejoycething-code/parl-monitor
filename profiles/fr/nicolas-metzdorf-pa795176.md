@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - Recorded at votes in the store: EPR (first 23 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (227)
+## Votes on our ground (229)
 
-Recorded positions (227): “contre” 189, “pour” 37, “abstention” 1.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 142, “pour” 28, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 6, “pour” 1; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 5; marriage and family: “contre” 14, “pour” 1; surrogacy and embryology: “contre” 2.
+Recorded positions (229): “contre” 191, “pour” 37, “abstention” 1.
+By area (every vote): assisted dying: “contre” 142, “pour” 28, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 3; marriage and family: “contre” 16, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 22 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 16 de M. Hetzel à l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7435) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 622 de M. Sitzenstuhl à l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7434) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-207 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (24)
 
@@ -77,7 +77,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 31 of 218 sitting(s) (172 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 31 of 219 sitting(s) (173 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 7 of 22 sitting(s), 2024-10-02 to 2026-10-01.

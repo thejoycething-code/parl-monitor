@@ -17,12 +17,12 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 15 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (279)
 
 Recorded positions (279): “pour” 180, “contre” 91, “abstention” 8.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 170, “contre” 54, “abstention” 8; parental rights and education: “contre” 5; free speech and civil liberties: “contre” 20, “pour” 6; religious freedom: “contre” 15, “pour” 1; surrogacy and embryology: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 1.
+By area (every vote): abortion: “contre” 1; assisted dying: “pour” 170, “contre” 54, “abstention” 8; free speech and civil liberties: “contre” 20, “pour” 5; religious freedom: “contre” 15, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 

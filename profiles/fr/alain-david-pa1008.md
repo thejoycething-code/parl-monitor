@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 ## Votes on our ground (53)
 
 Recorded positions (53): “contre” 32, “pour” 21.
-By area (every vote): assisted dying: “contre” 32, “pour” 20; free speech and civil liberties: “contre” 1, “pour” 1.
+By area (every vote): assisted dying: “contre” 32, “pour” 20; free speech and civil liberties: “pour” 1.
 
 The latest 20:
 

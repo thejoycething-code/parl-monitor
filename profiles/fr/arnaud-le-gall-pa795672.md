@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (305)
+## Votes on our ground (308)
 
-Recorded positions (305): “contre” 184, “pour” 116, “abstention” 5.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 178, “pour” 66, “abstention” 5; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 33, “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
+Recorded positions (308): “contre” 186, “pour” 117, “abstention” 5.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 178, “pour” 66, “abstention” 5; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 34, “contre” 3; prostitution and trafficking: “contre” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 323 de Mme Corneloup et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7700) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 766 de Mme Blin et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7698) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-285 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+288 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

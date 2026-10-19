@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (227)
 
 Recorded positions (227): “contre” 198, “pour” 26, “abstention” 3.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 197, “pour” 23, “abstention” 3; sex-based rights: “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 2; surrogacy and embryology: “contre” 1; organ donation: “contre” 1, “pour” 1.
+By area (every vote): assisted dying: “contre” 197, “pour” 23, “abstention” 3; sex-based rights: “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; organ donation: “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -77,7 +77,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 90 of 266 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 90 of 267 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 10 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 34 of 36 sitting(s), 2024-10-02 to 2026-10-14.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 0 of 15 sitting(s), 2026-09-07 to 2026-10-01.

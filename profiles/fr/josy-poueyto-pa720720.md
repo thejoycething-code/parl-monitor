@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## Votes on our ground (337)
 
 Recorded positions (337): “contre” 272, “pour” 56, “abstention” 9.
-By area (every vote): assisted dying: “contre” 271, “pour” 53, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “abstention” 8; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 271, “pour” 53, “abstention” 1; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “abstention” 8; organ donation: “contre” 1.
 
 The latest 20:
 

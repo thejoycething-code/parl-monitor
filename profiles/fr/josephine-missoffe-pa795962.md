@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (22 October 2024 to 22 October 2024);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (434)
+## Votes on our ground (444)
 
-Recorded positions (434): “pour” 218, “contre” 164, “abstention” 52.
-By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “pour” 205, “contre” 97, “abstention” 52; parental rights and education: “contre” 4, “pour” 2; free speech and civil liberties: “contre” 23, “pour” 7; religious freedom: “contre” 8, “pour” 1; marriage and family: “contre” 34, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 3; organ donation: “abstention” 1, “pour” 1.
+Recorded positions (444): “pour” 219, “contre” 173, “abstention” 52.
+By area (every vote): abortion: “contre” 2; assisted dying: “pour” 205, “contre” 97, “abstention” 52; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 23, “pour” 6; religious freedom: “contre” 8, “pour” 1; marriage and family: “contre” 43, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 26 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 733 de Mme Colin-Oesterlé et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7690) · **watched** · their vote meant: to adopt amendment 733 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 443 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7689) · **watched** · their vote meant: to adopt amendment 443 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-414 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+424 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 

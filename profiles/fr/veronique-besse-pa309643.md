@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (24 January 2005 to 19 June 2012); NI
 ## Votes on our ground (189)
 
 Recorded positions (189): “pour” 139, “contre” 45, “abstention” 5.
-By area (every vote): abortion: “pour” 2; assisted dying: “pour” 136, “contre” 29, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 15, “pour” 3; marriage and family: “contre” 1.
+By area (every vote): assisted dying: “pour” 136, “contre” 29, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 1.
 
 The latest 20:
 

@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: EPR (first 9 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (338)
+## Votes on our ground (348)
 
-Recorded positions (338): “contre” 280, “pour” 53, “abstention” 5.
-By area (every vote): abortion: “contre” 4, “pour” 3; assisted dying: “contre” 277, “pour” 44, “abstention” 4; parental rights and education: “abstention” 1, “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 3; surrogacy and embryology: “pour” 3, “contre” 2; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
+Recorded positions (348): “contre” 289, “pour” 54, “abstention” 5.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 277, “pour” 44, “abstention” 4; parental rights and education: “abstention” 1, “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 921 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7713) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 709 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7712) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+328 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

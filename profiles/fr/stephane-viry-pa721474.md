@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## Votes on our ground (58)
 
 Recorded positions (58): “contre” 30, “pour” 24, “abstention” 4.
-By area (every vote): assisted dying: “contre” 16, “pour” 15, “abstention” 2; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2, “abstention” 1, “contre” 1; free speech and civil liberties: “contre” 13, “pour” 5, “abstention” 2; surrogacy and embryology: “pour” 3.
+By area (every vote): assisted dying: “contre” 16, “pour” 15, “abstention” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 13, “pour” 5, “abstention” 2; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 

@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (56)
 
 Recorded positions (56): “contre” 26, “pour” 23, “abstention” 7.
-By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 9, “abstention” 6, “pour” 6; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 14, “pour” 6, “abstention” 1; religious freedom: “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 9, “abstention” 6, “pour” 6; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 14, “pour” 6, “abstention” 1; religious freedom: “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 

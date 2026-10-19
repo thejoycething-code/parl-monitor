@@ -21,7 +21,7 @@ Group spells, as the source dates them: RRDP (26 June 2012 to 20 June 2017); NI 
 ## Votes on our ground (609)
 
 Recorded positions (609): “contre” 520, “pour” 89.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 520, “pour” 89; free speech and civil liberties: “contre” 1; religious freedom: “contre” 2; surrogacy and embryology: “contre” 2.
+By area (every vote): assisted dying: “contre” 520, “pour” 89.
 
 The latest 20:
 

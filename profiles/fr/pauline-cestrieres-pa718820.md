@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (27 April 2026 to 27 April 2026); EPR
 ## Votes on our ground (105)
 
 Recorded positions (105): “contre” 98, “pour” 7.
-By area (every vote): assisted dying: “contre” 98, “pour” 6; free speech and civil liberties: “pour” 1; surrogacy and embryology: “contre” 2; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 98, “pour” 6; free speech and civil liberties: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 

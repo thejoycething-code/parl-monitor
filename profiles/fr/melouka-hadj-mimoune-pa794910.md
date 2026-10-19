@@ -18,18 +18,6 @@ Group spells, as the source dates them: SOC (8 October 2026 to now).
 
 - Recorded at votes in the store: SOC (first 13 October 2026, last 16 October 2026).
 
-## Votes on our ground (2)
-
-Recorded positions (2): “abstention” 1, “pour” 1.
-By area (every vote): free speech and civil liberties: “abstention” 1; prostitution and trafficking: “pour” 1.
-
-Every vote:
-
-| Date | Position | Party at the vote | Vote | Areas |
-|---|---|---|---|---|
-| 15 Oct 2026 | abstention | SOC (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-
 ## Committees and groups (1)
 
 - **Committees:** **Commission des affaires sociales (Membre, since 8 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).

@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (212)
+## Votes on our ground (221)
 
-Recorded positions (212): “contre” 144, “pour” 63, “abstention” 5.
-By area (every vote): assisted dying: “contre” 141, “pour” 48, “abstention” 3; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 14, “abstention” 1; prostitution and trafficking: “contre” 1.
+Recorded positions (221): “contre” 147, “pour” 69, “abstention” 5.
+By area (every vote): assisted dying: “contre” 141, “pour” 48, “abstention” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 20, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Feb 2026 | contre | ECOS (at the vote) | [le sous-amendement n° 2163 de M. Bazin et les sous-amendements identiques suivants à l'amendement n° 261 de M. Valletoux à l'article 17 (ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5702) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 393 de Mme Gruet et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5701) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-192 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

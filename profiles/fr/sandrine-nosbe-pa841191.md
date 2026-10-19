@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 ## Votes on our ground (439)
 
 Recorded positions (439): “contre” 269, “pour” 164, “abstention” 6.
-By area (every vote): assisted dying: “contre” 258, “pour” 95, “abstention” 6; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 4, “contre” 2; free speech and civil liberties: “pour” 17, “contre” 7; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “contre” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1, “pour” 1.
+By area (every vote): assisted dying: “contre” 258, “pour” 95, “abstention” 6; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 17, “contre” 6; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 34, “contre” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1, “pour” 1.
 
 The latest 20:
 

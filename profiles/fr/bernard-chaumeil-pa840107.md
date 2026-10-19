@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (26 April 2026 to 26 April 2026); RN 
 ## Votes on our ground (59)
 
 Recorded positions (59): “pour” 52, “contre” 6, “abstention” 1.
-By area (every vote): assisted dying: “pour” 51, “contre” 6; free speech and civil liberties: “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+By area (every vote): assisted dying: “pour” 51, “contre” 6; free speech and civil liberties: “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 

@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (139)
 
 Recorded positions (139): “contre” 97, “pour” 42.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 96, “pour” 36; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1.
+By area (every vote): assisted dying: “contre” 96, “pour” 36; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 
@@ -74,7 +74,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 271 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 158 of 272 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 9 sitting(s), 2024-11-20 to 2026-07-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 6 sitting(s), 2024-12-04 to 2026-06-03.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-10-15 to 2026-03-25.

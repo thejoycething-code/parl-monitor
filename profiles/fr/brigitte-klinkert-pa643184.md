@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - Recorded at votes in the store: EPR (first 9 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (196)
+## Votes on our ground (206)
 
-Recorded positions (196): “contre” 151, “pour” 44, “abstention” 1.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 125, “pour” 35, “abstention” 1; parental rights and education: “contre” 4, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 6; surrogacy and embryology: “pour” 3.
+Recorded positions (206): “contre” 160, “pour” 45, “abstention” 1.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 125, “pour” 35, “abstention” 1; free speech and civil liberties: “contre” 25, “pour” 6; marriage and family: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 25 Feb 2026 | pour | EPR (at the vote) | [l'article 9 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5727) · **watched** · their vote meant: to adopt article 9 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+186 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 

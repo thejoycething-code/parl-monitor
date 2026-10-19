@@ -16,7 +16,7 @@ Group spells, as the source dates them: LIOT (20 April 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 5 May 2026, last 14 October 2026).
+- Recorded at votes in the store: LIOT (first 5 May 2026, last 19 October 2026).
 
 ## Votes on our ground (3)
 

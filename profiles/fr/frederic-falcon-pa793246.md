@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 13 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 14 October 2024, last 19 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (132)
 
 Recorded positions (132): “contre” 58, “pour” 54, “abstention” 20.
-By area (every vote): abortion: “pour” 2; assisted dying: “pour” 48, “abstention” 18, “contre” 12; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 48, “abstention” 18, “contre” 12; sex-based rights: “abstention” 2, “contre” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3.
 
 The latest 20:
 

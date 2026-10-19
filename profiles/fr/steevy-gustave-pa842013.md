@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (572)
+## Votes on our ground (582)
 
-Recorded positions (572): “contre” 420, “pour” 142, “abstention” 10.
-By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “contre” 413, “pour” 108, “abstention” 9; parental rights and education: “pour” 4, “contre” 3; free speech and civil liberties: “pour” 27, “contre” 7, “abstention” 1; religious freedom: “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “contre” 4, “pour” 4; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Recorded positions (582): “contre” 423, “pour” 149, “abstention” 10.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 413, “pour” 108, “abstention” 9; free speech and civil liberties: “pour” 27, “contre” 7, “abstention” 1; marriage and family: “pour” 8, “contre” 3; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | ECOS (at the vote) | [l'amendement n° 1059 de Mme Erodi à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7557) · **watched** · their vote meant: to adopt amendment 1059 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-552 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+562 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 

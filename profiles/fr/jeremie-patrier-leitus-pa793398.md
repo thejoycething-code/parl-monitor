@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 - Recorded at votes in the store: HOR (first 14 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (429)
+## Votes on our ground (439)
 
-Recorded positions (429): “contre” 251, “pour” 120, “abstention” 58.
-By area (every vote): assisted dying: “contre” 202, “pour” 107, “abstention” 58; parental rights and education: “contre” 6, “pour” 3; free speech and civil liberties: “contre” 29, “pour” 8; marriage and family: “contre” 19; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
+Recorded positions (439): “contre” 260, “pour” 121, “abstention” 58.
+By area (every vote): assisted dying: “contre” 202, “pour” 107, “abstention” 58; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 8; marriage and family: “contre” 28, “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -47,9 +47,9 @@ The latest 20:
 | 26 Jan 2026 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5192) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | HOR (at the vote) | [l'amendement n° 101 de M. Delaporte à l'article 6 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5190) · **watched** · their vote meant: to adopt amendment 101 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | HOR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-409 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+419 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 

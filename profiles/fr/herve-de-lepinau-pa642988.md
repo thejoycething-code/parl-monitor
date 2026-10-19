@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 15 October 2024, last 14 October 2026).
 
-## Votes on our ground (473)
+## Votes on our ground (476)
 
-Recorded positions (473): “pour” 356, “contre” 103, “abstention” 14.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 351, “contre” 57, “abstention” 14; free speech and civil liberties: “pour” 1; religious freedom: “contre” 13, “pour” 3; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 2; organ donation: “pour” 1.
+Recorded positions (476): “pour” 358, “contre” 104, “abstention” 14.
+By area (every vote): assisted dying: “pour” 351, “contre” 57, “abstention” 14; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 34, “pour” 5; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · their vote meant: to adopt amendment 40 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 756 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7556) · **watched** · their vote meant: to adopt amendment 756 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-453 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+456 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

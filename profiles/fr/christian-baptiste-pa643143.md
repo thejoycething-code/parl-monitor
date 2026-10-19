@@ -17,18 +17,17 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 16 October 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 19 October 2026).
 
-## Votes on our ground (37)
+## Votes on our ground (36)
 
-Recorded positions (37): “pour” 19, “contre” 15, “abstention” 3.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 14, “pour” 14, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Recorded positions (36): “pour” 18, “contre” 15, “abstention” 3.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 14, “pour” 14, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: to adopt amendment 1274 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 30 Jun 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
@@ -48,8 +47,9 @@ The latest 20:
 | 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 587 de Mme Loir à l'article 7 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1664) | assisted dying, tier 2 |
 | 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 576 de Mme Loir à l'article 7 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1663) | assisted dying, tier 2 |
 | 14 May 2025 | pour | SOC (at the vote) | [l'amendement n° 562 de Mme Simonnet à l'article 7 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première le…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1662) | assisted dying, tier 2 |
+| 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 570 de Mme Loir à l'article 7 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1661) | assisted dying, tier 2 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 76 of 268 sitting(s) (180 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 76 of 269 sitting(s) (181 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 44 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux outre-mer**: attended 11 of 22 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 11 sitting(s) (10 excused or with a reason given), 2026-09-07 to 2026-09-18.

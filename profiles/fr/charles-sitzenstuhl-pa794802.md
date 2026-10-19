@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 15 October 2026).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 19 October 2026).
 
-## Votes on our ground (870)
+## Votes on our ground (880)
 
-Recorded positions (870): “contre” 459, “pour” 402, “abstention” 9.
-By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “pour” 390, “contre” 383, “abstention” 9; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 4, “pour” 2; free speech and civil liberties: “contre” 26, “pour” 7; religious freedom: “contre” 15, “pour” 1; marriage and family: “contre” 34; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
+Recorded positions (880): “contre” 468, “pour” 403, “abstention” 9.
+By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “pour” 390, “contre” 383, “abstention” 9; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 26, “pour” 6; religious freedom: “contre” 14; marriage and family: “contre” 43, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1145 de Mme Pollet à l'article 12 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7787) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1144 de Mme Pollet à l'article 12 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7786) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-850 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+860 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 133 of 285 sitting(s) (126 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 133 of 286 sitting(s) (127 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission des affaires européennes**: attended 23 of 70 sitting(s) (39 excused or with a reason given), 2024-10-02 to 2026-10-14.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2025-05-21 to 2026-05-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 6 sitting(s), 2026-02-25 to 2026-04-10.
