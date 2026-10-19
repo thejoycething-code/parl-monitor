@@ -61,6 +61,12 @@ watches:
   source: bill
   bill: 4254
   min_speakers: 8
+- date: '2026-10-21'
+  house: Commons
+  term: Child-like Sexual Abuse Dolls (Offences) Bill
+  area: 6
+  note: 'auto: Debate; Child-like Sexual Abuse Dolls (Offences) Bill'
+  source: auto
 - date: '2026-10-22'
   house: Commons
   term: Immigration and Asylum Bill
@@ -83,6 +89,12 @@ watches:
   source: bill
   bill: 4254
   min_speakers: 8
+- date: '2026-10-27'
+  house: Lords
+  term: Courts and Tribunals Bill - second reading
+  area: 6
+  note: 'auto: Legislation; Courts and Tribunals Bill'
+  source: auto
 - date: '2026-10-28'
   house: Lords
   term: Health Bill
