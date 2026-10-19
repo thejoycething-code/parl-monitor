@@ -595,6 +595,15 @@ What a Yes and a No actually meant, in plain English, for every watched and tier
 - **Shown in:** the editions and the Latam monitor (under each watched or tier-1 vote), the same-day vote briefs and their DM, member profiles ("their vote meant"), debate packs (labelled in the pack's language, the line in English) and the 5CA readings guides. Rule lines are computed at render time too, so a vote newer than the last Sunday run still shows one.
 - **By hand:** `python3 tools/vote_meanings.py` (counts by country and what waits for the judge), `--show pl` (each vote's lines).
 
+## Why-lines for the country editions (19 October 2026, branch `country-whylines`)
+
+The short lines the UK home and edition carry, for the fifteen countdown editions, Germany and Canada (src/country_whylines.py, tools/country_whylines.py): a one-sentence why-line on each big date and countdown row, a two-sentence summary on each key question (from the question's answer where the `pq_answers` table holds one), and a one-line "what they argued" on each speech the edition names (the 5CA card's line). In English, BBC-style plain register, from the item's own text, stored in `country_whylines` keyed `<cc>:<kind>:<key>`. **No new job and no new plist**: one step inside `editions-session-judge` (Sundays 16:45), after the scores and the vote meanings, before the rewrite.
+
+- **Its own budget:** `tools/session_judge.sh tools/country_whylines.py ${COUNTRY_WHYLINES_MAX:-60} 20` with `country_whylines.PROMPT`. Offered in the edition's order: big dates, This week, key questions, Further afield, then speeches. A backlog waits, disclosed by `--pending`; an item whose text changes is offered again.
+- **Strict on the way back:** a line is refused (and stays pending) for the wrong number of sentences, too many words, an em dash, markdown, an American spelling, an advocacy word, first person or a CitizenGO mention, or any number of two or more digits the item's own text does not hold. `UNCLEAR` is stored and not offered again.
+- **Shown in:** the countdown rows (in place of the scoring judge's why-line; still nothing on a row it scored 0 or 1, as the UK), a big date's "Why it matters" line, the key questions table, the speech lines of each edition (Germany's Parliamentarians table, Canada's debates); the country home pages (src/country_site.py) read them from the edition and the countdown rows. Absent, everything renders as before.
+- **By hand:** `python3 tools/country_whylines.py --pending`, `--show --cc es`; a laptop dry run is `--queue-out q.md --db <scratch copy>` then `--queue-in q.md --db <scratch copy>`.
+
 ## Courts, Bolivian questions, Uruguay's Diario totals and OCR (10 October 2026, branch `parity-phases-b`)
 
 Parity work, set B (docs/country-parity-handover.md, item 6). **No new

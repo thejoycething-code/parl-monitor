@@ -171,10 +171,12 @@ def big_dates(section):
         when = head[1] if len(head) > 1 else ""
         where = head[2] if len(head) > 2 else ""
         issue = " · ".join(head[3:]) if len(head) > 3 else ""
-        body = [x for x in q[1:] if not x.startswith("*Context:*")]
+        body = [x for x in q[1:] if not x.startswith(("*Context:*", "*Why it matters:*"))]
         ctx = next((x for x in q[1:] if x.startswith("*Context:*")), "")
+        why = next((x for x in q[1:] if x.startswith("*Why it matters:*")), "")
         out.append({"when": when, "where": where, "issue": issue,
-                    "body": body[0] if body else "", "context": ctx.replace("*Context:*", "").strip()})
+                    "body": body[0] if body else "", "context": ctx.replace("*Context:*", "").strip(),
+                    "why": why.replace("*Why it matters:*", "").strip()})
     return out
 
 
@@ -687,7 +689,9 @@ def _timeline(bigs, start):
         cards.append('<div class="tl-card"><div class="tl-top">{0}<span class="cdn" data-date="{1}">{2}</span></div>'
                      '<b>{3}</b>{4}{5}</div>'.format(
                          place(b["where"]) if b["where"] else "", iso, e(b["when"]), md(b["body"]), _chips(b["issue"]),
-                         '<div class="ctx2"><b>Last vote:</b> {0}</div>'.format(md(ctx)) if ctx else ""))
+                         ('<div class="ctx2"><b>Last vote:</b> {0}</div>'.format(md(ctx)) if ctx else "") +
+                         # A country edition's why-line (src/country_whylines.py); the UK's big dates carry none.
+                         ('<div class="ctx2">{0}</div>'.format(md(b["why"])) if b.get("why") else "")))
     line = ""
     if nodes:
         line = ('<div class="tl" data-start="{0}" data-end="{1}"><div class="tl-line"></div>'

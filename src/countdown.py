@@ -1715,6 +1715,12 @@ def render_big_dates(big, names=None):
         if r.context:
             out.append(">")
             out.append("> *Context:* " + r.context.rstrip(".") + ".")
+        # A country row's session why-line (src/country_whylines.py, 19 October
+        # 2026); the UK's Row has none, so its big dates print as before.
+        why = getattr(r, "why", None)
+        if why and why != r.context:
+            out.append(">")
+            out.append("> *Why it matters:* " + why.rstrip(".") + ".")
         out.append("")
     return "\n".join(out)
 

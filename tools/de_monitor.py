@@ -945,11 +945,13 @@ def countdown(conn, today, vgs=None):
             "board_next": board_next, "inherited": inherited}
 
 
-def key_questions(vgs, today, limit=6):
+def key_questions(vgs, today, limit=6, conn=None):
     """Kleine and Große Anfragen on our ground dated in the last three weeks,
     scored 2 or 3 by the judge (unscored: tier 1 counts 2), one Fraktion's
     questions of one day on one area as one row, best first; as
-    src/country_countdown.render_key_questions reads them."""
+    src/country_countdown.render_key_questions reads them. With `conn`, a
+    row's why is the session judge's two-sentence line where written
+    (src/country_whylines.py, 19 October 2026)."""
     since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=21)).isoformat()
     picked = []
     for r in vgs:
@@ -979,6 +981,13 @@ def key_questions(vgs, today, limit=6):
         t = _clip(oneline(r["titel"]), 160)
         if t and t not in c["titles"]:
             c["titles"].append(t)
+    if conn is not None:
+        from src import country_whylines
+        lines = country_whylines.load(conn, "de")
+        for c in clusters:
+            line = country_whylines.question_line(lines, "de", c["refs"])
+            if line:
+                c["why"], c["whyline"] = line, True
     clusters.sort(key=lambda c: c["date"] or "", reverse=True)
     clusters.sort(key=lambda c: -c["score"])
     return clusters[:limit]
@@ -1046,7 +1055,7 @@ def _render_edition(conn, today, review=None, draft_until=None):
     out += cd.render_table(further, ce.AREA_LABELS) if further else \
         ["*Nothing on our issues in the published agendas yet.*"]
     out.append("")
-    kq = key_questions(vgs, today)
+    kq = key_questions(vgs, today, conn=conn)
     block = ccd.render_key_questions(kq)
     if block:
         out.append(block.replace("several from one member on one day as one row",
@@ -1593,6 +1602,11 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
 
     # --- Who spoke, on our issues ---
     sp, (protos, first_read, last_read) = speeches(conn, today)
+    # The session judge's English line on what each member argued (the 5CA
+    # card's line, src/country_whylines.py, 19 October 2026), in place of the
+    # German excerpt where written.
+    from src import country_whylines
+    said = country_whylines.load(conn, "de")
     lines.append("## Parliamentarians on our issues ({0})".format(len(sp)))
     lines.append("")
     if sp:
@@ -1611,7 +1625,8 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
                 r["date"] or "?", who.replace("|", "/"),
                 (r["party"] or "-").replace("|", "/"),
                 _areas(r, names) or "?",
-                " ".join((r["excerpt"] or "-").split())[:190].replace("|", "/")))
+                (said.get(country_whylines.item_key("de", "speech", r["speech_id"]))
+                 or " ".join((r["excerpt"] or "-").split())[:190]).replace("|", "/")))
         lines.append("")
         if len(sp) > 20:
             lines.append("_...and {0} more in the window._".format(len(sp) - 20))

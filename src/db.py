@@ -1191,6 +1191,22 @@ CREATE TABLE IF NOT EXISTS vote_meanings (
   made_on TEXT,
   PRIMARY KEY (cc, division_key)
 );
+CREATE TABLE IF NOT EXISTS country_whylines (
+  -- The short lines the country editions and their staff home pages carry
+  -- (src/country_whylines.py, tools/country_whylines.py; 19 October 2026):
+  -- a countdown row's why-line, a key question's two-sentence summary, a
+  -- speech's "what they argued" (the 5CA card), written in English by the
+  -- free session judge (Claude Code on the Mac Mini, no API spend). Keyed
+  -- '<cc>:<kind>:<key>'; line '' when the judge answered UNCLEAR. An item
+  -- without a row renders as before.
+  item TEXT PRIMARY KEY,
+  cc TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  line TEXT NOT NULL,
+  source_sha TEXT,
+  model TEXT NOT NULL,
+  written_at TEXT
+);
 CREATE TABLE IF NOT EXISTS pull_log (
   -- Which long backfills have been completed, so a one-off deep pull is not
   -- silently redone. tools/pull_interests.py writes it under the marker
@@ -2158,6 +2174,7 @@ TABLES = (
     "prov_scores",
     "edition_scores",
     "vote_meanings",
+    "country_whylines",
     "ca_judgments",
     "ca_leave",
     "de_members",
