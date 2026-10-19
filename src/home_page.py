@@ -354,9 +354,10 @@ def _generic(sec):
     """Any section: its intro, tables, lists and paragraphs, as written."""
     parts = []
     for t in sec["tables"]:
-        parts.append('<div class="tw"><table class="bills"><tr>{0}</tr>{1}</table></div>'.format(
+        parts.append('<div class="tw"><table class="bills cardable"><tr>{0}</tr>{1}</table></div>'.format(
             "".join("<th>{0}</th>".format(e(h)) for h in t["head"]),
-            "".join("<tr>{0}</tr>".format("".join("<td>{0}</td>".format(md(c)) for c in r)) for r in t["rows"])))
+            "".join("<tr>{0}</tr>".format("".join('<td data-l="{0}">{1}</td>'.format(
+                e(t["head"][k]) if k < len(t["head"]) else "", md(c)) for k, c in enumerate(r))) for r in t["rows"])))
     if sec["items"]:
         parts.append('<ul class="plain">{0}</ul>'.format("".join("<li>{0}</li>".format(md(i)) for i in sec["items"])))
     for p in sec["paras"]:
@@ -433,6 +434,57 @@ def _decisions(sec):
         "".join("<li>{0}</li>".format(md(i)) for i in sec["items"]))
 
 
+# Stage tracks (Christopher, 19 October 2026, proposal 5 of
+# docs/home-ui-mockups.html): where each bill is, not just its stage name.
+_WM_STAGES = (("1st reading", "first reading"), ("2nd reading", "second reading"), ("committee",),
+              ("report",), ("3rd reading", "third reading"))
+_HOLYROOD_STAGES = (("stage 1",), ("stage 2",), ("stage 3",))
+_NI_STAGES = (("second stage",), ("committee",), ("consideration stage", "consideration"),
+              ("further consideration",), ("final stage",))
+
+
+def _stage_index(text, stages):
+    low = text.lower()
+    hits = [i for i, names in enumerate(stages) if any(n in low for n in names)]
+    return max(hits) if hits else None
+
+
+def stage_track(name, where, stage):
+    """[(house, state)] for a bill's stage track, state 'done', 'now' or ''; or
+    None when the stage is not one the track knows. Westminster runs five
+    stages a House, the starting House first ("[HL]" in the title is a Lords
+    bill); Holyrood three; Stormont five."""
+    low, wh = (stage or "").lower(), (where or "").lower()
+    if "royal assent" in low:
+        return None
+    if "holyrood" in wh or "scotland" in wh:
+        i = _stage_index(low, _HOLYROOD_STAGES)
+        return None if i is None else [("s", "done" if k < i else "now" if k == i else "") for k in range(3)]
+    if "ni assembly" in wh or "stormont" in wh:
+        if "further consideration" in low:
+            i = 3
+        else:
+            i = _stage_index(low, _NI_STAGES)
+        return None if i is None else [("ni", "done" if k < i else "now" if k == i else "") for k in range(5)]
+    m = re.match(r"^\s*(commons|lords)\b", low)
+    i = _stage_index(low, _WM_STAGES)
+    if not m or i is None:
+        return None
+    houses = ("lords", "commons") if "[hl]" in (name or "").lower() else ("commons", "lords")
+    pos = houses.index(m.group(1)) * 5 + i
+    return [("c" if houses[k // 5] == "commons" else "l", "done" if k < pos else "now" if k == pos else "")
+            for k in range(10)]
+
+
+def _track_html(track, houses):
+    if not track:
+        return ""
+    return ('<div class="trk" role="img" aria-label="{0}">{1}</div><div class="trk-l">{2}</div>').format(
+        "Stage {0} of {1}".format(next((k + 1 for k, (_, st) in enumerate(track) if st == "now"), len(track)), len(track)),
+        "".join('<i class="{0} {1}"></i>'.format(h, st) for h, st in track),
+        "".join("<span>{0}</span>".format(e(x)) for x in houses))
+
+
 def _bills(sec):
     t = sec["tables"][0] if sec["tables"] else None
     if not t or "bill" not in t["head"][0].lower():
@@ -443,14 +495,27 @@ def _bills(sec):
     rows = []
     for r in t["rows"]:
         move = strip_md(r[mv]) if mv is not None and mv < len(r) else ""
+        if move.strip(" -").lower() in ("", "no change"):
+            move = ""           # only movement gets a badge: silence already says no change
         chip = ""
         if move:
             cls = "new" if move.upper().startswith("NEW") else ("up" if "moved" in move else "same")
             chip = '<span class="mv {0}">{1}</span>'.format(cls, e(move))
         sub = " · ".join(strip_md(r[k]) for k in (w, i) if k is not None and k < len(r) and r[k].strip())
-        rows.append('<tr><td><b>{0}</b><span class="lg">{1}</span></td><td class="hide-s">{2}</td><td>{3}</td><td>{4}</td></tr>'.format(
-            md(r[0]), e(sub), md(r[s]) if s is not None else "", md(r[n]) if n is not None else "", chip))
-    return _card(sec["name"], '<table class="bills"><tr><th>Bill</th><th class="hide-s">Stage</th><th>Next</th><th></th></tr>{0}</table>'.format(
+        where_ = strip_md(r[w]) if w is not None and w < len(r) else ""
+        stage_ = strip_md(r[s]) if s is not None and s < len(r) else ""
+        track = stage_track(strip_md(r[0]), where_, stage_)
+        if track and track[0][0] in ("c", "l"):
+            first = "Lords" if track[0][0] == "l" else "Commons"
+            labels = (first, "Lords" if first == "Commons" else "Commons", "Assent")
+        else:
+            labels = ("Stage 1", "Stage 3") if track and track[0][0] == "s" else (("Second stage", "Final stage") if track else ())
+        nxt = md(r[n]) if n is not None and n < len(r) else ""
+        rows.append('<tr><td data-l="Bill"><b>{0}</b>{1}<span class="lg">{2}</span></td>'
+                    '<td data-l="Stage" class="stg">{3}{4}</td><td data-l="Next">{5}</td></tr>'.format(
+                        md(r[0]), " " + chip if chip else "", e(sub), md(r[s]) if s is not None else "",
+                        _track_html(track, labels), "" if strip_md(nxt) == "none set" else nxt))
+    return _card(sec["name"], '<table class="bills cardable"><tr><th>Bill</th><th>Progress</th><th>Next</th></tr>{0}</table>'.format(
         "".join(rows)), link=("/tracker/#tracker/bill", "Tracker →"))
 
 
@@ -458,10 +523,49 @@ _ASKED = re.compile(r"^\*\*\[(.+?)\*\* - (.*?) asked (.*?), answered (.*)$")
 _GROUP = re.compile(r"^\*\*([^*\[]+)\*\* \((\d+) questions?\)$")
 
 
-def _ministers(sec):
+def _uins(label):
+    """'HL3710–HL3714' -> 5, '20542' -> 1, 'HL3452, HL3453' -> 2."""
+    n = 0
+    for part in re.split(r",\s*", label or ""):
+        m = re.match(r"^(\D*)(\d+)\s*[–-]\s*\D*(\d+)$", part.strip())
+        n += (int(m.group(3)) - int(m.group(2)) + 1) if m and int(m.group(3)) >= int(m.group(2)) else 1
+    return max(n, 1)
+
+
+def _key_rows(key_sec):
+    """The edition's Key questions table as {url, label, who, title, when, house, why}."""
+    t = key_sec["tables"][0] if key_sec and key_sec["tables"] else None
+    if not t or len(t["head"]) < 4:
+        return []
+    out = []
+    for r in t["rows"]:
+        m = re.match(r"^\[([^\]]+)\]\(([^)\s]+)\),?\s*(.*)$", r[2].strip())
+        if not m:
+            continue
+        who, _, title = m.group(3).partition(": ")
+        out.append({"label": m.group(1), "url": m.group(2), "who": who.strip(), "title": title.strip() or m.group(1),
+                    "when": strip_md(r[0]), "house": strip_md(r[1]).title(), "why": r[3]})
+    return out
+
+
+def _norm(label):
+    return " ".join(re.sub(r"[^a-z]+", " ", (label or "").lower()).split())
+
+
+def _tail(url):
+    return (url or "").rstrip("/").rsplit("/", 1)[-1].lower()
+
+
+def _ministers(sec, key_sec=None, pq_areas=None):
     """Every written answer the edition carries, grouped by issue: who asked
     which department, why it matters, and the question and answer behind a
-    click (Christopher, 2026-10-19: "maybe this should be expanded")."""
+    click (Christopher, 2026-10-19: "maybe this should be expanded").
+
+    The edition's Key questions are folded in (Christopher, 19 October 2026,
+    proposal 2 of docs/home-ui-mockups.html): a KEY badge on the answer when
+    the group already carries it, a card of its own in its issue's group
+    (the store's area for it) when not, key answers first in each group.
+    Groups follow the Breakfast Briefing's order, Migration last."""
     groups, cur, q = [], None, None
     for line in sec["paras"]:
         g = _GROUP.match(line)
@@ -486,6 +590,23 @@ def _ministers(sec):
                 q["answer_note"], q["answer"] = m.group(1) or "", m.group(2)
         elif line.startswith("*Why it matters:*"):
             q["why"] = line[len("*Why it matters:*"):].strip()
+    keys = _key_rows(key_sec)
+    pq_areas = pq_areas or {}
+    for k in keys:
+        hit = next((q for g in groups for q in g["qs"]
+                    if any(u == k["url"] or _tail(u) == _tail(k["url"]) for _, u in q["links"])), None)
+        if hit:
+            hit["key"] = True
+            continue
+        area = area_label(pq_areas.get(k["url"])) or "Other key questions"
+        g = next((g for g in groups if _norm(g["area"]) == _norm(area)), None)
+        if g is None:
+            g = {"area": area, "n": 0, "qs": []}
+            groups.append(g)
+        g["n"] += _uins(k["label"])
+        g["qs"].append({"links": [(k["title"], k["url"])], "who": k["who"], "dept": "", "when": k["when"],
+                        "house": k["house"], "label": k["label"], "asked": [], "answer": "", "answer_note": "",
+                        "why": k["why"], "key": True})
     if not any(g["qs"] for g in groups):
         lead = " ".join(sec["intro"]) or "Written answers on our issues."
         return _card(sec["name"], '<p class="para">{0}</p>'.format(md(lead)),
@@ -494,24 +615,32 @@ def _ministers(sec):
     blocks = []
     for k, g in enumerate(groups):
         cards = []
-        for q in g["qs"]:
+        for q in sorted(g["qs"], key=lambda q: not q.get("key")):
             title = ", ".join(t for t, _ in q["links"])
+            badge = '<span class="key">KEY</span>' if q.get("key") else ""
+            if q["dept"]:
+                who = '<div class="qa-who"><b>{0}</b> asked <b>{1}</b></div>'.format(e(q["who"]), e(q["dept"]))
+            else:       # a key question the grouped answers did not carry: the edition gives member and number only
+                who = '<div class="qa-who"><b>{0}</b> · {1} · {2}</div>'.format(e(q["who"]), e(q.get("house", "")), e(q.get("label", "")))
+            qa = ('<details><summary>Question and answer</summary><div class="qa-q"><span>Asked</span>{0}</div>'
+                  '<div class="qa-a"><span>Answered{1}</span>{2}</div></details>').format(
+                      "".join("<p>{0}</p>".format(md(x)) for x in q["asked"]),
+                      " ({0})".format(e(q["answer_note"])) if q["answer_note"] else "", md(q["answer"])) if q["asked"] or q["answer"] else ""
             cards.append(
-                '<div class="qa"><div class="qa-top"><a href="{0}">{1}</a><span class="qa-d">answered {2}</span></div>'
-                '<div class="qa-who"><b>{3}</b> asked <b>{4}</b></div>{5}'
-                '<details><summary>Question and answer</summary><div class="qa-q"><span>Asked</span>{6}</div>'
-                '<div class="qa-a"><span>Answered{7}</span>{8}</div></details></div>'.format(
-                    e(q["links"][0][1]) if q["links"] else "#", e(title), e(q["when"]), e(q["who"]), e(q["dept"]),
-                    '<div class="qa-why">{0}</div>'.format(md(q["why"])) if q["why"] else "",
-                    "".join("<p>{0}</p>".format(md(x)) for x in q["asked"]),
-                    " ({0})".format(e(q["answer_note"])) if q["answer_note"] else "", md(q["answer"])))
-        blocks.append('<details class="qg"{0}><summary><b>{1}</b><span>{2} question{3}</span></summary>{4}</details>'.format(
-            " open" if k == 0 else "", e(g["area"]), g["n"], "" if g["n"] == 1 else "s", "".join(cards)))
+                '<div class="qa{0}"><div class="qa-top">{1}<a href="{2}">{3}</a><span class="qa-d">answered {4}</span></div>'
+                '{5}{6}{7}</div>'.format(
+                    " is-key" if q.get("key") else "", badge, e(q["links"][0][1]) if q["links"] else "#", e(title),
+                    e(q["when"]), who, '<div class="qa-why">{0}</div>'.format(md(q["why"])) if q["why"] else "", qa))
+        nk = sum(1 for q in g["qs"] if q.get("key"))
+        blocks.append('<details class="qg"{0}><summary><b>{1}</b><span>{2} question{3}{4}</span></summary>{5}</details>'.format(
+            " open" if k == 0 else "", e(g["area"]), g["n"], "" if g["n"] == 1 else "s",
+            " · {0} key".format(nk) if nk else "", "".join(cards)))
     intro = strip_md(sec["intro"][0]).strip("*") if sec["intro"] else ""
+    nkeys = sum(1 for g in groups for q in g["qs"] if q.get("key"))
+    lead = " ".join(x for x in (intro, "{0} key, marked and first in their issue.".format(nkeys) if nkeys else "",
+                                "Grouped by issue; the full question and answer are one click away.") if x)
     return '<div class="card"><h2>{0} <a href="/questions.html">All questions →</a></h2>{1}{2}</div>'.format(
-        e(sec["name"].replace(" - ", ", ")),
-        '<p class="sub">{0} Grouped by issue; the full question and answer are one click away.</p>'.format(e(intro)) if intro else "",
-        "".join(blocks))
+        e(sec["name"].replace(" - ", ", ")), '<p class="sub">{0}</p>'.format(e(lead)), "".join(blocks))
 
 
 # ---------------------------------------------------------------- big dates timeline
@@ -661,7 +790,7 @@ def enrich(db_path, doc):
     there is one: ministerial statements with their House, petition counts a
     week apart, and Parliament member ids for photos. Read only; any failure
     leaves the page as the markdown alone would draw it."""
-    out = {"statements": [], "petitions": {}, "members": {}}
+    out = {"statements": [], "petitions": {}, "members": {}, "pq_areas": {}}
     if not db_path or not os.path.exists(db_path):
         return out
     import sqlite3
@@ -678,12 +807,12 @@ def enrich(db_path, doc):
                 "WHERE item_type = 'statement' AND event_date >= ? AND event_date < ? AND COALESCE(tier, 9) <= 2 "
                 "ORDER BY event_date", (since, start.isoformat())).fetchall()
             merged = {}
-            for title, url, day, why, _areas in rows:
+            for title, url, day, why, areas in rows:
                 m = re.match(r"^(WMS|Oral statement) \((Commons|Lords)\):\s*(.*)$", title or "")
                 kind, house, name = (m.group(1), m.group(2), m.group(3).strip()) if m else ("Statement", "", title)
                 key = name.lower()
                 s = merged.setdefault(key, {"title": name, "url": url, "kind": "Written statement" if kind == "WMS" else "Oral statement",
-                                            "houses": [], "date": day, "why": why})
+                                            "houses": [], "date": day, "why": why, "areas": _area_ids(areas)})
                 s["houses"].append((house, day))
                 s["url"] = s["url"] or url
             out["statements"] = list(merged.values())
@@ -700,6 +829,15 @@ def enrich(db_path, doc):
                                  "ORDER BY captured_at DESC LIMIT 2", (pid,)).fetchall()
             if len(snaps) == 2:
                 out["petitions"][pid] = (snaps[0][1], snaps[1][1])
+        # The key questions' issues, for those the grouped answers do not carry.
+        urls = [u for sec in doc["sections"] if sec["name"].lower().startswith("key questions")
+                for t in sec["tables"] for r in t["rows"] if len(r) > 2
+                for u in re.findall(r"\]\((https?://[^)\s]+)\)", r[2])]
+        for u in urls:
+            row = conn.execute("SELECT issue_areas FROM items WHERE item_type = 'question' AND url = ? "
+                               "AND issue_areas IS NOT NULL LIMIT 1", (u,)).fetchone()
+            if row and _area_ids(row[0]):
+                out["pq_areas"][u] = _area_ids(row[0])[0]
         for mid, name in conn.execute("SELECT id, name FROM members"):
             out["members"].setdefault(name, mid)
     except sqlite3.Error:
@@ -707,6 +845,27 @@ def enrich(db_path, doc):
     finally:
         conn.close()
     return out
+
+
+def _area_ids(raw):
+    """The store's issue_areas ("[5]", "[1, 7]") as ints."""
+    return [int(x) for x in re.findall(r"\d+", raw or "")]
+
+
+_AREA_NAMES = None
+
+
+def area_label(area):
+    """Area id -> the edition's heading name (config/taxonomy.yaml)."""
+    global _AREA_NAMES
+    if _AREA_NAMES is None:
+        try:
+            from src import intel
+            _AREA_NAMES = intel.area_names(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                                        "config", "taxonomy.yaml"))
+        except Exception:                                   # noqa: BLE001
+            _AREA_NAMES = {}
+    return _AREA_NAMES.get(area)
 
 
 # ---------------------------------------------------------------- merged and new cards
@@ -725,23 +884,26 @@ def _source(url):
     return (host or "Other"), "src-oth"
 
 
-def _statements_and_publications(pubs, statements, extra, year):
-    """Ministerial statements, news releases and guidance in one card, newest
-    first, each with its source (Christopher, 2026-10-19: "Group with news
-    releases and included source. Merge to one card")."""
-    rows = []
+def _statements_and_publications(pubs, statements, extra, year, shown=2):
+    """Ministerial statements, news releases and guidance in one card, each
+    with its source (Christopher, 2026-10-19: "Group with news releases and
+    included source. Merge to one card"). Since 19 October 2026 (proposal 6
+    of docs/home-ui-mockups.html): statements to Parliament first, in the
+    Breakfast Briefing's issue order with Migration last; then publications,
+    newest first, the first `shown` open and the rest behind one tap."""
+    pub_rows, st_rows = [], []
     for it in (pubs or {}).get("items", []):
         m = _PUB.match(it)
         if not m:
-            rows.append(("", "Other", "src-oth", "", md(it), "", ""))
+            pub_rows.append(("", "Other", "src-oth", "", md(it), "", "", 99))
             continue
         day, title, url, dept_kind, issues = m.groups()
         dept, _, kind = (dept_kind or "").rpartition(", ")
         src, cls = _source(url)
         d = edition_day("{0} {1}".format(day.strip(), year))
-        rows.append((d.isoformat() if d else "", src, cls, kind.capitalize() if dept else dept_kind or "",
-                     '<a href="{0}">{1}</a>'.format(e(url), e(title)), "",
-                     " · ".join(x for x in (dept or "", issues or "") if x)))
+        pub_rows.append((d.isoformat() if d else "", src, cls, kind.capitalize() if dept else dept_kind or "",
+                         '<a href="{0}">{1}</a>'.format(e(url), e(title)), "",
+                         " · ".join(x for x in (dept or "", issues or "") if x), 99))
     if extra:
         # The edition chooses which statements matter; the store adds their
         # House, date and title. Keep the store's rows the edition carries.
@@ -754,29 +916,37 @@ def _statements_and_publications(pubs, statements, extra, year):
                 "{0} {1}".format(h, datetime.date.fromisoformat(d).strftime("%-d %b")) for h, d in houses)
             url = s["url"] or "https://questions-statements.parliament.uk/written-statements?SearchTerm={0}".format(
                 re.sub(r"\s+", "+", re.sub(r"[^\w\s]", "", s["title"])))
-            rows.append((s["date"], "Parliament", "src-parl", "{0}, {1}".format(s["kind"], where),
-                         '<a href="{0}">{1}</a>'.format(e(url), e(s["title"])), md(s["why"] or ""), ""))
+            areas = s.get("areas") or []
+            rank = min((topic_rank(area_label(a) or "") for a in areas), default=99)
+            st_rows.append((s["date"], "Parliament", "src-parl", "{0}, {1}".format(s["kind"], where),
+                            '<a href="{0}">{1}</a>'.format(e(url), e(s["title"])), md(s["why"] or ""),
+                            " · ".join(x for x in (area_label(a) for a in areas) if x), rank))
     else:
         for it in (statements or {}).get("items", []):
-            rows.append(("", "Parliament", "src-parl", "Statement", md(it), "", ""))
-    if not rows:
+            st_rows.append(("", "Parliament", "src-parl", "Statement", md(it), "", "", 99))
+    if not pub_rows and not st_rows:
         return ""
-    rows.sort(key=lambda r: r[0], reverse=True)
-    counts = {}
-    for r in rows:
-        counts[r[1]] = counts.get(r[1], 0) + 1
-    filters = '<button class="on" data-src="">All {0}</button>'.format(len(rows)) + "".join(
-        '<button data-src="{0}">{0} {1}</button>'.format(e(k), v) for k, v in counts.items()) if len(counts) > 1 else ""
-    body = "".join(
-        '<div class="sp" data-src="{0}"><div class="sp-top"><span class="src {1}">{0}</span><span class="sp-kind">{2}</span>'
-        '<span class="sp-d">{3}</span></div>{4}{5}{6}</div>'.format(
-            e(src), cls, e(kind), e(datetime.date.fromisoformat(d).strftime("%-d %b")) if d else "", link,
-            '<div class="sp-why">{0}</div>'.format(why) if why else "",
-            '<div class="meta">{0}</div>'.format(e(meta)) if meta else "")
-        for d, src, cls, kind, link, why, meta in rows)
+    st_rows.sort(key=lambda r: r[0], reverse=True)
+    st_rows.sort(key=lambda r: r[7])                    # issue order; newest first within an issue
+    pub_rows.sort(key=lambda r: r[0], reverse=True)
+
+    def row(r):
+        d, src, cls, kind, link, why, meta, _ = r
+        return ('<div class="sp"><div class="sp-top"><span class="src {0}">{1}</span><span class="sp-kind">{2}</span>'
+                '<span class="sp-d">{3}</span></div>{4}{5}{6}</div>').format(
+                    cls, e(src), e(kind), e(datetime.date.fromisoformat(d).strftime("%-d %b")) if d else "", link,
+                    '<div class="sp-why">{0}</div>'.format(why) if why else "",
+                    '<div class="meta">{0}</div>'.format(e(meta)) if meta else "")
+    parts = []
+    if st_rows:
+        parts.append('<div class="grp">Statements to Parliament</div>' + "".join(row(r) for r in st_rows))
+    if pub_rows:
+        rest = pub_rows[shown:]
+        parts.append('<div class="grp">Government and NHS, on our issues</div>' + "".join(row(r) for r in pub_rows[:shown]) + (
+            '<details class="more"><summary>{0} more publication{1}</summary>{2}</details>'.format(
+                len(rest), "" if len(rest) == 1 else "s", "".join(row(r) for r in rest)) if rest else ""))
     return ('<div class="card"><h2>Statements and publications <a href="/tracker/#tracker/statement">All →</a></h2>'
-            '<p class="sub">Ministerial statements, news releases and guidance from the last week, each with its source.</p>'
-            '{0}{1}</div>').format('<div class="spf">{0}</div>'.format(filters) if filters else "", body)
+            '<p class="sub">From the last week, each with its source.</p>{0}</div>').format("".join(parts))
 
 
 def _what_changed(doc, extra):
@@ -887,6 +1057,9 @@ def render(doc, counts=None, built=None, extra=None):
     for sec in doc["sections"]:
         low = sec["name"].lower()
         named.setdefault(next((k for k in SKIP if low.startswith(k)), low), sec)
+    folded = any(k.startswith("what ministers were asked") for k in named)     # key questions live in that card
+    for sec in doc["sections"]:
+        low = sec["name"].lower()
         if low.startswith("big dates"):
             bigs = big_dates(sec)
             continue
@@ -895,26 +1068,33 @@ def render(doc, counts=None, built=None, extra=None):
             continue
         if low.startswith(SKIP) or (not sec["tables"] and not sec["items"] and not sec["paras"] and not sec["quotes"]):
             continue
+        if folded and low.startswith("key questions"):
+            continue
         for prefix, fn, colname in LAYOUT:
             if low.startswith(prefix):
-                (main if colname == "main" else side).append((prefix, fn(sec)))
+                html_ = fn(sec, named.get("key questions"), extra.get("pq_areas")) if fn is _ministers else fn(sec)
+                (main if colname == "main" else side).append((prefix, html_))
                 break
         else:
             main.append((low, _generic(sec)))
-    # The right column, top to bottom: the calendar, what changed, decisions, statements and
-    # publications, key questions, parliamentarians (Christopher's order).
-    order = ["calendar", "what changed", "decisions needed", "statements", "key questions", "parliamentarians"]
+    # The right column, top to bottom: the calendar, what changed, statements and
+    # publications, decisions (Christopher, 19 October 2026: "move statements
+    # above decisions"); key questions only when there is no written-answers
+    # card to fold them into. Parliamentarians moved to the left column to
+    # balance the two (docs/home-ui-mockups.html, proposal 3).
+    order = ["calendar", "what changed", "statements", "decisions needed", "key questions"]
     side.append(("calendar", _calendar(doc, start)))
     side.append(("what changed", _what_changed(doc, extra)))
     side.append(("statements", _statements_and_publications(
         named.get("government publications"), named.get("statements and announcements"), extra.get("statements"),
         start.year if start else datetime.date.today().year)))
     if "parliamentarians on our issues" in named:
-        side.append(("parliamentarians", _people(named["parliamentarians on our issues"], extra.get("members"))))
+        main.append(("parliamentarians", _people(named["parliamentarians on our issues"], extra.get("members"))))
     side.sort(key=lambda kv: next((i for i, k in enumerate(order) if kv[0].startswith(k)), len(order)))
     # Main column: further afield straight after this week (which runs full
-    # width above), then the written answers, then anything else in edition order.
-    first = ("further afield", "what ministers were asked")
+    # width above), then the written answers, the parliamentarians, then
+    # anything else in edition order.
+    first = ("further afield", "what ministers were asked", "parliamentarians")
     main.sort(key=lambda kv: first.index(kv[0]) if kv[0] in first else len(first))
 
     words = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}

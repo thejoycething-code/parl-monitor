@@ -98,6 +98,15 @@ a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underli
 .bills td { padding:.55rem .4rem; border-bottom:1px solid var(--line); vertical-align:top; }
 .bills td b { color:var(--head); font-weight:500; }
 .bills .lg { font-size:.7rem; opacity:.75; display:block; }
+.stg { min-width:12rem; }
+.trk { display:flex; gap:2px; margin-top:.3rem; max-width:16rem; }
+.trk i { flex:1; height:.42rem; border-radius:2px; background:#E3E8F0; }
+.trk i.done, .trk i.now { background:var(--blue); }
+.trk i.l { background:#F3D1CF; } .trk i.l.done, .trk i.l.now { background:#C0392B; }
+.trk i.s.done, .trk i.s.now, .trk i.ni.done, .trk i.ni.now { background:var(--violet); }
+.trk i.now { box-shadow:0 0 0 2px #fff, 0 0 0 3px currentColor; color:var(--blue); }
+.trk i.l.now { color:#C0392B; } .trk i.s.now, .trk i.ni.now { color:var(--violet); }
+.trk-l { display:flex; justify-content:space-between; max-width:16rem; font-size:.58rem; color:#8A9097; margin-top:.15rem; }
 .mv { font-size:.64rem; font-weight:900; border-radius:999px; padding:.06rem .5rem; white-space:nowrap; }
 .mv.new { background:var(--red); color:#fff; } .mv.up { background:#E6F4EA; color:var(--green-d); } .mv.same { background:#EEF1F6; color:#8A9097; }
 .decide { background:#FFF6D6; border:1px solid #F5DE8A; border-radius:16px; padding:1rem 1.15rem; }
@@ -157,6 +166,17 @@ button.cal-d:hover { background:#E8F0FE; }
 .cal.js .cal-m:not(.on) { display:none; }
 .cal.js .cal-ev.more { display:none; }
 .cal-m + .cal-m { margin-top:.8rem; } .cal.js .cal-m + .cal-m { margin-top:0; }
+@media (max-width: 600px) {
+  table.cardable, table.cardable tbody, table.cardable tr, table.cardable td { display:block; width:100%; }
+  table.cardable tr:first-child { display:none; }
+  table.cardable tr { border-top:1px solid var(--line); padding:.55rem 0; }
+  table.cardable td { border:0; padding:.12rem 0; }
+  table.cardable td:empty { display:none; }
+  table.cardable td[data-l]:not([data-l="Bill"]):not([data-l="Case"])::before { content:attr(data-l); display:block; font-size:.6rem;
+    font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#8A9097; }
+  .tw { overflow-x:visible; }
+  .stg { min-width:0; }
+}
 @media (max-width: 980px) {
   .app { grid-template-columns:minmax(0,1fr); }
   .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:40; transform:translateX(-100%); transition:transform .2s; }
@@ -165,7 +185,6 @@ button.cal-d:hover { background:#E8F0FE; }
   .hero { padding:1rem 1rem 4.2rem; } .hero h1 { font-size:1.5rem; } .topline .btn { display:none; }
   .wrap { padding:0 1rem 2rem; }
   .bigs, .grid { grid-template-columns:minmax(0,1fr); }
-  .bills .hide-s { display:none; }
 }
 
 .menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
@@ -209,9 +228,13 @@ a.search { display:block; text-decoration:none; } a.search:hover { text-decorati
 .lst > div { padding:.45rem 0; border-top:1px solid var(--line); font-size:.86rem; } .lst > div:first-child { border-top:0; }
 .chg { font-size:.62rem; font-weight:700; border-radius:5px; padding:.08rem .38rem; background:#E6F0FF; color:var(--blue); margin-right:.3rem; }
 .chg.new { background:#FDECEB; color:var(--red); } .chg.up { background:#E6F4EA; color:var(--green-d); }
-.spf { display:flex; flex-wrap:wrap; gap:.3rem; margin-bottom:.4rem; }
-.spf button { border:1px solid #D6E4FD; background:#EEF4FF; color:var(--blue); border-radius:999px; padding:.2rem .7rem; font:700 .74rem Roboto,sans-serif; cursor:pointer; }
-.spf button.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+.grp { font-size:.66rem; font-weight:900; letter-spacing:.07em; text-transform:uppercase; color:#8A9097; margin:.7rem 0 .1rem; }
+.grp:first-of-type { margin-top:.2rem; }
+details.more > summary { list-style:none; cursor:pointer; text-align:center; font-size:.78rem; font-weight:700; color:var(--blue);
+  background:var(--bg); border-radius:8px; padding:.4rem; margin-top:.4rem; }
+details.more > summary::-webkit-details-marker { display:none; }
+details.more > summary::after { content:" ▾"; } details.more[open] > summary::after { content:" ▴"; }
+details.more[open] > summary { margin-bottom:.2rem; }
 .sp { padding:.6rem 0; border-top:1px solid var(--line); font-size:.86rem; } .sp:first-of-type { border-top:0; }
 .sp-top { display:flex; align-items:center; gap:.45rem; margin-bottom:.2rem; }
 .sp-kind { font-size:.72rem; color:#8A9097; } .sp-d { margin-left:auto; font-size:.72rem; font-weight:700; color:#8A9097; white-space:nowrap; }
@@ -228,6 +251,9 @@ a.search { display:block; text-decoration:none; } a.search:hover { text-decorati
 .qa-top { display:flex; gap:.6rem; align-items:baseline; } .qa-top a { font-weight:700; }
 .qa-d { margin-left:auto; font-size:.72rem; color:#8A9097; white-space:nowrap; }
 .qa-who { font-size:.78rem; margin:.15rem 0 .35rem; } .qa-who b { font-weight:500; color:var(--head); }
+.key { display:inline-block; font-size:.6rem; font-weight:900; letter-spacing:.06em; color:#fff; background:var(--red);
+  border-radius:4px; padding:.06rem .4rem; margin-right:.1rem; align-self:center; }
+.qa.is-key { box-shadow:inset 3px 0 0 var(--red); }
 .qa-why { font-size:.86rem; color:var(--head); border-left:3px solid var(--red); padding-left:.55rem; }
 .qa details summary { cursor:pointer; font-size:.76rem; font-weight:700; color:var(--blue); margin-top:.45rem; }
 .qa-q, .qa-a { font-size:.8rem; margin-top:.4rem; } .qa-q p { margin:.1rem 0; }
@@ -299,10 +325,6 @@ document.addEventListener('click', e => { const d = document.querySelector('.edi
     all.onclick = () => { cal.querySelectorAll('.cal-d.sel').forEach(x => x.classList.remove('sel')); list(null); };
     show(); list(null);
   }
-  document.querySelectorAll('.spf button').forEach(btn => btn.onclick = () => {
-    btn.parentNode.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === btn));
-    btn.closest('.card').querySelectorAll('.sp').forEach(r => { r.hidden = !!btn.dataset.src && r.dataset.src !== btn.dataset.src; });
-  });
 })();
 </script>
 </body></html>

@@ -66,7 +66,7 @@ class Render(unittest.TestCase):
         for title in ("Big dates", "This week · Mon 19 to Sun 25 October", "Further afield",
                       "What ministers were asked, and what they said", "Courts", "Early day motions",
                       "What changed since last Monday", "Decisions needed", "Statements and publications",
-                      "Key questions", "Parliamentarians on our issues", "Bills we track, all legislatures"):
+                      "Parliamentarians on our issues", "Bills we track, all legislatures"):
             self.assertIn(title, page, title)
         # Left off the home page since Christopher's markup, 19 October 2026.
         for gone in ("<h2>Recorded votes", "<h2>Amendments to watched", "<h2>Secondary legislation",
@@ -76,11 +76,15 @@ class Render(unittest.TestCase):
         # Timeline, then This week full width, then the two columns, then Bills at the bottom.
         a = order("<h2>Big dates", "<h2>This week", '<div class="grid">', "<h2>Bills we track")
         self.assertEqual(a, sorted(a))
-        main = order("<h2>Further afield", "<h2>What ministers were asked")
-        self.assertEqual(main, sorted(main))
-        side = order('class="card cal"', "<h2>What changed", 'class="decide"', "<h2>Statements and publications", "<h2>Key questions",
-                     "<h2>Parliamentarians")
+        # Columns balanced (proposal 3): parliamentarians on the left under the
+        # written answers; statements above decisions; key questions folded in.
+        cols = page.split('<div class="grid">', 1)[1].split('<div class="col">')
+        left, right = cols[1], cols[2]
+        self.assertEqual(re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", left)[:3],
+                         ["Further afield", "What ministers were asked, and what they said", "Parliamentarians on our issues"])
+        side = [right.index(h) for h in ('class="card cal"', "<h2>What changed", "<h2>Statements and publications", 'class="decide"')]
         self.assertEqual(side, sorted(side))
+        self.assertNotIn("<h2>Key questions", page)
         self.assertIn("Coverage notes", page)
 
     def test_big_dates_timeline(self):
@@ -93,9 +97,9 @@ class Render(unittest.TestCase):
 
     def test_written_answers_are_grouped_and_expanded(self):
         page = self._page("2026-10-19")
-        self.assertEqual(page.count('class="qa"'), 8)
+        self.assertEqual(len(re.findall(r'class="qa(?: is-key)?"', page)), 8 + 3)    # 8 replies + 3 key-only cards (20542 is already in a group)
         self.assertIn("<b>Migration</b><span>4 questions</span>", page)
-        self.assertIn("<b>Sex based rights</b><span>1 question</span>", page)
+        self.assertIn("<b>Sex based rights</b><span>1 question · 1 key</span>", page)
         self.assertIn("<b>Suella Braverman (Reform UK, Fareham and Waterlooville)</b> asked <b>Home Office</b>", page)
         self.assertIn("<span>Answered (one reply to all 6)</span>", page)
         self.assertIn("Surrogacy: Reform, Child Rearing: Surrogacy, Surrogacy", page)
@@ -103,8 +107,10 @@ class Render(unittest.TestCase):
     def test_question_topics_follow_the_breakfast_briefing_with_migration_last(self):
         page = self._page("2026-10-19")
         topics = re.findall(r'<details class="qg"[^>]*><summary><b>([^<]+)</b>', page)
+        # Without a store, key questions the groups do not carry sit in their
+        # own group, just above Migration.
         self.assertEqual(topics, ["Free speech, privacy and civil liberties", "Sex based rights",
-                                  "Surrogacy embryology", "Migration"])
+                                  "Surrogacy embryology", "Other key questions", "Migration"])
         self.assertIn('<details class="qg" open><summary><b>Free speech', page)   # the first group opens
 
     def test_calendar_heads_the_right_column(self):
@@ -132,17 +138,86 @@ class Render(unittest.TestCase):
         self.assertTrue(ofcom["url"].startswith("https://"))
         self.assertFalse(any(ev["title"].lower().startswith("all week") for ev in evs))
 
+    def test_key_questions_folded_into_their_issues(self):
+        import sqlite3
+        db = os.path.join(self.dir, "store.db")
+        conn = sqlite3.connect(db)
+        conn.executescript("""
+            CREATE TABLE items (title, url, event_date, why_it_matters, issue_areas, item_type, tier);
+            CREATE TABLE petition_snapshots (petition_id, captured_at, signatures);
+            CREATE TABLE members (id, name);
+        """)
+        base = "https://questions-statements.parliament.uk/written-questions/detail/"
+        conn.executemany("INSERT INTO items (url, issue_areas, item_type) VALUES (?, ?, 'question')", [
+            (base + "2026-09-17/HL3714", "[3]"), (base + "2026-09-11/HL3453", "[3]"),
+            (base + "2026-09-08/27883", "[2]"), (base + "2026-08-28/20542", "[5]")])
+        conn.commit(); conn.close()
+        path = home_page.build(self.dir, partner.redact(_edition("2026-10-19")), {}, "Mon 19 Oct 2026", db=db)
+        with open(path, encoding="utf-8") as handle:
+            page = handle.read()
+        groups = re.findall(r'<details class="qg"[^>]*><summary><b>([^<]+)</b><span>([^<]+)</span>', page)
+        self.assertEqual(groups, [
+            ("Free speech, privacy and civil liberties", "2 questions · 2 key"),
+            ("Gender medicine children", "7 questions · 2 key"),        # HL3710–HL3714 and HL3452, HL3453
+            ("Sex based rights", "1 question · 1 key"),                 # the group's own answer is 20542
+            ("Assisted dying", "1 question · 1 key"),
+            ("Surrogacy embryology", "6 questions"), ("Migration", "4 questions")])
+        self.assertEqual(page.count('<span class="key">KEY</span>'), 6)
+        # A key answer leads its group; one already in the group is badged, not repeated.
+        free = page[page.index("<b>Free speech, privacy"):page.index("<b>Gender medicine children")]
+        self.assertEqual(free.count("Anti-Muslim Hostility</a>"), 1)
+        self.assertEqual(free.count('class="qa is-key"'), 2)
+        self.assertNotIn("<h2>Key questions", page)
+
+    def test_uins_count_ranges_and_lists(self):
+        self.assertEqual(home_page._uins("HL3710–HL3714"), 5)
+        self.assertEqual(home_page._uins("HL3452, HL3453"), 2)
+        self.assertEqual(home_page._uins("20542"), 1)
+
+    def test_bill_stage_tracks(self):
+        st = lambda *a: "".join({"done": "#", "now": "@", "": "."}[x] for _, x in home_page.stage_track(*a))
+        self.assertEqual(st("Immigration and Asylum Bill", "Westminster", "Commons, Committee stage"), "##@.......")
+        self.assertEqual(st("Health Bill", "Westminster", "Lords, Committee stage"), "#######@..")
+        # A Lords bill ([HL]) starts in the Lords.
+        self.assertEqual(st("Complications from Abortions (Annual Report) Bill [HL]", "Westminster", "Lords, 2nd reading"), "#@........")
+        self.assertEqual([h for h, _ in home_page.stage_track("X [HL]", "Westminster", "Lords, 2nd reading")][:6],
+                         ["l", "l", "l", "l", "l", "c"])
+        self.assertEqual(st("Assisted Dying (Scotland) Bill", "Holyrood", "Stage 3, 17 Mar 2026"), "##@")
+        self.assertEqual(st("Conversion Practices Bill", "NI Assembly", "Committee"), "#@...")
+        self.assertEqual(st("Bill", "NI Assembly", "Further Consideration Stage"), "###@.")
+        self.assertIsNone(home_page.stage_track("Bill", "Westminster", "Royal Assent"))
+        self.assertIsNone(home_page.stage_track("Bill", "Westminster", "Ping-pong"))
+
+    def test_bills_card_tracks_and_only_movement_badged(self):
+        page = self._page("2026-10-19")
+        bills = page[page.index("<h2>Bills we track"):]
+        self.assertGreaterEqual(bills.count('class="trk"'), 10)
+        self.assertNotIn(">no change<", bills)
+        self.assertIn('<span class="mv new">NEW</span>', bills)
+        self.assertNotIn(">none set<", bills)
+
+    def test_tables_turn_into_cards_on_a_phone(self):
+        page = self._page("2026-10-19")
+        self.assertIn('<table class="bills cardable">', page)
+        self.assertIn('<td data-l="What was decided">', page)          # the Courts table
+        self.assertIn("@media (max-width: 600px)", page)
+        self.assertIn("table.cardable td[data-l]", page)
+
     def test_no_calendar_without_dates(self):
         self.assertEqual(home_page._calendar({"sections": []}, None), "")
 
     def test_what_changed_and_the_merged_card_from_the_edition_alone(self):
         page = self._page("2026-10-19")
-        changed = page[page.index("<h2>What changed"):page.index('class="decide"')]
+        changed = page[page.index("<h2>What changed"):page.index("<h2>Statements and publications")]
         self.assertEqual(changed.count('class="chg new"'), 2)       # Courts and Tribunals, Health
         self.assertEqual(changed.count('class="chg up"'), 3)        # three bills moved
         self.assertIn("now at <b>Commons, Report stage</b>", changed)
-        merged = page[page.index("<h2>Statements and publications"):page.index("<h2>Key questions")]
+        merged = page[page.index("<h2>Statements and publications"):page.index('class="decide"')]
         self.assertEqual(merged.count('class="sp"'), 8)            # 5 publications + 3 statements as written
+        # Statements first, then publications: two open, the rest behind one tap (proposal 6).
+        self.assertLess(merged.index("Statements to Parliament"), merged.index("Government and NHS, on our issues"))
+        self.assertIn("<summary>3 more publications</summary>", merged)
+        self.assertNotIn('class="spf"', merged)
         self.assertIn('<span class="src src-nhs">NHS England</span>', merged)
         self.assertIn('<span class="src src-gov">GOV.UK</span>', merged)
 
