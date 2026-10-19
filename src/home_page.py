@@ -267,8 +267,10 @@ def active_for(path):
 
 def wrap(page, path):
     """Put a page built elsewhere into the shared sidebar. A page that already
-    has it is returned unchanged, so wrapping twice is harmless."""
-    if "cgo-app" in page or 'id="side"' in page:       # has the sidebar (or its own, as the tracker)
+    has it gets the current sidebar in place, so wrapping twice is harmless."""
+    if 'id="side"' in page and ("data-cgo" in page or 'class="cgo-app"' in page):
+        return _refresh(page, path)                     # ours: bring the sidebar up to date
+    if "cgo-app" in page or 'id="side"' in page:       # its own sidebar (the tracker, the home page)
         return page
     top, bottom = shell(active_for(path))
     css = "<style>" + sidebar_css() + WRAP_CSS + "</style>"
@@ -282,6 +284,21 @@ def wrap(page, path):
     end = page.rfind("</body>")
     tail = "</div>" + bottom
     return page[:end] + tail + page[end:] if end >= 0 else page + tail
+
+
+_NAV = re.compile(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', re.S)
+
+
+def _refresh(page, path):
+    """A page wrapped (or built with shell()) earlier gets today's sidebar, so
+    a link dropped from the sidebar (the editions, 19 October 2026) goes from
+    every page at the next wrap, keeping the page's own "Built" stamp."""
+    m = _NAV.search(page)
+    if not m:
+        return page
+    built = re.search(r'<div class="foot">Built (.*?) · ', m.group(0))
+    fresh = sidebar(active_for(path), built=html.unescape(built.group(1)) if built else None)
+    return page[:m.start()] + fresh + page[m.end():]
 
 
 def side_head():
