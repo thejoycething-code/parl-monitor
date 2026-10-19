@@ -392,7 +392,7 @@ publish seen".
 | Member profiles | yes | yes; `profiles/de/` in the shared framework 16 Oct (`de-ca-gaps`): this term's 635 members, votes, committee seats | US yes | **yes** 16 Oct (#217): `profiles/ca/`, House and Senate, party at the vote, bill sponsors; a step of `jobs/ca-weekly.sh` | yes, 23 countries (`profiles/<cc>/`, weekly step; X5 derived and X6 as-listed labelled; HR and CL party history sourced), branch `parity-profiles` |
 | Public vote pages, vote tracker, bill timelines | yes (`mp-votes.html`, devolved, timelines) | yes (`de-votes.html`) | yes (`us-`, `ie-`, `au-votes.html`) | **yes** 16 Oct (#217): `partner_site/ca-votes.html`, Canada's rows in the tracker and bill timelines, behind the passphrase; rebuilt in the Sunday `editions-session-judge`; readings from `config/ca_stance.yaml` only when CONFIRMED, evidence-only labelled | **built** 11 Oct (`tools/make_country_votes.py`, src/country_votes.py, branch `ukp-vote-pages`): `partner_site/<cc>-votes.html` for the 22 countries with member or party-group votes, `votes-countries.html` (tracker) and `bill-timelines.html` (watched bills: stages, agenda slots, votes), behind the partner passphrase, weekly in `editions-session-judge`; records only, no for/against before a reading is CONFIRMED; X5 derived and X6 as-listed labelled, non-attached never counted (#80) |
 | Member portraits and party logos | yes (Members API thumbnail on `mp-votes.html`, CC BY 3.0, credit line still to add); logo slot empty by choice | no | no | review cards only | **built** 12 Oct (`src/portraits.py`, `tools/fetch_portraits.py`, `docs/portraits-logos-licences.md`, branch `portraits-logos`): licences checked for every monitored legislature (9 OK with attribution, 12 internal-only, 8 not allowed, 21 unclear); portraits on the vote pages' member cards for **BR and HR** only (cached 96 px thumbnails under `partner_site/portraits/<cc>/`, credit line, never hotlinked), a step in `editions-session-judge`; **no party logos** (trademarks): Wikidata colour chips (`config/party-colours.yaml`) |
-| Member intelligence (interests, cross-party groups, committees, whip lines) | yes (`pull_interests.py`, `load_appgs.py`, `pull_pbc_attendance.py`, `annotate_whips.py`) | committee seats **built** 16 Oct (`de-ca-gaps`, Bundestag committee pages, 41 bodies, 1,806 seats); Nebentätigkeiten built **off** (only abgeordnetenwatch has them as data; its API robots-disallowed, needs Chris's yes) | no | no | **built** 11 Oct (`tools/member_intel.py`, `src/member_intel.py`, branch `ukp-member-intel`), a step of 7 weeklies before the profiles: BR fronts (frentes parlamentares) and organs, NL committee seats and nevenfuncties, CH committees and Interessenbindungen, PL committees, FR committees, délégations and groupes d'études, IT Camera organs, AT committee functions. Groups on our ground flagged by name (`config/member-intel-groups.yaml`) in each profile and a "Groups on our ground" list in each index. Whip: Brazil's orientação de bancada beside each Câmara position (the only published whip). FR HATVP declared interests **built** 11 Oct (branch `fr-hatvp`, `tools/fr_hatvp.py`, monthly, members' own items only). Not built: AT interests, ES (dissolved), AR, CL (stale service), IT Senate (403) |
+| Member intelligence (interests, cross-party groups, committees, whip lines) | yes (`pull_interests.py`, `load_appgs.py`, `pull_pbc_attendance.py`, `annotate_whips.py`) | committee seats **built** 16 Oct (`de-ca-gaps`, Bundestag committee pages, 41 bodies, 1,806 seats); Nebentätigkeiten **on** 19 Oct (`country-member-records`, abgeordnetenwatch sidejobs under its written permission, 4,681 for 615 members); co-signed motions and bills (de_authorship) and a party line derived from roll calls in the profiles | IE **built** 19 Oct: Register of Members' Interests (Dáil and Seanad, 705 items, 168 members) on `ie-votes.html`, party line derived per division on the IE, AU and US member pages; AU register: gap (aph.gov.au's WAF refuses us, statements are scanned per-member PDFs with spouse columns); US financial disclosures: gap (see 3b-2) | **built** 19 Oct: the Ethics Commissioner's registry (disclosure summaries, sponsored travel, gifts: 2,411 items, 287 MPs) and a party line derived from roll calls in `profiles/ca/`; senators not read | **built** 11 Oct (`tools/member_intel.py`, `src/member_intel.py`, branch `ukp-member-intel`), a step of 7 weeklies before the profiles: BR fronts (frentes parlamentares) and organs, NL committee seats and nevenfuncties, CH committees and Interessenbindungen, PL committees, FR committees, délégations and groupes d'études, IT Camera organs, AT committee functions. Groups on our ground flagged by name (`config/member-intel-groups.yaml`) in each profile and a "Groups on our ground" list in each index. Whip: Brazil's orientação de bancada beside each Câmara position (the only published whip). FR HATVP declared interests **built** 11 Oct (branch `fr-hatvp`, `tools/fr_hatvp.py`, monthly, members' own items only). Not built: AT interests, ES (dissolved), AR, CL (stale service), IT Senate (403) |
 | Committee and plenary attendance | yes (`pull_pbc_attendance.py`, bill committees) | no | no | no | **built** 11 Oct (`src/attendance.py`, `tools/country_attendance.py`, branch `ukp2-attendance`), a step of 5 weeklies before the profiles: BR committee and plenary presence register, FR commission présences, CL plenary and committee rolls, NL committee-debate participants ("took part", not a roll), CO plenary (co_attendance), PT plenary roll (added 11 Oct, branch `pt-attendance`: an HTML roll per sitting, not a PDF; 119 XVII sittings, 27,370 marks, every deputy matched to `pt_members` and the member service; motive of each justified absence verbatim; also beside speakers in PT packs); committee-to-bill referrals for BR, FR, NL; plenary vote participation DERIVED from the votes for IT, CH, PL, ES, AR, PE, DO, HU. Shown in profiles and debate packs. Not built: PL, CH, AT, IT committees (none published), PT committees, ES, PE, PA (PDFs) |
 
 | Length of service (every period each member sat; `tools/pull_service.py`) | yes | no | no | no | **built** 11 Oct (`src/member_service.py`, `tools/member_service.py`, branch `ukp2-service`), a step of 18 weeklies before the profiles (weekly or every four weeks by source): shared tables `ms_periods`, `ms_party`, `ms_runs`. Seat dates for CH (since 1848), NL, FR (from 2002), AT, PT (since 1976), IT Camera (since 1948), ES (since 1977), PL (from 1997), BR (sitting members), CL (militancias), HU (current term); terms only for SK, HR, BE, AR, PE, DO, MX; nothing for EC, SV, GT, CO, UY. Profiles and vote pages say "serving since" and earlier periods with what the source covers, never more; DERIVED positions (AT, PT, NL) only for days the member sat, by their group on the day (also in the 5CA and campaign positions) |
@@ -592,6 +592,52 @@ committee service still lists 2022-26 members); Italy's Senate (SPARQL 403
 from the laptop); Poland's parliamentary teams (zespoły, not in the API);
 attendance (built separately, 3c below). Not probed: BE, PT, HR, SK, HU and
 the rest of Latin America.
+
+### 3b-2. Member-record parity -- BUILT 19 October 2026 (branch `country-member-records`)
+
+The UK's register of interests (`member_interest`), whip lines per division
+(`division_whip`), EDM signatures and APPGs, brought to the other editions
+where a legitimate published source exists. Measured on the scratch store
+(sha 6875186d) on 19 October 2026.
+
+| Feature | Where | Source | Rows |
+|---|---|---|---|
+| Declared interests, DE | `src/member_intel.fetch_de`, profiles/de | abgeordnetenwatch sidejobs (CC0), written permission (#229), 2.5 s apart (#196), five requests | 4,681 Nebentätigkeiten, 615 of 630 members |
+| Declared interests, IE | `src/member_registers.py`, `ie-votes.html` | Register of Members' Interests PDFs, data.oireachtas.ie (Dáil 2025 register of 25 Feb 2026, Seanad of 10 Mar 2026), never archived | 705 items, 168 members (161 matched to a memberCode) |
+| Declared interests, CA | `src/member_registers.py`, profiles/ca | Ethics Commissioner's public registry (www.ethicscanada.ca): disclosure summaries, sponsored travel, gifts; about 35 requests, never archived | 1,786 + 348 + 277 items, 287 MPs |
+| Declared interests, FR | already built (HATVP, 11 Oct) | | 7,337 |
+| Party line per vote | `src/party_line.py`: member profiles (every Spec country but BR, which keeps its published orientação), IE/AU/US member pages; the vote pages' rebels use the same arithmetic | derived from each roll call: the side most of the party's Yes/No voters took (parties of 3+, ties and the non-attached left out), party at the vote only (DE: the listed Fraktion, labelled) | e.g. PL 201 members against their party at least once on our ground, FR 682, CA 376, DE 31; IE 27, AU 23, US 268 |
+| Signature motions | DE: `de_authorship` (co-signed Anträge and Gesetzentwürfe; Anfragen as questions) in profiles/de; US cosponsors already on `us-votes.html` | | DE 511 authored lines, 315 questions |
+
+THE FAMILY RULE. No spouse's, partner's or family member's entry is stored:
+Canada's "Spouse's/Common-Law Partner's" and "Dependent's" sections are
+skipped whole, and any item in any register that names a relative ("with
+spouse", "my late father", "common-law partner") is dropped whole, even a
+joint holding of the member's (`member_registers.family_entry`, tested). The
+source files are never written to data/raw (`archive=False`). On 19 October
+the rule dropped 22 Irish items and every family section of 327 Canadian
+summaries; no stored row of any source names a relative (checked on the
+scratch store).
+
+NOT BUILT, and why:
+  * Australia's registers: aph.gov.au answers our client 403 (its WAF,
+    laptop and GitHub alike, docs/australia-scope.md); the statements are
+    scanned per-member PDFs whose forms have Spouse/partner and Dependent
+    children columns.
+  * US financial disclosures: robots.txt allows the House Clerk's bulk index
+    (disclosures-clerk.house.gov) and efdsearch.senate.gov, but the reports
+    are covered by 5 U.S.C. 13107(c) (no use "for any commercial purpose" or
+    "in the solicitation of money for any political, charitable, or other
+    purpose"), and the Senate's search requires accepting those terms each
+    session. A campaigning organisation that fundraises should not read them
+    without legal advice: a decision for Chris, not built.
+  * Canadian senators: the Senate Ethics Officer publishes one PDF per
+    senator in their chosen language; not read this round.
+  * Cross-party groups: Bundestag Parlamentariergruppen are bilateral
+    friendship groups (none on our ground, as France's GA were left out);
+    European Parliament intergroups are not in the EP's open data. Not built.
+  * Whip lines: still only Brazil publishes one. Everywhere else the party
+    line is derived, and labelled DERIVED on every line.
 
 ### 3c. Attendance -- BUILT 11 October 2026 (branch `ukp2-attendance`)
 
