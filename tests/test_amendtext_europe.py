@@ -126,6 +126,14 @@ class SlovakiaTests(unittest.TestCase):
         self.assertIn("primerane prečíslujú", op)
         self.assertNotIn("Navrhuje sa", op)              # the justification is body only
 
+    def test_points_when_the_sections_are_auto_numbered(self):
+        # "I." and "IV." are Word's numbering, so the section after the list prints as "IV."
+        paras = [p for p in self.PARAS if p not in ("IV.", "V.")] + ["IV.", "Gestorský výbor odporúča hlasovať."]
+        paras = ["II.", "III."] + paras
+        pts = sk.report_points(paras)
+        self.assertEqual(sorted(pts), [1, 2])
+        self.assertIn("9. bode", sk.operative(pts[1]))
+
     def test_labels(self):
         self.assertEqual(sk.points_named("... (tlač 1326) - druhé čítanie. Hlasovanie o pozmeňujúcich návrhoch zo "
                                          "spoločnej správy výborov - body 1 až 4."), [1, 2, 3, 4])

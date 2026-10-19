@@ -130,15 +130,23 @@ def report_points(paras):
     """{k: [paragraphs]} of a joint report's section IV, point k being the
     k-th block that ends in the committee's recommendation."""
     paras = [_norm(p) for p in paras]
+    # The list starts after its own introduction ("Z uznesení výborov ...
+    # vyplývajú tieto pozmeňujúce a doplňujúce návrhy:"), which opens section
+    # IV; the section's number is not used, being Word's auto-numbering in
+    # some reports (then the next section prints as "IV.").
     start = None
     for i, p in enumerate(paras):
-        if _SECTION.match(p) and p.startswith("IV"):
+        if re.search(r"vyplýva\w*\s+(?:\w+\s+){0,2}pozmeňujúc", p, re.I):
             start = i + 1
+            break
+    if start is None:
+        for i, p in enumerate(paras):
+            if _SECTION.match(p) and p.startswith("IV"):
+                start = i + 1
+        if start is not None and start < len(paras) and re.search(r"návrh\w*\s*:?\s*$", paras[start], re.I):
+            start += 1
     if start is None:
         return {}
-    # skip the section's introduction ("... vyplývajú tieto pozmeňujúce a doplňujúce návrhy:")
-    if start < len(paras) and re.search(r"^Z\s+uznesen|vyplývaj|návrh\w*\s*:?\s*$", paras[start], re.I):
-        start += 1
     out, buf = {}, []
     for p in paras[start:]:
         if _SECTION.match(p):
