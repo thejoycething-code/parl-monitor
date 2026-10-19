@@ -98,7 +98,7 @@ class CollectTests(unittest.TestCase):
         conn = db.init_db(db.connect(":memory:"))
         load_gazette(conn)
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "ca", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "ca", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         rows = {r["doc_id"]: dict(r) for r in conn.execute("SELECT * FROM gov_docs WHERE cc='ca'")}
         sdg = [r for k, r in rows.items() if k.startswith("cwc:esdc-edsc/")]

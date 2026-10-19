@@ -80,7 +80,7 @@ class CollectTests(unittest.TestCase):
     def test_collect(self):
         conn = db.init_db(db.connect(":memory:"))
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "pe", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "pe", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         self.assertEqual(len(client.posts), 1)
         # every draft's own page is asked for (three answer 404 here: kept without a date)
@@ -99,7 +99,7 @@ class CollectTests(unittest.TestCase):
         client = FakeClient()
         client.post_form = lambda *a, **k: page
         conn = db.init_db(db.connect(":memory:"))
-        G.collect(conn, "pe", client, TODAY, log=lambda *a: None)
+        G.collect(conn, "pe", client, TODAY, read_text=False, log=lambda *a: None)
         due = G.deadline_rows(conn, "pe", TODAY, "2026-12-31")
         self.assertEqual([(r["doc_id"], r["closing_date"]) for r in due], [("nl:2563534-1", "2026-10-27")])
 

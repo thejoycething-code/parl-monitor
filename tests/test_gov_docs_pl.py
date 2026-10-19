@@ -92,7 +92,7 @@ class CollectTests(unittest.TestCase):
         conn = db.init_db(db.connect(":memory:"))
         load_petitions(conn)
         client = FakeClient()
-        listed, kept, gaps = G.collect(conn, "pl", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "pl", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         rows = {r["doc_id"]: dict(r) for r in conn.execute("SELECT * FROM gov_docs WHERE cc='pl'")}
         # the register: draft laws on our ground (any match: a deadline type)

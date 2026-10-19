@@ -92,7 +92,7 @@ class CollectTest(unittest.TestCase):
     def collect(self, window_days=G.WINDOW_DAYS):
         conn = db.init_db(db.connect(":memory:"))
         client = FakeClient(ROUTES)
-        got = G.collect(conn, "be", client, TODAY, log=lambda *a: None, window_days=window_days)
+        got = G.collect(conn, "be", client, TODAY, read_text=False, log=lambda *a: None, window_days=window_days)
         return conn, client, got
 
     def test_collect(self):

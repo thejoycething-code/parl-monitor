@@ -38,6 +38,19 @@ our ground (or watched) are stored. Area 11 (migration) is never counted as
 on our ground (src/latam.HIDDEN_AREAS), as everywhere: a row whose only area
 is 11 is not stored; a row stored for another area keeps 11 in its areas.
 
+READING THE TEXT (18 October 2026). A title and summary can hide the point:
+the UK's CHOICES release said "greater choice over pregnancy" up top and
+"safe abortion products" only in its body (tools/govuk_docs.py). So each
+entry a source READS (not a mirror), of a TEXT_TYPES type, that title and
+summary leave off our ground has its own page read, once (gov_doc_text_reads), newest first, at most
+TEXT_READS_PER_SOURCE a run, and matched passage by passage with the
+country's own taxonomies (src/filter.match_passages: a tier 1 term in one
+passage, never terms scattered across a page). A match is stored with
+matched_in='text', tier 1 and the passage as its excerpt, and the edition
+quotes it. PDFs are not opened. Pages are read without a raw-archive copy
+(archive=False): the store keeps the excerpt and terms, and the URL is the
+provenance.
+
 DEADLINES. `deadline_rows()` is the contract with the country countdown: a
 row of a DEADLINE_TYPES type, on our ground, whose closing_date falls in the
 asked window. The renderer reads that; nothing here renders.
@@ -71,6 +84,28 @@ WINDOW_DAYS = 92             # a reader lists what was published (or closes) in 
 DEADLINE_TYPES = ("consultation", "call_for_evidence", "regulation_draft", "bill_draft")
 DOC_TYPES = DEADLINE_TYPES + ("regulation", "law", "publication", "guidance", "statistics",
                               "report", "press_release", "consultation_outcome")
+
+TEXT_READS_PER_SOURCE = 60   # page reads a source a run; the backlog drains newest first
+TEXT_MAX_CHARS = 60000
+TEXT_WORKERS = 4
+# Seconds of page reads a source a run (18 October 2026: robots.txt crawl
+# delays made 60 reads take 346 s at Australia's health department and
+# 610 s at its legislation register on the first run). Unread pages wait
+# for the next run; newest first, so the backlog drains oldest last.
+TEXT_SECONDS = 180
+# Only documents that announce or discuss something are text-read. Laws,
+# regulations and drafts are not: their titles state their subject, and their
+# legal text names our terms in passing (the first run, 18 October 2026: Spanish
+# BOE grant decrees on "personalidad jurídica", a Spanish order on animal
+# "embriones", Croatian and Dutch gazette texts on border procedure).
+TEXT_TYPES = ("press_release", "publication", "report", "guidance", "statistics", "consultation",
+              "call_for_evidence", "consultation_outcome")
+# Terms that are ours in a title but not in running text (first run): French
+# "transition" (ecological), German "Fristenregelung" (any deadline rule). A
+# passage whose matched terms are all here does not count; the taxonomies are
+# generated (docs/keyword-taxonomy.md) and keep them for titles.
+TEXT_SKIP_TERMS = frozenset({"transition", "transition*", "Fristenregelung*"})
+EXCERPT_CAP = 300
 
 Fetched = collections.namedtuple("Fetched", "entries note gaps")
 
@@ -268,6 +303,92 @@ def on_ground(e):
     return e.get("doc_type") in DEADLINE_TYPES or e.get("tier") == 1
 
 
+# --- reading the text --------------------------------------------------------------
+
+_DROP = re.compile(r"(?is)<(script|style|nav|header|footer|aside|form|noscript|svg|template)\b.*?</\1\s*>")
+_MAIN = re.compile(r"(?is)<(main|article)\b.*?</\1\s*>")
+_BLOCK = re.compile(r"(?i)</?(?:p|h[1-6]|li|ul|ol|div|section|article|blockquote|tr|td|th|br|dd|dt)\b[^>]*>")
+
+
+def page_text(page):
+    """A government page's readable text, one line per paragraph: scripts,
+    navigation, headers and footers out; <main> (or <article>) when the page
+    has one. Lines under 40 characters (menus, buttons) are dropped."""
+    page = _DROP.sub(" ", page or "")
+    m = _MAIN.search(page)
+    if m:
+        page = m.group(0)
+    lines = (text(x) for x in _BLOCK.split(page))
+    return "\n".join(x for x in lines if len(x) >= 40)[:TEXT_MAX_CHARS]
+
+
+def _is_pdf(url):
+    return (url or "").lower().split("?", 1)[0].split("#", 1)[0].endswith(".pdf")
+
+
+def wants_text(conn, cc, e, client, shared=frozenset()):
+    """An entry a source read, of a TEXT_TYPES type, off our ground on title
+    and summary, with an HTML page of its own (not a listing several entries
+    share) that we have not read at this date."""
+    if client is None or not hasattr(client, "get_text") or e.get("preclassified"):
+        return False
+    if e.get("doc_type") not in TEXT_TYPES or e.get("url") in shared:
+        return False
+    if on_ground(e) or not e.get("url") or _is_pdf(e["url"]):
+        return False
+    seen = conn.execute("SELECT published FROM gov_doc_text_reads WHERE cc=? AND doc_id=?",
+                        (cc, e["doc_id"])).fetchone()
+    return not (seen and (seen[0] or "") == (e.get("published") or ""))
+
+
+def read_texts(client, feed, entries, budget=None):
+    """{doc_id: text | None}, TEXT_WORKERS at a time; None for a page that
+    failed or was not HTML. Stops starting reads after `budget` seconds
+    (default TEXT_SECONDS); entries not reached are absent from the result."""
+    from concurrent.futures import ThreadPoolExecutor
+    from src.http import FetchError
+
+    def one(e):
+        try:
+            page = client.get_text(e["url"], feed, "text-" + re.sub(r"[^A-Za-z0-9]+", "-", e["doc_id"])[:60],
+                                   archive=False)
+        except FetchError:
+            return None
+        except Exception:                               # noqa: BLE001 - one page never costs the source
+            return None
+        if not page or page.lstrip()[:5] == "%PDF-":
+            return None
+        return page_text(page)
+
+    budget = TEXT_SECONDS if budget is None else budget
+    started, out = time.monotonic(), {}
+    with ThreadPoolExecutor(max_workers=TEXT_WORKERS) as pool:
+        for i in range(0, len(entries), TEXT_WORKERS):
+            if time.monotonic() - started > budget:
+                break
+            batch = entries[i:i + TEXT_WORKERS]
+            out.update({e["doc_id"]: t for e, t in zip(batch, pool.map(one, batch))})
+    return out
+
+
+def classify_text(e, page, taxes):
+    """The entry as a text match, or None: tier 1 passages of the page under
+    the country's taxonomies, on our ground (area 11 alone is not)."""
+    from src import filter as filt, latam
+    empty = filt.Watchlist(entities=[], bill_titles=[], act_shorts=[])
+    matches = []
+    for tax in taxes:
+        matches += [m for m in filt.match_passages(tax, empty, page or "")
+                    if m.result.tier == 1 and not set(m.result.matched_terms) <= TEXT_SKIP_TERMS]
+    if not matches:
+        return None
+    areas, terms, excerpt = filt.aggregate_passages(matches, max_excerpt=EXCERPT_CAP)
+    if not latam.areas_of(areas):
+        return None
+    return dict(e, areas=sorted(int(a) for a in areas), matched_terms=terms, tier=1,
+                matched_in="text", excerpt=excerpt)
+
+
 # --- the store ---------------------------------------------------------------------
 
 def store(conn, cc, entries, today):
@@ -280,19 +401,20 @@ def store(conn, cc, entries, today):
             new.append(e["doc_id"])
         conn.execute(
             "INSERT INTO gov_docs (cc, doc_id, title, doc_type, body, published, closing_date, url, "
-            "areas, matched_terms, tier, first_seen, last_seen, source, summary, status, watch_keys) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(cc, doc_id) DO UPDATE SET "
+            "areas, matched_terms, tier, first_seen, last_seen, source, summary, status, watch_keys, "
+            "matched_in, excerpt) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(cc, doc_id) DO UPDATE SET "
             "title=excluded.title, doc_type=excluded.doc_type, body=COALESCE(excluded.body, gov_docs.body), "
             "published=COALESCE(excluded.published, gov_docs.published), "
             "closing_date=COALESCE(excluded.closing_date, gov_docs.closing_date), url=excluded.url, "
             "areas=excluded.areas, matched_terms=excluded.matched_terms, tier=excluded.tier, "
             "last_seen=excluded.last_seen, source=excluded.source, "
             "summary=COALESCE(excluded.summary, gov_docs.summary), status=excluded.status, "
-            "watch_keys=excluded.watch_keys",
+            "watch_keys=excluded.watch_keys, matched_in=excluded.matched_in, excerpt=excluded.excerpt",
             (cc, e["doc_id"], e["title"], e["doc_type"], e.get("body"), e.get("published"),
              e.get("closing_date"), e.get("url"), dumps(e.get("areas")), dumps(e.get("matched_terms")),
              e.get("tier"), today, today, e["source"], e.get("summary"), e.get("status"),
-             dumps(e.get("watch_keys"))))
+             dumps(e.get("watch_keys")), e.get("matched_in") or "heading", e.get("excerpt")))
     conn.commit()
     return new
 
@@ -310,8 +432,11 @@ def feed_name(cc, code):
     return "{0}-govdocs-{1}".format(cc, code)
 
 
-def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, window_days=WINDOW_DAYS):
-    """One country's gov docs: fetch (or mirror), classify, keep what is on our
+def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, window_days=WINDOW_DAYS,
+            read_text=True):
+    """One country's gov docs: fetch (or mirror), classify, read the text of
+    what title and summary missed (read_text; off in the readers' own tests,
+    whose fixture clients serve listings, not documents), keep what is on our
     ground, store. Returns (listed, kept, gaps)."""
     from src import db
     mod = mod or module(cc)
@@ -340,6 +465,28 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
         entries = [e for e in result.entries if in_window(e, today, window_days)]
         got = [classify(e, taxes, wl) for e in entries]
         ours = [e for e in got if on_ground(e)]
+        # READING THE TEXT: what title and summary missed, newest first, capped,
+        # and never past the source's own time budget.
+        # A URL several entries share is a listing page, not the document: the
+        # first run read one Spanish health ministry page for two consultations
+        # and credited both with a third one's abortion passage.
+        counts = collections.Counter(e.get("url") for e in got if e.get("url"))
+        shared = frozenset(u for u, n in counts.items() if n > 1)
+        unread = [e for e in got if read_text and src.mirror is None and wants_text(conn, cc, e, client, shared)]
+        unread.sort(key=lambda e: e.get("published") or "", reverse=True)
+        unread = unread[:TEXT_READS_PER_SOURCE] if time.monotonic() - started < SOURCE_SECONDS else []
+        texts = read_texts(client, feed, unread) if unread else {}
+        in_text = 0
+        for e in unread:
+            page = texts.get(e["doc_id"])
+            if page is None:
+                continue                              # unread: tried again next run
+            hit = classify_text(e, page, taxes)
+            conn.execute("INSERT OR REPLACE INTO gov_doc_text_reads (cc, doc_id, published, read_on, matched) "
+                         "VALUES (?,?,?,?,?)", (cc, e["doc_id"], e.get("published"), today, 1 if hit else 0))
+            if hit:
+                ours.append(hit)
+                in_text += 1
         new = store(conn, cc, ours, today)
         note = "; ".join(gaps) if gaps else result.note
         record_run(conn, cc, src.code, today, not gaps, len(entries), len(ours), note)
@@ -348,9 +495,10 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
                 cc, e["doc_id"], " new" if e["doc_id"] in new else "", e["doc_type"],
                 e["areas"] or "watched",
                 " closes " + e["closing_date"] if e.get("closing_date") else "", (e["title"] or "")[:80]))
-        log("{0}: {1} listed in the window, {2} on our ground ({3} new){4}, {5:.0f} s.".format(
-            feed, len(entries), len(ours), len(new), "; {0} gap(s)".format(len(gaps)) if gaps else "",
-            time.monotonic() - started))
+        log("{0}: {1} listed in the window, {2} on our ground ({3} new; {4} of {5} texts read matched){6}, "
+            "{7:.0f} s.".format(feed, len(entries), len(ours), len(new), in_text,
+                                sum(1 for e in unread if texts.get(e["doc_id"]) is not None),
+                                "; {0} gap(s)".format(len(gaps)) if gaps else "", time.monotonic() - started))
         total += len(entries)
         kept_total += len(ours)
     return total, kept_total, gaps_total

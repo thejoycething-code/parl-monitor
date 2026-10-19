@@ -121,7 +121,7 @@ class CollectTest(unittest.TestCase):
     def test_collect(self):
         conn = db.init_db(db.connect(":memory:"))
         client = FakeClient(ROUTES)
-        listed, kept, gaps = G.collect(conn, "fr", client, TODAY, log=lambda *a: None)
+        listed, kept, gaps = G.collect(conn, "fr", client, TODAY, read_text=False, log=lambda *a: None)
         self.assertEqual(gaps, 0)
         self.assertGreater(listed, 60)
         rows = [dict(r) for r in conn.execute("SELECT * FROM gov_docs WHERE cc='fr'")]
