@@ -86,6 +86,8 @@ jobs:
     # Since 20 October 2026 the W-API step (tools/hu_rollcalls.py, at most 20
     # minutes) and the amendment text (5) follow the gazette (30 at most, only
     # on its first run): on GitHub collector_budget.sh prints each cap whole.
+    # The W-API step also reads each member's kepviselo record (every term
+    # since 1990, 20 October 2026; at most 7 of its 20 minutes, the first run).
     timeout-minutes: 75
     env:
       PYTHONUNBUFFERED: "1"

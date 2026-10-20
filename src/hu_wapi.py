@@ -273,15 +273,107 @@ def parse_mandate(root, term_from="2026"):
     """kepviselo -> {mandate_from, mandate_to, mandate_kind, district} for the
     term starting in `term_from` (its `valasztasok`), or None. Only the
     mandate is kept: the record's pay, asset declarations and schooling are
-    not read into the store."""
-    for v in root.iter("valasztas"):
-        if not (v.get("ciklus") or "").startswith(term_from):
-            continue
-        district = _t(v.get("valasztokerulet"))
-        kind = "egyeni" if "OEVK" in district else ("lista" if "lista" in district.lower() else None)
-        return {"mandate_from": iso(v.get("mandatum_kezdete")), "mandate_to": iso(v.get("mandatum_vege")),
-                "mandate_kind": kind, "district": district or None}
+    not read into the store. (The latest mandate of that term, when a
+    member held two in it.)"""
+    got = [m for m in parse_mandates(root)["mandates"] if (m["ciklus"] or "").startswith(term_from)]
+    if not got:
+        return None
+    m = got[-1]
+    return {"mandate_from": m["start"], "mandate_to": m["end"],
+            "mandate_kind": "egyeni" if m["kind"] == "egyeni" else (
+                "lista" if (m["kind"] or "").endswith("lista") else None),
+            "district": m["district"]}
+
+
+# EVERY TERM (20 October 2026, the earlier-terms fill). The kepviselo record
+# carries each of the member's mandates since 1990, not only this term's:
+#
+#     <valasztas ciklus="2010-2014" megvalasztas_napja="2010.04.25."
+#                valasztokerulet="Vas területi lista"
+#                mandatum_kezdete="2010.05.14." mandatum_vege="2014.05.05."/>
+#
+# and the parliamentary group for each stretch of each term, dated:
+#
+#     <kepvcsop-tagsagok><tagsag ciklus="2018-2022" kepvcsop="független"
+#                tol_datum="2018.10.08." ig_datum="2022.05.01."/>
+#
+# A term is named by its years ('2022-2026'; the current one '2026-'), and
+# numbered here as the House numbers its terms (the 43rd from 2026, the
+# 34th from 1990: the paper archives are irom34 ... irom43). The record
+# says how a member was elected only through the seat's name, so the kind
+# is read off it (MANDATE_KINDS) and the name is kept verbatim beside it.
+TERM_NUMBERS = {"1990": 34, "1994": 35, "1998": 36, "2002": 37, "2006": 38, "2010": 39,
+                "2014": 40, "2018": 41, "2022": 42, "2026": 43}
+
+# How a mandate was won, from the seat's name, in this order (first match):
+#   '... nemzetiségi lista'                nemzetisegi_lista (a nationality's list, from 2014)
+#   'Vas 2. OEVK'                          egyeni            (a single-member
+#                                          constituency, országgyűlési egyéni
+#                                          választókerület, from 2014)
+#   'Vas területi lista'                   teruleti_lista    (a county list, 1990 to 2014)
+#   'Országos lista'                       orszagos_lista    (the national list)
+#   'Budapest 5. vk.', 'Vas 3. sz. vk.'    egyeni            (a guard: measured on
+#                                          20 October 2026, the record names the
+#                                          constituencies of 1990 to 2014 'OEVK'
+#                                          too, by their own numbering then:
+#                                          'Budapest 32. OEVK' in 1998)
+# Anything else keeps kind None and its name verbatim (the collector counts
+# them; never guessed).
+MANDATE_KINDS = (
+    (re.compile(r"nemzetiségi", re.I), "nemzetisegi_lista"),
+    (re.compile(r"\bOEVK\b"), "egyeni"),
+    (re.compile(r"területi\s+lista", re.I), "teruleti_lista"),
+    (re.compile(r"országos\s+lista", re.I), "orszagos_lista"),
+    (re.compile(r"\d+\.\s*(?:sz\.\s*)?(?:vk|evk|választókerület|egyéni)", re.I), "egyeni"),
+)
+KIND_WORDS = {"egyeni": "constituency", "teruleti_lista": "county list",
+              "orszagos_lista": "national list", "nemzetisegi_lista": "nationality list"}
+
+
+def mandate_kind(district):
+    d = _t(district)
+    for pat, kind in MANDATE_KINDS:
+        if pat.search(d):
+            return kind
     return None
+
+
+def term_number(ciklus):
+    """'2022-2026' -> 42; None for a term the table does not number."""
+    m = re.match(r"\s*(\d{4})", ciklus or "")
+    return TERM_NUMBERS.get(m.group(1)) if m else None
+
+
+def parse_mandates(root):
+    """kepviselo -> {'name', 'mandates': [{ciklus, term, elected_on, start,
+    end, district, kind}], 'groups': [{ciklus, term, group, start, end}]},
+    oldest first. Only the mandates and the groups: the record's pay, asset
+    declarations, schooling and languages are not read."""
+    name = _t(root.findtext("nev")) if root is not None else ""
+    mandates, groups = [], []
+    for v in (root.iter("valasztas") if root is not None else ()):
+        ciklus = _t(v.get("ciklus"))
+        district = _t(v.get("valasztokerulet")) or None
+        start = iso(v.get("mandatum_kezdete"))
+        if not (ciklus or start):
+            continue
+        mandates.append({"ciklus": ciklus or None, "term": term_number(ciklus),
+                         "elected_on": iso(v.get("megvalasztas_napja")), "start": start,
+                         "end": iso(v.get("mandatum_vege")), "district": district,
+                         "kind": mandate_kind(district)})
+    box = root.find("kepvcsop-tagsagok") if root is not None else None
+    for g in (box.iter("tagsag") if box is not None else ()):
+        group = _t(g.get("kepvcsop"))
+        if not group:
+            continue
+        ciklus = _t(g.get("ciklus"))
+        groups.append({"ciklus": ciklus or None, "term": term_number(ciklus), "group": group,
+                       "start": iso(g.get("tol_datum")), "end": iso(g.get("ig_datum"))})
+
+    def order(x):
+        return (x["start"] or "", x["ciklus"] or "")
+    return {"name": name, "mandates": sorted(mandates, key=order),
+            "groups": sorted(groups, key=order)}
 
 
 def parse_sittings(root):

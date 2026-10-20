@@ -362,6 +362,13 @@ def _service_note(service, spec):
             "since' is the start of the current unbroken run, and a source that names terms "
             "only gives no date.".format("; ".join(r["covers"] or r["source"]
                                                    for r in service["runs"])))
+    from src import member_service as ms
+    full = sorted({ms.FULL_HISTORY[r["source"]] for r in service["runs"]
+                   if r["source"] in ms.FULL_HISTORY})
+    if full:
+        text += (" Where the record holds every term from {0}, the card adds the year first "
+                 "elected, the terms served and the years of service the mandates add up "
+                 "to.".format(full[0]))
     if spec.basis == "derived":
         text += (" DERIVED positions are given only for a day the member sat, by their group "
                  "that day where the parliament dates it ({0} left out).".format(

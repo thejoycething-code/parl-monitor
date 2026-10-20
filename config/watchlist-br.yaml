@@ -18,6 +18,8 @@
 # bill moves, its entry here must be re-keyed: tools/br_rollcalls.py logs
 # every renumbering it sees.
 bills:
+  "PDL 3/2025": {areas: [1],
+                 why: "Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape. Passed the Câmara, awaiting the Senate. Its keywords never say 'aborto' (Christopher, 20 October 2026: add it)."}
   "PL 1904/2024": {areas: [1],
                    why: "Equates abortion after 22 weeks of gestation with homicide, including after rape. The ementa only cites arts. 124-128 of the Penal Code; 'aborto' is in the Câmara's keywords."}
   "PEC 164/2012": {areas: [1],

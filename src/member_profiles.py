@@ -1481,6 +1481,21 @@ def render_member(data, m, sample=False):
     return "\n".join(out).rstrip() + "\n"
 
 
+def full_note(runs):
+    """The notes' last words on a first term: what a FULL_HISTORY source
+    (src/member_service.py, Hungary's record of every term since 1990) lets
+    a profile say, and the usual caution for every other source."""
+    from src import member_service as ms
+    full = sorted({ms.FULL_HISTORY[r["source"]] for r in runs if r["source"] in ms.FULL_HISTORY})
+    if not full:
+        return "Nothing here says whether a term is a member's first."
+    return ("Where the source holds every term from {0} (each member's own record), 'first "
+            "elected' is the start of the first mandate in it, 'terms served' counts the terms "
+            "with a mandate, and 'years of service' adds up the days of every mandate to the "
+            "reading date; service before {0} is not in it. For a member whose record is not "
+            "read yet, nothing is said about a first term.".format(full[0]))
+
+
 def render_service(data, m):
     """'## Length of service' from src/member_service.py: only what the
     source dates, with what it covers; nothing when the country has none."""
@@ -1714,11 +1729,10 @@ def notes(data):
                    "current unbroken run of periods in the chamber, as the source dates them "
                    "(a dissolution, a ministerial post or a resignation breaks it); 'at least' "
                    "where it starts on the first day the source covers. A source that names "
-                   "terms only gives no 'since'. Nothing here says whether a term is a "
-                   "member's first.".format("; ".join(
+                   "terms only gives no 'since'. {1}".format("; ".join(
                        "{0} read {1}: {2}".format(r["source"], date_long(r["last_seen"]),
                                                   r["covers"] or "coverage not recorded")
-                       for r in service["runs"])))
+                       for r in service["runs"]), full_note(service["runs"])))
         if spec.basis == "derived":
             out.append("DERIVED positions follow the record of who sat: where the parliament "
                        "dates a member's seats and group, a member is given a group's vote "
