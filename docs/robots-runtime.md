@@ -568,7 +568,7 @@ replaced by a legitimate alternative.
 |---|---|---|---|
 | NL | www.internetconsultatie.nl | robots.txt `User-agent: * Disallow: /` | none found: repository.overheid.nl (KOOP SRU), zoekservice.overheid.nl, linkeddata.overheid.nl and open.overheid.nl are all `Disallow: /`; data.overheid.nl disallows /data/ (CKAN); zoek.officielebekendmakingen.nl/sru/Search is allowed but answers 500; the Rijksoverheid open-data API keeps only school holidays. Read instead: Kamerbrieven (Tweede Kamer OData) and the Staatsblad pages. Consultation deadlines: a gap. Route: KOOP's documented SRU if Chris lists it, or a written permission |
 | PL | legislacja.gov.pl | `Disallow: /` | the Council of Ministers' register CSV on www.gov.pl (drafts, no deadlines), Dziennik Ustaw and Monitor Polski through the ELI API; isap.sejm.gov.pl, dziennikustaw.gov.pl, monitorpolski.gov.pl are `Disallow: /` (links only) |
-| IE | www.gov.ie | CloudFront 403 "Request blocked", robots.txt included | irisoifigiuil.ie (robots.txt refuses us), data.gov.ie (Disallow /api/; its catalogue search finds statistics, no consultations register), merrionstreet.ie and ncca.ie (403), hse.ie (no consultations page), hiqa.ie, cnam.ie, electoralcommission.ie, lawreform.ie, citizensassembly.ie, tusla.ie (allowed, no list with closing dates), assets.gov.ie (no listing). Read instead: statutory instruments from the Irish Statute Book. Consultations: a gap. GitHub's runners tried 16 October 2026 (probe-hosts.yml run 38899782777, honest UA): robots.txt answered the same 919-byte CloudFront 403 "Request blocked", so the probe stopped the host and the consultations listing was not asked. Blocked from the Mini, the laptop and GitHub alike: no reader built |
+| IE | www.gov.ie | CloudFront 403 "Request blocked", robots.txt included | irisoifigiuil.ie (robots.txt refuses us), data.gov.ie (Disallow /api/; its catalogue search finds statistics, no consultations register), merrionstreet.ie and ncca.ie (403), hse.ie (no consultations page), hiqa.ie, cnam.ie, electoralcommission.ie, lawreform.ie, citizensassembly.ie, tusla.ie (allowed, no list with closing dates), assets.gov.ie (no listing). Read instead: statutory instruments from the Irish Statute Book. Consultations: a gap. GitHub's runners tried 16 October 2026 (probe-hosts.yml run 38899782777, honest UA): robots.txt answered the same 919-byte CloudFront 403 "Request blocked", so the probe stopped the host and the consultations listing was not asked. Blocked from the Mini, the laptop and GitHub alike: no reader built. **20 October 2026: three routes read** (the next section): the Department of Enterprise on its own host (enterprise.gov.ie sitemap and pages), General Schemes at pre-legislative scrutiny (Oireachtas API committee debates), Coimisiún na Meán's RSS feed |
 | AT | data.bka.gv.at (RIS OGD API) | robots.txt `User-agent: * Disallow: /` | none for the Bundesgesetzblatt: www.ris.bka.gv.at answers a Myra "Security Check" (503). Documented at data.bka.gv.at/ris/ogd/v2.6/Documents/Dokumentation_OGD-RIS_API.pdf: a written permission, or Chris's decision to list it, would open made law |
 | BE | www.ejustice.just.fgov.be (Moniteur belge; also moniteur.be, staatsblad.be) | robots.txt disallows /cgi/, /eli/, /mopdf/, /loi/, /wet/ and the rest | no Moniteur dataset on data.gov.be; news.belgium.be, premier.be, belgiquelex.be answer 403. Read instead: belgium.be news and consultations, FPS Health, FPS Justice, IEFH. Route: a written permission from the FPS Justice |
 | FR | www.vie-publique.fr; www.legifrance.gouv.fr; www.info.gouv.fr; sante.gouv.fr | a JavaScript and cookie wall; 403; Incapsula 403; an F5 bot page | the JORF from DILA's open data (echanges.dila.gouv.fr), the ecology ministry's consultations site, solidarites.gouv.fr RSS. The PISTE Legifrance API needs an account: not created |
@@ -579,6 +579,66 @@ replaced by a legitimate alternative.
 | PT | diariodarepublica.pt | an OutSystems app whose data calls need an anti-forgery token from its scripts | the official RSS feeds on files.diariodarepublica.pt (latest issue only) |
 | HR | esavjetovanja.gov.hr | a Blazor Server app, content only over a websocket | the government's open-data copy of the consultations on data.gov.hr (refreshed about monthly) |
 | CO | www.diariooficial.gov.co | does not resolve | SUCOP drafts (mirrored) |
+
+## gov.ie: the routes tried, 20 October 2026
+
+Chris (20 October 2026): "Find other ways to browse gov.ie". www.gov.ie
+still answers `CitizenGO-ParlMonitor/1.0` with the CloudFront 403 ("Request
+blocked"), robots.txt included, from the laptop, the Mini and GitHub's
+runners. Every candidate below was asked through `src/robots_guard.guard`
+(robots.txt read, every redirect hop asked) with the honest user agent and
+nothing else: no other user agent, no browser, no archive or third-party
+copy, no key from a site's code. What is read is in
+`src/gov_doc_sources/ie.py` (sources `dete`, `pls`, `cnam`, beside `isb`).
+
+| Route | Answer | Outcome |
+|---|---|---|
+| www.gov.ie (consultations, publications, press releases, the Government Legislation Programme) | 403 to robots.txt and to every page | blocked: permission is the only route (email draft below) |
+| merrionstreet.ie, www.merrionstreet.ie (Government Information Service) | 302 to www.gov.ie/en/news/, which answers 403 | blocked (the service now lives on gov.ie) |
+| Legacy departmental hosts: health.gov.ie, education.ie, justice.ie, taoiseach.gov.ie, agriculture.gov.ie, finance.gov.ie, housing.gov.ie, per.gov.ie, chg.gov.ie, opw.ie, decc.gov.ie, emergencyplanning.ie | 301/302 into www.gov.ie | blocked: the guard follows the hop into the same 403 |
+| **enterprise.gov.ie** (Department of Enterprise, Tourism and Employment) | robots.txt allows all but MJ12bot; sitemap.xml (about 5,900 URLs with lastmod) and pages answer | **read** (`dete`): consultations (closing dates from the page), publications, department news |
+| assets.gov.ie (gov.ie's file host) | robots.txt allows all but named AI crawlers; a file by its full URL answers 200 (two PDFs cited in Dáil written answers); its root and /sitemap.xml answer 403 | works for a known URL, but nothing lists its files. Dáil written answers 15 September to 16 October 2026 (133 records via the Oireachtas API) cite 26 assets.gov.ie links, none to the Legislation Programme. URLs are never guessed. Not a reader |
+| data.gov.ie (CKAN) | robots.txt disallows /api/ and every faceted search; /catalog.rdf (DCAT, 229 pages) and /feeds/*.atom answer | allowed but empty for us: statistics only (CSO tables, departmental registers); the Department of the Taoiseach publishes no dataset, no department publishes consultations or the programme there |
+| api.gov.ie, www.transport.gov.ie | resolve to gov.ie's origin load balancers (govie-prod-cms-lb, govie-prod-frontend-lb) | **not asked**: reaching an origin behind the CDN that refuses us would be going round the block; no public gov.ie API is documented |
+| citizensinformation.ie, ireland.ie (Foreign Affairs), ncca.ie, ombudsman.ie | CloudFront or WAF 403 to robots.txt | blocked |
+| irisoifigiuil.ie (state gazette) | robots.txt `Disallow: /` | not read (unchanged) |
+| **api.oireachtas.ie /v1/debates** (documented API) | committee debate records with every section and its text | **read** (`pls`): each "General Scheme of the ... Bill: Discussion" section, the public step after the Government approves a scheme on the Legislation Programme |
+| The Legislation Programme in the Oireachtas record | ministers cite it in written answers ("The Autumn Legislative Programme, published on 16 September, sets out the 32 Bills ... prioritised for publication") | never linked or listed there: no reader |
+| opac.oireachtas.ie (Library), the docs-laid page | robots.txt disallows; CAPTCHA | not read (unchanged) |
+| **www.cnam.ie** (Coimisiún na Meán, the media and online safety regulator) | robots.txt allows; WordPress RSS | **read** (`cnam`): ten newest posts, 'Consultations' category, closing dates from the post text |
+| hse.ie, tusla.ie, hiqa.ie, dataprotection.ie | answer; no feed (404) | later options, each its own HTML scraper |
+| oco.ie, teachingcouncil.ie, electoralcommission.ie, citizensassembly.ie, ncse.ie, housingagency.ie | answer; WordPress feeds | later options |
+
+**Draft email to the gov.ie web team (not sent; Chris's decision).** gov.ie's
+contact is the Office of the Government Chief Information Officer's digital
+team (the "Contact" link in the gov.ie footer; webmaster address to be
+confirmed from a browser, since we cannot read the site):
+
+> Subject: Automated access to gov.ie for a parliamentary monitoring service
+>
+> Dear gov.ie team,
+>
+> I run a small parliamentary monitoring service for CitizenGO, a civil
+> society organisation, which tracks Irish legislation, Oireachtas business
+> and Government consultations and publications. Our client identifies
+> itself honestly as "CitizenGO-ParlMonitor/1.0 (contact: <address>)", obeys
+> robots.txt and fetches about once a week, a few hundred requests at most,
+> throttled to one request a second or slower.
+>
+> www.gov.ie currently answers this client with a CloudFront 403
+> ("Request blocked"), robots.txt included, so we cannot read the
+> consultations list, Government press releases, departmental publications
+> or the Government Legislation Programme. We have not tried to work round
+> the block (no other user agent, no browser automation).
+>
+> Could you either allow our user agent, or tell us of an official feed or
+> API (RSS, a sitemap, a content API) that we may use for the consultations,
+> publications, press releases and the Legislation Programme? We would
+> follow any rate limit or condition you set, and would record your
+> permission in our code alongside the others we hold.
+>
+> With thanks,
+> Chris Joyce, CitizenGO
 
 ## Regional forward agendas (16 October 2026)
 
