@@ -18,8 +18,17 @@ an Aye on one division meant (`yea:`) and a No (`nay:`). An entry carrying
 saying so.
 
 What can place a member, once a reading is signed: a recorded VOTE, Aye or
-No (weight 5). Nothing else: au_bills carries no sponsor, and the store holds
-no speeches by member.
+No (weight 5). Nothing else: au_bills carries no sponsor.
+
+SPEECHES ARE EVIDENCE, NEVER A POSITION (20 October 2026). The Hansard
+speeches, motions and notices on our ground (au_speeches,
+tools/au_debates.py) are listed in a member's Comments as the US and Canada
+list theirs (tools/us_5ca.py, tools/ca_5ca.py): one line per member and
+area, how many and the latest, with one short excerpt of their own words,
+marked "activity, not direction". Which way a speech cuts is exactly what a
+person must read; nothing here guesses it, and a speech places nobody. Only
+the sheet's own chamber's speeches, and only on the sheet's area as the
+collector classified the speech (migration hidden, as everywhere).
 
 PAIRS ARE NOT A POSITION. Hansard lists who was paired but not which side
 each partner was on (tools/au_rollcalls.py stores both as 'Paired', never
@@ -58,6 +67,7 @@ DOC_PATH = os.path.join(ROOT, "docs", "5ca-au-readings.md")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
 WEIGHTS = {"vote": 5}
 SIDE = {"Aye": "yea", "No": "nay"}
+HIDDEN = (11,)                  # migration: never on a sheet
 LABELS = {"yea": "Aye", "nay": "No"}
 
 
@@ -82,6 +92,36 @@ def offices(conn, chamber):
 
 def held_seat(spells, date):
     return any(f <= date <= t for f, t in spells or ())
+
+
+KIND_WORD = {"motion": "MOTION MOVED", "notice": "NOTICE OF MOTION"}
+
+
+def speech_lines(conn, area, chamber):
+    """{person_id: one Comments line}: a member's speeches on the area in this
+    chamber, how many and the latest (see SPEECHES ARE EVIDENCE). {} when
+    the store has no au_speeches."""
+    try:
+        got = conn.execute("SELECT person_id, date, kind, minor_heading, major_heading, areas, "
+                           "excerpt FROM au_speeches WHERE person_id IS NOT NULL AND chamber=? "
+                           "ORDER BY date, speech_key", (chamber,)).fetchall()
+    except Exception:                                   # noqa: BLE001 - an older store
+        return {}
+    per = {}
+    for s in got:
+        if area in _areas(s["areas"]) and area not in HIDDEN:
+            per.setdefault(s["person_id"], []).append(s)
+    out = {}
+    for pid, rows in per.items():
+        last = rows[-1]
+        kinds = sorted({KIND_WORD[r["kind"]] for r in rows if r["kind"] in KIND_WORD})
+        out[pid] = ("{0} SPEECHES x{1} on the area in the Hansard{2}, latest on \"{3}\": \"{4}\" "
+                    "[activity, not direction]".format(
+                        last["date"] or "?", len(rows),
+                        " (including {0})".format(", ".join(k.lower() for k in kinds)) if kinds else "",
+                        r5.clip(last["minor_heading"] or last["major_heading"] or "?", 60),
+                        r5.clip(last["excerpt"], 100)))
+    return out
 
 
 def build_rows(conn, area, chamber, entries, today=None):
@@ -126,6 +166,10 @@ def build_rows(conn, area, chamber, entries, today=None):
             if pid not in votes[d["division_key"]] and held_seat(spells.get(pid), d["date"]):
                 rec(pid)["lines"].append("{0} NO RECORDED VOTE: {1}".format(
                     d["date"], r5.clip(d["minor_heading"], 70)))
+
+    for pid, line in speech_lines(conn, area, chamber).items():
+        if pid in sitting or pid in per:
+            rec(pid)["lines"].append(line)
 
     decisive = r5.decisive(divisions, entries)
     latest = decisive[-1] if decisive else None

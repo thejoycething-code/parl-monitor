@@ -67,8 +67,10 @@ from src import country_whylines
 from src import edition_judge
 
 # Countries whose own adapter emits questions (the rest store theirs in the
-# chamber layer's <cc>_questions, src/chamber_store.py).
-ADAPTER_QUESTIONS = ("at", "be", "hu")
+# chamber layer's <cc>_questions, src/chamber_store.py). The EU's (eu_pqs,
+# 20 October 2026) carry their asker on the item (`asker`), there being no
+# eu_questions table to read it from.
+ADAPTER_QUESTIONS = ("at", "be", "hu", "eu")
 KEY_QUESTIONS_DAYS = 21
 KEY_QUESTIONS_MAX = 6
 PETITIONS_MAX = 6
@@ -812,6 +814,8 @@ def key_questions(conn, country, today, config_dir=None, limit=KEY_QUESTIONS_MAX
             r = ce.rows(conn, "SELECT asker, party, addressee, answered FROM {0} WHERE question_id = ?"
                         .format(table), (it["key"],))
             meta = dict(r[0]) if r else {}
+        if not meta and it.get("asker"):
+            meta = {"asker": it["asker"], "party": it.get("party"), "addressee": it.get("addressee")}
         qs.append((s, it, meta))
     clusters, index = [], {}
     for s, it, meta in sorted(qs, key=lambda x: (-x[0], x[1]["date"] or "")):
