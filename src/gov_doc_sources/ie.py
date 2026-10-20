@@ -19,7 +19,7 @@ publications"):
     electoralcommission.ie, lawreform.ie, citizensassembly.ie) but none
     publishes a machine-readable list of consultations with closing dates;
     each would be its own HTML scraper for a handful of items a year. Left
-    as later options;
+    as later options (built 20 October 2026: _ie_agencies.py, below);
   * GitHub's runners (16 October 2026, probe-hosts.yml, honest UA): the
     same CloudFront 403 to robots.txt, so the listing was not asked. No
     network we use can read gov.ie (docs/robots-runtime.md).
@@ -532,3 +532,9 @@ SOURCES = (
              url="https://api.oireachtas.ie/v1/debates", fetch=fetch_pls),
     G.Source(code="cnam", name="Coimisiún na Meán", url=CNAM_FEED, fetch=fetch_cnam),
 )
+
+# The state agencies that answer us (20 October 2026: "Build readers for the
+# other Irish agencies"): src/gov_doc_sources/_ie_agencies.py.
+from src.gov_doc_sources import _ie_agencies  # noqa: E402
+
+SOURCES = SOURCES + _ie_agencies.sources()
