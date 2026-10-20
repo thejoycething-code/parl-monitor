@@ -55,6 +55,9 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .reading{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;color:#4a5058;
   background:#f0f1f3;border:1px solid #e2e5e9;border-radius:4px;padding:2px 7px;margin-left:6px}
 .reading.ok{color:#fff;background:var(--blue-deep);border-color:var(--blue-deep)}
+.reading.auto{color:#7a4b00;background:#fff4dc;border-color:#e0b860}
+.wu{color:#1b6e3a;font-weight:600;font-size:12px}.wa{color:#a3262a;font-weight:600;font-size:12px}
+.verdict small{color:var(--muted, #666)}
 table.split{border-collapse:collapse;font-size:13px;margin-top:8px;width:100%}
 table.split th,table.split td{border-bottom:1px solid #f1f2f4;padding:4px 7px;text-align:left}
 table.split th{color:#20242a;font-weight:500}
@@ -159,13 +162,17 @@ if (DATA.sample) document.getElementById("sample").innerHTML =
   const r = DATA.readings, el = document.getElementById("signoff");
   const conf = DATA.divisions.filter(d => d.reading.state === "confirmed").length;
   const awaiting = r.draft + r.unread;
-  el.innerHTML = conf
+  const auto = DATA.divisions.filter(d => d.v && d.v.auto).length;
+  const autoNote = auto ? ` <b>${auto} vote(s) carry an AUTOMATIC verdict</b>: which side was with CitizenGO, read
+       from our settled positions by rules or by the session judge, NOT signed off by a person. Each says so,
+       with its reason, and members' with-us / against-us marks on those votes are automatic too.` : "";
+  el.innerHTML = (conf
     ? `<b>${conf} of the ${DATA.divisions.length} votes below carry a confirmed reading</b>, shown with
-       who confirmed it and when. Every other vote is shown as the record only, with its reading
-       awaiting sign-off: this page labels no member for or against our side.`
-    : `<b>Readings awaiting sign-off. Nobody on this page is labelled.</b> None of the votes below has a
+       who confirmed it and when, and each member's recorded vote on them is marked with us or against us.
+       Every other vote is shown as the record only, with its reading awaiting sign-off.`
+    : `<b>Readings awaiting sign-off. Nobody on this page is labelled by a signed reading.</b> None of the votes below has a
        confirmed reading yet (${awaiting} reading(s) of ${esc(DATA.name)}'s votes await a named signer), so
-       this page shows what each member did and what was voted on, never which way it cut for CitizenGO.`;
+       this page shows what each member did and what was voted on; only an automatic verdict, labelled as such, says which way it cut for CitizenGO.`) + autoNote;
 })();
 
 // --- filters -------------------------------------------------------------------
@@ -202,6 +209,22 @@ const readingLine = (r) => r.state !== "confirmed" ? "" :
   `<div class="on">CitizenGO's reading, confirmed by ${esc(r.by)}${r.on ? " on " + esc(fmtD(r.on)) : ""}: a ${esc(DATA.labels[0])}
    vote scores ${esc(r.yea)}, a ${esc(DATA.labels[1])} vote scores ${esc(r.nay)} (on a scale from -2 to 2).</div>`;
 
+const sideWord = (d) => d.v ? DATA.labels[d.v.s === "yes" ? 0 : 1] : "";
+const verdictTag = (d) => !d.v ? "" : d.v.auto
+  ? `<span class="reading auto">AUTOMATIC VERDICT, NOT SIGNED OFF</span>`
+  : "";
+const verdictLine = (d) => {
+  if (!d.v) return "";
+  const parties = (ix) => ix.map(g => esc(G[g])).join(", ");
+  const pl = (d.pw.length || d.pa.length) ? ` Party lines (derived from the roll call): with us ${d.pw.length ? parties(d.pw) : "none"}; against us ${d.pa.length ? parties(d.pa) : "none"}.` : "";
+  const head = d.v.auto
+    ? `Automatic verdict (${esc(d.v.basis)}${d.v.conf ? ", " + esc(d.v.conf) + " confidence" : ""}), not signed off: a ${esc(sideWord(d))} vote was with us.`
+    : `From the confirmed reading: a ${esc(sideWord(d))} vote was with us.`;
+  return `<div class="on verdict">${head} With us ${d.wu.length}, against us ${d.wa.length} (recorded votes).${pl}${d.v.auto && d.v.why ? `<br><small>${esc(d.v.why)}</small>` : ""}</div>`;
+};
+const markOf = (d, i) => !d.v ? "" : d.wu.includes(i) ? ` <span class="wu">with us${d.v.auto ? "*" : ""}</span>`
+  : d.wa.includes(i) ? ` <span class="wa">against us${d.v.auto ? "*" : ""}</span>` : "";
+
 function splitTable(d) {
   const words = [], rows = {};
   let derived = false;
@@ -236,12 +259,13 @@ function card(d, hl) {
     ? `<div class="rebels">Against their group's majority (recorded votes, party at the vote): ${d.rb.map(i =>
         `<a href="#m=${i}">${esc(M[i][0])}</a>`).join(", ")}.</div>` : "";
   return `<div class="divcard${hl ? " hl" : ""}" id="v-${esc(d.k)}">
-    <div class="meta">${esc(fmtD(d.d))}${d.c ? " · " + esc(d.c) : ""} · ${chips}${readingTag(d.reading)}</div>
+    <div class="meta">${esc(fmtD(d.d))}${d.c ? " · " + esc(d.c) : ""} · ${chips}${readingTag(d.reading)}${verdictTag(d)}</div>
     <h3>${title}</h3>
     ${d.g && d.g !== d.t ? `<div class="on">On: <i>${esc(d.g)}</i></div>` : ""}
     ${d.tk ? `<div class="takeaway">${esc(d.tk)}</div>` : ""}
     <div class="tally">${tallyText(d)}${d.r ? `. Result: <b>${esc(d.r)}</b>` : ""}</div>
     ${readingLine(d.reading)}
+    ${verdictLine(d)}
     ${splitTable(d)}${rb}
     ${d.p.length ? `<details data-k="${esc(d.k)}"><summary>Every member's position (${d.p.length})</summary><div class="ml"></div></details>` : ""}
   </div>`;
@@ -253,6 +277,9 @@ function memberView(i) {
   const rows = [];
   for (const d of DATA.divisions) for (const p of d.p) if (p[0] === i) rows.push([d, p]);
   const against = rows.filter(([d]) => d.rb.includes(i)).length;
+  const wu = rows.filter(([d]) => d.v && d.wu.includes(i)), wa = rows.filter(([d]) => d.v && d.wa.includes(i));
+  const autoN = [...wu, ...wa].filter(([d]) => d.v.auto).length;
+  const tally = (wu.length || wa.length) ? `<div class="mep-meta"><b>With us ${wu.length}, against us ${wa.length}</b> on the votes here with a verdict${autoN ? ` (${autoN} of them on AUTOMATIC verdicts from our settled positions, not signed off, marked *)` : ""}.</div>` : "";
   const meta = [m[1] ? `${pchip(m[1])}<b>${esc(m[1])}</b> (latest in the member list)` : "party not given by the source",
     m[2] ? esc(m[2]) : "", m[3] ? esc(m[3]) : "",
     m[4] === true ? "sitting" : m[4] === false ? "not on the current list" : "",
@@ -263,9 +290,9 @@ function memberView(i) {
   const credit = pic ? `<div class="credit">Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.</div>` : "";
   return `<div class="mepcard"><div class="mephead">${avatar}<div><h2>${esc(m[0])}</h2><div class="mep-meta">${meta}</div></div></div>
     <div class="mep-meta">${rows.length} position(s) on the votes listed here${against ? `; against their group's majority ${against} time(s)` : ""}.
-    <a href="#">Back to every vote</a></div>${credit}</div>
+    <a href="#">Back to every vote</a></div>${tally}${credit}</div>
     <table class="mrec"><tr><th>Date</th><th>Position</th><th>Party at the vote</th><th>Vote</th></tr>
-    ${rows.map(([d,p]) => `<tr><td>${esc(fmtD(d.d))}</td><td><b>${esc(W[p[1]])}</b>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}${d.rb.includes(i) ? ' <small>(against group majority)</small>' : ""}</td>
+    ${rows.map(([d,p]) => `<tr><td>${esc(fmtD(d.d))}</td><td><b>${esc(W[p[1]])}</b>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}${d.rb.includes(i) ? ' <small>(against group majority)</small>' : ""}${markOf(d, i)}</td>
       <td>${esc(G[p[2]] || "not known")} <small>(${esc(B[p[3]])})</small></td>
       <td><a href="#v=${encodeURIComponent(d.k)}"><i>${esc(d.t.length > 160 ? d.t.slice(0,159) + "..." : d.t)}</i></a> ${readingTag(d.reading)}</td></tr>`).join("")}
     </table>`;
@@ -315,7 +342,7 @@ document.getElementById("notes").innerHTML = [
   DATA.store_note ? `<p><b>The record:</b> ${esc(DATA.store_note)}</p>` : "",
   DATA.service_note ? `<p><b>Service:</b> ${esc(DATA.service_note.replace(/^Service: /, ""))}</p>` : "",
   `<p><b>Against their group's majority</b> counts recorded Yes and No votes only, where the party is the party at the vote, in groups of three or more. Members with no group line to break (no group, non-attached, independents, mixed groups) are never counted; nor are positions DERIVED from a group's vote (X5) or parties shown as listed (X6).</p>`,
-  `<p><b>No verdicts.</b> Which way a vote cut for CitizenGO is a judgement a named person signs (the 5CA stance file). Until then a vote shows its reading as awaiting sign-off, and no page places anyone.</p>`,
+  `<p><b>Verdicts.</b> Which way a vote cut for CitizenGO is a judgement a named person signs (the 5CA stance file). Where none is signed, a vote may carry an <b>automatic verdict</b>: read from CitizenGO's settled positions (one per issue area, quoted from our own documents) by fixed rules or by the session judge, and never signed off. It is labelled wherever it shows, with its reason; a vote neither signed nor automatically read shows the record only. With-us and against-us marks count recorded Yes and No votes only.</p>`,
   DATA.attribution ? `<p><b>Source attribution:</b> ${esc(DATA.attribution)}.</p>` : "",
   DATA.portrait_credit ? `<p><b>Portraits:</b> ${esc(DATA.portrait_credit)}${DATA.portrait_terms ? ` (<a href="${esc(DATA.portrait_terms)}">terms</a>)` : ""}. Thumbnails of the parliament's official photos, kept on this site, never linked from the parliament's own servers.</p>` : "",
   Object.keys(COLOURS).length ? `<p><b>Party colours</b> are the colour chips Wikidata records for each party or group; party logos are not shown (they are trademarks).</p>` : "",
