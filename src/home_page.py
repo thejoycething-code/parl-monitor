@@ -1223,12 +1223,15 @@ def _people(sec, members=None, words=None):
 LAYOUT = (
     ("top lines", _generic, "main"), ("what's on", _generic, "main"),
 ("what ministers were asked", _ministers, "main"),
-    ("decisions needed", _decisions, "side"), ("key questions", _questions, "side"),
+    # Christopher, 20 October 2026: Decisions needed comes off the home page;
+    # Early day motions and Courts move to the right-hand column.
+    ("early day motions", _generic, "side"), ("courts", _generic, "side"),
+    ("key questions", _questions, "side"),
 )
 SKIP = ("big dates", "reference", "coverage notes", "recorded votes", "votes and amendments",
         "amendments to watched", "secondary legislation", "petitions", "this week", "further afield",
         "bills we track", "active bills board", "government publications", "statements and announcements",
-        "parliamentarians on our issues")
+        "parliamentarians on our issues", "decisions needed")
 
 
 def _not_sitting(line):
@@ -1273,7 +1276,7 @@ def render(doc, counts=None, built=None, extra=None):
     # above decisions"); key questions only when there is no written-answers
     # card to fold them into. Parliamentarians moved to the left column to
     # balance the two (docs/home-ui-mockups.html, proposal 3).
-    order = ["statements", "decisions needed", "key questions"]
+    order = ["statements", "key questions", "early day motions", "courts"]
     # A country edition (src/country_home.py) hands over its own "what changed"
     # rows and the words for its publications and 5CA cards; the UK, none.
     # What changed sits under the calendar, beside This week (Christopher,
@@ -1342,6 +1345,8 @@ def build(site_dir, markdown, counts=None, built=None, db=None):
     """Write site_dir/home.html from the week's edition, enriched from the
     store at db when given. Returns its path."""
     doc = parse(markdown)
+    from src import site_search          # the search box's index (20 October 2026)
+    site_search.write(site_dir, db)
     path = os.path.join(site_dir, "home.html")
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(render(doc, counts, built, enrich(db, doc)))

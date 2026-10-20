@@ -7,6 +7,7 @@ for byte what it was. The rest check the pages with it on."""
 
 import datetime
 import hashlib
+import json
 import os
 import re
 import shutil
@@ -217,6 +218,12 @@ class Pages(unittest.TestCase):
         self.assertIn("House: report stage", page)                     # an upcoming event of a watched bill
         self.assertIn("Bills we track, all legislatures", page)       # "Live bills" as the UK board
         self.assertIn("Week of Tuesday 13 October 2026", page)
+
+    def test_the_home_search_uses_the_countrys_own_index(self):
+        page = self.read("ca", "index.html")
+        self.assertIn("fetch('/ca/search.json')", page)
+        rows = json.loads(self.read("ca", "search.json"))
+        self.assertTrue(rows and all(r["u"].startswith("/ca/tracker/#item/") for r in rows))
 
     def test_tracker(self):
         page = self.read("ca", "tracker", "index.html")

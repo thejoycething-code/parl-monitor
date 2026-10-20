@@ -48,7 +48,7 @@ a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underli
 
 /* ---------- main ---------- */
 .main { min-width:0; }
-.hero { background:var(--blue); color:#fff; padding:1.3rem 2rem 4.6rem; }
+.hero { background:var(--blue); color:#fff; padding:1.3rem 2rem 4.6rem; position:relative; z-index:20; }
 .topline { display:flex; align-items:center; gap:.8rem; }
 .search { flex:1; max-width:30rem; background:#ffffff26; border:1px solid #ffffff40; border-radius:999px; padding:.45rem .9rem; font-size:.85rem; color:#ffffffD9; }
 .topline .btn { margin-left:auto; border:1px solid #ffffff66; color:#fff; border-radius:999px; padding:.35rem .9rem; font-size:.8rem; font-weight:700; }
@@ -214,7 +214,21 @@ blockquote { margin:.5rem 0; padding:.5rem .8rem; border-left:4px solid var(--bl
 .dt { min-height:2.6rem; }
 details.reveal > summary { cursor:pointer; list-style:none; font-size:.82rem; font-weight:700; color:var(--blue); padding:.5rem 0 .2rem; }
 details.reveal > summary::-webkit-details-marker { display:none; }
-a.search { display:block; text-decoration:none; } a.search:hover { text-decoration:none; background:#ffffff33; }
+/* The search box (Christopher, 20 October 2026): questions, Bills, MPs and more,
+   from search.json (src/site_search.py), as you type. */
+.srch { position:relative; flex:1; max-width:40rem; }
+.srch input { width:100%; border:0; border-radius:999px; padding:.6rem 1rem .6rem 2.3rem; font:inherit; font-size:.92rem; color:var(--head);
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%238A9097' stroke-width='2.5'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-4-4'/%3E%3C/svg%3E") no-repeat .85rem 50%; }
+.srch input:focus { outline:3px solid #ffffff80; }
+.sres { position:absolute; left:0; right:0; top:calc(100% + .4rem); z-index:50; background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:var(--ink); }
+.sres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.sres a { display:block; padding:.45rem .6rem; border-radius:9px; color:var(--head); text-decoration:none; }
+.sres a:hover, .sres a.on { background:#EEF4FF; }
+.sres a b { font-weight:500; } .sres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.sres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.sres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:var(--blue); border-top:1px solid var(--line); margin-top:.3rem; }
 .topline .btn:hover { text-decoration:none; background:#ffffff1f; }
 
 /* ---------- v4 home (Christopher's markup, 19 October 2026) ---------- */
@@ -279,7 +293,8 @@ details.more[open] > summary { margin-bottom:.2rem; }
 <div class="main">
   <header class="hero">
     <div class="topline"><button class="burger" onclick="document.getElementById('side').classList.toggle('open')" aria-label="Menu">&#9776;</button>
-      <a class="search" href="/tracker/#tracker/all">Search bills, members, votes, questions ...</a></div>
+      <div class="srch" id="srch"><input id="sq" type="search" autocomplete="off" placeholder="Search questions, Bills, MPs, peers, petitions, issues …" aria-label="Search the monitor">
+        <div class="sres" id="sres" hidden></div></div></div>
     <div class="ed">{{EDITION_LINE}}</div>
     <h1>{{HEADLINE}}</h1>
     <div class="sitting">{{SITTING}}</div>
@@ -334,6 +349,44 @@ document.addEventListener('click', e => { const d = document.querySelector('.edi
       row.classList.remove('flash'); void row.offsetWidth; row.classList.add('flash'); });
     show();
   }
+})();
+// Search (20 October 2026): loads search.json on first use; every word must
+// match; results grouped by kind, MPs and Bills first; arrows and Enter work.
+(function () {
+  const box = document.getElementById('sq'), res = document.getElementById('sres');
+  if (!box) return;
+  let rows = null, hits = [], sel = -1;
+  const ORDER = ["MP", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, words) => { let out = esc(s); words.forEach(w => { if (w.length > 1) out = out.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return out; };
+  const load = () => rows ? Promise.resolve(rows) : fetch('/search.json').then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  function run() {
+    const q = box.value.trim(), words = fold(q).split(/\s+/).filter(Boolean);
+    if (!words.length) { res.hidden = true; return; }
+    load().then(all => {
+      hits = all.filter(x => words.every(w => x.f.includes(w)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(words[0]) - fold(a.t).startsWith(words[0])));
+      const groups = {}; hits.slice(0, 40).forEach(x => (groups[x.k] = groups[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(groups).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, words) + '</b><small>' + mark(x.s, words) + '</small></a>').join("")).join("") +
+          '<a class="all" href="/tracker/#tracker/all">Search everything we track →</a>'
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div><a class="all" href="/tracker/#tracker/all">Browse everything we track →</a>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const links = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(links.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      links.forEach((a, i) => a.classList.toggle('on', i === sel)); if (links[sel]) links[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = links[sel >= 0 ? sel : 0]; if (a) location.href = a.href; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!document.getElementById('srch').contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
 })();
 </script>
 </body></html>
