@@ -233,6 +233,86 @@ class QueueTests(Base):
         self.assertIsNone(vv.read_queue(other))
 
 
+class ReofferTests(Base):
+    """OFFERED AGAIN (20 October 2026): an UNCLEAR is offered again when what
+    the judge reads has changed; a YES or NO judged without text when text
+    arrives; rows stored before inputs_hash are backfilled, not re-offered."""
+
+    fill = QueueTests.fill
+
+    def answer_all(self, answers):
+        path = os.path.join(self.tmp.name, "q.md")
+        vv.queue_out(self.conn, path, "2026-10-20", 10, ["pl"], log=QUIET, config_dir=self.cfg)
+        self.fill(path, answers)
+        vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=QUIET, config_dir=self.cfg)
+
+    def add_text(self, key, text):
+        self.conn.execute("CREATE TABLE IF NOT EXISTS amendment_text (cc TEXT, division_key TEXT, "
+                          "texts TEXT, PRIMARY KEY (cc, division_key))")
+        self.conn.execute("INSERT OR REPLACE INTO amendment_text (cc, division_key, texts) "
+                          "VALUES ('pl', ?, ?)", (key, json.dumps([{"label": "Poprawka 3", "text": text}])))
+        self.conn.commit()
+
+    def waiting(self):
+        return {p["row"]["key"]: p.get("reoffered") for p in vv.pending(self.conn, ["pl"], self.cfg)}
+
+    def test_an_unclear_with_no_text_waits_until_its_text_arrives(self):
+        self.answer_all({"pl:pl-10-1-2": ("UNCLEAR", "", "", "A bare number with no text."),
+                         "pl:pl-10-1-5": ("UNCLEAR", "", "", "No text."),
+                         "pl:pl-10-1-6": ("UNCLEAR", "", "", "No text.")})
+        self.assertTrue(vv.judged_inputs(self.conn, "pl")["pl-10-1-2"].startswith("n"))
+        self.assertEqual(self.waiting(), {})            # nothing new to read: not offered again
+        self.add_text("pl-10-1-2", "Skreśla się art. 5, który wprowadza nową definicję małżeństwa.")
+        self.assertEqual(self.waiting(), {"pl-10-1-2": "inputs"})
+        path = os.path.join(self.tmp.name, "q2.md")
+        vv.queue_out(self.conn, path, "2026-10-21", 10, ["pl"], log=QUIET, config_dir=self.cfg)
+        self.assertIn("Skreśla się art. 5", read(path))
+        self.fill(path, {"pl:pl-10-1-2": ("NO", "medium", "9", "It removes the new definition.")})
+        vv.queue_in(self.conn, path, "2026-10-21", ["pl"], log=QUIET, config_dir=self.cfg)
+        self.assertEqual(vv.stored(self.conn, "pl")["pl-10-1-2"]["with_us_side"], "no")
+        self.assertTrue(vv.judged_inputs(self.conn, "pl")["pl-10-1-2"].startswith("t"))
+        self.assertEqual(self.waiting(), {})
+
+    def test_a_yes_judged_without_text_is_offered_again_when_text_arrives(self):
+        self.answer_all({"pl:pl-10-1-2": ("YES", "medium", "9", "Read from the wording."),
+                         "pl:pl-10-1-5": ("UNCLEAR", "", "", "No text."),
+                         "pl:pl-10-1-6": ("UNCLEAR", "", "", "No text.")})
+        self.assertEqual(self.waiting(), {})
+        self.add_text("pl-10-1-2", "Dodaje się klauzulę sumienia.")
+        self.assertEqual(self.waiting(), {"pl-10-1-2": "text"})
+
+    def test_rows_stored_before_the_column_are_backfilled_not_offered_again(self):
+        self.answer_all({"pl:pl-10-1-2": ("UNCLEAR", "", "", "A bare number."),
+                         "pl:pl-10-1-5": ("YES", "medium", "7", "It protects speech."),
+                         "pl:pl-10-1-6": ("UNCLEAR", "", "", "No text.")})
+        before = vv.judged_inputs(self.conn, "pl")
+        self.conn.execute("UPDATE vote_verdicts SET inputs_hash=NULL")       # the 20 Oct batch
+        self.conn.commit()
+        self.assertEqual(self.waiting(), {})
+        self.assertEqual(vv.judged_inputs(self.conn, "pl"), before)          # backfilled, the same
+        self.assertEqual(self.waiting(), {})                                 # and again: idempotent
+        self.assertEqual(vv.judged_inputs(self.conn, "pl"), before)
+        self.add_text("pl-10-1-2", "Skreśla się art. 5.")
+        self.assertEqual(self.waiting(), {"pl-10-1-2": "inputs"})
+
+    def test_a_group_member_whose_text_arrives_is_offered_on_its_own(self):
+        version = vv.load_positions()["version"]
+        for k in ("pl-10-1-2", "pl-10-1-5", "pl-10-1-6"):                   # one group answer
+            vv.write_judged(self.conn, "pl", k, None, None, None, "Judge: unclear.", "2026-10-20", version)
+        self.conn.commit()
+        self.assertEqual(self.waiting(), {})
+        self.add_text("pl-10-1-6", "Nowy tekst.")
+        self.assertEqual(self.waiting(), {"pl-10-1-6": "inputs"})
+
+    def test_the_column_is_added_to_an_older_table(self):
+        c = sqlite3.connect(":memory:")
+        c.execute("CREATE TABLE vote_verdicts (cc TEXT, division_key TEXT, with_us_side TEXT, "
+                  "basis TEXT, positions_version TEXT)")
+        vv.ensure_table(c)
+        vv.ensure_table(c)
+        self.assertIn("inputs_hash", [r[1] for r in c.execute("PRAGMA table_info(vote_verdicts)")])
+
+
 class CountTests(Base):
     def setUp(self):
         super().setUp()

@@ -1266,6 +1266,7 @@ CREATE TABLE IF NOT EXISTS vote_verdicts (
   positions_version TEXT NOT NULL,
   status TEXT NOT NULL DEFAULT 'automatic',
   made_on TEXT,
+  inputs_hash TEXT,                 -- judge rows: a fingerprint of what the judge read
   PRIMARY KEY (cc, division_key)
 );
 CREATE TABLE IF NOT EXISTS country_whylines (
@@ -2604,6 +2605,11 @@ def init_db(conn):
         # 1 = sitting MP per the Commons roster pull; peers and former
         # members stay NULL. Full-roster 5CA sheets select on this flag.
         conn.execute("ALTER TABLE members ADD COLUMN current_mp INTEGER")
+    # vote_verdicts gained inputs_hash on 20 October 2026, after the laptop
+    # batch's verdicts were stored (src/vote_verdicts.py: OFFERED AGAIN).
+    vv_cols = {r[1] for r in conn.execute("PRAGMA table_info(vote_verdicts)")}
+    if vv_cols and "inputs_hash" not in vv_cols:
+        conn.execute("ALTER TABLE vote_verdicts ADD COLUMN inputs_hash TEXT")
     conn.commit()
     # Canada's tables live in their own module (src/ca_store.py), with
     # their own column migrations; they are created here so every store
