@@ -703,14 +703,31 @@ def norm_entry(e):
     return e
 
 
+_LOAD_MEMO = {}         # path -> (the file's bytes, its parsed YAML)
+
+
 def load(cc, config_dir=None):
-    """(divisions, bill_directions, meta), each {key: entry}, drafts included."""
+    """(divisions, bill_directions, meta), each {key: entry}, drafts included.
+
+    Parsed once per content (20 October 2026): a big stance file is several
+    MB of YAML and took up to 3.7 s to parse, and one edition render asks for
+    it more than once (vote_meanings, the countdown), as does every test that
+    renders one. The file is still read on every call and parsed again
+    whenever its bytes differ, so a sign-off written a moment ago is seen;
+    each caller gets its own deep copy, so a writer that edits its entries
+    in place cannot change what the next caller reads."""
+    import copy
     import yaml
     path = stance_path(cc, config_dir)
     if not os.path.exists(path):
         return {}, {}, {}
-    with open(path, encoding="utf-8") as h:
-        cfg = yaml.safe_load(h) or {}
+    with open(path, "rb") as h:
+        body = h.read()
+    memo = _LOAD_MEMO.get(path)
+    if memo is None or memo[0] != body:
+        memo = (body, yaml.safe_load(body.decode("utf-8")) or {})
+        _LOAD_MEMO[path] = memo
+    cfg = copy.deepcopy(memo[1])
     divs = {str(e["key"]): norm_entry(e) for e in (cfg.get("divisions") or []) if e.get("key")}
     bills = {str(e["key"]): norm_entry(e) for e in (cfg.get("bill_directions") or []) if e.get("key")}
     return divs, bills, {k: v for k, v in cfg.items() if k not in ("divisions", "bill_directions")}
