@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Staff site: static pages plus /api/packs (onside choices and post requests, src/debate_packs.py)",
+  "dependencies": {
+    "@vercel/blob": "2.8.0"
+  }
+}

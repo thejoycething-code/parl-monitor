@@ -142,7 +142,12 @@ def build(args):
     divisions = dp.divisions(payload, args.date)
     dp.write_pack(folder, {"title": title, "house": args.house, "date": args.date, "ext_id": ext, "divisions": divisions},
                   speaks, directions, confirmed, mins, patterns, guid=guid, event_start=event_start)
+    # Where it sat (Westminster Hall, Grand Committee, the Chamber): the pack
+    # page names it (Christopher, 20 October 2026, debate packs item 9).
+    location = ((payload or {}).get("Overview") or {}).get("Location") or (
+        "Public Bill Committee" if "sitting" in (title or "").lower() else None)
     state.update({"title": title, "house": args.house, "date": args.date, "ext_id": ext, "event": guid, "divisions": divisions,
+                  "location": location,
                   "manifest": manifest, "directions": directions, "areas": areas,
                   "speakers": [{"key": str(s["member_id"] or s["name"]), "name": s["name"], "party": s["party"],
                                 "seat": s["seat"], "spans": [(a.isoformat(), b.isoformat()) for a, b in s["spans"]],

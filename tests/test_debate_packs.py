@@ -1,5 +1,6 @@
 """The Debate packs library (src/debate_packs.py, 20 October 2026)."""
 
+import datetime
 import json
 import os
 import re
@@ -139,6 +140,150 @@ class PackPage(unittest.TestCase):
         self.assertIn('class="gbar"', page)
         self.assertIn('class="ptag"', page)
         self.assertIn('href="/debate-packs/2026-09-07-test.html"', lib)
+
+
+class SecondRound(unittest.TestCase):
+    """Christopher, 20 October 2026: "Build 1, 2, 3, 7, 9, 11"."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.folder = _pack(self.tmp.name, "2026-09-07-test", {
+            "title": "Test Debate", "house": "Commons", "location": "Westminster Hall", "date": "2026-09-07", "event": "ev1", "areas": [2],
+            "speakers": [{"key": "4131", "name": "Ann Ally"}, {"key": "99", "name": "Bob Other"}],
+            "drive": {"url": "https://drive.google.com/drive/folders/F", "files": [
+                {"name": "speech-01-ann-ally-164000.mp4", "id": "V1", "bytes": 5000000}, {"name": "speech-01-ann-ally-164000.srt", "id": "S1"}],
+                "report_doc": {"id": "D1", "url": "https://docs.google.com/document/d/D1/edit"}}},
+            {"shotlist.csv": SHOTS, "quotes.md": QUOTES, "speeches.md": SPEECHES, "article.md": "# H\n\nText.",
+             "checklist.md": "### speaker: 4131\n- Ann\nONSIDE:\n\n### speaker: 99\n- Bob\nONSIDE: yes\n"})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_9_where_it_sat(self):
+        self.assertEqual(debate_packs.place("Commons", "Westminster Hall"), "Commons · Westminster Hall")
+        self.assertEqual(debate_packs.place("Commons", "Commons Chamber"), "Commons Chamber")
+        self.assertEqual(debate_packs.place("Lords", None), "Lords")
+        self.assertIn("Debate pack · Commons · Westminster Hall", debate_packs.page(self.folder))
+
+    def test_1_onside_buttons_and_the_sites_choices_reach_the_checklist(self):
+        page = debate_packs.page(self.folder)
+        self.assertIn('<div class="pk-oc" data-key="4131" data-name="Ann Ally">', page)
+        self.assertIn("fetch('/api/packs?pack='", page)
+        with open(os.path.join(self.folder, "site-inputs.json"), "w") as handle:
+            json.dump({"onside": {"4131": {"v": "yes"}, "99": {"v": "no"}}, "requests": []}, handle)
+        self.assertEqual(debate_packs.apply_site_inputs(self.folder), 2)
+        with open(os.path.join(self.folder, "checklist.md")) as handle:
+            text = handle.read()
+        self.assertIn("### speaker: 4131\n- Ann\nONSIDE: yes", text)
+        self.assertIn("### speaker: 99\n- Bob\nONSIDE: no", text)
+        self.assertEqual(debate_packs.apply_site_inputs(self.folder), 0)          # nothing left to change
+
+    def test_2_ask_for_posts_and_cards(self):
+        page = debate_packs.page(self.folder)
+        self.assertIn('data-ask="posts"', page)
+        self.assertIn('data-ask="card" data-quote="Babies are not goods to be ordered."', page)
+
+    def test_3_clips_play_here_and_download_with_captions(self):
+        page = debate_packs.page(self.folder)
+        self.assertIn('data-drive="V1"', page)
+        self.assertIn("https://drive.google.com/uc?export=download&amp;id=V1", page)
+        self.assertIn("https://drive.google.com/uc?export=download&amp;id=S1", page)       # its captions
+        self.assertIn("drive.google.com/file/d/' + d.dataset.drive + '/preview", page)
+
+    def test_11_report_opens_as_a_google_doc(self):
+        page = debate_packs.page(self.folder)
+        self.assertIn('href="https://docs.google.com/document/d/D1/edit"', page)
+
+    def test_7_coming_up_folds_repeat_sittings_and_skips_migration(self):
+        site = tempfile.mkdtemp()
+        os.makedirs(os.path.join(site, "tracker"))
+        items = [
+            {"type": "event", "date": "2026-10-28", "title": "Health Bill - committee stage (day 1)", "where": "Lords, Main Chamber",
+             "areas": ["Gender medicine children"], "facts": [["House", "Lords"], ["Members", "Baroness Merron"]], "id": "w1", "url": "https://w/1"},
+            {"type": "event", "date": "2026-11-03", "title": "Health Bill - committee stage (day 2)", "where": "Lords, Main Chamber",
+             "areas": ["Gender medicine children"], "facts": [["House", "Lords"]], "id": "w2", "url": "https://w/2"},
+            {"type": "event", "date": "2026-10-22", "title": "2.00pm, Commons Debate. Immigration and Asylum Bill", "where": "Commons",
+             "areas": ["Migration"], "facts": [], "id": "w3"},
+            {"type": "event", "date": "2026-09-01", "title": "Past debate", "areas": ["Abortion"], "facts": [], "id": "w4"}]
+        with open(os.path.join(site, "tracker", "index.html"), "w") as handle:
+            handle.write("<script>const DATA = " + json.dumps({"items": items}) + ";\n</script>")
+        with open(os.path.join(site, "5ca-peers-matrix.html"), "w") as handle:
+            handle.write("const DATA = " + json.dumps({"areas": ["Abortion", "Gender medicine children"], "members": [
+                {"n": "Lord Ally", "p": "Crossbench", "c": [0, 0], "e": 9}, {"n": "Lady Against", "p": "Labour", "c": [0, 4], "e": 3}]}) + ";\n")
+        up = debate_packs.upcoming(site, datetime.date(2026, 10, 20))
+        self.assertEqual([(g["title"], g["dates"]) for g in up], [("Health Bill", ["2026-10-28", "2026-11-03"])])
+        html_ = debate_packs.coming_up_html(site, self.tmp.name, datetime.date(2026, 10, 20))
+        self.assertIn("Lord Ally", html_)
+        self.assertIn("Strongest against", html_)
+        self.assertIn("Lady Against", html_)
+
+
+class ThirdRound(unittest.TestCase):
+    """Christopher, 20 October 2026: 4C with surprises highlighted and the 5CA
+    filters; 5C with collapsible, filterable divisions; quotes on MP profiles;
+    8A, 8B and 8C."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.site = tempfile.mkdtemp()
+        self.folder = _pack(self.tmp.name, "2026-09-07-test", {
+            "title": "Surrogacy Test Debate", "house": "Commons", "date": "2026-09-07", "event": "ev1", "areas": [5, 10],
+            "divisions": [{"number": "75", "time": "14:30"}],
+            "speakers": [{"key": "1", "name": "Ann Ally"}, {"key": "2", "name": "Bob Other"}]},
+            {"shotlist.csv": SHOTS, "quotes.md": QUOTES, "speeches.md": SPEECHES,
+             "votes.json": json.dumps([{"id": 75, "number": "75", "time": "14:30", "title": "A Bill: Second Reading",
+                                        "ayes": [["2", "Bob Other", "Lab", "Elsewhere"], ["7", "Cab Member", "Lab", "Town"]],
+                                        "noes": [["1", "Ann Ally", "Con", "Seatown"]], "aye_count": 2, "no_count": 1}])})
+        def page(name, data):
+            with open(os.path.join(self.site, name), "w") as handle:
+                handle.write("const DATA = " + json.dumps(data) + ";\n")
+        page("5ca-matrix.html", {"areas": ["Sex based rights", "Surrogacy embryology"], "members": [
+            {"i": 1, "n": "Ann Ally", "c": [0, 4]}, {"i": 2, "n": "Bob Other", "c": [0, 0]}]})
+        page("5ca.html", {"groups": {"cabinet": ["7"], "shadow": ["1"], "ministers": ["7"], "marginal": []}})
+        page("mp-votes.html", {"divisions": [{"id": 75, "good": "no"}]})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_the_debate_is_compared_on_the_issue_its_title_names(self):
+        names = {5: "Sex based rights", 10: "Surrogacy embryology"}
+        self.assertEqual(debate_packs.primary_area({"title": "Surrogacy Law", "areas": [5, 10]}, names), "Surrogacy embryology")
+        self.assertIsNone(debate_packs.primary_area({"title": "Rejoining the EU", "areas": [1, 2, 3, 4, 5]}, {i: "Issue %d" % i for i in range(1, 6)}))
+
+    def test_4c_surprises_are_boxed_highlighted_and_filterable(self):
+        page = debate_packs.page(self.folder, {5: "Sex based rights", 10: "Surrogacy embryology"}, self.site)
+        self.assertIn('class="pk-sur"', page)
+        self.assertIn('<tr class="pk-hot" data-g="shadow surprise">', page)       # Ann: spoke with us, 5CA has her against
+        self.assertIn("Spoke with us; the 5CA has them against us on surrogacy", page)
+        self.assertIn('data-f="shadow">Shadow Cabinet<em>1</em>', page)
+        self.assertIn('data-f="surprise">Surprises<em>2</em>', page)
+        self.assertIn("Spoke against us; the 5CA has them with us on surrogacy", page)       # Bob
+
+    def test_5c_result_under_the_title_and_every_division_folds_open(self):
+        page = debate_packs.page(self.folder, {5: "Sex based rights", 10: "Surrogacy embryology"}, self.site)
+        self.assertIn('<div class="pk-res"><div class="loss"><b class="t">A loss</b>', page)       # ayes won, we wanted no
+        self.assertIn('<details class="pk-div" open>', page)
+        self.assertIn('<li class="" data-g="cabinet ministers">', page)
+        self.assertIn('<span class="v-good">No · with us</span>', page)
+
+    def test_quotes_go_on_mp_profiles(self):
+        said = debate_packs.quotes_by_member(self.tmp.name)
+        self.assertEqual(said["1"][0][0], "Babies are not goods to be ordered.")
+        with open(os.path.join(ROOT, "templates", "vote-tracker.html"), encoding="utf-8") as handle:
+            t = handle.read()
+        self.assertIn("${saidRow(m)}", t)
+
+    def test_8_today_data_box_badge_and_debate_day_page(self):
+        data = debate_packs.today_data(self.site, self.tmp.name, datetime.date(2026, 9, 7))
+        self.assertEqual([p["slug"] for p in data["packs"]], ["2026-09-07-test"])
+        self.assertIn('document.querySelector(\'#side a[href="/debate-packs.html"]\')', debate_packs.TODAY_JS)
+        self.assertIn("pkToday(", home_page.sidebar())
+        self.assertNotIn("pkToday(", home_page.sidebar(edition={"code": "ca", "name": "Canada", "base": "/ca/", "tools": ()}))
+        page = debate_packs.today_page(self.site, self.tmp.name, datetime.date(2026, 9, 7))
+        self.assertIn("fetch('/api/today?date='", page)
+        with open(os.path.join(ROOT, "partner_site", "api", "today.js"), encoding="utf-8") as handle:
+            api = handle.read()
+        self.assertIn('pack: `${date}-${slug(title)}`', api)                     # the evening pack's own name
 
 
 if __name__ == "__main__":

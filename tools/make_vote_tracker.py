@@ -1392,6 +1392,10 @@ def main():
               "them by running the divisions backfill, then rebuild.".format(missing))
 
     dataset["fca"] = fca_placements()
+    # "What they've said": onside quotes from the debate packs (Christopher,
+    # 20 October 2026: quotes go on the MP profile, not a page of their own).
+    from src import debate_packs
+    dataset["said"] = debate_packs.quotes_by_member()
     with open(TEMPLATE, encoding="utf-8") as handle:
         template = handle.read()
     # Verdicts are PUBLIC (Christopher, 2026-08-24, reversing his 2026-08-12
