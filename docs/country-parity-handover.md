@@ -2133,3 +2133,97 @@ rows: the renderer should filter by ground.
   days would re-read them). Croatia, Belgium, Switzerland: nothing stored
   changes area (Croatia's 4 textbook rows would only rename their matched
   term; `HR_RECLASSIFY=true` optional).
+
+## Latin American gaps: alternative routes (20 October 2026, branch `gaps-latam`)
+
+Every remaining Latin American gap of the amendment-text, secondary
+legislation, roll-call and written-question rounds, re-probed for a
+legitimate route (official open data, documented or site-own APIs, bulk
+files, gazettes, other official bodies), robots.txt asked through
+src/robots_guard for every URL and redirect hop, nothing worked around.
+Chile's Proyectos de Resolución, Uruguay's IMPO decrees and Argentina's DNU
+committee are other branches' and were not touched. Measured against a
+scratch copy of the store, sha cd398c87f1c2.
+
+| Gap | Result | Built | Live (20 October 2026) |
+|---|---|---|---|
+| Ecuador: Registro Oficial | **closed** | `src/gov_doc_sources/ec.py` (the WordPress feeds of the issue categories: each post is the issue's sumario), `src/secondary_leg_sources/ec.py`, steps in `jobs/ec-weekly.sh` | 372 norms in 14 days, 3 on our ground, about 19 s, no gaps |
+| Dominican Republic: Gaceta Oficial | **closed** | `src/gov_doc_sources/do.py` (the Consultoría Jurídica's document list, each gazette's índice, its public consultations on draft regulations with closing dates), `src/secondary_leg_sources/do.py`, steps in `jobs/do-weekly.sh` | 4 gazettes, 87 acts, 9 consultations (6 open), 0 on our ground, 14 s |
+| Dominican Republic: modificaciones read aloud | **partly** | `src/amendtext_do.py` (the sitting's acta from the SIL, the vote found by its number, tallies checked) in `tools/amendment_text.py`, a step of `jobs/do-weekly.sh` | 75 candidate votes in the store (its do_divisions stop at 8 July 2025): 46 read, 29 gaps (25 whose modifications the parser did not find before the vote, 2 sessions with no acta yet, 1 tally mismatch, 1 numbering); 0 matched our ground: the texts read are corrections of wording and data. The gaps are listed for the next parser pass |
+| Panama: Gaceta Oficial | **closed** | `src/gov_doc_sources/pa.py` (the issue PDFs at their predictable address, walked from a committed ledger; the HTML pages answer an Incapsula challenge and are never requested), `src/secondary_leg_sources/pa.py`, steps in `jobs/pa-weekly.sh` | walked from 30630: 22 issues, 97 instruments, 40 probes, no gaps |
+| El Salvador: Diario Oficial | **closed, about three weeks late** | `src/gov_doc_sources/sv.py` (the site's own issue list, each issue's SUMARIO; TLS 1.3 and encrypted PDFs: the Mini's runner Python and the workflow's pypdf + cryptography), `src/secondary_leg_sources/sv.py`, steps in `jobs/sv-weekly.sh` | on the Mini: 12 issues (16 September to 1 October, the archive's newest), 112 instruments, no gaps. Not runnable from the laptop (TLS) |
+| Panama: no roll calls | **partly** (tallies, never names) | `tools/pa_tallies.py`, table `pa_tallies` (the totals each plenary acta prints, from Legispan, tied to the bill named), Latam edition votes with totals | 101 actas (September 2025 to August 2026), 281 tallies, 132 tied to a stored bill, 5 on our ground |
+| Peru: written questions | **closed** | `tools/pe_questions.py` (table `pe_questions`) and `src/pq_answers_pe.py` (the Congreso's pedidos service: requests, documents and answer PDFs), Latam edition questions with the answer's line, steps in `jobs/pe-weekly.sh` | 502 requests, 4 on our ground, all unanswered with due dates, all askers linked |
+| Bolivia: written answers (not on the list; bo_questions had the PDFs) | **closed** | `src/pq_answers_bo.py` (the Senate's answer bundles), the answer's line in the Latam edition, a step of `jobs/bo-weekly.sh` | 64 Senate questions on our ground: 49 answered and read (about 985,000 characters), 15 unanswered, none unreadable; 22 answers matched an area the question did not (review only). The bundles are OCR'd scans: some key lines are letterhead, worth a look |
+| Mexico: reservas unnumbered | **built, unmeasured** (GitHub side) | `tools/mx_reservas.py`, table `mx_reservas` (the Gaceta's Proyecto de Acta, tied to the vote by date and tally), a step of `jobs/mx-collect.sh` | the hosts time out from the UK; tested on a Wayback copy: 45 reservas tied to dip-66-119 |
+| Guatemala: enmiendas | **not closed** | none | the text is only in the diario de sesiones PDF (robots.txt `Disallow: *.pdf`, on a host that refuses the laptop); no other official copy. Request drafted below |
+| Guatemala: Diario de Centro América | **not closed** | none (no reader built blind) | refuses the laptop (Cloudflare); robots.txt unread; no other host republishes acuerdos. Needs a runner probe (Chris dispatches) |
+| Bolivia: Gaceta Oficial | **not closed** | none | the host times out on 80 and 443 from the laptop and the Mini. Request drafted below |
+| Honduras: La Gaceta in full | **not closed** | none | the sumario names instruments with no subject; the PDFs (up to 28 MB) are the only text. Phase 2 |
+| Bolivia, Honduras: roll calls | **not closed** | none | neither publishes votes, tallies or actas (Honduras' vote module is empty; Bolivia's Senate sessions total 0) |
+| Colombia: written questions | **not closed** | none | one Senate committee's answers only, with no question to attach to (docs/colombia-scope.md) |
+| Ecuador: written questions | **not closed** | none | the fiscalización service answers 401 without credentials written into the site's code (never used). Request drafted below |
+| El Salvador: written questions | **none exist** | none | no written-question record; interpelaciones are oral |
+
+**Panama's segLegis is now refused**: its robots.txt answers HTTP 500
+(17 and 20 October), so pa_bills have not moved since 11 October; the
+12 October request to bhislop@asamblea.gob.pa stands, and Legispan also
+carries bills (a later alternative).
+
+**Workflows kept in step.** Every step above is in its `jobs/<cc>-weekly.sh`,
+which the workflows run. `bo-weekly.yml` and `do-weekly.yml` now install
+pypdf, `sv-weekly.yml` pypdf and cryptography; timeouts raised for do (75),
+bo (55) and pe (70) minutes. `data/gov-docs-state/pa.json` (Panama's walk)
+is committed with data/ by both callers.
+
+### Requests drafted for Chris (Spanish; not sent)
+
+1. **Guatemala, Congreso de la República: the enmiendas.** To the Unidad de
+   Información Pública (unidadaccesolibre@congreso.gob.gt, from the
+   probe's notes; check the address on the Congreso's LAIP page).
+
+   > Asunto: Solicitud de información pública (Decreto 57-2008): enmiendas votadas en el Pleno
+   >
+   > Estimados señores de la Unidad de Información Pública:
+   >
+   > Con fundamento en la Ley de Acceso a la Información Pública (Decreto 57-2008), solicito, en formato electrónico, el texto de las enmiendas (por adición, por sustitución total o parcial y por supresión) sometidas a votación en el Pleno desde el 14 de enero de 2024, con el número de iniciativa, la fecha de la sesión y el número de la votación electrónica a que corresponde cada una.
+   >
+   > Somos CitizenGO, una organización ciudadana que da seguimiento público al trabajo legislativo. Consultamos las votaciones nominales que el Congreso publica en su sitio web, pero el texto de las enmiendas solo aparece en el Diario de Sesiones en PDF, que el archivo robots.txt del sitio excluye de la lectura automatizada, y que respetamos. Si existiera un conjunto de datos abiertos o una dirección autorizada para consultar esos documentos de forma automatizada, con un volumen moderado (unas decenas de documentos por semana), les agradeceríamos indicárnoslo o autorizarlo por escrito.
+   >
+   > Quedo a su disposición para cualquier aclaración.
+   >
+   > Atentamente,
+   > Christopher Joyce, CitizenGO
+
+2. **Bolivia, Gaceta Oficial del Estado Plurinacional.** To the Ministerio de
+   la Presidencia (minpres@presidencia.gob.bo, listed on its site).
+
+   > Asunto: Acceso a la Gaceta Oficial de Bolivia desde el exterior
+   >
+   > Estimados señores del Ministerio de la Presidencia:
+   >
+   > Somos CitizenGO, una organización ciudadana que da seguimiento público a la normativa de varios países de América Latina. Desde el 20 de octubre de 2026 no logramos conectar con gacetaoficialdebolivia.gob.bo desde fuera de Bolivia (el nombre no se resuelve en servidores DNS habituales y el servidor no responde en los puertos 80 y 443).
+   >
+   > Les agradeceríamos saber si el acceso desde el exterior está restringido y, en ese caso, si existe otra vía oficial (un listado de normas publicadas por edición, un servicio de datos abiertos o un correo de suscripción) para consultar los decretos supremos y resoluciones publicados, con una lectura semanal de volumen moderado.
+   >
+   > Muchas gracias de antemano.
+   >
+   > Atentamente,
+   > Christopher Joyce, CitizenGO
+
+3. **Ecuador, Asamblea Nacional: the fiscalización service.** To the
+   Asamblea's Coordinación General de Tecnologías / Parlamento Abierto
+   (address to confirm on asambleanacional.gob.ec; the probe found none).
+
+   > Asunto: Acceso a datos de "Solicitudes de Información Tramitadas" (fiscalizacion.asambleanacional.gob.ec)
+   >
+   > Estimados señores:
+   >
+   > Somos CitizenGO, una organización ciudadana que da seguimiento público al trabajo legislativo. Su portal "Solicitudes de Información Tramitadas" publica los pedidos de información de los asambleístas y las respuestas de las instituciones, pero su servicio de datos exige credenciales. No utilizamos credenciales que no se nos hayan otorgado expresamente.
+   >
+   > ¿Podrían indicarnos si existe un acceso público documentado (un servicio de datos abiertos o un archivo descargable) a esas solicitudes y respuestas, o bien autorizarnos por escrito un acceso de solo lectura, con un volumen moderado (una lectura semanal)?
+   >
+   > Muchas gracias.
+   >
+   > Atentamente,
+   > Christopher Joyce, CitizenGO

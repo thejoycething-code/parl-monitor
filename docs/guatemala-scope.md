@@ -435,3 +435,30 @@ What a Yes and a No meant, in English, for every watched and tier-1 vote (src/vo
 - Listed in the multi-country tracker (`partner_site/votes-countries.html`); watched bills in `partner_site/bill-timelines.html` with no stage in the store: votes only, agenda slots (`country_agenda`) and recorded votes.
 
 Length of service: **not built** (11 October 2026, branch `ukp2-service`): no source we reach gives a member's service; the profiles say nothing about it. See docs/country-parity-handover.md, section 3c.
+
+## Amendment text and the gazette: alternatives re-probed 20 October 2026 (branch `gaps-latam`)
+
+Neither gap closed; nothing was worked around.
+
+- **Enmiendas (610 votes: 202 sustitución total, 107 adición, 74
+  sustitución parcial, 39 supresión total, 16 supresión parcial, the rest
+  "con la enmienda incorporada"; 72 initiatives, 51 sessions).** The text is
+  only in the diario de sesiones, a PDF that robots.txt disallows
+  (`Disallow: *.pdf`, `/assets/uploads/`) even from a runner. No separate
+  access-to-information host exists (transparencia., infopublica., leyes.,
+  biblioteca.congreso.gob.gt do not resolve). The final decree carries the
+  amended wording only for passed and published decrees, cannot say which
+  enmienda produced it and gives nothing for a rejected one. Route: a request
+  to the Congreso's Unidad de Información Pública (draft in
+  docs/country-parity-handover.md, "Latin American gaps").
+- **Diario de Centro América.** dca.gob.gt, www.dca.gob.gt and
+  legal.dca.gob.gt answer the laptop with a Cloudflare block, so their
+  robots.txt is unread. No other official host republishes the acuerdos:
+  SGP, MINFIN, SAT, AGN and datos.gob.gt answer Cloudflare challenges, the
+  Organismo Judicial refuses (Radware) or times out, the Contraloría's pages
+  answer 403; ministries publish only their own acuerdos. The DCA answered
+  GitHub's runners on 9 October 2026; a runner probe
+  (`.github/workflows/probe-hosts.yml` with dca.gob.gt/robots.txt,
+  legal.dca.gob.gt/robots.txt, legal.dca.gob.gt/, dca.gob.gt/wp-sitemap.xml
+  and dca.gob.gt/sitemap_index.xml) must come first: only Chris dispatches
+  workflows. No reader is built blind.
