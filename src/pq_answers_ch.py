@@ -62,6 +62,23 @@ else ('Eingereicht') is 'unanswered'. The Federal Council answers an
 interpellation by the next session, but the service publishes no due date,
 so `due` stays empty.
 
+FRAGESTUNDE ANSWERS GIVEN ORALLY (20 October 2026, branch gaps-europe). A
+Fragestunde question answered on the floor has no FederalCouncilResponseText
+in any language (82 of the 425 asked since 20 July 2026; the other 340 were
+answered in writing and are read as above), so it was "closed with no
+answer". The same service ties it to the Amtliches Bulletin by its own keys:
+SubjectBusiness (BusinessNumber = the Geschäftsnummer) gives the IdSubject
+of the Bulletin item, and Transcript (IdSubject, Language 'DE') its turns,
+each typed by Function: 'BR-M'/'BR-F' a Federal Councillor (the answer),
+'Mit-M'/'Mit-F' the member's Zusatzfrage, 'P-M' the chair. Every
+Fragestunde question has at most one subject (0 of 422 with two). The
+answer stored is every Federal Councillor turn, in the language spoken
+(LanguageOfText), dated the sitting (MeetingDate), by the Councillor as
+printed; questions answered together under one subject (seven such subjects
+of two to five) carry the same answer and refs name the others. Measured:
+82 of 82 oral answers isolated. A subject whose only row is "Schriftliche
+Antwort (Beilage)" was answered in writing and is not read here.
+
 The ministry printed is the responsible department, in the stored language
 ("Justiz- und Polizeidepartement"); the answer is the Federal Council's
 (`answered_by`: "Bundesrat", "Conseil fédéral", "Consiglio federale").
@@ -212,8 +229,12 @@ def parse_business(recs, key=None):
     if any(w in low for w in WITHDRAWN):
         return pq_answers.Answer("withdrawn", **base)
     if any(w in low for w in CLOSED):
-        return pq_answers.unreadable("{0}: closed ('{1}') with no Federal Council answer in any "
-                                     "language".format(number, status), refs)
+        a = pq_answers.unreadable("{0}: closed ('{1}') with no Federal Council answer in any "
+                                  "language".format(number, status), refs)
+        # the question's own fields, kept for the Bulletin read (_OralSwitzerland)
+        a.question_text, a.ministry, a.asker, a.asker_id = (base["question_text"], base["ministry"],
+                                                            base["asker"], base["asker_id"])
+        return a
     return pq_answers.Answer("unanswered", **base)
 
 
@@ -299,5 +320,91 @@ class SwitzerlandReader(pq_answers.Reader):
         return parse_business(got, row["key"])
 
 
+# -- Fragestunde answers given orally: the Amtliches Bulletin's transcript --------------
+
+GOVERNMENT_FUNCTION = ("BR-",)
+
+
+def _bulletin_date(value):
+    s = str(value or "")
+    return "{0}-{1}-{2}".format(s[:4], s[4:6], s[6:8]) if re.fullmatch(r"\d{8}", s) else None
+
+
+def oral_from_transcript(short_number, subject_rows, transcript_rows, business_id):
+    """(answer fields dict, None) or (None, why) for a question answered on the floor."""
+    mine = sorted({str(r.get("IdSubject")) for r in subject_rows
+                   if str(r.get("BusinessNumber")) == str(business_id) and r.get("IdSubject") is not None})
+    if len(mine) != 1:
+        return None, "{0} Bulletin subject(s) for the business".format(len(mine))
+    sid = mine[0]
+    shared = sorted({r.get("BusinessShortNumber") for r in subject_rows if str(r.get("IdSubject")) == sid
+                     and r.get("BusinessShortNumber")} - {short_number})
+    turns = sorted((t for t in transcript_rows if str(t.get("IdSubject")) == sid),
+                   key=lambda t: t.get("SortOrder") or 0)
+    if not turns:
+        return None, "no Bulletin transcript yet for subject {0}".format(sid)
+    gov = [t for t in turns if (t.get("Function") or "").startswith(GOVERNMENT_FUNCTION)]
+    if not gov:
+        written = any("Schriftliche Antwort" in (t.get("Text") or "") for t in turns)
+        return None, ("answered in writing (Beilage) but the service holds no response text" if written
+                      else "no Federal Council turn under Bulletin subject {0}".format(sid))
+    refs = ["Bulletin subject {0}".format(sid), "{0} Federal Council turn(s), {1} Zusatzfrage(n), answered "
+            "orally".format(len(gov), sum(1 for t in turns if (t.get("Function") or "").startswith("Mit-")))]
+    if shared:
+        refs.append("answered together with " + ", ".join(shared))
+    return {"answer_text": "\n\n".join(plain(t.get("Text")) for t in gov),
+            "answered": _bulletin_date(gov[0].get("MeetingDate")),
+            "answered_by": gov[0].get("SpeakerFullName") or None,
+            "language": (gov[0].get("LanguageOfText") or "").lower() or None, "refs": refs}, None
+
+
+class _OralSwitzerland(SwitzerlandReader):
+    """SwitzerlandReader, with a closed question with no response text looked
+    up in the Bulletin (oral_from_transcript)."""
+
+    def _odata(self, entity, flt, slug):
+        params = [("$filter", flt), ("$format", "json")]
+        url = ODATA + entity + "?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote, safe="$',():/")
+        out, page = [], 0
+        while url and page < 5:
+            payload = self.client.get_json(url, FEED, "{0}-p{1}".format(slug, page))
+            out.extend(rows(payload))
+            d = (payload or {}).get("d")
+            url = d.get("__next") if isinstance(d, dict) else None
+            if url and "$format=" not in url:
+                url += "&$format=json"
+            page += 1
+        return out
+
+    def fetch(self, row):
+        a = super().fetch(row)
+        if a.status != "unreadable" or "closed" not in (a.reason or "") or row.get("business_id") is None:
+            return a
+        bid = int(row["business_id"])
+        try:
+            subj = self._odata("SubjectBusiness", "BusinessNumber eq {0} and Language eq 'DE'".format(bid),
+                               "subject-{0}".format(bid))
+            sids = sorted({str(r.get("IdSubject")) for r in subj if r.get("IdSubject") is not None})
+            tr = []
+            if len(sids) == 1:
+                tr = self._odata("Transcript", "IdSubject eq {0}L and Language eq 'DE'".format(sids[0]),
+                                 "transcript-{0}".format(sids[0]))
+                # the other questions answered under the same subject, for refs
+                subj = self._odata("SubjectBusiness", "IdSubject eq {0}L and Language eq 'DE'".format(sids[0]),
+                                   "subject-of-{0}".format(sids[0])) or subj
+        except Exception as exc:                        # noqa: BLE001 - fail loud
+            return pq_answers.unreadable("{0}: the Bulletin transcript unreadable ({1})".format(
+                row["key"], str(exc)[:120]), a.refs)
+        got, why = oral_from_transcript(str(row["key"]), subj, tr, bid)
+        if got is None:
+            return pq_answers.unreadable("{0}: closed with no response text; {1}".format(row["key"], why), a.refs)
+        return pq_answers.Answer("answered", answer_text=got["answer_text"], answered=got["answered"],
+                                 answered_by=got["answered_by"], language=got["language"] or "de",
+                                 question_text=a.question_text, ministry=a.ministry, asker=a.asker,
+                                 asker_id=a.asker_id,
+                                 refs=list(a.refs or [str(row["key"])]) + got["refs"],
+                                 url=CURIA.format(got["language"] or "de", bid))
+
+
 def make_reader(client):
-    return SwitzerlandReader(client)
+    return _OralSwitzerland(client)

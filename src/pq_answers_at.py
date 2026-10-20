@@ -29,8 +29,24 @@ THE LINK, by the Parliament's own references only:
   * a mündliche Anfrage is answered in the Fragestunde: the stage "<n>.
     Sitzung des Nationalrates: Beantwortung der mündlichen Anfrage" says when.
     The answer is spoken, with Zusatzfragen, in the Stenographisches
-    Protokoll, and is not isolated: the question (its text is the page's
-    description) is stored, answered, with the sitting and no answer text.
+    Protokoll. Since 20 October 2026 (branch gaps-europe) it is ISOLATED
+    where the Parliament marks it: the protocol is published one fragment
+    per question, and the sitting's own page (/gegenstand/XXVIII/NRSITZ/<n>,
+    the path the stage links) lists, under its Fragestunde, one speech per
+    question called whose text ends "(93/M)" with the link to that
+    fragment (/dokument/XXVIII/NRSITZ/103/A_-_...html; days later the M
+    page's stage links it too). The fragment opens with <h2>Anfrage <a
+    href=".../gegenstand/XXVIII/M/93">93/M</a></h2>, which must name this
+    M item or nothing is taken, and each turn opens with its speaker's
+    label and /person/<PAD> link. The answer is every turn of the minister
+    the M page names ("Beantwortung ... durch <a href=/person/PAD>"), else
+    of the turns labelled Bundesminister / Staatssekretär: the reply to the
+    question and to its Zusatzfragen, in order. Measured: 10 of the 10 asked
+    on 15 October 2026 isolated, and 85/M of 21 May. The protocol is the
+    provisional one until corrected; refs say which fragment was read. A
+    fragment not found (the sitting page not yet updated) leaves the
+    question answered with no text, as before, and it is read again when
+    the reader version changes.
 
 THE TEXTS. The Anfrage: its "elektr. übermittelte Version" HTML (tags out),
 else its PDF; the Beantwortung: its PDF (pypdf through src/prov_fetch.pdf_text,
@@ -161,6 +177,112 @@ def oral_answer(content):
     return None, None
 
 
+# -- the Fragestunde's protocol fragments (mündliche Anfragen) ---------------------------
+
+_FRAG_P = re.compile(r"(?is)<p\b([^>]*)>(.*?)</p>")
+_FRAG_H2 = re.compile(r'(?is)<h2\b[^>]*>\s*Anfrage\s*<a[^>]*href="[^"]*/gegenstand/([^/"]+)/M/(\d+)"')
+_FRAG_LABEL = re.compile(r"(?is)^\s*<strong>(.*?)</strong>\s*(\([^)]*\))?\s*:?\s*")
+_FRAG_GOV = re.compile(r"(?i)^(?:Bundesminister|Bundeskanzler|Vizekanzler|Staatssekretär)")
+_FRAG_CHAIR = re.compile(r"(?i)^(?:Präsident|Zweite[rn]? Präsident|Dritte[rn]? Präsident)")
+_FRAG_INTERJ = re.compile(r"(?s)<i>\s*\(\s*</i>.*?<i>\s*\)\s*</i>|<i>\([^<]*\)</i>")
+
+
+def _frag_text(fragment):
+    s = _FRAG_INTERJ.sub(" ", fragment or "")
+    return " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", s)).replace("\xa0", " ").split())
+
+
+def fragment_turns(page):
+    """(gp, M number, [{rn, label, pad, gov, chair, text}]) of one protocol fragment."""
+    m = _FRAG_H2.search(page or "")
+    if not m:
+        return None, None, []
+    out, rn, cur = [], None, None
+    for attrs, body in _FRAG_P.findall(page):
+        if "randnummer" in attrs:
+            idm = re.search(r'id="([^"]+)"', attrs)
+            rn = idm.group(1) if idm else rn
+            continue
+        lab = _FRAG_LABEL.match(body)
+        if lab:
+            label = _frag_text(lab.group(1)).rstrip(" :").replace(" ,", ",")
+            padm = _PAD.search(lab.group(1))
+            cur = {"rn": rn, "label": label, "pad": padm.group(1) if padm else None,
+                   "gov": bool(_FRAG_GOV.match(label)), "chair": bool(_FRAG_CHAIR.match(label)),
+                   "paras": [_frag_text(body[lab.end():])]}
+            out.append(cur)
+        elif cur is not None:
+            t = _frag_text(body)
+            if t and not t.startswith("Die schriftlich eingebrachte Anfrage"):
+                cur["paras"].append(t)
+    for t in out:
+        t["text"] = "\n".join(p for p in t.pop("paras") if p)
+    return m.group(1), int(m.group(2)), out
+
+
+def tabled_wording(page):
+    m = re.search(r"(?is)folgenden Wortlaut:\s*</i>\s*</p>\s*<p\b[^>]*>\s*<i>(.*?)</i>\s*</p>", page or "")
+    return _frag_text(m.group(1)).strip("„“\" ") if m else None
+
+
+def oral_fragment(page, item_key, pad=None):
+    """{answer_text, answerer, question_text, refs} or {why} for one M item's fragment."""
+    gp, num, ts = fragment_turns(page)
+    if num is None:
+        return {"why": "no 'Anfrage <n>/M' heading in the protocol fragment"}
+    if "{0}/M/{1}".format(gp, num) != item_key:
+        return {"why": "the fragment linked is {0}/M/{1}, not {2}".format(gp, num, item_key)}
+    gov = [t for t in ts if (pad and t["pad"] == pad) or (not pad and t["gov"])]
+    if not gov:
+        return {"why": "no turn of the answering minister in the fragment of {0}".format(item_key)}
+    return {"answer_text": "\n\n".join(t["text"] for t in gov if t["text"]), "answerer": gov[0]["label"],
+            "question_text": tabled_wording(page),
+            "refs": ["Stenographisches Protokoll RN/{0}".format(ts[0]["rn"] if ts else "?"),
+                     "{0} minister turn(s), {1} member turn(s), answered orally in the Fragestunde".format(
+                         len(gov), sum(1 for t in ts if not t["gov"] and not t["chair"]))]}
+
+
+def fragment_link(content, num):
+    """The protocol fragment the M page itself links (a stage, days after the sitting), if any."""
+    for s in (content or {}).get("stages") or []:
+        blob = repr(s)
+        if "({0}/M)".format(num) in blob or "mündlichen anfrage" in blob.lower():
+            m = re.search(r"(/dokument/[^\s\"'#<>]+\.html)", blob)
+            if m:
+                return m.group(1)
+    return None
+
+
+def sitting_links(content):
+    """{'93': '/dokument/.../A_-_...html'} from a sitting page: the Fragestunde's
+    speeches whose text ends '(<n>/M)'."""
+    out = {}
+
+    def walk(o):
+        if isinstance(o, dict):
+            m = re.search(r"\((\d+)/M\)\s*$", str(o.get("texta") or ""))
+            if m:
+                links = [x.get("link") for l in ((o.get("protocol") or {}).get("data") or {}).get("links") or []
+                         for x in l.get("documents") or [] if (x.get("type") or "").upper() == "HTML"]
+                if links and links[0]:
+                    out.setdefault(m.group(1), links[0])
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(content)
+    return out
+
+
+def answerer_pad(content):
+    for _d, text in stages(content):
+        if "beantwortung der mündlichen anfrage" in text.lower():
+            m = _PAD.search(text)
+            return m.group(1) if m else None
+    return None
+
+
 def withdrawn(content):
     return any("zurückgezogen" in text.lower() or "zurückziehung" in text.lower()
                for _d, text in stages(content))
@@ -241,6 +363,29 @@ class AustriaPQReader(pq_answers.Reader):
             why = "{0} {1} has no text layer (a scan; no OCR here)".format(typ, link)
         return None, why
 
+    def _oral(self, key, j, sitting):
+        """{answer_text, answerer, question_text, url, refs} or {why} for a
+        mündliche Anfrage answered in the Fragestunde (module docstring)."""
+        num = key.rsplit("/", 1)[-1]
+        link = fragment_link(j, num)
+        if not link and sitting:
+            try:
+                link = sitting_links(self._page(sitting)).get(num)
+            except Exception as exc:                    # noqa: BLE001
+                return {"why": "the sitting page {0}: {1}".format(sitting, str(exc)[:100])}
+        if not link:
+            return {"why": "no protocol fragment linked for {0}/M yet".format(num)}
+        url = SITE + link.split("#")[0] if link.startswith("/") else link.split("#")[0]
+        try:
+            page = self.client.get_text(url, FEED, "fragment-" + link.strip("/").replace("/", "-")[-80:],
+                                        archive=False)
+        except Exception as exc:                        # noqa: BLE001
+            return {"why": "the protocol fragment {0}: {1}".format(link, str(exc)[:100])}
+        got = oral_fragment(page, key, answerer_pad(j))
+        if got.get("answer_text"):
+            got["url"] = url
+        return got
+
     def fetch(self, row):
         key = str(row["key"])
         path = "/gegenstand/" + key
@@ -261,6 +406,13 @@ class AustriaPQReader(pq_answers.Reader):
             when, sitting = oral_answer(j)
             ministry = to[0][2] if to else None
             if when:
+                got = self._oral(key, j, sitting)
+                if got.get("answer_text"):
+                    return pq_answers.Answer("answered", question_text=got.get("question_text") or q,
+                                             answer_text=got["answer_text"], answered=when, ministry=ministry,
+                                             answered_by=got.get("answerer") or (to[0][0] if to else None),
+                                             url=got["url"], refs=refs + got["refs"], **common)
+                refs = refs + ([got["why"]] if got.get("why") else [])
                 return pq_answers.Answer("answered", question_text=q, answered=when, ministry=ministry,
                                          answered_by=to[0][0] if to else None,
                                          url=SITE + (sitting or path), refs=refs + [

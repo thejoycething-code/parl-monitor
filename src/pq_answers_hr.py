@@ -45,6 +45,22 @@ none). An ORAL question put at a sitting is answered on the floor, in the
 transcript (tools/hr_chamber.py's speeches), which no identifier links to
 the card: 'none' unless the card carries a written answer.
 
+ORAL QUESTIONS, READ SINCE 20 OCTOBER 2026 (branch gaps-europe). The oral
+card's "Fonogram zastupničkog pitanja" (id ctl00_ContentPlaceHolder_
+PitanjeFonogram) links Views/ZastupnickoPitanjeView.aspx?id=<the same id>:
+the aktualno prijepodne transcript CUT TO THAT ONE QUESTION by e-Doc itself
+(the parser above expected a DocumentView entid there and so found none,
+which is why every oral question came back 'none'). Its header names the
+asker, saziv and sitting ("Zmajlović, Mihael, saziv: XI, sjednica: 12"),
+which must name the card's asker; a hidden field gives the day; each turn
+is a speaker heading ("Ćorić, Tomislav") and its paragraphs. The answer is
+every turn of the official the card says the question was put to; when none
+of the turns is theirs (another member of the government answered), only
+the one turn after the question that is neither the asker's nor the
+chair's, and refs say so. The points of order that follow an exchange
+(povreda Poslovnika) are never taken. Measured: 5 of 5 sampled (12th
+sitting, 15 September 2026).
+
 THE ASKER is printed by name only; the card gives no member id. It joins
 hr_members (the Sabor's own roster, slug key) when the folded name matches
 exactly one member of the 11th Sabor, as tools/hr_chamber.py names
@@ -70,6 +86,9 @@ _SPAN = re.compile(r'(?is)<(?:span|a)[^>]*id="ctl00_ContentPlaceHolder_([A-Za-z_
                    r'</(?:span|a)>')
 _DOCS = re.compile(r'(?is)id="ctl00_ContentPlaceHolder_(PitanjeFonogram|OdgovorFonogram)"[^>]*'
                    r'href="[^"]*DocumentView\.aspx\?entid=(\d+)"')
+_FONOGRAM = re.compile(r'(?is)id="ctl00_ContentPlaceHolder_PitanjeFonogram"[^>]*'
+                       r'href="[^"]*ZastupnickoPitanjeView\.aspx\?id=(\d+)"')
+FONO = "https://edoc.sabor.hr/Views/ZastupnickoPitanjeView.aspx?id={0}"
 _ASKER = re.compile(r"^(?P<name>.+?)\s*\((?P<party>[^()]+)\)\s*$")
 _DATE = re.compile(r"^(\d{1,2})\.(\d{1,2})\.(\d{4})\.?$")
 
@@ -123,6 +142,7 @@ def parse_question(page, qid):
             "signature": (f.get("lblsignaturaValue") or "").strip() or None,
             "session": how if kind == "oral" else None,
             "question_doc": docs.get("PitanjeFonogram"), "answer_doc": docs.get("OdgovorFonogram"),
+            "fonogram": (_FONOGRAM.search(page or "") or [None, None])[1],
             "answered_by": _list(f.get("hledokumentiOdgovora")), "url": VIEW.format(qid)}
 
 
@@ -204,7 +224,24 @@ class CroatiaReader(pq_answers.Reader):
         a = pq_answers.Answer("unanswered", asker=asker, asker_id=row.get("asker_id"), url=url,
                               refs=refs, language="hr")
         if q["kind"] == "oral" and not q["answer_doc"]:
-            return pq_answers.Answer("none", refs=refs)
+            if not q.get("fonogram"):
+                return pq_answers.Answer("none", refs=refs)
+            try:
+                page = self.client.get_text(FONO.format(q["fonogram"]), FEED, "fonogram-{0}".format(qid),
+                                            timeout=TIMEOUT)
+            except Exception as exc:                    # noqa: BLE001 - fail loud
+                return pq_answers.unreadable("the fonogram of oral question {0}: {1}".format(
+                    qid, str(exc)[:120]), refs)
+            got = oral_answer(page, q["asker"], q["addressee"])
+            if got.get("why"):
+                return pq_answers.unreadable("oral question {0}: {1}".format(qid, got["why"]), refs)
+            who, office = split_official(q["addressee"])
+            a.status, a.question_text, a.answer_text = "answered", got["question_text"], got["answer_text"]
+            a.answered, a.answered_by = got["answered"], got["answerer"]
+            a.ministry = office
+            a.refs = refs + got["refs"]
+            a.url = FONO.format(q["fonogram"])
+            return a
         methods = set()
         if q["question_doc"]:
             try:
@@ -233,6 +270,65 @@ class CroatiaReader(pq_answers.Reader):
         a.answered_by = who
         a.url = DOC.format(q["answer_doc"])
         return a
+
+
+# -- oral questions: e-Doc's per-question transcript (fonogram) ----------------------
+
+_TURN = re.compile(r'(?is)<div class="contentHeader speaker">\s*(?:<[^>]+>\s*)*?<h2>(.*?)</h2>(.*?)'
+                   r'(?=<div class="contentHeader speaker">|<div id="ctl00_ContentPlaceHolder_rptMain_ctl\d+_divTileShape|$)')
+_DD = re.compile(r'(?is)<dd class="textColor">(.*?)</dd>')
+_FHEAD = re.compile(r'(?is)id="ctl00_ContentPlaceHolder_lblZastupnikSazivSjednicaDatum">(.*?)</span>')
+_DATUM = re.compile(r'hdnDatum" value="(\d{1,2})\.(\d{1,2})\.(\d{4})\.')
+_UPADICA = re.compile(r"…?\s*/\s*Upadica\b[^/]*/\s*…?")
+_SPEAKER = re.compile(r"^(?P<name>[^()]+?)\s*(?:\((?P<party>[^()]*)\))?\s*$")
+
+
+def _lines(fragment):
+    t = re.sub(r"(?i)<br\s*/?>", "\n", fragment or "")
+    t = htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).replace("\xa0", " ")
+    return "\n".join(" ".join(ln.split()) for ln in t.splitlines() if ln.strip())
+
+
+def _f(name):
+    return " ".join((name or "").lower().replace(",", " ").split())
+
+
+def fonogram_turns(page):
+    """(header, ISO date, [{speaker, party, text}]) of one question's transcript."""
+    head = _FHEAD.search(page or "")
+    d = _DATUM.search(page or "")
+    date = "{0}-{1:02d}-{2:02d}".format(int(d.group(3)), int(d.group(2)), int(d.group(1))) if d else None
+    out = []
+    for h2, body in _TURN.findall(page or ""):
+        m = _SPEAKER.match(_lines(h2))
+        text = _UPADICA.sub(" ", "\n".join(_lines(x) for x in _DD.findall(body)))
+        text = "\n".join(" ".join(ln.split()) for ln in text.splitlines() if ln.strip())
+        out.append({"speaker": m.group("name").strip() if m else _lines(h2),
+                    "party": (m.group("party") or None) if m else None, "text": text})
+    return (_lines(head.group(1)) if head else None), date, out
+
+
+def oral_answer(page, asker, addressee):
+    """{question_text, answer_text, answered, answerer, refs} or {why}."""
+    head, date, ts = fonogram_turns(page)
+    if not ts:
+        return {"why": "no transcript turns under the question's fonogram"}
+    if not head or not asker or _f(asker) not in _f(head):
+        return {"why": "the fonogram is {0!r}, not {1}'s".format(head, asker)}
+    who = [_f(p.split(" / ")[0]) for p in (addressee or "").split(";") if p.strip()]
+    chair = _f(ts[0]["speaker"]) if _f(ts[0]["speaker"]) != _f(asker) else None
+    gov = [t for t in ts if _f(t["speaker"]) in who]
+    refs = [head, "aktualno prijepodne {0}".format(date)]
+    if not gov:
+        asked = [i for i, t in enumerate(ts) if _f(t["speaker"]) == _f(asker)]
+        gov = [t for t in ts[asked[0] + 1:] if _f(t["speaker"]) not in (_f(asker), chair)][:1] if asked else []
+        refs.append("answered by {0}, not the addressee".format(gov[0]["speaker"] if gov else "nobody"))
+    if not gov:
+        return {"why": "no answering turn in the fonogram"}
+    q = [t["text"] for t in ts if _f(t["speaker"]) == _f(asker)]
+    return {"question_text": q[0] if q else None, "answer_text": "\n\n".join(t["text"] for t in gov),
+            "answered": date, "answerer": gov[0]["speaker"],
+            "refs": refs + ["{0} answering turn(s), answered orally".format(len(gov))]}
 
 
 def make_reader(client):

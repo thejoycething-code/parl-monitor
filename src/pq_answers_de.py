@@ -52,8 +52,24 @@ THE LINK, only by DIP's own identifiers:
     Anlage as "Frage <n> / Frage der Abgeordneten <name>: ... Antwort des
     Parl. Staatssekretärs ...:", found by that number and checked against
     the asker. An answer given ORALLY in the Fragestunde is a dialogue with
-    supplementaries and is not isolated: the question is stored, answered,
-    with the protocol page DIP gives, and no answer text.
+    supplementaries; since 20 October 2026 (branch gaps-europe) it is read
+    from the Plenarprotokoll's XML (DIP's position gives fundstelle.xml_url,
+    https://dserver.bundestag.de/btp/21/21101.xml; that host has no
+    robots.txt, and the same files are the Bundestag's open data), where the
+    record marks it twice: the Inhaltsverzeichnis lists one block per
+    question CALLED ORALLY ("Mündliche Frage 1": the asker, the subject,
+    "Antwort" and the answering member as <redner id>, "Zusatzfragen"), and
+    the Fragestunde's body prints each question called as one
+    <p klasse="p"> (a class used nowhere else in the body) after the chair's
+    call ("... rufe ich die Frage 1 des Abgeordneten ... auf"). The k-th
+    block is the k-th such paragraph, taken only when the counts agree, the
+    chair's call names the block's number, the block's answerer speaks in
+    the segment and the asker is DIP's; the answer is every turn of a
+    speaker the record gives a government role (<rolle>) in the segment, the
+    reply to the question and then to the Zusatzfragen. Measured: 42 of 42
+    over seven Fragestunden, the answerer agreeing with DIP's Antwort
+    activity every time. A question whose segment fails a check keeps the
+    old behaviour (answered, no text, refs say why).
 
 THE ASKER. A Kleine or Große Anfrage is a Fraktion's: asker is DIP's urheber
 ("Fraktion der AfD"), and there is no member id (asker_id empty; the members
@@ -464,11 +480,164 @@ class GermanyPQReader(pq_answers.Reader):
                                          refs=refs + (["partly isolated: " + why2] if why2 else []), **common)
             why = why2
         else:
-            why = "answered orally in the Fragestunde (a dialogue with supplementaries), not isolated"
+            got = self._oral(pf, numbers, a_name)
+            if got.get("answer_text"):
+                return pq_answers.Answer("answered", question_text=got["question_text"] or q,
+                                         answer_text=got["answer_text"], answered=got["answered"] or answered,
+                                         ministry=ministry, answered_by=answered_by or got["answerer"],
+                                         url=pf.get("pdf_url") or purl, refs=refs + got["refs"], **common)
+            why = "answered orally in the Fragestunde, not isolated: " + got["why"]
         return pq_answers.Answer("answered", question_text=q, answered=answered, ministry=ministry,
                                  answered_by=answered_by, url=purl,
                                  refs=refs + ["answer not isolated: " + why], **common)
 
 
+# -- Mündliche Fragen answered orally: the Plenarprotokoll XML --------------------------
+
+_NUMS = re.compile(r"\d+")
+
+
+def _x(el):
+    return " ".join("".join(el.itertext()).split()) if el is not None else ""
+
+
+def _redner(el):
+    n = el.find("name")
+    first = _x(n.find("vorname")) if n is not None else ""
+    last = _x(n.find("nachname")) if n is not None else ""
+    role = _x(n.find("rolle/rolle_lang")) if n is not None else ""
+    return {"id": el.get("id"), "name": " ".join(x for x in (first, last) if x), "role": role or None}
+
+
+def toc_oral_blocks(root):
+    """[{numbers, asker, answerer}] of the questions called orally, in TOC order."""
+    out = []
+    ivz = root.find(".//inhaltsverzeichnis")
+    if ivz is None:
+        return out
+    for top in ivz.iter("ivz-block"):
+        if not any(_x(e).strip() == "Fragestunde" for e in top.findall("ivz-eintrag")):
+            continue
+        for b in top.findall("ivz-block"):
+            title = _x(b.find("ivz-block-titel"))
+            if not re.match(r"Mündliche\s+Fragen?\b", title):
+                continue
+            entries = b.findall("ivz-eintrag")
+            texts = [_x(e.find("ivz-eintrag-inhalt")) for e in entries]
+            answerer = None
+            for i, t in enumerate(texts):
+                if t == "Antwort" and i + 1 < len(entries):
+                    r = entries[i + 1].find(".//redner")
+                    if r is not None:
+                        answerer = _redner(r)
+                    break
+            if answerer is not None:                    # a written answer has no Antwort redner
+                out.append({"numbers": [int(n) for n in _NUMS.findall(title)],
+                            "asker": texts[0] if texts else None, "answerer": answerer})
+    return out
+
+
+def body_segments(root):
+    """[{call, question, turns: [{redner, text}]}], one per <p klasse="p"> of the Fragestunde."""
+    segs = []
+    verlauf = root.find("sitzungsverlauf")
+    if verlauf is None:
+        return segs
+    for top in verlauf.iter("tagesordnungspunkt"):
+        kids = list(top)
+        if not any(k.tag == "p" and k.get("klasse") == "T_fett" and _x(k) == "Fragestunde" for k in kids):
+            continue
+        cur, turn, prev = None, None, None
+        for k in kids:
+            if k.tag == "p" and k.get("klasse") == "p":
+                cur = {"call": _x(prev) if prev is not None else "", "question": _x(k), "turns": []}
+                segs.append(cur)
+                turn = None
+            elif cur is None:
+                pass
+            elif k.tag == "name":                       # the chair speaks
+                turn = None
+            elif k.tag == "p" and k.get("klasse") == "redner" and k.find("redner") is not None:
+                turn = {"redner": _redner(k.find("redner")), "paras": []}
+                cur["turns"].append(turn)
+            elif k.tag == "p" and turn is not None:
+                t = _x(k)
+                if t:
+                    turn["paras"].append(t)
+            if k.tag == "p":
+                prev = k
+    for sg in segs:
+        for t in sg["turns"]:
+            t["text"] = "\n".join(t.pop("paras"))
+    return segs
+
+
+def fragestunde(xml_bytes):
+    """{date, wp, sitting, questions: {number: block}}; ValueError when the
+    contents and the body disagree."""
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(xml_bytes)
+    toc, segs = toc_oral_blocks(root), body_segments(root)
+    if len(toc) != len(segs):
+        raise ValueError("{0} oral question(s) in the contents, {1} question paragraph(s) in the body".format(
+            len(toc), len(segs)))
+    out = {}
+    for b, sg in zip(toc, segs):
+        called = [int(n) for n in _NUMS.findall(sg["call"])]
+        if not set(b["numbers"]) <= set(called):
+            raise ValueError("Frage {0}: the chair's call names {1}".format(b["numbers"], called))
+        if not any(t["redner"]["id"] == b["answerer"]["id"] for t in sg["turns"]):
+            raise ValueError("Frage {0}: the contents' answerer does not speak in its segment".format(b["numbers"]))
+        blk = dict(b, question=sg["question"], answer_turns=[t for t in sg["turns"] if t["redner"]["role"]],
+                   supplementaries=[t for t in sg["turns"] if not t["redner"]["role"]])
+        for n in b["numbers"]:
+            out[n] = blk
+    m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", root.get("sitzung-datum") or "")
+    date = "{0}-{1:02d}-{2:02d}".format(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else None
+    return {"date": date, "wp": root.get("wahlperiode"), "sitting": root.get("sitzung-nr"), "questions": out}
+
+
+def oral_from_protocol(xml_bytes, number, asker=None):
+    """{question_text, answer_text, answered, answerer, refs} or {why}."""
+    try:
+        fs = fragestunde(xml_bytes)
+    except Exception as exc:                            # noqa: BLE001 - ValueError, ParseError
+        return {"why": str(exc)[:160]}
+    b = fs["questions"].get(int(number))
+    if b is None:
+        return {"why": "Frage {0} is not among the questions called orally".format(number)}
+    sur = (asker or "").split(",")[0].split("(")[0].split()
+    if sur and sur[-1].lower() not in (b["asker"] or "").lower():
+        return {"why": "Frage {0} is {1}'s in the protocol, not {2}'s".format(number, b["asker"], asker)}
+    turns = b["answer_turns"]
+    if not turns:
+        return {"why": "Frage {0}: no government turn in its segment".format(number)}
+    return {"question_text": b["question"], "answer_text": "\n\n".join(t["text"] for t in turns if t["text"]),
+            "answered": fs["date"], "answerer": turns[0]["redner"]["name"],
+            "refs": ["Plenarprotokoll {0}/{1} (XML)".format(fs["wp"], fs["sitting"]),
+                     "{0} government turn(s), {1} Zusatzfrage turn(s), answered orally".format(
+                         len(turns), len(b["supplementaries"]))]}
+
+
+class _OralGermany(GermanyPQReader):
+    def _oral(self, pf, numbers, asker):
+        url = pf.get("xml_url")
+        if not url:
+            return {"why": "DIP gives no XML for Plenarprotokoll {0}".format(pf.get("dokumentnummer"))}
+        if not numbers:
+            return {"why": "DIP gives no question number"}
+        cache = self.__dict__.setdefault("_xml", {})
+        try:
+            if url not in cache:
+                cache[url] = self.client.get_bytes(url, FEED, "pp-xml-" + url.rsplit("/", 1)[-1], archive=False)
+        except Exception as exc:                        # noqa: BLE001
+            return {"why": "the Plenarprotokoll XML: {0}".format(str(exc)[:120])}
+        got = [oral_from_protocol(cache[url], n, asker) for n in numbers]
+        if all(g.get("answer_text") for g in got):
+            first = got[0]
+            return dict(first, answer_text="\n\n".join(dict.fromkeys(g["answer_text"] for g in got)))
+        return {"why": "; ".join(g["why"] for g in got if g.get("why"))}
+
+
 def make_reader(client):
-    return GermanyPQReader(client)
+    return _OralGermany(client)
