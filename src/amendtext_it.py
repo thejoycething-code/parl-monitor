@@ -16,7 +16,7 @@ THE SOURCE. The Camera prints every amendment, order of the day, motion and
 resolution put to the Assembly in the Allegato A to the sitting's record, on
 documenti.camera.it (robots.txt allows it; aic.camera.it and
 banchedati.camera.it disallow us and are not used; dati.camera.it's SPARQL
-carries no texts and answered 502 on 16 October 2026):
+answered 502 on 16 October 2026 and is the FALLBACK since 20 October, below):
 
     https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0554/allegato_a.htm
 
@@ -39,6 +39,35 @@ is a gap. A vote on a part ("limitatamente al capoverso terzo", "premessa",
 "dispositivo") is linked to the whole text, said so in the label; which
 words the part was is never guessed.
 
+TITLES THAT MISPRINT THE NUMBER (20 October 2026, branch gaps-europe). Four
+votes were gaps "not printed in the Allegato A" although the text was there,
+in the vote's own sitting: the title had the number wrong. "Mozione n.
+1-000112" pads the motion (1-00112); "Ordine del giorno n. 9/129 E ABB/15
+... DDL n. 1294" and "9/77/21 ... DDL n. 0771" truncate the act. So a
+motion or resolution number is read as digits with its leading zeros
+dropped and printed back in five, and an ODG's act is the title's own "DDL
+n." when that number starts with the ODG's act and is longer (never another
+number). And an order of the day on a DOCUMENT ("Ordine del giorno n.
+9/Doc. VIII, n. 4/67": the Camera's internal budget), which had no ref at all
+(177 votes skipped silently), is linked to its own div
+(`si.9_doc.008.num004_67`).
+
+THE SPARQL FALLBACK (20 October 2026). dati.camera.it's documented SPARQL
+endpoint (src/robots_guard.DOCUMENTED_APIS) does carry the texts, against
+what this note said before: each atto di indirizzo e controllo is an
+ocd:aic whose dc:identifier is the Camera's number ("1/00112", "6/00091",
+"9/01294-A/015", "9/DOC.VIII,N.4/067"), filtered on ocd:ramo "Camera dei
+Deputati" (the Senate's acts share the numbers) and the legislature, and
+whose dc:description is a one-line header ("Atto Camera Mozione 1-00112
+presentato da ... seduta n. 92") followed by the WHOLE text (measured 20
+October 2026, leg. XIX: 607 motions, 308 resolutions, 10,486 ODGs, every
+one with its text; 20 of 20 sampled motions and resolutions matched the
+Allegato A's within 1%). It holds the LATEST version only, so it is read
+only when the Allegato A window has no text for the identifier: the
+Allegato A stays first because it prints every version and part votes are
+numbered on the one put. A text from SPARQL says so in its label, with
+the sitting its header names.
+
 THE PURPOSE for the ledger gate is the OPERATIVE part (17 October 2026,
 Chris): what the House is asked to decide, never the premises.
 
@@ -48,7 +77,9 @@ Chris): what the House is asked to decide, never the premises.
     "impegna il Governo:", "impegna il Governo a:", "impegna il Governo"
     + "a valutare l'opportunità di ...", "impegnano il Governo", "impegna
     altresì il Governo", "impegna il Governo e il Ministro ...", "invita il
-    Governo", "delibera", and a missions resolution's "autorizza" / "non
+    Governo", on the Camera's internal budget (Doc. VIII, 20 October 2026)
+    "invita l'Ufficio di Presidenza" and "... il Collegio dei Questori",
+    "delibera", and a missions resolution's "autorizza" / "non
     autorizza". Only a LINE that opens with one counts: a premise citing
     another motion "che impegna il Governo alla stabilizzazione" mid-line is
     not the operative part (598_004). With no such line, the last mid-text
@@ -90,7 +121,16 @@ _AMD_NUM = r"\d+(?:-[a-z]+)*(?:\.\d+(?:-[a-z]+)*)+"
 _AMEND = re.compile(r"^(?:Identici\s+)?(?:emendament[oi]|articol[oi]\s+aggiuntiv[oi]|subemendament[oi])\s+"
                     r"(?:n\.\s*)?(?P<num>{0})".format(_AMD_NUM), re.I)
 _ODG = re.compile(r"^Ordine del giorno n\.\s*9/0*(?P<act>\d+)[^/]*/(?P<n>\d+)", re.I)
-_ATTO = re.compile(r"^(?P<kind>Mozione|Risoluzione) n\.\s*(?P<num>[16]-\d{5})", re.I)
+_ODG_DOC = re.compile(r"^Ordine del giorno n\.\s*9/Doc\.\s*(?P<roman>[IVXLC]+)\s*,\s*n\.\s*0*(?P<num>\d+)"
+                      r"\s*/\s*0*(?P<n>\d+)", re.I)
+_ATTO = re.compile(r"^(?P<kind>Mozione|Risoluzione) n\.\s*(?P<t>[16])-0*(?P<n>\d{1,5})\b", re.I)
+_DDL_ONLY = re.compile(r"\bDDL\s*n\.?\s*0*(?P<n>\d+)", re.I)
+_ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+
+
+def roman(text):
+    vals = [_ROMAN[c] for c in (text or "").upper() if c in _ROMAN]
+    return sum(-v if i + 1 < len(vals) and v < vals[i + 1] else v for i, v in enumerate(vals))
 _ATTO_SHORT = re.compile(r"^(?P<kind>MOZ|RIS)\.?\s+(?P<t>[16])-0*(?P<n>\d{1,5})\b", re.I)
 _PART = re.compile(r"limitatamente\s+[^-]+?(?=\s+[A-Z' ]{3,}\s*\(|\s+-\s+Votazione|$)|"
                    r",\s*(?:premessa|dispositivo)\b", re.I)
@@ -98,7 +138,8 @@ _IMPEGNA = re.compile(r"\bimpegna(?:no)?\s+il\s+Governo\b", re.I)
 _OPENS = re.compile(
     r"^(?:(?:e|ed)\s+)?(?:"
     r"(?:impegna(?:no)?|invita(?:no)?)(?:\s*,?\s*(?:altres[iì]|inoltre|pertanto|quindi|conseguentemente)\s*,?)?"
-    r"\s+(?:il\s+Governo|l['’]\s*Esecutivo|il\s+Presidente\s+del\s+Consiglio)\b"
+    r"\s+(?:il\s+Governo|l['’]\s*Esecutivo|il\s+Presidente\s+del\s+Consiglio|"
+    r"l['’]\s*Ufficio\s+di\s+Presidenza|il\s+Collegio\s+dei\s+Questori)\b"
     r"|delibera\b|(?:non\s+)?autorizza\b)", re.I | re.M)
 _SIGNED = re.compile(r"^(?:\((?:[16]-\d{3,5}|\d+/)|9/\d)", re.M)     # "(1-00191)(Nuova ...", "9/1866-A/2. L'Abbate."
 
@@ -114,12 +155,20 @@ def refs_of(title, key):
     if a:
         ddl = _DDL.search(t)
         return [sed, "eme {0} ac {1}".format(a.group("num").lower(), int(ddl.group("n")))] if ddl else []
+    d = _ODG_DOC.match(t)
+    if d:
+        return [sed, "odgdoc {0}/{1}/{2}".format(roman(d.group("roman")), int(d.group("num")),
+                                                 int(d.group("n")))]
     o = _ODG.match(t)
     if o:
-        return [sed, "odg 9/{0}/{1}".format(int(o.group("act")), int(o.group("n")))]
+        act = str(int(o.group("act")))
+        ddl = _DDL_ONLY.search(t)
+        if ddl and ddl.group("n") != act and ddl.group("n").startswith(act):
+            act = ddl.group("n")          # "9/129 E ABB/15 ... DDL n. 1294": the title truncated the act
+        return [sed, "odg 9/{0}/{1}".format(act, int(o.group("n")))]
     s = _ATTO.match(t)
     if s:
-        return [sed, "{0} {1}".format(s.group("kind").lower(), s.group("num"))]
+        return [sed, "{0} {1}-{2:05d}".format(s.group("kind").lower(), s.group("t"), int(s.group("n")))]
     s = _ATTO_SHORT.match(t)
     if s:
         kind = "mozione" if s.group("kind").upper() == "MOZ" else "risoluzione"
@@ -251,6 +300,9 @@ def parse_allegato(page):
 
 def _si_ids(ref):
     """The div id a 'si' reference is printed under, as a regex."""
+    if ref.startswith("odgdoc "):
+        doc, num, n = ref[7:].split("/")
+        return re.compile(r"^si\.9_doc\.0*{0}\.num0*{1}_0*{2}(?:\.mod\.v(\d+))?$".format(doc, num, n), re.I)
     if ref.startswith("odg "):
         act, n = ref[4:].split("/")[1:]
         return re.compile(r"^si\.9_ac\.0*{0}(?:[-_][a-z0-9]+)*_{1}(?:\.mod\.v(\d+))?$".format(act, n), re.I)
@@ -338,9 +390,77 @@ def mask(text):
     return text
 
 
+# -- the SPARQL fallback (dati.camera.it, documented) --------------------------------
+
+SPARQL = "https://dati.camera.it/sparql"
+_HEAD = r"^Atto Camera\s+(?:Mozione|Risoluzione[^0-9]*|Ordine del Giorno)\s+\S+\s+presentat[oa]\s+da\s+"
+_HEADERS = (re.compile(_HEAD + r".*?seduta\s+n\.\s*\d+\s+(?=\S)", re.I | re.S),
+            re.compile(_HEAD + r".*?\b(?:19|20)\d\d\s+(?=\S)", re.I | re.S))
+# The description is one flat line; operative() counts only a LINE that opens
+# with the verb, so the breaks the Allegato A prints are put back.
+_BREAKS = re.compile(r"(?:(?<=^)|(?<=[:;,.]\s)|(?<=La Camera\s))(?=(?:(?:e|ed)\s+)?(?:impegna(?:no)?|"
+                     r"invita(?:no)?|delibera|(?:non\s+)?autorizza)\b)|(?<=[:;.]\s)(?=\d{1,2}\)\s)|"
+                     r"(?<=,\s)(?=premess[oa]\s+che\b)|\s(?=\([16]-\d{5}\)|9/\d+[^ ]*/\s*\d+\s*\.)", re.I)
+
+
+def sparql_filter(ref):
+    """The FILTER on dc:identifier for one ref."""
+    kind, num = ref.split(" ", 1)
+    if kind in ("mozione", "risoluzione"):
+        return '?id = "{0}"'.format(num.replace("-", "/"))
+    if kind == "odgdoc":
+        doc, n, item = num.split("/")
+        rom = [k for k in ("C", "XC", "L", "XL", "X", "IX", "V", "IV", "I")]
+        val, out = int(doc), ""
+        for sym, v in zip(rom, (100, 90, 50, 40, 10, 9, 5, 4, 1)):
+            while val >= v:
+                out, val = out + sym, val - v
+        return 'REGEX(?id, "^9/DOC[.]{0},N[.]0*{1}/0*{2}$", "i")'.format(out, n, item)
+    _nine, act, n = num.split("/")
+    return 'REGEX(?id, "^9/0*{0}(-[A-Za-z0-9-]+)?/0*{1}$")'.format(act, n)
+
+
+def sparql_query(ref, leg=LEGISLATURE):
+    return ("PREFIX ocd: <http://dati.camera.it/ocd/>\n"
+            "PREFIX dc: <http://purl.org/dc/elements/1.1/>\n"
+            "SELECT DISTINCT ?a ?id ?date ?descr ?sed WHERE {\n"
+            "  ?a a ocd:aic ; dc:identifier ?id ; ocd:ramo \"Camera dei Deputati\" ;\n"
+            "     ocd:rif_leg <http://dati.camera.it/ocd/legislatura.rdf/repubblica_%d> ;\n"
+            "     dc:date ?date ; dc:description ?descr .\n"
+            "  OPTIONAL { ?a ocd:rif_seduta ?sed }\n"
+            "  FILTER(%s)\n}" % (leg, sparql_filter(ref)))
+
+
+def relined(text):
+    return "\n".join(p.strip() for p in _BREAKS.sub("\n", text).split("\n") if p.strip())
+
+
+def parse_sparql(reply, leg=LEGISLATURE):
+    """[(aic uri, identifier, sitting or None, text)] of the Camera's acts in a SPARQL JSON reply."""
+    out = []
+    for b in ((reply or {}).get("results") or {}).get("bindings") or []:
+        v = {k: x.get("value") for k, x in b.items()}
+        if (v.get("a") or "").endswith("_S"):
+            continue
+        descr = " ".join(html.unescape(v.get("descr") or "").replace("\xa0", " ").split())
+        header, text = "", descr
+        for h in _HEADERS:
+            m = h.match(descr)
+            if m:
+                header, text = descr[:m.end()], descr[m.end():]
+                break
+        sed = None
+        m = re.search(r"/s{0}_(\d+)$".format(leg), v.get("sed") or "") or re.search(r"seduta n\.\s*(\d+)", header)
+        if m:
+            sed = int(m.group(1))
+        out.append((v.get("a"), v.get("id"), sed, relined(text)))
+    return out
+
+
 class ItalyReader(amendtext.Reader):
     cc, table, key_col = "it", "it_divisions", "division_key"
-    version = "5"     # 2: premises / named commitments only; 3: capoversi; 4: capoversi of the premises;
+    version = "5"     # (unchanged 20 October 2026: the title fixes and SPARQL only reach votes not yet read)
+                      # 2: premises / named commitments only; 3: capoversi; 4: capoversi of the premises;
                       # 5: the whole operative part (no 3,000-character clip), line-opening verbs, amendments' whole text
 
     def __init__(self, client):
@@ -384,6 +504,18 @@ class ItalyReader(amendtext.Reader):
                     raise
         return self._pages[sed]
 
+    def _sparql(self, ref):
+        """(sitting, aic id, text, [(aic id, text)]) of the Camera act from SPARQL, or None."""
+        import urllib.parse
+        url = "{0}?query={1}&format={2}".format(SPARQL, urllib.parse.quote(sparql_query(ref)),
+                                                urllib.parse.quote("application/sparql-results+json"))
+        reply = self.client.get_json(url, FEED, "sparql-{0}".format(re.sub(r"\W+", "-", ref)), archive=False)
+        hits = [h for h in parse_sparql(reply) if h[3]]
+        if len(hits) != 1:
+            return None
+        aic, ident, sed, text = hits[0]
+        return sed, ident, text, [(ident, text)]
+
     def fetch(self, row, refs):
         sed = int(refs[0].split()[1])
         ref = refs[1]
@@ -404,19 +536,30 @@ class ItalyReader(amendtext.Reader):
                     break
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "Allegato A unavailable: {0}".format(str(exc)[:140]))
+        via = None
+        if not found and not ref.startswith("eme "):
+            try:
+                found = self._sparql(ref)
+            except Exception as exc:                    # noqa: BLE001 - fail loud
+                return amendtext.unreadable(refs, "{0} not printed in the Allegato A of sittings {1} to {2}; "
+                                                  "SPARQL unavailable: {3}".format(
+                                                      ref, max(1, sed - LOOKBACK + 1), sed, str(exc)[:100]))
+            via = "dati.camera.it SPARQL" if found else None
         if not found:
-            return amendtext.unreadable(refs, "{0} not printed in the Allegato A of sittings {1} to {2}".format(
-                ref, max(1, sed - LOOKBACK + 1), sed))
+            return amendtext.unreadable(refs, "{0} not printed in the Allegato A of sittings {1} to {2}{3}".format(
+                ref, max(1, sed - LOOKBACK + 1), sed, "" if ref.startswith("eme ") else ", nor in dati.camera.it"))
         s, ident, text, versions = found
         part = _PART.search(row.get("title") or "")
         label = ref + (" (part put to the vote: '{0}'; whole text read)".format(part.group(0).strip(" ,"))
                        if part else "")
         limit = PURPOSE_CHARS
+        if via:
+            label += " (text from {0}, latest version{1})".format(via, ", sitting {0}".format(s) if s else "")
         if ref.startswith("eme "):
             kind = "amendment"
             purpose = amendment_operative(text)
         else:
-            kind = ref.split()[0]
+            kind = {"odgdoc": "odg"}.get(ref.split()[0], ref.split()[0])
             purpose = operative(text)
             how, nums = vote_part(row.get("title"))
             if how != "whole":
@@ -450,7 +593,7 @@ class ItalyReader(amendtext.Reader):
                                                           ", ".join(v for v, _ in versions)))
                 ident, text, items = chosen
                 purpose = " ".join(items[n] for n in sorted(items) if (n in nums) == (how == "items"))
-        url = ALLEGATO.format(leg=LEGISLATURE, sed=s) + "#" + ident
+        url = (ALLEGATO.format(leg=LEGISLATURE, sed=s) + ("" if via else "#" + ident)) if s else ident
         return amendtext.Lookup("ok", refs=refs + [ident], texts=[amendtext.entry(
             label, kind, ident, url, purpose, text, purpose_chars=limit)])
 
