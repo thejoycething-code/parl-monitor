@@ -1,0 +1,50 @@
+# Daniel Blaikie
+
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+
+- **Party:** NDP; latest seen in the member list
+- **Constituency or region:** Elmwood - Transcona (Manitoba)
+- **Status:** not on the source's current list
+- **Source id:** `89032`
+
+## Party history
+
+- Recorded at votes in the store: NDP (first 21 March 2016, last 15 February 2024).
+
+## Votes on our ground (59)
+
+Recorded positions (59): “Yea” 33, “Nay” 26.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 17, “Yea” 13; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 3; free speech and civil liberties: “Yea” 9, “Nay” 5; religious freedom: “Yea” 6, “Nay” 1; prostitution and trafficking: “Yea” 1; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 58, against it 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 15 Feb 2024 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act t…](https://www.ourcommons.ca/members/en/votes/44/1/646) · **watched** | assisted dying, tier 2 |
+| 15 Feb 2024 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill, (previous question); on: An Act to amend An Act to amend the Criminal Code (medical assistance in dying),…](https://www.ourcommons.ca/members/en/votes/44/1/645) · **watched** · bill's areas | assisted dying, tier 1 |
+| 14 Feb 2024 | Yea | NDP (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/641) · **watched** | assisted dying, tier 2 |
+| 14 Feb 2024 | Nay | NDP (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** | assisted dying, tier 1 |
+| 13 Feb 2024 | Yea | NDP (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/639) | assisted dying, tier 1 |
+| 13 Feb 2024 | Nay | NDP (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/638) | assisted dying, tier 1 |
+| 13 Dec 2023 | Yea | NDP (at the vote) | [2nd reading of Bill S-210, An Act to restrict young persons’ online access to sexually explicit material; on: An Act to restrict young pers…](https://www.ourcommons.ca/members/en/votes/44/1/609) · **watched** | parental rights and education, free speech and civil liberties, tier 2 |
+| 18 Oct 2023 | Yea | NDP (at the vote) | [2nd reading of Bill C-314, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/members/en/votes/44/1/423) | assisted dying, tier 2 |
+| 14 Jun 2023 | Nay | NDP (at the vote) | [2nd reading of Bill C-311, An Act to amend the Criminal Code (violence against pregnant women); on: An Act to amend the Criminal Code (viol…](https://www.ourcommons.ca/members/en/votes/44/1/377) · **watched** | abortion, tier 2 |
+| 30 Mar 2023 | Yea | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/members/en/votes/44/1/292) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 30 Mar 2023 | Nay | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/members/en/votes/44/1/291) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 22 Mar 2023 | Yea | NDP (at the vote) | [2nd reading of Bill S-224, An Act to amend the Criminal Code (trafficking in persons); on: An Act to amend the Criminal Code (trafficking i…](https://www.ourcommons.ca/members/en/votes/44/1/271) · **watched** | prostitution and trafficking, tier 2 |
+| 1 Feb 2023 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-291, An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual…](https://www.ourcommons.ca/members/en/votes/44/1/249) | parental rights and education, tier 2 |
+| 1 Feb 2023 | Yea | NDP (at the vote) | [Private Members' Business M-62 (Uyghurs and other Turkic Muslims (main motion as amended))](https://www.ourcommons.ca/members/en/votes/44/1/248) | religious freedom, tier 2 |
+| 1 Feb 2023 | Yea | NDP (at the vote) | [Private Members' Business M-62 (Uyghurs and other Turkic Muslims) (amendment)](https://www.ourcommons.ca/members/en/votes/44/1/247) | religious freedom, tier 2 |
+| 23 Nov 2022 | Yea | NDP (at the vote) | [2nd reading of Bill C-291, An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse materia…](https://www.ourcommons.ca/members/en/votes/44/1/221) | parental rights and education, tier 2 |
+| 21 Jun 2022 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 21 Jun 2022 | Nay | NDP (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (hoist amendment); on: An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/163) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 20 Jun 2022 | Yea | NDP (at the vote) | [Concurrence at report stage of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Ac…](https://www.ourcommons.ca/members/en/votes/44/1/160) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 20 Jun 2022 | Yea | NDP (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (report stage amendment); on…](https://www.ourcommons.ca/members/en/votes/44/1/159) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+
+39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the division itself, and for senators the affiliation the Senate's vote page names: party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

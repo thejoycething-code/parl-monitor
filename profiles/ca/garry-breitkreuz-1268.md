@@ -1,0 +1,42 @@
+# Garry Breitkreuz
+
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+
+- **Party:** Conservative; latest seen in the member list
+- **Constituency or region:** Yorkton - Melville (Saskatchewan)
+- **Status:** not on the source's current list
+- **Source id:** `1268`
+
+## Party history
+
+- Recorded at votes in the store: Conservative (first 21 April 2010, last 6 October 2014).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “Yea” 10, “Nay” 4.
+By area (every vote): abortion: “Yea” 2; assisted dying: “Nay” 1; sex-based rights: “Nay” 3; free speech and civil liberties: “Yea” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Yea” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 6 Oct 2014 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** | prostitution and trafficking, tier 2 |
+| 16 Jun 2014 | Yea | Conservative (at the vote) | [2nd reading of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Cana…](https://www.ourcommons.ca/members/en/votes/41/2/209) · **watched** | prostitution and trafficking, tier 2 |
+| 24 Apr 2013 | Yea | Conservative (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/members/en/votes/41/1/668) | religious freedom, tier 1 |
+| 26 Sep 2012 | Yea | Conservative (at the vote) | [Private Members' Business M-312 (Special committee on subsection 223(1) of the Criminal Code)](https://www.ourcommons.ca/members/en/votes/41/1/466) | abortion, tier 2 |
+| 6 Jun 2012 | Nay | Conservative (at the vote) | [2nd reading of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression); on:…](https://www.ourcommons.ca/members/en/votes/41/1/271) · **watched** | sex-based rights, tier 2 |
+| 6 Jun 2012 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadia…](https://www.ourcommons.ca/members/en/votes/41/1/269) · **watched** | free speech and civil liberties, tier 2 |
+| 9 May 2012 | Yea | Conservative (at the vote) | [Concurrence at report stage of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Cana…](https://www.ourcommons.ca/members/en/votes/41/1/190) · **watched** | free speech and civil liberties, tier 2 |
+| 4 Apr 2012 | Yea | Conservative (at the vote) | [Concurrence at report stage of Bill C-310, An Act to amend the Criminal Code (trafficking in persons); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/41/1/181) · **watched** | prostitution and trafficking, tier 2 |
+| 15 Feb 2012 | Yea | Conservative (at the vote) | [2nd reading of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/41/1/133) · **watched** | free speech and civil liberties, tier 2 |
+| 9 Feb 2011 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/40/3/165) · **watched** | sex-based rights, tier 2 |
+| 15 Dec 2010 | Yea | Conservative (at the vote) | [2nd reading of Bill C-510, An Act to amend the Criminal Code (coercion); on: An Act to amend the Criminal Code (coercion)](https://www.ourcommons.ca/members/en/votes/40/3/151) | abortion, tier 2 |
+| 8 Dec 2010 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/40/3/141) · **watched** | sex-based rights, tier 2 |
+| 16 Nov 2010 | Yea | Conservative (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
+| 21 Apr 2010 | Nay | Conservative (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) | assisted dying, tier 2 |
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the division itself, and for senators the affiliation the Senate's vote page names: party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

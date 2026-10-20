@@ -801,8 +801,9 @@ SPECS = {
                       "WHERE vote_ts = ?"),
         vote_parties="SELECT v.member_id, NULL, v.faction, MIN(d.date), MAX(d.date) FROM "
                      "hu_votes v JOIN hu_divisions d USING (vote_ts) GROUP BY 1, 3",
-        party_note="The faction the vote record names at each vote. Votes come from karzat "
-                   "(9 May to 28 August 2026) until the Parliament's own API opens."),
+        party_note="The faction the vote record names at each vote, from the Országgyűlés's own "
+                   "record (its W-API, since 20 October 2026; karzat's open data before it where "
+                   "the W-API has not replaced a row)."),
     "br": Spec(
         "br", "SELECT member_key, name, party, chamber, uf, in_office FROM br_members",
         sql_positions("SELECT v.member_key, m.name, v.party, v.position FROM br_votes v "
@@ -1237,8 +1238,8 @@ def attach_since_vote(conn, cc, ros, config_dir=None):
 
 
 def attribution(conn, cc):
-    """A third-party source's attribution line, where the store records one
-    (Hungary's karzat, hu_sources)."""
+    """A source's attribution line, where the store records one (Hungary's
+    hu_sources: karzat's CC BY data and, since 20 October 2026, the W-API)."""
     if cc != "hu":
         return None
     got = _rows(conn, "SELECT name, licence, attribution FROM hu_sources")

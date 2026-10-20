@@ -86,7 +86,7 @@ PIPELINES = {
     # Scheduled 9 October 2026, Sundays (pl-weekly.yml; the Mac Mini first).
     "Poland weekly": (7, 4, "Polish Sejm: prints, processes, recorded votes, and the Polish edition; campaign brief drafts"),
     # Scheduled 10 October 2026, Wednesdays (hu-weekly.yml; the Mac Mini first).
-    "Hungary weekly": (7, 4, "Hungary's Magyar Közlöny (phase 0: what became law), and the Hungarian edition; campaign brief drafts"),
+    "Hungary weekly": (7, 4, "Hungary's Magyar Közlöny (what became law) and, since 20 October 2026, the Országgyűlés's W-API (members, sitting days, votes and positions, papers), and the Hungarian edition; campaign brief drafts"),
     # Scheduled 9 October 2026, Saturdays (it-weekly.yml; the Mac Mini first).
     "Italy weekly": (7, 4, "Italy's Parliament: bills, Senate and Camera votes, and the Italian edition; campaign brief drafts"),
     # Scheduled 9 October 2026, Saturdays (ch-weekly.yml; the Mac Mini first).
@@ -441,6 +441,14 @@ FEEDS = [
     # them, so they get a month plus a month's grace.
     ("hu_gazette_issues", "last_seen", 7, 4, "Magyar Közlöny issues (Hungary weekly)"),
     ("hu_gazette_entries", "last_seen", 31, 31, "Magyar Közlöny contents entries (Hungary weekly)"),
+    # The W-API (20 October 2026, tools/hu_rollcalls.py). MEASURED which
+    # re-stamp: kepviselok (the sitting members), iromanyok (every paper of
+    # the term) and ulesnap (the sitting days) are re-read whole every run, so
+    # all three move every week, recess included. Votes move only when the
+    # House sits (ONCE_EVER below says so).
+    ("hu_members", "last_seen", 7, 4, "Országgyűlés members from the W-API (Hungary weekly)"),
+    ("hu_papers", "last_seen", 7, 4, "Országgyűlés papers (irományok) from the W-API (Hungary weekly)"),
+    ("hu_sittings", "last_seen", 7, 4, "Országgyűlés sitting days from the W-API (Hungary weekly)"),
     # Italy (9 October 2026). MEASURED which re-stamp: every bill reading of
     # the legislature is re-read whole from dati.senato.it every run, and so
     # are the 212 senators, so bills and members move every week, recess
@@ -900,8 +908,9 @@ PIPELINE_FEEDS = {
     # Re-read whole every run; votes are left out for the US's reason.
     "Netherlands weekly": ["nl_members", "nl_fracties"],
     "Poland weekly": ["pl_processes", "pl_members", "plr_reads"],
-    # Issues only: the feed's issues are re-stamped every run.
-    "Hungary weekly": ["hu_gazette_issues"],
+    # The feed's issues, and the W-API's members, papers and sitting days
+    # (re-read whole every run since 20 October 2026).
+    "Hungary weekly": ["hu_gazette_issues", "hu_members", "hu_papers", "hu_sittings"],
     # Divisions left out for the same reason as the US: a recess week cannot move them.
     "Italy weekly": ["it_bills", "it_members"],
     # The two Swiss tables re-read whole every run; divisions move only in session.
@@ -1375,12 +1384,13 @@ ONCE_EVER = {
     # taxonomy matches it, so most months add none; nic_gazette_issues (no
     # sighting column) records every issue read.
     "nic_gazette_items": "written only for La Gaceta notices on our ground; most months add none",
-    # Hungary (10 October 2026, HU7): loaded once, by hand, from karzat's open
-    # data (jobs/hu-karzat-backfill.sh), a static source that ends on 28 August
-    # 2026; nothing re-stamps them until the W-API's collector (HU1) exists.
-    "hu_members": "loaded once by hand from karzat's static open data (HU7); no feed re-stamps them",
-    "hu_papers": "loaded once by hand from karzat's static open data (HU7); no feed re-stamps them",
-    "hu_divisions": "loaded once by hand from karzat's static open data (HU7), votes to 28 August 2026",
+    # Hungary: first loaded by hand from karzat's open data (HU7, 10 October
+    # 2026); since 20 October 2026 the W-API (tools/hu_rollcalls.py) re-reads
+    # the last fortnight's sitting days every run, so a vote moves only while
+    # the House sits: a recess week cannot move it. Members and papers are
+    # watched in FEEDS.
+    "hu_divisions": "W-API votes move only while the Országgyűlés sits (the last 14 days are "
+                    "re-read); quiet in recess",
     # 8 October 2026, MEASURED: the Sunday pull writes sections only for the
     # sitting days of the week just ended (run_weekly.sweep_hansard_sections),
     # so both Houses in conference recess means no rows, and it failed the
@@ -1555,6 +1565,10 @@ AWAITING_STEP_UNTIL = {
                           "eleven country weeklies on merge; it fills on the first of them"),
     "gov_docs": ("2026-10-26", "the gov docs step (tools/gov_docs_step.sh) joins 23 "
                      "country weeklies on merge; it fills on the first of them"),
+    # Hungary's W-API (20 October 2026): the sitting days fill on the Hungary
+    # weekly's first run after merge (Wednesdays 03:00 London).
+    "hu_sittings": ("2026-10-29", "the W-API step (tools/hu_rollcalls.py) joins the Hungary "
+                    "weekly on merge; it fills on its next Wednesday run"),
     "uy_decrees": ("2026-11-01", "the Uruguay weekly's secondary legislation step (IMPO's decrees, "
                    "20 October 2026) joins it on merge; it fills on the first Saturday run"),
     "sec_leg": ("2026-11-02", "the secondary legislation step (tools/secondary_leg_step.sh) "

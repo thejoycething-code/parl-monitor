@@ -501,7 +501,8 @@ SPECS = {
         ("igen",), ("nem",), ("tartozkodott",),
         refs=lambda r: [r["paper_key"]] if r["paper_key"] else [], extra_watched=_hu_watched,
         labels=("Igen", "Nem"), watchlist=_edition_watchlist("hu"), chambers={"ogy": "Országgyűlés"},
-        note="karzat records only (9 May to 28 August 2026) until the W-API token arrives."),
+        note="The Országgyűlés's own record through its W-API (since 20 October 2026); karzat's "
+             "open data only where the W-API has not replaced a row."),
     "at": Spec(
         "at", "Austria",
         "SELECT d.division_key AS key, d.body AS chamber, d.date, d.question, i.title AS subject, "

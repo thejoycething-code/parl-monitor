@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ulesnapok>
+  <ulesnap>
+    <datum>2026.10.19.</datum>
+    <ulnap>37</ulnap>
+    <nap>hétfő</nap>
+    <ulszak>2026. őszi</ulszak>
+    <ulesjelleg>Rendes</ulesjelleg>
+    <megjegyzes />
+  </ulesnap>
+  <ulesnap>
+    <datum>2026.10.13.</datum>
+    <ulnap>35</ulnap>
+    <nap>kedd</nap>
+    <ulszak>2026. őszi</ulszak>
+    <ulesjelleg>Rendes</ulesjelleg>
+    <megjegyzes />
+  </ulesnap>
+  <ulesnap>
+    <datum>2026.07.13.</datum>
+    <ulnap>16</ulnap>
+    <nap>hétfő</nap>
+    <ulszak>2026. nyári</ulszak>
+    <ulesjelleg>Rendkívüli</ulesjelleg>
+    <megjegyzes />
+  </ulesnap>
+  <ulesnap>
+    <datum>2026.05.12.</datum>
+    <ulnap>2</ulnap>
+    <nap>kedd</nap>
+    <ulszak>2026. tavaszi</ulszak>
+    <ulesjelleg>Rendes</ulesjelleg>
+    <megjegyzes />
+  </ulesnap>
+  <ulesnap>
+    <datum>2026.05.09.</datum>
+    <ulnap>1</ulnap>
+    <nap>szombat</nap>
+    <ulszak>2026. tavaszi</ulszak>
+    <ulesjelleg>Rendes</ulesjelleg>
+    <megjegyzes />
+  </ulesnap>
+</ulesnapok>

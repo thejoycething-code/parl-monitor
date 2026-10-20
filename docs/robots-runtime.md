@@ -168,6 +168,36 @@ A new permission is added by appending a `Permission(...)` to
 `tests/test_robots_runtime.py` (`WrittenPermissionTests`) checks that every
 entry is dated, attributed, dataset-narrow and documented on this page.
 
+## Hungary's W-API (20 October 2026)
+
+The Országgyűlés publishes a documented machine API, the W-API
+(`https://www.parlament.hu/cgi-bin/web-api-pub/<service>.cgi`, XML), for
+registered users only: each registrant receives a personal access code
+(passed as `access_token=` on every request; the Office logs every request)
+and the manual (v2.5, not redistributed). The whole of www.parlament.hu sits
+behind a bot-management CAPTCHA (docs/hungary-scope.md, "The blocker"), which
+we never solve or work around.
+
+| Step | Date | What |
+|---|---|---|
+| Registration | before 14 Oct 2026 | the Office of the National Assembly (Országgyűlés Hivatala) registered the project as a W-API user (HU1) |
+| IP exception | 14 Oct 2026 | the Office exempted the Mac Mini's IP address from the CAPTCHA |
+| Credentials | 20 Oct 2026 | the access code was issued; a test call to `kepviselok.cgi` from the Mini returned HTTP 200 |
+
+So the API's path is listed in `robots_guard.DOCUMENTED_APIS` (a documented,
+keyed API meant for programs; it needs no `Permission`, since robots.txt does
+not refuse it: www.parlament.hu/robots.txt is `User-Agent: *` / `Disallow:`,
+read from the Mini on 20 October 2026). Every other URL on the host, the
+papers' PDFs under `/irom43/` included, is still asked.
+
+Our side: the code is read from `HU_WAPI_TOKEN` (`~/runner/env` on the Mini,
+the Actions secret on GitHub), never stored, logged, archived or committed
+(`src/hu_wapi.redact`, tested); requests at least 1 s apart (karzat, the
+third-party client that documented the API, uses 0.6 s); the term's votes
+asked day by day. GitHub's runners are not covered by the IP exception: a
+CAPTCHA or HTML answer there is a gap (`hu-wapi`), and nothing more is asked
+that run. Collector: `tools/hu_rollcalls.py`.
+
 ## Redirects: every hop is asked (13 October 2026)
 
 Until 13 October robots.txt was asked about the URL a collector requested,
@@ -428,6 +458,8 @@ stored this week.
 | gt | www.congreso.gob.gt | scraper | yes | allowed |
 | hn | congresonacional.hn, api.congresonacional.hn, enag.gob.hn | scraper | yes | allowed |
 | hr | www.sabor.hr | scraper | yes | allowed |
+| hu | www.parlament.hu/cgi-bin/web-api-pub/ | API | API | the W-API, keyed; registered with the Office of the National Assembly (see "Hungary's W-API") |
+| hu | www.parlament.hu/irom43/ (papers' PDFs, by tools/amendment_text.py --cc hu) | scraper | yes | robots.txt `Disallow:` (empty): allowed (read from the Mini, 20 October 2026) |
 | ie | api.oireachtas.ie | API | no | API only |
 | it | dati.camera.it/sparql, dati.senato.it/sparql, service.opdm.openpolis.io | API | no | API only |
 | mx | sitl.diputados.gob.mx, gaceta.diputados.gob.mx | scraper | yes | unreachable from the laptop (see above) |
