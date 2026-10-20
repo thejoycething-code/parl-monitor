@@ -30,6 +30,35 @@ at run time through the robots guard:
     the feed's publication stamp; classified on the agenda PDF's text, read
     for the sittings inside the window only (at most MAX_PDFS).
 
+THE BUNDESRAT (20 October 2026, branch gaps-europe). Its plenary calendar and
+each sitting's Tagesordnung, from www.bundesrat.de (robots.txt disallows
+/SiteGlobals/ except the RSS feeds, /DE/Service/ and /EN/Service/; the paths
+read here are allowed; Crawl-delay 30, which the guard honours, so the step
+costs about a minute: two or three requests):
+
+  * CALENDAR: /DE/plenum/to-plenum/to-plenum-node.html lists every sitting
+    of this year and next (date, 09:30, its number once held) and links the
+    "Tagesordnung aktuelle Plenarsitzung";
+  * TAGESORDNUNG: /SharedDocs/TO/<n>/tagesordnung-<n>.html?currentView=
+    numerisch, one <li id="top-N"> per point ("TOP 5", "560/26 Erstes
+    Gesetz zur Änderung ..."): every TOP (the chronological view drops the
+    lettered ones). The draft appears about two and a half weeks before the
+    sitting, the final one ten days before, and Nachträge follow, so it is
+    re-read each run. A sitting's number is the calendar's, else the last
+    held plus one (a guess, checked against the date the page prints; a
+    mismatch or a 404 is "not yet published");
+  * a sitting inside the window whose Tagesordnung is not out is one
+    calendar point ("Plenarsitzung des Bundesrates; Tagesordnung not yet
+    published"), so the countdown shows the date.
+
+DIP holds no future Bundesrat sitting and no Tagesordnung (vorgangsposition
+and aktivitaet with f.zuordnung=BR and a future date: numFound 0, 20 October
+2026); its Bundesrat records come after the sitting. Bundesrat points carry
+body 'Bundesrat' (src/country_countdown.py's WHERE rule) and refs
+'BR 560/26', namespaced so a BR-Drucksache (number/year) is never read as a
+BT-Drucksache (Wahlperiode/number). The Rechtsverordnungen before the
+Bundesrat already come from DIP (src/secondary_leg_sources/de.py).
+
 Refs are BT-Drucksache numbers ('21/8412'). No store table is keyed by them
 (de_vorgaenge is keyed by DIP's Vorgang id), so BILLS is None and a point is
 on our ground by its own words; config/watchlist-de.yaml is empty.
@@ -227,6 +256,150 @@ def parse_committees(xml_text):
     return out
 
 
+# --- the Bundesrat -----------------------------------------------------------------
+
+BR_BASE = "https://www.bundesrat.de"
+BR_CALENDAR = BR_BASE + "/DE/plenum/to-plenum/to-plenum-node.html"
+BR_TO = BR_BASE + "/SharedDocs/TO/{n}/tagesordnung-{n}.html"
+BR_BODY = "Bundesrat"
+BR_SITTINGS = 2              # Tagesordnungen read a run, at most (Crawl-delay 30)
+BR_DS = re.compile(r"\b(?:zu\s+)?(\d{1,4}/\d{2})(?:\(B\))?\b")
+_BR_ROW = re.compile(
+    r'<tr>\s*<td class="(?:odd|even)"><a href="([^"]+/termine/DE/plenum/\d{4}/[\d-]+\.html)">'
+    r'([^<]*)</a></td>.*?<span class="date right">(\d{2}\.\d{2}\.\d{4})</span>'
+    r'(?:.*?<span class="label right">(\d{1,2}):(\d{2}) Uhr</span>)?.*?</tr>', re.S)
+_BR_CURRENT = re.compile(r'<h2>Tagesordnung aktuelle Plenarsitzung:</h2>.*?<a [^>]*href="([^"]+/TO/(\d+)/'
+                         r'tagesordnung-\d+\.html)"', re.S)
+_BR_HEAD = re.compile(r"(\d{3,5})\.\s*Sitzung des Bundesrates\s+(\d{2}\.\d{2}\.\d{4}),\s*Beginn:\s*"
+                      r"(\d{1,2}):(\d{2})")
+_BR_STAND = re.compile(r"Stand:\s*(\d{2}\.\d{2}\.\d{4}(?:\s+\d{1,2}:\d{2})?)")
+_BR_TOP = re.compile(r'<li id="top-([0-9a-z]+)" class="top-item[^"]*">(.*?)(?=<li id="top-|</ul>\s*</div>\s*'
+                     r'</div>\s*</div>|\Z)', re.S)
+_BR_TOP_TITLE = re.compile(r'<div class="top-header-content-box">\s*<h2><a [^>]*>(.*?)</a></h2>', re.S)
+_BR_LEAD = re.compile(r"^((?:(?:zu\s+)?\d{1,4}/\d{2}(?:\(\w+\))?\s*(?:,|und)?\s*)+)\s+(\S.*)$")
+_BR_LINKED = re.compile(r'<div class="related-tops-link">.*?</ul>', re.S)
+
+
+def _html_text(fragment):
+    import html as htmlmod
+    return " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", fragment or "")).replace("\xa0", " ").split())
+
+
+def _dmy(s):
+    d, m, y = s.split(".")
+    return datetime.date(int(y), int(m), int(d)).isoformat()
+
+
+def br_calendar(page):
+    """[{date, time, number or None, label}] of the Bundesrat's sittings, with
+    the 'aktuelle Plenarsitzung' number given to the first unnumbered sitting
+    ahead when no held sitting carries it."""
+    out = []
+    for m in _BR_ROW.finditer(page or ""):
+        label = _html_text(m.group(2))
+        num = re.match(r"(\d{3,5})\.", label)
+        out.append({"date": _dmy(m.group(3)),
+                    "time": "{0:02d}:{1}".format(int(m.group(4)), m.group(5)) if m.group(4) else None,
+                    "number": num.group(1) if num else None, "label": label})
+    cur = _BR_CURRENT.search(page or "")
+    if cur and not any(s["number"] == cur.group(2) for s in out):
+        for s in sorted(out, key=lambda s: s["date"]):
+            if s["number"] is None:
+                s["number"] = cur.group(2)
+                break
+    return out
+
+
+def br_ahead(sittings, today):
+    """Sittings from today on, each with `number` (the calendar's, else the
+    last held plus one in date order: a guess, marked `guessed`)."""
+    last = max((int(s["number"]) for s in sittings if s["number"]), default=None)
+    out = []
+    for s in sorted(sittings, key=lambda s: s["date"]):
+        if s["date"] < today:
+            continue
+        s = dict(s, guessed=False)
+        if not s["number"] and last is not None:
+            last += 1
+            s["number"], s["guessed"] = str(last), True
+        elif s["number"]:
+            last = max(last or 0, int(s["number"]))
+        out.append(s)
+    return out
+
+
+def br_points(page, url=None):
+    """(number, date, points) of a Bundesrat Tagesordnung page (numeric view):
+    one point per TOP, title its words, refs its BR-Drucksachen ('BR 560/26'),
+    detail the TOPs it is taken with."""
+    flat = _html_text(page)
+    h = _BR_HEAD.search(flat)
+    if not h:
+        return None, None, []
+    number, date = h.group(1), _dmy(h.group(2))
+    hhmm = "{0:02d}:{1}".format(int(h.group(3)), h.group(4))
+    st = _BR_STAND.search(flat)
+    url = (url or BR_TO.format(n=number)).split("?")[0]
+    out = []
+    for m in _BR_TOP.finditer(page or ""):
+        nr, body = m.group(1), m.group(2)
+        t = _BR_TOP_TITLE.search(body)
+        if not t:
+            continue
+        words = _html_text(t.group(1))
+        refs, title = [], words
+        lead = _BR_LEAD.match(words)
+        if lead:
+            refs = ["BR " + r for r in BR_DS.findall(lead.group(1))]
+            title = lead.group(2)
+        linked = _BR_LINKED.search(body)
+        with_ = re.findall(r">(TOP [0-9a-z]+)<", linked.group(0)) if linked else []
+        label = "TOP " + nr
+        out.append(agenda.point("br:{0}:{1}".format(number, label), date, "{0}: {1}".format(label, title),
+                                body=BR_BODY, kind="plenary", time=hhmm,
+                                detail=("verbunden mit " + ", ".join(with_)) if with_ else None,
+                                refs=refs, url="{0}#top-{1}".format(url, nr),
+                                status=("Stand " + st.group(1)) if st else None, text=title))
+    return number, date, out
+
+
+def bundesrat(client, today, until, log=print):
+    """(points, gaps, notes) for the Bundesrat's sittings in [today, until]."""
+    points, gaps, notes = [], [], []
+    try:
+        sittings = br_calendar(client.get_text(BR_CALENDAR, FEED, "bundesrat-plenum"))
+    except Exception as exc:                       # noqa: BLE001 - FetchError, RobotsRefused
+        return [], ["Bundesrat calendar: {0}".format(str(exc)[:120])], []
+    if not sittings:
+        return [], ["Bundesrat calendar: no sitting found on the page (layout changed?)"], []
+    ahead = [s for s in br_ahead(sittings, today) if s["date"] <= until]
+    for i, s in enumerate(ahead):
+        got = []
+        if i < BR_SITTINGS and s["number"]:
+            url = BR_TO.format(n=s["number"]) + "?currentView=numerisch"
+            try:
+                number, date, got = br_points(client.get_text(url, FEED, "bundesrat-to-" + s["number"]), url)
+                if date != s["date"]:
+                    got = []
+            except Exception as exc:               # noqa: BLE001
+                if "404" not in str(exc):
+                    gaps.append("Bundesrat Tagesordnung {0}: {1}".format(s["number"], str(exc)[:100]))
+                got = []
+        if got:
+            points += got
+            continue
+        points.append(agenda.point("br:{0}:sitting".format(s["date"]), s["date"],
+                                   "Plenarsitzung des Bundesrates" + (
+                                       " ({0}. Sitzung)".format(s["number"]) if s["number"] and not s["guessed"] else ""),
+                                   body=BR_BODY, kind="plenary", time=s["time"],
+                                   detail="Tagesordnung not yet published", url=BR_CALENDAR,
+                                   status="calendar"))
+        notes.append("Bundesrat {0}: Tagesordnung not yet published".format(s["date"]))
+    log("de-agenda: Bundesrat {0} sitting(s) in the window, {1} TOP(s)".format(
+        len(ahead), sum(1 for p in points if not p["item_id"].endswith(":sitting"))))
+    return points, gaps, notes
+
+
 def pdf_text(client, url, slug):
     import pypdf
     blob = client.get_bytes(url, FEED, slug)
@@ -294,10 +467,14 @@ def fetch(client, today, days, log=print):
         points.append(agenda.point(guid, date, title, body=cttee, kind=kind, time=hhmm,
                                    refs=refs, url=url, status=open_,
                                    text=" ".join((text or "").split())[:20000] or title))
+    br, br_gaps, br_notes = bundesrat(client, today, until, log=log)
+    gaps += br_gaps
+    notes += br_notes
     plenary = sorted(p["date"] for p in points if p["kind"] == "plenary")
+    points += br
     next_sitting = plenary[0] if plenary else None
-    log("de-agenda: {0} plenary point(s), {1} committee sitting(s) in the window".format(
-        sum(1 for p in points if p["kind"] == "plenary"),
-        sum(1 for p in points if p["kind"] != "plenary")))
+    log("de-agenda: {0} plenary point(s), {1} committee sitting(s), {2} Bundesrat point(s) in the window".format(
+        sum(1 for p in points if p["kind"] == "plenary" and p["body"] != BR_BODY),
+        sum(1 for p in points if p["kind"] != "plenary"), len(br)))
     return agenda.fetched(points, next_sitting=next_sitting, note="; ".join(notes) or None,
                           gaps=gaps)
