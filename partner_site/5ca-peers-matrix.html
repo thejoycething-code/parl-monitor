@@ -28,9 +28,16 @@ a { color:var(--blue); text-decoration:none; }
 .lbi { font-size:.62rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; margin-right:.3rem; }
 .focus button { border:1px solid #D6E4FD; border-radius:999px; padding:.22rem .7rem; font:700 .76rem Roboto, sans-serif; color:var(--blue); background:#fff; cursor:pointer; }
 .focus button.on { background:#2B2F33; color:#fff; border-color:#2B2F33; }
-.focus button[aria-pressed="true"]::before { content:"✓ "; }
+/* Each picked issue gets its own colour (option C3, Christopher, 20 October
+   2026): a ring and dot on the selector, a dot on the card's chip and a bar
+   under its square in the strip, so with several picks you can tell which
+   square is which. The colours avoid green, yellow, grey and red, which
+   already mean with us, mixed, no evidence and against. */
+.focus button[aria-pressed="true"] { background:#fff; color:#2B2F33; border:2px solid var(--fc); padding:.17rem .65rem; }
+.focus button[aria-pressed="true"]::before { content:""; display:inline-block; width:.55rem; height:.55rem; border-radius:50%; background:var(--fc); margin-right:.35rem; vertical-align:.02em; }
 .foc { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.35rem; }
 .fz { display:inline-flex; align-items:center; gap:.35rem; background:var(--bg); border-radius:9px; padding:.2rem .5rem .2rem .2rem; font-size:.78rem; font-weight:700; color:var(--head); }
+.fz::after { content:""; width:.55rem; height:.55rem; border-radius:50%; background:var(--fc); margin:0 .1rem 0 .1rem; }
 .fz i { display:inline-grid; place-items:center; min-width:2.2rem; height:1.5rem; border-radius:7px; font-style:normal; font-weight:900; font-size:.74rem; }
 .cbar { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; background:#fff; border-radius:14px; padding:.55rem .7rem; box-shadow:0 1px 3px #2B2F3314; margin-bottom:.9rem; position:relative; }
 .cbar input { flex:1; min-width:14rem; border:1px solid #E3E8F0; border-radius:999px; padding:.45rem .9rem; font:inherit; }
@@ -58,7 +65,10 @@ a { color:var(--blue); text-decoration:none; }
 .nt { font-weight:900; font-size:1.1rem; } .nt.pos { color:#1B7F3B; } .nt.neg { color:#B80000; }
 .strip { grid-column:1/-1; display:grid; grid-template-columns:repeat(11, 1fr); gap:3px; margin-top:.3rem; }
 .strip i { height:1.15rem; border-radius:4px; }
-.strip.f i { opacity:.5; } .strip.f i.fo { opacity:1; outline:2px solid #2B2F33; outline-offset:1px; transform:scaleY(1.3); }
+.strip.f { padding-bottom:.45rem; }
+.strip i.fo { position:relative; }
+.strip i.fo::after { content:""; position:absolute; left:0; right:0; bottom:-.45rem; height:.25rem; border-radius:2px; background:var(--fc); }
+.mx th.ang.on { box-shadow:inset 0 -4px 0 var(--fc, var(--blue)); }
 .why2 { grid-column:1/-1; font-size:.78rem; line-height:1.4; margin-top:.3rem; }
 .why2 .g { color:#1B7F3B; font-weight:700; } .why2 .r { color:#B80000; font-weight:700; }
 .more { display:block; margin:1rem auto 0; }
@@ -296,6 +306,11 @@ const q = $("q"), out = $("out"), sortSel = $("sort"), partyBtn = $("partybtn"),
 // Focus issues: any number at once (Christopher, 20 October 2026: "I still
 // can't pick more than one issue at a time").
 const focus = new Set();
+// Issue -> colour, given at the pick and kept until it's unpicked, so the
+// other picks don't change colour when one is removed.
+const FOCUS_COLOURS = ["#7E57C2","#D81B60","#EF6C00","#3949AB","#8D6E63","#0097A7","#AD1457","#5D4037","#283593","#6A1B9A","#BF360C","#00695C"];
+const fcol = new Map();
+const fc = i => ' style="--fc:' + fcol.get(i) + '"';
 let group = "all", view = "cards", party = new Set(), pcConstituency = null, sortArea = null, sortDir = -1, limit = 60;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function norm(s){ return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
@@ -346,13 +361,13 @@ function filtered(){
 }
 function card(m){
   const strip = ORD.map(i => { const v = m.c[i];
-    return '<i class="' + (focus.has(i) ? "fo" : "") + '" style="' + sqStyle(v) + '" title="' +
+    return '<i class="' + (focus.has(i) ? "fo" : "") + '" style="' + sqStyle(v) + (focus.has(i) ? ";--fc:" + fcol.get(i) : "") + '" title="' +
       esc(DATA.areas[i]) + ': ' + (v === null ? "nothing recorded" : SYM[v]) + '"></i>'; }).join("");
   const w = ORD.filter(i => m.c[i] === 0 || m.c[i] === 1).map(i => SHORTA(DATA.areas[i]));
   const a = ORD.filter(i => m.c[i] === 3 || m.c[i] === 4).map(i => SHORTA(DATA.areas[i]));
   return '<div class="mc"><img class="ph" loading="lazy" alt="" src="https://members-api.parliament.uk/api/Members/' + m.i + '/Thumbnail">' +
     '<div class="mci"><b>' + name(m) + '</b><small>' + ptag(m.p) + esc(m.s) + '</small></div>' + net(m) +
-    (focus.size ? '<div class="foc">' + ORD.filter(i => focus.has(i)).map(i => '<span class="fz"><i style="' + sqStyle(m.c[i]) + '">' +
+    (focus.size ? '<div class="foc">' + ORD.filter(i => focus.has(i)).map(i => '<span class="fz"' + fc(i) + '><i style="' + sqStyle(m.c[i]) + '">' +
       (m.c[i] === null ? "" : SYM[m.c[i]]) + '</i>' + esc(SHORTA(DATA.areas[i])) + '</span>').join("") + '</div>' : "") +
     '<div class="strip' + (focus.size ? " f" : "") + '">' + strip + '</div>' +
     (w.length || a.length ? '<div class="why2">' + (w.length ? '<span class="g">With us:</span> ' + esc(w.join(", ")) : "") +
@@ -360,7 +375,7 @@ function card(m){
 }
 function table(rows){
   let html = '<div class="tw"><table class="mx"><thead><tr><th class="who" data-sort="name">Member</th>' +
-    ORD.map(i => '<th class="ang' + (sortArea === i || (sortArea === null && focus.has(i)) ? " on" : "") + '" data-area="' + i + '" title="' + esc(DATA.areas[i]) +
+    ORD.map(i => '<th class="ang' + (sortArea === i || (sortArea === null && focus.has(i)) ? " on" : "") + '" data-area="' + i + '"' + (focus.has(i) ? fc(i) : "") + ' title="' + esc(DATA.areas[i]) +
       '"><span>' + esc(SHORTA(DATA.areas[i])) + '</span></th>').join("") + '<th data-sort="net">Total</th></tr></thead><tbody>' +
     rows.map(m => '<tr><td class="who">' + (PP ? name(m) : '<b>' + esc(m.n) + '</b>') + '<small>' + ptag(m.p) + esc(m.s) + '</small></td>' +
       ORD.map(i => { const v = m.c[i];
@@ -402,10 +417,13 @@ async function postcode(v){
 $("qtabs").querySelectorAll("button").forEach(b => b.onclick = () => { group = b.dataset.g; limit = 60;
   $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); render(); });
 $("focus").querySelectorAll("button").forEach(b => b.onclick = () => {
-  if (b.dataset.f === "") focus.clear(); else { const i = +b.dataset.f; focus.has(i) ? focus.delete(i) : focus.add(i); }
+  if (b.dataset.f === "") { focus.clear(); fcol.clear(); }
+  else { const i = +b.dataset.f; focus.has(i) ? focus.delete(i) : focus.add(i);
+    if (focus.has(i)) fcol.set(i, FOCUS_COLOURS.find(c => ![...fcol.values()].includes(c)) || FOCUS_COLOURS[fcol.size % FOCUS_COLOURS.length]);
+    else fcol.delete(i); }
   sortArea = null;
   $("focus").querySelectorAll("button").forEach(x => { const on = x.dataset.f === "" ? !focus.size : focus.has(+x.dataset.f);
-    x.classList.toggle("on", on); if (x.dataset.f !== "") x.setAttribute("aria-pressed", on); });
+    x.classList.toggle("on", on && x.dataset.f === ""); if (x.dataset.f !== "") { x.setAttribute("aria-pressed", on); x.style.setProperty("--fc", on ? fcol.get(+x.dataset.f) : ""); } });
   render(); });
 document.querySelectorAll(".vt button").forEach(b => b.onclick = () => { view = b.dataset.v;
   document.querySelectorAll(".vt button").forEach(x => x.classList.toggle("on", x === b)); render(); });
@@ -415,8 +433,8 @@ partyBtn.addEventListener("click", e => { e.stopPropagation(); const open = pane
   partyBtn.setAttribute("aria-expanded", open ? "true" : "false"); });
 document.addEventListener("click", e => { if (!panel.contains(e.target) && e.target !== partyBtn) panel.classList.remove("open"); });
 $("clear").addEventListener("click", () => { party.clear(); q.value = ""; pcConstituency = null; pcnote.textContent = "";
-  sortArea = null; sortSel.value = "net"; focus.clear(); group = "all"; limit = 60;
-  $("focus").querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset.f === ""));
+  sortArea = null; sortSel.value = "net"; focus.clear(); fcol.clear(); group = "all"; limit = 60;
+  $("focus").querySelectorAll("button").forEach(x => { x.classList.toggle("on", x.dataset.f === ""); if (x.dataset.f !== "") x.setAttribute("aria-pressed", false); });
   $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset.g === "all"));
   buildPartyPanel(); syncPartyBtn(); render(); });
 $("export").addEventListener("click", () => {
