@@ -105,6 +105,54 @@ def render(data, banner, week, stats, stamp, shell=True):
                 .replace("__DATA__", payload))
 
 
+# Christopher, 20 October 2026: key groups to filter the 5CA by, Everyone
+# first and the Cabinet as the default, "to show people the key players
+# making decisions for the UK". The Cabinet and Shadow Cabinet list in order
+# of rank; every other list goes by surname (the Members API's list-as name).
+RANK = ("Prime Minister", "Deputy Prime Minister", "Chancellor of the Exchequer", "Secretary of State for Foreign",
+        "Secretary of State for the Home Department", "Secretary of State for Defence", "Lord Chancellor",
+        "Secretary of State for Health", "Secretary of State for Education", "Secretary of State for Energy",
+        "Secretary of State for Work and Pensions", "Secretary of State for Business", "Secretary of State for Science",
+        "Secretary of State for Environment", "Secretary of State for Transport", "Secretary of State for Digital, Culture",
+        "Secretary of State for Culture", "Secretary of State for Housing", "Secretary of State for Northern Ireland",
+        "Secretary of State for Scotland", "Secretary of State for Wales", "Chief Secretary to the Treasury",
+        "Leader of the House", "Chancellor of the Duchy", "Parliamentary Secretary to the Treasury", "Attorney General",
+        "Minister without Portfolio")
+SHADOW_RANK = ("Leader of the Opposition",) + tuple("Shadow " + r for r in RANK) + ("Opposition Chief Whip",)
+CABINET_POST = "|".join(RANK)
+MARGINAL = 5000
+
+
+def post_rank(post, ranks):
+    return next((i for i, r in enumerate(ranks) if post.startswith(r)), len(ranks))
+
+
+def key_groups(conn):
+    """{"groups": {key: [member ids in display order]}, "posts": {id: post},
+    "sort": {id: surname-first name}} from the store's current posts and seats."""
+    now = "(ended IS NULL OR ended = '')"
+    posts = {}
+    for mid, kind, name in conn.execute("SELECT member_id, kind, name FROM member_post WHERE {0} AND kind IN "
+                                        "('government', 'opposition') ORDER BY started".format(now)):
+        posts.setdefault(mid, (kind, name))
+    sort = {mid: (la or name) for mid, name, la in conn.execute("SELECT id, name, list_as FROM members WHERE current_mp = 1")}
+    surname = lambda mid: (sort.get(mid) or "").lower()
+    cabinet = [m for m, (k, p) in posts.items() if k == "government" and post_rank(p, RANK) < len(RANK)]
+    shadow = [m for m, (k, p) in posts.items() if k == "opposition" and post_rank(p, SHADOW_RANK) < len(SHADOW_RANK)]
+    ministers = [m for m, (k, p) in posts.items() if k == "government"]
+    marginal = [mid for (mid,) in conn.execute("SELECT member_id FROM member_seat WHERE majority IS NOT NULL AND majority < ?", (MARGINAL,))]
+    groups = {
+        "cabinet": sorted(cabinet, key=lambda m: (post_rank(posts[m][1], RANK), surname(m))),
+        "shadow": sorted(shadow, key=lambda m: (post_rank(posts[m][1], SHADOW_RANK), surname(m))),
+        "ministers": sorted(ministers, key=surname),
+        "marginal": sorted(marginal, key=surname),
+    }
+    keep = {m for g in groups.values() for m in g}
+    return {"groups": {k: [str(m) for m in v] for k, v in groups.items()},
+            "posts": {str(m): p for m, (k, p) in posts.items() if m in keep},
+            "sort": {str(m): v for m, v in sort.items() if v}}
+
+
 def party_of(name):
     m = re.search(r"\(([^,]+),", name)
     return m.group(1) if m else ""
@@ -156,7 +204,7 @@ def main():
         ("{0:,}".format(scored), "scored evidence refs"), (len(areas), "campaign areas"),
         ("{0} to {1}".format(ledger["earliest"], ledger["latest"]), "evidence window")))
     stamp = datetime.date.today().isoformat()
-    data = {"week": week, "areas": areas}
+    data = {"week": week, "areas": areas, **key_groups(conn)}
     written = []
     for path, banner, shell in ((os.path.join(ROOT, "docs", "5ca-tracker.html"), BANNER_INTERNAL, False),
                                 (os.path.join(ROOT, "partner_site", "5ca.html"), BANNER_STAFF, True)):

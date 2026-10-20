@@ -215,6 +215,49 @@ class FcaMatrix(unittest.TestCase):
         self.assertIn('class="fca-bar"', page)
 
 
+class FcaGroups(unittest.TestCase):
+    """Christopher, 20 October 2026: key groups on the 5CA (Everyone first,
+    the Cabinet the default), counts that follow the filters, the Cabinet in
+    order of rank and everyone else by surname."""
+
+    def test_groups_from_the_store(self):
+        import sqlite3
+        tool = _tool("make_5ca_tracker")
+        conn = sqlite3.connect(":memory:")
+        conn.executescript("""
+            CREATE TABLE member_post (member_id, kind, name, started, ended);
+            CREATE TABLE members (id, name, list_as, current_mp);
+            CREATE TABLE member_seat (member_id, majority);
+        """)
+        conn.executemany("INSERT INTO member_post VALUES (?,?,?,?,?)", [
+            (3, "government", "Secretary of State for Defence", "2025-01-01", None),
+            (1, "government", "Prime Minister and First Lord of the Treasury", "2025-01-01", None),
+            (2, "government", "Chancellor of the Exchequer", "2025-01-01", None),
+            (4, "government", "Minister of State (Home Office)", "2025-01-01", None),
+            (5, "opposition", "Shadow Chancellor of the Exchequer", "2025-01-01", None),
+            (6, "government", "Secretary of State for Wales", "2020-01-01", "2024-07-01")])     # ended: not now
+        conn.executemany("INSERT INTO members VALUES (?,?,?,1)", [
+            (1, "Andy Burnham", "Burnham, Andy"), (2, "John Healey", "Healey, John"), (3, "Wes Streeting", "Streeting, Wes"),
+            (4, "Dame Angela Eagle", "Eagle, Dame Angela"), (5, "Mr Mel Stride", "Stride, Mr Mel")])
+        conn.executemany("INSERT INTO member_seat VALUES (?,?)", [(4, 1200), (3, 9000), (2, 4999)])
+        got = tool.key_groups(conn)
+        self.assertEqual(got["groups"]["cabinet"], ["1", "2", "3"])          # rank, not alphabet
+        self.assertEqual(got["groups"]["shadow"], ["5"])
+        self.assertEqual(got["groups"]["ministers"], ["1", "4", "2", "3"])   # surname: Burnham, Eagle, Healey, Streeting
+        self.assertEqual(got["groups"]["marginal"], ["4", "2"])              # under 5,000, by surname
+        self.assertEqual(got["posts"]["2"], "Chancellor of the Exchequer")
+
+    def test_the_page_leads_with_everyone_and_opens_on_the_cabinet(self):
+        with open(os.path.join(ROOT, "templates", "fca_page.html"), encoding="utf-8") as handle:
+            t = handle.read()
+        order = re.findall(r'\["(\w+)", "([^"]+)", "[^"]+"\]', t)
+        self.assertEqual([k for k, _ in order], ["all", "cabinet", "shadow", "ministers", "marginal"])
+        self.assertEqual(order[0][1], "Everyone")
+        self.assertIn('group = "cabinet"', t)
+        self.assertIn("const n = k => filtered ? sel[k].length", t)            # counts follow the filters
+        self.assertIn('<small>of ${a.counts[k] || 0} MPs in all</small>', t)
+
+
 class FcaPage(unittest.TestCase):
     def setUp(self):
         self.tool = _tool("make_5ca_tracker")

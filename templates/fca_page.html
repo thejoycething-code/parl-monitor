@@ -35,6 +35,14 @@ a { color:var(--blue-deep); text-decoration:none; } a:hover { text-decoration:un
 .filters { font-size:13px; color:#8b9098; display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0 0; }
 .chip { background:var(--blue-tint); border:1px solid #cfe0fc; color:var(--blue-deep); font:inherit; font-weight:500; font-size:12px; border-radius:999px; padding:3px 11px; cursor:pointer; }
 .chip.on { background:var(--blue); border-color:var(--blue); color:#fff; }
+/* Key groups (Christopher, 20 October 2026): Everyone first, the Cabinet the default. */
+.groups { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 0; align-items:center; }
+.groups .lbl, .filters .lbl { font-size:11px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#A9AEB4; margin-right:4px; }
+.gbtn { background:#fff; border:2px solid var(--line); border-radius:10px; padding:6px 12px; font:inherit; font-size:13.5px; font-weight:500; color:var(--head); cursor:pointer; }
+.gbtn em { font-style:normal; font-weight:900; color:var(--blue); margin-left:6px; }
+.gbtn.on { border-color:var(--blue); box-shadow:0 6px 18px rgba(66,133,244,.18); }
+.fbox small { font-size:10.5px; opacity:.85; margin-top:2px; }
+.mrow .post { display:block; font-size:11.5px; color:#5c626a; line-height:1.3; white-space:normal; }
 .five { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin-top:18px; align-items:start; }
 .fc { border:1px solid var(--line); border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 4px 16px rgba(32,38,45,.05); min-width:0; }
 .fbox { color:#fff; padding:12px 10px 10px; text-align:center; display:flex; flex-direction:column; align-items:center; }
@@ -70,10 +78,11 @@ td.neg { color:var(--red); font-weight:700; } td.pos { color:#2E7D32; font-weigh
 <div class="col1">
   <header class="phead">
     <div class="eyebrow">Five Column Analysis · House of Commons · week commencing __WEEK__</div>
-    <h1>Where MPs stand on <span id="areaName"></span></h1>
+    <h1>Where <span id="who">MPs</span> <span id="verb">stand</span> on <span id="areaName"></span></h1>
     <p class="lede">__BANNER__</p>
   </header>
   <div class="pills" id="pills"></div>
+  <div class="groups" id="groups"></div>
   <div class="card" id="dist"></div>
   <div class="searchbox"><input id="q" type="search" placeholder="Find a member in the five columns: name, constituency or party" aria-label="Find a member"></div>
   <div class="filters" id="parties"></div>
@@ -96,13 +105,22 @@ const SIGN = c => c.replace("--","−−").replace(/^-$/,"−");
 const MAIN = ["Labour","Conservative","Liberal Democrat","Reform UK"];
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fam = p => /^Labour/.test(p) ? "Labour" : p;
-let cur = 0, party = "", q = "", open = {};
+let cur = 0, party = "", q = "", open = {}, group = "cabinet";
+const GROUPS = [["all", "Everyone", "MPs"], ["cabinet", "Cabinet", "the Cabinet"], ["shadow", "Shadow Cabinet", "the Shadow Cabinet"],
+                ["ministers", "All ministers", "ministers"], ["marginal", "Marginal seats", "MPs in marginal seats"]];
+const G = {}; Object.entries(DATA.groups || {}).forEach(([k, ids]) => { G[k] = {}; ids.forEach((id, i) => G[k][id] = i); });
+const POST = DATA.posts || {}, SORT = DATA.sort || {};
+const inGroup = m => group === "all" || (G[group] && m[0] in G[group]);
+// The Cabinet and Shadow Cabinet in order of rank, everyone else by surname.
+const order = (a, b) => (group === "cabinet" || group === "shadow") ? G[group][a[0]] - G[group][b[0]]
+  : (SORT[a[0]] || a[1]).localeCompare(SORT[b[0]] || b[1]);
 
 function mrow(m){
   const [id, name, p, seat, conf] = m;
-  return `<div class="mrow"><img loading="lazy" src="https://members-api.parliament.uk/api/Members/${esc(id)}/Thumbnail" alt=""><span><b><a href="/mp-votes.html#mp-${esc(id)}">${esc(name)}</a></b><small>${ptag(p)}${esc(seat)}${conf === "thin" ? ' <span class="thin">thin</span>' : ""}</small></span></div>`;
+  const post = group !== "all" && POST[id] ? `<span class="post">${esc(POST[id])}</span>` : "";
+  return `<div class="mrow"><img loading="lazy" src="https://members-api.parliament.uk/api/Members/${esc(id)}/Thumbnail" alt=""><span><b><a href="/mp-votes.html#mp-${esc(id)}">${esc(name)}</a></b><small>${ptag(p)}${esc(seat)}${conf === "thin" ? ' <span class="thin">thin</span>' : ""}</small>${post}</span></div>`;
 }
-function matches(m){ return (!party || (party === "Others" ? !MAIN.includes(fam(m[2])) : fam(m[2]) === party))
+function matches(m){ return inGroup(m) && (!party || (party === "Others" ? !MAIN.includes(fam(m[2])) : fam(m[2]) === party))
   && (!q || (m[1] + " " + m[2] + " " + m[3]).toLowerCase().includes(q)); }
 function split(list){
   const c = {}; list.forEach(m => { const k = MAIN.includes(fam(m[2])) ? fam(m[2]) : "Other"; c[k] = (c[k] || 0) + 1; });
@@ -114,22 +132,36 @@ function render(){
   const a = DATA.areas[cur];
   document.getElementById("areaName").textContent = a.name.toLowerCase();
   document.getElementById("pills").innerHTML = DATA.areas.map((x, i) => `<button class="pill ${i === cur ? "on" : ""}" data-i="${i}">${esc(x.name)}</button>`).join("");
-  const n = k => a.counts[k] || 0, total = a.total || 1;
+  // Every count follows the group, party and search filters (Christopher,
+  // 20 October 2026); the all-MP figure stays under each column for scale.
+  const filtered = !!(group !== "all" || party || q);
+  const sel = {}; COLS.forEach(([k]) => sel[k] = (a.columns[k] || []).filter(matches).sort(order));
+  const n = k => filtered ? sel[k].length : (a.counts[k] || 0);
+  const total = COLS.reduce((t, [k]) => t + n(k), 0) || 1;
+  const gdef = GROUPS.find(g => g[0] === group);
+  const pn = party === "Others" ? "other parties'" : party;
+  document.getElementById("who").textContent = !party ? gdef[2]
+    : group === "all" ? pn + " MPs" : group === "ministers" ? pn + " ministers"
+    : group === "marginal" ? pn + " MPs in marginal seats" : gdef[2] + " (" + pn + ")";
+  document.getElementById("verb").textContent = group === "cabinet" || group === "shadow" ? "stands" : "stand";
+  document.getElementById("groups").innerHTML = '<span class="lbl">Who</span>' + GROUPS.map(([k, label]) =>
+    `<button class="gbtn ${k === group ? "on" : ""}" data-g="${k}">${label}<em>${k === "all" ? a.total : (DATA.groups[k] || []).length}</em></button>`).join("");
   const withus = n("++") + n("+"), against = n("--") + n("-");
-  document.getElementById("dist").innerHTML = `<div class="summary">${a.with_evidence} of ${a.total} sitting MPs carry evidence · <span class="g">${withus} with us</span> · <span class="r">${against} against</span>${a.conflicts ? ` · ${a.conflicts} with conflicting evidence` : ""}</div>
+  const scope = filtered ? `${COLS.reduce((t, [k]) => t + n(k), 0)} ${esc(document.getElementById("who").textContent)}` : `${a.with_evidence} of ${a.total} sitting MPs carry evidence`;
+  document.getElementById("dist").innerHTML = `<div class="summary">${scope} · <span class="g">${withus} with us</span> · <span class="r">${against} against</span>${a.conflicts && !filtered ? ` · ${a.conflicts} with conflicting evidence` : ""}</div>
     <div class="dbar">${COLS.filter(c => n(c[0])).map(c => `<span class="${c[2]}" style="flex:${n(c[0])}" title="${c[1]}: ${n(c[0])}">${n(c[0]) / total > .04 ? n(c[0]) : ""}</span>`).join("")}</div>
     <div class="dlab">${COLS.map(c => `<span>${SIGN(c[0])} ${c[1]}${n(c[0]) ? "" : " (0)"}</span>`).join("")}</div>
-    <div class="delta">${a.delta}</div>`;
-  document.getElementById("parties").innerHTML = "Filter: " + ["", ...MAIN, "Others"].map(p => `<button class="chip ${p === party ? "on" : ""}" data-p="${esc(p)}">${p ? esc(p) : "All parties"}</button>`).join("") +
+    ${filtered ? "" : `<div class="delta">${a.delta}</div>`}`;
+  document.getElementById("parties").innerHTML = '<span class="lbl">Party</span>' + ["", ...MAIN, "Others"].map(p => `<button class="chip ${p === party ? "on" : ""}" data-p="${esc(p)}">${p ? esc(p) : "All parties"}</button>`).join("") +
     ` <a class="chip" href="/5ca-sheets.html">Export CSV</a>`;
   document.getElementById("five").innerHTML = COLS.map(([k, label, cls]) => {
-    const all = a.columns[k] || [], list = all.filter(matches), limit = open[k] ? list.length : 10;
-    const body = k === "0"
+    const all = a.columns[k] || [], list = sel[k], limit = open[k] ? list.length : 10;
+    const body = k === "0" && !filtered
       ? `<p class="fnote">${all.length ? `${a.set_aside} of them set aside as not persuadable (abstentionist, non-voting or devolved-seat members). The rest are the target list below.` : "Nobody."}</p>`
-      : (list.length ? list.slice(0, limit).map(mrow).join("") + (list.length > limit ? `<button class="more" data-k="${k}">Show all ${list.length}</button>` : "") : `<p class="fnote">${all.length ? "No one matches the filter." : "Nobody this week."}</p>`);
-    return `<div class="fc"><div class="fbox ${cls}"><b>${SIGN(k)}</b><span>${label}</span><em>${n(k)}</em></div>${all.length ? `<div class="psplit">${split(all)}</div>` : ""}${body}</div>`;
+      : (list.length ? list.slice(0, limit).map(mrow).join("") + (list.length > limit ? `<button class="more" data-k="${k}">Show all ${list.length}</button>` : "") : `<p class="fnote">${filtered ? "None of " + esc(document.getElementById("who").textContent) + "." : "Nobody this week."}</p>`);
+    return `<div class="fc"><div class="fbox ${cls}"><b>${SIGN(k)}</b><span>${label}</span><em>${n(k)}</em>${filtered ? `<small>of ${a.counts[k] || 0} MPs in all</small>` : ""}</div>${list.length ? `<div class="psplit">${split(list)}</div>` : ""}${body}</div>`;
   }).join("");
-  const t = (a.targets || []).filter(matches);
+  const t = (a.targets || []).filter(matches).sort(order);
   document.getElementById("targets").innerHTML = `<div class="targets"><h2>Target list: no position on record (${(a.targets || []).length})</h2><p>Members who could be persuaded: no evidence either way on this issue, and not set aside.</p>
     <div class="tgrid">${t.slice(0, open.t ? t.length : 12).map(mrow).join("")}</div>${t.length > 12 && !open.t ? `<button class="more" data-k="t">Show all ${t.length}</button>` : ""}</div>`;
   document.getElementById("mx").innerHTML = `<tr><th></th><th>++</th><th>+</th><th>−</th><th>−−</th><th>net</th></tr>` + DATA.areas.map((x, i) => {
@@ -144,6 +176,7 @@ function render(){
 document.addEventListener("click", e => {
   const pill = e.target.closest("[data-i]"); if (pill) { cur = +pill.dataset.i; open = {}; history.replaceState(null, "", "#" + DATA.areas[cur].slug); render(); window.scrollTo({top: 0, behavior: "smooth"}); return; }
   const p = e.target.closest("[data-p]"); if (p) { party = p.dataset.p; render(); return; }
+  const g = e.target.closest("[data-g]"); if (g) { group = g.dataset.g; open = {}; render(); return; }
   const m = e.target.closest("[data-k]"); if (m) { open[m.dataset.k] = true; render(); }
 });
 document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
