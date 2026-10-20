@@ -349,6 +349,8 @@ stored this week.
 | ch | www.newsd.admin.ch | /newsd/feeds/rss | scraper | yes | 404, no rules |
 | ch | fedlex.data.admin.ch | /sparqlendpoint | API | API | |
 | cl | www.diariooficial.interior.gob.cl | /edicionelectronica/index.php | scraper | yes | Disallow /edicionelectronica/ with Allow index.php; select_edition.php refused and never requested (editions are asked by number on index.php) |
+| ec | www.registroficial.gob.ec | /category/productos/<cat>/feed/ (registro-oficial, suplemento, edicion-especial, ediciones-constitucionales) | scraper | yes | Disallow /wp-admin/ only (20 October 2026, branch gaps-latam) |
+| do | www.consultoria.gov.do | /api/documents, /uploads/<gazette>.pdf, /api/public-consultations | scraper | yes | allows /; disallows /oficina-virtual/dashboard/, /api/auth/, /api/admin/ only (20 October 2026, branch gaps-latam); POST /api/consultas/search answers a Cloudflare challenge and is not used |
 | de | www.bmjv.de (www.bmj.de redirects) | /SiteGlobals/Functions/RSSNewsfeed/, /SharedDocs/ | scraper | yes | Allow /SiteGlobals/Functions/RSSNewsfeed/; the rest of /SiteGlobals/ disallowed and not used |
 | de | www.bmbfsfj.bund.de | /bmbfsfj/ministerium/gesetze, /service/rss/ | scraper | yes | Disallow: (empty) |
 | de | www.bundesgesundheitsministerium.de | /service/gesetze-und-verordnungen, /pressemitteilungen.xml | scraper | yes | Allow /; ?id=, cHash, forms disallowed |
@@ -369,6 +371,7 @@ stored this week.
 | mx | sidof.segob.gob.mx | /dof/sidof/notas/ | scraper | yes | /CopiasCert? and about 100 single notes disallowed (documented keyless web service) |
 | nl | gegevensmagazijn.tweedekamer.nl/OData/ | Document | API | API | |
 | nl | www.officielebekendmakingen.nl, zoek.officielebekendmakingen.nl | /staatsblad, /stb-YYYY-N.html | scraper | yes | disallows only /noindex/*, /zoeken/resultaat*, /resultaten* |
+| pa | www.gacetaoficial.gob.pa | /storage/gacetas/<y>/<m>/<n>/GacetaNo_<n>_<ymd>.pdf (Range requests for a 404 probe) | scraper | yes | "Disallow:" with nothing after it (allows all); every HTML page answers an Incapsula challenge and is never requested (20 October 2026, branch gaps-latam) |
 | pe | diariooficial.elperuano.pe | /Normas/Filtro | scraper | yes | /NormasElperuano/, /DatosAbiertos/ etc. disallowed; the filter allowed |
 | pe | busquedas.elperuano.pe | /dispositivo/ | scraper | yes | Allow / |
 | pl | www.gov.pl | /web/premier/wplip-rm, /register-file/*.csv | scraper | yes | Allow / |
@@ -376,6 +379,7 @@ stored this week.
 | pt | files.diariodarepublica.pt | /rss/ | scraper | yes | robots.txt answers the app shell: no rules |
 | pt | www.consultalex.gov.pt | / | scraper | yes | 404, no rules |
 | sk | api-gateway.slov-lex.sk | /internal/elegislativa/legislativne-materialy/ | scraper | yes | 404, no rules (the JSON slov-lex.sk's pages load) |
+| sv | www.diariooficial.gob.sv | POST /api/v1/diarios-disponibles, /seleccion/<Id> | scraper | yes | "Disallow:" with nothing after it (allows all); the API needs TLS 1.3 (the Mini's runner Python and GitHub's have it; the laptop's Python 3.9 does not) (20 October 2026, branch gaps-latam) |
 
 ### src
 
@@ -479,6 +483,11 @@ stored this week.
 | au_division_brief | data.openaustralia.org.au | API | no | API only (au_rollcalls.make_client) |
 | au_schedule | handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | |
 | bo_questions | apisi.senado.gob.bo, diputados.gob.bo/wp-json | scraper | yes | allowed |
+| pq_answers (bo) | apisi.senado.gob.bo/images/ | scraper | yes | the answer PDFs the Senate API links; allowed (20 October 2026, branch gaps-latam) |
+| pe_questions, pq_answers (pe) | api.congreso.gob.pe/visor-pedidos-informacion-service/ | scraper | yes | robots.txt 404 (no rules); the JSON the Congreso's public pedidos viewer calls (20 October 2026, branch gaps-latam) |
+| amendment_text (do) | www.diputadosrd.gob.do/sil/api/sesion/documentos, s-sil.camaradediputados.gob.do:8095/ReportesGenerales/VerDocumento | scraper | yes | both robots.txt 404 (no rules); the SIL's session documents and the actas (20 October 2026, branch gaps-latam) |
+| pa_tallies | legispan.asamblea.gob.pa/api/search/record | scraper | yes | robots.txt answers the app's page (no rules); the plenary actas' full text (20 October 2026, branch gaps-latam) |
+| mx_reservas | gaceta.diputados.gob.mx/Gaceta/66/ | scraper | yes | not measured: the host times out from the UK; robots.txt is asked on GitHub's runner (20 October 2026, branch gaps-latam) |
 | be_regions | ws.vlpar.be/e/opendata/, www.parlement-wallonie.be/opendata/ | API | API | the Flemish Parliament's open-data web services and the Walloon Parliament's documented Open Data (13 October 2026) |
 | be_regions | ws.vlpar.be/api/search/ | scraper | yes | the Flemish website's search route; robots.txt redirects to the host's access page (no rules) |
 | be_regions | www.parlement.brussels, www.pfwb.be | scraper | yes | the Brussels dossier file behind the website; the PFWB pages; both allowed |

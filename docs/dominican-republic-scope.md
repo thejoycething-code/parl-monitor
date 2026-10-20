@@ -511,3 +511,35 @@ Length of service: **built, current period only** 11 October 2026 (`tools/member
 ## Daily sweep of new items (built 11 October 2026, branch `gaps-day-sweep`)
 
 Phase list: **done**. A same-day alert for new items on our ground, a step of the daily vote-briefs job (`jobs/vote-briefs-daily.sh`, one DM to Chris), read through the Latam alerts' own reader and rule (`src/latam.py`, `tools/latam_alerts.py`: watched, or tier 1 with the minimum evidence) and de-duplicated against `data/latam-alerts/do.json` both ways, so nothing is sent twice with the alert step after the weekly collection (`src/country_day_sweep.py`, `src/day_sweep_sources.py`). Read every daily run: the SIL's iniciativas, newest first, until a page has nothing deposited in the window. See docs/mac-mini.md, "Daily sweep of new items for the new countries", and `docs/day-sweep-samples/`.
+
+## Gazette and the modificaciones read aloud (built 20 October 2026, branch `gaps-latam`)
+
+**Gaceta Oficial.** The Consultoría Jurídica del Poder Ejecutivo
+(www.consultoria.gov.do; robots.txt allows /) lists every gazette in the JSON
+its own pages load (`/api/documents`: the gazette's number, year and month,
+its PDF) and its public consultations on draft regulations
+(`/api/public-consultations`, with closing dates). `src/gov_doc_sources/do.py`
+reads the newest gazettes of the window (never by upload date: 2015 issues
+were uploaded in October 2026), each one's ÍNDICE from its first pages (one
+row per decree, law or Congress resolution, keyed on the act's own number,
+'go:dec-683-26'), and the consultations as draft regulations with their
+deadlines; `src/secondary_leg_sources/do.py` mirrors them. Live on 20
+October 2026: 4 gazettes (87 acts), 9 consultations (6 open, closing 23
+October to 30 November), 0 on our ground, 14 s. The Gaceta runs about a week
+behind the decrees' signature. Not used: the legislation search (a
+Cloudflare challenge), datos.gob.do (robots.txt disallows /api/).
+
+**Modificaciones.** The sitting's acta (the SIL's session documents,
+`/sil/api/sesion/documentos?id=<sesionId>`, and the PDF at
+s-sil.camaradediputados.gob.do:8095; both robots.txt 404) prints what the
+Secretaría read ("ENMIENDA(S) PRESENTADA(S) ... Proponente de la enmienda:
+...") before each "Votación NNN", or the motion quotes a single modification
+("que dice: ..."). `src/amendtext_do.py` links a vote by its session and
+number, checks the tally, follows a vote taken again after a void one, and
+finds a reading made earlier in the sitting by the proposer and the group of
+resolutions the motion names. A step of `jobs/do-weekly.sh`. Live on 20
+October 2026 (store sha cd398c87f1c2, whose votes stop at 8 July 2025): 75
+candidate votes, 46 read, 29 gaps (25 with no modification found before the
+vote, 2 sessions with no acta yet, 1 tally mismatch, 1 numbering); none of
+the texts read touches our ground (they correct wording and data). Actas
+are published two to nine months after the sitting.

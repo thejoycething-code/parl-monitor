@@ -513,3 +513,33 @@ Length of service: **not built** (11 October 2026, branch `ukp2-service`): no so
 ## Daily sweep of new items (measured 11 October 2026, branch `gaps-day-sweep`)
 
 Phase list: **not built**. Measured and left out: a vote's subject comes only from the session archive, filed days late at about 40 s a sitting day. See docs/mac-mini.md, "Daily sweep of new items for the new countries", and `docs/day-sweep-samples/`.
+
+## Government publications and secondary legislation: the Diario Oficial (built 20 October 2026, branch `gaps-latam`)
+
+The gap was "no reader of the Diario Oficial". www.diariooficial.gob.sv's
+robots.txt allows everything. The site's own page lists a month's issues by
+POSTing `year` and `month` to `/api/v1/diarios-disponibles` (JSON: Id, date,
+file) and serves each issue at `/seleccion/<Id>`, a PDF (1.7 to 6 MB) whose
+first pages are the SUMARIO: the Órgano, the issuing body, then one line per
+instrument ("Decreto No. 3.- Reforma a la Prohibición de la Práctica de
+Quema Agrícola ...").
+
+- `src/gov_doc_sources/sv.py`: this month's and last month's lists, the
+  issues of the last 35 days, each SUMARIO split into one gov_docs row per
+  instrument (a decree of the Órgano Legislativo is a law).
+  `src/secondary_leg_sources/sv.py` mirrors the regulations on our ground.
+- Steps in `jobs/sv-weekly.sh`; the workflow now installs pypdf and
+  cryptography.
+- Three things to know: the list API needs TLS 1.3 (the laptop's Python
+  3.9 with LibreSSL is refused; the Mini's runner Python 3.14 with OpenSSL
+  3.5 and GitHub's are not); the PDFs are AES-encrypted with an empty
+  password (pypdf needs `cryptography`, which the Mini's runner venv has);
+  and the free archive runs about three weeks behind (on 20 October 2026 the
+  newest issue listed was that of 1 October; Imprenta Nacional's own page
+  said the same).
+- Live on 20 October 2026, run on the Mini with its runner Python (the
+  reader copied to a temporary folder, removed after): 12 issues (16
+  September to 1 October), 112 instruments, no gaps.
+- Written questions: none exist. The Asamblea's correspondence piezas are
+  initiatives; interpelaciones and llamados would be plenary piezas already
+  stored, answered orally with no transcript online (probed 20 October 2026).
