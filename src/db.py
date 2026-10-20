@@ -2144,6 +2144,7 @@ TABLES = (
     "pe_rulings",
     "pe_vote_ocr",
     "pe_regional_norms",
+    "pe_questions",                 # tools/pe_questions.py (20 October 2026)
     # Ecuador's Asamblea Nacional (tools/ec_rollcalls.py), created by
     # src/ec_store.ensure_schema -- declared from day one.
     "ec_members",
@@ -2164,6 +2165,7 @@ TABLES = (
     "mx_iniciativas",
     "mx_divisions",
     "mx_votes",
+    "mx_reservas",                  # tools/mx_reservas.py (20 October 2026; GitHub-side)
     # Mexico's 32 state congresses (tools/mxs_collect.py, 12 October 2026),
     # created by src/mxs_store.ensure_schema -- declared from day one.
     "mxs_items",
@@ -2202,6 +2204,7 @@ TABLES = (
     "pa_bill_stages",
     "pa_agenda",
     "pa_agenda_items",
+    "pa_tallies",                   # tools/pa_tallies.py (20 October 2026)
     # Honduras's Congreso Nacional (tools/hn_rollcalls.py), created by
     # src/hn_store.ensure_schema -- declared from day one.
     "hn_members",
@@ -2218,6 +2221,7 @@ TABLES = (
     "uy_laws",
     "uy_diario_reads",
     "uy_diario_votes",
+    "uy_decrees",
     # The Latam monitor's light checks (tools/ve_news.py, tools/nic_gaceta.py),
     # created by src/latam_store.ensure_schema -- declared from day one.
     "ve_news",

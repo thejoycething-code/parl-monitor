@@ -25,6 +25,17 @@ def template():
         return fh.read()
 
 
+
+def _page_body(path):
+    """The page with the shared sidebar taken out. The sidebar is site
+    furniture: wrap_site refreshes it on the staff copy after the deploy has
+    built the country pages, so its country list can differ from the public
+    copy built a few minutes earlier (20 October 2026). What must match is
+    the page itself."""
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
+    return re.sub(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', "", text, flags=re.S).encode("utf-8")
+
 class WhipLabelTests(unittest.TestCase):
     """Whipping is PER PARTY. A division can be free for one side and
     instructed for the other, which the old single value could not say."""
@@ -153,7 +164,7 @@ class TemplateIntegrityTests(unittest.TestCase):
             full = os.path.join(ROOT, path)
             if not os.path.exists(full):
                 self.skipTest("builds not present")
-            digests.append(hashlib.md5(open(full, "rb").read()).hexdigest())
+            digests.append(hashlib.md5(_page_body(full)).hexdigest())
         self.assertEqual(digests[0], digests[1],
                          "the password-protected and public pages must match")
 
@@ -495,8 +506,7 @@ class NoVoteBadgeTests(unittest.TestCase):
             full = os.path.join(ROOT, path)
             if not os.path.exists(full):
                 self.skipTest("page not built")
-            with open(full, "rb") as fh:
-                digests.add(hashlib.md5(fh.read()).hexdigest())
+            digests.add(hashlib.md5(_page_body(full)).hexdigest())
         self.assertEqual(len(digests), 1,
                          "the password page and the public page must match")
 
@@ -932,16 +942,14 @@ class PartyVerdictCollisionTests(unittest.TestCase):
     empty, a party mark never is.
     """
 
-    def test_the_party_mark_is_bare_colour_by_christophers_choice(self):
-        """Christopher, 2026-08-27: "Remove the text". The initials went, so
-        the mark is the party colour alone until a logo is dropped in. Noted
-        because it restores the ambiguity this class exists to document: a
-        Labour circle is #E41C3E and the verdict red is #DB544F, ~59 units
-        apart. He knows what the mark means now, which is what changed."""
+    def test_the_party_mark_is_the_shared_tag(self):
+        """Christopher, 20 October 2026: one party style across the platform,
+        the short-name tag. It carries text, so it never reads as a verdict
+        dot -- the content distinction this class documents still holds."""
         flat = " ".join(template().split())
-        block = flat[flat.index("function partyMark"):]
-        self.assertNotIn("pinit", block)
-        self.assertIn('style="background:${pc(party)}"', block)
+        self.assertIn("${ptag(m.party)}${esc(m.party)}", flat)
+        self.assertIn("/*__PARTY_JS__*/", flat)
+        self.assertNotIn("partyMark", flat)
 
     def test_the_verdict_dots_carry_no_content(self):
         """What makes the distinction hold from the other side."""
@@ -949,64 +957,15 @@ class PartyVerdictCollisionTests(unittest.TestCase):
         self.assertIn('<span class="dot${dot}"></span>', flat)
 
     def test_the_mark_still_carries_the_party_colour(self):
-        t = template()
-        self.assertIn('class="pdot" style="background:${pc(party)}"', t)
+        from src import parties
+        self.assertIn("background:", parties.js())
+        self.assertIn('"Labour":["#E41C3E","Lab"', parties.js())
 
 
 class PartyLogoSlotTests(unittest.TestCase):
-    """The party mark is a circular drop-in logo slot.
-
-    Christopher, 2026-08-27: "I think I prefer a circle. Use a circle, and
-    make it so we can drop in party logos." The circle came back; what stops
-    it reading as a verdict -- this page uses round green/red dots for good
-    and bad votes, and 428 of 650 members sit for a party whose colour is
-    close to one of them -- is that the circle now carries the party's
-    initials, and will carry a logo.
-    """
-
-    def test_the_mark_is_a_circle_again(self):
-        flat = " ".join(template().split())
-        rule = flat[flat.index(".pdot{"):flat.index("}", flat.index(".pdot{"))]
-        self.assertIn("border-radius:50%", rule)
-
-    def test_the_white_ring_separates_it_from_a_verdict_dot(self):
-        """With the initials gone this is the only thing distinguishing a
-        party mark from the solid verdict dots on the cards."""
-        flat = " ".join(template().split())
-        rule = flat[flat.index(".pdot{"):flat.index("}", flat.index(".pdot{"))]
-        self.assertIn("box-shadow:0 0 0 1.5px rgba(255,255,255,.7)", rule)
-
-    def test_an_image_is_emitted_only_when_the_build_found_one(self):
-        """A slot that always emitted an <img> would 404 on every member
-        view for every party without a file."""
-        flat = " ".join(template().split())
-        block = flat[flat.index("function partyMark"):]
-        self.assertIn("const file = (DATA.logos || {})[partySlug(party)];", block)
-        self.assertIn('onerror="this.remove()"', block,
-                      "belt: a file that fails to serve must not leave a hole")
-
-    def test_the_two_slug_functions_agree(self):
-        """The builder decides the filename and the template looks it up; if
-        they disagree, a dropped-in logo silently never appears."""
-        sys.path.insert(0, os.path.join(ROOT, "tools"))
-        import party_logo_slots
-        cases = {
-            "Labour": "labour",
-            "Liberal Democrat": "liberal-democrat",
-            "Sinn Féin": "sinn-fein",
-            "Social Democratic & Labour Party": "social-democratic-and-labour-party",
-            "Labour (Co-op)": "labour-co-op",
-            "Reform UK": "reform-uk",
-        }
-        for party, want in cases.items():
-            self.assertEqual(party_logo_slots.slug(party), want)
-            self.assertEqual(mvt.party_slug(party), want,
-                             "the builder's slug must match the tool's")
-        # and the template's JS must use the same rules
-        flat = " ".join(template().split())
-        js = flat[flat.index("const partySlug"):flat.index("function partyMark")]
-        for token in ('normalize("NFD")', 'replace(/&/g,"and")', "[^a-z0-9]+"):
-            self.assertIn(token, js)
+    """The round logo slot (Christopher, 2026-08-27) went with the disc on
+    20 October 2026, when every page took the shared short-name tag. No
+    logo had been dropped in; the folders and their licence note stay."""
 
     def test_no_placeholder_logo_is_shipped(self):
         """A hand-drawn stand-in would look like a party's real mark."""
@@ -1051,9 +1010,10 @@ class PartyColourTests(unittest.TestCase):
     }
 
     def _map(self):
-        flat = template()
-        block = re.search(r"const PARTY_C = \{(.*?)\};", flat, re.S).group(1)
-        return dict(re.findall(r'"([^"]+)":\s*"(#[0-9A-Fa-f]{6})"', block))
+        """Since 20 October 2026 the colours live in src/parties.py, the one
+        list the whole staff site reads."""
+        from src import parties
+        return {k: v[0] for k, v in parties.PARTIES.items()}
 
     def test_every_colour_matches_wikipedia(self):
         got = self._map()
@@ -1084,10 +1044,8 @@ class PartyColourTests(unittest.TestCase):
             text = fh.read()
         data = _json.loads(re.search(r"const DATA = (\{.*?\});\n",
                                      text, re.S).group(1))
-        # the shipped map, with JS \uXXXX escapes resolved as the browser does
-        block = re.search(r"const PARTY_C = \{(.*?)\};", text, re.S).group(1)
-        have = {k.encode().decode("unicode_escape")
-                for k, _ in re.findall(r'"([^"]+)":\s*"(#[0-9A-Fa-f]{6})"', block)}
+        # the shipped list (src/parties.py, injected as const PARTY)
+        have = set(_json.loads(re.search(r"const PARTY = (\{.*?\});", text).group(1)))
         for member in data["members"]:
             self.assertIn(member["party"], have,
                           member["party"] + " would render the default grey")
@@ -2037,9 +1995,9 @@ class PeersOnThePageTests(unittest.TestCase):
         """Crossbench and the Lords Spiritual are not parties. 78 Crossbench
         and 26 Non-affiliated peers would have rendered behind the default
         grey the party-mark work was built to stop."""
-        html = template()
+        from src import parties
         for group in ("Crossbench", "Non-affiliated", "Bishops", "Lord Speaker"):
-            self.assertIn('"{0}":'.format(group), html, group)
+            self.assertIn(group, parties.PARTIES, group)
 
     def test_a_peer_is_findable_by_name(self):
         """They have no constituency and no postcode, so name is the only

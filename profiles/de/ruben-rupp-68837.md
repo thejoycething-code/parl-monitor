@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68837`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “abstain” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “yes” 2, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -20,14 +21,41 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Dec 2025 | [Keine digitale Überwachung - Gegen jede Form einer Chatkontrolle](https://dip.bundestag.de/vorgang/-/329373) | 329373 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+| 15 Oct 2025 | [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/-/326902) | 326902 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 24 Oct 2025 | [Anzahl an Änderungen des Geschlechtseintrags seit Inkrafttreten des Selbstbestimmungsgesetzes](https://dip.bundestag.de/vorgang/-/327736) | 327736 | Schriftliche Frage: named by DIP | gender medicine and children, sex-based rights |
 
 ## Committees and groups (2)
 
 - **Committees:** Ausschuss für Digitales und Staatsmodernisierung (ordentliches Mitglied); Ausschuss für Wirtschaft und Energie (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Inhaber, Werbeagentur „Ruben Rupp“ |  |  |  |
+|  | Mitglied des Aufsichtsrates, Infrastrukturgesellschaft des Ostalbkreises mbH (IGO) |  |  |  |
+|  | Mitglied des Aufsichtsrates, Wirtschaftsförderungsgesellschaft mbH Region Ostwürttemberg (WiRO) |  |  |  |
+|  | Mitglied des Kreistages, Ostalbkreis |  |  |  |
+|  | Mitglied des Landtages (bis 30.04.2026), Landtag Baden-Württemberg |  | income level 1 |  |
+|  | Mitglied des Landtages von Baden-Württemberg (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Landtag Baden-Württemberg |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 30 June 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

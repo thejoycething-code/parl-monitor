@@ -8,10 +8,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68507`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “yes” 2, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -19,7 +20,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (2)
@@ -27,6 +27,57 @@ Every vote:
 - **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (Obmann; ordentliches Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (66)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Gewerbetreibender in der Forstwirtschaft (Tätigkeit vor Mitgliedschaft im Bundestag), Gewerbetreibender - selbstständig |  |  |  |
+|  | Gewerbetreibender in der Forstwirtschaft, Gewerbetreibender - selbstständig |  |  |  |
+|  | Inhaber (Tätigkeit vor Mitgliedschaft im Bundestag), Engelhardmühle Attenhofen |  |  |  |
+|  | Inhaber, Engelhardmühle Attenhofen |  |  |  |
+|  | Mitglied des Kreistages, Landkreis Neu-Ulm |  |  |  |
+|  | Stellv. Mitglied des Kuratoriums (ab 25.09.2025), Stiftung Fonds zur Finanzierung der kerntechnischen Entsorgung (KENFO) |  |  |  |
+| Einkommen ab 01.01.2023 bis 31.12.2025 | Mitglied des Verwaltungsrates, Sparkasse Neu-Ulm - Illertissen |  |  |  |
+| Einkommen ab 01.01.2026 | Mitglied des Verwaltungsrates, Sparkasse Neu-Ulm - Illertissen |  |  |  |
+| Einkommen im Jahr 2025 | Inhaber - Alexander Baur, Mittelneufnach, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Alexander Ritter, Emershofen, Engelhardmühle Attenhofen |  | income level 3 |  |
+| Einkommen im Jahr 2025 | Inhaber - Alfred Pferisch GmbH & Co. KG, Neu-Ulm, Engelhardmühle Attenhofen |  | income level 4 |  |
+| Einkommen im Jahr 2025 | Inhaber - Allgäu Fresh Foods GmbH & Co. KG, Kempten, Engelhardmühle Attenhofen |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Inhaber - Allgäuer Biolandhof, Scheidegg, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Axel Redzich, Uttenweiler, Engelhardmühle Attenhofen |  | income level 3 |  |
+| Einkommen im Jahr 2025 | Inhaber - Biohof Gastl, Thierhaupten, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Biohof Weber, Leipheim, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Butzenhof Bernstadt, Bernstadt, Engelhardmühle Attenhofen |  | income level 4 |  |
+| Einkommen im Jahr 2025 | Inhaber - Donath-Mühle GmbH & Co. KG, Bad Wörishofen, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Edeltraud Strobl Traudl's Backservice, Markt Indersdorf, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Eva Maria Förg, Kutzenhausen, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Feneberg Lebensmittel GmbH, Kempten, Engelhardmühle Attenhofen |  | income level 10 |  |
+| Einkommen im Jahr 2025 | Inhaber - Fritz Mühlenbäckerei GmbH, Aying, Engelhardmühle Attenhofen |  | income level 7 |  |
+| Einkommen im Jahr 2025 | Inhaber - Johann Ellenrieder, Ustersbach, Engelhardmühle Attenhofen |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Inhaber - KORNKREIS Erzeugergemeinschaft GmbH, Giengen an der Brenz, Engelhardmühle Attenhofen |  | income level 9 |  |
+| Einkommen im Jahr 2025 | Inhaber - Landbäckerei Sinz GmbH, Durach, Engelhardmühle Attenhofen |  | income level 10 |  |
+| Einkommen im Jahr 2025 | Inhaber - M&M Kneißle GbR, Illerkirchberg, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Markus Britzlmair, Fürstenfeldbruck, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Mayers Bio Hofladen GbR, Hirblingen, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Milchoase Butzenhof GbR, Bernstadt, Engelhardmühle Attenhofen |  | income level 4 |  |
+| Einkommen im Jahr 2025 | Inhaber - Naturlandhof Fehr, Benningen, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Raiffeisen-Ware Schwaben Allgäu GmbH, Babenhausen, Engelhardmühle Attenhofen |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Inhaber - Rainer Rauh, Kempten, Engelhardmühle Attenhofen |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Inhaber - Robert Dietmaier, Markt Wald, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Sabine Friedl, Niederrieden, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Schapfenmühle GmbH & Co. KG, Ulm-Jungingen, Engelhardmühle Attenhofen |  | income level 4 |  |
+| Einkommen im Jahr 2025 | Inhaber - Strausser Hofladen, Gessertshausen-Döpishofen, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Ulrike Schlierer, Neu-Ulm, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Unser Land GmbH, Esting, Engelhardmühle Attenhofen |  | income level 8 |  |
+| Einkommen im Jahr 2025 | Inhaber - Weißenhorner Molkerei GmbH, Weißenhorn, Engelhardmühle Attenhofen |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Inhaber - Wertachtal-Werkstätten gemeinnützige GmbH, Kaufbeuren, Engelhardmühle Attenhofen |  | income level 1 |  |
+
+26 more in the register.
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 23 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

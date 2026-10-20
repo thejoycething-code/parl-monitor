@@ -24,8 +24,9 @@ tools/ca_committees.py and tools/ca_senate_committees.py already read them.
      number, the sponsor, the title and the stage, as printed, and the
      rubric (Government Orders, Private Members' Business, Deferred
      Recorded Divisions). It covers ONE sitting; the Coverage line says so.
-  3. The House sitting calendar (en/sitting-calendar): the sitting days,
-     for the next sitting.
+  3. The House sitting calendar (en/sitting-calendar): the sitting days
+     (since 19 October 2026 each is also a plenary point, 'Sitting day',
+     for the countdown's sitting-days line) and the next sitting.
   4. Senate committee meetings: the schedule's own table
      (umbraco/surface/CommitteesAjax/GetTablePartialView?tableName=
      Meetings, the call the schedule page makes), upcoming, 100 a page.
@@ -396,6 +397,16 @@ def fetch(client, today, days, log=print):
         next_sitting = ahead[0] if ahead else None
         within = [d for d in ahead if d <= end]
         notes.append("the House sits on {0} day(s) to {1}".format(len(within), end))
+        # The sitting days themselves, as plenary points (19 October 2026), so
+        # the countdown's sitting-days line names the House's days this week
+        # even when its Order of Business for them is not yet published. A
+        # sitting day carries no business and is never on our ground by itself.
+        seen = {p["item_id"] for p in points}
+        for d in within:
+            if "house-sitting-" + d not in seen:
+                points.append(agenda.point("house-sitting-" + d, d, "Sitting day (the House sitting "
+                                           "calendar)", body="House of Commons", kind="plenary",
+                                           url=CALENDAR, status="sitting"))
     page = read(SENATE_MEETINGS.format(SESSION), "senate-meetings-" + today,
                 "Senate committee meetings")
     if page is not None:

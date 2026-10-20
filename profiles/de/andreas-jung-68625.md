@@ -13,12 +13,29 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 
 Recorded positions (1): “no” 1.
 By area (every vote): free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Co-Präsident, Verein Bodenseegärten |  |  |  |
+|  | Mitglied des Aufsichtsrates, Stiftung Welterbe Klosterinsel Reichenau |  |  |  |
+|  | Mitglied des Beirates, Mainau GmbH |  |  |  |
+|  | Mitglied des Kuratoriums, Konstanzer Konzilpreis |  |  |  |
+|  | Mitglied des Kuratoriums, Stiftung Energie & Klimaschutz Baden-Württemberg |  |  |  |
+|  | Rechtsanwalt, Kanzlei Rittershaus |  |  |  |
+|  | Vorsitzender des Beirates, Energy and Climate Policy and Innovation Council (EPICO) e.V. |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

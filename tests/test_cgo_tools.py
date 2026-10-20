@@ -196,6 +196,16 @@ class FcaMatrix(unittest.TestCase):
         self.assertIn("inset 0 0 0 2px", self.t)          # leaning: outlined, so it differs from strong when faded
         self.assertIn('const NONE = "#C9CED6";', self.t)
 
+    def test_labour_co_op_names_split_at_the_first_parenthesis(self):
+        """'Alex Norris (Labour (Co-op), Nottingham North)' read as name
+        'Alex Norris (Labour' and party 'Co-op)' (20 October 2026)."""
+        src = open(os.path.join(ROOT, "tools", "make_5ca_matrix.py"), encoding="utf-8").read()
+        self.assertIn('name[:name.index(" (")]', src)
+        page = os.path.join(ROOT, "partner_site", "5ca-matrix.html")
+        if os.path.exists(page):
+            data = json.loads(re.search(r"const DATA = (\{.*?\});\n", open(page, encoding="utf-8").read(), re.S).group(1))
+            self.assertFalse([m["n"] for m in data["members"] if " (" in m["n"]])
+
     def test_the_builder_uses_the_template(self):
         src = open(os.path.join(ROOT, "tools", "make_5ca_matrix.py"), encoding="utf-8").read()
         self.assertIn('TEMPLATE = os.path.join(ROOT, "templates", "fca_matrix.html")', src)

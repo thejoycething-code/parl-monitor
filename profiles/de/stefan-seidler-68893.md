@@ -9,10 +9,10 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68893`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no” 2, “abstain” 1, “yes” 1.
-By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1; marriage and family: “no” 1; surrogacy and embryology: “no” 1.
+Recorded positions (3): “abstain” 1, “no” 1, “yes” 1.
+By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1.
 
 Every vote:
 
@@ -20,7 +20,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | abstain | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | fraktionslos (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (1)
@@ -28,6 +27,16 @@ Every vote:
 - **Committees:** Haushaltsausschuss (Beratende Mitglieder).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Koordinator (Tätigkeit vor Mitgliedschaft im Bundestag), Ministerium für Justiz, Europa und Verbraucherschutz des Landes Schleswig-Holstein |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

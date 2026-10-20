@@ -8,10 +8,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68909`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -19,7 +20,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (3)
@@ -27,6 +27,29 @@ Every vote:
 - **Committees:** Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung (Vorsitzender; ordentliches Mitglied); Haushaltsausschuss (stellvertretendes Mitglied); Parlamentarischer Beirat für nachhaltige Entwicklung und Zukunftsfragen (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (14)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Erster Vorsitzender des Vorstandes, ehrenamtlich, Freunde des Viktualienmarkts e.V. |  |  |  |
+|  | Lehrbeauftragter (bis 18.05.2026), Hochschule für angewandte Wissenschaften München |  |  |  |
+|  | Mitglied des ASA-Programmbeirates, ehrenamtlich (bis 13.06.2025), Engagement Global gemeinnützige GmbH |  |  |  |
+|  | Mitglied des Aufsichtsrates, ehrenamtlich (ab 02.09.2025 bis 30.06.2026), Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (ab 24.06.2025), Afrika-Verein der deutschen Wirtschaft e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (bis 31.07.2026), Verein zur Förderung nationaler und internationaler Künstler der Spitzenklasse e.V. |  |  |  |
+|  | Mitglied des politischen Beirates, ehrenamtlich, Baker Tilly Stiftung gemeinnützige GmbH |  |  |  |
+|  | Mitglied des politischen Beirates, ehrenamtlich, Stiftung Neues Konzerthaus München |  |  |  |
+|  | Mitglied des Präsidiums, ehrenamtlich (ab 16.09.2025), Help - Hilfe zur Selbsthilfe e.V. |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich (bis 15.09.2025), Help - Hilfe zur Selbsthilfe e.V. |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich, Deutsche Afrika Stiftung e.V. |  |  |  |
+|  | Referent, Rückkehrrecht (Berufliche Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), BARMER Krankenkasse, Berlin, |  |  |  |
+|  | Vizepräsident, ehrenamtlich (ab 12.11.2025), Deutsche Afrika Stiftung e.V. |  |  |  |
+|  | Vorsitzender des Parlamentarischen Beirates, ehrenamtlich, Deutsch-Mosambikanische Gesellschaft e.V. |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 10 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

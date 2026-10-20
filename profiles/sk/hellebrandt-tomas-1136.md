@@ -20,6 +20,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 Recorded positions (25): “Z (za)” 14, “0 (neprítomný)” 8, “P (proti)” 2, “? (zdržal sa)” 1.
 By area (every vote): religious freedom: “Z (za)” 14, “0 (neprítomný)” 2, “P (proti)” 2, “? (zdržal sa)” 1; marriage and family: “0 (neprítomný)” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 15, against it 1.
 
 The latest 20:
 
@@ -39,7 +40,7 @@ The latest 20:
 | 20 Dec 2023 | Z (za) | PS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Dvořák. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/200…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52864) · bill's areas | religious freedom |
 | 20 Dec 2023 | Z (za) | PS (at the vote) | [Hlasovanie o námetke posl. Krajčí. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a orga…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52865) · bill's areas | religious freedom |
 | 20 Dec 2023 | Z (za) | PS (at the vote) | [Hlasovanie o námietke posl. Remišová. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52866) · bill's areas | religious freedom |
-| 20 Dec 2023 | Z (za) | PS (at the vote) | [Neplatné hlasovanie. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústred…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52867) · bill's areas | religious freedom |
+| 20 Dec 2023 | Z (za) | PS (at the vote) | [Neplatné hlasovanie. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ústred…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52867) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
 | 20 Dec 2023 | Z (za) | PS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Števulová, body: 1 - 18, 20, 21, 23, 25, - 31, 33 - 36, 38 - 50. Vlád…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52868) · bill's areas | religious freedom |
 | 20 Dec 2023 | Z (za) | PS (at the vote) | [Hlasovanie o námietke p. Števulová. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a org…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52869) · bill's areas | religious freedom |
 | 20 Dec 2023 | Z (za) | PS (at the vote) | [Hlasovanie o námietke p. Plaváková. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a org…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52870) · bill's areas | religious freedom |

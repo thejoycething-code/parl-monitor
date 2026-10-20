@@ -182,15 +182,17 @@ class StoreTests(unittest.TestCase):
 
 
 class ComingUpTests(unittest.TestCase):
+    # The classic Coming up (19 October 2026: kept under Reference in the
+    # countdown edition, renamed; tested on render_classic).
     def test_never_collected_says_so(self):
-        text = aum.render_edition(store(), TODAY)
+        text = aum.render_classic(store(), TODAY)
         self.assertIn("## Coming up", text)
         self.assertIn("tools/au_schedule.py has not run on this store", text)
 
     def test_the_section_names_the_next_sittings_and_says_what_it_cannot_see(self):
         conn = store()
         run(conn, FakeClient(pages()))
-        text = aum.render_edition(conn, TODAY)
+        text = aum.render_classic(conn, TODAY)
         section = text.split("## Coming up")[1].split("\n## ")[0]
         self.assertIn("aph.gov.au, which refuses our collectors", section)
         self.assertIn("**House**: next sitting Monday 12 October", section)
@@ -205,7 +207,7 @@ class ComingUpTests(unittest.TestCase):
         vet = next(r for r in aus.parse_open(fixture("frl_open_disallowance.json"))
                    if r["title_id"] == "F2026L00816")
         run(conn, FakeClient(pages()), acts_watch={vet["acts"][0]: ([6], "test")})
-        section = aum.render_edition(conn, TODAY).split("## Coming up")[1].split("\n## ")[0]
+        section = aum.render_classic(conn, TODAY).split("## Coming up")[1].split("\n## ")[0]
         self.assertIn("F2026L00816", section)
         self.assertIn("House 15 September (passed), Senate no clock running", section)
         self.assertIn("Notice of a disallowance motion**: Senator Price, Senate, 16 September", section)
@@ -217,6 +219,8 @@ class ComingUpTests(unittest.TestCase):
         dissolved["value"][0]["DateDissolution"] = "2028-03-01"
         run(conn, FakeClient(pages(**{aus.PARLIAMENTS: dissolved})))
         self.assertIn("was dissolved on 2028-03-01", aum.render_edition(conn, TODAY))
+        self.assertIn("### Instruments open for disallowance and the Parliament's state",
+                      aum.render_edition(conn, TODAY))
 
     def test_day_runs_fold_consecutive_days_and_bridge_weekends(self):
         self.assertEqual(aum.day_runs(["2026-10-12", "2026-10-13", "2026-10-15"]),

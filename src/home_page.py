@@ -26,7 +26,7 @@ import html
 import os
 import re
 
-from src import country_site
+from src import country_site, parties
 from src.partner import _inline, topic_rank
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -608,6 +608,28 @@ def _tail(url):
     return (url or "").rstrip("/").rsplit("/", 1)[-1].lower()
 
 
+def _who(text):
+    """'Name (Party, Seat)' -> (name, party, seat), surviving a nested
+    parenthesis in the party: 'Rachael Maskell (Labour (Co-op), York Central)'."""
+    text = strip_md(text or "").strip()
+    if " (" not in text or not text.endswith(")"):
+        return text, "", ""
+    cut = text.index(" (")
+    party, _, seat = text[cut + 2:-1].partition(", ")
+    return text[:cut], party, seat
+
+
+def member_html(text):
+    """A member as the whole site shows one: the name, the shared party tag,
+    the seat (src/parties.py; Christopher, 20 October 2026)."""
+    name, party, seat = _who(text)
+    if party and party not in parties.PARTIES:     # another country's party: no colour on the UK list yet
+        return "<b>{0}</b>".format(e(strip_md(text or "").strip()))      # as before, unchanged
+    if not party:
+        return "<b>{0}</b>".format(e(name))
+    return "<b>{0}</b> {1}{2}".format(e(name), parties.tag(party), e(seat))
+
+
 def _ministers(sec, key_sec=None, pq_areas=None):
     """Every written answer the edition carries, grouped by issue: who asked
     which department, why it matters, and the question and answer behind a
@@ -671,9 +693,9 @@ def _ministers(sec, key_sec=None, pq_areas=None):
             title = ", ".join(t for t, _ in q["links"])
             badge = '<span class="key">KEY</span>' if q.get("key") else ""
             if q["dept"]:
-                who = '<div class="qa-who"><b>{0}</b> asked <b>{1}</b></div>'.format(e(q["who"]), e(q["dept"]))
+                who = '<div class="qa-who">{0} asked <b>{1}</b></div>'.format(member_html(q["who"]), e(q["dept"]))
             else:       # a key question the grouped answers did not carry: the edition gives member and number only
-                who = '<div class="qa-who"><b>{0}</b> · {1} · {2}</div>'.format(e(q["who"]), e(q.get("house", "")), e(q.get("label", "")))
+                who = '<div class="qa-who">{0} · {1} · {2}</div>'.format(member_html(q["who"]), e(q.get("house", "")), e(q.get("label", "")))
             qa = ('<details><summary>Question and answer</summary><div class="qa-q"><span>Asked</span>{0}</div>'
                   '<div class="qa-a"><span>Answered{1}</span>{2}</div></details>').format(
                       "".join("<p>{0}</p>".format(md(x)) for x in q["asked"]),
@@ -1092,8 +1114,7 @@ def _people(sec, members=None, words=None):
     for _, _, r, d in top:
         label = strip_md(r[0])
         name = re.sub(r"\s*\(.*$", "", label).strip()
-        meta = label[len(name):].strip().strip("()")
-        meta = re.sub(r"\)\s*\(x\d+$", "", meta)
+        _n, party, seat = _who(re.sub(r"\s*\(x\d+\)$", "", label))
         direction = strip_md(r[d])
         low = direction.lower()
         cls = "with" if low.startswith("with us") else ("against" if low.startswith("against") else "neutral")
@@ -1106,7 +1127,8 @@ def _people(sec, members=None, words=None):
         link = re.search(r"\]\(([^)]+)\)", r[0])
         rows.append('<div class="pp-row">{0}<div class="pp-b"><a href="{1}">{2}</a> <span class="st2 {3}">{4}</span>'
                     '<small>{5}</small><p>{6}</p></div></div>'.format(
-                        face, e(link.group(1)) if link else "#", e(name), cls, e(direction), e(meta),
+                        face, e(link.group(1)) if link else "#", e(name), cls, e(direction),
+                        (parties.tag(party) if party else "") + e(seat),
                         md(r[d + 1]) if d + 1 < len(r) else ""))
     return ('<div class="card"><h2>{0} <a href="{3}">5CA →</a></h2>'
             '<p class="sub">{4}</p>{1}'
@@ -1218,6 +1240,7 @@ def render(doc, counts=None, built=None, extra=None):
     }
     for k, v in fill.items():
         page = page.replace("{{" + k + "}}", v)
+    page = parties.inject(page)
     return page
 
 

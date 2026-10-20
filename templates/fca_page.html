@@ -46,7 +46,7 @@ a { color:var(--blue-deep); text-decoration:none; } a:hover { text-decoration:un
 .mrow img { width:32px; height:32px; border-radius:50%; object-fit:cover; background:var(--blue-tint); flex:none; }
 .mrow > span { min-width:0; } .mrow b { display:block; font-weight:500; color:var(--head); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .mrow b a { color:inherit; } .mrow small { font-size:11.5px; color:#8b9098; display:flex; align-items:center; gap:5px; }
-.pdot { display:inline-flex; align-items:center; justify-content:center; width:14px; height:14px; border-radius:50%; flex:none; color:#fff; font-size:6.5px; font-weight:900; box-shadow:0 0 0 1px #fff, 0 0 0 2px var(--line); }
+/*__PARTY_CSS__*/
 .thin { font-size:9.5px; font-weight:700; letter-spacing:.08em; color:#B0864A; text-transform:uppercase; }
 .more { display:block; width:100%; border:0; font:inherit; font-size:12.5px; font-weight:500; color:var(--blue-deep); padding:9px 12px; background:#f7f9fc; text-align:left; cursor:pointer; }
 .fnote { font-size:12.5px; color:#8b9098; padding:10px 12px; margin:0; }
@@ -92,30 +92,23 @@ td.neg { color:var(--red); font-weight:700; } td.pos { color:#2E7D32; font-weigh
 const DATA = __DATA__;
 const COLS = [["++","Strong ally","k-pp"],["+","Leans our way","k-p"],["0","No position","k-z"],["-","Leans against","k-m"],["--","Strong opponent","k-mm"]];
 const SIGN = c => c.replace("--","−−").replace(/^-$/,"−");
-const PARTY_C = {"Labour":"#E41C3E","Labour (Co-op)":"#E41C3E","Conservative":"#0087DC","Liberal Democrat":"#FAA61A",
-  "Scottish National Party":"#FDF38E","Green Party":"#02A95B","Reform UK":"#1EB8D0","Plaid Cymru":"#008672",
-  "Democratic Unionist Party":"#D46A4C","Sinn Féin":"#326760","Social Democratic & Labour Party":"#2AA82C",
-  "Alliance":"#F6CB2F","Ulster Unionist Party":"#48A5EE","Traditional Unionist Voice":"#201863","Your Party":"#FF3131",
-  "Restore Britain":"#051D3F","Independent":"#B9BEC4","Speaker":"#B9BEC4"};
-const SHORT = {"Labour":"Lab","Labour (Co-op)":"Lab","Conservative":"Con","Liberal Democrat":"LD","Reform UK":"Reform",
-  "Scottish National Party":"SNP","Green Party":"Green","Sinn Féin":"SF","Democratic Unionist Party":"DUP","Plaid Cymru":"PC","Independent":"Ind"};
+/*__PARTY_JS__*/
 const MAIN = ["Labour","Conservative","Liberal Democrat","Reform UK"];
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fam = p => /^Labour/.test(p) ? "Labour" : p;
 let cur = 0, party = "", q = "", open = {};
 
-function initials(p){ return (SHORT[p] || p.split(/\s+/).map(w => w[0]).join("")).slice(0,3).replace(/^Lab$/,"L").replace(/^Con$/,"C").replace(/^Reform$/,"R"); }
 function mrow(m){
   const [id, name, p, seat, conf] = m;
-  return `<div class="mrow"><img loading="lazy" src="https://members-api.parliament.uk/api/Members/${esc(id)}/Thumbnail" alt=""><span><b><a href="/mp-votes.html#mp-${esc(id)}">${esc(name)}</a></b><small><span class="pdot" style="background:${PARTY_C[p] || "#B9BEC4"}">${esc(initials(p))}</span>${esc(seat)}${conf === "thin" ? ' <span class="thin">thin</span>' : ""}</small></span></div>`;
+  return `<div class="mrow"><img loading="lazy" src="https://members-api.parliament.uk/api/Members/${esc(id)}/Thumbnail" alt=""><span><b><a href="/mp-votes.html#mp-${esc(id)}">${esc(name)}</a></b><small>${ptag(p)}${esc(seat)}${conf === "thin" ? ' <span class="thin">thin</span>' : ""}</small></span></div>`;
 }
 function matches(m){ return (!party || (party === "Others" ? !MAIN.includes(fam(m[2])) : fam(m[2]) === party))
   && (!q || (m[1] + " " + m[2] + " " + m[3]).toLowerCase().includes(q)); }
 function split(list){
   const c = {}; list.forEach(m => { const k = MAIN.includes(fam(m[2])) ? fam(m[2]) : "Other"; c[k] = (c[k] || 0) + 1; });
   const order = Object.entries(c).sort((a, b) => (a[0] === "Other") - (b[0] === "Other") || b[1] - a[1]);
-  const col = k => k === "Other" ? "#B9BEC4" : PARTY_C[k];
-  return `<div class="pbar">${order.map(([k, n]) => `<i style="flex:${n};background:${col(k)}"></i>`).join("")}</div>${order.map(([k, n]) => `${esc(SHORT[k] || k.toLowerCase())} ${n}`).join(" · ")}`;
+  const col = k => k === "Other" ? "#B9BEC4" : pcol(k);
+  return `<div class="pbar">${order.map(([k, n]) => `<i style="flex:${n};background:${col(k)}"></i>`).join("")}</div>${order.map(([k, n]) => (k === "Other" ? "other " : ptag(k)) + n).join(" ")}`;
 }
 function render(){
   const a = DATA.areas[cur];

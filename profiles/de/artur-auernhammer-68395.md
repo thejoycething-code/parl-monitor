@@ -8,10 +8,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68395`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 2, “no” 1, “yes” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “no\_show” 2, “no” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -19,7 +20,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (5)
@@ -27,6 +27,23 @@ Every vote:
 - **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (ordentliches Mitglied); Ausschuss für Sport und Ehrenamt (Obmann; ordentliches Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (stellvertretendes Mitglied); Auswärtiger Ausschuss (stellvertretendes Mitglied); Unterausschuss Rüstungs- und Proliferationskontrolle, Nichtverbreitung und internationale Abrüstung (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Landwirt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Landwirt - selbständig |  |  |  |
+|  | Landwirt, Landwirt - selbständig |  |  |  |
+|  | Mitglied des Beirates für sparkassenpolitische Grundsatzfragen (ab 18.11.2025), Sparkassenverband Bayern |  |  |  |
+|  | Mitglied des Kreistages, Landkreis Weißenburg-Gunzenhausen |  |  |  |
+|  | Mitglied des Stadtrates, Stadt Weißenburg in Bayern |  |  |  |
+|  | Mitglied des Stiftungsrates (ab 01.11.2025), Deutsche Stiftung für Engagement und Ehrenamt (DSEE) |  |  |  |
+| Einkommen ab 01.07.2026 | Mitglied des Beirates für sparkassenpolitische Grundsatzfragen (ab 18.11.2025), Sparkassenverband Bayern |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Mitglied des Beirates für sparkassenpolitische Grundsatzfragen (ab 18.11.2025), Sparkassenverband Bayern |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 23 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

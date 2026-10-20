@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68895`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “abstain” 2, “no\_show” 1, “yes” 1.
-By area (every vote): abortion: “abstain” 2; free speech and civil liberties: “yes” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “abstain” 2, “yes” 1.
+By area (every vote): abortion: “abstain” 2; free speech and civil liberties: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (2)
@@ -28,6 +28,21 @@ Every vote:
 - **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied); Ausschuss für Tourismus (Obmann; ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Angestellter (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), AfD-Fraktion im Kreistag Vorpommern-Rügen |  |  |  |
+|  | Fraktionsvorsitzender (bis April 2025), Hansestadt Stralsund |  |  |  |
+|  | Mitglied der Bürgerschaft, Hansestadt Stralsund |  |  |  |
+|  | Mitglied des Kreistages, Landkreis Vorpommern-Rügen |  |  |  |
+|  | Selbstständiger Grafik- und Mediengestalter (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Strela Medien |  |  |  |
+|  | Selbstständiger Grafik- und Mediengestalter, Strela Medien |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 2 February 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -44,7 +44,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, intel, stance
+from src import db, intel, parties, stance
 
 OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-sheets.html"),
            os.path.join(ROOT, "docs", "5ca-sheets.html"))
@@ -169,6 +169,7 @@ tfoot td.lab { font-weight:500; font-size:.94em; }
 .prow { display:grid; grid-template-columns:12rem 1fr 3.5rem; gap:.7rem; align-items:center; padding:.26rem 0; border-bottom:1px solid var(--line); font-size:.84rem; }
 .prow .pn { display:flex; align-items:center; gap:.5rem; font-weight:700; }
 .prow .sw { width:12px; height:12px; border-radius:2px; flex:none; }
+/*__PARTY_CSS__*/
 .prow .pb { display:flex; height:16px; gap:2px; }
 .prow .pb i { display:block; border-radius:2px; }
 .prow .tot { text-align:right; color:var(--mute); font:700 .8rem/1 "Roboto Condensed", sans-serif; }
@@ -256,11 +257,7 @@ const COLS = ["++","+","0","-","--"];
 const CLS = {"++":"pp","+":"p","0":"z","-":"m","--":"mm"};
 const CK = ["pp","p","z","m","mm"];
 const CCOL = {pp:"#1B7F3B", p:"#7BC47F", z:"#C3C8CF", m:"#E58A86", mm:"#B80000"};
-const PCOL = {"Labour":"#E4003B","Labour (Co-op)":"#E4003B","Conservative":"#0087DC","Liberal Democrat":"#FAA61A",
-  "Reform UK":"#12B6CF","Green Party":"#02A95B","Scottish National Party":"#F1D400","Plaid Cymru":"#005B54",
-  "Democratic Unionist Party":"#D46A4C","Sinn Féin":"#326760","Social Democratic & Labour Party":"#2AA82C",
-  "Alliance":"#F6CB2F","Ulster Unionist Party":"#48A5EE","Traditional Unionist Voice":"#0C3A6A",
-  "Crossbench":"#8A8F96","Non-affiliated":"#B0B5BC","Bishops":"#7C3AED","Lord Speaker":"#555","Speaker":"#555"};
+/*__PARTY_JS__*/
 const PORDER = ["Labour","Labour (Co-op)","Conservative","Liberal Democrat","Reform UK","Scottish National Party",
   "Crossbench","Independent","Non-affiliated","Green Party","Democratic Unionist Party","Sinn Féin","Plaid Cymru","Bishops"];
 const areaSel = document.getElementById("area"), q = document.getElementById("q"),
@@ -300,7 +297,6 @@ function chg(d, good){
   const cls = good ? ((d * good > 0) ? "up" : "dn") : "";
   return '<span class="chg ' + cls + '">' + (d > 0 ? "&#9650; +" : "&#9660; ") + d + '</span>';
 }
-function pcol(p){ return PCOL[p] || "#8A8F96"; }
 function areaName(){ return areaSel.options[areaSel.selectedIndex].text; }
 function renderBoard(){
   const rows = allRows(), t = tally(rows), pt = prevTally(t, rows), N = rows.length;
@@ -337,7 +333,7 @@ function renderBoard(){
   const names = Object.keys(byP).sort((a, b) => (sum(byP[b]) - sum(byP[a])) || a.localeCompare(b));
   document.getElementById("parties").innerHTML = names.map(p => {
     const tp = byP[p];
-    return '<div class="prow"><div class="pn"><i class="sw" style="background:' + pcol(p) + '"></i>' + esc(p) + '</div><div class="pb">' +
+    return '<div class="prow"><div class="pn">' + ptag(p) + esc(p) + '</div><div class="pb">' +
       tp.map((n, i) => n ? '<i style="flex:' + n + ';background:' + CCOL[CK[i]] + '" title="' + COLS[i] + ' ' + n + '"></i>' : '').join("") +
       '</div><div class="tot">' + sum(tp) + '</div></div>'; }).join("");
 }
@@ -389,7 +385,7 @@ function showSeat(m){
   const p = DATA.placements[areaSel.value][m.i]; if (!p) return;
   const c = p[0], moved = movedSet().has(String(m.i)), loy = loyaltyLine(m);
   document.getElementById("seatcard").innerHTML = '<b class="k">Seat</b><div class="nm">' + esc(m.n) + '</div>' +
-    '<div class="mt">' + esc(m.p) + ' &middot; ' + esc(m.s) + (loy ? '<br>' + loy : '') + '</div>' +
+    '<div class="mt">' + ptag(m.p) + esc(m.s) + (loy ? '<br>' + loy : '') + '</div>' +
     '<div style="margin-top:.4rem"><span class="pl ' + CK[c] + '" style="background:' + CCOL[CK[c]] + '">' + COLS[c] + '</span> ' +
     '<span class="conf">' + (p[2] >= 0 ? TIER[p[2]] + ' &middot; ' + p[1] + ' evidence items' : p[1] + ' evidence items') + '</span></div>' +
     '<div style="margin-top:.35rem">' + flagHtml(p[4] || 0, moved) + '</div>';
@@ -492,7 +488,7 @@ function render(){
       (m.tu != null ? ', voted in ' + m.tu + '%' : '');
   const body = rows.length ? '<tbody>' + rows.map(r =>
       '<tr class="' + CLS[r.c] + '"><td class="dm">' + nameCell(r) +
-      conf(r) + '<span class="meta">' + r.m.p + ', ' + r.m.s + loyalty(r.m) + '</span></td>' +
+      conf(r) + '<span class="meta">' + ptag(r.m.p) + esc(r.m.s) + loyalty(r.m) + '</span></td>' +
       COLS.map(c => '<td class="c' + (c === r.c ? " on" : "") + '">' +
                     (c === r.c ? "1" : "") + '</td>').join("") +
       '<td class="c"></td></tr>').join("") + '</tbody>' : "";
@@ -627,7 +623,7 @@ def write_chamber(house, options, stamp, dataset):
         page = handle.read()
     day = datetime.date.fromisoformat(stamp)
     monday = day - datetime.timedelta(days=day.weekday())      # "week of" the Monday
-    page = (page.replace("__BANNER__", BANNER_PARTNER)
+    page = (parties.inject(page).replace("__BANNER__", BANNER_PARTNER)
                 .replace("__HOUSE_LABEL__", "MPs" if house == "Commons" else "Peers")
                 .replace("__HOUSE__", house)
                 .replace("__AREA_OPTIONS__", options)
@@ -720,7 +716,7 @@ def main():
       for path, banner, dataset in ((outputs[0], BANNER_PARTNER, dataset_partner),
                                     (outputs[1], BANNER_INTERNAL, dataset_internal)):
           os.makedirs(os.path.dirname(path), exist_ok=True)
-          page = (PAGE.replace("__BANNER__", banner)
+          page = (parties.inject(PAGE).replace("__BANNER__", banner)
                       .replace("__PROFILE_PREFIX__",
                                "mp-votes.html#mp-" if house == "Commons" else "")
                       .replace("__TITLE__", title)

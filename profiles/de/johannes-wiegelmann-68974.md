@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68974`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,14 +21,35 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
 
 ## Committees and groups (5)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (stellvertretendes Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied); Innenausschuss (ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied der Stadtverordnetenversammlung, ehrenamtlich, Stadt Bad Soden-Salmünster |  |  |  |
+|  | Mitglied des Kreistages, ehrenamtlich (ab 01.04.2026), Main-Kinzig-Kreis |  |  |  |
+|  | Mitglied des Ortsbeirates Salmünster, ehrenamtlich, Stadt Bad Soden-Salmünster |  |  |  |
+|  | Rechtsanwalt (ab 24.06.2025), Wessing & Partner |  | income level 1 |  |
+|  | Rechtsanwalt (bis 23.06.2025), Wessing & Partner |  | income level 1 |  |
+|  | Rechtsanwalt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Wessing & Partner |  |  |  |
+|  | Stellv. Mitglied der Betriebskommission, ehrenamtlich (bis 31.03.2026), Kurbetrieb der Stadt Bad Soden-Salmünster |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 24 July 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

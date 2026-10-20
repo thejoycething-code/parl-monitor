@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68790`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,14 +21,42 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Jul 2026 | [Versorgung von transgeschlechtlichen und nichtbinären Menschen sicherstellen](https://dip.bundestag.de/vorgang/-/337315) | 337315 | Antrag: named on the cover with the Fraktion | sex-based rights |
+| 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
 
 ## Committees and groups (4)
 
 - **Committees:** Ausschuss für Arbeit und Soziales (stellvertretendes Mitglied); Gemeinsamer Ausschuss (ordentliches Mitglied); Petitionsausschuss (Obmann; ordentliches Mitglied); Wahlprüfungsausschuss (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (13)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Lehrer, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Freistaat Sachsen, Dresden, |  |  |  |
+|  | Mitglied des Aufsichtsrates, Abfall-Logistik Leipzig GmbH (ALL) |  |  |  |
+|  | Mitglied des Aufsichtsrates, Interzero Plastics Sorting Leipzig GmbH (vormals Abfallverwertung Leipzig GmbH (AVL)) |  |  |  |
+|  | Mitglied des Aufsichtsrates, Leipziger Messe GmbH |  |  |  |
+|  | Mitglied des Aufsichtsrates, Städtisches Bestattungswesen Leipzig GmbH |  |  |  |
+|  | Mitglied des Beirates Deutsches Musikinformationszentrum (miz), ehrenamtlich (ab 15.07.2025) - wird nicht mehr auf der Website des Bundestages angezeigt, Deutscher Musikrat gemeinnützige GmbH |  |  |  |
+|  | Mitglied des Beirates für Menschen mit Behinderung, Bundesarbeitsgemeinschaft Inklusionsfirmen e.V. |  |  |  |
+|  | Mitglied des Beirates für Menschen mit Behinderung, Stadt Leipzig |  |  |  |
+|  | Mitglied des Kleingartenbeirates, Stadt Leipzig |  |  |  |
+|  | Mitglied des Stadtrates, Stadt Leipzig |  |  |  |
+|  | Vorsitzender des Finanzausschusses, Stadt Leipzig |  |  |  |
+| Einkommen im Jahr 2025 | Mitglied des Stadtrates, Stadt Leipzig |  |  |  |
+| Einkommen im Jahr 2026 | Mitglied des Stadtrates, Stadt Leipzig |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

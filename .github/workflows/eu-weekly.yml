@@ -169,6 +169,13 @@ jobs:
         # Scored once, ever: the weekly cost is the week's NEW matched
         # rows, single digits. Spend lands in api_spend as 'eu-triage'.
         run: python3 tools/eu_triage.py | tee /tmp/eu-triage.log
+      - name: The shared agenda (the countdown's sitting days and tables)
+        # tools/country_agenda.py eu, as jobs/eu-weekly.sh runs it (19 October
+        # 2026): eu_agenda and eu_committees mapped into country_agenda, before
+        # the edition. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/country_agenda.py eu | tee /tmp/eu-shared-agenda.log \
+            || echo "  [gap] the shared agenda step failed for eu" | tee -a /tmp/eu-shared-agenda.log
       - name: Pull open Commission initiatives, write the EU edition, DM the summary
         # SEQUENTIAL with the steps above: same SQLite file throughout,
         # and the edition renders what the collectors and judge just wrote.

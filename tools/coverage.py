@@ -644,6 +644,9 @@ FEEDS = [
     # institution's first gob.pe page are re-read and re-stamped every run
     # (tools/pe_regions.py), new norms or not.
     ("pe_regional_norms", "last_seen", 7, 4, "Regional governments' and Lima Metropolitana's council acts, El Peruano and gob.pe (Peru weekly)"),
+    # Every request of the current period is re-listed and re-stamped every
+    # run (tools/pe_questions.py, 20 October 2026).
+    ("pe_questions", "last_seen", 7, 4, "Written requests for information, both chambers (Peru weekly)"),
     # Ecuador (9 October 2026). MEASURED which re-stamp: the register and the
     # roster are re-read whole every run, and the vote list is re-read from
     # the last stored vote's date less a fortnight, so the latest votes are
@@ -727,6 +730,9 @@ FEEDS = [
     ("pa_members", "last_seen", 7, 4, "Asamblea deputies (Panama weekly)"),
     ("pa_bills", "last_seen", 7, 4, "Asamblea bills, segLegis (Panama weekly)"),
     ("pa_agenda", "last_seen", 7, 4, "Asamblea orden del dia (Panama weekly)"),
+    # Every run re-reads the actas of the month under the newest stored one
+    # and restamps them (tools/pa_tallies.py, 20 October 2026).
+    ("pa_tallies", "last_seen", 7, 4, "Plenary vote tallies from the actas, Legispan (Panama weekly)"),
     # Honduras (9 October 2026). MEASURED which re-stamp: the deputies, the
     # sessions list and the four "recent expedientes" lists are re-read whole
     # every run, so all three move every week; press releases arrive at about 150 a month. Agenda
@@ -748,6 +754,10 @@ FEEDS = [
     ("uy_questions", "last_seen", 7, 4, "Pedidos de informes (Uruguay weekly)"),
     ("uy_sittings", "last_seen", 7, 4, "Diario de Sesiones index (Uruguay weekly)"),
     ("uy_laws", "last_seen", 31, 31, "Laws promulgated, from IMPO (Uruguay weekly)"),
+    # Decrees asked of IMPO (20 October 2026, src/secondary_leg_sources/uy.py):
+    # every run asks at least the three numbers past the newest decree and
+    # re-stamps them, so the table moves every week the step runs.
+    ("uy_decrees", "last_seen", 7, 4, "Decrees asked of IMPO (Uruguay weekly, secondary legislation)"),
     # Venezuela (10 October 2026). MEASURED: every run re-stamps each item the
     # list pages show back to a week before the newest stored, so the table
     # moves every month even when nothing is on our ground.
@@ -986,7 +996,8 @@ AWAITING_FIRST_RUN = {
                                   "scheduled 9 October 2026; its tables fill on its first run"),
     "El Salvador weekly": (("sv_members", "sv_divisions", "sv_dictamenes", "sv_sessions", "sv_piezas"),
                            "scheduled 9 October 2026; its tables fill on its first run"),
-    "Peru weekly": (("pe_members", "pe_bills", "pe_divisions", "pe_rulings", "pe_regional_norms"),
+    "Peru weekly": (("pe_members", "pe_bills", "pe_divisions", "pe_rulings", "pe_regional_norms",
+                     "pe_questions"),
                     "scheduled 9 October 2026; its tables fill on its first run"),
     "Ecuador weekly": (("ec_members", "ec_roster", "ec_divisions", "ec_rulings"),
                        "scheduled 9 October 2026; its tables fill on its first run"),
@@ -1536,6 +1547,8 @@ AWAITING_STEP_UNTIL = {
                           "eleven country weeklies on merge; it fills on the first of them"),
     "gov_docs": ("2026-10-26", "the gov docs step (tools/gov_docs_step.sh) joins 23 "
                      "country weeklies on merge; it fills on the first of them"),
+    "uy_decrees": ("2026-11-01", "the Uruguay weekly's secondary legislation step (IMPO's decrees, "
+                   "20 October 2026) joins it on merge; it fills on the first Saturday run"),
     "sec_leg": ("2026-11-02", "the secondary legislation step (tools/secondary_leg_step.sh) "
                 "joins 22 country weeklies on merge; it fills on the first with an instrument "
                 "on our ground"),

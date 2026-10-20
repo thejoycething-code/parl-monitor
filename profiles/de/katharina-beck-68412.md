@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68412`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no” 2, “yes” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no” 1; surrogacy and embryology: “no” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (3)
@@ -28,6 +28,25 @@ Every vote:
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Wirtschaft und Energie (stellvertretendes Mitglied); Finanzen (Sprecherin; ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied des Beirates „Making Sustainable Finance Work in Germany“ (ab 25.05.2025), Climate & Company - The Berlin Institute for Climate Training and Research gemeinnützige GmbH |  |  |  |
+|  | Mitglied des Beirates, Forum Ökologisch-Soziale Marktwirtschaft e.V. (FÖS) |  |  |  |
+|  | Mitglied des Boards 4 Impact (ab 12.11.2025), Bundesinitiative Impact Investing e.V. |  |  |  |
+|  | Mitglied des Kuratoriums (ab 24.09.2025), Stiftung Fonds zur Finanzierung der kerntechnischen Entsorgung (KENFO) |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Stiftung Verantwortungseigentum c/o Einhorn Products GmbH |  |  |  |
+|  | Mitglied des Politischen Beirates, Berliner Steuergespräche e.V. |  |  |  |
+|  | Mitglied des politischen Beirates, Wirtschaftsvereinigung der Grünen e.V. |  |  |  |
+|  | Mitglied des Prüfungsauschusses, Kreditanstalt für Wiederaufbau (KfW) |  |  |  |
+|  | Mitglied des Verwaltungsrates, Kreditanstalt für Wiederaufbau (KfW) |  |  |  |
+| Einkommen im Jahr 2026 | Mitglied des Risiko- und Kreditausschusses, Kreditanstalt für Wiederaufbau (KfW) |  | income level 2 |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 28 May 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

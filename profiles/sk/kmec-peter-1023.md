@@ -14,12 +14,13 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: HLAS - SD (first 25 November 2025, last 10 June 2026).
+- Recorded at votes in the store: HLAS - SD (first 25 November 2025, last 18 June 2026).
 
 ## Votes on our ground (71)
 
 Recorded positions (71): “Z (za)” 43, “P (proti)” 18, “? (zdržal sa)” 10.
 By area (every vote): abortion: “Z (za)” 11, “P (proti)” 6, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 7, “P (proti)” 4, “? (zdržal sa)” 2; parental rights and education: “Z (za)” 15, “? (zdržal sa)” 5, “P (proti)” 5; free speech and civil liberties: “Z (za)” 9, “P (proti)” 6, “? (zdržal sa)” 1; religious freedom: “? (zdržal sa)” 1; marriage and family: “Z (za)” 31, “P (proti)” 15, “? (zdržal sa)” 5; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 5, “P (proti)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 61 vote(s): with their party's majority 61, against it 0.
 
 The latest 20:
 

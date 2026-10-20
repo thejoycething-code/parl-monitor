@@ -152,6 +152,12 @@ bash tools/gov_docs_step.sh au
 # gov docs (which it mirrors), so comment and disallowance deadlines are
 # this week's countdown rows. Never fatal.
 bash tools/secondary_leg_step.sh au
+# The shared agenda (tools/country_agenda.py au, src/agendas/au.py, 19 October
+# 2026): maps what tools/au_schedule.py stored into country_agenda, the
+# countdown layout's sitting-days line and This week / Further afield tables.
+# After that step, before the edition. A failure is a [gap]; the edition
+# renders from the last run.
+python3 tools/country_agenda.py au || echo "  [gap] the shared agenda step failed for au"
 if git ls-files --error-unmatch "editions/au-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/au_monitor.py --edition

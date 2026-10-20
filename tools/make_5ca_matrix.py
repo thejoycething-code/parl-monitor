@@ -26,7 +26,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, intel, stance
+from src import db, intel, parties, stance
 
 PEERS_OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-peers-matrix.html"),
                  os.path.join(ROOT, "docs", "5ca-peers-matrix.html"))
@@ -68,9 +68,13 @@ def main():
                                      house=house):
             mid = r["member_id"]
             if mid not in members:
+                # The first " (" opens the detail: rindex split "Alex Norris
+                # (Labour (Co-op), Nottingham North)" inside the party's own
+                # parenthesis, so 43 Labour (Co-op) MPs read "Alex Norris (Labour"
+                # with a "Co-op)" party (fixed 20 October 2026).
                 name, party, seat = r["decision_maker"], "", ""
                 if " (" in name and name.endswith(")"):
-                    name, detail = name[:name.rindex(" (")], name[name.rindex(" (") + 2:-1]
+                    name, detail = name[:name.index(" (")], name[name.index(" (") + 2:-1]
                     party, _, seat = detail.partition(", ")
                 members[mid] = {"i": mid, "n": name, "p": party or "Unknown",
                                 "s": seat or "-", "c": [None] * len(areas),
@@ -102,7 +106,7 @@ def main():
           os.makedirs(os.path.dirname(path), exist_ok=True)
           with open(TEMPLATE, encoding="utf-8") as handle:
               template = handle.read()
-          page = (template.replace("__BANNER__", banner)
+          page = (parties.inject(template).replace("__BANNER__", banner)
                       .replace("__TITLE__", title)
                       .replace("__HOUSE_LABEL__", "House of Commons" if house == "Commons" else "House of Lords")
                       .replace("__WHO__", "MPs" if house == "Commons" else "peers")

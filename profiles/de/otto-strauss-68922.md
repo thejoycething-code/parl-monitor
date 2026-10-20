@@ -7,10 +7,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68922`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “abstain” 2, “yes” 2.
-By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “yes” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “yes” 2, “abstain” 1.
+By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -18,14 +19,44 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Jul 2026 | [Pro familia von der Schwangerschaftskonfliktberatung ausschließen - Ungeborenes Leben schützen](https://dip.bundestag.de/vorgang/-/337053) | 337053 | Antrag: named on the cover with the Fraktion | abortion |
+| 15 Oct 2025 | [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/-/326902) | 326902 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Jul 2026 | [Fragen zur LSBTQ-Politik der Bundesregierung und zum Selbstbestimmungsgesetz](https://dip.bundestag.de/vorgang/-/337162) | 337162 | Kleine Anfrage: named on the cover with the Fraktion | gender medicine and children, sex-based rights |
+| 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
+| 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
+| 29 Sep 2025 | [Umgang der Bundesregierung mit dem Abschlussbericht der Kommission zur reproduktiven Selbstbestimmung und Fortpflanzungsmedizin](https://dip.bundestag.de/vorgang/-/326260) | 326260 | Kleine Anfrage: named on the cover with the Fraktion | surrogacy and embryology |
 
 ## Committees and groups (3)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen (ordentliches Mitglied); Verkehrsausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Fraktionsvorsitzender (bis 01.11.2025), Stadt Arnsberg |  |  |  |
+|  | Geschäftsführer (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), German Gyro Aviation GmbH |  |  |  |
+|  | Mitglied des Kreistages (ab 01.11.2025), Hochsauerlandkreis |  |  |  |
+|  | Mitglied des Prüfungsrates, Deutscher Aero Club e.V. (DAeC) |  |  |  |
+| Einkommen ab 01.11.2025 | Mitglied des Stadtrates, Stadt Arnsberg |  |  |  |
+| Einkommen bis 31.10.2025 | Mitglied des Stadtrates, Stadt Arnsberg |  | income level 1 |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 10 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
