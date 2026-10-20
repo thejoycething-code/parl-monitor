@@ -121,6 +121,14 @@ python3 tools/member_profiles.py de \
 export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
 python3 tools/country_vote_briefs.py --country de --send \
   || echo "  [gap] vote briefs failed for de; the next run retries"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, after the edition, from the store as it stands; sends nothing, no
+# social clips. A failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc de \
+  || echo "  [gap] debate packs failed for de; last week's packs stand"
 
 WEEK=$(TZ=Europe/London python3 -c "import datetime; t=datetime.date.today(); print((t - datetime.timedelta(days=t.weekday())).isoformat())")
 echo "German judge evaluation for week commencing $WEEK"

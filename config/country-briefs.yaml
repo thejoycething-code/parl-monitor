@@ -110,3 +110,27 @@ countries:
   hn: {list: ES LATAM, lang: es, language: "Spanish (Latin American, Honduras)", chamber: "Congreso Nacional",
        members: diputados, publisher: "Congreso Nacional de Honduras",
        terms: "diputados, el Pleno, el dictamen, el decreto, el debate"}
+  # The editions their own monitors render (21 October 2026, parity package 3):
+  # their bills come through the reader adapters in src/editions/ (no
+  # country5ca Spec, so the 5CA block points to each edition's own 5CA
+  # sheets). The EU's list is the campaigner's call, as tools/make_briefs.py
+  # leaves it for EU subjects (Christopher, 1 September 2026).
+  ca: {list: EN CA, lang: en, language: "English (Canadian spelling)", chamber: "Parliament of Canada",
+       chambers: {commons: "House of Commons", senate: "Senate"},
+       members: "MPs and senators", publisher: "Parliament of Canada (LEGISinfo)",
+       terms: "MPs, senators, the House of Commons, the Senate, second reading, committee stage, third reading, Royal Assent"}
+  us: {list: EN US, lang: en, language: "English (US spelling)", chamber: "United States Congress",
+       chambers: {house: "House of Representatives", senate: "Senate"},
+       members: "members of Congress", publisher: "Congress.gov",
+       terms: "representatives, senators, the House, the Senate, committee markup, floor vote, cloture"}
+  ie: {list: EN IE, lang: en, language: "English (Irish spelling)", chamber: "Houses of the Oireachtas",
+       chambers: {dail: "Dáil Éireann", seanad: "Seanad Éireann"},
+       members: "TDs and senators", publisher: "Houses of the Oireachtas",
+       terms: "TDs, senators, the Dáil, the Seanad, Second Stage, Committee Stage, Report Stage"}
+  au: {list: EN AU, lang: en, language: "English (Australian spelling)", chamber: "Parliament of Australia",
+       chambers: {house: "House of Representatives", senate: "Senate"},
+       members: "MPs and senators", publisher: "Parliament of Australia",
+       terms: "MPs, senators, the House of Representatives, the Senate, second reading, committee inquiry, third reading"}
+  eu: {list: "[CAMPAIGNER: which list(s)]", lang: en, language: "English (for every list's copy step)",
+       chamber: "European Parliament", members: MEPs, publisher: "European Parliament",
+       terms: "MEPs, the European Parliament, the plenary, the committee, the report, amendments, trilogue"}

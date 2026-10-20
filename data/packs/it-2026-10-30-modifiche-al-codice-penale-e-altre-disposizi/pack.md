@@ -1,8 +1,6 @@
 # Dossier per il dibattito: Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso
 
-**CAMPIONE: costruito da un archivio di prova. Non inviare.**
-
-*Preparato il 2026-10-10 dall'archivio; nulla è stato scaricato.*
+*Preparato il 2026-10-20 dall'archivio; nulla è stato scaricato.*
 
 **Data del dibattito:** 2026-10-30  
 **Italy**
@@ -18,6 +16,7 @@
 ## All'ordine del giorno
 
 - 2026-10-30, Camera, Assembly: *Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso* https://www.camera.it/leg19/proxy19/calendari_assemblea?file=comunicazioni.principale.20261001
+- 2026-10-30, Camera, Assembly: *Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso* https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261014
 
 ## Votazioni registrate su questo atto
 
@@ -25,7 +24,8 @@ Ancora nessuna votazione registrata su questo atto.
 
 ## Votazioni precedenti su questo tema
 
-Nessuna votazione precedente registrata su questo tema.
+- 2024-05-07, Camera: *Ordine del giorno n. 9/1018/7 CIANI PAOLO (PD-IDP) - Votazione Ordine del giorno 9/1018/7 PDL n. 1018* (*Modifica all'articolo 71 del codice del Terzo settore, di cui al decreto legislativo 3 luglio 2017, n. 117, in materia...*)
+  - Significato (in inglese): **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Modifica all'articolo 71 del codice del Terzo settore, di cui al decreto legislativo 3…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
 
 ## Collocazione 5CA
 
@@ -41,6 +41,10 @@ La fonte non pubblica l'elenco degli oratori prima del dibattito. Quando lo fa, 
 
 Nessuno si è discostato dal proprio gruppo in queste votazioni.
 
+## Presenze nella commissione che esamina il testo
+
+Le presenze in commissione non sono raccolte per questo paese (nessuna fonte aperta).
+
 ## Membri
 
 Tutti i membri con una posizione registrata su questo atto o tema. Le posizioni sono le parole del resoconto.
@@ -52,4 +56,5 @@ Tutti i membri con una posizione registrata su questo atto o tema. Le posizioni 
 
 - https://www.camera.it/leg19/126?leg=19&idDocumento=2562
 - https://www.camera.it/leg19/proxy19/calendari_assemblea?file=comunicazioni.principale.20261001
+- https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261014
 - config/it_stance.yaml
