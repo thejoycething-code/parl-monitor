@@ -730,9 +730,9 @@ FEEDS = [
     ("pa_members", "last_seen", 7, 4, "Asamblea deputies (Panama weekly)"),
     ("pa_bills", "last_seen", 7, 4, "Asamblea bills, segLegis (Panama weekly)"),
     ("pa_agenda", "last_seen", 7, 4, "Asamblea orden del dia (Panama weekly)"),
-    # Actas are published about seven weeks after the sitting; a new one is
-    # stored as it appears (tools/pa_tallies.py, 20 October 2026).
-    ("pa_tallies", "first_seen", 70, 4, "Plenary vote tallies from the actas, Legispan (Panama weekly)"),
+    # Every run re-reads the actas of the month under the newest stored one
+    # and restamps them (tools/pa_tallies.py, 20 October 2026).
+    ("pa_tallies", "last_seen", 7, 4, "Plenary vote tallies from the actas, Legispan (Panama weekly)"),
     # Honduras (9 October 2026). MEASURED which re-stamp: the deputies, the
     # sessions list and the four "recent expedientes" lists are re-read whole
     # every run, so all three move every week; press releases arrive at about 150 a month. Agenda

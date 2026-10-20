@@ -121,6 +121,7 @@ SCHEMA = SCHEMA + (
         snippet      TEXT,                -- the acta's words around the tally
         url          TEXT,                -- the acta's PDF
         first_seen   TEXT,
+        last_seen    TEXT,                -- restamped whenever the acta is read again
         PRIMARY KEY (acta_id, seq)
     )""",
 )

@@ -114,11 +114,12 @@ def store(conn, rec, today):
             ficha = hit[0][0] if len(hit) == 1 else None
         conn.execute(
             "INSERT INTO pa_tallies (acta_id, seq, acta, date, favor, contra, abstencion, proyecto, stage, "
-            "ficha, snippet, url, first_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(acta_id, seq) "
-            "DO UPDATE SET favor=excluded.favor, contra=excluded.contra, abstencion=excluded.abstencion, "
-            "proyecto=excluded.proyecto, stage=excluded.stage, ficha=excluded.ficha, snippet=excluded.snippet",
+            "ficha, snippet, url, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
+            "ON CONFLICT(acta_id, seq) DO UPDATE SET favor=excluded.favor, contra=excluded.contra, "
+            "abstencion=excluded.abstencion, proyecto=excluded.proyecto, stage=excluded.stage, "
+            "ficha=excluded.ficha, snippet=excluded.snippet, last_seen=excluded.last_seen",
             (acta_id, i, title, date, t["favor"], t["contra"], t["abstencion"], t["proyecto"], t["stage"],
-             ficha, t["snippet"], pdf, today))
+             ficha, t["snippet"], pdf, today, today))
     conn.commit()
     return got
 
