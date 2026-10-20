@@ -1005,7 +1005,11 @@ CREATE TABLE IF NOT EXISTS eu_ecis (
   supporters INTEGER, prev_supporters INTEGER,
   support_link TEXT,
   areas TEXT, matched_terms TEXT, tier INTEGER,
-  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  -- The register's details record (20 October 2026, tools/eu_eci.py), for
+  -- an ONGOING initiative on our ground: when collection opened and its
+  -- deadline, ISO dates. NULL when not read.
+  collection_start TEXT, deadline TEXT
 );
 CREATE TABLE IF NOT EXISTS eu_cmte_meetings (
   uid TEXT PRIMARY KEY,           -- eMeeting event uid
@@ -2544,6 +2548,11 @@ def init_db(conn):
         conn.execute("ALTER TABLE eu_divisions ADD COLUMN outcome TEXT")
     if ed_cols and "inherited_from" not in ed_cols:
         conn.execute("ALTER TABLE eu_divisions ADD COLUMN inherited_from TEXT")
+    # The ECI's collection dates (20 October 2026, tools/eu_eci.py details).
+    eci_cols = {r[1] for r in conn.execute("PRAGMA table_info(eu_ecis)")}
+    for column in ("collection_start", "deadline"):
+        if eci_cols and column not in eci_cols:
+            conn.execute("ALTER TABLE eu_ecis ADD COLUMN {0} TEXT".format(column))
     # Germany: the store already holds 68 Bundestag votes from the day the
     # tables carried no areas at all.
     dd_cols = {r[1] for r in conn.execute("PRAGMA table_info(de_divisions)")}

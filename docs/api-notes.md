@@ -1645,3 +1645,17 @@ now publishes `parl-monitor.db.gz` instead of the raw `parl-monitor.db`.
 - Holyrood: no recess list on a machine route except the Parliamentary Bureau's "Parliamentary Recess Dates" motions in `data.parliament.scot/api/MotionsQuestionsAnswersMotionsBusiness?motionfilter=recess` (S7M-00153 for 2026, S7M-01014 for 2027). The parliament.scot recess page was still stale on 16 October 2026.
 - Senedd: the recess dates sit on business.senedd.wales calendar pages, which the Azure WAF refuses (403); `mgWebService.asmx/GetCalendarEvents` returns no events. The line therefore states the Plenary meetings (`GetMeetings?lCommitteeId=908`), which the web service serves to our own UA.
 - NI Assembly: the "Recess Dates" page (niassembly.gov.uk/about-the-assembly/general-information/) lists the Business Committee's agreed recesses; robots.txt allows it. "to dissolution" (Easter 2027) has no date and is not stated.
+
+## The ECI register's details record (20 October 2026, tools/eu_eci.py)
+
+The register's search (`core/api/register/search/<STATUS>/EN/0/200`) carries
+an initiative's id, title, status, supporter count and support link, but no
+dates. Probed live on 20 October 2026: the details record the register's
+own pages read, `core/api/register/details/<year>/<number>` (the search
+entry's `year` and `number`), answers our client (robots.txt allows it,
+through src/robots_guard) with `registrationDate`, `startCollectionDate`
+and `deadline` as 'dd/mm/yyyy' strings, plus the progress history and the
+statements-of-support report. The collector reads it only for an ONGOING
+initiative on our ground (one on 20 October 2026: ECI(2026)000011, "Stop
+Killing The Internet", collecting 25 August 2026 to 25 August 2027) and
+stores `collection_start` and `deadline` on eu_ecis.
