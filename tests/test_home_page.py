@@ -100,7 +100,7 @@ class Render(unittest.TestCase):
         self.assertEqual(len(re.findall(r'class="qa(?: is-key)?"', page)), 8 + 3)    # 8 replies + 3 key-only cards (20542 is already in a group)
         self.assertIn("<b>Migration</b><span>4 questions</span>", page)
         self.assertIn("<b>Sex based rights</b><span>1 question · 1 key</span>", page)
-        self.assertIn("<b>Suella Braverman (Reform UK, Fareham and Waterlooville)</b> asked <b>Home Office</b>", page)
+        self.assertIn('<b>Suella Braverman</b> <span class="ptag" style="background:#1EB8D0;color:#2B2F33" title="Reform UK">Reform</span>Fareham and Waterlooville asked <b>Home Office</b>', page)
         self.assertIn("<span>Answered (one reply to all 6)</span>", page)
         self.assertIn("Surrogacy: Reform, Child Rearing: Surrogacy, Surrogacy", page)
 
