@@ -398,7 +398,7 @@ class WrapSite(unittest.TestCase):
 
     def test_active_links(self):
         for path, href in (("5ca-peers.html", "/5ca.html"), ("5ca.html", "/5ca.html"), ("5ca-matrix.html", "/5ca.html"),
-                           ("de-issue-abortion.html", "/issues.html"), ("petitions.html", "/petitions.html")):
+                           ("issue-abortion.html", "/issues.html"), ("petitions.html", "/petitions.html")):
             self.assertEqual(home_page.active_for(path), href, path)
         # No sidebar link for these since 19 October 2026 (UK focus, no editions).
         for path in ("pl-votes.html", "archive/2026-10-12.html", "edition.html", "something-else.html"):

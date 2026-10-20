@@ -19,6 +19,7 @@ PARTNER_PASSPHRASE env var, fail-closed).
 from __future__ import annotations
 
 import html as html_lib
+import json
 import os
 import shutil
 import re
@@ -596,7 +597,7 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
            '<a href="/questions.html">Questions and answers</a> | '
            '<a href="/petitions.html">E-petitions on our ground</a> | '
            '<a href="/issues.html">Issue pages</a> | '
-           '<a href="/de-issues.html">Germany issue pages</a><br>' +
+           '<a href="/de/issues.html">Germany issue pages</a><br>' +
            vote_pages_nav(site_dir) + 'Archive: ' +
            " | ".join('<a href="/archive/{0}.html">{0}</a>'.format(w)
                       for w in sorted(archive_weeks, reverse=True)) + "</nav>")
@@ -712,4 +713,40 @@ export default async function middleware(request) {
 }
 ''')
     with open(os.path.join(site_dir, "vercel.json"), "w", encoding="utf-8") as handle:
-        handle.write('{ "version": 2, "public": false, "github": { "enabled": false } }\n')
+        handle.write(vercel_json())
+
+
+# The older German issue pages (src/de_issuepages.py, tools/de_issues.py) were
+# retired on 20 October 2026: the Germany edition's own issue pages,
+# /de/issues.html and /de/issue-<area>.html (src/country_pages.py, PR #297),
+# carry everything they showed. Every old address is sent permanently (308)
+# to its new one, so a link in an old edition, an email or a bookmark keeps
+# working. Three areas were renamed between the German taxonomy and the shared
+# one (free speech, prostitution, organ donation), so the list is spelled
+# out rather than derived; tests/test_country_pages.py checks every
+# destination is the page the build writes for that area.
+DE_ISSUE_REDIRECTS = (
+    ("/de-issues.html", "/de/issues.html"),
+    ("/de-issue-abortion.html", "/de/issue-abortion.html"),
+    ("/de-issue-assisted-dying.html", "/de/issue-assisted-dying.html"),
+    ("/de-issue-gender-medicine-children.html", "/de/issue-gender-medicine-children.html"),
+    ("/de-issue-conversion-practices.html", "/de/issue-conversion-practices.html"),
+    ("/de-issue-sex-based-rights.html", "/de/issue-sex-based-rights.html"),
+    ("/de-issue-parental-rights-education.html", "/de/issue-parental-rights-education.html"),
+    ("/de-issue-free-speech-online-safety.html", "/de/issue-free-speech-privacy-and-civil-liberties.html"),
+    ("/de-issue-freedom-of-religion.html", "/de/issue-freedom-of-religion.html"),
+    ("/de-issue-marriage-family.html", "/de/issue-marriage-family.html"),
+    ("/de-issue-surrogacy-embryology.html", "/de/issue-surrogacy-embryology.html"),
+    ("/de-issue-prostitution.html", "/de/issue-prostitution-trafficking-and-sexual-exploitation.html"),
+    ("/de-issue-organ-donation.html", "/de/issue-organ-donation-and-transplant-ethics.html"),
+)
+
+
+def vercel_json():
+    """partner_site/vercel.json: the deploy settings, and the permanent
+    redirects from retired addresses (DE_ISSUE_REDIRECTS). The page a
+    redirect lands on sits behind the passphrase gate (middleware.js) like
+    every other page."""
+    conf = {"version": 2, "public": False, "github": {"enabled": False},
+            "redirects": [{"source": a, "destination": b, "permanent": True} for a, b in DE_ISSUE_REDIRECTS]}
+    return json.dumps(conf, indent=2) + "\n"

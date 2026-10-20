@@ -117,7 +117,6 @@ VOTE_PAGES = {cc: "/{0}-votes.html".format(cc) for cc in (
     "at", "au", "be", "br", "ca", "ch", "de", "es", "eu", "fr", "hr", "hu", "ie", "it",
     "mx", "nl", "pl", "pt", "sk", "us")}
 VOTE_PAGES["latam"] = "/votes-countries.html"
-ISSUE_PAGES = {"de": "/de-issues.html"}       # Germany's older pages (src/de_issuepages.py)
 FIVECA_COUNTRIES = os.path.join(ROOT, "partner_site", "5ca-countries.html")
 _FIVECA_ANCHORS = None
 # The site the country pages are being built into or wrapped in: the
@@ -215,8 +214,6 @@ def edition(code):
     tools.append(("▤", "This week's edition", base + "edition.html", None, False))
     if _has(code, "issues.html"):
         tools.append(("◎", "Issue pages", base + "issues.html", None, False))
-    elif code in ISSUE_PAGES:
-        tools.append(("◎", "Issue pages", ISSUE_PAGES[code], None, False))
     if _has(code, "petitions.html"):
         tools.append(("✎", "Petitions", base + "petitions.html", None, False))
     if _has(code, "questions.html"):
@@ -294,9 +291,6 @@ def page_edition(path, active=None, value=None):
             return "/" + path, edition(cc)
         if cc in LATAM and "latam" in on:
             return active, edition("latam")
-    if re.match(r"^de-issues?(-.*)?\.html$", path) and "de" in on:
-        ed = edition("de")
-        return _tool(ed, "Issue pages") or ISSUE_PAGES["de"], ed
     return active, None
 
 

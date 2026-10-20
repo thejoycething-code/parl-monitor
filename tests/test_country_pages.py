@@ -246,6 +246,197 @@ class Verdicts(unittest.TestCase):
                          "with us: Za (signed reading)")
 
 
+def _vote(key, title, tally, group="B1", final=False, date="2026-06-20"):
+    return {"cc": "fr", "kind": "vote", "key": key, "date": date, "title": title, "url": "https://example.fr/" + key,
+            "areas": [2], "lines": ["Tally: " + tally], "group": group, "group_title": "Fin de vie", "final": final,
+            "meaning": {"yes": "Yes to " + key}}
+
+
+class VoteGroups(unittest.TestCase):
+    """Christopher, 20 October 2026: France's assisted-dying page listed 396
+    votes, one row per amendment. A bill with more than GROUP_OVER votes on a
+    page is drawn one row per article, its votes in a <details>; final votes
+    stay as their own rows above; a page without such a bill is unchanged."""
+
+    REJ = "20 for, 50 against (scrutin public ordinaire); result as recorded: “rejeté”"
+    ADO = "50 for, 20 against (scrutin public ordinaire); result as recorded: “adopté”"
+
+    def votes(self):
+        out = [_vote("a{0}".format(i), "l'amendement n° {0} de M. X à l'article 2 de la proposition".format(i),
+                     self.REJ if i else self.ADO, date="2026-06-{0:02d}".format(10 + i)) for i in range(4)]
+        out += [_vote("b{0}".format(i), "l'amendement n° 9{0} de Mme Y après l'article 3 de la proposition".format(i),
+                      self.REJ) for i in range(2)]
+        out += [_vote("c", "l'article 5 de la proposition", self.ADO),
+                _vote("d", "la motion de rejet préalable", self.REJ),
+                _vote("f", "l'ensemble de la proposition de loi", self.ADO, final=True, date="2026-07-15"),
+                _vote("s", "un autre texte", self.REJ, group="B2")]
+        return out
+
+    def page(self, gathered, vmap=None):
+        data = country_pages.issue_data(2, "Assisted dying", [], gathered, [], [], [], [], vmap or {}, TODAY)
+        return data, country_pages.issue_html(data, "Assisted dying", "France", TODAY)
+
+    def test_article_and_outcome_readings(self):
+        va, vo = country_pages.vote_article, country_pages.vote_outcome
+        self.assertEqual(va("l'amendement n° 636 de M. Renault après l'article 3 du projet de loi"), "After article 3")
+        self.assertEqual(va("l’amendement n° 1345 à l’article 3 bis de la proposition"), "Article 3 bis")
+        self.assertEqual(va("l'article 7 de la proposition de loi"), "Article 7")
+        self.assertEqual(va("Em. 2.0.2 (1a parte) , D'Elia e altri"), "After article 2")
+        self.assertEqual(va("Emm. 3.1 e 3.2"), "Article 3")
+        self.assertIsNone(va("poprawka 1"))
+        self.assertEqual(vo(self.REJ), "rejected")
+        self.assertEqual(vo(self.ADO), "adopted")
+        self.assertEqual(vo("0 for, 79 against; result as recorded: “Návrh neprešiel”"), "rejected")
+        self.assertEqual(vo("78 for, 1 against; result as recorded: “Návrh prešiel”"), "adopted")
+        self.assertEqual(vo("49 for, 209 against (Sénat, scrutin public)"), "rejected")   # no result stored: the tally
+        self.assertIsNone(vo("10 for, 10 against"))
+        self.assertIsNone(vo(""))
+
+    def test_a_big_bill_is_grouped_by_article(self):
+        data, page = self.page(self.votes())
+        self.assertEqual(len(data["votes"]), 10)
+        self.assertIn("Recorded votes (10)", page)
+        self.assertIn("Final and whole-bill votes (1)", page)
+        self.assertIn("l'ensemble de la proposition de loi", page.split("Final and whole-bill votes (1)")[1].split("<details>")[0])
+        self.assertIn("Amendments and other votes, by bill and article (8 votes in 3 rows)", page)
+        self.assertIn("Fin de vie (B1): 8 votes", page)
+        self.assertIn("<span>Article 2</span><span>4</span><span>2026-06-10 to 2026-06-13</span>"
+                      "<span>4 votes: 3 rejected, 1 adopted</span><span>not decided</span>", page)
+        self.assertIn("<span>After article 3</span><span>2</span>", page)
+        # two single votes (article 5, the motion) share one row rather than a row each
+        self.assertIn("<span>{0}</span><span>2</span>".format(country_pages.OTHERS), page)
+        self.assertEqual(page.count("<details>"), 3)
+        self.assertIn("Yes to a2", page)                            # each vote's own row, inside its group
+        self.assertIn('href="https://example.fr/a2"', page)
+        self.assertIn("Other votes (1)", page)                      # a bill with one vote: as before
+        self.assertIn("un autre texte", page.split("Other votes (1)")[1])
+        self.assertNotIn(country_pages.VOTE_GROUPS_TOKEN, page)
+        self.assertLess(page.index("Final and whole-bill votes (1)"), page.index('<div class="vg">'))
+
+    def test_a_shared_verdict_is_shown_else_mixed(self):
+        vs = self.votes()
+        vmap = {("fr", "a{0}".format(i)): "with us: Contre (signed reading)" for i in range(4)}
+        vmap[("fr", "b0")] = "with us: Contre (signed reading)"
+        _data, page = self.page(vs, vmap)
+        self.assertIn("<span>4 votes: 3 rejected, 1 adopted</span><span>with us: Contre (signed reading)</span>", page)
+        self.assertIn("<span>2 votes: 2 rejected</span><span>mixed</span>", page)
+
+    def test_a_small_page_is_drawn_as_before(self):
+        vs = [v for v in self.votes() if v["key"] in ("a0", "a1", "c", "f", "s")]
+        data, page = self.page(vs)
+        self.assertIsNone(country_pages.group_votes(data["votes"]))
+        self.assertNotIn("<details>", page)
+        self.assertNotIn("Final and whole-bill votes", page)
+        md = country_pages.issue_page(data, "Assisted dying", "France", TODAY)
+        self.assertIn("| Date | Vote | Tally | What a Yes meant | Verdict |", md)
+        self.assertEqual(md.count("| 2026-"), 5)
+
+    def test_votes_without_a_bill_are_never_grouped(self):
+        vs = [dict(v, group=None) for v in self.votes()]
+        data, page = self.page(vs)
+        self.assertIsNone(country_pages.group_votes(data["votes"]))
+        self.assertNotIn("<details>", page)
+
+    def test_the_amendment_text_names_the_article_when_the_title_does_not(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE amendment_text (cc TEXT, division_key TEXT, texts TEXT)")
+        conn.execute("INSERT INTO amendment_text VALUES ('pl', 'p1', ?)",
+                     (json.dumps([{"kind": "poprawka", "purpose": "w art. 12 ust. 2 nadać brzmienie"}]),))
+        conn.execute("INSERT INTO amendment_text VALUES ('pl', 'p2', ?)",
+                     (json.dumps([{"kind": "poprawka", "purpose": "skreślić pkt 3"}]),))
+        got = country_pages.vote_articles(conn, [{"cc": "pl", "kind": "vote", "key": "p1", "group": "10/1"},
+                                                 {"cc": "pl", "kind": "vote", "key": "p2", "group": "10/1"}])
+        self.assertEqual(got, {("pl", "p1"): "Article 12", ("pl", "p2"): "poprawka, no article given"})
+        self.assertEqual(country_pages.vote_articles(sqlite3.connect(":memory:"), []), {})
+
+
+class GermanSections(unittest.TestCase):
+    """Germany's own sections, moved from src/de_issuepages.py when the
+    older /de-issues.html pages were retired (20 October 2026)."""
+
+    def _conn(self):
+        from src import db
+        return db.init_db(db.connect(":memory:"))
+
+    def _spoke(self, conn, pid, speaker, areas="[5]", stance=2, constituency=None, mandate_won=None):
+        conn.execute("INSERT INTO de_members (person_id, name, party, parliament, constituency, mandate_won, "
+                     "first_seen, last_seen) VALUES (?,?,'AfD','5',?,?,?,?)",
+                     (pid, speaker, constituency, mandate_won, "2026-09-24", "2026-09-24"))
+        conn.execute("INSERT INTO de_speeches (speech_id, protocol, date, speaker, party, role, person_id, excerpt, "
+                     "text, areas, tier, first_seen, last_seen) VALUES (?,?,?,?,'AfD','member',?,'Etwas Gesagtes',"
+                     "'...',?,1,?,?)", ("s" + pid, "21/94", "2026-09-10", speaker, pid, areas, "2026-09-24", "2026-09-24"))
+        conn.execute("CREATE TABLE IF NOT EXISTS stance (ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, model TEXT, "
+                     "scored_at TEXT)")
+        if stance is not None:
+            conn.execute("INSERT INTO stance (ref, stance) VALUES (?,?)", ("de-speech:s" + pid, stance))
+        conn.commit()
+
+    def test_a_member_is_shown_the_seat_they_hold(self):
+        seat = country_pages.de_seat
+        self.assertEqual(seat("92 - Köln I (Bundestag 2025 - 2029)", "constituency"), "92 - Köln I (Bundestag 2025 - 2029)")
+        self.assertEqual(seat("92 - Köln I (Bundestag 2025 - 2029)", "list"), "list (92 - Köln I)")
+        self.assertEqual(seat(None, "list"), "list")
+        self.assertEqual(seat("92 - Köln I", None), "-")             # not profiled: no seat claimed
+
+    def test_the_page_reads_speakers_divisions_and_nothing_else(self):
+        conn = self._conn()
+        self._spoke(conn, "1", "Fabian Jacobi", constituency="92 - Köln I (Bundestag 2025 - 2029)", mandate_won="list")
+        self._spoke(conn, "2", "Ein Mitglied", stance=None)
+        self._spoke(conn, "3", "Anderes Thema", areas="[1]")
+        conn.execute("INSERT INTO de_divisions (vote_id, parliament, parliament_label, date, label, yes, no, areas, "
+                     "tier, first_seen, last_seen) VALUES ('v1','13','Bayern','2025-07-24','Keine Liberalisierung',"
+                     "110,36,'[5]',1,'2026-09-24','2026-09-24')")
+        conn.commit()
+        text = country_pages.german_extra(conn, 5, "Sex based rights", TODAY)
+        self.assertTrue(text.startswith("## Who has spoken (2)"))
+        self.assertIn("list (92 - Köln I)", text)
+        self.assertIn("not yet scored", text)                         # never read as neutral
+        self.assertNotIn("Anderes Thema", text)                       # another area
+        self.assertIn("No verdicts", text)
+        self.assertIn("110 yes / 36 no", text)
+        self.assertEqual(country_pages.german_extra(self._conn(), 1, "Abortion", TODAY), "")
+
+
+class RetiredGermanPages(unittest.TestCase):
+    """The older German issue pages are gone and their addresses redirect,
+    permanently, to the Germany edition's own pages."""
+
+    OLD = ("abortion", "assisted-dying", "conversion-practices", "free-speech-online-safety", "freedom-of-religion",
+           "gender-medicine-children", "marriage-family", "organ-donation", "parental-rights-education",
+           "prostitution", "sex-based-rights", "surrogacy-embryology")
+
+    def test_every_old_address_redirects_to_the_page_for_its_area(self):
+        from src import partner
+        got = dict(partner.DE_ISSUE_REDIRECTS)
+        self.assertEqual(got.pop("/de-issues.html"), "/de/issues.html")
+        self.assertEqual(sorted(got), sorted("/de-issue-{0}.html".format(s) for s in self.OLD))
+        old_names = intel.area_names(os.path.join(ROOT, "config", "taxonomy-de.yaml"))
+        labels = _labels()
+        for area, name in old_names.items():
+            if area in country_pages.HIDDEN:
+                continue
+            source = "/de-issue-{0}.html".format(country_pages.slug(name))
+            self.assertEqual(got[source], "/de/issue-{0}.html".format(country_pages.slug(labels[area])), source)
+
+    def test_the_committed_vercel_json_carries_them(self):
+        from src import partner
+        with open(os.path.join(SITE, "vercel.json"), encoding="utf-8") as h:
+            committed = h.read()
+        self.assertEqual(committed, partner.vercel_json())
+        conf = json.loads(committed)
+        self.assertEqual((conf["version"], conf["public"], conf["github"]), (2, False, {"enabled": False}))
+        self.assertTrue(all(r["permanent"] for r in conf["redirects"]))
+
+    def test_the_old_pages_are_gone_and_nothing_links_them(self):
+        names = os.listdir(SITE)
+        self.assertEqual([n for n in names if n.startswith("de-issue")], [])
+        for rel in ("issues.html", "edition.html"):
+            with open(os.path.join(SITE, rel), encoding="utf-8") as h:
+                page = h.read()
+            self.assertNotIn('href="/de-issue', page, rel)
+            self.assertIn('href="/de/issues.html"', page, rel)
+
+
 class UKUnchanged(unittest.TestCase):
     """The UK pages are byte for byte what they were."""
 
