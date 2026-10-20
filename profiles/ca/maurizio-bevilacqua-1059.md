@@ -1,0 +1,29 @@
+# Maurizio Bevilacqua
+
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+
+- **Party:** Liberal; latest seen in the member list
+- **Constituency or region:** Vaughan (Ontario)
+- **Status:** not on the source's current list
+- **Source id:** `1059`
+
+## Party history
+
+- Recorded at votes in the store: Liberal (first 21 April 2010, last 21 April 2010).
+
+## Votes on our ground (1)
+
+Recorded positions (1): “Nay” 1.
+By area (every vote): assisted dying: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 21 Apr 2010 | Nay | Liberal (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) | assisted dying, tier 2 |
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the division itself, and for senators the affiliation the Senate's vote page names: party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

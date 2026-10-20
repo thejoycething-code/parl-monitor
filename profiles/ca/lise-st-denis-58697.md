@@ -1,0 +1,43 @@
+# Lise St-Denis
+
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+
+- **Party:** Liberal; latest seen in the member list
+- **Constituency or region:** Saint-Maurice - Champlain (Quebec)
+- **Status:** not on the source's current list
+- **Source id:** `58697`
+
+## Party history
+
+- Recorded at votes in the store: Liberal (first 15 February 2012, last 6 October 2014).
+
+## Votes on our ground (15)
+
+Recorded positions (15): “Nay” 8, “Yea” 7.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 2; sex-based rights: “Yea” 1; free speech and civil liberties: “Nay” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 4, “Yea” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 6 Oct 2014 | Nay | Liberal (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** | prostitution and trafficking, tier 2 |
+| 29 Sep 2014 | Nay | Liberal (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** | prostitution and trafficking, tier 2 |
+| 29 Sep 2014 | Yea | Liberal (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** | prostitution and trafficking, tier 2 |
+| 25 Sep 2014 | Nay | Liberal (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/233) · **watched** | prostitution and trafficking, tier 2 |
+| 12 Jun 2014 | Nay | Liberal (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/205) · **watched** | prostitution and trafficking, tier 2 |
+| 28 May 2014 | Yea | Liberal (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy)](https://www.ourcommons.ca/members/en/votes/41/2/149) | assisted dying, tier 2 |
+| 28 May 2014 | Yea | Liberal (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy) (amendment)](https://www.ourcommons.ca/members/en/votes/41/2/148) | assisted dying, tier 2 |
+| 24 Apr 2013 | Yea | Liberal (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/members/en/votes/41/1/668) | religious freedom, tier 1 |
+| 6 Mar 2013 | Yea | Liberal (at the vote) | [2nd reading of Bill C-452, An Act to amend the Criminal Code (exploitation and trafficking in persons); on: An Act to amend the Criminal Co…](https://www.ourcommons.ca/members/en/votes/41/1/627) · **watched** | prostitution and trafficking, tier 2 |
+| 26 Sep 2012 | Nay | Liberal (at the vote) | [Private Members' Business M-312 (Special committee on subsection 223(1) of the Criminal Code)](https://www.ourcommons.ca/members/en/votes/41/1/466) | abortion, tier 2 |
+| 6 Jun 2012 | Yea | Liberal (at the vote) | [2nd reading of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression); on:…](https://www.ourcommons.ca/members/en/votes/41/1/271) · **watched** | sex-based rights, tier 2 |
+| 6 Jun 2012 | Nay | Liberal (at the vote) | [3rd reading and adoption of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadia…](https://www.ourcommons.ca/members/en/votes/41/1/269) · **watched** | free speech and civil liberties, tier 2 |
+| 9 May 2012 | Nay | Liberal (at the vote) | [Concurrence at report stage of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Cana…](https://www.ourcommons.ca/members/en/votes/41/1/190) · **watched** | free speech and civil liberties, tier 2 |
+| 4 Apr 2012 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-310, An Act to amend the Criminal Code (trafficking in persons); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/41/1/181) · **watched** | prostitution and trafficking, tier 2 |
+| 15 Feb 2012 | Nay | Liberal (at the vote) | [2nd reading of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/41/1/133) · **watched** | free speech and civil liberties, tier 2 |
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the division itself, and for senators the affiliation the Senate's vote page names: party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

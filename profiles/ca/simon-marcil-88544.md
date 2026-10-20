@@ -1,0 +1,50 @@
+# Simon Marcil
+
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+
+- **Party:** Bloc Québécois; latest seen in the member list
+- **Constituency or region:** Mirabel (Quebec)
+- **Status:** not on the source's current list
+- **Source id:** `88544`
+
+## Party history
+
+- Recorded at votes in the store: Bloc Québécois (first 21 March 2016, last 22 June 2021).
+
+## Votes on our ground (25)
+
+Recorded positions (25): “Nay” 15, “Yea” 10.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Nay” 12, “Yea” 6; conversion practices: “Yea” 1; free speech and civil liberties: “Yea” 1; religious freedom: “Yea” 3, “Nay” 2; organ donation: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 22 Jun 2021 | Yea | Bloc Québécois (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) | conversion practices, tier 1 |
+| 2 Jun 2021 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) | abortion, tier 1 |
+| 11 Mar 2021 | Yea | Bloc Québécois (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** | assisted dying, tier 1 |
+| 11 Mar 2021 | Nay | Bloc Québécois (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (amendment); on: An Act to…](https://www.ourcommons.ca/members/en/votes/43/2/71) · **watched** | assisted dying, tier 2 |
+| 11 Mar 2021 | Yea | Bloc Québécois (at the vote) | [Motion for closure; on: An Act to amend the Criminal Code (medical assistance in dying)](https://www.ourcommons.ca/members/en/votes/43/2/70) · **watched** · bill's areas | assisted dying, tier 1 |
+| 22 Feb 2021 | Yea | Bloc Québécois (at the vote) | [Opposition Motion (Religious minorities in China)](https://www.ourcommons.ca/members/en/votes/43/2/56) | religious freedom, tier 2 |
+| 22 Feb 2021 | Yea | Bloc Québécois (at the vote) | [Opposition Motion (Religious minorities in China) (amendment)](https://www.ourcommons.ca/members/en/votes/43/2/55) | religious freedom, tier 2 |
+| 21 Feb 2017 | Yea | Bloc Québécois (at the vote) | [Opposition Motion (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/201) | free speech and civil liberties, religious freedom, tier 2 |
+| 16 Jun 2016 | Nay | Bloc Québécois (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/103) | assisted dying, tier 1 |
+| 16 Jun 2016 | Yea | Bloc Québécois (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/102) | assisted dying, tier 2 |
+| 15 Jun 2016 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-223, An Act to establish the Canadian Organ Donor Registry and to coordinate and promote organ donation throughout Ca…](https://www.ourcommons.ca/members/en/votes/42/1/101) | organ donation, tier 1 |
+| 31 May 2016 | Nay | Bloc Québécois (at the vote) | [3rd reading and adoption of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance i…](https://www.ourcommons.ca/members/en/votes/42/1/76) | assisted dying, tier 2 |
+| 31 May 2016 | Yea | Bloc Québécois (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (recommittal to a c…](https://www.ourcommons.ca/members/en/votes/42/1/75) | assisted dying, tier 2 |
+| 30 May 2016 | Nay | Bloc Québécois (at the vote) | [Concurrence at report stage of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistanc…](https://www.ourcommons.ca/members/en/votes/42/1/74) | assisted dying, tier 2 |
+| 30 May 2016 | Yea | Bloc Québécois (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/73) | assisted dying, tier 2 |
+| 30 May 2016 | Nay | Bloc Québécois (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/72) | assisted dying, tier 1 |
+| 30 May 2016 | Nay | Bloc Québécois (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/71) | assisted dying, tier 2 |
+| 30 May 2016 | Nay | Bloc Québécois (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/70) | assisted dying, tier 1 |
+| 30 May 2016 | Nay | Bloc Québécois (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/69) | assisted dying, tier 2 |
+| 30 May 2016 | Yea | Bloc Québécois (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/68) | assisted dying, tier 2 |
+
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The caucus the House of Commons prints for each member on the division itself, and for senators the affiliation the Senate's vote page names: party at the vote. Paired members place nobody.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).
