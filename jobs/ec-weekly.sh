@@ -53,6 +53,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_vote_briefs.py --country ec --send \
     || echo "  [gap] vote briefs failed for ec; the next run retries"
 fi
+# Government publications and secondary legislation (20 October 2026, branch
+# gaps-latam): the Registro Oficial's issue sumarios (src/gov_doc_sources/ec.py,
+# its WordPress feeds, about ten requests) into gov_docs, then the decrees,
+# acuerdos, resoluciones and ordinances on our ground into sec_leg
+# (src/secondary_leg_sources/ec.py, a mirror). Never fatal: a source that
+# failed is a [gap] line and a gaps row.
+bash tools/gov_docs_step.sh ec
+bash tools/secondary_leg_step.sh ec
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/ec.json (committed with data/). Never stops the run.
