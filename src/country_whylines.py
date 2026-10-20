@@ -24,8 +24,10 @@ tools/session_judge.sh, in jobs/editions-session-judge.sh), never by the
 paid API (src/paid_ai.py stays off; nothing here reads a key).
 
 THE ITEMS, per country edition (the fifteen countdown editions of
-src/country_countdown.py, Germany through tools/de_monitor.py and Canada
-through tools/ca_monitor.py):
+src/country_countdown.py, Germany through tools/de_monitor.py, Canada
+through tools/ca_monitor.py and, since 20 October 2026, Australia through
+tools/au_monitor.py and src/editions/au.py, keyed by au_speeches'
+speech_key; tools/country_whylines.py, AUSTRALIA):
 
   row       a countdown row: the big dates, This week and Further afield.
             ONE sentence, at most 35 words. Keyed as the editions key their
@@ -204,6 +206,11 @@ def save(conn, results, today, model=SESSION_MODEL):
 
 # --- the check ------------------------------------------------------------------
 
+# Spellings that are names, not spelling (20 October 2026, Australia): the
+# Australian Labor Party, "Labor" for short, is spelt so; "Labour" would be
+# wrong. Capitalised only: a lower-case "labor" is still American spelling.
+PROPER_NAMES = {"Labor"}
+
 def _digits(text):
     """The numbers in a text as bare digit strings ('1.234,5' -> '12345')."""
     return {re.sub(r"\D", "", m.group(0)) for m in _NUMBER.finditer(text or "")}
@@ -249,6 +256,8 @@ def check_line(kind, line, source_text):
     from src.brief_narratives import US_SPELLINGS
     record = {w.lower() for w in re.findall(r"\w+", source_text or "")}
     for m in US_SPELLINGS.finditer(text):
+        if m.group(0) in PROPER_NAMES:
+            continue
         if m.group(0).lower() not in record:
             return "American spelling {0!r}".format(m.group(0))
     if not ENGLISH.search(text):
@@ -302,6 +311,8 @@ THE RULES, the UK judge's, for staff:
     outcome or motive that is not in the item. A line with a number of two
     or more digits that the item's text does not hold is refused.
   * British spelling, no em dashes, no markdown, end with a full stop.
+    Australian records use Australian spelling ("program"); write British
+    ("programme"), but a name keeps its own ("Labor", the party).
   * Where the record does not say enough to write the line, write UNCLEAR.
 
 Change nothing else: not the `### item:` lines, not the records, no new

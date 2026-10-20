@@ -44,6 +44,13 @@ only a bill did. Committee-stage amendments are moved by sheet number and
 their text is on aph.gov.au, which refuses our collectors, so they always
 read "bill only" until phase 1b.
 
+WHAT EACH MEMBER ARGUED (20 October 2026). Each Debate line carries, under
+it, the free session judge's one English sentence on what the member argued
+(src/country_whylines.py, written in jobs/editions-session-judge.sh, which
+then rewrites this edition) where it has read the speech; the countdown rows
+and big dates carry its why-lines through the shared countdown. Absent, the
+edition is as before.
+
 SCORES ARE OPTIONAL. Everything renders with no judge run at all (CLAUDE.md:
 everything must run with TRIAGE=stub). The judge (tools/au_triage.py) is
 the free session judge (jobs/au-session-judge.sh, Claude Code on the Mac
@@ -457,17 +464,27 @@ def _speeches(conn, where, params=()):
     return [r for r in rows if visible(r["areas"])]
 
 
-def speech_line(r, names):
+def speech_line(r, names, said=None):
+    """One speech: who, when, on what, a short excerpt and the link; and,
+    under it, what the member argued in one English sentence where the free
+    session judge has written it (src/country_whylines.py, `said` from its
+    load(conn, "au"); 20 October 2026), as Canada's debates carry theirs.
+    No line, nothing under it."""
     bills = json.loads(r["bill_ids"] or "[]")
     on = clip(r["minor_heading"] or r["major_heading"] or "?", 80)
     if bills:
         on += " ({0})".format(", ".join("[{0}]({1})".format(b, bill_url(b)) for b in bills[:2]))
-    return ("- {0} **{1}**, {2}, {3} ({4}){5}, on {6}: \"{7}\" [Hansard]({8}). "
+    text = ("- {0} **{1}**, {2}, {3} ({4}){5}, on {6}: \"{7}\" [Hansard]({8}). "
             "*Areas: {9} (matched on {10}).*".format(
                 score_mark(r["triage_score"]), r["chamber"].title(), r["date"],
                 r["name"] or "?", PARTY.get(r["party"], r["party"] or "?"),
                 KIND_LABEL.get(r["kind"], ""), on, clip(r["excerpt"], 200), r["url"],
                 names_of(visible(r["areas"]), names), FROM_LABEL.get(r["areas_from"], "?")))
+    from src import country_whylines
+    line = (said or {}).get(country_whylines.item_key("au", "speech", r["speech_key"]))
+    if line:
+        text += "\n  - *Argued:* {0}".format(oneline(line))
+    return text
 
 
 def render_debate(conn, today, since, month, names):
@@ -475,19 +492,31 @@ def render_debate(conn, today, since, month, names):
     head = "## Debate"
     if week is None:
         return [head, "", "*Debates were not collected for this edition.*", ""]
+    from src import country_whylines
+    said = country_whylines.load(conn, "au")
     note = ("*Speeches and motions on our ground in the House and the Senate, from the "
             "OpenAustralia Foundation's parse of the Hansard: matched on the speaker's own "
             "words, or on the bill being debated for a full speech (150 words or more) that "
             "matched nothing itself. One line each and the link, never the speech.*")
+
+    def noted(lines):
+        # As Canada's debates (tools/ca_monitor.debate_section): say what the
+        # "Argued" lines are, only when one is shown.
+        if any("\n  - *Argued:*" in ln for ln in lines):
+            return note.rstrip("*") + (" Under a speech, the Argued line says in one sentence what the "
+                                       "member argued, where the free session judge has read the excerpt.*")
+        return note
     if week:
-        out = ["{0} this week ({1})".format(head, len(week)), "", note, ""]
-        out += [speech_line(r, names) for r in week[:DEBATE_LINES]]
+        shown = [speech_line(r, names, said) for r in week[:DEBATE_LINES]]
+        out = ["{0} this week ({1})".format(head, len(week)), "", noted(shown), ""]
+        out += shown
         if len(week) > DEBATE_LINES:
             out.append("\n_...and {0} more._".format(len(week) - DEBATE_LINES))
         return out + [""]
     recent = _speeches(conn, "date > ? AND date <= ?", (month, today)) or []
-    out = ["{0} (none this week; last 30 days: {1})".format(head, len(recent)), "", note, ""]
-    out += [speech_line(r, names) for r in recent[:DEBATE_LINES]] or [
+    shown = [speech_line(r, names, said) for r in recent[:DEBATE_LINES]]
+    out = ["{0} (none this week; last 30 days: {1})".format(head, len(recent)), "", noted(shown), ""]
+    out += shown or [
         "*No speech on our ground in the last 30 days, or the debates backfill has not reached "
         "them yet (it reads newest days first).*"]
     if len(recent) > DEBATE_LINES:

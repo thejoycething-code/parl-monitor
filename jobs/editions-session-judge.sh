@@ -145,7 +145,7 @@ else
   fi
   # THE WHY-LINES (19 October 2026; src/country_whylines.py): the short
   # English lines the UK home and edition carry, for the countdown editions,
-  # Germany and Canada: a row's why-line, a key question's two-sentence
+  # Germany, Canada and (20 October 2026) Australia: a row's why-line, a key question's two-sentence
   # summary, a speech's "what they argued" (the 5CA card). A budget of their
   # own (COUNTRY_WHYLINES_MAX, 200 a week, 20 to a session), after the scores
   # and meanings so they never starve the editions' own judge; before the
@@ -156,8 +156,25 @@ else
   # and 198 were pending, so 60 never caught up. session_judge.sh stops when
   # the queue is empty, so a normal week is three or four sessions of 20; the
   # cap only bounds a backlog week (ten sessions at most). docs/mac-mini.md.
+  # Still 200 with Australia (20 October 2026): 58 to 85 new items a week in
+  # all (store 0de35edac113, Sundays 13 September to 18 October), Australia's
+  # 21 to 63 in a sitting week and none in a recess; about 150 at worst.
   SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import country_whylines; print(country_whylines.PROMPT)')" \
     bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-200}" 20 || rc=1
+  # AUSTRALIA (20 October 2026): its edition is rendered by its own monitor
+  # (tools/au_monitor.py, Fridays), not by edition_judge --rerender, so when
+  # the why-lines above wrote any Australian line today, its latest edition
+  # of the last seven days is rewritten here (no DM; the Friday weekly sent
+  # it), as jobs/au-session-judge.sh rewrites it with the scores. The rewrite
+  # guard (src/monitor_countdown.write_guarded) keeps an edition built from a
+  # newer agenda run than this store's.
+  if python3 tools/country_whylines.py --wrote au; then
+    LATEST=$(ls editions/au-monitor-*.md 2>/dev/null | sort | tail -1 | sed 's/.*au-monitor-\(.*\)\.md/\1/')
+    WEEK_AGO=$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=7))')
+    if [ -n "$LATEST" ] && [[ ! "$LATEST" < "$WEEK_AGO" ]]; then
+      python3 tools/au_monitor.py --edition --date "$LATEST" || { echo "  [gap] the Australian edition was not rewritten with its why-lines"; rc=1; }
+    fi
+  fi
 fi
 
 if [ -z "$gap" ]; then
