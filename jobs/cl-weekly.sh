@@ -31,7 +31,24 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/cl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS")" || rc=$?
+# The third argument keeps 300 s for the amendment-text step below.
+python3 tools/cl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 300)" || rc=$?
+# What a vote is ON, not just its title (20 October 2026, tools/amendment_text.py,
+# src/amendtext_cl.py): the Cámara's votes on "Proyecto de Resolución N° 72" and
+# "Proyecto de Acuerdo N° 20" carry no text in its open data, and www.camara.cl
+# refuses us; the session diary the BCN publishes (datos.bcn.cl's SPARQL, weeks
+# after the sitting) reads each one's title in full. Matched with taxonomy-es; a
+# tier-1 term in that reading adds its areas to the vote (amendment_text). After
+# the collector and any reclassify, before the briefs and alerts read the areas.
+# New reads within its budget (the BCN asks 10 s between requests); the rest wait
+# a week. Its failure (exit other than 0 or 3) is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc cl --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
 # Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py):
 # this country's watched and tier-1 votes not briefed yet, written to
 # data/briefs/ and sent in one DM to Chris alone, de-duplicated in

@@ -25,7 +25,8 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import amendtext_au, amendtext_ie, member_registers as mr  # noqa: E402
-from src.agendas import au as au_agenda  # noqa: E402
+from src import au_houselive as au_agenda  # noqa: E402
+from src.agendas import au as au_map  # noqa: E402
 from src.http import FetchError  # noqa: E402
 from src.secondary_leg_sources import ca as ca_secleg  # noqa: E402
 
@@ -100,13 +101,13 @@ class HouseLiveTests(unittest.TestCase):
         self.assertEqual(nxt, "2026-10-26")
         self.assertEqual(len(points), 1)            # "Debate to be adjourned." is procedure
         p = points[0]
-        self.assertEqual((p["time"], p["refs"], p["kind"]), ("09:00", ["r7553"], "plenary"))
+        self.assertEqual((p["time"], p["bills"], p["source"]), ("09:00", ["r7553"], "program"))
         self.assertEqual(p["status"], "Government business - Notices")
-        self.assertNotIn("—", p["title"])
+        self.assertNotIn("—", p["text"])
 
     def test_notice_paper_keeps_only_items_that_link_a_bill(self):
         points = au_agenda.parse_notice_paper(next_page(NP), "2026-10-15")
-        self.assertEqual([p["refs"] for p in points], [["r7559"]])
+        self.assertEqual([p["bills"] for p in points], [["r7559"]])
         self.assertIn("may be called", points[0]["status"])
 
     def test_a_soft_404_is_not_published(self):
@@ -119,10 +120,29 @@ class HouseLiveTests(unittest.TestCase):
                  au_agenda.DAILY_PROGRAM.format("2026-10-15"): next_page(DP),
                  au_agenda.NOTICE_PAPER.format("2026-10-15"): next_page(NP),
                  au_agenda.DAILY_PROGRAM.format("2026-10-26"): "<p>This page could not be found.</p>"}
-        got = au_agenda.fetch(FakeClient(pages), "2026-10-15", 63, log=lambda *a: None)
-        self.assertEqual(got.next_sitting, "2026-10-26")
-        self.assertEqual(sorted(p["item_id"].split("/")[0] for p in got.points), ["dp", "np"])
-        self.assertTrue(any("HouseLive Daily Program 2026-10-27" in g for g in got.gaps))
+        days, items, nxt, read, gaps = au_agenda.fetch(FakeClient(pages), "2026-10-15", log=lambda *a: None)
+        self.assertEqual((nxt, read), ("2026-10-26", 1))
+        self.assertEqual(days, ["2026-10-15", "2026-10-26", "2026-10-27"])
+        self.assertEqual(sorted(i["source"] for i in items), ["notice paper", "program"])
+        self.assertTrue(any("HouseLive Daily Program 2026-10-27" in g for g in gaps))
+
+    def test_the_agenda_maps_the_houses_business_and_calendar(self):
+        aus = _load("au_schedule")
+        from src import db
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        pages = {au_agenda.CALENDAR: next_page("", CAL),
+                 au_agenda.DAILY_PROGRAM.format("2026-10-15"): next_page(DP),
+                 au_agenda.NOTICE_PAPER.format("2026-10-15"): next_page(NP)}
+        days, lines, gaps = aus.house_agenda(conn, FakeClient(pages), "2026-10-15", log=lambda *a: None)
+        self.assertEqual((days, lines), (3, 2))
+        got = au_map.read_store(conn, "2026-10-15", 63, log=lambda *a: None)
+        ids = sorted(p["item_id"] for p in got.points)
+        self.assertIn("sitting-house-2026-10-26", ids)
+        self.assertIn("house-dp/2026-10-15/1", ids)
+        self.assertEqual(got.next_sitting, "2026-10-15")
+        conn.execute("INSERT INTO au_bills (bill_id, title, areas, tier) VALUES ('r7553', 'Online Safety', '[7]', 2)")
+        from src import agenda
+        self.assertEqual(list(agenda.bill_rows(conn, au_map.BILLS, ["r7553", "F2026L00001"])), ["r7553"])
 
 
 # --- Australia: amendments moved on another day -----------------------------------
@@ -428,6 +448,19 @@ class UsDayTests(unittest.TestCase):
         uss.date_house_floor(conn, uss.parse_ml_weekly(ML, "2026-10-20", congress=119), "2026-10-20")
         got = dict(conn.execute("SELECT bill_key, date FROM us_schedule"))
         self.assertEqual(got, {"119/hr/309": "2026-09-14", "119/s/283": "2026-09-15"})
+
+    def test_the_edition_shows_the_day(self):
+        from src import db
+        from src.editions import us as us_edition
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.execute("INSERT INTO us_bills (bill_key, congress, bill_type, number, title, areas, tier) VALUES ('119/hr/7834', 119, 'hr', 7834, 'Safe Cloud', '[6]', 2)")
+        conn.execute("INSERT INTO us_schedule (sched_key, bill_key, chamber, kind, week_of, date, day_note, "
+                     "status, own_areas) VALUES ('house-floor-2026-09-14/119/hr/7834', '119/hr/7834', 'house', "
+                     "'floor', '2026-09-14', '2026-09-15', 'TUESDAY, SEPTEMBER 15 AND THE BALANCE OF THE WEEK', "
+                     "'listed', '[]')")
+        conn.row_factory = sqlite3.Row
+        rows = us_edition.floor_rows(conn, "2026-09-14", "2026-09-20", set())
+        self.assertEqual(rows[0]["running_label"], "From Tue 15 Sep")
 
     def test_clerk_and_record(self):
         self.assertEqual(uss.parse_clerk_next(b'<legislative_day_finished next-legislative-day-convenes='

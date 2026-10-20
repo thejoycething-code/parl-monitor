@@ -9,17 +9,33 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** not on the source's current list
 - **Source id:** `68626`
 
-## Votes on our ground (2)
+## Votes on our ground (1)
 
-Recorded positions (2): “no” 1, “yes” 1.
-By area (every vote): free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (1): “no” 1.
+By area (every vote): free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 12 Jun 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Declared interests (7)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied der Bürgerschaft, Hansestadt Wismar, Wismar, |  |  |  |
+|  | Mitglied des Kreistages, Landkreis Nordwestmecklenburg |  |  |  |
+|  | Mitglied des Kuratoriums, Stiftung für die Hochschule Wismar |  |  |  |
+|  | Mitglied des Politischen Beirates, ehrenamtlich, Wirtschaftsforum der SPD e.V. |  |  |  |
+|  | Mitglied des Senats, ehrenamtlich, Arbeitsgemeinschaft industrieller Forschungsvereinigungen „Otto von Guericke“ e.V. (AiF) |  |  |  |
+|  | Mitglied des Vorstandes, Arbeiterwohlfahrt Kreisverband Wismar e.V. |  |  |  |
+|  | Pressesprecher und Leiter des Amtes für Presse, Tourismus und Stadtmarketing, Rückkehrrecht (Tätigkeit vor Mitgliedschaft im Bundestag), Hansestadt Wismar, Wismar, |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 3 September 2025.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

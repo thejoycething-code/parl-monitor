@@ -15,8 +15,10 @@ countdown's deadline rows are this week's. Exit 0 when every source was read,
 3 when something was stored with gaps (gaps rows under '<cc>-secleg-<source>'
 and [gap] lines), 1 when a country failed outright.
 
---budget-seconds caps the sources that fetch (Australia's scrutiny reads);
-the mirrors are offline and take seconds.
+--budget-seconds caps the sources that fetch (Australia's scrutiny reads;
+since 20 October 2026 Italy's atti del Governo, Argentina's Bicameral
+dictámenes and Uruguay's IMPO decree walk); the mirrors are offline and take
+seconds.
 
 ONE WRITER AT A TIME on data/parl-monitor.db.
 """

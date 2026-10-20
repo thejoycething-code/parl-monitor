@@ -107,7 +107,9 @@ class TaxonomySyncTests(unittest.TestCase):
         # vetoed tier-2 stems in areas 3 and 5; tests/test_v127_terms.py.
         # v1.28 (19 October 2026): "forced conversion*" vetoed by parking,
         # "conversion therapy" and "Indian Act"; tests/test_v128_terms.py.
-        self.assertEqual(version, "1.28")
+        # v1.29 (20 October 2026): "medical assistance in dying" and MAiD
+        # move to tier 1 in area 2; tests/test_v129_terms.py.
+        self.assertEqual(version, "1.29")
         self.assertEqual(len(areas), 13)
         # v1.7 (17 Sept 2026): ePrivacy at tier 1. The Parliament's second
         # reading on the chat-control derogation ran to 28 roll calls on

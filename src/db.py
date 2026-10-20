@@ -2194,6 +2194,7 @@ TABLES = (
     "uy_laws",
     "uy_diario_reads",
     "uy_diario_votes",
+    "uy_decrees",
     # The Latam monitor's light checks (tools/ve_news.py, tools/nic_gaceta.py),
     # created by src/latam_store.ensure_schema -- declared from day one.
     "ve_news",

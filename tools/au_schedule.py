@@ -48,9 +48,9 @@ for the next sitting day name each bill by its ParlInfo ID. So:
     source 'houselive-calendar'): the whole House calendar, not only the
     days a disallowance clock happens to end on;
   * the Daily Program and Notice Paper of the coming sitting days go into
-    the shared country_agenda table under cc='au' (src/agendas/au.py,
-    src/agenda.py), classified on their own words and by bill ID against
-    au_bills, so a bill on our ground set down for a day is dated.
+    au_house_business (src/au_houselive.py), which src/agendas/au.py maps
+    into the shared agenda (classified on their own words and by bill ID
+    against au_bills), so a bill on our ground set down for a day is dated.
 
 The Senate's calendar, Notice Paper and Order of Business have no such
 mirror (live.senate.gov.au does not resolve): its forward days are still the
@@ -67,8 +67,8 @@ a bill of this Parliament whose Act enables it (au_bills.act_id -> bill_id,
 the r7512-style key). Bills themselves have no forward date reachable.
 
 Separation guarantee: writes au_instruments, au_sitting_days,
-au_parliaments, country_agenda / country_agenda_runs (cc='au' only), the
-shared gaps table and its own source_runs heartbeat.
+au_parliaments, au_house_business, the shared gaps table and its own
+source_runs heartbeat.
 ONE WRITER AT A TIME on the store.
 """
 
@@ -268,28 +268,39 @@ def store_house_days(conn, days, today):
             (d, "houselive-calendar", today, today))
 
 
+def store_house_business(conn, items, today):
+    """Replace the stored lines of every day read now."""
+    for d in sorted({i["date"] for i in items}):
+        conn.execute("DELETE FROM au_house_business WHERE date=?", (d,))
+    for i in items:
+        conn.execute(
+            "INSERT INTO au_house_business (item_id, date, source, time, status, text, bills, url, "
+            "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(item_id) DO UPDATE SET "
+            "text=excluded.text, last_seen=excluded.last_seen",
+            (i["item_id"], i["date"], i["source"], i["time"], i["status"], i["text"],
+             json.dumps(i["bills"]), i["url"], today, today))
+
+
 def house_agenda(conn, client, today, log=print, dry=False):
-    """The House calendar into au_sitting_days and its Daily Program and
-    Notice Paper into country_agenda (cc='au'). Returns (days, points, ours, gaps)."""
-    import types
-    from src import agenda
-    from src.agendas import au as au_agenda
+    """The House's calendar into au_sitting_days and its Daily Program and
+    Notice Paper lines into au_house_business (src/au_houselive.py).
+    Returns (days ahead, lines, gaps)."""
+    from src import au_houselive
     try:
-        days = au_agenda.house_days(client, today)
-    except FetchError as exc:
-        _gap(conn, today, "HouseLive calendar: {0}".format(exc))
-        log("  [gap] HouseLive calendar: {0}".format(str(exc)[:80]))
-        return 0, 0, 0, 1
-    if dry:
-        got = au_agenda.fetch(client, today, agenda.FETCH_DAYS, log)
-        log("au-schedule: HouseLive: {0} House day(s) ahead; {1} agenda point(s) (dry run)".format(
-            len(days), len(got.points)))
-        return len(days), len(got.points), 0, len(got.gaps)
-    store_house_days(conn, days, today)
-    country = types.SimpleNamespace(cc="au", taxonomies=(("taxonomy.yaml", None),), watchlist=None)
-    points, ours, gaps = agenda.collect(conn, "au", client, today, log=log, mod=au_agenda,
-                                       country=country)
-    return len(days), points, ours, gaps
+        days, items, nxt, read, gaps = au_houselive.fetch(client, today, log=log)
+    except (FetchError, ValueError) as exc:
+        _gap(conn, today, "HouseLive: {0}".format(exc))
+        log("  [gap] HouseLive: {0}".format(str(exc)[:80]))
+        return 0, 0, 1
+    for g in gaps:
+        _gap(conn, today, g)
+        log("  [gap] " + g)
+    if not dry:
+        store_house_days(conn, days, today)
+        store_house_business(conn, items, today)
+    log("au-schedule: HouseLive: {0} House sitting day(s) ahead (next {1}); {2} Daily Program(s) "
+        "published, {3} line(s)".format(len(days), nxt or "none listed", read, len(items)))
+    return len(days), len(items), len(gaps)
 
 
 def store_parliaments(conn, rows, today):
@@ -315,7 +326,7 @@ def run(conn, client, today, tax=None, wl=None, log=print, dry=False, acts_watch
     tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
     wl = wl if wl is not None else empty_watchlist()
     stats = {"open": 0, "ours": 0, "days": 0, "motions": 0, "gaps": 0, "parliaments": 0,
-             "house_days": 0, "agenda": 0, "agenda_ours": 0}
+             "house_days": 0, "agenda": 0}
     try:
         payload = client.get_json(OPEN_FOR_DISALLOWANCE, FEED, "frl-open-for-disallowance",
                                   archive=not dry)
@@ -369,8 +380,7 @@ def run(conn, client, today, tax=None, wl=None, log=print, dry=False, acts_watch
     try:
         if not houselive:
             raise _Skip()
-        stats["house_days"], stats["agenda"], stats["agenda_ours"], g = house_agenda(
-            conn, client, today, log=log, dry=dry)
+        stats["house_days"], stats["agenda"], g = house_agenda(conn, client, today, log=log, dry=dry)
         stats["gaps"] += g
     except _Skip:
         pass
@@ -406,11 +416,10 @@ def main():
     s = run(conn, make_client(args.raw_dir), args.date, dry=args.dry_run)
     print("au-schedule: {0} instrument(s) open for disallowance, {1} on our ground, {2} "
           "disallowance motion(s) on those; {3} sitting day(s) ahead read from their last "
-          "days; {4} Parliament(s) from the Handbook; {7} House sitting day(s) ahead and {8} agenda "
-          "point(s) ({9} on our ground) from HouseLive; {5} gap(s){6}".format(
+          "days; {4} Parliament(s) from the Handbook; {7} House sitting day(s) ahead and {8} line(s) "
+          "of House business from HouseLive; {5} gap(s){6}".format(
               s["open"], s["ours"], s["motions"], s["days"], s["parliaments"], s["gaps"],
-              " (dry run, nothing stored)" if args.dry_run else "", s["house_days"], s["agenda"],
-              s["agenda_ours"]))
+              " (dry run, nothing stored)" if args.dry_run else "", s["house_days"], s["agenda"]))
     conn.close()
     return 3 if s["gaps"] else 0
 

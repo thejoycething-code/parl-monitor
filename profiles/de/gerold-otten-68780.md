@@ -8,25 +8,49 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68780`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “abstain” 1, “no” 1, “no\_show” 1, “yes” 1.
-By area (every vote): abortion: “no” 1, “yes” 1; free speech and civil liberties: “no\_show” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “no” 1, “no\_show” 1, “yes” 1.
+By area (every vote): abortion: “no” 1, “yes” 1; free speech and civil liberties: “no\_show” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 1, against it 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
+| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 24 Jun 2025 | [Familien entlasten - Das Ehegattensplitting zu einer umfassenden Familienförderung umbauen](https://dip.bundestag.de/vorgang/-/322836) | 322836 | Antrag: named on the cover with the Fraktion | marriage and family |
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Aug 2026 | [Abschiebekriterien, der Schutz religiöser Minderheiten, Christenverfolgung und Abschiebung syrischer Christen](https://dip.bundestag.de/vorgang/-/338388) | 338388 | Kleine Anfrage: named on the cover with the Fraktion | religious freedom |
+| 3 Mar 2026 | [Förderung von LGBTIQ-, Gender-Projekten und Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/332003) | 332003 | Kleine Anfrage: named on the cover with the Fraktion | abortion |
+| 27 Jun 2025 | [Förderung sowie Unterstützung von LGBTIQ- und Gender-Projekten sowie Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/322913) | 322913 | Große Anfrage: named on the cover with the Fraktion | abortion |
 
 ## Committees and groups (4)
 
 - **Committees:** Auswärtiger Ausschuss (ordentliches Mitglied); Gemeinsamer Ausschuss (ordentliches Mitglied); Unterausschuss Rüstungs- und Proliferationskontrolle, Nichtverbreitung und internationale Abrüstung (Obmann; ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Vertriebsleiter (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Airbus Defence and Space |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 22 July 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

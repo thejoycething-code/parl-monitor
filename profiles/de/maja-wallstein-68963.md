@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68963`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (3)
@@ -28,6 +28,27 @@ Every vote:
 - **Committees:** Ausschuss für Digitales und Staatsmodernisierung (ordentliches Mitglied); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (ordentliches Mitglied); Innenausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beisitzerin des Vorstandes, ehrenamtlich, Forum Ostdeutschland der Sozialdemokratie e.V. |  |  |  |
+|  | Beisitzerin, AWO Regionalverband Brandenburg Süd e.V. |  |  |  |
+|  | Mitglied der Stadtverordnetenversammlung, Stadt Cottbus |  |  |  |
+|  | Mitglied des Aufsichtsrates, Lausitz Energie Bergbau AG |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (ab 11.09.2026), Deutsch-Polnische Gesellschaft Bundesverband e.V. |  |  |  |
+|  | Mitglied des Stiftungsrates, ehrenamtlich, Deutsche Stiftung Friedensforschung (DSF) |  |  |  |
+|  | Persönliche Referentin des Präsidenten (Tätigkeit vor Mitgliedschaft im Bundestag), Technische Hochschule Brandenburg |  |  |  |
+|  | Stellv. Mitglied des erweiterten Vorstandes, Euroregion Spree-Neiße-Bober e.V. |  |  |  |
+|  | Stellv. Mitglied des Werksausschusses (ab 25.02.2026), Sportstättenbetrieb der Stadt Cottbus |  |  |  |
+|  | Vorsitzende des Vorstandes, Wissenschaftsforum der Sozialdemokratie in Berlin, Brandenburg und Mecklenburg-Vorpommern e.V. |  |  |  |
+| Einkommen im Jahr 2025 | Mitglied der Stadtverordnetenversammlung, Stadt Cottbus |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Mitglied des Aufsichtsrates, Lausitz Energie Bergbau AG |  | income level 3 |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 6 October 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

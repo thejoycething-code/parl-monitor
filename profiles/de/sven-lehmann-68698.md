@@ -9,10 +9,10 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68698`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 4.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no\_show” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “no\_show” 3.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no\_show” 1.
 
 Every vote:
 
@@ -20,14 +20,34 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Aug 2025 | [Speicherung und Weitergabe von persönlichen Daten von Menschen, die das Selbstbestimmungsgesetz in Anspruch nehmen](https://dip.bundestag.de/vorgang/-/324509) | 324509 | Kleine Anfrage: named on the cover with the Fraktion | sex-based rights |
 
 ## Committees and groups (2)
 
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Kultur und Medien (Vorsitzender (stellvertretendes Mitglied); stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (6)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Angestellter, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Landschaftsverband Rheinland (LVR) |  |  |  |
+|  | Mitglied des Beirates, von Amts wegen (bis Mai 2025), Nationaler Aktionsplan (NAP) für Kinder- und Jugendbeteiligung |  |  |  |
+|  | Mitglied des Fachausschusses Kultur, von Amts wegen (ab Juli 2025), Deutsche UNESCO-Kommission e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, von Amts wegen (bis Mai 2025), Stiftung Lesen |  |  |  |
+|  | Mitglied des Stiftungsrates, von Amts wegen (bis Mai 2025), Bundesstiftung zur Aufarbeitung der SED-Diktatur |  |  |  |
+|  | Stellv. Mitglied des Kuratoriums, von Amts wegen (ab Juli 2025), Stiftung Haus der Geschichte der Bundesrepublik Deutschland |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 22 July 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

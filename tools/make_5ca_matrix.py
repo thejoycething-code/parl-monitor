@@ -26,7 +26,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, intel, stance
+from src import db, intel, parties, stance
 
 PEERS_OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-peers-matrix.html"),
                  os.path.join(ROOT, "docs", "5ca-peers-matrix.html"))
@@ -102,7 +102,7 @@ def main():
           os.makedirs(os.path.dirname(path), exist_ok=True)
           with open(TEMPLATE, encoding="utf-8") as handle:
               template = handle.read()
-          page = (template.replace("__BANNER__", banner)
+          page = (parties.inject(template).replace("__BANNER__", banner)
                       .replace("__TITLE__", title)
                       .replace("__HOUSE_LABEL__", "House of Commons" if house == "Commons" else "House of Lords")
                       .replace("__WHO__", "MPs" if house == "Commons" else "peers")

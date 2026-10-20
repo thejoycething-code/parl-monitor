@@ -824,8 +824,9 @@ Australian vocabulary above is the lever.
 - **The House's own calendar and business: HouseLive** (`live.reps.gov.au`,
   robots.txt a 404): the year's sitting days into `au_sitting_days`
   (`houselive-calendar`), the Daily Program and Notice Paper into
-  `country_agenda` cc `au` (`src/agendas/au.py`), read by
-  `tools/au_schedule.py`. The Senate has no equivalent: its days remain the
+  `au_house_business` (`src/au_houselive.py`), read by
+  `tools/au_schedule.py` and mapped into `country_agenda` by
+  `src/agendas/au.py`. The Senate has no equivalent: its days remain the
   disallowance clocks'.
 - **Amendments moved on another day**: joined by bill ID and the named
   mover (`src/amendtext_au.py`): 62 of 385.

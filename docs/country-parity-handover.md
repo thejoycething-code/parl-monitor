@@ -1806,11 +1806,18 @@ the text and matches the country's own taxonomy over it.
   (votação detail -> `objetosPossiveis` -> the EMP/EMC/EMA's signed PDF; an
   MPV's emendas from the Senate's record) and Senate emenda votes through
   `/dadosabertos/processo/emenda`. Live: 332 votes, 320 read, 12 gaps, 3 past
-  the gate, none new. The other Latam parliaments were measured and have no
-  legitimate source of the voted text (Chile's resolutions behind Cloudflare,
-  Guatemala's and the Dominican Republic's amendments read aloud, Mexico's
-  reservas unnumbered): docs/brazil-scope.md, "Amendment text, the other
-  Latam parliaments".
+  the gate, none new. The other Latam parliaments were measured; apart from
+  Chile (below) none has a legitimate source of the voted text (Guatemala's
+  and the Dominican Republic's amendments read aloud, Mexico's reservas
+  unnumbered): docs/brazil-scope.md, "Amendment text, the other Latam
+  parliaments".
+- **Chile** (20 October 2026, same branch, `src/amendtext_cl.py`): the
+  Cámara's 600 votes on "Proyecto de Resolución / de Acuerdo N° ..." (no text
+  in its open data; www.camara.cl behind Cloudflare) read from the BCN's
+  session diaries (datos.bcn.cl SPARQL, 10 s between requests): by sitting
+  day and number, the Prosecretario's reading of the title as the purpose.
+  Live: 476 read, 54 gaps, 70 not yet published by the BCN, 4 newly flagged.
+  docs/chile-scope.md, "Resolutions and agreements".
 
 ## Amendment and motion text for Canada, Ireland, Australia and the US (19 October 2026, branch `amendtext-anglo`)
 
@@ -2145,10 +2152,14 @@ APH request of 9 October is unanswered).
   Program and Notice Paper with ParlInfo bill IDs. `tools/au_schedule.py`
   now stores the calendar's days in `au_sitting_days` (source
   `houselive-calendar`: 8 House days ahead, 26 to 29 October and 23 to 26
-  November) and the Daily Program and Notice Paper into `country_agenda`
-  (cc `au`, `src/agendas/au.py`), classified on their own words and by bill
-  ID against `au_bills`; the edition's Coming up lists the House's business
-  on our ground. Nothing for 26 October is published yet (it appears the
+  November) and the Daily Program and Notice Paper lines in the new
+  `au_house_business` (reader `src/au_houselive.py`); the shared agenda
+  module of #264 (`src/agendas/au.py`, `read_store`) maps both into
+  `country_agenda`, classified on their own words and by bill ID against
+  `au_bills` as well as `au_instruments` (`BILLS` may now name two tables,
+  `src/agenda.bill_rows`), so the countdown's sitting-days line reads "House
+  sitting (plenary Mon 26 ... Thu 29 Oct)" and its tables carry House
+  business on our ground. Nothing for 26 October is published yet (it appears the
   afternoon before); measured on the 14 and 15 October sitting: 113 points,
   79 naming a stored bill, 9 on our ground (the Human Rights Bill, the Sex
   Discrimination Amendment (Sex-based Rights) Bill, the Children Born Alive
@@ -2253,7 +2264,10 @@ APH request of 9 October is unanswered).
   floor row (`us_schedule.date`, the heading kept in `day_note`); on the
   week of 14 September, 77 of 78 rows dated. The page carries hidden stale
   fragments, dropped. The Clerk's floor XML gives the next sitting
-  (`next-legislative-day-convenes`: 22 October, 15:00).
+  (`next-legislative-day-convenes`: 22 October, 15:00), a plenary point in
+  the shared agenda (`src/agendas/us.py`); the edition's floor rows show
+  the day ("Mon 14 Sep", "From Tue 15 Sep") where the schedule gives one,
+  else "Week of".
 - *Senate schedule without GitHub*: **partly**. senate.gov, the cloakrooms
   and the press galleries answer 403 to the laptop and the Mini. govinfo's
   Congressional Record (RSS, MODS, the Daily Digest granule "Next Meeting of

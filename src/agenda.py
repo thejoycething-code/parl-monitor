@@ -22,6 +22,18 @@ WHAT A COUNTRY SUPPLIES (src/agendas/<cc>.py):
     def fetch(client, today, days, log=print) -> Fetched
     def resolve(conn, refs) -> refs    # optional: printed numbers to store keys
 
+or, in place of `fetch`, for a country whose forward schedule is already
+read into the store by its own collector (19 October 2026: Ireland's
+tools/ie_schedule.py, the US's tools/us_schedule.py, Australia's
+tools/au_schedule.py, the EU's tools/eu_agenda.py and eu_committees.py):
+
+    def read_store(conn, today, days, log=print) -> Fetched
+
+which turns those rows into points without a second request to the source.
+The collector stays the one reader of the source (its fixtures, its gaps,
+its own edition sections); the module only maps what it stored. Run the
+agenda step AFTER the collector, in the same job.
+
 `fetch` reads the source through src/http.py (archived to data/raw/) and
 returns `Fetched(points, horizon, next_sitting, note, gaps)`. A point is a
 dict built with `point()`. Its `refs` are candidate keys already in the
@@ -184,7 +196,16 @@ def _empty_watchlist():
 
 
 def bill_rows(conn, bills, keys):
-    """{key: (areas, tier, title)} for the keys present in the bill table."""
+    """{key: (areas, tier, title)} for the keys present in the bill table.
+    `bills` may also be a tuple of such specs (20 October 2026: Australia's
+    points name an instrument's Register ID or a bill's ParlInfo ID, two
+    tables): each is asked, the first that holds a key wins."""
+    if bills and isinstance(bills[0], (tuple, list)):
+        out = {}
+        for spec in bills:
+            for k, v in bill_rows(conn, spec, [k for k in keys if k not in out]).items():
+                out[k] = v
+        return out
     if not bills or not keys:
         return {}
     table, keycol, titlecol = bills[:3]
@@ -300,7 +321,10 @@ def collect(conn, cc, client, today, days=FETCH_DAYS, config_dir=None, log=print
     mod = mod or module(cc)
     country = country or ce.adapter(cc)
     ensure_schema(conn)
-    result = mod.fetch(client, today, days, log)
+    if hasattr(mod, "read_store"):
+        result = mod.read_store(conn, today, days, log)
+    else:
+        result = mod.fetch(client, today, days, log)
     for g in result.gaps:
         db.record_gap(conn, "{0}-agenda".format(cc), g, today)
     if result.gaps and not result.points:

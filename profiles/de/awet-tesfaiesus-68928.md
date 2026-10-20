@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68928`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1; marriage and family: “no” 1; surrogacy and embryology: “no” 1.
+Recorded positions (3): “yes” 2, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (6)
@@ -28,6 +28,32 @@ Every vote:
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Kultur und Medien (ordentliches Mitglied); Auswärtiger Ausschuss (stellvertretendes Mitglied); Unterausschuss Auswärtige Kultur- und Bildungspolitik (stellvertretendes Mitglied); Unterausschuss Europarecht (stellvertretendes Mitglied); Wahlausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beisitzerin des Vorstandes (ab 12.11.2025), Deutsche Afrika Stiftung e.V. |  |  |  |
+|  | Mitglied der Jury Deutscher Hörfilmpreis, Deutscher Blinden- und Sehbehindertenverband e.V. |  |  |  |
+|  | Mitglied des Beirates (ab 19.11.2025), Bundesstiftung Livekultur |  |  |  |
+|  | Mitglied des Hörfunkrates (bis 31.12.2025), Deutschlandradio |  |  |  |
+|  | Mitglied des Kuratoriums (ab 09.09.2025), Bundesmusikverband Chor und Orchester e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, Stiftung Deutsches Historisches Museum (DHM) |  |  |  |
+|  | Mitglied des Stiftungsrates (bis 18.09.2025), Stiftung Flucht, Vertreibung, Versöhnung |  |  |  |
+|  | Mitglied des Stiftungsrates, Stiftung Berliner Schloss - Humboldtforum |  |  |  |
+|  | Mitglied des Stiftungsrates, Stiftung „Orte der deutschen Demokratiegeschichte“ |  |  |  |
+|  | Mitglied des Vorstandes (ab 08.11.2025), Kulturpolitische Gesellschaft e.V. |  |  |  |
+|  | Rechtsanwältin und Geschäftsführerin (Tätigkeit vor Mitgliedschaft im Bundestag), GfP Gesellschaft für Prozessführung Rechtsanwaltsgesellschaft mbB |  |  |  |
+|  | Rechtsanwältin, Rechtsanwältin |  |  |  |
+|  | Stellv. Mitglied der Jury des Deutschen Kurzfilmpreises Animations-, Experimental-, Dokumentarfilm, Sonderpreis, Die Beauftragte der Bundesregierung für Kultur und Medien |  |  |  |
+|  | Stellv. Mitglied des Ausschusses für Innovations- und Strukturfragen (bis 18.09.2025), Filmförderungsanstalt (FFA) |  |  |  |
+|  | Stellv. Mitglied des Kuratoriums (bis 19.03.2026), Stiftung Haus der Geschichte der Bundesrepublik Deutschland |  |  |  |
+|  | Stellv. Mitglied des Stiftungsrates, Kulturstiftung des Bundes |  |  |  |
+|  | Stellv. Mitglied des Verwaltungsrates (bis 18.09.2025), Filmförderungsanstalt (FFA) |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

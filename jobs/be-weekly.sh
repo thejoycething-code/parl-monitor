@@ -51,7 +51,7 @@ rc=0
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The third argument keeps the communities and regions' 5 minutes (below) out of it.
-python3 tools/be_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 600)" || rc=$?
+python3 tools/be_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
 # The communities and regions (tools/be_regions.py, docs/belgium-regions-scope.md):
 # the Flemish, Walloon, French Community (FWB), Brussels and COCOM parliaments
 # into the ber_* tables, with the Flemish recorded votes, before the edition,
@@ -74,6 +74,23 @@ fi
 # What was said and asked in the chamber (tools/be_chamber.py, parity layer 5):
 # time-boxed to what is left of the hour, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh be "$SECONDS"
+# What a vote is ON, not just its title (19 October 2026, tools/amendment_text.py):
+# for votes that only name an amendment, minority proposal or motion, the Chamber's amendment documents (FLWB PDFs, five seconds apart: src/amendtext_be.py),
+# matched with the country's taxonomy; a tier-1 term in the text's purpose adds its
+# areas to the vote (amendment_text). After the collector and any reclassify,
+# because it re-applies every cached match the collector's upsert reset. New
+# reads within its budget; the rest wait a week. Its failure (exit other
+# than 0 or 3) is a [gap] line, never the run's. At most 40 new votes a week:
+# on 19 October 2026 the Chamber's web firewall answered "Request Rejected"
+# after about a hundred document requests five seconds apart, so Belgium's
+# backlog is read a little each week, never by the backfill.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc be --limit 40 --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
 # The week ahead (src/agenda.py, tools/country_agenda.py): the agenda read
 # into the store after the collector, so its bills match this week's store
 # and the edition below shows it. Its failure is a [gap] line, never the run's.
