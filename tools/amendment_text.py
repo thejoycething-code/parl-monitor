@@ -64,6 +64,9 @@ def make_reader(cc, client=None, log=print):
 COUNTRIES += ("ca", "ie", "au", "us")
 # The Dominican Chamber (20 October 2026, branch gaps-latam): src/amendtext_do.py.
 COUNTRIES += ("do",)
+# Hungary (20 October 2026, branch hu-wapi): src/amendtext_hu.py, the
+# amendment PDFs beside the papers the W-API links.
+COUNTRIES += ("hu",)
 
 
 def report(outcomes, cc, names=None, out=sys.stdout):

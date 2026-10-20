@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<szavazasok>
+  <szavazas idopont="2026.07.13.18:19:08">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás az összes képviselő 2/3-ával" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="139" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elfogadva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>324/14</iromany>
+        <pont />
+        <cim>Magyarország Alaptörvényének tizenhetedik módosítása</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/bizottsag_mobil?bizottsag=%7B%22id%22%3A%22f80042de-578f-4b7c-8a73-a92574a47414%22%7D">Törvényalkotási Bizottság</benyujto>
+        </benyujtok>
+        <ok>önálló indítvány minősített többséget igénylő része elfogadva</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+  <szavazas idopont="2026.07.13.18:18:22">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás az összes képviselő 2/3-ával" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="145" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="0" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elfogadva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>324/11</iromany>
+        <pont />
+        <cim>Magyarország Alaptörvényének tizenhetedik módosítása</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/bizottsag_mobil?bizottsag=%7B%22id%22%3A%22f80042de-578f-4b7c-8a73-a92574a47414%22%7D">Törvényalkotási Bizottság</benyujto>
+        </benyujtok>
+        <ok>összegző módosító javaslat minősített többséget igénylő része elfogadva</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+  <szavazas idopont="2026.07.13.18:17:32">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás az összes képviselő 2/3-ával" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="139" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elutasítva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>324/5</iromany>
+        <pont />
+        <cim>Magyarország Alaptörvényének tizenhetedik módosítása</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/kepviselok_mobil?kepviselo=%7B%22id%22%3A%22d040%22%7D">Dócs Dávid (Mi Hazánk)</benyujto>
+        </benyujtok>
+        <ok>módosító javaslat fenntartása elutasítva</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+  <szavazas idopont="2026.07.13.18:16:48">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás az összes képviselő 2/3-ával" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="139" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elutasítva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>324/6</iromany>
+        <pont />
+        <cim>Magyarország Alaptörvényének tizenhetedik módosítása</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/kepviselok_mobil?kepviselo=%7B%22id%22%3A%22a018%22%7D">Dr. Apáti István (Mi Hazánk)</benyujto>
+        </benyujtok>
+        <ok>módosító javaslat fenntartása elutasítva</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+  <szavazas idopont="2026.07.13.18:16:02">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás az összes képviselő 2/3-ával" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="139" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elutasítva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>324/4</iromany>
+        <pont />
+        <cim>Magyarország Alaptörvényének tizenhetedik módosítása</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/kepviselok_mobil?kepviselo=%7B%22id%22%3A%22a018%22%7D">Dr. Apáti István (Mi Hazánk)</benyujto>
+        </benyujtok>
+        <ok>módosító javaslat fenntartása elutasítva</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+  <szavazas idopont="2026.07.13.15:56:58">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="137" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="143" />
+      <tulajdonsag nev="Elfogadás" ertek="Elfogadva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>I/228</iromany>
+        <pont />
+        <cim>Mikor lesz átfogó reform a MÁV-nál?</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/kepviselok_mobil?kepviselo=%7B%22id%22%3A%22s184%22%7D">Szabadi István (Mi Hazánk)</benyujto>
+        </benyujtok>
+        <ok>Országgyűlés az interpellációs választ elfogadta</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+  <szavazas idopont="2026.07.13.15:40:29">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="139" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elfogadva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>I/338</iromany>
+        <pont />
+        <cim>A szakszervezetek számíthatnak-e valódi érdekegyeztetésre?</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/kepviselok_mobil?kepviselo=%7B%22id%22%3A%22s184%22%7D">Szabadi István (Mi Hazánk)</benyujto>
+        </benyujtok>
+        <ok>Országgyűlés az interpellációs választ elfogadta</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+  <szavazas idopont="2026.07.13.15:24:35">
+    <tulajdonsagok>
+      <tulajdonsag nev="Szavazási mód" ertek="Listás" />
+      <tulajdonsag nev="&quot;Igen&quot;-ek száma" ertek="139" />
+      <tulajdonsag nev="&quot;Nem&quot;-ek száma" ertek="6" />
+      <tulajdonsag nev="Tartózkodások" ertek="0" />
+      <tulajdonsag nev="Összes szavazat" ertek="145" />
+      <tulajdonsag nev="Elfogadás" ertek="Elfogadva" />
+      <tulajdonsag nev="Megjegyzés" ertek="" />
+    </tulajdonsagok>
+    <inditvanyok>
+      <inditvany>
+        <iromany>I/343</iromany>
+        <pont />
+        <cim>Hogyan és mikor rendezik a NOKS-munkatársak bérét?</cim>
+        <benyujtok>
+          <benyujto href="/web/guest/kepviselok_mobil?kepviselo=%7B%22id%22%3A%22d028%22%7D">Dúró Dóra (Mi Hazánk)</benyujto>
+        </benyujtok>
+        <ok>Országgyűlés az interpellációs választ elfogadta</ok>
+        <kepviselo />
+      </inditvany>
+    </inditvanyok>
+  </szavazas>
+</szavazasok>

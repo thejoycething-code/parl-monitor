@@ -73,8 +73,9 @@ parliament's own open data, no key, no login, robots.txt respected):
   hr  sabor.hr member lists for the 10th and 11th sazivi (TERM precision).
   be  lachambre.be member list of each legislature from the 48th (TERM
       precision). Crawl-delay 5.
-  hu  karzat's mandate dates already in the store (hu_members): the current
-      term only. Wikidata was the other route named; its SPARQL endpoint is
+  hu  the mandate dates already in the store (hu_members: karzat's, and the
+      W-API's kepviselo record for members karzat lacks): the current term
+      only. Wikidata was the other route named; its SPARQL endpoint is
       disallowed by robots.txt and is not used.
   ar, pe, do, mx  the store's own current term (the Senate roster's mandate
       term, the period, the legislature): TERM precision, no fetch.
@@ -1423,10 +1424,11 @@ def from_hu_store(conn, client, today, log=print, **_):
                for mid, name, fac, a, b in _store_rows(
                    conn, "SELECT member_id, name, faction, mandate_from, mandate_to "
                          "FROM hu_members WHERE mandate_from IS NOT NULL")]
-    log("  hu: {0} mandate(s) from karzat".format(len(periods)))
+    log("  hu: {0} mandate(s) from the store".format(len(periods)))
     first = min((p["start"] for p in periods), default=None)
     return {"hu-karzat": (periods, [], {
-        "covers": "the current term's mandates only, from karzat (CC BY 4.0); earlier terms "
+        "covers": "the current term's mandates only, from karzat (CC BY 4.0) and the W-API's "
+                  "member records (tools/hu_rollcalls.py); earlier terms "
                   "are not read (Wikidata's query service is closed to robots)",
         "covers_from": first})}
 

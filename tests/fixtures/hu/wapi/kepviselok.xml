@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kepviselok>
+  <kepviselo sorszam="1" nev="Ágh Péter" kepv_csop="Fidesz" p_azon="a011" kep="https://www.parlament.hu/felicitas/api/query/resource/kepviseloexportok/kepviselo-exported-queries-provider/kepviselo-kepek/a011" vmegye="Vas" vkorzet="2" />
+  <kepviselo sorszam="3" nev="Dr. Árvay Nikolett" kepv_csop="TISZA" p_azon="0032" kep="https://www.parlament.hu/felicitas/api/query/resource/kepviseloexportok/kepviselo-exported-queries-provider/kepviselo-kepek/0032" vmegye="Komárom-Esztergom" vkorzet="3" />
+  <kepviselo sorszam="4" nev="Bakos Csaba Attila" kepv_csop="TISZA" p_azon="002M" kep="https://www.parlament.hu/felicitas/api/query/resource/kepviseloexportok/kepviselo-exported-queries-provider/kepviselo-kepek/002M" vmegye="Somogy" vkorzet="3" />
+  <kepviselo sorszam="44" nev="Dócs Dávid" kepv_csop="Mi Hazánk" p_azon="d040" kep="https://www.parlament.hu/felicitas/api/query/resource/kepviseloexportok/kepviselo-exported-queries-provider/kepviselo-kepek/d040" vmegye="Országos lista" />
+  <kepviselo sorszam="106" nev="Dr. Latorcai Csaba" kepv_csop="KDNP" p_azon="l049" kep="https://www.parlament.hu/felicitas/api/query/resource/kepviseloexportok/kepviselo-exported-queries-provider/kepviselo-kepek/l049" vmegye="Országos lista" />
+  <kepviselo sorszam="145" nev="Rétvári Bence" kepv_csop="KDNP" p_azon="r023" kep="https://www.parlament.hu/felicitas/api/query/resource/kepviseloexportok/kepviselo-exported-queries-provider/kepviselo-kepek/r023" vmegye="Országos lista" />
+  <kepviselo sorszam="180" nev="Toroczkai László" kepv_csop="Mi Hazánk" p_azon="t058" kep="https://www.parlament.hu/felicitas/api/query/resource/kepviseloexportok/kepviselo-exported-queries-provider/kepviselo-kepek/t058" vmegye="Országos lista" />
+</kepviselok>
