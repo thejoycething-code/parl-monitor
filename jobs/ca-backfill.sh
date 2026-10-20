@@ -18,7 +18,8 @@
 #     CA_GAZETTE_FORGET="p1-2011-*" Gazette issues to drop and re-read (globs)
 #     CA_FEDERAL_BACKFILL="senate committees courts"  (one part a run, as on GitHub)
 #     CA_REFRESH_MEMBERS=true   repair names/parties/ridings from the rosters
-#     CA_RETAG=true             retag stored rows under the current taxonomy
+#     CA_RETAG=true             retag stored rows under the current taxonomy, then
+#                               re-gate the cached amendment text (offline)
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the weekly's (tools/coverage.py ON_DEMAND).
@@ -74,7 +75,21 @@ case " ${CA_FEDERAL_BACKFILL:-} " in *" committees "*)
 case " ${CA_FEDERAL_BACKFILL:-} " in *" courts "*)
   python3 tools/ca_courts.py --backfill --since 2010 --limit 200 --budget-seconds 2700 || rc=1 ;; esac
 if on "${CA_REFRESH_MEMBERS:-}"; then python3 tools/ca_hansard.py --refresh-members || rc=1; fi
-if on "${CA_RETAG:-}"; then python3 tools/ca_retag.py || rc=1; fi
+# The retag, then the amendment-text re-gate (20 October 2026): the retag adds
+# the collector's areas under the new taxonomy (its trust check sets aside
+# the areas a division's motion text supplied, tools/ca_retag.py
+# amendment_areas); the re-gate then matches every cached motion again under
+# the same taxonomy, offline (--limit 0), and unions what passes the ledger
+# gate, as the weekly does after its collectors. Only after a retag that ran:
+# a refused retag wrote nothing, and the weekly re-applies anyway. Exit 3 is
+# "re-applied, with gaps recorded".
+if on "${CA_RETAG:-}"; then
+  if python3 tools/ca_retag.py; then
+    python3 tools/amendment_text.py --cc ca --limit 0 || [ $? -eq 3 ] || rc=1
+  else
+    rc=1
+  fi
+fi
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1

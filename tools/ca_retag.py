@@ -178,7 +178,14 @@ def _rows(conn, tax, wl):
 # for exactly this (a raw-archive lookup that missed on case). For the tables
 # whose full inputs are in the store the floor is 99%; a Gazette regulation is
 # re-read from its excerpt, not its body, so that table is reported, not
-# gated.
+# gated. (20 October 2026, store a80f16b1bbe9: 218 of 365 tagged Gazette
+# items reproduce. Of the 147 that do not, 143 are regulations whose body
+# lives at its URL and was never stored, only a ~250-character excerpt, so
+# the terms that tagged them -- "International Health Regulations",
+# "immigration", "deportation*" -- are not there to find; the other 4 are
+# 2016-2024 health-assessment notices tagged area 10 on a chemist's
+# "surrogate", which the current taxonomy no longer counts and an additive
+# retag cannot take off. Neither is the retag misreading.)
 TRUST_FLOOR = 0.99
 GATED = ("ca_divisions", "ca_bills", "ca_petitions", "ca_speeches", "ca_testimony",
          "ca_judgments", "ca_leave", "ca_committee_reports")
@@ -189,23 +196,71 @@ class Untrusted(RuntimeError):
     pass
 
 
+# AMENDMENT-TEXT AREAS ARE NOT THE COLLECTOR'S (20 October 2026). The
+# weekly's amendment-text step (tools/amendment_text.py --cc ca,
+# src/amendtext_ca.py) reads the motion a division is ON and, through the
+# per-area ledger gate, unions the areas whose tier-1 term is in that motion
+# into ca_divisions AFTER the collectors. The retag re-matches a division
+# from its subject (and a Senate vote's bill title), which never held those
+# words, so it cannot reproduce them: on 20 October the Mini's CA_RETAG run
+# for taxonomy v1.29 was refused at 292/299 (97.7%) on exactly such rows,
+# and nothing was re-tagged for v1.29 or v1.30. So the trust check now asks
+# the collector's question of the collector's share: a division reproduces
+# when its stored areas (less a reviewed correction's) are all re-derived
+# from its subject OR gated by its cached motion text (amendment_text,
+# matched again offline under the current taxonomy, the same per-area gate
+# the step applies). Every tagged division still counts, and nothing else is
+# excused, so one whose subject no longer yields what its collector wrote
+# still counts against the 99% floor; the log says how many reproduced only
+# with their motion's areas. The write is
+# unchanged (additive; the amendment areas stay), and jobs/ca-backfill.sh
+# re-runs the amendment-text step after the retag (--limit 0: the cache, no
+# network) so the motions are re-gated under the new taxonomy too.
+def amendment_areas(conn):
+    """{division_key: set of areas its cached motion text gates now}."""
+    from src import amendtext, amendtext_ca
+    try:
+        rows = conn.execute("SELECT division_key, refs, texts FROM amendment_text "
+                            "WHERE cc = 'ca'").fetchall()
+    except Exception:                                   # noqa: BLE001 - a store without the table
+        return {}
+    tax, wl, mask = amendtext_ca.CanadaReader(None).taxonomy()
+    out = {}
+    for key, refs, texts in rows:
+        lk = amendtext.Lookup("ok", refs=json.loads(refs or "[]"), texts=json.loads(texts or "[]"))
+        result, labels = amendtext.match(lk, tax, wl, mask)
+        g = amendtext.gated(lk, labels, tax, wl, mask, result) if labels else None
+        if g is not None:
+            out[key] = set(g.issue_areas)
+    return out
+
+
 def retag(conn, tax, wl, dry_run=False, log=print, floor=TRUST_FLOOR):
     """-> [(table, key, added areas, terms)] for every row that would grow.
     Raises Untrusted, writing nothing, if a gated table's stored areas are
     reproduced for fewer than TRUST_FLOOR of its tagged rows."""
     rows = list(_rows(conn, tax, wl))
-    held, kept = {}, {}
-    for table, _, _, areas, _, _, (new, _, _), drop in rows:
+    amended = amendment_areas(conn)
+    held, kept, excused = {}, {}, {}
+    for table, _, key, areas, _, _, (new, _, _), drop in rows:
         # A reviewed correction's removed areas are not expected back.
         stored = set(json.loads(areas or "[]")) - drop
         if stored:
             held[table] = held.get(table, 0) + 1
-            kept[table] = kept.get(table, 0) + (stored <= new)
+            # Nor are the areas its motion text supplied (amendment_areas):
+            # the row still counts, and reproduces if the subject gives the rest.
+            ok = stored <= new
+            if not ok and table == "ca_divisions" and stored <= new | amended.get(key, set()):
+                ok = True
+                excused[table] = excused.get(table, 0) + 1
+            kept[table] = kept.get(table, 0) + ok
     low = []
     for table in sorted(held):
         share = kept[table] / float(held[table])
-        log("  trust {0:<17} {1}/{2} tagged rows reproduced ({3:.1%}){4}".format(
+        log("  trust {0:<17} {1}/{2} tagged rows reproduced ({3:.1%}){4}{5}".format(
             table, kept[table], held[table], share,
+            ", {0} of them with areas from their motion text".format(excused[table])
+            if excused.get(table) else "",
             "" if table in GATED else " -- reported, not gated"))
         if table in GATED and share < floor:
             low.append(table)
@@ -220,7 +275,14 @@ def retag(conn, tax, wl, dry_run=False, log=print, floor=TRUST_FLOOR):
         # (config/ca_area_corrections.yaml) takes off that one bill and its
         # divisions. Nothing else is ever removed.
         removed = stored & drop
-        if not added and not removed:
+        # A TIER that improves is a change too (20 October 2026): taxonomy
+        # v1.29 moved "MAiD" and "medical assistance in dying" from tier 2
+        # to tier 1 inside area 2, so the rows they tagged gain no area, only
+        # the tier the vote briefs and editions sort on ("watched, or tier
+        # 1"); skipping them would leave v1.29 unapplied. Only ever 2 -> 1.
+        upgraded = (table not in UNTIERED and new_tier == 1 and tier != 1
+                    and bool((stored | added) - removed))
+        if not added and not removed and not upgraded:
             continue
         changes.append((table, key, sorted(added), new_terms) + ((sorted(removed),) if removed else ()))
         if dry_run:
@@ -231,6 +293,8 @@ def retag(conn, tax, wl, dry_run=False, log=print, floor=TRUST_FLOOR):
         if table not in UNTIERED:
             # Tier 1 outranks tier 2; a tier only ever improves here.
             best = min(t for t in (tier, new_tier) if t is not None) if (tier or new_tier) else None
+            if not (stored | added) - removed:
+                best = None           # a correction that leaves no area leaves no tier
             sets.append("tier = ?")
             args.append(best)
         conn.execute("UPDATE {0} SET {1} WHERE {2} = ?".format(table, ", ".join(sets), keycol),
@@ -260,8 +324,8 @@ def main():
     for table, key, added, terms, *removed in changes:
         by_table[table] = by_table.get(table, 0) + 1
         lost += bool(removed)
-        print("  {0:<17} {1:<32} +area {2}{3}  via {4}".format(
-            table, str(key)[-32:], added,
+        print("  {0:<17} {1:<32} {2}{3}  via {4}".format(
+            table, str(key)[-32:], "+area {0}".format(added) if added or removed else "tier -> 1",
             "  -area {0} (reviewed correction)".format(removed[0]) if removed else "",
             ", ".join(terms[:2])))
     # The YAML's `version: 1.10` loads as the float 1.1; read it as written.

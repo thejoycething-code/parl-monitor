@@ -1,5 +1,7 @@
 #!/bin/bash
 # Canada weekly on the Mac Mini (tools/mini_run.sh ca-weekly, Tuesdays 11:00 London).
+#     CA_RECLASSIFY=true    re-derive stored Commons divisions' areas and re-gate their
+#                           amendment text first (one-off, after a taxonomy or gate change)
 # .github/workflows/ca-weekly.yml is the backup and skips itself when this has run
 # (mini-check).
 #
@@ -31,6 +33,21 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Canada weekly}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
+
+# CA_RECLASSIFY=true (20 October 2026, as DE_RECLASSIFY, #251): re-derive
+# every stored Commons division's areas offline (tools/ca_rollcalls.py
+# --reclassify, from its subject, its watched bill key and any reviewed
+# correction), then re-gate every cached motion text against them
+# (tools/amendment_text.py --limit 0, no network), in that order: the
+# reclassify rewrites the areas column, so the motion areas come back only
+# from the re-gate. Hand-only, after a taxonomy or gate change. Unlike
+# CA_RETAG (jobs/ca-backfill.sh, additive) it can take an area OFF a
+# division whose subject no longer earns it; Senate votes are left alone
+# (their bill titles are not re-read here).
+if [ "${CA_RECLASSIFY:-}" = "true" ]; then
+  python3 tools/ca_rollcalls.py --reclassify || exit 1
+  python3 tools/amendment_text.py --cc ca --limit 0 || [ $? -eq 3 ] || exit 1
+fi
 
 rc=0
 python3 tools/ca_rollcalls.py --session 45-1 || rc=1
