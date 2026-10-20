@@ -14,7 +14,8 @@ Do not edit the `### speaker:` lines.
 - The Chair, rose 09:27:45, 13 contribution(s), 1410 words
 - pass read: Neutral or unclear — Purely procedural chair remarks setting committee programme, no stance shown.
 - opening words: Before we begin, I remind Members to switch electronic devices to silent. Tea and coffee are not allowed during sittings. Today, we will first consider the programme motion on the amendment paper, and then a motion to en
-ONSIDE: 
+ONSIDE: no
+SCORED BY: the stance pass (+0)
 
 ### speaker: 4844
 - Matt Vickers (Con, Stockton West), rose 09:28:53, 8 contribution(s), 2746 words
@@ -68,7 +69,8 @@ ONSIDE: yes
 - Tom Gordon (LD, Harrogate and Knaresborough), rose 09:59:54, 5 contribution(s), 532 words
 - pass read: Against us — Question sympathetic to victims, critiquing clause raising burden of proof, against tightening.
 - opening words: Q We have already mentioned the European convention on human rights, and other articles are involved too. Ms Tennant and Ms Lyons, can you comment on the fact that clause 36 would place an additional burden of proof and 
-ONSIDE: 
+ONSIDE: no
+SCORED BY: the stance pass (-1)
 
 ### speaker: 5205
 - Ben Goldsborough (Lab, South Norfolk), rose 09:59:54, 2 contribution(s), 386 words
@@ -86,4 +88,5 @@ ONSIDE: yes
 - Leigh Ingham (Lab, Stafford), rose 11:22:58, 1 contribution(s), 250 words
 - pass read: Neutral or unclear — Neutral question probing article 8 application, no clear directional framing.
 - opening words: Q Thank you for your answers so far. We heard some interesting evidence before you came in, and I am particularly interested in your perception of the increase in the application of article 8 to some immigration claims. 
-ONSIDE: 
+ONSIDE: no
+SCORED BY: the stance pass (+0)

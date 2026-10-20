@@ -488,5 +488,26 @@
   "noes": 90,
   "date": "2026-07-13"
  },
- "location": "Public Bill Committee"
+ "location": "Public Bill Committee",
+ "alignment": {
+  "measured_at": "2026-10-20T18:09:20",
+  "ok": false,
+  "tolerance_s": 45.0,
+  "drift_s": 23.440000000156942,
+  "anchors": [
+   {
+    "label": "opener Anna Turley at 0:10:06",
+    "expected_s": 606.0,
+    "heard_s": 592.6799999999994,
+    "offset_s": -13.320000000000618
+   },
+   {
+    "label": "closer Anna Turley at 1:44:53",
+    "expected_s": 6293.0,
+    "heard_s": 6303.120000000156,
+    "offset_s": 10.120000000156324
+   }
+  ],
+  "summary": "opener Anna Turley at 0:10:06: -13.3s; closer Anna Turley at 1:44:53: +10.1s; drift 23.4s"
+ }
 }

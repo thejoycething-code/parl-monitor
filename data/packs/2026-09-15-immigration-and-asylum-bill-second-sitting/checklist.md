@@ -14,7 +14,8 @@ Do not edit the `### speaker:` lines.
 - The Chair, rose 14:01:53, 27 contribution(s), 1580 words
 - pass read: Neutral or unclear — Procedural chairing remarks, no policy stance.
 - opening words: We are now sitting in public and the proceedings are being broadcast. As no Members wish to make a declaration of interest in connection with the Bill, we will now hear from our witnesses, starting with Dr Madeleine Sump
-ONSIDE: 
+ONSIDE: no
+SCORED BY: the stance pass (+0)
 
 ### speaker: 4844
 - Matt Vickers (Con, Stockton West), rose 14:02:26, 26 contribution(s), 6236 words
@@ -74,10 +75,12 @@ ONSIDE: yes
 - Leigh Ingham (Lab, Stafford), rose 16:39:42, 3 contribution(s), 664 words
 - pass read: With us — Welcomes reduced overturn rate and new appeals authority, supports tighter system.
 - opening words: Q Thank you for your answers so far. It is good to hear that the overturn rate is reducing from the highs we have seen; certainly, the statistics you gave us right at the beginning, Minister, about the reduction we have 
-ONSIDE: 
+ONSIDE: yes
+SCORED BY: the stance pass (+1)
 
 ### speaker: 5032
 - Tom Gordon (LD, Harrogate and Knaresborough), rose 17:03:14, 1 contribution(s), 267 words
 - pass read: Neutral or unclear — Technical legal compatibility question, no clear migration stance.
 - opening words: Q I have a quite technical question. I sit on the Joint Committee on Human Rights, and when we were dealing with the Northern Ireland Troubles Bill, one of the issues I asked the then Secretary of State, the right hon. M
-ONSIDE: 
+ONSIDE: no
+SCORED BY: the stance pass (+0)

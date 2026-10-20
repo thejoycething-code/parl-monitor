@@ -348,6 +348,70 @@ def parse_checklist(path):
     return out
 
 
+def score_checklist(path, directions, vote=None):
+    """Score every blank ONSIDE: line, so no person has to (Christopher, 20
+    October 2026: "Onside or not shouldn't be my check but should be scored
+    by monitor's suite of tools").
+
+    The vote decides where there is one: a speaker in our lobby of the pack's
+    tracked division is onside, one in the other lobby is not (the rule of 12
+    September, when "the vote IS the check"). Otherwise the stance pass's
+    reading of the member's own words decides: with us (+1 or +2) is onside;
+    neutral or against is not. An answer already in the file is never
+    changed. Each scored line says what scored it. `vote` is {"yes": {ids},
+    "no": {ids}}. Returns {key: 'yes'|'no'} written."""
+    vote = vote or {}
+    out, cur, lines = {}, None, []
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as fh:
+        raw_lines = fh.read().split("\n")
+    for i, line in enumerate(raw_lines):
+        if line.startswith("### speaker:"):
+            cur = line.split("speaker:", 1)[1].strip()
+        elif cur and line.upper().startswith("ONSIDE:") and not line.split(":", 1)[1].strip():
+            if cur in (vote.get("yes") or set()):
+                v, why = "yes", "the vote (our lobby)"
+            elif cur in (vote.get("no") or set()):
+                v, why = "no", "the vote (the other lobby)"
+            else:
+                d = (directions or {}).get(cur) or {}
+                stance = d.get("stance") or 0
+                v, why = ("yes" if stance > 0 else "no"), "the stance pass ({0:+d})".format(stance)
+            line, out[cur] = "ONSIDE: " + v, v
+            lines.append(line)
+            if not (i + 1 < len(raw_lines) and raw_lines[i + 1].startswith("SCORED BY:")):
+                lines.append("SCORED BY: " + why)
+            continue
+        lines.append(line)
+    if out:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write("\n".join(lines))
+    return out
+
+
+def vote_sets(folder):
+    """{"yes": ids, "no": ids} from the last division in the pack's votes.json
+    (src/debate_packs.py fetch_votes) whose side is on the vote tracker
+    (config/vote_tracker.yaml our_side); {} when there is none."""
+    try:
+        with open(os.path.join(folder, "votes.json"), encoding="utf-8") as fh:
+            votes = json.load(fh)
+        import yaml
+        with open(os.path.join(ROOT, "config", "vote_tracker.yaml"), encoding="utf-8") as fh:
+            cfg = yaml.safe_load(fh) or {}
+    except (OSError, ValueError):
+        return {}
+    sides = {str(d["id"]): str(d.get("our_side") or "").lower() for d in cfg.get("divisions") or [] if d.get("id")}
+    for v in reversed(votes):
+        side = sides.get(str(v.get("id")))
+        if side in ("aye", "no"):
+            ours, theirs = (v["ayes"], v["noes"]) if side == "aye" else (v["noes"], v["ayes"])
+            yes, no = {m[0] for m in ours}, {m[0] for m in theirs}
+            return {"yes": yes - no, "no": no - yes}
+    return {}
+
+
 def fill_checklist_from_vote(path, payload, our_side):
     """Set every speaker's ONSIDE from a division: our lobby -> yes, the other -> no,
     both lobbies or absent -> left as it was. Returns {key: 'yes'|'no'} written.
