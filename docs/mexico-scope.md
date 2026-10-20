@@ -497,3 +497,26 @@ Kept: titled notes of the executive, decentralised and autonomous bodies, legisl
 **Measured, live run 16 October 2026** (scratch store): 62 days read (16 August to 16 October), 853 notes listed in the window, 3 on our ground; 8 draft NOMs out for comment, every one with a computed closing date (2 to 29 November), none on our ground.
 
 **Examples**: on our ground: "Decreto de entornos digitales seguros para niñas, niños y adolescentes" (regulation, Presidencia de la República, 14 October; areas 6 and 7). Deadline rows (listed, not on our ground): PROY-NOM-027-SSA-2026, prevention and elimination of leprosy (regulation_draft, Secretaría de Salud, published 1 October, closes 29 November); NOM-003-SSPC-2011 modification, civil protection signs (regulation_draft, Seguridad y Protección Ciudadana, closes 23 November).
+
+## Reservas from the Gaceta's Proyecto de Acta (built 20 October 2026, branch `gaps-latam`; GitHub side, unmeasured)
+
+A vote "EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS" names no reserva (151 of
+the store's 285 votes mention reserved articles, sha cd398c87f1c2). Every
+day issue of the Gaceta Parlamentaria prints the "Proyecto de Acta" of the
+previous sitting, which narrates, per dictamen: the articles reserved, each
+reserva (presenter, group, fate: desechada, aceptada, retirada) and the
+nominal votes with their counts. `tools/mx_reservas.py` (new table
+`mx_reservas`) reads the issues of D+1 to D+7 for each reserved-articles vote
+of day D without reservas, and ties a block to the vote only when its
+nominal vote on the reserved articles has exactly that vote's favor and
+contra; anything else is a gap. Classified with taxonomy-es (mx) for review
+only; the division's areas are not changed. The reservas' own DICE / DEBE
+DECIR texts (Anexos R<L>, one PDF per group) are not read.
+
+Built for the GitHub runner (a step of `jobs/mx-collect.sh`): the Chamber's
+hosts time out from the UK (TCP connect, 20 October 2026), so robots.txt is
+asked on the runner through the guard, and **nothing has been measured
+live**. Tested on the Wayback Machine's copy of the issue of 25 June 2025
+(fetched through the guard): the Guardia Nacional law of 24 June 2025, 45
+reservas (30 desechadas, 12 retiradas, 3 aceptadas), tied to dip-66-119
+(351-124). The Senate's Gaceta stays closed (robots.txt and Imperva).

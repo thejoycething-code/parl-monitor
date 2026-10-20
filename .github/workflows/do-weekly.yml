@@ -84,8 +84,10 @@ jobs:
     # pages, 203 sessions and 2,600 votes at one request a second, cut at 45
     # minutes by the collector's own budget and resumed by the next run
     # (docs/dominican-republic-scope.md). Later weeks re-read the iniciativa
-    # list and only the new sessions.
-    timeout-minutes: 60
+    # list and only the new sessions. 75 since 20 October 2026: the amendment
+    # text (5 min) and the gov docs step (a gazette PDF of up to 58 MB) follow
+    # the collector (jobs/do-weekly.sh).
+    timeout-minutes: 75
     env:
       PYTHONUNBUFFERED: "1"
     steps:
@@ -96,7 +98,8 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml
+        # pypdf (20 October 2026): the actas and gazettes (src/amendtext_do.py, src/gov_doc_sources/do.py).
+        run: pip install pyyaml pypdf==6.14.2
       - name: Fetch the store
         id: fetch
         env:

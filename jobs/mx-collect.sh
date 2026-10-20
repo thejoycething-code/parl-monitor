@@ -38,6 +38,15 @@ rc=0
 # nine pages each at one a second); the budget stops it cleanly and the rest
 # drains on later runs.
 python3 tools/mx_rollcalls.py --budget-seconds 2400 || rc=$?
+# The reservas decided before each vote on reserved articles (20 October 2026,
+# branch gaps-latam, tools/mx_reservas.py): the Gaceta Parlamentaria's Proyecto
+# de Acta of the sitting, tied to the vote by date and tally; robots.txt asked
+# on the runner (the hosts refuse UK addresses: unmeasured until this runs).
+# At most five minutes; exit 3 is gaps recorded; never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/mx_reservas.py --budget-seconds 300 \
+    || echo "  [gap] mx-reservas recorded gaps or failed; the next run retries"
+fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
 # member has sat, from the SITL legislatures already in the store, no fetch;
 # (the tool skips a read that is not due), before the profiles and vote pages read it.

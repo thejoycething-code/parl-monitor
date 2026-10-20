@@ -108,7 +108,29 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS mx_iniciativas_ref ON mx_iniciativas (gaceta_ref)",
 )
 
-TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes")
+# The reservas the Chamber decided before a vote on reserved articles (20
+# October 2026, branch gaps-latam): written only by tools/mx_reservas.py, from
+# the Gaceta Parlamentaria's "Proyecto de Acta" of the sitting, tied to the
+# vote by its date and its printed tally. One row per reserva as the acta
+# narrates it: who presented it, for which group, and its fate.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS mx_reservas (
+        division_key TEXT NOT NULL,      -- the reserved-articles vote, 'dip-66-119'
+        seq          INTEGER NOT NULL,   -- order in the acta
+        presenter    TEXT,               -- as the acta prints the deputy
+        party        TEXT,               -- the group named with the presenter
+        fate         TEXT,               -- 'aceptada' / 'desechada' / 'retirada' / 'admitida' / NULL
+        text         TEXT,               -- the acta's own words on the reserva (what it proposed)
+        acta_url     TEXT,               -- the Gaceta day issue carrying the acta
+        areas        TEXT,               -- JSON: taxonomy-es (mx) on the reserva's words; review only
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        PRIMARY KEY (division_key, seq)
+    )""",
+)
+
+TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reservas")
 
 
 def ensure_schema(conn):
