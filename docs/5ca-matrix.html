@@ -50,7 +50,7 @@ a { color:var(--blue); text-decoration:none; }
 .ph { width:44px; height:44px; border-radius:50%; object-fit:cover; object-position:50% 20%; background:var(--line); }
 .mci b { display:block; color:var(--head); line-height:1.25; } .mci b a { color:var(--head); }
 .mci small { font-size:.74rem; color:#8A9097; }
-.pd { display:inline-block; color:#fff; font-size:.6rem; font-weight:900; border-radius:5px; padding:.02rem .3rem; margin-right:.25rem; vertical-align:.08em; }
+.ptag{display:inline-block;font:900 .62rem/1.35 Roboto,-apple-system,sans-serif;letter-spacing:.01em;border-radius:5px;padding:.05rem .32rem;margin-right:.35rem;vertical-align:.08em;white-space:nowrap}
 .nt { font-weight:900; font-size:1.1rem; } .nt.pos { color:#1B7F3B; } .nt.neg { color:#B80000; }
 .strip { grid-column:1/-1; display:grid; grid-template-columns:repeat(11, 1fr); gap:3px; margin-top:.3rem; }
 .strip i { height:1.15rem; border-radius:4px; }
@@ -127,15 +127,13 @@ const TXT = ["#fff","#1B7F3B","#5C4600","#B80000","#fff"];
 const NONE = "#C9CED6";
 const sqStyle = v => v === null ? "background:" + NONE :
   "background:" + FILL[v] + ";color:" + TXT[v] + (v === 1 || v === 3 ? ";box-shadow:inset 0 0 0 2px " + CCOL[v] : "");
-const PCOL = {"Labour":"#E4003B","Labour (Co-op)":"#E4003B","Conservative":"#0087DC","Liberal Democrat":"#FAA61A",
-  "Reform UK":"#12B6CF","Green Party":"#02A95B","Scottish National Party":"#F1D400","Plaid Cymru":"#005B54",
-  "Democratic Unionist Party":"#D46A4C","Sinn Féin":"#326760","Social Democratic & Labour Party":"#2AA82C",
-  "Alliance":"#F6CB2F","Ulster Unionist Party":"#48A5EE","Traditional Unionist Voice":"#0C3A6A",
-  "Crossbench":"#8A8F96","Non-affiliated":"#B0B5BC","Bishops":"#7C3AED"};
-const SHORTP = {"Labour":"Lab","Labour (Co-op)":"Lab Co-op","Conservative":"Con","Liberal Democrat":"LD","Reform UK":"Reform",
-  "Democratic Unionist Party":"DUP","Scottish National Party":"SNP","Green Party":"Green","Independent":"Ind","Plaid Cymru":"PC",
-  "Sinn Féin":"SF","Crossbench":"XB","Non-affiliated":"Non-aff","Bishops":"Bishop","Social Democratic & Labour Party":"SDLP",
-  "Alliance":"Alliance","Ulster Unionist Party":"UUP","Traditional Unionist Voice":"TUV"};
+const PARTY = {"Labour":["#E41C3E","Lab","L","#FFFFFF"],"Labour (Co-op)":["#E41C3E","Lab","L","#FFFFFF"],"Conservative":["#0087DC","Con","C","#FFFFFF"],"Liberal Democrat":["#FAA61A","LD","LD","#2B2F33"],"Scottish National Party":["#FDF38E","SNP","SNP","#2B2F33"],"Green Party":["#02A95B","Green","G","#FFFFFF"],"Reform UK":["#1EB8D0","Reform","R","#2B2F33"],"Plaid Cymru":["#008672","PC","PC","#FFFFFF"],"Democratic Unionist Party":["#D46A4C","DUP","DUP","#FFFFFF"],"Sinn Féin":["#326760","SF","SF","#FFFFFF"],"Social Democratic & Labour Party":["#2AA82C","SDLP","SDLP","#FFFFFF"],"Alliance":["#F6CB2F","Alliance","APNI","#2B2F33"],"Ulster Unionist Party":["#48A5EE","UUP","UUP","#2B2F33"],"Traditional Unionist Voice":["#201863","TUV","TUV","#FFFFFF"],"Your Party":["#FF3131","Your Party","YP","#FFFFFF"],"Restore Britain":["#051D3F","Restore","RB","#FFFFFF"],"Alba Party":["#005EB8","Alba","A","#FFFFFF"],"Workers Party of Britain":["#B90000","Workers","WP","#FFFFFF"],"Independent":["#DCDCDC","Ind","I","#2B2F33"],"Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Crossbench":["#8B8B8B","XB","XB","#FFFFFF"],"Non-affiliated":["#B9BEC4","Non-aff","NA","#2B2F33"],"Bishops":["#8B008B","Bishop","B","#FFFFFF"],"Lord Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Independent Ulster Unionist":["#7BA7C7","Ind UU","IUU","#2B2F33"]};
+const pinfo = p => PARTY[p] || ["#5B6770", p || "?", (p || "?").slice(0, 2), "#FFFFFF"];
+const pcol = p => pinfo(p)[0];
+const pshort = p => pinfo(p)[1];
+const ptag = p => { const x = pinfo(p), e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  return '<span class="ptag" style="background:' + x[0] + ';color:' + x[3] + '" title="' + e(p || "") + '">' + e(x[1]) + '</span>'; };
+
 /* The issues in alphabetical order, everywhere on the page (Christopher, 20 Oct 2026). */
 const ORD = DATA.areas.map((a, i) => i).sort((x, y) => DATA.areas[x].localeCompare(DATA.areas[y]));
 const SHORTA = a => a.replace(/ children$/, "").replace(/ education$/, "").replace(/, privacy and civil liberties$/, "")
@@ -151,7 +149,6 @@ const q = $("q"), out = $("out"), sortSel = $("sort"), partyBtn = $("partybtn"),
 let group = "all", focus = null, view = "cards", party = new Set(), pcConstituency = null, sortArea = null, sortDir = -1, limit = 60;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function norm(s){ return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
-const pd = p => '<span class="pd" style="background:' + (PCOL[p] || "#8A8F96") + '">' + esc(SHORTP[p] || p) + '</span>';
 const name = m => PP ? '<a href="' + PP + m.i + '">' + esc(m.n) + '</a>' : esc(m.n);
 const net = m => '<span class="nt ' + (m.t > 0 ? "pos" : m.t < 0 ? "neg" : "") + '">' + (m.t > 0 ? "+" : "") + m.t + '</span>';
 
@@ -202,7 +199,7 @@ function card(m){
   const w = ORD.filter(i => m.c[i] === 0 || m.c[i] === 1).map(i => SHORTA(DATA.areas[i]));
   const a = ORD.filter(i => m.c[i] === 3 || m.c[i] === 4).map(i => SHORTA(DATA.areas[i]));
   return '<div class="mc"><img class="ph" loading="lazy" alt="" src="https://members-api.parliament.uk/api/Members/' + m.i + '/Thumbnail">' +
-    '<div class="mci"><b>' + name(m) + '</b><small>' + pd(m.p) + esc(m.s) + '</small></div>' + net(m) +
+    '<div class="mci"><b>' + name(m) + '</b><small>' + ptag(m.p) + esc(m.s) + '</small></div>' + net(m) +
     '<div class="strip' + (focus !== null ? " f" : "") + '">' + strip + '</div>' +
     (w.length || a.length ? '<div class="why2">' + (w.length ? '<span class="g">With us:</span> ' + esc(w.join(", ")) : "") +
       (w.length && a.length ? "<br>" : "") + (a.length ? '<span class="r">Against:</span> ' + esc(a.join(", ")) : "") + '</div>' : "") + '</div>';
@@ -211,7 +208,7 @@ function table(rows){
   let html = '<div class="tw"><table class="mx"><thead><tr><th class="who" data-sort="name">Member</th>' +
     ORD.map(i => '<th class="ang' + (sortArea === i || (sortArea === null && focus === i) ? " on" : "") + '" data-area="' + i + '" title="' + esc(DATA.areas[i]) +
       '"><span>' + esc(SHORTA(DATA.areas[i])) + '</span></th>').join("") + '<th data-sort="net">Total</th></tr></thead><tbody>' +
-    rows.map(m => '<tr><td class="who">' + (PP ? name(m) : '<b>' + esc(m.n) + '</b>') + '<small>' + pd(m.p) + esc(m.s) + '</small></td>' +
+    rows.map(m => '<tr><td class="who">' + (PP ? name(m) : '<b>' + esc(m.n) + '</b>') + '<small>' + ptag(m.p) + esc(m.s) + '</small></td>' +
       ORD.map(i => { const v = m.c[i];
         if (v === null) return '<td title="No evidence"><span class="sq" style="' + sqStyle(null) + '"></span></td>';
         const t = m.f && m.f[i] != null ? m.f[i] : null;
