@@ -93,6 +93,10 @@ fi
 # store upload took 13 to 16 minutes on 10 and 11 October 2026;
 # tools/collector_budget.sh). The Mini's limit is the JOB_TIMEOUT that
 # tools/mini_run.sh exports (90 minutes, set in the plist on 11 October 2026: the store upload alone takes 13 to 16).
+# The week ahead (tools/ie_schedule.py): the detailed schedule page and, since
+# 20 October 2026, the Dáil's order paper app (dailbusinessapi.oir.ie, its
+# Business Committee's Thursday slots about five weeks ahead, and the report's
+# resumption date after a recess). Two or three requests more.
 python3 tools/ie_schedule.py | tee "$LOG_DIR/ie-schedule.log" \
   || echo "  [gap] the week-ahead step ended with gaps; the edition says what it has"
 if [ -n "${GITHUB_ACTIONS:-}" ]; then JOB_LIMIT=2700; Q_MAX=300; D_MAX=300; TRANSFERS=300

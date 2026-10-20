@@ -362,6 +362,10 @@ MEMBER_UPSERT = (
 # Added after the first live run (9 October 2026): the judge's score and
 # why-line (tools/us_triage.py). Scored once, ever, as every judge here is.
 ADDED_COLUMNS = (
+    # The day a House floor item comes up (20 October 2026, tools/us_schedule.py):
+    # the Majority Leader's own day heading, verbatim ("MONDAY, SEPTEMBER 14";
+    # "TUESDAY, SEPTEMBER 15 AND THE BALANCE OF THE WEEK"), beside the date it sets.
+    ("us_schedule", "day_note", "TEXT"),
     ("us_bills", "triage_score", "INTEGER"),
     ("us_bills", "why_it_matters", "TEXT"),
     ("us_divisions", "triage_score", "INTEGER"),

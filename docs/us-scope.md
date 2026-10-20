@@ -926,3 +926,12 @@ jurisdictions). Possible build orders:
 7. ~~Which state block first?~~ All 50 (decided 9 October), via Open
    States; built 9 October (docs/us-states-scope.md, which has its own open
    questions).
+
+## The day, not only the week (20 October 2026, branch `gaps-anglo`)
+
+`tools/us_schedule.py` dates House floor items by the Majority Leader's
+weekly schedule (majorityleader.gov), reads the Clerk's next sitting
+(clerk.house.gov/floor/<date>.xml), and the Senate's next sitting and
+program from govinfo's Congressional Record Daily Digest, which answers the
+Mini where senate.gov does not. Details: docs/country-parity-handover.md,
+last section.

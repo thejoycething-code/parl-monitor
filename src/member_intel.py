@@ -188,6 +188,7 @@ SOURCE_NAMES = {"fr-hatvp": "HATVP", "ie-register": "Register of Members' Intere
                 "ca-disclosure": "Conflict of Interest and Ethics Commissioner",
                 "ca-travel": "Conflict of Interest and Ethics Commissioner",
                 "ca-gifts": "Conflict of Interest and Ethics Commissioner",
+                "ca-senate-disclosure": "Senate Ethics Officer",
                 "de-nebentaetigkeiten": "abgeordnetenwatch.de (Nebentätigkeiten)",
                 "us-fd": "Clerk of the House (financial disclosure reports)"}
 
@@ -202,6 +203,10 @@ SOURCE_LINES = {
                      "Commissioner made public on {date} (Conflict of Interest Code for "
                      "Members of the House of Commons); spouses' and dependants' sections "
                      "never stored",
+    "ca-senate-disclosure": "From the public disclosure summary as of {date} the Senate Ethics "
+                            "Officer made public (Ethics and Conflict of Interest Code for "
+                            "Senators); the family members' section and any item naming a "
+                            "relative never stored",
     "de-nebentaetigkeiten": "Nebentätigkeiten as the Bundestag publishes them, compiled by "
                             "abgeordnetenwatch.de (CC0); latest change recorded {date}",
 }

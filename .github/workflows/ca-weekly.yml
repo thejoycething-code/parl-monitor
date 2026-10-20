@@ -399,8 +399,10 @@ jobs:
             || echo "  [gap] the week-ahead agenda step failed" | tee -a /tmp/ca-agenda.log
       - name: Member intelligence (the Ethics Commissioner's registry)
         # tools/member_intel.py ca, as jobs/ca-weekly.sh runs it (19 October
-        # 2026): MPs' disclosure summaries, sponsored travel and gifts, never
-        # archived; before the profiles. A failure is a [gap] line.
+        # 2026): MPs' disclosure summaries, sponsored travel and gifts, and
+        # (20 October 2026) senators' public disclosure summaries from the
+        # Senate Ethics Officer, never archived; before the profiles. A
+        # failure is a [gap] line.
         if: always() && steps.fetch.outcome == 'success'
         run: |
           python3 tools/member_intel.py ca | tee /tmp/ca-member-intel.log \

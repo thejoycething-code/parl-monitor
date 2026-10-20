@@ -1899,6 +1899,8 @@ TABLES = (
     "au_instruments",
     "au_sitting_days",
     "au_parliaments",
+    # The House's business from HouseLive (tools/au_schedule.py, 20 October 2026).
+    "au_house_business",
     # Australian debates (tools/au_debates.py, 9 October 2026), same module.
     "au_speeches",
     "au_debate_days",

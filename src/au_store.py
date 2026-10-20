@@ -166,6 +166,22 @@ SCHEMA = (
     # The Parliamentary Handbook's own record of each Parliament: a
     # dissolution date appearing here is the one signal that every bill
     # before Parliament has lapsed.
+    # The House's business for its coming sitting days, from HouseLive
+    # (src/au_houselive.py, tools/au_schedule.py, 20 October 2026): each
+    # Daily Program item and each Notice Paper entry that links a bill.
+    # Re-read every run: a day's rows are replaced when that day is read.
+    """CREATE TABLE IF NOT EXISTS au_house_business (
+        item_id      TEXT PRIMARY KEY,   -- 'dp/2026-10-15/3', 'np/2026-10-15/r7559'
+        date         TEXT NOT NULL,      -- the sitting day the document is for
+        source       TEXT,               -- 'program' (Daily Program) / 'notice paper'
+        time         TEXT,               -- 'HH:MM' from the Program's time heading
+        status       TEXT,               -- the rubric ('Government business - Notices')
+        text         TEXT,               -- the item, verbatim (dashes as ' - ')
+        bills        TEXT,               -- JSON: the ParlInfo bill IDs it links ('r7553')
+        url          TEXT,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
     """CREATE TABLE IF NOT EXISTS au_parliaments (
         parliament   INTEGER PRIMARY KEY,
         name         TEXT,
@@ -232,7 +248,7 @@ SCHEMA = (
 
 TABLES = ("au_members", "au_offices", "au_bills", "au_divisions", "au_votes",
           "au_hansard_files", "au_instruments", "au_sitting_days", "au_parliaments",
-          "au_speeches", "au_debate_days")
+          "au_speeches", "au_debate_days", "au_house_business")
 
 
 # The judge's score and why-line (tools/au_triage.py), added after the first
