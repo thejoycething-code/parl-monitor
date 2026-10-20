@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68661`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “abstain” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “yes” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “yes” 3.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (3)
@@ -28,6 +28,57 @@ Every vote:
 - **Committees:** Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied); Ausschuss für Wirtschaft und Energie (ordentliches Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (120)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Rechtsanwalt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Komning Rechtsanwälte |  |  |  |
+|  | Rechtsanwalt, Komning Rechtsanwälte |  |  |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1188, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1573, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1741, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1772, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1861, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1921, Privatbereich, Komning Rechtsanwälte |  | income level 3 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1922, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 1987, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 20552, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2138, Dienstleistungsbranche, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2207, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2227, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2229, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2251, Gesundheitsbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2266, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2299, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2300, Gesundheitsbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2304, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2326, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2344, Gesundheitswesen, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2364, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 2384, Privatbereich, Komning Rechtsanwälte |  | income level 3 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 27025, Gewerbe, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 27701, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 31555, Gesundheitswesen, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 31697, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 32638, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 32701, Komning Rechtsanwälte |  | income level 3 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 32714, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 32769, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 33010, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 33016, Komning Rechtsanwälte |  | income level 4 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 33063, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 33228, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 33708, Baugewerbe, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 33911, Privatbereich, Komning Rechtsanwälte |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 34094, Privatbereich, Komning Rechtsanwälte |  | income level 2 |  |
+| Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 34432, Komning Rechtsanwälte |  | income level 2 |  |
+
+80 more in the register.
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

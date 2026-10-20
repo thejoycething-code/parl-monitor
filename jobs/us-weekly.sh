@@ -410,6 +410,13 @@ bash tools/gov_docs_step.sh us
 # gov docs (which it mirrors), so comment and disallowance deadlines are
 # this week's countdown rows. Never fatal.
 bash tools/secondary_leg_step.sh us
+# The shared agenda (tools/country_agenda.py us, src/agendas/us.py, 19 October
+# 2026): maps what tools/us_schedule.py (and GitHub's Senate half) stored into country_agenda, the
+# countdown layout's sitting-days line and This week / Further afield tables.
+# After that step, before the edition. A failure is a [gap]; the edition
+# renders from the last run.
+python3 tools/country_agenda.py us | tee "$LOG/us-agenda.log" \
+  || echo "  [gap] the shared agenda step failed for us"
 if git ls-files --error-unmatch "editions/us-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/us_monitor.py --edition | tee "$LOG/us-monitor.log" \

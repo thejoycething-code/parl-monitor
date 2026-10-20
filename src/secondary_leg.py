@@ -119,13 +119,13 @@ STAGE_WORDS = {
 DETAIL_CAP = 300
 
 # Countries the editions cover with no adapter here, and why (19 October
-# 2026). An adapter-less country prints this in its coverage line.
+# 2026). An adapter-less country prints this in its coverage line. Uruguay
+# left this list on 20 October 2026: IMPO's decrees base is read
+# (src/secondary_leg_sources/uy.py).
 GAPS = {
     "be": "the Moniteur belge / Belgisch Staatsblad disallows its /eli/ and /cgi/ paths in "
           "robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); no other "
           "source lists royal decrees",
-    "uy": "IMPO is read for promulgated laws only (tools/uy_rollcalls.py, bases/leyes); its "
-          "decrees base is not read yet",
     "bo": "the Gaceta Oficial de Bolivia (gacetaoficialdebolivia.gob.bo) does not answer: the "
           "name resolves only through a public resolver and the host times out on ports 80 and "
           "443 from the laptop and the Mac Mini (20 October 2026); the Presidency lists five "
@@ -154,6 +154,10 @@ class Source:
     read: Callable                       # fn(conn, client, today, log) -> got(...)
     url: str = ""
     procedure: Optional[str] = None      # the scrutiny route, in words, if one exists
+    # A longer window for a source whose instruments stay live for years
+    # (20 October 2026: an Argentine DNU is in force until BOTH Houses reject
+    # it, with no time limit, Ley 26.122): the larger of this and the run's.
+    window_days: Optional[int] = None
 
 
 def got(instruments, note=None, gaps=()):
@@ -210,7 +214,7 @@ def on_ground(inst):
     return bool(inst.get("watch_keys")) or bool(latam.areas_of(inst.get("areas")))
 
 
-def stage_of(steps, today):
+def stage_of(steps, today, cc=None):
     """(stage, stage_date, deadline, deadline_kind, status) from the steps.
     The stage is the highest in STAGE_ORDER among steps dated on or before
     today (a deadline step counts once its date is set, whatever the date);
@@ -221,14 +225,15 @@ def stage_of(steps, today):
     ahead = sorted((s for s in steps if s["step"] in DEADLINE_STEPS and s["date"]
                     and s["date"] >= today), key=lambda s: s["date"])
     dl = ahead[0] if ahead else None
-    status = status_line(steps, today)
+    status = status_line(steps, today, cc)
     return ((best or {}).get("step"), (best or {}).get("date") or None,
             dl["date"] if dl else None, dl["step"] if dl else None, status)
 
 
-def status_line(steps, today):
+def status_line(steps, today, cc=None):
     """Where the instrument is, from recorded steps only (the UK's
-    sis.status_from_steps): '<Stage> <date>; comments close <date>'."""
+    sis.status_from_steps): '<Stage> <date>; comments close <date>'. `cc`
+    picks the country's words for a scrutiny deadline (SCRUTINY_WORDS)."""
     rank = {s: i for i, s in enumerate(STAGE_ORDER)}
     past = sorted((s for s in steps if s["date"] and s["date"] <= today
                    and s["step"] not in DEADLINE_STEPS), key=lambda s: (rank.get(s["step"], -1), s["date"]))
@@ -238,7 +243,7 @@ def status_line(steps, today):
         parts.append("{0} {1}".format(STAGE_WORDS[last["step"]].capitalize(), last["date"]))
     for s in sorted((s for s in steps if s["step"] in DEADLINE_STEPS and s["date"]),
                     key=lambda s: (s["date"], s["house"])):
-        word = DEADLINE_WORDS[s["step"]]
+        word = deadline_words(s["step"], cc=cc)
         house = " ({0})".format(s["house"]) if s["house"] else ""
         if s["date"] >= today:
             parts.append("{0}{1} {2}".format(word, house, s["date"]))
@@ -279,7 +284,7 @@ def store(conn, cc, insts, today):
         steps = [dict(r) for r in conn.execute(
             "SELECT step, date, house, detail, url FROM sec_leg_steps WHERE cc=? AND inst_id=?",
             (cc, i["inst_id"]))]
-        stage, stage_date, deadline, dl_kind, status = stage_of(steps, today)
+        stage, stage_date, deadline, dl_kind, status = stage_of(steps, today, cc)
         conn.execute(
             "INSERT INTO sec_leg (cc, inst_id, title, kind, body, url, procedure, stage, stage_date, "
             "deadline, deadline_kind, status, areas, matched_terms, tier, watch_keys, refs, source, "
@@ -306,7 +311,7 @@ def refresh_stages(conn, cc, today):
         steps = [dict(r) for r in conn.execute(
             "SELECT step, date, house, detail, url FROM sec_leg_steps WHERE cc=? AND inst_id=?",
             (cc, inst_id))]
-        stage, stage_date, deadline, dl_kind, status = stage_of(steps, today)
+        stage, stage_date, deadline, dl_kind, status = stage_of(steps, today, cc)
         conn.execute("UPDATE sec_leg SET stage=?, stage_date=?, deadline=?, deadline_kind=?, status=? "
                      "WHERE cc=? AND inst_id=?", (stage, stage_date, deadline, dl_kind, status, cc, inst_id))
         n += 1
@@ -353,13 +358,14 @@ def collect(conn, cc, client, today, log=print, mod=None, window_days=WINDOW_DAY
         for g in result.gaps:
             db.record_gap(conn, feed, g, today)
         gaps_total += len(result.gaps)
-        listed = [i for i in result.instruments if in_window(i, today, window_days)]
+        days = max(window_days, src.window_days or 0)
+        listed = [i for i in result.instruments if in_window(i, today, days)]
         ours = [dict(i, procedure=i.get("procedure") or src.procedure) for i in listed if on_ground(i)]
         new = store(conn, cc, ours, today)
         record_run(conn, cc, src.code, today, not result.gaps, len(listed), len(ours),
                    "; ".join(result.gaps) if result.gaps else result.note)
         for i in ours:
-            _st, _sd, dl, dk, status = stage_of(i["steps"], today)
+            _st, _sd, dl, dk, status = stage_of(i["steps"], today, cc)
             log("  [secleg] {0} {1}{2} {3}: {4} | {5}".format(
                 cc, i["inst_id"], " new" if i["inst_id"] in new else "", i["areas"] or "watched",
                 i["title"][:70], status))
@@ -378,6 +384,10 @@ def collect(conn, cc, client, today, log=print, mod=None, window_days=WINDOW_DAY
 # reads as a deadline already worded (countdown._closing).
 DEADLINE_WORDS = {"comment_closes": "comment period closes",
                   "scrutiny_deadline": "disallowance period closes"}
+# A country whose scrutiny deadline is not a disallowance period (20 October
+# 2026): Italy's is the last day for the committees' opinion on an atto del
+# Governo (src/secondary_leg_sources/it.py).
+SCRUTINY_WORDS = {"it": "opinion period closes"}
 
 
 def no_dash(text):
@@ -385,9 +395,11 @@ def no_dash(text):
     return (text or "").replace("\u2014", "-").replace("\u2013", "-")
 
 
-def deadline_words(step, house=None):
-    """'comment period closes', 'Senate disallowance period closes'."""
-    return ("{0} ".format(house) if house else "") + DEADLINE_WORDS[step]
+def deadline_words(step, house=None, cc=None):
+    """'comment period closes', 'Senate disallowance period closes', for
+    Italy 'Camera opinion period closes'."""
+    words = SCRUTINY_WORDS.get(cc) if step == "scrutiny_deadline" else None
+    return ("{0} ".format(house) if house else "") + (words or DEADLINE_WORDS[step])
 
 
 def deadline_rows(conn, cc, start, end):
@@ -410,7 +422,7 @@ def deadline_rows(conn, cc, start, end):
         d = dict(r)
         if not (latam.areas_of(d["areas"]) or loads(d.get("watch_keys"))):
             continue
-        d["what"] = deadline_words(d["deadline_step"], d["house"])
+        d["what"] = deadline_words(d["deadline_step"], d["house"], cc)
         out.append(d)
     return out
 
@@ -545,7 +557,7 @@ def countdown_rows(conn, cc, start, end):
         scrutiny = r["deadline_step"] == "scrutiny_deadline"
         out.append(countdown.Row(date=r["deadline_date"], where=(r["house"] or "DEADLINE").upper()
                                  if scrutiny else "GOVT", title=no_dash(r["title"]), url=r["url"],
-                                 detail=deadline_words(r["deadline_step"]),
+                                 detail=deadline_words(r["deadline_step"], cc=cc),
                                  note=one_line(r["body"]) or None, areas=latam.areas_of(r["areas"]),
                                  kind="deadline"))
     return out

@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68675`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (7)
@@ -28,6 +28,30 @@ Every vote:
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Kultur und Medien (stellvertretendes Mitglied); Auswärtiger Ausschuss (stellvertretendes Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied); Innenausschuss (stellvertretendes Mitglied); Petitionsausschuss (stellvertretendes Mitglied); Vermittlungsausschuss (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (15)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Gründungsmitglied und stellv. Vorsitzender, ehrenamtlich (ab 01.04.2026), ONE MARKET ONE LAW IVZW/AISBL |  |  |  |
+|  | Herausgeber „Zeitschrift für Rechtspolitik“, Verlag C.H. Beck |  |  |  |
+|  | Mitglied der Landessynode, Evangelische Kirche im Rheinland (EKiR) |  |  |  |
+|  | Mitglied der Synode, ehrenamtlich, Evangelischer Kirchenkreis Gladbach-Neuss |  |  |  |
+|  | Mitglied des Beirates der Essener Gespräche zum Thema Staat und Kirche, ehrenamtlich, Bistum Essen |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Frischluft e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Nationales Zentrum für Bürokratieabbau an der Fachhochschule des Mittelstands (FHM) Bielefeld gemeinnützige GmbH |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Stiftung Forum Recht |  |  |  |
+|  | Mitglied des Parlamentarischen Beirates, ehrenamtlich (bis 25.02.2026), Zukunftsforum Öffentliche Sicherheit e.V. (ZOES) |  |  |  |
+|  | Mitglied des Vorstandes (ab 19.12.2025), Konrad-Adenauer-Stiftung e.V. (KAS) |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich, Deutsch-Amerikanische Juristen-Vereinigung e.V. |  |  |  |
+|  | Mitglied im Advisory Council, ehrenamtlich, International Association of Legislation (IAL) e.V. |  |  |  |
+|  | Rechtsanwalt (freier Mitarbeiter), Kapellmann und Partner Rechtsanwälte mbB |  |  |  |
+|  | Rechtsanwalt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Rechtsanwalt, selbstständig |  |  |  |
+|  | Vorsitzender des Vorstandes, ehrenamtlich, Deutsche Gesellschaft für Gesetzgebung e.V. (DGG) |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 24 June 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

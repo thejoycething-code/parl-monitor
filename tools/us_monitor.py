@@ -16,6 +16,18 @@ edition leads with what happened in the week and says so plainly when
 Congress did not sit -- the first edition fell in the election recess, with
 no House vote since 16 September -- rather than padding the top with old news.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout). render_edition is now src/monitor_countdown.assemble over
+render_classic: the sitting-days line (the shared agenda, plus the House's
+weekly floor list from us_schedule_weeks), big dates, This week and Further
+afield (country_agenda from src/agendas/us.py: committee meetings and the
+Senate's next sitting; the floor list's bills as "Week of" rows and Federal
+Register comment periods as GOVT rows, src/editions/us.py), then Reference
+(the bills board, Top lines, Dates that matter, the recorded votes, the
+bills, floor debate, executive actions, the Supreme Court, the states,
+Coverage). "Coming up" is dropped: the tables replace it. A rewrite from a
+store with an older agenda run keeps the edition on disk.
+
 NO VERDICTS. A vote carries its result, its tally and its party split, and
 never "a win" or "a defeat". The direction of a division is a signed human
 judgement here as everywhere in this repo (the Lords inversion): a question's
@@ -1004,7 +1016,9 @@ def states_tops(conn, since, today):
         len(laws), ", ".join(sorted({r["state"].upper() for r, _ in laws})))]
 
 
-def render_edition(conn, today):
+def render_classic(conn, today):
+    """The edition as it was before the countdown layout (19 October 2026);
+    render_edition re-assembles it."""
     conn.row_factory = sqlite3.Row
     names = area_names()
     _FLOOR_COUNTS.clear()
@@ -1208,6 +1222,72 @@ def render_edition(conn, today):
     return "\n".join(out)
 
 
+REFERENCE_ORDER = ("Top lines", "Dates that matter", "Recorded votes", "Bills that moved", "New bills",
+                   "Live beyond committee", "Most-backed", "Enacted", "Floor debate", "Executive actions",
+                   "Supreme Court", "The states")
+DROPPED = ("Coming up",)
+
+
+def house_floor_line(conn, today):
+    """The House's floor list for the weeks of This week, from us_schedule_weeks:
+    the list is by week, so this says whether one was posted, not which day."""
+    from src import country_countdown as ccd
+    first, we = ccd.windows(today)[0], ccd.windows(today)[1]
+    weeks, d = [], first - datetime.timedelta(days=first.weekday())
+    while d <= we:
+        weeks.append(d.isoformat())
+        d += datetime.timedelta(days=7)
+    try:
+        got = week_status(conn, "house", "floor", weeks)
+    except sqlite3.Error:
+        return None
+    bits = []
+    for w in weeks:
+        if w not in got:
+            continue
+        status, items, _note = got[w]
+        label = long_date(w, weekday=False)
+        if status == "listed":
+            bits.append("floor list for the week of {0} ({1} item(s))".format(label, items or 0))
+        elif status == "none":
+            bits.append("no floor list for the week of {0} (not sitting)".format(label))
+    return "House floor: " + "; ".join(bits) if bits else None
+
+
+def senate_missing(conn, today):
+    try:
+        c = coming_up(conn, today)
+    except sqlite3.Error:
+        return []
+    if c and _senate_refused(c):
+        return ["the Senate (senate.gov refused the machine that read the schedule; its GitHub half "
+                "fills it)"]
+    return []
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import us as us_edition
+    cdn = mc.build(conn, us_edition.COUNTRY, today, extra_missing=senate_missing(conn, today))
+    conn.row_factory = sqlite3.Row
+    line = house_floor_line(conn, today)
+    cdn["extra_sitting"] = [line] if line else []
+    return cdn
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT above)."""
+    from src import monitor_countdown as mc
+    from src.agendas import us as us_agenda
+    from src.editions import us as us_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    notes = mc.notes(conn, us_edition.COUNTRY, today, cdn, us_agenda.SOURCE)
+    classic = render_classic(conn, today)
+    return mc.assemble(classic, cdn, today, us_edition.COUNTRY, reference_order=REFERENCE_ORDER,
+                       dropped=DROPPED, note_lines=notes, extra_sitting=cdn["extra_sitting"])
+
+
 def dm_summary(conn, today, path=None):
     """The week in one Slack message, to Christopher alone."""
     conn.row_factory = sqlite3.Row
@@ -1229,9 +1309,16 @@ def dm_summary(conn, today, path=None):
                      "Senate {1}.".format(last_vote(conn, "house") or "?",
                                           last_vote(conn, "senate") or "?"))
     lines.append("{0} bill(s) moved, {1} new.".format(len(moved), len(new)))
-    ahead = coming_up_dm(conn, today)
+    ahead = coming_up_dm(conn, today)       # the schedule's own line (recess, the House out)
     if ahead:
         lines.append(ahead)
+    try:                                    # the countdown's lines (19 October 2026)
+        from src import monitor_countdown as mc
+        cdn = countdown(conn, today)
+        lines += mc.dm_lines(cdn, today, cdn["extra_sitting"])
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
+    conn.row_factory = sqlite3.Row
     lines += [t.replace("**", "*") for t in floor_tops(conn, since, today)]
     lines += [t.replace("**", "*") for t in executive_court_tops(conn, since, today)]
     sweek = states_week(conn, since, today)
@@ -1284,9 +1371,9 @@ def main():
         print(text)
         return 0
     if args.edition:
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(text + "\n")
-        print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
+        from src import monitor_countdown as mc
+        if mc.write_guarded(conn, "us", path, text):
+            print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
                                                      text.count("\n") + 1))
     if args.dm:
         from src import publish

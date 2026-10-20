@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68886`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,8 +21,27 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Declared interests (11)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied des Aufsichtsrates, von Amts wegen (ab 01.09.2025), Deutsche Energie-Agentur GmbH (dena) |  |  |  |
+|  | Mitglied des Aufsichtsrates, von Amts wegen (ab 19.06.2025), Bundesgesellschaft für Endlagerung mbH (BGE) |  |  |  |
+|  | Mitglied des Kreistages, ehrenamtlich, Landkreis Waldshut-Tiengen |  |  |  |
+|  | Mitglied des Mittelstandsrates, von Amts wegen (ab 07.07.2025), Kreditanstalt für Wiederaufbau (KfW) |  |  |  |
+|  | Mitglied des Netzwerkes Women in Lead-WIL, ehrenamtlich, Wirtschaftsforum der SPD e.V. |  |  |  |
+|  | Mitglied des Politischen Beirates, ehrenamtlich, Wirtschaftsforum der SPD e.V. |  |  |  |
+|  | Mitglied des Stiftungsrates, von Amts wegen (bis 07.05.2025), Bundesstiftung zur Aufarbeitung der SED-Diktatur |  |  |  |
+|  | Mitglied des Verwaltungsrates, von Amts wegen (ab 04.06.2025), Kreditanstalt für Wiederaufbau (KfW) |  |  |  |
+|  | Unternehmensberaterin (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Unternehmensberaterin |  |  |  |
+|  | Vorsitzende des Aufsichtsrates, von Amts wegen (ab 24.06.2025), Bundesgesellschaft für Endlagerung mbH (BGE) |  |  |  |
+|  | Vorsitzende des Aufsichtsrates, von Amts wegen (ab 30.06.2025), Gesellschaft für Anlagen- und Reaktorsicherheit gemeinnützige GmbH (GRS) |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 18 June 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

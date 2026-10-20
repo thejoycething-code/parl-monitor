@@ -12,6 +12,7 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 
 Recorded positions (2): “yes” 2.
 By area (every vote): abortion: “yes” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 

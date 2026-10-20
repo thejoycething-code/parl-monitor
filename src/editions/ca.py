@@ -268,6 +268,27 @@ READINGS = {
 }
 
 
+def comment_rows(conn, today, until, wl):
+    """The countdown's GOVT rows (src/country_countdown.forward_items'
+    timeline_extra hook, 19 October 2026): proposed regulations and notices
+    in the Canada Gazette, Part I, on our ground whose comment period closes
+    today to `until` (ca_gazette_items.comment_until, tools/ca_gazette.py)."""
+    from src import country_countdown as ccd
+    out = []
+    for r in ce.rows(conn, "SELECT * FROM ca_gazette_items WHERE comment_until >= ? AND "
+                           "comment_until <= ? ORDER BY comment_until", (today, until)):
+        areas = ce.areas_of(r["areas"])
+        if not areas:
+            continue
+        it = ce.item("ca", "agenda", "gazette:" + str(r["item_key"]), r["comment_until"][:10],
+                     r["title"], areas, r["tier"], False, url=r["url"] or None,
+                     terms=r["matched_terms"], body=r["excerpt"] or "")
+        it.update(where=ccd.govt_tag(r["department"]), detail="comment period closes (Canada Gazette)",
+                  deadline=True, keys=[], extra=ce.clean(r["department"]) or None)
+        out.append(it)
+    return out
+
+
 COUNTRY = ce.Country(
     cc="ca", name="Canada", chamber="House of Commons and Senate", language="English",
     taxonomies=(("taxonomy.yaml", None),),
@@ -277,4 +298,5 @@ COUNTRY = ce.Country(
                   "the Senate every senator's, with the affiliation at the vote"),
     coverage=("A reader for the shared frameworks (profiles, vote pages, vote briefs, the week "
               "ahead): the Canada federal edition itself is tools/ca_monitor.py.",),
+    timeline_extra=comment_rows,
 )

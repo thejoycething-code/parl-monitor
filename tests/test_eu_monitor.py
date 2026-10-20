@@ -191,10 +191,14 @@ class EditionTests(unittest.TestCase):
                 eu.ROOT = old
             text = open(path, encoding="utf-8").read()
         self.assertIn("# EU Monitor - week commencing 2026-09-01", text)
-        self.assertIn("## On our ground (1)", text)
+        # The countdown layout (19 October 2026): promoted as Consultations, the
+        # feedback window a COMMISSION row of the tables; the watching list
+        # under Reference.
+        self.assertIn("## Consultations · Commission feedback windows on our ground (1)", text)
+        self.assertIn("| Mon 28 Sep | COMMISSION | [Fitness check", text)
         self.assertIn("violence against women", text)
         self.assertIn("(27 days, open)", text)
-        self.assertIn("## Watching - no taxonomy match (1)", text)
+        self.assertIn("### Watching - no taxonomy match (1)", text)
         self.assertIn("Plants obtained by new genomic techniques", text)
         self.assertIn("No Top lines, no Slack", text)
         self.assertIn("gated by its Asana approval task", text)

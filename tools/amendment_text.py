@@ -42,7 +42,9 @@ sys.path.insert(0, ROOT)
 
 from src import amendtext, db  # noqa: E402
 
-COUNTRIES = ("de", "fr", "nl", "it", "pt", "es", "br")
+COUNTRIES = ("de", "fr", "nl", "it", "pt", "es", "br", "cl")
+
+COUNTRIES += ("pl", "be", "at", "ch", "sk")      # Europe, 19 October 2026 (src/amendtext_<cc>.py)
 
 
 def make_reader(cc, client=None, log=print):

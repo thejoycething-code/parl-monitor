@@ -80,7 +80,7 @@ Slower (Crawl-delay now honoured):
 | www.assemblee-nationale.fr | 30 s | tools/fr_chamber.py (up to 60 opendata XMLs a run: the run's budget ends sooner and the rest lands next run, disclosed), src/country_clips.py (fr), the FR day sweep (3 listing pages) |
 | questions.assemblee-nationale.fr | 30 s | tools/fr_chamber.py |
 | www.tc.gob.pe | 30 s | tools/pe_courts.py (up to 3 listing pages and 6 notes) |
-| www.impo.com.uy | 10 s | tools/uy_rollcalls.py (law texts) |
+| www.impo.com.uy | 10 s | tools/uy_rollcalls.py (law texts), src/secondary_leg_sources/uy.py (decrees, `/bases/decretos/`, allowed; since 20 October 2026, within a ten-minute cap) |
 | www.legnb.ca | 10 s | tools/review_photos.py (manual) |
 | www.lachambre.be | 5 s | src/agendas/be.py, tools/be_rollcalls.py, tools/be_chamber.py (src/country_clips.py already used 5 s) |
 

@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68833`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 3, “no” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “no\_show” 2, “no” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -20,8 +21,25 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beisitzer des Vorstandes, ehrenamtlich, Deutsche Afrika Stiftung e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, von Amts wegen (ab Juni 2025), RAG-Stiftung |  |  |  |
+|  | Mitglied des Präsidiums (ab 09.07.2025), Förderverein Hochschule Rhein-Waal e.V. |  |  |  |
+|  | Mitglied des Senats, ehrenamtlich (bis Mai 2025), Arbeitsgemeinschaft industrieller Forschungsvereinigungen „Otto von Guericke“ e.V. (AiF) |  |  |  |
+|  | Referent, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Bundesministerium für Wirtschaft und Energie |  |  |  |
+|  | Vorsitzender der Studiengruppe für Globalisierung und Weltwirtschaft, ehrenamtlich, Deutsche Gesellschaft für Auswärtige Politik e.V. |  |  |  |
+|  | Vorsitzender des Aufsichtsrates (ab 22.09.2025), Deutsche Energie-Agentur GmbH (dena) |  |  |  |
+|  | Vorsitzender des Aufsichtsrates, von Amts wegen (ab Juni 2025), Germany Trade and Invest (GTAI) - Gesellschaft für Außenwirtschaft und Standortmarketing mbH |  |  |  |
+|  | Vorsitzender des Beirates Welthandel, ehrenamtlich (bis Mai 2025), Gesellschaft zum Studium strukturpolitischer Fragen e.V. |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 26 September 2025.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

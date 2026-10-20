@@ -754,6 +754,10 @@ FEEDS = [
     ("uy_questions", "last_seen", 7, 4, "Pedidos de informes (Uruguay weekly)"),
     ("uy_sittings", "last_seen", 7, 4, "Diario de Sesiones index (Uruguay weekly)"),
     ("uy_laws", "last_seen", 31, 31, "Laws promulgated, from IMPO (Uruguay weekly)"),
+    # Decrees asked of IMPO (20 October 2026, src/secondary_leg_sources/uy.py):
+    # every run asks at least the three numbers past the newest decree and
+    # re-stamps them, so the table moves every week the step runs.
+    ("uy_decrees", "last_seen", 7, 4, "Decrees asked of IMPO (Uruguay weekly, secondary legislation)"),
     # Venezuela (10 October 2026). MEASURED: every run re-stamps each item the
     # list pages show back to a week before the newest stored, so the table
     # moves every month even when nothing is on our ground.
@@ -1532,6 +1536,8 @@ AWAITING_STEP_UNTIL = {
                           "eleven country weeklies on merge; it fills on the first of them"),
     "gov_docs": ("2026-10-26", "the gov docs step (tools/gov_docs_step.sh) joins 23 "
                      "country weeklies on merge; it fills on the first of them"),
+    "uy_decrees": ("2026-11-01", "the Uruguay weekly's secondary legislation step (IMPO's decrees, "
+                   "20 October 2026) joins it on merge; it fills on the first Saturday run"),
     "sec_leg": ("2026-11-02", "the secondary legislation step (tools/secondary_leg_step.sh) "
                 "joins 22 country weeklies on merge; it fills on the first with an instrument "
                 "on our ground"),

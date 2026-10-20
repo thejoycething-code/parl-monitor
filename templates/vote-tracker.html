@@ -112,18 +112,8 @@ h1{font-size:clamp(36px,6.4vw,60px);line-height:1.02;font-weight:900;color:#1b1f
 .card-head h2{font-family:var(--font);font-weight:700;font-size:30px;line-height:1.08;color:#fff}
 .mp-meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:7px;font-size:14.5px;font-weight:300;color:#eaf1fe}
 .mp-meta .party{font-weight:500;color:#fff}
-/* The party mark is a circular LOGO SLOT (Christopher, 2026-08-27: "I
-   prefer a circle. Use a circle, and make it so we can drop in party
-   logos"). Drop a file at partner_site/logos/<slug>.svg and it fills the
-   circle; with no file the party colour shows with the party's initials on
-   it, which is also what stops a bare red circle reading as a verdict --
-   this page uses round green/red dots for good and bad votes, and 428 of
-   650 members sit for a party whose colour is close to one of them. */
-.pdot{display:inline-flex;align-items:center;justify-content:center;
-  width:17px;height:17px;border-radius:50%;margin-right:7px;vertical-align:-4px;
-  overflow:hidden;position:relative;flex:none;
-  box-shadow:0 0 0 1.5px rgba(255,255,255,.7)}
-.pdot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+/*__PARTY_CSS__*/
+.mp-meta .ptag{box-shadow:0 0 0 1.5px rgba(255,255,255,.85)}
 .mp-meta .since{font-size:12.5px;color:#cfe0fc}
 .rolebanner{padding:13px 28px;background:var(--yellow);border-bottom:1px solid #e9d488;font-size:14.5px;color:#6b5a1e}
 .card-summary{padding:14px 28px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
@@ -669,72 +659,13 @@ details.journey > .passage{border-bottom:none;border-radius:0}
 <script>
 const DATA = __DATASET__;
 
-/* ---------- party colours (external identity — factual, not CitizenGO brand) ---------- */
-// Party colours resolved from Wikipedia's {{party color}} template on
-// 2026-08-27, via the API's expandtemplates, after Christopher reported
-// "Reform is in green" on the live site. Every value in the old map was a
-// muted approximation -- Reform was #2AA8BF, a dull teal that reads green at
-// 17px, against the real #1EB8D0, which the Clacton widget's independently
-// verified rgb(30,184,208) agrees with exactly.
-//
-// Three parties were absent from the map altogether, so 46 sitting members
-// rendered the default grey: Labour (Co-op) 43, Your Party 2, Restore
-// Britain 1. Wikipedia gives Labour Co-operative the SAME red as Labour,
-// which is right for a Westminster record -- they take the Labour whip, and
-// Co-op purple beside "Labour (Co-op)" would read as a third party.
-//
-// Independent and Speaker keep a neutral grey: by convention neither has a
-// party colour, and Wikipedia returns its own page background for them
-// rather than a real value.
-const PARTY_C = {
-  "Labour":"#E41C3E", "Labour (Co-op)":"#E41C3E", "Conservative":"#0087DC",
-  "Liberal Democrat":"#FAA61A", "Scottish National Party":"#FDF38E",
-  "Green Party":"#02A95B", "Reform UK":"#1EB8D0", "Plaid Cymru":"#008672",
-  "Democratic Unionist Party":"#D46A4C", "Sinn F\u00e9in":"#326760",
-  "Social Democratic & Labour Party":"#2AA82C", "Alliance":"#F6CB2F",
-  "Ulster Unionist Party":"#48A5EE", "Traditional Unionist Voice":"#201863",
-  "Your Party":"#FF3131", "Restore Britain":"#051D3F",
-  // Parties that only FORMER Members sit for, added when the page began
-  // listing the 344 MPs who voted and have since left. Without them the
-  // party-mark work the rest of this map exists for would fail on exactly
-  // the members it is hardest to recognise.
-  "Alba Party":"#005EB8", "Workers Party of Britain":"#B90000",
-  "Independent":"#DCDCDC", "Speaker":"#B9BEC4",
-  // Lords groupings, added with peers 2026-08-29. Crossbenchers and the
-  // Lords Spiritual are not parties and have no party colour, so these are
-  // Parliament's own house colours for them rather than invented ones. 26
-  // Non-affiliated and 78 Crossbench peers would otherwise have rendered
-  // behind the same default grey the party-mark work was built to stop.
-  "Crossbench":"#8B8B8B", "Non-affiliated":"#B9BEC4", "Bishops":"#8B008B",
-  "Lord Speaker":"#B9BEC4",
-  // A Lords grouping, not a Commons party: an Ulster Unionist peer who
-  // sits independently of the party whip. Its own colour rather than the
-  // UUP's, because it is not the UUP.
-  "Independent Ulster Unionist":"#7BA7C7"};
-const pc = p => PARTY_C[p] || "#5B6770";
-
-/* ---------- helpers ---------- */
-// A logo drops straight in: put a file at logos/<slug>.svg beside the page
-// and it fills the circle. Until then the circle carries the party colour
-// with the party's initials, which is what keeps a red Labour circle from
-// reading as the verdict red used on the cards. Same trick as the member
-// portrait: if the file is absent the <img> removes itself and the coloured
-// circle underneath shows through, so a missing logo can never leave a hole.
-const partySlug = p => (p||"").toLowerCase().normalize("NFD")
-  .replace(/\p{M}/gu,"").replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-")
-  .replace(/^-|-$/g,"");
-function partyMark(party){
-  // The <img> is emitted only when the build found a file, so a party
-  // without a logo costs no 404. onerror is still there as a belt: a file
-  // that exists at build time but fails to serve must not leave a hole.
-  const file = (DATA.logos || {})[partySlug(party)];
-  const img = file
-    ? `<img src="logos/${file}" alt="" loading="lazy" onerror="this.remove()">`
-    : "";
-  // No initials (Christopher, 2026-08-27: "Remove the text"). The mark is
-  // the party colour, and a logo when one is dropped in.
-  return `<span class="pdot" style="background:${pc(party)}" aria-hidden="true">${img}</span>`;
-}
+/* ---------- parties ---------- */
+// The party list is shared by the whole staff site (src/parties.py:
+// colours, short names, initials). Since 20 October 2026 the party shows as
+// a short-name tag on every page (Christopher: "keep it consistent ... across
+// the whole platform"), replacing this page's round logo slot. The tag
+// carries text, so it can never read as one of the empty verdict dots.
+/*__PARTY_JS__*/
 
 const norm = s => (s||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase()
   .replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();
@@ -1867,7 +1798,7 @@ function renderMP(id){
       <div class="idcol">
         <h2>${esc(m.name)}</h2>
         <div class="mp-meta">
-          <span class="party">${partyMark(m.party)}${esc(m.party)}</span>
+          <span class="party">${ptag(m.party)}${esc(m.party)}</span>
           <span>${esc(m.constituency)}</span>
           <span class="since">${sinceLine(m)}</span>
         </div>

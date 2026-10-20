@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68514`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 2, “no” 1, “yes” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “no\_show” 2, “no” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (5)
@@ -28,6 +28,31 @@ Every vote:
 - **Committees:** Ausschuss für Digitales und Staatsmodernisierung (stellvertretendes Mitglied); Ausschuss für Kultur und Medien (ordentliches Mitglied); Auswärtiger Ausschuss (ordentliches Mitglied); Finanzen (stellvertretendes Mitglied); Unterausschuss Auswärtige Kultur- und Bildungspolitik (Obfrau; ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (16)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied der Stadtverordnetenversammlung (ab 23.04.2026), Stadt Schwalbach am Taunus |  |  |  |
+|  | Mitglied des geschäftsführenden Bundesvorstandes (ab 27.09.2026), WEISSER RING - Gemeinnütziger Verein zur Unterstützung von Kriminalitätsopfern und zur Verhütung von Straftaten e.V. |  |  |  |
+|  | Mitglied des Kuratoriums (ab 19.03.2026), Stiftung Haus der Geschichte der Bundesrepublik Deutschland |  |  |  |
+|  | Mitglied des Kuratoriums (ab 19.12.2025), Bürgerverein Demokratieort Paulskirche e.V. |  |  |  |
+|  | Mitglied des Kuratoriums (ab 25.09.2025), Stiftung Denkmal für die ermordeten Juden Europas |  |  |  |
+|  | Mitglied des Kuratoriums, Bernd Reisig Stiftung - helfen helfen |  |  |  |
+|  | Mitglied des Kuratoriums, EBS Law School |  |  |  |
+|  | Mitglied des Kuratoriums, ENTEGA Stiftung |  |  |  |
+|  | Mitglied des Kuratoriums, Förderverein für die Anlaufstelle für straffällig gewordene Frauen e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, Gesellschaft der Freunde und Förderer des hr-Sinfonieorchesters e.V. |  |  |  |
+|  | Rechtsanwältin, freiberuflich |  |  |  |
+|  | Rechtsanwältin, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), GÖRG Partnerschaft von Rechtsanwälten mbB |  |  |  |
+|  | Stellv. Mitglied des Stiftungsrates (ab 03.03.2026), Stiftung Orte der deutschen Demokratiegeschichte |  |  |  |
+|  | Stellv. Mitglied des Stiftungsrates (ab 09.06.2026), Stiftung Humboldt Forum im Berliner Schloss |  |  |  |
+|  | Stellv. Mitglied des Verwaltungsrates (ab 18.09.2025), Filmförderungsanstalt (FFA) |  |  |  |
+|  | Vorsitzende des Beirates (ab 16.03.2026), Deutscher Feuerwehrverband e.V. (DFV) |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 14 October 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
