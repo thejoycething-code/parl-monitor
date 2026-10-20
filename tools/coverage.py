@@ -1121,6 +1121,17 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 20 October 2026 (branch gaps-europe): the committee agenda points come
+    # with the meetings in the same eu_committees step (eu_cmte_meetings is
+    # watched), and the source lists a meeting only 1-3 weeks ahead, so a
+    # week with none published is not a stale feed.
+    "eu_cmte_agenda": "read in the same step as eu_cmte_meetings (watched); eMeeting publishes "
+                      "a meeting's points only 1-3 weeks ahead, so an empty week is the source's horizon",
+    # The EP's DEA/RPS procedures already read (src/secondary_leg_sources/eu.py):
+    # a cache, refreshed only when a new procedure appears; the step's health is
+    # sec_leg_runs and the eu-secleg gaps rows.
+    "eu_dea_seen": "a read-once cache of the EP's delegated-act procedures; the secondary "
+                   "legislation step's own runs (sec_leg_runs) say whether it read",
     # 13 October 2026: Belgium's regional members (tools/be_regions.py) are
     # read in the same step as ber_docs, which is watched; the member lists
     # are a side read (a failure there is a [gap] line of that step), so a
