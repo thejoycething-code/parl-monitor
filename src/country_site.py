@@ -740,6 +740,7 @@ def tracker_page(code, items, change_list, meta):
     for old, new in TRACKER_SWAPS:
         page = page.replace(old, new.format(code=code))
     page = _paths(page, code)
+    page = home_page.global_bar(page, "{0}/tracker/index.html".format(code), marker='<div class="main">')   # the edition's own search and home
     return _with_sidebar(page, home_page.sidebar("/{0}/tracker/#tracker/all".format(code),
                                                  {"tracked": len(items)}, meta.get("built"), edition(code)))
 

@@ -34,6 +34,7 @@ def _page_body(path):
     the page itself."""
     with open(path, encoding="utf-8") as fh:
         text = fh.read()
+    text = re.sub(r"<!--gbar-->.*?<!--/gbar-->", "", text, flags=re.S)     # the site's top bar, staff copy only
     return re.sub(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', "", text, flags=re.S).encode("utf-8")
 
 class WhipLabelTests(unittest.TestCase):

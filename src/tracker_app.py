@@ -528,10 +528,11 @@ def render(items, change_list, meta):
         page = handle.read()
     payload = json.dumps({"items": items, "changes": change_list, "meta": meta},
                          ensure_ascii=False, sort_keys=True).replace("</", "<\\/")
-    from src.home_page import sidebar, sidebar_css    # the site's shared sidebar, with icons
+    from src.home_page import global_bar, sidebar, sidebar_css    # the site's shared sidebar and top bar
     side = sidebar("/tracker/#tracker/all", {"tracked": len(items)}, meta.get("built"))
-    return (page.replace("/*TRACKER_DATA*/null", payload).replace("<!--SIDEBAR-->", side)
+    page = (page.replace("/*TRACKER_DATA*/null", payload).replace("<!--SIDEBAR-->", side)
                 .replace("/*__SHELL_CSS__*/", sidebar_css()))
+    return global_bar(page, "tracker/index.html", marker='<div class="main">')
 
 
 def build(site_dir, conn, today, labels, countries=(), snap_dir=SNAP_DIR, excluded_petitions=None):
