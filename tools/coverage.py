@@ -1125,6 +1125,14 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 20 October 2026: the House's Daily Program and Notice Paper lines
+    # (tools/au_schedule.py from HouseLive) exist only from the afternoon
+    # before a sitting to the sitting: empty for weeks in a recess. Read in
+    # the same step as au_sitting_days (watched: the House's calendar days
+    # are refreshed every run), whose staleness already reports the step.
+    "au_house_business": "the House's Daily Program and Notice Paper, up only around a sitting "
+                         "(empty in a recess); read in the same step as au_sitting_days, "
+                         "which is watched",
     # 13 October 2026: Belgium's regional members (tools/be_regions.py) are
     # read in the same step as ber_docs, which is watched; the member lists
     # are a side read (a failure there is a [gap] line of that step), so a
