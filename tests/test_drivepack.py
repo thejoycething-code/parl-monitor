@@ -51,15 +51,15 @@ class DrivePackTests(unittest.TestCase):
         uploaded = []
         drivepack.upload_resumable = lambda token, folder_id, path, name=None, opener=None, log=print: uploaded.append(name) or "id-" + name
         url, done = drivepack.publish(tmp, log=lambda *_a: None, api=fake.api, token="t", drive_id="D")
-        self.assertEqual(fake.folders, {"2026-09-11 A Bill": "f-1"})       # one folder per debate, at the drive's top
-        self.assertEqual(url, "https://drive.google.com/drive/folders/f-1")
+        self.assertEqual(fake.folders, {"Parliamentary Monitor": "f-1", "2026-09-11 A Bill": "f-2"})   # one folder per debate
+        self.assertEqual(url, "https://drive.google.com/drive/folders/f-2")
         self.assertEqual(uploaded, ["speech-01-x.mp4", "report.md"])
         self.assertEqual(json.load(open(os.path.join(tmp, "pack.json")))["drive"]["url"], url)
         # second run: folders found, files with the same size skipped
         fake.files = {"speech-01-x.mp4": {"id": "id-speech-01-x.mp4", "name": "speech-01-x.mp4", "size": "100"}}
         uploaded.clear()
         drivepack.publish(tmp, log=lambda *_a: None, api=fake.api, token="t", drive_id="D")
-        self.assertEqual(fake.folders, {"2026-09-11 A Bill": "f-1"})
+        self.assertEqual(fake.folders, {"Parliamentary Monitor": "f-1", "2026-09-11 A Bill": "f-2"})
         self.assertEqual(uploaded, ["report.md"])
 
     def test_a_recut_replaces_its_clip_and_prune_bins_the_cutters_stale_ones_only(self):
@@ -70,7 +70,7 @@ class DrivePackTests(unittest.TestCase):
         os.makedirs(os.path.join(tmp, "clips", "final"))
         open(os.path.join(tmp, "clips", "final", "speech-02-b.mp4"), "wb").write(b"v" * 500)
         fake = FakeDrive()
-        fake.folders = {"2026-09-11 A Bill": "f-2"}
+        fake.folders = {"Parliamentary Monitor": "f-1", "2026-09-11 A Bill": "f-2"}
         fake.files = {"speech-02-b.mp4": {"id": "old-02", "name": "speech-02-b.mp4", "size": "100"},
                       "speech-03-b.mp4": {"id": "old-03", "name": "speech-03-b.mp4", "size": "100"},
                       "notes-from-max.docx": {"id": "hand", "name": "notes-from-max.docx", "size": "7"}}
@@ -87,15 +87,14 @@ class DrivePackTests(unittest.TestCase):
 
 
 class ParliamentaryMonitorDrive(unittest.TestCase):
-    """20 October 2026: every debate in its own folder in the Parliamentary
-    Monitor Shared Drive, and the report as a Google Doc there."""
+    """20 October 2026: every debate in its own folder under Parliamentary
+    Monitor in the shared drive, and the report as a Google Doc there."""
 
-    def test_the_drive_is_found_by_name_and_a_missing_one_says_what_to_do(self):
-        api = lambda token, url, payload=None, method=None: {"drives": [{"id": "0AX", "name": "Parliamentary Monitor"}]}
-        self.assertEqual(drivepack.find_drive(api, "t"), "0AX")
-        with self.assertRaises(SystemExit) as raised:
-            drivepack.find_drive(lambda *a, **k: {"drives": []}, "t")
-        self.assertIn("Content manager", str(raised.exception))
+    def test_the_home_folder_is_made_once_in_the_shared_drive(self):
+        fake = FakeDrive()
+        self.assertEqual(drivepack.home_folder(fake.api, "t", "D"), "f-1")
+        self.assertEqual(drivepack.home_folder(fake.api, "t", "D"), "f-1")
+        self.assertEqual(fake.folders, {"Parliamentary Monitor": "f-1"})
 
     def test_the_report_becomes_a_google_doc_once_until_it_changes(self):
         tmp = tempfile.mkdtemp()

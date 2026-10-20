@@ -21,10 +21,11 @@ import urllib.request
 ROOT_NAME = "Debate footage"            # the old home, in the Automated Briefs shared drive
 # Since 20 October 2026 (Christopher: "All Drive content for 1 debate should
 # live in a shared folder ... called parliamentary monitor. Each debate should
-# have its own unique folder"), every pack goes to its own folder at the top
-# of the Shared Drive of this name, which the service account is a member of.
-# A service account has no storage of its own, so it can't write to anyone's
-# My Drive: a Shared Drive is the one place it can own files.
+# have its own unique folder"), every pack goes to its own folder inside a
+# "Parliamentary Monitor" folder in the Automated Briefs shared drive. A
+# service account has no storage of its own, so it can't write to anyone's My
+# Drive, and it can't create a Shared Drive; Christopher chose this folder in
+# the shared drive it already belongs to (staff add a shortcut in My Drive).
 DRIVE_NAME = "Parliamentary Monitor"
 CHUNK = 8 * 1024 * 1024
 DELIVERABLES = ("report.md", "social.md", "selection.md", "social-cut.md", "speeches-cut.md", "sequence.md", "roundup.md")
@@ -37,17 +38,13 @@ def _token():
     token, why = pbd.load_credentials()
     if not token:
         raise SystemExit("Drive: " + why)
-    return token, find_drive(pbd.api, token), pbd.api
+    return token, pbd.FOLDER_ID, pbd.api
 
 
-def find_drive(api, token, name=DRIVE_NAME):
-    """The id of the Shared Drive called `name` that the service account can see."""
-    got = api(token, "https://www.googleapis.com/drive/v3/drives?pageSize=100&fields=drives(id,name)")
-    for d in got.get("drives", []):
-        if d.get("name", "").strip().lower() == name.lower():
-            return d["id"]
-    raise SystemExit("Drive: no Shared Drive called '%s' is shared with the service account. Create it and add "
-                     "parl-monitor-briefs@woven-answer-505621-b8.iam.gserviceaccount.com as a Content manager." % name)
+def home_folder(api, token, drive_id, name=DRIVE_NAME):
+    """The id of the "Parliamentary Monitor" folder at the top of the shared drive, made once."""
+    folder_id, _made = find_or_create_folder(api, token, drive_id, name, drive_id)
+    return folder_id
 
 
 def find_or_create_folder(api, token, parent_id, name, drive_id):
@@ -244,7 +241,7 @@ def publish(pack_dir, log=print, dry_run=False, api=None, token=None, drive_id=N
     if api is None:
         token, drive_id, api = _token()
     sub = folder_name(state)
-    folder_id, made = find_or_create_folder(api, token, drive_id, sub, drive_id)
+    folder_id, made = find_or_create_folder(api, token, home_folder(api, token, drive_id), sub, drive_id)
     if made:
         log("  created the folder '%s' in %s" % (sub, DRIVE_NAME))
     url = "https://drive.google.com/drive/folders/" + folder_id
