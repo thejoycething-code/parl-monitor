@@ -51,7 +51,14 @@ WHAT A COUNTRY EDITION GETS, under partner_site/<code>/:
                    gov_docs consultations, petition deadlines:
                    country_countdown.timeline) and gov_docs publications.
                    Where none of those holds a country's bills, the edition's
-                   own bills table stands in, and the build says so.
+                   own bills tables stand in, and the build says so. Since
+                   20 October 2026 (ground_items) it also carries the items
+                   the country's weekly edition is made from over the
+                   tracker's six-month window: votes (one per bill or text),
+                   bills new on our ground or moved, questions, debates,
+                   petitions, court rulings. Without them a quiet week left
+                   Australia's tracker 1 item and the EU's 3 over stores
+                   full of their own items.
 
 The vote tracker is the country's existing page (partner_site/<cc>-votes.html,
 tools/make_country_votes.py and the per-country tools): the country's sidebar
@@ -450,6 +457,140 @@ def publication_items(conn, code, today, labels):
     return out
 
 
+# The edition's own items on our ground, over the tracker's window (20 October
+# 2026). Until then a country tracker held only its watched bills, its
+# countdown rows and its government publications, while the UK's holds every
+# live bill on our ground and every vote, question, statement and debate its
+# filters kept in the last six months (tracker_app.collect). A country with a
+# short watchlist and no agenda row this week drew a near-empty tracker over a
+# store full of its own items: Australia 1 item (its edition: 3 divisions, 21
+# debates, 16 bills before Parliament on our ground), the EU 3 (its edition:
+# 10 plenary votes on our ground in 60 days), Slovakia 1 (128 prints and 881
+# votes on our ground in the store). These are the items the country's weekly
+# edition is made from (country_edition.gather, or latam.country_items for a
+# Latin American country without an adapter), with the edition's own noise
+# filters, mutes and session-judge cuts, over WINDOW_DAYS: what an edition
+# would have shown in any week of the window.
+GROUND_TYPE = {
+    "new": "bill", "moved": "bill", "law": "bill", "updated": "bill",
+    "vote": "vote", "report": "report", "ruling": "judgment", "petition": "pet",
+    "question": "pq", "answer": "pq", "pedido": "pq", "speech": "event",
+    "press": "statement", "gazette": "statement", "news": "statement", "regional": "statement",
+}                                   # "agenda" is left out: the countdown rows carry the agenda
+GROUND_STAGE = {"new": "New on our ground", "moved": "Stage move", "law": "Law",
+                "updated": "Updated on the register"}
+# An EU plenary vote is one division per amendment, paragraph or recital,
+# titled "<text> - <reference> - <paragraph>", "<text> - Recital E" or just
+# "<text>": the text, before the first " - ", is the group. Elsewhere a vote
+# groups by the edition's own group, else the bill it is on (watch_key).
+VOTE_TITLE_SPLIT = {"eu": " - "}
+
+
+def _vote_group(it):
+    if it.get("group"):
+        return str(it["group"]), it.get("group_title") or it["title"]
+    if it.get("watch_key"):
+        return "w:" + str(it["watch_key"]), None
+    sep = VOTE_TITLE_SPLIT.get(it.get("cc"))
+    if sep and sep in (it.get("title") or ""):
+        base = it["title"].split(sep, 1)[0].strip()
+        return "t:" + base, base
+    if sep:
+        return "t:" + (it.get("title") or "").strip(), it.get("title")
+    return "k:" + str(it["key"]), None
+
+
+def _ground_raw(conn, cc, since, until):
+    from src import country_edition as ce, latam
+    if os.path.exists(os.path.join(ROOT, "src", "editions", "{0}.py".format(cc))):
+        return ce.gather(conn, ce.adapter(cc), since, until)
+    return latam.country_items(conn, cc, since, until, ledger={"moves": []})
+
+
+def ground_items(conn, code, today, labels, gaps):
+    """The edition's items on our ground in the tracker's window, as tracker
+    items: a bill once (its latest move), the votes on one bill or text as
+    one item with each vote an event, every other kind as it is."""
+    if conn is None:
+        return []
+    from src import country_edition as ce
+    since = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
+    t = today.isoformat()
+    out = []
+    for cc in members(code):
+        try:
+            got = _ground_raw(conn, cc, since, t)
+        except Exception:                                   # noqa: BLE001
+            gaps.append("{0}: the edition's items not read ({1})".format(
+                cc, traceback.format_exc(limit=1).strip().splitlines()[-1]))
+            continue
+        finally:
+            conn.row_factory = sqlite3.Row
+        name = _cc_name(cc)
+        votes = {}
+        for it in sorted(got, key=lambda i: (i.get("date") or "", str(i.get("key"))), reverse=True):
+            kind = GROUND_TYPE.get(it.get("kind"))
+            shown = _labels(it.get("areas") or [], labels)
+            if kind is None or not shown:
+                continue
+            if kind == "vote":
+                gk, gtitle = _vote_group(it)
+                votes.setdefault(gk, (gtitle, []))[1].append((it, shown))
+                continue
+            key = str(it.get("key") or "")
+            lines = [ln for ln in it.get("lines") or [] if ln]
+            stage = GROUND_STAGE.get(it["kind"]) or ce.KIND_NAMES.get(it["kind"], (it["kind"],))[0].capitalize()
+            ident = ("{0}-{1}".format(cc, re.sub(r"[^A-Za-z0-9_-]+", "-", key))[:80] if kind == "bill"
+                     else "{0}-{1}-{2}".format(cc, it["kind"], _key(key, it.get("date"))))
+            out.append({
+                "id": ident, "type": kind, "cc": cc, "country": name, "ground": True,
+                "title": ce.clean(it.get("title")) or key or "(no title published)", "url": it.get("url"),
+                "areas": shown, "why": it.get("takeaway") or (lines[0] if lines else None),
+                "where": name, "stage": ce.clean(it.get("status")) or stage,
+                "next": None, "next_label": "Last activity" if kind == "bill" else "Dated",
+                "date": it.get("date"), "keys": [key] + [str(k) for k in it.get("refs") or []],
+                "facts": [["Reference", key], ["What", stage], ["Date", it.get("date")],
+                          ["Watched", "yes" if it.get("watched") else None]],
+                "timeline": [], "events": [], "callouts": [],
+                "links": [{"text": "Source", "url": it["url"]}] if it.get("url") else []})
+        for gk, (gtitle, rows) in votes.items():
+            it, shown = rows[0]                                  # the latest vote
+            areas = []
+            for _i, sh in rows:
+                areas += [a for a in sh if a not in areas]
+            tally = next((ln for ln in it.get("lines") or [] if ln.startswith("Tally")), None)
+            title = ce.clean(gtitle or it.get("title")) or "(vote title not published)"
+            out.append({
+                "id": "{0}-vote-{1}".format(cc, _key(gk)), "type": "vote", "cc": cc, "country": name,
+                "title": title, "url": it.get("url"), "areas": areas,
+                "why": it.get("takeaway") or (it["meaning"].get("yes") if isinstance(it.get("meaning"), dict) else None),
+                "where": name, "stage": "{0} vote(s) on our ground".format(len(rows)) if len(rows) > 1 else (tally or "Recorded vote"),
+                "next": None, "next_label": "Voted", "date": it.get("date"),
+                "keys": [str(k) for k in {it.get("watch_key"), *(it.get("refs") or [])} - {None}],
+                "facts": [["Votes in the window", str(len(rows))], ["Latest", it.get("date")], ["Tally", tally]],
+                "timeline": [], "callouts": [],
+                "events": [{"date": i.get("date"), "kind": "vote",
+                            "text": ce.clip("{0}{1}".format(i.get("title") or "", "; " + next(
+                                (ln for ln in i.get("lines") or [] if ln.startswith("Tally")), "")
+                                if i.get("lines") else ""), 200), "link": i.get("url")}
+                           for i, _s in sorted(rows, key=lambda r: r[0].get("date") or "")],
+                "links": [{"text": "Source", "url": it["url"]}] if it.get("url") else []})
+    return out
+
+
+# The edition tables that are a bills board (first column "Bill" or
+# "Dossier"). The older layouts name theirs differently (20 October 2026):
+# Australia's "Before Parliament" and "Enacted this Parliament", the US's
+# "Live beyond committee", "Most-backed in committee" and "Enacted this
+# Congress". Until then the tracker read only "New bills" and "Bills that
+# moved" from them, so a quiet week left Australia's tracker one bill while
+# its edition listed 16 before Parliament on our ground.
+EDITION_BOARDS = ("live bills", "bills that moved", "new bills", "bills we track",
+                  "active bills board", "dossier board", "before parliament", "enacted this",
+                  "live beyond committee", "most-backed in committee")
+SCORE_MARK = re.compile(r"^\[\d\]\s*")          # the older layouts' "**[2]**" score before a bill
+
+
 def edition_bill_items(doc, code, labels_by_name):
     """The edition's own bills tables, when no store table holds the
     country's bills (the older layouts: "Live bills", "Bills that moved")."""
@@ -457,8 +598,7 @@ def edition_bill_items(doc, code, labels_by_name):
     out, seen = [], set()
     for sec in doc["sections"]:
         low = sec["name"].lower()
-        if not (low.startswith(("live bills", "bills that moved", "new bills", "bills we track",
-                                "active bills board", "dossier board"))):
+        if not low.startswith(EDITION_BOARDS):
             continue
         for t in sec["tables"]:
             hi = [h.lower() for h in t["head"]]
@@ -467,7 +607,7 @@ def edition_bill_items(doc, code, labels_by_name):
             col = lambda *names: next((hi.index(n) for n in names if n in hi), None)  # noqa: E731
             s, a, w, nx = col("stage"), col("areas", "issue"), col("where"), col("next")
             for r in t["rows"]:
-                title = home_page.strip_md(r[0])
+                title = SCORE_MARK.sub("", home_page.strip_md(r[0]))
                 link = re.search(r"\]\((https?://[^)\s]+)\)", r[0])
                 if not title or title in seen:
                     continue
@@ -487,6 +627,20 @@ def edition_bill_items(doc, code, labels_by_name):
                     "timeline": [], "events": [], "callouts": [],
                     "links": [{"text": "Bill page", "url": link.group(1)}] if link else []})
     return out
+
+
+def _fold(title):
+    """A bill's title for matching across sources: no leading reference
+    ("r7553", "H.R. 1744", "PL 1904/2024"), no case, no punctuation. Token by
+    token, not one regular expression: a nested pattern backtracked for
+    minutes on a long all-capitals Croatian title."""
+    words = (title or "").split()
+    for k, w in enumerate(words[:3]):
+        if any(ch.isdigit() for ch in w):
+            if all(len(x) <= 5 for x in words[:k]):
+                words = words[k + 1:]
+            break
+    return re.sub(r"\W+", " ", " ".join(words)).strip().lower()
 
 
 def link_rows(items):
@@ -518,10 +672,22 @@ def collect(conn, code, today, labels, sidecar, doc=None, gaps=None):
             gaps.append("{0}: no store table holds its watched bills; the board is the edition's own bills table".format(code))
     items += countdown_items(conn, code, today, labels, gaps)
     items += publication_items(conn, code, today, labels)
+    items += ground_items(conn, code, today, labels, gaps)
     seen, out = set(), []
+    titles = set()
     for it in items:
         if it["id"] in seen:
             continue
+        if it["type"] == "bill":
+            # A bill from the edition's items that the board already has under
+            # another id (the edition's own bills table keys on the title).
+            # Only the edition's items are matched by title: two watched bills
+            # may share one (handoff §11), and both stay.
+            t = _fold(it["title"])
+            if it.pop("ground", False) and t and t in titles:
+                continue
+            titles.add(t)
+        it.pop("ground", None)
         seen.add(it["id"])
         it.setdefault("moved", "same")
         it.setdefault("callouts", [])

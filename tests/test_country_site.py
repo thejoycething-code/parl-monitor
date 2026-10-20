@@ -10,6 +10,7 @@ import hashlib
 import os
 import re
 import shutil
+import sqlite3
 import sys
 import tempfile
 import unittest
@@ -245,6 +246,126 @@ class Pages(unittest.TestCase):
             for rel in ("index.html", "edition.html", "tracker/index.html"):
                 self.assertNotRegex(self.read(code, rel).lower(), r"\bslack\b", (code, rel))
         self.assertEqual(country_site.no_slack("A. No Top lines, no Slack (C, 2026). B.\n"), "A. B.\n")
+
+
+class GroundItems(unittest.TestCase):
+    """20 October 2026: the deploy of that night drew Australia's tracker
+    with 1 item, the EU's with 3 and Slovakia's with 1, over stores holding
+    their editions' votes, bills, questions and debates on our ground. The
+    tracker now carries the items the country's edition is made from, over
+    the tracker's window, as the UK's carries its own."""
+
+    def _item(self, cc, kind, key, date, title, areas, **kw):
+        it = {"cc": cc, "kind": kind, "key": key, "date": date, "title": title, "areas": areas,
+              "tier": 1, "watched": False, "status": None, "url": "https://example.org/" + key,
+              "lines": ["Tally: 10 for, 2 against"] if kind == "vote" else [], "refs": [],
+              "takeaway": None, "group": None, "group_title": None, "watch_key": None}
+        it.update(kw)
+        return it
+
+    def _ground(self, code, got):
+        conn = sqlite3.connect(":memory:")
+        gaps = []
+        with mock.patch.object(country_site, "_ground_raw", lambda c, cc, since, until: got.get(cc, [])):
+            return country_site.ground_items(conn, code, TODAY, _labels(), gaps), gaps
+
+    def test_kinds_become_tracker_types(self):
+        got = {"sk": [self._item("sk", "new", "9/1568", "2026-10-16", "Návrh zákona o rodine", [9]),
+                      self._item("sk", "question", "int:4016", "2026-10-01", "Otázka", [7]),
+                      self._item("sk", "speech", "debate-1", "2026-10-14", "Tlač 1533", [7, 6]),
+                      self._item("sk", "agenda", "a-1", "2026-10-21", "Schôdza", [7]),
+                      self._item("sk", "new", "9/1", "2026-10-02", "Migration only", [11])]}
+        items, gaps = self._ground("sk", got)
+        self.assertEqual(gaps, [])
+        by = {i["id"]: i for i in items}
+        self.assertEqual(by["sk-9-1568"]["type"], "bill")            # the watched bills' id: one row each
+        self.assertEqual(sorted(i["type"] for i in items), ["bill", "event", "pq"])
+        self.assertTrue(all("Migration" not in a for i in items for a in i["areas"]))
+        for it in items:
+            self.assertIn(it["type"], ("bill", "vote", "pq", "event", "pet", "report", "judgment", "statement"))
+
+    def test_votes_on_one_text_are_one_item(self):
+        t = "The need for an EU strategy to counter Islamist entryism"
+        got = {"eu": [self._item("eu", "vote", "D-1", "2026-10-08", t + " - B10-0424/2026 - § 6 - Am 10", [7]),
+                      self._item("eu", "vote", "D-2", "2026-10-08", t + " - Recital E", [7, 4]),
+                      self._item("eu", "vote", "D-3", "2026-10-08", t, [7]),
+                      self._item("eu", "vote", "D-4", "2026-09-17", "Gender inequalities in health - Before § 1", [1])]}
+        items, _gaps = self._ground("eu", got)
+        self.assertEqual(len(items), 2)
+        first = next(i for i in items if i["title"] == t)
+        self.assertEqual(first["type"], "vote")
+        self.assertEqual(len(first["events"]), 3)
+        self.assertEqual(first["stage"], "3 vote(s) on our ground")
+        self.assertEqual(len(first["areas"]), 2)
+
+    def test_a_failing_country_is_a_gap_not_a_crash(self):
+        conn = sqlite3.connect(":memory:")
+        gaps = []
+
+        def boom(*_a):
+            raise sqlite3.OperationalError("no such table")
+        with mock.patch.object(country_site, "_ground_raw", boom):
+            self.assertEqual(country_site.ground_items(conn, "sk", TODAY, _labels(), gaps), [])
+        self.assertTrue(gaps and "not read" in gaps[0])
+
+    def test_a_watched_bill_is_not_drawn_twice(self):
+        sidecar = {"sk": ("Slovakia", [{"key": "9/1568", "title": "Návrh zákona o rodine", "url": None,
+                                        "areas": [9], "introduced": "2026-10-16", "stage": "Delivered",
+                                        "last": "2026-10-16", "events": []}])}
+        got = {"sk": [self._item("sk", "new", "9/1568", "2026-10-16", "Návrh zákona o rodine", [9])]}
+        conn = sqlite3.connect(":memory:")
+        with mock.patch.object(country_site, "_ground_raw", lambda c, cc, since, until: got.get(cc, [])), \
+                mock.patch.object(country_site, "countdown_items", lambda *a: []):
+            items = country_site.collect(conn, "sk", TODAY, _labels(), sidecar)
+        self.assertEqual([i["id"] for i in items], ["sk-9-1568"])
+        self.assertEqual(items[0]["stage"], "Delivered")              # the watched bill's own row wins
+
+
+    def test_title_fold_is_linear(self):
+        import time
+        t = time.time()
+        self.assertEqual(country_site._fold("H.R. 1744 Religious Freedom Act"), "religious freedom act")
+        self.assertEqual(country_site._fold("r7553 Online Safety Bill 2026"), "online safety bill 2026")
+        country_site._fold("PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA " * 40 + "x")
+        self.assertLess(time.time() - t, 1)
+
+
+class OlderLayoutBoards(unittest.TestCase):
+    """Australia's "Before Parliament" and the US's "Live beyond committee" are
+    bills boards too (20 October 2026); the score mark is not the title."""
+
+    MD = """# Australian Parliament Monitor
+
+## New bills this week (1)
+
+| Bill | Areas | Stage | Why it matters, or where it stands |
+|---|---|---|---|
+| **[3]** [r7553](https://www.aph.gov.au/x?bId=r7553) Online Safety Amendment (Digital Duty of Care) Bill 2026 | Free speech, privacy and civil liberties | Second Reading | x |
+
+## Before Parliament (2)
+
+*Bills of the 48th Parliament on our ground that are not yet Acts.*
+
+| Bill | Areas | Stage | Why it matters, or where it stands |
+|---|---|---|---|
+| **[3]** [r7553](https://www.aph.gov.au/x?bId=r7553) Online Safety Amendment (Digital Duty of Care) Bill 2026 | Free speech, privacy and civil liberties | Second Reading | x |
+| **[2]** [r7551](https://www.aph.gov.au/x?bId=r7551) Sex Discrimination and Fair Work Amendment Bill 2026 | Freedom of religion | First Reading | y |
+
+## Enacted this Parliament (1)
+
+| Bill | Areas | Stage | Why it matters, or where it stands |
+|---|---|---|---|
+| **[2]** [r7512](https://www.aph.gov.au/x?bId=r7512) Online Safety Amendment (Social Media Minimum Age) Bill 2026 | Parental rights education | Act | z |
+"""
+
+    def test_boards(self):
+        doc = home_page.parse(self.MD)
+        items = country_site.edition_bill_items(doc, "au", {})
+        self.assertEqual([i["title"] for i in items], [
+            "r7553 Online Safety Amendment (Digital Duty of Care) Bill 2026",
+            "r7551 Sex Discrimination and Fair Work Amendment Bill 2026",
+            "r7512 Online Safety Amendment (Social Media Minimum Age) Bill 2026"])
+        self.assertEqual(items[2]["stage"], "Act")
 
 
 class TemplateAnchors(unittest.TestCase):

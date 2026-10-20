@@ -469,14 +469,34 @@ def _speaker(r):
 # Canada's ca_speeches (src/ca_store.py: Hansard and committee interventions,
 # read by tools/ca_monitor.py) likewise; src/editions/ca.py is a reader too.
 LEGACY = ("de", "ca")
+# The columns of the shared speech table this reader groups on. A
+# <cc>_speeches table without them has its own shape and its own reader
+# (20 October 2026): the EU's eu_speeches (no chamber, debate_id or
+# speaker), Australia's au_speeches (OpenAustralia's parse), Ireland's and
+# the provinces'. Before this check the EU's raised IndexError on "chamber"
+# in every country_edition.gather for the EU, so the EU tracker
+# (src/country_site.py) and its vote timelines read none of the EU's own
+# items; Australia's escaped only because its table has no speech_id to
+# order by, which the reader takes for a missing table.
+SHARED_SPEECH_COLUMNS = ("speech_id", "doc_id", "date", "chamber", "debate_id", "debate",
+                         "speaker", "party", "role", "excerpt", "url", "areas",
+                         "matched_terms", "tier")
+
+
+def shared_speeches(conn, cc):
+    """True when <cc>_speeches has the shared shape (or is missing, which the
+    reader already reads as no rows); False for a table of its own shape."""
+    have = {r[1] for r in conn.execute("PRAGMA table_info({0}_speeches)".format(cc))}
+    return not have or set(SHARED_SPEECH_COLUMNS) <= have
 
 
 def edition_items(conn, cc, since, until, wl):
     """The country's speeches (one item per debate and sitting) and questions
     on our ground in the window, for src/country_edition.py. [] when the
-    country has no such tables, or keeps its own (LEGACY)."""
+    country has no such tables, or keeps its own (LEGACY); no speeches from a
+    speech table of another shape (shared_speeches)."""
     from src import country_edition as ce
-    if cc in LEGACY:
+    if cc in LEGACY or not re.match(r"^[a-z]+$", cc or ""):
         return []
     from src import country_whylines
     # The session judge's English line on what each member argued (the 5CA
@@ -484,8 +504,10 @@ def edition_items(conn, cc, since, until, wl):
     said = country_whylines.load(conn, cc)
     out = []
     groups = {}
-    for r in ce.rows(conn, "SELECT * FROM {0}_speeches WHERE {1} ORDER BY date, speech_id"
-                     .format(cc, ce.window_sql("date")), (since, until)):
+    speeches = ce.rows(conn, "SELECT * FROM {0}_speeches WHERE {1} ORDER BY date, speech_id"
+                       .format(cc, ce.window_sql("date")), (since, until)) \
+        if shared_speeches(conn, cc) else []
+    for r in speeches:
         if not ce.areas_of(r["areas"]):
             continue
         # One entry per debate in the window: a bill debated over three days
