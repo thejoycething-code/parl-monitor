@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kepviselo>
+  <nev>Horváth László</nev>
+  <kepvcsop-tagsagok>
+    <tagsag ciklus="2026-" kepvcsop="Fidesz" tol_datum="2026.05.09." ig_datum="" />
+    <tagsag ciklus="2022-2026" kepvcsop="Fidesz" tol_datum="2022.05.02." ig_datum="2026.05.08." />
+    <tagsag ciklus="2018-2022" kepvcsop="Fidesz" tol_datum="2018.05.08." ig_datum="2022.05.01." />
+    <tagsag ciklus="2014-2018" kepvcsop="Fidesz" tol_datum="2014.05.06." ig_datum="2018.05.07." />
+    <tagsag ciklus="2010-2014" kepvcsop="Fidesz" tol_datum="2010.05.14." ig_datum="2014.05.05." />
+    <tagsag ciklus="2002-2006" kepvcsop="Fidesz" tol_datum="2002.05.15." ig_datum="2006.05.15." />
+    <tagsag ciklus="1998-2002" kepvcsop="Fidesz" tol_datum="1998.06.18." ig_datum="2002.05.14." />
+    <tagsag ciklus="1990-1994" kepvcsop="Fidesz" tol_datum="1992.03.02." ig_datum="1994.06.27." />
+    <tagsag ciklus="1990-1994" kepvcsop="SZDSZ" tol_datum="1990.11.27." ig_datum="1992.03.01." />
+  </kepvcsop-tagsagok>
+  <valasztasok>
+    <valasztas ciklus="2026-" megvalasztas_napja="2026.04.12." valasztokerulet="Országos lista" mandatum_kezdete="2026.05.09." mandatum_vege="" />
+    <valasztas ciklus="2022-2026" megvalasztas_napja="2022.04.03." valasztokerulet="Heves 2. OEVK" mandatum_kezdete="2022.05.02." mandatum_vege="2026.05.08." />
+    <valasztas ciklus="2018-2022" megvalasztas_napja="2018.04.08." valasztokerulet="Heves 2. OEVK" mandatum_kezdete="2018.05.08." mandatum_vege="2022.05.01." />
+    <valasztas ciklus="2014-2018" megvalasztas_napja="2014.04.06." valasztokerulet="Heves 2. OEVK" mandatum_kezdete="2014.05.06." mandatum_vege="2018.05.07." />
+    <valasztas ciklus="2010-2014" megvalasztas_napja="2010.04.11." valasztokerulet="Heves 2. OEVK" mandatum_kezdete="2010.05.14." mandatum_vege="2014.05.05." />
+    <valasztas ciklus="2002-2006" megvalasztas_napja="" valasztokerulet="Heves területi lista" mandatum_kezdete="2002.05.15." mandatum_vege="2006.05.15." />
+    <valasztas ciklus="1998-2002" megvalasztas_napja="" valasztokerulet="Heves 2. OEVK" mandatum_kezdete="1998.06.18." mandatum_vege="2002.05.14." />
+    <valasztas ciklus="1990-1994" megvalasztas_napja="" valasztokerulet="Heves területi lista" mandatum_kezdete="1990.11.27." mandatum_vege="1994.06.27." />
+  </valasztasok>
+</kepviselo>

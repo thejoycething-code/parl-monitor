@@ -9,9 +9,11 @@ Fundamental Law, T/324: its final vote 324/14, the summary amendment 324/11,
 three maintained amendments 324/4-6; three interpellation answers), the
 final vote's positions for eight names (one a former member, Lázár János,
 whom the members' list no longer carries), six papers and T/324's record
-(chairing and speech events taken out), and one member's record (Ágh Péter,
-a011: only his name, groups and mandates kept; it stands in for every
-member's in the fake). The amendment texts are the text
+(chairing and speech events taken out), and three members' records (only
+the name, groups and mandates kept): Ágh Péter (a011, six terms from 2006;
+it stands in for every member's in the fake), Dr. Apáti István (a018, list
+mandates, Jobbik to independent mid-term) and Horváth László (h366, eight
+terms from a mid-term list seat in 1990, with gaps and a change of group). The amendment texts are the text
 layer of three of the House's PDFs (T/324/5, an MP's amendment; T/7/1, a
 scan whose number is garbled; T/245/3, a summary amendment). NO TOKEN is in
 any fixture, and none is needed: no network."""
@@ -68,6 +70,10 @@ class FakeClient:
             if "p_izon=324" in url:
                 return fixture("iromany-324.xml")
             return b'<?xml version="1.0"?><x/>'
+        if service == "kepviselo":
+            for mid in ("a018", "h366"):
+                if "p_azon=" + mid in url:
+                    return fixture("kepviselo-{0}.xml".format(mid))
         name = {"kepviselok": "kepviselok.xml", "ulesnap": "ulesnap.xml",
                 "iromanyok": "iromanyok.xml", "kepviselo": "kepviselo-a011.xml"}.get(service)
         return self.replies.get(service) or fixture(name)
@@ -177,6 +183,31 @@ class Parsing(unittest.TestCase):
         self.assertEqual(d["votes"][0]["ts"], "2026.07.06.14:22:31")
         self.assertTrue(any(e["description"] == "Magyar Közlönyben kihirdetve" for e in d["events"]))
 
+    def test_every_mandate_of_a_record(self):
+        rec = hu_wapi.parse_mandates(hu_wapi.ET.fromstring(fixture("kepviselo-a018.xml")))
+        self.assertEqual(rec["name"], "Dr. Apáti István")
+        self.assertEqual([(m["term"], m["start"], m["end"], m["kind"]) for m in rec["mandates"]][:2],
+                         [(39, "2010-05-14", "2014-05-05", "orszagos_lista"),
+                          (40, "2014-05-06", "2018-05-07", "orszagos_lista")])
+        self.assertEqual(rec["mandates"][-1]["end"], None, "sitting: no end")
+        self.assertEqual([(g["group"], g["start"]) for g in rec["groups"] if g["term"] == 41],
+                         [("Jobbik", "2018-05-08"), ("független", "2018-10-08")])
+        self.assertEqual(hu_wapi.parse_mandate(hu_wapi.ET.fromstring(fixture("kepviselo-a018.xml"))),
+                         {"mandate_from": "2026-05-09", "mandate_to": None, "mandate_kind": "lista",
+                          "district": "Országos lista"})
+
+    def test_how_a_seat_was_won_and_the_terms(self):
+        k = hu_wapi.mandate_kind
+        self.assertEqual(k("Vas 2. OEVK"), "egyeni")
+        self.assertEqual(k("Budapest 32. OEVK"), "egyeni", "the record names the old seats OEVK too")
+        self.assertEqual(k("Budapest 5. vk."), "egyeni")
+        self.assertEqual(k("Heves területi lista"), "teruleti_lista")
+        self.assertEqual(k("Országos lista"), "orszagos_lista")
+        self.assertEqual(k("Magyarországi németek országos nemzetiségi lista"), "nemzetisegi_lista")
+        self.assertIsNone(k("Valami más"), "never guessed")
+        self.assertEqual((hu_wapi.term_number("2026-"), hu_wapi.term_number("1990-1994"),
+                          hu_wapi.term_number("1985-1990")), (43, 34, None))
+
     def test_vocabularies(self):
         self.assertEqual(hu_store.wapi_position("Jelen, nem szav."), "jelen_nem_szavazott")
         self.assertEqual(hu_store.wapi_position("Ig.távol"), "igazoltan_tavol")
@@ -201,6 +232,12 @@ class Collecting(unittest.TestCase):
         self.conn.execute("INSERT INTO hu_members (member_id, name, faction, current, mandate_kind, "
                           "mandate_from, source) VALUES ('a011', 'Ágh Péter', 'Fidesz', 1, 'egyeni', "
                           "'2026-05-09', 'karzat@abc')")
+        # A former member we hold (karzat's) whose record has every term since 1990.
+        self.conn.execute("INSERT INTO hu_members (member_id, name, faction, current, source) VALUES "
+                          "('h366', 'Horváth László', 'Fidesz', 0, 'karzat@abc')")
+        # One karzat lists as sitting whom the W-API's list no longer names.
+        self.conn.execute("INSERT INTO hu_members (member_id, name, faction, current, source) VALUES "
+                          "('a018', 'Dr. Apáti István', 'Mi Hazánk', 1, 'karzat@abc')")
         self.conn.execute("INSERT INTO hu_divisions (vote_ts, date, source) VALUES (?, '2026-07-13', "
                           "'karzat@abc')", (FINAL,))
         self.conn.execute("INSERT INTO hu_votes (vote_ts, member_id, name, position, source) VALUES "
@@ -217,9 +254,113 @@ class Collecting(unittest.TestCase):
 
     def test_mandates_for_members_karzat_lacked(self):
         self.assertFalse(self.conn.execute("SELECT 1 FROM gaps WHERE detail LIKE '%kepviselo%'").fetchone())
-        self.assertEqual(self.s["mandates"], 6, "members karzat lacked get their mandate")
+        self.assertEqual(self.s["mandates"], 10, "the seven sitting and the three former members are read")
         self.assertEqual(self.one("SELECT mandate_from, mandate_kind FROM hu_members WHERE "
                                   "name='Dócs Dávid'"), ("2026-05-09", "egyeni"))
+
+    def test_every_term_of_every_member_we_hold(self):
+        rows = self.conn.execute("SELECT term, ciklus, start, end, district, kind, elected_on FROM "
+                                 "hu_mandates WHERE member_id='h366' ORDER BY start").fetchall()
+        self.assertEqual([r[0] for r in rows], [34, 36, 37, 39, 40, 41, 42, 43])
+        self.assertEqual(tuple(rows[0]), (34, "1990-1994", "1990-11-27", "1994-06-27",
+                                           "Heves területi lista", "teruleti_lista", None))
+        self.assertEqual(tuple(rows[-1])[3:6], (None, "Országos lista", "orszagos_lista"))
+        self.assertEqual(rows[3][4:7], ("Heves 2. OEVK", "egyeni", "2010-04-11"))
+        groups = self.conn.execute("SELECT grp, start, end FROM hu_group_spells WHERE member_id="
+                                   "'h366' AND ciklus='1990-1994' ORDER BY start").fetchall()
+        self.assertEqual([tuple(g) for g in groups], [("SZDSZ", "1990-11-27", "1992-03-01"),
+                                                      ("Fidesz", "1992-03-02", "1994-06-27")])
+        self.assertEqual(self.one("SELECT mandates_read, mandates_found, current FROM hu_members "
+                                  "WHERE member_id='h366'"), ("2026-10-20", 8, 0))
+        self.assertEqual(self.one("SELECT COUNT(*) FROM hu_mandates WHERE member_id='a018'")[0], 5)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM hu_group_spells WHERE member_id='a018' AND "
+                                  "ciklus='2018-2022'")[0], 2)
+        self.assertEqual(self.s["mandate_rows"], 8 + 5 + 6 * 8, "a011's record stands in for the rest")
+
+    def test_records_are_read_again_only_when_they_could_change(self):
+        q = lambda day: hr.mandates_queue(self.conn, day)  # noqa: E731
+        self.assertEqual(q("2026-10-20"), [], "nothing twice in a day")
+        # a018, h366 and l001 are not in the (trimmed) list, but the records
+        # we hold have this term's mandate open: asked again after a week,
+        # for its end.
+        self.assertEqual(q("2026-10-26"), [])
+        self.assertEqual(q("2026-10-27"), ["a018", "h366", "l001"])
+        # A new member: asked at once, sitting members first.
+        self.conn.execute("INSERT INTO hu_members (member_id, name, current, source) VALUES "
+                          "('n999', 'Új Tag', 1, 'wapi')")
+        self.assertEqual(q("2026-10-21"), ["n999"])
+        # A sitting member whose record lacks this term (read before they
+        # took the seat, as a list replacement): asked again weekly.
+        self.conn.execute("DELETE FROM hu_mandates WHERE member_id='r023' AND term=43")
+        self.assertEqual(q("2026-10-21"), ["n999"])
+        self.assertEqual(q("2026-10-27"), ["n999", "r023", "a018", "h366", "l001"])
+        # Once a term: every record read before the term began is due.
+        self.conn.execute("UPDATE hu_members SET mandates_read='2026-04-01' WHERE member_id='a011'")
+        self.assertIn("a011", q("2026-10-21"))
+        # An empty record: a month before it is asked again.
+        self.conn.execute("UPDATE hu_members SET mandates_found=0 WHERE member_id='0032'")
+        self.conn.execute("DELETE FROM hu_mandates WHERE member_id='0032'")
+        self.assertNotIn("0032", q("2026-10-27"))
+        self.assertIn("0032", q("2026-11-18"))
+
+    def test_the_record_fill_stops_at_its_share_of_the_run(self):
+        self.conn.execute("UPDATE hu_members SET mandates_read = NULL")
+        self.conn.commit()
+        old = hr.MANDATES_S
+        hr.MANDATES_S = -1
+        try:
+            s = hr.run(self.conn, self.api, "2026-10-20", drain.Budget(600), hu_store.load_taxonomy(),
+                       hu_store.watchlist(), log=lambda *a: None)
+        finally:
+            hr.MANDATES_S = old
+        self.assertEqual(s["mandates"], 0)
+        self.assertEqual(s["left_mandates"], 10)
+
+    def test_length_of_service_from_every_term(self):
+        from src import member_service as ms
+        got = ms.from_hu_store(self.conn, None, "2026-10-20", log=lambda *a: None)
+        self.assertEqual(set(got), {ms.HU_RECORD}, "every member's record read: no current-term fallback")
+        periods, spells, meta = got[ms.HU_RECORD]
+        self.assertIn("since 1990", meta["covers"])
+        mine = [p for p in periods if p["member_key"] == "h366"]
+        self.assertEqual(len(mine), 8)
+        first = min(mine, key=lambda p: p["start"])
+        self.assertEqual((first["term"], first["grp"], first["seat"]),
+                         ("34", "SZDSZ / Fidesz", "Heves területi lista"))
+        svc = ms.Service()
+        svc.periods, svc.spells, svc.sources = mine, [x for x in spells if x["member_key"] == "h366"], \
+            {ms.HU_RECORD}
+        covers = {ms.HU_RECORD: {"covers": meta["covers"], "covers_from": None}}
+        sm = ms.summary("hu", svc, covers, "2026-10-20")
+        self.assertEqual((sm["first"], sm["first_term"], sm["since"], len(sm["terms_served"])),
+                         ("1990-11-27", "34", "2010-05-14", 8))
+        self.assertEqual([e["start"] for e in sm["earlier"]], ["1998-06-18", "1990-11-27"],
+                         "1998 and 2002 abut: one run; 1994-98 and 2006-10 are gaps")
+        self.assertAlmostEqual(sm["years"], 27.8, delta=0.15)
+        text = "\n".join(ms.lines("hu", svc, covers, "2026-10-20"))
+        self.assertIn("**First elected:** 1990 (the first mandate in the record, from 27 November "
+                      "1990; term 34)", text)
+        self.assertIn("**Terms served:** 8 (term 34, 36, 37, 39, 40, 41, 42, 43)", text)
+        self.assertIn("**Years of service:** 27.", text)
+        self.assertIn("every term from 1990", text)
+        self.assertNotIn("first term", text)
+        short = ms.short("hu", svc, covers, "2026-10-20")
+        self.assertTrue(short.startswith("serving since 14 May 2010; 2 earlier period(s) from 27 "
+                                         "November 1990; first elected 1990; 8 terms, 27."), short)
+        self.assertEqual(svc.group_on("1991-06-01")["party"], "SZDSZ")
+
+    def test_a_member_not_yet_read_keeps_the_current_term_only(self):
+        from src import member_service as ms
+        self.conn.execute("DELETE FROM hu_mandates WHERE member_id='a011'")
+        got = ms.from_hu_store(self.conn, None, "2026-10-20", log=lambda *a: None)
+        cur = got[ms.HU_CURRENT][0]
+        self.assertEqual([p["member_key"] for p in cur], ["a011"])
+        svc = ms.Service()
+        svc.periods, svc.sources = cur, {ms.HU_CURRENT}
+        covers = {ms.HU_CURRENT: {"covers": got[ms.HU_CURRENT][2]["covers"], "covers_from": None}}
+        text = "\n".join(ms.lines("hu", svc, covers, "2026-10-20"))
+        self.assertNotIn("First elected", text)
+        self.assertIn("nothing here says whether this is a first term", text)
 
     def test_members_upserted_keeping_karzat_mandates(self):
         self.assertEqual(self.one("SELECT source, mandate_kind, mandate_from, county, current FROM "

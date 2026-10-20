@@ -239,13 +239,44 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    # Every mandate of every term (20 October 2026, the earlier-terms fill,
+    # tools/hu_rollcalls.py step 1b): the kepviselo record's valasztasok, one
+    # row a mandate, rewritten whole for a member at each read of their record.
+    """CREATE TABLE IF NOT EXISTS hu_mandates (
+        member_id    TEXT NOT NULL,      -- a hu_members key (p_azon)
+        ciklus       TEXT NOT NULL,      -- the record's term: '2022-2026', '2026-'
+        start        TEXT NOT NULL,      -- mandatum_kezdete, ISO; '' when the record gives none
+        term         INTEGER,            -- the House's number for it: 42 (src/hu_wapi.TERM_NUMBERS)
+        end          TEXT,               -- mandatum_vege; NULL while sitting
+        elected_on   TEXT,               -- megvalasztas_napja: the election (or list) day
+        district     TEXT,               -- valasztokerulet, verbatim: 'Vas 2. OEVK', 'Országos lista'
+        kind         TEXT,               -- 'egyeni', 'teruleti_lista', 'orszagos_lista',
+                                         -- 'nemzetisegi_lista'; NULL when the name says neither
+        source       TEXT NOT NULL,
+        as_of        TEXT,
+        PRIMARY KEY (member_id, ciklus, start)
+    ) WITHOUT ROWID""",
+    # The parliamentary group for each dated stretch of each term (the same
+    # record's kepvcsop-tagsagok): the group at the vote for any day since 1990.
+    """CREATE TABLE IF NOT EXISTS hu_group_spells (
+        member_id    TEXT NOT NULL,
+        ciklus       TEXT NOT NULL,
+        grp          TEXT NOT NULL,      -- kepvcsop, verbatim: 'Fidesz', 'független'
+        start        TEXT NOT NULL,      -- tol_datum, ISO; '' when the record gives none
+        term         INTEGER,
+        end          TEXT,               -- ig_datum; NULL while it lasts
+        source       TEXT NOT NULL,
+        as_of        TEXT,
+        PRIMARY KEY (member_id, ciklus, start, grp)
+    ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS hu_divisions_date ON hu_divisions (date)",
     "CREATE INDEX IF NOT EXISTS hu_divisions_paper ON hu_divisions (paper_key)",
     "CREATE INDEX IF NOT EXISTS hu_papers_submitted ON hu_papers (submitted_on)",
 )
 
 TABLES = ("hu_gazette_issues", "hu_gazette_entries", "hu_members", "hu_papers",
-          "hu_divisions", "hu_votes", "hu_sources", "hu_paper_events", "hu_sittings")
+          "hu_divisions", "hu_votes", "hu_sources", "hu_paper_events", "hu_sittings",
+          "hu_mandates", "hu_group_spells")
 
 # Columns added after a table was first created (the W-API, 20 October 2026):
 # ensure_schema adds the ones a store lacks.
@@ -258,6 +289,10 @@ ADDED_COLUMNS = (
     ("hu_divisions", "motion_by", "TEXT"),      # JSON: the motion's submitters, verbatim
     ("hu_divisions", "positions_read", "INTEGER"),  # 1 once szavazas was read
     ("hu_members", "image_url", "TEXT"),
+    # When the member's kepviselo record (every term's mandates) was last
+    # read, and what it gave (20 October 2026): tools/hu_rollcalls.mandates_queue.
+    ("hu_members", "mandates_read", "TEXT"),
+    ("hu_members", "mandates_found", "INTEGER"),
 )
 
 # The six positions the record carries, plus an excused absence (igazoltan

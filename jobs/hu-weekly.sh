@@ -53,8 +53,10 @@ python3 tools/hu_gazette.py --budget-seconds "$(bash tools/collector_budget.sh 1
 # The Országgyűlés's own record through its W-API (20 October 2026,
 # tools/hu_rollcalls.py, src/hu_wapi.py; HU1): members, sitting days, the
 # recorded votes day by day with every member's position, and the term's
-# papers with their events. The token is HU_WAPI_TOKEN (~/runner/env on the
-# Mini, the Actions secret on GitHub) and is never printed. Within its own
+# papers with their events; and each member's record of every term since
+# 1990 (kepviselo, about 200 requests the first run, at most 7 minutes of the
+# step; a handful a week after). The token is HU_WAPI_TOKEN (~/runner/env on
+# the Mini, the Actions secret on GitHub) and is never printed. Within its own
 # budget: the first runs drain the term from 9 May 2026 (about 1,400
 # requests at one a second), later weeks read the week. Without the token, or
 # met by the CAPTCHA (GitHub's runners are not covered by the Office's IP
@@ -112,8 +114,12 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   fi
 fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
-# member has sat, from karzat's mandate dates already in the store, no fetch;
-# (the tool skips a read that is not due), before the profiles and vote pages read it.
+# member has sat, from the store, no fetch: since 20 October 2026 every term
+# since 1990 from each member's kepviselo record (hu_mandates, read by
+# tools/hu_rollcalls.py step 1b, once a term or when a member takes or leaves
+# a seat), so the profiles and vote pages give first elected, terms served and
+# years of service; the current term's mandate for a member not read yet.
+# (The tool skips a read that is not due), before the profiles and vote pages read it.
 # A failure is a [gap] line; last run's rows stand and the store is still published.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_service.py hu \
