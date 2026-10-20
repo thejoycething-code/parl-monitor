@@ -68,9 +68,13 @@ def main():
                                      house=house):
             mid = r["member_id"]
             if mid not in members:
+                # The first " (" opens the detail: rindex split "Alex Norris
+                # (Labour (Co-op), Nottingham North)" inside the party's own
+                # parenthesis, so 43 Labour (Co-op) MPs read "Alex Norris (Labour"
+                # with a "Co-op)" party (fixed 20 October 2026).
                 name, party, seat = r["decision_maker"], "", ""
                 if " (" in name and name.endswith(")"):
-                    name, detail = name[:name.rindex(" (")], name[name.rindex(" (") + 2:-1]
+                    name, detail = name[:name.index(" (")], name[name.index(" (") + 2:-1]
                     party, _, seat = detail.partition(", ")
                 members[mid] = {"i": mid, "n": name, "p": party or "Unknown",
                                 "s": seat or "-", "c": [None] * len(areas),

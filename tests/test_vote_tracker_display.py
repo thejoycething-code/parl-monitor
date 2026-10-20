@@ -25,6 +25,17 @@ def template():
         return fh.read()
 
 
+
+def _page_body(path):
+    """The page with the shared sidebar taken out. The sidebar is site
+    furniture: wrap_site refreshes it on the staff copy after the deploy has
+    built the country pages, so its country list can differ from the public
+    copy built a few minutes earlier (20 October 2026). What must match is
+    the page itself."""
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
+    return re.sub(r'<nav class="side" id="side" aria-label="Main">.*?</nav>', "", text, flags=re.S).encode("utf-8")
+
 class WhipLabelTests(unittest.TestCase):
     """Whipping is PER PARTY. A division can be free for one side and
     instructed for the other, which the old single value could not say."""
@@ -153,7 +164,7 @@ class TemplateIntegrityTests(unittest.TestCase):
             full = os.path.join(ROOT, path)
             if not os.path.exists(full):
                 self.skipTest("builds not present")
-            digests.append(hashlib.md5(open(full, "rb").read()).hexdigest())
+            digests.append(hashlib.md5(_page_body(full)).hexdigest())
         self.assertEqual(digests[0], digests[1],
                          "the password-protected and public pages must match")
 
@@ -495,8 +506,7 @@ class NoVoteBadgeTests(unittest.TestCase):
             full = os.path.join(ROOT, path)
             if not os.path.exists(full):
                 self.skipTest("page not built")
-            with open(full, "rb") as fh:
-                digests.add(hashlib.md5(fh.read()).hexdigest())
+            digests.add(hashlib.md5(_page_body(full)).hexdigest())
         self.assertEqual(len(digests), 1,
                          "the password page and the public page must match")
 
