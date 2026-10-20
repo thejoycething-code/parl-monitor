@@ -85,7 +85,7 @@ jobs:
     # and every vote record PDF in the two media libraries (55 files, most
     # of them scans with nothing to read). Measured from the laptop: see
     # docs/peru-scope.md. Later weeks read only the files that are new.
-    timeout-minutes: 60
+    timeout-minutes: 70
     env:
       PYTHONUNBUFFERED: "1"
     steps:

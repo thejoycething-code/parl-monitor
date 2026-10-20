@@ -171,8 +171,44 @@ SCHEMA = SCHEMA + (
     )""",
 )
 
+# Written requests for information (pedidos de información, art. 96 of the
+# Constitution) to ministries and public bodies, both chambers, and the
+# answers' dates (20 October 2026, branch gaps-latam): written only by
+# tools/pe_questions.py; the answers' texts are pq_answers' (src/pq_answers_pe.py).
+#
+# KEY: '<chamber>/PI <number>/<year>' as the system prints the request's
+# number ('diputados/PI 00058/2026', 'senado/PI 00104/2026'); numbers restart
+# per chamber and year. A request of the 2021-2026 single chamber would be
+# 'congreso/PI ...' (not read: the system holds nothing after March 2025).
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS pe_questions (
+        question_key TEXT PRIMARY KEY,   -- 'diputados/PI 00058/2026'
+        chamber      TEXT NOT NULL,      -- 'diputados' / 'senado'
+        number       INTEGER,
+        year         INTEGER,
+        source_id    INTEGER,            -- the system's pedidoId
+        date         TEXT,               -- the request's oficio date (detail), ISO
+        due          TEXT,               -- fecVencimiento: the answer's due date
+        addressee    TEXT,               -- the body asked, verbatim ('Ministerio de Salud')
+        summary      TEXT,               -- the sumilla: what was asked, verbatim
+        askers       TEXT,               -- JSON list of names as printed ('Surname Surname, Names')
+        asker_keys   TEXT,               -- JSON list of pe_members keys; NULL entries unresolved
+        origin       TEXT,               -- 'Despacho' (a member's own) / 'Comisión' (a committee's)
+        committee    TEXT,               -- the committee, for a committee's request
+        oficio       TEXT,               -- the request's own document number
+        attention    TEXT,               -- tipoAtencion as listed (NOT an answered flag)
+        url          TEXT,
+        areas        TEXT,               -- JSON list; taxonomy-es for pe
+        matched_terms TEXT,
+        tier         INTEGER,
+        detail_read  TEXT,               -- date the detail was read
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+)
+
 TABLES = ("pe_members", "pe_bills", "pe_divisions", "pe_votes", "pe_vote_files", "pe_rulings",
-          "pe_vote_ocr")
+          "pe_vote_ocr", "pe_questions")
 
 
 def ensure_schema(conn):
