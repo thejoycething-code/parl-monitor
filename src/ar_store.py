@@ -118,9 +118,22 @@ SCHEMA = (
         PRIMARY KEY (division_key, member_key)
     ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS ar_votes_member ON ar_votes (member_key)",
+    # What the Senate collector has read that is not a row of its own (21
+    # October 2026, tools/ar_rollcalls.py): an Orden del Día's expedientes
+    # ('od/2026/367' -> a JSON list of expediente links), so an acta that
+    # names only its Orden del Día is linked to its bills without asking the
+    # page twice; and a past year's listing once every acta on it is stored
+    # ('senate-year/2024' -> {"listed": n, "stored": n}), so the backfill
+    # stops re-reading a finished year.
+    """CREATE TABLE IF NOT EXISTS ar_reads (
+        read_key     TEXT PRIMARY KEY,   -- 'od/2026/367', 'senate-year/2024'
+        kind         TEXT NOT NULL,      -- 'od' / 'senate-year'
+        payload      TEXT,               -- JSON
+        read_on      TEXT
+    )""",
 )
 
-TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes")
+TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes", "ar_reads")
 
 
 def ensure_schema(conn):
