@@ -28,7 +28,8 @@
 #
 # bills:  {cc, key (the bill as the stance file keys it), direction with |
 #          against (what PASSING it is), quote (the stance file's own why),
-#          position (the settled position applied, quoted), source}
+#          position (the settled position applied, quoted; when absent,
+#          `bills_position` below), source}
 # themes: Chris's signed rulings on a KIND of measure, each with the words
 #          that find it (folded: accents off, lower case) and what ADOPTING
 #          such a measure is. They make no verdict. They stop a DRAFTED
@@ -55,7 +56,33 @@ bills:
   - {cc: cl, key: "9644-11", direction: against, quote: "Euthanasia, merged into 7736-11", source: "config/cl_stance.yaml bill_directions"}
   - {cc: cl, key: "11745-11", direction: against, quote: "Euthanasia, merged into 7736-11", source: "config/cl_stance.yaml bill_directions"}
 
-# The settled position every `bills:` line above applies (area 2).
+  # Chris's own positions of 20 October 2026 (config/settled_positions.yaml
+  # version 2, docs/positions-2026-10-20.md). Only bills a stance file had
+  # ALREADY drafted the same way and whose direction follows from his words
+  # without a further step; each line carries the `position` it applies (its
+  # own, not the area 2 one below). Left out as needing a further step: the
+  # Brazilian same-sex civil-contract and Polish partnership bills (not
+  # marriage), France's universalising of medically assisted procreation, the
+  # Argentine declaration on an ecumenical statement, Portugal's plan to help
+  # women leave prostitution, and the surrogacy bills (not newly settled).
+  #   Conversion-practice bans (area 4): passing one is against us.
+  - {cc: nl, key: "36178", direction: against, quote: "Wet strafbaarstelling conversiehandelingen: criminalises conversion practices, explicitly including gender identity and expression.", position: "Conversion practice bans will harm parental rigts and free speech.", source: "config/nl_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/209", direction: against, quote: "Livre bill banning conversion practices; merged into the law published 29 January 2024.", position: "Conversion practice bans will harm parental rigts and free speech.", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XV/J/707", direction: against, quote: "PS bill banning 'conversion therapies'; merged into the law published 29 January 2024.", position: "Conversion practice bans will harm parental rigts and free speech.", source: "config/pt_stance.yaml bill_directions"}
+  #   Same-sex marriage (area 9).
+  - {cc: br, key: "PL 5167/2009", direction: with, quote: "Bars recognising same-sex unions as marriage", position: "We are against same-sex marriage.", source: "config/br_stance.yaml bill_directions"}
+  - {cc: it, key: "19/S.130", direction: against, quote: "Marriage and civil union for all, with parentage for same-sex couples (Maiorino and others).", position: "We are against same-sex marriage.", source: "config/it_stance.yaml bill_directions"}
+  #   Chat control (area 7): a resolution rejecting it is with us.
+  - {cc: be, key: "56/1071", direction: with, quote: "Resolution rejecting the EU 'Chat Control' (CSAM) regulation.", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/be_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/255", direction: with, quote: "Rejection of the EU Chat Control regulation (COM/2022/209)", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/260", direction: with, quote: "Opposition to Chat Control in the EU", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/282", direction: with, quote: "Rejection of the Chat Control regulation", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  - {cc: pt, key: "XVII/R/287", direction: with, quote: "Rejection of COM/2022/209 (Chat Control)", position: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control", source: "config/pt_stance.yaml bill_directions"}
+  #   Embryo research (area 10): lifting the ban on creating embryos for research is against us.
+  - {cc: nl, key: "36416", direction: against, quote: "Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research.", position: "against embryology and IVF", source: "config/nl_stance.yaml bill_directions"}
+
+# The settled position every `bills:` line above applies (area 2), unless
+# the line carries its own `position`.
 bills_position:
   area: 2
   quote: "CitizenGO opposes legalising assisted suicide"
