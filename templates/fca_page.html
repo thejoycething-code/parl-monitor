@@ -15,7 +15,7 @@ html, body { margin:0; }
 body { font:16px/1.6 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:#fff; -webkit-font-smoothing:antialiased; }
 a { color:var(--blue-deep); text-decoration:none; } a:hover { text-decoration:underline; }
 .col1 { max-width:1120px; margin:0 auto; padding:0 24px 64px; }
-.phead { padding:54px 0 6px; }
+.phead { padding:28px 0 0; }
 .eyebrow { font-size:12px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--blue); }
 .phead h1 { font-size:54px; line-height:1.05; font-weight:900; color:var(--head); letter-spacing:-.02em; margin:14px 0 18px; }
 .lede { font-size:17px; font-weight:300; color:#5c626a; max-width:46rem; line-height:1.65; margin:0; } .lede strong, .lede b { font-weight:500; color:var(--head); }
@@ -73,13 +73,13 @@ td.neg { color:var(--red); font-weight:700; } td.pos { color:#2E7D32; font-weigh
 .empty { padding:20px; color:#8b9098; font-size:14px; }
 @media (max-width: 980px) { .phead h1 { font-size:36px; } .five { grid-template-columns:minmax(0,1fr); } .col1 { padding:0 16px 40px; } .summary { padding-left:18px; padding-right:18px; } .dbar { margin-left:18px; margin-right:18px; } .dlab, .delta { padding-left:18px; padding-right:18px; } }
 /*__SHELL_CSS__*/
+/*__BRAND_CSS__*/
 </style></head><body>
 <!--__SHELL_OPEN__-->
 <div class="col1">
-  <header class="phead">
-    <div class="eyebrow">Five Column Analysis · House of Commons · week commencing __WEEK__</div>
-    <h1>Where <span id="who">MPs</span> <span id="verb">stand</span> on <span id="areaName"></span></h1>
-    <p class="lede">__BANNER__</p>
+  <header class="phead b-head">
+    <div class="b-ey">Five Column Analysis · House of Commons · By issue · week of __WEEK__</div>
+    <h1 class="b-h1">Where <span id="who">MPs</span> <span id="verb">stand</span> on <span id="areaName"></span></h1>
   </header>
   <div class="pills" id="pills"></div>
   <div class="groups" id="groups"></div>

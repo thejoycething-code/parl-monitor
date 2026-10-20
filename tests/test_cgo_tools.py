@@ -162,7 +162,7 @@ class FcaChamber(unittest.TestCase):
         self.assertNotRegex(page, r"__[A-Z_]+__")
         self.assertIn('const HOUSE = "Lords";', page)
         self.assertIn("5CA, week of 19 October 2026", page)
-        self.assertIn("CitizenGO staff edition", page)
+        self.assertNotIn("b-note", page)                         # no yellow staff note
         for act in ('data-act="present"', 'data-act="png"', 'data-act="svg"', 'data-act="copy"', 'data-act="link"'):
             self.assertIn(act, page)
         self.assertIn('data-arr="party">Party</button>', page)
@@ -258,6 +258,33 @@ class FcaGroups(unittest.TestCase):
         self.assertIn('<small>of ${a.counts[k] || 0} MPs in all</small>', t)
 
 
+class FcaBrandAndFocus(unittest.TestCase):
+    """Christopher, 20 October 2026: consistent branding across the 5CA
+    pages; several focus issues at once on the matrix; no numbered key."""
+
+    def test_every_5ca_page_takes_the_shared_header(self):
+        from src import brand
+        for name in ("fca_page.html", "fca_matrix.html", "fca_chamber.html"):
+            with open(os.path.join(ROOT, "templates", name), encoding="utf-8") as handle:
+                t = handle.read()
+            self.assertIn("/*__BRAND_CSS__*/", t, name)
+            self.assertIn('class="b-ey"', t, name)
+            self.assertIn('class="b-h1"', t, name)
+            self.assertNotIn('b-note', t, name)              # no yellow staff note (20 October 2026)
+        web = open(os.path.join(ROOT, "tools", "make_5ca_web.py"), encoding="utf-8").read()
+        self.assertIn('<h1 class="b-h1">Where __WHO__ stand, issue by issue</h1>', web)
+        page = brand.inject("<html><head><style>/*__BRAND_CSS__*/</style></head><body><p>x</p></body></html>")
+        self.assertIn('<body class="brand">', page)
+        self.assertIn(".b-head .b-h1 { font:900 34px/1.1", page)
+
+    def test_focus_issues_are_multi_select(self):
+        with open(os.path.join(ROOT, "templates", "fca_matrix.html"), encoding="utf-8") as handle:
+            t = handle.read()
+        self.assertIn("const focus = new Set();", t)
+        self.assertIn("focus.has(i) ? focus.delete(i) : focus.add(i)", t)
+        self.assertNotIn('id="key"', t)                          # the numbered issue key is gone
+
+
 class FcaPage(unittest.TestCase):
     def setUp(self):
         self.tool = _tool("make_5ca_tracker")
@@ -291,7 +318,7 @@ class FcaPage(unittest.TestCase):
             self.assertEqual(data["areas"][0]["counts"]["++"], 1)
         self.assertIn('<a href="/5ca.html" class="on">', staff)
         self.assertNotIn("cgo-app", internal)
-        self.assertIn("working draft", staff)
+        self.assertNotIn("b-note", staff)                         # the yellow staff note is gone (20 October 2026)
         self.assertNotIn("—", staff)
 
 
