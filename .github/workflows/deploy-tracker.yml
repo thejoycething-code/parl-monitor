@@ -53,7 +53,8 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml pypdf==6.14.2
+        # pytest + pytest-xdist run the test gate in parallel (20 October 2026).
+        run: pip install pyyaml pypdf==6.14.2 pytest==8.4.2 pytest-xdist==3.8.0
       - name: Fetch the store
         id: fetch
         env:
@@ -80,20 +81,36 @@ jobs:
         # red, and a red gate blocked the only step that rebuilds the page --
         # run 36572462901. Now it tests exactly what is about to ship, and a
         # red gate still stops the deploy and the commit that follow.
-        # NOT `| tail -3` (18 Sept 2026): unittest writes its verdict to stderr
-        # while the tests' own prints buffer on stdout, so the pipe's last
-        # three lines were "members: 1 MPs + 0 peers" and the failure that
-        # stopped a deploy was nowhere in the log. Keep the whole log; on red,
-        # show the failing tests and their assertions.
+        # NOT `| tail -3` (18 Sept 2026): the tests' own prints buffered on
+        # stdout while the verdict went to stderr, so the pipe's last three
+        # lines were "members: 1 MPs + 0 peers" and the failure that stopped
+        # a deploy was nowhere in the log. Keep the whole log; on red, show
+        # the failing tests and their assertions.
+        #
+        # IN PARALLEL (20 October 2026). `unittest discover` ran the 7,900
+        # tests one after another: about 28 minutes on a runner, against a
+        # 45-minute job, after deploys were cancelled at 20 on 19 October.
+        # pytest runs the same unittest classes (the collected count matches
+        # unittest's exactly) and pytest-xdist spreads them over every core
+        # (`-n auto`: four on ubuntu-latest), one process per worker, so no
+        # module state or environment variable crosses between workers. The
+        # suite writes nothing into the checkout and every test's files live
+        # in its own temporary directory, so workers cannot collide; it was
+        # run repeatedly under -n auto before this went in. `python3 -m
+        # pytest -q` (or the old unittest line) still runs it serially.
+        # -p no:cacheprovider: no .pytest_cache in the tree the deploy commits.
+        # The verdict is pytest's last line ("N passed" or "N failed, M
+        # passed"); on red, the short summary's FAILED/ERROR lines, the
+        # failing lines (tests/..:N:) and the assertion text (E   ...).
         run: |
           set +e
-          python3 -m unittest discover -s tests -q > /tmp/suite.log 2>&1
+          python3 -m pytest -q -n auto -p no:cacheprovider --tb=short tests > /tmp/suite.log 2>&1
           rc=$?
-          grep -E "^Ran [0-9]+ tests|^OK|^FAILED" /tmp/suite.log | tail -2
+          grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" /tmp/suite.log | tail -1
           if [ $rc -ne 0 ]; then
             echo "::error::test gate red"
-            grep -nE "^(FAIL|ERROR): |^[A-Za-z]*Error: |^AssertionError|^ +File \"/home/runner/work/parl-monitor/parl-monitor/(tests|tools|src)/" /tmp/suite.log | head -60
-            { echo "## Test gate RED"; echo '```'; grep -E "^(FAIL|ERROR): " /tmp/suite.log | head -20; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            grep -nE "^(FAILED|ERROR) |^E +|^(tests|tools|src)/[^ ]+:[0-9]+: " /tmp/suite.log | head -60
+            { echo "## Test gate RED"; echo '```'; grep -E "^(FAILED|ERROR) " /tmp/suite.log | head -20; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
             exit $rc
           fi
       - name: Wrap every page in the sidebar
