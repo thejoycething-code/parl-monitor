@@ -550,6 +550,7 @@ def _paths(page, code):
         page = page.replace(q + "/tracker/", q + base + "tracker/")
     page = page.replace('href="/questions.html"', 'href="{0}edition.html"'.format(base))
     page = page.replace('href="/5ca.html"', 'href="/5ca-countries.html"')
+    page = page.replace("fetch('/search.json')", "fetch('{0}search.json')".format(base))   # the country's own index
     return page
 
 
@@ -630,6 +631,8 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     for path, text in files.items():
         with open(path, "w", encoding="utf-8", newline="") as handle:
             handle.write(text)
+    from src import site_search          # the home page's search box: this edition's tracker
+    site_search.write(base, None, "/{0}/".format(code))
     os.makedirs(snap_dir, exist_ok=True)
     with open(os.path.join(snap_dir, "items-{0}.json".format(t)), "w", encoding="utf-8") as handle:
         json.dump(tracker_app.snapshot(items), handle, ensure_ascii=False, sort_keys=True, indent=0)
