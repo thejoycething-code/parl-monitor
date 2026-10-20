@@ -34,7 +34,12 @@ rc=0
   # tools/pq_answers.py, src/pq_answers_eu.py); exit 3 is gaps recorded.
   python3 tools/pq_answers.py --cc eu --budget-seconds 300 || [ $? -eq 3 ]
   python3 tools/eu_eci.py
+  # eu_committees.py also reads every committee's agenda points from eMeeting
+  # (20 October 2026, src/eu_cmte_agenda.py).
   python3 tools/eu_committees.py
+  # Delegated acts and RPS measures with their objection periods (20 October
+  # 2026, src/secondary_leg_sources/eu.py): never fatal, five minutes at most.
+  bash tools/secondary_leg_step.sh eu
   python3 tools/eu_speeches.py
   python3 tools/eu_meps_enrich.py
   python3 tools/eu_triage.py

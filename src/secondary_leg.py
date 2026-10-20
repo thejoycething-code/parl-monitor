@@ -121,9 +121,11 @@ DETAIL_CAP = 300
 # Countries the editions cover with no adapter here, and why (19 October
 # 2026). An adapter-less country prints this in its coverage line.
 GAPS = {
-    "be": "the Moniteur belge / Belgisch Staatsblad disallows its /eli/ and /cgi/ paths in "
-          "robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); no other "
-          "source lists royal decrees",
+    "be": "the Moniteur belge / Belgisch Staatsblad disallows /eli/, /cgi/, /mopdf/ and every "
+          "listing path in robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); "
+          "the Council of State lists royal decrees only after publication, by matter and without "
+          "titles (its texts under /dbx/ are disallowed), and no route gives drafts, since its "
+          "opinions on draft decrees are published only once the decree is (checked 20 October 2026)",
     "uy": "IMPO is read for promulgated laws only (tools/uy_rollcalls.py, bases/leyes); its "
           "decrees base is not read yet",
     "bo": "no reader of the Gaceta Oficial de Bolivia",
@@ -136,8 +138,6 @@ GAPS = {
     "sv": "no reader of the Diario Oficial",
     "nic": "La Gaceta is read as a light check (nic_gazette_items): notices split from the "
            "page text, with no instrument number or stage; no adapter",
-    "eu": "delegated and implementing acts (the Parliament's and Council's objection periods) "
-          "are not collected; a later addition",
 }
 
 Got = collections.namedtuple("Got", "instruments note gaps")

@@ -143,8 +143,12 @@ jobs:
         run: python3 tools/pq_answers.py --cc eu --budget-seconds 300 || [ $? -eq 3 ]
       - name: Watch European Citizens' Initiatives
         run: python3 tools/eu_eci.py | tee /tmp/eu-eci.log
-      - name: Committee watch (meetings ahead, pipeline documents)
+      - name: Committee watch (meetings ahead, agenda points, pipeline documents)
         run: python3 tools/eu_committees.py | tee /tmp/eu-committees.log
+      - name: Delegated acts and their objection periods (secondary legislation)
+        # tools/secondary_leg_step.sh eu (20 October 2026), as jobs/eu-weekly.sh:
+        # the EP's DEA/RPS procedures and the Legislative Observatory; never fatal.
+        run: bash tools/secondary_leg_step.sh eu | tee /tmp/eu-secleg.log
       - name: Collect MEP speeches on our ground
         run: python3 tools/eu_speeches.py | tee /tmp/eu-speeches.log
       - name: Enrich new MEPs with country and group
