@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The automatic vote verdicts' judge on the Mac Mini (jobs/vote-verdicts-judge.sh): every day
+     05:05 London, clear of the 04:40 US division watch (Tue-Sat) and before the 05:30 coverage
+     check and the 06:31 edition publish (a run still going holds the runner lock and they queue
+     behind it). Claude Code reads at most VOTE_VERDICTS_DAILY_MAX queue items (100; a group of
+     votes that are the same decision counts once), 25 to a session, on the plan allowance of
+     Chris's claude.ai account, never the API. Mac Mini only: no GitHub workflow and no mini-check
+     gate. Time limit 90 minutes. Needs Claude Code installed and signed in (claude auth login).
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.vote-verdicts-judge.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.vote-verdicts-judge</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
+    <string>vote-verdicts-judge</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>JOB_TIMEOUT</key>
+    <string>5400</string>
+    <key>VOTE_VERDICTS_DAILY_MAX</key>
+    <string>100</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>5</integer><key>Minute</key><integer>5</integer></dict>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/runner/logs/vote-verdicts-judge.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/runner/logs/vote-verdicts-judge.log</string>
+</dict>
+</plist>
