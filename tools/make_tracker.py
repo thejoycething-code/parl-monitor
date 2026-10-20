@@ -31,7 +31,7 @@ def area_labels():
 def country_timelines(conn, today):
     from src import country_votes as cv
     out = []
-    for cc in cv.COUNTRIES:
+    for cc in cv.TIMELINE_COUNTRIES:      # the older editions too (21 October 2026)
         try:
             out.append((cc, cv.mp.country_name(cc), cv.timelines(conn, cc, today)))
         except Exception:                                   # noqa: BLE001

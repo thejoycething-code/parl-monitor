@@ -98,6 +98,16 @@ country with a country5ca Spec reads exactly as before. A Canadian reading
 is CONFIRMED only when readings5ca.status says so; one signed as evidence
 only (placeable: false) shows "evidence only", with no direction.
 
+THE OLDER EDITIONS AND ARGENTINA (additive, 21 October 2026; UK-parity
+work package 7). Germany, the US, Ireland, Australia and the EU keep their
+own vote pages, but their bills now join bill-timelines.html and the tracker
+sidecar (OLDER, beside timelines(): watched, on our ground in the current
+parliament's bill table, or voted on in a vote on our ground; with their own
+schedules and the edition's votes). The page lists at most PAGE_MAX_BILLS a
+country, the most recently active. Argentina keeps ar-votes.html with no vote
+on our ground (KEEP_EMPTY): the page says what the Senate record holds and
+why none of it shows, so its staff-site sidebar has a vote page to link.
+
 PORTRAITS AND PARTY COLOURS (additive, 12 October 2026, src/portraits.py):
 build() also returns "_keys" (the member keys, aligned with "members"; never
 rendered). tools/make_country_votes.py passes the data to portraits.attach,
@@ -134,6 +144,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWN_PAGE = ("de",)
 COUNTRIES = tuple(cc for cc, s in mp.SPECS.items() if s.positions is not None
                   and cc not in OWN_PAGE)
+# A country whose edition has no other vote page keeps its page even with no
+# vote on our ground (21 October 2026): the page says what the store holds and
+# why none of it is on our ground, and the country's staff-site sidebar links
+# it (src/country_site.VOTE_PAGES). Argentina: the Senate's roll calls are
+# collected, none so far is on our ground, and Diputados roll calls cannot be
+# reached. It joins the tracker page only once it has a vote.
+KEEP_EMPTY = ("ar",)
 
 # Size: France has over 1,200 votes on our ground by 577 deputies. A page
 # lists the latest MAX_DIVISIONS, with every member's position on each; the
@@ -444,6 +461,34 @@ def _service_note(service, spec):
     return text
 
 
+def empty_note(conn, cc, today, config_dir=None):
+    """For a KEEP_EMPTY country with no vote on our ground: what the store
+    holds and why none of it shows, in one paragraph. Read-only."""
+    divs = c5.divisions(conn, cc) if cc in c5.SPECS else []
+    conn.row_factory = sqlite3.Row
+    dates = sorted(d["date"] for d in divs if d.get("date"))
+    dropped = []
+    if os.path.exists(mp.edition_module(cc)):
+        ce.gather(conn, ce.adapter(cc), mp.ALL_TIME, today, config_dir, dropped=dropped)
+    conn.row_factory = sqlite3.Row
+    left = [d for d in dropped if d.get("kind") == "vote"]
+    reasons = {}
+    for d in left:
+        why = d.get("reason") or d.get("dropped") or "left out"
+        reasons[why] = reasons.get(why, 0) + 1
+    text = ("No vote on our ground yet. The store holds {0}{1}; none is on our ground as "
+            "the {2} edition reads it").format(
+                plural(len(divs), "recorded vote", "recorded votes"),
+                " ({0} to {1})".format(_date(dates[0]), _date(dates[-1])) if dates else "",
+                mp.country_name(cc))
+    if left:
+        text += (" ({0} tagged with an issue area {1} left out by the edition's noise rules: "
+                 "{2})".format(
+                     len(left), "was" if len(left) == 1 else "were",
+                     "; ".join("{0}: {1}".format(k, n) for k, n in sorted(reasons.items()))))
+    return text + ". The page fills itself when one is."
+
+
 # --- the page -----------------------------------------------------------------------
 
 TEMPLATE = os.path.join(ROOT, "templates", "country-votes.html")
@@ -661,6 +706,29 @@ BILLS = {
     # Canada (16 October 2026): LEGISinfo's own stage words and dates.
     "ca": "SELECT bill_key, COALESCE(short_title, long_title), introduced_at, last_stage, "
           "last_stage_at, royal_assent_at, 'Royal Assent' FROM ca_bills",
+    # The older editions (21 October 2026, OLDER below). The US end date is
+    # the latest action's once a public law is recorded (Congress.gov's last
+    # action on an enacted bill is "Became Public Law"); an Irish bill ends
+    # when enacted (its last stage is "Enacted", dated) or lapsed and not
+    # restored since.
+    "us": "SELECT bill_key, title, introduced, latest_action, latest_action_at, "
+          "CASE WHEN law IS NOT NULL THEN latest_action_at END, law FROM us_bills",
+    "ie": "SELECT bill_key, title, introduced, last_stage || CASE WHEN last_stage_house LIKE "
+          "'dail%' THEN ' (Dáil)' WHEN last_stage_house LIKE 'seanad%' THEN ' (Seanad)' "
+          "ELSE '' END, last_stage_at, "
+          "CASE WHEN act IS NOT NULL THEN last_stage_at WHEN lapsed_at IS NOT NULL AND "
+          "(restored_at IS NULL OR restored_at < lapsed_at) THEN lapsed_at END, "
+          "CASE WHEN act IS NOT NULL THEN act ELSE 'Lapsed' END FROM ie_bills",
+    "au": "SELECT bill_id, title, first_date, last_stage || CASE last_stage_chamber WHEN "
+          "'house' THEN ' (House)' WHEN 'senate' THEN ' (Senate)' ELSE '' END, last_stage_date, "
+          "assent_date, CASE WHEN act_name IS NOT NULL THEN 'Assent: ' || act_name "
+          "ELSE 'Assent' END FROM au_bills",
+    "de": "SELECT vorgang_id, titel, datum, stand, moved_date, CASE WHEN stand LIKE "
+          "'Verkündet%' OR stand LIKE 'Erledigt%' OR stand LIKE '%abgelehnt%' "
+          "OR stand LIKE 'Abgelehnt%' THEN moved_date END, stand FROM de_vorgaenge "
+          "WHERE vorgangstyp = 'Gesetzgebung'",
+    "eu": "SELECT process_id, COALESCE(label || ': ', '') || title, NULL, stage, moved_date, "
+          "NULL, NULL FROM eu_dossiers",
 }
 
 _ES_STEP = re.compile(r"([^\n]+?)\s*\n\s*([^\n]+?)\s*\n\s*desde (\d{2}/\d{2}/\d{4})"
@@ -690,6 +758,172 @@ def es_history(conn, key):
 HISTORY = {"es": es_history}
 
 
+# --- the older editions (21 October 2026) ----------------------------------------------
+#
+# Germany, the US, Ireland, Australia and the EU have had vote pages of their
+# own since before this module (tools/make_de_votes.py, make_us_votes.py,
+# make_ie_votes.py, make_au_votes.py, make_eu_votes.py), so they are not in
+# COUNTRIES and, until this date, their bills were in no bill timeline: the
+# UK-parity audit found them on tracker item pages only, and the country
+# trackers (src/country_site.py) fell back to the edition's own bills table.
+# They now join bill-timelines.html and the tracker sidecar, and nothing else
+# here changes for them (no second vote page, no row in the tracker).
+#
+# WHICH BILLS. Their watchlists are short on purpose (Germany's is empty:
+# the taxonomy does the work), so a watchlist-only timeline would leave out
+# almost everything their editions show. A bill joins when it is
+#   * watched (config/watchlist-<cc>.yaml, the EU's eu_watchlist.yaml), or
+#   * on our ground in its own bill table in the current Congress,
+#     Parliament or Wahlperiode (GROUND: stored areas other than migration,
+#     and a triage score of 2 or more where the judge has read it), or
+#   * the bill a vote on our ground was on (the edition's vote items over the
+#     whole store, by their watch_key: the bill key the collector stored).
+# Germany counts Gesetzgebung (bills) only; its Anträge and questions stay in
+# the edition and on the tracker as items of their own.
+#
+# WHAT EACH CARRIES. The bill table's dates (BILLS), every agenda slot its
+# own schedule names it in (AGENDA: the US floor and committee schedule, the
+# Oireachtas schedule, the House of Representatives' Daily Program and Notice
+# Paper; the EU's committee agendas by procedure reference), every vote the
+# edition shows on it, with the tally line the edition prints, and for the EU
+# each adopted text with the plenary votes on its adoption day.
+OLDER = ("de", "us", "ie", "au", "eu")
+TIMELINE_COUNTRIES = COUNTRIES + OLDER
+
+GROUND = {
+    "us": "SELECT bill_key, areas, triage_score FROM us_bills "
+          "WHERE congress = (SELECT MAX(congress) FROM us_bills)",
+    "ie": "SELECT bill_key, areas, triage_score FROM ie_bills",
+    "au": "SELECT bill_id, areas, triage_score FROM au_bills "
+          "WHERE parliament = (SELECT MAX(parliament) FROM au_bills)",
+    "de": "SELECT vorgang_id, areas, triage_score FROM de_vorgaenge "
+          "WHERE vorgangstyp = 'Gesetzgebung' AND wahlperiode = "
+          "(SELECT MAX(wahlperiode) FROM de_vorgaenge WHERE vorgangstyp = 'Gesetzgebung')",
+}
+GROUND_MIN_SCORE = 2
+
+EU_STAGES = {"RDG1": "First reading", "RDG2": "Second reading", "RDG3": "Third reading"}
+
+
+def area_list(raw):
+    """Stored areas, JSON list or '7,9' text, as ints."""
+    return [int(x) for x in re.findall(r"\d+", str(raw or ""))]
+
+
+def ground_bills(conn, cc):
+    """{key: [areas]} for the older edition's bills on our ground (GROUND)."""
+    out = {}
+    for key, areas, score in mp._rows(conn, GROUND[cc]) if cc in GROUND else []:
+        shown = [a for a in area_list(areas) if a not in ce.HIDDEN_AREAS]
+        if key is None or not shown or (score is not None and int(score) < GROUND_MIN_SCORE):
+            continue
+        out[str(key)] = shown
+    return out
+
+
+def _sched_text(*parts):
+    return ": ".join(p for p in (ce.clean(x) for x in parts) if p)
+
+
+def older_agenda(conn, cc):
+    """{key: [(date, 'agenda', text, link)]} from the older edition's own
+    schedule tables; {} for a country without one."""
+    out = {}
+
+    def add(key, date, text, link):
+        if key and date:
+            out.setdefault(str(key), []).append((ce.day(date), "agenda", ce.clip(text, 240), link))
+
+    if cc == "us":
+        for key, date, week, chamber, kind, text, url, status in mp._rows(
+                conn, "SELECT bill_key, date, week_of, chamber, kind, text, doc_url, status "
+                      "FROM us_schedule"):
+            when = "" if date else " (week of {0})".format(_date(week))
+            add(key, date or week, _sched_text("{0} {1}{2}".format(
+                (chamber or "").capitalize(), kind or "", when), text)
+                + (" ({0})".format(status) if status and status not in ("listed", "scheduled")
+                   else ""), url)
+    elif cc == "ie":
+        for key, date, chamber, committee, text, url in mp._rows(
+                conn, "SELECT bill_key, date, chamber, committee, text, url FROM ie_schedule "
+                      "WHERE bill_key IS NOT NULL"):
+            add(key, date, _sched_text(committee or {"dail": "Dáil", "seanad": "Seanad"}.get(
+                chamber, chamber), text), url)
+    elif cc == "au":
+        for date, source, status, text, bills, url in mp._rows(
+                conn, "SELECT date, source, status, text, bills, url FROM au_house_business"):
+            for key in re.findall(r"[rs]\d+", bills or ""):
+                add(key, date, _sched_text("House " + ("Daily Program" if source == "program"
+                                                       else source or ""), status, text), url)
+    elif cc == "eu":
+        ids = {lab: pid for pid, lab in mp._rows(conn, "SELECT process_id, label FROM eu_dossiers")}
+        for ref, date, committee, title, vote, url in mp._rows(
+                conn, "SELECT procedure_ref, date, committee, title, vote, url FROM eu_cmte_agenda "
+                      "WHERE dropped = 0 AND procedure_ref IS NOT NULL"):
+            if ref in ids:
+                add(ids[ref], date, _sched_text(committee, title) + (" (vote)" if vote else ""), url)
+    return out
+
+
+def eu_texts(conn):
+    """{process_id: [events]}: each adopted text of a watched dossier, and the
+    plenary votes on its adoption day whose label begins with its title."""
+    out = {}
+    for pid, ident, date, title, url in mp._rows(
+            conn, "SELECT d.process_id, t.identifier, t.date, t.title, t.doc_url FROM eu_texts t "
+                  "JOIN eu_dossiers d ON d.process_id = t.procedure"):
+        ev = out.setdefault(str(pid), [])
+        ev.append((ce.day(date), "stage", "Text adopted ({0})".format(ident), url))
+        stem = (ce.clean(title) or "")[:60]
+        if not stem:
+            continue
+        for label, yes, no, ab, outcome in mp._rows(
+                conn, "SELECT label, favor, against, abstention, outcome FROM eu_divisions "
+                      "WHERE date = ? AND substr(label, 1, ?) = ?", (date, len(stem), stem)):
+            tally = tally_text({"y": _int(yes), "n": _int(no), "ab": _int(ab)}, ("For", "Against"))
+            ev.append((ce.day(date), "vote", "{0}. {1}{2}".format(
+                ce.clip(label, 200).rstrip("."), tally,
+                "; " + outcome.lower() if outcome else ""), "/eu-votes.html"))
+    return out
+
+
+US_TYPES = {"hr": "house-bill", "s": "senate-bill", "hres": "house-resolution",
+            "sres": "senate-resolution", "hjres": "house-joint-resolution",
+            "sjres": "senate-joint-resolution", "hconres": "house-concurrent-resolution",
+            "sconres": "senate-concurrent-resolution"}
+
+
+def bill_url(cc, key, row=None):
+    """The parliament's own page for an older edition's bill, from its key;
+    None elsewhere (the other countries' URLs come from their items)."""
+    if cc == "us":
+        m = re.match(r"^(\d+)/([a-z]+)/(\d+)$", key)
+        if m and m.group(2) in US_TYPES:
+            return "https://www.congress.gov/bill/{0}th-congress/{1}/{2}".format(
+                m.group(1), US_TYPES[m.group(2)], m.group(3))
+    elif cc == "ie" and re.match(r"^\d{4}/\d+$", key):
+        return "https://www.oireachtas.ie/en/bills/bill/{0}/".format(key)
+    elif cc == "au" and re.match(r"^[rs]\d+$", key):
+        return ("https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/"
+                "Bills_Search_Results/Result?bId={0}".format(key))
+    elif cc == "de" and key.isdigit():
+        return "https://dip.bundestag.de/vorgang/{0}".format(key)
+    elif cc == "eu" and row and row[0] and ":" in row[0]:
+        return ("https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference="
+                + row[0].split(":", 1)[0].strip())
+    return None
+
+
+def vote_event(it):
+    """An edition vote item as a timeline event: its title and the tally line
+    the edition prints."""
+    tally = next((ln[len("Tally: "):] if ln.startswith("Tally: ") else ln
+                  for ln in it.get("lines") or [] if ln), "")
+    text = ce.clip(it.get("title") or "", 200).rstrip(".")
+    return (it["date"], "vote", text + (". " + tally if tally else ""),
+            "/{0}-votes.html".format(it["cc"]))
+
+
 def bill_rows(conn, cc):
     """{key: (title, introduced, stage, stage_date, end_date, end_label)}."""
     sql = BILLS.get(cc)
@@ -711,13 +945,17 @@ def timelines(conn, cc, today, config_dir=None):
     activity first: {key, title, url, areas, introduced, stage, events}.
     Events are (date, kind, text, link) with kind one of introduced, stage,
     agenda, vote, end. Read-only."""
-    from src import country_debatepack as dp
     conn.row_factory = sqlite3.Row
     wl = mp.watchlist(cc, config_dir)
-    if not wl:
+    older = cc in OLDER
+    if not wl and not older:
         return []
     bills = bill_rows(conn, cc)
     agenda = agenda_rows(conn, cc)
+    ground = ground_bills(conn, cc) if older else {}
+    own_agenda = older_agenda(conn, cc) if older else {}
+    extra = eu_texts(conn) if cc == "eu" else {}
+    conn.row_factory = sqlite3.Row
     items = {}
     try:
         if os.path.exists(mp.edition_module(cc)):
@@ -733,28 +971,39 @@ def timelines(conn, cc, today, config_dir=None):
             items.setdefault(str(k), []).append(it)
     conn.row_factory = sqlite3.Row
     labels = labels_of(cc)
+    keys = [str(k) for k in wl]
+    if older:
+        # The older editions' bills on our ground, then the bills their votes
+        # on our ground were on (OLDER's note), each once, watched first.
+        voted = sorted({str(it["watch_key"]) for it in got
+                        if it["kind"] == "vote" and it.get("watch_key")})
+        keys += [k for k in list(ground) + voted if k not in set(keys)]
+        keys = list(dict.fromkeys(keys))
     out = []
-    for key in wl:
-        key = str(key)
+    for key in keys:
         row = bills.get(key)
         events = []
-        title, url, areas = None, None, []
+        title, url, areas = None, bill_url(cc, key, row), []
         if row:
             title = row[0]
             if row[1]:
                 events.append((ce.day(row[1]), "introduced", "Introduced", None))
             if row[2] and row[3]:
-                events.append((ce.day(row[3]), "stage", ce.clean(row[2]), None))
+                stage = EU_STAGES.get(row[2], row[2]) if cc == "eu" else row[2]
+                events.append((ce.day(row[3]), "stage", ce.clean(stage), None))
             if row[4]:
                 events.append((ce.day(row[4]), "end", ce.clean(row[5]) or "Ended", None))
         for e in (HISTORY[cc](conn, key) if cc in HISTORY else []):
             events.append(e + (None,))
+        events += extra.get(key, [])
         for it in items.get(key, []):
             title = title or it["title"]
             url = url or (it.get("url") if it["key"] == key else None)
             areas = areas or [a for a in it.get("areas") or [] if a not in ce.HIDDEN_AREAS]
             if it["kind"] == "law" and it.get("date"):
                 events.append((it["date"], "end", ce.clean(it.get("status")) or "Law", it.get("url")))
+            if older and it["kind"] == "vote" and it.get("watch_key") == key and it.get("date"):
+                events.append(vote_event(it))
         for p in agenda:
             if key in p["bill_keys"] or key in p["refs"] or key in p["watch_keys"]:
                 text = "{0}: {1}".format(ce.clean(p.get("body")) or "Sitting",
@@ -762,6 +1011,10 @@ def timelines(conn, cc, today, config_dir=None):
                 if p.get("status"):
                     text += " ({0})".format(ce.clean(p["status"]))
                 events.append((ce.day(p["date"]), "agenda", text, p.get("url")))
+        # The older edition's own schedule, where the shared agenda table has
+        # no slot for the bill that day (Ireland's is in both).
+        slots = {e[0] for e in events if e[1] == "agenda"}
+        events += [e for e in own_agenda.get(key, []) if e[0] not in slots]
         for d in bill_divisions(conn, cc, key, wl):
             tally = tally_text({"y": _int(d.get("yes")), "n": _int(d.get("no")),
                                 "ab": _int(d.get("abstain"))}, labels)
@@ -776,12 +1029,13 @@ def timelines(conn, cc, today, config_dir=None):
         if not dated:
             continue
         entry = wl.get(key) if isinstance(wl.get(key), dict) else {}
+        stage = row[2] if row else None
         out.append({
             "key": key, "title": ce.clean(title) or key, "url": url,
             "areas": areas or [a for a in (entry.get("areas") or []) if isinstance(a, int)
-                               and a not in ce.HIDDEN_AREAS],
+                               and a not in ce.HIDDEN_AREAS] or ground.get(key, []),
             "introduced": ce.day(row[1]) if row and row[1] else None,
-            "stage": ce.clean(row[2]) if row and row[2] else None,
+            "stage": ce.clean(EU_STAGES.get(stage, stage) if cc == "eu" else stage) or None,
             "stage_date": ce.day(row[3]) if row and row[3] else None,
             "upcoming": [e for e in dated if e[0] > today],
             "events": dated, "last": dated[-1][0]})
@@ -803,6 +1057,13 @@ KIND_WORDS = {"introduced": "introduced", "stage": "stage", "agenda": "agenda",
               "vote": "vote", "end": "end"}
 
 
+# One page for every country: the US alone has over 400 bills on our ground in
+# the 119th Congress (21 October 2026), most with an introduction and one
+# latest action. timelines() returns them all (the tracker sidecar keeps
+# them); the page lists the most recently active.
+PAGE_MAX_BILLS = 120
+
+
 def render_timelines(per_country, today, sample=False):
     """per_country: [(cc, name, [timeline...])]."""
     out = [PAGE_HEAD.format(title="Bill timelines")]
@@ -817,16 +1078,24 @@ def render_timelines(per_country, today, sample=False):
         "stage only; Spain's keeps the Congreso's whole procedural history), every agenda slot "
         "collected for it, every recorded vote on it and its end where known. Titles and "
         "stages are the source's own words. Dates after today are upcoming slots on the "
-        "published agenda, not predictions.</p>".format(
+        "published agenda, not predictions. For Germany, the US, Ireland, Australia and the "
+        "EU, whose watchlists are short, the bills are also those on our ground in the "
+        "current parliament's own bill table and those a vote on our ground was on; a "
+        "country with more than {3} lists its {3} most recently active here, and every one "
+        "is on its tracker.</p>".format(
             n, plural(sum(1 for _c, _n, t in per_country if t), "country", "countries"),
-            _e(_date(today))))
+            _e(_date(today)), PAGE_MAX_BILLS))
     out.append("<p>" + " | ".join('<a href="#{0}">{1}</a> ({2})'.format(cc, _e(name), len(t))
                                   for cc, name, t in per_country if t) + "</p>")
     for cc, name, tls in per_country:
         if not tls:
             continue
         out.append('<h2 id="{0}">{1}</h2>'.format(cc, _e(name)))
-        for b in tls:
+        if len(tls) > PAGE_MAX_BILLS:
+            out.append("<p><small>The {0} most recently active of {1} bills; the other {2} "
+                       "are on the country's tracker and in the store.</small></p>".format(
+                           PAGE_MAX_BILLS, len(tls), len(tls) - PAGE_MAX_BILLS))
+        for b in tls[:PAGE_MAX_BILLS]:
             head = '<i>{0}</i>'.format(_e(ce.clip(b["title"], 220)))
             if b.get("url"):
                 head = '<a href="{0}">{1}</a>'.format(_e(b["url"]), head)

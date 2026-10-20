@@ -71,7 +71,10 @@ WHAT A COUNTRY EDITION GETS, under partner_site/<code>/:
 
 The vote tracker is the country's existing page (partner_site/<cc>-votes.html,
 tools/make_country_votes.py and the per-country tools): the country's sidebar
-links it, and the switch gives it the country's sidebar.
+links it, and the switch gives it the country's sidebar. Its Bill timelines
+link goes to the edition's own section of /bill-timelines.html
+(timelines_page, 21 October 2026), which since that date holds Germany, the
+US, Ireland, Australia, the EU and Argentina too.
 
 REUSE, NOT COPIES. Pages are drawn by home_page.render and tracker_app.render
 and then given the country's sidebar (home_page.sidebar with an edition) and
@@ -110,11 +113,11 @@ HIDDEN = (11,)                  # migration, hidden in every country edition
 LATAM = ("co", "cl", "pe", "ec", "bo", "uy", "gt", "pa", "hn", "sv", "do")
 
 # The vote page each edition's sidebar links: the per-country pages the
-# partner site already carries (19 October 2026). Argentina has none yet
-# (its store holds no member-level votes we can reach), so its sidebar
-# links the all-countries tracker instead.
+# partner site already carries (19 October 2026). Argentina's page is built
+# even with no vote on our ground (21 October 2026, country_votes.KEEP_EMPTY:
+# it says what the Senate record holds), so its sidebar links it too.
 VOTE_PAGES = {cc: "/{0}-votes.html".format(cc) for cc in (
-    "at", "au", "be", "br", "ca", "ch", "de", "es", "eu", "fr", "hr", "hu", "ie", "it",
+    "ar", "at", "au", "be", "br", "ca", "ch", "de", "es", "eu", "fr", "hr", "hu", "ie", "it",
     "mx", "nl", "pl", "pt", "sk", "us")}
 VOTE_PAGES["latam"] = "/votes-countries.html"
 FIVECA_COUNTRIES = os.path.join(ROOT, "partner_site", "5ca-countries.html")
@@ -128,6 +131,25 @@ SITE_DIR = os.path.join(ROOT, "partner_site")
 def use_site(site_dir):
     global SITE_DIR
     SITE_DIR = site_dir
+
+
+_TIMELINE_ANCHORS = {}
+
+
+def timelines_page(code):
+    """The edition's section of /bill-timelines.html (the `<h2 id="<cc>">`
+    tools/make_country_votes.py writes; 21 October 2026), the first of its
+    countries' for Latin America, else the page's top."""
+    path = os.path.join(SITE_DIR, "bill-timelines.html")
+    if path not in _TIMELINE_ANCHORS:
+        try:
+            with open(path, encoding="utf-8") as handle:
+                _TIMELINE_ANCHORS[path] = set(re.findall(r'<h2 id="([a-z]+)">', handle.read()))
+        except OSError:
+            _TIMELINE_ANCHORS[path] = set()
+    have = _TIMELINE_ANCHORS[path]
+    cc = next((c for c in members(code) if c in have), None)
+    return "/bill-timelines.html" + ("#" + cc if cc else "")
 
 
 def fiveca_page(code):
@@ -219,7 +241,7 @@ def edition(code):
     if _has(code, "questions.html"):
         tools.append(("?", "Questions and answers", base + "questions.html", None, False))
     tools += [("≣", "Votes in every country", "/votes-countries.html", None, False),
-              ("⇢", "Bill timelines", "/bill-timelines.html", None, False)]
+              ("⇢", "Bill timelines", timelines_page(code), None, False)]
     if _has(code, "debate-packs.html"):
         tools.append(("✦", "Debate packs", base + "debate-packs.html", None, False))
     else:

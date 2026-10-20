@@ -45,7 +45,10 @@ at most DATOS_MAX_REQUESTS a run, one every DATOS_THROTTLE_S seconds, and
 the first refusal ends the pull for the run (a gap; the next run starts
 again). The weekly re-reads the last 45 days (three months) and then walks
 the backfill one month further back per spare request, newest first, until
-FIRST_PROYECTOS_DATE.
+FIRST_PROYECTOS_DATE. The watched expedientes (config/watchlist-ar.yaml) are
+asked for by key in one request of their own (21 October 2026, pull_watched),
+so they reach the store and the bill timelines without waiting for the
+backfill: first while one is missing, else as a spare request.
 
 CLASSIFICATION. The English taxonomy is blind to Spanish (docs/germany-scope.md
 made the same finding for German). Until Christopher approves a Spanish term
@@ -671,6 +674,73 @@ def pull_proyectos(conn, client, today, tax, wl, since=None, log=print, wl_path=
     return rows, ours, 0
 
 
+# --- the watched expedientes, by key (21 October 2026) ---------------------------
+#
+# Why. config/watchlist-ar.yaml names Diputados expedientes from June to
+# October 2026, but the register reaches them only through the month-by-month
+# backfill, and on the Mini datos.hcdn.gob.ar has answered one request a run:
+# the 10 and 17 October weeklies each read October and were refused September
+# (gaps table, "hcdn proyectos 2026-09-01 to 2026-10-01"). So on 20 October
+# the store held none of the 14 watched Diputados expedientes, the bill
+# timelines (src/country_votes.timelines) had nothing to draw for Argentina,
+# and its tracker's bills board fell back to the edition's own table.
+#
+# What. One small datastore SQL request for exactly the watched keys
+# ('"EXP_DIPUTADOS" IN (...)', no ORDER BY, no OFFSET: the shape the host
+# answers), each row stored through store_bill as the register would store it.
+# It is asked FIRST only while a watched key is missing from ar_bills (the
+# register's re-read of the last 45 days is then a week late, which its
+# lookback covers); otherwise it is the register's spare request, after it,
+# and skipped when the register was refused. Measured from the laptop on
+# 20 October 2026: three keys in 1.3 seconds.
+
+def watched_dip_numbers(wl_path=None):
+    """{'4139-D-2026': 'dip/4139-D-2026'} for every watched Diputados key."""
+    return {key[4:]: key for key in ar_store.watchlist(wl_path) if key.startswith("dip/")}
+
+
+def watched_sql(numbers):
+    quoted = ",".join("'{0}'".format(n.replace("'", "")) for n in sorted(numbers))
+    return ('SELECT "PROYECTO_ID","TITULO","PUBLICACION_FECHA","PUBLICACION_ID","CAMARA_ORIGEN",'
+            '"EXP_DIPUTADOS","EXP_SENADO","TIPO","AUTOR" FROM "{0}" WHERE "EXP_DIPUTADOS" IN ({1}) '
+            "LIMIT {2}".format(PROYECTOS_RES, quoted, DATOS_WINDOW_CAP))
+
+
+def watched_missing(conn, wl_path=None):
+    have = {r[0] for r in conn.execute("SELECT exp_key FROM ar_bills WHERE chamber='diputados'")}
+    return sorted(k for k in watched_dip_numbers(wl_path).values() if k not in have)
+
+
+def pull_watched(conn, client, today, tax, wl, log=print, wl_path=None):
+    """The watched Diputados expedientes, by key, in one request. Returns
+    (stored, still missing, gaps)."""
+    numbers = watched_dip_numbers(wl_path)
+    if not numbers:
+        return 0, [], 0
+    try:
+        payload = client.get_json(_sql_url(watched_sql(numbers)), FEED, "hcdn-proyectos-watched")
+        recs = payload["result"]["records"]
+    except (FetchError, KeyError, TypeError, ValueError) as exc:
+        _gap(conn, today, "hcdn proyectos (watched expedientes): {0}".format(exc))
+        conn.commit()
+        log("  [gap] hcdn watched expedientes: {0}".format(str(exc)[:80]))
+        return 0, watched_missing(conn, wl_path), 1
+    stored = 0
+    for r in recs:
+        rec = proyecto_record(r)
+        if not rec or rec["exp_key"] not in numbers.values():
+            continue
+        store_bill(conn, tax, wl, rec, today, wl_path)
+        stored += 1
+    conn.commit()
+    missing = watched_missing(conn, wl_path)
+    if missing:
+        # Not a gap: the register may simply not print the number (a key
+        # mistyped in the watchlist, or an item of another kind).
+        log("  watched expedientes not in the register: {0}".format(", ".join(missing)))
+    return stored, missing, 0
+
+
 def diputados_sql(today):
     return ('SELECT "ID","APELLIDO","NOMBRE","DISTRITO","INICIO","FIN","BLOQUE","BLOQUE_INICIO",'
             '"BLOQUE_FIN" FROM "{0}" WHERE "FIN" >= \'{1}\' LIMIT 2000'.format(DIPUTADOS_RES, today))
@@ -837,12 +907,29 @@ def main():
     # rather than knock on a door already closed.
     register_refused = False
     if not args.no_proyectos:
-        rows, ours, g = pull_proyectos(conn, client, today, tax, wl, since=args.since, budget=budget,
-                                       max_requests=DATOS_MAX_REQUESTS - (0 if args.no_members else 1))
-        gaps += g
-        register_refused = bool(g)
-        print("ar-rollcalls: {0} Diputados expediente(s) read, {1} on our ground; {2} gap(s)".format(
-            rows, ours, g))
+        # The watched expedientes first while one is missing from the store,
+        # else as the register's spare request (pull_watched's note).
+        watched_first = bool(watched_missing(conn))
+        if watched_first:
+            n, missing, g = pull_watched(conn, client, today, tax, wl)
+            gaps += g
+            register_refused = bool(g)
+            print("ar-rollcalls: watched expedientes (asked first): {0} stored, {1} still "
+                  "missing; {2} gap(s)".format(n, len(missing), g))
+        if not register_refused:
+            rows, ours, g = pull_proyectos(
+                conn, client, today, tax, wl, since=args.since, budget=budget,
+                max_requests=DATOS_MAX_REQUESTS - (0 if args.no_members else 1) - watched_first)
+            gaps += g
+            register_refused = bool(g)
+            print("ar-rollcalls: {0} Diputados expediente(s) read, {1} on our ground; {2} gap(s)".format(
+                rows, ours, g))
+        if not watched_first and not register_refused:
+            n, missing, g = pull_watched(conn, client, today, tax, wl)
+            gaps += g
+            register_refused = bool(g)
+            print("ar-rollcalls: watched expedientes refreshed: {0} stored, {1} missing; "
+                  "{2} gap(s)".format(n, len(missing), g))
     if not args.no_members:
         if register_refused:
             print("ar-rollcalls: Diputados roster not asked (datos.hcdn.gob.ar refused the register)")

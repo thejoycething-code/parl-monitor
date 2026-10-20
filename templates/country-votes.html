@@ -160,6 +160,9 @@ if (DATA.sample) document.getElementById("sample").innerHTML =
 
 (function(){
   const r = DATA.readings, el = document.getElementById("signoff");
+  // A country kept with no vote on our ground (country_votes.KEEP_EMPTY):
+  // what the store holds and why none of it shows, instead of the sign-off line.
+  if (DATA.empty) { el.innerHTML = `<b>${esc(DATA.empty)}</b>`; return; }
   const conf = DATA.divisions.filter(d => d.reading.state === "confirmed").length;
   const awaiting = r.draft + r.unread;
   const auto = DATA.divisions.filter(d => d.v && d.v.auto).length;

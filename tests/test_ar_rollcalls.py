@@ -370,3 +370,43 @@ class WiringTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WatchedTests(unittest.TestCase):
+    """The watched Diputados expedientes by key (21 October 2026)."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.wl_path = os.path.join(self.tmp, "watchlist-ar.yaml")
+        with open(self.wl_path, "w", encoding="utf-8") as fh:
+            fh.write('expedientes:\n  "dip/2721-D-2026": {areas: [3], why: "t"}\n'
+                     '  "dip/9999-D-2026": {areas: [1], why: "t"}\n'
+                     '  "caba:1-D-2026": {areas: [1], why: "t"}\n')
+        self.conn = store()
+        self.tax = arr.load_terms(os.path.join(ROOT, "config", "no-such-taxonomy.yaml"))
+
+    def test_one_request_stores_the_watched_rows_with_their_areas(self):
+        rec = {"PROYECTO_ID": "HCDN1", "TITULO": "REGULACION DE LA EUTANASIA",
+               "PUBLICACION_FECHA": "2026-06-08T00:00:00", "PUBLICACION_ID": "x",
+               "EXP_DIPUTADOS": "2721-D-2026", "EXP_SENADO": "", "TIPO": "LEY", "AUTOR": "A"}
+        client = FakeClient({"datastore_search_sql": json.dumps({"result": {"records": [rec]}})})
+        self.assertEqual(arr.watched_missing(self.conn, self.wl_path),
+                         ["dip/2721-D-2026", "dip/9999-D-2026"])
+        n, missing, gaps = arr.pull_watched(self.conn, client, TODAY, self.tax,
+                                            arr.empty_watchlist(), log=lambda *a: None,
+                                            wl_path=self.wl_path)
+        self.assertEqual((n, missing, gaps), (1, ["dip/9999-D-2026"], 0))
+        self.assertEqual(len(client.calls), 1)
+        self.assertIn("2721-D-2026", client.calls[0])
+        self.assertNotIn("caba", client.calls[0])          # provincial keys are not HCDN's
+        self.assertEqual(self.conn.execute("SELECT published, areas FROM ar_bills WHERE "
+                                           "exp_key='dip/2721-D-2026'").fetchone(),
+                         ("2026-06-08", "[3]"))
+
+    def test_a_refusal_is_one_gap(self):
+        client = FakeClient(fail=("datastore_search_sql",))
+        n, missing, gaps = arr.pull_watched(self.conn, client, TODAY, self.tax,
+                                            arr.empty_watchlist(), log=lambda *a: None,
+                                            wl_path=self.wl_path)
+        self.assertEqual((n, gaps, len(missing)), (0, 1, 2))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
