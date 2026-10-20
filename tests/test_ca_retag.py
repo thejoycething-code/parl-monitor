@@ -200,3 +200,106 @@ def _load_tool(name):
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+class AmendmentTextTrustTests(unittest.TestCase):
+    """20 October 2026: the Mini's CA_RETAG run for taxonomy v1.29 was refused
+    at ca_divisions 292/299 (97.7%) because the areas the amendment-text step
+    (src/amendtext_ca.py) put on a division come from its motion's words, which
+    the retag's re-match of the subject never sees. The trust check sets those
+    areas (and only those) aside; the 99% floor still bites on the rest."""
+
+    MOTION = ("That, in the opinion of the House, the government should not expand medical "
+              "assistance in dying to persons whose sole underlying condition is a mental illness.")
+
+    def division(self, conn, key, subject, areas, bill=None):
+        conn.execute("INSERT INTO ca_divisions (division_key, chamber, parliament, session, number, subject, "
+                     "bill_number, areas) VALUES (?, 'commons', 44, 1, ?, ?, ?, ?)",
+                     (key, int(key.rsplit("-", 1)[1]), subject, bill, json.dumps(areas)))
+
+    def motion(self, conn, key, text):
+        from src import amendtext
+        conn.execute("INSERT INTO amendment_text (cc, division_key, refs, texts, fetched_at) VALUES ('ca', ?, '[]', ?, '2026-10-20')",
+                     (key, json.dumps([amendtext.entry("Commons division", "motion", key, None, text, text,
+                                                       purpose_chars=amendtext.OPERATIVE_CHARS)])))
+
+    def test_the_motion_areas_are_set_aside_and_kept(self):
+        conn = store()
+        self.division(conn, "commons-44-1-300", "Opposition Motion (Mental illness)", [2])
+        self.motion(conn, "commons-44-1-300", self.MOTION)
+        self.assertEqual(rt.amendment_areas(conn), {"commons-44-1-300": {2}})
+        said = []
+        self.assertEqual(rt.retag(conn, TAX, WL, log=said.append), [])     # not refused
+        self.assertEqual(conn.execute("SELECT areas FROM ca_divisions").fetchone()[0], "[2]")
+
+    def test_an_area_the_motion_does_not_supply_still_counts(self):
+        conn = store()
+        self.division(conn, "commons-44-1-301", "Opposition Motion (Mental illness)", [2, 4])
+        self.motion(conn, "commons-44-1-301", self.MOTION)
+        with self.assertRaises(rt.Untrusted):
+            rt.retag(conn, TAX, WL, log=lambda *a: None)
+
+    def test_a_motion_that_only_mentions_it_in_passing_excuses_nothing(self):
+        """Only what the ledger gate would apply is set aside, not every area the text matched."""
+        conn = store()
+        self.division(conn, "commons-44-1-302", "Opposition Motion (Housing)", [2])
+        self.motion(conn, "commons-44-1-302", "That the House call on the government to build housing.")
+        self.assertEqual(rt.amendment_areas(conn), {})
+        with self.assertRaises(rt.Untrusted):
+            rt.retag(conn, TAX, WL, log=lambda *a: None)
+
+    def test_the_reapply_does_not_undo_a_reviewed_correction(self):
+        """C-299 (41-1): area 6 off its report stage division; the re-apply
+        after the retag must not put it back."""
+        from src import amendtext_ca
+        conn = store()
+        conn.execute("INSERT INTO ca_divisions (division_key, chamber, parliament, session, number, subject, "
+                     "bill_number, areas) VALUES ('commons-41-1-479', 'commons', 41, 1, 479, 'C-299', "
+                     "'C-299', '[]')")
+        row = {"key": "commons-41-1-479", "parliament": 41, "session": 1, "bill_number": "C-299"}
+        reader = amendtext_ca.CanadaReader(None)
+        self.assertFalse(reader.apply(conn, row, filt.FilterResult(matched_terms=["parental rights"],
+                                                                   issue_areas=[6], tier=1)))
+        self.assertEqual(conn.execute("SELECT areas FROM ca_divisions").fetchone()[0], "[]")
+        self.assertTrue(reader.apply(conn, row, filt.FilterResult(matched_terms=["x"], issue_areas=[1, 6], tier=1)))
+        self.assertEqual(json.loads(conn.execute("SELECT areas FROM ca_divisions").fetchone()[0]), [1])
+
+    def test_the_backfill_regates_after_the_retag(self):
+        with open(os.path.join(ROOT, "jobs", "ca-backfill.sh")) as fh:
+            src = fh.read()
+        retag = src.index("python3 tools/ca_retag.py")
+        self.assertLess(retag, src.index("python3 tools/amendment_text.py --cc ca --limit 0", retag))
+
+    def test_the_weekly_reclassify_switch_reclassifies_then_regates(self):
+        with open(os.path.join(ROOT, "jobs", "ca-weekly.sh")) as fh:
+            src = fh.read()
+        block = src[src.index('if [ "${CA_RECLASSIFY:-}" = "true" ]; then'):]
+        block = block[:block.index("\nfi\n")]
+        self.assertLess(block.index("tools/ca_rollcalls.py --reclassify"),
+                        block.index("tools/amendment_text.py --cc ca --limit 0"))
+        self.assertLess(src.index("CA_RECLASSIFY:-"), src.index("python3 tools/ca_rollcalls.py --session 45-1"))
+
+
+class TierUpgradeTests(unittest.TestCase):
+    """Taxonomy v1.29 (20 October 2026) moved MAiD to tier 1 within area 2:
+    a row it tagged gains no area, only its tier, which the retag now writes
+    (2 -> 1, never back)."""
+
+    def test_a_maid_bill_moves_to_tier_1(self):
+        conn = store()
+        conn.execute("INSERT INTO ca_bills (bill_key, parliament, session, number, long_title, areas, "
+                     "matched_terms, tier) VALUES ('44-1/C-39', 44, 1, 'C-39', 'An Act to amend An Act to "
+                     "amend the Criminal Code (medical assistance in dying)', '[2]', '[]', 2)")
+        changes = rt.retag(conn, TAX, WL, log=lambda *a: None)
+        self.assertEqual([(c[0], c[1], c[2]) for c in changes], [("ca_bills", "44-1/C-39", [])])
+        self.assertEqual(conn.execute("SELECT areas, tier FROM ca_bills").fetchone(), ("[2]", 1))
+        self.assertEqual(rt.retag(conn, TAX, WL, log=lambda *a: None), [])
+
+    def test_a_correction_that_leaves_no_area_leaves_no_tier(self):
+        conn = store()
+        conn.execute("INSERT INTO ca_divisions (division_key, chamber, parliament, session, number, subject, "
+                     "bill_number, areas, tier) VALUES ('commons-41-1-479', 'commons', 41, 1, 479, "
+                     "'Bill C-299, An Act to amend the Criminal Code (kidnapping of young person) (report "
+                     "stage amendment)', 'C-299', '[6]', 1)")
+        rt.retag(conn, TAX, WL, log=lambda *a: None)
+        self.assertEqual(conn.execute("SELECT areas, tier FROM ca_divisions").fetchone(), ("[]", None))

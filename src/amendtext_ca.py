@@ -70,7 +70,7 @@ import html as htmlmod
 import os
 import re
 
-from src import amendtext, filter as filt
+from src import amendtext, ca_store, filter as filt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
@@ -228,13 +228,13 @@ class CanadaReader(amendtext.Reader):
     def candidates(self, conn):
         rows = conn.execute(
             "SELECT division_key, chamber, parliament, session, number, date, subject, doc_type, "
-            "yeas, nays, areas FROM ca_divisions ORDER BY date DESC, division_key").fetchall()
+            "yeas, nays, areas, bill_number FROM ca_divisions ORDER BY date DESC, division_key").fetchall()
         self.load_days(conn)
         out = []
         for r in rows:
             row = {"key": r[0], "chamber": r[1], "parliament": r[2], "session": r[3], "number": r[4],
                    "date": (r[5] or "")[:10], "subject": r[6], "doc_type": r[7], "yeas": r[8],
-                   "nays": r[9], "areas": r[10], "title": r[6]}
+                   "nays": r[9], "areas": r[10], "title": r[6], "bill_number": r[11]}
             if (commons_candidate(row) if r[1] == "commons" else senate_candidate(row)):
                 out.append(row)
         return out
@@ -314,6 +314,22 @@ class CanadaReader(amendtext.Reader):
         return amendtext.Lookup("ok", refs=refs, texts=[amendtext.entry(
             "Senate vote {0}".format(row["number"]), kind, row["key"], jurl, text, text,
             purpose_chars=amendtext.OPERATIVE_CHARS)])
+
+    def apply(self, conn, row, result):
+        """The default union, less any area a reviewed correction
+        (config/ca_area_corrections.yaml) takes off the vote's bill (20
+        October 2026): the retag removes it, so the re-apply after it must not
+        put it back. C-299 (41-1), area 6 off its report stage division, is
+        the case; taxonomy v1.30's veto already stops that match, and this
+        holds whatever a later taxonomy does."""
+        drop = ca_store.removed_areas(row.get("parliament"), row.get("session"), row.get("bill_number"))
+        if drop & set(result.issue_areas or []):
+            keep = [a for a in result.issue_areas if a not in drop]
+            if not keep:
+                return False
+            result = filt.FilterResult(matched_terms=list(result.matched_terms or []),
+                                       issue_areas=keep, tier=result.tier)
+        return super().apply(conn, row, result)
 
     def load_days(self, conn):
         """Every stored Senate vote ID by date: the order the Journals print them."""
