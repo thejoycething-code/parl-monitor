@@ -228,6 +228,23 @@ class Verdicts(unittest.TestCase):
         self.assertEqual(data["votes"][0]["verdict"], "against us")
         self.assertIn("| against us |", country_pages.issue_page(data, "Abortion", "Poland", TODAY))
 
+    def test_an_automatic_verdict_says_so(self):
+        # 20 October 2026, branch country-verdicts: the vote_verdicts table is
+        # read through src/vote_verdicts.combined, and an automatic verdict is
+        # always worded as one.
+        from src import vote_verdicts as vv
+        conn = sqlite3.connect(":memory:")
+        vv.ensure_table(conn)
+        conn.execute("INSERT INTO vote_verdicts (cc, division_key, with_us_side, basis, confidence, "
+                     "reason, positions_version) VALUES ('pl', 'pl-zz-test-1', 'no', 'judge', "
+                     "'medium', 'Judge: x.', '1')")
+        vmap = country_pages.verdicts(conn, ("pl",))
+        self.assertEqual(vmap[("pl", "pl-zz-test-1")],
+                         "with us: Przeciw (automatic, not signed off; judge, medium confidence)")
+        self.assertEqual(country_pages.verdict_words("pl", {"side": "yes", "automatic": False,
+                                                             "basis": "signed reading"}),
+                         "with us: Za (signed reading)")
+
 
 class UKUnchanged(unittest.TestCase):
     """The UK pages are byte for byte what they were."""

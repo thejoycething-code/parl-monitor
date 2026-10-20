@@ -85,11 +85,14 @@ WHAT IS NOT BUILT, AND WHY
   * social clips: Christopher, 20 October 2026, "not yet".
 
 VERDICTS. A vote's verdict (which way it cut for CitizenGO) is a signed
-judgement. Branch country-verdicts is building an automatic verdict per
-country vote from settled positions; when its table is in the store,
-`verdict()` reads it (VERDICT_TABLES, the columns it names) and the issue
-pages show it; until then the column says nothing was decided, and no
-verdict is ever inferred here.
+reading where one is confirmed, else (20 October 2026, branch
+country-verdicts) an AUTOMATIC verdict from our settled positions
+(src/vote_verdicts.py, config/settled_positions.yaml, table vote_verdicts).
+`verdicts()` reads both through vote_verdicts.combined once the store has
+that table, and words each so an automatic one always says "automatic, not
+signed off"; the other tables in VERDICT_TABLES are still read for any
+country it does not cover. A vote with neither says nothing was decided,
+and no verdict is ever inferred here.
 
 Read only on the store; writes only under the site directory. Migration
 (area 11) is hidden, as everywhere.
@@ -120,7 +123,6 @@ WINDOW_DAYS = 183               # six months, as the UK's issue pages and the tr
 VERDICT_TABLES = (
     ("country_vote_verdicts", "cc", "division_key", "verdict"),
     ("country_verdicts", "cc", "division_key", "verdict"),
-    ("vote_verdicts", "cc", "division_key", "verdict"),
 )
 
 # The chambers the 5CA sheets name in their file names, as staff say them.
@@ -215,18 +217,50 @@ def verdict_source(conn):
     return None
 
 
+def verdict_words(cc, v):
+    """'with us: Za (automatic, not signed off; rules, high confidence)' or
+    'with us: Za (signed reading)' for one src/vote_verdicts verdict."""
+    from src import vote_verdicts as vv
+    yes, no = vv.source(cc).labels
+    side = yes if v["side"] == "yes" else no
+    if not v["automatic"]:
+        return "with us: {0} (signed reading)".format(side)
+    return "with us: {0} (automatic, not signed off; {1}{2})".format(
+        side, v["basis"], ", {0} confidence".format(v["confidence"]) if v.get("confidence") else "")
+
+
+def _vote_verdicts(conn, ccs):
+    """{(cc, key): words} from src/vote_verdicts.combined, once the store has
+    its table; {} before then or on any failure (a page never fails on it)."""
+    from src import vote_verdicts as vv
+    if not _table(conn, vv.TABLE):
+        return {}
+    out = {}
+    for cc in ccs:
+        if cc not in vv.countries():
+            continue
+        try:
+            got = vv.combined(conn, cc)
+        except Exception:
+            continue
+        for k, v in got.items():
+            out[(cc, str(k))] = verdict_words(cc, v)
+    return out
+
+
 def verdicts(conn, ccs):
-    """{(cc, division key): verdict} for the edition's countries; {} until
-    the store has a verdict table. Never inferred here."""
+    """{(cc, division key): verdict} for the edition's countries: a signed
+    reading or an AUTOMATIC verdict (src/vote_verdicts.py), else a row of a
+    VERDICT_TABLES table; {} until the store has one. Never inferred here."""
+    out = _vote_verdicts(conn, ccs)
     spec = verdict_source(conn)
     if not spec:
-        return {}
+        return out
     table, c_cc, c_key, c_verdict = spec
-    out = {}
     for r in conn.execute("SELECT {0}, {1}, {2} FROM {3} WHERE {0} IN ({4})".format(
             c_cc, c_key, c_verdict, table, ",".join("?" * len(ccs))), tuple(ccs)):
         if r[2]:
-            out[(r[0], str(r[1]))] = str(r[2])
+            out.setdefault((r[0], str(r[1])), str(r[2]))
     return out
 
 
