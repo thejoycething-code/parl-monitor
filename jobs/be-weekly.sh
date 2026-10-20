@@ -51,7 +51,9 @@ rc=0
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The third argument keeps the communities and regions' 5 minutes (below) out of it.
-python3 tools/be_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
+# 20 October 2026: 240 s more held back for the committee-seat step below
+# (about 40 pages at robots.txt's 5-second crawl delay).
+python3 tools/be_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1140)" || rc=$?
 # The communities and regions (tools/be_regions.py, docs/belgium-regions-scope.md):
 # the Flemish, Walloon, French Community (FWB), Brussels and COCOM parliaments
 # into the ber_* tables, with the Flemish recorded votes, before the edition,
@@ -133,6 +135,15 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_service.py be \
     || echo "  [gap] member-service: be not fully read; last run's rows kept"
+fi
+# Committee seats (tools/member_intel.py be, src/member_intel.py, 20 October
+# 2026): the Chamber's committee composition pages (chair, vice-chairs,
+# members and substitutes by party), about 40 pages at the 5-second crawl
+# delay, into mi_groups before the profiles read them. A failure is a
+# [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py be \
+    || echo "  [gap] member-intel: be not fully read; last week's rows kept"
 fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/be/
 # rewritten from the store just collected and committed with it; never posted

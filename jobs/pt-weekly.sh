@@ -149,6 +149,14 @@ if { [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; } && [ -z "${PT_LEGISLATURE:-}" ]; then
   python3 tools/country_attendance.py pt --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || echo "  [gap] attendance: pt not fully read; last week's rows kept"
 fi
+# Committee seats (tools/member_intel.py pt, src/member_intel.py, 20 October
+# 2026): the Assembleia's OrgaoComposicaoXVII open data (three requests),
+# every committee, sub-committee and working group seat, into mi_groups
+# before the profiles read them. A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py pt \
+    || echo "  [gap] member-intel: pt not fully read; last week's rows kept"
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/pt/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.

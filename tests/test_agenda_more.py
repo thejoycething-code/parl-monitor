@@ -136,15 +136,21 @@ class Portugal(unittest.TestCase):
 
 
 class Slovakia(unittest.TestCase):
+    # A vote of the 61st sitting on print 1365 (the programme's point 36).
+    VOTED_1365 = [{"meetingNr": 61, "billNr": "1365", "date": "2026-09-18T11:00:00"},
+                  {"meetingNr": 60, "billNr": "1324", "date": "2026-06-18T11:00:00"}]
+
     def test_nothing_convened_says_so(self):
         client = FakeClient({"General/Meetings": js("sk-meetings.json.gz")})
-        got = sk.fetch(client, "2026-10-11", 21)
+        got = sk.fetch(client, "2026-10-25", 21)
         self.assertEqual(got.points, [])
         self.assertIn("No sitting is convened", got.note)
 
     def test_an_open_sitting_is_read_with_its_prints(self):
         client = FakeClient({"General/Meetings": js("sk-meetings.json.gz"),
-                             "MeetingProgram": js("sk-program-61.json.gz")})
+                             "meetingNr=61": js("sk-program-61.json.gz"),
+                             "MeetingProgram": [],          # the one-day 62nd and 63rd
+                             "Voting/Votings": self.VOTED_1365})
         got = sk.fetch(client, "2026-09-20", 21)
         self.assertEqual(got.next_sitting, "2026-09-20")
         bill = next(p for p in got.points if p["refs"] == ["9/1324"])
@@ -153,6 +159,40 @@ class Slovakia(unittest.TestCase):
         self.assertIn("druhé čítanie", bill["title"])
         standing = [p for p in got.points if p["status"] == "Standing item"]
         self.assertTrue(standing)
+        # A point whose print the sitting has voted on is taken: left out.
+        self.assertFalse([p for p in got.points if p["refs"] == ["9/1365"]])
+        # A vote of another sitting on the same print does not count.
+        self.assertTrue([p for p in got.points if p["refs"] == ["9/1324"]])
+
+    def test_a_sitting_whose_end_date_is_yesterday_is_still_read(self):
+        """20 October 2026: the open data moves an open sitting's endDate on
+        as it sits (9, 12, then 16 October for the 61st), so the agenda stored
+        nothing on three runs. A sitting that sat in the last week is read,
+        its voted points left out, and the note says it may have closed."""
+        client = FakeClient({"General/Meetings": js("sk-meetings-2026-10-20.json.gz"),
+                             "MeetingProgram": js("sk-program-61.json.gz"),
+                             "Voting/Votings": self.VOTED_1365})
+        got = sk.fetch(client, "2026-10-20", 63)
+        self.assertTrue(got.points)
+        self.assertTrue(all(p["date"] == "2026-10-20" for p in got.points))
+        self.assertIn("last sat on 2026-10-16", got.note)
+        self.assertIsNone(got.next_sitting)
+        bill = next(p for p in got.points if p["refs"] == ["9/1324"])
+        self.assertIn("may have closed", bill["status"])
+        # The one-day 62nd and 63rd (16 September, endDate null) are not read.
+        self.assertFalse([u for u in client.asked if "meetingNr=62" in u or "meetingNr=63" in u])
+        # A week after it last sat, it is no longer read.
+        self.assertEqual([m["meetingNr"] for m in sk.upcoming(
+            js("sk-meetings-2026-10-20.json.gz"), "2026-10-23")], [61])
+        self.assertEqual(sk.upcoming(js("sk-meetings-2026-10-20.json.gz"), "2026-10-24"), [])
+
+    def test_an_open_sitting_without_the_votes_is_not_guessed(self):
+        client = FakeClient({"General/Meetings": js("sk-meetings-2026-10-20.json.gz"),
+                             "MeetingProgram": js("sk-program-61.json.gz"),
+                             "Voting/Votings": ValueError("Bot Detection page, not JSON")})
+        got = sk.fetch(client, "2026-10-20", 63)
+        self.assertEqual(got.points, [])
+        self.assertTrue(got.gaps)
 
 
 class PolandCommittees(unittest.TestCase):

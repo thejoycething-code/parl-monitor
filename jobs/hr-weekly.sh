@@ -39,13 +39,24 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/hr_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" "$(( ${HR_TRANSCRIPT_SECONDS:-600} + ${HR_CHAMBER_SECONDS:-300} ))")" || rc=$?
+# 20 October 2026: 300 s more held back for the agenda and committee-seat
+# steps below (sabor.hr answers in 4 to 10 s a page; about 50 pages).
+python3 tools/hr_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" "$(( ${HR_TRANSCRIPT_SECONDS:-600} + ${HR_CHAMBER_SECONDS:-300} + 300 ))")" || rc=$?
 # What was said in the Sabor (tools/hr_chamber.py, remaining speech coverage,
 # 11 October 2026): the newest transcripts, speech by speech, before the
 # edition so it carries "Said in the chamber", and before the party history
 # below, which then finds those pages already read (the chamber step stores
 # their party sightings too). Time-boxed, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh hr "$SECONDS"
+# The week ahead (src/agenda.py, tools/country_agenda.py, src/agendas/hr.py,
+# 20 October 2026): the committee sittings the Sabor has announced, with each
+# sitting's agenda and the bills it names, and the plenary days the session
+# is convened for, into country_agenda after the collector (so the bills
+# match this week's store) and before the edition, whose countdown and
+# sitting-days line read them. Its failure is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/country_agenda.py hr || echo "  [gap] the week-ahead agenda step failed"
+fi
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
@@ -83,6 +94,14 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_service.py hr \
     || echo "  [gap] member-service: hr not fully read; last run's rows kept"
+fi
+# Committee seats (tools/member_intel.py hr, src/member_intel.py, 20 October
+# 2026): every Sabor committee's chair, deputy chair and members from its own
+# page (30 requests, robots.txt asked), into mi_groups before the profiles
+# read them. A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py hr \
+    || echo "  [gap] member-intel: hr not fully read; last week's rows kept"
 fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/hr/
 # rewritten from the store just collected and committed with it; never posted

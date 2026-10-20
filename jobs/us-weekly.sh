@@ -387,7 +387,9 @@ python3 tools/us_5ca.py --all | tee "$LOG/us-5ca.log" \
 # before, within the budget (the rest next week, a [gap] line). The Member's
 # own entries only (SP, DC and JT rows dropped); PDFs never archived. The
 # Senate's eFD is not read (terms accepted each session). Before the vote
-# tracker, which shows them with the 5 U.S.C. 13107(c) notice.
+# tracker, which shows them with the 5 U.S.C. 13107(c) notice. Since 20
+# October 2026 also every committee and subcommittee seat (congress-legislators,
+# two requests) into mi_groups ('us-committees').
 US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
   python3 tools/member_intel.py us | tee "$LOG/us-member-intel.log" \
   || echo "  [gap] member-intel: us not fully read; last run's rows kept"
