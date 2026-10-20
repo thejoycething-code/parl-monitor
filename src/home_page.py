@@ -384,7 +384,7 @@ GBAR_JS = """(function () {
 
 def site_base(path):
     """'/' for the UK site; '/<code>/' for a page inside a country edition."""
-    m = re.match(r"^([a-z]{2})/", path or "")
+    m = re.match(r"^([a-z]+)/", path or "")          # "latam" is five letters
     return "/{0}/".format(m.group(1)) if m and m.group(1) in {c for c, *_ in _country_codes()} else "/"
 
 
@@ -412,7 +412,9 @@ def fca_bar(page, path):
     """Put the 5CA toolbar (By issue · Matrix, MPs / Peers) at the top of a
     5CA view, replacing any earlier one; other pages are returned as they are."""
     view = FCA_VIEWS.get(path)
-    if not view or '<div class="cgo-main">' not in page:
+    if not view:
+        return country_site.fca_bar(page, path)       # a country edition's 5CA views; else unchanged
+    if '<div class="cgo-main">' not in page:
         return page
     house, kind = view
     tab = lambda k, label, icon: '<a href="/{0}" class="{1}">{2} {3}</a>'.format(
