@@ -246,6 +246,37 @@ class GapTests(unittest.TestCase):
                                       "AND positions_fetched=0").fetchone()[0], 3)
 
 
+    def test_the_bill_records_come_before_the_positions(self):
+        """20 October 2026: the positions drain had taken every run's budget,
+        so no Câmara bill record (its keywords decide whether its votes are on
+        our ground) had ever been read. A budget that allows one request now
+        spends it on a bill record, the latest vote's bill first."""
+        class OneRequest:
+            def __init__(self, client):
+                self.client, self.start = client, None
+
+            def exhausted(self):
+                if self.start is None:
+                    self.start = len(self.client.asked)
+                return len(self.client.asked) - self.start >= 1
+
+            def disclose(self, what, done):
+                return "budget: " + what
+
+        conn = store()
+        client = FakeClient(camara_pages())
+        lines = []
+        brr.run(conn, client, TODAY, [2026], budget=OneRequest(client), log=lines.append)
+        asked = [u for u in client.asked if "/proposicoes/" in u or "/votos" in u]
+        self.assertEqual(len(asked), 1)
+        self.assertIn("/proposicoes/", asked[0])
+        latest = conn.execute("SELECT b.camara_id FROM br_divisions d JOIN br_bills b ON "
+                              "b.bill_key=d.bill_key WHERE d.chamber='camara' AND b.camara_id "
+                              "IS NOT NULL ORDER BY d.date DESC LIMIT 1").fetchone()[0]
+        self.assertTrue(asked[0].endswith("/proposicoes/{0}".format(latest)))
+        self.assertTrue(any("budget: Câmara vote positions" in l for l in lines))
+
+
 class RenumberTests(unittest.TestCase):
     def test_a_bill_seen_under_a_new_number_moves_with_its_divisions(self):
         # PL 3179/2012 became PL 1338/2022 on reaching the Senate; the Câmara

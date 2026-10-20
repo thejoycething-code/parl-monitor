@@ -456,6 +456,19 @@ class EditionTests(unittest.TestCase):
         self.assertNotIn("—", text)
         self.assertNotIn("Demonstratierecht", dm)                # NL3: the DM is votes only
 
+    def test_a_speech_table_of_its_own_shape_is_left_to_its_reader(self):
+        """20 October 2026: the EU's eu_speeches (no chamber, debate_id or
+        speaker) raised IndexError in every country_edition.gather for the
+        EU, so the EU tracker read none of its own items."""
+        self.assertTrue(cs.shared_speeches(self.conn, "nl"))
+        self.assertTrue(cs.shared_speeches(self.conn, "zz"))           # no table: no rows
+        self.assertFalse(cs.shared_speeches(self.conn, "eu"))          # the store's own eu_speeches
+        self.conn.execute("INSERT INTO eu_speeches (speech_id, person_id, date, debate, excerpt, "
+                          "areas, tier, first_seen, last_seen) VALUES ('s1', 1, '2026-10-07', 'Debate', 'x', '[1]', 1, "
+                          "'2026-10-08', '2026-10-08')")
+        self.assertEqual(cs.edition_items(self.conn, "eu", "2026-10-03", "2026-10-09", {}), [])
+        self.assertTrue(ce.gather(self.conn, ce.adapter("eu"), "2026-10-03", "2026-10-09") is not None)
+
     def test_reclassify_a_country_without_questions(self):
         cs.reclassify(self.conn, "ch", log=lambda *_: None)    # no ch_questions table
 

@@ -457,11 +457,13 @@ def pull_camara_positions(conn, client, today, log=print, limit=None, budget=Non
 
 def pull_bill_details(conn, client, today, log=print, budget=None):
     """The Câmara record of every bill a division is about, read once, for
-    its keywords, detailed ementa and status. Returns (read, gaps)."""
+    its keywords, detailed ementa and status, the bills of the latest votes
+    first. Returns (read, gaps)."""
     pending = conn.execute(
-        "SELECT DISTINCT b.bill_key, b.camara_id FROM br_bills b JOIN br_divisions d "
+        "SELECT b.bill_key, b.camara_id FROM br_bills b JOIN br_divisions d "
         "ON d.bill_key=b.bill_key WHERE b.camara_id IS NOT NULL "
-        "AND COALESCE(b.detail_fetched, 0)=0 ORDER BY b.bill_key").fetchall()
+        "AND COALESCE(b.detail_fetched, 0)=0 GROUP BY b.bill_key, b.camara_id "
+        "ORDER BY MAX(d.date) DESC, b.bill_key").fetchall()
     done = gaps = 0
     for key, cid in pending:
         if budget is not None and budget.exhausted():
@@ -625,12 +627,21 @@ def run(conn, client, today, years, budget=None, limit=None, members=True, camar
             gaps += g
             log("br-rollcalls: Senado {0}: {1} nominal vote(s) with positions".format(year, stored))
     if camara:
-        done, g = pull_camara_positions(conn, client, today, log=log, limit=limit, budget=budget)
-        gaps += g
-        log("br-rollcalls: Câmara positions fetched for {0} vote(s)".format(done))
+        # The bill records before the positions (20 October 2026). A bill's
+        # keywords decide whether its votes are on our ground at all (the
+        # Câmara's indexers write the words its ementa leaves out), and the
+        # positions drain took every run's whole budget: on 10 October 1,509
+        # vote positions spent the 2,700 s and on 17 October the 60 s left,
+        # so not one of the 787 bill records had ever been read and every
+        # Câmara bill was classified on its ementa alone. Both are one-off
+        # backlogs that shrink each run; this order spends the budget on the
+        # one that changes what the edition shows.
         done, g = pull_bill_details(conn, client, today, log=log, budget=budget)
         gaps += g
         log("br-rollcalls: {0} Câmara bill record(s) read".format(done))
+        done, g = pull_camara_positions(conn, client, today, log=log, limit=limit, budget=budget)
+        gaps += g
+        log("br-rollcalls: Câmara positions fetched for {0} vote(s)".format(done))
     reclassify(conn, tax=tax, log=log)
     return gaps
 
