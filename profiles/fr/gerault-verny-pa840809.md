@@ -18,17 +18,15 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 - Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 16 October 2026).
 
-## Votes on our ground (332)
+## Votes on our ground (330)
 
-Recorded positions (332): “pour” 246, “contre” 82, “abstention” 4.
-By area (every vote): assisted dying: “pour” 242, “contre” 54, “abstention” 4; free speech and civil liberties: “pour” 2; marriage and family: “contre” 27, “pour” 2; prostitution and trafficking: “contre” 1.
+Recorded positions (330): “pour” 245, “contre” 81, “abstention” 4.
+By area (every vote): assisted dying: “pour” 242, “contre” 54, “abstention” 4; free speech and civil liberties: “pour” 1; marriage and family: “contre” 27, “pour” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | contre | UDDPLR (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | UDDPLR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | UDDPLR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | UDDPLR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +45,10 @@ The latest 20:
 | 18 Feb 2026 | contre | UDDPLR (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | pour | UDDPLR (at the vote) | [l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5497) · **watched** · their vote meant: to adopt article 14 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 63 de Mme Dogor-Such et l'amendement identique suivant à l'article 14 de la proposition de loi visant à garantir l'égal acc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5496) · **watched** · their vote meant: to adopt amendment 63 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 18 Feb 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 122 de Mme Mansouri à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5495) · **watched** · their vote meant: to adopt amendment 122 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 18 Feb 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 205 de M. Bentz à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux so…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5494) · **watched** · their vote meant: to adopt amendment 205 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-312 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+310 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -77,7 +77,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 103 of 292 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 103 of 293 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission des affaires économiques**: attended 3 of 13 sitting(s) (3 excused or with a reason given), 2025-06-03 to 2025-06-25.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-01-28 to 2025-02-19.

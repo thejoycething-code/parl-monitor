@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (2 March 2026 to 22 March 2026); HOR 
 ## Votes on our ground (44)
 
 Recorded positions (44): “contre” 41, “pour” 3.
-By area (every vote): assisted dying: “contre” 40, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; surrogacy and embryology: “contre” 1; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 40, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 

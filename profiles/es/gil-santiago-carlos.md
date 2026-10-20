@@ -20,10 +20,10 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 11 December 2025).
 
-## Votes on our ground (63)
+## Votes on our ground (65)
 
-Recorded positions (63): “Sí” 34, “No” 16, “Abstención” 12, “No vota” 1.
-By area (every vote): abortion: “Abstención” 1, “Sí” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 8, “Abstención” 5, “No vota” 1; parental rights and education: “Sí” 15, “Abstención” 1; free speech and civil liberties: “Abstención” 5, “No” 2, “Sí” 2; marriage and family: “Sí” 5, “Abstención” 2, “No” 1; prostitution and trafficking: “No” 2, “Sí” 2, “No vota” 1; organ donation: “Sí” 2.
+Recorded positions (65): “Sí” 35, “No” 17, “Abstención” 12, “No vota” 1.
+By area (every vote): abortion: “Abstención” 1, “Sí” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 9, “Abstención” 5, “No vota” 1; parental rights and education: “Sí” 15, “Abstención” 1; free speech and civil liberties: “Abstención” 5, “No” 3, “Sí” 2; marriage and family: “Sí” 5, “Abstención” 2, “No” 1; prostitution and trafficking: “No” 2, “Sí” 2, “No vota” 1; organ donation: “Sí” 2.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 8 May 2025 | Abstención | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario VOX, en defensa de la libertad de expresión.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=08/05/2025) | free speech and civil liberties, tier 1 |
 | 6 May 2025 | Sí | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, Orgánica de modificación de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=06/05/2025) · their vote meant: voted to take up for debate the VOX bill increasing the criminal penalties for forced marriage (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

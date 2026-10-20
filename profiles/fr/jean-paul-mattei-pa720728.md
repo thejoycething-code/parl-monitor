@@ -19,17 +19,15 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - Recorded at votes in the store: DEM (first 9 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (261)
+## Votes on our ground (259)
 
-Recorded positions (261): “contre” 216, “pour” 42, “abstention” 3.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 214, “pour” 38, “abstention” 3; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “abstention” 1.
+Recorded positions (259): “contre” 214, “pour” 42, “abstention” 3.
+By area (every vote): assisted dying: “contre” 214, “pour” 38, “abstention” 3; free speech and civil liberties: “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “abstention” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | DEM (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | contre | DEM (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -48,8 +46,10 @@ The latest 20:
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 43 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7561) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1059 de Mme Erodi à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7557) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-241 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+239 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 147 of 290 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 147 of 291 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-10-19.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 32 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 15 sitting(s), 2024-07-20 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-02-12 to 2025-10-08.

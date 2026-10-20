@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Examen du texte. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assemblée nationale. Where it stands: Eventuel (last recorded event: 2026-10-28). What's next: on the agenda of the Assemblée nationale on 2026-10-28. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Examen du texte (RUANR5L17S2027IDC461417PT37880)
 - Who: [CAMPAIGNER: who brought it]; Assemblée nationale
 - Stage: Eventuel (2026-10-28)
 - Next date: 2026-10-28
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Assemblée nationale: RN 121, EPR 90, LFI-NFP 70, SOC 68, DR 47, ECOS 38, DEM 37, HOR 35, LIOT 23, UDDPLR 17, GDR 17, NI 11. seats in the Sénat: Les Républicains 124, UCI 63, SER 62, CRCE-K 18, RDSE 18, RDPI 16, GEST 15, Les Indépendants 15, UNT 15, NI 2.
+- 5CA summary: 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assemblée nationale (députés).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 166; allies (++): 86; firm opponents (--): 322, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Assemblée nationale (députés).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Assemblée nationale: RN 121, EPR 90, LFI-NFP 70, SOC 68, DR 47, ECOS 38, DEM 37, HOR 35, LIOT 23, UDDPLR 17, GDR 17, NI 11. seats in the Sénat: Les Républicains 124, UCI 63, SER 62, CRCE-K 18, RDSE 18, RDPI 16, GEST 15, Les Indépendants 15, UNT 15, NI 2.
+1. **Vote arithmetic:** 88 with us, 322 against, 164 undecided or with no record (Assemblée nationale).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -154,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Assemblée nationale): ++ x86  + x2  0 x164  - x0  -- x322. Targets (Y): 166. The sheet is beside this file: fr-examen-du-texte-ruanr5l17s2027idc461417pt37880-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -170,6 +171,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-21, latest 2026-10-12; delivery 2026-10-26. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `RUANR5L17S2027IDC461417PT37880`. Add a `bill_directions` line (direction with/against, why) to config/fr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc fr --confirm-direction RUANR5L17S2027IDC461417PT37880 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: an free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 12 signed, 28 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in French (France).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -178,3 +180,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-19 tools/country_briefs.py refreshed by the builder

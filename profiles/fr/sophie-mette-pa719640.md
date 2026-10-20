@@ -17,18 +17,17 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 9 October 2024, last 16 October 2026).
+- Recorded at votes in the store: DEM (first 9 October 2024, last 19 October 2026).
 
-## Votes on our ground (379)
+## Votes on our ground (378)
 
-Recorded positions (379): “contre” 317, “pour” 56, “abstention” 6.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 271, “pour” 44, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 11, “abstention” 3, “pour” 1; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
+Recorded positions (378): “contre” 316, “pour” 56, “abstention” 6.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 271, “pour” 44, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 11, “abstention” 3, “pour” 1; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | DEM (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -48,8 +47,9 @@ The latest 20:
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1059 de Mme Erodi à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7557) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-359 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+358 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (27)
 
@@ -75,7 +75,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 153 of 274 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 153 of 275 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 21 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Délégation aux droits des enfants**: attended 15 of 36 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-10-14.

@@ -18,16 +18,15 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (338)
+## Votes on our ground (340)
 
-Recorded positions (338): “contre” 238, “pour” 99, “abstention” 1.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 234, “pour” 52; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
+Recorded positions (340): “contre” 240, “pour” 99, “abstention” 1.
+By area (every vote): assisted dying: “contre” 234, “pour” 52; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 35, “contre” 3; prostitution and trafficking: “contre” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | contre | ECOS (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +46,9 @@ The latest 20:
 | 26 Jun 2026 | pour | ECOS (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7716) · **watched** · their vote meant: to adopt article 6 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 651 de Mme de Maistre à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7715) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 171 de M. Valletoux et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7714) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 921 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7713) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+320 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

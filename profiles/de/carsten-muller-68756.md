@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68756`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “abstain” 2, “no” 1, “yes” 1.
-By area (every vote): abortion: “abstain” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “abstain” 2, “no” 1.
+By area (every vote): abortion: “abstain” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | abstain | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | abstain | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (6)
@@ -28,6 +28,37 @@ Every vote:
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (amtierender Vorsitzender; ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (ordentliches Mitglied); Ausschuss für Wirtschaft und Energie (stellvertretendes Mitglied); Finanzen (stellvertretendes Mitglied); Wahlausschuss (ordentliches Mitglied); Wahlprüfungsausschuss (stellvertretender Vorsitzender; ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (22)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | 3. Vorsitzender des Vorstandes, ehrenamtlich, Oldtimer-Schutzverband e.V. |  |  |  |
+|  | Geschäftsführer (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Thüringer Land Verwaltungs-GmbH |  |  |  |
+|  | Geschäftsführer (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Thüringer Land Wurst- und Schinkenspezialitäten GmbH |  |  |  |
+|  | Kaufmann, selbstständig, Carsten Müller Fahrzeughandel |  |  |  |
+|  | Ko-Vorsitzender der Deutsch-Taiwanischen Dialogplattform (DTDP), ehrenamtlich (ab 11.02.2026), Europäische Akademie Berlin e.V. |  |  |  |
+|  | Mitglied der Verbandsversammlung, Regionalverband Großraum Braunschweig |  |  |  |
+|  | Mitglied des Kundenbeirates, Minol Messtechnik W. Lehmann GmbH & Co. KG |  |  |  |
+|  | Mitglied des Kuratoriums (ab 21.05.2026), Deutsche Bundesstiftung Umwelt (DBU) |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, von Amts wegen (ab 25.06.2025), Deutsche Stiftung für internationale rechtliche Zusammenarbeit e.V. (IRZ) |  |  |  |
+|  | Rechtsanwalt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Rechtsanwälte Fischer und Partner |  |  |  |
+|  | Rechtsanwalt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Rechtsanwälte Schuchhardt, Haustein, Fischer und Partner |  |  |  |
+|  | Rechtsanwalt, Rechtsanwalt - freiberuflich |  |  |  |
+|  | Stellv. Vorsitzender des Kuratoriums (ab 08.06.2026), Deutsche Bundesstiftung Umwelt (DBU) |  | income level 1 |  |
+|  | Stellv. Vorsitzender des Vorstandes, ehrenamtlich, Deutsch-Arabischer Bildungsverein e.V. |  |  |  |
+|  | Stellv. Vorsitzender des Vorstandes, ehrenamtlich, Deutsch-Taiwanische Gesellschaft e.V. |  |  |  |
+|  | Unternehmer (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Carsten Müller Fahrzeughandel |  |  |  |
+|  | Vorsitzender des Vorstandes, ehrenamtlich, Deutsche Unternehmensinitiative Energieeffizienz e.V. (DENEFF) |  |  |  |
+| Einkommen im Jahr 2025 | Mitglied des Kundenbeirates, Minol Messtechnik W. Lehmann GmbH & Co. KG |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Mitglied des Politischen Beirates (ab 13.11.2025), ROCKWOOL Beteiligungs GmbH |  | income level 3 |  |
+| Einkommen im Jahr 2026 | Mitglied des Kundenbeirates, Minol Messtechnik W. Lehmann GmbH & Co. KG |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Stellv. Vorsitzender des Kuratoriums (ab 08.06.2026), Deutsche Bundesstiftung Umwelt (DBU) |  |  |  |
+| Einkommen im Jahr 2026 | Übernahme von Reisekosten, Taipeh Vertretung in der Bundesrepublik Deutschland |  | income level 3 |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 13 October 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 19 October 2026).
 
 ## Votes on our ground (50)
 

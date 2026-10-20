@@ -16,19 +16,17 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 16 October 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 19 October 2026).
 
-## Votes on our ground (285)
+## Votes on our ground (283)
 
-Recorded positions (285): “pour” 178, “contre” 97, “abstention” 10.
-By area (every vote): assisted dying: “pour” 155, “contre” 31, “abstention” 7; parental rights and education: “pour” 3, “abstention” 2, “contre” 2; free speech and civil liberties: “contre” 19, “pour” 18, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “pour” 1.
+Recorded positions (283): “pour” 177, “contre” 97, “abstention” 9.
+By area (every vote): assisted dying: “pour” 155, “contre” 31, “abstention” 7; free speech and civil liberties: “contre” 19, “pour” 16, “abstention” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 15 Oct 2026 | abstention | RN (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +45,10 @@ The latest 20:
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 29 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7487) · **watched** · their vote meant: to adopt amendment 29 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 881 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7486) · **watched** · their vote meant: to adopt amendment 881 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 179 de M. Le Fur et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7485) · **watched** · their vote meant: to adopt amendment 179 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 140 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7484) · **watched** · their vote meant: to adopt amendment 140 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 222 de Mme Lorho à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7483) · **watched** · their vote meant: to adopt amendment 222 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-265 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+263 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

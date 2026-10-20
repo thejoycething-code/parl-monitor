@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 15 October 2026).
 
-## Votes on our ground (298)
+## Votes on our ground (302)
 
-Recorded positions (298): “contre” 203, “pour” 88, “abstention” 7.
-By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 199, “pour” 67, “abstention” 6; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 9, “contre” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3, “contre” 1; organ donation: “contre” 1, “pour” 1.
+Recorded positions (302): “contre” 205, “pour” 90, “abstention” 7.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 199, “pour” 67, “abstention” 6; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 9, “contre” 2, “abstention” 1; marriage and family: “pour” 3, “contre” 2; surrogacy and embryology: “pour” 3; organ donation: “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 411 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7553) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 652 de M. Monnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7552) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-278 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+282 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

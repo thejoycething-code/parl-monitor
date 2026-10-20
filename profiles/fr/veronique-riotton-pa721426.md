@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (125)
 
 Recorded positions (125): “contre” 94, “pour” 30, “abstention” 1.
-By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “contre” 64, “pour” 15; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 5, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 7; religious freedom: “contre” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
+By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “contre” 64, “pour” 15; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 25, “pour” 7; religious freedom: “contre” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 
@@ -74,7 +74,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 38 of 105 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-07-15.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 31 of 66 sitting(s) (4 excused or with a reason given), 2024-12-04 to 2026-10-15.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 31 of 66 sitting(s) (6 excused or with a reason given), 2024-12-04 to 2026-10-15.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 29 of 41 sitting(s), 2024-10-02 to 2026-09-29.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 14 sitting(s) (2 excused or with a reason given), 2024-11-20 to 2026-06-08.

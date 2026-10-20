@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (56)
 
 Recorded positions (56): “contre” 36, “pour” 19, “abstention” 1.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 36, “pour” 18, “abstention” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 1.
+By area (every vote): assisted dying: “contre” 36, “pour” 18, “abstention” 1; free speech and civil liberties: “pour” 1.
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 148 of 303 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 148 of 304 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s) (3 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 17 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-01-13 to 2026-09-22.

@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 14 October 2026).
 
-## Votes on our ground (131)
+## Votes on our ground (141)
 
-Recorded positions (131): “pour” 88, “contre” 25, “abstention” 18.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 37, “abstention” 15, “contre” 15; sex-based rights: “pour” 1; parental rights and education: “pour” 6, “contre” 2; free speech and civil liberties: “pour” 25, “contre” 7, “abstention” 2; religious freedom: “pour” 10, “contre” 2, “abstention” 1; marriage and family: “pour” 12; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1.
+Recorded positions (141): “pour” 94, “contre” 28, “abstention” 19.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 37, “abstention” 15, “contre” 15; sex-based rights: “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 25, “contre” 7, “abstention” 2; religious freedom: “pour” 10, “contre” 2; marriage and family: “pour” 18, “contre” 3, “abstention” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Feb 2026 | abstention | GDR (at the vote) | [l'amendement n° 254 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5694) · **watched** | assisted dying, tier 1 |
 | 24 Feb 2026 | abstention | GDR (at the vote) | [l'amendement n° 217 (rect.) de Mme Dogor-Such à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5693) · **watched** | assisted dying, tier 1 |
 
-111 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+121 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

@@ -19,16 +19,15 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 24 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (448)
+## Votes on our ground (447)
 
-Recorded positions (448): “pour” 330, “contre” 101, “abstention” 17.
-By area (every vote): abortion: “pour” 4, “abstention” 1; assisted dying: “pour” 308, “contre” 61, “abstention” 14; sex-based rights: “abstention” 1; parental rights and education: “abstention” 2, “pour” 2, “contre” 1; free speech and civil liberties: “pour” 15, “contre” 14, “abstention” 1; religious freedom: “contre” 14, “pour” 3; marriage and family: “contre” 12; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+Recorded positions (447): “pour” 329, “contre” 101, “abstention” 17.
+By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 308, “contre” 61, “abstention” 14; sex-based rights: “abstention” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 14, “pour” 13, “abstention” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 12; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 9 Oct 2026 | abstention | RN (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: to adopt amendment 1160 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -48,8 +47,9 @@ The latest 20:
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 922 de M. Juvin à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7719) · **watched** · their vote meant: to adopt amendment 922 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 456 de Mme Gruet à l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7718) · **watched** · their vote meant: to adopt amendment 456 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 10 de M. Bazin et les amendements identiques suivants de suppression de l'article 7 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7717) · **watched** · their vote meant: to adopt amendment 10 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2026 | contre | RN (at the vote) | [l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7716) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-428 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+427 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (28)
 
@@ -76,7 +76,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 103 of 304 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 103 of 305 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission des affaires européennes**: attended 12 of 37 sitting(s), 2025-04-09 to 2026-10-14.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 6 of 33 sitting(s), 2026-01-06 to 2026-06-02.

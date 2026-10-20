@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68633`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no” 2, “yes” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no” 1; surrogacy and embryology: “no” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,14 +21,39 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Jul 2026 | [Selbstbestimmung und Versorgungssicherheit bei Geschlechtsinkongruenz gewährleisten](https://dip.bundestag.de/vorgang/-/337917) | 337917 | Antrag: named on the cover with the Fraktion | gender medicine and children |
+| 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
 
 ## Committees and groups (1)
 
 - **Committees:** **Ausschuss für Gesundheit (Obfrau; ordentliches Mitglied)** (on our ground: the health committee (abortion, assisted dying, gender medicine, embryology)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Ärztin, Fachärztin für Psychiatrie und Psychotherapie - freiberuflich |  |  |  |
+|  | Mitglied der Bremischen Bürgerschaft (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Bremische Bürgerschaft |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (ab 07.05.2026), WESERBRÜCKE e.V. - Freundeskreis der Bremer Landesvertretung in Berlin |  |  |  |
+|  | Mitglied des Lenkungskreises, ehrenamtlich (ab 07.07.2025), Global Health Hub Germany |  |  |  |
+|  | Mitglied des Parlamentarischen Beirates für Bevölkerung und Entwicklung, ehrenamtlich (ab 20.05.2025), Deutsche Stiftung Weltbevölkerung (DSW) |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich (bis 29.04.2025), Deutsch-Israelische Gesellschaft Bremen/Unterweser e.V. |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich, Bremer Theaterfreunde e.V. |  |  |  |
+|  | Mitglied des World Health Summit Council, ehrenamtlich (ab 24.02.2026), WHS Foundation GmbH |  |  |  |
+|  | Präsidentin, ehrenamtlich (bis 18.05.2026), Bundesvereinigung Prävention und Gesundheitsförderung e.V. (BVPG) |  |  |  |
+|  | Vorsitzende des Vorstandes, ehrenamtlich, Aktion Psychisch Kranke e.V. (APK) |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

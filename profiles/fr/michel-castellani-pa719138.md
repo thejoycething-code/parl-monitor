@@ -19,16 +19,15 @@ Group spells, as the source dates them: NI (21 June 2017 to 17 October 2018); LT
 
 - Recorded at votes in the store: LIOT (first 22 October 2024, last 16 October 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (7)
 
-Recorded positions (8): “abstention” 5, “pour” 2, “contre” 1.
-By area (every vote): assisted dying: “abstention” 4, “pour” 2; free speech and civil liberties: “abstention” 1, “contre” 1.
+Recorded positions (7): “abstention” 5, “pour” 2.
+By area (every vote): assisted dying: “abstention” 4, “pour” 2; free speech and civil liberties: “abstention” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LIOT (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** | assisted dying, tier 1 |
 | 30 Jun 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
@@ -59,7 +58,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 116 of 296 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 116 of 297 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s), 2024-11-06 to 2026-10-13.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 17 sitting(s), 2024-10-03 to 2026-10-13.

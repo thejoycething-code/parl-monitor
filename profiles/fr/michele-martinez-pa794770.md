@@ -19,16 +19,15 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 16 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (115)
+## Votes on our ground (114)
 
-Recorded positions (115): “pour” 66, “contre” 46, “abstention” 3.
-By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 58, “contre” 13, “abstention” 2; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 1.
+Recorded positions (114): “pour” 65, “contre” 46, “abstention” 3.
+By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 58, “contre” 13, “abstention” 2; parental rights and education: “abstention” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 9 Oct 2026 | abstention | RN (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -48,8 +47,9 @@ The latest 20:
 | 22 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 31 de M. Bentz et les amendements identiques suivants de suppression de l'article premier de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7433) · **watched** · their vote meant: to adopt amendment 31 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Jun 2026 | pour | RN (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · their vote meant: to reject DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

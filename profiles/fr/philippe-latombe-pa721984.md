@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## Votes on our ground (26)
 
 Recorded positions (26): “pour” 15, “contre” 10, “abstention” 1.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 10, “contre” 6; sex-based rights: “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2, “abstention” 1.
+By area (every vote): abortion: “pour” 3; assisted dying: “pour” 10, “contre” 6; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2, “abstention” 1.
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 26 Jan 2026 | abstention | DEM (at the vote) | [l'amendement n° 46 du Gouvernement et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger le…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5161) · **watched** | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | DEM (at the vote) | [le sous-amendement n° 123 de M. Delaporte et le sous-amendement identique suivant à l'amendement n° 46 du Gouvernement à l'article premier…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5160) · **watched** · their vote meant: to adopt amendment 123 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | DEM (at the vote) | [le sous-amendement n° 122 de M. Delaporte et le sous-amendement identique suivant à l'amendement n° 46 du Gouvernement à l'article premier…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5159) · **watched** · their vote meant: to adopt amendment 122 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | DEM (at the vote) | [le sous-amendement n° 126 de M. Gustave à l'amendement n° 46 du Gouvernement à l'article premier de la proposition de loi visant à protéger…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5158) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | DEM (at the vote) | [le sous-amendement n° 126 de M. Gustave à l'amendement n° 46 du Gouvernement à l'article premier de la proposition de loi visant à protéger…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5158) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | DEM (at the vote) | [l'amendement n° 7 de M. Saint-Martin à l'article premier de la proposition de loi visant à protéger les mineurs des risques auxquels les ex…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5157) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

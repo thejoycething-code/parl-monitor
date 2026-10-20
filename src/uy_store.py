@@ -138,10 +138,31 @@ SCHEMA = (
         PRIMARY KEY (chamber, diario, seq)
     ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS uy_diario_votes_date ON uy_diario_votes (date)",
+    # Decrees (20 October 2026; src/secondary_leg_sources/uy.py): every decree
+    # number ASKED of IMPO's decrees base, read or not, so the weekly walk
+    # knows where it stands (IMPO answers a number it does not hold, or does
+    # not yet hold, with a page, not a 404). The secondary-legislation tables
+    # (sec_leg) keep only the decrees on our ground; this keeps the cursor and
+    # each decree's classification.
+    """CREATE TABLE IF NOT EXISTS uy_decrees (
+        number       INTEGER NOT NULL,    -- 300
+        year         INTEGER NOT NULL,    -- 2025: IMPO's address, /bases/decretos/300-2025
+        status       TEXT NOT NULL,       -- 'read', or 'missing' (no decree answered)
+        name         TEXT,                -- IMPO's nombreNorma
+        promulgated  TEXT,                -- ISO date
+        published    TEXT,                -- ISO date in the Diario Oficial
+        url          TEXT,
+        areas        TEXT,                -- JSON list (taxonomy-es for uy, folded)
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (year, number)
+    ) WITHOUT ROWID""",
 )
 
 TABLES = ("uy_members", "uy_questions", "uy_sittings", "uy_laws", "uy_diario_reads",
-          "uy_diario_votes")
+          "uy_diario_votes", "uy_decrees")
 
 
 def ensure_schema(conn):

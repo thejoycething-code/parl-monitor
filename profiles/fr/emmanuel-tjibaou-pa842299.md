@@ -74,7 +74,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 269 sitting(s) (237 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 270 sitting(s) (238 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Délégation aux outre-mer**: attended 7 of 22 sitting(s), 2024-10-02 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 9 sitting(s), 2024-10-30 to 2026-05-19.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s) (3 excused or with a reason given), 2025-05-14 to 2025-05-28.

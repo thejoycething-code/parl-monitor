@@ -37,6 +37,12 @@ python3 tools/ca_rollcalls.py --session 45-1 || rc=1
 python3 tools/ca_senate.py --session 45-1 || rc=1
 python3 tools/ca_hansard.py --session 45-1 || rc=1
 python3 tools/ca_senate_debates.py --session 45-1 --budget-seconds 900 || rc=1
+# Written questions and the government's answers (19 October 2026,
+# tools/ca_chamber.py, tools/pq_answers.py, src/pq_answers_ca.py): the House's
+# Written Questions pages for questions on our ground, then their responses'
+# status, date and institution. Time-boxed, never fatal, skipped on GitHub
+# (tools/chamber_step.sh); the next run's lookback reads what this one did not.
+bash tools/chamber_step.sh ca "$SECONDS"
 # Committee evidence (tools/ca_committees.py): House and joint committee
 # meetings of the key nine, members' interventions to ca_speeches, witnesses
 # only to ca_testimony. Budget-aware since 12 October 2026: at most 20
@@ -59,6 +65,21 @@ python3 tools/ca_committee_reports.py --session 45-1 --budget-seconds "$(bash to
 python3 tools/ca_courts.py || rc=1
 python3 tools/ca_petitions.py --limit 300 || rc=1
 python3 tools/ca_gazette.py || rc=1
+# What a vote is ON, not just its subject (19 October 2026, tools/amendment_text.py,
+# src/amendtext_ca.py): for Commons divisions on a motion or amendment (an
+# opposition motion, a report stage motion, a reasoned amendment ...) the
+# motion's words from the vote's own page or the Journals, and for Senate
+# amendments and motions the Journals of the Senate; a tier-1 term in what the
+# motion says adds its areas to the vote (amendment_text). After the
+# collectors, because it re-applies every cached match their upserts reset.
+# New reads within its budget (each Commons vote page is about 700 KB); the
+# rest wait a week. Exit 3 is "read with gaps"; any other failure is a [gap]
+# line, never the run's.
+r=0
+python3 tools/amendment_text.py --cc ca --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS" 1200)" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+fi
 python3 tools/ca_triage.py --limit 2000 --budget-seconds 1200 || rc=1
 
 # The 5CA sheets (tools/ca_5ca.py, data/5ca/ca-5ca-*.csv): offline, from the
@@ -73,6 +94,13 @@ python3 tools/ca_5ca.py --all || echo "  [gap] the 5CA sheets failed; last week'
 # agenda table under cc='ca', robots.txt asked at run time. Before the
 # edition, which renders it. A failure is a [gap] line; last week's read stands.
 python3 tools/country_agenda.py ca || echo "  [gap] the week-ahead agenda step failed"
+# Member intelligence (tools/member_intel.py ca, src/member_registers.py,
+# 19 October 2026): the Ethics Commissioner's public registry (disclosure
+# summaries, sponsored travel, gifts) for MPs, about 35 requests, never
+# archived (the summaries carry spouses' sections, skipped at parse time).
+# Before the profiles, which show it. A failure is a [gap] line.
+python3 tools/member_intel.py ca \
+  || echo "  [gap] member-intel: ca not fully read; last week's rows kept"
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ca/
 # rewritten from the store just collected; never posted or DMed. A failure
 # is a [gap] line and never costs the store.
@@ -100,6 +128,11 @@ TODAY=$(date +%Y-%m-%d)
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh ca
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh ca
 if git ls-files --error-unmatch "editions/ca-monitor-$TODAY.md" >/dev/null 2>&1; then
   echo "edition for $TODAY already committed: rewriting it, not resending the DM"
   python3 tools/ca_monitor.py --edition || { echo "  [gap] the edition failed to render"; rc=1; }

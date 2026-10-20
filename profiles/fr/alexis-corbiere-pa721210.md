@@ -19,16 +19,15 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 16 October 2026).
 
-## Votes on our ground (102)
+## Votes on our ground (108)
 
-Recorded positions (102): “pour” 56, “contre” 46.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 44, “pour” 21; free speech and civil liberties: “pour” 1; marriage and family: “pour” 32, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Recorded positions (108): “pour” 61, “contre” 47.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 44, “pour” 21; free speech and civil liberties: “pour” 1; marriage and family: “pour” 38, “contre” 2; prostitution and trafficking: “contre” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: to adopt amendment 3462 to the text “l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | contre | ECOS (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -48,8 +47,9 @@ The latest 20:
 | 5 Dec 2025 | pour | ECOS (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas · their vote meant: to adopt amendment 525 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Jun 2025 | contre | ECOS (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | ECOS (at the vote) | [l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2741) | marriage and family, tier 2 |
+| 26 Jun 2025 | pour | ECOS (at the vote) | [le sous-amendement n° 138 de M. Piquemal à l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2740) | marriage and family, tier 2 |
 
-82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

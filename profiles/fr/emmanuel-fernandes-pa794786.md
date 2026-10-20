@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (812)
+## Votes on our ground (822)
 
-Recorded positions (812): “contre” 600, “pour” 203, “abstention” 9.
-By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 585, “pour” 155, “abstention” 9; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 5, “contre” 3; free speech and civil liberties: “pour” 21, “contre” 11; religious freedom: “pour” 15, “contre” 4; marriage and family: “pour” 1; surrogacy and embryology: “contre” 4, “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 2.
+Recorded positions (822): “contre” 603, “pour” 209, “abstention” 10.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 585, “pour” 155, “abstention” 9; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 21, “contre” 10; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 7, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 7 de M. Bazin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7685) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 583 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7684) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 544 de Mme Corneloup à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7683) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1334 de M. Ray à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7682) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, organ donation, tier 1 |
+| 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1334 de M. Ray à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de v…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7682) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 914 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7681) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1251 de Mme Gruet à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7680) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 913 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7679) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 207 de M. Hetzel et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7677) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 202 de Mme Roullaud à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7676) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-792 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+802 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

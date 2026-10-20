@@ -16,18 +16,17 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 16 October 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 19 October 2026).
 
-## Votes on our ground (46)
+## Votes on our ground (45)
 
-Recorded positions (46): “contre” 23, “pour” 18, “abstention” 5.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 21, “pour” 17, “abstention” 5; free speech and civil liberties: “contre” 1, “pour” 1.
+Recorded positions (45): “contre” 22, “pour” 18, “abstention” 5.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 21, “pour” 17, “abstention” 5; free speech and civil liberties: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | LIOT (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -47,8 +46,9 @@ The latest 20:
 | 23 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 1695 de M. Juvin à l'article 12 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5658) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 939 de Mme Blin et l'amendement identique suivant à l'article 12 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5657) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Feb 2026 | contre | LIOT (at the vote) | [l'amendement n° 364 de Mme Gruet et l'amendement identique suivant à l'article 12 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5656) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Feb 2026 | pour | LIOT (at the vote) | [l'article 11 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5655) · **watched** · their vote meant: to adopt article 11 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 107 of 296 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 107 of 297 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 12 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires étrangères**: attended 1 of 3 sitting(s), 2025-10-15 to 2026-05-20.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-03-04 to 2025-05-07.

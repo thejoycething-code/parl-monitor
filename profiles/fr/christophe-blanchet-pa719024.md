@@ -19,16 +19,15 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: DEM (first 9 October 2024, last 16 October 2026).
 
-## Votes on our ground (275)
+## Votes on our ground (274)
 
-Recorded positions (275): “contre” 174, “pour” 51, “nonVotant” 47, “abstention” 3.
-By area (every vote): assisted dying: “contre” 165, “pour” 47, “nonVotant” 46, “abstention” 3; free speech and civil liberties: “nonVotant” 1, “pour” 1; religious freedom: “contre” 9, “pour” 1; surrogacy and embryology: “contre” 1, “nonVotant” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Recorded positions (274): “contre” 174, “pour” 51, “nonVotant” 46, “abstention” 3.
+By area (every vote): assisted dying: “contre” 165, “pour” 47, “nonVotant” 46, “abstention” 3; free speech and civil liberties: “pour” 1; religious freedom: “contre” 9, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | nonVotant | DEM (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas | free speech and civil liberties, tier 1 |
 | 7 Oct 2026 | pour | DEM (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: to adopt amendment 1274 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -43,13 +42,14 @@ The latest 20:
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1107 de Mme Simonnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7521) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 800 de Mme Sandrine Rousseau à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7520) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 1156 de M. Lenoir et l'amendement identique suiant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7519) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 750 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7518) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, surrogacy and embryology, tier 1 |
+| 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 750 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7518) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 400 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7517) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 398 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7516) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 397 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7515) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 178 de M. Le Fur et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7464) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 23 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 26 de M. Hetzel et l'amendement identique suivant à l'article 2 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7463) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-255 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 

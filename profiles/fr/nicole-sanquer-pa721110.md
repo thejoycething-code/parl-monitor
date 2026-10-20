@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 
 - Recorded at votes in the store: LIOT (first 6 November 2024, last 13 October 2026).
 
-## Votes on our ground (11)
+## Votes on our ground (14)
 
-Recorded positions (11): “pour” 8, “abstention” 3.
-By area (every vote): assisted dying: “abstention” 3, “pour” 2; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
+Recorded positions (14): “pour” 11, “abstention” 3.
+By area (every vote): assisted dying: “abstention” 3, “pour” 2; free speech and civil liberties: “pour” 2; marriage and family: “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 
 Every vote:
 
@@ -36,6 +36,9 @@ Every vote:
 | 25 Feb 2026 | abstention | LIOT (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 28 Jan 2026 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexago…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5244) · their vote meant: passing at first reading the whole bill to make amends for the harm done by moving children from Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
+| 5 Jun 2025 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | LIOT (at the vote) | [l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2266) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | LIOT (at the vote) | [l'amendement n° 26 de M. Bénard à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2263) | marriage and family, tier 2 |
 | 27 May 2025 | abstention | LIOT (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** | assisted dying, tier 1 |
 | 27 May 2025 | pour | LIOT (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 15 May 2025 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première lecture).; on: Lutter contre la pédocriminalité](https://www.assemblee-nationale.fr/dyn/17/scrutins/1725) · their vote meant: voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children (read by the free session judge) | prostitution and trafficking, tier 1 |

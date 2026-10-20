@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - Recorded at votes in the store: EPR (first 9 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (882)
+## Votes on our ground (892)
 
-Recorded positions (882): “contre” 764, “pour” 117, “abstention” 1.
-By area (every vote): abortion: “contre” 4; assisted dying: “contre” 701, “pour” 104, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 6, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 7; religious freedom: “contre” 6; marriage and family: “contre” 29, “pour” 1; surrogacy and embryology: “contre” 3, “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 2.
+Recorded positions (892): “contre” 773, “pour” 118, “abstention” 1.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 701, “pour” 104, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 29, “pour” 7; religious freedom: “contre” 3; marriage and family: “contre” 38, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 2.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1061 de Mme Leboucher à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7643) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | EPR (at the vote) | [l'amendement n° 1241 de Mme Simonnet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7642) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-862 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+872 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 

@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (129)
 
 Recorded positions (129): “contre” 92, “pour” 35, “abstention” 2.
-By area (every vote): assisted dying: “contre” 84, “pour” 18, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 3, “pour” 3; free speech and civil liberties: “pour” 15, “contre” 6, “abstention” 1; surrogacy and embryology: “contre” 1; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 84, “pour” 18, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 15, “contre” 6, “abstention” 1; organ donation: “contre” 1.
 
 The latest 20:
 

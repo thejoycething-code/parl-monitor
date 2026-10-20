@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (24 January 2025 to 24 January 2025);
 
 - Recorded at votes in the store: EPR (first 27 January 2025, last 15 October 2026).
 
-## Votes on our ground (107)
+## Votes on our ground (111)
 
-Recorded positions (107): “contre” 80, “pour” 24, “abstention” 3.
-By area (every vote): assisted dying: “contre” 38, “pour” 14, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 8, “pour” 1; marriage and family: “contre” 33, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
+Recorded positions (111): “contre” 84, “pour” 24, “abstention” 3.
+By area (every vote): assisted dying: “contre” 38, “pour” 14, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 8, “pour” 1; marriage and family: “contre” 37, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 64 de Mme Dogor-Such à l'article 18 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5504) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 78 de Mme Erodi à l'article 18 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux so…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5503) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 - Recorded at votes in the store: DEM (first 8 October 2024, last 12 November 2025).
 
-## Votes on our ground (116)
+## Votes on our ground (119)
 
-Recorded positions (116): “contre” 87, “pour” 27, “abstention” 2.
-By area (every vote): assisted dying: “contre” 53, “pour” 25, “abstention” 2; marriage and family: “contre” 34, “pour” 2.
+Recorded positions (119): “contre” 90, “pour” 27, “abstention” 2.
+By area (every vote): assisted dying: “contre” 53, “pour” 25, “abstention” 2; marriage and family: “contre” 37, “pour” 2.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 26 Jun 2025 | contre | DEM (at the vote) | [le sous-amendement n° 184 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2726) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DEM (at the vote) | [le sous-amendement n° 183 de M. Piquemal à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2725) | marriage and family, tier 2 |
 
-96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

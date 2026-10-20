@@ -17,14 +17,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 8 October 2024, last 16 October 2026).
+- Recorded at votes in the store: GDR (first 8 October 2024, last 19 October 2026).
 
-## Votes on our ground (20)
+## Votes on our ground (24)
 
-Recorded positions (20): “contre” 12, “pour” 6, “abstention” 2.
-By area (every vote): assisted dying: “contre” 12, “pour” 4, “abstention” 2; free speech and civil liberties: “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “contre” 1.
+Recorded positions (24): “contre” 13, “pour” 9, “abstention” 2.
+By area (every vote): assisted dying: “contre” 12, “pour” 4, “abstention” 2; free speech and civil liberties: “pour” 1; marriage and family: “pour” 4, “contre” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ Every vote:
 | 24 Jun 2026 | pour | GDR (at the vote) | [l'amendement n° 1107 de Mme Simonnet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7521) · **watched** · their vote meant: to adopt amendment 1107 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 800 de Mme Sandrine Rousseau à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7520) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 1156 de M. Lenoir et l'amendement identique suiant à l’article 4 de la proposition de loi relative au droit à l’aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7519) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 750 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7518) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, surrogacy and embryology, tier 1 |
+| 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 750 de Mme Blin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7518) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 400 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7517) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 398 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7516) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 397 de Mme Gruet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7515) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -46,8 +46,10 @@ Every vote:
 | 22 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 18 de M. Bentz et les amendements identiques suivants de suppression de l'article 2 de la proposition de loi relative au dr…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7438) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | GDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2025 | pour | GDR (at the vote) | [l'amendement de suppression n° 1 de M. Christophle et les amendements identiques suivants à l'article 1er A de la proposition de loi visant…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2709) | marriage and family, tier 2 |
-| 27 May 2025 | pour | GDR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | pour | GDR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 5 Jun 2025 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | GDR (at the vote) | [l'amendement n° 36 de Mme Missoffe à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2267) | marriage and family, tier 2 |
+
+4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

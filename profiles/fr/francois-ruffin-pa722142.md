@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (49)
+## Votes on our ground (54)
 
-Recorded positions (49): “contre” 24, “pour” 21, “abstention” 4.
-By area (every vote): assisted dying: “contre” 24, “pour” 21, “abstention” 3; free speech and civil liberties: “abstention” 1.
+Recorded positions (54): “contre” 25, “pour” 25, “abstention” 4.
+By area (every vote): assisted dying: “contre” 24, “pour” 21, “abstention” 3; free speech and civil liberties: “abstention” 1; marriage and family: “pour” 4, “contre” 1.
 
 The latest 20:
 
@@ -32,6 +32,11 @@ The latest 20:
 | 15 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 5 Jun 2025 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | ECOS (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | ECOS (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | ECOS (at the vote) | [l'amendement n° 46 de M. Michoux à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2269) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | ECOS (at the vote) | [l'amendement n° 27 de M. Boyard à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2268) | marriage and family, tier 2 |
 | 27 May 2025 | pour | ECOS (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | ECOS (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 1818 de Mme Colin-Oesterlé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1937) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -43,13 +48,8 @@ The latest 20:
 | 21 May 2025 | pour | ECOS (at the vote) | [l'amendement n° 339 de Mme Runel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1925) · **watched** · their vote meant: to adopt amendment 339 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 May 2025 | abstention | ECOS (at the vote) | [l'amendement n° 1803 de Mme Colin-Oesterlé et l'amendement identique suivant à l'article 5 de la proposition de loi relative au droit à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1924) · **watched** | assisted dying, tier 1 |
 | 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 1458 de Mme Colin-Oesterlé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1923) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 2007 de M. Trébuchet à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1922) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 2516 de M. Juvin à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1921) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 1814 de Mme Colin-Oesterlé à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1920) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | contre | ECOS (at the vote) | [l'amendement n° 2440 de M. Michoux à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1919) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 May 2025 | abstention | ECOS (at the vote) | [l'amendement n° 338 de Mme Runel à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1918) · **watched** | assisted dying, tier 1 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

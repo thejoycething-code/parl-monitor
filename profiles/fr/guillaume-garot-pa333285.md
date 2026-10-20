@@ -22,7 +22,7 @@ Group spells, as the source dates them: S.R.C. (27 June 2007 to 19 June 2012); S
 ## Votes on our ground (475)
 
 Recorded positions (475): “contre” 366, “pour” 90, “abstention” 19.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 358, “pour” 66, “abstention” 14; parental rights and education: “contre” 2, “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 12, “contre” 7, “abstention” 4; religious freedom: “pour” 9, “contre” 2, “abstention” 1; surrogacy and embryology: “contre” 2, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 358, “pour” 66, “abstention” 14; free speech and civil liberties: “pour” 12, “contre” 6, “abstention” 4; religious freedom: “pour” 9, “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 

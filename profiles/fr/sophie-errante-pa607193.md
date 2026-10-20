@@ -22,7 +22,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## Votes on our ground (437)
 
 Recorded positions (437): “contre” 375, “pour” 60, “abstention” 2.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 375, “pour” 59, “abstention” 2; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “contre” 3.
+By area (every vote): assisted dying: “contre” 375, “pour” 59, “abstention” 2; free speech and civil liberties: “pour” 1.
 
 The latest 20:
 

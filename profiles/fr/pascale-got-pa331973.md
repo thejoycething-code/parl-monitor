@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C
 ## Votes on our ground (558)
 
 Recorded positions (558): “contre” 444, “pour” 103, “abstention” 11.
-By area (every vote): assisted dying: “contre” 444, “pour” 101, “abstention” 11; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “contre” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 2.
+By area (every vote): assisted dying: “contre” 444, “pour” 101, “abstention” 11; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2.
 
 The latest 20:
 

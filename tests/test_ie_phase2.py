@@ -359,7 +359,7 @@ class EditionTests(unittest.TestCase):
 
     def test_questions_show_the_takeaway_and_link_never_the_answer(self):
         text = iem.render_edition(self.conn, TODAY)
-        self.assertIn("## Questions this week (", text)
+        self.assertIn("## Key questions · Questions this week (", text)   # promoted (19 October 2026)
         self.assertIn("of 6 asked", text)
         self.assertIn("https://www.oireachtas.ie/en/debates/question/2026-10-01/413/", text)
         self.assertIn("I have asked the HSE to respond", text)
@@ -376,8 +376,10 @@ class EditionTests(unittest.TestCase):
         self.assertIn("matched on own words", text)
         self.assertIn("**Debate:**", text)
 
+    # The classic Coming up (19 October 2026: the countdown edition drops it
+    # for its tables; render_classic keeps it, and the DM keeps its line).
     def test_coming_up_keys_bills_and_says_the_dail_is_not_posted(self):
-        text = iem.render_edition(self.conn, TODAY)
+        text = iem.render_classic(self.conn, TODAY)
         self.assertIn("## Coming up: 2026-10-10 to 2026-10-19", text)
         self.assertIn("No business posted yet for the coming days; it resumes on 2026-10-13", text)
         self.assertIn("[Media Regulation Bill 2026](https://www.oireachtas.ie/en/bills/bill/2026/19/)", text)
@@ -388,13 +390,13 @@ class EditionTests(unittest.TestCase):
         self.conn.execute("UPDATE ie_schedule_days SET status='none', note=NULL")
         self.conn.execute("UPDATE ie_schedule_days SET note='Dáil Éireann resumes on Tuesday, "
                           "13 January 2027' WHERE chamber='dail'")
-        text = iem.render_edition(self.conn, TODAY)
+        text = iem.render_classic(self.conn, TODAY)
         self.assertIn("**Dáil.** In recess: it resumes on 2027-01-13.", text)
         self.assertIn("Dáil: in recess to 2027-01-13", iem.dm_summary(self.conn, TODAY))
 
     def test_no_schedule_says_it_was_not_collected(self):
         conn = store()
-        self.assertIn("The week ahead was not collected", iem.render_edition(conn, TODAY))
+        self.assertIn("The week ahead was not collected", iem.render_classic(conn, TODAY))
 
     def test_no_em_dashes_and_the_dm_carries_the_new_lines(self):
         text = iem.render_edition(self.conn, TODAY)

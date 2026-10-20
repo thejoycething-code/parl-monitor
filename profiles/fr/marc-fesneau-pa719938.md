@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - Recorded at votes in the store: DEM (first 9 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (100)
+## Votes on our ground (106)
 
-Recorded positions (100): “contre” 67, “pour” 30, “abstention” 3.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 63, “pour” 24, “abstention” 3; free speech and civil liberties: “pour” 1; religious freedom: “contre” 2; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
+Recorded positions (106): “contre” 72, “pour” 31, “abstention” 3.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 63, “pour” 24, “abstention” 3; free speech and civil liberties: “pour” 1; religious freedom: “contre” 2; marriage and family: “contre” 6, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2025 | pour | DEM (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DEM (at the vote) | [l'amendement n° 20 de Mme Balage El Mariky à l'article 1er B de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2743) | marriage and family, tier 2 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 

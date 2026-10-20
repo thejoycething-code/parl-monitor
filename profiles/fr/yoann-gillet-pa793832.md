@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (308)
+## Votes on our ground (318)
 
-Recorded positions (308): “contre” 138, “pour” 111, “abstention” 59.
-By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 89, “contre” 74, “abstention” 53; sex-based rights: “abstention” 2; parental rights and education: “abstention” 3, “pour” 3, “contre” 2; free speech and civil liberties: “contre” 18, “pour” 16, “abstention” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
+Recorded positions (318): “contre” 141, “pour” 118, “abstention” 59.
+By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 89, “contre” 74, “abstention” 53; sex-based rights: “abstention” 2; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 18, “pour” 16, “abstention” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 10; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -43,13 +43,13 @@ The latest 20:
 | 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 652 de M. Peu et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l'aide à mo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5567) · **watched** · their vote meant: to adopt amendment 652 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 1175 de M. Pilato à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5566) · **watched** | assisted dying, tier 1 |
 | 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 318 de Mme Gruet et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5562) · **watched** · their vote meant: to adopt amendment 318 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1687 de M. Bazin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5561) · **watched** · their vote meant: to adopt amendment 1687 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, surrogacy and embryology, tier 1 |
+| 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1687 de M. Bazin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5561) · **watched** · their vote meant: to adopt amendment 1687 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 770 de M. Monnet et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5560) · **watched** | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | RN (at the vote) | [l'amendement n° 771 de Mme Lebon et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mour…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5559) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 851 de M. Sitzenstuhl à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5558) · **watched** | assisted dying, tier 1 |
 | 19 Feb 2026 | abstention | RN (at the vote) | [l'amendement n° 1296 de M. Lenoir à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5556) · **watched** | assisted dying, tier 1 |
 
-288 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+298 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (19)
 

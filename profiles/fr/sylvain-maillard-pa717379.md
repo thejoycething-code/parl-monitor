@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: EPR (first 9 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (96)
+## Votes on our ground (103)
 
-Recorded positions (96): “contre” 78, “pour” 15, “abstention” 3.
-By area (every vote): assisted dying: “contre” 36, “pour” 7, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 6, “pour” 1; marriage and family: “contre” 34, “pour” 2; prostitution and trafficking: “pour” 1.
+Recorded positions (103): “contre” 84, “pour” 15, “abstention” 4.
+By area (every vote): assisted dying: “contre” 36, “pour” 7, “abstention” 3; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 6, “pour” 1; marriage and family: “contre” 40, “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | contre | EPR (at the vote) | [l’amendement n° 395 de Mme Gruet à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7497) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | EPR (at the vote) | [l’amendement n° 1247 de M. Valentin à l’article 3 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7496) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

@@ -1,5 +1,7 @@
 #!/bin/bash
 # Germany weekly on the Mac Mini (tools/mini_run.sh de-weekly, Sundays 20:00 London).
+#     DE_RECLASSIFY=true    re-derive stored roll calls' areas and re-gate their
+#                           amendment text first (one-off, after a taxonomy or gate change)
 # .github/workflows/de-weekly.yml is the backup and skips itself when this has run
 # (mini-check).
 #
@@ -21,6 +23,16 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Germany weekly}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 
+# DE_RECLASSIFY=true (20 October 2026): re-derive every stored roll call's
+# areas offline (tools/de_rollcalls.py --reclassify), then re-gate every read
+# Drucksache text against them (tools/amendment_text.py --limit 0, from the
+# cache), in that order: the per-area gate (#230) reads the vote's own areas,
+# so the NIPT polls 6727/6715 come out right only after the reclassify.
+if [ "${DE_RECLASSIFY:-}" = "true" ]; then
+  python3 tools/de_rollcalls.py --reclassify || exit 1
+  python3 tools/amendment_text.py --cc de --limit 0 || [ $? -eq 3 ] || exit 1
+fi
+
 rc=0
 (
   set -e
@@ -34,6 +46,10 @@ rc=0
   # What a roll call is ON (16 October 2026, tools/amendment_text.py, src/amendtext_de.py):
   # the Drucksache's DIP text; exit 3 (gaps recorded) is not a failure.
   python3 tools/amendment_text.py --cc de --budget-seconds 300 || [ $? -eq 3 ]
+  # The government's answers to the questions on our ground (19 October 2026,
+  # tools/pq_answers.py, src/pq_answers_de.py): the Antwort Drucksache's DIP text;
+  # newest first within five minutes, the rest next week; exit 3 is gaps recorded.
+  python3 tools/pq_answers.py --cc de --budget-seconds 300 || [ $? -eq 3 ]
   python3 tools/de_committees.py
   python3 tools/de_profiles.py
   python3 tools/de_triage.py
@@ -46,6 +62,11 @@ rc=0
   # gov_docs, before the edition, so the countdown's deadline rows are this
   # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
   bash tools/gov_docs_step.sh de
+  # Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+  # 19 October 2026): regulations on our ground and their stages, after
+  # gov docs (which it mirrors), so comment and disallowance deadlines are
+  # this week's countdown rows. Never fatal.
+  bash tools/secondary_leg_step.sh de
   # The shared agenda (tools/country_agenda.py, src/agendas/de.py): the
   # plenary Tagesordnung dated by its sitting days and the committees'
   # sittings, read BEFORE the edition since its countdown layout (16 October
@@ -81,7 +102,9 @@ python3 tools/make_de_votes.py \
 # Member intelligence (tools/member_intel.py, src/member_intel.fetch_de):
 # every Bundestag committee's members from the Bundestag's own committee
 # pages (about 80 requests, robots.txt asked); last week's rows stand on a
-# failure. Nebentätigkeiten stay off (DE_SIDEJOBS) until Chris decides.
+# failure. Since 19 October 2026 also the Nebentätigkeiten from
+# abgeordnetenwatch's API (written permission, #229; 2.5 s apart, #196; a few
+# requests); DE_SIDEJOBS=0 switches them off.
 python3 tools/member_intel.py de \
   || echo "  [gap] member-intel: de not fully read; last week's rows kept"
 # Member profiles (tools/member_profiles.py): profiles/de/, this term's

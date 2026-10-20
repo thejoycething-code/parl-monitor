@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (191)
+## Votes on our ground (200)
 
-Recorded positions (191): “contre” 119, “pour” 67, “abstention” 5.
-By area (every vote): assisted dying: “contre” 113, “pour” 33, “abstention” 5; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 11, “contre” 3; marriage and family: “pour” 20, “contre” 1; surrogacy and embryology: “pour” 1.
+Recorded positions (200): “contre” 123, “pour” 72, “abstention” 5.
+By area (every vote): assisted dying: “contre” 113, “pour” 33, “abstention” 5; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 11, “contre” 3; marriage and family: “pour” 25, “contre” 5; surrogacy and embryology: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 19 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 65 de M. Di Filippo et les amendements identiques suivants à l'article 3 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5552) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 313 de Mme Gruet à l'article 3 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5551) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-171 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

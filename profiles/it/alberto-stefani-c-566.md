@@ -19,8 +19,8 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Votes on our ground (262)
 
-Recorded positions (262): “mission” 131, “absent” 54, “no” 43, “aye” 34.
-By area (every vote): sex-based rights: “mission” 45, “absent” 34, “aye” 27, “no” 20; parental rights and education: “mission” 46; religious freedom: “aye” 5, “absent” 1; marriage and family: “mission” 36; surrogacy and embryology: “no” 23, “absent” 17, “aye” 2; prostitution and trafficking: “mission” 4, “absent” 2.
+Recorded positions (262): “mission” 131, “absent” 53, “no” 44, “aye” 34.
+By area (every vote): abortion: “absent” 1, “no” 1; assisted dying: “no” 1; sex-based rights: “mission” 45, “absent” 34, “aye” 27, “no” 20; parental rights and education: “mission” 46, “absent” 1; free speech and civil liberties: “absent” 1; religious freedom: “aye” 5, “absent” 1; marriage and family: “mission” 36, “absent” 3, “no” 1; surrogacy and embryology: “no” 23, “absent” 17, “aye” 2; prostitution and trafficking: “mission” 4, “no” 1.
 
 The latest 20:
 

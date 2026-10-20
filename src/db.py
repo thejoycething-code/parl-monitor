@@ -214,6 +214,36 @@ CREATE TABLE IF NOT EXISTS amendment_text (
   matched_at TEXT,
   PRIMARY KEY (cc, division_key)
 ) WITHOUT ROWID;
+-- The government's answer to a COUNTRY's parliamentary question
+-- (src/pq_answers.py, src/pq_answers_<cc>.py, 19 October 2026): the country
+-- analogue of the UK's question text and answer (tools/backfill_pq_text.py).
+-- One row per question on our ground read successfully; the question's and
+-- the answer's texts kept whole so a taxonomy change re-matches offline.
+-- areas are what the tier-1 gate (src/amendtext.gated) let the question row
+-- take from the question's own words; answer_areas are the answer's beyond
+-- them, review only (a minister's words are not the asker's ground).
+CREATE TABLE IF NOT EXISTS pq_answers (
+  cc TEXT NOT NULL,
+  question_key TEXT NOT NULL,     -- the country edition's item key for the question
+  status TEXT NOT NULL,           -- answered | unanswered | partial | withdrawn
+  question_text TEXT,             -- the question as tabled, whole
+  answer_text TEXT,               -- the answer, whole (NULL while unanswered)
+  answered TEXT,                  -- ISO date of the (latest) answer
+  due TEXT,                       -- ISO date the answer is due, where the source says
+  ministry TEXT,                  -- the answering ministry or office, as printed
+  answered_by TEXT,               -- the minister who signed, as printed
+  asker TEXT,                     -- as printed
+  asker_id TEXT,                  -- the country member table's id (the reader's member_table)
+  asker_linked INTEGER,           -- 1: asker_id is in the member table; 0: not (yet)
+  url TEXT, refs TEXT, language TEXT,
+  key_line TEXT,                  -- ONE sentence of the answer, verbatim: what the edition shows
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  answer_areas TEXT, answer_terms TEXT,
+  fetched_at TEXT NOT NULL,       -- when the texts were read
+  checked_at TEXT,                -- when the source was last asked
+  reader_version TEXT,
+  PRIMARY KEY (cc, question_key)
+) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS cv_votes (
   division_id INTEGER NOT NULL,
   member_id INTEGER NOT NULL,
@@ -1191,6 +1221,22 @@ CREATE TABLE IF NOT EXISTS vote_meanings (
   made_on TEXT,
   PRIMARY KEY (cc, division_key)
 );
+CREATE TABLE IF NOT EXISTS country_whylines (
+  -- The short lines the country editions and their staff home pages carry
+  -- (src/country_whylines.py, tools/country_whylines.py; 19 October 2026):
+  -- a countdown row's why-line, a key question's two-sentence summary, a
+  -- speech's "what they argued" (the 5CA card), written in English by the
+  -- free session judge (Claude Code on the Mac Mini, no API spend). Keyed
+  -- '<cc>:<kind>:<key>'; line '' when the judge answered UNCLEAR. An item
+  -- without a row renders as before.
+  item TEXT PRIMARY KEY,
+  cc TEXT NOT NULL,
+  kind TEXT NOT NULL,
+  line TEXT NOT NULL,
+  source_sha TEXT,
+  model TEXT NOT NULL,
+  written_at TEXT
+);
 CREATE TABLE IF NOT EXISTS pull_log (
   -- Which long backfills have been completed, so a one-off deep pull is not
   -- silently redone. tools/pull_interests.py writes it under the marker
@@ -1635,6 +1681,58 @@ CREATE TABLE IF NOT EXISTS gov_doc_runs (
   note TEXT,                      -- the gaps, or the source's own note
   PRIMARY KEY (cc, source, run_date)
 );
+-- Secondary legislation on our ground, every country edition but the UK
+-- (whose SIs are items rows with their steps in extra): one shared design,
+-- src/secondary_leg.py, one adapter per country
+-- (src/secondary_leg_sources/<cc>.py), 19 October 2026. A step of a
+-- DEADLINE_STEPS kind (comment_closes, scrutiny_deadline) is a DEADLINE row
+-- in the country countdown (secondary_leg.deadline_rows).
+CREATE TABLE IF NOT EXISTS sec_leg (
+  cc TEXT NOT NULL,
+  inst_id TEXT NOT NULL,          -- '<source>:<the source's own id>'
+  title TEXT NOT NULL,            -- verbatim, native language
+  kind TEXT,                      -- the source's own word: 'Legislative instrument', 'SOR', 'Proposed Rule'
+  body TEXT,                      -- the department, agency or maker, as printed
+  url TEXT,
+  procedure TEXT,                 -- the scrutiny route in words; NULL where none exists
+  stage TEXT,                     -- the latest step (secondary_leg.STAGE_ORDER)
+  stage_date TEXT,
+  deadline TEXT,                  -- the soonest deadline step still ahead
+  deadline_kind TEXT,             -- comment_closes / scrutiny_deadline
+  status TEXT,                    -- a line read from the steps only
+  areas TEXT,                     -- JSON list (the underlying collector's classification)
+  matched_terms TEXT,
+  tier INTEGER,
+  watch_keys TEXT,
+  refs TEXT,                      -- JSON: the ids it was built from (gov_docs, gazette, docket)
+  source TEXT,
+  first_seen TEXT NOT NULL,
+  last_seen TEXT NOT NULL,
+  PRIMARY KEY (cc, inst_id)
+);
+CREATE TABLE IF NOT EXISTS sec_leg_steps (
+  cc TEXT NOT NULL,
+  inst_id TEXT NOT NULL,
+  step TEXT NOT NULL,             -- secondary_leg.STEPS
+  date TEXT NOT NULL,             -- ISO; '' when no source printed one
+  house TEXT NOT NULL DEFAULT '', -- 'House', 'Senate', ... ; '' for none
+  detail TEXT,                    -- the source's own words
+  url TEXT,
+  source TEXT,
+  first_seen TEXT,
+  PRIMARY KEY (cc, inst_id, step, date, house)
+);
+CREATE INDEX IF NOT EXISTS sec_leg_steps_date ON sec_leg_steps (cc, step, date);
+CREATE TABLE IF NOT EXISTS sec_leg_runs (
+  cc TEXT NOT NULL,
+  source TEXT NOT NULL,
+  run_date TEXT NOT NULL,
+  ok INTEGER NOT NULL,
+  listed INTEGER,
+  kept INTEGER,
+  note TEXT,
+  PRIMARY KEY (cc, source, run_date)
+);
 """
 
 def record_gap(conn, feed, detail, edition=None):
@@ -1700,6 +1798,7 @@ TABLES = (
     "cv_votes",
     "clause_text",
     "amendment_text",
+    "pq_answers",
     "mp_alignment",
     "mp_defiance",
     "mp_events",
@@ -2095,6 +2194,7 @@ TABLES = (
     "uy_laws",
     "uy_diario_reads",
     "uy_diario_votes",
+    "uy_decrees",
     # The Latam monitor's light checks (tools/ve_news.py, tools/nic_gaceta.py),
     # created by src/latam_store.ensure_schema -- declared from day one.
     "ve_news",
@@ -2128,6 +2228,13 @@ TABLES = (
     "hr_record_reads",
     "sk_speeches",
     "sk_record_reads",
+    # Written questions, for the government's answers (19 October 2026,
+    # src/pq_answers.py): Belgium's and Croatia's added to their chamber
+    # collectors, and Canada's Order Paper questions (tools/ca_chamber.py).
+    "be_questions",
+    "hr_questions",
+    "ca_questions",
+    "ca_record_reads",
     # The new countries' week ahead (tools/country_agenda.py), one table for
     # every country keyed (cc, item_id), created by src/agenda.ensure_schema
     # -- declared from day one.
@@ -2144,6 +2251,11 @@ TABLES = (
     "gov_docs",
     "gov_doc_runs",
     "gov_doc_text_reads",
+    # Secondary legislation for every country edition but the UK
+    # (tools/country_secondary_leg.py, src/secondary_leg.py, 19 October 2026).
+    "sec_leg",
+    "sec_leg_steps",
+    "sec_leg_runs",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",
@@ -2158,6 +2270,7 @@ TABLES = (
     "prov_scores",
     "edition_scores",
     "vote_meanings",
+    "country_whylines",
     "ca_judgments",
     "ca_leave",
     "de_members",

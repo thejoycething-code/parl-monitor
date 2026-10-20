@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (428)
+## Votes on our ground (438)
 
-Recorded positions (428): “contre” 313, “pour” 108, “abstention” 7.
-By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 310, “pour” 89, “abstention” 6; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 6, “contre” 2, “abstention” 1; marriage and family: “pour” 8; surrogacy and embryology: “contre” 3, “pour” 3; organ donation: “contre” 2.
+Recorded positions (438): “contre” 318, “pour” 113, “abstention” 7.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 310, “pour” 89, “abstention” 6; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 6, “contre” 2, “abstention” 1; marriage and family: “pour” 13, “contre” 5; surrogacy and embryology: “pour” 3; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 26 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 171 de M. Valletoux et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7714) · **watched** · their vote meant: to adopt amendment 171 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 921 de M. Juvin à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7713) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+418 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

@@ -17,12 +17,12 @@ Group spells, as the source dates them: LFI - NUPES (30 January 2023 to 9 June 2
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1083)
 
 Recorded positions (1083): “contre” 820, “pour” 237, “abstention” 26.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 810, “pour” 198, “abstention” 22; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “pour” 3, “contre” 2; free speech and civil liberties: “pour” 20, “contre” 7, “abstention” 3; religious freedom: “pour” 15, “contre” 5; surrogacy and embryology: “contre” 4, “pour” 3; prostitution and trafficking: “abstention” 1; organ donation: “contre” 3.
+By area (every vote): assisted dying: “contre” 810, “pour” 198, “abstention” 22; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 6, “abstention” 3; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1; organ donation: “contre” 2.
 
 The latest 20:
 

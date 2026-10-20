@@ -18,15 +18,15 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Votes on our ground (282)
 
-Recorded positions (282): “absent” 282.
-By area (every vote): sex-based rights: “absent” 126; parental rights and education: “absent” 46; religious freedom: “absent” 26; marriage and family: “absent” 39; surrogacy and embryology: “absent” 42; prostitution and trafficking: “absent” 4.
+Recorded positions (282): “absent” 281, “present” 1.
+By area (every vote): abortion: “absent” 2; sex-based rights: “absent” 126; parental rights and education: “absent” 47; religious freedom: “absent” 25; marriage and family: “absent” 42, “present” 1; surrogacy and embryology: “absent” 42; prostitution and trafficking: “absent” 5.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | present | LEGA (at the vote) | RIS 6-300 - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
 | 30 Jun 2026 | absent | LEGA (at the vote) | MOZ 1-586 - Votazione · bill's areas | marriage and family, tier 1 |
-| 13 May 2026 | absent | LEGA (at the vote) | MOZ 1-571 - Votazione · bill's areas | religious freedom, marriage and family, tier 1 |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |

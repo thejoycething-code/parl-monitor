@@ -1,0 +1,29 @@
+{
+    "pagination": {
+        "count": 1
+    },
+    "request": {
+        "amendmentNumber": "223",
+        "amendmentType": "hamdt",
+        "amendmentUrl": "https://api.congress.gov/v3/amendment/118/hamdt/223?format=json",
+        "congress": "118",
+        "contentType": "application/json",
+        "format": "json"
+    },
+    "textVersions": [
+        {
+            "date": "2023-07-13T18:45:28Z",
+            "formats": [
+                {
+                    "type": "HTML",
+                    "url": "https://www.congress.gov/118/crec/2023/07/13/169/120/modified/CREC-2023-07-13-pt1-PgH3504.htm"
+                },
+                {
+                    "type": "PDF",
+                    "url": "https://www.congress.gov/118/crec/2023/07/13/169/120/CREC-2023-07-13-pt1-PgH3504.pdf"
+                }
+            ],
+            "type": "Offered"
+        }
+    ]
+}

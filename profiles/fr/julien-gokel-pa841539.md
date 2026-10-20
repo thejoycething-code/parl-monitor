@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 ## Votes on our ground (100)
 
 Recorded positions (100): “contre” 71, “pour” 25, “abstention” 4.
-By area (every vote): assisted dying: “contre” 60, “pour” 14, “abstention” 2; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 11, “pour” 10, “abstention” 2; surrogacy and embryology: “pour” 1.
+By area (every vote): assisted dying: “contre” 60, “pour” 14, “abstention” 2; free speech and civil liberties: “contre” 11, “pour” 10, “abstention” 2; surrogacy and embryology: “pour” 1.
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 26 Jan 2026 | pour | SOC (at the vote) | [l'amendement n° 101 de M. Delaporte à l'article 6 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5190) · **watched** · their vote meant: to adopt amendment 101 to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | SOC (at the vote) | [l'amendement n° 93 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5182) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | SOC (at the vote) | [l'amendement n° 98 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5181) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | SOC (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | SOC (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

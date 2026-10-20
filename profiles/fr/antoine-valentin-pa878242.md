@@ -16,12 +16,12 @@ Group spells, as the source dates them: UDR (2 February 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: UDDPLR (first 3 February 2026, last 13 October 2026).
+- Recorded at votes in the store: UDDPLR (first 3 February 2026, last 19 October 2026).
 
 ## Votes on our ground (81)
 
 Recorded positions (81): “pour” 68, “contre” 12, “abstention” 1.
-By area (every vote): assisted dying: “pour” 66, “contre” 12, “abstention” 1; free speech and civil liberties: “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+By area (every vote): assisted dying: “pour” 66, “contre” 12, “abstention” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 

@@ -98,6 +98,7 @@ tfoot td.lab { font-weight:500; font-size:.94em; }
 .prow { display:grid; grid-template-columns:12rem 1fr 3.5rem; gap:.7rem; align-items:center; padding:.26rem 0; border-bottom:1px solid var(--line); font-size:.84rem; }
 .prow .pn { display:flex; align-items:center; gap:.5rem; font-weight:700; }
 .prow .sw { width:12px; height:12px; border-radius:2px; flex:none; }
+.ptag{display:inline-block;font:900 .62rem/1.35 Roboto,-apple-system,sans-serif;letter-spacing:.01em;border-radius:5px;padding:.05rem .32rem;margin-right:.35rem;vertical-align:.08em;white-space:nowrap}
 .prow .pb { display:flex; height:16px; gap:2px; }
 .prow .pb i { display:block; border-radius:2px; }
 .prow .tot { text-align:right; color:var(--mute); font:700 .8rem/1 "Roboto Condensed", sans-serif; }
@@ -189,12 +190,25 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   </details>
   <div class="nav">
     <a href="/" class=""><span class="nic">◉</span>This week</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a><a href="/tracker/#tracker/all" class=""><span class="nic">≡</span>Everything we track</a>
-    <h6>Tools</h6><a href="/mp-votes.html" class=""><span class="nic">✓</span>How did your MP vote?</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA tracker</a><a href="/5ca-sheets.html" class="on"><span class="nic">▤</span>5CA sheets and matrix</a><a href="/issues.html" class=""><span class="nic">◎</span>Issue pages</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><span class="off"><span class="nic">✦</span>Debate packs<span class="soon">SOON</span></span>
+    <h6>Tools</h6><a href="/mp-votes.html" class=""><span class="nic">✓</span>How did your MP vote?</a><a href="/5ca.html" class="on"><span class="nic">◐</span>5CA</a><a href="/issues.html" class=""><span class="nic">◎</span>Issue pages</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><span class="off"><span class="nic">✦</span>Debate packs<span class="soon">SOON</span></span>
   </div>
   <div class="foot">CitizenGO staff only</div>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><div class="cgo-page">
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--fca-bar--><style>
+.fca-bar { position:sticky; top:0; z-index:40; display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap;
+  padding:.6rem 2rem; background:#fffffff2; backdrop-filter:blur(6px); border-bottom:1px solid #E3E8F0;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.fca-bar a { text-decoration:none; }
+.fca-bar .t { font-size:1.05rem; font-weight:900; color:#2B2F33; }
+.fca-bar .tabs { display:flex; gap:.3rem; }
+.fca-bar .tabs a { border-radius:9px; padding:.4rem .8rem; font-weight:700; font-size:.86rem; color:#52575C; }
+.fca-bar .tabs a:hover { background:#F4F7FC; }
+.fca-bar .tabs a.on { background:#EEF4FF; color:#4285f4; }
+.fca-bar .seg { margin-left:auto; display:inline-flex; background:#fff; border:1px solid #D6E4FD; border-radius:999px; padding:3px; }
+.fca-bar .seg a { border-radius:999px; padding:.3rem 1rem; font-weight:700; font-size:.82rem; color:#4285f4; }
+.fca-bar .seg a.on { background:#4285f4; color:#fff; }
+@media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }</style><div class="fca-bar" role="navigation" aria-label="5CA views"><span class="t">5CA</span><div class="tabs"><a href="/5ca-peers.html" class="on">▥ By issue</a><a href="/5ca-peers-matrix.html" class="">▦ Matrix</a><a href="/5ca-peers-chamber.html" class="">◠ Chamber</a></div><div class="seg"><a href="/5ca.html" class="">MPs</a><a href="/5ca-peers.html" class="on">Peers</a></div></div><!--/fca-bar--><div class="cgo-page">
 <h1>Five Column Analysis <span style="font-weight:400;font-size:.7em">peers</span></h1>
-<p class="banner"><strong>Coalition partner edition.</strong> Every placement is derived from a member's own votes, speeches, motions and questions in the public record. The gradient is CitizenGO's campaign assessment, not the member's stated position, and is a working draft. Please do not circulate beyond your organisation.</p>
+<p class="banner"><strong>CitizenGO staff edition.</strong> Every placement is derived from a member's own votes, speeches, motions and questions in the public record. The gradient is CitizenGO's campaign assessment, not the member's stated position, and is a working draft. Please do not circulate.</p>
 
 <div class="top">
   <select id="area"><option value="1">Abortion</option><option value="2">Assisted dying</option><option value="3">Gender medicine children</option><option value="4">Conversion practices</option><option value="5">Sex based rights</option><option value="6">Parental rights education</option><option value="7">Free speech, privacy and civil liberties</option><option value="8">Freedom of religion</option><option value="9">Marriage family</option><option value="10">Surrogacy embryology</option><option value="12">Prostitution, trafficking and sexual exploitation</option></select>
@@ -203,7 +217,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 
 <div class="pane on" id="pane-results">
   <div class="board">
-    <div class="kicker">House of Lords &middot; <span id="rName"></span> &middot; sheet of 2026-10-19</div>
+    <div class="kicker">House of Lords &middot; <span id="rName"></span> &middot; sheet of 2026-10-20</div>
     <div class="heads" id="heads"></div>
     <div class="seatbar" id="seatbarwrap"><div class="majlab" id="majlab"></div><div class="bar2" id="seatbar"></div><div class="maj" id="maj"></div></div>
     <div class="axis"><span>0</span><span id="axisR"></span></div>
@@ -243,7 +257,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 from the evidence ledger, strongest evidence first: a recorded vote outranks a speech, a
 speech a motion, a motion a question, and a free vote outranks a whipped one. Target is left
 blank deliberately, because that call belongs to the campaigner. The dated evidence behind
-each placement is in the CSV sheets in <code>data/5ca/</code>. Generated 2026-10-19.</p>
+each placement is in the CSV sheets in <code>data/5ca/</code>. Generated 2026-10-20.</p>
 </div>
 <div class="tip" id="tip"></div>
 
@@ -254,11 +268,13 @@ const COLS = ["++","+","0","-","--"];
 const CLS = {"++":"pp","+":"p","0":"z","-":"m","--":"mm"};
 const CK = ["pp","p","z","m","mm"];
 const CCOL = {pp:"#1B7F3B", p:"#7BC47F", z:"#C3C8CF", m:"#E58A86", mm:"#B80000"};
-const PCOL = {"Labour":"#E4003B","Labour (Co-op)":"#E4003B","Conservative":"#0087DC","Liberal Democrat":"#FAA61A",
-  "Reform UK":"#12B6CF","Green Party":"#02A95B","Scottish National Party":"#F1D400","Plaid Cymru":"#005B54",
-  "Democratic Unionist Party":"#D46A4C","Sinn Féin":"#326760","Social Democratic & Labour Party":"#2AA82C",
-  "Alliance":"#F6CB2F","Ulster Unionist Party":"#48A5EE","Traditional Unionist Voice":"#0C3A6A",
-  "Crossbench":"#8A8F96","Non-affiliated":"#B0B5BC","Bishops":"#7C3AED","Lord Speaker":"#555","Speaker":"#555"};
+const PARTY = {"Labour":["#E41C3E","Lab","L","#FFFFFF"],"Labour (Co-op)":["#E41C3E","Lab","L","#FFFFFF"],"Conservative":["#0087DC","Con","C","#FFFFFF"],"Liberal Democrat":["#FAA61A","LD","LD","#2B2F33"],"Scottish National Party":["#FDF38E","SNP","SNP","#2B2F33"],"Green Party":["#02A95B","Green","G","#FFFFFF"],"Reform UK":["#1EB8D0","Reform","R","#2B2F33"],"Plaid Cymru":["#008672","PC","PC","#FFFFFF"],"Democratic Unionist Party":["#D46A4C","DUP","DUP","#FFFFFF"],"Sinn Féin":["#326760","SF","SF","#FFFFFF"],"Social Democratic & Labour Party":["#2AA82C","SDLP","SDLP","#FFFFFF"],"Alliance":["#F6CB2F","Alliance","APNI","#2B2F33"],"Ulster Unionist Party":["#48A5EE","UUP","UUP","#2B2F33"],"Traditional Unionist Voice":["#201863","TUV","TUV","#FFFFFF"],"Your Party":["#FF3131","Your Party","YP","#FFFFFF"],"Restore Britain":["#051D3F","Restore","RB","#FFFFFF"],"Alba Party":["#005EB8","Alba","A","#FFFFFF"],"Workers Party of Britain":["#B90000","Workers","WP","#FFFFFF"],"Independent":["#DCDCDC","Ind","I","#2B2F33"],"Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Crossbench":["#8B8B8B","XB","XB","#FFFFFF"],"Non-affiliated":["#B9BEC4","Non-aff","NA","#2B2F33"],"Bishops":["#8B008B","Bishop","B","#FFFFFF"],"Lord Speaker":["#B9BEC4","Speaker","Spk","#2B2F33"],"Independent Ulster Unionist":["#7BA7C7","Ind UU","IUU","#2B2F33"]};
+const pinfo = p => PARTY[p] || ["#5B6770", p || "?", (p || "?").slice(0, 2), "#FFFFFF"];
+const pcol = p => pinfo(p)[0];
+const pshort = p => pinfo(p)[1];
+const ptag = p => { const x = pinfo(p), e = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  return '<span class="ptag" style="background:' + x[0] + ';color:' + x[3] + '" title="' + e(p || "") + '">' + e(x[1]) + '</span>'; };
+
 const PORDER = ["Labour","Labour (Co-op)","Conservative","Liberal Democrat","Reform UK","Scottish National Party",
   "Crossbench","Independent","Non-affiliated","Green Party","Democratic Unionist Party","Sinn Féin","Plaid Cymru","Bishops"];
 const areaSel = document.getElementById("area"), q = document.getElementById("q"),
@@ -298,7 +314,6 @@ function chg(d, good){
   const cls = good ? ((d * good > 0) ? "up" : "dn") : "";
   return '<span class="chg ' + cls + '">' + (d > 0 ? "&#9650; +" : "&#9660; ") + d + '</span>';
 }
-function pcol(p){ return PCOL[p] || "#8A8F96"; }
 function areaName(){ return areaSel.options[areaSel.selectedIndex].text; }
 function renderBoard(){
   const rows = allRows(), t = tally(rows), pt = prevTally(t, rows), N = rows.length;
@@ -335,7 +350,7 @@ function renderBoard(){
   const names = Object.keys(byP).sort((a, b) => (sum(byP[b]) - sum(byP[a])) || a.localeCompare(b));
   document.getElementById("parties").innerHTML = names.map(p => {
     const tp = byP[p];
-    return '<div class="prow"><div class="pn"><i class="sw" style="background:' + pcol(p) + '"></i>' + esc(p) + '</div><div class="pb">' +
+    return '<div class="prow"><div class="pn">' + ptag(p) + esc(p) + '</div><div class="pb">' +
       tp.map((n, i) => n ? '<i style="flex:' + n + ';background:' + CCOL[CK[i]] + '" title="' + COLS[i] + ' ' + n + '"></i>' : '').join("") +
       '</div><div class="tot">' + sum(tp) + '</div></div>'; }).join("");
 }
@@ -387,7 +402,7 @@ function showSeat(m){
   const p = DATA.placements[areaSel.value][m.i]; if (!p) return;
   const c = p[0], moved = movedSet().has(String(m.i)), loy = loyaltyLine(m);
   document.getElementById("seatcard").innerHTML = '<b class="k">Seat</b><div class="nm">' + esc(m.n) + '</div>' +
-    '<div class="mt">' + esc(m.p) + ' &middot; ' + esc(m.s) + (loy ? '<br>' + loy : '') + '</div>' +
+    '<div class="mt">' + ptag(m.p) + esc(m.s) + (loy ? '<br>' + loy : '') + '</div>' +
     '<div style="margin-top:.4rem"><span class="pl ' + CK[c] + '" style="background:' + CCOL[CK[c]] + '">' + COLS[c] + '</span> ' +
     '<span class="conf">' + (p[2] >= 0 ? TIER[p[2]] + ' &middot; ' + p[1] + ' evidence items' : p[1] + ' evidence items') + '</span></div>' +
     '<div style="margin-top:.35rem">' + flagHtml(p[4] || 0, moved) + '</div>';
@@ -490,7 +505,7 @@ function render(){
       (m.tu != null ? ', voted in ' + m.tu + '%' : '');
   const body = rows.length ? '<tbody>' + rows.map(r =>
       '<tr class="' + CLS[r.c] + '"><td class="dm">' + nameCell(r) +
-      conf(r) + '<span class="meta">' + r.m.p + ', ' + r.m.s + loyalty(r.m) + '</span></td>' +
+      conf(r) + '<span class="meta">' + ptag(r.m.p) + esc(r.m.s) + loyalty(r.m) + '</span></td>' +
       COLS.map(c => '<td class="c' + (c === r.c ? " on" : "") + '">' +
                     (c === r.c ? "1" : "") + '</td>').join("") +
       '<td class="c"></td></tr>').join("") + '</tbody>' : "";

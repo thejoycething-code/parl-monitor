@@ -17,12 +17,12 @@ Group spells, as the source dates them: LC (27 June 2017 to 28 November 2017); U
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 14 October 2026).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 19 October 2026).
 
 ## Votes on our ground (758)
 
 Recorded positions (758): “contre” 616, “pour” 125, “abstention” 17.
-By area (every vote): abortion: “contre” 2, “abstention” 1; assisted dying: “contre” 598, “pour” 115, “abstention” 15; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 2, “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 18, “pour” 5, “abstention” 1; religious freedom: “contre” 2; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 3.
+By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 598, “pour” 115, “abstention” 15; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 17, “pour” 5, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “contre” 2.
 
 The latest 20:
 

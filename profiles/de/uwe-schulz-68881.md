@@ -7,10 +7,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68881`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “abstain” 2, “no\_show” 1, “yes” 1.
-By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no\_show” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “abstain” 1, “no\_show” 1, “yes” 1.
+By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no\_show” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -18,14 +19,33 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Sep 2026 | [Lage der christlichen Minderheit im Jemen im Kontext des langjährigen Bürgerkriegs und der dschihadistischen Bedrohung](https://dip.bundestag.de/vorgang/-/338726) | 338726 | Kleine Anfrage: named on the cover with the Fraktion | religious freedom |
+| 17 Aug 2026 | [Abschiebekriterien, der Schutz religiöser Minderheiten, Christenverfolgung und Abschiebung syrischer Christen](https://dip.bundestag.de/vorgang/-/338388) | 338388 | Kleine Anfrage: named on the cover with the Fraktion | religious freedom |
+| 3 Mar 2026 | [Förderung von LGBTIQ-, Gender-Projekten und Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/332003) | 332003 | Kleine Anfrage: named on the cover with the Fraktion | abortion |
+| 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
+| 27 Jun 2025 | [Förderung sowie Unterstützung von LGBTIQ- und Gender-Projekten sowie Abtreibung im Ausland](https://dip.bundestag.de/vorgang/-/322913) | 322913 | Große Anfrage: named on the cover with the Fraktion | abortion |
 
 ## Committees and groups (2)
 
 - **Committees:** Ausschuss für Wirtschaft und Energie (ordentliches Mitglied); Auswärtiger Ausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Leitender Angestellter, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Deutsche Telekom AG, Bonn, |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 8 October 2025.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

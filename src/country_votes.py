@@ -225,22 +225,11 @@ def rebels(cc, rows):
     """Member indexes whose recorded Yes or No went against their group's
     Yes/No majority. `rows` are (member index, group, word, basis) for one
     division. Left out: derived (X5) and as-listed (X6) parties, members with
-    no group line to break (#80), groups under REBEL_MIN_GROUP, ties."""
-    counted = [(mi, g, side_of(cc, w)) for mi, g, w, basis in rows
-               if g and at_vote_basis(basis) and not ce.no_group_line(g)]
-    counts = {}
-    for _mi, g, s in counted:
-        if s in ("yea", "nay"):
-            c = counts.setdefault(g, [0, 0])
-            c[0 if s == "yea" else 1] += 1
-    out = []
-    for mi, g, s in counted:
-        c = counts.get(g)
-        if s not in ("yea", "nay") or not c or sum(c) < REBEL_MIN_GROUP or c[0] == c[1]:
-            continue
-        if s != ("yea" if c[0] > c[1] else "nay"):
-            out.append(mi)
-    return sorted(set(out))
+    no group line to break (#80), groups under REBEL_MIN_GROUP, ties. The
+    arithmetic is src/party_line.py's, shared with the member profiles."""
+    from src import party_line as pl
+    counted = [(mi, g, w) for mi, g, w, basis in rows if g and at_vote_basis(basis)]
+    return sorted(pl.against(counted, lambda w: side_of(cc, w), REBEL_MIN_GROUP))
 
 
 def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):

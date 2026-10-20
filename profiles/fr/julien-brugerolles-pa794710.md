@@ -18,10 +18,10 @@ Group spells, as the source dates them: GDR (1 April 2025 to now).
 
 - Recorded at votes in the store: GDR (first 1 April 2025, last 13 October 2026).
 
-## Votes on our ground (37)
+## Votes on our ground (45)
 
-Recorded positions (37): “pour” 28, “contre” 8, “abstention” 1.
-By area (every vote): assisted dying: “pour” 26, “contre” 8, “abstention” 1; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 1.
+Recorded positions (45): “pour” 33, “contre” 11, “abstention” 1.
+By area (every vote): assisted dying: “pour” 26, “contre” 8, “abstention” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 5, “contre” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 17 Feb 2026 | pour | GDR (at the vote) | [l'amendement n° 4 de Mme Dombre Coste et les amendements identiques suivants à l'article 5 (supprimé) de la proposition de loi visant à gar…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5460) · **watched** · their vote meant: to adopt amendment 4 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | pour | GDR (at the vote) | [l'amendement n° 84 de M. Pilato à l'article 5 (supprimé) de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5459) · **watched** · their vote meant: to adopt amendment 84 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (49)
+## Votes on our ground (50)
 
-Recorded positions (49): “contre” 25, “pour” 20, “abstention” 4.
-By area (every vote): assisted dying: “contre” 24, “pour” 19, “abstention” 3; free speech and civil liberties: “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Recorded positions (50): “contre” 25, “pour” 21, “abstention” 4.
+By area (every vote): assisted dying: “contre” 24, “pour” 19, “abstention” 3; free speech and civil liberties: “abstention” 1; marriage and family: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -34,6 +34,7 @@ The latest 20:
 | 30 Jun 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 5 Jun 2025 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 208 de M. Hetzel à l'article 8 ter de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1674) | assisted dying, tier 2 |
@@ -46,9 +47,8 @@ The latest 20:
 | 14 May 2025 | contre | SOC (at the vote) | [l'amendement n° 682 de Mme Firmin Le Bodo après l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (p…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1649) | assisted dying, tier 2 |
 | 13 May 2025 | contre | SOC (at the vote) | [l'amendement n° 737 de M. Florquin après l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1648) | assisted dying, tier 2 |
 | 13 May 2025 | pour | SOC (at the vote) | [l'amendement n° 610 de Mme Firmin Le Bodo après l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (p…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1647) | assisted dying, tier 2 |
-| 13 May 2025 | pour | SOC (at the vote) | [le sous-amendement n° 773 du Gouvernement à l'amendement n° 610 de Mme Firmin Le Bodo après l'article 4 de la proposition de loi relative à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1646) | assisted dying, tier 2 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 

@@ -18,6 +18,20 @@ window's dates; ONE detail fetch per new initiative adds the EN dossier
 summary for classification. Classification is the same taxonomy pass the
 devolved monitors run, over title + summary.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout). render_edition is now src/monitor_countdown.assemble over
+render_classic: the sitting-days line, big dates, This week and Further
+afield from the shared agenda (country_agenda, src/agendas/eu.py: the
+plenary's foreseen debates and votes from tools/eu_agenda.py and the watched
+committees' meetings from tools/eu_committees.py; feedback windows closing
+inside eight weeks as COMMISSION rows, src/editions/eu.py), then the
+written questions as Key questions, the citizens' initiatives, and the
+feedback windows on our ground as Consultations, then Reference (the
+dossier board, the plenary divisions, adopted texts, Strasbourg, the
+committees, the watching list). "Coming up in plenary" is dropped: the
+tables replace it. A rewrite from a store with an older agenda run keeps the
+edition on disk.
+
 Separation guarantee, as for every devolved source: this tool writes
 eu_consultations ONLY -- never items or mp_events, so nothing here can
 reach the published Westminster digest until Christopher wires it in
@@ -203,7 +217,7 @@ def _why(r):
         w, " (score {0})".format(s) if s is not None else "")
 
 
-def render_edition(conn, today):
+def render_classic(conn, today):
     """The weekly EU edition, its own document (Christopher, 2026-09-01:
     'a separate one for the EU edition'). Same grammar as the Westminster
     edition -- our ground first with urgency-banded deadlines, then the
@@ -398,10 +412,21 @@ def render_edition(conn, today):
     if pqs_:
         lines.append("## Written questions on our ground")
         lines.append("")
+        from src import pq_answers
         for r in pqs_:
             lines.append("- **{0}** {1} - {2}".format(
                 r["date"], r["asker_name"] or "?",
                 (r["title"] or "").replace("|", "/")))
+            # The answer in one line (src/pq_answers_eu.py): who answered,
+            # when, one sentence verbatim; never the answer itself.
+            try:
+                ans = conn.execute("SELECT * FROM pq_answers WHERE cc='eu' AND question_key=?",
+                                   (r["identifier"],)).fetchone()
+            except Exception:
+                ans = None
+            if ans:
+                lines.append("  - {0} {1}".format(pq_answers.edition_line(dict(ans)),
+                                                  ans["url"] or ""))
         lines.append("")
     # Citizens' initiatives (2026-09-02): ECIs on our ground with their
     # signature counts -- a hostile ECI crossing one million validated
@@ -494,9 +519,40 @@ def render_edition(conn, today):
     lines.append("Gaps: none." if not gaps else
                  "Gaps: " + "; ".join(g["detail"] for g in gaps))
     lines.append("")
+    return "\n".join(lines)
+
+
+REFERENCE_ORDER = ("Dossier board", "Plenary divisions", "Adopted by the Parliament",
+                   "Strasbourg watch", "In committee", "Watching")
+PROMOTE = (("Written questions", "Key questions · {0}"),
+           ("Citizens' initiatives", "Petitions · {0}"),
+           ("On our ground", lambda old: "Consultations · Commission feedback windows " + old.lower()))
+DROPPED = ("Coming up in plenary",)
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import eu as eu_edition
+    return mc.build(conn, eu_edition.COUNTRY, today)
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT in the module
+    docstring), written to editions/eu-monitor-<date>.md unless the edition
+    there was built from a newer agenda run; returns the path."""
+    import sqlite3
+    from src import monitor_countdown as mc
+    from src.agendas import eu as eu_agenda
+    from src.editions import eu as eu_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    conn.row_factory = sqlite3.Row
+    notes = mc.notes(conn, eu_edition.COUNTRY, today, cdn, eu_agenda.SOURCE)
+    text = mc.assemble(render_classic(conn, today), cdn, today, eu_edition.COUNTRY,
+                       promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
+                       coverage="Coverage notes", note_lines=notes, board=False)
     path = os.path.join(ROOT, "editions", "eu-monitor-{0}.md".format(today))
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
+    mc.write_guarded(conn, "eu", path, text)
     return path
 
 
@@ -628,6 +684,13 @@ def dm_summary(conn, today):
     else:
         lines.append("_No plenary business on our ground in the last 30 days._")
         lines.append("")
+    try:                                    # the countdown's lines (19 October 2026)
+        import sqlite3
+        from src import monitor_countdown as mc
+        lines += mc.dm_lines(countdown(conn, today), today) + [""]
+        conn.row_factory = sqlite3.Row
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
     lines.append("{0} Commission feedback windows open, {1} on our ground. "
                  "Full edition: editions/eu-monitor-{2}.md in the repo."
                  .format(nc[0] or 0, int(nc[1] or 0), today))

@@ -22,7 +22,7 @@ Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 J
 ## Votes on our ground (70)
 
 Recorded positions (70): “contre” 35, “pour” 30, “abstention” 5.
-By area (every vote): assisted dying: “pour” 25, “contre” 5, “abstention” 2; parental rights and education: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 21, “pour” 4, “abstention” 3; religious freedom: “contre” 9, “pour” 1.
+By area (every vote): assisted dying: “pour” 25, “contre” 5, “abstention” 2; free speech and civil liberties: “contre” 21, “pour” 4, “abstention” 3; religious freedom: “contre” 9, “pour” 1.
 
 The latest 20:
 

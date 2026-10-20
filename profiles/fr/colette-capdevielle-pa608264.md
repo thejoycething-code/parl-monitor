@@ -19,10 +19,10 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (562)
+## Votes on our ground (568)
 
-Recorded positions (562): “contre” 429, “pour” 129, “abstention” 4.
-By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 420, “pour” 82, “abstention” 2; sex-based rights: “pour” 2, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 8, “contre” 6, “abstention” 1; marriage and family: “pour” 34, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 2.
+Recorded positions (568): “contre” 432, “pour” 132, “abstention” 4.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 420, “pour” 82, “abstention” 2; sex-based rights: “pour” 2, “abstention” 1; parental rights and education: “contre” 1; religious freedom: “pour” 8, “contre” 5, “abstention” 1; marriage and family: “pour” 37, “contre” 5; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -44,12 +44,12 @@ The latest 20:
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 535 de Mme Gruet à l'article 18 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7811) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · their vote meant: to adopt amendment 687 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | abortion, assisted dying, tier 1 |
-| 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | abortion, assisted dying, tier 1 |
-| 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | abortion, assisted dying, tier 1 |
+| 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 687 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7807) · **watched** · their vote meant: to adopt amendment 687 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-542 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+548 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

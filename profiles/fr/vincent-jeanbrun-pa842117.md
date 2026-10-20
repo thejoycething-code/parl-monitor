@@ -18,12 +18,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); DR (19
 
 - Recorded at votes in the store: DR (first 28 October 2024, last 12 November 2025).
 
-## Votes on our ground (20)
+## Votes on our ground (26)
 
-Recorded positions (20): “contre” 18, “pour” 2.
-By area (every vote): assisted dying: “pour” 2; marriage and family: “contre” 18.
+Recorded positions (26): “contre” 19, “pour” 6, “abstention” 1.
+By area (every vote): assisted dying: “pour” 2; marriage and family: “contre” 19, “pour” 4, “abstention” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -45,8 +45,10 @@ Every vote:
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 176 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2712) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 175 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2711) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 174 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2710) | marriage and family, tier 2 |
-| 27 May 2025 | pour | DR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | pour | DR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 5 Jun 2025 | pour | DR (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | DR (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
+
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

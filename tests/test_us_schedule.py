@@ -388,9 +388,13 @@ class EditionTests(unittest.TestCase):
 
     def test_the_whole_edition_renders_with_it(self):
         conn = self.sitting()
-        out = usm.render_edition(conn, "2026-09-11")
+        out = usm.render_classic(conn, "2026-09-11")
         self.assertIn("## Coming up", out)
         self.assertLess(out.index("## Coming up"), out.index("## Recorded votes"))
+        # The countdown edition (19 October 2026): the tables replace it.
+        out = usm.render_edition(conn, "2026-09-11")
+        self.assertNotIn("## Coming up", out)
+        self.assertLess(out.index("## This week"), out.index("### Recorded votes"))
 
 
 if __name__ == "__main__":

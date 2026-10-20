@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 ## Votes on our ground (478)
 
 Recorded positions (478): “pour” 356, “contre” 107, “abstention” 15.
-By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “pour” 346, “contre” 61, “abstention” 15; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 1; religious freedom: “contre” 10, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 1.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 346, “contre” 61, “abstention” 15; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 1; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -105,7 +105,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 53 of 248 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-10-07.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 3 of 34 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-07-02.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 29 sitting(s) (8 excused or with a reason given), 2025-03-05 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 30 sitting(s) (8 excused or with a reason given), 2025-03-05 to 2026-10-19.
 - **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 9 sitting(s), 2026-07-21 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2025-06-18 to 2025-06-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

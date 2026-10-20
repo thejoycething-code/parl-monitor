@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68500`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no” 2, “yes” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no” 1; surrogacy and embryology: “no” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,14 +21,40 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Aug 2025 | [Speicherung und Weitergabe von persönlichen Daten von Menschen, die das Selbstbestimmungsgesetz in Anspruch nehmen](https://dip.bundestag.de/vorgang/-/324509) | 324509 | Kleine Anfrage: named on the cover with the Fraktion | sex-based rights |
 
 ## Committees and groups (3)
 
 - **Committees:** Haushaltsausschuss (ordentliches Mitglied); Innenausschuss (stellvertretendes Mitglied); Verkehrsausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | 3. Bürgermeister (bis 30.04.2026), Gemeinde Eching |  |  |  |
+|  | Mitglied der Verbandsversammlung, von Amts wegen (bis 30.04.2026), Zweckverband Stadt- und Kreissparkasse Freising Moosburg |  |  |  |
+|  | Mitglied des Aufsichtsrates, Bürger Energie Genossenschaft Freisinger Land eG |  |  |  |
+|  | Mitglied des Beirates (ab 11.09.2025), Zukunftsforum Öffentliche Sicherheit e.V. (ZOES) |  |  |  |
+|  | Mitglied des Gemeinderates (bis 30.04.2026), Gemeinde Eching |  |  |  |
+|  | Mitglied des Kreistages, Landkreis Freising |  |  |  |
+|  | Mitglied des Kreisvorstandes, Bayerisches Rotes Kreuz Kreisverband Freising |  |  |  |
+|  | Mitglied des Steuerungskreises, Forschungsforum Öffentliche Sicherheit an der Freien Universität Berlin |  |  |  |
+|  | Stellv. Mitglied der Verbandsversammlung, von Amts wegen (ab 11.05.2026), Zweckverband für Rettungsdienst und Feuerwehralarmierung Erding |  |  |  |
+|  | Stellv. Mitglied des Verwaltungsrates (bis 30.04.2026), Sparkasse Freising Moosburg |  |  |  |
+|  | Vorsitzender des Beirates (bis 10.09.2025), Zukunftsforum Öffentliche Sicherheit e.V. (ZOES) |  |  |  |
+|  | Vorsitzender, Deutsches Komitee Katastrophenvorsorge e.V. (DKKV) |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

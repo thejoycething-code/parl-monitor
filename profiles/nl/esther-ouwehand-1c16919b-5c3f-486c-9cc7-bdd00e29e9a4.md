@@ -13,17 +13,19 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: PvdD (30 November 2006 to 16 November 2015); PvdD (18 October 2016 to 12 October 2022); PvdD (2 February 2023 to now).
 
-## Votes on our ground (685)
+## Votes on our ground (702)
 
 Recorded positions (21): “Niet deelgenomen” 11, “Tegen” 5, “Voor” 5.
-DERIVED positions (664, from the group's vote, X5; not recorded per member): “Voor” 473, “Tegen” 191.
-By area (every vote): abortion: “Voor” 41, “Tegen” 30, “Niet deelgenomen” 3; assisted dying: “Voor” 29, “Tegen” 9; gender medicine and children: “Voor” 13, “Tegen” 7, “Niet deelgenomen” 1; conversion practices: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 60, “Tegen” 21, “Niet deelgenomen” 1; parental rights and education: “Voor” 60, “Tegen” 18; free speech and civil liberties: “Voor” 62, “Tegen” 32; religious freedom: “Voor” 58, “Tegen” 28; marriage and family: “Voor” 64, “Tegen” 13, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 21, “Voor” 20, “Niet deelgenomen” 6; prostitution and trafficking: “Voor” 87, “Tegen” 28; organ donation: “Voor” 7, “Tegen” 2.
+DERIVED positions (681, from the group's vote, X5; not recorded per member): “Voor” 483, “Tegen” 198.
+By area (every vote): abortion: “Voor” 42, “Tegen” 31, “Niet deelgenomen” 3; assisted dying: “Voor” 29, “Tegen” 9; gender medicine and children: “Voor” 14, “Tegen” 7, “Niet deelgenomen” 1; conversion practices: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 61, “Tegen” 22, “Niet deelgenomen” 1; parental rights and education: “Voor” 60, “Tegen” 19; free speech and civil liberties: “Voor” 67, “Tegen” 34; religious freedom: “Voor” 62, “Tegen” 28; marriage and family: “Voor” 65, “Tegen” 15, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 21, “Voor” 20, “Niet deelgenomen” 6; prostitution and trafficking: “Voor” 87, “Tegen” 29; organ donation: “Voor” 7, “Tegen” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigde motie van het lid Dassen over bij de Europese Commissie aandringen op stevigere handhaving van de DSA (t.v.v. 21501-20-2434)](https://www.tweedekamer.nl/zoeken?qry=2026Z22281) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Dassen over bij de Europese Commissie aandringen op…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigde motie van het lid Martens-America over gezichtsbedekkende kleding bij demonstraties vaker niet toestaan (t.v.v. 34324-47)](https://www.tweedekamer.nl/zoeken?qry=2026Z22012) | free speech and civil liberties, religious freedom, tier 2 |
+| 13 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over expliciteren dat overtuigingen niet kwalificeren als gedragingen noch dat daaraan bij de beoordeling…](https://www.tweedekamer.nl/zoeken?qry=2026Z21974) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid El Abassi over expliciteren dat…”) on the text “["Wijziging van de Tijdelijke wet bestuurlijke maatregelen terrorismebestrijding in…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van Baarle over het verbranden van de koran en andere heilige boeken strafbaar stellen](https://www.tweedekamer.nl/zoeken?qry=2026Z21303) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van Baarle over pro-Palestinademonstraties niet beknotten](https://www.tweedekamer.nl/zoeken?qry=2026Z21301) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Clemminck over een protocol voor het identificeren van personen die worden verdacht van strafbare feiten en het veiligste…](https://www.tweedekamer.nl/zoeken?qry=2026Z21298) · bill's areas | free speech and civil liberties, tier 2 |
@@ -35,16 +37,14 @@ The latest 20:
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van der Plas over waarborgen dat de bevoegdheid tot bestuurlijke verplaatsing geen vervanging wordt voor strafrechtelijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z21289) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van der Plas over bij vernielingen tijdens demonstraties de schade op de veroorzakers verhalen](https://www.tweedekamer.nl/zoeken?qry=2026Z21288) · bill's areas | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | Niet deelgenomen | PvdD (at the vote) | [Motie van het lid Piri c.s. over aanstaande zondag de regenboogvlag boven het Kamergebouw hijsen](https://www.tweedekamer.nl/zoeken?qry=2026Z21728) · **watched** | sex-based rights, tier 2 |
-| 6 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van…](https://www.tweedekamer.nl/zoeken?qry=2026Z21153) · their vote meant: to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 6 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van…](https://www.tweedekamer.nl/zoeken?qry=2026Z21153) · their vote meant: to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 27 over het schrappen van 'oogmerk' als bestandde…](https://www.tweedekamer.nl/zoeken?qry=2026Z21007) · their vote meant: to adopt an amendment removing the element of intent ("oogmerk") from the legal definition of human trafficking in the bill (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 24 over het trapsgewijs verhogen van de leeftijd…](https://www.tweedekamer.nl/zoeken?qry=2026Z21006) · their vote meant: against adopting that amendment, leaving the minimum age as the bill had it (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van de leden Kröger en Vliegenthart over de beschikbaarheid van abortuszorg en noodanticonceptie waarborgen in conflictgebieden](https://www.tweedekamer.nl/zoeken?qry=2026Z20841) · their vote meant: to adopt a motion asking the government to guarantee access to abortion care and emergency contraception in conflict zones, under the foreign trade and aid strategy (read by the free session judge) | abortion, tier 1 |
 | 6 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: against adopting that motion (read by the free session judge) | parental rights and education, tier 1 |
-| 6 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Clemminck over een representatief vervolgonderzoek naar de samenhang tussen religieuze achtergrond en lhbti-opvattingen o…](https://www.tweedekamer.nl/zoeken?qry=2026Z20616) | sex-based rights, tier 2 |
-| 6 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Ergin over bij de aanpak van lhbti-discriminatie geen religie of bevolkingsgroep als oorzaak, risicogroep of afzonderlijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z20614) | sex-based rights, tier 2 |
 
-665 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+682 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -54,7 +54,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 1 of 10 debate(s), 2026-01-14 to 2026-10-14.
+- **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 1 of 11 debate(s), 2026-01-14 to 2026-10-15.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 1 debate(s) (not a member), 2026-09-07 to 2026-09-07.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

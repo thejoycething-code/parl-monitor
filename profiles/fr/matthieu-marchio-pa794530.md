@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 16 October 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
-## Votes on our ground (148)
+## Votes on our ground (153)
 
-Recorded positions (148): “contre” 69, “pour” 57, “abstention” 22.
-By area (every vote): assisted dying: “pour” 50, “contre” 24, “abstention” 20; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
+Recorded positions (153): “contre” 69, “pour” 62, “abstention” 22.
+By area (every vote): assisted dying: “pour” 50, “contre” 24, “abstention” 20; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 33, “pour” 8; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 19 Feb 2026 | pour | RN (at the vote) | [l'amendement n° 1296 de M. Lenoir à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5556) · **watched** · their vote meant: to adopt amendment 1296 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 Feb 2026 | contre | RN (at the vote) | [l'amendement n° 151 de M. Clouet et l'amendement identique suivant de rétablissement de l'article 20 sexies (supprimé) de la proposition de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5509) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 
-128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+133 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (34)
 

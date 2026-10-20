@@ -16,18 +16,7 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 15 October 2026).
-
-## Votes on our ground (1)
-
-Recorded positions (1): “pour” 1.
-By area (every vote): free speech and civil liberties: “pour” 1.
-
-Every vote:
-
-| Date | Position | Party at the vote | Vote | Areas |
-|---|---|---|---|---|
-| 15 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de financ…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8806) · bill's areas · their vote meant: to adopt amendment 636 to the text “l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+- Recorded at votes in the store: RN (first 8 October 2026, last 19 October 2026).
 
 ## Committees and groups (1)
 

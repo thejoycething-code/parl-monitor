@@ -49,12 +49,27 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 35 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/sk_rollcalls.py --doc-budget-seconds 600 --budget-seconds "$(bash tools/collector_budget.sh 2100 "$SECONDS" "$(( 600 + ${SK_CHAMBER_SECONDS:-300} ))")" || rc=$?
+python3 tools/sk_rollcalls.py --doc-budget-seconds 600 --budget-seconds "$(bash tools/collector_budget.sh 2100 "$SECONDS" "$(( 900 + ${SK_CHAMBER_SECONDS:-300} ))")" || rc=$?
 # What was said in the Národná rada (tools/sk_chamber.py, remaining speech
 # coverage, 11 October 2026): the debate record of the last three weeks,
 # speech by speech, before the edition so it carries "Said in the chamber".
 # Time-boxed, never fatal, skipped on GitHub.
 bash tools/chamber_step.sh sk "$SECONDS"
+# What a vote is ON, not just its title (19 October 2026, tools/amendment_text.py):
+# for votes that only name an amendment, minority proposal or motion, the committees' joint report (spoločná správa) of the print (src/amendtext_sk.py),
+# matched with the country's taxonomy; a tier-1 term in the text's purpose adds its
+# areas to the vote (amendment_text). After the collector and any reclassify,
+# because it re-applies every cached match the collector's upsert reset. New
+# reads within its budget; the rest wait a week (the backlog is read by
+# jobs/amendtext-backfill.sh, AMENDTEXT_CC="sk"). Its failure (exit other
+# than 0 or 3) is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc sk --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
 # The week ahead (src/agenda.py, tools/country_agenda.py): the agenda read
 # into the store after the collector, so its bills match this week's store
 # and the edition below shows it. Its failure is a [gap] line, never the run's.
@@ -67,6 +82,11 @@ fi
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh sk
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh sk
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   # The weekly edition (src/country_edition.py, tools/sk_monitor.py), to Chris
   # alone by DM, archived to editions/. Once a day: an edition already

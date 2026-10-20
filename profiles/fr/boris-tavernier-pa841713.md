@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (193)
+## Votes on our ground (197)
 
-Recorded positions (193): “contre” 135, “pour” 55, “abstention” 3.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 133, “pour” 47, “abstention” 2; sex-based rights: “contre” 1; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 4, “contre” 1; surrogacy and embryology: “pour” 3.
+Recorded positions (197): “contre” 137, “pour” 57, “abstention” 3.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 133, “pour” 47, “abstention” 2; sex-based rights: “contre” 1; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 
@@ -45,10 +45,10 @@ The latest 20:
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 1008 de Mme Vidal à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5699) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 560 de Mme Mansouri et l'amendement identique suivant à l'article 17 (examen prioritaire) de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5697) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 535 de Mme Mansouri à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5696) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 78 de M. Di Filippo et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi rel…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5695) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, free speech and civil liberties, tier 1 |
+| 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 78 de M. Di Filippo et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi rel…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5695) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 254 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5694) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-173 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

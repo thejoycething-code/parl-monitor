@@ -17,18 +17,17 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 14 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (108)
+## Votes on our ground (107)
 
-Recorded positions (108): “contre” 71, “pour” 24, “abstention” 13.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 61, “pour” 18, “abstention” 13; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 7, “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1.
+Recorded positions (107): “contre” 70, “pour” 24, “abstention” 13.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 61, “pour” 18, “abstention” 13; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 7, “pour” 1; prostitution and trafficking: “pour” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2026 | contre | EPR (at the vote) | [l'amendement n° 3462 de Mme Abomangoli après l'article 3 du projet de loi de finances pour 2027 (première lecture).; on: Projet de loi de f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8782) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | contre | EPR (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · their vote meant: to adopt amendment 244 (to delete the provision) to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · their vote meant: to adopt amendment 728 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
@@ -48,8 +47,9 @@ The latest 20:
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 539 de Mme Mansouri à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5536) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 514 de Mme Mansouri à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5535) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | abstention | EPR (at the vote) | [l'amendement n° 467 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5534) · **watched** | assisted dying, tier 1 |
+| 19 Feb 2026 | contre | EPR (at the vote) | [l'amendement n° 419 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5533) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 287 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 288 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 1 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 7 of 32 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission des affaires économiques**: attended 10 of 18 sitting(s), 2025-10-21 to 2026-05-27.

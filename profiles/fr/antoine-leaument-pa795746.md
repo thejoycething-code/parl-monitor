@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (186)
+## Votes on our ground (190)
 
-Recorded positions (186): “contre” 92, “pour” 90, “abstention” 4.
-By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 76, “pour” 29, “abstention” 1; parental rights and education: “contre” 4, “pour” 4; free speech and civil liberties: “pour” 20, “contre” 12, “abstention” 3; religious freedom: “pour” 14, “contre” 3; marriage and family: “pour” 21, “contre” 1; surrogacy and embryology: “pour” 3.
+Recorded positions (190): “contre” 94, “pour” 92, “abstention” 4.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 76, “pour” 29, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 20, “contre” 12, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 23, “contre” 3; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 25 Feb 2026 | contre | LFI-NFP (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 506 de Mme Mansouri et les amendements identiques suivants de suppression de l'article 16 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5710) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -78,8 +78,8 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 98 of 164 sitting(s), 2024-07-20 to 2026-10-07.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 44 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-10-19.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 43 of 43 sitting(s), 2024-12-19 to 2025-05-28.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 43 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2026-06-03 to 2026-10-06.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s) (2 excused or with a reason given), 2025-06-18 to 2026-05-20.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-06-17 to 2026-10-13.

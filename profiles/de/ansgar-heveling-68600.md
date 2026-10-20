@@ -13,12 +13,32 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 
 Recorded positions (1): “no” 1.
 By area (every vote): free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beisitzer des Vorstandes, ehrenamtlich, Deutsche Gesellschaft für Gesetzgebung e.V. (DGG) |  |  |  |
+|  | Mitglied des Geschäftsführenden Bundesvorstandes, ehrenamtlich, Weißer Ring e.V. |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (ab 10.07.2025), Stiftung Forum Recht |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich (ab 10.07.2025), Stiftung Haus der Geschichte der Bundesrepublik Deutschland |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Anton und Katharina-Kippenberg-Stiftung (Goethe-Museum) |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Stiftung Deutsches Historisches Museum (DHM) |  |  |  |
+|  | Mitglied des Verwaltungsrates, ehrenamtlich, Deutsche Nationalbibliothek |  |  |  |
+|  | Mitglied im Präsidium, Europäische Gemeinschaft Historischer Schützen / Ritterschaft vom Heiligen Sebastianus in Europa |  |  |  |
+|  | Oberregierungsrat beim Ministerium der Finanzen des Landes Nordrhein-Westfalen, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Land Nordrhein-Westfalen |  |  |  |
+|  | Stellv. Sachkundiger Bürger im Kulturausschuss, ehrenamtlich, Rhein-Kreis Neuss |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 26 January 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

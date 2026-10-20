@@ -20,10 +20,10 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 - Recorded at votes in the store: GP (first 19 September 2023, last 28 May 2026).
 
-## Votes on our ground (69)
+## Votes on our ground (71)
 
-Recorded positions (69): “Sí” 38, “No” 18, “Abstención” 13.
-By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 9, “Abstención” 5; parental rights and education: “Sí” 15, “Abstención” 1, “No” 1; free speech and civil liberties: “Abstención” 5, “No” 3, “Sí” 2; religious freedom: “Sí” 2; marriage and family: “Sí” 5, “Abstención” 3, “No” 1; prostitution and trafficking: “Sí” 3, “No” 2, “Abstención” 1; organ donation: “Sí” 2.
+Recorded positions (71): “Sí” 39, “No” 19, “Abstención” 13.
+By area (every vote): abortion: “Sí” 2, “Abstención” 1, “No” 1; assisted dying: “No” 1; conversion practices: “Sí” 1; sex-based rights: “No” 10, “Sí” 10, “Abstención” 5; parental rights and education: “Sí” 15, “Abstención” 1, “No” 1; free speech and civil liberties: “Abstención” 5, “No” 4, “Sí” 2; religious freedom: “Sí” 2; marriage and family: “Sí” 5, “Abstención” 3, “No” 1; prostitution and trafficking: “Sí” 3, “No” 2, “Abstención” 1; organ donation: “Sí” 2.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Sep 2025 | Abstención | GP (at the vote) | [Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánica para la protección de las personas menores de edad en los…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=10/09/2025) | parental rights and education, free speech and civil liberties, tier 1 |
 | 9 Sep 2025 | Sí | GP (at the vote) | [Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refund…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=09/09/2025) | marriage and family, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -492,6 +492,22 @@ MOVEMENT_NOTE = (
     "stood still.*")
 
 
+def _answer_line(conn, vorgang_id):
+    """The Bundesregierung's answer to a question, as one line: who answered,
+    when, and the answer's key sentence verbatim (src/pq_answers.py,
+    tools/pq_answers.py --cc de); '-' while nothing is stored."""
+    from src import pq_answers
+    try:
+        r = conn.execute("SELECT * FROM pq_answers WHERE cc='de' AND question_key=?",
+                         (str(vorgang_id),)).fetchone()
+    except sqlite3.Error:                               # a store before pq_answers
+        return "-"
+    if r is None:
+        return "-"
+    cols = [d[0] for d in conn.execute("SELECT * FROM pq_answers LIMIT 0").description]
+    return oneline(pq_answers.edition_line(dict(zip(cols, r)))).replace("|", "/")
+
+
 def of_type(rows, types):
     return [r for r in rows if (r["vorgangstyp"] or "") in types]
 
@@ -783,8 +799,14 @@ def render_edition(conn, today, review=None, draft_until=None, write=True):
     if not write:
         return text
     path = os.path.join(ROOT, "editions", "de-monitor-{0}.md".format(today))
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(text)
+    # Never a rewrite that goes backwards (19 October 2026): the edition of
+    # 18 October, built by GitHub's backup weekly from a fresh agenda run whose
+    # store then failed to publish, was re-rendered on the Monday by the Mini's
+    # session judge from a store without that run, and its tables went blank.
+    # An edition built from a newer agenda run than this store holds stands
+    # (src/monitor_countdown.stale_rewrite); the job logs a [gap].
+    from src import monitor_countdown as mc
+    mc.write_guarded(conn, "de", path, text)
     return path
 
 
@@ -945,11 +967,13 @@ def countdown(conn, today, vgs=None):
             "board_next": board_next, "inherited": inherited}
 
 
-def key_questions(vgs, today, limit=6):
+def key_questions(vgs, today, limit=6, conn=None):
     """Kleine and Große Anfragen on our ground dated in the last three weeks,
     scored 2 or 3 by the judge (unscored: tier 1 counts 2), one Fraktion's
     questions of one day on one area as one row, best first; as
-    src/country_countdown.render_key_questions reads them."""
+    src/country_countdown.render_key_questions reads them. With `conn`, a
+    row's why is the session judge's two-sentence line where written
+    (src/country_whylines.py, 19 October 2026)."""
     since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=21)).isoformat()
     picked = []
     for r in vgs:
@@ -979,6 +1003,13 @@ def key_questions(vgs, today, limit=6):
         t = _clip(oneline(r["titel"]), 160)
         if t and t not in c["titles"]:
             c["titles"].append(t)
+    if conn is not None:
+        from src import country_whylines
+        lines = country_whylines.load(conn, "de")
+        for c in clusters:
+            line = country_whylines.question_line(lines, "de", c["refs"])
+            if line:
+                c["why"], c["whyline"] = line, True
     clusters.sort(key=lambda c: c["date"] or "", reverse=True)
     clusters.sort(key=lambda c: -c["score"])
     return clusters[:limit]
@@ -1046,7 +1077,7 @@ def _render_edition(conn, today, review=None, draft_until=None):
     out += cd.render_table(further, ce.AREA_LABELS) if further else \
         ["*Nothing on our issues in the published agendas yet.*"]
     out.append("")
-    kq = key_questions(vgs, today)
+    kq = key_questions(vgs, today, conn=conn)
     block = ccd.render_key_questions(kq)
     if block:
         out.append(block.replace("several from one member on one day as one row",
@@ -1097,8 +1128,10 @@ def countdown_notes(conn, today, cdn, pub_note, kq):
              "sittings), {0} row(s) on our ground to {1}{2}. The committee feed's publication "
              "dates (de_agenda) no longer make the week ahead.".format(
                  len(rows), cd.day_label(he.isoformat()),
-                 "; agenda read {0}".format(cd.day_label(run[0])) if run else
+                 "; agenda read {0} (agenda run {1})".format(cd.day_label(run[0]), run[0]) if run else
                  "; no agenda run is stored yet, so the tables hold only petition deadlines")]
+    if run and run[5]:
+        notes.append("The agenda's own state: {0}.".format(oneline(run[5]).rstrip(".")))
     if cdn["missing"]:
         notes.append("Sitting days: no published calendar read for {0}, so the line leaves it out."
                      .format(" or ".join(cdn["missing"])))
@@ -1334,16 +1367,17 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
                      "below; the rest are counted by type.*")
         lines.append("")
         if top_qs:
-            lines.append("| Question | Type | Areas | Stage | Why it matters |")
-            lines.append("|---|---|---|---|---|")
+            lines.append("| Question | Type | Areas | Stage | Why it matters | Answer |")
+            lines.append("|---|---|---|---|---|---|")
             for r in top_qs[:12]:
-                lines.append("| [{0}]({1}) | {2} | {3} | {4} | {5} |".format(
+                lines.append("| [{0}]({1}) | {2} | {3} | {4} | {5} | {6} |".format(
                     oneline(r["titel"] or "?").replace("|", "/"),
                     _dip(r["vorgang_id"], r["titel"]),
                     (r["vorgangstyp"] or "?").replace("|", "/"),
                     _areas(r, names) or "?",
                     (r["stand"] or "?").replace("|", "/"),
-                    _why(r).strip().replace("|", "/") or "-"))
+                    _why(r).strip().replace("|", "/") or "-",
+                    _answer_line(conn, r["vorgang_id"])))
             lines.append("")
             if len(top_qs) > 12:
                 lines.append("_...and {0} more scored 3._".format(
@@ -1593,6 +1627,11 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
 
     # --- Who spoke, on our issues ---
     sp, (protos, first_read, last_read) = speeches(conn, today)
+    # The session judge's English line on what each member argued (the 5CA
+    # card's line, src/country_whylines.py, 19 October 2026), in place of the
+    # German excerpt where written.
+    from src import country_whylines
+    said = country_whylines.load(conn, "de")
     lines.append("## Parliamentarians on our issues ({0})".format(len(sp)))
     lines.append("")
     if sp:
@@ -1611,7 +1650,8 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
                 r["date"] or "?", who.replace("|", "/"),
                 (r["party"] or "-").replace("|", "/"),
                 _areas(r, names) or "?",
-                " ".join((r["excerpt"] or "-").split())[:190].replace("|", "/")))
+                (said.get(country_whylines.item_key("de", "speech", r["speech_id"]))
+                 or " ".join((r["excerpt"] or "-").split())[:190]).replace("|", "/")))
         lines.append("")
         if len(sp) > 20:
             lines.append("_...and {0} more in the window._".format(len(sp) - 20))

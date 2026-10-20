@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (127)
 
 Recorded positions (127): “contre” 97, “pour” 30.
-By area (every vote): abortion: “contre” 1; assisted dying: “contre” 43, “pour” 20; parental rights and education: “contre” 5, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 6; marriage and family: “contre” 28, “pour” 1; surrogacy and embryology: “pour” 3.
+By area (every vote): abortion: “contre” 1; assisted dying: “contre” 43, “pour” 20; free speech and civil liberties: “contre” 25, “pour” 6; marriage and family: “contre” 28, “pour” 1; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 

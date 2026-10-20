@@ -27,6 +27,16 @@ into a count line under its bill rather than listed as a finding: that is
 the Mental Health Bill's 31 votes, which the bill's "parental consent" put
 in area 6.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout). render_edition is now src/monitor_countdown.assemble over
+render_classic: the sitting-days line, big dates, This week and Further
+afield from the shared agenda (country_agenda, src/agendas/ie.py, which maps
+what tools/ie_schedule.py stored), then the questions section as Key
+questions, then Reference (the bills board, Top lines, Dates that matter,
+the divisions, debate, the bills, Coverage). "Coming up" is dropped: the
+tables replace it. A rewrite from a store with an older agenda run keeps
+the edition on disk (src/monitor_countdown.stale_rewrite).
+
 SCORES ARE OPTIONAL. Everything renders with no judge run at all (CLAUDE.md:
 everything runs with TRIAGE=stub). Unscored items are ranked by stage and say
 they are unscored.
@@ -48,6 +58,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
@@ -551,7 +562,9 @@ def coming_up_dm(conn, today):
         " " + "; ".join(clip(t, 60) for t in list(dict.fromkeys(named))[:3]) + "." if named else "")
 
 
-def render_edition(conn, today):
+def render_classic(conn, today):
+    """The edition as it was before the countdown layout (19 October 2026);
+    render_edition re-assembles it."""
     conn.row_factory = sqlite3.Row
     names = area_names()
     day = datetime.date.fromisoformat(today)
@@ -698,6 +711,7 @@ def render_edition(conn, today):
     # Coverage
     n = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731
     out += ["", "## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "ie"),
             "- **Collected:** {0} bills with any event since the Dáil first met ({1} alive, "
             "{2} on our ground), {3} Dáil, {4} Seanad and {5} committee divisions with every "
             "member's vote and party at the vote, {6} amendment divisions read against the "
@@ -715,11 +729,39 @@ def render_edition(conn, today):
                 coverage_line(conn, "debates-", "member speech(es)")),
             "- **Not yet collected:** committee hearings' witnesses (members' words in committee "
             "are read), bill text (PDF only), gov.ie consultations (refused from the laptop), "
-            "statutory instruments and Iris Oifigiúil (its robots.txt forbids collection).",
+            "Iris Oifigiúil (its robots.txt forbids collection); statutory instruments are in the "
+            "secondary legislation line above, without their laying or annulment (the "
+            "Oireachtas laid-documents list is refused by robots.txt).",
             "- **Migration** is matched and stored but not shown, as in every edition here.",
             "- Specification and decisions: [docs/ireland-scope.md]({0}docs/ireland-scope.md).".format(
                 REPO), ""]
     return "\n".join(out)
+
+
+REFERENCE_ORDER = ("Top lines", "Dates that matter", "Divisions", "Debate", "Bills that moved",
+                   "New bills", "Live bills", "Enacted", "Defeated", "Lapsed")
+PROMOTE = (("Questions", "Key questions · {0}"),)
+DROPPED = ("Coming up",)
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import ie as ie_edition
+    return mc.build(conn, ie_edition.COUNTRY, today)
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT above)."""
+    from src import monitor_countdown as mc
+    from src.agendas import ie as ie_agenda
+    from src.editions import ie as ie_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    conn.row_factory = sqlite3.Row
+    notes = mc.notes(conn, ie_edition.COUNTRY, today, cdn, ie_agenda.SOURCE)
+    return mc.assemble(render_classic(conn, today), cdn, today, ie_edition.COUNTRY,
+                       promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
+                       note_lines=notes)
 
 
 def coverage_line(conn, feed, what):
@@ -764,9 +806,15 @@ def dm_summary(conn, today, path=None):
         lines.append("Debate: {0} member(s) on our ground in {1} debate(s). Questions: {2} on "
                      "our ground.".format(len(speeches), len(debate_groups(speeches)),
                                          len(questions)))
-    ahead = coming_up_dm(conn, today)
+    ahead = coming_up_dm(conn, today)       # the schedule's own line (recess, the House out)
     if ahead:
         lines.append(ahead)
+    try:                                    # the countdown's lines (19 October 2026)
+        from src import monitor_countdown as mc
+        lines += mc.dm_lines(countdown(conn, today), today)
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
+    conn.row_factory = sqlite3.Row
     for r in rank_bills(moved + new)[:5]:
         why = r["why_it_matters"]
         lines.append("• {0}{1} ({2}){3}".format(
@@ -797,11 +845,10 @@ def main():
         print(text)
         return 0
     if args.edition:
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(text + "\n")
-        print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
-                                                     text.count("\n") + 1))
+        from src import monitor_countdown as mc
+        if mc.write_guarded(conn, "ie", path, text):
+            print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
+                                                         text.count("\n") + 1))
     if args.dm:
         from src import publish
         print("dm: {0}".format(publish.slack_dm(publish.load_secrets(),

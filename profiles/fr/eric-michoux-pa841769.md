@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 9 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 16 October 2026).
+- Recorded at votes in the store: UDR (first 9 October 2024, last 10 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 19 October 2026).
 
-## Votes on our ground (217)
+## Votes on our ground (227)
 
-Recorded positions (217): “pour” 138, “contre” 74, “abstention” 5.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 115, “contre” 22, “abstention” 2; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 3, “contre” 2, “abstention” 1; free speech and civil liberties: “contre” 18, “pour” 16, “abstention” 1; religious freedom: “pour” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 1.
+Recorded positions (227): “pour” 144, “contre” 78, “abstention” 5.
+By area (every vote): assisted dying: “pour” 115, “contre” 22, “abstention” 2; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 18, “pour” 16, “abstention” 1; marriage and family: “contre” 37, “pour” 9; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 24 Feb 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | UDDPLR (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · their vote meant: to adopt amendment 2187 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+207 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

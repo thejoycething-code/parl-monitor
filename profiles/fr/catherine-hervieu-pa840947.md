@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 - Recorded at votes in the store: ECOS (first 8 October 2024, last 14 October 2026).
 
-## Votes on our ground (227)
+## Votes on our ground (236)
 
-Recorded positions (227): “contre” 128, “pour” 97, “abstention” 2.
-By area (every vote): abortion: “pour” 3; assisted dying: “contre” 126, “pour” 56, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 32, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Recorded positions (236): “contre” 131, “pour” 103, “abstention” 2.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 126, “pour” 56, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 38, “contre” 4; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 19 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 1815 de M. Potier à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5578) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Feb 2026 | contre | ECOS (at the vote) | [l'amendement n° 2031 de M. Bentz à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5577) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-207 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (23)
 

@@ -18,15 +18,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 - Recorded at votes in the store: HOR (first 14 October 2024, last 12 November 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (19)
+## Votes on our ground (23)
 
-Recorded positions (19): “contre” 10, “pour” 9.
-By area (every vote): assisted dying: “contre” 9, “pour” 8; sex-based rights: “contre” 1, “pour” 1.
+Recorded positions (23): “contre” 14, “pour” 9.
+By area (every vote): assisted dying: “contre” 9, “pour” 8; sex-based rights: “contre” 1, “pour” 1; marriage and family: “contre” 4.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 5 Jun 2025 | contre | HOR (at the vote) | [l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2266) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | HOR (at the vote) | [l'amendement n° 44 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2265) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | HOR (at the vote) | [l'amendement n° 43 de Mme Ranc à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2264) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | HOR (at the vote) | [l'amendement n° 26 de M. Bénard à l'article premier de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2263) | marriage and family, tier 2 |
 | 27 May 2025 | contre | HOR (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 May 2025 | pour | HOR (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 20 May 2025 | contre | HOR (at the vote) | [l'amendement n° 657 de Mme Pirès Beaune à l'article 5 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1898) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -43,9 +47,8 @@ Every vote:
 | 13 May 2025 | contre | HOR (at the vote) | [l'amendement n° 393 de M. Bentz à l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1634) | assisted dying, tier 2 |
 | 13 May 2025 | pour | HOR (at the vote) | [le sous-amendmeent n° 776 de Mme Mansouri à l'amendement n° 609 de Mme Firmin Le Bodo à l'article 4 de la proposition de loi relative à l'a…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1633) | assisted dying, tier 2 |
 | 13 May 2025 | contre | HOR (at the vote) | [l'amendement n° 538 de Mme Erodi à l'article 4 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lectu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1632) | assisted dying, tier 2 |
-| 13 May 2025 | contre | HOR (at the vote) | [l'amendement n° 535 de M. Pilato après l'article 3 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première l…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1631) | assisted dying, tier 2 |
-| 28 Jan 2025 | pour | HOR (at the vote) | [l'ensemble de la proposition de loi visant à renforcer la lutte contre les violences sexuelles et sexistes (première lecture).; on: Renforc…](https://www.assemblee-nationale.fr/dyn/17/scrutins/657) · bill's areas | sex-based rights |
-| 28 Jan 2025 | contre | HOR (at the vote) | [l'amendement n° 12 de Mme Capdevielle après l'article 4 de la proposition de loi visant à renforcer la lutte contre les violences sexuelles…](https://www.assemblee-nationale.fr/dyn/17/scrutins/656) · bill's areas | sex-based rights |
+
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

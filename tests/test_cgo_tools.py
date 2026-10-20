@@ -106,6 +106,105 @@ class MpVotePage(unittest.TestCase):
         self.assertIn("Members API", page)                          # the portrait credit stays
 
 
+class FcaToolbar(unittest.TestCase):
+    """Christopher, 19 October 2026: one 5CA sidebar link; the page's sticky
+    toolbar switches By issue / Matrix and MPs / Peers."""
+
+    PAGE = ('<!doctype html><html><head></head><body><div class="banner">x</div><h1>Cross-issue matrix</h1></body></html>')
+
+    def test_one_5ca_link_in_the_sidebar(self):
+        side = home_page.sidebar("/5ca.html")
+        self.assertIn('<span class="nic">◐</span>5CA</a>', side)
+        self.assertNotIn("5ca-sheets.html", side)
+        self.assertNotIn("5CA sheets and matrix", side)
+
+    def test_each_view_gets_the_toolbar_with_its_own_tab_on(self):
+        page = home_page.wrap(self.PAGE, "5ca-peers-matrix.html")
+        self.assertEqual(page.count('class="fca-bar"'), 1)
+        self.assertIn('<a href="/5ca-peers.html" class="">▥ By issue</a>', page)
+        self.assertIn('<a href="/5ca-peers-matrix.html" class="on">▦ Matrix</a>', page)
+        self.assertIn('<a href="/5ca-matrix.html" class="">MPs</a>', page)          # same view, other House
+        self.assertIn('<a href="/5ca-peers-matrix.html" class="on">Peers</a>', page)
+        self.assertIn('<a href="/5ca.html" class="on">', page)                      # the sidebar link is lit
+        self.assertLess(page.index('<div class="cgo-main">'), page.index('class="fca-bar"'))
+        self.assertEqual(home_page.wrap(page, "5ca-peers-matrix.html"), page)
+
+    def test_the_tracker_built_with_its_shell_gets_it_too_and_other_pages_do_not(self):
+        top, bottom = home_page.shell("/5ca.html")
+        built = "<html><body>" + top + "<h1>Where MPs stand</h1>" + bottom + "</body></html>"
+        page = home_page.wrap(built, "5ca.html")
+        self.assertIn('<a href="/5ca.html" class="on">▥ By issue</a>', page)
+        self.assertIn('<a href="/5ca-peers.html" class="">Peers</a>', page)
+        self.assertNotIn("fca-bar", home_page.wrap(self.PAGE, "5ca-sheets.html"))
+        self.assertNotIn("fca-bar", home_page.wrap(self.PAGE, "issues.html"))
+
+
+class FcaChamber(unittest.TestCase):
+    """Christopher, 19 October 2026: a Chamber tab with party tiles, one
+    control bar and a Share menu (docs/cgo-5ca-chamber-controls.html, 1)."""
+
+    def test_the_toolbar_has_three_views_and_the_chamber_is_lit_on_its_page(self):
+        page = home_page.wrap('<html><head></head><body><p>x</p></body></html>', "5ca-peers-chamber.html")
+        self.assertIn('<a href="/5ca-peers.html" class="">▥ By issue</a>', page)
+        self.assertIn('<a href="/5ca-peers-matrix.html" class="">▦ Matrix</a>', page)
+        self.assertIn('<a href="/5ca-peers-chamber.html" class="on">◠ Chamber</a>', page)
+        self.assertIn('<a href="/5ca-chamber.html" class="">MPs</a>', page)
+        self.assertEqual(home_page.active_for("5ca-chamber.html"), "/5ca.html")
+
+    def test_the_chamber_page(self):
+        tool = _tool("make_5ca_web")
+        tmp = tempfile.mkdtemp()
+        tool.CHAMBER_OUTPUTS = {"Commons": os.path.join(tmp, "c.html"), "Lords": os.path.join(tmp, "l.html")}
+        data = json.dumps({"members": [{"i": 1, "n": "A <b>Peer</b></script>", "p": "Crossbench", "s": "Life peer"}],
+                           "placements": {"2": {"1": [0, 3, -1, -1]}}})
+        page = open(tool.write_chamber("Lords", '<option value="2">Assisted dying</option>', "2026-10-19", data),
+                    encoding="utf-8").read()
+        self.assertNotRegex(page, r"__[A-Z_]+__")
+        self.assertIn('const HOUSE = "Lords";', page)
+        self.assertIn("5CA, week of 19 October 2026", page)
+        self.assertIn("CitizenGO staff edition", page)
+        for act in ('data-act="present"', 'data-act="png"', 'data-act="svg"', 'data-act="copy"', 'data-act="link"'):
+            self.assertIn(act, page)
+        self.assertIn('data-arr="party">Party</button>', page)
+        self.assertNotIn("</script>\",", page)                     # the dataset cannot close the script
+        self.assertNotIn("House of Lords · 5CA", page)              # the subtitle line was dropped
+        shutil.rmtree(tmp)
+
+
+class FcaMatrix(unittest.TestCase):
+    """Christopher, 20 October 2026: question tabs over member cards
+    (Everyone first), a focus issue in alphabetical order, Cards / Table;
+    strong and leaning distinct, 0 yellow, no evidence grey."""
+
+    def setUp(self):
+        with open(os.path.join(ROOT, "templates", "fca_matrix.html"), encoding="utf-8") as handle:
+            self.t = handle.read()
+
+    def test_tab_order_and_default(self):
+        order = re.findall(r'^  \["(\w+)", "([^"]+)"', self.t, re.M)
+        self.assertEqual([k for k, _ in order], ["all", "allies", "opp", "mixed", "none"])
+        self.assertEqual(order[0][1], "Everyone")
+        self.assertIn('let group = "all"', self.t)
+
+    def test_issues_alphabetical_and_both_views(self):
+        self.assertIn("localeCompare(DATA.areas[y])", self.t)
+        self.assertIn('data-v="cards">▦ Cards', self.t)
+        self.assertIn('data-v="table">☰ Table', self.t)
+
+    def test_colours_tell_strength_and_mixed_apart(self):
+        self.assertIn('const FILL = ["#1B7F3B","#DDF1DE","#FBD85D","#FBE1DF","#B80000"];', self.t)
+        self.assertIn("inset 0 0 0 2px", self.t)          # leaning: outlined, so it differs from strong when faded
+        self.assertIn('const NONE = "#C9CED6";', self.t)
+
+    def test_the_builder_uses_the_template(self):
+        src = open(os.path.join(ROOT, "tools", "make_5ca_matrix.py"), encoding="utf-8").read()
+        self.assertIn('TEMPLATE = os.path.join(ROOT, "templates", "fca_matrix.html")', src)
+        self.assertNotIn('PAGE = """', src)
+        page = open(os.path.join(ROOT, "partner_site", "5ca-matrix.html"), encoding="utf-8").read()
+        self.assertNotRegex(page, r"__[A-Z_]+__")
+        self.assertIn('class="fca-bar"', page)
+
+
 class FcaPage(unittest.TestCase):
     def setUp(self):
         self.tool = _tool("make_5ca_tracker")
@@ -176,7 +275,7 @@ class WrapSite(unittest.TestCase):
         self.assertEqual(home_page.wrap(tracker, "tracker/index.html"), tracker)
 
     def test_active_links(self):
-        for path, href in (("5ca-peers.html", "/5ca-sheets.html"), ("5ca.html", "/5ca.html"),
+        for path, href in (("5ca-peers.html", "/5ca.html"), ("5ca.html", "/5ca.html"), ("5ca-matrix.html", "/5ca.html"),
                            ("de-issue-abortion.html", "/issues.html"), ("petitions.html", "/petitions.html")):
             self.assertEqual(home_page.active_for(path), href, path)
         # No sidebar link for these since 19 October 2026 (UK focus, no editions).

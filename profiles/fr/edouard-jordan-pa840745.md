@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); RN 
 ## Votes on our ground (114)
 
 Recorded positions (114): “pour” 98, “contre” 16.
-By area (every vote): assisted dying: “pour” 98, “contre” 16; surrogacy and embryology: “pour” 2; organ donation: “pour” 1.
+By area (every vote): assisted dying: “pour” 98, “contre” 16; organ donation: “pour” 1.
 
 The latest 20:
 

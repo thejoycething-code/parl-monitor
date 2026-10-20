@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 15 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 15 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (405)
 
 Recorded positions (405): “contre” 301, “pour” 99, “abstention” 5.
-By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “contre” 300, “pour” 83, “abstention” 5; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 2; marriage and family: “pour” 14; surrogacy and embryology: “contre” 2; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 300, “pour” 83, “abstention” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 14; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
 
 The latest 20:
 

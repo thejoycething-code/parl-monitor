@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 - Recorded at votes in the store: UDR (first 14 October 2024, last 9 July 2025); UDDPLR (first 8 September 2025, last 16 October 2026).
 
-## Votes on our ground (219)
+## Votes on our ground (228)
 
-Recorded positions (219): “pour” 135, “contre” 72, “abstention” 12.
-By area (every vote): abortion: “pour” 1; assisted dying: “pour” 126, “contre” 24, “abstention” 9; sex-based rights: “abstention” 2; parental rights and education: “pour” 2; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
+Recorded positions (228): “pour” 142, “contre” 74, “abstention” 12.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 126, “contre” 24, “abstention” 9; sex-based rights: “abstention” 2; parental rights and education: “pour” 2; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 35, “pour” 10; prostitution and trafficking: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 22 Jun 2026 | pour | UDDPLR (at the vote) | [la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7432) · **watched** · their vote meant: to reject DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 1 Jun 2026 | pour | UDDPLR (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: to adopt amendment 117 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-199 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

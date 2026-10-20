@@ -42,6 +42,12 @@ nobody.
 COMPACT VOTES. Positions are one string per division, one character per member
 in `members` order: Y Aye, N No, P Paired (side not published), O any other
 recorded answer, '.' not on that division.
+
+THE PARTY LINE (additive, 19 October 2026, branch country-member-records):
+each division's `against` lists the members whose Aye or No went against
+their party's majority on it, DERIVED from the division by
+src/party_line.py (no whip is published). The Registers of Members' and
+Senators' Interests are not read: aph.gov.au refuses our client (403).
 """
 
 from __future__ import annotations
@@ -141,8 +147,11 @@ def build(conn, entries, area_names, placements=None, today=None):
         vs = votes[d["division_key"]]
         codes = ["."] * len(listed)
         parties = {}
+        line_rows = []
         for pid, (position, party) in vs.items():
             code = POS_CODE.get(position or "", "O")
+            if pid in index:
+                line_rows.append((index[pid], party, code))
             if pid in index:
                 codes[index[pid]] = code
             p = parties.setdefault(party or "?", {"Y": 0, "N": 0, "P": 0, "O": 0})
@@ -162,6 +171,7 @@ def build(conn, entries, area_names, placements=None, today=None):
             "ayes": d["ayes"], "noes": d["noes"], "pairs": d["pairs"],
             "areas": d["_areas"], "parties": parties, "url": d["source_url"],
             "pos": "".join(codes), "reading": reading,
+            "against": derived_against(line_rows),
         }
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
@@ -201,3 +211,12 @@ def build(conn, entries, area_names, placements=None, today=None):
                                                if d["reading"] == "awaiting sign-off"),
                      "file": r5.file_counts(entries)},
     }
+
+
+def derived_against(rows):
+    """Member indexes whose Y or N went against their party's majority on the
+    division, DERIVED from the roll call (src/party_line.py: parties of three
+    or more Yes/No votes, ties and members with no group line left out). The
+    party is the one the vote record names."""
+    from src import party_line as pl
+    return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))

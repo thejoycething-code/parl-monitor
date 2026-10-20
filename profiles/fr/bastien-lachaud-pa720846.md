@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 ## Votes on our ground (517)
 
 Recorded positions (517): “contre” 427, “pour” 85, “abstention” 5.
-By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 424, “pour” 67, “abstention” 5; free speech and civil liberties: “contre” 2; religious freedom: “pour” 14, “contre” 3; surrogacy and embryology: “contre” 3; organ donation: “contre” 3, “pour” 1.
+By area (every vote): abortion: “pour” 3; assisted dying: “contre” 424, “pour” 67, “abstention” 5; free speech and civil liberties: “contre” 1; religious freedom: “pour” 14, “contre” 2; organ donation: “contre” 2, “pour” 1.
 
 The latest 20:
 

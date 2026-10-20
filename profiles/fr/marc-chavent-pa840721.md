@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 13 October 2026).
+- Recorded at votes in the store: UDR (first 15 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDDPLR (first 8 September 2025, last 19 October 2026).
 
 ## Votes on our ground (315)
 
 Recorded positions (315): “pour” 234, “contre” 71, “abstention” 10.
-By area (every vote): assisted dying: “pour” 223, “contre” 37, “abstention” 7; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 2, “abstention” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
+By area (every vote): assisted dying: “pour” 223, “contre” 37, “abstention” 7; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “abstention” 1, “pour” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 
 The latest 20:
 

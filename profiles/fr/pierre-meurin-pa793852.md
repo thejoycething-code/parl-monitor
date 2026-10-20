@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## Votes on our ground (463)
 
 Recorded positions (463): “pour” 382, “contre” 69, “abstention” 12.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 378, “contre” 55, “abstention” 10; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 2; marriage and family: “contre” 13, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “pour” 3.
+By area (every vote): assisted dying: “pour” 378, “contre” 55, “abstention” 10; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 1; marriage and family: “contre” 13, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 
 The latest 20:
 

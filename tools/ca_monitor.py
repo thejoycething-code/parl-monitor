@@ -47,6 +47,18 @@ weeks after), one row per point on our ground or watched, tagged HOUSE,
 SENATE or JOINT COMMITTEE. Every other section is unchanged; with no agenda
 read the two sections are left out and the edition is exactly as before.
 
+THE COUNTDOWN LAYOUT (Chris, 19 October 2026: the UK's and the other
+editions' layout, in full). render_edition is now src/monitor_countdown.
+assemble over render_classic: the sitting-days line, big dates, This week
+and Further afield through src/country_countdown.timeline (the same
+agenda, plus Canada Gazette comment periods closing inside eight weeks as
+GOVT rows, src/editions/ca.comment_rows, and the provinces' agendas from
+regional_agenda), then Petitions, then Reference (the bills board, Top
+lines, Dates that matter, the divisions, the bills, debate, committees, the
+Gazette, the Supreme Court, 5CA status, Coverage). The two classic tables
+above (week_ahead_section) are dropped from the assembled edition. A
+rewrite from a store with an older agenda run keeps the edition on disk.
+
 A SESSION ENDS. The current session is the newest in the store. A bill of an
 earlier session that never had Royal Assent fell at that session's
 prorogation or dissolution whatever its stored status says (the hard rule:
@@ -70,6 +82,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import ca_store, db  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
@@ -85,6 +98,7 @@ FALLEN_SECTION_DAYS = 60      # a new session lists the last one's falls this lo
 LATEST_GROUPS = 6             # a quiet month still shows the latest divisions
 SPEECH_LINES = 15
 PETITION_LINES = 12
+QUESTION_LINES = 12        # written questions listed (tools/ca_chamber.py)
 SHOW_SCORE = 2                # a scored petition or judgment is shown at this or above
 
 # Fixed dates and what each means. The statutory ones say so.
@@ -520,7 +534,12 @@ def senate_sitting_url(conn, sitting_key):
     return row[0] if row and row[0] else "https://sencanada.ca/en/in-the-chamber/debates/"
 
 
+SPEECH_WHYLINES = 3         # members' lines under one debate (src/country_whylines.py)
+
+
 def debate_section(conn, since, today, names):
+    from src import country_whylines
+    said = country_whylines.load(conn, "ca")
     found = speeches_week(conn, since, today)
     groups, order = {}, []
     for r in found:
@@ -565,6 +584,20 @@ def debate_section(conn, since, today, names):
             " ({0})".format(", ".join("{0} {1}".format(p, n) for p, n in sorted(
                 parties.items(), key=lambda x: -x[1]))) if parties else "",
             names_of(areas, names)))
+        # What each member argued, in one line each, where the session judge
+        # has written it (the 5CA card's line, 19 October 2026); else nothing.
+        shown = 0
+        for sp in g:
+            line = said.get(country_whylines.item_key("ca", "speech", sp["speech_id"]))
+            if line and shown < SPEECH_WHYLINES:
+                lines[-1] += "\n  - {0}{1}: {2}".format(
+                    clip((sp["speaker"] or "?").split(" (")[0], 40),
+                    " ({0})".format(PARTY_SHORT.get(sp["party"], sp["party"])) if sp["party"] else "",
+                    line)
+                shown += 1
+    if any("\n  - " in ln for ln in lines[:SPEECH_LINES]):
+        out[2] = out[2].rstrip("*") + (" Under a debate, one line per member says what they argued, where "
+                                       "the free session judge has read the speech.*")
     out += lines[:SPEECH_LINES]
     if len(lines) > SPEECH_LINES:
         out.append("- and {0} more debate(s).".format(len(lines) - SPEECH_LINES))
@@ -728,6 +761,49 @@ def petition_section(conn, since, today, names):
     return out + [""], groups, best
 
 
+def question_section(conn, since, today, names):
+    """House of Commons written questions on our ground asked or answered
+    this week (tools/ca_chamber.py), one entry each, with the government's
+    response in one line (src/pq_answers.edition_line): who responded and
+    when, or the date it is due. Never the response itself."""
+    from src import pq_answers
+    try:
+        found = [r for r in rows(conn, "SELECT * FROM ca_questions WHERE (date > ? AND date <= ?) "
+                                       "OR (answered > ? AND answered <= ?) ORDER BY date DESC, "
+                                       "question_id DESC", (since, today, since, today))
+                 if visible(r["areas"])]
+    except sqlite3.Error:
+        return []
+    if not found:
+        return []
+    out = ["## Written questions ({0} on our ground, asked or answered this week)".format(
+        len(found)), "",
+           "*Questions on the Order Paper, in the member's own words; the government has 45 days "
+           "to respond. The response's text is on the House's Written Questions site.*", ""]
+    answers = _has_answers(conn)
+    for r in found[:QUESTION_LINES]:
+        ans = conn.execute("SELECT a.*, m.party AS party FROM pq_answers a LEFT JOIN ca_members m "
+                           "ON m.person_id = a.asker_id WHERE a.cc='ca' AND a.question_key=?",
+                           (r["question_id"],)).fetchone() if answers else None
+        line = pq_answers.edition_line(dict(ans)) if ans else (
+            "Answered on {0}.".format(long_date(r["answered"])) if r["answered"] else "No answer yet.")
+        out.append("- [{0}]({1}) **{2}**{3}, {4}: {5} *{6}* *Areas: {7}.*".format(
+            r["question_id"].split("/")[-1].upper(), r["url"], oneline(r["asker"]) or "?",
+            " ({0})".format(ans["party"]) if ans and ans["party"] else "", r["date"],
+            clip(r["title"], 170), line, names_of(visible(r["areas"]), names)))
+    if len(found) > QUESTION_LINES:
+        out.append("- and {0} more.".format(len(found) - QUESTION_LINES))
+    return out + [""]
+
+
+def _has_answers(conn):
+    try:
+        conn.execute("SELECT 1 FROM pq_answers LIMIT 1")
+        return True
+    except sqlite3.Error:
+        return False
+
+
 def gazette_section(conn, since, today, names):
     week = [r for r in rows(conn, "SELECT * FROM ca_gazette_items WHERE date > ? AND date <= ? "
                                   "ORDER BY date DESC", (since, today)) if visible(r["areas"])]
@@ -803,11 +879,28 @@ JOINT_HOSTS = ("www.parl.ca/",)
 def agenda_rows(conn, today):
     """The latest agenda run's points on our ground or watched, dated today or
     later, as src/countdown.py Rows; [] when no agenda was read."""
-    from src import agenda, countdown, latam
+    from src import countdown
+    rows = [row for row, _r in agenda_points(conn, today)]
+    # Secondary legislation (19 October 2026, src/secondary_leg.py): a Canada
+    # Gazette Part I proposal's comment period closing is a GOVT deadline row.
+    far = (datetime.date.fromisoformat(today) + datetime.timedelta(days=70)).isoformat()
+    for row in secondary_leg.countdown_rows(conn, "ca", today, far):
+        row.title = clip(row.title, 160)
+        rows.append(row)
+    return countdown.dedupe(rows)
+
+
+def agenda_points(conn, today):
+    """[(Row, country_agenda record)] behind agenda_rows, before the dedupe:
+    the record gives the session judge's queue its id ('ca:agenda:<item_id>',
+    tools/country_whylines.py). A row's note is the judge's why-line
+    (src/country_whylines.py, 19 October 2026) when written, else none."""
+    from src import agenda, countdown, country_whylines, latam
     run = agenda.latest_run(conn, "ca")
     if not run:
         return []
     wl = latam.watchlist("ca")
+    said = country_whylines.load(conn, "ca")
     out = []
     for r in rows(conn, "SELECT * FROM country_agenda WHERE cc = 'ca' AND last_seen = ? "
                         "AND date >= ? ORDER BY date, time, item_id", (run[0], today)):
@@ -836,10 +929,12 @@ def agenda_rows(conn, today):
             detail.append("watched: " + ", ".join(k.split("/", 1)[-1] for k in watched[:3]))
         hm = r["time"] or ""
         clock = int(hm[:2]) * 60 + int(hm[3:5]) if re.match(r"\d{2}:\d{2}", hm) else 24 * 60 + 1
-        out.append(countdown.Row(date=r["date"], where=where, title=clip(title, 160),
-                                 url=r["url"], detail=oneline("; ".join(detail)) or None,
-                                 areas=areas, clock=clock))
-    return countdown.dedupe(out)
+        out.append((countdown.Row(date=r["date"], where=where, title=clip(title, 160),
+                                  url=r["url"], detail=oneline("; ".join(detail)) or None,
+                                  areas=areas, clock=clock,
+                                  note=said.get(country_whylines.item_key("ca", "agenda", r["item_id"]))),
+                    r))
+    return out
 
 
 def week_ahead_section(conn, today, names):
@@ -866,7 +961,9 @@ def week_ahead_section(conn, today, names):
     return [oneline(x) for x in out], note
 
 
-def render_edition(conn, today):
+def render_classic(conn, today):
+    """The edition as it was before the full countdown layout (19 October
+    2026); render_edition re-assembles it."""
     conn.row_factory = sqlite3.Row
     ca_store.ensure_schema(conn)
     names = area_names()
@@ -912,6 +1009,7 @@ def render_edition(conn, today):
                         "(parliament = ? AND session < ?)", (parl, parl, sess))), default=None)]
 
     petition_lines, pet_groups, pet_best = petition_section(conn, since, today, names)
+    question_lines = question_section(conn, since, today, names)
     gazette_lines, comment = gazette_section(conn, since, today, names)
     court_lines, judgments, leave = courts_section(conn, since, today, names)
     debate_lines = debate_section(conn, since, today, names)
@@ -1041,11 +1139,12 @@ def render_edition(conn, today):
         out.append("*None.*")
     out.append("")
 
-    out += debate_lines + committee_lines + petition_lines + gazette_lines + court_lines
+    out += debate_lines + committee_lines + question_lines + petition_lines + gazette_lines + court_lines
     out += five_ca_section(conn, today, parl, sess, stance, bill_stance, names)
 
     # Coverage
     out += ["## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "ca"),
             "- **Collected:** {0} House and {1} Senate divisions ({2} on our ground, members' "
             "votes with their caucus at the vote), {3} bills ({4} this session), {5} House and "
             "{6} Senate sittings read, {7} committee meetings read, House and Senate ({8} witness "
@@ -1071,9 +1170,9 @@ def render_edition(conn, today):
             "sitting or two of a week can arrive next week; the Supreme Court's pages stop at "
             "Lexum's bot check and resume next run.",
             ("- **Not collected:** the full House Order Paper (only the next sitting's Projected "
-             "Order of Business), written questions, bill texts (PDF), provincial legislatures "
+             "Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures "
              "and courts (CanLII needs a key)." if ahead_note else
-             "- **Not collected:** the sitting calendar, the Order Paper and written questions, "
+             "- **Not collected:** the sitting calendar, the Order Paper, the text of written-question responses, "
              "bill texts (PDF), provincial legislatures and courts (CanLII needs a key)."),
             "- **Unscored:** divisions, bills, speeches, testimony and the Gazette; the judge "
             "scores petitions and Supreme Court judgments only.",
@@ -1093,6 +1192,33 @@ def last_bill_division(conn, r):
     row = conn.execute("SELECT MAX(date) FROM ca_divisions WHERE parliament=? AND session=? "
                        "AND bill_number=?", (r["parliament"], r["session"], r["number"])).fetchone()
     return day_of(row[0]) if row and row[0] else None
+
+
+REFERENCE_ORDER = ("Top lines", "Dates that matter", "Divisions", "Bills that moved", "New bills",
+                   "Live bills", "Royal Assent", "Fallen", "Debate", "Committees", "Canada Gazette",
+                   "Supreme Court", "5CA status")
+PROMOTE = (("Petitions", None),)
+DROPPED = ("This week", "Further afield")
+
+
+def countdown(conn, today):
+    from src import monitor_countdown as mc
+    from src.editions import ca as ca_edition
+    return mc.build(conn, ca_edition.COUNTRY, today)
+
+
+def render_edition(conn, today):
+    """The countdown edition (see THE COUNTDOWN LAYOUT above)."""
+    from src import monitor_countdown as mc
+    from src.agendas import ca as ca_agenda
+    from src.editions import ca as ca_edition
+    conn.row_factory = sqlite3.Row
+    cdn = countdown(conn, today)
+    conn.row_factory = sqlite3.Row
+    notes = mc.notes(conn, ca_edition.COUNTRY, today, cdn, ca_agenda.SOURCE)
+    return mc.assemble(render_classic(conn, today), cdn, today, ca_edition.COUNTRY,
+                       promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
+                       note_lines=notes)
 
 
 def dm_summary(conn, today, path=None):
@@ -1129,6 +1255,12 @@ def dm_summary(conn, today, path=None):
             "*[{0}]* ".format(best(g)) if best(g) is not None else "", g[0]["petition_id"],
             len(g), sum(p["signatures"] or 0 for p in g),
             "\n   _{0}_".format(clip(why, 160)) if why else ""))
+    try:                                    # the countdown's lines (19 October 2026)
+        from src import monitor_countdown as mc
+        lines += mc.dm_lines(countdown(conn, today), today)
+    except Exception as exc:                # noqa: BLE001 - say so, never hide it
+        lines.append(":grey_question: countdown unavailable: {0}".format(str(exc)[:120]))
+    conn.row_factory = sqlite3.Row
     lines.append("_Areas from taxonomy v{0}; Canadian terms not yet reviewed by a Canadian "
                  "campaigner. No verdicts: results and splits only._".format(taxonomy_version()))
     if path:
@@ -1153,10 +1285,9 @@ def main():
         print(text)
         return 0
     if args.edition:
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(text + "\n")
-        print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
+        from src import monitor_countdown as mc
+        if mc.write_guarded(conn, "ca", path, text):
+            print("edition: wrote {0} ({1} lines)".format(os.path.relpath(path, ROOT),
                                                      text.count("\n") + 1))
     if args.dm:
         from src import publish

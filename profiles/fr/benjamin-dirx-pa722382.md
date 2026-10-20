@@ -17,7 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 22 October 2024, last 14 October 2026).
+- Recorded at votes in the store: EPR (first 22 October 2024, last 19 October 2026).
 
 ## Votes on our ground (31)
 
@@ -77,7 +77,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 108 of 292 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 108 of 293 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 5 sitting(s), 2025-06-04 to 2026-05-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2026-04-27 to 2026-04-29.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-05-28 to 2026-04-08.

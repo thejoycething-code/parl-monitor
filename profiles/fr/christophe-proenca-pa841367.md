@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (354)
+## Votes on our ground (363)
 
-Recorded positions (354): “contre” 247, “pour” 94, “abstention” 13.
-By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 243, “pour” 77, “abstention” 11; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 9, “contre” 4, “abstention” 2; marriage and family: “pour” 1; surrogacy and embryology: “contre” 2; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
+Recorded positions (363): “contre” 252, “pour” 97, “abstention” 14.
+By area (every vote): abortion: “pour” 4; assisted dying: “contre” 243, “pour” 77, “abstention” 11; sex-based rights: “pour” 1; religious freedom: “pour” 9, “contre” 4, “abstention” 2; marriage and family: “contre” 5, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 40 de M. Hetzel à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7558) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | abstention | SOC (at the vote) | [l'amendement n° 1059 de Mme Erodi à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7557) · **watched** | assisted dying, tier 1 |
 
-334 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+343 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 86 of 196 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 17 sitting(s), 2026-09-30 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 18 sitting(s), 2026-09-30 to 2026-10-19.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 10 sitting(s), 2026-06-09 to 2026-10-07.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-03-12 to 2026-06-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relative à l'organisation des jeux Olympiques et Paralympiques de 2030**: attended 1 of 1 sitting(s), 2026-01-27 to 2026-01-27.

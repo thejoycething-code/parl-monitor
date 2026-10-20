@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Belgium: what was said in the Chamber's plenary.
+"""Belgium: what was said in the Chamber's plenary, and the written questions put.
 
     python3 tools/be_chamber.py                      # the last three weeks
     python3 tools/be_chamber.py --since 2026-09-01
+    python3 tools/be_chamber.py --only questions     # one feed
     python3 tools/be_chamber.py --dry-run
     python3 tools/be_chamber.py --reclassify
 
@@ -24,11 +25,28 @@ as the debate's title. Each speech is read with both the Dutch and the
 French lists, as the Belgian edition's taxonomies say: a speech can change
 language mid-sentence.
 
-QUESTIONS ARE NOT COLLECTED (yet): data.lachambre.be pages the written
-questions ten at a time with no date and no order (610 requests to find a
-week's), and its bulk archive (45 MB) held deposits only to 7 September on
-9 October 2026 (docs/belgium-scope.md). The oral questions are in this
-record, as the agenda items above.
+WRITTEN QUESTIONS (19 October 2026). data.lachambre.be is no longer a
+route: on 19 October 2026 its /qrva search returned total 0 for legislature
+56 and its /qrva/archive?leg=56 was a 22-byte empty zip (on 9 October it
+paged ten at a time with no date, and the archive stopped at 7 September;
+docs/belgium-scope.md). The Chamber's own website answers instead: the
+search behind its "Questions et reponses ecrites" pages
+(/site/wwwcfm/search/search_new_submit.cfm, db=QRVA, the query the site's
+own "Nouvelles questions" page sends: deposited on or after a date,
+accepted) lists every question deposited since --since on ONE page (523
+since 1 August, 0.8 MB), each with its dossier id
+("56-Bxxx-1454-0196-2025202613065": legislature, bulletin, department,
+number, serial), the author with his member key ("Anthony Dufrane, MR
+(06327)", be_members.member_key), the minister asked, the title, the
+deposit date, the due date ("Date de delai") and whether the answer is
+published. robots.txt allows it; its five-second crawl delay is kept. The
+list is read in French and in Dutch (two requests), so each title is
+classified with both lists, as the speeches are. A question is keyed
+"<legislature>-<department>-<number>" (the bulletin part of the dossier id
+changes when it is printed; the serial is shared by a question put to two
+ministers): one row per minister asked. The question's text and the answer
+are read by src/pq_answers_be.py from the question's own page. The oral
+questions are in this record, as the agenda items above.
 """
 
 from __future__ import annotations
@@ -161,5 +179,106 @@ def configure(client):
     client.set_host_throttle("www.lachambre.be", be.CRAWL_DELAY_S)
 
 
+# --- written questions --------------------------------------------------------------
+
+SEARCH = be.HOST + "/site/wwwcfm/search/search_new_submit.cfm?start=0&language={0}&legislist={1}&db=QRVA&query={2}"
+QRVA_PAGE = (be.HOST + "/kvvcr/showpage.cfm?section=qrva&language={0}&cfm=qrvaXml.cfm?legislat={1}"
+             "&dossierID={2}.xml")
+DOSSIER_ID = re.compile(r"dossierID=((\d+)-B\w{3}-(\d+)-(\d+)-\d+)\.xml", re.I)
+ROW = re.compile(r'(?is)<tr valign="top">(.*?)(?=<tr valign="top">|$)')
+CELL = re.compile(r"(?is)<td[^>]*>\s*<i>(.*?)</i>\s*</td>\s*<td[^>]*>(.*?)</td>")
+AUTHOR = re.compile(r"^(.*?),\s*([^,()]*?)\s*\((\w{5})\)\s*$")
+DMY = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
+ANSWERED = re.compile(r"r[ée]ponse publi|antwoord gepubliceerd|r[ée]ponse re[çc]ue|antwoord ontvangen", re.I)
+
+
+def search_url(lang, since, leg=LEG):
+    from urllib.parse import quote
+    query = "(DEPOTDAT>={0})<and>((accepted)<in>STATUS_SL)".format(since.replace("-", ""))
+    return SEARCH.format(lang, leg, quote(query))
+
+
+def question_key(dossier_id):
+    """'56-Bxxx-1454-0196-2025202613065' -> '56-1454-0196'."""
+    m = DOSSIER_ID.search("dossierID={0}.xml".format(dossier_id))
+    return "{0}-{1}-{2}".format(m.group(2), m.group(3), m.group(4)) if m else None
+
+
+def _iso(dmy):
+    m = DMY.search(dmy or "")
+    return "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1)) if m else None
+
+
+def _plain(markup):
+    return " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", markup or "")).replace("\xa0", " ").split())
+
+
+def parse_question_list(raw):
+    """{key: record} from one language's search result page."""
+    markup = be.decode(raw)
+    out = {}
+    for row in ROW.findall(markup):
+        m = DOSSIER_ID.search(row)
+        if not m:
+            continue
+        rec = {"dossier_id": m.group(1), "key": question_key(m.group(1)), "status": []}
+        for label, value in CELL.findall(row):
+            lab = be.fold(_plain(label))
+            val = _plain(re.sub(r"(?is)<i>.*?</i>", " ", value))
+            rec["status"] += [_plain(x) for x in re.findall(r"(?is)<i>(.*?)</i>", value) if _plain(x)]
+            if lab.startswith("auteur"):
+                a = AUTHOR.match(val)
+                rec["asker"], rec["party"], rec["member_key"] = (
+                    (" ".join(a.group(1).split()), a.group(2) or None, a.group(3)) if a else (val, None, None))
+            elif lab.startswith("departement"):
+                rec["addressee"] = val
+            elif lab.startswith("tit"):
+                rec["title"] = val
+            elif "pot" in lab or "indiening" in lab:
+                rec["date"] = _iso(val)
+            elif "lai" in lab or "termijn" in lab:
+                rec["due"] = _iso(val)
+        out[rec["key"]] = rec
+    return out
+
+
+def questions(run):
+    lists = {}
+    for lang in ("fr", "nl"):
+        try:
+            raw = run.client.get_bytes(search_url(lang, run.since), FEED,
+                                       "qrva-{0}-{1}".format(lang, run.since))
+        except FetchError as exc:
+            run.gap("written questions since {0} ({1}) unreadable: {2}".format(
+                run.since, lang, str(exc)[:100]))
+            return
+        lists[lang] = parse_question_list(raw)
+    fr, nl = lists["fr"], lists["nl"]
+    if not fr and not nl:
+        run.gap("written questions since {0}: the search returned no question".format(run.since))
+        return
+    matched = 0
+    for key in sorted(set(fr) | set(nl)):
+        f, n = fr.get(key) or {}, nl.get(key) or {}
+        base = n or f
+        title_nl, title_fr = n.get("title"), f.get("title")
+        m = cs.classify_question(run.taxes, title_nl, title_fr)
+        if not m:
+            continue
+        matched += 1
+        answered = "yes" if any(ANSWERED.search(s) for s in f.get("status", []) + n.get("status", [])) else None
+        run.question({"question_id": key, "kind": "written", "date": base.get("date"),
+                      "title": title_nl or title_fr,
+                      "text": title_fr if title_nl and title_fr else None,
+                      "asker": base.get("asker"), "party": base.get("party"),
+                      "addressee": n.get("addressee") or f.get("addressee"), "answered": answered,
+                      "url": QRVA_PAGE.format("nl" if n else "fr", LEG, base["dossier_id"])}, m)
+    run.read("qrva:{0}:{1}".format(run.since, run.today), "questions", run.today, None,
+             len(set(fr) | set(nl)), matched, 0)
+    run.log("  [qrva] {0} written question(s) deposited since {1}, {2} on our ground".format(
+        len(set(fr) | set(nl)), run.since, matched))
+
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"speeches": speeches}, doc=__doc__, configure=configure))
+    sys.exit(cs.main(CC, {"speeches": speeches, "questions": questions}, doc=__doc__,
+                     configure=configure))

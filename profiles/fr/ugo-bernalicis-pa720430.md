@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (130)
+## Votes on our ground (139)
 
-Recorded positions (130): “contre” 83, “pour” 46, “abstention” 1.
-By area (every vote): assisted dying: “contre” 78, “pour” 29, “abstention” 1; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 1.
+Recorded positions (139): “contre” 86, “pour” 52, “abstention” 1.
+By area (every vote): assisted dying: “contre” 78, “pour” 29, “abstention” 1; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 7, “contre” 3.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1008 de Mme Vidal à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxièm…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5699) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 1330 de Mme Colin-Oesterlé à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5698) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -73,7 +73,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 87 of 169 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-10-01.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Comité d'évaluation et de contrôle des politiques publiques**: attended 3 of 17 sitting(s), 2024-10-03 to 2026-10-13.
+- **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 17 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des affaires sociales**: attended 3 of 9 sitting(s), 2024-10-16 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2025-03-12 to 2025-06-03.

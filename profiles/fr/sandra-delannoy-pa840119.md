@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 23 December 2025); PO0 (first 7 April 2025, last 7 April 2025); NI (first 3 February 2026, last 13 October 2026).
 
-## Votes on our ground (356)
+## Votes on our ground (366)
 
-Recorded positions (356): “pour” 263, “contre” 60, “abstention” 33.
-By area (every vote): assisted dying: “pour” 262, “contre” 60, “abstention” 33; free speech and civil liberties: “pour” 1.
+Recorded positions (366): “pour” 270, “contre” 63, “abstention” 33.
+By area (every vote): assisted dying: “pour” 262, “contre” 60, “abstention” 33; free speech and civil liberties: “pour” 1; marriage and family: “pour” 7, “contre” 3.
 
 The latest 20:
 
@@ -41,14 +41,14 @@ The latest 20:
 | 25 Feb 2026 | pour | NI (at the vote) | [l'amendement n° 1 du Gouvernement et l'amendement identique suivant à l'article 4 de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5721) · **watched** · their vote meant: to adopt amendment 1 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | NI (at the vote) | [l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5720) · **watched** · their vote meant: to adopt amendment 3 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | NI (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · their vote meant: to adopt amendment 6 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | contre | RN (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | pour | RN (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 24 May 2025 | abstention | RN (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2103) · **watched** | assisted dying, tier 1 |
-| 24 May 2025 | abstention | RN (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2102) · **watched** | assisted dying, tier 1 |
-| 24 May 2025 | pour | RN (at the vote) | [l'amendement n° 862 de M. Valletoux et l'amendement identique suivant après l'article 17 de la proposition de loi relative au droit à l'aid…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2101) · **watched** · their vote meant: to adopt amendment 862 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 May 2025 | pour | RN (at the vote) | [le sous-amendement n° 2733 de Mme Vidal à l'amendement n° 862 de M. Valletoux et à l'amendement identique suivant après l'article 17 de la…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2100) · **watched** · their vote meant: to adopt amendment 2733 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | RN (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 46 de M. Michoux à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2269) | marriage and family, tier 2 |
+| 5 Jun 2025 | contre | RN (at the vote) | [l'amendement n° 27 de M. Boyard à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2268) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | RN (at the vote) | [l'amendement n° 36 de Mme Missoffe à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2267) | marriage and family, tier 2 |
 
-336 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+346 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

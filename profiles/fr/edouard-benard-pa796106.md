@@ -19,10 +19,10 @@ Group spells, as the source dates them: GDR - NUPES (11 January 2024 to 9 June 2
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 16 October 2026).
 
-## Votes on our ground (149)
+## Votes on our ground (158)
 
-Recorded positions (149): “contre” 83, “pour” 54, “abstention” 12.
-By area (every vote): assisted dying: “contre” 81, “pour” 38, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “contre” 1.
+Recorded positions (158): “contre” 86, “pour” 60, “abstention” 12.
+By area (every vote): assisted dying: “contre” 81, “pour” 38, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 7, “contre” 3.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Feb 2026 | contre | GDR (at the vote) | [l'amendement n° 2170 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5605) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 20 Feb 2026 | contre | GDR (at the vote) | [l'amendement n° 280 de M. Bazin et l'amendement identique suivant à l'article 6 de la proposition de loi relative au droit à l'aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5604) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-129 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

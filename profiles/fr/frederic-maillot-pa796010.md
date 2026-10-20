@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (72)
+## Votes on our ground (81)
 
-Recorded positions (72): “contre” 48, “pour” 23, “abstention” 1.
-By area (every vote): assisted dying: “contre” 47, “pour” 20, “abstention” 1; free speech and civil liberties: “pour” 2; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
+Recorded positions (81): “contre” 51, “pour” 28, “abstention” 2.
+By area (every vote): assisted dying: “contre” 47, “pour” 20, “abstention” 1; free speech and civil liberties: “pour” 2; marriage and family: “pour” 5, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 27 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 1196 de M. Bentz à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7769) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | GDR (at the vote) | [l'amendement n° 934 de M. Juvin à l'article 10 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7768) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

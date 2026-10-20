@@ -17,12 +17,12 @@ Group spells, as the source dates them: Dem (10 November 2022 to 9 June 2024); N
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 22 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 22 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (629)
+## Votes on our ground (633)
 
-Recorded positions (629): “contre” 529, “pour” 89, “abstention” 11.
-By area (every vote): abortion: “contre” 4, “pour” 3; assisted dying: “contre” 462, “pour” 74, “abstention” 9; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 3, “abstention” 1; free speech and civil liberties: “contre” 15, “pour” 6, “abstention” 1; religious freedom: “contre” 17, “pour” 1; marriage and family: “contre” 34, “pour” 2; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+Recorded positions (633): “contre” 533, “pour” 89, “abstention” 11.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 462, “pour” 74, “abstention” 9; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 14, “pour” 6, “abstention” 1; religious freedom: “contre” 16, “pour” 1; marriage and family: “contre” 38, “pour” 2; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | abstention | DEM (at the vote) | [l'amendement n° 59 de M. Hetzel à l'article 6 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7665) · **watched** | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 84 de M. Hetzel et les amendements identiques suivants à l'article 6 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7664) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-609 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+613 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

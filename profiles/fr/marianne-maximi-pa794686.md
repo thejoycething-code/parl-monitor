@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (227)
 
 Recorded positions (227): “contre” 163, “pour” 60, “abstention” 4.
-By area (every vote): assisted dying: “contre” 152, “pour” 22, “abstention” 1; parental rights and education: “pour” 4, “contre” 3; free speech and civil liberties: “pour” 20, “contre” 8, “abstention” 3; religious freedom: “pour” 14, “contre” 2; surrogacy and embryology: “pour” 3, “contre” 2.
+By area (every vote): assisted dying: “contre” 152, “pour” 22, “abstention” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 8, “abstention” 3; religious freedom: “pour” 14, “contre” 2; surrogacy and embryology: “pour” 3.
 
 The latest 20:
 
@@ -75,7 +75,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 85 of 262 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 85 of 263 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-10-19.
 - **Délégation aux droits des enfants**: attended 4 of 36 sitting(s), 2024-10-02 to 2026-10-14.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 11 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 10 of 10 sitting(s), 2026-06-23 to 2026-07-15.

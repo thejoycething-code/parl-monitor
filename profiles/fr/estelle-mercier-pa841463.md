@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (506)
 
 Recorded positions (506): “contre” 345, “pour” 149, “abstention” 12.
-By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 339, “pour” 101, “abstention” 8; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “abstention” 2, “contre” 1, “pour” 1; religious freedom: “pour” 9, “contre” 4, “abstention” 1; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “contre” 2; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 3.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 339, “pour” 101, “abstention” 8; sex-based rights: “abstention” 1, “pour” 1; free speech and civil liberties: “abstention” 2, “pour” 1; religious freedom: “pour” 9, “contre” 4, “abstention” 1; marriage and family: “pour” 34, “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 2.
 
 The latest 20:
 
@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 278 sitting(s), 2024-07-20 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 139 of 279 sitting(s), 2024-07-20 to 2026-10-19.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 18 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 21 of 38 sitting(s) (3 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 19 sitting(s), 2026-09-16 to 2026-10-01.

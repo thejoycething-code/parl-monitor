@@ -13,11 +13,11 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (31 March 2021 to 9 January 2022); D66 (6 December 2023 to 22 February 2026).
 
-## Votes on our ground (391)
+## Votes on our ground (398)
 
 Recorded positions (8): “Tegen” 4, “Voor” 4.
-DERIVED positions (383, from the group's vote, X5; not recorded per member): “Voor” 243, “Tegen” 140.
-By area (every vote): abortion: “Tegen” 17, “Voor” 15; assisted dying: “Voor” 18, “Tegen” 14; gender medicine and children: “Voor” 9, “Tegen” 6; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 47, “Tegen” 14; parental rights and education: “Voor” 18, “Tegen” 10; free speech and civil liberties: “Voor” 32, “Tegen” 17; religious freedom: “Voor” 33, “Tegen” 16; marriage and family: “Voor” 32, “Tegen” 14; surrogacy and embryology: “Tegen” 13, “Voor” 8; prostitution and trafficking: “Voor” 45, “Tegen” 29; organ donation: “Voor” 6, “Tegen” 2.
+DERIVED positions (390, from the group's vote, X5; not recorded per member): “Voor” 247, “Tegen” 143.
+By area (every vote): abortion: “Tegen” 18, “Voor” 15; assisted dying: “Voor” 18, “Tegen” 14; gender medicine and children: “Voor” 10, “Tegen” 6; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 47, “Tegen” 15; parental rights and education: “Voor” 18, “Tegen” 10; free speech and civil liberties: “Voor” 34, “Tegen” 18; religious freedom: “Voor” 35, “Tegen” 16; marriage and family: “Voor” 32, “Tegen” 15; surrogacy and embryology: “Tegen” 13, “Voor” 8; prostitution and trafficking: “Voor” 45, “Tegen” 29; organ donation: “Voor” 6, “Tegen” 2.
 
 The latest 20:
 
@@ -25,10 +25,11 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Feb 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Hoogeveen ter vervanging van nr. 32 over een doorschuiffaciliteit bij een overgang krachtens huwelij…](https://www.tweedekamer.nl/zoeken?qry=2026Z03009) | marriage and family, tier 2 |
 | 10 Feb 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Baarle over een landelijk actieplan tegen moslimhaat ontwikkelen](https://www.tweedekamer.nl/zoeken?qry=2026Z02463) | religious freedom, tier 2 |
-| 10 Feb 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Ceulemans en Clemminck over op geen enkele wijze medewerking verlenen aan de totstandkoming van aparte azc's voor lhbti'…](https://www.tweedekamer.nl/zoeken?qry=2026Z02408) | sex-based rights, tier 2 |
+| 10 Feb 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Ceulemans en Clemminck over op geen enkele wijze medewerking verlenen aan de totstandkoming van aparte azc's voor lhbti'…](https://www.tweedekamer.nl/zoeken?qry=2026Z02408) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 4 Feb 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over de DUUP-middelen exclusief inzetten voor mensen die de prostitutie willen verlaten](https://www.tweedekamer.nl/zoeken?qry=2026Z01848) · their vote meant: rejecting the motion to use the DUUP funds only for people who want to leave prostitution (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Feb 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van der Werf c.s. over de positie van kinderen meenemen in de aanpak van femicide](https://www.tweedekamer.nl/zoeken?qry=2026Z01815) | sex-based rights, tier 2 |
 | 4 Feb 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Stoffer c.s. over onverminderd prioriteit geven aan godsdienstvrijheid en het tegengaan van geweld tegen chris…](https://www.tweedekamer.nl/zoeken?qry=2026Z01751) · their vote meant: adopting a motion to keep giving full priority to religious freedom and to countering violence against Christians (read by the free session judge) | religious freedom, tier 1 |
+| 4 Feb 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Ceder over uiterlijk per 24 april niet meer spreken van "de kwestie van de Armeense genocide"](https://www.tweedekamer.nl/zoeken?qry=2026Z01724) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Ceder over uiterlijk per 24 april niet meer spreken van "de…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 4 Feb 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Ceder c.s. over voldoende structurele middelen voor de functie van speciaal gezant voor vrijheid van religie en levensove…](https://www.tweedekamer.nl/zoeken?qry=2026Z01723) · their vote meant: adopting a motion for enough permanent funding for the special envoy for freedom of religion and belief (read by the free session judge) | religious freedom, tier 1 |
 | 4 Feb 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van der Werf c.s. over femicide en huiselijk geweld expliciet meenemen in de gesprekken over de veiligheidsagenda](https://www.tweedekamer.nl/zoeken?qry=2026Z01380) | sex-based rights, tier 2 |
 | 3 Feb 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Stoffer over uitspreken dat de behandeling van het wetsvoorstel inzake draagmoederschap pas voortgezet dient te worden na…](https://www.tweedekamer.nl/zoeken?qry=2026Z02265) · their vote meant: rejecting the motion to hold up the surrogacy bill until the national coordinators on violence against women and human trafficking have given their views (read by the free session judge) | surrogacy and embryology, prostitution and trafficking, tier 1 |
@@ -42,9 +43,8 @@ The latest 20:
 | 9 Dec 2025 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Stoffer en Ceder over het terugdringen van de inzet van jeugdbescherming bij complexe scheidingen](https://www.tweedekamer.nl/zoeken?qry=2025Z21244) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Dobbe over ervaringsdeskundigheid vaker inzetten bij maatregelen in de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2025Z21222) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekweekte embryo's langjarig door laten g…](https://www.tweedekamer.nl/zoeken?qry=2025Z21126) · **watched** · their vote meant: to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 9 Dec 2025 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over de maatschappelijke dialoog over (on)vruchtbaarheid bevorderen](https://www.tweedekamer.nl/zoeken?qry=2025Z21125) · **watched** · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-371 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+378 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

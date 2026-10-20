@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (442)
+## Votes on our ground (451)
 
-Recorded positions (442): “contre” 305, “pour” 128, “abstention” 9.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 300, “pour” 80, “abstention” 8; free speech and civil liberties: “contre” 1; religious freedom: “pour” 11, “contre” 4; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
+Recorded positions (451): “contre” 308, “pour” 134, “abstention” 9.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 300, “pour” 80, “abstention” 8; free speech and civil liberties: “contre” 1; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 40, “contre” 4; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 753 de Mme Blin à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7583) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 729 de M. Bentz à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7582) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-422 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+431 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

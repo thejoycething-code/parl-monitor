@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); GDR (
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (114)
+## Votes on our ground (124)
 
-Recorded positions (114): “pour” 64, “contre” 38, “abstention” 12.
-By area (every vote): assisted dying: “pour” 52, “contre” 36, “abstention” 11; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 12, “contre” 2, “abstention” 1.
+Recorded positions (124): “pour” 71, “contre” 41, “abstention” 12.
+By area (every vote): assisted dying: “pour” 52, “contre” 36, “abstention” 11; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 7, “contre” 3.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Feb 2026 | pour | GDR (at the vote) | [l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5704) · **watched** · their vote meant: to adopt amendment 261 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | GDR (at the vote) | [le sous-amendement n° 2187 de M. Bentz à l'amendement n° 261 de M. Valletoux à l'article 17 (examen prioritaire) de la proposition de loi r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5703) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

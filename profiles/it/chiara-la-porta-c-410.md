@@ -19,8 +19,8 @@ Group spells, as the source dates them: FRATELLI D'ITALIA (18 October 2022 to 3 
 
 ## Votes on our ground (262)
 
-Recorded positions (262): “absent” 166, “no” 67, “aye” 27, “secret” 2.
-By area (every vote): sex-based rights: “absent” 115, “aye” 10, “no” 1; parental rights and education: “absent” 42, “no” 2, “secret” 2; religious freedom: “aye” 6; marriage and family: “no” 30, “aye” 6; surrogacy and embryology: “no” 34, “aye” 5, “absent” 3; prostitution and trafficking: “absent” 6.
+Recorded positions (262): “absent” 164, “no” 68, “aye” 27, “secret” 2, “abstain” 1.
+By area (every vote): abortion: “aye” 1, “no” 1; assisted dying: “abstain” 1; sex-based rights: “absent” 115, “aye” 10, “no” 1; parental rights and education: “absent” 43, “no” 2, “secret” 2; free speech and civil liberties: “no” 1; religious freedom: “aye” 6; marriage and family: “no” 32, “aye” 7, “absent” 1; surrogacy and embryology: “no” 34, “aye” 5, “absent” 3; prostitution and trafficking: “absent” 5.
 
 The latest 20:
 

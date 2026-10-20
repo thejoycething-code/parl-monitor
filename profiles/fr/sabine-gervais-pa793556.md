@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (27 April 2026 to 27 April 2026); Dem
 ## Votes on our ground (332)
 
 Recorded positions (332): “contre” 311, “pour” 21.
-By area (every vote): assisted dying: “contre” 311, “pour” 19; free speech and civil liberties: “pour” 1; religious freedom: “contre” 1; surrogacy and embryology: “contre” 2; prostitution and trafficking: “pour” 1; organ donation: “contre” 2.
+By area (every vote): assisted dying: “contre” 311, “pour” 19; free speech and civil liberties: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 2.
 
 The latest 20:
 

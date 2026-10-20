@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68882`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 3, “no” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “no\_show” 2, “no” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (5)
@@ -28,6 +28,23 @@ Every vote:
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied); Ausschuss für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit (stellvertretendes Mitglied); Haushaltsausschuss (ordentliches Mitglied); Vertrauensgremium (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beisitzerin des Bezirksvorstandes, ehrenamtlich, Volksbund Deutsche Kriegsgräberfürsorge e.V. |  |  |  |
+|  | Bundesministerin (Tätigkeit vor Mitgliedschaft im Bundestag), Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit |  |  |  |
+|  | Mitglied des Parlamentarischen Beirates für Bevölkerung und Entwicklung, ehrenamtlich (ab 17.03.2026), Deutsche Stiftung Weltbevölkerung (DSW) |  |  |  |
+|  | Mitglied des Politischen Beirates, ehrenamtlich, Wirtschaftsforum der SPD e.V. |  |  |  |
+|  | Mitglied des Verwaltungsrates, von Amts wegen (bis 06.05.2025), Kreditanstalt für Wiederaufbau (KfW) |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich (ab 12.12.2025), Friends of the Global Fund Europe |  |  |  |
+|  | Präsidentin, ehrenamtlich (ab 16.09.2025), Help - Hilfe zur Selbsthilfe e.V. |  |  |  |
+|  | Vorsitzende des Parlamentarischen Beirates der Initiative „End Polio Now“, ehrenamtlich (ab 01.08.2025), Rotary International |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 22 July 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

@@ -21,7 +21,7 @@ Group spells, as the source dates them: LaREM (17 March 2020 to 21 June 2022); N
 ## Votes on our ground (425)
 
 Recorded positions (425): “contre” 358, “pour” 66, “abstention” 1.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 327, “pour” 57, “abstention” 1; parental rights and education: “contre” 6; free speech and civil liberties: “contre” 32, “pour” 5; religious freedom: “contre” 2; surrogacy and embryology: “pour” 3, “contre” 2; organ donation: “pour” 1.
+By area (every vote): assisted dying: “contre” 327, “pour” 57, “abstention” 1; free speech and civil liberties: “contre” 31, “pour” 5; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
 
 The latest 20:
 

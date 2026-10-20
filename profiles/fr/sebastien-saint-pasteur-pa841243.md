@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (400)
 
 Recorded positions (400): “contre” 319, “pour” 74, “abstention” 7.
-By area (every vote): assisted dying: “contre” 318, “pour” 65, “abstention” 7; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 2, “contre” 1; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 318, “pour” 65, “abstention” 7; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
 
 The latest 20:
 

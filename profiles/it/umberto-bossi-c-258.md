@@ -17,37 +17,37 @@ Group spells, as the source dates them: LEGA NORD (30 April 1992 to 14 April 199
 
 - Recorded at votes in the store: LEGA (first 24 January 2023, last 11 March 2026).
 
-## Votes on our ground (274)
+## Votes on our ground (279)
 
-Recorded positions (274): “absent” 274.
-By area (every vote): conversion practices: “absent” 3; sex-based rights: “absent” 129; parental rights and education: “absent” 49; free speech and civil liberties: “absent” 5; religious freedom: “absent” 12; marriage and family: “absent” 37; surrogacy and embryology: “absent” 42; prostitution and trafficking: “absent” 9.
+Recorded positions (279): “absent” 279.
+By area (every vote): abortion: “absent” 4; assisted dying: “absent” 2; sex-based rights: “absent” 127; parental rights and education: “absent” 51; free speech and civil liberties: “absent” 6; religious freedom: “absent” 12; marriage and family: “absent” 41; surrogacy and embryology: “absent” 43; prostitution and trafficking: “absent” 7.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 4 Mar 2026 | absent | LEGA (at the vote) | MOZ 1-545 NF - Votazione · bill's areas | abortion, sex-based rights, parental rights and education, surrogacy and embryology, tier 1 |
 | 24 Feb 2026 | absent | LEGA (at the vote) | [PDL 2228 - EM 1.500 - Votazione; on: Modifiche al testo unico delle disposizioni legislative in materia di tutela e sostegno della maternit…](https://www.camera.it/leg19/126?leg=19&idDocumento=2228) · bill's areas | marriage and family |
-| 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione · bill's areas | conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
-| 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
-| 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | conversion practices, sex-based rights, parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-542 NF RIF NO CPV 11 DISP - Votazione · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
+| 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 | 12 Feb 2026 | absent | LEGA (at the vote) | [Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d’Italia; on: Norme per la regolazione dei rapporti tra lo…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
 | 12 Feb 2026 | absent | LEGA (at the vote) | [DDL 2396 - ARTICOLO 1 - Votazione Articolo 1; on: Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d'Italia…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
 | 12 Feb 2026 | absent | LEGA (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d'Italia, in attuaz…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
 | 12 Feb 2026 | absent | LEGA (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d'Italia, in attuaz…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
 | 12 Feb 2026 | absent | LEGA (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d'Italia, in attuaz…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
 | 12 Feb 2026 | absent | LEGA (at the vote) | [ARTICOLO 2 - Votazione Articolo 2; on: Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d'Italia, in attuaz…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
+| 21 Jan 2026 | absent | LEGA (at the vote) | RIS 6-234 - Votazione Risoluzione 6\_00234 · bill's areas | parental rights and education, tier 1 |
+| 21 Jan 2026 | absent | LEGA (at the vote) | RIS 6-229 NO CPV 9, 10, 11, 20 DISP - Votazione Risoluzione 6\_00229 · bill's areas | assisted dying, parental rights and education, tier 1 |
+| 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-526 RIF NO CPV 12 DIS, 6,16 P - Votazione · bill's areas | abortion, tier 1 |
 | 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-529 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-524 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
+| 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-519 NF - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/25 - Votazione Ordine del giorno 9/2423-A E ABB/25; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/24 - Votazione Ordine del giorno 9/2423-A E ABB/24; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/23 - Votazione Ordine del giorno 9/2423-A E ABB/23; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/22 - Votazione Ordine del giorno 9/2423-A E ABB/22; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/21 - Votazione Ordine del giorno 9/2423-A E ABB/21; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/20 - Votazione Ordine del giorno 9/2423-A E ABB/20; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/19 - Votazione Ordine del giorno 9/2423-A E ABB/19; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
-| 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 
-254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+259 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

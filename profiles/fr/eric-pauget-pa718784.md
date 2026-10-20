@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## Votes on our ground (49)
 
 Recorded positions (49): “pour” 26, “contre” 23.
-By area (every vote): assisted dying: “pour” 23, “contre” 6; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 16, “pour” 1.
+By area (every vote): assisted dying: “pour” 23, “contre” 6; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 16, “pour” 1.
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 1330 de Mme Colin-Oesterlé à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5698) · **watched** · their vote meant: to adopt amendment 1330 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 560 de Mme Mansouri et l'amendement identique suivant à l'article 17 (examen prioritaire) de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5697) · **watched** · their vote meant: to adopt amendment 560 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 535 de Mme Mansouri à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5696) · **watched** · their vote meant: to adopt amendment 535 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 78 de M. Di Filippo et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi rel…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5695) · **watched** · their vote meant: to adopt amendment 78 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, free speech and civil liberties, tier 1 |
+| 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 78 de M. Di Filippo et les amendements identiques suivants à l'article 17 (examen prioritaire) de la proposition de loi rel…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5695) · **watched** · their vote meant: to adopt amendment 78 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | pour | DR (at the vote) | [l'amendement n° 254 de M. Hetzel à l'article 17 (examen prioritaire) de la proposition de loi relative au droit à l'aide à mourir (deuxième…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5694) · **watched** · their vote meant: to adopt amendment 254 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

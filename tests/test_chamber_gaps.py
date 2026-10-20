@@ -95,7 +95,10 @@ class SchemaTests(unittest.TestCase):
         # Additive: Poland and Brazil keep their questions.
         self.assertIn("pl_questions", cs.tables("pl"))
         self.assertIn("br_questions", cs.tables("br"))
-        self.assertNotIn("hr_questions", cs.tables("hr"))
+        # Croatia's written questions joined on 19 October 2026 (src/pq_answers.py);
+        # Slovakia's stay in sk_interpellations.
+        self.assertIn("hr_questions", cs.tables("hr"))
+        self.assertNotIn("sk_questions", cs.tables("sk"))
         self.assertTrue(set(cs.TABLES) <= set(db.TABLES))
         names = {r[0] for r in store().execute("SELECT name FROM sqlite_master")}
         self.assertTrue({"hr_speeches", "sk_speeches", "pl_speeches", "br_speeches"} <= names)

@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## Votes on our ground (386)
 
 Recorded positions (386): “nonVotant” 295, “contre” 66, “pour” 24, “abstention” 1.
-By area (every vote): abortion: “nonVotant” 3; assisted dying: “nonVotant” 294, “contre” 61, “pour” 20, “abstention” 1; free speech and civil liberties: “nonVotant” 1; religious freedom: “nonVotant” 2; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 3, “nonVotant” 2; organ donation: “nonVotant” 1.
+By area (every vote): assisted dying: “nonVotant” 294, “contre” 61, “pour” 20, “abstention” 1; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “nonVotant” 1.
 
 The latest 20:
 

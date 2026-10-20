@@ -19,10 +19,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 16 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (327)
+## Votes on our ground (337)
 
-Recorded positions (327): “contre” 208, “pour” 116, “abstention” 3.
-By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 204, “pour” 69, “abstention” 3; free speech and civil liberties: “contre” 1; religious freedom: “pour” 14, “contre” 3; marriage and family: “pour” 32, “contre” 1.
+Recorded positions (337): “contre” 211, “pour” 122, “abstention” 4.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 204, “pour” 69, “abstention” 3; free speech and civil liberties: “contre” 1; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 38, “contre” 4, “abstention” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Feb 2026 | pour | LFI-NFP (at the vote) | [l'article 18 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5714) · **watched** · their vote meant: to adopt article 18 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 394 de Mme Gruet et les amendements identiques suivants à l'article 18 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5713) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-307 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 

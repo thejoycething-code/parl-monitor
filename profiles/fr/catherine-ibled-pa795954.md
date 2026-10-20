@@ -16,12 +16,12 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 14 November 2025, last 13 October 2026).
+- Recorded at votes in the store: EPR (first 14 November 2025, last 19 October 2026).
 
 ## Votes on our ground (64)
 
 Recorded positions (64): “contre” 40, “pour” 19, “abstention” 5.
-By area (every vote): abortion: “contre” 2; assisted dying: “pour” 8, “contre” 7, “abstention” 5; parental rights and education: “contre” 6, “pour” 2; free speech and civil liberties: “contre” 25, “pour” 7, “abstention” 1; religious freedom: “contre” 5; prostitution and trafficking: “pour” 3.
+By area (every vote): abortion: “contre” 2; assisted dying: “pour” 8, “contre” 7, “abstention” 5; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 7; religious freedom: “contre” 5; prostitution and trafficking: “pour” 3.
 
 The latest 20:
 

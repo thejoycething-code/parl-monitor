@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (635)
+## Votes on our ground (638)
 
-Recorded positions (635): “pour” 481, “contre” 130, “abstention” 24.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 475, “contre” 101, “abstention” 22; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 1; religious freedom: “pour” 2; marriage and family: “contre” 28, “pour” 1; surrogacy and embryology: “pour” 6; organ donation: “pour” 1.
+Recorded positions (638): “pour” 483, “contre” 131, “abstention” 24.
+By area (every vote): assisted dying: “pour” 475, “contre” 101, “abstention” 22; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “pour” 2; marriage and family: “contre” 29, “pour” 3; surrogacy and embryology: “pour” 3; organ donation: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 1326 de M. Bloch à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7555) · **watched** · their vote meant: to adopt amendment 1326 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | RN (at the vote) | [l'amendement n° 888 de M. Juvin à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7554) · **watched** · their vote meant: to adopt amendment 888 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-615 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+618 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

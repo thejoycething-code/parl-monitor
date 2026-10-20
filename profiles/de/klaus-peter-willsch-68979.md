@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68979`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (4)
@@ -28,6 +28,38 @@ Every vote:
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (stellvertretendes Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Forschung, Technologie, Raumfahrt und Technikfolgenabschätzung (stellvertretendes Mitglied); Haushaltsausschuss (ordentliches Mitglied); Vertrauensgremium (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (23)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beisitzer des Vorstandes, ehrenamtlich, Bürgeraktion PRO Flughafen |  |  |  |
+|  | Beratender Volkswirt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Beratender Volkswirt - selbständig |  |  |  |
+|  | Bürgermeister (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Schlangenbad/Taunus |  |  |  |
+|  | Kooptiertes Mitglied des Vorstandes, ehrenamtlich, Forum Luft- und Raumfahrt e.V. |  |  |  |
+|  | Mitglied der Gemeindevertretung, ehrenamtlich, Gemeinde Hohenstein |  |  |  |
+|  | Mitglied der Gesellschafterversammlung, ehrenamtlich, edz Energie-Dienstleistungs-Zentrum Rheingau-Taunus GmbH |  |  |  |
+|  | Mitglied der Versammlung der Kuratoren, ehrenamtlich (ab 17.09.2026), Institut für Europäische Politik e.V. (IEP) |  |  |  |
+|  | Mitglied des Aufsichtsrates, ehrenamtlich, Rheingau-Taunus Kultur und Tourismus GmbH |  |  |  |
+|  | Mitglied des Aufsichtsrates, ehrenamtlich, RTK Holding GmbH Beteiligungsgesellschaft des Rheingau-Taunus-Kreises |  |  |  |
+|  | Mitglied des Aufsichtsrates, go4copy.net eG |  |  |  |
+|  | Mitglied des ESPI Advisory Council (ab 26.01.2026), European Space Policy Institute (ESPI) |  |  |  |
+|  | Mitglied des externen Beirates des Forschungszentrums AZARE (Anwendungszentrum für alle regenerativen Energieformen zur Dekarbonisierung von Verkehr, Gebäuden und Industrie), ehrenamtlich, Hochschule RheinMain |  |  |  |
+|  | Mitglied des Kreisausschusses, Rheingau-Taunus-Kreis |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Fraunhofer-Institut für Produktionsanlagen und Konstruktionstechnik (IPK) |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Wissenschaftszentrum Berlin für Sozialforschung (WZB) gemeinnützige GmbH |  |  |  |
+|  | Mitglied des Stiftungsrates (ab 18.09.2025), Stiftung Flucht, Vertreibung, Versöhnung |  |  |  |
+|  | Mitglied des Verwaltungsrates (ab 08.01.2026), Bundesanstalt für Immobilienaufgaben (BImA) |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich, Rheingau-Taunus-Marketing e.V. |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich, Vereinigung von Freunden und Förderern der Vietnamesisch-Deutschen Universität e.V. |  |  |  |
+|  | Stellv. Mitglied des Aufsichtsrates, Gigabitregion FrankfurtRheinMain GmbH |  |  |  |
+|  | Stellv. Mitglied des Verbandsvorstandes, Sparkassenzweckverband Nassau |  |  |  |
+|  | Vertreter des Landrates in der Gesellschafterversammlung, von Amts wegen, Gigabitregion FrankfurtRheinMain GmbH |  |  |  |
+|  | Vorsitzender des Vorstandes, ehrenamtlich, Verein zur Förderung der Wettbewerbswirtschaft e.V. |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 7 October 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

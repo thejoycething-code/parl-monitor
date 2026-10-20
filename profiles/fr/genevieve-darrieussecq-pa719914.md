@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 8 October 2024, last 15 October 2026).
+- Recorded at votes in the store: DEM (first 8 October 2024, last 19 October 2026).
 
 ## Votes on our ground (484)
 
 Recorded positions (484): “contre” 405, “pour” 78, “abstention” 1.
-By area (every vote): assisted dying: “contre” 402, “pour” 73, “abstention” 1; sex-based rights: “contre” 2; free speech and civil liberties: “pour” 1; religious freedom: “contre” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3, “contre” 1; organ donation: “contre” 2, “pour” 1.
+By area (every vote): assisted dying: “contre” 402, “pour” 73, “abstention” 1; sex-based rights: “contre” 2; free speech and civil liberties: “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3; organ donation: “contre” 2, “pour” 1.
 
 The latest 20:
 

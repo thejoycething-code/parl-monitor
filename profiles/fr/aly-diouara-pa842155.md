@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (34)
+## Votes on our ground (42)
 
-Recorded positions (34): “pour” 29, “contre” 4, “abstention” 1.
-By area (every vote): assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 25, “contre” 1.
+Recorded positions (42): “pour” 34, “contre” 7, “abstention” 1.
+By area (every vote): assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 30, “contre” 4.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 15 de Mme Balage El Mariky et les amendements identiques suivants à l'article 1er A de la proposition de loi visant à renfo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2724) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 16 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2723) | marriage and family, tier 2 |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

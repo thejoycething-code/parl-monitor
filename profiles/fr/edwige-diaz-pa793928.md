@@ -18,10 +18,10 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - Recorded at votes in the store: RN (first 9 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
-## Votes on our ground (486)
+## Votes on our ground (488)
 
-Recorded positions (486): “pour” 271, “contre” 151, “abstention” 64.
-By area (every vote): abortion: “pour” 3; assisted dying: “pour” 252, “contre” 93, “abstention” 61; sex-based rights: “abstention” 1; parental rights and education: “contre” 2, “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 15, “contre” 14, “abstention” 2; religious freedom: “contre” 11, “pour” 3; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 3.
+Recorded positions (488): “pour” 273, “contre” 151, “abstention” 64.
+By area (every vote): assisted dying: “pour” 252, “contre” 93, “abstention” 61; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 14, “pour” 14, “abstention” 2; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 33, “pour” 5; surrogacy and embryology: “pour” 1.
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 24 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 1059 de Mme Erodi à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7557) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | RN (at the vote) | [l'amendement n° 756 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7556) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-466 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+468 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -22,7 +22,7 @@ Group spells, as the source dates them: SOC (3 August 2020 to 21 June 2022); NI 
 ## Votes on our ground (519)
 
 Recorded positions (519): “contre” 406, “pour” 103, “abstention” 10.
-By area (every vote): abortion: “contre” 2, “pour” 1; assisted dying: “contre” 403, “pour” 89, “abstention” 9; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 6, “contre” 2; surrogacy and embryology: “contre” 3, “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 2, “pour” 1.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 403, “pour” 89, “abstention” 9; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “pour” 6, “contre” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 2, “pour” 1.
 
 The latest 20:
 

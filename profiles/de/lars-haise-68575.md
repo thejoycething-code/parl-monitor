@@ -9,25 +9,52 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68575`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “abstain” 1, “no” 1.
-By area (every vote): abortion: “no” 1, “yes” 1; free speech and civil liberties: “yes” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “no” 1, “yes” 1; free speech and civil liberties: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 2, against it 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
+| 8 Oct 2026 | no | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Dec 2025 | [Keine digitale Überwachung - Gegen jede Form einer Chatkontrolle](https://dip.bundestag.de/vorgang/-/329373) | 329373 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 
 ## Committees and groups (3)
 
 - **Committees:** Ausschuss für Digitales und Staatsmodernisierung (ordentliches Mitglied); Innenausschuss (stellvertretendes Mitglied); Verkehrsausschuss (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (12)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Fraktionsvorsitzender (bis 01.08.2025), Landratsamt Rems-Murr-Kreis |  |  |  |
+|  | Fraktionsvorsitzender, Stadt Schorndorf |  | income level 1 |  |
+|  | Mitglied des Aufsichtsrates, Stadtwerke Schorndorf GmbH |  |  |  |
+|  | Mitglied des Fachbeirates für Demokratieförderung und Rechtsextremismusprävention, Landratsamt Rems-Murr-Kreis |  |  |  |
+|  | Mitglied des Gemeinderates, Stadt Schorndorf |  |  |  |
+|  | Mitglied des Kreistages, Landratsamt Rems-Murr-Kreis |  |  |  |
+|  | Mitglied des Verwaltungsrates, Kreissparkasse Waiblingen |  | income level 3 |  |
+|  | Parlamentarischer Referent (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Daniel Lindenschmid, MdL |  |  |  |
+|  | Stellv. Vorsitzender des Kreistages (ab 01.08.2025), Landratsamt Rems-Murr-Kreis |  |  |  |
+| Einkommen im Jahr 2025 | Fraktionsvorsitzender, Stadt Schorndorf |  |  |  |
+| Einkommen im Jahr 2025 | Mitglied des Aufsichtsrates, Stadtwerke Schorndorf GmbH |  | income level 1 |  |
+| Einkommen im Jahr 2026 | Fraktionsvorsitzender, Stadt Schorndorf |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 14 October 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

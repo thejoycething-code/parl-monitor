@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 14 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (576)
 
 Recorded positions (576): “contre” 490, “pour” 71, “abstention” 15.
-By area (every vote): abortion: “contre” 3; assisted dying: “contre” 465, “pour” 62, “abstention” 11; parental rights and education: “contre” 5, “abstention” 1; free speech and civil liberties: “contre” 26, “pour” 7, “abstention” 4; religious freedom: “contre” 2; surrogacy and embryology: “contre” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 3.
+By area (every vote): assisted dying: “contre” 465, “pour” 62, “abstention” 11; free speech and civil liberties: “contre” 25, “pour” 7, “abstention” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 2.
 
 The latest 20:
 

@@ -398,6 +398,13 @@ FEEDS = [
     # gaps are in gov_doc_runs and the coverage line.
     ("gov_docs", "last_seen", 31, 31, "Government consultations and publications of the "
      "country editions (tools/gov_docs_step.sh, a step of each country's weekly)"),
+    # Secondary legislation (19 October 2026, src/secondary_leg.py, a step of
+    # 22 country weeklies after gov docs): instruments on our ground,
+    # re-stamped each run while in the year's window; a month without a
+    # sighting means the step stopped everywhere. Each source's runs and gaps
+    # are in sec_leg_runs and the editions' coverage line.
+    ("sec_leg", "last_seen", 31, 31, "Secondary legislation of the country editions "
+     "(tools/secondary_leg_step.sh, a step of each country's weekly)"),
     ("nl_members", "last_seen", 7, 4, "Tweede Kamer members (Netherlands weekly)"),
     ("nl_fracties", "last_seen", 7, 4, "Tweede Kamer fracties (Netherlands weekly)"),
     ("nl_divisions", "last_seen", 31, 31, "Tweede Kamer votes (Netherlands weekly)"),
@@ -741,6 +748,10 @@ FEEDS = [
     ("uy_questions", "last_seen", 7, 4, "Pedidos de informes (Uruguay weekly)"),
     ("uy_sittings", "last_seen", 7, 4, "Diario de Sesiones index (Uruguay weekly)"),
     ("uy_laws", "last_seen", 31, 31, "Laws promulgated, from IMPO (Uruguay weekly)"),
+    # Decrees asked of IMPO (20 October 2026, src/secondary_leg_sources/uy.py):
+    # every run asks at least the three numbers past the newest decree and
+    # re-stamps them, so the table moves every week the step runs.
+    ("uy_decrees", "last_seen", 7, 4, "Decrees asked of IMPO (Uruguay weekly, secondary legislation)"),
     # Venezuela (10 October 2026). MEASURED: every run re-stamps each item the
     # list pages show back to a week before the newest stored, so the table
     # moves every month even when nothing is on our ground.
@@ -1518,6 +1529,11 @@ AWAITING_STEP_UNTIL = {
                           "eleven country weeklies on merge; it fills on the first of them"),
     "gov_docs": ("2026-10-26", "the gov docs step (tools/gov_docs_step.sh) joins 23 "
                      "country weeklies on merge; it fills on the first of them"),
+    "uy_decrees": ("2026-11-01", "the Uruguay weekly's secondary legislation step (IMPO's decrees, "
+                   "20 October 2026) joins it on merge; it fills on the first Saturday run"),
+    "sec_leg": ("2026-11-02", "the secondary legislation step (tools/secondary_leg_step.sh) "
+                "joins 22 country weeklies on merge; it fills on the first with an instrument "
+                "on our ground"),
     # Speeches added to two chamber steps that already stamp their heartbeat
     # with questions (11 October 2026, branch gaps-speeches): excused while
     # empty until the chamber has sat and spoken on our ground. The Sejm sits

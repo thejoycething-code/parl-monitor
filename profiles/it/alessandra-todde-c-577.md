@@ -20,7 +20,7 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (18 October 2022 to 9
 ## Votes on our ground (123)
 
 Recorded positions (123): “absent” 82, “aye” 38, “no” 2, “abstain” 1.
-By area (every vote): sex-based rights: “absent” 78, “aye” 3; surrogacy and embryology: “aye” 35, “absent” 4, “no” 2, “abstain” 1.
+By area (every vote): abortion: “abstain” 1, “aye” 1; sex-based rights: “absent” 78, “aye” 3; parental rights and education: “absent” 1; marriage and family: “aye” 3, “absent” 1; surrogacy and embryology: “aye” 35, “absent” 4, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 1.
 
 The latest 20:
 
@@ -32,12 +32,12 @@ The latest 20:
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/17 ROGGIANI SILVIA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/17 DDL n. 1294; on: Disposizioni p…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/129 E ABB/15, nel testo riformulato, GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/129 E ABB/15, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/14 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/14 DDL n. 1294; on: Disposi…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/13 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/13 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
+| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/13 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/13 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights, tier 1 |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/12 SERRACCHIANI DEBORA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/12 DDL n. 1294; on: Disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/10 BONETTI ELENA (AIV-RE) - Votazione Ordine del giorno 9/1294 E ABB/10 DDL n. 1294; on: Disposizioni per…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/6 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/6 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/129 E ABB/5, come riformulato, GIULIANO CARLA (M5S) - Votazione Ordine del giorno 9/129 E ABB/5, DDL n. 1294; on: Di…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/4 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/4 DDL n. 1294; on: Disposizioni per il…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
+| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/4 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/4 DDL n. 1294; on: Disposizioni per il…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights, parental rights and education, tier 1 |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/2 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Ordine del giorno 9/1294 E ABB/2 DDL n. 1294; on: Disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/1 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/1 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | M5S (at the vote) | [Articolo 18 (Mantenimento) - Votazione Articolo 18 DDL n. 1294; on: Disposizioni per il contrasto della violenza sulle donne e della violen…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |

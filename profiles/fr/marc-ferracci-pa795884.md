@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 16 October 2026).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 19 October 2026).
 
 ## Votes on our ground (110)
 
 Recorded positions (110): “contre” 90, “pour” 20.
-By area (every vote): assisted dying: “contre” 64, “pour” 14; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 20, “pour” 5; religious freedom: “contre” 7; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
+By area (every vote): assisted dying: “contre” 64, “pour” 14; free speech and civil liberties: “contre” 20, “pour” 5; religious freedom: “contre” 6; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -75,7 +75,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 32 of 127 sitting(s) (3 excused or with a reason given), 2025-11-06 to 2026-10-14.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 32 of 128 sitting(s) (3 excused or with a reason given), 2025-11-06 to 2026-10-19.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission des affaires sociales**: attended 3 of 5 sitting(s), 2024-07-20 to 2024-10-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2024-10-16 to 2024-10-16.

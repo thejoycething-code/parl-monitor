@@ -17,12 +17,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 15 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 19 October 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (369)
+## Votes on our ground (378)
 
-Recorded positions (369): “contre” 235, “pour” 134.
-By area (every vote): abortion: “contre” 2; assisted dying: “contre” 224, “pour” 73; parental rights and education: “pour” 3, “contre” 2; free speech and civil liberties: “pour” 19, “contre” 8; religious freedom: “pour” 9, “contre” 3; marriage and family: “pour” 33, “contre” 1; surrogacy and embryology: “contre” 2; organ donation: “contre” 1.
+Recorded positions (378): “contre” 238, “pour” 140.
+By area (every vote): assisted dying: “contre” 224, “pour” 73; free speech and civil liberties: “pour” 19, “contre” 8; religious freedom: “pour” 9, “contre” 2; marriage and family: “pour” 39, “contre” 4; organ donation: “contre” 1.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 156 de Mme Hamelet à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7549) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | contre | ECOS (at the vote) | [l'amendement n° 751 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7548) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+358 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
