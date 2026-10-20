@@ -36,6 +36,21 @@ Drafts: config/eu_divisions.yaml also holds DRAFT readings (`draft: true`,
 nobody: only signed_off counts. The sign-off guide is docs/5ca-eu-readings.md
 (src/eureadings.py).
 
+AUTOMATIC VERDICTS (21 October 2026, branch `parity-verdicts`; Christopher,
+20 October 2026: "Apply scores for me based on our settled positions. No
+human check needed."). src/vote_verdicts.py now covers the EP (country code
+"eu"): every roll call on our ground without a signed verdict gets an
+automatic one where the rules or the free session judge can read it from
+config/settled_positions.yaml. They count here as they do in every other
+5CA, and never like a signed one:
+  * an MEP's SIGNED record decides the column exactly as before; automatic
+    verdicts are used only for an MEP with no signed division attended;
+  * from them alone an MEP is at + (with us on every one attended) or -
+    (against us on any), never ++ or --, and is never capped or capping;
+  * such a row says "AUTOMATIC (n with, m against), not signed off" first
+    in Comments and carries [AUTOMATIC] after the name.
+With neither signed nor automatic verdicts the grid is still not built.
+
 Reads only; never writes the store.
 """
 
@@ -50,6 +65,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, eureadings
+from src import readings5ca as r5
 
 OUT = os.path.join(ROOT, "briefs", "eu-5ca.csv")
 CONFIG = os.path.join(ROOT, "config", "eu_divisions.yaml")
@@ -71,6 +87,21 @@ def signed_divisions(conn, path=None):
     return out
 
 
+def automatic_divisions(conn):
+    """[{vote_id, short, our_side, date}] of the EP's AUTOMATIC verdicts
+    (src/vote_verdicts.py), oldest first; [] without the table."""
+    out = []
+    for vote_id, v in r5.automatic_verdicts(conn, "eu").items():
+        row = conn.execute("SELECT date, label FROM eu_divisions WHERE vote_id = ?",
+                           (vote_id,)).fetchone()
+        if row:
+            out.append({"vote_id": vote_id, "short": r5.clip(row["label"], 90),
+                        "our_side": "favor" if v["side"] == "yes" else "against",
+                        "date": row["date"], "automatic": True})
+    out.sort(key=lambda d: (d["date"] or "", d["vote_id"]))
+    return out
+
+
 def present_on(conn, date):
     """Members who cast any vote (favour, against or abstention) on any roll
     call that sitting day: in the chamber, by the only record the EP keeps."""
@@ -79,7 +110,7 @@ def present_on(conn, date):
         "ON d.vote_id = v.vote_id WHERE d.date = ?", (date,))}
 
 
-def placements(conn, divisions):
+def placements(conn, divisions, automatic=()):
     meps = {r["person_id"]: dict(r) for r in
             conn.execute("SELECT * FROM eu_meps").fetchall()}
     votes = {}
@@ -135,7 +166,24 @@ def placements(conn, divisions):
             col = "-"
         else:
             col = "0"
-        rows.append({"name": m.get("name"), "country": m.get("country"),
+        name = m.get("name")
+        if col == "0" and automatic:
+            aw = aa = 0
+            for d in automatic:
+                pos = (votes.get(pid) or {}).get(d["vote_id"])
+                if pos in (None, "abstention"):
+                    continue
+                if (pos == "favor") == (d["our_side"] == "favor"):
+                    aw += 1
+                else:
+                    aa += 1
+            if aw or aa:
+                col = "-" if aa else "+"
+                name = "{0} [AUTOMATIC]".format(name)
+                notes.insert(0, "AUTOMATIC ({0} with, {1} against), not signed off: placed by "
+                                "automatic verdicts from our settled positions only, at + or - "
+                                "only".format(aw, aa))
+        rows.append({"name": name, "country": m.get("country"),
                      "group": m.get("group_label"), "column": col,
                      "comments": "; ".join(notes)})
     order = {"++": 0, "+": 1, "0": 2, "-": 3, "--": 4}
@@ -168,13 +216,14 @@ def main(argv=None):
         return 0
     conn = db.connect(args.db)
     divisions = signed_divisions(conn, args.config)
-    if not divisions:
+    automatic = automatic_divisions(conn)
+    if not divisions and not automatic:
         print("eu-5ca: NO signed-off divisions - the grid is deliberately "
               "not built. Sign verdicts in config/eu_divisions.yaml first; "
               "a grid on unsigned meanings is the Lords inversion with a "
               "spreadsheet.")
         return 0
-    rows = placements(conn, divisions)
+    rows = placements(conn, divisions, automatic)
     out = args.out
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     with open(out, "w", encoding="utf-8", newline="") as fh:
@@ -182,20 +231,25 @@ def main(argv=None):
         w.writerow(["Decision-Maker", "Country", "Group", "Column",
                     "Comments", "Evidence: " + "; ".join(
                         "{0} ({1})".format(d["short"], d["date"])
-                        for d in divisions)])
+                        for d in divisions)
+                    + ("; plus {0} AUTOMATIC verdict(s), not signed off".format(len(automatic))
+                       if automatic else "")])
         for r in rows:
             w.writerow([r["name"], r["country"], r["group"], r["column"],
                         r["comments"], ""])
     tally = {}
     for r in rows:
         tally[r["column"]] = tally.get(r["column"], 0) + 1
-    print("eu-5ca: {0} MEPs placed over {1} signed division(s) -> {2}"
-          .format(len(rows), len(divisions), out))
+    print("eu-5ca: {0} MEPs placed over {1} signed division(s) and {2} automatic verdict(s) "
+          "-> {3}".format(len(rows), len(divisions), len(automatic), out))
+    print("  {0} placed by automatic verdicts only (at + or -)".format(
+        sum(1 for r in rows if (r["name"] or "").endswith("[AUTOMATIC]"))))
     print("  " + "  ".join("{0} x{1}".format(c, tally.get(c, 0))
                            for c in ("++", "+", "0", "-", "--")))
     capped = sum(1 for r in rows if r["comments"].startswith("CAPPED"))
-    print("  {0} capped at + by the absence rule (latest signed: {1})".format(
-        capped, divisions[-1]["vote_id"]))
+    if divisions:
+        print("  {0} capped at + by the absence rule (latest signed: {1})".format(
+            capped, divisions[-1]["vote_id"]))
     print("  config: {confirmed} signed, {unplaceable} signed evidence-only, {draft} DRAFT "
           "(unsigned), {unread} with no direction. Drafts place nobody; sign in "
           "docs/5ca-eu-readings.md, then --sign-from-doc.".format(**eureadings.counts(entries)))

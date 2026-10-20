@@ -169,6 +169,25 @@ party's derived line, with us or against), the member profiles
 and weighs less than a signed reading), and the per-country staff pages
 (`issue_votes`, the accessor branch country-site-pages calls).
 
+MORE COUNTRIES AND THE OLDER SHEETS (21 October 2026; branch
+`parity-verdicts`, the UK-parity audit's package 2). Four more sources:
+the European Parliament (`EUSource`, cc "eu": config/eu_divisions.yaml's
+signed and drafted readings, the EP's own roll-call labels read by
+`eu_kind`), the Canadian provinces (`ProvSource`, cc "prov": trusted
+recorded divisions only, config/prov_stance.yaml), the Australian states
+(`AusStatesSource`, cc "aus") and Colombia's Senate (`ColombiaSource`, cc
+"co"); provincial and state stages are read by `stage_kind`. A country code
+may now be two to four letters (`parse_id`). On the store of 20 October
+(sha 6bb784d5e0f4) that put 812 EP roll calls on our ground (12 signed, 1
+by rule, 799 for the judge), 418 provincial divisions (63 signed, 353 signed
+evidence only, 1 for the judge) and 13 state divisions (10 for the judge);
+Colombia has none tagged on our ground yet. And the older 5CA tools, which
+read signed readings only, now count automatic verdicts the same way
+(src/readings5ca.py `score`, `automatic_value`): tools/us_5ca.py, ie_5ca.py,
+au_5ca.py, ca_5ca.py, prov_5ca.py, de_5ca.py and make_eu_5ca.py; the newer
+countries' gate also lists a vote with a verdict but no stance entry
+(src/country5ca.with_automatic).
+
 Read-only on the store except `vote_verdicts`; no network; no paid AI.
 """
 
@@ -603,6 +622,232 @@ class CanadaSource(OwnSource):
         return rows
 
 
+# --- the European Parliament, the provinces, the Australian states, Colombia --------------
+#
+# 21 October 2026 (branch `parity-verdicts`, the UK-parity audit's package 2).
+# These four held recorded votes on our ground with no verdict at all: the
+# EP's 812 roll calls, the provinces' 418 trusted recorded divisions, the
+# Australian states' 13 and Colombia's Senate votes (none tagged on our
+# ground yet). Each is one more Source; nothing else in this module changes.
+
+EU_FINAL = (r"motion for a resolution( \(as a whole\))?\s*$", r"ensemble du texte", r"\bas a whole\b",
+            r"vote unique", r"single vote", r"provisional agreement", r"accord provisoire",
+            r"proposition de resolution\s*$", r"draft (legislative )?resolution", r"commission proposal",
+            r"proposition de la commission", r"\bconsent\b", r"approbation")
+EU_PROCEDURAL = (r"request for an urgent decision", r"demande de decision d.urgence", r"\bpostpone",
+                 r"\breport du vote\b", r"\brenvoi en commission\b", r"referral back", r"request for a vote",
+                 r"decision to enter into interinstitutional")
+EU_REJECT = (r"motion to reject", r"proposal to reject", r"rejection proposal", r"proposition de rejet",
+             r"amendments? (to|seeking to) reject", r"rejet de la proposition")
+EU_AMENDMENT = (r"\bam(endment)?s?\.? ?\d", r"§ ?\d", r"\brecital\b", r"\bconsiderant\b", r"\bcitation\b",
+                r"\bvisa\b", r"\barticle \d", r"\bannex\b", r"\bpoint [a-z]{1,2}\b", r"\bparagraph \d")
+_EU_REF = re.compile(r"\b((?:RC-)?[ABC]\d{1,2}-\d{4}/\d{4})")
+
+
+def eu_kind(question):
+    """final | reject | amendment | procedural | other for an EP roll-call
+    label ('Title — A10-0237/2026 – Rapporteur – <what was put>'): read on
+    the part after the title, so a report titled 'Rejection of …' is not a
+    motion to reject. A label that is the title alone records nothing of
+    what was put: 'other', for the judge."""
+    q = " ".join(str(question or "").lower().split())
+    parts = re.split(r"\s+[—]\s+", q, maxsplit=1)
+    tail = parts[1] if len(parts) > 1 else ""
+    if not tail:
+        return "other"
+    tail = fold(tail)
+    for kind, pats in (("procedural", EU_PROCEDURAL), ("reject", EU_REJECT), ("final", EU_FINAL),
+                       ("amendment", EU_AMENDMENT)):
+        for p in pats:
+            if re.search(p, tail):
+                return kind
+    return "other"
+
+
+class EUSource(Source):
+    """The European Parliament: eu_divisions / eu_votes / eu_meps, and the
+    readings in config/eu_divisions.yaml (a MAPPING keyed by decision event,
+    `our_side` favor|against, signed by `signed_off: true`; src/eureadings.py).
+    A signed reading is the verdict; a draft with `our_side` and no `flag`
+    is imported by the rules on a settled-full area like any drafted
+    reading; the rest goes to the judge, with the draft's meaning lines."""
+
+    PATH = os.path.join(CONFIG, "eu_divisions.yaml")
+    DIV_SQL = ("SELECT vote_id AS key, 'plenary' AS chamber, date, label AS question, label AS subject, "
+               "areas, tier, outcome AS result, favor AS yes, against AS no, abstention AS abstain "
+               "FROM eu_divisions")
+    POS_SQL = ("SELECT v.person_id AS member_id, m.name, m.group_label AS party, v.position "
+               "FROM eu_votes v LEFT JOIN eu_meps m ON m.person_id = v.person_id WHERE v.vote_id = ?")
+    WORDS = {"favor": "yea", "favour": "yea", "for": "yea", "against": "nay", "abstention": "abstain"}
+
+    def __init__(self):
+        super().__init__("eu", "European Parliament", ("For", "Against"))
+
+    def path(self, config_dir=None):
+        return os.path.join(config_dir, "eu_divisions.yaml") if config_dir else self.PATH
+
+    def divisions(self, conn):
+        rows = _norm_rows(_rows(conn, self.DIV_SQL))
+        for r in rows:
+            refs = _EU_REF.findall(r.get("question") or "")
+            r["refs"] = [k for k in refs[:1] + [r["key"]] if k]
+            r["watch_key"] = None
+            r["hint"] = None
+        return rows
+
+    def entries(self, config_dir=None):
+        from src import eureadings
+        out = {}
+        for k, e in eureadings.load(self.path(config_dir)).items():
+            e = dict(e or {})
+            e["key"] = str(k)
+            # The EU file says what each lobby MEANT, not why: those lines are
+            # the reasons a rule verdict quotes.
+            e.setdefault("why_yea", e.get("meaning_favor"))
+            e.setdefault("why_nay", e.get("meaning_against"))
+            out[str(k)] = e
+        return out
+
+    def status(self, entry):
+        if not entry:
+            return "none"
+        from src import eureadings
+        return eureadings.status(entry)
+
+    def values(self, entry):
+        side = (entry or {}).get("our_side")
+        if side == "favor":
+            return 1, -1
+        if side == "against":
+            return -1, 1
+        return None, None
+
+    def side(self, word):
+        return self.WORDS.get(fold(word))
+
+    def kind(self, row):
+        return eu_kind(row.get("question"))
+
+    def positions(self, conn, key):
+        return [{"member_id": str(r["member_id"]), "name": r.get("name") or str(r["member_id"]),
+                 "party": r.get("party"), "position": r.get("position"), "derived": False}
+                for r in _rows(conn, self.POS_SQL, (key,))]
+
+    def meaning(self, conn, key):
+        e = self.entries().get(str(key)) or {}
+        if e.get("meaning_favor") and e.get("meaning_against"):
+            return {"yes": clean(e["meaning_favor"]), "no": clean(e["meaning_against"])}
+        return None
+
+    def meanings(self, conn, keys):
+        entries = self.entries()
+        out = {}
+        for k in keys:
+            e = entries.get(str(k)) or {}
+            out[k] = ({"yes": clean(e["meaning_favor"]), "no": clean(e["meaning_against"])}
+                      if e.get("meaning_favor") and e.get("meaning_against") else None)
+        return out
+
+
+# The Westminster stage words the provincial and Australian state records carry.
+STAGE_KIND = ((r"production of documents|contempt|adjourn|closure|time allocation|suspension of "
+               r"standing orders|procedur|quorum|motion de report|\bhoist\b|previous question", "procedural"),
+              (r"third reading|troisieme lecture|adoption du projet|^adoption$|passage", "final"),
+              (r"second reading|deuxieme lecture|adoption du principe", "final"),
+              (r"committee of the whole|in committee|consideration in detail|amendment|amendement|"
+               r"etude detaillee", "amendment"),
+              (r"^motion$", "final"))
+
+
+def stage_kind(stage, question):
+    """The kind of a provincial or Australian state division: its recorded
+    stage first, then the English wording."""
+    s = fold(stage)
+    if s:
+        for pat, kind in STAGE_KIND:
+            if re.search(pat, s):
+                return kind
+    return english_kind(question)
+
+
+class ProvSource(OwnSource):
+    """The Canadian provinces (prov_divisions, prov_votes; src/prov_store.py):
+    only RECORDED divisions whose tally check passed (positions_ok = 1),
+    the ones tools/prov_5ca.py trusts. Readings in config/prov_stance.yaml,
+    tools/prov_5ca.py's format (yea/nay, `draft: true`, `placeable: false`;
+    `bills:` sponsorship); its status follows tools/prov_5ca.status, where
+    `placeable: false` outranks a draft."""
+
+    def __init__(self):
+        super().__init__(
+            "prov", "Canadian provinces", ("Yea", "Nay"),
+            "SELECT d.division_key AS key, upper(d.prov) || ' legislature' AS chamber, d.date, "
+            "TRIM(COALESCE(d.stage, '') || ': ' || COALESCE(d.question, '')) AS question, "
+            "COALESCE(b.title_en, d.vote_on) AS subject, d.stage, d.areas, d.tier, d.bill_key, d.result, "
+            "d.yeas AS yes, d.nays AS no, d.abstentions AS abstain FROM prov_divisions d "
+            "LEFT JOIN prov_bills b ON b.bill_key = d.bill_key "
+            "WHERE d.kind = 'recorded' AND d.positions_ok = 1",
+            "SELECT v.member_key AS member_id, m.name, v.party_at_vote AS party, v.position "
+            "FROM prov_votes v LEFT JOIN prov_members m ON m.member_key = v.member_key "
+            "WHERE v.division_key = ? AND v.member_key IS NOT NULL",
+            {"yea": "yea", "nay": "nay", "abstain": "abstain", "pour": "yea", "contre": "nay",
+             "abstention": "abstain"})
+
+    def status(self, entry):
+        if not entry:
+            return "none"
+        if entry.get("placeable") is False:
+            return "unplaceable"
+        if entry.get("yea") is None and entry.get("nay") is None and entry.get("sponsored") is None:
+            return "unread"
+        if entry.get("draft"):
+            return "draft"
+        return "confirmed"
+
+    def kind(self, row):
+        return stage_kind(row.get("stage"), row.get("question"))
+
+
+class AusStatesSource(OwnSource):
+    """The Australian states and the ACT (aus_divisions, aus_votes;
+    tools/au_states.py). No stance file and no 5CA sheet yet: their verdicts
+    show wherever src/vote_verdicts.combined is read."""
+
+    def __init__(self):
+        super().__init__(
+            "aus", "Australian states", ("Aye", "No"),
+            "SELECT division_key AS key, upper(state) || ' ' || COALESCE(chamber, '') AS chamber, date, "
+            "TRIM(COALESCE(heading, '') || ' (' || COALESCE(stage, '') || '): ' || COALESCE(question, '')) "
+            "AS question, heading AS subject, stage, areas, NULL AS tier, bill_keys AS bill_ids, result, "
+            "ayes AS yes, noes AS no, NULL AS abstain FROM aus_divisions",
+            "SELECT v.member_key AS member_id, m.name, NULL AS party, v.vote AS position "
+            "FROM aus_votes v LEFT JOIN aus_members m ON m.member_key = v.member_key "
+            "WHERE v.division_key = ?",
+            {"aye": "yea", "no": "nay"}, refs=_au_refs)
+
+    def kind(self, row):
+        return stage_kind(row.get("stage"), row.get("question"))
+
+
+class ColombiaSource(OwnSource):
+    """Colombia's Senate (co_divisions, co_votes; tools/co_rollcalls.py). No
+    stance file and no 5CA sheet; no vote is tagged on our ground yet, so it
+    is offered nothing until the collector tags one."""
+
+    def __init__(self):
+        super().__init__(
+            "co", "Colombia", ("Sí", "No"),
+            "SELECT division_key AS key, chamber, date, question, question AS subject, areas, "
+            "NULL AS tier, bill_key, NULL AS result, yes, no, NULL AS abstain FROM co_divisions",
+            "SELECT v.member_key AS member_id, m.name, m.party, v.position FROM co_votes v "
+            "LEFT JOIN co_members m ON m.member_key = v.member_key WHERE v.division_key = ?",
+            {"yes": "yea", "si": "yea", "no": "nay"})
+
+    def kind(self, row):
+        from src import country5ca as c5
+        return c5.vote_kind(row.get("question"))[0]
+
+
 def _sources():
     from src import country5ca as c5
     out = {cc: SpecSource(cc) for cc in c5.COUNTRIES}
@@ -643,6 +888,10 @@ def _sources():
         "FROM de_divisions",
         "SELECT person_id AS member_id, NULL AS name, NULL AS party, position FROM de_votes "
         "WHERE vote_id = ?", {"yes": "yea", "no": "nay", "abstain": "abstain"}, refs=lambda r: [])
+    out["eu"] = EUSource()
+    out["prov"] = ProvSource()
+    out["aus"] = AusStatesSource()
+    out["co"] = ColombiaSource()
     return out
 
 
@@ -1128,7 +1377,7 @@ def group_id(cc, members):
     return "{0}:{1}+{2}@{3}".format(cc, keys[0], len(keys) - 1, h)
 
 
-_GID = re.compile(r"^(?P<cc>[a-z]{2}):(?P<key>.+?)(?:\+(?P<n>\d+)@(?P<h>[0-9a-f]{8}))?$")
+_GID = re.compile(r"^(?P<cc>[a-z]{2,4}):(?P<key>.+?)(?:\+(?P<n>\d+)@(?P<h>[0-9a-f]{8}))?$")
 
 
 def parse_id(iid):

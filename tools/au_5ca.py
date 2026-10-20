@@ -45,6 +45,13 @@ THE ABSENCE RULE: a member at ++ who held the seat on the date of the area's
 latest DECISIVE signed division (our side +2) but recorded no Aye or No on it
 is capped at +. Hansard lists only those who voted or paired.
 
+AUTOMATIC VERDICTS (21 October 2026, src/readings5ca.py): a division with no
+signed reading and an automatic verdict from our settled positions
+(src/vote_verdicts.py) scores its Ayes and Noes at +1 / -1, never +/-2,
+weighs under every signed act (weight 1), is never decisive for the absence
+rule, and is labelled AUTOMATIC; such a division is listed on its area even
+with no stance entry.
+
 Output: <out-dir>/au-5ca-<house|senate>-<area-slug>.csv, a stable name per sheet.
 """
 
@@ -65,7 +72,7 @@ from src import readings5ca as r5  # noqa: E402
 STANCE_PATH = os.path.join(ROOT, "config", "au_stance.yaml")
 DOC_PATH = os.path.join(ROOT, "docs", "5ca-au-readings.md")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
-WEIGHTS = {"vote": 5}
+WEIGHTS = {"vote": 5, r5.AUTO_KIND: r5.AUTO_WEIGHT}
 SIDE = {"Aye": "yea", "No": "nay"}
 HIDDEN = (11,)                  # migration: never on a sheet
 LABELS = {"yea": "Aye", "nay": "No"}
@@ -75,10 +82,11 @@ def _areas(text):
     return json.loads(text or "[]")
 
 
-def listed(d, area, entries):
+def listed(d, area, entries, automatic=None):
     if area not in _areas(d["areas"]):
         return False
-    return d["division_key"] in entries or area in _areas(d["own_areas"])
+    return (d["division_key"] in entries or area in _areas(d["own_areas"])
+            or d["division_key"] in (automatic or {}))
 
 
 def offices(conn, chamber):
@@ -124,14 +132,18 @@ def speech_lines(conn, area, chamber):
     return out
 
 
-def build_rows(conn, area, chamber, entries, today=None):
+def build_rows(conn, area, chamber, entries, today=None, automatic=None):
+    """(rows, divisions listed, the latest decisive division). `automatic`:
+    {division key: verdict} from src/readings5ca.automatic_verdicts (None:
+    signed readings only, as before 21 October 2026)."""
+    automatic = automatic or {}
     today = today or datetime.date.today().isoformat()
     members = {r["person_id"]: dict(r) for r in conn.execute("SELECT * FROM au_members")}
     sitting = {k for k, m in members.items() if m["house"] == chamber and m["current"]}
     spells = offices(conn, chamber)
     divisions = [dict(r) for r in conn.execute(
         "SELECT * FROM au_divisions WHERE chamber=? ORDER BY date, number", (chamber,))]
-    divisions = [d for d in divisions if listed(d, area, entries)]
+    divisions = [d for d in divisions if listed(d, area, entries, automatic)]
     votes = {d["division_key"]: {r["person_id"]: (r["position"], r["party"]) for r in conn.execute(
         "SELECT person_id, position, party FROM au_votes WHERE division_key=?", (d["division_key"],))}
         for d in divisions}
@@ -156,9 +168,9 @@ def build_rows(conn, area, chamber, entries, today=None):
                 r["lines"].append(label + " [paired: side not published, no direction]")
                 continue
             r["voted"] = True
-            s, why = r5.value(entry, SIDE[position])
+            s, why, kind = r5.score(entry, SIDE[position], automatic.get(d["division_key"]))
             if s is not None:
-                r["scored"].append((s, d["date"] or "", label, "vote"))
+                r["scored"].append((s, d["date"] or "", label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 120)))
             else:
                 r["lines"].append("{0} [{1}]".format(label, r5.not_placed(entry)))
@@ -193,20 +205,21 @@ def build_rows(conn, area, chamber, entries, today=None):
     return r5.sort_rows(rows), divisions, latest
 
 
-def run(conn, area, chamber, entries, names, out_dir, log=print):
-    rows, divisions, latest = build_rows(conn, area, chamber, entries)
+def run(conn, area, chamber, entries, names, out_dir, log=print, automatic=None):
+    rows, divisions, latest = build_rows(conn, area, chamber, entries, automatic=automatic)
     if not any(r["n_events"] for r in rows):
         return None
     name = names.get(area, "area {0}".format(area))
     path = os.path.join(out_dir, "au-5ca-{0}-{1}.csv".format(chamber, r5.slug(name)))
     signed, unsigned = r5.area_counts(divisions, entries)
-    tally = r5.write_sheet(path, rows, r5.readings_line(signed, unsigned, name))
+    auto = r5.automatic_count([d["division_key"] for d in divisions], entries, automatic)
+    tally = r5.write_sheet(path, rows, r5.readings_line(signed, unsigned, name, auto))
     sitting = [r for r in rows if r["sitting"]]
     log("{0} {1}: {2} sitting (+{3} former), {4} with evidence, {5} placed; {6} division(s), "
-        "readings {7} signed / {8} unsigned -> {9}".format(
+        "readings {7} signed / {8} -> {9}".format(
             chamber, name, len(sitting), len(rows) - len(sitting),
             sum(1 for r in rows if r["n_events"]), sum(1 for r in sitting if r["column"] != "0"),
-            len(divisions), signed, unsigned,
+            len(divisions), signed, "{0} unsigned{1}".format(unsigned, ", {0} automatic".format(auto) if auto else ""),
             os.path.relpath(path, ROOT) if path.startswith(ROOT) else path))
     log("    " + "  ".join("{0} x{1}".format(c, tally[c]) for c in r5.COLUMNS))
     if latest is not None:
@@ -262,16 +275,20 @@ def main():
         return 1
     names = intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml"))
     conn = au_store.ensure_schema(db.init_db(db.connect(args.db)))
+    automatic = r5.automatic_verdicts(conn, "au")
     areas = sorted(a for a in names if a not in excluded) if args.all else [args.area]
     chambers = ("house", "senate") if args.all else (args.chamber,)
     written = 0
     for chamber in chambers:
         for area in areas:
-            written += run(conn, area, chamber, entries, names, args.out_dir) is not None
+            written += run(conn, area, chamber, entries, names, args.out_dir,
+                           automatic=automatic) is not None
     counts = r5.file_counts(entries)
     print("\n{0} sheet(s). config/au_stance.yaml: {confirmed} signed, {unplaceable} signed "
           "evidence-only, {draft} DRAFT (unsigned), {unread} unread.".format(written, **counts))
-    if not counts["confirmed"]:
+    print("  {0} automatic verdict(s) from our settled positions (src/vote_verdicts.py) place at "
+          "+ or - only, never ++ or --.".format(len(automatic)))
+    if not counts["confirmed"] and not automatic:
         print("  NO SIGNED READINGS: nobody is placed; every sheet is an evidence list.\n"
               "  Sign in docs/5ca-au-readings.md, then --sign-from-doc.")
     print("  Target is blank: the campaigner's call. Never posted anywhere.")
