@@ -339,8 +339,9 @@ class AgendaTests(unittest.TestCase):
         client, inner = self.client("User-agent: *\nDisallow: /leg19/\n")
         got = it_agenda.fetch(client, "2026-10-12", 14, log=quiet)
         self.assertEqual(got.points, [])
-        self.assertEqual(len(got.gaps), 1)
-        self.assertIn("robots.txt disallows", got.gaps[0])
+        # The calendar and (20 October 2026) the two committee weeks: each a gap.
+        self.assertEqual(len(got.gaps), 3)
+        self.assertTrue(all("robots.txt disallows" in g for g in got.gaps), got.gaps)
         self.assertEqual(inner.asked, [])
 
     def test_unreachable_robots_skips_the_host(self):
@@ -355,7 +356,9 @@ class AgendaTests(unittest.TestCase):
         got = it_agenda.fetch(client, "2026-10-12", 14, log=quiet)
         self.assertFalse(got.gaps)
         self.assertTrue(got.points)
-        self.assertEqual(len(inner.asked), 2)
+        # The calendar list and calendar, and the two committee weeks' grids
+        # (the index fixture links no convocation).
+        self.assertEqual(len(inner.asked), 4)
 
 
 class PetitionTests(unittest.TestCase):

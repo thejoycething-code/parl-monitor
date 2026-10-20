@@ -67,6 +67,39 @@ parliament's own open data, no key, no login, nothing behind a bot check):
       (robots_guard.PERMISSIONS, #229), 2.5 s between requests (#196).
       DE_SIDEJOBS=0 switches it off.
 
+COMMITTEE SEATS FOR SIX MORE COUNTRIES (20 October 2026, branch
+parity-committees, UK-parity package 5). Every source is the parliament's
+own publication; the HTML ones are asked through src/robots_guard:
+
+  hr  Hrvatski sabor, www.sabor.hr/hr/radna-tijela/odbori-i-povjerenstva
+      (the 29 committees of the 11th Sabor) and each committee's page: its
+      Predsjednik/ca, Potpredsjednik/ca and Članovi, each linking the
+      member's page, whose slug is hr_members' key. "Imenovani članovi"
+      (outside experts the Sabor appoints) are not members of parliament and
+      are left out. 30 requests.
+  pt  Assembleia da República open data, OrgaoComposicao<leg>_json.txt
+      (DAComposicaoOrgaos.aspx, the same folder pattern as InformacaoBase):
+      every committee, sub-committee and working group of the XVII
+      legislature with each deputy's current situation (Efetivo / Suplente,
+      sioDtFim empty) and office (Presidente, Vice-Presidente...), keyed by
+      depCadId = pt_members.cad_id. Three requests, 5 MB.
+  be  Chamber, www.dekamer.be committee composition pages (LstCom.cfm, the
+      list; com.cfm?com=<id>, each committee): Voorzitter(s),
+      Ondervoorzitters, Vaste Leden, Plaatsvervangers, by party, each
+      linking the member's cvview54 key = be_members.member_key. robots.txt
+      asks 5 s between requests: about 40 requests, 3.5 minutes.
+  ie  Oireachtas API /v1/members (Dáil 34, Seanad 27): each member's
+      committees with their own date range and role; current ones only
+      (memberDateRange end empty). Added beside the register (ie-register).
+  us  congress-legislators (public domain, unitedstates.github.io):
+      committee-membership-current.json and committees-current.json, every
+      committee and subcommittee seat by bioguide with its title (Chairman,
+      Ranking Member). Added beside the financial disclosures (us-fd).
+  sk  NOT BUILT: the Národná rada's committee pages (sid=vybory) are not in
+      its open data, and since 20 October 2026 www.nrsr.sk answers with a
+      BunkerWeb bot check and a robots.txt that disallows everything. Never
+      worked around; a gap until the open data carries committees.
+
 NOT BUILT, and why (docs/country-parity-handover.md has the table):
   * Austria's interests: the Unvereinbarkeits register is HTML per member;
     meineabgeordneten.at needs a licence (AT5).
@@ -1045,10 +1078,306 @@ def fetch_at(conn, client, today, log=print, **_):
     return {"at-ausschuesse": (rows, [], True, None)}
 
 
+# Croatia (20 October 2026) ----------------------------------------------------------------
+
+HR_SITE = "https://www.sabor.hr"
+HR_LIST = HR_SITE + "/hr/radna-tijela/odbori-i-povjerenstva"
+HR_COMMITTEE = re.compile(r'href="(?:/index\.php)?(/hr/radna-tijela/[^"?#]+-\d+-saziv)"')
+HR_ROLE = re.compile(r'<h3 class="funkcija-naziv">([^<]+)</h3>')
+HR_MEMBER = re.compile(r'<a href="/hr/zastupnici/([a-z0-9-]+-\d+-saziv)">([^<]+)</a>')
+HR_TITLE = re.compile(r"(?s)<title>\s*(.*?)\s*(?:\|[^<]*)?</title>")
+
+
+def hr_committee_links(page):
+    return list(dict.fromkeys(HR_COMMITTEE.findall(page or "")))
+
+
+def parse_hr_committee(page, path, keep=None):
+    """Seats on one Sabor committee: each member link under its function
+    heading (Predsjednica, Potpredsjednik, Članovi). The appointed outside
+    members carry no member link and are never read."""
+    import html as _html
+    title = HR_TITLE.search(page or "")
+    name = clean(_html.unescape(re.sub(r"<[^>]+>", " ", title.group(1)))) if title else path
+    start = (page or "").find("membership-view")
+    if start < 0:
+        return []
+    end = page.find("imenovani_clanovi", start)
+    block = page[start:end if end > 0 else None]
+    marks = [(m.start(), "role", clean(_html.unescape(m.group(1)))) for m in HR_ROLE.finditer(block)]
+    marks += [(m.start(), "member", (m.group(1), clean(_html.unescape(m.group(2)))))
+              for m in HR_MEMBER.finditer(block)]
+    out, role = [], None
+    for _pos, what, value in sorted(marks, key=lambda x: x[0]):
+        if what == "role":
+            role = value
+            continue
+        slug, printed = value
+        if keep is not None and slug not in keep:
+            continue
+        kind = "inquiry" if "istražn" in name.lower() else "committee"
+        out.append(group(member_key=slug, member_ref=slug, name=printed, kind=kind,
+                         group_type="Radno tijelo", group_key=path.rsplit("/", 1)[-1],
+                         group_name=name, role=role))
+    return out
+
+
+def fetch_hr(conn, client, today, log=print, **_):
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    keep = member_keys(conn, "SELECT slug FROM hr_members")
+    links = hr_committee_links(g.get_text(HR_LIST, FEED, "hr-radna-tijela"))
+    if not links:
+        raise ValueError("the Sabor's committee list links no committee")
+    rows, empty = [], []
+    for path in links:
+        got = parse_hr_committee(g.get_text(HR_SITE + path, FEED, "hr-" + path.rsplit("/", 1)[-1][:80]),
+                                 path, keep)
+        if not got:
+            empty.append(path.rsplit("/", 1)[-1])
+        rows += got
+    log("  hr: {0} committee seat(s) on {1} committee(s); none listed on {2}".format(
+        len(rows), len(links) - len(empty), ", ".join(empty) or "none"))
+    return {"hr-odbori": (rows, [], True, "{0} committees read".format(len(links) - len(empty)))}
+
+
+# Portugal (20 October 2026) ---------------------------------------------------------------
+
+PT_ORGANS = "/Cidadania/Paginas/DAComposicaoOrgaos.aspx"
+PT_LEG = "XVII"
+PT_SECTIONS = (("Comissoes", "committee"), ("SubComissoes", "committee"),
+               ("GruposTrabalho", "other"))
+
+
+def _pt_list(x):
+    return x if isinstance(x, list) else ([x] if isinstance(x, dict) else [])
+
+
+def parse_pt_organs(data, keep=None):
+    """Current seats from OrgaoComposicao<leg>: each committee's (and
+    sub-committee's and working group's) members whose situation has no end,
+    the situation (Efetivo, Suplente) or the office (Presidente) as role."""
+    out = []
+    for section, kind in PT_SECTIONS:
+        for organ in _pt_list((data or {}).get(section)):
+            det = organ.get("DetalheOrgao") or {}
+            name = clean(det.get("nomeSigla"))
+            if not name:
+                continue
+            okind = "inquiry" if "inquérito" in name.lower() else kind
+            for m in _pt_list(organ.get("HistoricoComposicao")):
+                cad = m.get("depCadId")
+                key = str(int(cad)) if isinstance(cad, (int, float)) else clean(cad) or None
+                if keep is not None and key not in keep:
+                    continue
+                current = [s for s in _pt_list(m.get("depSituacao"))
+                           if not s.get("sioDtFim") and "inativ" not in (s.get("sioDes") or "").lower()]
+                if not current:
+                    continue
+                sit = current[-1]
+                offices = [c.get("carDes") for c in _pt_list(m.get("depCargo"))
+                           if c.get("carDes") and not c.get("carDtFim")]
+                out.append(group(member_key=key, member_ref=key, name=m.get("depNomeParlamentar"),
+                                 kind=okind, group_type=section,
+                                 group_key=str(int(det["idOrgao"])) if det.get("idOrgao") else name,
+                                 group_name=name, role=", ".join(offices) or sit.get("sioTipMem"),
+                                 start=sit.get("sioDtInicio")))
+    return out
+
+
+def fetch_pt(conn, client, today, log=print, **_):
+    from src.robots_guard import guard
+    from tools import pt_rollcalls as pt
+    g = guard(client, FEED)
+    page = g.get_text(pt.SITE + PT_ORGANS, FEED, "pt-orgaos")
+    folder = pt.folder_link(page, PT_LEG)
+    if not folder:
+        raise ValueError("DAComposicaoOrgaos lists no {0} Legislatura".format(PT_LEG))
+    link = pt.json_link(g.get_text(folder, FEED, "pt-orgaos-folder"), "OrgaoComposicao", PT_LEG)
+    if not link:
+        raise ValueError("no OrgaoComposicao{0}_json.txt".format(PT_LEG))
+    data = json.loads(g.get_bytes(link, FEED, "pt-orgaocomposicao", timeout=300).decode("utf-8-sig"))
+    rows = parse_pt_organs(data, member_keys(conn, "SELECT cad_id FROM pt_members"))
+    log("  pt: {0} current committee seat(s)".format(len(rows)))
+    return {"pt-orgaos": (rows, [], True, "OrgaoComposicao{0}".format(PT_LEG))}
+
+
+# Belgium (20 October 2026) ----------------------------------------------------------------
+
+BE_SITE = "https://www.dekamer.be/kvvcr/"
+BE_LIST = BE_SITE + "showpage.cfm?section=/comm&language=nl&cfm=/site/wwwcfm/comm/LstCom.cfm"
+BE_COMMITTEE = BE_SITE + "showpage.cfm?section=/comm&language=nl&cfm=/site/wwwcfm/comm/com.cfm?com={0}"
+BE_HEAD = re.compile(r"(?is)<h4>\s*(.*?)\s*</h4>")
+BE_LINK = re.compile(r'(?i)com\.cfm\?com=(\d+)">([^<]+)</a>')
+BE_SECTION = re.compile(r"(?i)<p>\s*<b>([^<:]+):</b>")
+BE_MEMBER = re.compile(r'(?i)cvview54\.cfm\?key=(\d+)">([^<]+)</a>')
+BE_PARTY = re.compile(r"(?i)<b>([^<:]+):</b>")
+BE_KINDS = (("onderzoek", "inquiry"), ("werkgroep", "other"))
+
+
+def parse_be_list(page):
+    """[(com id, name, heading)] in the list's order."""
+    marks = [(m.start(), "head", clean(m.group(1))) for m in BE_HEAD.finditer(page or "")]
+    marks += [(m.start(), "com", (m.group(1), clean(m.group(2)))) for m in BE_LINK.finditer(page or "")]
+    out, head, seen = [], None, set()
+    for _p, what, v in sorted(marks, key=lambda x: x[0]):
+        if what == "head":
+            head = v
+        elif v[0] not in seen:
+            seen.add(v[0])
+            out.append((v[0], v[1], head))
+    return out
+
+
+def parse_be_committee(page, com_id, name, heading=None, keep=None):
+    """Seats on one Chamber committee: every member link under its section
+    (Voorzitter(s), Ondervoorzitters, Vaste Leden, Plaatsvervangers) and
+    party label. A member who chairs and sits is listed under both."""
+    kind = next((k for w, k in BE_KINDS if w in (heading or "").lower()), "committee")
+    marks = [(m.start(), "section", clean(m.group(1))) for m in BE_SECTION.finditer(page or "")]
+    marks += [(m.start(), "party", clean(m.group(1))) for m in BE_PARTY.finditer(page or "")]
+    marks += [(m.start(), "member", (m.group(1), clean(m.group(2))))
+              for m in BE_MEMBER.finditer(page or "")]
+    out, section, party, seen = [], None, None, set()
+    for pos, what, v in sorted(marks, key=lambda x: (x[0], x[1] != "section")):
+        if what == "section":
+            section, party = v, None
+        elif what == "party":
+            if v != section:
+                party = v
+        elif section:
+            key, printed = v
+            if (keep is not None and key not in keep) or (key, section) in seen:
+                continue
+            seen.add((key, section))
+            out.append(group(member_key=key, member_ref=key, name=printed, kind=kind,
+                             group_type=heading, group_key=com_id, group_name=name,
+                             role=section))
+    return out
+
+
+def fetch_be(conn, client, today, log=print, **_):
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    coms = parse_be_list(g.get_text(BE_LIST, FEED, "be-lstcom", fallback_encoding="cp1252"))
+    if not coms:
+        raise ValueError("the Chamber's committee list links no committee")
+    keep = member_keys(conn, "SELECT member_key FROM be_members WHERE current = 1")
+    rows, empty = [], []
+    for com_id, name, heading in coms:
+        got = parse_be_committee(g.get_text(BE_COMMITTEE.format(com_id), FEED,
+                                            "be-com-" + com_id, fallback_encoding="cp1252"),
+                                 com_id, name, heading, keep)
+        if not got:
+            empty.append(name)
+        rows += got
+    log("  be: {0} committee seat(s) on {1} bod(ies); no member listed on {2}".format(
+        len(rows), len(coms) - len(empty), len(empty)))
+    return {"be-commissies": (rows, [], True, "{0} bodies read".format(len(coms) - len(empty)))}
+
+
+# Ireland's committees (20 October 2026) ---------------------------------------------------
+
+IE_MEMBERS = "https://api.oireachtas.ie/v1/members?chamber={0}&house_no={1}&limit=500"
+IE_HOUSES = (("dail", 34), ("seanad", 27))
+
+
+def parse_ie_committees(reply, keep=None):
+    """Current committee seats from /v1/members: each member's committees
+    whose own membership has not ended, with the role the API gives."""
+    out = []
+    for r in (reply or {}).get("results") or []:
+        m = r.get("member") or {}
+        code = m.get("memberCode")
+        if keep is not None and code not in keep:
+            continue
+        for ms in m.get("memberships") or []:
+            ms = ms.get("membership") or {}
+            if (ms.get("dateRange") or {}).get("end"):
+                continue
+            for c in ms.get("committees") or []:
+                if (c.get("memberDateRange") or {}).get("end") or c.get("mainStatus") not in (None, "Live"):
+                    continue
+                names = c.get("committeeName") or [{}]
+                roles = [x.get("title") or x.get("role") for x in (c.get("role") or [])
+                         if isinstance(x, dict)] or [x for x in (c.get("role") or []) if isinstance(x, str)]
+                out.append(group(member_key=code, member_ref=code, name=m.get("fullName"),
+                                 kind="committee", group_type=", ".join(c.get("committeeType") or []),
+                                 group_key=c.get("committeeCode") or c.get("uri"),
+                                 group_name=names[-1].get("nameEn"),
+                                 role=", ".join(r_ for r_ in roles if r_) or "Member",
+                                 start=(c.get("memberDateRange") or {}).get("start")))
+    return out
+
+
+def fetch_ie_committees(conn, client, today, log=print):
+    keep = member_keys(conn, "SELECT member_code FROM ie_members")
+    rows = []
+    for chamber, no in IE_HOUSES:
+        rows += parse_ie_committees(client.get_json(IE_MEMBERS.format(chamber, no), FEED,
+                                                    "ie-members-{0}-{1}".format(chamber, no)), keep)
+    log("  ie: {0} current committee seat(s)".format(len(rows)))
+    return rows
+
+
+# The US's committees (20 October 2026) ----------------------------------------------------
+
+US_LEGISLATORS = "https://unitedstates.github.io/congress-legislators/"
+
+
+def parse_us_committees(membership, committees, keep=None):
+    """Seats from congress-legislators: each committee and subcommittee
+    (thomas_id + the subcommittee's suffix) with the member's title."""
+    names = {}
+    for c in committees or []:
+        names[c.get("thomas_id")] = (c.get("name"), c.get("type"))
+        for sc in c.get("subcommittees") or []:
+            names[c.get("thomas_id") + str(sc.get("thomas_id"))] = (
+                "{0}: Subcommittee on {1}".format(c.get("name"), sc.get("name")), c.get("type"))
+    out = []
+    for cid, seats in (membership or {}).items():
+        name, chamber = names.get(cid, (None, None))
+        if not name:
+            continue
+        for seat in seats or []:
+            key = seat.get("bioguide")
+            if keep is not None and key not in keep:
+                continue
+            out.append(group(member_key=key, member_ref=key, name=seat.get("name"),
+                             kind="committee", group_type=chamber, group_key=cid,
+                             group_name=name, role=seat.get("title") or (
+                                 "Member ({0})".format(seat["party"]) if seat.get("party") else "Member")))
+    return out
+
+
+def fetch_us_committees(conn, client, today, log=print):
+    rows = parse_us_committees(
+        client.get_json(US_LEGISLATORS + "committee-membership-current.json", FEED, "us-committee-membership"),
+        client.get_json(US_LEGISLATORS + "committees-current.json", FEED, "us-committees-current"),
+        member_keys(conn, "SELECT bioguide FROM us_members"))
+    log("  us: {0} committee and subcommittee seat(s)".format(len(rows)))
+    return rows
+
+
+def _with(out, source, fetch, log, *args):
+    """Add a second source's seats to a country's reply; its failure is a
+    [gap] line and leaves its last rows standing, never the first source's."""
+    from src.http import FetchError
+    try:
+        rows = fetch(*args, log=log)
+    except (FetchError, ValueError, KeyError) as exc:
+        log("  [gap] member-intel {0}: {1}; last run's rows kept".format(source, str(exc)[:160]))
+        return out
+    out[source] = (rows, [], True, None)
+    return out
+
+
 def fetch_ie(conn, client, today, log=print, **kw):
-    """Ireland's Register of Members' Interests (src/member_registers.py)."""
+    """Ireland's Register of Members' Interests (src/member_registers.py) and,
+    since 20 October 2026, its committee seats (Oireachtas API)."""
     from src import member_registers as mr
-    return mr.fetch_ie(conn, client, today, log=log, **kw)
+    out = mr.fetch_ie(conn, client, today, log=log, **kw)
+    return _with(out, "ie-committees", fetch_ie_committees, log, conn, client, today)
 
 
 def fetch_ca(conn, client, today, log=print, **kw):
@@ -1060,12 +1389,14 @@ def fetch_ca(conn, client, today, log=print, **kw):
 def fetch_us(conn, client, today, log=print, **kw):
     """US House Members' financial disclosures (src/us_disclosures.py)."""
     from src import us_disclosures as fd
-    return fd.fetch_us(conn, client, today, log=log, **kw)
+    out = fd.fetch_us(conn, client, today, log=log, **kw)
+    # Committee seats (congress-legislators), 20 October 2026.
+    return _with(out, "us-committees", fetch_us_committees, log, conn, client, today)
 
 
 FETCHERS = {"br": fetch_br, "nl": fetch_nl, "ch": fetch_ch, "pl": fetch_pl, "fr": fetch_fr,
             "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca,
-            "us": fetch_us}
+            "us": fetch_us, "hr": fetch_hr, "pt": fetch_pt, "be": fetch_be}
 COUNTRIES = tuple(FETCHERS)
 
 
