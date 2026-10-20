@@ -60,6 +60,7 @@ body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--
 #show svg { width:min(80vw, 110vh); max-height:62vh; }
 #show .b3 { font-size:1.7rem; }
 #show .x { position:absolute; top:1rem; right:1.2rem; border:0; background:var(--line); border-radius:999px; padding:.4rem .9rem; font:700 .85rem Roboto, sans-serif; cursor:pointer; }
+/*__PARTY_CSS__*/
 @media (max-width:760px) { .tiles { grid-template-columns:repeat(2, 1fr); } .pt { font-size:1.4rem; } .cbar { border-radius:16px; } }
 </style></head>
 <body>
@@ -99,19 +100,10 @@ const COLS = ["++","+","0","−","−−"];
 const NAMES = ["STRONG ALLY","LEANS OUR WAY","NO POSITION","LEANS AGAINST","STRONG OPPONENT"];
 const CCOL = ["#1B7F3B","#7BC47F","#C3C8CF","#E58A86","#B80000"];
 const TXT = ["#fff","#1F3B22","#52575C","#5A1E1B","#fff"];
-const PCOL = {"Labour":"#E4003B","Labour (Co-op)":"#E4003B","Conservative":"#0087DC","Liberal Democrat":"#FAA61A",
-  "Reform UK":"#12B6CF","Green Party":"#02A95B","Scottish National Party":"#F1D400","Plaid Cymru":"#005B54",
-  "Democratic Unionist Party":"#D46A4C","Sinn Féin":"#326760","Social Democratic & Labour Party":"#2AA82C",
-  "Alliance":"#F6CB2F","Ulster Unionist Party":"#48A5EE","Traditional Unionist Voice":"#0C3A6A",
-  "Crossbench":"#8A8F96","Non-affiliated":"#B0B5BC","Bishops":"#7C3AED","Lord Speaker":"#555","Speaker":"#555"};
+/*__PARTY_JS__*/
 const PORDER = ["Labour","Labour (Co-op)","Conservative","Liberal Democrat","Reform UK","Scottish National Party",
   "Crossbench","Independent","Non-affiliated","Green Party","Democratic Unionist Party","Sinn Féin","Plaid Cymru","Bishops"];
-const SHORT = {"Labour":"Lab","Labour (Co-op)":"Lab","Conservative":"Con","Liberal Democrat":"LD","Reform UK":"Reform",
-  "Scottish National Party":"SNP","Green Party":"Green","Democratic Unionist Party":"DUP","Plaid Cymru":"PC","Sinn Féin":"SF",
-  "Crossbench":"XB","Non-affiliated":"Non-aff","Bishops":"Bishops","Independent":"Ind"};
 const byId = {}; DATA.members.forEach(m => byId[m.i] = m);
-const pcol = p => PCOL[p] || "#8A8F96";
-const short = p => SHORT[p] || p;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const areaSel = document.getElementById("area");
 let arrange = "stance";
@@ -154,11 +146,11 @@ function render(){
     return '<div class="tl"><div class="th" style="background:' + CCOL[i] + ';color:' + TXT[i] + '"><b>' + COLS[i] + '</b><small>' + NAMES[i] + '</small><strong>' + n +
       '</strong><em>' + Math.round(100 * n / total) + '%</em></div><div class="pb">' +
       parts.map(([p, v]) => '<i style="flex:' + v + ';background:' + pcol(p) + '"></i>').join("") + '</div><div class="pn">' +
-      (parts.length ? parts.slice(0, 5).map(([p, v]) => esc(short(p)) + " " + v).join(" · ") + (parts.length > 5 ? " · other " + parts.slice(5).reduce((a, b) => a + b[1], 0) : "") : "none") +
+      (parts.length ? parts.slice(0, 5).map(([p, v]) => ptag(p) + v).join(" ") + (parts.length > 5 ? " · other " + parts.slice(5).reduce((a, b) => a + b[1], 0) : "") : "none") +
       '</div></div>'; }).join("");
   const seen = [...new Set(rs.map(r => r.m.p))].sort((a, b) => po(a) - po(b));
   const pk = document.getElementById("pk");
-  pk.innerHTML = seen.map(p => '<span><b style="background:' + pcol(p) + '"></b>' + esc(p) + '</span>').join("");
+  pk.innerHTML = seen.map(p => '<span>' + ptag(p) + esc(p) + '</span>').join("");
   pk.classList.toggle("on", arrange === "party");
   history.replaceState(null, "", "#" + areaSel.value + (arrange === "party" ? "-party" : ""));
 }
