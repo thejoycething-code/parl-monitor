@@ -60,6 +60,8 @@ def make_reader(cc, client=None, log=print):
 
 # The English-speaking parliaments (19 October 2026): src/amendtext_{ca,ie,au,us}.py.
 COUNTRIES += ("ca", "ie", "au", "us")
+# The Dominican Chamber (20 October 2026, branch gaps-latam): src/amendtext_do.py.
+COUNTRIES += ("do",)
 
 
 def report(outcomes, cc, names=None, out=sys.stdout):
