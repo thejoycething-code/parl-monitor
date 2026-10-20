@@ -83,8 +83,9 @@ jobs:
     # The first run backfills the laws from Ley 20.380 at IMPO's ten-second
     # Crawl-delay, cut at 45 minutes by the collector's own budget and
     # resumed by the next run (docs/uruguay-scope.md). Later weeks read three
-    # files and a handful of laws.
-    timeout-minutes: 60
+    # files and a handful of laws. 80 since 20 October 2026: the laws' 45
+    # minutes plus the decrees step's ten (secondary legislation, IMPO).
+    timeout-minutes: 80
     env:
       PYTHONUNBUFFERED: "1"
     steps:
