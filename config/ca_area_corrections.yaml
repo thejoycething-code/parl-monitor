@@ -37,3 +37,20 @@ bills:
       December 2010): ten speeches carried area 2 for saying "coercion" (four
       on 1 November, six on 13 December; first reported as eight, a
       miscounting query); Christopher, 8 October 2026: "Remove the tag."
+  "41-1/C-299":
+    areas: []
+    not_areas: [6]
+    reviewed: 2026-10-20
+    why: >-
+      Bill C-299, "An Act to amend the Criminal Code (kidnapping of young
+      person)" (Harold Albrecht, Royal Assent 2012): a mandatory minimum
+      sentence for kidnapping a child. Report stage Motion No. 2 (Irwin
+      Cotler, commons-41-1-479, 24 September 2012) carved out "a parent who
+      has been deprived of all parental rights in respect of the person ...
+      pursuant to a court order", and the amendment-text reader
+      (src/amendtext_ca.py) filed the division under area 6 on the tier-1
+      "parental rights". A custody clause in a kidnapping offence is not
+      parental rights in education. Taxonomy v1.30 vetoes the term beside
+      "of all parental rights" so it cannot recur; this entry takes area 6
+      off the division the reader already tagged (Chris, 20 October 2026:
+      "fix narrowly").
