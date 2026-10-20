@@ -65,11 +65,6 @@ table.pk-sp { border-collapse:collapse; width:100%; font-size:.86rem; min-width:
 .pk-files a, .pk-files div { display:flex; justify-content:space-between; gap:.6rem; border:1px solid #E3E8F0; border-radius:8px; padding:.5rem .7rem; color:#20242a; text-decoration:none; }
 .pk-files span { color:#8A9097; font:.76rem "Roboto Mono", ui-monospace, monospace; }
 .pk-empty { color:#5F6670; font-size:.9rem; }
-.pk-oc { display:flex; gap:.25rem; }
-.pk-oc button { font:700 .72rem Roboto, sans-serif; border:1.5px solid #D6E4FD; background:#fff; color:#5F6670; border-radius:999px; padding:.3rem .6rem; cursor:pointer; }
-.pk-oc button[data-onside="yes"].on { background:#1B7F3B; border-color:#1B7F3B; color:#fff; }
-.pk-oc button[data-onside="no"].on { background:#B80000; border-color:#B80000; color:#fff; }
-.pk-oc.saving { opacity:.6; }
 .pk-ask { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.6rem 1rem; align-items:center; margin-bottom:1rem; }
 .pk-ask p { margin:0; font-size:.86rem; color:#5F6670; max-width:44rem; }
 .pk-asks { grid-column:1/-1; margin:0; padding-left:1rem; font-size:.8rem; color:#5F6670; }
@@ -178,10 +173,10 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
       if (pk.length) {
         var p = pk[0];
         html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + p.speakers + ' speakers &middot; pack ready</small>' +
-          '<div class="pr"><span class="ok">&#10003; Round-up</span>' + (p.blank ? '<span class="to">' + p.blank + ' to check</span>' : '<span class="ok">&#10003; Onside check</span>') +
-          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes after the check</span>') +
-          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips after the check</span>') + '</div>';
-        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html#who">Start the onside check</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a></div>';
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
       } else {
         var e = ev[0];
         html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
@@ -251,7 +246,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   });
   document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
   document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
-})();</script><!--/gbar--><div class="cgo-page"><header class="b-head"><div class="b-ey">Debate packs · debate day</div><h1 class="b-h1">Key debate today</h1></header><div class="pk-meta"><a class="b" href="/debate-packs.html">← All packs</a></div><div id="dd"><p class="pk-note">Loading today's debate…</p></div><p class="pk-note">Watch the debate and mark speakers as they finish. Choices save to the pack the evening check makes, so the round-up, quotes and clips start from them. Footage is Parliament's; check its terms before using clips.</p><script>window.PK_TODAY = {"built": "2026-10-20", "events": [{"dates": ["2026-10-21"], "title": "Child-like Sexual Abuse Dolls (Offences) Bill", "where": "Commons, General Committee", "house": "Commons", "lead": null, "areas": ["Parental rights"], "url": "https://whatson.parliament.uk/event/cal28403"}, {"dates": ["2026-10-22"], "title": "Age it would be considered appropriate for an individual to be able to consent to the administration of puberty blockers and cross-sex hormones", "where": "Lords, Main Chamber", "house": "Lords", "lead": "Baroness Deech", "areas": ["Gender medicine"], "url": "https://whatson.parliament.uk/event/cal56747"}, {"dates": ["2026-10-27"], "title": "Courts and Tribunals Bill - second reading", "where": "Lords, Main Chamber", "house": "Lords", "lead": "Lord Lemos", "areas": ["Parental rights", "Marriage and family"], "url": "https://whatson.parliament.uk/event/cal56695"}, {"dates": ["2026-10-28"], "title": "Health Bill", "where": "Lords, Main Chamber", "house": "Lords", "lead": "Baroness Merron", "areas": ["Gender medicine", "Sex-based rights"], "url": "https://whatson.parliament.uk/event/cal56696"}], "packs": []};
+})();</script><!--/gbar--><div class="cgo-page"><header class="b-head"><div class="b-ey">Debate packs · debate day</div><h1 class="b-h1">Key debate today</h1></header><div class="pk-meta"><a class="b" href="/debate-packs.html">← All packs</a></div><div id="dd"><p class="pk-note">Loading today's debate…</p></div><p class="pk-note">Watch the debate as it happens and see who has spoken so far. The evening check makes the pack and scores every speaker onside. Footage is Parliament's; check its terms before using clips.</p><script>window.PK_TODAY = {"built": "2026-10-20", "events": [{"dates": ["2026-10-21"], "title": "Child-like Sexual Abuse Dolls (Offences) Bill", "where": "Commons, General Committee", "house": "Commons", "lead": null, "areas": ["Parental rights"], "url": "https://whatson.parliament.uk/event/cal28403"}, {"dates": ["2026-10-22"], "title": "Age it would be considered appropriate for an individual to be able to consent to the administration of puberty blockers and cross-sex hormones", "where": "Lords, Main Chamber", "house": "Lords", "lead": "Baroness Deech", "areas": ["Gender medicine"], "url": "https://whatson.parliament.uk/event/cal56747"}, {"dates": ["2026-10-27"], "title": "Courts and Tribunals Bill - second reading", "where": "Lords, Main Chamber", "house": "Lords", "lead": "Lord Lemos", "areas": ["Parental rights", "Marriage and family"], "url": "https://whatson.parliament.uk/event/cal56695"}, {"dates": ["2026-10-28"], "title": "Health Bill", "where": "Lords, Main Chamber", "house": "Lords", "lead": "Baroness Merron", "areas": ["Gender medicine", "Sex-based rights"], "url": "https://whatson.parliament.uk/event/cal56696"}], "packs": []};
 (function(){
   var DATA = window.PK_TODAY || {}, root = document.getElementById('dd');
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
@@ -266,7 +261,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
   root.innerHTML = ev.map(function(e, i){ return '<section class="dd-ev" id="dd-' + i + '"><header><div class="dd-live">' + esc(e.where) + ' &middot; today</div><h2>' + esc(e.title) + '</h2>' +
     '<div class="pk-note">' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) + ' &middot; <a href="' + esc(e.url) + '" target="_blank" rel="noopener">What\'s On &#8599;</a></div></header>' +
     '<div class="dd-grid"><div><div class="pk-frame dd-frame"><div class="dd-wait">Looking for the live stream&hellip;</div></div><div class="pk-note dd-tv"></div></div>' +
-    '<div class="pk-panel dd-check"><h3>Onside check</h3><div class="dd-list"><p class="pk-note">Reading Hansard&hellip;</p></div></div></div></section>'; }).join('');
+    '<div class="pk-panel dd-check"><h3>Who has spoken</h3><div class="dd-list"><p class="pk-note">Reading Hansard&hellip;</p></div></div></div></section>'; }).join('');
   function load(e, i){
     var box = document.getElementById('dd-' + i);
     fetch('/api/today?date=' + t + '&house=' + encodeURIComponent(e.house) + '&q=' + encodeURIComponent(e.title), {credentials: 'same-origin'})
@@ -278,27 +273,12 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
         tv.innerHTML = '<a href="https://parliamentlive.tv/' + (e.house === 'Lords' ? 'Lords' : 'Commons') + '" target="_blank" rel="noopener">Open Parliament TV &#8599;</a>';
         var list = box.querySelector('.dd-list');
         if (!d.speakers || !d.speakers.length) { list.innerHTML = '<p class="pk-note">Hansard hasn\'t published any of this debate yet. Speakers appear here as it does, usually within three hours; this page checks every two minutes.</p>'; return; }
-        list.innerHTML = '<p class="pk-note">' + d.speakers.length + ' speakers so far, from Hansard. Your choices go into the pack the evening check makes.</p>' + d.speakers.map(function(s){
-          return '<div class="dd-sp"><span><b>' + esc(s.name) + '</b><small>' + esc([s.party, s.time].filter(Boolean).join(' · ')) + '</small></span>' + (s.chair ? '<span class="v-un">Chair</span>' :
-            '<div class="pk-oc" data-key="' + esc(s.key) + '" data-name="' + esc(s.name) + '"><button data-onside="yes">Onside</button><button data-onside="no">Not onside</button></div>') + '</div>'; }).join('');
-        list.dataset.pack = d.pack;
-        fetch('/api/packs?pack=' + encodeURIComponent(d.pack), {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(function(st){
-          if (!st) return; [].forEach.call(list.querySelectorAll('.pk-oc'), function(b){ var c = st.onside[b.dataset.key];
-            [].forEach.call(b.querySelectorAll('button'), function(x){ x.classList.toggle('on', !!c && x.dataset.onside === c.v); }); }); });
+        list.innerHTML = '<p class="pk-note">' + d.speakers.length + ' speakers so far, from Hansard. Each is scored onside when the pack is made this evening.</p>' + d.speakers.map(function(s){
+          return '<div class="dd-sp"><span><b>' + esc(s.name) + '</b><small>' + esc([s.party, s.time].filter(Boolean).join(' · ')) + '</small></span>' + (s.chair ? '<span class="v-un">Chair</span>' : '') + '</div>'; }).join('');
       }).catch(function(){ box.querySelector('.dd-list').innerHTML = '<p class="pk-note">Couldn\'t reach Hansard just now. This page tries again every two minutes.</p>'; });
   }
   function all(){ ev.forEach(load); }
   all(); setInterval(all, 120000);
-  document.addEventListener('click', function(ev2){
-    var o = ev2.target.closest('[data-onside]'); if (!o) return;
-    var b = o.parentNode, list = b.closest('.dd-list'), v = o.classList.contains('on') ? '' : o.dataset.onside;
-    b.style.opacity = .6;
-    fetch('/api/packs?pack=' + encodeURIComponent(list.dataset.pack), {method: 'POST', headers: {'Content-Type': 'application/json'}, credentials: 'same-origin',
-      body: JSON.stringify({type: 'onside', key: b.dataset.key, name: b.dataset.name, v: v})})
-      .then(function(r){ if (!r.ok) throw r; [].forEach.call(b.querySelectorAll('button'), function(x){ x.classList.toggle('on', x.dataset.onside === v); }); })
-      .catch(function(){ b.insertAdjacentHTML('afterend', '<small class="v-no">Couldn\'t save</small>'); })
-      .then(function(){ b.style.opacity = 1; });
-  });
 })();
 </script></div></div></div><script>
 document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });

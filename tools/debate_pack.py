@@ -142,6 +142,14 @@ def build(args):
     divisions = dp.divisions(payload, args.date)
     dp.write_pack(folder, {"title": title, "house": args.house, "date": args.date, "ext_id": ext, "divisions": divisions},
                   speaks, directions, confirmed, mins, patterns, guid=guid, event_start=event_start)
+    # Onside is scored, not checked by hand (Christopher, 20 October 2026):
+    # every blank ONSIDE: line gets the vote's or the stance pass's answer,
+    # and the pack is written again so its quotes and shot list follow.
+    scored = dp.score_checklist(os.path.join(folder, "checklist.md"), directions, dp.vote_sets(folder))
+    if scored:
+        confirmed = dp.parse_checklist(os.path.join(folder, "checklist.md"))
+        dp.write_pack(folder, {"title": title, "house": args.house, "date": args.date, "ext_id": ext, "divisions": divisions},
+                      speaks, directions, confirmed, mins, patterns, guid=guid, event_start=event_start)
     # Where it sat (Westminster Hall, Grand Committee, the Chamber): the pack
     # page names it (Christopher, 20 October 2026, debate packs item 9).
     location = ((payload or {}).get("Overview") or {}).get("Location") or (
@@ -159,7 +167,7 @@ def build(args):
         mins["attributed"] if mins else "none found"))
     print("  footage: {0}".format("event {0}, manifest ready".format(guid) if manifest else
                                   ("event {0} (no manifest: yt-dlp missing?)".format(guid) if guid else "none (give --event)")))
-    print("  next: fill checklist.md, then --apply; then --download for the confirmed speakers")
+    print("  onside scored for {0} speaker(s) (vote, else stance pass); next: --download for the onside speakers".format(len(scored)))
     return 0
 
 

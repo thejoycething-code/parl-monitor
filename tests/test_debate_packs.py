@@ -62,7 +62,7 @@ class Library(unittest.TestCase):
                 page = handle.read()
         self.assertIn('class="gbar"', page)
         self.assertIn('<header class="b-head">', page)
-        self.assertIn('2 to check', page)
+        self.assertNotIn('to check', page)                      # onside is scored, never a person's check
         self.assertIn('2 onside', page)
         self.assertNotIn("Transplantationsgesetz", page)
         self.assertEqual(page.count("<tr data-check="), 2)
@@ -165,18 +165,30 @@ class SecondRound(unittest.TestCase):
         self.assertEqual(debate_packs.place("Lords", None), "Lords")
         self.assertIn("Debate pack · Commons · Westminster Hall", debate_packs.page(self.folder))
 
-    def test_1_onside_buttons_and_the_sites_choices_reach_the_checklist(self):
-        page = debate_packs.page(self.folder)
-        self.assertIn('<div class="pk-oc" data-key="4131" data-name="Ann Ally">', page)
-        self.assertIn("fetch('/api/packs?pack='", page)
-        with open(os.path.join(self.folder, "site-inputs.json"), "w") as handle:
-            json.dump({"onside": {"4131": {"v": "yes"}, "99": {"v": "no"}}, "requests": []}, handle)
-        self.assertEqual(debate_packs.apply_site_inputs(self.folder), 2)
-        with open(os.path.join(self.folder, "checklist.md")) as handle:
+    def test_1_onside_is_scored_by_the_tools_not_clicked(self):
+        """Christopher, 20 October 2026: "Onside or not shouldn't be my check
+        but should be scored by monitor's suite of tools"."""
+        from src import debatepack
+        path = os.path.join(self.folder, "checklist.md")
+        written = debatepack.score_checklist(path, {"4131": {"stance": 1}}, {"no": {"99"}})
+        self.assertEqual(written, {"4131": "yes"})                  # Bob (99) had already been answered: kept
+        with open(path) as handle:
             text = handle.read()
-        self.assertIn("### speaker: 4131\n- Ann\nONSIDE: yes", text)
-        self.assertIn("### speaker: 99\n- Bob\nONSIDE: no", text)
-        self.assertEqual(debate_packs.apply_site_inputs(self.folder), 0)          # nothing left to change
+        self.assertIn("ONSIDE: yes\nSCORED BY: the stance pass (+1)", text)
+        self.assertEqual(debatepack.score_checklist(path, {"4131": {"stance": -2}}), {})   # never rescored
+        page = debate_packs.page(self.folder)
+        self.assertNotIn('class="pk-oc"', page)
+        self.assertNotIn("data-onside", page)
+        self.assertIn("Onside (scored)", page)
+        self.assertIn("<small>by the stance pass (+1)</small>", page)
+
+    def test_a_tracked_vote_scores_before_the_stance_pass(self):
+        from src import debatepack
+        path = os.path.join(self.tmp.name, "c.md")
+        with open(path, "w") as handle:
+            handle.write("### speaker: 1\nONSIDE:\n\n### speaker: 2\nONSIDE: \n")
+        self.assertEqual(debatepack.score_checklist(path, {"1": {"stance": 2}, "2": {"stance": 2}}, {"yes": set(), "no": {"1"}}),
+                         {"1": "no", "2": "yes"})
 
     def test_2_ask_for_posts_and_cards(self):
         page = debate_packs.page(self.folder)

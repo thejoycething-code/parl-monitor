@@ -164,8 +164,8 @@ def edition(code):
     UK's tools where the country has the page (19 October 2026, the country
     home sections, src/country_home.py): How did they vote, the 5CA tracker
     (its section of the all-countries page), Issue pages (Germany). No
-    country has its own petitions, Q&A, 5CA sheets or debate packs page yet,
-    so those are left out rather than linked to the UK's."""
+    country has its own petitions, Q&A or 5CA sheets page yet, so those are
+    left out; Debate packs links to the UK's, labelled as such."""
     base = "/{0}/".format(code)
     tools = [("✓", "How did they vote?", VOTE_PAGES.get(code, "/votes-countries.html"), None, False),
              ("◐", "5CA tracker", fiveca_page(code), None, False),
@@ -173,7 +173,11 @@ def edition(code):
     if code in ISSUE_PAGES:
         tools.append(("◎", "Issue pages", ISSUE_PAGES[code], None, False))
     tools += [("≣", "Votes in every country", "/votes-countries.html", None, False),
-              ("⇢", "Bill timelines", "/bill-timelines.html", None, False)]
+              ("⇢", "Bill timelines", "/bill-timelines.html", None, False),
+              # Christopher, 20 October 2026: "Fix the debate packs link so it is
+              # reachable from all parliamentary monitor pages" -- the UK's packs,
+              # named as such, until a country has packs of its own.
+              ("✦", "Debate packs (UK)", "/debate-packs.html", None, False)]
     if tools[0][2] == "/votes-countries.html":         # Latin America, Argentina: no page of their own
         tools = [t for t in tools if t[1] != "Votes in every country"]
     return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools)}
