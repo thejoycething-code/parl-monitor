@@ -124,6 +124,14 @@ tfoot td.lab { font-weight:500; font-size:.94em; }
 .tip b { display:block; font-size:.9rem; }
 @media (max-width:860px) { .chamber-wrap { grid-template-columns:1fr; } .head .num { font-size:2.2rem; } }
 @media (max-width:600px) { .cards { grid-template-columns:repeat(2,1fr); } .prow { grid-template-columns:7rem 1fr 3rem; } }
+
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+
 </style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
         --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
 /* ---------- sidebar ---------- */
@@ -182,7 +190,7 @@ body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !impo
 body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
 .cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
 @media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
-</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+</style></head><body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
   <div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
   <details class="edition">
     <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
@@ -207,8 +215,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .fca-bar .seg a { border-radius:999px; padding:.3rem 1rem; font-weight:700; font-size:.82rem; color:#4285f4; }
 .fca-bar .seg a.on { background:#4285f4; color:#fff; }
 @media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }</style><div class="fca-bar" role="navigation" aria-label="5CA views"><span class="t">5CA</span><div class="tabs"><a href="/5ca-peers.html" class="on">▥ By issue</a><a href="/5ca-peers-matrix.html" class="">▦ Matrix</a><a href="/5ca-peers-chamber.html" class="">◠ Chamber</a></div><div class="seg"><a href="/5ca.html" class="">MPs</a><a href="/5ca-peers.html" class="on">Peers</a></div></div><!--/fca-bar--><div class="cgo-page">
-<h1>Five Column Analysis <span style="font-weight:400;font-size:.7em">peers</span></h1>
-<p class="banner"><strong>CitizenGO staff edition.</strong> Every placement is derived from a member's own votes, speeches, motions and questions in the public record. The gradient is CitizenGO's campaign assessment, not the member's stated position, and is a working draft. Please do not circulate.</p>
+<header class="b-head"><div class="b-ey">Five Column Analysis · House of Lords · By issue</div>
+<h1 class="b-h1">Where peers stand, issue by issue</h1></header>
 
 <div class="top">
   <select id="area"><option value="1">Abortion</option><option value="2">Assisted dying</option><option value="3">Gender medicine children</option><option value="4">Conversion practices</option><option value="5">Sex based rights</option><option value="6">Parental rights education</option><option value="7">Free speech, privacy and civil liberties</option><option value="8">Freedom of religion</option><option value="9">Marriage family</option><option value="10">Surrogacy embryology</option><option value="12">Prostitution, trafficking and sexual exploitation</option></select>

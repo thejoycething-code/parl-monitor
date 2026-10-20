@@ -62,6 +62,14 @@ body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--
 #show .x { position:absolute; top:1rem; right:1.2rem; border:0; background:var(--line); border-radius:999px; padding:.4rem .9rem; font:700 .85rem Roboto, sans-serif; cursor:pointer; }
 .ptag{display:inline-block;font:900 .62rem/1.35 Roboto,-apple-system,sans-serif;letter-spacing:.01em;border-radius:5px;padding:.05rem .32rem;margin-right:.35rem;vertical-align:.08em;white-space:nowrap}
 @media (max-width:760px) { .tiles { grid-template-columns:repeat(2, 1fr); } .pt { font-size:1.4rem; } .cbar { border-radius:16px; } }
+
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+
 </style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
         --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
 /* ---------- sidebar ---------- */
@@ -121,7 +129,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
 @media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
 </style></head>
-<body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+<body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
   <div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
   <details class="edition">
     <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
@@ -147,7 +155,8 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .fca-bar .seg a.on { background:#4285f4; color:#fff; }
 @media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }</style><div class="fca-bar" role="navigation" aria-label="5CA views"><span class="t">5CA</span><div class="tabs"><a href="/5ca-peers.html" class="">▥ By issue</a><a href="/5ca-peers-matrix.html" class="">▦ Matrix</a><a href="/5ca-peers-chamber.html" class="on">◠ Chamber</a></div><div class="seg"><a href="/5ca-chamber.html" class="">MPs</a><a href="/5ca-peers-chamber.html" class="on">Peers</a></div></div><!--/fca-bar--><div class="cgo-page">
 <div class="wrapc">
-  <p class="banner"><strong>CitizenGO staff edition.</strong> Every placement is derived from a member's own votes, speeches, motions and questions in the public record. The gradient is CitizenGO's campaign assessment, not the member's stated position, and is a working draft. Please do not circulate.</p>
+  <header class="b-head"><div class="b-ey">Five Column Analysis · House of Lords · Chamber</div>
+  <h1 class="b-h1">The chamber</h1></header>
   <div class="cbar" role="toolbar" aria-label="Chamber options">
     <div class="dd"><select id="area" aria-label="Issue"><option value="1">Abortion</option><option value="2">Assisted dying</option><option value="3">Gender medicine children</option><option value="4">Conversion practices</option><option value="5">Sex based rights</option><option value="6">Parental rights education</option><option value="7">Free speech, privacy and civil liberties</option><option value="8">Freedom of religion</option><option value="9">Marriage family</option><option value="10">Surrogacy embryology</option><option value="12">Prostitution, trafficking and sexual exploitation</option></select></div>
     <span class="vs"></span>
