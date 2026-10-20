@@ -1,12 +1,12 @@
 """Move every UK debate pack's Drive files into the Parliamentary Monitor
-Shared Drive, one folder per debate (Christopher, 20 October 2026).
+Shared Drive, one folder per debate, under Parliamentary Monitor in the Automated Briefs
+shared drive (Christopher, 20 October 2026).
 
     python3 tools/move_packs_to_shared_drive.py [--dry-run]
 
-Packs already on Drive (the old "Debate footage" folder in the Automated
-Briefs shared drive) are COPIED across on Google's side -- nothing is
-downloaded -- and the old copies are left where they are for a person to
-remove. Then each pack's own files on this machine are published as usual
+Packs already on Drive (the old "Debate footage" folder in the same Automated
+Briefs shared drive) are MOVED into Parliamentary Monitor/<debate>/ -- nothing
+is downloaded, and each file keeps its id. Then each pack's own files on this machine are published as usual
 (src/drivepack.py), which skips anything already there at the same size and
 adds the report as a Google Doc.
 """
@@ -33,18 +33,21 @@ def copy_across(api, token, drive_id, pack_dir, dry_run=False, log=print):
         return 0
     name = drivepack.folder_name(state)
     if dry_run:
-        log("  would copy %d file(s) into '%s'" % (len(old["files"]), name))
+        log("  would move %d file(s) into '%s'" % (len(old["files"]), name))
         return len(old["files"])
-    folder_id, _made = drivepack.find_or_create_folder(api, token, drive_id, name, drive_id)
+    folder_id, _made = drivepack.find_or_create_folder(api, token, drivepack.home_folder(api, token, drive_id), name, drive_id)
     have = drivepack.existing_files(api, token, folder_id, drive_id)
     n = 0
     for f in old["files"]:
         if f["name"] in have:
             continue
-        api(token, "https://www.googleapis.com/drive/v3/files/%s/copy?supportsAllDrives=true" % f["id"],
-            {"name": f["name"], "parents": [folder_id]})
+        # Same shared drive: move it (no copy, no download), keeping its id.
+        meta = api(token, "https://www.googleapis.com/drive/v3/files/%s?supportsAllDrives=true&fields=parents" % f["id"])
+        old_parents = ",".join(meta.get("parents") or [])
+        api(token, "https://www.googleapis.com/drive/v3/files/%s?supportsAllDrives=true&addParents=%s&removeParents=%s"
+            % (f["id"], folder_id, old_parents), {}, method="PATCH")
         n += 1
-        log("  copied %s" % f["name"])
+        log("  moved %s" % f["name"])
     return n
 
 

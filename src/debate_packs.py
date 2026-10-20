@@ -664,8 +664,8 @@ def page(folder, names=None, site_dir=None):
             srt='<a href="https://drive.google.com/uc?export=download&amp;id={0}">Captions</a>'.format(e(captions[f["name"]]["id"], quote=True))
             if captions.get(f["name"]) else "") for f in vids)
     if cuts:
-        cuts_html = ('<div class="pk-cuts">' + cuts + '</div><p class="pk-note">Clips play and download for anyone the Parliamentary Monitor '
-                     'Shared Drive is shared with. ' + ('<a href="{0}" target="_blank" rel="noopener">Open the folder</a> to download them all at once.'.format(
+        cuts_html = ('<div class="pk-cuts">' + cuts + '</div><p class="pk-note">Clips play and download for anyone with access to the Automated Briefs '
+                     'shared drive (Parliamentary Monitor folder). ' + ('<a href="{0}" target="_blank" rel="noopener">Open the folder</a> to download them all at once.'.format(
                          e(drive_url, quote=True)) if drive_url else "") + '</p>')
     elif any(p == "Videos" for p in row["parts"]):
         cuts_html = '<p class="pk-empty">The cuts for this debate were made before packs went to Drive, so they are on the laptop only. Ask for them to be uploaded.</p>'
