@@ -31,6 +31,12 @@ a debate for a vote. Before this the Australian tracker
 speech the edition's own Debate section lists: 283 on our ground in the
 tracker's 183 days on 20 October 2026 (21 in the 12-15 October sitting),
 now 142 debate entries.
+
+WHAT EACH MEMBER ARGUED (20 October 2026). Where the free session judge has
+written a speech's one-sentence English line (src/country_whylines.py,
+keyed 'au:speech:<speech_key>'), the speaker's line carries it with a
+shorter excerpt beside it, exactly as the chamber layer's countries do
+(src/chamber_store.edition_items); with no line, the line is as before.
 Read-only on the store.
 """
 
@@ -74,8 +80,10 @@ def _bills(raw):
         return []
 
 
-def speaker_line(r, many_days=False):
-    """'Name (Party), Senate, 14 Oct, moving a motion: “...”'."""
+def speaker_line(r, many_days=False, said=None):
+    """'Name (Party), Senate, 14 Oct, moving a motion: “...”', or with the
+    session judge's line from `said` ({item: line}, country_whylines.load):
+    'Name (Party), Senate: argued that ... (“...”)'."""
     who = r["name"] or "An unnamed speaker"
     if r["party"]:
         who += " ({0})".format(r["party"])
@@ -83,12 +91,19 @@ def speaker_line(r, many_days=False):
     if many_days:
         who += ", " + ce.short_date(r["date"])
     who += KIND.get(r["kind"], "")
+    from src import country_whylines
+    line = (said or {}).get(country_whylines.item_key("au", "speech", r["speech_key"]))
+    if line:
+        return "{0}: {1} (“{2}”)".format(who, line.rstrip("."),
+                                         ce.clip(ce.clean(r["excerpt"]), chamber_store.WHYLINE_EXCERPT))
     return "{0}: “{1}”".format(who, ce.clip(ce.clean(r["excerpt"]), chamber_store.EXCERPT))
 
 
 def debates(conn, since, until, wl):
     """The speeches on our ground in the window, one item per debate (see
     DEBATES in the module docstring)."""
+    from src import country_whylines
+    said = country_whylines.load(conn, "au")
     groups = {}
     for r in ce.rows(conn, "SELECT * FROM au_speeches WHERE " + ce.window_sql("date")
                      + " ORDER BY date, time, speech_key", (since, until)):
@@ -115,7 +130,7 @@ def debates(conn, since, until, wl):
         for r in rs:
             if (r["name"] or "an unnamed speaker") not in names:
                 names.append(r["name"] or "an unnamed speaker")
-        lines = [speaker_line(r, len(days) > 1) for r in rs[:chamber_store.MAX_SPEAKERS]]
+        lines = [speaker_line(r, len(days) > 1, said) for r in rs[:chamber_store.MAX_SPEAKERS]]
         if len(rs) > chamber_store.MAX_SPEAKERS:
             lines.append("And {0} more speech(es) on our ground in this debate, in the store."
                          .format(len(rs) - chamber_store.MAX_SPEAKERS))

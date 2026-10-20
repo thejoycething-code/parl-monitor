@@ -6,6 +6,7 @@
     python3 tools/country_whylines.py --queue-in /tmp/q.md
     python3 tools/country_whylines.py --pending
     python3 tools/country_whylines.py --show --cc es
+    python3 tools/country_whylines.py --wrote au        # exit 0 when an Australian line was written today
 
 Chris, 19 October 2026: the short judge-written lines the UK home and
 edition carry, for every country (src/country_whylines.py says what they
@@ -20,8 +21,8 @@ There is NO paid path here: no API call, no key read, nothing that could
 spend (src/paid_ai.py is not consulted because nothing here could call it).
 
 WHAT IS OFFERED, in this order (the order the edition reads them), across
-the fifteen countdown editions (src/edition_judge.EDITION_CCS), Germany and
-Canada:
+the fifteen countdown editions (src/edition_judge.EDITION_CCS), Germany,
+Canada and Australia:
   1. the big dates (src/country_countdown.mark_big);
   2. This week's rows;
   3. the key questions (src/country_countdown.key_questions, Germany's
@@ -30,7 +31,8 @@ Canada:
   4. Further afield's rows;
   5. the 5CA cards: speeches on our ground from the last SPEECH_DAYS days,
      the ones each edition names (src/chamber_store.MAX_SPEAKERS per debate,
-     Germany's first 20, Canada's first 3 per debate).
+     Germany's first 20, Canada's first 3 per debate, every Australian
+     speech on our ground: see AUSTRALIA below).
 Within a group, the nearest date (rows) or the newest (questions, speeches)
 first. A backlog spreads over weeks; what is not reached shows as before.
 
@@ -38,6 +40,37 @@ The editions read the store as the Mini's runner clone holds it, so this
 tool reads the rows the same renderers produce (country_countdown.timeline,
 tools/de_monitor.countdown, tools/ca_monitor.agenda_points): an item is
 offered exactly when an edition would show it. Writes only country_whylines.
+
+AUSTRALIA (Chris, 20 October 2026: "Add the Australian why-lines too").
+The Australian edition is on the countdown layout (src/monitor_countdown.py
+over tools/au_monitor.py, PR #264) and its reader adapter yields debates
+from au_speeches since PR #290 (src/editions/au.py), so:
+  * its ROWS are the shared countdown's (country_countdown.timeline over
+    the au adapter, exactly what monitor_countdown.build renders): the
+    Federal Register's sitting days and last days to disallow an
+    instrument, and the state parliaments' agendas. Keyed as every
+    countdown row, 'au:agenda:<key>' and the like (edition_judge.item_id).
+  * its SPEECHES are au_speeches rows on our ground (the collector's own
+    areas, migration hidden, or a watched bill) from the last SPEECH_DAYS:
+    all of them, not a first few per debate, because the edition's Debate
+    section lists the week's first 20 in the judge's order and the tracker
+    the first six of each heading, and together they name nearly every one
+    (21 to 63 a sitting week on store 0de35edac113: 63 in the 7-10
+    September sitting, 21 in 12-15 October).
+    Keyed 'au:speech:<speech_key>' ('au:speech:senate/2026-09-16.10.1').
+    au_speeches stores no speech text, only the collector's excerpt (at
+    most 400 characters of the member's own words), so the line is written
+    from the excerpt, the heading and the bill, and is UNCLEAR when the
+    excerpt does not show what was argued.
+  * it has NO key questions: the edition carries no questions block, since
+    the Parliament's written questions are on aph.gov.au, which refuses our
+    collectors, and question time is in the Hansard as speeches (offered as
+    speeches, above). A pq_answers row for 'au' would still not be shown,
+    so none is offered.
+Australian sources write Australian English ("program"); the line is
+written for staff in British English, an American spelling the record
+itself uses still passes (check_line), as for every country, and the
+party's own name, "Labor", always does (country_whylines.PROPER_NAMES).
 """
 
 import argparse
@@ -61,7 +94,9 @@ SPEECH_DAYS = 14
 MAX_TEXT = 1200
 DE_SPEECHES = 20               # the German edition's table shows its first 20
 CA_SPEECHES_PER_DEBATE = 3     # tools/ca_monitor.SPEECH_WHYLINES
-COUNTRIES = tuple(edition_judge.EDITION_CCS) + ("de", "ca")
+COUNTRIES = tuple(edition_judge.EDITION_CCS) + ("de", "ca", "au")
+AU_CHAMBER = {"house": "House of Representatives", "senate": "Senate"}
+AU_KIND = {"motion": "moving a motion", "notice": "giving notice of a motion"}
 ORDER = {"big": 0, "week": 1, "question": 2, "further": 3, "speech": 4}
 
 
@@ -250,8 +285,8 @@ def country_questions(conn, cc, today):
         import de_monitor
         vgs, _ = de_monitor.split_hidden(de_monitor.ours(conn, "de_vorgaenge", "datum"))
         clusters = de_monitor.key_questions(vgs, today)
-    elif cc == "ca":
-        return []                      # Canada's edition has no key questions block
+    elif cc in ("ca", "au"):
+        return []                      # Canada's and Australia's editions have no key questions block
     else:
         clusters = ccd.key_questions(conn, country, today)
     conn.row_factory = sqlite3.Row
@@ -297,6 +332,8 @@ def country_speeches(conn, cc, today):
                                              None, "Senate" if chamber == "senate" else "House of Commons",
                                              subject, None, r["text"]))
         return out
+    if cc == "au":
+        return au_speeches(conn, since, today)
     if "speeches" not in chamber_store.COUNTRIES.get(cc, ()) or not _table(conn, cc + "_speeches"):
         return []
     groups = {}
@@ -309,6 +346,31 @@ def country_speeches(conn, cc, today):
         for r in rs[:chamber_store.MAX_SPEAKERS]:
             out.append(_speech_candidate(cc, name, r["speech_id"], r["date"], r["speaker"], r["party"],
                                          r["role"], chamber, r["debate"], r["excerpt"], r["text"]))
+    return out
+
+
+def au_speeches(conn, since, today):
+    """Australia's speeches on our ground in the window (see AUSTRALIA in
+    the module docstring): au_speeches has its own shape (speech_key, name,
+    major and minor heading), read here as src/editions/au.py reads it."""
+    if not _table(conn, "au_speeches"):
+        return []
+    from src.editions import au as au_edition
+    wl = ce.watchlist_of(au_edition.COUNTRY)
+    conn.row_factory = sqlite3.Row
+    out = []
+    for r in conn.execute("SELECT * FROM au_speeches WHERE date >= ? AND date <= ? "
+                          "ORDER BY date, time, speech_key", (since, today)):
+        bills = au_edition._bills(r["bill_ids"])
+        if not ce.on_ground(r["areas"], any(b in wl for b in bills)):
+            continue
+        heading = " / ".join(x for x in (ce.clean(r["major_heading"]), ce.clean(r["minor_heading"])) if x)
+        if bills:
+            heading += " (bill{0} {1})".format("s" if len(bills) > 1 else "", ", ".join(bills))
+        role = AU_KIND.get(r["kind"])
+        out.append(_speech_candidate("au", "Australia", r["speech_key"], r["date"], r["name"], r["party"],
+                                     role, AU_CHAMBER.get(r["chamber"], r["chamber"]), heading,
+                                     r["excerpt"], None))
     return out
 
 
@@ -412,6 +474,9 @@ def main(argv=None):
     q.add_argument("--queue-in", metavar="PATH")
     q.add_argument("--pending", action="store_true")
     q.add_argument("--show", action="store_true", help="print the stored lines")
+    q.add_argument("--wrote", metavar="CC",
+                   help="exit 0 when the session judge wrote a line for CC on --date, else 1 (the job's "
+                        "test before rewriting an edition its own monitor renders: Australia's)")
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(_db_path(args.db)))
     ccs = tuple(args.cc) if args.cc else None
@@ -419,6 +484,8 @@ def main(argv=None):
         if args.show:
             show(conn, ccs)
             return 0
+        if args.wrote:
+            return 0 if args.wrote in cw.written_on(conn, args.date) else 1
         if args.pending:
             todo = pending(conn, args.date, ccs)
             counts = {}
