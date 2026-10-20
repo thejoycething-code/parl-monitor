@@ -15,6 +15,7 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -80,12 +81,19 @@ class FakeClient:
         raise FetchError(url, feed, slug, 1, "404")
 
 
+OLD_REGISTER = (cor.DATOS.format(cor.CAMARA_DATASET) + "?$limit=50000&$where="
+                + quote("legislatura in('2015-2016','2016-2017','2017-2018')"))
+
+
 def full_client(**kw):
     ajax = fixture("camara_ajax_2026-2027.json")
     empty = json.dumps({"success": True, "data": {"items": [], "total": 0, "total_pages": 0}})
     nothing = json.dumps({"success": True, "data": [], "message": "", "total_results": 0})
     return FakeClient(
         gets={cor.CAMARA_PAGE: fixture("camara_page_excerpt.html"),
+              # The divisions' bills (2016-2017), asked by legislatura: before
+              # the live register's prefix, which would also match.
+              OLD_REGISTER: fixture("datos_kcxp-nxum_2015-2018.json"),
               cor.DATOS.format(cor.CAMARA_DATASET): fixture("datos_kcxp-nxum.json"),
               cor.DATOS.format(cor.ATTENDANCE_DATASET): fixture("datos_48i3-vuny.json"),
               cor.DATOS.format(cor.SENATE_VOTES_DATASET): fixture("datos_ucmr-52df.json")},
@@ -325,6 +333,93 @@ class RunTests(unittest.TestCase):
             cor.reclassify(conn, tax=None, wl_path=wl, log=quiet)
         areas = conn.execute("SELECT areas FROM co_divisions WHERE bill_key='senado/2017/AL2'").fetchone()[0]
         self.assertEqual(json.loads(areas), [8])
+
+
+class DivisionBillTests(unittest.TestCase):
+    """21 October 2026: a division's bill is titled once, from the Cámara's
+    open register or the Senate's, and classified on its words."""
+
+    TAX = ('version: test\nareas:\n  7_free_speech:\n    tier1: ["conflicto armado"]\n'
+           '    tier2: []\nexclusions_global: []\n')
+
+    def test_question_keys(self):
+        self.assertEqual(cor.question_keys("Proyecto de Ley número 174 de 2017 Senado, 262 de 2017 "
+                                           "Cámara"), ("senado/2017/174", "camara/2017/262"))
+        self.assertEqual(cor.question_keys("Proyecto de Ley número 152 de 2016 Senado"),
+                         ("senado/2016/152", None))
+        self.assertEqual(cor.question_keys("Proyecto de Ley Número 104 Senado, 279 de 2016 Cámara"),
+                         (None, "camara/2016/279"))
+
+    def test_a_repeated_camara_number_is_told_apart_by_kind_or_refused(self):
+        a = {"title": "CARD FEES", "kind": "Ley Ordinaria"}
+        b = {"title": "PEACE SPOKESMEN", "kind": "Ley Orgánica"}
+        self.assertIs(cor._pick([a, b], "Proyecto de Ley Orgánica 002 de 2016 Senado"), b)
+        self.assertIsNone(cor._pick([a, dict(b, kind="Ley Ordinaria")], "Proyecto de Ley 2 de 2016"))
+
+    def test_full_run_titles_each_division_once(self):
+        conn = store()
+        client = full_client()
+        self.assertEqual(cor.run(conn, client, TODAY, log=quiet, sleep=quiet), 0)
+        rows = {r["bill_key"]: r for r in conn.execute(
+            "SELECT bill_key, other_key, bill_title, bill_source FROM co_divisions")}
+        self.assertIn("ACTO LEGISLATIVO 01 DE 2016", rows["senado/2016/2"]["bill_title"])   # the Ley Orgánica
+        self.assertEqual(rows["senado/2016/2"]["other_key"], "camara/2016/4")
+        self.assertIn("Jurisdicción especial para la paz", rows["senado/2017/AL2"]["bill_title"])
+        self.assertEqual(rows["senado/2017/AL2"]["bill_source"], "datos.gov.co/kcxp-nxum")
+        client.asked.clear()
+        cor.run(conn, client, TODAY, log=quiet, sleep=quiet)
+        self.assertNotIn(OLD_REGISTER, client.asked)            # looked up once
+
+    def test_a_failed_lookup_is_asked_again_and_a_miss_is_recorded_once(self):
+        conn = store()
+        client = full_client()
+        del client.gets[OLD_REGISTER]      # the live register answers, holding neither bill
+        cor.run(conn, client, TODAY, log=quiet, sleep=quiet, do_bills=False, do_attendance=False)
+        # The live register's rows hold neither bill and the Senate searches
+        # for 2015-2018 were refused: gaps, and the rows stay unasked.
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_divisions WHERE bill_title IS NULL")
+                         .fetchone()[0], 2)
+        nothing = json.dumps({"success": True, "data": [], "message": "", "total_results": 0})
+        for leg in ("2015-2016", "2016-2017", "2017-2018"):
+            for kind in ("pdly", "pal"):
+                client.posts[(cor.SENADO_SEARCH.format(kind), leg)] = nothing
+        cor.run(conn, client, TODAY, log=quiet, sleep=quiet, do_bills=False, do_attendance=False)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_divisions WHERE bill_title = ''")
+                         .fetchone()[0], 2)
+
+    def test_a_division_is_classified_on_its_bill_words(self):
+        conn = store()
+        cor.run(conn, full_client(), TODAY, log=quiet, sleep=quiet)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "taxonomy-es.yaml")
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(self.TAX)
+            cor.reclassify(conn, tax=cor.load_taxonomy_es(path), log=quiet)
+        row = conn.execute("SELECT own_areas, areas, matched_terms, tier FROM co_divisions "
+                           "WHERE bill_key='senado/2017/AL2'").fetchone()
+        self.assertEqual((json.loads(row[0]), json.loads(row[1]), row[3]), ([7], [7], 1))
+        self.assertIn("conflicto armado", json.loads(row[2]))
+
+    def test_the_watchlist_reaches_a_division_by_its_camara_number(self):
+        conn = store()
+        cor.run(conn, full_client(), TODAY, log=quiet, sleep=quiet)
+        with tempfile.TemporaryDirectory() as tmp:
+            wl = os.path.join(tmp, "wl.yaml")
+            with open(wl, "w", encoding="utf-8") as fh:
+                fh.write('bills:\n  "camara/2016/4": {areas: [9], why: test}\n')
+            cor.reclassify(conn, tax=None, wl_path=wl, log=quiet)
+        self.assertEqual(json.loads(conn.execute(
+            "SELECT areas FROM co_divisions WHERE bill_key='senado/2016/2'").fetchone()[0]), [9])
+
+    def test_the_edition_shows_the_bill_title_beside_the_number(self):
+        from src import latam
+        conn = store()
+        cor.run(conn, full_client(), TODAY, log=quiet, sleep=quiet)
+        conn.execute("UPDATE co_divisions SET areas='[7]', tier=1 WHERE bill_key='senado/2017/AL2'")
+        items = [i for i in latam.items_co(conn, "2017-01-01", "2017-12-31", {}) if i["kind"] == "vote"]
+        self.assertEqual(len(items), 1)
+        self.assertIn("Jurisdicción especial para la paz", items[0]["title"])
+        self.assertEqual(items[0]["tier"], 1)
 
 
 class SchemaTests(unittest.TestCase):

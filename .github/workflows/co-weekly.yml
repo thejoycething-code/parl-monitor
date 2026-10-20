@@ -79,7 +79,11 @@ jobs:
     runs-on: ubuntu-latest
     # A whole run read 1,683 bills, 181 representatives' attendance and
     # 16,587 Senate positions in about 40 seconds from the laptop on
-    # 9 October 2026 (28 requests at one a second per host).
+    # 9 October 2026 (28 requests at one a second per host). Since 21
+    # October 2026 the Senate roll calls' bills are titled once (one more
+    # datos.gov.co request, Senate register searches only for bills the
+    # Cámara register lacks, at most eight a run) and classified on those
+    # words; reclassify re-derives the divisions too.
     timeout-minutes: 30
     env:
       PYTHONUNBUFFERED: "1"

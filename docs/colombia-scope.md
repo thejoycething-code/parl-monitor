@@ -547,3 +547,64 @@ questionnaires and "RTA" PDFs in its WordPress media library with no link
 between them; Congreso Visible's curated control-político records are an
 undocumented, slow API (the scope doc already rules it out); datos.gov.co
 holds no such dataset. A member's derecho de petición is not published.
+
+## Senate roll calls classified by their bill (21 October 2026, branch `ar-co-votes`)
+
+**Why no Colombian vote reached our ground.** The Senate's file (datos.gov.co
+`ucmr-52df`) names each question's bill by number only ("Proyecto de Ley
+número 152 de 2016 Senado, 262 de 2017 Cámara"). A division took its areas
+from `co_bills` by key, and `co_bills` holds only the live legislaturas
+(2025-2027), while the file runs from February 2017 to September 2024. So
+not one of the 241 divisions could inherit an area, whatever the taxonomy
+said.
+
+**The fix.** `tools/co_rollcalls.py` now looks each division's bill up once:
+
+- the Cámara's open register (`kcxp-nxum`, every legislatura since 2010, with
+  the nickname, title and objeto), one request for the legislaturas the
+  unlooked-up questions name, matched on the Senate number or the Cámara
+  number the question gives. The register repeats a Cámara number now and
+  then (004/2016C is both a card-fees bill and the Ley Orgánica on the FARC
+  spokesmen); the row whose kind the question names is taken, and two
+  different bills are never guessed between;
+- the Senate's own register (`search_pdly` / `search_pal`) for bills that
+  never reached the Cámara, at most eight searches a run.
+
+The title and objeto are stored on the division (`bill_title`,
+`bill_objeto`, `bill_source`; `''` means asked and found in neither), and
+the division is classified on them with taxonomy-es (`co` terms) and the
+watchlist by either number (`own_areas`, `matched_terms`, `tier`), plus any
+`co_bills` row's areas. `CO_RECLASSIFY=true` re-derives it offline. The
+Latam adapter shows the bill's title beside the question's number.
+
+**Measured, 21 October 2026** (scratch copy of store 309fb0a88efe, two live
+runs, 42 s and 16 s): 241 divisions; 219 titled from the Cámara register
+(one request), 15 from the Senate register (9 searches over two runs), 7 in
+neither. **10 divisions on our ground** before the edition's rules, and all
+10 pass them (`member_profiles.vote_items`):
+
+| Date | Bill | Areas | Terms |
+|---|---|---|---|
+| 2023-11-22 | 064/2023S, divorce by the sole will of either spouse | 9 | divorcio |
+| 2021-07-09 | 314/2020S, 220/2019C, early-warning system against sexual violence on children | 5, 12 | violencia sexual |
+| 2021-04-29 | 173/2020S, 618/2021C, protection of children in special vulnerability | 2 | enfermedad terminal |
+| 2021-04-14 | 129/2019S, breastfeeding (Ley Gloria Ochoa Parra) | 1, 9 | gestantes, lactancia materna |
+| 2021-04-14 | 012/2020S, 587/2021C, housing priority for women victims of gender violence | 5 | violencia de género |
+| 2019-07-09 | 231/2018S, 025/2017C, women's equity committees in councils | 5 | igualdad de género |
+| 2018-04-04, 05 | 58/2017S, the Budapest cybercrime convention | 7 | ciberdelincuencia |
+| 2018-03-20 | 123/2016S, 082/2015C, infertility as a disease | 10 | infertilidad |
+| 2017-06-14 | 044/2015S, 180/2015C, organ-donor consent on ID cards | 13 | donante* de órganos |
+
+All are tier 2 except the organ-donation bill (tier 1). Several are thin
+(the cybercrime convention, the child-protection bill matched on "enfermedad
+terminal"): the session judge reads them as it reads every tier-2 item.
+None is recent, so neither the monthly Latam edition nor the 14-day alerts
+see them; they reach the vote page, the profiles and the party line.
+
+**Is collection stale? No, the source is.** `ucmr-52df` was last updated on
+29 October 2024 (Socrata's `data_updated_at`), newest vote 25 September 2024
+(re-measured 21 October 2026). A datos.gov.co catalogue search for
+"votaciones" (23 results) holds no other chamber vote dataset. The weekly
+reads the file whole, so the day it moves the log's "latest" moves. The
+2026-2030 Congress's votes stay in the Gaceta as images (above, "Votes: the
+gap"); CO3 ("no votes for now") is unchanged for current votes.

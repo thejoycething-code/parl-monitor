@@ -9,7 +9,9 @@
 #
 #     CO_RECLASSIFY=true    re-derive every stored CO bill's and division's
 #                           areas, offline, before the pull (after a
-#                           taxonomy-es or watchlist-co change)
+#                           taxonomy-es or watchlist-co change). Divisions
+#                           are classified on their bill's title and objeto,
+#                           looked up once by the collector (21 October 2026)
 #     CO_PUBLISH=false      collect only. The GitHub workflow sets it and
 #                           publishes in its own steps, under the same
 #                           condition as its commit step, as every store
