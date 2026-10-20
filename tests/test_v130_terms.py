@@ -98,3 +98,8 @@ class IrishAgencyNoise(unittest.TestCase):
                                "to sit SQA exams"), [6])
         self.assertEqual(areas("Provide Government funding, resource grant & guidance for "
                                "home-schooled children"), [6])
+
+
+class Version(unittest.TestCase):
+    def test_version(self):
+        self.assertEqual(EN.version, "1.30")
