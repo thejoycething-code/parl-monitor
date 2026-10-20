@@ -63,7 +63,7 @@ class Render(unittest.TestCase):
         self.assertNotIn("{{", page)
         self.assertIn("Three big dates this week", page)
         self.assertIn("Week of Monday 19 October 2026", page)
-        for title in ("Big dates", "This week · Mon 19 to Sun 25 October", "Further afield",
+        for title in ("This week · Mon 19 to Sun 25 October", "Further afield",
                       "What ministers were asked, and what they said", "Courts", "Early day motions",
                       "What changed since last Monday", "Decisions needed", "Statements and publications",
                       "Parliamentarians on our issues", "Bills we track, all legislatures"):
@@ -73,27 +73,40 @@ class Render(unittest.TestCase):
                      "<h2>Petitions", "<h2>Government publications", "<h2>Statements and announcements"):
             self.assertNotIn(gone, page, gone)
         order = lambda *hs: [page.index(h) for h in hs]
-        # Timeline, then This week full width, then the two columns, then Bills at the bottom.
-        a = order("<h2>Big dates", "<h2>This week", '<div class="grid">', "<h2>Bills we track")
+        # This week and the calendar side by side at the top (20 October 2026),
+        # then the two columns, then Bills at the bottom. No big-date cards:
+        # they repeated This week.
+        a = order('<div class="wk2">', "<h2>This week", 'class="card cal"', '<div class="grid">', "<h2>Bills we track")
         self.assertEqual(a, sorted(a))
+        self.assertNotIn("<h2>Big dates", page)
+        self.assertNotIn("BIG DATE", page)
         # Columns balanced (proposal 3): parliamentarians on the left under the
         # written answers; statements above decisions; key questions folded in.
         cols = page.split('<div class="grid">', 1)[1].split('<div class="col">')
         left, right = cols[1], cols[2]
-        self.assertEqual(re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", left)[:3],
-                         ["Further afield", "What ministers were asked, and what they said", "Parliamentarians on our issues"])
-        side = [right.index(h) for h in ('class="card cal"', "<h2>What changed", "<h2>Statements and publications", 'class="decide"')]
+        self.assertEqual(re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", left)[:2],
+                         ["What ministers were asked, and what they said", "Parliamentarians on our issues"])
+        side = [right.index(h) for h in ("<h2>What changed", "<h2>Statements and publications", 'class="decide"')]
         self.assertEqual(side, sorted(side))
         self.assertNotIn("<h2>Key questions", page)
         self.assertIn("Coverage notes", page)
 
-    def test_big_dates_timeline(self):
+    def test_further_afield_folds_under_this_week(self):
+        """Option F1 (20 October 2026): one line, leading with the biggest
+        upcoming item -- the key date itself, not the first item on its day."""
         page = self._page("2026-10-19")
-        self.assertIn('<div class="tl" data-start="2026-10-19" data-end="2026-10-27">', page)
-        self.assertEqual(page.count('class="tl-node"'), 3)
-        self.assertEqual(re.findall(r'class="cdn" data-date="([\d-]+)"', page), ["2026-10-19", "2026-10-22", "2026-10-27"])
-        self.assertIn("<b>Last vote:</b> at Second Stage on 28 September.", page)
-        self.assertIn('<span class="ichip">Marriage and family</span>', page)
+        week = page.split('<div class="wk2">', 1)[1].split('class="card cal"', 1)[0]
+        self.assertIn('<details class="fa"><summary><b>Further afield</b><span>Next key date: <b>Tue 27 Oct</b>, '
+                      'Courts and Tribunals Bill - second reading (Lords) · 9 items to Fri 4 Dec</span>', week)
+        self.assertNotIn("<h2>Further afield", page)
+
+    def test_important_dates_are_red_tiles(self):
+        """Option M4: the day tile turns red; every day carries an id the
+        calendar jumps to."""
+        page = self._page("2026-10-19")
+        for day in ("2026-10-19", "2026-10-22", "2026-10-27"):
+            self.assertRegex(page, r'<div class="day" id="day-{0}"><span class="dt bigd">'.format(day))
+        self.assertIn('<div class="day" id="day-2026-10-21"><span class="dt">', page)
 
     def test_written_answers_are_grouped_and_expanded(self):
         page = self._page("2026-10-19")
@@ -113,10 +126,11 @@ class Render(unittest.TestCase):
                                   "Surrogacy embryology", "Other key questions", "Migration"])
         self.assertIn('<details class="qg" open><summary><b>Free speech', page)   # the first group opens
 
-    def test_calendar_heads_the_right_column(self):
+    def test_calendar_sits_beside_this_week(self):
         page = self._page("2026-10-19")
-        side = page.split('<div class="grid">', 1)[1].split('<div class="col">')[2]
-        self.assertTrue(side.startswith('<div class="card cal">'), side[:80])
+        top = page.split('<div class="wk2">', 1)[1].split('<div class="grid">', 1)[0]
+        self.assertIn('<div class="card cal">', top)               # beside This week, not in the right column
+        self.assertNotIn("cal-ev", page)                          # it marks days; it does not list them again
         self.assertIn("<b>October 2026</b>", page)
         self.assertIn("<b>December 2026</b>", page)            # the furthest date (Fri 4 Dec)
         self.assertEqual(page.count('class="cal-m"'), 3)

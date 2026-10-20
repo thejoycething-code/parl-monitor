@@ -451,6 +451,90 @@ def _this_week(sec):
     return _card(sec["name"], "".join(blocks) + tail, link=("/tracker/#calendar", "Calendar →"))
 
 
+def _rows(sec):
+    t = sec["tables"][0] if sec and sec["tables"] else None
+    if not t or [h.lower() for h in t["head"][:3]] != ["when", "where", "what"]:
+        return None
+    return t["rows"]
+
+
+def _day_blocks(rows, start, big_days=()):
+    """Rows grouped by day under a date tile. An important date is marked by
+    the tile alone, turned red (Christopher, 20 October 2026, option M4 of
+    docs/cgo-key-date-options.html): no "BIG DATE" label anywhere. Each day
+    carries an id so the calendar can jump to it."""
+    days, order = {}, []
+    for r in rows:
+        when = strip_md(r[0])
+        key = when.replace("· BIG DATE", "").strip()
+        if key not in days:
+            days[key] = {"big": False, "rows": [], "date": _when_date(key, start)}
+            order.append(key)
+        days[key]["big"] |= "BIG DATE" in when or days[key]["date"] in big_days
+        days[key]["rows"].append(r)
+    blocks = []
+    for key in order:
+        d = days[key]
+        m = re.match(r"(\w{3})\s+(\d+)", key)
+        dt = '<small>{0}</small>{1}'.format(e(m.group(1)), e(m.group(2))) if m else \
+            '<small>{0}</small>{1}'.format(*(e(x) for x in (key.split(" ", 1) + [""])[:2]))
+        evs = []
+        for r in d["rows"]:
+            what = r[2]
+            note = re.search(r"\s\*([^*]+)\*\s*$", what)
+            main = what[:note.start()] if note else what
+            evs.append('<div class="ev">{0} {1}{2}{3}</div>'.format(
+                place(r[1]), md(main), '<span class="why">{0}</span>'.format(e(note.group(1))) if note else "",
+                ' <span class="issue">{0}</span>'.format(e(strip_md(r[3]))) if len(r) > 3 and r[3] else ""))
+        blocks.append('<div class="day"{0}><span class="dt{1}">{2}</span><div>{3}</div></div>'.format(
+            ' id="day-{0}"'.format(d["date"].isoformat()) if d["date"] else "", " bigd" if d["big"] else "", dt, "".join(evs)))
+    return "".join(blocks)
+
+
+def _short(text, n=60):
+    text = strip_md(text).strip()
+    return text if len(text) <= n else text[:n].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+
+
+def further_line(rows, start, big_days=(), big_titles=()):
+    """The closed Further afield line (Christopher, 20 October 2026): lead
+    with the biggest upcoming item when there is one, otherwise the next."""
+    dated = [(_when_date(strip_md(r[0]).replace("· BIG DATE", "").strip(), start), r) for r in rows]
+    dated = [(d, r) for d, r in dated if d]
+    if not dated:
+        return "{0} items".format(len(rows))
+    # The key date itself, not just any item on its day: match the big date's
+    # title (27 Oct 2026 had the Immigration Bill and the Courts Bill).
+    titles = {re.sub(r"\W+", " ", strip_md(t)).strip().lower()[:40] for t in big_titles}
+    is_key = lambda r: "BIG DATE" in strip_md(r[0]) or re.sub(r"\W+", " ", strip_md(r[2])).strip().lower()[:40] in titles \
+        or any(t and t in re.sub(r"\W+", " ", strip_md(r[2])).lower() for t in titles)
+    big = [(d, r) for d, r in dated if is_key(r)] or [(d, r) for d, r in dated if d in big_days]
+    d, r = (big or dated)[0]
+    link = re.search(r"\[((?:[^\[\]]|\[[^\]]*\])+)\]\(([^)\s]+)\)", r[2])
+    title = _short(link.group(1) if link else r[2].split(", ")[0])
+    house = strip_md(r[1]).title().replace("Ni ", "NI ").replace("Govt", "Government")
+    when = "{0} {1} {2}".format(d.strftime("%a"), d.day, d.strftime("%b"))
+    last = max(x for x, _ in dated)
+    to = "{0} {1} {2}".format(last.strftime("%a"), last.day, last.strftime("%b"))
+    if big:
+        return 'Next key date: <b>{0}</b>, {1} ({2}) · {3} items to {4}'.format(e(when), e(title), e(house), len(rows), e(to))
+    return 'Next: <b>{0}</b>, {1} ({2}) · then {3} more to {4}'.format(e(when), e(title), e(house), len(rows) - 1, e(to))
+
+
+def week_card(this_sec, further_sec, start, big_days=(), big_titles=()):
+    """This week, with Further afield folded underneath it (option F1)."""
+    rows = _rows(this_sec)
+    if rows is None:
+        return _generic(this_sec) if this_sec else ""
+    body = _day_blocks(rows, start, big_days)
+    body += "".join('<p class="sub" style="margin:.6rem 0 0">{0}</p>'.format(md(p.strip("*"))) for p in this_sec["paras"])
+    later = _rows(further_sec)
+    if later:        # (a Further afield that is not a dated table keeps its own card: see render)
+        body += ('<details class="fa"><summary><b>Further afield</b><span>{0}</span><i>Show</i></summary>{1}</details>').format(
+            further_line(later, start, big_days, big_titles), _day_blocks(later, start, big_days))
+    return _card(this_sec["name"], body)
+
+
 def _further(sec):
     t = sec["tables"][0] if sec["tables"] else None
     if not t or [h.lower() for h in t["head"][:3]] != ["when", "where", "what"]:
@@ -815,12 +899,11 @@ def calendar_events(doc, start):
 
 
 def _calendar(doc, start):
-    """The right column's calendar (Christopher, 19 October 2026: "add a
-    calendar module back to the right hand side bar at the top"): a month
-    grid from the edition's dated rows, a dot on each day with business and
-    red for a big date, then the days' business below it. Clicking a day
-    shows that day's business; today is marked in the browser, as the big
-    dates timeline is. Without script, every month and the full list show."""
+    """The calendar beside This week: a month grid from the edition's dated
+    rows, one month at a time with arrows, a dot on each day with business and
+    red for an important date. Clicking a day jumps to it in This week or
+    Further afield; today is marked in the browser. Without script, every
+    month shows."""
     if start is None:
         return ""
     events = calendar_events(doc, start)
@@ -854,16 +937,12 @@ def _calendar(doc, start):
         grids.append('<div class="cal-m" data-i="{0}"><div class="cal-top"><button type="button" class="cal-nav" data-step="-1" aria-label="Previous month">&#8249;</button>'
                      '<b>{1}</b><button type="button" class="cal-nav" data-step="1" aria-label="Next month">&#8250;</button></div>'
                      '<div class="cal-g">{2}</div></div>'.format(k, e(m.strftime("%B %Y")), "".join(cells)))
-    rows = "".join(
-        '<div class="cal-ev{0}" data-date="{1}"><span class="d">{2}</span><span>{3} {4}</span></div>'.format(
-            " hot" if ev["big"] else "", ev["date"].isoformat(),
-            e("{0} {1} {2}".format(ev["date"].strftime("%a"), ev["date"].day, ev["date"].strftime("%b"))),
-            place(ev["where"]) if ev["where"] else "",
-            '<a href="{0}">{1}</a>'.format(e(ev["url"]), e(ev["title"])) if ev["url"] else e(ev["title"])) for ev in events)
+    # The calendar marks days and jumps to them in This week or Further
+    # afield; it no longer lists the business a second time (Christopher,
+    # 20 October 2026: "we need to somehow deal with repeat items").
     return ('<div class="card cal"><h2>Calendar <a href="/tracker/#calendar">Full calendar →</a></h2>'
-            '<p class="sub"><i class="cal-k has"></i>business <i class="cal-k hot"></i>big date · from this edition</p>'
-            '{0}<div class="cal-list"><div class="cal-lh"><b>Coming up</b><button type="button" class="cal-all" hidden>Show all</button></div>{1}</div></div>').format(
-                "".join(grids), rows)
+            '{0}<p class="sub cal-key"><i class="cal-k has"></i>business <i class="cal-k hot"></i>important date · click a day to go to it</p></div>').format(
+                "".join(grids))
 
 
 # ---------------------------------------------------------------- store enrichment
@@ -1143,11 +1222,11 @@ def _people(sec, members=None, words=None):
 # they stay in the tracker and on their own pages.
 LAYOUT = (
     ("top lines", _generic, "main"), ("what's on", _generic, "main"),
-    ("further afield", _further, "main"), ("what ministers were asked", _ministers, "main"),
+("what ministers were asked", _ministers, "main"),
     ("decisions needed", _decisions, "side"), ("key questions", _questions, "side"),
 )
 SKIP = ("big dates", "reference", "coverage notes", "recorded votes", "votes and amendments",
-        "amendments to watched", "secondary legislation", "petitions", "this week",
+        "amendments to watched", "secondary legislation", "petitions", "this week", "further afield",
         "bills we track", "active bills board", "government publications", "statements and announcements",
         "parliamentarians on our issues")
 
@@ -1194,8 +1273,7 @@ def render(doc, counts=None, built=None, extra=None):
     # above decisions"); key questions only when there is no written-answers
     # card to fold them into. Parliamentarians moved to the left column to
     # balance the two (docs/home-ui-mockups.html, proposal 3).
-    order = ["calendar", "what changed", "statements", "decisions needed", "key questions"]
-    side.append(("calendar", _calendar(doc, start)))
+    order = ["what changed", "statements", "decisions needed", "key questions"]
     # A country edition (src/country_home.py) hands over its own "what changed"
     # rows and the words for its publications and 5CA cards; the UK, none.
     side.append(("what changed", what_changed_card(extra["changed"], extra.get("changed_sub"))
@@ -1213,6 +1291,12 @@ def render(doc, counts=None, built=None, extra=None):
     first = ("further afield", "what ministers were asked", "parliamentarians")
     main.sort(key=lambda kv: first.index(kv[0]) if kv[0] in first else len(first))
 
+    big_days = {_when_date(b["when"], start or datetime.date.today()) for b in bigs}
+    # Further afield folds under This week when both are dated tables; an
+    # older edition's prose or other table keeps its own card, as before.
+    further = named.get("further afield")
+    if further and (_rows(further) is None or _rows(named.get("this week")) is None):
+        main.insert(0, ("further afield", _further(further)))
     words = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}
     if bigs:
         headline = "{0} big date{1} this week".format(words.get(len(bigs), str(len(bigs))), "" if len(bigs) == 1 else "s")
@@ -1230,8 +1314,15 @@ def render(doc, counts=None, built=None, extra=None):
         "EDITION_LINE": e(edition_line),
         "HEADLINE": e(headline),
         "SITTING": sitting,
-        "BIGS": _timeline(bigs, start or datetime.date.today()) if bigs else "",
-        "THIS_WEEK": _this_week(this_week) if this_week else "",
+        # This week and the calendar side by side at the top, Further afield
+        # folded under This week, every item once (Christopher, 20 October
+        # 2026; docs/cgo-home-week-options-2.html, F1). The big-date cards
+        # repeated This week, so the dates are marked in the list instead.
+        "BIGS": "",
+        "THIS_WEEK": '<div class="wk2">{0}{1}</div>'.format(
+            week_card(this_week, named.get("further afield"), start or datetime.date.today(), big_days,
+                      [re.sub(r"\]\(.*", "", b["body"]).strip("*[") for b in bigs]),
+            _calendar(doc, start)) if this_week else "",
         "MAIN": "".join(h for _, h in main),
         "SIDE": "".join(h for _, h in side),
         "BOTTOM": _bills(bills) if bills else "",
