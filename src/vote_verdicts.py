@@ -54,7 +54,7 @@ ORDER, per vote (the first that applies wins):
    settled positions of the vote's areas, quoted. It answers YES, NO or
    UNCLEAR, a confidence (high or medium), the area whose position it
    applied, and a reason. UNCLEAR is stored so the vote is not offered
-   again under the same positions version.
+   again until its areas' positions or what it reads change.
 
 FASTER (20 October 2026, later; branch `verdicts-faster`). About 3,900
 votes waited for the judge at 150 a week. Chris: judge them faster. Four
@@ -101,9 +101,11 @@ basis rules|judge, confidence, the position applied, the reason, the
 positions version, made_on), every row `status = 'automatic'`: an automatic
 verdict is never a signed one, and every page that shows one says
 "automatic, not signed off". The rule rows are rewritten on every run (a
-reading signed since, or a direction changed, is followed at once); judge
-rows are written once per positions version, and again when what the judge
-read has changed (below).
+reading signed since, or a direction changed, is followed at once), and a
+rule that now decides a vote replaces a judge's UNCLEAR on it (never a
+judge's YES or NO); judge rows are written once, and again when one of the
+vote's areas changes its position (POSITIONS VERSIONED PER AREA) or what the
+judge read has changed (OFFERED AGAIN).
 
 OFFERED AGAIN WHEN THE RECORD FILLS IN (20 October 2026, later; branch
 `verdicts-reoffer`). The first laptop batch recorded 3,508 UNCLEARs, most
@@ -123,6 +125,8 @@ under the current positions version again when:
     whether there was text). A YES or NO is not re-offered for any other
     change, so a meaning line rewritten or a direction drafted does not
     churn answers the judge could already give.
+These apply whatever positions version the answer was made under, once
+POSITIONS VERSIONED PER AREA (below) has not re-offered it.
 A group answer is fingerprinted per member vote, so a member whose text
 arrives is offered again on its own. Rows judged before the column existed
 (the batch) are BACKFILLED from the vote's current inputs the first time
@@ -130,6 +134,31 @@ arrives is offered again on its own. Rows judged before the column existed
 the backfill only fills an empty column, so it is idempotent. The hash is
 taken when an answer is APPLIED: text that lands between a queue's export
 and its application is counted as read (a few days at most; accepted).
+
+POSITIONS VERSIONED PER AREA (20 October 2026, later; branch
+`positions-v2`). Chris set positions himself that day (version 2,
+docs/positions-2026-10-20.md): against embryo research and IVF (area 10,
+now `full`), for privacy and against digital ID, pandemic treaty measures
+and chat control (area 7, still `partial`: blasphemy laws stay NOT
+COVERED), against conversion-practice bans (area 4, now `full`), for
+banning prostitution beyond coerced adults (area 12, now `full`), and
+against same-sex marriage (area 9, written now, not only UK precedents).
+Until then `pending` re-offered EVERY judge answer whenever the global
+version changed: about 3,900 votes judged again for five areas' change. Now
+each area in config/settled_positions.yaml carries `changed_in`, the
+version its position last changed in (1 when absent), and a judge row made
+under an older version (`positions_version`, its leading number) is offered
+again ONLY when:
+  * it was UNCLEAR, and
+  * one of the vote's areas has `changed_in` greater than the row's version
+    (`changed_since`, `reoffer_version`; `reoffered` = 'positions').
+A YES or NO stands: the old answer could not have been made under NOT
+COVERED (the judge is told to answer UNCLEAR there), and the new positions
+narrow nothing that was quoted before. A vote whose areas did not change is
+not offered again; its answer counts as current, so the OFFERED AGAIN rules
+above still apply to it. When the judge answers again, the row records the
+new version. To change a position later: bump `version`, set the area's
+`changed_in` to its number.
 
 WHERE IT IS SHOWN: the country vote pages (src/country_votes.py: each vote's
 verdict, every member's with-us / against-us mark and tally, and each
@@ -213,8 +242,16 @@ def fold(text):
 _POS_MEMO = {}
 
 
+def version_number(version):
+    """1 from '1 (20 October 2026)'; 0 when there is no leading number."""
+    m = re.match(r"\s*(\d+)", str(version or ""))
+    return int(m.group(1)) if m else 0
+
+
 def load_positions(path=None):
-    """{'version': str, 'areas': {int: area dict}} from config/settled_positions.yaml."""
+    """{'version': str, 'number': int, 'areas': {int: area dict}} from
+    config/settled_positions.yaml; each area's `changed_in` (an int, 1 when
+    absent) is the version its position last changed in."""
     import yaml
     path = path or POSITIONS_PATH
     with open(path, "rb") as fh:
@@ -226,8 +263,10 @@ def load_positions(path=None):
         for k, a in (cfg.get("areas") or {}).items():
             a = dict(a or {})
             a["settled"] = a.get("settled") if a.get("settled") in ("full", "partial") else "none"
+            a["changed_in"] = int(a.get("changed_in") or 1)
             areas[int(k)] = a
-        memo = (body, {"version": str(cfg.get("version") or "?"), "areas": areas})
+        version = str(cfg.get("version") or "?")
+        memo = (body, {"version": version, "number": version_number(version), "areas": areas})
         _POS_MEMO[path] = memo
     return memo[1]
 
@@ -255,7 +294,8 @@ def load_directions(path=None):
     bills = {}
     for b in cfg.get("bills") or []:
         if b.get("direction") in ("with", "against") and b.get("cc") and b.get("key"):
-            bills.setdefault(str(b["cc"]), {})[str(b["key"])] = (b["direction"], clean(b.get("quote")))
+            bills.setdefault(str(b["cc"]), {})[str(b["key"])] = (
+                b["direction"], clean(b.get("quote")), clean(b.get("position")))
     themes = []
     for t in cfg.get("themes") or []:
         if t.get("adopting") in ("with", "against") and t.get("words"):
@@ -288,6 +328,18 @@ def ground(pos, areas):
     if all(settled(pos, a) == "full" for a in live):
         return "rules", live
     return "judge", live
+
+
+def changed_since(pos, areas, version):
+    """The areas among `areas` whose position changed after `version` (a
+    stored positions_version): POSITIONS VERSIONED PER AREA."""
+    made = version_number(version)
+    out = []
+    for a in areas:
+        ar = pos["areas"].get(int(a))
+        if ar is not None and ar.get("changed_in", 1) > made:
+            out.append(int(a))
+    return out
 
 
 def position_line(pos, area, n=160):
@@ -726,6 +778,19 @@ def direction_for(row, dirs):
     return None, None
 
 
+def vote_direction(row, dirs):
+    """(bill, direction) that decides this vote: `direction_for`, except that
+    a motion filed under a dossier (it names its own id as well) is its own
+    text, so only a direction keyed by that id counts, never the dossier's
+    (the Dutch moties under an abortion bill's number)."""
+    bkey, d = direction_for(row, dirs)
+    if motion_like(row):
+        own = [k for k in row.get("refs") or [] if k and k not in (row["key"], bill_of(row))]
+        if own:
+            bkey, d = next(((k, dirs[k]) for k in own if k in dirs), (None, None))
+    return bkey, d
+
+
 def _cite(pos, areas):
     return "; ".join(position_line(pos, a, 110) for a in areas[:2])
 
@@ -793,8 +858,10 @@ def bill_directions(src, rows=(), entries=None, config_dir=None, extra=None):
         if st and st[1]:
             signed.append((st[0], st[2], "the stance file, confirmed"))
         if b in conf:
+            # an entry's own `position` quote, else the file's bills_position (area 2)
+            quote = (conf[b][2] if len(conf[b]) > 2 else "") or extra.get("position") or ""
             signed.append((conf[b][0], "{0} ({1}: “{2}”)".format(
-                conf[b][1], "config/bill_directions.yaml", extra.get("position") or ""),
+                conf[b][1], "config/bill_directions.yaml", quote),
                 "config/bill_directions.yaml"))
         if b in fromread:
             signed.append((fromread[b], "the bill's own signed readings", "signed readings"))
@@ -822,7 +889,10 @@ def drafted_conflict(src, row, entry, side, kind, dirs, themes):
     otherwise), or None. `side` is the lobby the draft puts with us."""
     sign = DIRECTION_KINDS.get(kind)
     if sign:
-        bkey, d = direction_for(row, dirs)
+        # the same direction the rules would follow (a motion's own, not its
+        # dossier's: 20 October 2026, positions-v2, when area 10 turned
+        # `full` and Dutch embryo motions met their Embryo Act dossier's)
+        bkey, d = vote_direction(row, dirs)
         if d and d[1]:
             want = "yes" if (d[0] == "with") == (sign > 0) else "no"
             if want != side:
@@ -870,14 +940,7 @@ def rule_verdict(src, row, entry, dirs, pos, themes=None, notes=None):
     sign = DIRECTION_KINDS.get(kind)
     if not sign:
         return None
-    bkey, d = direction_for(row, dirs)
-    if motion_like(row):
-        # A motion filed under a dossier (it names its own id as well) is its
-        # own text: only a direction keyed by that id decides it, never the
-        # dossier's (the Dutch moties under an abortion bill's number).
-        own = [k for k in row.get("refs") or [] if k and k not in (row["key"], bill_of(row))]
-        if own:
-            bkey, d = next(((k, dirs[k]) for k in own if k in dirs), (None, None))
+    bkey, d = vote_direction(row, dirs)
     if d is None:
         return None
     direction, confirmed, what = d[0], d[1], d[2]
@@ -969,7 +1032,10 @@ def write_rules(conn, cc, today=None, config_dir=None, log=print):
     today = today or datetime.date.today().isoformat()
     rules, _judge, counts = plan(conn, cc, config_dir, pos)
     conn.execute("DELETE FROM {0} WHERE cc=? AND basis='rules'".format(TABLE), (cc,))
-    have = {k for k, v in stored(conn, cc).items() if v["basis"] == "judge"}
+    # A judge's YES or NO is kept; an UNCLEAR is no verdict, so a rule that
+    # now decides the vote (an area newly settled `full`) replaces it.
+    have = {k for k, v in stored(conn, cc).items()
+            if v["basis"] == "judge" and v["with_us_side"] in ("yes", "no")}
     rows = [(cc, k, v["with_us_side"], "rules", v["confidence"], v["position_area"], v["reason"],
              v["rule"], pos["version"], AUTOMATIC, today) for k, v in rules.items() if k not in have]
     conn.executemany("INSERT OR REPLACE INTO {0} ({1}) VALUES ({2})".format(
@@ -1035,6 +1101,18 @@ def reoffer(stored_row, old, new):
     return None
 
 
+def reoffer_version(pos, stored_row, areas):
+    """'positions' when a judge answer made under an older positions version
+    is offered again because one of the vote's areas changed since: only an
+    UNCLEAR (a YES or NO already given stands). See POSITIONS VERSIONED PER
+    AREA in the docstring."""
+    if stored_row["with_us_side"] is not None:
+        return None
+    if stored_row["positions_version"] == pos["version"]:
+        return None
+    return "positions" if changed_since(pos, areas, stored_row["positions_version"]) else None
+
+
 def item_id(cc, key):
     return "{0}:{1}".format(cc, key)
 
@@ -1069,12 +1147,15 @@ def current_term(cc, date, terms):
 def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=False, terms=None):
     """What the judge is offered, in one order across countries: each
     country's CURRENT TERM first (config/legislative_terms.yaml), then newer
-    before older, then watched and tier 1. A vote the judge read under the
-    current positions version is not offered again. `since` (an ISO date)
+    before older, then watched and tier 1. A vote the judge has read is not
+    offered again unless its areas' positions changed since (an UNCLEAR
+    only) or what it reads has changed. `since` (an ISO date)
     and `current_only` narrow it.
 
     Each row carries `_inputs`, its inputs_hash now; an item offered again
-    because its inputs changed carries `reoffered` ('inputs' | 'text').
+    carries `reoffered`: 'positions' (an UNCLEAR whose areas' positions
+    changed since it was judged; POSITIONS VERSIONED PER AREA), 'inputs' or
+    'text' (OFFERED AGAIN).
     A judge row with no inputs_hash yet is backfilled from the vote's
     current inputs (idempotent: only an empty column is filled)."""
     pos = pos or load_positions()
@@ -1103,8 +1184,12 @@ def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=
         for r in judge:
             h = have.get(r["key"])
             why = None
-            if h and h["basis"] == "judge" and h["positions_version"] == pos["version"]:
-                why = reoffer(h, old.get(r["key"]), r["_inputs"])
+            if h and h["basis"] == "judge":
+                # Per area: an older version re-offers only an UNCLEAR whose
+                # areas changed since; otherwise the answer counts as current
+                # and only a change in what the judge reads re-offers it.
+                why = (reoffer_version(pos, h, area_list(r.get("areas")))
+                       or reoffer(h, old.get(r["key"]), r["_inputs"]))
                 if not why:
                     continue
             cur = current_term(cc, r.get("date"), terms)
@@ -1297,6 +1382,8 @@ def positions_block(pos, areas):
         out.append("- A{0} {1} (settled {2}):".format(a, ar.get("name"), ar["settled"]))
         for p in ar.get("positions") or []:
             out.append("    position: “{0}” ({1})".format(clean(p["text"]), clean(p.get("source"))))
+            if p.get("note"):
+                out.append("      how it applies: {0}".format(clean(p["note"])))
         for p in ar.get("precedents") or []:
             out.append("    signed UK precedent: {0}".format(clean(p["text"])))
         for n in ar.get("not_covered") or []:

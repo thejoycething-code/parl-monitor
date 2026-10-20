@@ -47,7 +47,8 @@ class PositionsTests(unittest.TestCase):
     def test_every_area_is_there_and_migration_never_gets_a_verdict(self):
         self.assertEqual(sorted(self.pos["areas"]), list(range(1, 14)))
         self.assertEqual(vv.settled(self.pos, 11), "none")
-        self.assertTrue(self.pos["version"].startswith("1 "))
+        self.assertTrue(self.pos["version"].startswith("2 "))
+        self.assertEqual(self.pos["number"], 2)
         for a, ar in self.pos["areas"].items():
             self.assertIn(ar["settled"], ("full", "partial", "none"), a)
             self.assertTrue(ar.get("positions"), a)
@@ -62,6 +63,44 @@ class PositionsTests(unittest.TestCase):
                 body = norm(re.sub(r"\n\s*#\s?", " ", read(os.path.join(ROOT, path))))
                 text = re.sub(r"\s*\(UK tracker stance phrase\)$", "", norm(p["text"]))
                 self.assertTrue(text in body, "area {0}: {1} not in {2}".format(a, text, path))
+
+    def test_version_2_is_chris_s_message_of_20_october(self):
+        # Chris's own words, verbatim with the date, are the source cited.
+        doc = norm(read(os.path.join(ROOT, "docs", "positions-2026-10-20.md")))
+        self.assertIn("Christopher, 20 October 2026", doc)
+        self.assertIn(norm("we're against embryology and IVF, in favour of privacy and against Digital ID, "
+                           "pandemic treaty measures on freedom grounds and chat control. Conversion "
+                           "practice bans will harm parental rigts and free speech. Prostitution beyond "
+                           "coerced adults should be banned. We are against same-sex marriage."), doc)
+        new = {a: [p["text"] for p in ar["positions"] if "positions-2026-10-20" in p["source"]]
+               for a, ar in self.pos["areas"].items()}
+        self.assertEqual(sorted(a for a, t in new.items() if t), [4, 7, 9, 10, 12])
+        for a in (4, 7, 9, 10, 12):
+            self.assertEqual(self.pos["areas"][a]["changed_in"], 2, a)
+            self.assertIn("Christopher, 20 October 2026",
+                          [p["signed"] for p in self.pos["areas"][a]["positions"]], a)
+        self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] > 1},
+                         {4, 7, 9, 10, 12})
+        self.assertEqual([vv.settled(self.pos, a) for a in (4, 7, 9, 10, 12)],
+                         ["full", "partial", "full", "full", "full"])
+        # Every quote kept: version 1's lines are all still there.
+        self.assertIn("conversion practices bans (concerned re therapy/parental/religious freedom)",
+                      [p["text"] for p in self.pos["areas"][4]["positions"]])
+        self.assertIn("surrogacy (opposed to commercial surrogacy)",
+                      [p["text"] for p in self.pos["areas"][10]["positions"]])
+        # NOT COVERED: only what Chris did not settle is left.
+        nc = " ".join(" ".join(ar.get("not_covered") or []) for ar in self.pos["areas"].values())
+        for gone in ("digital ID", "chat control", "Embryology, IVF", "same-sex marriage",
+                     "A ban as such", "Nordic model"):
+            self.assertNotIn(gone, nc)
+        self.assertIn("Blasphemy laws at home", " ".join(self.pos["areas"][7]["not_covered"]))
+
+    def test_changed_since(self):
+        self.assertEqual(vv.version_number("1 (20 October 2026)"), 1)
+        self.assertEqual(vv.version_number("?"), 0)
+        self.assertEqual(vv.changed_since(self.pos, [1, 9], "1 (20 October 2026)"), [9])
+        self.assertEqual(vv.changed_since(self.pos, [1, 2], "1 (20 October 2026)"), [])
+        self.assertEqual(vv.changed_since(self.pos, [10, 12], self.pos["version"]), [])
 
     def test_ground(self):
         self.assertEqual(vv.ground(self.pos, [1]), ("rules", [1]))
@@ -170,6 +209,19 @@ class RuleTests(Base):
         st = vv.stored(self.conn, "pl")
         self.assertEqual(st["pl-10-1-2"]["basis"], "judge")
         self.assertEqual(st["pl-10-1-1"]["made_on"], "2026-10-21")
+
+    def test_a_rule_replaces_a_judge_unclear_but_never_a_yes_or_no(self):
+        # An area newly settled `full` lets a rule decide a vote the judge
+        # had left UNCLEAR; the UNCLEAR is no verdict, so the rule replaces it.
+        version = vv.load_positions()["version"]
+        vv.write_judged(self.conn, "pl", "pl-10-1-1", None, None, None, "Judge: unclear.", "2026-10-20",
+                        "1 (20 October 2026)")
+        vv.write_judged(self.conn, "pl", "pl-10-1-4", "no", "medium", 9, "Judge: x.", "2026-10-20", version)
+        self.conn.commit()
+        vv.write_rules(self.conn, "pl", "2026-10-21", self.cfg, log=QUIET)
+        st = vv.stored(self.conn, "pl")
+        self.assertEqual((st["pl-10-1-1"]["basis"], st["pl-10-1-1"]["with_us_side"]), ("rules", "no"))
+        self.assertEqual((st["pl-10-1-4"]["basis"], st["pl-10-1-4"]["with_us_side"]), ("judge", "no"))
 
 
 class QueueTests(Base):
@@ -301,6 +353,32 @@ class ReofferTests(Base):
             vv.write_judged(self.conn, "pl", k, None, None, None, "Judge: unclear.", "2026-10-20", version)
         self.conn.commit()
         self.assertEqual(self.waiting(), {})
+        self.add_text("pl-10-1-6", "Nowy tekst.")
+        self.assertEqual(self.waiting(), {"pl-10-1-6": "inputs"})
+
+    def test_a_version_bump_reoffers_only_unclears_in_changed_areas(self):
+        # POSITIONS VERSIONED PER AREA (version 2): areas 4, 7, 9, 10 and 12
+        # changed; area 1 did not. pl-10-1-2 is area 9, pl-10-1-5 area 7,
+        # pl-10-1-6 area 1.
+        v1 = "1 (20 October 2026)"
+        self.answer_all({"pl:pl-10-1-2": ("UNCLEAR", "", "", "No position on this."),
+                         "pl:pl-10-1-5": ("YES", "medium", "7", "It protects speech."),
+                         "pl:pl-10-1-6": ("UNCLEAR", "", "", "No text.")})
+        self.conn.execute("UPDATE vote_verdicts SET positions_version=? WHERE basis='judge'", (v1,))
+        self.conn.commit()
+        # Only the UNCLEAR in a changed area: not the YES (area 7 changed too),
+        # not the UNCLEAR in area 1.
+        self.assertEqual(self.waiting(), {"pl-10-1-2": "positions"})
+        path = os.path.join(self.tmp.name, "q2.md")
+        vv.queue_out(self.conn, path, "2026-10-21", 10, ["pl"], log=QUIET, config_dir=self.cfg)
+        self.assertIn("We are against same-sex marriage.", read(path))
+        self.fill(path, {"pl:pl-10-1-2": ("NO", "medium", "9", "It recognises same-sex couples.")})
+        vv.queue_in(self.conn, path, "2026-10-21", ["pl"], log=QUIET, config_dir=self.cfg)
+        st = vv.stored(self.conn, "pl")
+        self.assertEqual(st["pl-10-1-2"]["positions_version"], vv.load_positions()["version"])
+        self.assertEqual(st["pl-10-1-5"]["positions_version"], v1)        # the YES stands
+        self.assertEqual(self.waiting(), {})
+        # An old-version answer in an unchanged area still follows OFFERED AGAIN.
         self.add_text("pl-10-1-6", "Nowy tekst.")
         self.assertEqual(self.waiting(), {"pl-10-1-6": "inputs"})
 
@@ -549,6 +627,16 @@ class MoreRulesTests(Base):
         self.assertIsNone(vv.rule_verdict(src, row, None, {"35737": ("against", True, "the bill")}, pos))
         got = vv.rule_verdict(src, row, None, {"2022Z01770": ("with", True, "the motion")}, pos)
         self.assertEqual(got["with_us_side"], "yes")
+        # A drafted reading of the motion is checked against the motion's own
+        # direction, not the dossier's (the Dutch embryo motions under the
+        # Embryo Act, 36677, once area 10 turned `full`).
+        row = {"key": "g2", "question": "Motie: Motie van het lid Bikker over embryo-onderzoek",
+               "refs": ["36677", "2026Z10359", "36677", "g2"], "areas": "[10]", "hint": None}
+        entry = {"key": "g2", "status": "draft", "yea": 2, "nay": -2, "why_yea": "for passing it"}
+        dirs = {"36677": ("against", True, "signed readings"), "2026Z10359": ("with", True, "the motion")}
+        notes = []
+        got = vv.rule_verdict(src, row, entry, dirs, pos, [], notes)
+        self.assertEqual((got["with_us_side"], got["rule"], notes), ("yes", "drafted reading", []))
         # A Swiss-style motion that IS the item it names still follows it.
         row = {"key": "nr-1", "question": "Motion 25.3944: adopter la motion", "refs": ["25.3944", "nr-1"], "areas": "[2]"}
         self.assertEqual(vv.rule_verdict(vv.source("ch"), row, None,
@@ -603,6 +691,10 @@ class ConfigTests(unittest.TestCase):
             body = norm(read(os.path.join(ROOT, "config", "{0}_stance.yaml".format(b["cc"]))))
             self.assertIn(norm(b["quote"]), body, b)
             self.assertEqual(c5.load(b["cc"])[1][b["key"]]["direction"], b["direction"], b)
+            if b.get("position"):
+                # a line's own position is Chris's 20 October wording, quoted
+                self.assertIn(norm(b["position"]), [norm(p["text"]) for ar in vv.load_positions()[
+                    "areas"].values() for p in ar["positions"]], b)
         holyrood = norm(re.sub(r"\n\s*#\s?", " ", read(os.path.join(ROOT, "config", "holyrood_votes.yaml"))))
         self.assertIn(norm(cfg["bills_position"]["quote"]), holyrood)
         decisions = norm(read(os.path.join(ROOT, "docs", "country-decisions-2026-10-12.md")).replace("*", ""))

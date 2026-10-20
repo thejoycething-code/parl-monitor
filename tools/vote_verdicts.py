@@ -31,8 +31,12 @@ OFFERED AGAIN (20 October 2026, branch verdicts-reoffer): a vote judged
 UNCLEAR is queued again once what the judge reads about it has changed
 (amendment or motion text, meaning line, bill direction, areas), and one
 judged YES or NO with no text is queued again once text arrives
-(src/vote_verdicts.py, OFFERED AGAIN). --pending's first line says how many;
-the daily job needs no change to pick them up.
+(src/vote_verdicts.py, OFFERED AGAIN). Since positions version 2 (20
+October 2026) the positions are versioned PER AREA: a version bump offers
+again only the UNCLEARs in the areas whose position changed, never a YES or
+NO and never an area that did not change (src/vote_verdicts.py, POSITIONS
+VERSIONED PER AREA). --pending's first line says how many; the daily job
+needs no change to pick them up.
 
 A BATCH, scored anywhere and applied on the Mini (20 October 2026):
 
@@ -55,7 +59,7 @@ THE ANSWERS FILE (one line per item; the alternative to filling in the queue):
                 export again)
     WITH_US     YES (the Yes lobby was with CitizenGO), NO (the No lobby was), or
                 UNCLEAR (the record does not decide it; stored, not offered again
-                under the same positions version)
+                until the positions of its areas or what the judge reads change)
     CONFIDENCE  high or medium; empty with UNCLEAR
     POSITION    the settled area number applied (1 to 13, or A1); it must be one of
                 the item's settled areas; empty with UNCLEAR
@@ -179,14 +183,15 @@ def main(argv=None):
         groups = vv.group_pending(conn, todo)
         again = [p for p in todo if p.get("reoffered")]
         print("Vote verdicts queue: {0} votes waiting for the judge ({1} in a current term; {5} "
-              "offered again because what the judge reads has changed: {6} unclear, {7} judged "
-              "without text that now has text); {2} queue items after grouping ({3} groups "
-              "covering {4} votes).".format(
+              "offered again: {8} unclear in an area whose position changed since, {6} unclear "
+              "whose inputs changed, {7} judged without text that now has text); {2} queue items "
+              "after grouping ({3} groups covering {4} votes).".format(
                   len(todo), sum(1 for p in todo if p["current"]), len(groups),
                   sum(1 for x in groups if len(x["members"]) > 1),
                   sum(len(x["members"]) for x in groups if len(x["members"]) > 1),
                   len(again), sum(1 for p in again if p["reoffered"] == "inputs"),
-                  sum(1 for p in again if p["reoffered"] == "text")))
+                  sum(1 for p in again if p["reoffered"] == "text"),
+                  sum(1 for p in again if p["reoffered"] == "positions")))
         by = {}
         for x in groups:
             c = by.setdefault(x["cc"], [0, 0])
