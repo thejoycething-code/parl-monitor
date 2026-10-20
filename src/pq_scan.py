@@ -68,6 +68,11 @@ def pdf_text(raw, lang, ocr_mod=None):
     if not ocr_mod.available(lang):
         raise Unreadable("scanned PDF with no text layer; OCR not available here: {0}".format(
             ocr_mod.why_not(lang)))
+    if getattr(ocr_mod, "jbig2_blocked", None) and ocr_mod.jbig2_blocked(raw):
+        # The text is in JBIG2 images (the Národná rada's scans) and pypdf
+        # needs the jbig2dec command for them; OCR of the JPEG background left
+        # would not be the answer (src/ocr.py, 20 October 2026).
+        raise Unreadable("scanned PDF in JBIG2; jbig2dec is not installed here (brew install jbig2dec)")
     pages = []
     for _n, imgs in ocr_mod.page_images(raw):
         pages.append("\n".join(ocr_mod.image_text(data, name, lang, psm=OCR_PSM) or ""
