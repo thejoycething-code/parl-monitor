@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68418`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “abstain” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “yes” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “yes” 3.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,14 +21,39 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Jul 2026 | [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/-/337565) | 337565 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Feb 2026 | [Anlasslose IP-Adressspeicherung und die verfassungsrechtlichen Grenzen der Vorratsdatenspeicherung](https://dip.bundestag.de/vorgang/-/331274) | 331274 | Kleine Anfrage: named on the cover with the Fraktion | free speech and civil liberties |
+| 15 Jan 2026 | [Lagebild Organisierte Kriminalität - Clankriminalität, Cybercrime und Menschenhandel](https://dip.bundestag.de/vorgang/-/330148) | 330148 | Kleine Anfrage: named on the cover with the Fraktion | prostitution and trafficking |
 
 ## Committees and groups (2)
 
 - **Committees:** Ausschuss für Wirtschaft und Energie (ordentliches Mitglied); Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen (Obmann; ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied des Kuratoriums (ab 10.10.2025), Stiftung Forum Recht |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich (bis 31.12.2025), Verein für Energiesicherheit e.V. |  |  |  |
+|  | Rechtsanwalt, Rechtsanwalt - freiberuflich |  |  |  |
+|  | Vorsitzender des Vorstandes, ehrenamtlich, Verein Konservativer Kommunalpolitiker Baden-Württemberg e.V. |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 1 April 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

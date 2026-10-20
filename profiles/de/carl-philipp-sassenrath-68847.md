@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68847`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “abstain” 1, “no” 1.
-By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “abstain” 1, “no” 1, “yes” 1.
+By area (every vote): abortion: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | abstain | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (7)
@@ -28,6 +28,19 @@ Every vote:
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (ordentliches Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für die Angelegenheiten der Europäischen Union (stellvertretendes Mitglied); Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung (stellvertretendes Mitglied); Gremium gemäß § 80 des Zollfahndungsdienstgesetzes (ordentliches Mitglied); Haushaltsausschuss (stellvertretendes Mitglied); Unterausschuss Europarecht (ordentliches Mitglied); Verkehrsausschuss (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | **Beteiligung, Gerd und Stefanie Sassenrath Familiengesellschaft GbR** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)) |  |  |  |
+|  | Ministerialbeamter, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Bundesministerium für Wirtschaft und Energie |  |  |  |
+|  | Mitglied des Beirates des Projekts „Sozialraum Bahnhof“, ehrenamtlich (ab 09.10.2025), Deutscher Caritasverband e.V. |  |  |  |
+|  | Vizepräsident und Mitglied des Präsidiums, ehrenamtlich (ab 28.02.2026), Südosteuropa-Gesellschaft e.V. |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 23 September 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

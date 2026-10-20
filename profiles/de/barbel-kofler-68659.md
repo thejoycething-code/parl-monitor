@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68659`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “yes” 1; surrogacy and embryology: “yes” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,8 +21,33 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Declared interests (17)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Co-Vorsitzende des hochrangigen Steuerungsgremiums (HLCG), von Amts wegen, InsuResilience Global Partnership |  |  |  |
+|  | Dozentin (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Zivildienstschule Geretsried |  |  |  |
+|  | Governing Council, von Amts wegen, Coalition for Disaster Resilient Infrastructure (CDRI) |  |  |  |
+|  | Mitglied des Aufsichtsrates (ab 15.10.2025), Zentrum für Internationale Friedenseinsätze gemeinnützige GmbH (ZIF) |  |  |  |
+|  | Mitglied des Beirates, ehrenamtlich, Deutsches Medikamenten-Hilfswerk action medeor e.V. |  |  |  |
+|  | Mitglied des Beirates, ehrenamtlich, von Amts wegen, GreenTec Capital Africa Foundation gemeinnützige GmbH |  |  |  |
+|  | Mitglied des Beirates, von Amts wegen, Zentrum für Entwicklungsforschung (ZEF) |  |  |  |
+|  | Mitglied des Gouverneursrates, von Amts wegen, Afrikanische Entwicklungsbank (AfDB) |  |  |  |
+|  | Mitglied des Kreistages, Landkreis Traunstein |  |  |  |
+|  | Mitglied des Kuratoriums (ab 13.10.2025), WHS Foundation GmbH |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Aktion Deutschland Hilft e.V. (ADH) - Bündnis deutscher Hilfsorganisationen |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, CARE Deutschland-Luxemburg e.V. |  |  |  |
+|  | Mitglied des Parlamentarischen Beirates, ehrenamtlich, Deutsche Stiftung Weltbevölkerung (DSW) |  |  |  |
+|  | Mitglied des Stiftungsrates (ab 26.09.2025), Stiftung Wissenschaft und Politik (SWP) |  |  |  |
+|  | Mitglied des Stiftungsrates, ehrenamtlich (ab 01.04.2026), Deutsche Stiftung Friedensforschung (DSF) |  |  |  |
+| Einkommen ab 01.01.2026 | Mitglied des Rundfunkrates, von Amts wegen, Deutsche Welle |  |  |  |
+| Einkommen bis 31.12.2025 | Mitglied des Rundfunkrates, von Amts wegen, Deutsche Welle |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 June 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

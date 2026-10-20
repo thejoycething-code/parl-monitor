@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68670`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 2, “yes” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “yes” 2, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (1)
@@ -28,6 +28,20 @@ Every vote:
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Erste Vorsitzende des Vorstandes, ehrenamtlich, Tierschutzverein Bayreuth und Umgebung e.V. 1876 |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Stiftung Verbundenheit mit den Deutschen im Ausland |  |  |  |
+|  | Präsidentin, ehrenamtlich, von Amts wegen (ab 07.07.2025), Deutsche Stiftung für internationale rechtliche Zusammenarbeit e.V. (IRZ) |  |  |  |
+|  | Rechtsanwältin (ruhend seit 17.12.2013), Rechtsanwältin - freiberuflich |  |  |  |
+|  | Rechtsanwältin (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Rechtsanwältin - freiberuflich |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 October 2025.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

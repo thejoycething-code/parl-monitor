@@ -8,10 +8,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68464`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “abstain” 3, “yes” 1.
-By area (every vote): abortion: “abstain” 2; free speech and civil liberties: “yes” 1; marriage and family: “abstain” 1; surrogacy and embryology: “abstain” 1.
+Recorded positions (3): “abstain” 2, “yes” 1.
+By area (every vote): abortion: “abstain” 2; free speech and civil liberties: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -19,8 +20,17 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | abstain | AfD (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | yes | AfD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Jul 2026 | [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/-/337565) | 337565 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+| 5 May 2026 | [Kein Geld für das syrische Übergangsregime - Menschenrechte schützen, religiöse Minderheiten in Syrien vor Verfolgung bewahren](https://dip.bundestag.de/vorgang/-/334608) | 334608 | Antrag: named on the cover with the Fraktion | religious freedom |
+| 14 Apr 2026 | [Wissenschafts- und Meinungsfreiheit an deutschen Universitäten und Hochschulen wirksam schützen - Offenen Diskurs sowie freie Forschung und…](https://dip.bundestag.de/vorgang/-/333700) | 333700 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+| 16 Dec 2025 | [Keine digitale Überwachung - Gegen jede Form einer Chatkontrolle](https://dip.bundestag.de/vorgang/-/329373) | 329373 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
+| 15 Oct 2025 | [Privatsphäre schützen - Nein zur EU-Chatkontrolle](https://dip.bundestag.de/vorgang/-/326902) | 326902 | Antrag: named on the cover with the Fraktion | free speech and civil liberties |
 
 ## Committees and groups (2)
 

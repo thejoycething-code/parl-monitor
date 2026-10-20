@@ -9,10 +9,10 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68448`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 4.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no\_show” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “no\_show” 3.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no\_show” 1.
 
 Every vote:
 
@@ -20,7 +20,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (1)
@@ -28,6 +27,24 @@ Every vote:
 - **Committees:** Ausschuss für Digitales und Staatsmodernisierung (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (9)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Mitglied des Aufsichtsrates, von Amts wegen (bis 31.05.2026), Bundesagentur für Sprunginnovationen (SprinD GmbH) |  |  |  |
+|  | Mitglied des Board of Trustees, ehrenamtlich, European Council on Foreign Relations (ECFR) e.V. |  |  |  |
+|  | Mitglied des Board of Trustees, ehrenamtlich, Friends of Europe |  |  |  |
+|  | Mitglied des Europäischen Parlaments (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Europäisches Parlament |  |  |  |
+|  | Mitglied des Kuratoriums, ehrenamtlich, Heidelberger Club für Wirtschaft und Kultur e.V. |  |  |  |
+|  | Mitglied des Politischen Beirates, ehrenamtlich, Wirtschaftsvereinigung der Grünen e.V. |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich, Deutsch-Französisches Institut e.V. (dfi) |  |  |  |
+|  | Mitglied des Vorstandes, ehrenamtlich, Tu was für Europa e.V. |  |  |  |
+|  | Vorsitzende des Aufsichtsrates, von Amts wegen (bis 25.06.2025), Germany Trade and Invest (GTAI) - Gesellschaft für Außenwirtschaft und Standortmarketing mbH |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 June 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

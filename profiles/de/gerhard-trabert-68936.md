@@ -9,10 +9,10 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68936`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “no\_show” 4.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no\_show” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “no\_show” 3.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no\_show” 1.
 
 Every vote:
 
@@ -20,7 +20,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no\_show | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Notes

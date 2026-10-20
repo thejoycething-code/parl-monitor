@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68605`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,8 +21,32 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Jan 2026 | [Kassenzulassung des nicht-invasiven Pränataltests - Monitoring der Konsequenzen und Einrichtung eines Gremiums](https://dip.bundestag.de/vorgang/-/330644) | 330644 | Antrag: co-signed (the signature block) | abortion |
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | 1. Vorsitzender (bis 05.05.2025), Indo-German Association for Legal Cooperation (IGAL) |  |  |  |
+|  | Mitglied des Beirates (bis 30.04.2025), DEUTSCHE ROCKWOOL GmbH & Co. KG |  | income level 4 |  |
+|  | Mitglied des Stiftungsrates, Bundesstiftung Bauakademie |  |  |  |
+|  | Mitglied des Stiftungsrates, Bundesstiftung Baukultur |  |  |  |
+|  | Mitglied des Stiftungsrates, Point Alpha Stiftung |  |  |  |
+|  | Mitglied des Stiftungsrates, Stiftung Humboldt Forum im Berliner Schloss |  |  |  |
+|  | Mitglied des Vorstandes, Gegen Vergessen - Für Demokratie e.V. |  |  |  |
+|  | Präsident, Kuratorium Deutsche Einheit e.V. |  |  |  |
+|  | Rechtsanwalt (ruhend seit 01.05.2025), Muth & Partner Wirtschaftsprüfer Steuerberater Rechtsanwälte mbH |  |  |  |
+|  | Rechtsanwalt (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Dr. Muth & Partner GbR |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 June 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 

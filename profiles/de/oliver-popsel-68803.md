@@ -9,10 +9,11 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68803`
 
-## Votes on our ground (4)
+## Votes on our ground (3)
 
-Recorded positions (4): “yes” 2, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1; marriage and family: “no\_show” 1; surrogacy and embryology: “no\_show” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -20,7 +21,6 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
-| 12 Jun 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Strengere Regeln bei Vaterschaftsanerkennung](https://dserver.bundestag.de/btd/21/040/2104081.pdf) | marriage and family, surrogacy and embryology, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 
 ## Committees and groups (5)
@@ -28,6 +28,35 @@ Every vote:
 - **Committees:** **Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend (ordentliches Mitglied)** (on our ground: the family committee (Bildung, Familie, Senioren, Frauen und Jugend)); Ausschuss für Arbeit und Soziales (stellvertretendes Mitglied); Ausschuss für Landwirtschaft, Ernährung und Heimat (stellvertretendes Mitglied); Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen (stellvertretendes Mitglied); Finanzen (ordentliches Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (20)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+|  | Beteiligung, Oliver Pöpsel GmbH |  |  |  |
+|  | Beteiligung, Pöpsel und Dr. Göppentin GbR |  |  |  |
+|  | Geschäftsführender Gesellschafter (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Oliver Pöpsel GmbH |  |  |  |
+|  | Geschäftsführender Gesellschafter, Oliver Pöpsel GmbH |  | income level 3 |  |
+|  | Gewerblicher Grundstückshandel,- vermietung (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 1, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 2, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 3, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 4, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 5, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 6, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 7, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Gewerblicher Grundstückshandel,- vermietung - Mieter 8, Welver, Oliver Pöpsel - Kloster Welver |  |  |  |
+|  | Mitglied des Aufsichtsrates, Gesundheitsholding Kreis Soest GmbH |  |  |  |
+|  | Mitglied des Aufsichtsrates, Industriegebiet Westfalen GmbH |  |  |  |
+|  | Mitglied des Kreistages, Kreis Soest |  |  |  |
+|  | Stellv. Landrat (bis 31.10.2025), Kreis Soest |  | income level 1 |  |
+|  | Versicherungsvertreter (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), AXA Versicherung Oliver Pöpsel |  |  |  |
+|  | Versicherungsvertreter, AXA Versicherung Oliver Pöpsel |  | income level 1 |  |
+|  | Vorsitzender des Aufsichtsrates, Wirtschaftsförderung Kreis Soest GmbH |  |  |  |
+
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 22 July 2026.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Notes
 
