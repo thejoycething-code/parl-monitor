@@ -41,6 +41,14 @@ AT THE VOTE where the source dates it (Alberta, Saskatchewan) and "?"
 where it does not (BC). Everyone who cast a vote on the area is listed;
 those not on the latest roster are labelled FORMER and not counted.
 
+AUTOMATIC VERDICTS (21 October 2026, src/readings5ca.py). A trusted division
+with no confirmed reading (no entry, a draft or an unread one) and an
+automatic verdict from our settled positions (src/vote_verdicts.py, country
+code "prov") scores its Yea and Nay at +1 / -1, never +/-2, weighs under
+every confirmed act, is never decisive for the absence rule, and is
+labelled AUTOMATIC; the sheet then ends with a row saying so. A reviewer's
+member amendment or party cap still has the last word.
+
 Consensus legislatures (nt, nu) are refused: no parties, cabinet abstains
 as a bloc, evidence lists only (docs/canada-provinces-scope.md).
 
@@ -60,13 +68,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, intel, prov_names as pn, prov_store as ps, stance  # noqa: E402
+from src import readings5ca as r5  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "prov_stance.yaml")
 MEMBER_AMEND_PATH = os.path.join(ROOT, "config", "prov_member_amendments.yaml")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
 HEADER = ["Decision-Maker", "++", "+", "0", "-", "--", "Target (Y/N)",
           "Based on", "Confidence", "Evidence items", "Profile", "Comments", "Party", "Riding"]
-KIND_WEIGHT = {"vote": 5, "bill": 3}
+KIND_WEIGHT = {"vote": 5, "bill": 3, r5.AUTO_KIND: r5.AUTO_WEIGHT}
 DIRECTIONAL = ("Yea", "Nay")
 CONSENSUS = ("nt", "nu")
 
@@ -152,7 +161,12 @@ def _in_area(areas, area):
     return area in json.loads(areas or "[]")
 
 
-def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_caps=None):
+def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_caps=None,
+               automatic=None):
+    """(rows, trusted, untrusted, voice). `automatic`: {division key: verdict}
+    from src/readings5ca.automatic_verdicts(conn, "prov") (None: confirmed
+    readings only, as before 21 October 2026)."""
+    automatic = automatic or {}
     if amendments is None:
         amendments = load_member_amendments()
     if party_caps is None:
@@ -200,8 +214,13 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
             if status(entry) == "confirmed":
                 s = entry.get("yea") if position == "Yea" else entry.get("nay")
                 why = entry.get("why_yea") if position == "Yea" else entry.get("why_nay")
+            kind = "vote"
+            if s is None:
+                s, why = r5.automatic_value(entry, automatic.get(d["division_key"]),
+                                            "yea" if position == "Yea" else "nay", status)
+                kind = r5.AUTO_KIND
             if s is not None:
-                r["scored"].append((s, d["date"], label, "vote"))
+                r["scored"].append((s, d["date"], label, kind))
                 r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, " ".join((why or "").split())[:120]))
             else:
                 r["lines"].append("{0} [{1}]".format(label, not_placed(entry)))
@@ -249,7 +268,11 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
                                    "list.".format(latest["division_key"]))
         if conflict:
             comments.insert(0, "MIXED RECORD: directional evidence on both sides -- read the acts")
-        if decided:
+        auto = bool(decided) and decided[3] == r5.AUTO_KIND
+        if auto:
+            based = "AUTOMATIC verdict from our settled positions, {0}".format(decided[1][:10])
+            confidence = "weak (automatic verdict, not signed off)"
+        elif decided:
             based = stance.based_on({"vote": "vote", "bill": "edm"}[decided[3]], decided[1][:10])
             confidence = "strong (recorded vote, human-confirmed reading)" if decided[3] == "vote" \
                 else "moderate (bill sponsorship, human-confirmed reading)"
@@ -268,12 +291,12 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
             comments.insert(0, "AMENDED to {0} by {1}, {2} (the record gave {3}): {4}".format(
                 amended["column"], amended["by"], amended["dated"], column,
                 " ".join(str(amended.get("why") or "").split())))
-            column, capped = amended["column"], False
+            column, capped, auto = amended["column"], False, False
             based, confidence = "reviewer amendment", "human judgement ({0})".format(amended["by"])
         rows.append({"key": key, "column": column, "capped": capped, "sitting": sitting,
-                     "decision_maker": "{0} ({1}){2}{3}".format(
+                     "decision_maker": "{0} ({1}){2}{3}{4}".format(
                          m["name"] or key, m["party"] or "?", " - " + m["riding"] if m["riding"] else "",
-                         "" if sitting else " [FORMER]"),
+                         "" if sitting else " [FORMER]", " [AUTOMATIC]" if auto else ""),
                      "n_events": len(r["lines"]), "based_on": based, "confidence": confidence,
                      "comments": comments, "party": m["party"] or "", "riding": m["riding"] or ""})
     order = {c: i for i, c in enumerate(stance.COLUMNS)}
@@ -301,7 +324,7 @@ def speech_lines(conn, prov, area):
     return out
 
 
-def write_sheet(path, rows, voice, untrusted):
+def write_sheet(path, rows, voice, untrusted, footer=None):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tally = {c: 0 for c in stance.COLUMNS}
     sitting = sum(1 for r in rows if r["sitting"])
@@ -324,19 +347,25 @@ def write_sheet(path, rows, voice, untrusted):
         if untrusted:
             w.writerow(["Not trusted (tally check failed), not shown: " + "; ".join(
                 d["division_key"] for d in untrusted)] + [""] * (len(HEADER) - 1))
+        if footer:
+            w.writerow([footer] + [""] * (len(HEADER) - 1))
     return tally
 
 
-def run(conn, prov, area, entries, bill_entries, names, out_dir, log=print):
-    rows, trusted, untrusted, voice = build_rows(conn, prov, area, entries, bill_entries)
+def run(conn, prov, area, entries, bill_entries, names, out_dir, log=print, automatic=None):
+    rows, trusted, untrusted, voice = build_rows(conn, prov, area, entries, bill_entries,
+                                                 automatic=automatic)
     if not any(r["n_events"] for r in rows) and not voice:
         return None
     slug = names.get(area, "area-{0}".format(area)).lower().replace(" ", "-").replace(",", "")
     path = os.path.join(out_dir, "prov-5ca-{0}-{1}.csv".format(prov, slug))
-    tally = write_sheet(path, rows, voice, untrusted)
-    log("{0} {1}: {2} trusted division(s), {3} voice, {4} untrusted; {5} sitting placed -> {6}".format(
+    auto = r5.automatic_count([d["division_key"] for d in trusted], entries, automatic, status)
+    tally = write_sheet(path, rows, voice, untrusted, "{0} division(s) here carry an AUTOMATIC "
+                        "verdict. {1}".format(auto, r5.AUTO_NOTE) if auto else None)
+    log("{0} {1}: {2} trusted division(s){7}, {3} voice, {4} untrusted; {5} sitting placed -> {6}".format(
         prov, names.get(area, area), len(trusted), len(voice), len(untrusted),
-        sum(1 for r in rows if r["column"] != "0" and r["sitting"]), path))
+        sum(1 for r in rows if r["column"] != "0" and r["sitting"]), path,
+        " ({0} with an automatic verdict)".format(auto) if auto else ""))
     log("    " + "  ".join("{0} x{1}".format(c, tally[c]) for c in stance.COLUMNS))
     return path
 
@@ -367,8 +396,9 @@ def main(argv=None):
     entries = load_stance(args.stance, "divisions")
     bill_entries = load_stance(args.stance, "bills")
     areas = sorted(a for a in names if a not in excluded) if args.all else [args.area]
-    written = sum(run(conn, args.prov, a, entries, bill_entries, names, args.out_dir) is not None
-                  for a in areas)
+    automatic = r5.automatic_verdicts(conn, "prov")
+    written = sum(run(conn, args.prov, a, entries, bill_entries, names, args.out_dir,
+                      automatic=automatic) is not None for a in areas)
     every = list(entries.values()) + list(bill_entries.values())
     counts = {k: sum(1 for e in every if status(e) == k) for k in ("confirmed", "draft", "unread", "unplaceable")}
     print("\n{0} sheet(s). config/prov_stance.yaml: {confirmed} confirmed, {draft} draft, {unread} "

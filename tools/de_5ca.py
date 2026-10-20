@@ -56,6 +56,16 @@ sharing a name key would both be refused -- none do in the 21st Bundestag.
 Target is blank: the campaigner's call. The 0 column is a stance (a speech
 scored neutral), never "on record, side unknown": those are counted apart.
 
+AUTOMATIC VERDICTS (21 October 2026, src/readings5ca.py, src/vote_verdicts.py;
+Christopher, 20 October 2026: "Apply scores for me based on our settled
+positions. No human check needed."). A division with no confirmed reading (a
+draft, an entry with no values, or no entry at all) and an automatic verdict
+from our settled positions scores its Ja and Nein at +1 / -1, never +/-2. It
+is its own kind of act, `automatic`, in the LOWEST tier (TIER), so it places
+a member only where nothing confirmed, model-scored or authored points
+either way; a row it decides says "weak (automatic verdict, not signed
+off)" and is labelled [AUTOMATIC]. A Land division keeps the coalition rule.
+
 Output: data/5ca/de-5ca-bundestag-<area-slug>.csv, a STABLE filename, so
 reruns overwrite rather than accumulate. A preview never writes there.
 """
@@ -74,6 +84,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, de_names, intel  # noqa: E402
+from src import readings5ca as r5  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "de_stance.yaml")
 LAND_PATH = os.path.join(ROOT, "config", "de_land_record.yaml")
@@ -83,9 +94,10 @@ BUNDESTAG = "5"
 COLUMNS = ("++", "+", "0", "-", "--")
 HEADER = ["Decision-Maker", *COLUMNS, "Target (Y/N)", "Based on", "Confidence",
           "Evidence items", "Profile", "Comments", "Party", "Seat"]
-TIER = {"vote": 2, "speech": 2, "bill": 2, "motion": 1, "question": 0}
+TIER = {"vote": 2, "speech": 2, "bill": 2, "motion": 1, "question": 0, r5.AUTO_KIND: -1}
 LABEL = {"vote": "a vote", "speech": "a speech", "bill": "a bill co-sponsored",
-         "motion": "a motion signed", "question": "a question"}
+         "motion": "a motion signed", "question": "a question",
+         r5.AUTO_KIND: "an AUTOMATIC verdict from our settled positions"}
 ART_KIND = {"Gesetzentwurf": "bill", "Antrag": "motion", "Entschließungsantrag": "motion"}
 PARTY_LINE = 0.8
 PARTY_LINE_MIN = 10
@@ -162,11 +174,32 @@ def _ev(kind, date, value, line, earlier=False, free=False):
             "earlier": earlier, "free": free}
 
 
-def gather(conn, area, sitting, stance_cfg, land_cfg, preview):
-    """{person_id: [evidence]} for one area, and the counts behind them."""
+def auto_value(d, verdict, side):
+    """(+/-1, why) from an automatic verdict for a division with no confirmed
+    reading ('ja' | 'nein'); (None, None) otherwise."""
+    if not verdict or side not in ("ja", "nein"):
+        return None, None
+    if d is not None and (status(d) == "unplaceable" or (status(d) == "confirmed" and (
+            d.get("ja") is not None or d.get("nein") is not None))):
+        return None, None
+    return r5.automatic_value(None, verdict, "yea" if side == "ja" else "nay")
+
+
+def _areas_of(raw):
+    try:
+        return {int(a) for a in json.loads(raw or "[]")}
+    except (TypeError, ValueError):
+        return set()
+
+
+def gather(conn, area, sitting, stance_cfg, land_cfg, preview, automatic=None):
+    """{person_id: [evidence]} for one area, and the counts behind them.
+    `automatic`: {vote_id: verdict} from src/readings5ca.automatic_verdicts
+    (None: confirmed readings only, as before 21 October 2026)."""
+    automatic = automatic or {}
     bridge = Bridge(sitting)
     ev = {pid: [] for pid in sitting}
-    counts = {"votes": 0, "speeches": 0, "papers": 0, "land": 0, "refused": 0}
+    counts = {"votes": 0, "speeches": 0, "papers": 0, "land": 0, "refused": 0, "automatic": 0}
     members = {r["person_id"]: r for r in conn.execute(
         "SELECT person_id, name, party, parliament, legislature FROM de_members")}
 
@@ -178,13 +211,21 @@ def gather(conn, area, sitting, stance_cfg, land_cfg, preview):
             return None
         return bridge.find(m["name"], m["party"])
 
-    # Divisions: every signed-or-drafted reading for the area.
-    for d in stance_cfg.get("divisions") or []:
-        if d.get("area") != area:
+    # Divisions: every signed-or-drafted reading for the area, then (21 October
+    # 2026) every division on the area with an automatic verdict and no entry.
+    listed = [(d, str(d["key"])) for d in stance_cfg.get("divisions") or [] if d.get("area") == area]
+    keyed = {str(d["key"]) for d in stance_cfg.get("divisions") or []}
+    for key in sorted(automatic):
+        if key in keyed:
             continue
-        div = conn.execute("SELECT * FROM de_divisions WHERE vote_id = ?", (str(d["key"]),)).fetchone()
+        row = conn.execute("SELECT areas FROM de_divisions WHERE vote_id = ?", (key,)).fetchone()
+        if row and area in _areas_of(row["areas"]):
+            listed.append((None, key))
+    for d, key in listed:
+        div = conn.execute("SELECT * FROM de_divisions WHERE vote_id = ?", (key,)).fetchone()
         if not div:
             continue
+        verdict = automatic.get(key)
         earlier = str(div["parliament"]) != BUNDESTAG
         where = div["parliament_label"] or ("Bundestag" if not earlier else "")
         for v in conn.execute("SELECT person_id, position FROM de_votes WHERE vote_id = ?",
@@ -195,15 +236,22 @@ def gather(conn, area, sitting, stance_cfg, land_cfg, preview):
             if pid is None:
                 continue
             side = "ja" if v["position"] == "yes" else "nein"
-            value = d.get(side) if usable(d, preview) else None
-            why = d.get("why_" + side) or ""
-            tag = ("{0}: {1}".format(column_of(value), why) if value is not None
-                   else not_placed(d))
-            ev[pid].append(_ev("vote", div["date"], value,
+            dd = d or {}
+            kind = "vote"
+            value = dd.get(side) if d is not None and usable(d, preview) else None
+            why = dd.get("why_" + side) or ""
+            if value is None:
+                value, auto_why = auto_value(d, verdict, side)
+                if value is not None:
+                    kind, why = r5.AUTO_KIND, auto_why
+                    counts["automatic"] += 1
+            tag = ("{0}: {1}".format(column_of(value), r5.clip(why, 200)) if value is not None
+                   else not_placed(d) if d is not None else "no reading -- not placed")
+            ev[pid].append(_ev(kind, div["date"], value,
                 "{0} VOTE ({1}): Voted {2}: {3} [{4}]".format(
                     div["date"], where or "Bundestag", side.capitalize(),
                     (div["label"] or "").strip(), tag), earlier=earlier,
-                free=bool(d.get("free_vote"))))
+                free=bool(dd.get("free_vote"))))
             counts["votes"] += 1
 
     # Speeches: model-scored, as at Westminster.
@@ -322,6 +370,8 @@ def place(items):
         conf = "strong (free vote)"
     elif best["kind"] == "vote" and not best["earlier"]:
         conf = "moderate (whipped vote)"
+    elif best["kind"] == r5.AUTO_KIND:
+        conf = "weak (automatic verdict, not signed off)"
     elif len(directional) == 1:
         conf = "thin (only 1 evidence item on record)"
     else:
@@ -380,9 +430,10 @@ def build_rows(sitting, ev, today):
                     "(coalition discipline likely): check by hand")
         party = (r["party"] or "").replace("\xad", "")
         seat = seat_of(r)
+        auto = best is not None and best["kind"] == r5.AUTO_KIND
         rows.append({
-            "name": "{0} ({1}, {2})".format(r["name"], party, seat) if seat
-                    else "{0} ({1})".format(r["name"], party),
+            "name": ("{0} ({1}, {2})".format(r["name"], party, seat) if seat
+                     else "{0} ({1})".format(r["name"], party)) + (" [AUTOMATIC]" if auto else ""),
             "column": col, "confidence": conf, "n": len(items),
             "based_on": based_on(best["kind"], best["date"], today) if best
                         else ("no placement" if items else "no evidence"),
@@ -412,6 +463,8 @@ def write_sheet(path, rows):
                     *(tally[c] for c in COLUMNS), "",
                     "no evidence: {0}; on record, not placed: {1}".format(none, unplaced),
                     "", "", "", "", "", ""])
+        if any("[AUTOMATIC]" in r["name"] for r in rows):
+            w.writerow([r5.AUTO_NOTE] + [""] * (len(HEADER) - 1))
     return tally, unplaced, none
 
 
@@ -419,13 +472,14 @@ def slug_of(names, area):
     return names.get(area, "area-{0}".format(area)).lower().replace(" ", "-").replace(",", "")
 
 
-def run(conn, area, stance_cfg, land_cfg, names, out_dir, preview, today, log=print):
+def run(conn, area, stance_cfg, land_cfg, names, out_dir, preview, today, log=print,
+        automatic=None):
     sitting = roster(conn)
     if sitting is None:
         log("de_5ca: the Bundestag roster has never been checked -- run "
             "tools/de_profiles.py --roster first. Nothing written.")
         return None
-    ev, counts = gather(conn, area, sitting, stance_cfg, land_cfg, preview)
+    ev, counts = gather(conn, area, sitting, stance_cfg, land_cfg, preview, automatic)
     if not any(ev.values()):
         return None
     rows = build_rows(sitting, ev, today)
@@ -436,8 +490,8 @@ def run(conn, area, stance_cfg, land_cfg, names, out_dir, preview, today, log=pr
         "evidence -> {5}".format(names.get(area, area), len(rows), sum(tally.values()),
                                  unplaced, none, path))
     log("    " + "  ".join("{0} x{1}".format(c, tally[c]) for c in COLUMNS))
-    log("    evidence: {votes} votes, {speeches} speeches, {papers} authored papers, "
-        "{land} Land-record items".format(**counts))
+    log("    evidence: {votes} votes ({automatic} scored by an automatic verdict), {speeches} "
+        "speeches, {papers} authored papers, {land} Land-record items".format(**counts))
     by_party = {}
     for r in rows:
         t = by_party.setdefault(r["party"], {c: 0 for c in (*COLUMNS, "none")})
@@ -476,9 +530,16 @@ def main():
                     for e in stance_cfg.get(s) or [] if e.get("area")} - excluded) \
         if args.all else [args.area]
     conn = db.init_db(db.connect(args.db))
+    automatic = r5.automatic_verdicts(conn, "de")
+    if args.all:
+        # An area with automatic verdicts but no reading has a sheet too.
+        for key in automatic:
+            row = conn.execute("SELECT areas FROM de_divisions WHERE vote_id = ?", (key,)).fetchone()
+            if row:
+                areas = sorted(set(areas) | (_areas_of(row["areas"]) - excluded))
     today = datetime.date.today()
     written = [p for p in (run(conn, a, stance_cfg, land_cfg, names, out_dir,
-                               args.preview_drafts, today) for a in areas) if p]
+                               args.preview_drafts, today, automatic=automatic) for a in areas) if p]
     every = [e for s in ("divisions", "papers") for e in stance_cfg.get(s) or []]
     every += [i for m in land_cfg.get("members") or [] for i in m.get("items") or []]
     counts = {k: sum(1 for e in every if status(e) == k)
@@ -491,6 +552,8 @@ def main():
               "--preview-drafts.")
     if args.preview_drafts:
         print("  PREVIEW: drafts placed members. Not for circulation until confirmed.")
+    print("  {0} automatic verdict(s) from our settled positions (src/vote_verdicts.py) place at "
+          "+ or - only, under every other kind of act.".format(len(automatic)))
     print("  Target is blank: the campaigner's call. Never posted anywhere.")
     conn.close()
     return 0

@@ -67,7 +67,13 @@ placement, the sheet and the checkbox format. Four parts:
    scores for me based on our settled positions. No human check needed."):
    an unsigned reading whose vote has an automatic verdict from
    config/settled_positions.yaml scores +/-1 (never +/-2), weighs 3 (less
-   than any signed reading), and its rows are labelled [AUTOMATIC].
+   than any signed reading), and its rows are labelled [AUTOMATIC]. Since 21
+   October 2026 (branch `parity-verdicts`) a vote with an automatic verdict
+   but NO stance entry (the drafter writes entries for watched and tier-1
+   votes only; the verdicts cover every vote on our ground) is listed too,
+   as an `automatic_only` entry made from the store row (`with_automatic`),
+   so its verdict reaches the sheet; such an entry is never written to the
+   stance file, the guide, the shortlist or the digest.
    Party-group
    countries (AT, PT, NL show of hands) use the stores' own X5 derivations
    (`<cc>_store.derived_member_positions`): each derived row is labelled
@@ -1827,6 +1833,30 @@ def sheet_pairs(cc, entries):
     return sorted(pairs, key=lambda p: (str(p[0]), p[1]))
 
 
+def with_automatic(conn, cc, entries, automatic):
+    """`entries` plus an `automatic_only` entry (status needs_reading, so
+    unsigned) for each division with an automatic verdict and no entry, made
+    from the store row. Used by the sheet gate only (21 October 2026)."""
+    missing = [k for k in automatic if k not in entries]
+    if not missing or conn is None:
+        return entries
+    out = dict(entries)
+    want = set(missing)
+    for r in divisions(conn, cc):
+        if r["key"] not in want:
+            continue
+        areas = areas_of(r.get("areas"))
+        if not areas:
+            continue
+        out[r["key"]] = {"key": r["key"], "status": "needs_reading", "automatic_only": True,
+                         "title": r5.clip(r.get("question"), 240) or "(no wording stored)",
+                         "on": r5.clip(r.get("subject"), 200)
+                         if r.get("subject") and r.get("subject") != r.get("question") else None,
+                         "dated": r.get("date") or None, "chamber": r.get("chamber"),
+                         "areas": areas}
+    return out
+
+
 def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None, automatic=None):
     """THE GATE, shared by the CSV sheets and the web pages (tools/make_country_5ca_web.py):
     yield one dict per chamber and area that has at least one CONFIRMED reading
@@ -1838,6 +1868,7 @@ def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None, auto
         entries = load(cc, config_dir)[0]
     if automatic is None:
         automatic = automatic_verdicts(conn, cc, config_dir) if conn is not None else {}
+    entries = with_automatic(conn, cc, entries, automatic)
     for chamber, area in sheet_pairs(cc, entries):
         listed_here = [e for e in entries.values()
                        if area in (e.get("areas") or []) and str(e.get("chamber") or "") == chamber]
