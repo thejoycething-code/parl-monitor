@@ -272,7 +272,7 @@ def wrap(page, path):
     """Put a page built elsewhere into the shared sidebar. A page that already
     has it gets the current sidebar in place, so wrapping twice is harmless."""
     if 'id="side"' in page and ("data-cgo" in page or 'class="cgo-app"' in page):
-        return fca_bar(_refresh(page, path), path)      # ours: bring the sidebar up to date
+        return global_bar(fca_bar(_refresh(page, path), path), path)      # ours: bring the sidebar up to date
     if "cgo-app" in page or 'id="side"' in page:       # its own sidebar (the tracker, the home page)
         return page
     active, edition = country_site.page_edition(path, active_for(path))
@@ -287,7 +287,7 @@ def wrap(page, path):
         page = top + '<div class="cgo-page">' + page
     end = page.rfind("</body>")
     tail = "</div>" + bottom
-    return fca_bar(page[:end] + tail + page[end:] if end >= 0 else page + tail, path)
+    return global_bar(fca_bar(page[:end] + tail + page[end:] if end >= 0 else page + tail, path), path)
 
 
 # The 5CA's four views under one sidebar link, switched by a toolbar that
@@ -312,6 +312,95 @@ FCA_CSS = """
 .fca-bar .seg a { border-radius:999px; padding:.3rem 1rem; font-weight:700; font-size:.82rem; color:#4285f4; }
 .fca-bar .seg a.on { background:#4285f4; color:#fff; }
 @media (max-width: 980px) { .fca-bar { padding:.55rem 1rem .55rem 3.6rem; gap:.6rem; } .fca-bar .seg { margin-left:0; } }"""
+
+
+# The slim blue bar on every page (Christopher, 20 October 2026, option U5
+# of docs/cgo-universal-search-options.html, "a slim U5"): the site search
+# across the middle and a way back to This week at the top right. Self-
+# contained (its own style and script) so any page can carry it.
+_GBAR = re.compile(r"<!--gbar-->.*?<!--/gbar-->", re.S)
+GBAR_CSS = """
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }"""
+GBAR_JS = """(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches \u201c' + esc(q) + '\u201d.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a) location.href = a.href; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();"""
+
+
+def site_base(path):
+    """'/' for the UK site; '/<code>/' for a page inside a country edition."""
+    m = re.match(r"^([a-z]{2})/", path or "")
+    return "/{0}/".format(m.group(1)) if m and m.group(1) in {c for c, *_ in _country_codes()} else "/"
+
+
+def _country_codes():
+    return [(code,) for _g, rows in country_site.switcher_groups(COUNTRIES) for code, *_r in rows]
+
+
+def global_bar(page, path, marker='<div class="cgo-main">'):
+    """Put the slim blue bar at the top of a page's main column, replacing
+    any earlier one. Other pages are returned as they are."""
+    if marker not in page:
+        return page
+    base = site_base(path)
+    bar = ('<!--gbar--><style>{0}</style><div class="gbar" role="search"><div class="gs">'
+           '<input id="gq" type="search" autocomplete="off" data-index="{1}search.json" '
+           'placeholder="Search questions, Bills, MPs, peers, petitions, issues …" aria-label="Search the monitor">'
+           '<div class="gres" id="gres" hidden></div></div>'
+           '<a class="home" href="{1}"><b aria-hidden="true">&#8962;</b><span>This week</span></a></div>'
+           '<script>{2}</script><!--/gbar-->').format(GBAR_CSS, base, GBAR_JS)
+    page = _GBAR.sub("", page)
+    return page.replace(marker, marker + bar, 1)
 
 
 def fca_bar(page, path):
@@ -359,12 +448,13 @@ def side_head(edition=None):
             menu.append('<{0} {1}class="{2}">{3} {4} <span class="st {5}">{6}</span></{0}>'.format(
                 "a" if href else "span", 'href="{0}" '.format(href) if href else "",
                 "" if status == "live" else "dim", flag(code), e(name), status, STATUS_WORD[status]))
-    return """<div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
+    home = "/{0}/".format(edition["code"]) if edition and edition.get("code") else "/"
+    return """<a class="logo" href="{home}" title="This week"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">{0}</span><span><b>{2}</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
     <div class="menu">{1}</div>
   </details>""".format(flag(edition["code"] if edition else "gb"), "".join(menu),
-                       e(edition["name"]) if edition else "United Kingdom")
+                       e(edition["name"]) if edition else "United Kingdom", home=home)
 
 
 def sidebar(active="home", counts=None, built=None, edition=None):

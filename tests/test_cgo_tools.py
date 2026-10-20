@@ -285,6 +285,34 @@ class FcaBrandAndFocus(unittest.TestCase):
         self.assertNotIn('id="key"', t)                          # the numbered issue key is gone
 
 
+class GlobalBar(unittest.TestCase):
+    """Christopher, 20 October 2026 ("a slim U5"): the site search and a way
+    back to This week at the top of every page; the logo goes home too."""
+
+    PAGE = '<!doctype html><html><head></head><body><h1>Issues</h1></body></html>'
+
+    def test_every_wrapped_page_gets_the_bar_once(self):
+        page = home_page.wrap(self.PAGE, "issues.html")
+        self.assertEqual(page.count('class="gbar"'), 1)
+        self.assertIn('data-index="/search.json"', page)
+        self.assertIn('<a class="home" href="/">', page)
+        self.assertLess(page.index('<div class="cgo-main">'), page.index('class="gbar"'))
+        self.assertEqual(home_page.wrap(page, "issues.html"), page)       # idempotent
+
+    def test_it_sits_above_the_5ca_toolbar(self):
+        page = home_page.wrap(self.PAGE, "5ca-matrix.html")
+        self.assertLess(page.index('class="gbar"'), page.index('class="fca-bar"'))
+
+    def test_a_country_page_searches_its_own_edition(self):
+        self.assertEqual(home_page.site_base("ca/tracker/index.html"), "/ca/")
+        page = home_page.global_bar('<div class="main"></div>', "ca/tracker/index.html", marker='<div class="main">')
+        self.assertIn('data-index="/ca/search.json"', page)
+        self.assertIn('<a class="home" href="/ca/">', page)
+
+    def test_the_logo_goes_home(self):
+        self.assertIn('<a class="logo" href="/" title="This week">', home_page.side_head())
+
+
 class FcaPage(unittest.TestCase):
     def setUp(self):
         self.tool = _tool("make_5ca_tracker")
