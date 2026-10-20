@@ -95,6 +95,7 @@ body.brand { background:#F4F7FC !important; }
 /* ---------- sidebar ---------- */
 .side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
 .logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
 .logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
 .logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
 .edition { margin:.2rem .9rem .8rem; position:relative; }
@@ -149,7 +150,7 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
 .cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
 @media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
 </style></head><body class="brand" data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
-  <div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
+  <a class="logo" href="/" title="This week"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
     <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><h6>Weekly edition now, monitor in development</h6><span class="dim">🇪🇺 European Union <span class="st dev">SOON</span></span><span class="dim">🇮🇪 Ireland <span class="st dev">SOON</span></span><span class="dim">🇺🇸 United States <span class="st dev">SOON</span></span><span class="dim">🇦🇺 Australia <span class="st dev">SOON</span></span><span class="dim">🇨🇦 Canada <span class="st dev">SOON</span></span><span class="dim">🇩🇪 Germany <span class="st dev">SOON</span></span><span class="dim">🇫🇷 France <span class="st dev">SOON</span></span><span class="dim">🇪🇸 Spain <span class="st dev">SOON</span></span><span class="dim">🇮🇹 Italy <span class="st dev">SOON</span></span><span class="dim">🇵🇱 Poland <span class="st dev">SOON</span></span><span class="dim">🇵🇹 Portugal <span class="st dev">SOON</span></span><span class="dim">🇳🇱 Netherlands <span class="st dev">SOON</span></span><span class="dim">🇧🇪 Belgium <span class="st dev">SOON</span></span><span class="dim">🇦🇹 Austria <span class="st dev">SOON</span></span><span class="dim">🇨🇭 Switzerland <span class="st dev">SOON</span></span><span class="dim">🇭🇷 Croatia <span class="st dev">SOON</span></span><span class="dim">🇭🇺 Hungary <span class="st dev">SOON</span></span><span class="dim">🇸🇰 Slovakia <span class="st dev">SOON</span></span><span class="dim">🇲🇽 Mexico <span class="st dev">SOON</span></span><span class="dim">🇧🇷 Brazil <span class="st dev">SOON</span></span><span class="dim">🇦🇷 Argentina <span class="st dev">SOON</span></span><span class="dim">🌎 Rest of Latin America <span class="st dev">SOON</span></span><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
@@ -159,7 +160,61 @@ body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the s
     <h6>Tools</h6><a href="/mp-votes.html" class=""><span class="nic">✓</span>How did your MP vote?</a><a href="/5ca.html" class="on"><span class="nic">◐</span>5CA</a><a href="/issues.html" class=""><span class="nic">◎</span>Issue pages</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><span class="off"><span class="nic">✦</span>Debate packs<span class="soon">SOON</span></span>
   </div>
   <div class="foot">CitizenGO staff only</div>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--fca-bar--><style>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div><a class="home" href="/"><b aria-hidden="true">&#8962;</b><span>This week</span></a></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a) location.href = a.href; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><!--fca-bar--><style>
 .fca-bar { position:sticky; top:0; z-index:40; display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap;
   padding:.6rem 2rem; background:#fffffff2; backdrop-filter:blur(6px); border-bottom:1px solid #E3E8F0;
   font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }

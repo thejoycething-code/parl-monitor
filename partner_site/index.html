@@ -19,6 +19,7 @@ a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underli
 /* ---------- sidebar ---------- */
 .side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
 .logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
 .logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
 .logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
 .edition { margin:.2rem .9rem .8rem; position:relative; }
@@ -290,7 +291,7 @@ details.more[open] > summary { margin-bottom:.2rem; }
 </style></head><body>
 <div class="app">
 <nav class="side" id="side" aria-label="Main">
-  <div class="logo"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></div>
+  <a class="logo" href="/" title="This week"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
     <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><h6>Weekly edition now, monitor in development</h6><span class="dim">🇪🇺 European Union <span class="st dev">SOON</span></span><span class="dim">🇮🇪 Ireland <span class="st dev">SOON</span></span><span class="dim">🇺🇸 United States <span class="st dev">SOON</span></span><span class="dim">🇦🇺 Australia <span class="st dev">SOON</span></span><span class="dim">🇨🇦 Canada <span class="st dev">SOON</span></span><span class="dim">🇩🇪 Germany <span class="st dev">SOON</span></span><span class="dim">🇫🇷 France <span class="st dev">SOON</span></span><span class="dim">🇪🇸 Spain <span class="st dev">SOON</span></span><span class="dim">🇮🇹 Italy <span class="st dev">SOON</span></span><span class="dim">🇵🇱 Poland <span class="st dev">SOON</span></span><span class="dim">🇵🇹 Portugal <span class="st dev">SOON</span></span><span class="dim">🇳🇱 Netherlands <span class="st dev">SOON</span></span><span class="dim">🇧🇪 Belgium <span class="st dev">SOON</span></span><span class="dim">🇦🇹 Austria <span class="st dev">SOON</span></span><span class="dim">🇨🇭 Switzerland <span class="st dev">SOON</span></span><span class="dim">🇭🇷 Croatia <span class="st dev">SOON</span></span><span class="dim">🇭🇺 Hungary <span class="st dev">SOON</span></span><span class="dim">🇸🇰 Slovakia <span class="st dev">SOON</span></span><span class="dim">🇲🇽 Mexico <span class="st dev">SOON</span></span><span class="dim">🇧🇷 Brazil <span class="st dev">SOON</span></span><span class="dim">🇦🇷 Argentina <span class="st dev">SOON</span></span><span class="dim">🌎 Rest of Latin America <span class="st dev">SOON</span></span><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
