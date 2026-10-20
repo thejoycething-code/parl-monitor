@@ -625,8 +625,8 @@ copy, no key from a site's code. What is read is in
 | The Legislation Programme in the Oireachtas record | ministers cite it in written answers ("The Autumn Legislative Programme, published on 16 September, sets out the 32 Bills ... prioritised for publication") | never linked or listed there: no reader |
 | opac.oireachtas.ie (Library), the docs-laid page | robots.txt disallows; CAPTCHA | not read (unchanged) |
 | **www.cnam.ie** (Coimisiún na Meán, the media and online safety regulator) | robots.txt allows; WordPress RSS | **read** (`cnam`): ten newest posts, 'Consultations' category, closing dates from the post text |
-| hse.ie, tusla.ie, hiqa.ie, dataprotection.ie | answer; no feed (404) | later options, each its own HTML scraper |
-| oco.ie, teachingcouncil.ie, electoralcommission.ie, citizensassembly.ie, ncse.ie, housingagency.ie | answer; WordPress feeds | later options |
+| hse.ie, tusla.ie, hiqa.ie, oco.ie, teachingcouncil.ie, electoralcommission.ie, citizensassembly.ie and the other agencies | answer | **read** since 20 October 2026: the next section |
+| dataprotection.ie, ncse.ie, housingagency.ie | answer | not read (off our issue areas) |
 
 **Draft email to the gov.ie web team (not sent; Chris's decision).** gov.ie's
 contact is the Office of the Government Chief Information Officer's digital
@@ -658,6 +658,45 @@ confirmed from a browser, since we cannot read the site):
 >
 > With thanks,
 > Chris Joyce, CitizenGO
+
+## Irish agencies, 20 October 2026
+
+Chris (20 October 2026): "Build readers for the other Irish agencies", to
+fill what www.gov.ie would have given. Every host was asked through
+`src/robots_guard.guard` (robots.txt read, every redirect hop asked, a
+Crawl-delay honoured) with `CitizenGO-ParlMonitor/1.0` and nothing else.
+The readers are in `src/gov_doc_sources/_ie_agencies.py`, run as sources of
+`src/gov_doc_sources/ie.py` inside the existing `bash tools/gov_docs_step.sh
+ie` step.
+
+| Host | robots.txt | Route read | Outcome |
+|---|---|---|---|
+| about.hse.ie (the HSE; www.hse.ie's press release address now lands here) | disallows only /api/v2/download-file/file_based_publications/ and /hcp-publications/ | `/news/?page=N`, `/publications/?page=N` (ten dated items a page, N from 1; page 0 is an empty shell) | **read** (`hse`), at most 30 pages a section |
+| www2.hse.ie (health A to Z) | allows | sitemap1.xml (2,716 URLs) | not read: patient information, not documents |
+| www.hiqa.ie | Drupal defaults (/admin/, /search/, /core/ ...) | `/hiqa-news-updates?page=N` (twelve dated items a page) | **read** (`hiqa`), at most 12 pages; `/rss.xml` is centre inspection reports only; `/reports-and-publications/consultations` and `/all-publications` answered 503 four times (not retried harder) |
+| www.tusla.ie | `User-agent: *` and nothing else | `/news/` (one page, dated lead lines) | **read** (`tusla`); /feed/ 404; sitemap.xml has one lastmod for every URL (regenerated), so no window |
+| www.oco.ie (Ombudsman for Children) | WordPress: /wp/wp-admin/ only | `/wp-json/wp/v2/posts`, `/wp-json/wp/v2/library` | **read** (`oco`) |
+| www.ihrec.ie | allows `*`; `Content-Signal: search=yes,ai-train=no,use=reference`; disallows named AI crawlers (not us) | `/news-press`, `/publications`, then `/<section>/p2` ... (dated, labelled cards) | **read** (`ihrec`), at most 6 pages a section; /feed/ and sitemap_index.xml 404; sitemap.xml is 15 MB with one lastmod (June 2026) for all |
+| www.lawreform.ie | Yoast: `Disallow:` (nothing) | `/wp-json/wp/v2/posts` | **read** (`lrc`); its consultation papers and reports are announced as posts |
+| ahrra.ie (Assisted Human Reproduction Regulatory Authority) | WordPress: /wp-admin/ only | `/wp-json/wp/v2/posts` | **read** (`ahrra`); its own name is struck before matching |
+| www.decisionsupportservice.ie | Drupal defaults; Crawl-delay honoured (about 10 s a request) | `/news-events` (one page, dated cards) | **read** (`dss`) |
+| www.teachingcouncil.ie | WordPress: /wp-admin/ only | `/wp-json/wp/v2/posts` | **read** (`tc`) |
+| www.electoralcommission.ie | WordPress: /wp/wp-admin/ only | `/wp-json/wp/v2/posts` (/feed/ answered 500) | **read** (`ec`) |
+| citizensassembly.ie | allows (wpforms uploads only) | `/wp-json/wp/v2/posts` | **read** (`ca`); dormant: newest post November 2024 |
+| nda.ie | disallows /css/, /fonts/, /js/, /publications/p* | `/news` (one page, dated cards) | **read** (`nda`); sitemap.xml (Screaming Frog) has no lastmod in the window |
+| www.hrb.ie | Yoast: `Disallow:` (nothing) | `/wp-json/wp/v2/posts`, `/wp-json/wp/v2/publication` | **read** (`hrb`); /feed/ answers an HTML page |
+| www.medicalcouncil.ie | `Disallow:` (nothing) | the press release list (month headings, no day) | **read** (`mc`): the date stored is the month's first day, the status says "month only"; sitemap.xml has no lastmod in the window |
+| www.nmbi.ie | allows but /search* | googlesitemap.xml (297 URLs) | not read: section pages, not dated documents (two consultation pages) |
+| www.thepsi.ie / www.psi.ie | Drupal defaults | sitemap.xml with lastmod | not read: lastmod is an edit date (a 2023 survey shows October 2026) and pages carry no date |
+| ncca.ie (curriculum council: SPHE and RSE) | 403 to robots.txt | none | blocked |
+| www.attorneygeneral.ie | 403 to robots.txt | none | blocked (the Statute Book, `isb`, is the AG's and is read) |
+| Comhairle na nOspidéal | | | dissolved in 2005 (functions in the HSE): nothing to read |
+| The gender recognition register | | | not public (Gender Recognition Act 2015): nothing to read |
+
+WordPress's REST API (`/wp-json/wp/v2/`) is WordPress's own public,
+documented interface, served by every WordPress site and disallowed by none
+of these robots.txt files; it is still asked through the guard like any
+other path (it is not in `DOCUMENTED_APIS`).
 
 ## Regional forward agendas (16 October 2026)
 

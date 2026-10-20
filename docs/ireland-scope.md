@@ -774,6 +774,52 @@ hosts (all redirect into gov.ie). assets.gov.ie answers a file by its full
 URL but lists nothing; data.gov.ie holds statistics only. gov.ie's origin
 load balancers (api.gov.ie) were deliberately not asked.
 
+### The state agencies (20 October 2026)
+
+Chris: "Build readers for the other Irish agencies". The agencies with their
+own hosts answer our honest client; fourteen are read by
+`src/gov_doc_sources/_ie_agencies.py` as sources of the same `ie` reader,
+inside the existing `bash tools/gov_docs_step.sh ie` step (every host and its
+robots.txt in docs/robots-runtime.md, "Irish agencies, 20 October 2026").
+WordPress sites through WordPress's own REST API (`/wp-json/wp/v2/`: title,
+date, link, excerpt and full text in one request, so the text read needs no
+second request); the rest through their dated listing pages, newest first to
+the window's start, each with a page cap. A consultation found on a listing
+has its own page read once for the closing date (a DEADLINE row). Staff
+recruitment and site notices are left out. The issuing body is each row's
+`body`.
+
+First live reads (20 October 2026, scratch store sha 8a7c68ef450a, 92-day
+window; the second run is the steady state, text already read is not read
+again):
+
+| Source | Body | Route | Listed in the window | Kept |
+|---|---|---|---|---|
+| `hse` | Health Service Executive | about.hse.ie /news/ and /publications/ listings | 368 (60 texts read a run: the backlog drains over runs) | 2: the guide on Termination of Pregnancy for Fetal Anomaly (2 September, title); a Kerry breastfeeding-week release on a text match ("Down syndrome": taxonomy noise) |
+| `hiqa` | Health Information and Quality Authority | /hiqa-news-updates listing | 38 (2 consultations) | 0 |
+| `tusla` | Tusla – Child and Family Agency | /news/ | 1 | 0 |
+| `oco` | Ombudsman for Children's Office | WordPress posts and library | 10 | 0 |
+| `ihrec` | Irish Human Rights and Equality Commission | /news-press, /publications listings | 41 | 7, all on text matches: the letter to the Health Committee on the Three Day Wait Bill (area 1: "termination of pregnancy services"), the Policy Statement on Hate and its launch (area 7: hate speech, freedom of expression), Key Developments 2025-2026 (conversion practices), the Annual Report 2025 and its appendices (marriage equality, gender recognition; donor-assisted human reproduction), a letter on trafficking and the Migration Pact |
+| `lrc` | Law Reform Commission | WordPress posts | 0 (newest post 23 March 2026) | 0 |
+| `ahrra` | Assisted Human Reproduction Regulatory Authority | WordPress posts | 0 (two posts, both recruitment; its own name is struck before matching) | 0 |
+| `dss` | Decision Support Service | /news-events | 6 | 0 |
+| `tc` | Teaching Council | WordPress posts | 1 | 0 |
+| `ec` | Electoral Commission | WordPress posts | 4 | 0 |
+| `ca` | Citizens' Assembly | WordPress posts | 0 (dormant since November 2024) | 0 |
+| `nda` | National Disability Authority | /news | 8 | 1 on the first run ("home-schooled" in an art awards release: taxonomy noise) |
+| `hrb` | Health Research Board | WordPress posts and publications | 21 | 0 |
+| `mc` | Medical Council | press release list (month only: stored as the month's first day) | 6 (1 consultation) | 0 |
+
+The whole step (the four earlier sources and these fourteen) took 4 min 48 s
+on the first run and 3 min 52 s on the second; the weekly job keeps six
+minutes for it (`GOVDOCS_S` in jobs/ie-weekly.sh).
+
+Not read: ncca.ie (403 to robots.txt: the SPHE and RSE curriculum) and
+attorneygeneral.ie (403); HIQA's consultations listing (503; its
+consultations are announced in its news); the Nursing and Midwifery Board
+and the Pharmaceutical Society (no dated document list); Comhairle na
+nOspidéal (dissolved 2005); the gender recognition register (not public).
+
 ### What is read: statutory instruments (`isb`)
 
 The electronic Irish Statute Book (`https://www.irishstatutebook.ie/eli/<year>/si/`,

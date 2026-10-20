@@ -110,7 +110,10 @@ TEXT_TYPES = ("press_release", "publication", "report", "guidance", "statistics"
 TEXT_SKIP_TERMS = frozenset({"transition", "transition*", "Fristenregelung*"})
 EXCERPT_CAP = 300
 
-Fetched = collections.namedtuple("Fetched", "entries note gaps")
+# `answered` (20 October 2026): the source answered and parsed, but nothing in
+# it is a document (Ireland's AHRRA: both posts staff recruitment). Without
+# it an empty reply reads as a layout change.
+Fetched = collections.namedtuple("Fetched", "entries note gaps answered", defaults=(False,))
 
 
 @dataclasses.dataclass
@@ -122,8 +125,8 @@ class Source:
     mirror: Optional[Callable] = None     # fn(conn, cc, today) -> fetched(...)
 
 
-def fetched(entries, note=None, gaps=()):
-    return Fetched(list(entries), note, list(gaps))
+def fetched(entries, note=None, gaps=(), answered=False):
+    return Fetched(list(entries), note, list(gaps), answered)
 
 
 _TAG = re.compile(r"<[^>]+>")
@@ -460,7 +463,7 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
             result = fetched([], gaps=["read failed: {0}: {1}".format(
                 type(exc).__name__, str(exc)[:200])])
         gaps = list(result.gaps)
-        if not result.entries and not gaps and src.mirror is None:
+        if not result.entries and not gaps and src.mirror is None and not result.answered:
             gaps.append("answered but nothing parsed (layout changed?)")
         for g in gaps:
             db.record_gap(conn, feed, g, today)       # prints the [gap] line too

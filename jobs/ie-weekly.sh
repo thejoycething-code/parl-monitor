@@ -109,8 +109,13 @@ fi
 # (IE_JUDGE has been off since 10 October 2026: the free session judge scores
 # on the Mini afterwards, in its own job), so questions and debates get them.
 if [ "$JUDGE" = "on" ]; then JUDGE_S=1200; else JUDGE_S=0; fi
+# GOVDOCS_S (20 October 2026): the gov docs step after these reads eighteen
+# sources since the agency readers (src/gov_doc_sources/_ie_agencies.py):
+# about four minutes measured on the first two runs (HSE listings and text
+# reads the most, 111 s), so questions and debates leave it six.
+GOVDOCS_S=360
 budget_left() {  # $1: the step's cap
-  local left=$(( JOB_LIMIT - SECONDS - JUDGE_S - TRANSFERS ))
+  local left=$(( JOB_LIMIT - SECONDS - JUDGE_S - TRANSFERS - GOVDOCS_S ))
   echo $(( left < $1 ? left : $1 ))
 }
 Q_BUDGET="${IE_QUESTIONS_BUDGET:-$(budget_left "$Q_MAX")}"
