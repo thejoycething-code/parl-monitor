@@ -136,13 +136,16 @@ def notes(conn, country, today, cdn, source=None, extra=()):
 
 
 def assemble(classic, cdn, today, country, promote=(), reference_order=(), dropped=(),
-             coverage="Coverage", note_lines=(), extra_sitting=(), board=True):
+             coverage="Coverage", note_lines=(), extra_sitting=(), board=True, extra=()):
     """The countdown edition from the monitor's classic Markdown (see the
     module docstring). `promote`: (prefix, new heading or None) pairs moved
     up after the tables, in order; `reference_order`: heading prefixes, the
     rest following in the classic order with `coverage` last; `dropped`:
     heading prefixes left out; `board` False when the monitor keeps its own
-    board of watched items (the EU's dossier board)."""
+    board of watched items (the EU's dossier board); `extra`: Markdown
+    blocks (each a whole '## ...' section) placed after the promoted
+    sections, before Reference (Ireland's government publications, 20
+    October 2026)."""
     from src import countdown as cd, country_countdown as ccd, country_edition as ce
     head, secs = sections(classic)
     named = {}
@@ -175,6 +178,9 @@ def assemble(classic, cdn, today, country, promote=(), reference_order=(), dropp
             elif heading:   # '{0}' stands for the classic heading's own words
                 got = ["## " + heading.format(got[0][3:])] + got[1:]
             out += got
+    for block in extra:
+        if block:
+            out += block.rstrip("\n").split("\n") + [""]
     for d in dropped:
         _take(named, d)
     ref = []
