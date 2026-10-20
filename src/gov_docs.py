@@ -49,7 +49,10 @@ passage, never terms scattered across a page). A match is stored with
 matched_in='text', tier 1 and the passage as its excerpt, and the edition
 quotes it. PDFs are not opened. Pages are read without a raw-archive copy
 (archive=False): the store keeps the excerpt and terms, and the URL is the
-provenance.
+provenance. A reader that had to read an entry's own page to list it (no
+listing gives title and date) hands the text over as the entry's
+'page_text' (20 October 2026, Ireland's Department of Enterprise): the
+same matching, no second request.
 
 DEADLINES. `deadline_rows()` is the contract with the country countdown: a
 row of a DEADLINE_TYPES type, on our ground, whose closing_date falls in the
@@ -475,7 +478,12 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
         unread = [e for e in got if read_text and src.mirror is None and wants_text(conn, cc, e, client, shared)]
         unread.sort(key=lambda e: e.get("published") or "", reverse=True)
         unread = unread[:TEXT_READS_PER_SOURCE] if time.monotonic() - started < SOURCE_SECONDS else []
-        texts = read_texts(client, feed, unread) if unread else {}
+        # A reader that already read an entry's own page to list it (Ireland's
+        # DETE pages, 20 October 2026) hands the text over as page_text: no
+        # second request for the same page.
+        texts = {e["doc_id"]: e["page_text"] for e in unread if e.get("page_text")}
+        rest = [e for e in unread if not e.get("page_text")]
+        texts.update(read_texts(client, feed, rest) if rest else {})
         in_text = 0
         for e in unread:
             page = texts.get(e["doc_id"])

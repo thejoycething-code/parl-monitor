@@ -754,6 +754,26 @@ reader for Ireland yet.
 | assets.gov.ie | robots.txt now answers (it blocks named AI crawlers, not us), but it holds files with no listing |
 | GitHub's runners | 16 October 2026 (probe-hosts.yml run 38899782777): robots.txt answers the same CloudFront 403; host stopped, listing not asked |
 
+### Other ways to browse gov.ie (20 October 2026)
+
+Chris: "Find other ways to browse gov.ie". Every route was asked again
+through the guard (docs/robots-runtime.md, "gov.ie: the routes tried, 20
+October 2026", has the full table and a draft permission email to the gov.ie
+team, not sent). Three are now read by `src/gov_doc_sources/ie.py`:
+
+| Source | What | First live read (20 October 2026, 92-day window) |
+|---|---|---|
+| `dete` | The Department of Enterprise, Tourism and Employment, the one department still on its own host: `enterprise.gov.ie/sitemap.xml` (lastmod) and each page of the window in /en/consultations/, /en/publications/ and /en/news-and-events/department-news/ | 45 pages (2 consultations, 8 publications, 35 releases), none kept; the Pregnancy Loss Leave Bill release (15 October) matches area 1 at tier 2 ("pregnancy loss"), below a press release's gate |
+| `pls` | General Schemes at pre-legislative scrutiny: committee debate sections "General Scheme of the ... Bill: Discussion" from the Oireachtas API (`/v1/debates?chamber_type=committee`), one `bill_draft` per scheme | 8 schemes (39 since January 2025), none on our ground |
+| `cnam` | Coimisiún na Meán's RSS feed (consultations by category, closing date from the post) | 10 posts, 3 consultations, 1 kept on a text match ("freedom of expression": the draft methodology for appraising public service media) |
+
+Still not read: www.gov.ie itself (consultations list, press releases,
+departmental publications, the Government Legislation Programme),
+merrionstreet.ie (now a redirect into gov.ie) and the legacy departmental
+hosts (all redirect into gov.ie). assets.gov.ie answers a file by its full
+URL but lists nothing; data.gov.ie holds statistics only. gov.ie's origin
+load balancers (api.gov.ie) were deliberately not asked.
+
 ### What is read: statutory instruments (`isb`)
 
 The electronic Irish Statute Book (`https://www.irishstatutebook.ie/eli/<year>/si/`,
