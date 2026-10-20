@@ -1013,6 +1013,30 @@ CREATE TABLE IF NOT EXISTS eu_cmte_meetings (
   date TEXT, title TEXT, venue TEXT,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
+-- The committees' agenda points (20 October 2026, src/eu_cmte_agenda.py):
+-- eMeeting's OJ/oj route, one row per point of a meeting.
+CREATE TABLE IF NOT EXISTS eu_cmte_agenda (
+  meeting_ref TEXT NOT NULL,      -- 'LIBE(2026)1019_1', 'CJ03(2026)1019_1'
+  item_key TEXT NOT NULL,         -- eMeeting's item uid
+  item_no TEXT, committee TEXT, joint_organs TEXT,
+  date TEXT, time TEXT, title TEXT,
+  procedure_ref TEXT,             -- OEIL '2026/0191(NLE)'
+  procedure_type TEXT, rapporteurs TEXT, vote INTEGER, deadlines TEXT,
+  heading TEXT, kind TEXT,        -- 'item' | 'procedural'
+  areas TEXT, matched_terms TEXT, tier INTEGER, watched INTEGER,
+  url TEXT, dropped INTEGER NOT NULL DEFAULT 0,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  PRIMARY KEY (meeting_ref, item_key)
+);
+-- The EP's delegated-act (DEA) and RPS procedures already read by
+-- src/secondary_leg_sources/eu.py (20 October 2026): their title and
+-- classification, so each is fetched from the API once, not every week.
+CREATE TABLE IF NOT EXISTS eu_dea_seen (
+  process_id TEXT PRIMARY KEY,    -- '2026-2680'
+  label TEXT, process_type TEXT, title TEXT, referral TEXT, lead TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS eu_cmte_docs (
   identifier TEXT PRIMARY KEY,    -- 'LIBE-PR-123456'
   committee TEXT, work_type TEXT,
@@ -2307,6 +2331,8 @@ TABLES = (
     "eu_judgments",
     "eu_pqs",
     "eu_cmte_meetings",
+    "eu_cmte_agenda",
+    "eu_dea_seen",
     "eu_cmte_docs",
     "eu_speeches",
     "api_spend",

@@ -25,6 +25,19 @@ entered (the groups that signed it in the detail), and the request's
 latest phase verbatim: 'disallowed' when it says cessação de vigência,
 'motion_failed' when rejected, else a 'committee' step. The thirty days
 exclude suspensions the open data does not list, so NO deadline is computed.
+Checked 20 October 2026 (branch gaps-europe): the Regimento (art. 189.1, and
+art. 54.3: a term ending on a Saturday, Sunday or holiday moves to the next
+parliamentary day) gives consecutive days less the "períodos de suspensão";
+the Assembleia publishes no list of those suspensions (no Diário da
+República resolution, no open-data field; its 2025 calendar note says only
+that the Plenary extended its work "até ao final de julho", and February
+2026's pause for the presidential run-off may or may not be one), and no
+initiative page prints the prazo. A rule of thirty days skipping 1 August to
+14 September fits all 19 requests stored when each request's own date is
+used, but three requests' later "Entrada" dates would then be late, so which
+date and which breaks count cannot be settled from public sources. This
+clock is also a deadline for deputies to REQUEST scrutiny, not the end of a
+disallowance period, and would need its own words if it were ever shown.
 Its areas are the request's own classification.
 """
 

@@ -22,6 +22,12 @@ def fixture(name):
         return fh.read()
 
 
+def _gaps_europe(name):
+    import gzip
+    with gzip.open(os.path.join(ROOT, "tests", "fixtures", "gaps_europe", name + ".gz")) as fh:
+        return fh.read().decode("utf-8")
+
+
 class FakeClient:
     """Serves the fixtures: the first Kamerbrieven page links a second; the
     Staatsblad day page lists 321 and 322; 312 and 294 exist, every other
@@ -34,6 +40,8 @@ class FakeClient:
 
     def get_json(self, url, feed, slug, *a, **kw):
         self.urls.append(url)
+        if "/OData/v4/2.0/Zaak?" in url:              # the voorhang Zaken (20 October 2026)
+            return json.loads(_gaps_europe("nl_voorhang.json"))
         if url.startswith(nl.ODATA):
             if "skiptoken" in url:
                 return json.loads(fixture("kamerbrieven_last.json"))
@@ -44,6 +52,10 @@ class FakeClient:
 
     def get_text(self, url, feed, slug, *a, **kw):
         self.urls.append(url)
+        if "/wgk/_events/" in url:                    # the Wetgevingskalender (20 October 2026)
+            return '<events><event itempath="WGK028297/1/xml" action="Toegevoegd" /></events>'
+        if "/wgk/WGK028297/" in url:
+            return _gaps_europe("nl_wgk_WGK028297.xml")
         if url == nl.STB_TODAY:
             return fixture(self.stb_today) if self.stb_today else "<html>no publications</html>"
         name = url.rsplit("/", 1)[-1]
@@ -109,7 +121,12 @@ class CollectTests(unittest.TestCase):
         runs = {r[0]: r for r in conn.execute("SELECT source, ok, listed, kept FROM gov_doc_runs")}
         self.assertEqual(runs["kb"][1], 1)
         self.assertEqual(runs["stb"][1], 1)
-        self.assertEqual(G.deadline_rows(conn, "nl", TODAY, "2027-12-31"), [])   # no consultations read
+        # 20 October 2026: the voorhang terms ('vh') are deadlines; the one on our
+        # ground in the fixture closes on 4 November 2026
+        dl = G.deadline_rows(conn, "nl", TODAY, "2027-12-31")
+        self.assertEqual([(r["doc_id"], r["closing_date"]) for r in dl], [("vh:2026Z19937", "2026-11-04")])
+        self.assertEqual(runs["vh"][1], 1)
+        self.assertEqual(runs["ic"][1], 1)
 
     def test_staatsblad_with_no_publication_today_probes_an_estimate(self):
         client = FakeClient(stb_today=None)

@@ -79,6 +79,12 @@ SOURCES = {
 # new table cannot slip through unjudged AND unexplained -- which is how
 # eu_dossiers surfaced: the guard caught it on its first run.
 EXEMPT = {
+    # 20 October 2026 (branch gaps-europe)
+    "eu_cmte_agenda": "committee agenda points are forward dates, shown with the taxonomy's "
+                      "areas only (no why-line to write); the points that matter are judged "
+                      "where they lead, in the dossiers and adopted texts",
+    "eu_dea_seen": "a read-once cache of delegated-act procedures for the secondary legislation "
+                   "step; what is shown is sec_leg, with its counted deadlines, not a judged item",
     "eu_dossiers": "hand-curated: every row carries a human-written "
                    "why: line in config/eu_watchlist.yaml, and a model "
                    "line would overwrite a person's judgement with a "

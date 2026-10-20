@@ -268,6 +268,14 @@ class Client:
             return "Sitzungswochen im Deutschen Bundestag 2027"
         if url.endswith(".rss"):
             return "<rss><channel></channel></rss>"
+        # The Bundesrat (20 October 2026, src/agendas/de.py): its calendar, and
+        # no Tagesordnung published yet (404)
+        if url.endswith("/to-plenum-node.html"):
+            import gzip
+            with gzip.open(os.path.join(ROOT, "tests", "fixtures", "gaps_europe", "br_calendar.html.gz")) as fh:
+                return fh.read().decode("utf-8")
+        if "/SharedDocs/TO/" in url:
+            raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
         raise FetchError(url, feed, slug, 1, "unexpected")
 
     def get_bytes(self, url, feed, slug):

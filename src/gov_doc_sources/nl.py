@@ -30,9 +30,40 @@ day with none, probes from an estimate) and walks down, at most
 STB_MAX_PAGES pages, until a publication is older than STB_LOOKBACK_DAYS.
 A Wet is a 'law', everything else a 'regulation'.
 
+CONSULTATIONS AND DRAFT ORDERS FROM THE WETGEVINGSKALENDER ('ic', 'wgk'; 20
+October 2026, branch gaps-europe). internetconsultatie.nl itself is
+`Disallow: /`, but KOOP's bulk repository repository.officiele-
+overheidspublicaties.nl (no robots.txt: 404, so no rules; the service is
+described by its owner at /officielepublicaties/ and its daily event files in
+KOOP's "Handleiding SRU 2.0" on data.overheid.nl) carries the
+Wetgevingskalender: one XML fiche per law, order in council (AMvB) or
+regulation in preparation, with its ministry, summary, phase, and dated
+milestones, among them "Internetconsultatie (start)" and "(eind)" with the
+consultation's internetconsultatie.nl number. A day's event file
+(/wgk/_events/YYYY-MM-DD.xml, working days) names the fiches that changed;
+each changed fiche of the last WGK_EVENT_DAYS days is read (at most
+WGK_MAX_FICHES), so a consultation that opens, and its end when the fiche is
+updated, are both seen. Each fiche with a consultation is a 'consultation'
+(source 'ic': published its start, closing_date its end, the link the
+internetconsultatie.nl page for people, never fetched); each AMvB still in
+preparation is a 'regulation_draft' (source 'wgk'). HONEST LIMIT: the
+Wetgevingskalender enters the consultation's END only once it has closed
+(measured 20 October 2026: "(eind)" on 36 of the 41 sampled fiches that had
+a start, none of the open ones), so an OPEN consultation has no closing date
+here; the usual four weeks is policy, not data, and is never assumed.
+Policy consultations outside the Wetgevingskalender are not seen.
+
+VOORHANG ('vh', 20 October 2026). A draft order in council laid before the
+Kamer is a Zaak in the Tweede Kamer's OData with `Grondslagvoorhang` (the
+enabling provision) and `Termijn`, the voorhang DEADLINE, printed by the
+Kamer (89 since April 2026, every one with its Termijn). Each government
+letter's Zaak is a 'regulation_draft' with closing_date the Termijn;
+src/secondary_leg_sources/nl.py turns it into a 'laid' step and a dated
+'scrutiny_deadline' (Tweede Kamer). Treaties laid for approval are left out.
+
 NOT READ (robots.txt): internetconsultatie.nl (`User-agent: * Disallow: /`,
-the government's consultation portal, so Dutch consultations and their
-closing dates are not read), open.overheid.nl, repository.overheid.nl,
+the government's consultation portal: its pages and its closing dates of
+open consultations), open.overheid.nl, repository.overheid.nl,
 zoekservice.overheid.nl, linkeddata.overheid.nl, and data.overheid.nl's
 CKAN API (/data/ disallowed). The Staatscourant (ministerial regulations)
 has no allowed listing beyond the day's issue; rijksoverheid.nl's news
@@ -112,6 +143,184 @@ def fetch_kamerbrieven(client, today, log=print):
         gaps.append("Kamerbrieven: stopped after {0} pages".format(pages))
     return G.fetched(out, note="{0} letters from the government in the window ({1} page(s))"
                      .format(len(out), pages), gaps=gaps)
+
+
+# --- the Wetgevingskalender (KOOP's bulk repository) -------------------------------------
+
+WGK_EVENTS = "https://repository.officiele-overheidspublicaties.nl/wgk/_events/{0}.xml"
+WGK_FICHE = "https://repository.officiele-overheidspublicaties.nl/wgk/{0}/1/xml/{0}.xml"
+WGK_PUBLIC = "https://wetgevingskalender.overheid.nl/Regeling/{0}"    # for people; never fetched
+IC_LINK = "https://www.internetconsultatie.nl/{0}"                     # for people; never fetched
+WGK_EVENT_DAYS = 8             # the week since the last weekly run, and a day's overlap
+WGK_MAX_FICHES = 200          # 161 changed in the 7 working days to 20 October 2026
+WGK_SECONDS = 240             # the fiche reads stop starting after this (about 1 to 2.6 s each)
+_DCT = "{http://purl.org/dc/terms/}"                 # ElementTree's Clark notation: names, never fetched
+_WK = "{http://standaarden.overheid.nl/wk/terms/}"
+
+
+def wgk_changed(events_xml):
+    """The WGK ids a day's event file names."""
+    return sorted(set(re.findall(r'itempath="(WGK\d+)/', events_xml or "")))
+
+
+def _wtxt(el, path):
+    x = el.find(path.replace("dcterms:", _DCT).replace("wk:", _WK))
+    return (x.text or "").strip() if x is not None and x.text else None
+
+
+def parse_wgk(xml_text):
+    """One fiche -> {id, title, ministry, kind, status, phase, summary,
+    opschrift, milestones [(phase, title, date)], ic_ref}; None if unparsable."""
+    import xml.etree.ElementTree as ET
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError:
+        return None
+    wid = _wtxt(root, ".//dcterms:identifier")
+    if not wid:
+        return None
+    miles = []
+    for fase in root.iter("fase"):
+        for m in fase.iter("mijlpaal"):
+            miles.append((fase.get("faseTitel"), _wtxt(m, "mijlpaalTitel"), _wtxt(m, "mijlpaalDatum")))
+    ic_ref = None
+    for p in root.iter(_DCT + "isPartOf"):
+        mm = re.search(r"internetconsultatie\.nl/([\w-]+)", p.get("resourceIdentifier") or "")
+        if mm:
+            ic_ref = mm.group(1)
+    return {"id": wid, "title": _wtxt(root, ".//dcterms:title"),
+            "ministry": _wtxt(root, ".//dcterms:creator"), "kind": _wtxt(root, ".//wk:type"),
+            "status": _wtxt(root, ".//wk:status"), "phase": _wtxt(root, ".//wk:actieveFase"),
+            "summary": _wtxt(root, ".//samenvatting"), "opschrift": _wtxt(root, ".//opschrift"),
+            "milestones": miles, "ic_ref": ic_ref}
+
+
+def _milestone(f, prefix):
+    for _fase, title, date in f["milestones"]:
+        if title and title.lower().startswith(prefix.lower()):
+            return date
+    return None
+
+
+def wgk_entries(f, today=None):
+    """gov_docs entries of one fiche: its consultation ('ic') and, for an AMvB
+    still in preparation, the draft ('wgk')."""
+    out = []
+    title = f["title"] or f["opschrift"]
+    if not title:
+        return out
+    start = _milestone(f, "Internetconsultatie (start)")
+    end = _milestone(f, "Internetconsultatie (eind)")
+    if start:
+        out.append(G.entry("ic", f["id"], title, "consultation", body=f["ministry"], published=start,
+                           closing_date=end,
+                           url=IC_LINK.format(f["ic_ref"]) if f["ic_ref"] else WGK_PUBLIC.format(f["id"]),
+                           summary=f["summary"] or f["opschrift"],
+                           status="Internetconsultatie ({0}){1}".format(
+                               f["kind"] or "?", "" if end else "; closing date not yet in the Wetgevingskalender"),
+                           refs=[f["id"]] + (["internetconsultatie:" + f["ic_ref"]] if f["ic_ref"] else [])))
+    if ((f["kind"] or "").lower() in ("amvb", "rijksamvb") and (f["status"] or "").lower() == "lopend"
+            and f["phase"] not in ("Bekendmaking", "Inwerkingtreding")):
+        last = max((d for _a, _b, d in f["milestones"] if d and d <= (today or "9999")), default=None)
+        out.append(G.entry("wgk", f["id"], title, "regulation_draft", body=f["ministry"], published=last,
+                           closing_date=end if end and start else None, url=WGK_PUBLIC.format(f["id"]),
+                           summary=f["summary"], status="Ontwerp-AMvB, fase {0}".format(f["phase"] or "?"),
+                           refs=[f["id"]]))
+    return out
+
+
+def fetch_wetgevingskalender(client, today, log=print):
+    day = datetime.date.fromisoformat(today)
+    ids, gaps, days = [], [], 0
+    for back in range(WGK_EVENT_DAYS):
+        d = day - datetime.timedelta(days=back)
+        if d.weekday() >= 5:
+            continue
+        try:
+            got = client.get_text(WGK_EVENTS.format(d.isoformat()), "nl-govdocs", "wgk-events-" + d.isoformat(),
+                                  archive=False)
+        except Exception as exc:                        # noqa: BLE001
+            if "404" not in str(exc):
+                gaps.append("Wetgevingskalender events of {0}: {1}".format(d, str(exc)[:120]))
+            continue
+        days += 1
+        ids += [i for i in wgk_changed(got) if i not in ids]
+    import time
+    out, read, moving = [], 0, 0
+    started = time.monotonic()
+    for wid in ids[:WGK_MAX_FICHES]:
+        if time.monotonic() - started > WGK_SECONDS:
+            log("  nl-govdocs-ic: time budget spent after {0} of {1} changed fiches; the rest next week".format(
+                read, len(ids)))
+            break
+        try:
+            f = parse_wgk(client.get_text(WGK_FICHE.format(wid), "nl-govdocs", "wgk-" + wid, archive=False))
+        except Exception as exc:                        # noqa: BLE001
+            if "404" in str(exc):
+                # A fiche is replaced by deleting and re-adding it (the event
+                # file shows Verwijderd then Toegevoegd): a 404 is a fiche
+                # mid-replacement, read again when it next changes.
+                moving += 1
+                continue
+            gaps.append("Wetgevingskalender fiche {0}: {1}".format(wid, str(exc)[:160]))
+            continue
+        read += 1
+        if f:
+            out += wgk_entries(f, today)
+    if len(ids) > WGK_MAX_FICHES:
+        log("  nl-govdocs-ic: {0} changed fiches, {1} read (cap); the rest next week".format(
+            len(ids), WGK_MAX_FICHES))
+    return G.fetched(out, note="Wetgevingskalender: {0} event file(s), {1} fiche(s) read{4}, {2} consultation(s), "
+                               "{3} draft order(s)".format(days, read, sum(1 for e in out if e["source"] == "ic"),
+                                                           sum(1 for e in out if e["source"] == "wgk"),
+                                                           " ({0} mid-replacement)".format(moving) if moving else ""),
+                     gaps=gaps)
+
+
+# --- voorhang: the Tweede Kamer's Zaken with a Termijn ------------------------------------
+
+VH_QUERY = ("https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Zaak?$filter=Grondslagvoorhang ne null "
+            "and Verwijderd eq false and GestartOp ge {0}&$orderby=GestartOp desc"
+            "&$expand=Document($select=DocumentNummer,Soort,Datum,Onderwerp),"
+            "ZaakActor($select=ActorNaam,Functie,Relatie)")
+VH_ITEM = "https://www.tweedekamer.nl/kamerstukken/detail?id={0}"
+
+
+def parse_voorhang(reply):
+    """regulation_draft entries, closing_date the Kamer's Termijn; treaties left out."""
+    out = []
+    for z in (reply or {}).get("value") or []:
+        if z.get("Soort") != "Brief regering" or not z.get("Nummer"):
+            continue
+        docs = sorted(z.get("Document") or [], key=lambda d: d.get("Datum") or "")
+        letter = next((d for d in docs if d.get("Soort") == "Brief regering"), docs[0] if docs else {})
+        title = letter.get("Onderwerp") or z.get("Onderwerp") or z.get("Titel")
+        signer = next((a.get("Functie") for a in z.get("ZaakActor") or []
+                       if a.get("Relatie") == "Indiener" and a.get("Functie")), None)
+        out.append(G.entry("vh", z["Nummer"], title, "regulation_draft", body=signer,
+                           published=(z.get("GestartOp") or "")[:10] or None,
+                           closing_date=(z.get("Termijn") or "")[:10] or None, url=VH_ITEM.format(z["Nummer"]),
+                           summary=z.get("Titel"),
+                           status="Voorhang: {0}{1}".format(z.get("Grondslagvoorhang"),
+                                                            "; afgedaan" if z.get("Afgedaan") else ""),
+                           refs=[d["DocumentNummer"] for d in docs if d.get("DocumentNummer")]))
+    return out
+
+
+def fetch_voorhang(client, today, log=print):
+    url = VH_QUERY.format(G.window_start(today, 183)).replace(" ", "%20").replace("'", "%27")
+    out, pages, gaps = [], 0, []
+    while url and pages < KB_MAX_PAGES:
+        try:
+            reply = client.get_json(url, "nl-govdocs", "vh-{0}".format(pages), archive=False)
+        except Exception as exc:                        # noqa: BLE001
+            gaps.append("voorhang Zaken page {0} unreadable: {1}".format(pages + 1, str(exc)[:160]))
+            break
+        out += parse_voorhang(reply)
+        pages += 1
+        url = reply.get("@odata.nextLink")
+    return G.fetched(out, note="{0} draft(s) laid for voorhang in six months, {1} with the term still open".format(
+        len(out), sum(1 for e in out if (e["closing_date"] or "") >= today)), gaps=gaps)
 
 
 # --- Staatsblad -----------------------------------------------------------------------
@@ -224,4 +433,9 @@ SOURCES = (
              url=ODATA, fetch=fetch_kamerbrieven),
     G.Source(code="stb", name="Staatsblad (acts and orders in council)", url=STB_TODAY,
              fetch=fetch_staatsblad),
+    G.Source(code="ic", name="Internet consultations and draft orders in council (the Wetgevingskalender, "
+                             "KOOP's repository)", url=WGK_EVENTS.format("YYYY-MM-DD"),
+             fetch=fetch_wetgevingskalender),
+    G.Source(code="vh", name="Draft orders in council laid for voorhang, with the Kamer's term (Tweede Kamer OData)",
+             url="https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Zaak", fetch=fetch_voorhang),
 )

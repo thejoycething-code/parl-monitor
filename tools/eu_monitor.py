@@ -464,12 +464,24 @@ def render_classic(conn, today):
                             (cutoff,)).fetchall()
     except Exception:
         mts, docs = [], []
-    if mts or docs:
+    # Agenda points on our ground or on a watched dossier (20 October 2026,
+    # src/eu_cmte_agenda.py: eMeeting's agendas, every committee, one to
+    # three weeks ahead as the Parliament publishes them).
+    from src import eu_cmte_agenda
+    points = eu_cmte_agenda.upcoming(conn, today, limit=12)
+    if mts or docs or points:
         lines.append("## In committee")
         lines.append("")
         if mts:
             lines.append("Meetings ahead: " + " · ".join(
                 "{0} {1}".format(r["committee"], r["date"]) for r in mts))
+            lines.append("")
+        if points:
+            lines.append("Agenda points on our ground (committee agendas as published, "
+                         "one to three weeks ahead):")
+            lines.append("")
+            for r in points:
+                lines.append(eu_cmte_agenda.line(r, names))
             lines.append("")
             lines.append("Pipeline documents (drafts and opinions inside 18 "
                          "months) on our ground:")
@@ -480,6 +492,30 @@ def render_classic(conn, today):
             lines.append("- **{0}** {1} ({2}) - {3} - {4}".format(
                 r["committee"], r["date"], r["work_type"] or "?",
                 (r["title"] or "").replace("|", "/"), areas_lbl))
+        lines.append("")
+    # Delegated acts (20 October 2026, src/secondary_leg_sources/eu.py): the
+    # objection periods ahead on our ground, with the coverage line. The end
+    # of each period is COUNTED from the Observatory's printed transmission
+    # date and period, and says so.
+    from src import secondary_leg
+    far = (datetime.date.fromisoformat(today) + datetime.timedelta(days=120)).isoformat()
+    dls = secondary_leg.deadline_rows(conn, "eu", today, far)
+    cover = secondary_leg.coverage_lines(conn, "eu")
+    if dls or cover:
+        lines.append("## Delegated acts: objection periods")
+        lines.append("")
+        for r in dls:
+            areas_lbl = ", ".join(names.get(a, str(a)) for a in json.loads(r["areas"] or "[]"))
+            lines.append("- **{0}** {1} - {2} - {3} {4}".format(
+                r["deadline_date"], r["what"], secondary_leg.no_dash(r["title"]).replace("|", "/"),
+                areas_lbl or "watched", r["url"] or ""))
+        if dls:
+            lines.append("")
+            lines.append("End dates counted from the transmission date and the period the Legislative "
+                         "Observatory prints; no source prints the date itself.")
+            lines.append("")
+        for c in cover:
+            lines.append(c)
         lines.append("")
     # The dossier board (phase 2a): watched EP procedures with movement,
     # tracked by tools/eu_dossiers.py from config/eu_watchlist.yaml.

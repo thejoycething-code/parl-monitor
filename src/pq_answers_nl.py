@@ -51,10 +51,44 @@ Persoon_Id is nl_members.persoon_id. The ministry is the 'Gericht aan'
 actor's Functie that names the answering portfolio, as printed ("minister
 van Asiel en Migratie"), else the portfolio as the heading prints it.
 
-ORAL QUESTIONS (mondelinge vragen) are not read: their zaak holds the
-question only, and the answer is spoken in the plenary's vragenuur (the
-Handelingen that tools/nl_chamber.py's speeches feed reads), with no
-identifier from the zaak to the turn. Skipped by candidates(), said here.
+ORAL QUESTIONS (mondelinge vragen), read since 20 October 2026 (branch
+gaps-europe). Their zaak holds the question's subject only; the answer is
+spoken in the plenary's vragenuur. Until now they were skipped, because no
+identifier runs from the zaak to the turn. The open data does mark them,
+though, in two places that meet:
+
+  * the zaak (Soort 'Mondelinge vragen') hangs from the agendapunt of a
+    Vragenuur ACTIVITEIT (OData: Zaak -> Agendapunt -> Activiteit, Soort
+    'Vragenuur'), which gives the DAY it was put;
+  * that day's plenary verslag (the VLOS XML that tools/nl_chamber.py's
+    speeches feed reads, OData Verslag(<id>)/resource) holds the Vragenuur
+    activiteit with one <activiteithoofd soort="Vraag"> per question, each
+    carrying <zaak soort="Mondelinge vragen"> with the asker ("Vragen El
+    Boujdaini") and the subject, and every turn's speaker TYPED
+    (<spreker soort="Tweede Kamerlid" | "Minister" | "Staatssecretaris">).
+
+The VLOS's own objectids are not the OData zaak's Id (measured 20 October
+2026: zaak 2026Z22087 is 3973db8a-... in OData and 7b9c13be-... in the
+verslag), so the block is found WITHIN THE ONE VRAGENUUR the zaak's own
+agendapunt names, by its asker: the zaak's Indiener (ActorNaam "S. El
+Boujdaini", initials dropped) must equal the block's asker, folded. Members
+ask one question each in a vragenuur, so this is unique; when it is not, the
+block's printed subject must open the zaak's subject as well, and when that
+still leaves none or two, the question is unreadable with that reason. No
+title is matched across days or across the record.
+
+What is stored: the question's text is the asker's opening turn(s), before
+the first government turn; the answer is every turn of a speaker the verslag
+types as Minister, Staatssecretaris or Minister-president, in order, with
+the supplementaries' answers (the vragenuur is a dialogue: the first turn
+answers the question, the rest answer the follow-ups, and the key line is
+chosen from all of them); answered is the vragenuur's date; answered_by the
+first government speaker as printed, ministry their printed function. The
+verslag read is the best version published (Eindpublicatie, else the latest
+Tussenpublicatie, which is cumulative); the refs say which, so an
+uncorrected read is never mistaken for the corrected Handelingen. A question
+whose vragenuur has not been held is 'unanswered'; one held whose verslag is
+not published yet is unreadable ("no verslag yet") and read next week.
 """
 
 from __future__ import annotations
@@ -203,11 +237,11 @@ class NetherlandsReader(pq_answers.Reader):
         self.client = client
 
     def candidates(self, conn):
-        # Written questions only: an oral question's answer is spoken in the
-        # vragenuur (module docstring).
+        # Written and oral questions (oral since 20 October 2026: the
+        # vragenuur's verslag, module docstring).
         return pq_answers.on_ground_rows(
             conn, "SELECT question_id AS key, date, title, kind, areas, url FROM nl_questions "
-                  "WHERE COALESCE(kind, 'written') = 'written'")
+                  "WHERE COALESCE(kind, 'written') IN ('written', 'oral')")
 
     def _get(self, doc, nummer):
         res = "{0}Document({1})/resource".format(BASE, doc["Id"])
@@ -230,7 +264,100 @@ class NetherlandsReader(pq_answers.Reader):
         if len(zaken) != 1:
             return pq_answers.unreadable("OData returned {0} zaken numbered {1}".format(
                 len(zaken), nummer), [nummer])
+        if (zaken[0].get("Soort") or "").strip().lower() == "mondelinge vragen":
+            return self.read_oral(zaken[0], nummer)
         return self.read_zaak(zaken[0], nummer)
+
+    # -- oral questions: the vragenuur's verslag ------------------------------------
+
+    def _json(self, url, slug):
+        return (self.client.get_json(url, FEED, slug, archive=False) or {}).get("value") or []
+
+    def vragenuur_of(self, zaak_id, nummer):
+        """(date, status) of the Vragenuur activiteit the zaak's agendapunt hangs from."""
+        url = ("{0}Zaak({1})/Agendapunt?$expand=Activiteit($select=Soort,Datum,Status,Verwijderd)"
+               "&$select=Id,Verwijderd".format(BASE, zaak_id))
+        acts = [ap.get("Activiteit") or {} for ap in self._json(url, "agendapunt-{0}".format(nummer))
+                if not ap.get("Verwijderd")]
+        acts = [a for a in acts if (a.get("Soort") or "") == "Vragenuur" and not a.get("Verwijderd")]
+        if not acts:
+            return None, None
+        a = sorted(acts, key=lambda a: a.get("Datum") or "")[-1]
+        return _iso(a.get("Datum")), a.get("Status")
+
+    def verslag(self, date):
+        """(xml bytes, version words) of the day's plenary verslag, best version; cached per day."""
+        cache = self.__dict__.setdefault("_verslagen", {})
+        if date in cache:
+            return cache[date]
+        url = ("{0}Vergadering?$filter=Datum%20eq%20{1}%20and%20Soort%20eq%20'Plenair'%20and%20"
+               "Kamer%20eq%20'Tweede%20Kamer'%20and%20Verwijderd%20eq%20false&$expand=Verslag("
+               "$select=Id,Soort,Status,GewijzigdOp,Verwijderd)&$select=Id".format(BASE, date))
+        versions = [v for vg in self._json(url, "vergadering-{0}".format(date))
+                    for v in vg.get("Verslag") or [] if not v.get("Verwijderd")]
+        if not versions:
+            cache[date] = (None, None)
+            return cache[date]
+        best = sorted(versions, key=lambda v: (VERSION_RANK.get(v.get("Soort"), 0),
+                                               v.get("GewijzigdOp") or ""))[-1]
+        raw = self.client.get_bytes("{0}Verslag({1})/resource".format(BASE, best["Id"]), FEED,
+                                    "verslag-{0}-{1}".format(date, best["Id"][:8]), archive=False)
+        cache[date] = (raw, "{0} ({1})".format(best.get("Soort"), best.get("Status") or "?"))
+        return cache[date]
+
+    def read_oral(self, z, nummer):
+        actors = z.get("ZaakActor") or []
+        lead = [a for a in actors if a.get("Relatie") == "Indiener"]
+        asked = [a for a in actors if a.get("Relatie") == "Gericht aan"]
+        refs = [nummer]
+        a = pq_answers.Answer("unanswered", refs=refs, language=self.language,
+                              asker="; ".join(x.get("ActorNaam") for x in lead if x.get("ActorNaam"))
+                              or None, asker_id=(lead[0].get("Persoon_Id") if lead else None),
+                              url=PUBLIC.format(quote(nummer)))
+        try:
+            date, status = self.vragenuur_of(z["Id"], nummer)
+        except Exception as exc:                        # noqa: BLE001 - fail loud
+            return pq_answers.unreadable("the vragenuur of oral question {0}: {1}".format(
+                nummer, str(exc)[:120]), refs)
+        if not date:
+            return pq_answers.unreadable("oral question {0} hangs from no Vragenuur activiteit".format(
+                nummer), refs)
+        refs.append("vragenuur {0}".format(date))
+        if (status or "") != "Uitgevoerd" or date > pq_answers.today_iso():
+            return a
+        try:
+            raw, version = self.verslag(date)
+        except Exception as exc:                        # noqa: BLE001
+            return pq_answers.unreadable("the verslag of {0}: {1}".format(date, str(exc)[:120]), refs)
+        if not raw:
+            return pq_answers.unreadable("no verslag yet of the vragenuur of {0}".format(date), refs)
+        try:
+            blocks = vragenuur_blocks(raw)
+        except Exception as exc:                        # noqa: BLE001
+            return pq_answers.unreadable("the verslag of {0} unreadable: {1}".format(
+                date, str(exc)[:120]), refs)
+        block, why = match_block(blocks, lead[0].get("ActorNaam") if lead else None,
+                                 z.get("Onderwerp"))
+        if block is None:
+            return pq_answers.unreadable("oral question {0}, vragenuur of {1}: {2}".format(
+                nummer, date, why), refs)
+        refs.append("verslag {0}".format(version))
+        q, gov = oral_texts(block)
+        a.question_text = q or None
+        if not gov:
+            return pq_answers.unreadable("oral question {0}: no government turn under its block in the "
+                                         "verslag of {1}".format(nummer, date), refs)
+        a.status = "answered"
+        a.answer_text = "\n\n".join(t["text"] for t in gov)
+        a.answered = date
+        first = gov[0]
+        a.answered_by = " ".join(x for x in (first["soort"], first["name"]) if x) or None
+        functie = first["functie"]
+        hit = [x.get("Functie") for x in asked if x.get("Functie") and functie
+               and _norm(x.get("Functie")) == _norm(functie)]
+        a.ministry = hit[0] if hit else functie
+        refs.append("{0} government turn(s), answered orally".format(len(gov)))
+        return a
 
     def read_zaak(self, z, nummer, get=None):
         get = get or self._get
@@ -289,6 +416,105 @@ class NetherlandsReader(pq_answers.Reader):
         a.ministry, a.answered_by = ministry, by
         a.url = "{0}&did={1}".format(PUBLIC.format(quote(nummer)), adocs[-1].get("DocumentNummer"))
         return a
+
+
+# -- the vragenuur in a VLOS verslag (oral questions) --------------------------------
+
+VERSION_RANK = {"Eindpublicatie": 2, "Tussenpublicatie": 1}
+GOVERNMENT = ("minister", "staatssecretaris", "minister-president")
+LABEL = re.compile(r"^[^.!?]{1,120}:$")
+
+
+def _local(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def _kid(el, name):
+    for c in el:
+        if _local(c.tag) == name:
+            return c
+    return None
+
+
+def _flat(el):
+    return " ".join("".join(el.itertext()).split()) if el is not None else ""
+
+
+def vragenuur_blocks(xml_bytes):
+    """[{asker, subject, turns: [{soort, name, functie, chair, text}]}], one per
+    <activiteithoofd soort="Vraag"> of the verslag's Vragenuur activiteit(en)."""
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(xml_bytes)
+    out = []
+    for act in root.iter():
+        if _local(act.tag) != "activiteit" or act.get("soort") != "Vragenuur":
+            continue
+        for head in act:
+            if _local(head.tag) != "activiteithoofd" or head.get("soort") != "Vraag":
+                continue
+            zaak = next((z for z in head.iter() if _local(z.tag) == "zaak"
+                         and z.get("soort") == "Mondelinge vragen"), None)
+            if zaak is None:
+                continue
+            asker = re.sub(r"^Vragen\s+", "", _flat(_kid(zaak, "titel")), flags=re.I)
+            turns = []
+            for t in head.iter():
+                if _local(t.tag) not in ("woordvoerder", "interrumpant"):
+                    continue
+                sp, tekst = _kid(t, "spreker"), _kid(t, "tekst")
+                if sp is None or tekst is None:
+                    continue
+                paras = []
+                for al in tekst.iter():
+                    if _local(al.tag) != "alinea":
+                        continue
+                    items = [_flat(i) for i in al if _local(i.tag) == "alineaitem"] or [_flat(al)]
+                    if not paras and items and LABEL.match(items[0]):
+                        items = items[1:]
+                    line = " ".join(i for i in items if i)
+                    if line:
+                        paras.append(line)
+                turns.append({"soort": sp.get("soort") or "",
+                              "name": _flat(_kid(sp, "verslagnaam")) or _flat(_kid(sp, "achternaam")),
+                              "functie": _flat(_kid(sp, "functie")) or None,
+                              "chair": _flat(_kid(t, "isvoorzitter")).lower() == "true",
+                              "text": "\n".join(paras)})
+            out.append({"asker": asker, "subject": _flat(_kid(zaak, "onderwerp")), "turns": turns})
+    return out
+
+
+def surname(actor_naam):
+    """'S.P.A. Erkens' -> 'Erkens', 'S. El Boujdaini' -> 'El Boujdaini'."""
+    return re.sub(r"^(?:[A-Z][a-z]?\.\s*)+", "", (actor_naam or "").strip())
+
+
+def match_block(blocks, indiener, subject):
+    """(block, None) for the zaak's own question in one vragenuur, else (None, why)."""
+    who = _norm(surname(indiener))
+    if not who:
+        return None, "the zaak names no Indiener"
+    hits = [b for b in blocks if _norm(b["asker"]) == who]
+    if len(hits) > 1:
+        subj = _norm(subject)
+        hits = [b for b in hits if _norm(b["subject"])[:60] and _norm(b["subject"])[:60] in subj]
+    if len(hits) == 1:
+        return hits[0], None
+    return None, "{0} question block(s) for {1} among {2} in the verslag".format(
+        len(hits), surname(indiener), len(blocks))
+
+
+def oral_texts(block):
+    """(question text, [government turns]) of one vragenuur block."""
+    asker = _norm(block["asker"])
+    gov, q = [], []
+    for t in block["turns"]:
+        if t["chair"] or not t["text"]:
+            continue
+        if (t["soort"] or "").lower() in GOVERNMENT:
+            gov.append(t)
+        elif not gov and _norm(t["name"]) == asker:
+            q.append(t["text"])
+    return "\n\n".join(q).strip(), gov
 
 
 def make_reader(client):

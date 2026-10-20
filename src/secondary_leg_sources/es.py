@@ -26,6 +26,24 @@ Proyecto de Ley") is a 'committee' step, agreed or not. Its areas are the
 vote's own classification. The thirty days are counted by the Congreso in
 working days, so NO deadline is computed: a decree-law awaiting its vote
 shows no step until the vote.
+
+WHY NOT COUNTED, CHECKED 20 OCTOBER 2026 (branch gaps-europe). Art. 151.1
+of the Reglamento del Congreso ("antes de transcurrir los treinta días
+siguientes a su promulgación") with art. 90 (days "por días" are días
+hábiles; periods without sessions are left out unless the item is on an
+extraordinary session's order paper). The Congreso's practice, as its own
+staff described it to the press (Maldita.es, 25 January 2022; EFE, 16
+October 2026): day one is the day after the BOE, Monday to Saturday count,
+Sundays, holidays and 24 and 31 December do not, August does not; the
+method rests on a Mesa agreement that is NOT published, and the Mesa of the
+Diputación Permanente fixes each decree's last day case by case, printed
+nowhere (not on the initiative pages, not in the Congreso's open data).
+That rule fits all 52 convalidation votes of 2024 to 2026 (none after it;
+a flat thirty natural days would put six late), but EFE's own count for
+RDL 28 and 29/2026 differs from it by a day, Madrid's local holidays are
+not in the BOE's list, and how January and July count depends on whether
+extraordinary sessions are called. A date that can be a day out is not
+printed by any source, so none is shown; the vote, when it comes, is.
 """
 
 from __future__ import annotations

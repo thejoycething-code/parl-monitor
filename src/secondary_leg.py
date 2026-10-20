@@ -123,9 +123,11 @@ DETAIL_CAP = 300
 # left this list on 20 October 2026: IMPO's decrees base is read
 # (src/secondary_leg_sources/uy.py).
 GAPS = {
-    "be": "the Moniteur belge / Belgisch Staatsblad disallows its /eli/ and /cgi/ paths in "
-          "robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); no other "
-          "source lists royal decrees",
+    "be": "the Moniteur belge / Belgisch Staatsblad disallows /eli/, /cgi/, /mopdf/ and every "
+          "listing path in robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); "
+          "the Council of State lists royal decrees only after publication, by matter and without "
+          "titles (its texts under /dbx/ are disallowed), and no route gives drafts, since its "
+          "opinions on draft decrees are published only once the decree is (checked 20 October 2026)",
     "bo": "the Gaceta Oficial de Bolivia (gacetaoficialdebolivia.gob.bo) does not answer: the "
           "name resolves only through a public resolver and the host times out on ports 80 and "
           "443 from the laptop and the Mac Mini (20 October 2026); the Presidency lists five "
@@ -140,8 +142,6 @@ GAPS = {
           "PDFs (up to 28 MB an issue, not fetched)",
     "nic": "La Gaceta is read as a light check (nic_gazette_items): notices split from the "
            "page text, with no instrument number or stage; no adapter",
-    "eu": "delegated and implementing acts (the Parliament's and Council's objection periods) "
-          "are not collected; a later addition",
 }
 
 Got = collections.namedtuple("Got", "instruments note gaps")
