@@ -73,10 +73,13 @@ parliament's own open data, no key, no login, robots.txt respected):
   hr  sabor.hr member lists for the 10th and 11th sazivi (TERM precision).
   be  lachambre.be member list of each legislature from the 48th (TERM
       precision). Crawl-delay 5.
-  hu  the mandate dates already in the store (hu_members: karzat's, and the
-      W-API's kepviselo record for members karzat lacks): the current term
-      only. Wikidata was the other route named; its SPARQL endpoint is
-      disallowed by robots.txt and is not used.
+  hu  every term since 1990 (20 October 2026): each member's own kepviselo
+      record on the Országgyűlés's W-API, which tools/hu_rollcalls.py reads
+      into hu_mandates (each mandate: term, dates, seat, how it was won) and
+      hu_group_spells (the dated parliamentary group); no fetch here. A
+      member whose record is not read yet keeps the current term's mandate
+      on hu_members (karzat's, or the W-API's list), as before. A FULL
+      HISTORY source (FULL_HISTORY): see "FIRST ELECTED" below.
   ar, pe, do, mx  the store's own current term (the Senate roster's mandate
       term, the period, the legislature): TERM precision, no fetch.
   ec, sv, gt, co, uy  no source gives a member's service: nothing is said.
@@ -91,6 +94,16 @@ WHAT A PROFILE OR PAGE MAY SAY, AND NOTHING MORE:
   * What the source covers, always: a period before it is not in it, and
     nothing here says this is anyone's first term.
   * No service rows: nothing about service at all, beyond "not in the source".
+
+FIRST ELECTED, TERMS SERVED, YEARS OF SERVICE (20 October 2026, Hungary;
+the UK's "first elected" on the vote tracker): a source in FULL_HISTORY
+holds each member's WHOLE record from a fixed start (Hungary's: every term
+of the Országgyűlés since 1990), not just the periods it happened to read.
+For a member whose every row is from such a source, a profile also says
+when they were first elected (the first mandate's start), how many terms
+they have served and how many years of service the mandates add up to (to
+today), and the member card says it in a few words. Every other source
+still says nothing about a first term.
 
 DERIVED POSITIONS (X5) AND PARTY AT THE VOTE (X6). adjust_derived() takes the
 store's derived rows for a division and, where the source dates the member's
@@ -434,6 +447,25 @@ def chamber_words(cc, code):
     return CHAMBER_WORDS.get(cc, {}).get(code) or mp.CHAMBERS.get(cc, {}).get(code, code)
 
 
+# Sources that hold each member's whole record from a fixed start: "first
+# elected", "terms served" and "years of service" may be said from them
+# (FIRST ELECTED above). The value is the start, in words, for the notes.
+HU_RECORD = "hu-wapi"        # every term, from each member's kepviselo record
+HU_CURRENT = "hu-karzat"     # the current term only, for members not yet read
+FULL_HISTORY = {HU_RECORD: "1990"}
+
+
+def service_days(rs, today):
+    """Days sat, added up over the runs (an open run to today; a run's
+    future end counted to today)."""
+    total = 0
+    for _ch, a, b, _ps in rs:
+        end = min(b or today, today)
+        if a and end >= a:
+            total += (datetime.date.fromisoformat(end) - datetime.date.fromisoformat(a)).days + 1
+    return total
+
+
 def summary(cc, s, covers, today, current=None):
     """What may be said about one member's service, as data:
     {'since', 'since_chamber', 'at_least', 'earlier': [...], 'terms': [...],
@@ -442,7 +474,8 @@ def summary(cc, s, covers, today, current=None):
     out = {"since": None, "since_chamber": None, "at_least": False, "earlier": [],
            "since_terms": [], "since_grp": [],
            "terms": [], "ended": None, "covers": [], "sources": sorted(s.sources),
-           "first": None}
+           "first": None, "full": bool(s.sources) and all(x in FULL_HISTORY for x in s.sources),
+           "first_term": None, "terms_served": [], "years": None}
     for src in sorted(s.sources):
         c = covers.get(src) or {}
         if c.get("covers"):
@@ -455,6 +488,10 @@ def summary(cc, s, covers, today, current=None):
     rs = runs(s.periods)
     if rs:
         out["first"] = rs[0][1]
+        first_ps = sorted(rs[0][3], key=lambda p: p["start"])
+        out["first_term"] = first_ps[0]["term"] if first_ps else None
+        out["terms_served"] = sorted(_uniq(p["term"] for r in rs for p in r[3]), key=_term_order)
+        out["years"] = round(service_days(rs, today) / 365.25, 1)
         open_runs = [r for r in rs if r[2] is None or r[2] >= today]
         current_run = open_runs[-1] if open_runs and current is not False else None
         if current_run:
@@ -1419,18 +1456,73 @@ def from_cl_store(conn, client, today, log=print, **_):
         "covers_from": None})}
 
 
+def hu_periods(mandates, spells):
+    """ms periods and spells from the store's hu_mandates and hu_group_spells
+    rows: one day-precision period a mandate, its term the House's number
+    ('38'; the record's own years when unnumbered), its seat the record's
+    name for it, its group every group the member sat in during it (dated
+    spells, oldest first)."""
+    by_member = {}
+    out_spells = []
+    for mid, name, grp, a, b in spells:
+        sp = spell(mid, mid, name, "group", grp, grp, a, b)
+        by_member.setdefault(mid, []).append(sp)
+        out_spells.append(sp)
+    periods = []
+    for mid, name, ciklus, term, a, b, seat in mandates:
+        p = period(mid, mid, name, "Országgyűlés", str(term) if term else ciklus, a, b, "day",
+                   None, None, seat)
+        if p["start"]:
+            during = sorted((x for x in by_member.get(mid, ()) if x["start"] and
+                             (p["end"] is None or x["start"] <= p["end"]) and
+                             (x["end"] is None or x["end"] >= p["start"])),
+                            key=lambda x: x["start"])
+            p["grp"] = " / ".join(_uniq(x["party"] for x in during)) or None
+        periods.append(p)
+    return periods, out_spells
+
+
 def from_hu_store(conn, client, today, log=print, **_):
-    periods = [period(mid, mid, name, "Országgyűlés", None, a, b, "day", None, fac)
+    """Every term since 1990 from each member's kepviselo record, which
+    tools/hu_rollcalls.py reads into hu_mandates (20 October 2026); for a
+    member whose record is not read yet, the current term's mandate on
+    hu_members (karzat's or the W-API's), as before."""
+    mandates = _store_rows(
+        conn, "SELECT a.member_id, m.name, a.ciklus, a.term, a.start, a.end, a.district FROM "
+              "hu_mandates a LEFT JOIN hu_members m ON m.member_id = a.member_id "
+              "WHERE a.start != ''")
+    spells_ = _store_rows(
+        conn, "SELECT g.member_id, m.name, g.grp, g.start, g.end FROM hu_group_spells g "
+              "LEFT JOIN hu_members m ON m.member_id = g.member_id WHERE g.start != ''")
+    periods, spells = hu_periods(mandates, spells_)
+    have = {p["member_key"] for p in periods}
+    current = [period(mid, mid, name, "Országgyűlés", None, a, b, "day", None, fac)
                for mid, name, fac, a, b in _store_rows(
                    conn, "SELECT member_id, name, faction, mandate_from, mandate_to "
-                         "FROM hu_members WHERE mandate_from IS NOT NULL")]
-    log("  hu: {0} mandate(s) from the store".format(len(periods)))
-    first = min((p["start"] for p in periods), default=None)
-    return {"hu-karzat": (periods, [], {
-        "covers": "the current term's mandates only, from karzat (CC BY 4.0) and the W-API's "
-                  "member records (tools/hu_rollcalls.py); earlier terms "
-                  "are not read (Wikidata's query service is closed to robots)",
-        "covers_from": first})}
+                         "FROM hu_members WHERE mandate_from IS NOT NULL")
+               if mid not in have]
+    log("  hu: {0} mandate(s) of {1} member(s) from their records, {2} current-term "
+        "mandate(s) of members not yet read".format(len(periods), len(have), len(current)))
+    out = {}
+    if periods:
+        first = min(p["start"] for p in periods if p["start"])
+        out[HU_RECORD] = (periods, spells, {
+            "covers": "every mandate in each member's own record on the Országgyűlés's W-API "
+                      "(kepviselo: each term since 1990, the earliest held here from {0}), "
+                      "read by tools/hu_rollcalls.py".format(long_date(first)),
+            "covers_from": None})
+    if current or not periods:
+        out[HU_CURRENT] = (current, [], {
+            "covers": "the current term's mandate only, from karzat (CC BY 4.0) and the "
+                      "W-API's member list, for members whose own record is not read yet",
+            "covers_from": min((p["start"] for p in current), default=None)})
+    else:
+        ensure(conn)
+        with conn:
+            for table in ("ms_periods", "ms_party", "ms_runs"):
+                conn.execute("DELETE FROM {0} WHERE cc='hu' AND source=?".format(table),
+                             (HU_CURRENT,))
+    return out
 
 
 def from_ar_store(conn, client, today, log=print, **_):
@@ -1605,6 +1697,16 @@ def lines(cc, s, covers, today, current=None):
                        "; ".join(bits)))
     elif got["ended"]:
         out.append("**Last period ended:** {0}".format(long_date(got["ended"])))
+    if got["full"] and got["first"]:
+        out.append("**First elected:** {0} (the first mandate in the record, from {1}{2})".format(
+            got["first"][:4], long_date(got["first"]),
+            "; " + term_label(cc, [got["first_term"]]) if got["first_term"] else ""))
+        if got["terms_served"]:
+            out.append("**Terms served:** {0} ({1})".format(
+                len(got["terms_served"]), term_label(cc, got["terms_served"])))
+        if got["years"] is not None:
+            out.append("**Years of service:** {0} (the days of every mandate added up, to "
+                       "{1})".format(_years(got["years"]), long_date(today)))
     if got["earlier"]:
         items = []
         shown = got["earlier"][:MAX_EARLIER]
@@ -1633,24 +1735,46 @@ def lines(cc, s, covers, today, current=None):
                        "; ".join(term_words(cc, t) for t in got["terms"])))
     if not out:
         return []
+    if got["full"]:
+        out.append("**What the source covers:** {0}. It holds every term from {1}: service "
+                   "before then is not in it.".format(
+                       "; ".join(got["covers"]) or "not recorded",
+                       min(FULL_HISTORY[x] for x in got["sources"])))
+        return out
     out.append("**What the source covers:** {0}. Service outside it is not in it, and "
                "nothing here says whether this is a first term.".format(
                    "; ".join(got["covers"]) or "not recorded"))
     return out
 
 
+def _years(y):
+    return "{0:g}".format(y)
+
+
+def full_words(got):
+    """'first elected 2006; 6 terms, 20.4 years' for a FULL_HISTORY member, or ''."""
+    if not (got["full"] and got["first"]):
+        return ""
+    bits = ["first elected {0}".format(got["first"][:4])]
+    n = len(got["terms_served"])
+    if n:
+        bits.append("{0} term{1}, {2} years".format(n, "" if n == 1 else "s", _years(got["years"])))
+    return "; ".join(bits)
+
+
 def short(cc, s, covers, today, current=None):
     """One line for a vote page's member card, or None."""
     got = summary(cc, s, covers, today, current)
+    full = full_words(got)
     if got["since"]:
         text = "serving since {0}{1}".format("at least " if got["at_least"] else "",
                                              long_date(got["since"]))
         if got["earlier"]:
             text += "; {0} earlier period(s) from {1}".format(len(got["earlier"]),
                                                               long_date(got["earlier"][-1]["start"]))
-        return text
+        return text + ("; " + full if full else "")
     if got["ended"]:
-        return "last period ended {0}".format(long_date(got["ended"]))
+        return "last period ended {0}".format(long_date(got["ended"])) + ("; " + full if full else "")
     if got["terms"]:
         return "in the source: " + (term_label(cc, [t["term"] for t in got["terms"]]) or "terms")
     return None

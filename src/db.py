@@ -2010,6 +2010,10 @@ TABLES = (
     # and the term's sitting days.
     "hu_paper_events",
     "hu_sittings",
+    # Every mandate of every term and the dated groups, from each member's
+    # kepviselo record (20 October 2026, the earlier-terms fill).
+    "hu_mandates",
+    "hu_group_spells",
     # Italy's Parliament (tools/it_rollcalls.py), created by
     # src/it_store.ensure_schema -- declared from day one.
     "it_members",

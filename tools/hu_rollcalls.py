@@ -21,6 +21,18 @@ A RUN, in order, one request at least every second (src/hu_wapi.THROTTLE_S):
 
   1. kepviselok: the sitting members, upserted on p_azon; a member the list no
      longer names is marked not current.
+  1b. kepviselo, per member (20 October 2026, the earlier-terms fill): every
+     mandate the member has held in every term since 1990 (term, dates, the
+     election day, the seat's name and how it was won: constituency, county,
+     national or nationality list) into hu_mandates, and the parliamentary
+     group for each dated stretch into hu_group_spells. Sitting members and
+     every former member we hold (karzat's included). A record changes only
+     when a mandate starts or ends, so a member is read once, then once a
+     term, or when they take or leave a seat (mandates_queue); at most
+     MANDATES_S seconds of a run, the rest next run. The first run reads
+     about 220 records (four minutes); a later week, a handful. From these
+     src/member_service.from_hu_store gives the profiles and vote pages first
+     elected, terms served and years of service.
   2. ulesnap (term 43): the sitting days, into hu_sittings (and from there the
      shared agenda, src/agendas/hu.py).
   3. szavazasok, DAY BY DAY (karzat met a 400-row cap on long ranges): every
@@ -46,7 +58,8 @@ the log says how much.
 
 KEYS AND PROVENANCE: src/hu_store.py. Every row this writes has source
 'wapi'. It overwrites karzat's rows (HU7): the House's record wins, keeping
-only what the API does not carry (a member's mandate dates and kind, a
+only what the API does not carry (a member's mandate dates and kind until
+their kepviselo record is read, a
 paper's Act number, a vote's positions until szavazas is read). karzat's
 loader never overwrites a 'wapi' row.
 
@@ -81,6 +94,9 @@ FEED = hu_wapi.FEED
 TERM_START = "2026-05-09"
 RECHECK_DAYS = 14         # sitting days re-read every run (late corrections)
 REFRESH_DAYS = 6          # a paper in progress is read again after this many days
+CURRENT_TERM = int(hu_wapi.TERM)   # 43; with TERM_START, moved when a new term begins
+MANDATES_S = 420          # at most this much of a run on members' records (step 1b)
+EMPTY_RETRY_DAYS = 7      # see mandates_queue
 BUDGET_S = 1200
 SOURCE = hu_store.WAPI
 DETAIL_FIRST = ("T", "H", "B", "I")
@@ -157,6 +173,74 @@ def store_mandate(conn, member_id, m):
     conn.execute("UPDATE hu_members SET mandate_from = COALESCE(?, mandate_from), mandate_to = "
                  "COALESCE(?, mandate_to), mandate_kind = COALESCE(?, mandate_kind) WHERE member_id = ?",
                  (m["mandate_from"], m["mandate_to"], m["mandate_kind"], member_id))
+
+
+def store_mandates(conn, member_id, rec, today):
+    """Replace one member's mandates and group spells with their kepviselo
+    record's (every term), stamp the read, and set the current term's
+    mandate on hu_members. Returns how many mandates the record gave."""
+    conn.execute("DELETE FROM hu_mandates WHERE member_id = ?", (member_id,))
+    conn.execute("DELETE FROM hu_group_spells WHERE member_id = ?", (member_id,))
+    conn.executemany(
+        "INSERT OR REPLACE INTO hu_mandates (member_id, ciklus, start, term, end, elected_on, "
+        "district, kind, source, as_of) VALUES (?,?,?,?,?,?,?,?,?,?)",
+        [(member_id, m["ciklus"] or "", m["start"] or "", m["term"], m["end"], m["elected_on"],
+          m["district"], m["kind"], SOURCE, today) for m in rec["mandates"]])
+    conn.executemany(
+        "INSERT OR REPLACE INTO hu_group_spells (member_id, ciklus, grp, start, term, end, source, "
+        "as_of) VALUES (?,?,?,?,?,?,?,?)",
+        [(member_id, g["ciklus"] or "", g["group"], g["start"] or "", g["term"], g["end"], SOURCE,
+          today) for g in rec["groups"]])
+    conn.execute("UPDATE hu_members SET mandates_read = ?, mandates_found = ? WHERE member_id = ?",
+                 (today, len(rec["mandates"]), member_id))
+    current = [m for m in rec["mandates"] if m["term"] == CURRENT_TERM]
+    if current:
+        m = current[-1]
+        store_mandate(conn, member_id, {
+            "mandate_from": m["start"], "mandate_to": m["end"],
+            "mandate_kind": "egyeni" if m["kind"] == "egyeni" else (
+                "lista" if (m["kind"] or "").endswith("lista") else None)})
+    return len(rec["mandates"])
+
+
+def mandates_queue(conn, today):
+    """The members whose kepviselo record to read, sitting members first.
+    A record changes only when a mandate starts or ends, so a member is read:
+
+      * never read (a new member, or a former member we hold and have not
+        read: karzat's, or one who left before the W-API);
+      * read before this term began (TERM_START): once a term;
+      * sitting, but the record we hold has no mandate of this term (they
+        took a seat since: a list replacement, a by-election);
+      * no longer sitting, but the record we hold has this term's mandate
+        open (they left: the end date is read once it is recorded).
+
+    The last two are asked at most once a week (EMPTY_RETRY_DAYS) while the
+    record still says the same, and an empty record (no mandate at all) is
+    asked again only after EMPTY_RETRY_DAYS * 4."""
+    t = datetime.date.fromisoformat(today)
+    week = (t - datetime.timedelta(days=EMPTY_RETRY_DAYS)).isoformat()
+    month = (t - datetime.timedelta(days=EMPTY_RETRY_DAYS * 4)).isoformat()
+    out = []
+    for mid, current, read, found, has_cur, open_cur in conn.execute(
+            "SELECT m.member_id, COALESCE(m.current, 0), m.mandates_read, m.mandates_found, "
+            "EXISTS (SELECT 1 FROM hu_mandates x WHERE x.member_id = m.member_id AND x.term = ?), "
+            "EXISTS (SELECT 1 FROM hu_mandates x WHERE x.member_id = m.member_id AND x.term = ? "
+            "AND x.end IS NULL) FROM hu_members m WHERE m.member_id NOT LIKE 'hu-name:%'",
+            (CURRENT_TERM, CURRENT_TERM)).fetchall():
+        if read is None or read < TERM_START:
+            due = True
+        elif found == 0:
+            due = read <= month
+        elif current and not has_cur:
+            due = read <= week
+        elif not current and open_cur:
+            due = read <= week
+        else:
+            due = False
+        if due:
+            out.append((0 if current else 1, 0 if read is None else 1, mid))
+    return [mid for _, _, mid in sorted(out)]
 
 
 def store_sittings(conn, sittings, today):
@@ -407,7 +491,9 @@ def details_queue(conn, today):
 
 def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None):
     """One collection. Returns a summary dict; never raises on a source failure."""
-    s = {"members": 0, "mandates": 0, "sittings": 0, "days": 0, "votes": 0, "positions_read": 0,
+    s = {"members": 0, "mandates": 0, "mandate_rows": 0, "mandates_empty": [],
+         "unknown_seats": set(), "unnumbered_terms": set(), "left_mandates": 0,
+         "sittings": 0, "days": 0, "votes": 0, "positions_read": 0,
          "positions": 0, "papers": 0, "details": 0, "gaps": 0, "unplaced": set(),
          "unknown_words": set(), "left_positions": 0, "left_details": 0, "blocked": None}
 
@@ -430,18 +516,43 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None):
     if root is not None:
         listed = hu_wapi.parse_members(root)
         s["members"] = store_members(conn, listed, today)
-    # A sitting member with no mandate dates (one who joined after karzat's
-    # data, 28 August 2026): the kepviselo record's mandate for this term.
-    for (mid,) in conn.execute("SELECT member_id FROM hu_members WHERE current = 1 AND "
-                               "mandate_from IS NULL ORDER BY member_id").fetchall():
-        if s["blocked"] or budget.exhausted():
+    # 1b. Each member's kepviselo record: every mandate of every term since
+    # 1990 and the dated groups (hu_mandates, hu_group_spells), read once a
+    # term or when a mandate starts or ends (mandates_queue), within
+    # MANDATES_S of the run. A member not reached is read next run.
+    began = time.monotonic()
+    queue = [] if s["blocked"] else mandates_queue(conn, today)
+    for mid in queue:
+        if s["blocked"] or budget.exhausted() or time.monotonic() - began > MANDATES_S:
             break
         root = ask("kepviselo", p_azon=mid)
-        m = hu_wapi.parse_mandate(root) if root is not None else None
-        if m:
-            store_mandate(conn, mid, m)
-            s["mandates"] += 1
+        if root is None:
+            continue
+        rec = hu_wapi.parse_mandates(root)
+        n = store_mandates(conn, mid, rec, today)
+        s["mandates"] += 1
+        s["mandate_rows"] += n
+        if not n:
+            s["mandates_empty"].append(mid)
+        s["unknown_seats"].update(m["district"] or "(none)" for m in rec["mandates"]
+                                  if m["kind"] is None)
+        s["unnumbered_terms"].update(m["ciklus"] or "(none)" for m in rec["mandates"]
+                                     if m["term"] is None)
+        if s["mandates"] % 25 == 0:
+            conn.commit()
     conn.commit()
+    s["left_mandates"] = len(mandates_queue(conn, today)) if queue else 0
+    if s["left_mandates"]:
+        log("  {0} member record(s) left for the next run (kepviselo)".format(s["left_mandates"]))
+    if s["mandates_empty"]:
+        gap("kepviselo: {0} member record(s) carry no mandate: {1}".format(
+            len(s["mandates_empty"]), ", ".join(s["mandates_empty"][:10])))
+    if s["unknown_seats"]:
+        gap("kepviselo: seat name(s) not in src/hu_wapi.MANDATE_KINDS, kind left empty: "
+            "{0}".format(", ".join(sorted(s["unknown_seats"])[:10])))
+    if s["unnumbered_terms"]:
+        gap("kepviselo: term(s) not in src/hu_wapi.TERM_NUMBERS, kept verbatim: {0}".format(
+            ", ".join(sorted(s["unnumbered_terms"]))))
     sittings = None
     if not s["blocked"]:
         root = ask("ulesnap", p_ckl=hu_wapi.TERM)
@@ -563,6 +674,9 @@ def measure(conn):
         "positions": one("SELECT COUNT(*) FROM hu_votes WHERE source = ?", SOURCE),
         "unplaced": one("SELECT COUNT(DISTINCT member_id) FROM hu_votes WHERE member_id LIKE "
                         "'hu-name:%'"),
+        "with_mandates": one("SELECT COUNT(DISTINCT member_id) FROM hu_mandates"),
+        "mandate_rows": one("SELECT COUNT(*) FROM hu_mandates"),
+        "first_term": one("SELECT MIN(term) FROM hu_mandates"),
         "from": one("SELECT MIN(date) FROM hu_divisions WHERE source = ?", SOURCE),
         "to": one("SELECT MAX(date) FROM hu_divisions WHERE source = ?", SOURCE),
     }
@@ -570,7 +684,8 @@ def measure(conn):
 
 def summary_line(m):
     return ("hu-rollcalls: store: {members} member(s) from the W-API ({current} sitting), "
-            "{sittings} sitting day(s); {divisions} vote(s) {from} to {to} ({divisions_ours} on our "
+            "{with_mandates} with every term's mandates ({mandate_rows} mandate(s), from term "
+            "{first_term}), {sittings} sitting day(s); {divisions} vote(s) {from} to {to} ({divisions_ours} on our "
             "ground of all sources, {amendment_votes} amendment votes; {divisions_karzat} still "
             "karzat's), positions read for {positions_read} ({positions} positions, {unplaced} "
             "unplaced name(s)); {papers} paper(s), {papers_detailed} with their record, "
@@ -623,7 +738,8 @@ def main(argv=None):
     started = time.monotonic()
     s = run(conn, api, today, drain.Budget(args.budget_seconds), tax, wl, since=args.since,
             limit=args.limit)
-    print("hu-rollcalls: {members} member(s), {sittings} sitting day(s), {days} day(s) of votes "
+    print("hu-rollcalls: {members} member(s), {mandates} member record(s) read ({mandate_rows} "
+          "mandate(s)), {sittings} sitting day(s), {days} day(s) of votes "
           "read ({votes} vote(s)), {papers} paper(s) listed; positions of {positions_read} vote(s) "
           "({positions} positions), {details} paper record(s); {gaps} gap(s); {req} request(s) "
           "in {secs:.0f}s".format(req=api.requests, secs=time.monotonic() - started, **s))
