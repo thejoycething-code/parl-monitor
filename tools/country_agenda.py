@@ -39,7 +39,7 @@ from src.robots_guard import guard  # noqa: E402
 # the job runs this after tools/ie_schedule.py, us_schedule.py,
 # au_schedule.py or eu_agenda.py and eu_committees.py, before the edition.
 COUNTRIES = ("nl", "pl", "ch", "br", "it", "fr", "at", "es", "ar", "be", "pt", "sk", "de", "ca",
-             "ie", "us", "au", "eu")
+             "ie", "us", "au", "eu", "hu")
 
 
 def main(argv=None):

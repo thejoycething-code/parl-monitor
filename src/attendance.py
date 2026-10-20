@@ -1286,8 +1286,8 @@ VOTE_RECORDS = {
            "USING (vote_ts)",
            {"nem_szavazott": ABSENT, "bejelentett_hianyzo": EXCUSED, "igazoltan_tavol": EXCUSED,
             "jelen_nem_szavazott": PRESENT},
-           "the karzat records list 'nem szavazott', announced and excused absences, and "
-           "'jelen, nem szavazott'"),
+           "the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced "
+           "and excused absences, and 'jelen, nem szavazott'"),
 }
 
 PARTICIPATION_DAYS = 365

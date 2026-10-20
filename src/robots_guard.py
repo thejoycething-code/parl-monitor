@@ -130,6 +130,14 @@ DOCUMENTED_APIS = (
     # the Walloon Parliament's documented Open Data (JSON/CSV, /opendata/)
     "https://ws.vlpar.be/e/opendata/",
     "https://www.parlement-wallonie.be/opendata/",
+    # Hungary: the Országgyűlés's W-API (20 October 2026, tools/hu_rollcalls.py,
+    # src/hu_wapi.py). A documented, keyed machine API: the Office of the
+    # National Assembly (Országgyűlés Hivatala) registered this project,
+    # exempted the Mac Mini's IP from the CAPTCHA in front of www.parlament.hu
+    # on 14 October 2026 and issued the access code on 20 October 2026
+    # (docs/robots-runtime.md, "Hungary's W-API"). Only the API's path: the
+    # papers' PDFs and pages on the same host still ask robots.txt.
+    "https://www.parlament.hu/cgi-bin/web-api-pub/",
     # Wikidata, GitHub (our own repository, and since 12 October 2026 the
     # Italian Senate's AkomaNtosoBulkData repository read by
     # tools/it_senato_amendments.py: the git trees API and raw files;

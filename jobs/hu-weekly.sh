@@ -1,7 +1,9 @@
 #!/bin/bash
-# Hungary weekly, phase 0: the Magyar Közlöny (official gazette), every new
-# issue's contents (tools/hu_gazette.py), then the Hungarian edition, then
-# publish the raw archive and the store.
+# Hungary weekly: the Magyar Közlöny (official gazette), every new issue's
+# contents (tools/hu_gazette.py); since 20 October 2026 the Országgyűlés's
+# own record through its W-API (tools/hu_rollcalls.py) and the amendments its
+# votes name; then the Hungarian edition, then publish the raw archive and
+# the store.
 #
 # Called by .github/workflows/hu-weekly.yml and, on the Mac Mini, by
 # tools/mini_run.sh hu-weekly. One script, two callers. Both callers fetch
@@ -11,7 +13,7 @@
 #     HU_RECLASSIFY=true    re-derive every stored entry's areas, offline,
 #                           before the pull (after config/taxonomy-hu.yaml or
 #                           config/watchlist-hu.yaml changes), and karzat's
-#                           papers and votes (HU7) with them
+#                           (HU7) and the W-API's papers and votes with them
 #
 # The first run backfills the 43rd term from 9 May 2026: about 150 issues,
 # one PDF each at one request every 2 s (about 60 MB, ten minutes). The
@@ -41,12 +43,48 @@ if [ "${HU_RECLASSIFY:-}" = "true" ]; then
   python3 tools/hu_gazette.py --reclassify
   # karzat's papers and votes (HU7), when loaded: the same terms, offline.
   python3 tools/hu_karzat_backfill.py --reclassify
+  python3 tools/hu_rollcalls.py --reclassify
 fi
 rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 30 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/hu_gazette.py --budget-seconds "$(bash tools/collector_budget.sh 1800 "$SECONDS")" || rc=$?
+python3 tools/hu_gazette.py --budget-seconds "$(bash tools/collector_budget.sh 1800 "$SECONDS" 1500)" || rc=$?
+# The Országgyűlés's own record through its W-API (20 October 2026,
+# tools/hu_rollcalls.py, src/hu_wapi.py; HU1): members, sitting days, the
+# recorded votes day by day with every member's position, and the term's
+# papers with their events. The token is HU_WAPI_TOKEN (~/runner/env on the
+# Mini, the Actions secret on GitHub) and is never printed. Within its own
+# budget: the first runs drain the term from 9 May 2026 (about 1,400
+# requests at one a second), later weeks read the week. Without the token, or
+# met by the CAPTCHA (GitHub's runners are not covered by the Office's IP
+# exception for the Mini), it records a gap and the gazette is still
+# published; any other failure is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/hu_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 1200 "$SECONDS" 300)" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] hu-rollcalls failed (exit $r); the votes stored so far stand"
+  fi
+fi
+# What an amendment vote is ON (tools/amendment_text.py, src/amendtext_hu.py):
+# the amendment's PDF beside its paper (the link the W-API gives), its
+# purpose from "Módosító javaslat" to "Indokolás", matched with taxonomy-hu;
+# a tier-1 term in the purpose adds its areas to the vote. After the
+# collector, because it re-applies every cached match the collector's upsert
+# reset. Its failure is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc hu --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
+# The sitting days into the shared agenda (src/agendas/hu.py, from the store
+# the collector just wrote; no second request). Never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/country_agenda.py hu || echo "  [gap] hu-agenda: the sitting days were not mapped"
+fi
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into

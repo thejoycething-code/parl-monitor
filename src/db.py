@@ -2006,6 +2006,10 @@ TABLES = (
     "hu_divisions",
     "hu_votes",
     "hu_sources",
+    # The W-API (20 October 2026, tools/hu_rollcalls.py): a paper's events
+    # and the term's sitting days.
+    "hu_paper_events",
+    "hu_sittings",
     # Italy's Parliament (tools/it_rollcalls.py), created by
     # src/it_store.ensure_schema -- declared from day one.
     "it_members",

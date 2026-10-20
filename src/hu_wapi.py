@@ -1,0 +1,447 @@
+"""The Országgyűlés's W-API: client and parsers (20 October 2026).
+
+The Office of the National Assembly (Országgyűlés Hivatala, OGYH) registered
+this project for its Web API ("W-API"; HU1 in docs/hungary-scope.md): the
+registration was accepted, the Mac Mini's IP address was exempted from the
+CAPTCHA that fronts www.parlament.hu on 14 October 2026, and the personal
+access code ("token") was issued on 20 October 2026. That grant is recorded in
+src/robots_guard.DOCUMENTED_APIS and docs/robots-runtime.md.
+
+THE API. https://www.parlament.hu/cgi-bin/web-api-pub/<service>.cgi, XML,
+with `access_token=<token>` as a GET parameter (the manual, v2.5, is handed
+to each registrant and is not redistributed; the parameter names below are
+the manual's, as karzat's client transcribes them, and were checked live on
+20 October 2026):
+
+    kepviselok                       the sitting members (p_azon, name, group,
+                                     county and constituency)
+    kepviselo   p_azon               one member: seat, group history, offices
+    szavazasok  p_datum_tol, p_datum_ig  ('ÉÉÉÉ.HH.NN'): the votes of a date
+                                     range, with tally and motion (asked DAY BY
+                                     DAY: karzat met a 400-row cap)
+    szavazas    p_szavdatum          one vote by its timestamp
+                                     ('ÉÉÉÉ.HH.NN.ÓÓ:PP:MM'): tally by group and
+                                     every member's position by NAME
+    iromanyok   [p_all]              every paper of the current term
+    iromany     p_izon               one paper: properties, events, the votes
+                                     on the paper itself, committees, the PDF
+    ulesnap     p_ckl                the sitting days of a term ('43')
+    bizottsagok/bizottsag, felszolalasok/felszolalas, szoszolok (not read yet)
+
+THE TOKEN IS NEVER WRITTEN DOWN. It is read from the environment
+(HU_WAPI_TOKEN: ~/runner/env on the Mini, the Actions secret of the same name
+on GitHub) and goes only into the URL of the request itself. Everything else
+is token-free:
+
+  * `redact()` takes `access_token=...` out of any text, and the token's own
+    value wherever it appears (a reply that echoed it, an error message);
+  * a failed request raises WapiError with a REDACTED message, `from None`,
+    so src/http.FetchError (whose message and `.url` carry the full URL) is
+    never logged, stored as a gap or shown in a traceback;
+  * a reply is archived under a slug built from the service and its other
+    parameters only (`slug()`), and its bytes are archived with any echo of
+    the token replaced;
+  * provenance URLs (`public_url()`) are the request without the token.
+
+The one place the full URL exists is src/http's request. (Its last-resort
+curl fallback, which would put a URL on a command line, fires only for one
+TLS failure the Mini's and GitHub's Pythons never meet.)
+
+A CAPTCHA OR HTML ANSWER IS A GAP, never worked around. The Mini's IP is
+exempt; GitHub's runners may still be met by the bot-management page (HTTP
+200, "CAPTCHA Ellenőrzés"), and a bad token or parameter is answered with an
+HTML page or a bare string. `Blocked` says which; the collector records it
+and stops asking.
+
+THE RECORD'S SHAPE (measured live 20 October 2026, term 43):
+  * a vote is keyed by its timestamp; its properties are name/value pairs
+    (`<tulajdonsag nev="Szavazási mód" ertek="Listás az összes képviselő
+    2/3-ával"/>`); what was put is one or more `<inditvany>` (the motion's
+    paper number, '324/14', its title, its submitters and the record's
+    words for the outcome, `ok`);
+  * positions are by NAME with the group in brackets ("Dr. Árvay Nikolett
+    (TISZA)", "Igen"), not by p_azon: the collector joins them to the
+    members' list by name (FORMER members, absent from kepviselok, are found
+    among the stored members, karzat's included);
+  * a paper's `<szavazasok>` are the votes on the paper itself (its urgency,
+    its final vote when the paper is put); votes on its sub-documents (an
+    amendment '324/5', the consolidated text '324/14') are joined to it by
+    the paper's number in the term, never by title.
+"""
+
+from __future__ import annotations
+
+import os
+import re
+import xml.etree.ElementTree as ET
+from urllib.parse import urlencode
+
+BASE = "https://www.parlament.hu/cgi-bin/web-api-pub/"
+TOKEN_ENV = "HU_WAPI_TOKEN"
+FEED = "hu-wapi"
+THROTTLE_S = 1.0          # karzat paces at 0.6 s; we ask at most once a second
+TERM = "43"               # the 43rd Országgyűlés, from 9 May 2026
+SERVICES = ("kepviselok", "kepviselo", "szavazasok", "szavazas", "iromanyok", "iromany",
+            "bizottsagok", "bizottsag", "szoszolok", "ulesnap", "felszolalasok", "felszolalas")
+
+_TOKEN_PARAM = re.compile(r"(access_token(?:=|%3D))[^&\s'\"<>#]*", re.I)
+REDACTED = "REDACTED"
+
+
+class WapiError(Exception):
+    """A W-API request that failed. The message is always redacted."""
+
+
+class NoToken(WapiError):
+    pass
+
+
+class Blocked(WapiError):
+    """The host answered with a CAPTCHA or an HTML page, not the API's XML."""
+
+
+def token_from_env(environ=None):
+    return ((environ if environ is not None else os.environ).get(TOKEN_ENV) or "").strip() or None
+
+
+def redact(text, token=None):
+    """`text` with every access_token value, and the token itself, taken out."""
+    if text is None:
+        return text
+    if isinstance(text, bytes):
+        text = text.decode("utf-8", "replace")
+    out = _TOKEN_PARAM.sub(r"\1" + REDACTED, str(text))
+    token = token if token is not None else token_from_env()
+    if token:
+        from urllib.parse import quote, quote_plus
+        for form in {token, quote(token, safe=""), quote_plus(token)}:
+            if form:
+                out = out.replace(form, REDACTED)
+    return out
+
+
+def scrub_bytes(raw, token):
+    """A reply's bytes with any echo of the token replaced (before archiving)."""
+    if not token or not raw:
+        return raw
+    from urllib.parse import quote, quote_plus
+    for form in {token, quote(token, safe=""), quote_plus(token)}:
+        if form:
+            raw = raw.replace(form.encode("utf-8"), REDACTED.encode())
+    return raw
+
+
+def public_url(service, **params):
+    """The request's URL WITHOUT the token: for provenance and logs."""
+    q = {k: v for k, v in params.items() if v not in (None, "") and k != "access_token"}
+    return BASE + service + ".cgi" + ("?" + urlencode(q) if q else "")
+
+
+def slug(service, **params):
+    """The raw-archive name of a request: the service and its other
+    parameters, never the token."""
+    parts = [service] + ["{0}-{1}".format(k.replace("p_", ""), v) for k, v in sorted(params.items())
+                         if v not in (None, "") and k != "access_token"]
+    return "_".join(parts)
+
+
+def is_blocked(raw):
+    """The reason a reply is not the API's XML, or None."""
+    head = (raw or b"").lstrip()[:2048]
+    low = head.lower()
+    if not head:
+        return "an empty reply"
+    if b"captcha" in low or b"bnis_" in low or b"x-bni" in low:
+        return "a CAPTCHA page (the bot-management layer in front of www.parlament.hu)"
+    if b"<html" in low or b"<!doctype" in low:
+        return "an HTML page, not the API's XML"
+    if not head.startswith(b"<"):
+        return "a non-XML reply ({0} bytes)".format(len(raw))
+    return None
+
+
+class Wapi:
+    """The W-API over a (robots-guarded) src/http client. The token comes
+    from the environment unless given; requests are paced by the client's
+    host throttle, at least THROTTLE_S."""
+
+    def __init__(self, client, token=None, log=print, environ=None):
+        self.client = client
+        self.token = token or token_from_env(environ)
+        self.log = log
+        self.requests = 0
+        self.blocked = None
+        if hasattr(client, "set_host_throttle"):
+            client.set_host_throttle("www.parlament.hu", THROTTLE_S)
+
+    def _url(self, service, params):
+        q = {"access_token": self.token}
+        q.update({k: v for k, v in params.items() if v not in (None, "")})
+        return BASE + service + ".cgi?" + urlencode(q)
+
+    def raw(self, service, archive=True, **params):
+        """The reply's bytes (token-scrubbed). Raises NoToken, Blocked or WapiError."""
+        if service not in SERVICES:
+            raise WapiError("unknown W-API service {0!r}".format(service))
+        if not self.token:
+            raise NoToken("no W-API token: {0} is not set".format(TOKEN_ENV))
+        if self.blocked:
+            raise Blocked("not asked: the host already answered {0} this run".format(self.blocked))
+        name = slug(service, **params)
+        from src.http import FetchError
+        self.requests += 1
+        try:
+            got = self.client.get_bytes(self._url(service, params), FEED, name, archive=False)
+        except FetchError as exc:
+            cause = getattr(exc, "cause", exc)
+            raise WapiError(redact("{0}: {1}".format(public_url(service, **params), cause),
+                                   self.token)) from None
+        except Exception as exc:                        # noqa: BLE001 - never let a URL out
+            raise WapiError(redact("{0}: {1}: {2}".format(public_url(service, **params),
+                                                          type(exc).__name__, exc),
+                                   self.token)) from None
+        why = is_blocked(got)
+        if why:
+            self.blocked = why
+            raise Blocked("{0} answered {1}".format(public_url(service, **params), why))
+        got = scrub_bytes(got, self.token)
+        if archive:
+            self.client.archive(got, FEED, name)
+        return got
+
+    def get(self, service, archive=True, **params):
+        """The reply parsed (an ElementTree root)."""
+        raw = self.raw(service, archive=archive, **params)
+        try:
+            return ET.fromstring(raw)
+        except ET.ParseError as exc:
+            raise WapiError("{0}: the reply is not well-formed XML ({1})".format(
+                public_url(service, **params), exc)) from None
+
+
+# --- parsing (pure functions over the replies) ------------------------------------
+
+def _t(text):
+    return " ".join((text or "").replace("\xa0", " ").split())
+
+
+def iso(value):
+    """'2026.07.04.' / '2026.07.04' -> '2026-07-04'; None when it is not a date."""
+    m = re.match(r"^\s*(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})\.?", value or "")
+    if not m:
+        return None
+    return "{0}-{1:0>2}-{2:0>2}".format(*m.groups())
+
+
+def api_date(iso_date):
+    """'2026-07-04' -> '2026.07.04', the form szavazasok takes."""
+    return iso_date.replace("-", ".")
+
+
+def _int(value):
+    try:
+        return int(str(value).strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def props(el):
+    """{name: value} of an element's <tulajdonsagok>; hrefs as '<name>#href'."""
+    out = {}
+    for p in el.iter("tulajdonsag"):
+        name = _t(p.get("nev"))
+        out[name] = _t(p.get("ertek"))
+        if p.get("href"):
+            out[name + "#href"] = p.get("href").strip()
+    return out
+
+
+def parse_members(root):
+    """kepviselok -> [{member_id, name, faction, county, constituency_no}]."""
+    out = []
+    for k in root.iter("kepviselo"):
+        if not k.get("p_azon"):
+            continue
+        out.append({"member_id": k.get("p_azon").strip(), "name": _t(k.get("nev")),
+                    "faction": _t(k.get("kepv_csop")) or None,
+                    "county": _t(k.get("vmegye")) or None,
+                    "constituency_no": _int(k.get("vkorzet"))})
+    return out
+
+
+def parse_mandate(root, term_from="2026"):
+    """kepviselo -> {mandate_from, mandate_to, mandate_kind, district} for the
+    term starting in `term_from` (its `valasztasok`), or None. Only the
+    mandate is kept: the record's pay, asset declarations and schooling are
+    not read into the store."""
+    for v in root.iter("valasztas"):
+        if not (v.get("ciklus") or "").startswith(term_from):
+            continue
+        district = _t(v.get("valasztokerulet"))
+        kind = "egyeni" if "OEVK" in district else ("lista" if "lista" in district.lower() else None)
+        return {"mandate_from": iso(v.get("mandatum_kezdete")), "mandate_to": iso(v.get("mandatum_vege")),
+                "mandate_kind": kind, "district": district or None}
+    return None
+
+
+def parse_sittings(root):
+    """ulesnap -> [{date, day_no, weekday, session, kind, note}]."""
+    out = []
+    for u in root.iter("ulesnap"):
+        d = iso(u.findtext("datum"))
+        if not d:
+            continue
+        out.append({"date": d, "day_no": _int(u.findtext("ulnap")), "weekday": _t(u.findtext("nap")),
+                    "session": _t(u.findtext("ulszak")) or None,
+                    "kind": _t(u.findtext("ulesjelleg")) or None,
+                    "note": _t(u.findtext("megjegyzes")) or None})
+    return out
+
+
+# The vote properties, by the record's own names.
+P_MODE, P_YES, P_NO = "Szavazási mód", '"Igen"-ek száma', '"Nem"-ek száma'
+P_ABSTAIN, P_TOTAL, P_RESULT, P_NOTE = "Tartózkodások", "Összes szavazat", "Elfogadás", "Megjegyzés"
+
+
+def _motions(v):
+    out = []
+    for i in v.iter("inditvany"):
+        by = [_t(b.text) or _t(b.get("nev")) for b in i.iter("benyujto")]
+        out.append({"iromany": _t(i.findtext("iromany")), "point": _t(i.findtext("pont")) or None,
+                    "title": _t(i.findtext("cim")) or None, "by": [b for b in by if b],
+                    "outcome": _t(i.findtext("ok")) or None,
+                    "member": _t(i.findtext("kepviselo")) or None})
+    return out
+
+
+def _vote(v):
+    p = props(v)
+    ts = (v.get("idopont") or "").strip()
+    return {"ts": ts, "date": iso(ts), "time": ts[11:] or None, "mode": p.get(P_MODE) or None,
+            "yes": _int(p.get(P_YES)), "no": _int(p.get(P_NO)), "abstain": _int(p.get(P_ABSTAIN)),
+            "total": _int(p.get(P_TOTAL)), "result": p.get(P_RESULT) or None,
+            "note": p.get(P_NOTE) or None, "motions": _motions(v)}
+
+
+def parse_vote_list(root):
+    """szavazasok -> [vote dicts] (no positions)."""
+    return [_vote(v) for v in root.iter("szavazas") if v.get("idopont")]
+
+
+# A member's name as the vote lists it: "Dr. Árvay Nikolett (TISZA)".
+_NAME_GROUP = re.compile(r"^(?P<name>.*?)\s*\((?P<group>[^()]*)\)\s*$")
+
+
+def split_name(display):
+    """('Dr. Árvay Nikolett', 'TISZA') from the vote's display name."""
+    m = _NAME_GROUP.match(_t(display))
+    return (m.group("name"), m.group("group") or None) if m else (_t(display), None)
+
+
+GROUP_TOTAL = "Összesen"
+
+
+def parse_vote(root):
+    """szavazas -> one vote dict with `groups` [{faction, igen, nem,
+    tartozkodott, igazoltan_tavol, nem_szavazott, osszesen}] and `positions`
+    [(name, faction, the record's word)]; None when the reply has no vote."""
+    inner = [v for v in root.iter("szavazas") if v.get("idopont")]
+    if not inner:
+        return None
+    v = inner[0]
+    out = _vote(v)
+    groups = []
+    for s in v.iter("szavazat"):
+        if s.get("frakcio") is None:
+            continue
+        name = _t(s.get("frakcio"))
+        if name.startswith(GROUP_TOTAL):
+            continue
+        groups.append({"faction": name, "igen": _int(s.findtext("igen_db")),
+                       "nem": _int(s.findtext("nem_db")),
+                       "tartozkodott": _int(s.findtext("tart_db")),
+                       "igazoltan_tavol": _int(s.findtext("igtav_db")),
+                       "nem_szavazott": _int(s.findtext("nemszav_db")),
+                       "osszesen": _int(s.findtext("osszesen"))})
+    positions = []
+    for s in v.iter("szavazat"):
+        if s.get("kepviselo") is None:
+            continue
+        name, group = split_name(s.get("kepviselo"))
+        positions.append((name, group, _t(s.get("szavazat"))))
+    out["groups"], out["positions"] = groups, positions
+    return out
+
+
+def parse_papers(root):
+    """iromanyok -> [{paper_key, izon, title, status_kind, submitters, page_url}]."""
+    out = []
+    for i in root.iter("iromany"):
+        if not i.get("szam"):
+            continue
+        out.append({"paper_key": _t(i.get("szam")), "izon": _t(i.get("izon")),
+                    "title": _t(i.findtext("cim")) or None,
+                    "status_kind": _t(i.findtext("allapottipus")) or None,
+                    "submitters": [_t(b.get("nev")) for b in i.iter("benyujto") if b.get("nev")],
+                    "page_url": (i.get("href") or "").strip() or None})
+    return out
+
+
+SITE = "https://www.parlament.hu"
+
+
+def _abs(href):
+    href = (href or "").strip()
+    if not href:
+        return None
+    return href if href.startswith("http") else SITE + href
+
+
+def parse_paper(root):
+    """iromany -> {paper_key, izon, title, type, main_type, character, submitted_on,
+    status, procedure, mk_issue, promulgated_on, promulgation_no, submitters,
+    text_url, page_url, events [{seq, date, description, related, note, speech}],
+    votes [{ts, outcome, yes, no, abstain, result}], committees [...], substats}."""
+    if root.tag != "iromany" or not root.get("szam"):
+        got = root.find(".//iromany[@szam]")
+        if got is None:
+            return None
+        root = got
+    p = props(root)
+    events = []
+    for n, e in enumerate(root.iter("esemeny"), 1):
+        events.append({"seq": n, "date": iso(e.findtext("datum")),
+                       "description": _t(e.findtext("leiras")) or None,
+                       "related": _t(e.findtext("kapcsolodik")) or None,
+                       "note": _t(e.findtext("megjegyzes")) or None,
+                       "speech": _t(e.findtext("felszolalas")) or None})
+    votes = []
+    sv = root.find("szavazasok")
+    for s in (sv.findall("szavazas") if sv is not None else []):
+        votes.append({"ts": _t(s.findtext("datum")), "outcome": _t(s.findtext("ok")) or None,
+                      "yes": _int(s.findtext("igen_db")), "no": _int(s.findtext("nem_db")),
+                      "abstain": _int(s.findtext("tart_db")),
+                      "result": _t(s.findtext("eredmeny")) or None})
+    committees = []
+    tb = root.find("targyalao_bizottsagok")
+    for b in (tb.findall("bizottsag") if tb is not None else []):
+        committees.append({"name": _t(b.findtext("nev")), "role": _t(b.findtext("jogcim")) or None,
+                           "state": _t(b.findtext("allapot")) or None})
+    stats = {}
+    st = root.find("nem_onallo_ind_stat")
+    if st is not None:
+        for s in st.findall("stat"):
+            stats[_t(s.get("tipus"))] = _int(s.get("osszesen"))
+    subs = p.get("Benyújtó(k)") or ""
+    return {"paper_key": _t(root.get("szam")), "izon": _t(root.get("izon")),
+            "title": _t(root.findtext("cim")) or None, "type": p.get("Típus") or None,
+            "main_type": p.get("Főtípus") or None, "character": p.get("Jelleg") or None,
+            "submitted_on": iso(p.get("Benyújtva")), "status": p.get("Állapot") or None,
+            "procedure": p.get("Tárgyalási mód") or None, "mk_issue": _int(p.get("MK száma")),
+            "promulgated_on": iso(p.get("Kihirdetés dátuma")),
+            "promulgation_no": p.get("Kihirdetés száma") or None,
+            "addressee": p.get("Címzett") or None,
+            "submitters": [s.strip() for s in re.split(r";\s*", subs) if s.strip()],
+            "text_url": _abs(p.get("Irományszöveg#href")), "page_url": _abs(root.get("href")),
+            "last_sub": _int(st.get("utolso_sorszam")) if st is not None else None,
+            "events": events, "votes": votes, "committees": committees, "substats": stats}

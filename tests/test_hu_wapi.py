@@ -1,0 +1,424 @@
+"""Hungary, phase 1: the Országgyűlés's W-API (src/hu_wapi.py,
+tools/hu_rollcalls.py), the amendment reader (src/amendtext_hu.py) and the
+sitting days in the shared agenda (src/agendas/hu.py).
+
+Fixtures under tests/fixtures/hu/wapi/ are the W-API's own replies of 20
+October 2026, read from the Mac Mini and trimmed: seven members, five sitting
+days (13 July among them), eight votes of 13 July 2026 (the seventeenth amendment to the
+Fundamental Law, T/324: its final vote 324/14, the summary amendment 324/11,
+three maintained amendments 324/4-6; three interpellation answers), the
+final vote's positions for eight names (one a former member, Lázár János,
+whom the members' list no longer carries), six papers and T/324's record
+(chairing and speech events taken out), and one member's record (Ágh Péter,
+a011: only his name, groups and mandates kept; it stands in for every
+member's in the fake). The amendment texts are the text
+layer of three of the House's PDFs (T/324/5, an MP's amendment; T/7/1, a
+scan whose number is garbled; T/245/3, a summary amendment). NO TOKEN is in
+any fixture, and none is needed: no network."""
+import os
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import hu_rollcalls as hr  # noqa: E402
+from src import amendtext, amendtext_hu, db, drain, hu_store, hu_wapi  # noqa: E402
+from src.agendas import hu as hu_agenda  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "hu", "wapi")
+TOKEN = "s3cr3t-T0ken+/="
+FINAL = "2026.07.13.18:19:08"
+
+
+def fixture(name, mode="rb"):
+    with open(os.path.join(FIX, name), mode) as fh:
+        return fh.read()
+
+
+class FakeClient:
+    """Serves the fixtures by service; records every URL asked and every
+    archive written, so the tests can look for the token in both."""
+
+    def __init__(self, replies=None, fail=None):
+        self.asked, self.archived, self.throttles = [], [], {}
+        self.replies = replies or {}
+        self.fail = fail
+
+    def set_host_throttle(self, host, seconds):
+        self.throttles[host] = seconds
+
+    def get_bytes(self, url, feed, slug, archive=True, **kw):
+        self.asked.append(url)
+        if self.fail:
+            raise self.fail(url)
+        service = url.split("web-api-pub/")[1].split(".cgi")[0]
+        if service == "szavazasok":
+            if "2026.07.13" in url:
+                return fixture("szavazasok-2026.07.13.xml")
+            return b'<?xml version="1.0" encoding="UTF-8"?><szavazasok></szavazasok>'
+        if service == "szavazas":
+            if "18%3A19%3A08" in url or "18:19:08" in url:
+                return fixture("szavazas-2026.07.13.18-19-08.xml")
+            return b'<?xml version="1.0"?><szavazas></szavazas>'
+        if service == "iromany":
+            if "p_izon=324" in url:
+                return fixture("iromany-324.xml")
+            return b'<?xml version="1.0"?><x/>'
+        name = {"kepviselok": "kepviselok.xml", "ulesnap": "ulesnap.xml",
+                "iromanyok": "iromanyok.xml", "kepviselo": "kepviselo-a011.xml"}.get(service)
+        return self.replies.get(service) or fixture(name)
+
+    def archive(self, raw, feed, slug):
+        self.archived.append((feed, slug, raw))
+
+
+def fetch_error(url):
+    from src.http import FetchError
+    return FetchError(url, "hu-wapi", "x", 3, OSError("timed out reaching " + url))
+
+
+class Redaction(unittest.TestCase):
+    def test_redact_takes_the_token_out_of_urls_and_text(self):
+        url = "https://www.parlament.hu/cgi-bin/web-api-pub/kepviselok.cgi?access_token={0}&p_x=1".format(TOKEN)
+        got = hu_wapi.redact(url, TOKEN)
+        self.assertNotIn(TOKEN, got)
+        self.assertIn("access_token=REDACTED&p_x=1", got)
+        self.assertNotIn("s3cr3t", hu_wapi.redact("error: bad code s3cr3t-T0ken+/= given", TOKEN))
+        # URL-encoded forms of the token, and the parameter with no token known
+        self.assertNotIn("s3cr3t", hu_wapi.redact("q?access_token=s3cr3t-T0ken%2B%2F%3D", TOKEN))
+        self.assertEqual(hu_wapi.redact("a?access_token=abc&b=1", ""), "a?access_token=REDACTED&b=1")
+        self.assertIsNone(hu_wapi.redact(None))
+
+    def test_public_url_and_slug_never_carry_the_token(self):
+        self.assertEqual(hu_wapi.public_url("szavazas", p_szavdatum=FINAL, access_token=TOKEN),
+                         "https://www.parlament.hu/cgi-bin/web-api-pub/szavazas.cgi?p_szavdatum="
+                         "2026.07.13.18%3A19%3A08")
+        self.assertEqual(hu_wapi.slug("szavazasok", p_datum_tol="2026.07.13", p_datum_ig="2026.07.13",
+                                      access_token=TOKEN), "szavazasok_datum_ig-2026.07.13_datum_tol-2026.07.13")
+
+    def test_a_failed_request_raises_a_redacted_error_without_its_cause_chained(self):
+        client = FakeClient(fail=fetch_error)
+        api = hu_wapi.Wapi(client, token=TOKEN)
+        with self.assertRaises(hu_wapi.WapiError) as caught:
+            api.get("kepviselok")
+        self.assertNotIn(TOKEN, str(caught.exception))
+        self.assertIn("REDACTED", str(caught.exception))
+        self.assertIsNone(caught.exception.__cause__)
+        self.assertTrue(caught.exception.__suppress_context__)
+        from urllib.parse import quote_plus
+        self.assertIn(quote_plus(TOKEN), client.asked[0], "the request itself carries the token")
+
+    def test_replies_are_archived_token_free_under_token_free_names(self):
+        echo = b'<?xml version="1.0"?><kepviselok note="' + TOKEN.encode() + b'"></kepviselok>'
+        client = FakeClient(replies={"kepviselok": echo})
+        hu_wapi.Wapi(client, token=TOKEN).get("kepviselok")
+        feed, slug, raw = client.archived[0]
+        self.assertEqual((feed, slug), ("hu-wapi", "kepviselok"))
+        self.assertNotIn(TOKEN.encode(), raw)
+
+    def test_a_captcha_is_blocked_and_nothing_more_is_asked(self):
+        page = b"<!DOCTYPE html><html><title>CAPTCHA Ellen\xc5\x91rz\xc3\xa9s</title></html>"
+        client = FakeClient(replies={"kepviselok": page})
+        api = hu_wapi.Wapi(client, token=TOKEN)
+        with self.assertRaises(hu_wapi.Blocked):
+            api.get("kepviselok")
+        with self.assertRaises(hu_wapi.Blocked):
+            api.get("ulesnap", p_ckl="43")
+        self.assertEqual(len(client.asked), 1)
+        self.assertEqual(client.archived, [])
+
+    def test_no_token_asks_nothing(self):
+        client = FakeClient()
+        with self.assertRaises(hu_wapi.NoToken):
+            hu_wapi.Wapi(client, environ={}).get("kepviselok")
+        self.assertEqual(client.asked, [])
+
+    def test_pacing_is_at_least_a_second(self):
+        client = FakeClient()
+        hu_wapi.Wapi(client, token=TOKEN)
+        self.assertGreaterEqual(client.throttles["www.parlament.hu"], 1.0)
+
+    def test_the_api_path_is_documented_and_the_pdfs_are_still_asked(self):
+        from src import robots_guard as rg
+        self.assertTrue(rg.is_documented_api(hu_wapi.BASE + "szavazas.cgi?p_szavdatum=x"))
+        self.assertFalse(rg.is_documented_api("https://www.parlament.hu/irom43/00324/00324-0005.pdf"))
+
+
+class Parsing(unittest.TestCase):
+    def test_members(self):
+        got = hu_wapi.parse_members(hu_wapi.ET.fromstring(fixture("kepviselok.xml")))
+        agh = next(m for m in got if m["member_id"] == "a011")
+        self.assertEqual((agh["name"], agh["faction"], agh["county"], agh["constituency_no"]),
+                         ("Ágh Péter", "Fidesz", "Vas", 2))
+        self.assertEqual(len(got), 7)
+
+    def test_vote_list_and_one_vote(self):
+        votes = hu_wapi.parse_vote_list(hu_wapi.ET.fromstring(fixture("szavazasok-2026.07.13.xml")))
+        final = next(v for v in votes if v["ts"] == FINAL)
+        self.assertEqual((final["date"], final["time"], final["yes"], final["no"], final["abstain"]),
+                         ("2026-07-13", "18:19:08", 139, 6, 0))
+        self.assertEqual(final["motions"][0]["iromany"], "324/14")
+        self.assertEqual(final["motions"][0]["by"], ["Törvényalkotási Bizottság"])
+        v = hu_wapi.parse_vote(hu_wapi.ET.fromstring(fixture("szavazas-2026.07.13.18-19-08.xml")))
+        self.assertEqual(len(v["groups"]), 4, "the total row is not a group")
+        self.assertIn(("Dr. Árvay Nikolett", "TISZA", "Igen"), v["positions"])
+        self.assertIn(("Ágh Péter", "Fidesz", "Nem szav."), v["positions"])
+
+    def test_paper_record(self):
+        d = hu_wapi.parse_paper(hu_wapi.ET.fromstring(fixture("iromany-324.xml")))
+        self.assertEqual((d["paper_key"], d["izon"], d["submitted_on"], d["status"], d["mk_issue"],
+                          d["promulgated_on"]), ("T/324", "324", "2026-07-04", "kihirdetve", 92,
+                                                 "2026-07-18"))
+        self.assertEqual(d["text_url"], "https://www.parlament.hu/irom43/00324/00324.pdf")
+        self.assertEqual(d["votes"][0]["ts"], "2026.07.06.14:22:31")
+        self.assertTrue(any(e["description"] == "Magyar Közlönyben kihirdetve" for e in d["events"]))
+
+    def test_vocabularies(self):
+        self.assertEqual(hu_store.wapi_position("Jelen, nem szav."), "jelen_nem_szavazott")
+        self.assertEqual(hu_store.wapi_position("Ig.távol"), "igazoltan_tavol")
+        self.assertEqual(hu_store.wapi_position("Új szó"), "Új szó", "an unknown word is kept, never guessed")
+        self.assertEqual(hu_store.mode_of("Listás az összes képviselő 2/3-ával"), ("ketharmad_osszes", 0, "dontes"))
+        self.assertEqual(hu_store.mode_of("Titkos az összes képviselő 2/3-ával")[1], 1)
+        self.assertEqual(hu_store.mode_of("Jelenlét megállapítás")[2], "jelenlet")
+        self.assertEqual(hu_store.motion_kind("324/14"), "amendment")
+        self.assertEqual(hu_store.motion_kind("I/49"), "I")
+        self.assertEqual(hr.name_key("Dr. Árvay  Nikolett"), hr.name_key("árvay nikolett"))
+
+
+class Collecting(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.conn = db.connect(os.path.join(self.dir, "t.db"))
+        db.init_db(self.conn)
+        # A karzat row for a former member and a karzat vote the W-API replaces.
+        self.conn.execute("INSERT INTO hu_members (member_id, name, faction, current, mandate_from, "
+                          "source) VALUES ('l001', 'Lázár János', 'Fidesz', 0, '2026-05-09', "
+                          "'karzat@abc')")
+        self.conn.execute("INSERT INTO hu_members (member_id, name, faction, current, mandate_kind, "
+                          "mandate_from, source) VALUES ('a011', 'Ágh Péter', 'Fidesz', 1, 'egyeni', "
+                          "'2026-05-09', 'karzat@abc')")
+        self.conn.execute("INSERT INTO hu_divisions (vote_ts, date, source) VALUES (?, '2026-07-13', "
+                          "'karzat@abc')", (FINAL,))
+        self.conn.execute("INSERT INTO hu_votes (vote_ts, member_id, name, position, source) VALUES "
+                          "(?, 'x', 'Someone', 'igen', 'karzat@abc')", (FINAL,))
+        self.conn.commit()
+        self.client = FakeClient()
+        self.api = hu_wapi.Wapi(self.client, token=TOKEN)
+        self.s = hr.run(self.conn, self.api, "2026-10-20", drain.Budget(600), hu_store.load_taxonomy(),
+                        hu_store.watchlist(), log=lambda *a: None)
+
+    def one(self, sql, *a):
+        got = self.conn.execute(sql, a).fetchone()
+        return tuple(got) if got is not None else None
+
+    def test_mandates_for_members_karzat_lacked(self):
+        self.assertFalse(self.conn.execute("SELECT 1 FROM gaps WHERE detail LIKE '%kepviselo%'").fetchone())
+        self.assertEqual(self.s["mandates"], 6, "members karzat lacked get their mandate")
+        self.assertEqual(self.one("SELECT mandate_from, mandate_kind FROM hu_members WHERE "
+                                  "name='Dócs Dávid'"), ("2026-05-09", "egyeni"))
+
+    def test_members_upserted_keeping_karzat_mandates(self):
+        self.assertEqual(self.one("SELECT source, mandate_kind, mandate_from, county, current FROM "
+                                  "hu_members WHERE member_id='a011'"),
+                         ("wapi", "egyeni", "2026-05-09", "Vas", 1))
+        self.assertEqual(self.one("SELECT current, source FROM hu_members WHERE member_id='l001'"),
+                         (0, "karzat@abc"))
+
+    def test_votes_read_day_by_day_and_positions_replace_karzat(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM hu_divisions WHERE source='wapi'")[0], 8)
+        r = self.one("SELECT majority, secret, kind, passed, motion, motion_kind, paper_key, rule, "
+                     "positions_read FROM hu_divisions WHERE vote_ts=?", FINAL)
+        self.assertEqual(tuple(r), ("ketharmad_osszes", 0, "dontes", 1, "324/14", "amendment",
+                                    "T/324", "HU4", 1))
+        got = dict(self.conn.execute("SELECT name, member_id FROM hu_votes WHERE vote_ts=?", (FINAL,)).fetchall())
+        self.assertNotIn("Someone", got, "karzat's positions are replaced by the record's")
+        self.assertEqual(got["Lázár János"], "l001", "a former member found among the stored members")
+        self.assertEqual(got["Ágh Péter"], "a011")
+        self.assertEqual(self.one("SELECT position FROM hu_votes WHERE vote_ts=? AND member_id='a011'",
+                                  FINAL)[0], "nem_szavazott")
+        # The day was asked as one day, in the API's date form.
+        days = [u for u in self.client.asked if "szavazasok" in u]
+        self.assertTrue(any("p_datum_tol=2026.07.13&p_datum_ig=2026.07.13" in u for u in days))
+
+    def test_interpellation_answer_is_hu5(self):
+        self.assertEqual(self.one("SELECT rule, motion_kind FROM hu_divisions WHERE motion='I/228'"),
+                         ("HU5", "I"))
+
+    def test_papers_with_events_and_promulgation(self):
+        r = self.one("SELECT title, status, promulgated_issue, rule, details_at, url FROM hu_papers "
+                     "WHERE paper_key='T/324'")
+        self.assertEqual(tuple(r)[1:], ("kihirdetve", "2026/92", "HU4", "2026-10-20",
+                                        "https://www.parlament.hu/irom43/00324/00324.pdf"))
+        self.assertEqual(self.one("SELECT COUNT(*) FROM hu_paper_events WHERE paper_key='T/324'")[0], 40)
+        self.assertEqual(self.one("SELECT final_vote_ts FROM hu_papers WHERE paper_key='T/324'")[0], FINAL)
+        self.assertEqual(self.one("SELECT COUNT(*) FROM hu_papers WHERE source='wapi'")[0], 6)
+
+    def test_sittings_and_the_source_row(self):
+        self.assertEqual(self.one("SELECT COUNT(*) FROM hu_sittings")[0], 5)
+        self.assertEqual(self.one("SELECT day_no, weekday FROM hu_sittings WHERE date='2026-10-19'"),
+                         (37, "hétfő"))
+        src = self.one("SELECT name, data_from, data_to FROM hu_sources WHERE source='wapi'")
+        self.assertEqual(tuple(src)[1:], ("2026-07-13", "2026-07-13"))
+
+    def test_no_token_anywhere_in_the_store_or_the_archive(self):
+        for table in hu_store.TABLES + ("gaps",):
+            for row in self.conn.execute("SELECT * FROM {0}".format(table)):
+                self.assertNotIn(TOKEN, repr(tuple(row)), table)
+        for feed, slug, raw in self.client.archived:
+            self.assertNotIn(TOKEN, slug)
+            self.assertNotIn(TOKEN.encode(), raw)
+
+    def test_a_second_run_reads_only_the_recent_days_and_nothing_twice(self):
+        self.client.asked.clear()
+        hr.run(self.conn, self.api, "2026-10-20", drain.Budget(600), hu_store.load_taxonomy(),
+               hu_store.watchlist(), log=lambda *a: None)
+        # The final vote's positions were read: not asked again. (The fake
+        # answers the others with no vote, a gap, so they are asked again.)
+        self.assertFalse(any("18%3A19%3A08" in u for u in self.client.asked))
+        self.assertTrue(any("p_szavdatum" in u for u in self.client.asked))
+        days = [u for u in self.client.asked if "szavazasok" in u]
+        self.assertTrue(all("2026.10." in u for u in days), days)
+
+    def test_a_name_that_joins_nothing_is_a_gap_never_a_guess(self):
+        self.conn.execute("DELETE FROM hu_members WHERE member_id='l001'")
+        self.conn.execute("UPDATE hu_divisions SET positions_read = NULL WHERE vote_ts=?", (FINAL,))
+        self.conn.commit()
+        s = hr.run(self.conn, self.api, "2026-10-20", drain.Budget(600), hu_store.load_taxonomy(),
+                   hu_store.watchlist(), log=lambda *a: None)
+        self.assertIn("Lázár János", s["unplaced"])
+        self.assertEqual(self.one("SELECT member_id FROM hu_votes WHERE name='Lázár János'")[0],
+                         "hu-name:Lázár János")
+        self.assertTrue(self.one("SELECT 1 FROM gaps WHERE feed='hu-wapi' AND detail LIKE '%Lázár%'"))
+
+    def test_a_captcha_is_a_gap_and_the_run_stops_asking(self):
+        page = b"<html><body>CAPTCHA</body></html>"
+        client = FakeClient(replies={"kepviselok": page})
+        s = hr.run(self.conn, hu_wapi.Wapi(client, token=TOKEN), "2026-10-21", drain.Budget(600),
+                   hu_store.load_taxonomy(), hu_store.watchlist(), log=lambda *a: None)
+        self.assertTrue(s["blocked"])
+        self.assertEqual(len(client.asked), 1)
+        self.assertTrue(self.one("SELECT 1 FROM gaps WHERE feed='hu-wapi' AND detail LIKE '%CAPTCHA%'"))
+
+    def test_the_edition_reads_the_wapi_rows(self):
+        from src.editions import hu
+        self.conn.row_factory = sqlite3.Row
+        wl = hu.watchlist()
+        got = hu.votes(self.conn, "2026-07-12", "2026-07-14", wl)
+        final = next(it for it in got if FINAL in it["key"])
+        self.assertFalse(final["karzat"])
+        self.assertIn("W-API", hu.notice(self.conn, "2026-10-20", False))
+
+
+class Amendments(unittest.TestCase):
+    def test_identity_and_purpose(self):
+        t = fixture("amendment-T-324-5.txt", "r")
+        self.assertEqual(amendtext_hu.own_number(t), ("T", "324", "5"))
+        p = amendtext_hu.purpose(t)
+        self.assertTrue(p.startswith("Módosítópont sorszáma: 1."))
+        self.assertIn("mentelmi joga nem terjed ki", p)
+        self.assertNotIn("Indokolás", p)
+        self.assertNotIn("Benyújtó", p, "the header is not the purpose")
+        summary = fixture("amendment-T-245-3-summary.txt", "r")
+        self.assertEqual(amendtext_hu.own_number(summary), ("T", "245", "3"))
+        self.assertTrue(amendtext_hu.purpose(summary).startswith("Az  Országgyűlés  Törvényalkotási"))
+
+    def test_pdf_url_from_the_apis_link(self):
+        self.assertEqual(amendtext_hu.pdf_url("https://www.parlament.hu/irom43/00324/00324.pdf", "324", "5"),
+                         "https://www.parlament.hu/irom43/00324/00324-0005.pdf")
+        self.assertEqual(amendtext_hu.pdf_url(None, "7", "1"),
+                         "https://www.parlament.hu/irom43/00007/00007-0001.pdf")
+
+    def _reader(self, text, raw=b"%PDF-1.6 ..."):
+        reader = amendtext_hu.make_reader(FakePdfClient(raw))
+        import src.prov_fetch as pf
+        self._orig, pf.pdf_text = pf.pdf_text, lambda raw, joiner="\n": text
+        self.addCleanup(setattr, pf, "pdf_text", self._orig)
+        return reader
+
+    def test_fetch_checks_the_pdfs_own_number(self):
+        row = {"key": "2026.07.13.18:17:32", "motion": "324/5", "paper_key": "T/324",
+               "paper_url": "https://www.parlament.hu/irom43/00324/00324.pdf",
+               "paper_title": "Magyarország Alaptörvényének tizenhetedik módosítása"}
+        reader = self._reader(fixture("amendment-T-324-5.txt", "r"))
+        refs = reader.refs(row)
+        self.assertEqual(refs, ["T/324/5"])
+        lk = reader.fetch(row, refs)
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("Dócs Dávid", lk.texts[0]["label"])
+        wrong = dict(row, motion="324/6")
+        self.assertEqual(reader.fetch(wrong, reader.refs(wrong)).status, "unreadable")
+
+    def test_a_scan_is_accepted_only_when_its_title_confirms_it(self):
+        text = fixture("amendment-T-7-1-scan.txt", "r")
+        row = {"key": "2026.05.09.14:31:45", "motion": "7/1", "paper_key": "T/7", "paper_url": None,
+               "paper_title": "Magyarország minisztériumainak felsorolásáról"}
+        reader = self._reader(text)
+        self.assertEqual(reader.fetch(row, reader.refs(row)).status, "ok")
+        other = dict(row, paper_title="Valami más")
+        lk = reader.fetch(other, reader.refs(other))
+        self.assertEqual(lk.status, "unreadable")
+        self.assertIn("could not be read", lk.reason)
+
+    def test_a_captcha_page_is_a_gap(self):
+        row = {"key": "k", "motion": "324/5", "paper_key": "T/324", "paper_url": None, "paper_title": "x"}
+        reader = amendtext_hu.make_reader(FakePdfClient(b"<html>CAPTCHA</html>"))
+        lk = reader.fetch(row, reader.refs(row))
+        self.assertEqual(lk.status, "unreadable")
+        self.assertIn("CAPTCHA", lk.reason)
+
+    def test_candidates_are_the_amendment_votes(self):
+        conn = db.connect(os.path.join(tempfile.mkdtemp(), "t.db"))
+        db.init_db(conn)
+        for ts, motion, kind, outcome in (
+                ("a", "324/5", "amendment", "módosító javaslat fenntartása elutasítva"),
+                ("b", "324/14", "amendment", "önálló indítvány elfogadva"),
+                ("c", "T/324", "T", "sürgősségi javaslat elfogadva")):
+            conn.execute("INSERT INTO hu_divisions (vote_ts, date, motion, motion_kind, outcome, "
+                         "source) VALUES (?, '2026-07-13', ?, ?, ?, 'wapi')", (ts, motion, kind, outcome))
+        got = amendtext_hu.make_reader(FakePdfClient(b"")).candidates(conn)
+        self.assertEqual([r["key"] for r in got], ["a"])
+
+
+class FakePdfClient:
+    def __init__(self, raw):
+        self.raw = raw
+        self.asked = []
+
+    def set_host_throttle(self, host, seconds):
+        pass
+
+    def get_bytes(self, url, feed, slug, archive=True, **kw):
+        self.asked.append(url)
+        return self.raw
+
+
+class Agenda(unittest.TestCase):
+    def test_sitting_days_become_plenary_points_with_their_papers(self):
+        conn = db.connect(os.path.join(tempfile.mkdtemp(), "t.db"))
+        db.init_db(conn)
+        conn.execute("INSERT INTO hu_sittings (date, day_no, kind, source, last_seen) VALUES "
+                     "('2026-10-26', 38, 'Rendes', 'wapi', '2026-10-20')")
+        conn.execute("INSERT INTO hu_paper_events (paper_key, seq, date, description, source) VALUES "
+                     "('T/700', 1, '2026-10-26', 'általános vita megkezdve', 'wapi'), "
+                     "('T/701', 1, '2026-10-26', 'ülésvezetés', 'wapi')")
+        got = hu_agenda.read_store(conn, "2026-10-20", 14, log=lambda *a: None)
+        self.assertEqual(got.next_sitting, "2026-10-26")
+        self.assertEqual(got.points[0]["refs"], ["T/700"])
+        self.assertEqual(got.points[0]["title"], "Rendes ülésnap, 38. ülésnap")
+
+    def test_no_day_ahead_says_why(self):
+        conn = db.connect(os.path.join(tempfile.mkdtemp(), "t.db"))
+        db.init_db(conn)
+        conn.execute("INSERT INTO hu_sittings (date, day_no, kind, source, last_seen) VALUES "
+                     "('2026-10-19', 37, 'Rendes', 'wapi', '2026-10-20')")
+        got = hu_agenda.read_store(conn, "2026-10-20", 14, log=lambda *a: None)
+        self.assertEqual(got.points, [])
+        self.assertIn("as they are held", got.note)
+
+
+if __name__ == "__main__":
+    unittest.main()
