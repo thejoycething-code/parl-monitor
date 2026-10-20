@@ -557,11 +557,11 @@ replaced by a legitimate alternative.
 
 | Country | Host | Refusal | Alternative |
 |---|---|---|---|
-| NL | www.internetconsultatie.nl | robots.txt `User-agent: * Disallow: /` | none found: repository.overheid.nl (KOOP SRU), zoekservice.overheid.nl, linkeddata.overheid.nl and open.overheid.nl are all `Disallow: /`; data.overheid.nl disallows /data/ (CKAN); zoek.officielebekendmakingen.nl/sru/Search is allowed but answers 500; the Rijksoverheid open-data API keeps only school holidays. Read instead: Kamerbrieven (Tweede Kamer OData) and the Staatsblad pages. Consultation deadlines: a gap. Route: KOOP's documented SRU if Chris lists it, or a written permission |
+| NL | www.internetconsultatie.nl | robots.txt `User-agent: * Disallow: /` | **20 October 2026 (branch gaps-europe): found.** KOOP's bulk repository repository.officiele-overheidspublicaties.nl (no robots.txt: 404, asked every run; described by KOOP at /officielepublicaties/ and in its SRU manual) carries the Wetgevingskalender: each draft's internet consultation with its start and, once closed, its end (gov docs 'ic', 'wgk'); the Tweede Kamer's OData prints each voorhang's term (Zaak.Termijn; gov docs 'vh'). Still a gap: an OPEN consultation's closing date (the calendar enters it only after it closes). Still `Disallow: /`: repository.overheid.nl (KOOP SRU), zoekservice.overheid.nl, linkeddata.overheid.nl, open.overheid.nl, wetgevingskalender.overheid.nl (linked for people, never fetched); data.overheid.nl disallows /data/ |
 | PL | legislacja.gov.pl | `Disallow: /` | the Council of Ministers' register CSV on www.gov.pl (drafts, no deadlines), Dziennik Ustaw and Monitor Polski through the ELI API; isap.sejm.gov.pl, dziennikustaw.gov.pl, monitorpolski.gov.pl are `Disallow: /` (links only) |
 | IE | www.gov.ie | CloudFront 403 "Request blocked", robots.txt included | irisoifigiuil.ie (robots.txt refuses us), data.gov.ie (Disallow /api/; its catalogue search finds statistics, no consultations register), merrionstreet.ie and ncca.ie (403), hse.ie (no consultations page), hiqa.ie, cnam.ie, electoralcommission.ie, lawreform.ie, citizensassembly.ie, tusla.ie (allowed, no list with closing dates), assets.gov.ie (no listing). Read instead: statutory instruments from the Irish Statute Book. Consultations: a gap. GitHub's runners tried 16 October 2026 (probe-hosts.yml run 38899782777, honest UA): robots.txt answered the same 919-byte CloudFront 403 "Request blocked", so the probe stopped the host and the consultations listing was not asked. Blocked from the Mini, the laptop and GitHub alike: no reader built |
 | AT | data.bka.gv.at (RIS OGD API) | robots.txt `User-agent: * Disallow: /` | none for the Bundesgesetzblatt: www.ris.bka.gv.at answers a Myra "Security Check" (503). Documented at data.bka.gv.at/ris/ogd/v2.6/Documents/Dokumentation_OGD-RIS_API.pdf: a written permission, or Chris's decision to list it, would open made law |
-| BE | www.ejustice.just.fgov.be (Moniteur belge; also moniteur.be, staatsblad.be) | robots.txt disallows /cgi/, /eli/, /mopdf/, /loi/, /wet/ and the rest | no Moniteur dataset on data.gov.be; news.belgium.be, premier.be, belgiquelex.be answer 403. Read instead: belgium.be news and consultations, FPS Health, FPS Justice, IEFH. Route: a written permission from the FPS Justice |
+| BE | www.ejustice.just.fgov.be (Moniteur belge; also moniteur.be, staatsblad.be) | robots.txt disallows /cgi/, /eli/, /mopdf/, /loi/, /wet/ and the rest | no Moniteur dataset on data.gov.be; news.belgium.be, premier.be, belgiquelex.be answer 403. Read instead: belgium.be news and consultations, FPS Health, FPS Justice, IEFH. Rechecked 20 October 2026: still every listing path disallowed (/eliwet/ is allowed but is only the ELI help page, which documents /eli/arrete/YYYY/MM as the machine listing: ask for exactly that in the permission email); the Council of State's monthly lists of published legislation-section opinions (raadvst-consetat.be ?page=lastmonthWetLeg_MM, allowed) name each royal decree with an opinion, but only by matter, with no title, and only after the decree is published (its texts under /dbx/ are disallowed), so nothing can be tagged and no draft is ever seen: not built. Route: a written permission from the FPS Justice |
 | FR | www.vie-publique.fr; www.legifrance.gouv.fr; www.info.gouv.fr; sante.gouv.fr | a JavaScript and cookie wall; 403; Incapsula 403; an F5 bot page | the JORF from DILA's open data (echanges.dila.gouv.fr), the ecology ministry's consultations site, solidarites.gouv.fr RSS. The PISTE Legifrance API needs an account: not created |
 | BR | www.in.gov.br (DOU) | `Disallow: /`; INLABS a WAF page and a login | Senado Dados Abertos legislation list (laws, MPs, decrees) |
 | MX | www.dof.gob.mx; cofemersimir.gob.mx / conamer.gob.mx | certificate for another host; do not resolve or hostname mismatch | SIDOF's documented web service (sidof.segob.gob.mx); CONAMER's draft regulations: a gap |
@@ -570,6 +570,25 @@ replaced by a legitimate alternative.
 | PT | diariodarepublica.pt | an OutSystems app whose data calls need an anti-forgery token from its scripts | the official RSS feeds on files.diariodarepublica.pt (latest issue only) |
 | HR | esavjetovanja.gov.hr | a Blazor Server app, content only over a websocket | the government's open-data copy of the consultations on data.gov.hr (refreshed about monthly) |
 | CO | www.diariooficial.gov.co | does not resolve | SUCOP drafts (mirrored) |
+
+## Europe gaps round: hosts classified (20 October 2026, branch gaps-europe)
+
+Every one is asked through `guard()`; none is added to DOCUMENTED_APIS or
+PERMISSIONS.
+
+| Reader | Host (paths) | Class | robots.txt | Note |
+|---|---|---|---|---|
+| tools/eu_committees.py (src/eu_cmte_agenda.py) | emeeting.europarl.europa.eu (/emeeting/plmrep/meeting/events/, /OJ/oj, /organs/) | web backend (undocumented) | 404, no rules; asked every run | the agenda route was found in the service's own JavaScript (AGENDA="OJ/oj"); www.europarl.europa.eu answers an AWS WAF challenge to programs (robots.txt included): never fetched. The tool's client is now guarded (it was a plain HttpClient) |
+| tools/eu_committees.py | consilium.europa.eu, register.consilium.europa.eu | refused | 403 Cloudflare challenge | Council agendas: a gap, no route |
+| src/secondary_leg_sources/eu.py | data.europarl.europa.eu/api/ | API (exempt, as before) | - | DEA and RPS procedures |
+| src/secondary_leg_sources/eu.py | oeil.secure.europarl.europa.eu (/oeil/en/procedure-file) | web page | 404, no rules; asked | read only for procedures on our ground |
+| src/secondary_leg_sources/eu.py | webgate.ec.europa.eu/regdel | not read | 404 | its search POST answers 403 to programs; not worked around |
+| src/agendas/de.py | www.bundesrat.de (/DE/plenum/to-plenum/, /SharedDocs/TO/) | web pages | allowed; Crawl-delay 30 (honoured) | /SiteGlobals/ (but its RSS), /DE/Service/, /EN/Service/ are disallowed and not used |
+| src/gov_doc_sources/nl.py ('ic') | repository.officiele-overheidspublicaties.nl (/wgk/) | KOOP's bulk repository | 404, no rules; asked every run | the Wetgevingskalender's daily event files and fiches |
+| src/pq_answers_de.py | dserver.bundestag.de (/btp/) | the Bundestag's open-data XML | 404, no rules; asked | the Plenarprotokoll XML DIP links (fundstelle.xml_url) |
+| src/pq_answers_at.py | www.parlament.gv.at (/dokument/XXVIII/NRSITZ/...html) | web pages | allowed for these paths | the Fragestunde's protocol fragments |
+| src/pq_answers_hr.py | edoc.sabor.hr (/Views/ZastupnickoPitanjeView.aspx) | web pages | 404, no rules | the oral question's fonogram |
+| src/amendtext_it.py | dati.camera.it/sparql | API (exempt, as before) | - | now the fallback for motion texts |
 
 ## Regional forward agendas (16 October 2026)
 

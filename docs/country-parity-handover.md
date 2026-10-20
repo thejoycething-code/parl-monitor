@@ -2126,3 +2126,29 @@ rows: the renderer should filter by ground.
   days would re-read them). Croatia, Belgium, Switzerland: nothing stored
   changes area (Croatia's 4 textbook rows would only rename their matched
   term; `HR_RECLASSIFY=true` optional).
+
+## Europe gaps round: legitimate alternative routes (20 October 2026, branch `gaps-europe`)
+
+Each gap below was researched (official open data, documented APIs, bulk
+repositories, other official republishers), every request asked of
+robots.txt through `src/robots_guard.guard`, measured live and built or
+recorded with the reason. Nothing bypassed. Store tested against: sha
+cd398c87f1c2.
+
+| Gap | Result | Route and live count (20 October 2026) |
+|---|---|---|
+| EU committee agendas | **closed** (to the source's horizon) | eMeeting's agenda route `/emeeting/plmrep/OJ/oj` (robots.txt 404; not documented, so asked every run), every committee's meetings then their points into `eu_cmte_agenda` (src/eu_cmte_agenda.py, tools/eu_committees.py, now a guarded client): 6 meetings, 28 points across 26 committees, 0 on our ground. A meeting is listed only once its draft agenda exists (1-3 weeks ahead), which is why nothing came back after 19 October. EP Open Data has no committee agendas; www.europarl.europa.eu is behind an AWS WAF challenge |
+| EU Council agendas | **not** | consilium and its register: Cloudflare challenge (403); data.consilium: placeholder; data.europa.eu search: disallowed |
+| EU delegated acts | **closed, with a counted date for Chris to accept** | src/secondary_leg_sources/eu.py: the EP API's DEA/RPS procedures (each read once, cached in `eu_dea_seen`), the Legislative Observatory's transmission date and period for those on our ground; 117 recent procedures read, 0 on our ground. No source PRINTS the end of the objection period (the Observatory and the Register give months), so it is counted by Reg. 1182/71 and every step says so. Implementing acts have no objection period (not collected). Step added to jobs/eu-weekly.sh and its workflow |
+| DE Bundesrat plenary | **closed** | src/agendas/de.py: the calendar (to-plenum-node.html) and each sitting's Tagesordnung (/SharedDocs/TO/<n>/, numeric view), Crawl-delay 30 honoured: 20 Nov and 18 Dec 2026 in the window, Tagesordnung of 1070 due 3 Nov (404 until then: a calendar point). Tested on 1069: 61 TOPs, 59 with a BR-Drucksache. DIP has no future Bundesrat sitting |
+| BE royal decrees | **not** | Moniteur: every listing path still disallowed; the Council of State lists decrees only after publication, by matter, without titles (36 in 1-19 Oct); no route to drafts. GAPS['be'] reworded. Needs the FPS Justice permission (ask for /eli/arrete/YYYY/MM) |
+| NL consultations, draft AMvBs | **partly** | KOOP's bulk repository (robots.txt 404): the Wetgevingskalender's event files and fiches give each consultation's start and, once closed, its end (gov docs 'ic', 'wgk'; 161 fiches changed in a week); the Tweede Kamer OData prints each voorhang's term (gov docs 'vh': 79 in six months, 15 open; one on our ground, the Ontwerpregeling gender- en lhbtiq+-gelijkheid, term 4 Nov, now a dated scrutiny_deadline). Still missing: an OPEN consultation's closing date |
+| ES / PT decree clocks | **not (not exact)** | ES: the Congreso's count rests on an unpublished Mesa agreement and each date is fixed case by case (a working rule fits 52 votes but disagrees with the press by a day); PT: suspensions are not published and the request date that counts is unclear. Reasons in es.py / pt.py |
+| IT Camera motion texts | **closed** | the four "not printed" misses were misprinted numbers in the vote titles (1-000112, 9/129, 9/77): refs_of reads them right; ODGs on a Doc (177 votes with no ref) now linked; dati.camera.it SPARQL (exempt) as the fallback (607 motions, 308 resolutions, 10,486 ODGs, all with text). 8 part-vote misses remain (numbering) |
+| Oral questions | **closed** for NL, DE, AT, HR, CH | NL: VLOS verslag's vragenuur blocks, matched within the zaak's own vragenuur by its Indiener; DE: the Plenarprotokoll XML's contents block + question paragraph + DIP's number (42 of 42 in tests); AT: the Fragestunde fragment linked from the sitting page (10 of 10); HR: the card's fonogram link (a parser bug made every oral question 'none'); CH: SubjectBusiness -> Transcript (82 of 82) |
+| SK / HR scanned answers | **HR closed, SK needs jbig2dec** | On the Mini OCR read nothing: no Pillow in the venv, Tesseract's stderr not UTF-8, Leptonica refusing /tmp. src/ocr.py now reads the image streams itself: HR answer 2040411 reads on the Mini. The Národná rada's scans are JBIG2: `brew install jbig2dec` on the Mini (Chris), until then a clear gap reason. Tesseract not installed on the laptop (not installed by this round) |
+
+Waiting on Chris: accept the counted EU objection dates (or say to hide
+them); `brew install jbig2dec` on the Mini; the Moniteur permission email
+(ask for /eli/arrete/YYYY/MM). KOOP's SRU (repository.overheid.nl/sru) is
+documented but `Disallow: /`: list it only if Chris decides to.
