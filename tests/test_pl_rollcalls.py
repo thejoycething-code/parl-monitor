@@ -68,7 +68,7 @@ def store():
     return conn
 
 
-def test_taxonomy():
+def make_taxonomy():
     fh = tempfile.NamedTemporaryFile("w", suffix=".yaml", delete=False, encoding="utf-8")
     fh.write(TEST_TAXONOMY)
     fh.close()
@@ -179,7 +179,7 @@ class ClassificationTests(unittest.TestCase):
         self.assertEqual(tier, 2)
 
     def test_inflected_polish_matches_through_stems(self):
-        tax = test_taxonomy()
+        tax = make_taxonomy()
         w = empty_watch()
         try:
             areas, matched, tier = plr.classify_process(
@@ -317,7 +317,7 @@ class CollectTests(unittest.TestCase):
             plr.pull_divisions(conn, client, T, None, "2026-10-09", log=quiet)
             self.assertIsNone(conn.execute("SELECT areas FROM pl_processes WHERE process_key='10/176'")
                               .fetchone()[0])
-            plr.reclassify(conn, tax=test_taxonomy(), log=quiet, watch_path=w)
+            plr.reclassify(conn, tax=make_taxonomy(), log=quiet, watch_path=w)
             self.assertEqual(json.loads(conn.execute(
                 "SELECT areas FROM pl_processes WHERE process_key='10/176'").fetchone()[0]), [1])
             self.assertEqual(json.loads(conn.execute(

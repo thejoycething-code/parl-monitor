@@ -390,14 +390,39 @@ class RawHansard:
     text wins. Roughly 1,400 files and 42,000 contributions, which is a few
     seconds -- cheap enough to do at build time rather than caching, and a
     cache would only go stale against the next sweep.
+
+    Read once per process (20 October 2026). By October the archive held
+    about 6,000 payloads and the read took 9-14 s, and the test suite builds
+    the vote tracker dozens of times in one process (tests/test_vote_tracker
+    alone spent four minutes re-reading the same files). The index is now
+    kept in memory, keyed on the glob, and reused only while the file list,
+    every file's size and its mtime are unchanged -- one stat per file, a
+    few milliseconds -- so a sweep that lands a payload, or a test that
+    writes one into a temporary root, is read afresh exactly as before.
+    Nothing is written to disk, and the dicts are shared read-only.
     """
 
+    _MEMO = {}          # pattern -> (fingerprint, text, meta)
+
     def __init__(self, root):
-        self.text = {}
-        self.meta = {}
         pattern = os.path.join(root, "data", "raw", "*", "hansard_search-*.json.gz")
         import glob
-        for path in glob.glob(pattern):
+        paths = glob.glob(pattern)       # read in glob order, as always
+        fingerprint = []
+        for path in sorted(paths):
+            try:
+                st = os.stat(path)
+            except OSError:
+                continue
+            fingerprint.append((path, st.st_size, st.st_mtime_ns))
+        fingerprint = tuple(fingerprint)
+        memo = RawHansard._MEMO.get(pattern)
+        if memo and memo[0] == fingerprint:
+            self.text, self.meta = memo[1], memo[2]
+            return
+        self.text = {}
+        self.meta = {}
+        for path in paths:
             try:
                 with gzip.open(path, "rt", encoding="utf-8") as fh:
                     payload = json.load(fh)
@@ -416,6 +441,7 @@ class RawHansard:
                         "debate": row.get("DebateSection") or "",
                         "debate_id": row.get("DebateSectionExtId") or "",
                     }
+        RawHansard._MEMO[pattern] = (fingerprint, self.text, self.meta)
 
     def __len__(self):
         return len(self.text)

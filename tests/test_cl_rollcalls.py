@@ -55,7 +55,7 @@ areas:
 """
 
 
-def test_taxonomy():
+def make_taxonomy():
     fd, path = tempfile.mkstemp(suffix=".yaml")
     with os.fdopen(fd, "w", encoding="utf-8") as fh:
         fh.write(TEST_TAXONOMY)
@@ -65,7 +65,7 @@ def test_taxonomy():
         os.unlink(path)
 
 
-TAX = test_taxonomy()
+TAX = make_taxonomy()
 
 
 class FakeClient:

@@ -203,8 +203,11 @@ class DeployTrackerTests(unittest.TestCase):
         29 Sept 2026): it must test the page about to ship. Run first, it
         tested the committed page, and a stale page blocked its own rebuild."""
         src = self._src()
-        self.assertLess(src.index("make_vote_tracker.py"), src.index("unittest discover"))
-        self.assertLess(src.index("unittest discover"), src.index("vercel@latest deploy"))
+        gate = "python3 -m pytest -q -n auto"      # in parallel since 20 October 2026
+        self.assertLess(src.index("make_vote_tracker.py"), src.index(gate))
+        self.assertLess(src.index(gate), src.index("vercel@latest deploy"))
+        # The runner has neither by default: the gate installs both.
+        self.assertIn("pytest-xdist==", src.split(gate, 1)[0])
 
     def test_a_missing_deploy_token_fails_loudly(self):
         """The Monday publish may skip the deploy; this workflow exists to deploy."""

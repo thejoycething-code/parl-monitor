@@ -4,6 +4,7 @@ import os
 import re
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -488,18 +489,22 @@ class FetchRetryTests(unittest.TestCase):
             if len(calls) == 1:
                 raise http.client.IncompleteRead(b"half")
             return Handle(b"whole segment")
-        hlsfetch.time = __import__("time")
-        got = hlsfetch._get("https://x/seg.ts", opener=opener)
+        # The backoff is asserted, not slept (20 October 2026: 1.5 s of
+        # real wall time for nothing the test reads).
+        with mock.patch("time.sleep") as slept:
+            got = hlsfetch._get("https://x/seg.ts", opener=opener)
         self.assertEqual(got, b"whole segment")
         self.assertEqual(len(calls), 2)
+        self.assertEqual([c.args for c in slept.call_args_list], [(1.5,)])
 
     def test_it_gives_up_after_the_retries(self):
         import http.client
         from src import hlsfetch
         def opener(req, timeout):
             raise http.client.IncompleteRead(b"")
-        with self.assertRaises(http.client.IncompleteRead):
+        with mock.patch("time.sleep") as slept, self.assertRaises(http.client.IncompleteRead):
             hlsfetch._get("https://x/seg.ts", retries=2, opener=opener)
+        self.assertEqual([c.args for c in slept.call_args_list], [(1.5,), (3.0,)])
 
 
 class CaptionOverlapTests(unittest.TestCase):

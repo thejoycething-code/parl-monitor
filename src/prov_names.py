@@ -40,6 +40,7 @@ date, the printed form, the member and the evidence.
 
 from __future__ import annotations
 
+import copy
 import os
 import re
 import unicodedata
@@ -295,12 +296,27 @@ def is_party_only(term):
 _ALIAS_FIELDS = ("printed", "member", "date", "document", "verified_against", "why")
 
 
+_RECORD_MEMO = {}       # path -> (the file's bytes, its parsed YAML)
+
+
 def load_record(prov, path=None):
-    """The province's section of config/prov_record.yaml ({} when none)."""
+    """The province's section of config/prov_record.yaml ({} when none).
+
+    Parsed once per content (20 October 2026). The New Brunswick reader asks
+    for its reviewed journal_urls once per sitting day, and each ask parsed
+    the whole file again: 0.15 s a time, 68 times in one collect, ten seconds
+    of a single test. The file is still read every time and parsed again
+    whenever its bytes differ, so an edit (or a test's own temporary record)
+    is seen at once; each caller gets its own deep copy, so nothing one
+    caller does to its section can reach another's."""
     path = path or RECORD
-    with open(path, encoding="utf-8") as fh:
-        raw = yaml.safe_load(fh) or {}
-    return (raw.get("provinces") or {}).get(prov) or {}
+    with open(path, "rb") as fh:
+        body = fh.read()
+    memo = _RECORD_MEMO.get(path)
+    if memo is None or memo[0] != body:
+        memo = (body, yaml.safe_load(body.decode("utf-8")) or {})
+        _RECORD_MEMO[path] = memo
+    return copy.deepcopy((memo[1].get("provinces") or {}).get(prov) or {})
 
 
 def load_aliases(prov, path=None):

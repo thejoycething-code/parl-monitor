@@ -78,6 +78,13 @@ class Unreachable:
     def set_host_throttle(self, host, seconds):
         pass
 
+    def _sleep(self, seconds):
+        """No real waits (20 October 2026): a robots.txt read that answers
+        503 is retried once after ROBOTS_5XX_WAIT (src/prov_fetch.read_robots,
+        which takes the client's own `_sleep` when it has one). Slept for
+        real, that was 10 s of wall time per test for nothing the test
+        asserts; the retry itself, and its verdict, are unchanged."""
+
 
 def quiet_guard(client):
     """The robots-guarded client the treaty body sources use (13 October
