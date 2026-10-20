@@ -602,3 +602,120 @@ Reader: `src/gov_doc_sources/ar.py` (run by `tools/country_gov_docs.py ar`), tes
 **Examples (listed, not on our ground)**: Ley 27828: Régimen de Zona Fría (law, Congreso de la Nación, 13 October); Resolución 297/2026 (regulation, ANSES, 15 October: the automatic proof of health checks for the pregnancy allowance).
 
 **Not attempted**: provincial gazettes (see `docs/argentina-regions-scope.md`).
+
+## Diputados roll calls re-tried; Senate backfill, bill links and false hits (21 October 2026, branch `ar-co-votes`)
+
+### Diputados roll calls: still no legitimate route
+
+Every route was tried again, one request at a time:
+
+| Route | From | Result |
+|---|---|---|
+| `votaciones.hcdn.gob.ar` (robots.txt first, through `src/robots_guard`) | laptop (London) | TLS handshake timed out, three patient attempts (150 s) |
+| the same | Mac Mini (read-only probe in /tmp, removed after) | TLS handshake timed out, three attempts |
+| the same | GitHub runner (the 17 October weekly's own log) | TLS handshake timed out |
+| `datos.hcdn.gob.ar` CKAN `package_search?q=votaciones` | laptop, one request | two datasets: "Votaciones Nominales" (resources last modified 3 February 2020, período 137) and "Expedientes" (2019); nothing newer |
+| third-party: the legislAr R package (La Década Votada) | GitHub API | last pushed January 2022 |
+| HCDN's own "actas de votación" | not tried | linked from `www.hcdn.gob.ar`, which AR4 keeps away from Claude sessions |
+
+So Diputados roll calls stay a known gap. The collector's weekly knock is
+unchanged (not a gap). No Diputados path was built: there is nothing
+reachable to build it on, from the UK or from GitHub. One slip to record:
+while checking routes, this session read `www.hcdn.gob.ar/robots.txt` once
+(through the monitor's client and UA) before re-reading AR4; nothing else on
+that host was requested.
+
+The 12 October request to HCDN's open-data office is unanswered. A
+follow-up, drafted for Chris to send himself (not sent):
+
+**To:** dtl.dgis@hcdn.gob.ar  **Cc:** dip@hcdn.gob.ar
+**Subject:** Seguimiento: datos abiertos de votaciones nominales de la Cámara de Diputados (consulta del 12 de octubre)
+
+Estimados/as:
+
+Les escribo para dar seguimiento a mi consulta del 12 de octubre sobre las
+votaciones nominales de la Honorable Cámara de Diputados de la Nación.
+
+Soy Chris Joyce, de CitizenGO. Mantenemos un monitor parlamentario sin fines
+comerciales que sigue la actividad legislativa a partir de fuentes oficiales
+y abiertas. Del Senado de la Nación ya leemos las actas de votación
+publicadas en su sitio; de la Cámara de Diputados leemos el registro de
+Proyectos Parlamentarios y la nómina de diputados en datos.hcdn.gob.ar, con
+una sola consulta por ejecución.
+
+Nos falta el voto de cada diputado en las votaciones nominales:
+
+1. El conjunto "Votaciones Nominales" de datos.hcdn.gob.ar llega hasta el
+   período 137 (sus recursos se actualizaron por última vez el 3 de febrero
+   de 2020). ¿Tienen previsto actualizarlo, o existe otro conjunto o archivo
+   descargable con las votaciones desde el período 141 (diciembre de 2023)
+   en adelante, con el voto y el bloque de cada diputado?
+2. El sitio votaciones.hcdn.gob.ar no completa la conexión segura desde
+   nuestros servidores (Reino Unido) ni desde servidores en Estados Unidos;
+   el sitio principal www.hcdn.gob.ar sí responde. ¿Se trata de una
+   restricción de acceso desde el exterior? De ser así, ¿existe una vía
+   autorizada para consultar esos datos, o podrían habilitar el acceso a
+   nuestro cliente, que se identifica como "CitizenGO-ParlMonitor/1.0"?
+3. Para no sobrecargar sus servidores: ¿hay un límite de consultas
+   documentado para la API de datos.hcdn.gob.ar que debamos respetar?
+
+Usaremos los datos tal como los publica la Cámara, citando la fuente
+("Fuente: Honorable Cámara de Diputados de la Nación"), y respetaremos
+cualquier condición que nos indiquen.
+
+Muchas gracias por su atención.
+
+Saludos cordiales,
+
+Chris Joyce
+CitizenGO
+
+
+### Senate: why 138 of 139 actas had no area, and what changed
+
+The 2026 roll calls are not on our ground: the labour reform (26 actas),
+the Banco Central charter (20), biofuels (10), Inocencia Fiscal II,
+property rights, the juvenile penal regime, trade and tax treaties,
+glaciers, nominations. The one acta with an area was a false hit: "culto*"
+(taxonomy-es area 8, tier 2) on the diplomats' promotions, which name the
+"Ministerio de Relaciones Exteriores, Comercio Internacional y Culto". The
+2023-2025 backfill found two more of the same kind: the ministry's older
+name "Relaciones Exteriores y Culto" on 34 consular expedientes, and Ley
+27.743's "Medidas Fiscales Paliativas" read as palliative care on 16 actas
+(area 2's notes say `paliativ*` was measured and dropped for Argentina, but
+the generated `config/taxonomy-es.yaml` still carries it untagged: a
+taxonomy fix for Chris to approve, not made here). The collector now strips
+those names before matching (`NEUTRAL_PHRASES`); the taxonomy is untouched.
+
+Bill linkage: 54 of the 139 stored 2026 actas named only an Orden del Día,
+never an expediente, so they could not inherit a bill's areas. The Orden's
+page lists its expedientes; it is now read once per Orden (`ar_reads`) and
+the actas linked.
+
+Backfill: the weekly now walks back to 2023 (AR6, which had never been
+run) a year at a time within its budget, and stops asking for a year once
+every acta on it is stored.
+
+**Measured, 21 October 2026** (scratch copy of store 309fb0a88efe; one live
+run, `--no-members --no-proyectos`, so no datos.hcdn.gob.ar request; 29.5
+minutes, 0 gaps): 354 actas listed for 2023-2026, 215 new (2023: 27, 2024:
+91, 2025: 97), 15,264 positions, 0 senators dropped; 330 expedientes and 212
+Ordenes del Día read; 42 stored actas linked to their bills; actas linked to
+at least one expediente 259 of 354 (2026: 117 of 139, from 75). After the
+false hits were removed: **8 actas on our ground, all 8 kept by the
+edition** (`member_profiles.vote_items`), every one on the vote page with
+its bloc split:
+
+| Date | Acta | Areas | Why |
+|---|---|---|---|
+| 2024-07-04, 2024-08-22 | Penal Code art. 139: abduction and sale of children | 12 | "comercialización de menores" (tier 1) |
+| 2024-09-26 (two) | Registro Nacional de Datos Genéticos widened (sexual offences) | 12 | its bill, "integridad sexual" |
+| 2023-09-28 | Ley Olimpia: digital violence against women | 5 | its bill, "violencia contra las mujeres" |
+| 2023-09-28 | health bills, including care after perinatal death | 1 | its bill, "muerte perinatal" |
+| 2024-04-18 | international agreements, with the Day of the Evangelical and Protestant Churches | 8 | "iglesias evangélicas" |
+| 2025-08-21 | DNU 340/25, the merchant navy's "régimen de excepción" | 7 | its bill, "régimen de excepción": a false hit (the term is El Salvador's state of exception), left to the judge |
+
+Verdicts (`src/vote_verdicts.plan`, read-only): 2 by the rules (the two
+Penal Code votes, from the drafted readings in `config/ar_stance.yaml`), 2
+procedural, 4 offered to the session judge. Nothing in 2026 is on our
+ground, which matches the scope's 9 October reading.

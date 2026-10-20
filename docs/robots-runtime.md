@@ -443,9 +443,9 @@ stored this week.
 
 | Collector | Host | Kind | Wrapped | Note |
 |---|---|---|---|---|
-| ar | www.senado.gob.ar | scraper | yes | actas, detalle, verExp, DatosAbiertos export pages; allowed |
+| ar | www.senado.gob.ar | scraper | yes | actas, detalle, verExp, ordenDelDiaResultadoLink (21 Oct 2026), DatosAbiertos export pages; allowed |
 | ar | datos.hcdn.gob.ar/api/ | API | API | CKAN |
-| ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known) |
+| ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known; TLS handshake timeout from the laptop and the Mini, 21 Oct 2026) |
 | au | data.openaustralia.org.au, handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | API only |
 | be | www.lachambre.be | scraper | yes | CRI, flwb pages; Crawl-delay 5 |
 | bo | diputados.gob.bo/wp-json, apisi.senado.gob.bo | scraper | yes | WordPress and SPA backends; allowed |

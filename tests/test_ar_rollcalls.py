@@ -79,6 +79,7 @@ def senate_pages(**extra):
              "detalleActa/2624": fixture("acta_2623.html"),
              "detalleActa/2847": fixture("acta_2473.html"),
              "verExp/": fixture("verexp_33-CD-2025.html"),
+             "ordenDelDiaResultadoLink/": fixture("orden_dia_402.html"),
              "SenadoresHistorico": fixture("senadores_historico.json")}
     pages.update(extra)
     return pages
@@ -292,12 +293,15 @@ class PullTests(unittest.TestCase):
 
     def test_a_refused_expediente_page_is_repaired_on_a_later_run(self):
         s = self.pull(FakeClient(senate_pages(), fail=("verExp/",)))
-        self.assertEqual(s["gaps"], 1)
+        # One refused page per expediente: the acta's own link, and the two
+        # its Orden del Día names (an acta linked only through its Orden).
+        untitled = self.conn.execute("SELECT COUNT(*) FROM ar_bills WHERE title IS NULL").fetchone()[0]
+        self.assertEqual((s["gaps"], untitled), (3, 3))
         self.assertEqual(self.conn.execute("SELECT title FROM ar_bills WHERE exp_key='sen/159-PE-2025'")
                          .fetchone(), (None,))
         client = FakeClient(senate_pages())
         self.pull(client)
-        self.assertEqual(len([c for c in client.calls if "verExp/" in c]), 1)
+        self.assertEqual(len([c for c in client.calls if "verExp/" in c]), untitled)
         self.assertIsNotNone(self.conn.execute(
             "SELECT title FROM ar_bills WHERE exp_key='sen/159-PE-2025'").fetchone()[0])
 
@@ -410,3 +414,80 @@ class WatchedTests(unittest.TestCase):
                                             wl_path=self.wl_path)
         self.assertEqual((n, gaps, len(missing)), (0, 1, 2))
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
+
+
+class OrdenAndBackfillTests(unittest.TestCase):
+    """21 October 2026: actas linked to their bills through the Orden del Día,
+    the Senate backfill to 2023, and the foreign ministry's name."""
+
+    def setUp(self):
+        self.conn = store()
+        self.tax = arr.load_terms(os.path.join(ROOT, "config", "no-such-taxonomy.yaml"))
+        self.wl = arr.empty_watchlist()
+        self.log = []
+
+    def test_an_orden_del_dia_lists_its_expedientes(self):
+        exps = arr.parse_orden_dia(fixture("orden_dia_402.html"))
+        self.assertEqual([e[0] for e in exps], ["sen/3-CD-2026", "sen/909-S-2026"])
+        self.assertEqual(arr.parse_orden_dia("<html>no table</html>"), [])
+
+    def test_an_orden_is_read_once_and_links_the_acta(self):
+        client = FakeClient(senate_pages())
+        arr.pull_senate(self.conn, client, TODAY, [2026], self.tax, self.wl, log=self.log.append)
+        od_calls = [c for c in client.calls if "ordenDelDia" in c]
+        self.assertEqual(len(od_calls), len(set(od_calls)))
+        linked = self.conn.execute("SELECT exp_keys FROM ar_divisions WHERE exp_keys LIKE "
+                                   "'%sen/909-S-2026%'").fetchall()
+        self.assertTrue(linked)
+        self.assertTrue(self.conn.execute("SELECT 1 FROM ar_reads WHERE kind='od'").fetchone())
+
+    def test_stored_actas_without_a_link_are_repaired(self):
+        pages = senate_pages()
+        pages.pop("ordenDelDiaResultadoLink/")
+        arr.pull_senate(self.conn, FakeClient(pages), TODAY, [2026], self.tax, self.wl,
+                        log=self.log.append)
+        unlinked = self.conn.execute("SELECT COUNT(*) FROM ar_divisions WHERE exp_keys='[]' AND "
+                                     "orders != '[]'").fetchone()[0]
+        self.assertGreater(unlinked, 0)
+        s = arr.pull_senate(self.conn, FakeClient(senate_pages()), TODAY, [], self.tax, self.wl,
+                            log=self.log.append)
+        self.assertEqual(s["relinked"], unlinked)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM ar_divisions WHERE exp_keys='[]' "
+                                           "AND orders != '[]'").fetchone()[0], 0)
+
+    def test_the_backfill_walks_back_and_stops_at_a_finished_year(self):
+        self.assertEqual(arr.senate_years(self.conn, "2026-10-21"), [2026, 2025, 2024, 2023])
+        self.assertEqual(arr.senate_years(self.conn, "2027-01-15"), [2027, 2026, 2025, 2024, 2023])
+        arr.pull_senate(self.conn, FakeClient(senate_pages()), "2026-10-21", [2025], self.tax,
+                        self.wl, log=self.log.append)
+        self.assertEqual(arr.senate_years(self.conn, "2026-10-21"), [2026, 2024, 2023])
+        # The current year is never marked finished.
+        arr.pull_senate(self.conn, FakeClient(senate_pages()), "2026-10-21", [2026], self.tax,
+                        self.wl, log=self.log.append)
+        self.assertIn(2026, arr.senate_years(self.conn, "2026-10-21"))
+
+    def test_the_foreign_ministry_is_not_worship(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "taxonomy-es.yaml")
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write('version: test\nareas:\n  8_religious_freedom:\n    tier1: []\n'
+                         '    tier2: ["culto*"]\nexclusions_global: []\n')
+            tax = arr.load_terms(path)
+        title = ("Acuerdos para el ascenso de diplomaticos pertenecientes al Ministerio de "
+                 "Relaciones Exteriores, Comercio Internacional y Culto.")
+        self.assertEqual(arr.classify_division(tax, self.wl, title, [])[1], [])
+        self.assertEqual(arr.classify_division(tax, self.wl, "Ley de libertad de culto", [])[1], [8])
+        self.assertEqual(arr.classify_bill(tax, self.wl, "sen/1-PE-2025", title.upper()).issue_areas, [])
+        older = "MINISTERIO DE RELACIONES EXTERIORES Y CULTO: REMITE NOTA ENVIADA POR EL CIUDADANO"
+        self.assertEqual(arr.classify_bill(tax, self.wl, "sen/422-OV-2018", older).issue_areas, [])
+
+    def test_ley_27743_is_not_palliative_care(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "taxonomy-es.yaml")
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write('version: test\nareas:\n  2_euthanasia:\n    tier1: []\n'
+                         '    tier2: ["paliativ*"]\nexclusions_global: []\n')
+            tax = arr.load_terms(path)
+        self.assertEqual(arr.classify_division(
+            tax, self.wl, "Medidas Fiscales Paliativas y Relevantes. Título V.", [])[1], [])
+        self.assertEqual(arr.classify_division(tax, self.wl, "Ley de cuidados paliativos", [])[1], [2])

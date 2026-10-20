@@ -309,14 +309,20 @@ def items_co(conn, since, until, wl):
                             areas_of(r["areas"]), r["tier"], w, r["status"], r["url"],
                             terms=r["matched_terms"]))
     for r in rows(conn, "SELECT * FROM co_divisions WHERE " + _win("date"), (since, until)):
-        w = (r["bill_key"] or "") in wl
+        w = (r["bill_key"] or "") in wl or (r["other_key"] or "") in wl
         if not on_ground(r["areas"], w):
             continue
         split = party_split(conn, "SELECT m.party, v.position FROM co_votes v LEFT JOIN co_members m "
                                   "USING (member_key) WHERE v.division_key=?", (r["division_key"],))
         n = sum(a + b for a, b in split.values())
-        out.append(vote_item("co", r["division_key"], r["date"], r["question"], r["areas"], None, w,
-                             r["yes"], r["no"], split=split, positions=n, terms=r["matched_terms"]))
+        # The question names the bill by number only; its title (looked up by
+        # tools/co_rollcalls.py, 21 October 2026) says what was voted on.
+        title = r["question"]
+        if r["bill_title"]:
+            title = "{0}: {1}".format(title.rstrip(" :."), r["bill_title"])
+        out.append(vote_item("co", r["division_key"], r["date"], title, r["areas"], r["tier"], w,
+                             r["yes"], r["no"], split=split, positions=n, terms=r["matched_terms"],
+                             refs=[r["bill_title"]] if r["bill_title"] else None))
     return out
 
 

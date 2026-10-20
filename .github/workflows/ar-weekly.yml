@@ -20,7 +20,9 @@ on:
       senate_backfill:
         # AR6 (Chris, 10 October 2026): store the 2024 and 2025 Senate actas
         # once. Dispatch with this ticked; the budget stops the run cleanly
-        # and a second dispatch finishes what remains.
+        # and a second dispatch finishes what remains. Since 21 October 2026
+        # every weekly walks back to 2023 on its own (ar_rollcalls.senate_years);
+        # the box only names the years explicitly.
         description: "Also read the 2024 and 2025 Senate actas (AR6 one-off backfill)"
         type: boolean
         default: false
@@ -91,8 +93,11 @@ jobs:
     # a run, newest first: the backfill to March 2024 (32 months) finishes
     # over about eight Saturdays, each reading the last 45 days first. The
     # Senate side reads the current year's actas, one detail page per new
-    # acta. The 2024 and 2025 Senate actas are a one-off backfill by hand
-    # (--years 2024 2025 2026), as measured in docs/argentina-scope.md.
+    # acta, then (since 21 October 2026) walks back a year at a time to 2023
+    # within the budget until each earlier year is wholly stored, linking
+    # actas that name only an Orden del Día through its page. Diputados roll
+    # calls stay out of reach from here too (votaciones.hcdn.gob.ar timed out
+    # in the TLS handshake on this runner on 17 October 2026).
     timeout-minutes: 60
     env:
       PYTHONUNBUFFERED: "1"

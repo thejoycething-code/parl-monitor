@@ -25,8 +25,9 @@
 # so a gap turns the GitHub step red and the failure alert hears of it.
 #
 # Diputados roll calls are NOT collected (votaciones.hcdn.gob.ar refuses every
-# client we have tried; docs/argentina-scope.md). The collector says so in one
-# line each run and does not count it as a gap.
+# client we have tried, re-tried from the laptop and the Mini on 21 October
+# 2026; the open-data set stops in 2019; docs/argentina-scope.md). The
+# collector says so in one line each run and does not count it as a gap.
 #
 # THE EDITION (10 October 2026): after the collector, the Argentine weekly
 # edition (tools/ar_monitor.py, src/editions/ar.py on
@@ -50,7 +51,10 @@ if [ "${AR_RECLASSIFY:-}" = "true" ]; then
 fi
 rc=0
 # AR6 (10 October 2026): AR_SENATE_BACKFILL=true also reads the 2024 and 2025
-# Senate actas (a one-off; the weekly reads the current year only).
+# Senate actas. Since 21 October 2026 the weekly does this on its own: after
+# the current year it walks back to 2023 (tools/ar_rollcalls.py senate_years),
+# a year at a time within the budget, until each earlier year is wholly
+# stored, and links actas that name only an Orden del Día to their bills.
 years=()
 if [ "${AR_SENATE_BACKFILL:-}" = "true" ]; then
   years=(--years 2024 2025 "$(date -u +%Y)")
