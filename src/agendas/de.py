@@ -30,6 +30,16 @@ at run time through the robots guard:
     the feed's publication stamp; classified on the agenda PDF's text, read
     for the sittings inside the window only (at most MAX_PDFS).
 
+  * THE SITTING WEEKS (19 October 2026): the Bundestag's Sitzungskalender
+    for the year (www.bundestag.de/parlament/plenum/sitzungskalender, which
+    links each year's page, e.g. /bt2026-1084980: "Oktober 05.10. -
+    09.10.2026 12.10. - 16.10.2026 November 02.11. - 06.11.2026 ..."), two
+    requests. In a week that is not a sitting week the "kommende Woche" PDF
+    answers HTTP 400 (measured 19 October 2026, between the sitting weeks of
+    12-16 October and 2-6 November); the calendar says so, so that is a note
+    ("not a sitting week; the next is 2 to 6 November"), not a gap. A 400 in
+    a week the calendar lists as sitting stays a gap.
+
 Refs are BT-Drucksache numbers ('21/8412'). No store table is keyed by them
 (de_vorgaenge is keyed by DIP's Vorgang id), so BILLS is None and a point is
 on our ground by its own words; config/watchlist-de.yaml is empty.
@@ -51,6 +61,9 @@ FEED = "de-agenda"
 PLENARY = "https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf"
 RSS = "https://www.bundestag.de/static/appdata/includes/rss/tagesordnungen.rss"
 MAX_PDFS = 20
+CALENDAR_INDEX = "https://www.bundestag.de/parlament/plenum/sitzungskalender"
+_CAL_LINK = re.compile(r'href="(/parlament/plenum/sitzungskalender/bt(\d{4})-\d+)"')
+_CAL_WEEK = re.compile(r"(\d{2})\.(\d{2})\.\s*-\s*(\d{2})\.(\d{2})\.(\d{4})")
 
 MONTHS = {"januar": 1, "februar": 2, "märz": 3, "maerz": 3, "april": 4, "mai": 5, "juni": 6,
           "juli": 7, "august": 8, "september": 9, "oktober": 10, "november": 11,
@@ -227,6 +240,60 @@ def parse_committees(xml_text):
     return out
 
 
+def calendar_links(page):
+    """{year: path} of the yearly Sitzungskalender pages the index links."""
+    return {int(y): path for path, y in _CAL_LINK.findall(page or "")}
+
+
+def sitting_weeks(page):
+    """[(first, last)] ISO dates of every sitting week a yearly page lists."""
+    out = []
+    for d1, m1, d2, m2, y in _CAL_WEEK.findall(page or ""):
+        y2 = int(y)
+        y1 = y2 - 1 if int(m1) > int(m2) else y2
+        try:
+            out.append((datetime.date(y1, int(m1), int(d1)).isoformat(),
+                        datetime.date(y2, int(m2), int(d2)).isoformat()))
+        except ValueError:
+            continue
+    return sorted(set(out))
+
+
+def read_calendar(client, today):
+    """The sitting weeks of this year and next, as far as published; [] when
+    the calendar cannot be read (a gap the caller records)."""
+    index = client.get_text(CALENDAR_INDEX, FEED, "sitzungskalender")
+    year = int(today[:4])
+    weeks = []
+    for y, path in sorted(calendar_links(index).items()):
+        if y in (year, year + 1):
+            weeks += sitting_weeks(client.get_text("https://www.bundestag.de" + path, FEED,
+                                                   "sitzungskalender-{0}".format(y)))
+    return sorted(set(weeks))
+
+
+def week_state(weeks, today):
+    """(sitting this week or the coming one: bool, the next sitting week
+    (first, last) on or after today or None)."""
+    t = datetime.date.fromisoformat(today)
+    monday = t - datetime.timedelta(days=t.weekday())
+    coming = monday + datetime.timedelta(days=7)
+    spans = [(datetime.date.fromisoformat(a), datetime.date.fromisoformat(b)) for a, b in weeks]
+
+    def overlaps(start):
+        return any(a <= start + datetime.timedelta(days=4) and b >= start for a, b in spans)
+    sitting = overlaps(monday) or overlaps(coming)
+    nxt = next(((a.isoformat(), b.isoformat()) for a, b in spans if b >= t), None)
+    return sitting, nxt
+
+
+def _span(first, last):
+    """'2 to 6 November' (the edition's English), '30 November to 4 December'."""
+    a, b = datetime.date.fromisoformat(first), datetime.date.fromisoformat(last)
+    return ("{0} to {1} {2}".format(a.day, b.day, b.strftime("%B")) if a.month == b.month else
+            "{0} {1} to {2} {3}".format(a.day, a.strftime("%B"), b.day, b.strftime("%B")))
+
+
 def pdf_text(client, url, slug):
     import pypdf
     blob = client.get_bytes(url, FEED, slug)
@@ -244,6 +311,12 @@ def fetch(client, today, days, log=print):
     until = (datetime.date.fromisoformat(today) + datetime.timedelta(days=days)).isoformat()
     points, gaps, notes = [], [], []
     try:
+        weeks = read_calendar(client, today)
+    except Exception as exc:                       # noqa: BLE001 - FetchError or a changed page
+        weeks = []
+        gaps.append("Sitzungskalender: {0}".format(str(exc)[:120]))
+    sitting, nxt_week = week_state(weeks, today) if weeks else (None, None)
+    try:
         text = pdf_text(client, PLENARY, "plenary-kommende-woche")
         got = [p for p in parse_plenary(text) if p["date"] and today <= p["date"] <= until]
         points += got
@@ -251,7 +324,14 @@ def fetch(client, today, days, log=print):
             notes.append("the plenary Tagesordnung names no sitting ahead (a week without "
                          "plenary sittings)")
     except (FetchError, ValueError) as exc:
-        gaps.append("plenary Tagesordnung: {0}".format(str(exc)[:120]))
+        if sitting is False and ("400" in str(exc) or "404" in str(exc)):
+            # Between sitting weeks the fixed address answers 400 (19 October 2026).
+            notes.append("not a sitting week (the Sitzungskalender's next is {0}), so no "
+                         "plenary Tagesordnung for the coming week is published".format(
+                             _span(*nxt_week)) if nxt_week else
+                         "not a sitting week, so no plenary Tagesordnung for the coming week")
+        else:
+            gaps.append("plenary Tagesordnung: {0}".format(str(exc)[:120]))
     except Exception as exc:                       # noqa: BLE001 - pypdf's own errors
         gaps.append("plenary Tagesordnung unreadable: {0}".format(str(exc)[:120]))
     try:
@@ -295,7 +375,8 @@ def fetch(client, today, days, log=print):
                                    refs=refs, url=url, status=open_,
                                    text=" ".join((text or "").split())[:20000] or title))
     plenary = sorted(p["date"] for p in points if p["kind"] == "plenary")
-    next_sitting = plenary[0] if plenary else None
+    next_sitting = plenary[0] if plenary else (nxt_week[0] if nxt_week and nxt_week[0] >= today
+                                               else None)
     log("de-agenda: {0} plenary point(s), {1} committee sitting(s) in the window".format(
         sum(1 for p in points if p["kind"] == "plenary"),
         sum(1 for p in points if p["kind"] != "plenary")))

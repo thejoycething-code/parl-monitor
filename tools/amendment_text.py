@@ -44,6 +44,8 @@ from src import amendtext, db  # noqa: E402
 
 COUNTRIES = ("de", "fr", "nl", "it", "pt", "es", "br")
 
+COUNTRIES += ("pl", "be", "at", "ch", "sk")      # Europe, 19 October 2026 (src/amendtext_<cc>.py)
+
 
 def make_reader(cc, client=None, log=print):
     mod = importlib.import_module("src.amendtext_{0}".format(cc))

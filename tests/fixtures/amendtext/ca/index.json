@@ -40,7 +40,9 @@
    "status": "ok"
   },
   "senate-43-2-554295": {
-   "applied": [],
+   "applied": [
+    2
+   ],
    "areas": [
     2
    ],
