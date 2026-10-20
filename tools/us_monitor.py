@@ -397,7 +397,14 @@ def coming_up(conn, today):
     last_ours = len(scheduled_rows(conn, "s.chamber='house' AND s.kind='floor' AND "
                                          "s.status='listed' AND s.week_of=?",
                                    (last_list[0],))) if last_list else 0
-    return {"first": lo, "last": hi, "weeks": weeks, "floor": floor,
+    try:
+        clerk = conn.execute("SELECT note FROM us_schedule_weeks WHERE chamber='house' AND source='clerk' "
+                             "AND week_of >= ? ORDER BY last_seen DESC, week_of LIMIT 1",
+                             (weeks[0],)).fetchone()
+    except sqlite3.Error:
+        clerk = None
+    return {"clerk": clerk[0] if clerk else None,
+            "first": lo, "last": hi, "weeks": weeks, "floor": floor,
             "house_cmte": week_status(conn, "house", "committees", weeks),
             "senate_floor": week_status(conn, "senate", "floor", weeks),
             "senate_cmte": week_status(conn, "senate", "committees", weeks),
@@ -424,11 +431,24 @@ def sitting_note(note):
         return oneline(note)
 
 
+def floor_when(r):
+    """'Monday 14 September' when the Majority Leader's schedule dates the item
+    ('from Tuesday 15 September, with the balance of the week' when it says
+    so), else 'week of 14 September' (tools/us_schedule.py, 20 October 2026)."""
+    keys = r.keys() if hasattr(r, "keys") else []
+    if r["date"]:
+        note = (r["day_note"] if "day_note" in keys else None) or ""
+        if "BALANCE OF THE WEEK" in note.upper():
+            return "from {0}, with the balance of the week".format(long_date(r["date"]))
+        return long_date(r["date"])
+    return "week of {0}".format(long_date(r["week_of"], weekday=False))
+
+
 def floor_line(r, names):
     label = bill_label(r["bill_key"])
-    return "- {0} [{1}]({2}) {3}: week of {4}, {5}. *Areas: {6}.*{7}".format(
+    return "- {0} [{1}]({2}) {3}: {4}, {5}. *Areas: {6}.*{7}".format(
         score_mark(r["triage_score"]), label, bill_url(r["bill_key"]),
-        clip(r["bill_title"] or r["text"], 90), long_date(r["week_of"], weekday=False),
+        clip(r["bill_title"] or r["text"], 90), floor_when(r),
         CATEGORY_LABEL.get(r["category"], r["category"] or "listed"), _sched_areas(r, names),
         " [Text]({0})".format(r["doc_url"]) if r["doc_url"] else "")
 
@@ -457,8 +477,10 @@ def render_coming_up(conn, today, names):
     out = ["{0}: {1} to {2}".format(head, long_date(c["first"], weekday=False),
                                     long_date(c["last"], weekday=False)), "",
            "*What is scheduled on our ground. The House floor list is the Majority Leader's "
-           "for the week and never says which day a bill comes up; committee meetings carry "
+           "for the week; his weekly schedule gives the day where it names one (often only "
+           "Monday, then \"Tuesday and the balance of the week\"). Committee meetings carry "
            "their date. A meeting can be postponed or cancelled after this was read.*", ""]
+    clerk = c.get("clerk")
     # House floor
     if _house_out(c):
         last = c["last_list"]
@@ -467,7 +489,8 @@ def render_coming_up(conn, today, names):
                                     " Its last list, for the week of {0}, held {1} item(s), "
                                     "{2} on our ground.".format(
                                         long_date(last[0], weekday=False), last[1] or 0,
-                                        c["last_ours"]) if last else ""))
+                                        c["last_ours"]) if last else "") +
+                   (" The Clerk records its next sitting: {0}.".format(sitting_note(clerk)) if clerk else ""))
     else:
         listed = [w for w in c["weeks"] if c["floor"].get(w, ("",))[0] == "listed"]
         counts = "; ".join("week of {0}: {1} item(s)".format(long_date(w, weekday=False),

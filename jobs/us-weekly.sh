@@ -218,7 +218,11 @@ fi
 
 # The week ahead, after the bills (its rows join us_bills for areas) and
 # before the edition that prints it. Non-zero means a gap, recorded in the
-# store and said in the edition; it never stops the week's edition.
+# store and said in the edition; it never stops the week's edition. Since 20
+# October 2026 it also dates the House floor items by the Majority Leader's
+# weekly schedule, reads the Clerk's next sitting and, from govinfo's
+# Congressional Record, the Senate's next sitting and program (answers the
+# Mini, unlike senate.gov): four or five requests more.
 python3 tools/us_schedule.py "${SENATE_ARGS[@]}" | tee "$LOG/us-schedule.log" \
   || echo "  [gap] the week ahead stopped early; the edition says what it has"
 
