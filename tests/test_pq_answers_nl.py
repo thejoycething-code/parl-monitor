@@ -211,7 +211,7 @@ class FetchTests(unittest.TestCase):
 
 
 class CandidateTests(unittest.TestCase):
-    def test_written_on_ground_only(self):
+    def test_on_ground_only_written_and_oral(self):
         conn = db.init_db(db.connect(":memory:"))
         rows = [("2026Z1", "written", "2026-10-01", "Abortus", json.dumps([1])),
                 ("2026Z2", "written", "2026-10-02", "Wegen", "[]"),
@@ -220,7 +220,8 @@ class CandidateTests(unittest.TestCase):
             conn.execute("INSERT INTO nl_questions (question_id, kind, date, title, areas) "
                          "VALUES (?,?,?,?,?)", (qid, kind, date, title, areas))
         got = nl.NetherlandsReader(None).candidates(conn)
-        self.assertEqual([r["key"] for r in got], ["2026Z1"])
+        # oral questions too since 20 October 2026 (the vragenuur's verslag)
+        self.assertEqual([r["key"] for r in got], ["2026Z1", "2026Z3"])
         self.assertEqual(got[0]["title"], "Abortus")
 
 

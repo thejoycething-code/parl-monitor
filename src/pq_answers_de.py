@@ -619,25 +619,29 @@ def oral_from_protocol(xml_bytes, number, asker=None):
                          len(turns), len(b["supplementaries"]))]}
 
 
-class _OralGermany(GermanyPQReader):
-    def _oral(self, pf, numbers, asker):
-        url = pf.get("xml_url")
-        if not url:
-            return {"why": "DIP gives no XML for Plenarprotokoll {0}".format(pf.get("dokumentnummer"))}
-        if not numbers:
-            return {"why": "DIP gives no question number"}
-        cache = self.__dict__.setdefault("_xml", {})
-        try:
-            if url not in cache:
-                cache[url] = self.client.get_bytes(url, FEED, "pp-xml-" + url.rsplit("/", 1)[-1], archive=False)
-        except Exception as exc:                        # noqa: BLE001
-            return {"why": "the Plenarprotokoll XML: {0}".format(str(exc)[:120])}
-        got = [oral_from_protocol(cache[url], n, asker) for n in numbers]
-        if all(g.get("answer_text") for g in got):
-            first = got[0]
-            return dict(first, answer_text="\n\n".join(dict.fromkeys(g["answer_text"] for g in got)))
-        return {"why": "; ".join(g["why"] for g in got if g.get("why"))}
+def _oral(self, pf, numbers, asker):
+    """{question_text, answer_text, answered, answerer, refs} or {why}: a Mündliche
+    Frage answered orally, from the Plenarprotokoll XML DIP links."""
+    url = pf.get("xml_url")
+    if not url:
+        return {"why": "DIP gives no XML for Plenarprotokoll {0}".format(pf.get("dokumentnummer"))}
+    if not numbers:
+        return {"why": "DIP gives no question number"}
+    cache = self.__dict__.setdefault("_xml", {})
+    try:
+        if url not in cache:
+            cache[url] = self.client.get_bytes(url, FEED, "pp-xml-" + url.rsplit("/", 1)[-1], archive=False)
+    except Exception as exc:                        # noqa: BLE001
+        return {"why": "the Plenarprotokoll XML: {0}".format(str(exc)[:120])}
+    got = [oral_from_protocol(cache[url], n, asker) for n in numbers]
+    if all(g.get("answer_text") for g in got):
+        first = got[0]
+        return dict(first, answer_text="\n\n".join(dict.fromkeys(g["answer_text"] for g in got)))
+    return {"why": "; ".join(g["why"] for g in got if g.get("why"))}
+
+
+GermanyPQReader._oral = _oral
 
 
 def make_reader(client):
-    return _OralGermany(client)
+    return GermanyPQReader(client)

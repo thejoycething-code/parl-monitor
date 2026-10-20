@@ -154,7 +154,8 @@ IC_LINK = "https://www.internetconsultatie.nl/{0}"                     # for peo
 WGK_EVENT_DAYS = 8             # the week since the last weekly run, and a day's overlap
 WGK_MAX_FICHES = 200          # 161 changed in the 7 working days to 20 October 2026
 WGK_SECONDS = 240             # the fiche reads stop starting after this (about 1 to 2.6 s each)
-_WGK_NS = {"dcterms": "http://purl.org/dc/terms/", "wk": "http://standaarden.overheid.nl/wk/terms/"}
+_DCT = "{http://purl.org/dc/terms/}"                 # ElementTree's Clark notation: names, never fetched
+_WK = "{http://standaarden.overheid.nl/wk/terms/}"
 
 
 def wgk_changed(events_xml):
@@ -163,7 +164,7 @@ def wgk_changed(events_xml):
 
 
 def _wtxt(el, path):
-    x = el.find(path, _WGK_NS)
+    x = el.find(path.replace("dcterms:", _DCT).replace("wk:", _WK))
     return (x.text or "").strip() if x is not None and x.text else None
 
 
@@ -183,7 +184,7 @@ def parse_wgk(xml_text):
         for m in fase.iter("mijlpaal"):
             miles.append((fase.get("faseTitel"), _wtxt(m, "mijlpaalTitel"), _wtxt(m, "mijlpaalDatum")))
     ic_ref = None
-    for p in root.iter("{http://purl.org/dc/terms/}isPartOf"):
+    for p in root.iter(_DCT + "isPartOf"):
         mm = re.search(r"internetconsultatie\.nl/([\w-]+)", p.get("resourceIdentifier") or "")
         if mm:
             ic_ref = mm.group(1)
