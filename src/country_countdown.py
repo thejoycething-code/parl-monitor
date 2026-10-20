@@ -334,7 +334,7 @@ def secondary_leg_items(conn, cc, today, until, wl):
                      watch_key=watch[0] if watch else None)
         scrutiny = r["deadline_step"] == "scrutiny_deadline"
         it.update(where=(r["house"] or DEADLINE).upper() if scrutiny else govt_tag(r["body"]),
-                  detail=secondary_leg.deadline_words(r["deadline_step"]),
+                  detail=secondary_leg.deadline_words(r["deadline_step"], cc=cc),
                   extra=ce.clean(r["body"]) or None, keys=refs, deadline=True,
                   gov_doc_ids=["gov:" + x for x in refs])
         out.append(it)
