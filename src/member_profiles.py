@@ -38,9 +38,15 @@ leave out is not in a profile. Bills and questions use the same test the
 adapters use: stored areas (migration matched but hidden, as everywhere) or
 a watchlist key.
 
-NO VERDICTS. Which way a vote cut for our side is a signed human judgement
-(config/<cc>_stance.yaml, 5CA) that no new country has yet. A profile shows
-what the record says each member did and never colours it.
+VERDICTS (20 October 2026, src/vote_verdicts.py). Which way a vote cut for
+our side is a signed human judgement (config/<cc>_stance.yaml, 5CA) where a
+reading is confirmed; elsewhere, since Christopher's "Apply scores for me
+based on our settled positions. No human check needed.", an AUTOMATIC
+verdict read from config/settled_positions.yaml by rules or the free
+session judge. A recorded Yes or No on a vote with either is marked "with
+us" or "against us" and tallied, and an automatic one says so on every line
+("AUTOMATIC verdict ..., not signed off"). A DERIVED (X5) position is never
+marked; a vote with neither shows the record only.
 
 PARTY AT THE VOTE, three bases, always stated (X5, X6):
   * at_vote   the vote record names the party or group (PL, IT, CH, FR, ES,
@@ -1023,6 +1029,7 @@ def build(conn, cc, today, config_dir=None, since_vote=False):
     wl = watchlist(cc, config_dir)
     unresolved = unmatched = 0
     items = vote_items(conn, cc, today, config_dir) if spec.positions else []
+    verdicts = verdicts_of(conn, cc, config_dir) if items else {}
     for it in items:
         div = it.get("division") or it["key"]
         div_rows = []
@@ -1046,6 +1053,7 @@ def build(conn, cc, today, config_dir=None, since_vote=False):
             m.votes.append(v)
             div_rows.append(v)
         attach_derived_line(spec, div_rows)
+        attach_verdict(spec, div_rows, verdicts.get(str(div)))
     if spec.vote_parties:
         for mid, name, party, first, last in _rows(conn, spec.vote_parties):
             m = ros.resolve(mid, name, make_stub=False)
@@ -1127,6 +1135,38 @@ def attach_derived_line(spec, rows):
         if v["party"] in line and s_ in ("yea", "nay"):
             v["party_majority"] = line[v["party"]]
             v["derived_line"] = "with" if s_ == line[v["party"]] else "against"
+
+
+def verdicts_of(conn, cc, config_dir=None):
+    """{division key: verdict} from src/vote_verdicts.combined (a signed
+    reading, else an AUTOMATIC verdict from our settled positions); {} for a
+    country it does not cover or on any failure: a profile never fails on it."""
+    from src import vote_verdicts as vv
+    if cc not in vv.countries():
+        return {}
+    try:
+        return vv.combined(conn, cc, config_dir)
+    except Exception:
+        return {}
+
+
+def attach_verdict(spec, rows, verdict):
+    """`with_us` ('with' | 'against') on each RECORDED Yes or No of one
+    division with a verdict, with `verdict_automatic` and `verdict_basis`;
+    never on a DERIVED (X5) position."""
+    if not verdict or not rows:
+        return
+    from src import party_line as pl
+    from src import vote_verdicts as vv
+    side = pl.side_for(spec.cc)
+    for v in rows:
+        if v["derived"]:
+            continue
+        w = vv.with_us(verdict, side(v["position"]))
+        if w:
+            v["with_us"] = w
+            v["verdict_automatic"] = bool(verdict["automatic"])
+            v["verdict_basis"] = verdict["basis"]
 
 
 def service_context(conn, cc, ros):
@@ -1320,6 +1360,10 @@ def vote_row(spec, v):
         marks.append(line)
     if v.get("derived_line") == "against":
         marks.append("**against their party's majority** (derived from the roll call)")
+    if v.get("with_us"):
+        marks.append("**{0} us** ({1})".format(
+            v["with_us"], "AUTOMATIC verdict from our settled positions, {0}, not signed off".format(
+                v.get("verdict_basis")) if v.get("verdict_automatic") else "confirmed reading"))
     meant = meaning_of(spec, v)
     if meant:
         marks.append(meant)
@@ -1386,7 +1430,8 @@ def render_member(data, m, sample=False):
     if sample:
         out += ["**{0}**: built from a scoping store, never published.".format(SAMPLE_MARK), ""]
     out.append("{0}{1}. From the parliamentary monitor's store; positions are as the record "
-               "gives them, never a verdict. Index: [{2} members](index.md).".format(
+               "gives them, marked with us or against us only where a vote has a verdict. "
+               "Index: [{2} members](index.md).".format(
                    name, ", " + md(m.chamber) if m.chamber else "", name))
     out.append("")
     listed = spec.listed_label if spec.basis == "as_listed" else "latest seen in the member list"
@@ -1448,6 +1493,15 @@ def render_member(data, m, sample=False):
                        "with their party's majority {1}, against it {2}.".format(
                            sum(derived_lines.values()), derived_lines.get("with", 0),
                            derived_lines.get("against", 0)))
+        from src import party_line as pl
+        wus = pl.with_us_counts(m.votes)
+        if wus:
+            out.append("With us or against us, on the {0} recorded vote(s) with a verdict: with us "
+                       "{1}, against us {2}{3}.".format(
+                           wus.get("with", 0) + wus.get("against", 0), wus.get("with", 0),
+                           wus.get("against", 0),
+                           " ({0} of them on AUTOMATIC verdicts from our settled positions, not "
+                           "signed off)".format(wus["automatic"]) if wus.get("automatic") else ""))
         out += ["", "{0}:".format("Every vote" if len(m.votes) <= MAX_VOTES_SHOWN else
                                   "The latest {0}".format(MAX_VOTES_SHOWN)), "",
                 "| Date | Position | Party at the vote | Vote | Areas |",

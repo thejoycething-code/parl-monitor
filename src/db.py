@@ -1249,6 +1249,25 @@ CREATE TABLE IF NOT EXISTS vote_meanings (
   made_on TEXT,
   PRIMARY KEY (cc, division_key)
 );
+CREATE TABLE IF NOT EXISTS vote_verdicts (
+  -- AUTOMATIC "with us" verdicts for the countries' recorded votes on our
+  -- ground (src/vote_verdicts.py, tools/vote_verdicts.py; 20 October 2026):
+  -- which lobby was with CitizenGO, read from config/settled_positions.yaml
+  -- by rules or by the free session judge (no API spend). Never signed off:
+  -- a signed reading in config/<cc>_stance.yaml always wins.
+  cc TEXT NOT NULL,
+  division_key TEXT NOT NULL,
+  with_us_side TEXT,                -- 'yes' | 'no'; NULL = judged unclear
+  basis TEXT NOT NULL,              -- 'rules' | 'judge'
+  confidence TEXT,                  -- 'high' | 'medium'
+  position_area INTEGER,
+  reason TEXT,
+  rule TEXT,
+  positions_version TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'automatic',
+  made_on TEXT,
+  PRIMARY KEY (cc, division_key)
+);
 CREATE TABLE IF NOT EXISTS country_whylines (
   -- The short lines the country editions and their staff home pages carry
   -- (src/country_whylines.py, tools/country_whylines.py; 19 October 2026):
@@ -2311,6 +2330,7 @@ TABLES = (
     "prov_scores",
     "edition_scores",
     "vote_meanings",
+    "vote_verdicts",
     "country_whylines",
     "ca_judgments",
     "ca_leave",

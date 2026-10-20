@@ -113,6 +113,19 @@ python3 tools/country_drive.py --ready-only || echo "  [gap] country-drive: some
 # judge writes the lines the rules could not (YES/NO, tools/vote_meanings.py).
 python3 tools/vote_meanings.py --rules || echo "  [gap] the vote-meaning rules failed for a country"
 
+# THE AUTOMATIC VOTE VERDICTS (20 October 2026; src/vote_verdicts.py,
+# config/settled_positions.yaml; Chris: "Apply scores for me based on our
+# settled positions. No human check needed."): first the rule verdicts
+# (offline, seconds) for every country's votes on our ground, after the 5CA
+# step above so a reading confirmed today is followed; then, after the
+# why-lines, the session judge reads what the rules could not, within a
+# weekly budget of its own (VOTE_VERDICTS_MAX, 150, in sessions of 25), so it
+# never starves the editions' scores, the meanings or the why-lines. Before
+# the vote pages and the store, and well before the Monday publish. Every
+# verdict is AUTOMATIC, not signed off, and every page says so. On a judge
+# gap the rule verdicts still go out with the store.
+python3 tools/vote_verdicts.py --rules || echo "  [gap] the vote-verdict rules failed for a country"
+
 rc=0
 MAX="${SESSION_JUDGE_MAX:-100}"
 JLOG=$(mktemp "${TMPDIR:-/tmp}/editions-judge.XXXXXX")
@@ -161,6 +174,12 @@ else
   # 21 to 63 in a sitting week and none in a recess; about 150 at worst.
   SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import country_whylines; print(country_whylines.PROMPT)')" \
     bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-200}" 20 || rc=1
+  # The automatic vote verdicts the rules could not make (above): a budget of
+  # their own. Backlog on store b6cae1adfaf0 (20 October 2026): about 3,900
+  # votes on our ground across 26 countries wait for the judge, so 150 a week
+  # clears it in about six months; newest, watched and tier-1 votes first.
+  SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import vote_verdicts; print(vote_verdicts.VERDICT_PROMPT)')" \
+    bash tools/session_judge.sh tools/vote_verdicts.py "${VOTE_VERDICTS_MAX:-150}" 25 || rc=1
   # AUSTRALIA AND CANADA (20 October 2026): their editions are rendered by
   # their own monitors (tools/au_monitor.py, Fridays; tools/ca_monitor.py,
   # Tuesdays), not by edition_judge --rerender, so when the why-lines above

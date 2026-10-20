@@ -125,3 +125,32 @@ def counts(votes):
         if k in ("with", "against"):
             out[k] = out.get(k, 0) + 1
     return out
+
+
+# --- with us or against us (20 October 2026, src/vote_verdicts.py) -------------------------
+#
+# A party's DERIVED line on a vote set beside the vote's verdict: a signed
+# reading, or an AUTOMATIC verdict from our settled positions
+# (config/settled_positions.yaml), which every page labels as automatic.
+# The line is still arithmetic on the roll call, never a whip.
+
+def with_us_line(line, verdict):
+    """{party: 'with' | 'against'} from majorities() and one vote's verdict
+    ({'side': 'yes' | 'no', ...}); {} without a verdict."""
+    if not verdict or verdict.get("side") not in ("yes", "no"):
+        return {}
+    ours = "yea" if verdict["side"] == "yes" else "nay"
+    return {p: ("with" if s == ours else "against") for p, s in line.items()}
+
+
+def with_us_counts(votes):
+    """{'with': n, 'against': n, 'automatic': n} over vote dicts carrying
+    `with_us` ('with' | 'against') and `verdict_automatic`."""
+    out = {}
+    for v in votes:
+        k = v.get("with_us")
+        if k in ("with", "against"):
+            out[k] = out.get(k, 0) + 1
+            if v.get("verdict_automatic"):
+                out["automatic"] = out.get("automatic", 0) + 1
+    return out

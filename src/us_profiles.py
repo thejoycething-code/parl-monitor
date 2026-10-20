@@ -30,6 +30,16 @@ the page cannot colour what was never signed, structurally (the EU tracker's
 gate). Unsigned divisions carry `reading: "awaiting sign-off"` and nothing
 from the drafted entry, not even its drafted wording of what a Yea meant.
 
+AUTOMATIC VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher:
+"Apply scores for me based on our settled positions. No human check
+needed."). The hard rule above still holds for `direction`. A division with
+no signed reading may instead carry `automatic` ({ours, basis, conf, why}):
+which lobby was with us, read from config/settled_positions.yaml by rules
+or the free session judge, NEVER signed off. The page labels it
+"AUTOMATIC VERDICT, NOT SIGNED OFF" on the card and "WITH US*" / "AGAINST
+US*" (automatic, not signed off) on a member's vote; the drafted entry's
+own wording is still never shown.
+
 COMPACT VOTES. Positions are one string per division, one character per
 member in `members` order: Y Yea, N Nay, P Present, V Not Voting, O any other
 recorded answer, '.' not on
@@ -163,6 +173,8 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
     """The page's data (module docstring). `placements` is
     {bioguide: {area: {"column", "based_on", "chamber"}}} from SIGNED readings
     only (tools/make_us_votes.py builds it with tools/us_5ca.build_rows)."""
+    from src import vote_verdicts as vv
+    automatic = vv.page_automatic(conn, "us")
     today = today or datetime.date.today().isoformat()
     members, sitting = roster(conn)
 
@@ -294,6 +306,10 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
             item["direction"] = direction
+        elif reading != "signed: evidence only" and d["division_key"] in automatic:
+            # AUTOMATIC verdicts (20 October 2026, src/vote_verdicts.py): from our
+            # settled positions, never signed off, and the page labels them so.
+            item["automatic"] = automatic[d["division_key"]]
         out_divs.append(item)
 
     # Bills: one list, and per member [bill index, 'S' sponsored / 'C'

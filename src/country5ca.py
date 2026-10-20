@@ -62,7 +62,13 @@ placement, the sheet and the checkbox format. Four parts:
    least one confirmed reading that places someone; otherwise no sheet, and
    a stale one is removed, so an unconfirmed stance never reaches a
    published 5CA. Unconfirmed votes appear on a sheet's rows only as
-   "awaiting sign-off -- not placed", with no direction. Party-group
+   "awaiting sign-off -- not placed", with no direction. AUTOMATIC
+   VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher: "Apply
+   scores for me based on our settled positions. No human check needed."):
+   an unsigned reading whose vote has an automatic verdict from
+   config/settled_positions.yaml scores +/-1 (never +/-2), weighs 3 (less
+   than any signed reading), and its rows are labelled [AUTOMATIC].
+   Party-group
    countries (AT, PT, NL show of hands) use the stores' own X5 derivations
    (`<cc>_store.derived_member_positions`): each derived row is labelled
    DERIVED, weighs less than a recorded vote (4 against 5), and its
@@ -93,7 +99,7 @@ DOCS = os.path.join(ROOT, "docs")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
 SIGNERS_PATH = os.path.join(CONFIG, "stance_signers.yaml")
 ALWAYS_SIGNS = ("Christopher", "Chris")       # Chris signs for every country
-WEIGHTS = {"vote": 5, "derived": 4}
+WEIGHTS = {"vote": 5, "derived": 4, "automatic": 3}
 DRAFTED_BY = "tools/country_5ca.py (rules, no AI)"
 
 
@@ -1686,9 +1692,30 @@ def _is_confirmed(e):
     return r5.status(e) == "confirmed"
 
 
-def build_rows(conn, cc, chamber, area, entries, today=None):
+AUTO_VALUE = 1       # an automatic verdict places at + or -, never ++ or --
+
+
+def automatic_verdicts(conn, cc, config_dir=None):
+    """{division key: verdict} of the AUTOMATIC verdicts (src/vote_verdicts.py,
+    20 October 2026) for a country's unsigned readings; {} without the table."""
+    try:
+        from src import vote_verdicts as vv
+        return {k: v for k, v in vv.combined(conn, cc, config_dir).items() if v["automatic"]}
+    except Exception:
+        return {}
+
+
+def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
     """(rows, divisions listed, the latest decisive division) for one chamber
-    and area: src/readings5ca.py's placement over CONFIRMED readings only."""
+    and area: src/readings5ca.py's placement over CONFIRMED readings, and
+    (20 October 2026) over the AUTOMATIC verdicts of the unsigned ones
+    (`automatic`, {division key: verdict} from src/vote_verdicts.py;
+    Christopher: "Apply scores for me based on our settled positions. No
+    human check needed."). An automatic verdict scores AUTO_VALUE (+/-1),
+    never +/-2, so it can place a member at + or - but never at ++ or --,
+    weighs less than any signed reading (WEIGHTS), is never a decisive vote
+    for the absence cap, and is labelled AUTOMATIC on every line and row."""
+    automatic = automatic or {}
     spec = SPECS[cc]
     today = today or datetime.date.today().isoformat()
     listed = [e for e in entries.values()
@@ -1731,6 +1758,16 @@ def build_rows(conn, cc, chamber, area, entries, today=None):
                 continue
             r["voted"] = True
             s, why = r5.value(e, side)
+            av = automatic.get(key) if s is None and r5.status(e) in ("draft", "unread") else None
+            if av is not None:
+                ours = "yea" if av["side"] == "yes" else "nay"
+                s = AUTO_VALUE if side == ours else -AUTO_VALUE
+                why = "AUTOMATIC verdict ({0}), not signed off: {1}".format(av["basis"], av.get("reason") or "")
+                kind = "automatic"
+                r["auto"] = True
+                r["scored"].append((s, e.get("dated") or "", label, kind))
+                r["lines"].append("{0} [{1:+d}: {2}]".format(label, s, r5.clip(why, 160)))
+                continue
             if s is not None:
                 kind = "derived" if p["derived"] else "vote"
                 r["derived"] = r["derived"] or p["derived"]
@@ -1760,6 +1797,10 @@ def build_rows(conn, cc, chamber, area, entries, today=None):
         row = r5.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name") or r["name"],
                             m.get("party") or r["party"], None, sitting, cap_note=cap, today=today)
         best = r5.place(r["scored"], WEIGHTS)[2]
+        if best is not None and best[3] == "automatic":
+            row["based_on"] = "AUTOMATIC verdict from our settled positions, {0}".format(best[1][:10])
+            row["confidence"] = "weak (automatic verdict, not signed off)"
+            row["decision_maker"] += " [AUTOMATIC]"
         if best is not None and best[3] == "derived":
             row["based_on"] = "DERIVED from the group vote (X5), {0}".format(best[1][:10])
             row["confidence"] = "derived (group vote, confirmed reading; not the member's own record)"
@@ -1786,23 +1827,27 @@ def sheet_pairs(cc, entries):
     return sorted(pairs, key=lambda p: (str(p[0]), p[1]))
 
 
-def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None):
+def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None, automatic=None):
     """THE GATE, shared by the CSV sheets and the web pages (tools/make_country_5ca_web.py):
     yield one dict per chamber and area that has at least one CONFIRMED reading
-    placing someone, and None-valued `rows` for the rest so a caller can remove a
-    stale output. Keys: chamber, area, rows, listed, signed, unsigned, placed."""
+    (or, since 20 October 2026, an AUTOMATIC verdict from our settled
+    positions, src/vote_verdicts.py) placing someone, and None-valued `rows`
+    for the rest so a caller can remove a stale output. Keys: chamber, area,
+    rows, listed, signed, unsigned, placed."""
     if entries is None:
         entries = load(cc, config_dir)[0]
+    if automatic is None:
+        automatic = automatic_verdicts(conn, cc, config_dir) if conn is not None else {}
     for chamber, area in sheet_pairs(cc, entries):
         listed_here = [e for e in entries.values()
                        if area in (e.get("areas") or []) and str(e.get("chamber") or "") == chamber]
-        if not any(_is_confirmed(e) for e in listed_here):
+        if not any(_is_confirmed(e) or str(e["key"]) in automatic for e in listed_here):
             # No confirmed reading here: nothing can place anyone, so the store
             # is not even read (a country awaiting sign-off needs no store).
             yield {"chamber": chamber, "area": area, "rows": None, "listed": listed_here,
                    "signed": 0, "unsigned": 0, "placed": 0}
             continue
-        rows, listed, _latest = build_rows(conn, cc, chamber, area, entries, today)
+        rows, listed, _latest = build_rows(conn, cc, chamber, area, entries, today, automatic)
         placed = [r for r in rows if r["column"] != "0"]
         s, u = r5.area_counts([{"division_key": str(e["key"])} for e in listed],
                               {str(e["key"]): e for e in listed})
@@ -1829,6 +1874,9 @@ def run_sheets(conn, cc, config_dir=None, out_dir=None, today=None, log=print):
         footer = r5.readings_line(sh["signed"], sh["unsigned"], AREA_LABELS.get(area, str(area)))
         if cc in PARTY_GROUP:
             footer += " Rows marked [DERIVED] carry the group's vote, not the member's own (X5)."
+        if any("[AUTOMATIC]" in r["decision_maker"] for r in rows):
+            footer += (" Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled "
+                       "positions (config/settled_positions.yaml), not signed off: at + or - only.")
         tally = r5.write_sheet(path, rows, footer)
         written.append(path)
         log("  {0} {1} {2}: {3} placed; {4} confirmed / {5} unconfirmed -> {6}  ({7})".format(

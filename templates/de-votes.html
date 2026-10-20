@@ -136,6 +136,11 @@ function verdictFor(d, pos){
   if (pos === "E") return [{cls:"N", word:"ABSTAINED", sub:"Enthaltung",
     sent:"Abstained: neither backed nor opposed."}];
   const signed = signedOf(d);
+  if (!signed.length && d.automatic){
+    const ok = (pos === "J") === (d.automatic.ours === "Yea");
+    return [{cls: ok ? "G" : "B", word: ok ? "WITH US*" : "AGAINST US*",
+      sub: "automatic, not signed off", sent: d.automatic.why}];
+  }
   if (!signed.length){
     const un = (d.readings || []).find(r => r.status === "unplaceable");
     return [{cls:"N", word:LOBBY[pos].toUpperCase(), sub:"no direction",
@@ -162,6 +167,9 @@ function splitTable(d){
 
 function dirLine(d){
   const signed = signedOf(d);
+  if (!signed.length && d.automatic) return `<div class="dir"><b>Automatic verdict (${esc(d.automatic.basis)}${
+    d.automatic.conf ? ", " + esc(d.automatic.conf) + " confidence" : ""}), NOT SIGNED OFF:</b> ${
+    d.automatic.ours === "Yea" ? "Ja" : "Nein"} was with us, read from CitizenGO's settled positions. <small>${esc(d.automatic.why)}</small></div>`;
   if (!signed.length){
     const un = (d.readings || []).find(r => r.status === "unplaceable");
     return un ? `<div class="dir"><b>No direction:</b> ${esc(un.reason)}</div>` : "";

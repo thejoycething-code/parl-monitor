@@ -39,6 +39,16 @@ an unsigned division is emitted with NO direction fields at all. Every entry
 was drafted on 9 October 2026 and none is signed, so today the page labels
 nobody.
 
+AUTOMATIC VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher:
+"Apply scores for me based on our settled positions. No human check
+needed."). The hard rule above still holds for `direction`. A division with
+no signed reading may instead carry `automatic` ({ours, basis, conf, why}):
+which lobby was with us, read from config/settled_positions.yaml by rules
+or the free session judge, NEVER signed off. The page labels it
+"AUTOMATIC VERDICT, NOT SIGNED OFF" on the card and "WITH US*" / "AGAINST
+US*" (automatic, not signed off) on a member's vote; the drafted entry's
+own wording is still never shown.
+
 COMPACT VOTES. Positions are one string per division, one character per member
 in `members` order: Y Aye, N No, P Paired (side not published), O any other
 recorded answer, '.' not on that division.
@@ -105,6 +115,8 @@ def build(conn, entries, area_names, placements=None, today=None):
     """The page's data (module docstring). `placements` is
     {person_id: {area: {...}}} from SIGNED readings only (tools/make_au_votes.py
     builds it with tools/au_5ca.build_rows)."""
+    from src import vote_verdicts as vv
+    automatic = vv.page_automatic(conn, "au")
     today = today or datetime.date.today().isoformat()
     members = {r["person_id"]: dict(r) for r in conn.execute("SELECT * FROM au_members")}
     sitting = {k for k, m in members.items() if m["current"]}
@@ -176,6 +188,10 @@ def build(conn, entries, area_names, placements=None, today=None):
         # THE GATE: direction exists in the data ONLY for a signed reading.
         if direction is not None:
             item["direction"] = direction
+        elif reading != "signed: evidence only" and d["division_key"] in automatic:
+            # AUTOMATIC verdicts (20 October 2026, src/vote_verdicts.py): from our
+            # settled positions, never signed off, and the page labels them so.
+            item["automatic"] = automatic[d["division_key"]]
         out_divs.append(item)
 
     speeches = {}

@@ -74,6 +74,18 @@ is: who confirmed it, when, and the -2..2 values of a Yes and a No. No page
 places a member in a 5CA column; that stays with the 5CA pages
 (tools/make_country_5ca_web.py), gated on confirmed placements.
 
+AUTOMATIC VERDICTS (20 October 2026, src/vote_verdicts.py; Christopher:
+"Apply scores for me based on our settled positions. No human check
+needed."). Beside the reading, each vote carries `v`, its verdict: a signed
+reading's side, or an AUTOMATIC one read from config/settled_positions.yaml
+by rules or by the free session judge, which the page labels "automatic,
+not signed off" wherever it shows, with its basis and reason. With a verdict
+the page marks each member's RECORDED Yes or No as with us or against us
+(`wu`, `wa`: a DERIVED group vote, X5, is never counted), gives each party's
+derived line against it (`pw`, `pa`: src/party_line.with_us_line over the
+majorities `rebels` uses), and tallies them on the member view. A vote with
+neither a signed reading nor an automatic verdict shows the record only.
+
 CANADA (additive, 16 October 2026): Canada's 5CA predates
 src/country5ca.py (tools/ca_5ca.py, config/ca_stance.yaml in its own
 format), so it has no country5ca Spec, and adding one would let the new
@@ -201,6 +213,55 @@ def reading_of(entry, own=None):
             "nay": entry.get("nay")}
 
 
+def _verdicts(conn, cc, config_dir=None):
+    """{division key: verdict} from src/vote_verdicts.combined: a signed
+    reading, else an AUTOMATIC verdict from our settled positions; {} for a
+    country it does not cover, or on any failure (the page stands without)."""
+    from src import vote_verdicts as vv
+    if cc not in vv.countries():
+        return {}
+    try:
+        return vv.combined(conn, cc, config_dir)
+    except Exception:              # a verdict problem never costs a vote page
+        return {}
+
+
+def verdict_of(v):
+    """What a page may say about a vote's verdict: {s: 'yes'|'no', auto,
+    basis, conf, why} or None. `auto` True is an AUTOMATIC verdict from our
+    settled positions, never signed off; the page says so wherever it shows."""
+    if not v:
+        return None
+    return {"s": v["side"], "auto": bool(v["automatic"]), "basis": v["basis"],
+            "conf": v.get("confidence"), "why": ce.clean(v.get("reason")) or None}
+
+
+def with_us_marks(cc, rows, verdict, groups):
+    """([member indexes with us], [against us], [group indexes whose derived
+    line was with us], [against]) for one division with a verdict: RECORDED
+    Yes and No only (a DERIVED group vote, X5, is never counted); a party's
+    line is src/party_line.py's majority over members whose party is the
+    party at the vote."""
+    if not verdict:
+        return [], [], [], []
+    from src import party_line as pl
+    from src import vote_verdicts as vv
+    wu, wa = [], []
+    for mi, _party, word, basis in rows:
+        if basis is None:
+            continue
+        w = vv.with_us(verdict, side_of(cc, word))
+        if w == "with":
+            wu.append(mi)
+        elif w == "against":
+            wa.append(mi)
+    counted = [(mi, g, w) for mi, g, w, basis in rows if g and at_vote_basis(basis)]
+    line = pl.with_us_line(pl.majorities(counted, lambda w: side_of(cc, w), REBEL_MIN_GROUP), verdict)
+    pw = sorted(groups(g) for g, x in line.items() if x == "with")
+    pa = sorted(groups(g) for g, x in line.items() if x == "against")
+    return sorted(wu), sorted(wa), pw, pa
+
+
 def _int(v):
     try:
         return int(v)
@@ -256,6 +317,7 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
         store_divs = {r["key"]: r for r in c5.divisions(conn, cc)} if cc in c5.SPECS else {}
         entries = c5.load(cc, config_dir)[0] if cc in c5.SPECS else {}
     status_of = own["status"] if own else r5.status
+    verdicts = _verdicts(conn, cc, config_dir)
     seen, ordered = set(), []
     for it in sorted(items, key=lambda i: (i["date"] or "", str(i["key"])), reverse=True):
         div = str(it.get("division") or it["key"])
@@ -266,7 +328,8 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
     members, words, groups, bases = _Index(), _Index(), _Index(), _Index()
     member_rows = {}
     divisions = []
-    counts = {"recorded": 0, "derived": 0, "as_listed": 0, "awaiting": 0, "confirmed": 0}
+    counts = {"recorded": 0, "derived": 0, "as_listed": 0, "awaiting": 0, "confirmed": 0,
+              "verdict_auto": 0, "verdict_signed": 0}
     for div, it in ordered[:max_divisions]:
         pos, rows = [], []
         for p in mp.positions_of(conn, spec, div, service):
@@ -289,6 +352,10 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
         conn.row_factory = sqlite3.Row
         sd = store_divs.get(div) or {}
         reading = reading_of(entries.get(div), own)
+        verdict = verdict_of(verdicts.get(div))
+        wu, wa, pw, pa = with_us_marks(cc, rows, verdicts.get(div), groups)
+        if verdict:
+            counts["verdict_auto" if verdict["auto"] else "verdict_signed"] += 1
         if reading["state"] == "confirmed":
             counts["confirmed"] += 1
         elif reading["state"] == AWAITING:
@@ -302,7 +369,8 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
             "w": bool(it.get("watched")), "tier": _int(it.get("tier")),
             "y": _int(sd.get("yes")), "n": _int(sd.get("no")), "ab": _int(sd.get("abstain")),
             "r": ce.clean(sd.get("result")) or None,
-            "p": pos, "rb": rebels(cc, rows), "reading": reading})
+            "p": pos, "rb": rebels(cc, rows), "reading": reading,
+            "v": verdict, "wu": wu, "wa": wa, "pw": pw, "pa": pa})
     by_key = {v: k for k, v in member_rows.items()}
     member_list = []
     for i in range(len(members.items)):

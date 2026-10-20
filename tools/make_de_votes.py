@@ -31,6 +31,13 @@ Reads the store and config; writes one HTML file. Never writes the store and
 fetches nothing. Runs offline in the Germany weekly after the 5CA sheets;
 the page reaches the partner site the way eu-votes.html does: committed by
 the weekly, shipped by the Monday Deploy tracker (behind the passphrase).
+
+AUTOMATIC VERDICTS (20 October 2026, src/vote_verdicts.py): a division with
+no signed reading may carry `automatic` ({ours, basis, conf, why}), which
+lobby was with us read from config/settled_positions.yaml by rules or the
+free session judge. It is never signed off, and the page says so: the card
+labels it, a member's vote shows "WITH US*" / "AGAINST US*" (automatic, not
+signed off).
 """
 
 from __future__ import annotations
@@ -105,6 +112,10 @@ def build_data(conn, stance_cfg, names, today=None):
 
     divisions, votes = [], {}
     counts = {"signed": 0, "unplaceable": 0, "draft": 0, "unread": 0}
+    # AUTOMATIC verdicts (20 October 2026, src/vote_verdicts.py): from our
+    # settled positions, never signed off; the page labels them as such.
+    from src import vote_verdicts as vv
+    automatic = vv.page_automatic(conn, "de")
     for r in conn.execute("SELECT * FROM de_divisions WHERE parliament = '5' "
                           "ORDER BY date DESC, vote_id DESC"):
         areas = [a for a in _areas(r) if a not in HIDDEN]
@@ -147,6 +158,8 @@ def build_data(conn, stance_cfg, names, today=None):
             "areas": sorted({names.get(a, str(a)) for a in areas}
                             | {x["area_name"] for x in readings if x["area_name"]}),
             "readings": readings,
+            "automatic": (automatic.get(str(r["vote_id"])) if not signed and not any(
+                x["status"] == "unplaceable" for x in readings) else None),
             "split": sorted(({"p": p, **t} for p, t in split.items()),
                             key=lambda x: -(x["J"] + x["N"] + x["E"] + x["X"])),
         })
