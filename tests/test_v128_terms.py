@@ -29,7 +29,7 @@ def hit(text):
 
 class ForcedConversion(unittest.TestCase):
     def test_version(self):
-        self.assertIn(EN.version, ("1.28", "1.29", "1.30"))
+        self.assertIn(EN.version, ("1.28", "1.29", "1.30", "1.31"))
 
     def test_the_go_transit_speech_is_not_freedom_of_religion(self):
         areas, terms = hit("You shouldn't be cancelling the double-fare discount for GO riders who also "

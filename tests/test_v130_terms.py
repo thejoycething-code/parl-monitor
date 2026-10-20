@@ -102,4 +102,17 @@ class IrishAgencyNoise(unittest.TestCase):
 
 class Version(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(EN.version, "1.30")
+        self.assertIn(EN.version, ("1.30", "1.31"))
+
+
+class DownSyndromeTierTwo(unittest.TestCase):
+    """v1.31 (Christopher, 20 October 2026): "Move Down syndrome to tier 2"."""
+
+    def test_down_syndrome_is_tier_two(self):
+        res = filt.filter_item(EN, WL, "Funding for Down syndrome support services", title="")
+        self.assertIn(1, res.issue_areas)
+        self.assertEqual(res.tier, 2)
+
+    def test_disability_selective_abortion_still_tier_one(self):
+        res = filt.filter_item(EN, WL, "Abortion on the ground of Down's syndrome up to birth", title="")
+        self.assertEqual(res.tier, 1)
