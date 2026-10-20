@@ -60,6 +60,15 @@ WHAT A COUNTRY EDITION GETS, under partner_site/<code>/:
                    Australia's tracker 1 item and the EU's 3 over stores
                    full of their own items.
 
+  the reference pages (20 October 2026, src/country_pages.py): issue pages,
+                   petitions, questions and answers, the 5CA sheets, matrix
+                   and Chamber per chamber, debate packs, the edition archive
+                   and the search index's rows for them, drawn by the UK's
+                   renderers. The sidebar (edition()) links each only when the
+                   country has it; the 5CA views get the UK's toolbar
+                   (fca_bar). Written before the home and the tracker so their
+                   sidebars link them.
+
 The vote tracker is the country's existing page (partner_site/<cc>-votes.html,
 tools/make_country_votes.py and the per-country tools): the country's sidebar
 links it, and the switch gives it the country's sidebar.
@@ -81,6 +90,7 @@ from __future__ import annotations
 import datetime
 import glob
 import hashlib
+import html
 import json
 import os
 import re
@@ -107,9 +117,18 @@ VOTE_PAGES = {cc: "/{0}-votes.html".format(cc) for cc in (
     "at", "au", "be", "br", "ca", "ch", "de", "es", "eu", "fr", "hr", "hu", "ie", "it",
     "mx", "nl", "pl", "pt", "sk", "us")}
 VOTE_PAGES["latam"] = "/votes-countries.html"
-ISSUE_PAGES = {"de": "/de-issues.html"}
+ISSUE_PAGES = {"de": "/de-issues.html"}       # Germany's older pages (src/de_issuepages.py)
 FIVECA_COUNTRIES = os.path.join(ROOT, "partner_site", "5ca-countries.html")
 _FIVECA_ANCHORS = None
+# The site the country pages are being built into or wrapped in: the
+# sidebar links a country's reference pages (src/country_pages.py) only when
+# they are there. build_all and tools/wrap_site.py point it at their site.
+SITE_DIR = os.path.join(ROOT, "partner_site")
+
+
+def use_site(site_dir):
+    global SITE_DIR
+    SITE_DIR = site_dir
 
 
 def fiveca_page(code):
@@ -158,29 +177,81 @@ def name_of(code):
     return code.upper()
 
 
+def _has(code, rel):
+    return os.path.exists(os.path.join(SITE_DIR, code, rel))
+
+
+def fiveca_sheets_page(code):
+    """The country's own 5CA sheets (src/country_pages.py), its lower
+    chamber first, or None when it has none."""
+    from src import country_pages
+    keys = [re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
+            for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))]
+    if not keys:
+        return None
+    order = lambda k: (country_pages.CHAMBER_ORDER.index(k.split("-")[-1])         # noqa: E731
+                       if k.split("-")[-1] in country_pages.CHAMBER_ORDER else 99, k)
+    return "/{0}/5ca-sheets-{1}.html".format(code, sorted(keys, key=order)[0])
+
+
 def edition(code):
     """The sidebar's description of a country edition: {code, name, base, tools}.
-    Tools are (icon, label, href, count key, soon), as home_page.TOOLS: the
-    UK's tools where the country has the page (19 October 2026, the country
-    home sections, src/country_home.py): How did they vote, the 5CA tracker
-    (its section of the all-countries page), Issue pages (Germany). No
-    country has its own petitions, Q&A or 5CA sheets page yet, so those are
-    left out; Debate packs links to the UK's, labelled as such."""
+    Tools are (icon, label, href, count key, soon), as home_page.TOOLS, in
+    the UK's order, each only where the country has the page (20 October
+    2026, src/country_pages.py): How did they vote, the 5CA tracker (its
+    section of the all-countries page), the country's 5CA sheets and matrix,
+    the edition, Issue pages, Petitions, Questions and answers and Debate
+    packs. A country without packs of its own links the UK's, labelled as
+    such (Christopher, 20 October 2026: "Fix the debate packs link so it is
+    reachable from all parliamentary monitor pages")."""
     base = "/{0}/".format(code)
-    tools = [("✓", "How did they vote?", VOTE_PAGES.get(code, "/votes-countries.html"), None, False),
-             ("◐", "5CA tracker", fiveca_page(code), None, False),
-             ("▤", "This week's edition", base + "edition.html", None, False)]
-    if code in ISSUE_PAGES:
+    sheets = fiveca_sheets_page(code)
+    tracker = fiveca_page(code)
+    tools = [("✓", "How did they vote?", VOTE_PAGES.get(code, "/votes-countries.html"), None, False)]
+    if "#cc-" in tracker or not sheets:
+        tools.append(("◐", "5CA tracker", tracker, None, False))
+    if sheets:
+        tools.append(("◐", "5CA sheets and matrix", sheets, None, False))
+    tools.append(("▤", "This week's edition", base + "edition.html", None, False))
+    if _has(code, "issues.html"):
+        tools.append(("◎", "Issue pages", base + "issues.html", None, False))
+    elif code in ISSUE_PAGES:
         tools.append(("◎", "Issue pages", ISSUE_PAGES[code], None, False))
+    if _has(code, "petitions.html"):
+        tools.append(("✎", "Petitions", base + "petitions.html", None, False))
+    if _has(code, "questions.html"):
+        tools.append(("?", "Questions and answers", base + "questions.html", None, False))
     tools += [("≣", "Votes in every country", "/votes-countries.html", None, False),
-              ("⇢", "Bill timelines", "/bill-timelines.html", None, False),
-              # Christopher, 20 October 2026: "Fix the debate packs link so it is
-              # reachable from all parliamentary monitor pages" -- the UK's packs,
-              # named as such, until a country has packs of its own.
-              ("✦", "Debate packs (UK)", "/debate-packs.html", None, False)]
+              ("⇢", "Bill timelines", "/bill-timelines.html", None, False)]
+    if _has(code, "debate-packs.html"):
+        tools.append(("✦", "Debate packs", base + "debate-packs.html", None, False))
+    else:
+        tools.append(("✦", "Debate packs (UK)", "/debate-packs.html", None, False))
     if tools[0][2] == "/votes-countries.html":         # Latin America, Argentina: no page of their own
         tools = [t for t in tools if t[1] != "Votes in every country"]
     return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools)}
+
+
+def _tool(ed, *labels):
+    return next((t[2] for t in ed["tools"] if t[1] in labels), None)
+
+
+def country_active(ed, rest):
+    """The sidebar link a page inside a country edition belongs under
+    ('issue-abortion.html' -> its Issue pages link), or None."""
+    if rest.endswith("edition.html") or rest.startswith("archive/"):
+        return ed["base"] + "edition.html"
+    if re.match(r"^issues?(-.*)?\.html$", rest):
+        return _tool(ed, "Issue pages")
+    if rest == "petitions.html":
+        return _tool(ed, "Petitions")
+    if rest == "questions.html":
+        return _tool(ed, "Questions and answers")
+    if rest.startswith("5ca-"):
+        return _tool(ed, "5CA sheets and matrix")
+    if rest.startswith("debate-packs"):
+        return _tool(ed, "Debate packs")
+    return None
 
 
 # ---------------------------------------------------------------- hooks (home_page)
@@ -214,7 +285,8 @@ def page_edition(path, active=None, value=None):
     path = (path or "").lstrip("/")
     head = path.split("/", 1)[0]
     if "/" in path and head in on:
-        return ("/" + path if path.endswith("edition.html") else active), edition(head)
+        ed = edition(head)
+        return country_active(ed, path.split("/", 1)[1]) or active, ed
     m = _VOTES_PAGE.match(path)
     if m:
         cc = m.group(1)
@@ -223,8 +295,39 @@ def page_edition(path, active=None, value=None):
         if cc in LATAM and "latam" in on:
             return active, edition("latam")
     if re.match(r"^de-issues?(-.*)?\.html$", path) and "de" in on:
-        return ISSUE_PAGES["de"], edition("de")
+        ed = edition("de")
+        return _tool(ed, "Issue pages") or ISSUE_PAGES["de"], ed
     return active, None
+
+
+# The country 5CA views' toolbar (By issue · Matrix · Chamber, one segment
+# per chamber): home_page.fca_bar's for the UK, drawn the same way.
+_FCA_COUNTRY = re.compile(r"^([a-z]+)/5ca-(sheets|matrix|chamber)-([a-z-]+)\.html$")
+FCA_VIEW_NAMES = (("sheets", "By issue", "▥"), ("matrix", "Matrix", "▦"), ("chamber", "Chamber", "◠"))
+
+
+def fca_bar(page, path):
+    """A country 5CA page's toolbar, replacing any earlier one; every other
+    page (the UK's among them) is returned as it is."""
+    m = _FCA_COUNTRY.match(path or "")
+    if not m or m.group(1) not in selected() or '<div class="cgo-main">' not in page:
+        return page
+    from src import country_pages, home_page
+    code, view, key = m.groups()
+    keys = sorted({re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
+                   for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))} | {key},
+                  key=lambda k: (country_pages.CHAMBER_ORDER.index(k.split("-")[-1])
+                                 if k.split("-")[-1] in country_pages.CHAMBER_ORDER else 99, k))
+    tab = lambda v, label, icon: '<a href="/{0}/5ca-{1}-{2}.html" class="{3}">{4} {5}</a>'.format(   # noqa: E731
+        code, v, key, "on" if v == view else "", icon, label)
+    seg = "".join('<a href="/{0}/5ca-{1}-{2}.html" class="{3}">{4}</a>'.format(
+        code, view, k, "on" if k == key else "", html.escape(country_pages.CHAMBER_NAMES.get(k.split("-")[-1], k)))
+        for k in keys)
+    bar = ('<!--fca-bar--><style>{0}</style><div class="fca-bar" role="navigation" aria-label="5CA views">'
+           '<span class="t">5CA</span><div class="tabs">{1}</div><div class="seg">{2}</div></div><!--/fca-bar-->').format(
+               home_page.FCA_CSS, "".join(tab(*v) for v in FCA_VIEW_NAMES), seg)
+    page = home_page._FCA_BAR.sub("", page)
+    return page.replace('<div class="cgo-main">', '<div class="cgo-main">' + bar, 1)
 
 
 # ---------------------------------------------------------------- the edition
@@ -511,25 +614,49 @@ def _ground_raw(conn, cc, since, until):
     return latam.country_items(conn, cc, since, until, ledger={"moves": []})
 
 
-def ground_items(conn, code, today, labels, gaps):
+def _gathered_cc(conn, cc, today, gaps, cache=None):
+    """One country's items in the tracker's window, as its edition gathers
+    them; None (and a gap) when they cannot be read. `cache` keeps them for
+    the reference pages (src/country_pages.py), which read the same items."""
+    since = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
+    t = today.isoformat()
+    if cache is not None and (cc, since, t) in cache:
+        return cache[(cc, since, t)]
+    try:
+        got = _ground_raw(conn, cc, since, t)
+    except Exception:                                       # noqa: BLE001
+        gaps.append("{0}: the edition's items not read ({1})".format(
+            cc, traceback.format_exc(limit=1).strip().splitlines()[-1]))
+        got = None
+    finally:
+        conn.row_factory = sqlite3.Row
+    if cache is not None and got is not None:
+        cache[(cc, since, t)] = got
+    return got
+
+
+def gathered(conn, code, today, gaps, cache=None):
+    """Every country of the edition's items in the tracker's window."""
+    if conn is None:
+        return []
+    out = []
+    for cc in members(code):
+        out += _gathered_cc(conn, cc, today, gaps, cache) or []
+    return out
+
+
+def ground_items(conn, code, today, labels, gaps, cache=None):
     """The edition's items on our ground in the tracker's window, as tracker
     items: a bill once (its latest move), the votes on one bill or text as
     one item with each vote an event, every other kind as it is."""
     if conn is None:
         return []
     from src import country_edition as ce
-    since = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
-    t = today.isoformat()
     out = []
     for cc in members(code):
-        try:
-            got = _ground_raw(conn, cc, since, t)
-        except Exception:                                   # noqa: BLE001
-            gaps.append("{0}: the edition's items not read ({1})".format(
-                cc, traceback.format_exc(limit=1).strip().splitlines()[-1]))
+        got = _gathered_cc(conn, cc, today, gaps, cache)
+        if got is None:
             continue
-        finally:
-            conn.row_factory = sqlite3.Row
         name = _cc_name(cc)
         votes = {}
         for it in sorted(got, key=lambda i: (i.get("date") or "", str(i.get("key"))), reverse=True):
@@ -663,7 +790,7 @@ def link_rows(items):
                 b.setdefault("related", []).append(it["id"])
 
 
-def collect(conn, code, today, labels, sidecar, doc=None, gaps=None):
+def collect(conn, code, today, labels, sidecar, doc=None, gaps=None, cache=None):
     """Every tracker item of a country edition, normalised as
     tracker_app.collect normalises the UK's."""
     from src import tracker_app
@@ -676,7 +803,7 @@ def collect(conn, code, today, labels, sidecar, doc=None, gaps=None):
             gaps.append("{0}: no store table holds its watched bills; the board is the edition's own bills table".format(code))
     items += countdown_items(conn, code, today, labels, gaps)
     items += publication_items(conn, code, today, labels)
-    items += ground_items(conn, code, today, labels, gaps)
+    items += ground_items(conn, code, today, labels, gaps, cache)
     seen, out = set(), []
     titles = set()
     for it in items:
@@ -749,10 +876,15 @@ def tracker_page(code, items, change_list, meta):
                                                  {"tracked": len(items)}, meta.get("built"), edition(code)))
 
 
-def edition_page(code, markdown, edition_date):
-    from src import home_page, partner
+def edition_page(code, markdown, edition_date, archive=()):
+    """The edition, with the UK edition's "Archive:" line under its title
+    when the country has past editions (src/country_pages.py)."""
+    from src import country_pages, home_page, partner
     title = "{0} Monitor - {1}".format(name_of(code), edition_date)
     page = partner.to_html(partner.redact(markdown), title)
+    nav = country_pages.archive_nav(code, list(archive))
+    if nav:
+        page = page.replace("</h1>", "</h1>\n" + nav, 1)
     return home_page.wrap(page, "{0}/edition.html".format(code))
 
 
@@ -774,7 +906,8 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
         doc = home_page.parse(markdown)
     else:
         gaps.append("{0}: no edition in editions/ yet".format(code))
-    items = collect(conn, code, today, labels, sidecar, doc, gaps)
+    cache = {}
+    items = collect(conn, code, today, labels, sidecar, doc, gaps, cache)
     t = today.isoformat()
     snap_dir = snap_dir or os.path.join(SNAP_DIR, code)
     since, prev = tracker_app.previous_snapshot(snap_dir, t)
@@ -785,6 +918,19 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     out = os.path.join(base, "tracker")
     os.makedirs(out, exist_ok=True)
     built = built or today.strftime("%a %d %b %Y").replace(" 0", " ")
+    # The reference pages first (src/country_pages.py, 20 October 2026): the
+    # sidebar of every page below links them only once they are there.
+    from src import country_pages
+    use_site(site_dir)
+    country_pages.clear(site_dir, code)
+    try:
+        ref = country_pages.build(site_dir, conn, code, today, labels, items,
+                                  gathered(conn, code, today, gaps, cache), editions_dir)
+    except Exception:                                       # noqa: BLE001
+        traceback.print_exc()
+        ref = {"files": [], "pages": {}, "gaps": ["{0}: reference pages failed".format(code)], "search": [],
+               "archive": []}
+    gaps += ref["gaps"]
     files = {
         os.path.join(out, "index.html"): tracker_page(code, items, change_list, meta),
         os.path.join(out, "calendar.ics"): tracker_app.to_ics(items, t, today.strftime("%Y%m%dT060000Z")),
@@ -798,20 +944,20 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
         hdoc = doc_for(markdown, date, items, today)
         hdoc, extra, report = country_home.enrich(hdoc, conn, code, today, labels, items, change_list, since)
         files[os.path.join(base, "index.html")] = home(code, hdoc, {"tracked": len(items)}, built, extra)
-        files[os.path.join(base, "edition.html")] = edition_page(code, markdown, date)
+        files[os.path.join(base, "edition.html")] = edition_page(code, markdown, date, ref["archive"])
     for path, text in files.items():
         with open(path, "w", encoding="utf-8", newline="") as handle:
             handle.write(text)
     from src import site_search          # the home page's search box: this edition's tracker
-    site_search.write(base, None, "/{0}/".format(code))
+    site_search.write(base, None, "/{0}/".format(code), extra=ref["search"])
     os.makedirs(snap_dir, exist_ok=True)
     with open(os.path.join(snap_dir, "items-{0}.json".format(t)), "w", encoding="utf-8") as handle:
         json.dump(tracker_app.snapshot(items), handle, ensure_ascii=False, sort_keys=True, indent=0)
     old = sorted(n for n in os.listdir(snap_dir) if re.match(r"items-\d{4}-\d{2}-\d{2}\.json$", n))
     for name in old[:-tracker_app.KEEP_SNAPSHOTS]:
         os.remove(os.path.join(snap_dir, name))
-    return {"code": code, "files": sorted(files), "items": len(items), "changes": len(change_list),
-            "gaps": gaps, "edition": date, "home": report}
+    return {"code": code, "files": sorted(set(files) | set(ref["files"])), "items": len(items),
+            "changes": len(change_list), "gaps": gaps, "edition": date, "home": report, "pages": ref["pages"]}
 
 
 _SWITCHER = re.compile(r'<details class="edition">.*?</details>', re.S)
@@ -849,6 +995,7 @@ def build_all(site_dir, conn, today, labels, snap_root=None, editions_dir=None, 
     if not on:
         return []
     from src import tracker_app
+    use_site(site_dir)
     sidecar = {cc: (name, bills) for cc, name, bills in tracker_app.load_country_sidecar()}
     out = []
     for code in on:
@@ -868,6 +1015,8 @@ def summary_lines(results):
     for r in results:
         lines.append("country site {0}: {1} item(s), {2} change(s), edition {3}, {4} file(s)".format(
             r["code"], r["items"], r["changes"], r.get("edition") or "none", len(r["files"])))
+        if r.get("pages"):
+            lines.append("  pages: " + ", ".join("{0} {1}".format(k, v) for k, v in r["pages"].items()))
         lines += ["  [gap] {0}".format(g) for g in r["gaps"]]
         if r.get("home"):
             from src import country_home

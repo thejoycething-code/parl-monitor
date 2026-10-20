@@ -490,15 +490,16 @@ def _pq_answers(conn, ccs, since, until):
     return {(r["cc"], str(r["question_key"])): r for r in rows}
 
 
-def question_rows(conn, code, today):
-    """Questions on our ground from the last QUESTIONS_DAYS: [{title, url,
-    who, dept, when, verb, asked, answer, note, why, areas}], answered first,
-    newest first. Sources: pq_answers, <cc>_questions, ie_questions,
-    de_vorgaenge (the Bundestag's questions)."""
+def question_rows(conn, code, today, days=QUESTIONS_DAYS):
+    """Questions on our ground from the last `days` (QUESTIONS_DAYS on the
+    home; six months on the country's questions page, src/country_pages.py):
+    [{title, url, who, dept, when, verb, asked, answer, note, why, areas}],
+    answered first, newest first. Sources: pq_answers, <cc>_questions,
+    ie_questions, de_vorgaenge (the Bundestag's questions)."""
     from src import country_site
     ccs = country_site.members(code)
     t = today.isoformat()
-    since = (today - datetime.timedelta(days=QUESTIONS_DAYS)).isoformat()
+    since = (today - datetime.timedelta(days=days)).isoformat()
     pqa = _pq_answers(conn, ccs, since, t)
     used, out = set(), []
 
