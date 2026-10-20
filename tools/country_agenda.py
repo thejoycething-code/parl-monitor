@@ -34,7 +34,12 @@ from src.robots_guard import guard  # noqa: E402
 # Canada (16 October 2026): the House and the Senate (src/agendas/ca.py),
 # read by jobs/ca-weekly.sh; tools/ca_monitor.py renders it as This week and
 # Further afield.
-COUNTRIES = ("nl", "pl", "ch", "br", "it", "fr", "at", "es", "ar", "be", "pt", "sk", "de", "ca")
+# Ireland, the US, Australia and the EU (19 October 2026): their modules map
+# what their own schedule collectors stored (read_store, src/agenda.py), so
+# the job runs this after tools/ie_schedule.py, us_schedule.py,
+# au_schedule.py or eu_agenda.py and eu_committees.py, before the edition.
+COUNTRIES = ("nl", "pl", "ch", "br", "it", "fr", "at", "es", "ar", "be", "pt", "sk", "de", "ca",
+             "ie", "us", "au", "eu")
 
 
 def main(argv=None):

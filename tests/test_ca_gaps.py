@@ -288,7 +288,11 @@ class WeekAhead(unittest.TestCase):
                 def get_text(self, url, feed, slug, **kw):
                     return next(v for k, v in routes.items() if k in url)
             n, ours, gaps = agenda.collect(conn, "ca", Client(), TODAY, log=lambda *a: None)
-            self.assertEqual((n, gaps), (93, 0))
+            # 93 points of business, and since 19 October 2026 the calendar's 35
+            # sitting days to the horizon as plenary points (the sitting-days line).
+            self.assertEqual((n, gaps), (128, 0))
+            self.assertEqual(conn.execute("SELECT COUNT(*) FROM country_agenda WHERE cc='ca' AND "
+                                          "item_id LIKE 'house-sitting-%'").fetchone()[0], 35)
             self.assertGreaterEqual(ours, 2)               # S-231 and S-240 are watched
             run = agenda.latest_run(conn, "ca")
             self.assertEqual(run[4], "2026-10-19")         # next sitting, from the calendar

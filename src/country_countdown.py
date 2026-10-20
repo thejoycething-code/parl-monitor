@@ -103,6 +103,16 @@ WHERE = {
     # Germany (16 October 2026, tools/de_monitor.py): the shared agenda reads
     # the Bundestag only (src/agendas/de.py); a Bundesrat row would say so.
     "de": ((r"^bundesrat", "BUNDESRAT"),), "de_default": "BUNDESTAG",
+    # 19 October 2026: the editions rendered by their own monitors that took
+    # the countdown layout (tools/{ca,ie,us,au,eu}_monitor.py), each through a
+    # reader adapter in src/editions/ and an agenda module in src/agendas/.
+    "ca": ((r"\bjoint\b", "JOINT COMMITTEE"), (r"^senate", "SENATE")), "ca_default": "HOUSE",
+    "ie": ((r"^d[áa]il", "DÁIL"), (r"^seanad", "SEANAD")), "ie_default": "OIREACHTAS COMMITTEE",
+    "ie_order": ("DÁIL", "SEANAD", "OIREACHTAS COMMITTEE"),
+    "us": ((r"^senate", "SENATE"),), "us_default": "HOUSE",
+    "au": ((r"senate", "SENATE"),), "au_default": "HOUSE",
+    "eu": ((r"^committee", "EP COMMITTEE"),), "eu_default": "EP PLENARY",
+    "ca_order": ("HOUSE", "SENATE", "JOINT COMMITTEE"),
 }
 
 # A regional parliament's tag: the template filled with the row's region
@@ -110,7 +120,8 @@ WHERE = {
 REGION_TAG = {"at": "LANDTAG {region}", "ch": "CANTON {region}", "it": "CONSIGLIO {region}",
               "es": "PARLAMENTO {region}", "pl": "SEJMIK {region}", "br": "ASSEMBLEIA {region}",
               "mx": "CONGRESO {region}", "ar": "LEGISLATURA {region}", "be": "{body}",
-              "fr": "{body}", "nl": "PROVINCIE {region}", "pt": "{body}", "de": "LANDTAG {region}"}
+              "fr": "{body}", "nl": "PROVINCIE {region}", "pt": "{body}", "de": "LANDTAG {region}",
+              "ca": "LEGISLATURE {region}", "us": "LEGISLATURE {region}", "au": "PARLIAMENT {region}"}
 
 # A body whose name says it is a regulator or agency, not the government.
 _REGULATOR = re.compile(r"\b(autoriteit|authority|agentur|agence|ag[êe]ncia|agencia|beh[öo]rde|"
@@ -247,6 +258,8 @@ def _detail(body, kind):
             else b
     # 'Câmara, Comissão de ...' / 'Senado, committee': the chamber is the tag.
     b = re.sub(r"^(câmara|senado|camera|senato|nationalrat|bundesrat)\s*,\s*", "", b, flags=re.I)
+    # 'House committee: Health (HESA)' (Canada): the chamber is the tag.
+    b = re.sub(r"^(house|senate) committee:\s*", "", b, flags=re.I)
     return b or kind or None
 
 
@@ -642,7 +655,9 @@ def _days_text(dates):
 
 _SMALL = {"DA", "DE", "DEL", "DES", "DI", "LA", "DO", "DOS"}
 _NAMES = {"ASSEMBLÉE NATIONALE": "Assemblée nationale", "NÁRODNÁ RADA": "Národná rada",
-          "BUNDESVERSAMMLUNG": "Federal Assembly", "CHAMBER": "Chamber"}
+          "BUNDESVERSAMMLUNG": "Federal Assembly", "CHAMBER": "Chamber",
+          "OIREACHTAS COMMITTEE": "Oireachtas committees", "EP PLENARY": "European Parliament",
+          "EP COMMITTEE": "EP committees", "JOINT COMMITTEE": "Joint committees"}
 _RUN = re.compile(r"\((\d+) days?, to (\d{1,2}) ([A-Za-z]{3})", re.I)
 _MON = {m.lower(): i for i, m in enumerate(cd._MONTHS) if m}
 
@@ -702,7 +717,11 @@ def sitting_line(conn, country, today, rows=None):
             if t not in tags:
                 tags.append(t)
         default = WHERE.get(cc + "_default")
-        tags.sort(key=lambda t: t != default)          # the lower house (the default tag) first
+        order = WHERE.get(cc + "_order")
+        if order:                                      # a country's own order (19 October 2026)
+            tags.sort(key=lambda t: order.index(t) if t in order else len(order))
+        else:
+            tags.sort(key=lambda t: t != default)      # the lower house (the default tag) first
         for tag in tags:
             mine = [p for p in pts if chamber_tag(cc, p["body"]) == tag and p["date"]]
             week = [datetime.date.fromisoformat(p["date"]) for p in mine
@@ -1064,12 +1083,17 @@ def render_board(wl, rows, got):
                 nxt.setdefault(k, r)
                 where.setdefault(k, r.where)
     moved = {}
-    for it in got:
+    for it in got or []:
         k = ce.watch_key(it)
         if k in wl:
             moved[k] = moved.get(k, 0) + 1
-    out = ["## Bills we track", "",
-           "| Bill or item | Where | Next | Issue | Why we track it | Movement |", "|---|---|---|---|---|---|"]
+    # `got` None (19 October 2026, src/monitor_countdown.py): the monitor's
+    # own sections report movement, so the board has no Movement column.
+    movement = got is not None
+    out = ["## Bills we track", ""]
+    out += (["| Bill or item | Where | Next | Issue | Why we track it | Movement |", "|---|---|---|---|---|---|"]
+            if movement else
+            ["| Bill or item | Where | Next | Issue | Why we track it |", "|---|---|---|---|---|"])
     def order(k):
         return (k not in nxt, k not in moved, str(k))
     for k in sorted(wl, key=order):
@@ -1077,11 +1101,12 @@ def render_board(wl, rows, got):
         n = nxt.get(k)
         why = ce.clip(ce.first_sentence(ce.clean(e.get("why") or "")), 200) or "-"
         areas = [int(a) for a in e.get("areas") or [] if str(a).isdigit()]
-        out.append("| {0} | {1} | {2} | {3} | {4} | {5} |".format(
-            str(k).replace("|", "/"), where.get(k, "-"),
-            "{0}{1}".format(n.when, ", " + n.detail if n.detail else "") if n else "none set",
-            _issue(areas), why.replace("|", "/"),
-            "{0} item(s) this edition".format(moved[k]) if k in moved else "no change"))
+        cells = [str(k).replace("|", "/"), where.get(k, "-"),
+                 "{0}{1}".format(n.when, ", " + n.detail if n.detail else "").replace("|", "/") if n
+                 else "none set", _issue(areas), why.replace("|", "/")]
+        if movement:
+            cells.append("{0} item(s) this edition".format(moved[k]) if k in moved else "no change")
+        out.append("| " + " | ".join(cells) + " |")
     out.append("")
     return "\n".join(out)
 
