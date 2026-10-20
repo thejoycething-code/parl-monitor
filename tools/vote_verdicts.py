@@ -11,13 +11,60 @@ ground, from config/settled_positions.yaml (src/vote_verdicts.py).
     python3 tools/vote_verdicts.py --positions            # the settled positions, by area
     python3 tools/vote_verdicts.py --queue-out /tmp/q.md --limit 20   # for a session
     python3 tools/vote_verdicts.py --queue-in /tmp/q.md               # apply its verdicts
+    python3 tools/vote_verdicts.py --pending                          # queue size, before and after grouping
 
 The session flags are what tools/session_judge.sh drives (with
-SESSION_JUDGE_PROMPT set to src/vote_verdicts.VERDICT_PROMPT), in the Sunday
-editions-session-judge job, with a weekly budget of its own
-(VOTE_VERDICTS_MAX, jobs/editions-session-judge.sh). Claude Code on the Mac
+SESSION_JUDGE_PROMPT set to src/vote_verdicts.VERDICT_PROMPT), DAILY on the
+Mac Mini since 20 October 2026 (jobs/vote-verdicts-judge.sh, 05:05 London,
+VOTE_VERDICTS_DAILY_MAX items a day, 25 to a session). Claude Code on the
 Mini, plan allowance: no API key, no spend. Every verdict is AUTOMATIC, not
 signed off; a signed reading in config/<cc>_stance.yaml always wins.
+
+A QUEUE ITEM is one vote, or a GROUP of votes that are the same decision in
+substance (src/vote_verdicts.group_pending): one answer applies to every
+member. --limit counts items, so a group costs one. The order: each
+country's current term first (config/legislative_terms.yaml), then newer
+before older.
+
+A BATCH, scored anywhere and applied on the Mini (20 October 2026):
+
+    # 1. export the whole remaining queue from a store copy (grouped, in order)
+    python3 tools/vote_verdicts.py --db <store copy> --queue-out batch.md --all
+    #    narrower: --current-term-only, --since 2025-01-01, --cc fr (repeatable)
+    # 2. score it: fill in batch.md's four lines per item, OR write answers.txt
+    # 3. dry run on the copy, then on the Mini (copy the file under ~/runner/ first):
+    python3 tools/vote_verdicts.py --db <store copy> --queue-in answers.txt
+    VERDICTS_FILE=~/runner/answers.txt JOB_TIMEOUT=1800 ~/runner/parl-monitor/tools/mini_run.sh vote-verdicts-apply
+
+THE ANSWERS FILE (one line per item; the alternative to filling in the queue):
+
+    # vote-verdict-answers v1
+    <ID> | <WITH_US> | <CONFIDENCE> | <POSITION> | <WHY>
+
+    ID          the item id exactly as on its "### item:" line: `cc:<division key>` for
+                one vote, `cc:<leader key>+<others>@<hash>` for a group (the hash names
+                its members; a group that has changed since the export is refused, so
+                export again)
+    WITH_US     YES (the Yes lobby was with CitizenGO), NO (the No lobby was), or
+                UNCLEAR (the record does not decide it; stored, not offered again
+                under the same positions version)
+    CONFIDENCE  high or medium; empty with UNCLEAR
+    POSITION    the settled area number applied (1 to 13, or A1); it must be one of
+                the item's settled areas; empty with UNCLEAR
+    WHY         one sentence, at most 400 characters (aim for 40 words), British
+                spelling, no em dashes; it may contain "|"
+
+    The first non-blank line must be the marker; blank lines and lines starting
+    with "#" are skipped. Example:
+
+    # vote-verdict-answers v1
+    fr:an-17-7765 | NO | high | 2 | It lets any person, not a health professional, administer the lethal substance, extending assisted dying.
+    fr:an-17-7726+1@6e0f34a7 | UNCLEAR | | | Information duties to relatives; no settled position decides it.
+
+Strict on the way back, item by item: a malformed line, a duplicate id, an
+area outside the vote's settled areas, or a vote no longer pending is
+refused and logged as a [gap]; everything else is stored. A group's answer
+goes to every member still pending and still in the same group.
 """
 
 from __future__ import annotations
@@ -71,8 +118,14 @@ def main(argv=None):
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     ap.add_argument("--cc", action="append", help="one country (repeatable); default every country")
-    ap.add_argument("--limit", type=int, default=20)
+    ap.add_argument("--limit", type=int, default=20, help="queue items to write (a group counts once)")
+    ap.add_argument("--all", action="store_true", help="--queue-out: the whole remaining queue")
+    ap.add_argument("--since", metavar="YYYY-MM-DD", help="--queue-out / --pending: votes on or after this day")
+    ap.add_argument("--current-term-only", action="store_true",
+                    help="--queue-out / --pending: each country's current term only")
     g = ap.add_mutually_exclusive_group()
+    g.add_argument("--pending", action="store_true",
+                   help="the judge's queue: votes waiting, and queue items after grouping")
     g.add_argument("--rules", action="store_true", help="store the rule verdicts")
     g.add_argument("--queue-out", metavar="PATH")
     g.add_argument("--queue-in", metavar="PATH")
@@ -104,8 +157,30 @@ def main(argv=None):
                 print("  [gap] vote-verdicts: {0}: {1}: {2}".format(cc, type(exc).__name__, exc))
                 rc = 1
         return rc
+    if args.since:
+        try:
+            datetime.date.fromisoformat(args.since)
+        except ValueError:
+            ap.error("--since takes a date, YYYY-MM-DD")
     if args.queue_out:
-        vv.queue_out(conn, args.queue_out, args.date, args.limit, args.cc)
+        vv.queue_out(conn, args.queue_out, args.date, args.limit, args.cc, since=args.since,
+                     current_only=args.current_term_only, everything=args.all)
+        return 0
+    if args.pending:
+        todo = vv.pending(conn, args.cc, since=args.since, current_only=args.current_term_only)
+        groups = vv.group_pending(conn, todo)
+        print("Vote verdicts queue: {0} votes waiting for the judge ({1} in a current term); {2} "
+              "queue items after grouping ({3} groups covering {4} votes).".format(
+                  len(todo), sum(1 for p in todo if p["current"]), len(groups),
+                  sum(1 for x in groups if len(x["members"]) > 1),
+                  sum(len(x["members"]) for x in groups if len(x["members"]) > 1)))
+        by = {}
+        for x in groups:
+            c = by.setdefault(x["cc"], [0, 0])
+            c[0] += len(x["members"])
+            c[1] += 1
+        for cc, (v, i) in sorted(by.items(), key=lambda kv: -kv[1][0]):
+            print("  {0:<20} {1:>5} votes, {2:>5} items".format(vv.source(cc).name, v, i))
         return 0
     if args.queue_in:
         return 1 if vv.queue_in(conn, args.queue_in, args.date, args.cc) is None else 0

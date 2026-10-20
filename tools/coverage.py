@@ -1285,6 +1285,17 @@ ON_DEMAND = {
                               "partner_site/ (tools/make_country_votes.py, "
                               "records only, no verdict before sign-off), "
                               "which Monday's deploy ships.",
+    "Vote verdicts judge": "Mac Mini only (jobs/vote-verdicts-judge.sh, daily "
+                           "05:05 London, 20 October 2026): the rule verdicts, then "
+                           "Claude Code reads at most VOTE_VERDICTS_DAILY_MAX (100) "
+                           "queue items of the automatic vote verdicts on the plan "
+                           "allowance (src/vote_verdicts.py); no GitHub workflow, and "
+                           "a run with claude signed out publishes nothing, so no "
+                           "cadence is expected; mini_run.sh DMs its failures.",
+    "Vote verdicts apply": "Mac Mini only, by hand (jobs/vote-verdicts-apply.sh with "
+                           "VERDICTS_FILE under ~/runner/, 20 October 2026): applies a "
+                           "batch of vote verdicts scored elsewhere, strictly, and "
+                           "publishes the store; no schedule, so no cadence.",
     "Daily vote briefs": "Mac Mini only (jobs/vote-briefs-daily.sh, 21:40 "
                          "Mon-Fri and 06:40 Tue-Sat London): the Netherlands, "
                          "Poland, Switzerland, Brazil, Italy and (since 16 "

@@ -2,7 +2,9 @@
 tools/vote_verdicts.py, config/settled_positions.yaml). Small temporary
 stores; no network, no Slack, no AI."""
 
+import datetime
 import importlib.util
+import json
 import os
 import re
 import sqlite3
@@ -310,20 +312,277 @@ class PageTests(unittest.TestCase):
             self.assertIn("WITH US*", t, cc)
 
 
+PURPOSE = ("Skreśla rejestrację umów o wspólnym pożyciu dla par tej samej płci w urzędzie stanu "
+           "cywilnego oraz przepisy o dziedziczeniu ustawowym partnerów.")
+
+
+class FasterBase(Base):
+    """The PL fixture plus four amendment votes (20 October 2026, `verdicts-faster`):
+    two near-identical on 10/2110, the same text on another bill, one with no text,
+    and one vote of an earlier term."""
+
+    def setUp(self):
+        super().setUp()
+        c = self.conn
+        c.execute("CREATE TABLE IF NOT EXISTS amendment_text (cc TEXT, division_key TEXT, texts TEXT, "
+                  "PRIMARY KEY (cc, division_key))")
+        rows = [("pl-10-2-1", 21, "poprawka 2", ["10/2110"], "2026-06-02T10:00:00", PURPOSE),
+                ("pl-10-2-2", 22, "poprawka 3", ["10/2110"], "2026-06-03T10:00:00",
+                 PURPOSE.replace("oraz", "a także")),
+                ("pl-10-2-3", 23, "poprawka 4", ["10/50"], "2026-06-04T10:00:00", PURPOSE),
+                ("pl-10-2-4", 24, "poprawka 5", ["10/2110"], "2026-06-05T10:00:00", None),
+                ("pl-10-2-5", 25, "poprawka 6", ["10/777"], "2023-01-10T10:00:00", None)]
+        for key, num, topic, procs, at, text in rows:
+            c.execute("INSERT INTO pl_divisions (division_key, term, sitting, number, voted_at, title, "
+                      "topic, process_keys, areas, tier, yes, no) VALUES (?,10,2,?,?,?,?,?,?,1,200,210)",
+                      (key, num, at, "Pkt. 7", topic, json.dumps(procs), json.dumps([9])))
+            if text:
+                c.execute("INSERT INTO amendment_text (cc, division_key, texts) VALUES ('pl',?,?)",
+                          (key, json.dumps([{"label": topic, "purpose": text, "text": text}])))
+        c.commit()
+
+    def groups(self, **kw):
+        return vv.group_pending(self.conn, vv.pending(self.conn, ["pl"], self.cfg, **kw))
+
+    def group_of(self, key, groups=None):
+        for g in groups or self.groups():
+            if key in [m["key"] for m in g["members"]]:
+                return g
+        return None
+
+
+class GroupTests(FasterBase):
+    def test_near_identical_amendments_on_one_bill_are_one_item(self):
+        groups = self.groups()
+        g = self.group_of("pl-10-2-1", groups)
+        self.assertEqual(sorted(m["key"] for m in g["members"]), ["pl-10-2-1", "pl-10-2-2"])
+        self.assertRegex(g["id"], r"^pl:pl-10-2-2\+1@[0-9a-f]{8}$")      # the newer leads
+        self.assertEqual(vv.parse_id(g["id"])[:3], ("pl", "pl-10-2-2", 1))
+        # The same text on another bill, a vote with no text: each on its own.
+        self.assertEqual(len(self.group_of("pl-10-2-3", groups)["members"]), 1)
+        self.assertEqual(len(self.group_of("pl-10-2-4", groups)["members"]), 1)
+        self.assertEqual(len(groups), len(vv.pending(self.conn, ["pl"], self.cfg)) - 1)
+
+    def test_a_yes_that_rejects_never_joins_a_yes_that_adopts(self):
+        self.conn.execute("UPDATE pl_divisions SET topic='poprawka 3, wniosek mniejszości o odrzucenie "
+                          "poprawki' WHERE division_key='pl-10-2-2'")
+        self.conn.commit()
+        self.assertEqual(len(self.group_of("pl-10-2-1")["members"]), 1)
+
+    def test_current_term_first_then_newer_and_the_filters(self):
+        keys = [p["row"]["key"] for p in vv.pending(self.conn, ["pl"], self.cfg)]
+        self.assertEqual(keys[-1], "pl-10-2-5")                 # 2023-01: before the 10th Sejm
+        self.assertLess(keys.index("pl-10-2-4"), keys.index("pl-10-2-1"))
+        cur = [p["row"]["key"] for p in vv.pending(self.conn, ["pl"], self.cfg, current_only=True)]
+        self.assertNotIn("pl-10-2-5", cur)
+        since = [p["row"]["key"] for p in vv.pending(self.conn, ["pl"], self.cfg, since="2026-06-03")]
+        self.assertEqual(sorted(since), ["pl-10-2-2", "pl-10-2-3", "pl-10-2-4"])
+
+
+class BatchTests(FasterBase):
+    fill = QueueTests.fill
+
+    def test_a_filled_group_applies_to_every_member(self):
+        path = os.path.join(self.tmp.name, "q.md")
+        n, left = vv.queue_out(self.conn, path, "2026-10-20", 0, ["pl"], log=QUIET, config_dir=self.cfg,
+                               everything=True)
+        self.assertEqual(left, 0)
+        g = self.group_of("pl-10-2-1")
+        text = read(path)
+        self.assertIn("### item: " + g["id"], text)
+        self.assertIn("- members: pl-10-2-2 pl-10-2-1", text)
+        self.assertIn("ONE answer applies", text)
+        self.fill(path, {g["id"]: ("NO", "medium", "9", "It removes the registration of cohabitation.")})
+        got = vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=QUIET, config_dir=self.cfg)
+        self.assertEqual(got, (1, 0, n - 1))
+        st = vv.stored(self.conn, "pl")
+        self.assertEqual((st["pl-10-2-1"]["with_us_side"], st["pl-10-2-2"]["with_us_side"]), ("no", "no"))
+        self.assertIn("one answer for 2 votes", st["pl-10-2-1"]["reason"])
+
+    def test_the_answers_file(self):
+        g = self.group_of("pl-10-2-1")
+        path = os.path.join(self.tmp.name, "answers.txt")
+        with open(path, "w", encoding="utf-8") as h:
+            h.write("\n".join([
+                vv.ANSWERS_MARKER, "",
+                "{0} | YES | high | 9 | It keeps marriage law as it stands | for a test.".format(g["id"]),
+                "pl:pl-10-2-3+1@00000000 | NO | high | 9 | A group that never was.",
+                "pl:pl-10-2-4 | UNCLEAR | | | A bare amendment number.",
+                "pl:pl-10-2-5 | YES | low | 9 | Bad confidence.",
+                "pl:pl-10-2-4 | NO | high | 9 | Twice.",
+                "not an answer"]))
+        out = []
+        got = vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=out.append, config_dir=self.cfg)
+        self.assertEqual(got[0], 1)
+        st = vv.stored(self.conn, "pl")
+        self.assertEqual((st["pl-10-2-1"]["with_us_side"], st["pl-10-2-2"]["with_us_side"]), ("yes", "yes"))
+        self.assertIn("| for a test", st["pl-10-2-1"]["reason"])
+        self.assertNotIn("pl-10-2-4", st)                      # given twice: refused
+        self.assertNotIn("pl-10-2-5", st)
+        joined = "\n".join(out)
+        self.assertIn("the group changed since it was exported", joined)
+        self.assertIn("the id appears twice", joined)
+        self.assertIn("line 8: not ID | WITH_US", joined)
+        other = os.path.join(self.tmp.name, "other.txt")
+        with open(other, "w", encoding="utf-8") as h:
+            h.write("pl:pl-10-2-4 | NO | high | 9 | No marker line.\n")
+        self.assertIsNone(vv.read_queue(other))
+
+    def test_the_cli_exports_everything_and_reports_the_queue(self):
+        tool = _load("vote_verdicts")
+        path = os.path.join(self.tmp.name, "all.md")
+        self.assertEqual(tool.main(["--db", self.path, "--queue-out", path, "--all", "--cc", "pl"]), 0)
+        self.assertGreater(read(path).count("### item: "), 1)
+        self.assertEqual(tool.main(["--db", self.path, "--pending", "--cc", "pl", "--current-term-only"]), 0)
+
+
+class MoreRulesTests(Base):
+    def test_a_drafted_reading_against_a_signed_theme_goes_to_the_judge(self):
+        self.write_stance(PL_STANCE + """  - key: pl-10-1-2
+    status: draft
+    yea: 2
+    nay: -2
+    why_yea: "Voted for mandatory age verification for minors online."
+    why_nay: "Voted against it."
+""")
+        rules, judge, counts = vv.plan(self.conn, "pl", self.cfg)
+        self.assertNotIn("pl-10-1-2", rules)
+        row = [r for r in judge if r["key"] == "pl-10-1-2"][0]
+        self.assertIn("children online", row["_conflict"])
+        self.assertEqual(counts["conflict"], 1)
+        # The same draft on a topic no signed theme covers is imported as before.
+        self.write_stance(PL_STANCE + """  - key: pl-10-1-2
+    status: draft
+    yea: 2
+    nay: -2
+    why_yea: "Voted for keeping marriage in the civil code."
+    why_nay: "Voted against it."
+""")
+        rules, _, _ = vv.plan(self.conn, "pl", self.cfg)
+        self.assertEqual(rules["pl-10-1-2"]["rule"], "drafted reading")
+
+    def test_a_motion_under_a_dossier_follows_only_its_own_direction(self):
+        src = vv.source("nl")
+        pos = vv.load_positions()
+        row = {"key": "g1", "question": "Motie: Motie van het lid X over abortus tot 18 weken",
+               "refs": ["35737", "2022Z01770", "35737", "g1"], "areas": "[1]", "hint": None}
+        self.assertIsNone(vv.rule_verdict(src, row, None, {"35737": ("against", True, "the bill")}, pos))
+        got = vv.rule_verdict(src, row, None, {"2022Z01770": ("with", True, "the motion")}, pos)
+        self.assertEqual(got["with_us_side"], "yes")
+        # A Swiss-style motion that IS the item it names still follows it.
+        row = {"key": "nr-1", "question": "Motion 25.3944: adopter la motion", "refs": ["25.3944", "nr-1"], "areas": "[2]"}
+        self.assertEqual(vv.rule_verdict(vv.source("ch"), row, None,
+                                         {"25.3944": ("against", True, "m")}, pos)["with_us_side"], "no")
+
+    def test_withdraw_and_restore(self):
+        src = vv.source("us")
+        self.assertEqual(vv.kind_of(src, {"question": "On the Motion to Withdraw the Bill H.R. 1"}), "withdraw")
+        self.assertEqual(vv.kind_of(src, {"question": "Motion to restore the text of the bill"}), "restore")
+        self.assertEqual(vv.english_kind("Wyden motion to commit H.R. 1 to the Committee on Finance"),
+                         "procedural")
+        pos = vv.load_positions()
+        row = {"key": "k", "question": "On the Motion to Withdraw the Bill", "refs": ["b", "k"], "areas": "[1]"}
+        self.assertEqual(vv.rule_verdict(src, row, None, {"b": ("against", True, "x")}, pos)["with_us_side"],
+                         "yes")
+
+    def test_a_signed_whole_text_reading_gives_the_bill_its_direction(self):
+        self.write_stance(c5.header("pl") + """
+divisions:
+  - key: pl-10-1-4
+    status: confirmed
+    confirmed_by: "Christopher"
+    confirmed_on: 2026-10-20
+    yea: 2
+    nay: -2
+""")
+        src = vv.source("pl")
+        rows = src.divisions(self.conn)
+        entries = src.entries(self.cfg)
+        # Signed: Tak on the motion to reject is with us, so passing 10/2110 is against.
+        self.assertEqual(vv.signed_directions(src, rows, entries), {"10/2110": "against"})
+        dirs = vv.bill_directions(src, rows, entries, self.cfg, {"bills": {}, "themes": []})
+        self.assertEqual(dirs["10/2110"][:2], ("against", True))
+        rules, _, _ = vv.plan(self.conn, "pl", self.cfg)
+        self.assertEqual((rules["pl-10-1-1"]["with_us_side"], rules["pl-10-1-1"]["confidence"]), ("no", "high"))
+
+    def test_signed_sources_that_disagree_leave_no_direction(self):
+        src = vv.source("pl")
+        extra = {"bills": {"pl": {"10/2110": ("with", "q")}}, "themes": []}
+        text = PL_STANCE.replace("status: draft\n    areas: [9]",
+                                 "status: confirmed\n    confirmed_by: \"C\"\n    confirmed_on: 2026-10-20\n"
+                                 "    areas: [9]")
+        self.write_stance(text)
+        self.assertNotIn("10/2110", vv.bill_directions(src, [], {}, self.cfg, extra))
+
+
+class ConfigTests(unittest.TestCase):
+    def test_every_bill_direction_is_quoted_from_its_stance_file(self):
+        cfg = vv._yaml(vv.DIRECTIONS_PATH)
+        self.assertTrue(cfg["bills"])
+        for b in cfg["bills"]:
+            body = norm(read(os.path.join(ROOT, "config", "{0}_stance.yaml".format(b["cc"]))))
+            self.assertIn(norm(b["quote"]), body, b)
+            self.assertEqual(c5.load(b["cc"])[1][b["key"]]["direction"], b["direction"], b)
+        holyrood = norm(re.sub(r"\n\s*#\s?", " ", read(os.path.join(ROOT, "config", "holyrood_votes.yaml"))))
+        self.assertIn(norm(cfg["bills_position"]["quote"]), holyrood)
+        decisions = norm(read(os.path.join(ROOT, "docs", "country-decisions-2026-10-12.md")).replace("*", ""))
+        for t in cfg["themes"]:
+            self.assertIn(norm(t["quote"]), decisions, t["name"])
+
+    def test_terms(self):
+        terms = vv.load_terms()
+        self.assertTrue(set(terms) <= set(vv.countries()))
+        for cc, d in terms.items():
+            datetime.date.fromisoformat(d)
+        self.assertTrue(vv.current_term("pl", "2023-11-13", terms))
+        self.assertFalse(vv.current_term("pl", "2023-10-14", terms))
+        self.assertFalse(vv.current_term("zz", "2026-01-01", terms))
+
+
 class JobTests(unittest.TestCase):
-    def test_the_job_runs_rules_then_the_judge_on_its_own_budget(self):
+    def test_sunday_keeps_the_rules_and_the_judge_moved_to_its_daily_job(self):
         text = read(os.path.join(ROOT, "jobs", "editions-session-judge.sh"))
         five = text.index("tools/country_5ca.py --all-countries")
         rules = text.index("python3 tools/vote_verdicts.py --rules")
-        whylines = text.index("tools/session_judge.sh tools/country_whylines.py")
-        judge = text.index("tools/session_judge.sh tools/vote_verdicts.py \"${VOTE_VERDICTS_MAX:-150}\" 25")
-        pages = text.index("  vote_pages\n", judge)
         self.assertLess(five, rules)
+        self.assertLess(rules, text.index("tools/db_state.py --push"))
+        code = "\n".join(l.split("#", 1)[0] for l in text.split("\n"))
+        self.assertNotIn("session_judge.sh tools/vote_verdicts.py", code)
+        daily = read(os.path.join(ROOT, "jobs", "vote-verdicts-judge.sh"))
+        rules = daily.index("python3 tools/vote_verdicts.py --rules")
+        judge = daily.index('tools/session_judge.sh tools/vote_verdicts.py "${VOTE_VERDICTS_DAILY_MAX:-100}" 25')
         self.assertLess(rules, judge)
-        self.assertLess(whylines, judge)
-        self.assertLess(judge, pages)
-        self.assertLess(judge, text.index("tools/db_state.py --push"))
-        self.assertIn("vote_verdicts.VERDICT_PROMPT", text)
+        self.assertLess(judge, daily.index("tools/db_state.py --push"))
+        self.assertIn("vote_verdicts.VERDICT_PROMPT", daily)
+        self.assertIn('GITHUB_WORKFLOW:-Vote verdicts judge', daily)
+
+    def test_the_daily_plist(self):
+        import plistlib
+        with open(os.path.join(ROOT, "ops", "launchd",
+                               "net.citizengo.parlmonitor.vote-verdicts-judge.plist"), "rb") as fh:
+            doc = plistlib.load(fh)
+        self.assertEqual(doc["ProgramArguments"][-1], "vote-verdicts-judge")
+        self.assertEqual(doc["StartCalendarInterval"], {"Hour": 5, "Minute": 5})
+        self.assertEqual(doc["EnvironmentVariables"]["VOTE_VERDICTS_DAILY_MAX"], "100")
+        self.assertFalse(os.path.exists(os.path.join(ROOT, ".github", "workflows", "vote-verdicts-judge.yml")))
+
+    def test_the_apply_job_reads_only_under_the_runner_and_publishes_after(self):
+        text = read(os.path.join(ROOT, "jobs", "vote-verdicts-apply.sh"))
+        self.assertIn('"$ROOT"/*) ;;', text)
+        self.assertLess(text.index("--queue-in \"$FILE\""), text.index("tools/db_state.py --push"))
+        self.assertIn('GITHUB_WORKFLOW:-Vote verdicts apply', text)
+        import subprocess
+        out = subprocess.run(["bash", os.path.join(ROOT, "jobs", "vote-verdicts-apply.sh")],
+                             env=dict(os.environ, VERDICTS_FILE="/etc/hosts", RUNNER_HOME="/nonexistent"),
+                             capture_output=True, text=True)
+        self.assertEqual(out.returncode, 2)
+        self.assertIn("not under", out.stdout)
+
+    def test_coverage_names_both_jobs(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import coverage
+        self.assertIn("Vote verdicts judge", coverage.ON_DEMAND)
+        self.assertIn("Vote verdicts apply", coverage.ON_DEMAND)
 
     def test_no_paid_ai_and_the_table_is_declared(self):
         from src import db
