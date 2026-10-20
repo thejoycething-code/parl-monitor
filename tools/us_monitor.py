@@ -73,6 +73,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, us_states_store, us_store  # noqa: E402
+from src import secondary_leg  # noqa: E402
 
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
@@ -1156,6 +1157,7 @@ def render_classic(conn, today):
     # Coverage
     n = lambda sql: conn.execute(sql).fetchone()[0]  # noqa: E731
     out += ["", "## Coverage", "",
+            *secondary_leg.coverage_bullets(conn, "us"),
             "- **Collected:** {0} bills and resolutions ({1} on our ground), {2} House and "
             "{3} Senate roll calls, every member's position on each, every cosponsorship. "
             "Last pull: {4}.".format(

@@ -36,7 +36,9 @@ on a 429 throttle and retry after a short wait. Recorded in
 (`src/vote_brief_sources.DE`) read it through the guarded client, 2.5 s
 apart, a 429 retried after the backoff or its Retry-After
 (docs/robots-runtime.md, "Written permissions"). Sidejobs
-(Nebentätigkeiten) stay OFF: Chris's decision. This replaces the decision
+(Nebentätigkeiten) were OFF by Chris's decision of 16 October; since 19
+October 2026 they are read weekly (Chris's decision, branch
+country-member-records), five requests, 2.5 s apart. This replaces the decision
 of 13 October 2026 (read unguarded while permission was requested).
 
 * `parliament-periods?parliament=5&type=legislature` -- the legislature id.
@@ -411,8 +413,12 @@ reader adapter (`src/editions/de.py`); the German edition is still
   Nebentätigkeiten as data (MdB-Stammdaten has neither; the biography XML is
   under /xml/, disallowed). abgeordnetenwatch's sidejobs are data (CC0); its
   API is read under the written permission of 16 October 2026 (votes,
-  profiles, daily vote briefs), but sidejobs stay OFF by Chris's decision:
-  that reader is built and off (`DE_SIDEJOBS=1`).
+  profiles, daily vote briefs); sidejobs are read since 19 October 2026 by
+  Chris's decision (4,681 rows for 615 members of this term on that day;
+  `DE_SIDEJOBS=0` switches them off). The profiles also list each member's
+  co-signed motions and bills on our ground (de_authorship, the analogue of
+  the UK's EDM signatures) and their Anfragen, and a party line DERIVED from
+  each roll call by the listed Fraktion (src/party_line.py).
 - Member profiles: `profiles/de/`, this term's members (a mandate id is per
   term), positions labelled with the Fraktion as stored (X6), committee seats
   flagged on our ground by name (config/member-intel-groups.yaml, the German

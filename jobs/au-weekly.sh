@@ -68,6 +68,20 @@ if [ "$rc" -ne 0 ] && [ "$rc" -ne 3 ]; then
   exit "$rc"
 fi
 
+# What a division is ON, in full (19 October 2026, tools/amendment_text.py,
+# src/amendtext_au.py): the Chair's question and the motion or amendment moved,
+# whole, from the same OpenAustralia day files (the collector keeps 600 and
+# 2,500 characters); a tier-1 term in their operative words adds its areas to
+# the division (amendment_text, own_areas). A sheet printed only on aph.gov.au
+# (which refuses us) is a gap. After the collector, because it re-applies
+# every cached match the collector's upsert reset. At most 5 minutes; the rest
+# wait a week. Its failure is a [gap] line, never the run's.
+r=0
+python3 tools/amendment_text.py --cc au --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 1380)" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+fi
+
 # The week ahead (tools/au_schedule.py): the Register's open-for-disallowance
 # list and the Handbook's Parliaments, a few requests, about 20 seconds. After
 # the collector, because an instrument joins its enabling Act's bill through
@@ -133,6 +147,11 @@ TODAY=$(date +%Y-%m-%d)
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh au
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh au
 # The shared agenda (tools/country_agenda.py au, src/agendas/au.py, 19 October
 # 2026): maps what tools/au_schedule.py stored into country_agenda, the
 # countdown layout's sitting-days line and This week / Further afield tables.

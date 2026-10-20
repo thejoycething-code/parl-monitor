@@ -234,6 +234,14 @@ Change log of the interface (additive only):
                    adds the countdown's sitting line, big dates and this
                    week's rows in place of the week-ahead line. Nothing else
                    for adapters to do.
+  19 October 2026  the government's answers (src/pq_answers.py): gather()
+                   adds one line under each "question" item whose answer is
+                   stored in pq_answers (keyed by the item's `key`): who
+                   answered, when, and one sentence of the answer verbatim,
+                   or "No answer yet (due ...)"; the item carries `answer`
+                   (status, dates, ministry, key line) and the countdown's
+                   Key questions table shows it. Nothing for adapters to do,
+                   provided a country's reader keys questions as its items.
 
 Read-only on the store.
 
@@ -261,6 +269,7 @@ from src import edition_review
 from src import latam
 from src import noise as noise_mod
 from src import petitions
+from src import pq_answers
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "config")
@@ -631,6 +640,9 @@ def gather(conn, country, since, until, config_dir=None, dropped=None, review=No
     got = list(country.items(conn, since, until, wl) or [])
     got += chamber_store.edition_items(conn, country.cc, since, until, wl)
     got += petitions.edition_items(conn, country.cc, since, until, wl)
+    # The government's answer under each question (src/pq_answers.py): one
+    # line, the key sentence verbatim, never the answer.
+    pq_answers.annotate(conn, country.cc, got)
     if country.kinds:
         got = [it for it in got if it["kind"] in country.kinds]
     kept, out = noise_for(country).split(got, config_dir)
@@ -1090,6 +1102,11 @@ def render_classic(conn, country, today, since=None, sample=False, config_dir=No
     out += ["- " + clean(c) for c in country.coverage]
     out += ["- " + clean(c) for c in chamber_store.coverage_lines(conn, country.cc, since, until)]
     out += ["- " + clean(c) for c in petitions.coverage_lines(conn, country.cc, since, until)]
+    if country.layout != "countdown":
+        # The countdown prints it among its own coverage notes, which every
+        # countdown edition carries (country_countdown.countdown_notes).
+        from src import secondary_leg
+        out += ["- " + clean(c) for c in secondary_leg.coverage_lines(conn, country.cc)]
     for _, _, _, cover in extras:
         out += ["- " + clean(c) for c in cover]
     if country.ahead_note:

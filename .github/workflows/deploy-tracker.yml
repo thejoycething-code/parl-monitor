@@ -28,6 +28,11 @@ defaults:
   run:
     shell: bash -eo pipefail {0}
 
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+env:
+  TRACKER_COUNTRIES: all
+
 concurrency:
   group: parl-monitor-state
   cancel-in-progress: false
@@ -63,6 +68,11 @@ jobs:
         run: |
           python3 tools/make_vote_tracker.py | tee /tmp/tracker.log
           { echo "## Deploy tracker"; echo '```'; cat /tmp/tracker.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Build the country pages
+        # The country editions' home, edition and tracker pages (20 October 2026),
+        # rebuilt from the fresh store so a mid-week deploy carries them too. The
+        # what-changed snapshots stay with the Monday publish (--no-snapshot).
+        run: python3 tools/make_country_tracker.py --no-snapshot
       - name: Test gate
         # AFTER the build (29 Sept 2026). It ran first, so it tested the page
         # as last COMMITTED: on 29 Sept the 07:50 page, which predated the

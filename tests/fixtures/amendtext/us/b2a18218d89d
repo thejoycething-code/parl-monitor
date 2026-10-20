@@ -1,0 +1,79 @@
+{
+    "amendment": {
+        "actions": {
+            "count": 8,
+            "url": "https://api.congress.gov/v3/amendment/119/samdt/5457/actions?format=json"
+        },
+        "amendedAmendment": {
+            "congress": 119,
+            "number": "5453",
+            "purpose": "In the nature of a substitute.",
+            "type": "SAMDT",
+            "updateDate": "2026-08-22T11:08:47Z",
+            "url": "https://api.congress.gov/v3/amendment/119/samdt/5453?format=json"
+        },
+        "amendedBill": {
+            "congress": 119,
+            "number": "2",
+            "originChamber": "Senate",
+            "originChamberCode": "S",
+            "title": "Secure America Act",
+            "type": "S",
+            "updateDateIncludingText": "2026-10-08",
+            "url": "https://api.congress.gov/v3/bill/119/s/2?format=json"
+        },
+        "chamber": "Senate",
+        "congress": 119,
+        "latestAction": {
+            "actionDate": "2026-06-05",
+            "links": [
+                {
+                    "name": "SA 5457",
+                    "url": "https://www.congress.gov/amendment/119th-congress/senate-amendment/5457"
+                }
+            ],
+            "text": "Amendment SA 5457 ruled out of order by the chair."
+        },
+        "number": "5457",
+        "onBehalfOfSponsor": [
+            {
+                "bioguideId": "C001088",
+                "firstName": "Christopher",
+                "fullName": "Sen. Coons, Christopher A. [D-DE]",
+                "lastName": "Coons",
+                "party": "D",
+                "state": "DE",
+                "type": "Proposed on behalf of",
+                "url": "https://api.congress.gov/v3/member/C001088?format=json"
+            }
+        ],
+        "proposedDate": "2026-06-05T04:00:00Z",
+        "purpose": "To prohibit the Department of Justice from using taxpayer funds to make settlement payments to individuals convicted of assaulting law enforcement officers on January 6, 2021.",
+        "sponsors": [
+            {
+                "bioguideId": "C001088",
+                "firstName": "Christopher",
+                "fullName": "Sen. Coons, Christopher A. [D-DE]",
+                "lastName": "Coons",
+                "middleName": "A.",
+                "party": "D",
+                "state": "DE",
+                "url": "https://api.congress.gov/v3/member/C001088?format=json"
+            }
+        ],
+        "submittedDate": "2026-06-03T04:00:00Z",
+        "textVersions": {
+            "count": 1,
+            "url": "https://api.congress.gov/v3/amendment/119/samdt/5457/text?format=json"
+        },
+        "type": "SAMDT",
+        "updateDate": "2026-08-22T11:08:48Z"
+    },
+    "request": {
+        "amendmentNumber": "5457",
+        "amendmentType": "samdt",
+        "congress": "119",
+        "contentType": "application/json",
+        "format": "json"
+    }
+}

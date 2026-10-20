@@ -30,6 +30,9 @@ rc=0
   python3 tools/eu_rollcalls.py
   python3 tools/eu_courts.py
   python3 tools/eu_pqs.py
+  # The Commission's answers to the questions on our ground (19 October 2026,
+  # tools/pq_answers.py, src/pq_answers_eu.py); exit 3 is gaps recorded.
+  python3 tools/pq_answers.py --cc eu --budget-seconds 300 || [ $? -eq 3 ]
   python3 tools/eu_eci.py
   python3 tools/eu_committees.py
   python3 tools/eu_speeches.py

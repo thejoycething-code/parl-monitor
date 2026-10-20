@@ -1,0 +1,137 @@
+{
+ "expected": {
+  "house-2026-09-10-3": {
+   "applied": [
+    6
+   ],
+   "areas": [
+    6,
+    7
+   ],
+   "gap": null,
+   "ledger": true,
+   "refs": [
+    "house/2026-09-10",
+    "3"
+   ],
+   "status": "ok"
+  },
+  "senate-2026-09-15-8": {
+   "applied": [
+    5
+   ],
+   "areas": [
+    5
+   ],
+   "gap": null,
+   "ledger": true,
+   "refs": [
+    "senate/2026-09-15",
+    "8"
+   ],
+   "status": "ok"
+  },
+  "senate-2026-09-17-8": {
+   "applied": [],
+   "areas": null,
+   "gap": "could not read amendment text (senate-2026-09-17-8: sheet 4109 is not incorporated in Hansard; the sheets are on aph.gov.au, which refuses us (APH emailed 9 October 2026))",
+   "ledger": false,
+   "refs": [
+    "senate/2026-09-17",
+    "8"
+   ],
+   "status": "unreadable"
+  },
+  "senate-2026-10-13-6": {
+   "applied": [
+    2
+   ],
+   "areas": [
+    2
+   ],
+   "gap": null,
+   "ledger": true,
+   "refs": [
+    "senate/2026-10-13",
+    "6"
+   ],
+   "status": "ok"
+  },
+  "senate-2026-10-15-12": {
+   "applied": [],
+   "areas": [],
+   "gap": null,
+   "ledger": false,
+   "refs": [
+    "senate/2026-10-15",
+    "12"
+   ],
+   "status": "ok"
+  }
+ },
+ "rows": {
+  "house-2026-09-10-3": {
+   "areas": "[6, 7]",
+   "chamber": "house",
+   "date": "2026-09-10",
+   "key": "house-2026-09-10-3",
+   "minor": "Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026; Consideration of Senate Message",
+   "motion": "I move:That the amendments be agreed to.Australia's social media minimum age law was the first of its kind in the world, and we were clear from the start that we would need to be flexible as that law was implemented because, as lawmakers, we have to be as agile as the technology we are trying to protect our kids from. It's clear to most Australians that social media companies are pulling out every trick in the global big tech playbook to do the bare minimum. Today the Albanese government has sent a clear message to big tech. If you want to do business in Australia, you must follow Australian laws.I thank the senators and members who worked constructively with the government to strengthen the eSafety Commissioner's powers to hold these companies to account. Australian families will remember that you stood with them on the right side of history. Australian families will not forget the senators and members who sold them out for political points from the far right. Today the coalition voted against Labor's bill to strengthen Australia's social media minimum age laws. The modern coalition has no shame, putting politics ahead of what Australians have demanded of their elected representatives. The coalition chose to run a protection racket for big tech instead of backing Australian families and kids.",
+   "number": 3,
+   "question": "The question is that the Senate amendments be agreed to.",
+   "title": "Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Bill 2026; Consideration of Senate Message: The question is that the Senate amendments be agreed to."
+  },
+  "senate-2026-09-15-8": {
+   "areas": "[5]",
+   "chamber": "senate",
+   "date": "2026-09-15",
+   "key": "senate-2026-09-15-8",
+   "minor": "Consideration of Legislation",
+   "motion": "I move:1. That so much of the standing orders be suspended as would prevent this resolution having effect.2. That the Sex Discrimination Amendment (Restoring Common Sense and Recognising Biological Sex) Bill 2026 be restored to the Notice Paper and consideration of the bill resume at the first reading stage.",
+   "number": 8,
+   "question": "The question is that general business notice of motion No. 713 standing in the name of Senator Cash be agreed to.",
+   "title": "Consideration of Legislation: The question is that general business notice of motion No. 713 standing in the name of Senator Cash be agreed to."
+  },
+  "senate-2026-09-17-8": {
+   "areas": "[]",
+   "chamber": "senate",
+   "date": "2026-09-17",
+   "key": "senate-2026-09-17-8",
+   "minor": "Universities Accord (Opening the Doors of Opportunity) Bill 2026; Second Reading",
+   "motion": null,
+   "number": 8,
+   "question": "The question is that the second reading amendment moved by Senator Faruqi on sheet No. 4109 be agreed to.",
+   "title": "Universities Accord (Opening the Doors of Opportunity) Bill 2026; Second Reading: The question is that the second reading amendment moved by Senator Faruqi on sheet No. 4109 be agreed to."
+  },
+  "senate-2026-10-13-6": {
+   "areas": "[2]",
+   "chamber": "senate",
+   "date": "2026-10-13",
+   "key": "senate-2026-10-13-6",
+   "minor": "Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026; Second Reading",
+   "motion": "I move the second reading amendment on sheet No. 4176:At the end of the motion, add \", but the Senate notes that aged care providers:(a) should have the right to refuse to provide a voluntary assisted dying process in relation to any resident in their care;(b) must advise all residents and applicants of any policy to refuse to provide a voluntary assisted dying process; and(c) must take reasonable steps to ensure the transfer of any resident who then wishes to secure a position with a different provider\".",
+   "number": 6,
+   "question": "The question is that the second reading amendment as moved by Senator Roberts be agreed to.",
+   "title": "Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026; Second Reading: The question is that the second reading amendment as moved by Senator Roberts be agreed to."
+  },
+  "senate-2026-10-15-12": {
+   "areas": "[]",
+   "chamber": "senate",
+   "date": "2026-10-15",
+   "key": "senate-2026-10-15-12",
+   "minor": "Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026; Limitation of Debate",
+   "motion": null,
+   "number": 12,
+   "question": "The question is that amendments on sheets 4150 and 4151 be agreed to. Senator Thorpe's circulated amendments—SHEET 4150(1) Schedule 1, item 15, page 5 (after line 23), after subsection 361A(2), insert:(2A) The Aboriginal and Torres Strait Islander Aged Care Commissioner holds office on a full-time basis.(2) Schedule 1, item 15, page 7 (line 21), at the end of subsection 361B(4), add:; and (c) act in a manner that recognises the need to protect and promote the cultural identity of Aboriginal and Torres Strait Islander persons; and(d) act in accordance with:(i) articles 21.1 and 22.1 of the Unit",
+   "title": "Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026; Limitation of Debate: The question is that amendments on sheets 4150 and 4151 be agreed to. Senator Thorpe's circulated amendments—SHEET 4150(1) Schedule 1, item 15, page 5 (after li"
+  }
+ },
+ "state": {},
+ "urls": {
+  "https://data.openaustralia.org.au/scrapedxml/representatives_debates/2026-09-10.xml": "d4dc5cc6c572",
+  "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-15.xml": "137dbcd7bd40",
+  "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-09-17.xml": "d769fb05de60",
+  "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-10-13.xml": "580ebdf8d1e5",
+  "https://data.openaustralia.org.au/scrapedxml/senate_debates/2026-10-15.xml": "b14573bd698a"
+ }
+}

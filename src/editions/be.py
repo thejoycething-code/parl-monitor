@@ -250,6 +250,7 @@ COUNTRY = ce.Country(
               "those deposited in the week.",
               "The week ahead is the Chamber's plenary and committee agendas (eMeeting), "
               "published about a week ahead.",
-              "The Senate and written questions are not collected yet."),
+              "The Senate is not collected yet. Written questions are listed by their titles; "
+              "the minister's answer is read from the question's own page."),
     extra_sections=regions,
 )

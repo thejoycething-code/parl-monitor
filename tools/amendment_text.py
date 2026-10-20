@@ -42,7 +42,7 @@ sys.path.insert(0, ROOT)
 
 from src import amendtext, db  # noqa: E402
 
-COUNTRIES = ("de", "fr", "nl", "it", "pt", "es")
+COUNTRIES = ("de", "fr", "nl", "it", "pt", "es", "br")
 
 
 def make_reader(cc, client=None, log=print):
@@ -56,6 +56,10 @@ def make_reader(cc, client=None, log=print):
         # Tweede Kamer's OData), exactly as the collectors do (#144, #147).
         client = robots_guard.guard(raw, "{0}-amendment-text".format(cc), log=log)
     return mod.make_reader(client)
+
+
+# The English-speaking parliaments (19 October 2026): src/amendtext_{ca,ie,au,us}.py.
+COUNTRIES += ("ca", "ie", "au", "us")
 
 
 def report(outcomes, cc, names=None, out=sys.stdout):

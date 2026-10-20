@@ -1,0 +1,130 @@
+<debates><major-heading id="uk.org.publicwhip/lords/2026-10-13.19.1" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default">
+BILLS </major-heading>
+ <minor-heading id="uk.org.publicwhip/lords/2026-10-13.21.1" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default">
+Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026; Second Reading </minor-heading>
+ <bills>
+  <bill id="r7517" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7517">Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026</bill>
+ </bills>
+ <speech approximate_duration="120" approximate_wordcount="25" id="uk.org.publicwhip/lords/2026-10-13.21.2" speakerid="uk.org.publicwhip/lord/100900" speakername="Raff Ciccone" talktype="speech" time="13:06" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default">
+<p>The question before the chair is that the second reading amendment that was moved by Senator Steele-John on behalf of Senator Allman-Payne be agreed to.</p><p /> </speech>
+ <division divdate="2026-10-13" divnumber="5" id="uk.org.publicwhip/lords/2026-10-13.22.1" nospeaker="true" time="13:06" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default">
+  <bills>
+   <bill id="r7517" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7517">Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026</bill>
+  </bills>
+  <divisioncount ayes="13" noes="27" tellerayes="0" tellernoes="0" />
+  <memberlist vote="aye">
+   <member id="uk.org.publicwhip/lord/100931" vote="aye">Penny Allman-Payne</member>
+   <member id="uk.org.publicwhip/lord/100974" vote="aye">Vanessa Bleyer</member>
+   <member id="uk.org.publicwhip/lord/100883" vote="aye">Mehreen Faruqi</member>
+   <member id="uk.org.publicwhip/lord/100256" vote="aye">Sarah Hanson-Young</member>
+   <member id="uk.org.publicwhip/lord/100952" vote="aye">Steph Hodgins-May</member>
+   <member id="uk.org.publicwhip/lord/100910" vote="aye">Jacqui Lambie</member>
+   <member id="uk.org.publicwhip/lord/100847" vote="aye">Nick McKim</member>
+   <member id="uk.org.publicwhip/lord/100958" vote="aye">Fatima Payman</member>
+   <member id="uk.org.publicwhip/lord/100937" vote="aye">Barbara Pocock</member>
+   <member id="uk.org.publicwhip/lord/100938" vote="aye">David Pocock</member>
+   <member id="uk.org.publicwhip/lord/100939" vote="aye">David Shoebridge</member>
+   <member id="uk.org.publicwhip/lord/100874" vote="aye">Jordon Steele-John</member>
+   <member id="uk.org.publicwhip/lord/100946" vote="aye">Lidia Thorpe</member>
+  </memberlist>
+  <memberlist vote="no">
+   <member id="uk.org.publicwhip/lord/100961" vote="no">Michelle Ananda-Rajah</member>
+   <member id="uk.org.publicwhip/lord/100903" vote="no">Tim Ayres</member>
+   <member id="uk.org.publicwhip/lord/100026" vote="no">Carol Louise Brown</member>
+   <member id="uk.org.publicwhip/lord/100252" vote="no">Michaelia Cash</member>
+   <member id="uk.org.publicwhip/lord/100853" vote="no">Anthony Chisholm</member>
+   <member id="uk.org.publicwhip/lord/100900" vote="no">Raff Ciccone</member>
+   <member id="uk.org.publicwhip/lord/100951" vote="no">Lisa Darmanin</member>
+   <member id="uk.org.publicwhip/lord/100960" vote="no">Josh Dolega</member>
+   <member id="uk.org.publicwhip/lord/100963" vote="no">Richard Dowling</member>
+   <member id="uk.org.publicwhip/lord/100851" vote="no">Jonathon Duniam</member>
+   <member id="uk.org.publicwhip/lord/100907" vote="no">Katy Gallagher</member>
+   <member id="uk.org.publicwhip/lord/100950" vote="no">Varun Ghosh</member>
+   <member id="uk.org.publicwhip/lord/100908" vote="no">Nita Green</member>
+   <member id="uk.org.publicwhip/lord/100928" vote="no">Karen Grogan</member>
+   <member id="uk.org.publicwhip/lord/100947" vote="no">Maria Kovacic</member>
+   <member id="uk.org.publicwhip/lord/100845" vote="no">Jenny McAllister</member>
+   <member id="uk.org.publicwhip/lord/100861" vote="no">Malarndirri McCarthy</member>
+   <member id="uk.org.publicwhip/lord/100178" vote="no">Helen Beatrice Polley</member>
+   <member id="uk.org.publicwhip/lord/100306" vote="no">Anne Ruston</member>
+   <member id="uk.org.publicwhip/lord/100917" vote="no">Tony Sheldon</member>
+   <member id="uk.org.publicwhip/lord/100918" vote="no">Marielle Smith</member>
+   <member id="uk.org.publicwhip/lord/100213" vote="no">Glenn Sterle</member>
+   <member id="uk.org.publicwhip/lord/100940" vote="no">Jana Stewart</member>
+   <member id="uk.org.publicwhip/lord/100972" vote="no">Tammy Tyrrell</member>
+   <member id="uk.org.publicwhip/lord/100965" vote="no">Charlotte Walker</member>
+   <member id="uk.org.publicwhip/lord/100864" vote="no">Murray Watt</member>
+   <member id="uk.org.publicwhip/lord/100966" vote="no">Ellie Whiteaker</member>
+  </memberlist>
+ </division>
+ <speech approximate_duration="480" approximate_wordcount="91" id="uk.org.publicwhip/lords/2026-10-13.23.1" speakerid="uk.org.publicwhip/lord/100915" speakername="Malcolm Roberts" talktype="speech" time="13:08" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default">
+<p>I move the second reading amendment on sheet No. 4176:</p><p class="italic">At the end of the motion, add ", but the Senate notes that aged care providers:</p><p class="italic">(a) should have the right to refuse to provide a voluntary assisted dying process in relation to any resident in their care;</p><p class="italic">(b) must advise all residents and applicants of any policy to refuse to provide a voluntary assisted dying process; and</p><p class="italic">(c) must take reasonable steps to ensure the transfer of any resident who then wishes to secure a position with a different provider".</p> </speech>
+ <speech approximate_duration="0" approximate_wordcount="16" id="uk.org.publicwhip/lords/2026-10-13.23.2" speakerid="uk.org.publicwhip/lord/100944" speakername="Sue Lines" talktype="interjection" time="13:08" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default">
+<p>The question is that the second reading amendment as moved by Senator Roberts be agreed to.</p><p /> </speech>
+ <division divdate="2026-10-13" divnumber="6" id="uk.org.publicwhip/lords/2026-10-13.24.1" nospeaker="true" time="13:13" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=yes;orderBy=_fragment_number,doc_date-rev;page=0;query=Dataset%3Ahansards,hansards80%20Date%3A13%2F10%2F2026;rec=0;resCount=Default">
+  <bills>
+   <bill id="r7517" url="http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:legislation/billhome/r7517">Aged Care Legislation Amendment (Aboriginal and Torres Strait Islander Aged Care Commissioner and Other Measures) Bill 2026</bill>
+  </bills>
+  <divisioncount ayes="20" noes="36" tellerayes="0" tellernoes="0" />
+  <memberlist vote="aye">
+   <member id="uk.org.publicwhip/lord/100902" vote="aye">Alex Antic</member>
+   <member id="uk.org.publicwhip/lord/100932" vote="aye">Ralph Babet</member>
+   <member id="uk.org.publicwhip/lord/100969" vote="aye">Sean Bell</member>
+   <member id="uk.org.publicwhip/lord/100956" vote="aye">Leah Blyth</member>
+   <member id="uk.org.publicwhip/lord/100827" vote="aye">Matthew Canavan</member>
+   <member id="uk.org.publicwhip/lord/100252" vote="aye">Michaelia Cash</member>
+   <member id="uk.org.publicwhip/lord/100900" vote="aye">Raff Ciccone</member>
+   <member id="uk.org.publicwhip/lord/100962" vote="aye">Jessica Collins</member>
+   <member id="uk.org.publicwhip/lord/100851" vote="aye">Jonathon Duniam</member>
+   <member id="uk.org.publicwhip/lord/100857" vote="aye">Pauline Lee Hanson</member>
+   <member id="uk.org.publicwhip/lord/100921" vote="aye">Sarah Henderson</member>
+   <member id="uk.org.publicwhip/lord/100934" vote="aye">Kerrynne Liddle</member>
+   <member id="uk.org.publicwhip/lord/100911" vote="aye">Susan McDonald</member>
+   <member id="uk.org.publicwhip/lord/100970" vote="aye">Andrew McLachlan</member>
+   <member id="uk.org.publicwhip/lord/100935" vote="aye">Jacinta Nampijinpa Price</member>
+   <member id="uk.org.publicwhip/lord/100913" vote="aye">Matt O'Sullivan</member>
+   <member id="uk.org.publicwhip/lord/100849" vote="aye">James Paterson</member>
+   <member id="uk.org.publicwhip/lord/100915" vote="aye">Malcolm Roberts</member>
+   <member id="uk.org.publicwhip/lord/100303" vote="aye">Dean Smith</member>
+   <member id="uk.org.publicwhip/lord/100967" vote="aye">Tyron Whitten</member>
+  </memberlist>
+  <memberlist vote="no">
+   <member id="uk.org.publicwhip/lord/100931" vote="no">Penny Allman-Payne</member>
+   <member id="uk.org.publicwhip/lord/100961" vote="no">Michelle Ananda-Rajah</member>
+   <member id="uk.org.publicwhip/lord/100903" vote="no">Tim Ayres</member>
+   <member id="uk.org.publicwhip/lord/100974" vote="no">Vanessa Bleyer</member>
+   <member id="uk.org.publicwhip/lord/100904" vote="no">Andrew Bragg</member>
+   <member id="uk.org.publicwhip/lord/100026" vote="no">Carol Louise Brown</member>
+   <member id="uk.org.publicwhip/lord/100880" vote="no">Richard Mansell Colbeck</member>
+   <member id="uk.org.publicwhip/lord/100951" vote="no">Lisa Darmanin</member>
+   <member id="uk.org.publicwhip/lord/100960" vote="no">Josh Dolega</member>
+   <member id="uk.org.publicwhip/lord/100963" vote="no">Richard Dowling</member>
+   <member id="uk.org.publicwhip/lord/100883" vote="no">Mehreen Faruqi</member>
+   <member id="uk.org.publicwhip/lord/100907" vote="no">Katy Gallagher</member>
+   <member id="uk.org.publicwhip/lord/100908" vote="no">Nita Green</member>
+   <member id="uk.org.publicwhip/lord/100928" vote="no">Karen Grogan</member>
+   <member id="uk.org.publicwhip/lord/100256" vote="no">Sarah Hanson-Young</member>
+   <member id="uk.org.publicwhip/lord/100952" vote="no">Steph Hodgins-May</member>
+   <member id="uk.org.publicwhip/lord/100859" vote="no">Jane Hume</member>
+   <member id="uk.org.publicwhip/lord/100947" vote="no">Maria Kovacic</member>
+   <member id="uk.org.publicwhip/lord/100910" vote="no">Jacqui Lambie</member>
+   <member id="uk.org.publicwhip/lord/100944" vote="no">Sue Lines</member>
+   <member id="uk.org.publicwhip/lord/100845" vote="no">Jenny McAllister</member>
+   <member id="uk.org.publicwhip/lord/100847" vote="no">Nick McKim</member>
+   <member id="uk.org.publicwhip/lord/100958" vote="no">Fatima Payman</member>
+   <member id="uk.org.publicwhip/lord/100937" vote="no">Barbara Pocock</member>
+   <member id="uk.org.publicwhip/lord/100938" vote="no">David Pocock</member>
+   <member id="uk.org.publicwhip/lord/100306" vote="no">Anne Ruston</member>
+   <member id="uk.org.publicwhip/lord/100939" vote="no">David Shoebridge</member>
+   <member id="uk.org.publicwhip/lord/100874" vote="no">Jordon Steele-John</member>
+   <member id="uk.org.publicwhip/lord/100213" vote="no">Glenn Sterle</member>
+   <member id="uk.org.publicwhip/lord/100940" vote="no">Jana Stewart</member>
+   <member id="uk.org.publicwhip/lord/100946" vote="no">Lidia Thorpe</member>
+   <member id="uk.org.publicwhip/lord/100972" vote="no">Tammy Tyrrell</member>
+   <member id="uk.org.publicwhip/lord/100965" vote="no">Charlotte Walker</member>
+   <member id="uk.org.publicwhip/lord/100864" vote="no">Murray Watt</member>
+   <member id="uk.org.publicwhip/lord/100966" vote="no">Ellie Whiteaker</member>
+   <member id="uk.org.publicwhip/lord/100241" vote="no">Penny Ying Yen Wong</member>
+  </memberlist>
+ </division>
+ </debates>

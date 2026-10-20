@@ -394,6 +394,20 @@ dysphoria guidelines, age assurance, documents orders), and **debates**
 (the same Hansard files; built 9 October 2026, see "Debates"). No PQ equivalent is reachable
 (questions on notice are on aph.gov.au); petitions likewise.
 
+**Questions on notice re-checked, 19 October 2026 (country PQ answers).**
+Still no legitimate route. www.aph.gov.au and parlinfo.aph.gov.au still
+answer robots.txt itself with 403 (the WAF), so nothing on either host may
+be read. The Hansard the repo already reads (OpenAustralia's scrapedxml, and
+the official XML it mirrors under data.openaustralia.org.au/origxml/) no
+longer carries the answers: House "QUESTIONS IN WRITING" sections appear in
+2013 and 2019 sitting files and in none of the 2023 to October 2026 files
+sampled (2023-11-30, 2026-08-12, 2026-08-18, 2026-09-07, 2026-09-15,
+2026-10-15); the Senate files carry only "QUESTIONS WITHOUT NOTICE" and its
+additional answers, and "Senate Estimates: Questions on Notice" as a
+heading of debate, not the answers. The Handbook API has no questions. A
+gap until the Parliament grants written permission (draft request in the
+lead's report) or publishes an open-data route.
+
 **The 5CA translates.** Every vote carries the member and the party of the
 spell, Senate pairs are recorded, and second reading amendments name their
 movers. Private senators' bills and motions are a strong signal in the Senate

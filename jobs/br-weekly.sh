@@ -86,8 +86,9 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-# The third argument keeps 600 s for the state-assemblies step below.
-python3 tools/br_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
+# The third argument keeps 600 s for the state-assemblies step below and 300
+# for the amendment-text step after it.
+python3 tools/br_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1200)" || rc=$?
 # The state assemblies (tools/br_states.py, docs/brazil-regions-scope.md): the
 # bills, stages and published votes of ALESP (open-data files), ALMG (its
 # open-data API since 15 October 2026, never paging; its bill search as fallback), ALERJ (its Notes view) and the SAPL houses (Acre, Alagoas,
@@ -103,6 +104,21 @@ python3 tools/br_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/br_states.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" "${BR_STATES_ARGS[@]}" \
     || echo "  [gap] br-states: the state assemblies recorded gaps or failed; last run's rows stand"
+fi
+# What a vote is ON, not just its title (19 October 2026, tools/amendment_text.py,
+# src/amendtext_br.py): for Câmara and Senate votes whose descriptions only name
+# an emenda or a destaque, the emenda's own paper (the Câmara's and the Senate's
+# open-data APIs, the signed PDF they link), matched with taxonomy-pt; a tier-1
+# term in the emenda's purpose adds its areas to the vote (amendment_text). After
+# the collector and any reclassify, because it re-applies every cached match the
+# collector's upsert reset. New reads within its budget; the rest wait a week.
+# Its failure (exit other than 0 or 3) is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc br --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
 fi
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the state assemblies' upcoming plenary and committee agendas into regional_agenda,
@@ -132,6 +148,11 @@ fi
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh br
+# Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
+# 19 October 2026): regulations on our ground and their stages, after
+# gov docs (which it mirrors), so comment and disallowance deadlines are
+# this week's countdown rows. Never fatal.
+bash tools/secondary_leg_step.sh br
 # The edition, from the store just collected (not when the collector failed
 # outright: a half-read week is not worth a DM).
 export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"

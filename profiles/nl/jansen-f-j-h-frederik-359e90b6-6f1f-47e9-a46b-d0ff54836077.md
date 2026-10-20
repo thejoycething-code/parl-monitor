@@ -13,11 +13,11 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: FVD (31 March 2021 to 15 January 2024); FVD (12 November 2025 to 12 May 2026).
 
-## Votes on our ground (317)
+## Votes on our ground (321)
 
 Recorded positions (9): “Tegen” 5, “Voor” 4.
-DERIVED positions (308, from the group's vote, X5; not recorded per member): “Voor” 161, “Tegen” 147.
-By area (every vote): abortion: “Tegen” 19, “Voor” 14; assisted dying: “Voor” 7, “Tegen” 3; gender medicine and children: “Tegen” 7, “Voor” 2; sex-based rights: “Tegen” 23, “Voor” 5; parental rights and education: “Tegen” 26, “Voor” 24; free speech and civil liberties: “Voor” 31, “Tegen” 16; religious freedom: “Tegen” 23, “Voor” 10; marriage and family: “Voor” 33, “Tegen” 19; surrogacy and embryology: “Voor” 21, “Tegen” 5; prostitution and trafficking: “Tegen” 21, “Voor” 20; organ donation: “Tegen” 1.
+DERIVED positions (312, from the group's vote, X5; not recorded per member): “Voor” 164, “Tegen” 148.
+By area (every vote): abortion: “Tegen” 19, “Voor” 14; assisted dying: “Voor” 7, “Tegen” 3; gender medicine and children: “Tegen” 7, “Voor” 2; sex-based rights: “Tegen” 23, “Voor” 5; parental rights and education: “Tegen” 26, “Voor” 24; free speech and civil liberties: “Voor” 32, “Tegen” 17; religious freedom: “Tegen” 23, “Voor” 11; marriage and family: “Voor” 33, “Tegen” 19; surrogacy and embryology: “Voor” 21, “Tegen” 5; prostitution and trafficking: “Tegen” 21, “Voor” 21; organ donation: “Tegen” 1.
 
 The latest 20:
 
@@ -44,7 +44,7 @@ The latest 20:
 | 7 Apr 2026 | Tegen (DERIVED) | FVD (group's vote on the day, X5) | [Motie van het lid Ceder over jaarlijks in beeld brengen hoeveel kinderen en jongeren geen of geen volwaardig onderwijs krijgen](https://www.tweedekamer.nl/zoeken?qry=2026Z06356) · **watched** · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 7 Apr 2026 | Tegen (DERIVED) | FVD (group's vote on the day, X5) | [Motie van het lid Ceder over beter borgen dat er effectief actie wordt ondernomen bij geoorloofd verzuim door ziekte](https://www.tweedekamer.nl/zoeken?qry=2026Z06355) · **watched** · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 
-297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+301 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

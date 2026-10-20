@@ -392,7 +392,7 @@ publish seen".
 | Member profiles | yes | yes; `profiles/de/` in the shared framework 16 Oct (`de-ca-gaps`): this term's 635 members, votes, committee seats | US yes | **yes** 16 Oct (#217): `profiles/ca/`, House and Senate, party at the vote, bill sponsors; a step of `jobs/ca-weekly.sh` | yes, 23 countries (`profiles/<cc>/`, weekly step; X5 derived and X6 as-listed labelled; HR and CL party history sourced), branch `parity-profiles` |
 | Public vote pages, vote tracker, bill timelines | yes (`mp-votes.html`, devolved, timelines) | yes (`de-votes.html`) | yes (`us-`, `ie-`, `au-votes.html`) | **yes** 16 Oct (#217): `partner_site/ca-votes.html`, Canada's rows in the tracker and bill timelines, behind the passphrase; rebuilt in the Sunday `editions-session-judge`; readings from `config/ca_stance.yaml` only when CONFIRMED, evidence-only labelled | **built** 11 Oct (`tools/make_country_votes.py`, src/country_votes.py, branch `ukp-vote-pages`): `partner_site/<cc>-votes.html` for the 22 countries with member or party-group votes, `votes-countries.html` (tracker) and `bill-timelines.html` (watched bills: stages, agenda slots, votes), behind the partner passphrase, weekly in `editions-session-judge`; records only, no for/against before a reading is CONFIRMED; X5 derived and X6 as-listed labelled, non-attached never counted (#80) |
 | Member portraits and party logos | yes (Members API thumbnail on `mp-votes.html`, CC BY 3.0, credit line still to add); logo slot empty by choice | no | no | review cards only | **built** 12 Oct (`src/portraits.py`, `tools/fetch_portraits.py`, `docs/portraits-logos-licences.md`, branch `portraits-logos`): licences checked for every monitored legislature (9 OK with attribution, 12 internal-only, 8 not allowed, 21 unclear); portraits on the vote pages' member cards for **BR and HR** only (cached 96 px thumbnails under `partner_site/portraits/<cc>/`, credit line, never hotlinked), a step in `editions-session-judge`; **no party logos** (trademarks): Wikidata colour chips (`config/party-colours.yaml`) |
-| Member intelligence (interests, cross-party groups, committees, whip lines) | yes (`pull_interests.py`, `load_appgs.py`, `pull_pbc_attendance.py`, `annotate_whips.py`) | committee seats **built** 16 Oct (`de-ca-gaps`, Bundestag committee pages, 41 bodies, 1,806 seats); Nebentätigkeiten built **off** (only abgeordnetenwatch has them as data; its API robots-disallowed, needs Chris's yes) | no | no | **built** 11 Oct (`tools/member_intel.py`, `src/member_intel.py`, branch `ukp-member-intel`), a step of 7 weeklies before the profiles: BR fronts (frentes parlamentares) and organs, NL committee seats and nevenfuncties, CH committees and Interessenbindungen, PL committees, FR committees, délégations and groupes d'études, IT Camera organs, AT committee functions. Groups on our ground flagged by name (`config/member-intel-groups.yaml`) in each profile and a "Groups on our ground" list in each index. Whip: Brazil's orientação de bancada beside each Câmara position (the only published whip). FR HATVP declared interests **built** 11 Oct (branch `fr-hatvp`, `tools/fr_hatvp.py`, monthly, members' own items only). Not built: AT interests, ES (dissolved), AR, CL (stale service), IT Senate (403) |
+| Member intelligence (interests, cross-party groups, committees, whip lines) | yes (`pull_interests.py`, `load_appgs.py`, `pull_pbc_attendance.py`, `annotate_whips.py`) | committee seats **built** 16 Oct (`de-ca-gaps`, Bundestag committee pages, 41 bodies, 1,806 seats); Nebentätigkeiten **on** 19 Oct (`country-member-records`, abgeordnetenwatch sidejobs under its written permission, 4,681 for 615 members); co-signed motions and bills (de_authorship) and a party line derived from roll calls in the profiles | IE **built** 19 Oct: Register of Members' Interests (Dáil and Seanad, 705 items, 168 members) on `ie-votes.html`, party line derived per division on the IE, AU and US member pages; AU register: gap (aph.gov.au's WAF refuses us, statements are scanned per-member PDFs with spouse columns); US House financial disclosures **built** 20 Oct (Chris's decision; see 3b-2), Senate eFD a gap | **built** 19 Oct: the Ethics Commissioner's registry (disclosure summaries, sponsored travel, gifts: 2,411 items, 287 MPs) and a party line derived from roll calls in `profiles/ca/`; senators not read | **built** 11 Oct (`tools/member_intel.py`, `src/member_intel.py`, branch `ukp-member-intel`), a step of 7 weeklies before the profiles: BR fronts (frentes parlamentares) and organs, NL committee seats and nevenfuncties, CH committees and Interessenbindungen, PL committees, FR committees, délégations and groupes d'études, IT Camera organs, AT committee functions. Groups on our ground flagged by name (`config/member-intel-groups.yaml`) in each profile and a "Groups on our ground" list in each index. Whip: Brazil's orientação de bancada beside each Câmara position (the only published whip). FR HATVP declared interests **built** 11 Oct (branch `fr-hatvp`, `tools/fr_hatvp.py`, monthly, members' own items only). Not built: AT interests, ES (dissolved), AR, CL (stale service), IT Senate (403) |
 | Committee and plenary attendance | yes (`pull_pbc_attendance.py`, bill committees) | no | no | no | **built** 11 Oct (`src/attendance.py`, `tools/country_attendance.py`, branch `ukp2-attendance`), a step of 5 weeklies before the profiles: BR committee and plenary presence register, FR commission présences, CL plenary and committee rolls, NL committee-debate participants ("took part", not a roll), CO plenary (co_attendance), PT plenary roll (added 11 Oct, branch `pt-attendance`: an HTML roll per sitting, not a PDF; 119 XVII sittings, 27,370 marks, every deputy matched to `pt_members` and the member service; motive of each justified absence verbatim; also beside speakers in PT packs); committee-to-bill referrals for BR, FR, NL; plenary vote participation DERIVED from the votes for IT, CH, PL, ES, AR, PE, DO, HU. Shown in profiles and debate packs. Not built: PL, CH, AT, IT committees (none published), PT committees, ES, PE, PA (PDFs) |
 
 | Length of service (every period each member sat; `tools/pull_service.py`) | yes | no | no | no | **built** 11 Oct (`src/member_service.py`, `tools/member_service.py`, branch `ukp2-service`), a step of 18 weeklies before the profiles (weekly or every four weeks by source): shared tables `ms_periods`, `ms_party`, `ms_runs`. Seat dates for CH (since 1848), NL, FR (from 2002), AT, PT (since 1976), IT Camera (since 1948), ES (since 1977), PL (from 1997), BR (sitting members), CL (militancias), HU (current term); terms only for SK, HR, BE, AR, PE, DO, MX; nothing for EC, SV, GT, CO, UY. Profiles and vote pages say "serving since" and earlier periods with what the source covers, never more; DERIVED positions (AT, PT, NL) only for days the member sat, by their group on the day (also in the 5CA and campaign positions) |
@@ -592,6 +592,49 @@ committee service still lists 2022-26 members); Italy's Senate (SPARQL 403
 from the laptop); Poland's parliamentary teams (zespoły, not in the API);
 attendance (built separately, 3c below). Not probed: BE, PT, HR, SK, HU and
 the rest of Latin America.
+
+### 3b-2. Member-record parity -- BUILT 19 October 2026 (branch `country-member-records`)
+
+The UK's register of interests (`member_interest`), whip lines per division
+(`division_whip`), EDM signatures and APPGs, brought to the other editions
+where a legitimate published source exists. Measured on the scratch store
+(sha 6875186d) on 19 October 2026.
+
+| Feature | Where | Source | Rows |
+|---|---|---|---|
+| Declared interests, DE | `src/member_intel.fetch_de`, profiles/de | abgeordnetenwatch sidejobs (CC0), written permission (#229), 2.5 s apart (#196), five requests | 4,681 Nebentätigkeiten, 615 of 630 members |
+| Declared interests, IE | `src/member_registers.py`, `ie-votes.html` | Register of Members' Interests PDFs, data.oireachtas.ie (Dáil 2025 register of 25 Feb 2026, Seanad of 10 Mar 2026), never archived | 705 items, 168 members (161 matched to a memberCode) |
+| Declared interests, CA | `src/member_registers.py`, profiles/ca | Ethics Commissioner's public registry (www.ethicscanada.ca): disclosure summaries, sponsored travel, gifts; about 35 requests, never archived | 1,786 + 348 + 277 items, 287 MPs |
+| Declared interests, FR | already built (HATVP, 11 Oct) | | 7,337 |
+| Financial disclosures, US House | `src/us_disclosures.py`, `us-votes.html` (Chris's decision of 20 October 2026) | the Clerk's bulk index (`<year>FD.zip`) and each sitting Member's latest annual report PDF (pypdf), within US_FD_BUDGET (900 s weekly; reports already read are not fetched again), never archived; SP, DC and JT entries dropped; every page that shows it carries the 5 U.S.C. 13107(c) notice | see the PR (live counts of 20 Oct) |
+| Party line per vote | `src/party_line.py`: member profiles (every Spec country but BR, which keeps its published orientação), IE/AU/US member pages; the vote pages' rebels use the same arithmetic | derived from each roll call: the side most of the party's Yes/No voters took (parties of 3+, ties and the non-attached left out), party at the vote only (DE: the listed Fraktion, labelled) | e.g. PL 201 members against their party at least once on our ground, FR 682, CA 376, DE 31; IE 27, AU 23, US 268 |
+| Signature motions | DE: `de_authorship` (co-signed Anträge and Gesetzentwürfe; Anfragen as questions) in profiles/de; US cosponsors already on `us-votes.html` | | DE 511 authored lines, 315 questions |
+
+THE FAMILY RULE. No spouse's, partner's or family member's entry is stored:
+Canada's "Spouse's/Common-Law Partner's" and "Dependent's" sections are
+skipped whole, and any item in any register that names a relative ("with
+spouse", "my late father", "common-law partner") is dropped whole, even a
+joint holding of the member's (`member_registers.family_entry`, tested). The
+source files are never written to data/raw (`archive=False`). On 19 October
+the rule dropped 22 Irish items and every family section of 327 Canadian
+summaries; no stored row of any source names a relative (checked on the
+scratch store).
+
+NOT BUILT, and why:
+  * Australia's registers: aph.gov.au answers our client 403 (its WAF,
+    laptop and GitHub alike, docs/australia-scope.md); the statements are
+    scanned per-member PDFs whose forms have Spouse/partner and Dependent
+    children columns.
+  * US Senate financial disclosures: efdsearch.senate.gov requires accepting
+    its terms of use every session; we do not click through terms
+    automatically. A gap, logged every run.
+  * Canadian senators: the Senate Ethics Officer publishes one PDF per
+    senator in their chosen language; not read this round.
+  * Cross-party groups: Bundestag Parlamentariergruppen are bilateral
+    friendship groups (none on our ground, as France's GA were left out);
+    European Parliament intergroups are not in the EP's open data. Not built.
+  * Whip lines: still only Brazil publishes one. Everywhere else the party
+    line is derived, and labelled DERIVED on every line.
 
 ### 3c. Attendance -- BUILT 11 October 2026 (branch `ukp2-attendance`)
 
@@ -1757,6 +1800,86 @@ the text and matches the country's own taxonomy over it.
   on the Mini, `AMENDTEXT_CC="nl fr it de pt es"`, rerun until nothing is
   left; coverage `ON_DEMAND` "Amendment text backfill"). No reclassify is
   needed: the step applies its own matches.
+- **Brazil** (19 October 2026, branch `amendtext-latam`, `src/amendtext_br.py`):
+  Câmara emenda and destaque votes through the Câmara's open-data API
+  (votação detail -> `objetosPossiveis` -> the EMP/EMC/EMA's signed PDF; an
+  MPV's emendas from the Senate's record) and Senate emenda votes through
+  `/dadosabertos/processo/emenda`. Live: 332 votes, 320 read, 12 gaps, 3 past
+  the gate, none new. The other Latam parliaments were measured and have no
+  legitimate source of the voted text (Chile's resolutions behind Cloudflare,
+  Guatemala's and the Dominican Republic's amendments read aloud, Mexico's
+  reservas unnumbered): docs/brazil-scope.md, "Amendment text, the other
+  Latam parliaments".
+
+## Amendment and motion text for Canada, Ireland, Australia and the US (19 October 2026, branch `amendtext-anglo`)
+
+The same design as the six countries above (`src/amendtext.py`, the per-area
+ledger gate, the weekly re-apply), with four readers registered in
+`tools/amendment_text.py`. Measured on a scratch copy of the store (sha
+6875186d5594); "gained" means the gate added an area the vote did not carry.
+
+- **Canada** (`src/amendtext_ca.py`): Commons divisions on an opposition
+  motion or its amendments, a report stage motion, a private member's or
+  government motion, an Address in Reply or budget amendment, a motion on
+  Senate amendments, or a reading vote whose subject ends "(amendment)",
+  "(reasoned amendment)", "(hoist)": the "Motion Text" block of the vote's own
+  page on ourcommons.ca, else the Journals that page links (the "That ..."
+  above "(Division No. N"). Senate amendments and motions: the Journals of the
+  Senate the vote page links, the Nth recorded vote of the day matched by
+  sencanada.ca vote ID order AND its printed tallies. Purpose: the whole
+  motion. Applied to `ca_divisions`. 1,729
+  votes name a text (40-3 to 45-1); 1,716 read, 13 gaps (Senate Journals
+  whose vote count or tallies do not match the store, a vote page that timed
+  out); 100 matched, 9 passed the gate, **6 gained an area**: the Carter v.
+  Canada opposition motion (assisted dying, 2015), the laicity motion of 24
+  September 2025 (freedom of religion), the Cuba motion and the net
+  neutrality motion M-168 (free speech), a C-299 report stage amendment
+  ("parental rights", a custody wording: check it) and an illegal border
+  crossings motion (migration, hidden). About 2 s a vote (each Commons page
+  is about 700 KB), so the backlog is the backfill job's.
+- **Ireland** (`src/amendtext_ie.py`): divisions on a motion, and amendment
+  votes whose mover `tools/ie_rollcalls.py` did not find (deferred divisions),
+  read from the division's own debate section (data.oireachtas.ie XML): the
+  mover's "I move:" paragraphs, or the Clerk's reprint in a "(Resumed)"
+  section ("The following motion was moved by ...", "Debate resumed on
+  amendment No. 1: ..."). "That the motion, as amended" is read as the
+  carried amendment (its words alone if it replaced every word after
+  "That"). Purpose: the operative words ("calls on", "agrees", "condemns"
+  ...), else the opening. Applied to `ie_divisions` areas AND own_areas
+  (`src/ie_profiles.py` places through own_areas). 229 votes name a text;
+  187 read, 42 gaps (two or more amendments or motions in one section and no
+  number to tell them apart; a bill's deferred amendment never reprinted);
+  20 matched, 1 passed the gate (area 11, hidden), 0 gained an area.
+- **Australia** (`src/amendtext_au.py`): the Chair's question and the motion or
+  amendment moved, IN FULL, from the same OpenAustralia day file (the
+  collector keeps 600 and 2,500 characters), by the division's own number.
+  Purpose: a second reading amendment's or motion's operative words, else its
+  opening; a bill amendment's opening. Applied to `au_divisions` areas and
+  own_areas. 3,080 divisions name a text; 2,525 read; 555 gaps: 385 whose
+  motion or amendment was moved on another day (no mover in the section; not
+  joined by heading) and 170 whose sheet is printed only on aph.gov.au, which
+  refuses us (APH emailed 9 October 2026, no answer). 244 matched, 34 passed
+  the gate, 0 gained: the collector already matched these texts, ungated.
+- **United States** (`src/amendtext_us.py`): every roll call with an
+  `amendment_key`. The Congress.gov API (the repo's `congress_api_key`, as a
+  header) for the description and purpose, the Congressional Record printing
+  on www.congress.gov (robots.txt asked, Crawl-delay 2), and for a House en
+  bloc the Rules Committee report's "SUMMARY OF THE AMENDMENTS ... MADE IN
+  ORDER", item by item (Part A/B as the description names). Purpose:
+  description and purpose, unless they name nothing ("To improve the bill.",
+  "In the nature of a substitute."). Applied to `us_divisions` areas and
+  own_areas. 807 roll calls name an amendment; 802 read, 5 gaps (API 5xx,
+  retried next run); 112 matched, 25 passed the gate, 0 gained: the
+  collector already matches the same purposes. New: the 22 placeholder and
+  substitute amendments' Record text and the en bloc members' summaries,
+  for review.
+- **Weeklies**: a step in `jobs/{ca,ie,au,us}-weekly.sh` after the collector
+  (budgets 600/300/300/600 s through `tools/collector_budget.sh`), and in
+  `.github/workflows/ca-weekly.yml` (IE, AU and US workflows run their job
+  scripts). `jobs/amendtext-backfill.sh` now defaults to all ten countries.
+- **Taxonomy left alone.** "medical assistance in dying" and MAiD are tier 2
+  (area 2), so the Senate's C-7 amendments and the Commons' C-62 motions read
+  here go to review, not to the vote: a decision for Chris.
 
 ## Government consultations and publications: gov_docs (16 October 2026, branch `country-govdocs`)
 

@@ -269,7 +269,7 @@ function renderList(){
 }
 
 // --- the member profile ----------------------------------------------------------
-function voteRow(d, code){
+function voteRow(d, code, mi){
   let cls = "X", word = POSWORD[code], sub = "", sent = "";
   if (code === "Y" || code === "N"){
     cls = "N";
@@ -295,7 +295,16 @@ function voteRow(d, code){
         d.ta ?? "?"}-${d.nil ?? "?"}${d.url ? ` · <a href="${esc(d.url)}" rel="noopener">record</a>` : ""}</div>
       <div class="sent"><b>${esc(d.subject || "")}</b>${d.amendment ? " " + esc(d.amendment) : ""}</div>
       ${sent ? `<div class="whyline">${esc(sent)}</div>` : ""}
+      ${mi != null && (d.against || []).includes(mi) ? `<div class="whyline">Against their party's majority on this vote (derived from the roll call: no whip is published).</div>` : ""}
     </div></div>`;
+}
+
+function partyLine(mine, m){
+  const n = mine.filter(d => (d.against || []).includes(m.i)).length;
+  return `<p class="secnote">Party line, DERIVED from each roll call (no whip is published): the side
+    most of the party's members who voted Yes or No took, for parties of three or more, ties left out.
+    Against their party's majority on ${n} of these ${mine.length} vote(s). A free vote or an allowed
+    split looks the same: a record, never a verdict.</p>`;
 }
 
 function renderMember(id){
@@ -326,6 +335,7 @@ function renderMember(id){
   };
   const qs = (DATA.questions || {})[m.id];
   const sp = (DATA.speeches || {})[m.id];
+  const ints = (DATA.interests || {})[m.id];
   document.getElementById("main").innerHTML = `
     <a class="back" href="#">← All divisions</a>
     <div class="mepcard"><h2>${esc(m.name)}</h2>
@@ -342,12 +352,13 @@ function renderMember(id){
     <h2 class="sec">Recorded votes on our ground: ${plen.length}</h2>
     <p class="secnote">Dáil and Seanad divisions: the member's Tá, Níl or Staon and the question put.
       A vote shows as good or bad only under a signed reading.</p>
-    ${plen.map(d => voteRow(d, d.pos[m.i])).join("") || '<p class="note">No recorded vote on a division we track.</p>'}
+    ${partyLine(mine, m)}
+    ${plen.map(d => voteRow(d, d.pos[m.i], m.i)).join("") || '<p class="note">No recorded vote on a division we track.</p>'}
 
     <h2 class="sec">Committee divisions on our ground: ${com.length}</h2>
     <p class="secnote">Taken among a committee's members only, usually on amendments at committee
       stage. Kept apart because a member who is not on the committee has no vote to record.</p>
-    ${com.map(d => voteRow(d, d.pos[m.i])).join("") || '<p class="note">None.</p>'}
+    ${com.map(d => voteRow(d, d.pos[m.i], m.i)).join("") || '<p class="note">None.</p>'}
 
     <h2 class="sec">Private Members' bills on our ground: ${bills.length}</h2>
     <p class="secnote">Bills the member sponsored whose text or record matched an issue we track,
@@ -362,6 +373,14 @@ function renderMember(id){
         <small>${esc(q.type || "")}${q.to ? " · to the " + esc(q.to) : ""}</small>${
         q.takeaway ? `<br><small>${esc(q.takeaway)}</small>` : ""}</li>`).join("")}</ul>`
       : '<p class="secnote">None recorded on our ground.</p>'}
+
+    <h2 class="sec">Declared interests: ${ints ? ints.items.length : 0}</h2>
+    ${ints ? `<p class="secnote">From the Register of Members' Interests for ${esc((ints.period || [])[0] ? ints.period[0].slice(0, 4) : "the year")}
+      (Ethics in Public Office Acts), published ${fmtD(ints.declared)}: the member's own entries, verbatim.
+      Entries naming a spouse or relative are never stored. ${ints.url ? `<a href="${esc(ints.url)}" rel="noopener">The register</a>.` : ""}</p>
+      <ul class="lines">${ints.items.map(([cat, text, note]) => `<li><b>${esc(cat)}:</b> ${esc(text)}${
+        note ? `<br><small>${esc(note)}</small>` : ""}</li>`).join("")}</ul>`
+      : '<p class="secnote">Nothing declared, or not matched to this member, in the latest register read.</p>'}
 
     <h2 class="sec">Speeches on our ground: ${sp ? sp.count : 0}</h2>
     ${sp ? `<p class="secnote">The latest ${sp.latest.length}, from the Oireachtas debates. Speeches show

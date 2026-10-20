@@ -136,6 +136,11 @@ jobs:
         run: python3 tools/eu_courts.py | tee /tmp/eu-courts.log
       - name: Drain EP written questions (capped)
         run: python3 tools/eu_pqs.py | tee /tmp/eu-pqs.log
+      - name: Read the Commission's answers to our questions
+        # tools/pq_answers.py, src/pq_answers_eu.py (19 October 2026): the
+        # question's and the answer's text from the EP Open Data API, stored
+        # whole; exit 3 means gaps were recorded, not a failure.
+        run: python3 tools/pq_answers.py --cc eu --budget-seconds 300 || [ $? -eq 3 ]
       - name: Watch European Citizens' Initiatives
         run: python3 tools/eu_eci.py | tee /tmp/eu-eci.log
       - name: Committee watch (meetings ahead, pipeline documents)
