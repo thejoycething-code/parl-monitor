@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov
 
-> **NOT READY: awaiting sign-off. Readings of its votes awaiting confirmation: 6. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. Readings of its votes awaiting confirmation: 4. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-12 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -35,13 +35,13 @@ Family & Education
 
 What: Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Who: [CAMPAIGNER: who brought it]. The decision lies with the Národná rada. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-03-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 121 with us, 35 against, 38 undecided or with no record (Národná rada). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (9/1254)
 - Who: [CAMPAIGNER: who brought it]; Národná rada
 - Stage: ? (2026-03-27)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Národná rada: - 51, SMER - SD 41, PS 33, HLAS - SD 25, KDH 12, SaS 12, SLOVENSKO 12, SNS 8.
+- 5CA summary: 121 with us, 35 against, 38 undecided or with no record (Národná rada).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,16 +81,18 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Národná rada (poslanci).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 47; allies (++): 112; firm opponents (--): 35, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
 
 Vote for Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,... at its next vote.
+Segment asks (if split): undecided: Vote for Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,... at its next vote; allies: speak in the debate and use your constituents' numbers.
 
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Národná rada: - 51, SMER - SD 41, PS 33, HLAS - SD 25, KDH 12, SaS 12, SLOVENSKO 12, SNS 8.
+1. **Vote arithmetic:** 121 with us, 35 against, 38 undecided or with no record (Národná rada).
 2. **Earlier votes:** 2026-09-16 'Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,...' (Za 118, Proti 1, Abst. 20); 2026-09-16 'Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,...' (Za 77, Proti 12, Abst. 51); 2026-09-16 'Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,...' (Za 106, Proti 1, Abst. 34)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -152,7 +154,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-5CA awaiting sign-off. Readings of this bill's votes waiting for a named person: 6. Nobody is placed and no target is set until they are confirmed.
+Five Column Analysis (Národná rada): ++ x112  + x9  0 x38  - x0  -- x35. Targets (Y): 47. The sheet is beside this file: sk-navrh-poslankyne-narodnej-rady-slovenskej-republ-9-1254-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -166,14 +168,13 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2026-03-27; last recorded event 2026-03-27; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-15; delivery 2026-11-05 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `9/1254` = with, confirmed by Christopher Joyce on 2026-10-12.
-- Readings of this bill's watched or tier-1 votes: 6 on file, 0 confirmed, 6 waiting.
-  - `57919` 2026-05-06 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
+- Readings of this bill's watched or tier-1 votes: 6 on file, 2 confirmed, 4 waiting.
   - `57920` 2026-05-06 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
   - `58269` 2026-09-16 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
   - `58270` 2026-09-16 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
   - `58271` 2026-09-16 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
-  - `58272` 2026-09-16 Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydan...: draft
 - Confirm in docs/5ca-sk-readings.md (tick, then `python3 tools/country_5ca.py --cc sk --sign-from-doc --by NAME`).
+- 5CA: nrsr marriage and family, from CONFIRMED readings only. Readings for area 9: 13 signed, 20 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Recorded votes on the bill (6), newest last:
   - 2026-05-06 nrsr 'Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,...' Za 76, Proti 38, Abst. 20 Návrh prešiel
   - 2026-05-06 nrsr 'Návrh poslankyne Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ na vydanie zákona,...' Za 76, Proti 37, Abst. 23 Návrh prešiel
@@ -189,3 +190,4 @@ Changelog:
 
 - 2026-10-12 tools/country_briefs.py drafted every cell
 - 2026-10-13 tools/country_briefs.py refreshed by the builder
+- 2026-10-20 tools/country_briefs.py refreshed by the builder

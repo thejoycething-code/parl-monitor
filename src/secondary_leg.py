@@ -126,14 +126,18 @@ GAPS = {
     "be": "the Moniteur belge / Belgisch Staatsblad disallows its /eli/ and /cgi/ paths in "
           "robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); no other "
           "source lists royal decrees",
-    "bo": "no reader of the Gaceta Oficial de Bolivia",
-    "ec": "no reader of the Registro Oficial",
-    "gt": "no reader of the Diario de Centro América",
-    "hn": "La Gaceta is listed by issue with its printed summary only (hn_gazette; the PDFs are "
-          "not fetched), so no instrument is recorded",
-    "pa": "no reader of the Gaceta Oficial",
-    "do": "no reader of the Gaceta Oficial",
-    "sv": "no reader of the Diario Oficial",
+    "bo": "the Gaceta Oficial de Bolivia (gacetaoficialdebolivia.gob.bo) does not answer: the "
+          "name resolves only through a public resolver and the host times out on ports 80 and "
+          "443 from the laptop and the Mac Mini (20 October 2026); the Presidency lists five "
+          "hand-picked norms, no feed",
+    "gt": "the Diario de Centro América (dca.gob.gt, legal.dca.gob.gt) refuses the laptop "
+          "with a Cloudflare block and its robots.txt is unread; it answered GitHub's runners "
+          "on 9 October 2026, so a reader needs a runner probe first (20 October 2026); no "
+          "other official host republishes the acuerdos (SGP, MINFIN, OJ, datos.gob.gt refuse)",
+    "hn": "La Gaceta is listed by issue with its printed sumario (hn_gazette), which names each "
+          "instrument's issuer, type and number but no subject (20 October 2026: 38 instruments "
+          "in October's 12 issues), so none can be classified; the subjects are only in the "
+          "PDFs (up to 28 MB an issue, not fetched)",
     "nic": "La Gaceta is read as a light check (nic_gazette_items): notices split from the "
            "page text, with no instrument number or stage; no adapter",
     "eu": "delegated and implementing acts (the Parliament's and Council's objection periods) "

@@ -534,3 +534,16 @@ Reader: `src/gov_doc_sources/co.py` (TAXONOMIES taxonomy-es for Colombia), tests
 **Measured, live run 16 October 2026** (scratch store, `country_petitions` copied read-only from the laptop store, SUCOP last read 15 October): 51 drafts listed, 4 on our ground, 3 open (closing 30 October).
 
 **Examples (deadline rows)**: "Protocolo y/o guía para la protección de la libertad de prensa frente a actos de censura..." (regulation_draft, gobernacionboyaca, closes 30 October; area 7); "Protocolo y/o guía para la protección de mujeres y personas LGBTIQ+ periodistas..." (regulation_draft, gobernacionboyaca, closes 30 October; areas 5 and 7); the Justice Ministry's draft regulating Ley 2137 of 2021 (regulation_draft, minjusticia, closed 14 October; areas 5 and 12).
+
+## Written questions and answers: probed 20 October 2026 (branch `gaps-latam`), not built
+
+No general route. The Senate's Comisión Quinta publishes the answers to its
+control-político questionnaires as an RSS docman folder (www.senado.gov.co,
+Joomla, allowed): 20 answer files for the three debates of September 2026,
+on agriculture, environment, energy and mines, with no structured question
+or asking senator, so nothing for `pq_answers` to attach an answer to. The
+other Senate committees keep no current folder; the Cámara scatters
+questionnaires and "RTA" PDFs in its WordPress media library with no link
+between them; Congreso Visible's curated control-político records are an
+undocumented, slow API (the scope doc already rules it out); datos.gov.co
+holds no such dataset. A member's derecho de petición is not published.

@@ -37,13 +37,15 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Peru weekly}"
 if [ "${PE_RECLASSIFY:-}" = "true" ]; then
   python3 tools/pe_rollcalls.py --reclassify
   python3 tools/pe_regions.py --reclassify
+  python3 tools/pe_questions.py --reclassify
 fi
 rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-# The third argument keeps the regional step's 300 s (PE4, below) out of it.
-python3 tools/pe_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 600)" || rc=$?
+# The third argument keeps the regional step's 300 s (PE4, below) and the
+# answers' 300 s (20 October 2026) out of it.
+python3 tools/pe_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
 # X8 (10 October 2026): the Tribunal Constitucional's press notes on rulings
 # and hearings (tools/pe_courts.py; Crawl-delay 30 s, about four minutes).
 # Gaps go to the store; a failure never stops the run.
@@ -62,6 +64,18 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/pe_regions.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || echo "  [gap] pe-regions recorded gaps or failed; the next run retries"
+fi
+# Written requests for information and the sector's answers (20 October
+# 2026, branch gaps-latam): both chambers' pedidos de información from the
+# Congreso's pedidos service (tools/pe_questions.py, three or four listing
+# requests and a detail per new request on our ground), then the answers'
+# texts (tools/pq_answers.py, src/pq_answers_pe.py) within five minutes.
+# Gaps go to the store; a failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pe_questions.py \
+    || echo "  [gap] pe-questions recorded gaps or failed; the next run retries"
+  python3 tools/pq_answers.py --cc pe --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || [ $? -eq 3 ] || echo "  [gap] pe-pq-answers failed; last week's answers stand"
 fi
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):
 # the regional parliaments' upcoming plenary and committee agendas, orders of

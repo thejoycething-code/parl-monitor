@@ -473,6 +473,27 @@ def items_pa(conn, since, until, wl):
     return out
 
 
+def items_pa_tallies(conn, since, until, wl):
+    """Panama's plenary tallies on a bill on our ground (tools/pa_tallies.py,
+    20 October 2026): the totals the acta prints, no member positions (the
+    Asamblea publishes none)."""
+    out = []
+    for r in rows(conn, "SELECT t.*, b.title, b.areas, b.tier, b.matched_terms, b.doc_url FROM pa_tallies t "
+                        "JOIN pa_bills b USING (ficha) WHERE " + _win("t.date")
+                        + " ORDER BY t.date, t.acta, t.seq", (since, until)):
+        w = str(r["ficha"]) in wl
+        if not on_ground(r["areas"], w):
+            continue
+        stage = " ({0} debate)".format(r["stage"]) if r["stage"] else ""
+        out.append(vote_item("pa", "{0}#{1}".format(r["acta"], r["seq"]), r["date"],
+                             "Proyecto de Ley {0}{1}: {2}".format(r["proyecto"], stage, r["title"]),
+                             r["areas"], r["tier"], w, r["favor"], r["contra"], r["abstencion"],
+                             url=r["url"], terms=r["matched_terms"],
+                             matched="Totals as the plenary's acta prints them; the Asamblea publishes "
+                                     "no member's vote."))
+    return out
+
+
 def items_hn(conn, since, until, wl):
     out = []
     for r in rows(conn, "SELECT * FROM hn_bills WHERE " + _win("fecha"), (since, until)):
@@ -601,6 +622,31 @@ def items_bo_questions(conn, since, until, wl):
                         areas_of(r["areas"]), r["tier"], w,
                         "answered on {0}".format(r["answered"]) if r["answered"] else None,
                         r["doc_url"] or r["url"],
+                        ["Asked of {0} by {1} ({2}).".format(clean(r["addressee"]) or "?", who,
+                                                             "Senado" if r["chamber"] == "senado"
+                                                             else "Cámara de Diputados")],
+                        terms=r["matched_terms"]))
+    return out
+
+
+def items_pe_questions(conn, since, until, wl):
+    """Peru's written requests for information on our ground dated in the
+    window, both chambers (tools/pe_questions.py, 20 October 2026); the
+    sector's answer, where read, is annotated by the caller."""
+    out = []
+    for r in rows(conn, "SELECT * FROM pe_questions WHERE " + _win("date"), (since, until)):
+        w = r["question_key"] in wl
+        if not on_ground(r["areas"], w):
+            continue
+        try:
+            askers = [a for a in json.loads(r["askers"] or "[]") if a]
+        except (TypeError, ValueError):
+            askers = []
+        who = ", ".join(askers) or "?"
+        if r["origin"] == "Comisión" and r["committee"]:
+            who = "the {0} committee (chair {1})".format(clean(r["committee"]), who)
+        out.append(item("pe", "question", r["question_key"], r["date"], clip(r["summary"], 400),
+                        areas_of(r["areas"]), r["tier"], w, None, r["url"],
                         ["Asked of {0} by {1} ({2}).".format(clean(r["addressee"]) or "?", who,
                                                              "Senado" if r["chamber"] == "senado"
                                                              else "Cámara de Diputados")],
@@ -805,7 +851,17 @@ def country_items(conn, cc, since, until, ledger=None, config_dir=None, dropped=
         if cc in COURTS:
             got += items_rulings(conn, cc, since, until)
         if cc == "bo":
-            got += items_bo_questions(conn, since, until, watchlist(cc, config_dir))
+            # The executive's reply, where read (src/pq_answers_bo.py, 20 October
+            # 2026): one line under the question, the key sentence verbatim.
+            from src import pq_answers
+            got += pq_answers.annotate(conn, cc, items_bo_questions(conn, since, until,
+                                                                    watchlist(cc, config_dir)))
+        if cc == "pa":
+            got += items_pa_tallies(conn, since, until, watchlist(cc, config_dir))
+        if cc == "pe":
+            from src import pq_answers
+            got += pq_answers.annotate(conn, cc, items_pe_questions(conn, since, until,
+                                                                    watchlist(cc, config_dir)))
         if cc == "uy":
             got += items_uy_diario(conn, since, until, watchlist(cc, config_dir))
         if cc in REGIONAL:

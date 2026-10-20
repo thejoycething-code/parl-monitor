@@ -14,17 +14,19 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: SMER - SD (first 8 December 2023, last 6 October 2026).
+- Recorded at votes in the store: SMER - SD (first 8 December 2023, last 15 October 2026).
 
-## Votes on our ground (777)
+## Votes on our ground (778)
 
-Recorded positions (777): “P (proti)” 520, “Z (za)” 193, “? (zdržal sa)” 45, “0 (neprítomný)” 17, “N (nehlasoval)” 2.
-By area (every vote): abortion: “Z (za)” 20, “? (zdržal sa)” 11, “P (proti)” 10, “0 (neprítomný)” 2; gender medicine and children: “Z (za)” 13, “P (proti)” 12, “? (zdržal sa)” 6; sex-based rights: “Z (za)” 22, “P (proti)” 10, “? (zdržal sa)” 9, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 82, “P (proti)” 52, “? (zdržal sa)” 23, “0 (neprítomný)” 3, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 36, “Z (za)” 35, “? (zdržal sa)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 1; religious freedom: “Z (za)” 23, “P (proti)” 21, “0 (neprítomný)” 4, “? (zdržal sa)” 4; marriage and family: “P (proti)” 450, “Z (za)” 107, “? (zdržal sa)” 24, “0 (neprítomný)” 11, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 11, “? (zdržal sa)” 5, “P (proti)” 3; prostitution and trafficking: “Z (za)” 3, “P (proti)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+Recorded positions (778): “P (proti)” 520, “Z (za)” 194, “? (zdržal sa)” 45, “0 (neprítomný)” 17, “N (nehlasoval)” 2.
+By area (every vote): abortion: “Z (za)” 20, “? (zdržal sa)” 11, “P (proti)” 10, “0 (neprítomný)” 2; sex-based rights: “Z (za)” 22, “P (proti)” 10, “? (zdržal sa)” 9, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 82, “P (proti)” 52, “? (zdržal sa)” 23, “0 (neprítomný)” 3, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 36, “Z (za)” 36, “? (zdržal sa)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 1; religious freedom: “Z (za)” 23, “P (proti)” 21, “0 (neprítomný)” 4, “? (zdržal sa)” 4; marriage and family: “P (proti)” 450, “Z (za)” 107, “? (zdržal sa)” 24, “0 (neprítomný)” 11, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 11, “? (zdržal sa)” 5, “P (proti)” 3; prostitution and trafficking: “Z (za)” 3, “P (proti)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 716 vote(s): with their party's majority 716, against it 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58479) · bill's areas | free speech and civil liberties |
 | 24 Sep 2026 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Tiny GAŽOVIČOVEJ a V…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58367) | parental rights and education, tier 2 |
 | 23 Sep 2026 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o návrhu posl. Lackoviča nepokračovať v rokovaní o návrhu zákona. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58353) · bill's areas | marriage and family |
 | 23 Sep 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, A…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58354) · bill's areas | marriage and family |
@@ -44,9 +46,8 @@ The latest 20:
 | 9 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - 1 až 32. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/2007 Z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58143) · bill's areas | marriage and family |
 | 9 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Svoboda. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/20…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58144) · bill's areas | marriage and family |
 | 9 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. A. Lučanský. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 35…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58145) · bill's areas | marriage and family |
-| 9 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/2007 Z. z. o ochrane, podpore a rozvoji v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58148) · bill's areas | marriage and family |
 
-757 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+758 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

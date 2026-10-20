@@ -47,7 +47,24 @@ fi
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/do_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS")" "${periods[@]}" || rc=$?
+# The third argument keeps the later budgeted steps' 900 s (the amendment
+# text, the gov docs and secondary legislation steps, below) out of it.
+python3 tools/do_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" "${periods[@]}" || rc=$?
+# The modificaciones a vote decided (20 October 2026, branch gaps-latam,
+# tools/amendment_text.py, src/amendtext_do.py): read from the sitting's acta
+# in the SIL (published two to nine months late; a session with no acta yet
+# is a gap retried next run). Within five minutes; exit 3 is gaps recorded.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/amendment_text.py --cc do --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
+    || [ $? -eq 3 ] || echo "  [gap] do-amendment-text failed; the next run retries"
+fi
+# Government publications and secondary legislation (20 October 2026, branch
+# gaps-latam): the Consultoría Jurídica's Gaceta Oficial índices and public
+# consultations on draft regulations (src/gov_doc_sources/do.py) into
+# gov_docs, then the decrees and drafts on our ground into sec_leg
+# (src/secondary_leg_sources/do.py, a mirror). Never fatal.
+bash tools/gov_docs_step.sh do
+bash tools/secondary_leg_step.sh do
 # Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py):
 # this country's watched and tier-1 votes not briefed yet, written to
 # data/briefs/ and sent in one DM to Chris alone, de-duplicated in

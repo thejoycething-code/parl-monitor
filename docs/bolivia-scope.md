@@ -421,3 +421,30 @@ countries".
 ## Daily sweep of new items (built 11 October 2026, branch `gaps-day-sweep`)
 
 Phase list: **done**. A same-day alert for new items on our ground, a step of the daily vote-briefs job (`jobs/vote-briefs-daily.sh`, one DM to Chris), read through the Latam alerts' own reader and rule (`src/latam.py`, `tools/latam_alerts.py`: watched, or tier 1 with the minimum evidence) and de-duplicated against `data/latam-alerts/bo.json` both ways, so nothing is sent twice with the alert step after the weekly collection (`src/country_day_sweep.py`, `src/day_sweep_sources.py`). Read every daily run: the Diputados' bill posts modified in the window; a register re-stamp alerts only when watched. Bills only (BO2). See docs/mac-mini.md, "Daily sweep of new items for the new countries", and `docs/day-sweep-samples/`.
+
+## The executive's answers to the Senate's written questions (built 20 October 2026, branch `gaps-latam`)
+
+bo_questions recorded the Senate's answer date and answer PDF
+(`answer_url`) but never read it. `src/pq_answers_bo.py` (the shared
+`pq_answers`) reads the PDF the Senate's API links (apisi.senado.gob.bo/images/,
+allowed by robots.txt): a scanned bundle with an OCR text layer, the Senate's
+own letter with the questions first, then (for the executive) the
+Presidencia's covering note, then the ministry's letter and its numbered
+answers. The answer starts at the first page addressed to the President of
+the Senate or headed "Respuesta a petición de informe escrito"; OCR noise
+lines (stamps, signatures) are dropped; the bundle's printed P.I.E. number is
+checked against the row's before the text is used. The Diputados' questions
+carry no answer. In the Latam edition the answer's line sits under the
+question (`pq_answers.annotate`). A step of `jobs/bo-weekly.sh`. Live on 20
+October 2026 (scratch database from store sha cd398c87f1c2): 64 Senate
+questions on our ground, 49 answered and read, 15 unanswered, none
+unreadable; 22 answers matched an area their question did not (kept for
+review, never placed). The scans' OCR makes some key lines letterhead
+rather than the answer's substance: worth a look before relying on them.
+
+Gaceta Oficial: still no reader. gacetaoficialdebolivia.gob.bo resolves only
+through a public resolver and times out on ports 80 and 443 from the laptop
+and the Mini (20 October 2026); the Presidency's "Normativa Externa" page
+lists five hand-picked norms. Roll calls: still none (no actas, votes or
+Diario de Sesiones on either chamber's site; the Senate's `/page/sesiones`
+total is 0).

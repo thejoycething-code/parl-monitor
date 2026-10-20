@@ -19,7 +19,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## Votes on our ground (556)
 
 Recorded positions (556): “P (proti)” 451, “Z (za)” 74, “? (zdržal sa)” 28, “0 (neprítomný)” 2, “N (nehlasoval)” 1.
-By area (every vote): abortion: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 5; gender medicine and children: “P (proti)” 8, “Z (za)” 6, “? (zdržal sa)” 5; sex-based rights: “? (zdržal sa)” 10, “Z (za)” 4; parental rights and education: “P (proti)” 32, “Z (za)” 32, “? (zdržal sa)” 10; free speech and civil liberties: “Z (za)” 7, “? (zdržal sa)” 3, “P (proti)” 1; religious freedom: “Z (za)” 21, “P (proti)” 20, “? (zdržal sa)” 4; marriage and family: “P (proti)” 421, “Z (za)” 38, “? (zdržal sa)” 14, “0 (neprítomný)” 1, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 4, “? (zdržal sa)” 2; organ donation: “Z (za)” 11, “P (proti)” 6, “0 (neprítomný)” 1.
+By area (every vote): abortion: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 5; sex-based rights: “? (zdržal sa)” 10, “Z (za)” 4; parental rights and education: “P (proti)” 32, “Z (za)” 32, “? (zdržal sa)” 10; free speech and civil liberties: “Z (za)” 7, “? (zdržal sa)” 3, “P (proti)” 1; religious freedom: “Z (za)” 21, “P (proti)” 20, “? (zdržal sa)” 4; marriage and family: “P (proti)” 421, “Z (za)” 38, “? (zdržal sa)” 14, “0 (neprítomný)” 1, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 4, “? (zdržal sa)” 2; organ donation: “Z (za)” 11, “P (proti)” 6, “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 523 vote(s): with their party's majority 523, against it 0.
 
 The latest 20:
 

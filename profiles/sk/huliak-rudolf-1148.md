@@ -19,7 +19,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## Votes on our ground (556)
 
 Recorded positions (556): “P (proti)” 449, “Z (za)” 46, “0 (neprítomný)” 40, “? (zdržal sa)” 20, “N (nehlasoval)” 1.
-By area (every vote): abortion: “0 (neprítomný)” 14, “? (zdržal sa)” 4, “P (proti)” 2; gender medicine and children: “P (proti)” 9, “Z (za)” 6, “? (zdržal sa)” 4; sex-based rights: “? (zdržal sa)” 7, “0 (neprítomný)” 4, “P (proti)” 2, “Z (za)” 1; parental rights and education: “P (proti)” 27, “Z (za)” 21, “0 (neprítomný)” 18, “? (zdržal sa)” 8; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 3, “? (zdržal sa)” 2, “P (proti)” 2; religious freedom: “0 (neprítomný)” 21, “P (proti)” 15, “Z (za)” 6, “? (zdržal sa)” 3; marriage and family: “P (proti)” 423, “Z (za)” 27, “0 (neprítomný)” 15, “? (zdržal sa)” 9, “N (nehlasoval)” 1; surrogacy and embryology: “0 (neprítomný)” 4, “? (zdržal sa)” 2; organ donation: “0 (neprítomný)” 15, “Z (za)” 2, “? (zdržal sa)” 1.
+By area (every vote): abortion: “0 (neprítomný)” 14, “? (zdržal sa)” 4, “P (proti)” 2; sex-based rights: “? (zdržal sa)” 7, “0 (neprítomný)” 4, “P (proti)” 2, “Z (za)” 1; parental rights and education: “P (proti)” 27, “Z (za)” 21, “0 (neprítomný)” 18, “? (zdržal sa)” 8; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 3, “? (zdržal sa)” 2, “P (proti)” 2; religious freedom: “0 (neprítomný)” 21, “P (proti)” 15, “Z (za)” 6, “? (zdržal sa)” 3; marriage and family: “P (proti)” 423, “Z (za)” 27, “0 (neprítomný)” 15, “? (zdržal sa)” 9, “N (nehlasoval)” 1; surrogacy and embryology: “0 (neprítomný)” 4, “? (zdržal sa)” 2; organ donation: “0 (neprítomný)” 15, “Z (za)” 2, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 471 vote(s): with their party's majority 471, against it 0.
 
 The latest 20:
 
