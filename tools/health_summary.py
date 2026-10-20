@@ -7,6 +7,10 @@
 Jobs now run in two places, the Mac Mini first and GitHub as the backup, and
 neither one's failure alerts say what the other did. This says it all at once:
 
+  * stalled Mini runs first (20 October 2026, tools/stall_check.py): a run
+    with a start line and no done or FAILED line past its JOB_TIMEOUT plus a
+    margin, or a job holding the runner lock that long. The stall watch DMs
+    them within half an hour; this repeats them every morning;
   * what ran in the last 24 hours on the Mini (from its own logs) and on
     GitHub, what failed, and what is running or queued now;
   * GitHub Actions minutes: the last 24 hours by trigger, the 7-day
@@ -295,13 +299,21 @@ def london(when):
 
 
 def render(now, mini, github, overdue, running_job, minutes=None, countries=None,
-           moved=0, country_jobs=(), store=None):
+           moved=0, country_jobs=(), store=None, stalls=None):
     """The summary text. `countries`: the lines of src/country_health.section,
     placed after the Mini and GitHub runs; `moved`: how many overdue sources
     that section took out of the general list (said in its heading);
     `country_jobs`: the jobs whose failures that section names, so the Mini
-    list does not name them twice."""
+    list does not name them twice; `stalls`: tools/stall_check's findings,
+    first, and not named again as "never finished"."""
     out = ["*parl-monitor health, {0} London*".format(london(now))]
+    stalled = set()
+    if stalls:
+        import stall_check
+        out.append("\n*Stalled Mini runs*")
+        for stall in stalls:
+            stalled.add(stall["job"])
+            out.append("• :rotating_light: " + stall_check.line(stall, now, london))
 
     out.append("\n*Mac Mini, last 24h*")
     if mini is None:
@@ -319,7 +331,7 @@ def render(now, mini, github, overdue, running_job, minutes=None, countries=None
                 continue
             out.append("• :x: {0} at {1}: {2}".format(job, london(started), outcome[10:][:160]))
         for job, started, outcome in mini:
-            if outcome == "running" and job != running_job:
+            if outcome == "running" and job != running_job and job not in stalled:
                 if job in country_jobs:
                     hidden += 1
                     continue
@@ -427,11 +439,18 @@ def main(argv=None):
         countries = ["\n*Country editions (new countries)*",
                      "• the country section failed: {0}".format(str(exc)[:160])]
     offline = "--offline" in argv
+    stalls = None
+    try:
+        import stall_check
+        stalls = stall_check.check(now, logs=logs)
+    except Exception as exc:                                # noqa: BLE001
+        print("stall check failed: {0}".format(exc))
     text = render(now, read_mini(logs, since, full), None if offline else read_github(since),
                   rest, running, None if offline else minutes_or_none(now),
                   countries=countries, moved=moved,
                   country_jobs=country_health.all_jobs() if countries else (),
-                  store=store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")))
+                  store=store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")),
+                  stalls=stalls)
     print(text)
     if "--dm" in argv:
         from src import publish

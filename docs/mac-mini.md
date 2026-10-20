@@ -1048,3 +1048,17 @@ After the GOV.UK collector began reading every department and each publication's
 - **Cost:** about 3,000 Content API reads for 30 days, four at a time, 15 to 20 minutes. Keep it out of the overnight country-weekly window (about 00:00 to 05:00 UTC).
 - **Heartbeat name:** "GOV.UK backfill" (`tools/coverage.py` ON_DEMAND), never the Sunday pull's.
 - **Rerunning is safe:** upserts; a text already read and unchanged is skipped (`govuk_text_reads`).
+
+## Stall watch: a run that never ends is DMed (20 October 2026, branch `stall-alert`)
+
+`tools/mini_run.sh` DMs only when it reaches a `FAILED at` line. A run that never reaches that line or its `done` line says nothing at all. Examples: a wrapper killed by a reboot, a `git fetch` or store pull hanging on the Mini's Wi-Fi, or a job whose python child outlives the perl alarm and keeps the `tee` pipe open. While that run holds the lock, every later job queues behind it, and for three hours its `MINI_RUN_` marker makes the GitHub backup skip the slot.
+
+- **What it catches** (`tools/stall_check.py`):
+  - any job whose latest run has a start line but no `done` or `FAILED` line once it is past `JOB_TIMEOUT` + 30 minutes. The time counts from the start line. A run that logged "queued for the lock" also gets `LOCK_WAIT`, because it may wait that long and then fails loudly. The lock holder's time counts from when it took the lock.
+  - any job holding `~/runner/locks/state` past `JOB_TIMEOUT` + 30 minutes. The start time is the pid file's mtime. This is caught whatever the logs say.
+- **Timeouts:** `JOB_TIMEOUT` comes from each job's plist in `ops/launchd`, or 3600 if the plist sets none. A job with no plist is a hand-run backfill or one-off, and its `JOB_TIMEOUT` is recorded nowhere, so it gets four hours. The margin is `STALL_MARGIN` (seconds). Each line also says whether the process is still alive (hung) or gone (died without a word).
+- **Where it runs:**
+  - `tools/stall_watch.sh` runs at :20 and :50 every hour from its own plist. It deliberately bypasses `mini_run.sh`, so it never queues for the lock it watches. It reads logs and the lock and writes nothing but `~/runner/stall-watch.json`, which is outside the clone. It DMs Chris once per stalled run, and again every six hours while the stall lasts, through `tools/alert_failure.send`.
+  - The daily health summary lists stalled runs first under "Stalled Mini runs".
+- **Replay:** `python3 tools/stall_check.py --logs <copy of ~/runner/logs> --now 2026-10-18T21:00:00Z` reads the logs as they stood at that time. Over 11 to 20 October it finds no stalls. Every run in that window ended with `done` or `FAILED`, including de-weekly on 18 October, which failed at "update clone" behind the stranded fr-weekly files and DMed.
+- **Install on the Mini** (after the merge, once the runner clone has pulled main): `cp ops/launchd/net.citizengo.parlmonitor.stall-watch.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.stall-watch.plist`. Its output goes to `~/runner/logs/stall-watch.log`, one line per look.
