@@ -504,6 +504,13 @@
       "published_utc": "2026-10-20T21:50:10Z",
       "sha256": "79a3bdcb2e3fd400a52d5fc9d7d88efd336dd6852c71c73c952fa41edc50bed2"
     },
+    "2026-10-21": {
+      "bytes": 764187,
+      "files": 9,
+      "published_by": "local",
+      "published_utc": "2026-10-20T23:05:10Z",
+      "sha256": "aaf6730d09467f54c51c885f9d5a951f2481f6a19cbe0b1c3c89588baff98bb2"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "files": 44,
