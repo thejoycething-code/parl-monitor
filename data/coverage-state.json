@@ -1,7 +1,22 @@
 {
-  "empty:it_senate_amendments": {
-    "first": "2026-10-13",
-    "reported": "2026-10-13",
+  "empty:be_questions": {
+    "first": "2026-10-20",
+    "reported": "2026-10-20",
+    "reported_age": null
+  },
+  "empty:hr_questions": {
+    "first": "2026-10-20",
+    "reported": "2026-10-20",
+    "reported_age": null
+  },
+  "empty:pa_tallies": {
+    "first": "2026-10-20",
+    "reported": "2026-10-20",
+    "reported_age": null
+  },
+  "empty:pe_questions": {
+    "first": "2026-10-20",
+    "reported": "2026-10-20",
     "reported_age": null
   }
 }
