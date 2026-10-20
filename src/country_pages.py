@@ -72,7 +72,11 @@ the edition and the tracker that country_site writes):
                  from a test store on 10 October) is left out. Each pack's
                  page is its own pack.md, or a German pack's roundup.md, in
                  the pack page's look. No clips and no social for the
-                 countries (Christopher, 20 October 2026: not yet).
+                 countries (Christopher, 20 October 2026: not yet). Since
+                 21 October 2026 each weekly makes the packs itself for the
+                 big debates of the coming fortnight
+                 (src/country_packs_auto.py), and their English staff
+                 summary (summary.md) heads the page.
   archive/index.html, archive/<date>.html
                  every past edition (editions/<code>-monitor-<date>.md,
                  samples left out), as the UK's archive/; the edition page
@@ -1286,12 +1290,19 @@ def packs_library(code, packs):
 
 def pack_page(code, folder, row):
     """One country pack's page: its pack.md (or roundup.md), in the pack
-    page's look, through debate_packs.markdown."""
+    page's look, through debate_packs.markdown, with the English staff
+    summary (summary.md) first where the weekly wrote one."""
     from src import brand, debate_packs, parties
     text = debate_packs._read(os.path.join(folder, "pack.md")) or debate_packs._read(os.path.join(folder, "roundup.md"))
     check = debate_packs._read(os.path.join(folder, "checklist.md"))
     e = html.escape
     body = '<div class="pk-panel pk-md">' + debate_packs.markdown(text, drop_title=True) + '</div>'
+    # The English staff summary of a pack the weekly made (src/country_packs_auto.py,
+    # 21 October 2026), above the pack in the country's language.
+    summary = debate_packs._read(os.path.join(folder, "summary.md"))
+    if summary:
+        body = ('<div class="pk-panel pk-md"><h3>For staff, in English</h3>'
+                + debate_packs.markdown(summary, drop_title=True) + '</div>') + body
     if check:
         body += '<div class="pk-panel pk-md"><h3>The check</h3>' + debate_packs.markdown(check, drop_title=True) + '</div>'
     head = brand.header(row["title"], "{0} · {1}".format(row["place"], row["date"]))

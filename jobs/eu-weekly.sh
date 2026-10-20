@@ -51,6 +51,22 @@ rc=0
   python3 tools/make_eu_tracker.py
   python3 tools/make_eu_5ca.py
 ) || rc=1
+# Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
+# October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
+# bill (this edition's own bill table, src/country_briefs.own_bills), NOT
+# READY until its direction is confirmed in config/eu_stance.yaml; unedited
+# briefs are refreshed. Offline, from the store as it stands; sends nothing.
+# A failure is a [gap] line and never costs the store.
+python3 tools/country_briefs.py --cc eu \
+  || echo "  [gap] country-briefs failed for eu; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, after the edition, from the store as it stands; sends nothing, no
+# social clips. A failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc eu \
+  || echo "  [gap] debate packs failed for eu; last week's packs stand"
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1

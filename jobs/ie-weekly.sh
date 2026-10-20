@@ -38,7 +38,7 @@
 # it is rewritten, not resent. The edition is written even in a week with
 # gaps; it says what it holds.
 #
-# mini_run: commit editions partner_site docs
+# mini_run: commit editions partner_site docs briefs
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat names the pipeline, not "local", when the Mini runs this
@@ -195,6 +195,22 @@ if git ls-files --error-unmatch "editions/ie-monitor-$TODAY.md" >/dev/null 2>&1;
 else
   python3 tools/ie_monitor.py --edition --dm | tee "$LOG_DIR/ie-monitor.log"
 fi
+# Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
+# October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
+# bill (this edition's own bill table, src/country_briefs.own_bills), NOT
+# READY until its direction is confirmed in config/ie_stance.yaml; unedited
+# briefs are refreshed. Offline, from the store as it stands; sends nothing.
+# A failure is a [gap] line and never costs the store.
+python3 tools/country_briefs.py --cc ie \
+  || echo "  [gap] country-briefs failed for ie; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, after the edition, from the store as it stands; sends nothing, no
+# social clips. A failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc ie \
+  || echo "  [gap] debate packs failed for ie; last week's packs stand"
 
 if [ "${IE_PUBLISH:-true}" != "true" ]; then
   exit "$rc"

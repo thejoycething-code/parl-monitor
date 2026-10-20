@@ -25,7 +25,7 @@
 # Sunday editions-session-judge job (tools/make_country_votes.py), Canada
 # included: no step here.
 #
-# mini_run: commit editions profiles
+# mini_run: commit editions profiles briefs
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -160,6 +160,22 @@ if git ls-files --error-unmatch "editions/ca-monitor-$TODAY.md" >/dev/null 2>&1;
 else
   python3 tools/ca_monitor.py --edition --dm || { echo "  [gap] the edition or its DM failed"; rc=1; }
 fi
+# Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
+# October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
+# bill (this edition's own bill table, src/country_briefs.own_bills), NOT
+# READY until its direction is confirmed in config/ca_stance.yaml; unedited
+# briefs are refreshed. Offline, from the store as it stands; sends nothing.
+# A failure is a [gap] line and never costs the store.
+python3 tools/country_briefs.py --cc ca \
+  || echo "  [gap] country-briefs failed for ca; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, after the edition, from the store as it stands; sends nothing, no
+# social clips. A failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc ca \
+  || echo "  [gap] debate packs failed for ca; last week's packs stand"
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
