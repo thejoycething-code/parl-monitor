@@ -57,6 +57,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/bo_questions.py "${qargs[@]}" \
     || echo "  [gap] bo-questions recorded gaps or failed; the next run retries"
 fi
+# The executive's replies to the Senate's written questions on our ground
+# (20 October 2026, tools/pq_answers.py, src/pq_answers_bo.py): the answer
+# bundle the Senate's API links, newest first within five minutes, the rest
+# next week. Exit 3 is gaps recorded; a failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pq_answers.py --cc bo --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || [ $? -eq 3 ] || echo "  [gap] bo-pq-answers failed; last week's answers stand"
+fi
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/bo.json (committed with data/). Never stops the run.
