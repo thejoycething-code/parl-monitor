@@ -153,7 +153,9 @@ class Switch(unittest.TestCase):
         active, ed = pe("ca-votes.html", None, "ca")
         self.assertEqual((active, ed["code"]), ("/ca-votes.html", "ca"))
         self.assertEqual(pe("cl-votes.html", None, "latam")[1]["code"], "latam")
-        self.assertEqual(pe("de-issue-abortion.html", "/issues.html", "de")[0], "/de-issues.html")
+        # The older German issue pages are gone (20 October 2026): their
+        # addresses redirect to /de/ and carry no edition of their own.
+        self.assertEqual(pe("de-issue-abortion.html", "/issues.html", "de"), ("/issues.html", None))
         self.assertEqual(pe("ca/edition.html", None, "ca")[0], "/ca/edition.html")
         self.assertEqual(pe("fr-votes.html", "x", "ca"), ("x", None))
 

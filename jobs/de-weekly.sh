@@ -14,7 +14,7 @@
 # DE_TRIAGE_PAID=1 / DE_STANCE_PAID=1 they leave their rows to the free
 # session judge (jobs/europe-session-judge.sh, Mondays 14:30). The edition is DMed.
 #
-# mini_run: commit editions reviews docs/judge-eval.md partner_site/de-issues.html partner_site/de-issue-*.html partner_site/de-votes.html profiles
+# mini_run: commit editions reviews docs/judge-eval.md partner_site/de-votes.html profiles
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -55,7 +55,10 @@ rc=0
   python3 tools/de_triage.py
   python3 tools/de_stance.py --limit 200
   python3 tools/de_briefs.py
-  python3 tools/de_issues.py
+  # The old issue pages (tools/de_issues.py, /de-issues.html) were retired on
+  # 20 October 2026: /de/issues.html (src/country_pages.py, built with the site)
+  # carries everything they showed, and partner_site/vercel.json redirects the
+  # old addresses to it.
   # Government consultations and publications (tools/gov_docs_step.sh,
   # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
   # country's government consultations and publications on our ground into

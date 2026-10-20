@@ -246,7 +246,7 @@ def shell(active, counts=None, built=None, edition=None):
 # Which sidebar link is "on" for a page the shell wraps, by its path on the site.
 ACTIVE = (
     (r"^mp-votes\.html$", "/mp-votes.html"), (r"^5ca(-.*)?\.html$", "/5ca.html"),
-    (r"^(de-)?issues?(-.*)?\.html$", "/issues.html"),
+    (r"^issues?(-.*)?\.html$", "/issues.html"),
     (r"^(home|index)\.html$", "home"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
 
 )

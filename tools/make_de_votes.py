@@ -58,7 +58,7 @@ import de_5ca  # noqa: E402
 TEMPLATE = os.path.join(ROOT, "templates", "de-votes.html")
 OUT = os.path.join(ROOT, "partner_site", "de-votes.html")
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
-HIDDEN = (11,)            # migration: collated, never campaigned (src/de_issuepages.py)
+HIDDEN = (11,)            # migration: collated, never campaigned, as on every issue page
 MIN_SCORE = 2
 TERMS = {"67": "16th Bundestag, 2005-2009", "83": "17th Bundestag, 2009-2013",
          "97": "18th Bundestag, 2013-2017", "111": "19th Bundestag, 2017-2021",

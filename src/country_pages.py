@@ -16,8 +16,8 @@ the edition and the tracker that country_site writes):
 
   issues.html, issue-<area>.html
                  one page per campaign area, the UK's issue pages
-                 (src/issuepages.py) generalised, as Germany's were
-                 (src/de_issuepages.py): the bills we track on the area
+                 (src/issuepages.py) generalised, as Germany's older ones
+                 were: the bills we track on the area
                  (the tracker's bills, with stage and what is next), what the
                  edition carried in the last six months, every recorded vote
                  with its tally, what a Yes meant (src/vote_meanings.py) and
@@ -25,12 +25,17 @@ the edition and the tracker that country_site writes):
                  debates, the questions with the government's answer
                  (pq_answers' key line), the petitions, the government's
                  publications (gov_docs) and secondary legislation (sec_leg).
-                 Germany's page adds what de_issuepages has always shown: who
-                 has spoken and how the stance pass read them, the committee
-                 papers, the Constitutional Court and the Bundestag's and the
-                 Länder's recorded votes. The older German pages
-                 (/de-issues.html) are left as they are. The page's own
-                 drawing is the UK's: Markdown through partner.to_html.
+                 A bill with more than GROUP_OVER votes on a page is drawn
+                 one row per article (see VOTES, GROUPED). Germany's page
+                 adds what its older pages showed: who has spoken and how
+                 the stance pass read them, the committee papers, the
+                 Constitutional Court and the Bundestag's and the Länder's
+                 recorded votes (german_extra). The older pages themselves,
+                 /de-issues.html and /de-issue-<area>.html (src/de_issuepages.py),
+                 were retired on 20 October 2026 and their addresses redirect
+                 here (partner.DE_ISSUE_REDIRECTS, in partner_site/vercel.json).
+                 The page's own drawing is the UK's: Markdown through
+                 partner.to_html.
   petitions.html the UK's petitions page (partner.build_petitions_page): the
                  movers, then one table per platform, from country_petitions
                  (src/petitions.py), with Germany's Bundestag e-petitions
@@ -530,8 +535,10 @@ def sec_leg_rows(conn, code, today):
 EDITION_KINDS = ("new", "moved", "law", "updated", "report", "ruling", "gazette", "press", "news", "pedido", "regional")
 
 
-def issue_data(area, label, tracker_items, gathered, questions, petitions, docs, secleg, verdict_map, today):
-    """Everything the edition holds on one area, for issue_page."""
+def issue_data(area, label, tracker_items, gathered, questions, petitions, docs, secleg, verdict_map, today,
+               articles=None):
+    """Everything the edition holds on one area, for issue_page. `articles`
+    is vote_articles' {(cc, key): article or purpose} for the grouping."""
     since = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
     on = lambda it: area in _nums(it.get("areas"))                      # noqa: E731
     data = {"area": area, "since": since}
@@ -546,10 +553,14 @@ def issue_data(area, label, tracker_items, gathered, questions, petitions, docs,
             continue
         tally = next((ln for ln in it.get("lines") or [] if ln.startswith("Tally")), "")
         m = it.get("meaning") or {}
+        key = vote_meanings.item_key(it)
         votes.append({"date": it.get("date"), "title": it.get("title"), "url": it.get("url"),
                       "tally": tally[len("Tally:"):].strip() if tally else "",
                       "yes": m.get("yes") or m.get("meaning_yes") or "",
-                      "verdict": verdict_map.get((it.get("cc"), vote_meanings.item_key(it)))})
+                      "verdict": verdict_map.get((it.get("cc"), key)),
+                      "bill": _bill_key(it), "bill_title": it.get("group_title") or "",
+                      "final": bool(it.get("final")),
+                      "article": vote_article(it.get("title")) or (articles or {}).get((it.get("cc"), key))})
     data["votes"] = sorted(votes, key=lambda v: v["date"] or "", reverse=True)
     data["debates"] = sorted([it for it in gathered if it.get("kind") == "speech" and on(it)
                               and (it.get("date") or "") >= since], key=lambda it: it.get("date") or "", reverse=True)
@@ -558,6 +569,254 @@ def issue_data(area, label, tracker_items, gathered, questions, petitions, docs,
     data["docs"] = [d for d in docs or [] if area in _nums(d["areas"])]
     data["secleg"] = [s for s in secleg or [] if area in _nums(s["areas"])]
     return data
+
+
+# ---------------------------------------------------------------- votes, grouped (VOTES, GROUPED)
+
+# Christopher, 20 October 2026: France's assisted-dying page listed 396
+# recorded votes, one row per amendment. A bill with more than GROUP_OVER
+# votes on a page is now drawn as one row per article (or, where no article
+# is given, per kind of amendment), each with its count, its dates, a tally
+# summary ("38 votes: 31 rejected, 7 adopted") and the group's verdict where
+# every vote in it shares one (else "mixed"); the votes themselves are in a
+# <details> under the row, each with its own tally, what a Yes meant, its
+# verdict and its link. Final and whole-bill votes (the edition's `final`
+# flag) are kept out of the groups, as their own rows above them. A page
+# with no bill over the threshold is drawn exactly as before.
+#
+# THE BILL is the edition's own grouping key for a vote (`group`: the
+# French dossier, the Polish print, the Italian act, ...); a vote without
+# one is never grouped. THE ARTICLE is read from the vote's own title, else
+# from the start of its amendment's text (amendment_text, read in
+# vote_articles); nothing is guessed from anywhere else. WHETHER A VOTE
+# CARRIED is the parliament's recorded result where one is stored ("adopté",
+# "Verworpen", "Negatived", ...), else the tally's for against against (a
+# simple majority); a tie or a tally we cannot read says "result not
+# recorded".
+
+GROUP_OVER = 5                  # group a bill's votes when it has more than this many on the page
+OTHERS = "Other votes on the bill, one per article or purpose"
+VOTE_GROUPS_TOKEN = "@@VOTE-GROUPS@@"   # where vote_groups_html goes into the page
+
+_SUFFIX = r"(?:\s(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|(?-i:[A-Z]))(?!\w))?"
+_ARTICLE_FR = re.compile(r"\b(à|après|avant) l['’]article (premier|liminaire|\d+[a-z]?" + _SUFFIX + r")\b", re.I)
+_ARTICLE_IT = re.compile(r"\bEmm?\.\s*(\d+)\.(\d+)")
+_ARTICLE = re.compile(r"(?:\b(?:article|articles|artikel|artículo|articolo|artigo|art\.|čl\.|clause|section)|§)\s*"
+                      r"(premier|\d+[a-z]?" + _SUFFIX + r"|(?-i:[IVXLC]+)\b)", re.I)
+_ARTICLE_START = re.compile(r"^\s*(?:(?:w|in|im|v|à|a|en|no|na|al)\s+)?(?:art\.|artikel|article|artículo|articolo|"
+                            r"artigo|čl\.|clause|section|§)\s*(\d+[a-z]?|(?-i:[IVXLC]+)\b)", re.I)
+_ADOPTED = ("adopt", "aangenomen", "agreed", "carried", "passed", "approvat", "elfogadva", "prešiel",
+            "przyjęt", "angenommen", "aprobad", "aprovad", "accepted")
+_REJECTED = ("rejet", "verworpen", "negatived", "defeated", "respint", "elutasítva", "neprešiel", "odrzuc",
+             "abgelehnt", "rechaz", "rejeitad", "lost", "rejected", "not carried")
+_TALLY = re.compile(r"([\d,]+) for, ([\d,]+) against")
+_RESULT = re.compile(r"result as recorded: “([^”]*)”")
+
+
+def _bill_key(it):
+    g = it.get("group")
+    if not g:
+        return None
+    return "/".join(str(x) for x in g) if isinstance(g, (list, tuple)) else str(g)
+
+
+def vote_article(text):
+    """'Article 3', 'After article 3', 'Before article 3' from a vote's
+    title, or None. Article numbers stay as the parliament writes them."""
+    text = text or ""
+    m = _ARTICLE_FR.search(text)
+    if m:
+        where = {"à": "Article", "après": "After article", "avant": "Before article"}[m.group(1).lower()]
+        return "{0} {1}".format(where, m.group(2))
+    m = _ARTICLE_IT.search(text)
+    if m:
+        return ("After article {0}" if m.group(2).startswith("0") else "Article {0}").format(m.group(1))
+    m = _ARTICLE.search(text)
+    if m:
+        return "Article {0}".format(m.group(1))
+    return None
+
+
+def vote_articles(conn, gathered):
+    """{(cc, key): article or purpose} for the vote items, from the stored
+    amendment text (amendment_text): an article named at the start of the
+    amendment's own text ("w art. 1 ...", "V čl. I ..."), else the kind of
+    paper voted on ("amendement", "motie"). Read only; {} without the table."""
+    if not _table(conn, "amendment_text"):
+        return {}
+    from src import vote_meanings
+    want = {}
+    for it in gathered:
+        if it.get("kind") == "vote" and it.get("group"):
+            want.setdefault(it.get("cc"), set()).add(vote_meanings.item_key(it))
+    out = {}
+    for cc, keys in want.items():
+        keys = sorted(keys)
+        for i in range(0, len(keys), 500):
+            chunk = keys[i:i + 500]
+            for r in conn.execute("SELECT division_key, texts FROM amendment_text WHERE cc = ? AND division_key IN ({0})".format(
+                    ",".join("?" * len(chunk))), (cc,) + tuple(chunk)):
+                try:
+                    texts = json.loads(r[1] or "[]")
+                except ValueError:
+                    continue
+                if not texts:
+                    continue
+                first = texts[0] or {}
+                m = _ARTICLE_START.search(first.get("purpose") or "")
+                if m:
+                    out[(cc, str(r[0]))] = "Article {0}".format(m.group(1))
+                elif first.get("kind"):
+                    out[(cc, str(r[0]))] = "{0}, no article given".format(first["kind"])
+    return out
+
+
+def vote_outcome(tally):
+    """'adopted', 'rejected' or None from a vote row's tally text."""
+    m = _RESULT.search(tally or "")
+    if m:
+        said = m.group(1).lower()
+        if any(w in said for w in _REJECTED):           # "neprešiel" before "prešiel"
+            return "rejected"
+        if any(w in said for w in _ADOPTED):
+            return "adopted"
+    m = _TALLY.search(tally or "")
+    if m:
+        yes, no = (int(x.replace(",", "")) for x in m.groups())
+        if yes != no:
+            return "adopted" if yes > no else "rejected"
+    return None
+
+
+def _stem(title):
+    """A vote title's opening words, as a purpose when no article is given."""
+    t = re.split(r"[\d,;:.(]| - ", " ".join((title or "").split()), 1)[0].strip()
+    return _clip(t, 60) or "Other votes"
+
+
+def group_votes(votes):
+    """(finals, groups, rest) for a page's votes, or None when no bill has
+    more than GROUP_OVER of them (the page is then drawn as before). finals:
+    every final or whole-bill vote; groups: [{bill, bill_title, label,
+    votes}] for the bills over the threshold; rest: every other vote."""
+    count = {}
+    for v in votes:
+        if v.get("bill"):
+            count[v["bill"]] = count.get(v["bill"], 0) + 1
+    big = {b for b, n in count.items() if n > GROUP_OVER}
+    if not big:
+        return None
+    finals = [v for v in votes if v.get("final")]
+    groups, rest = {}, []
+    for v in votes:
+        if v.get("final"):
+            continue
+        if v.get("bill") in big:
+            label = v.get("article") or _stem(v.get("title"))
+            groups.setdefault((v["bill"], label), {"bill": v["bill"], "bill_title": v.get("bill_title") or "",
+                                                   "label": label, "votes": []})["votes"].append(v)
+        else:
+            rest.append(v)
+    for b in big:                         # a row of one vote is no grouping: one row for them all
+        ones = [k for k, g in groups.items() if g["bill"] == b and len(g["votes"]) == 1]
+        if len(ones) > 1:
+            merged = {"bill": b, "bill_title": groups[ones[0]]["bill_title"], "label": OTHERS, "votes": []}
+            for k in ones:
+                merged["votes"] += groups.pop(k)["votes"]
+            merged["votes"].sort(key=lambda v: v["date"] or "", reverse=True)
+            groups[(b, OTHERS)] = merged
+
+    def order(g):                         # articles in their order, then the purposes
+        label = g["label"]
+        m = re.match(r"(Before article|Article|After article) (\d+|premier|liminaire)", label)
+        if not m:
+            return (3 if label == OTHERS else 1 if label.startswith(("Article", "After", "Before")) else 2, 0, 0, label)
+        num = {"liminaire": 0, "premier": 1}.get(m.group(2)) if not m.group(2).isdigit() else int(m.group(2))
+        return (0, num, ("Before article", "Article", "After article").index(m.group(1)), label)
+    latest = {}
+    for g in groups.values():
+        latest[g["bill"]] = max([latest.get(g["bill"], "")] + [v["date"] or "" for v in g["votes"]])
+    out = sorted(groups.values(), key=lambda g: (-_daynum(latest[g["bill"]]), g["bill"], order(g)))
+    return finals, out, rest
+
+
+def _daynum(date):
+    try:
+        return datetime.date.fromisoformat((date or "")[:10]).toordinal()
+    except ValueError:
+        return 0
+
+
+def group_summary(g):
+    """{n, dates, tally, verdict} for one group's row."""
+    vs = g["votes"]
+    dates = sorted(v["date"] or "" for v in vs if v.get("date"))
+    span = "" if not dates else dates[0] if dates[0] == dates[-1] else "{0} to {1}".format(dates[0], dates[-1])
+    outs = [vote_outcome(v["tally"]) for v in vs]
+    parts = ["{0} {1}".format(outs.count(k), word) for k, word in (("rejected", "rejected"), ("adopted", "adopted"),
+                                                                    (None, "result not recorded")) if outs.count(k)]
+    tally = "{0} vote{1}: {2}".format(len(vs), "" if len(vs) == 1 else "s", ", ".join(parts))
+    verdicts = {v.get("verdict") or "not decided" for v in vs}
+    return {"n": len(vs), "dates": span, "tally": tally, "verdict": verdicts.pop() if len(verdicts) == 1 else "mixed"}
+
+
+VOTE_GROUPS_CSS = (
+    "<style>.vg{margin:.6rem 0 1.2rem;font-size:.95em}"
+    ".vg-row,.vg summary{display:grid;grid-template-columns:minmax(9rem,2.2fr) 3.5rem 1.6fr 2.2fr 1.4fr;"
+    "gap:.6rem;padding:.4rem .5rem;border-bottom:1px solid #EEEEEE}"
+    ".vg-row.vg-th{font-weight:700;border-bottom:2px solid #C8D0DC}"
+    ".vg-bill{font-weight:700;background:#EEEEEE;padding:.45rem .5rem;margin-top:.6rem}"
+    ".vg summary{cursor:pointer;list-style:none}.vg summary::-webkit-details-marker{display:none}"
+    ".vg summary span:first-child::before{content:'\\25B8  ';color:#4285f4}"
+    ".vg details[open] summary span:first-child::before{content:'\\25BE  '}"
+    ".vg details[open] summary{background:#F6F8FB}"
+    ".vg details .tablewrap{margin:.3rem 0 .9rem 1.2rem}.vg details table{font-size:.92em}"
+    "@media (max-width:640px){.vg-row,.vg summary{grid-template-columns:1fr 1fr}.vg-row.vg-th{display:none}}"
+    "</style>")
+
+
+def vote_groups_html(groups):
+    """The grouped votes: per bill a heading, per article one line (a
+    <details> summary: the article or purpose, the count, the dates, the
+    tally summary and the verdict) that opens on a table of its votes."""
+    e = html.escape
+
+    def link(text, url):
+        text = e(" ".join((text or "").split()) or "(no title published)")
+        return '<a href="{0}">{1}</a>'.format(e(url, quote=True), text) if url else text
+
+    out, bill = [], None
+    out.append('<div class="vg-row vg-th"><span>Article or purpose</span><span>Votes</span><span>Dates</span>'
+               "<span>Tally</span><span>Verdict</span></div>")
+    for g in groups:
+        if g["bill"] != bill:
+            bill = g["bill"]
+            n = sum(len(x["votes"]) for x in groups if x["bill"] == bill)
+            name = g["bill_title"] or bill
+            out.append('<div class="vg-bill">{0}{1}: {2} vote{3}</div>'.format(
+                e(name), "" if name == bill else " ({0})".format(e(bill)), n, "" if n == 1 else "s"))
+        sm = group_summary(g)
+        inner = ["<tr><th>Date</th><th>Vote</th><th>Tally</th><th>What a Yes meant</th><th>Verdict</th></tr>"]
+        for v in g["votes"]:
+            inner.append("<tr><td>{0}</td><td>{1}</td><td>{2}</td><td>{3}</td><td>{4}</td></tr>".format(
+                e(v["date"] or ""), link(v["title"], v.get("url")), e(_x(v["tally"])) or "-",
+                e(_x(v["yes"])) or "-", e(_x(v["verdict"])) or "not decided"))
+        out.append('<details><summary><span>{0}</span><span>{1}</span><span>{2}</span><span>{3}</span>'
+                   '<span>{4}</span></summary><div class="tablewrap"><table>{5}</table></div></details>'.format(
+                       e(g["label"]), sm["n"], e(sm["dates"]) or "-", e(sm["tally"]), e(sm["verdict"]), "".join(inner)))
+    return VOTE_GROUPS_CSS + '<div class="vg">' + "".join(out) + "</div>"
+
+
+def issue_html(data, name, country, today, not_collected=(), extra=""):
+    """One area's page as HTML: issue_page's Markdown through
+    partner.to_html, with the grouped votes put in where it marks them."""
+    from src import partner
+    page = partner.to_html(issue_page(data, name, country, today, not_collected, extra),
+                           "{0} - {1} issue page".format(name, country))
+    grouped = group_votes(data["votes"])
+    if grouped:
+        page = page.replace("<p>{0}</p>".format(VOTE_GROUPS_TOKEN), vote_groups_html(grouped[1]), 1)
+    return page
 
 
 SECTION_KEYS = ("bills", "items", "votes", "debates", "questions", "petitions", "docs", "secleg")
@@ -591,12 +850,28 @@ def issue_page(data, name, country, today, not_collected=(), extra=""):
                                                          _x(it.get("judge_why") or it.get("takeaway")) or "-"))
         out.append("")
     if data["votes"]:
-        out += ["## Recorded votes ({0})".format(len(data["votes"])), "",
-                "| Date | Vote | Tally | What a Yes meant | Verdict |", "|---|---|---|---|---|"]
-        for v in data["votes"]:
-            out.append("| {0} | {1} | {2} | {3} | {4} |".format(v["date"] or "", _link(v["title"], v["url"]),
-                                                               _x(v["tally"]) or "-", _x(v["yes"]) or "-",
-                                                               _x(v["verdict"]) or "not decided"))
+        head = ["| Date | Vote | Tally | What a Yes meant | Verdict |", "|---|---|---|---|---|"]
+
+        def rows(vs):
+            return ["| {0} | {1} | {2} | {3} | {4} |".format(v["date"] or "", _link(v["title"], v["url"]),
+                                                            _x(v["tally"]) or "-", _x(v["yes"]) or "-",
+                                                            _x(v["verdict"]) or "not decided") for v in vs]
+        out += ["## Recorded votes ({0})".format(len(data["votes"])), ""]
+        grouped = group_votes(data["votes"])
+        if not grouped:
+            out += head + rows(data["votes"])
+        else:
+            finals, groups, rest = grouped
+            n = sum(len(g["votes"]) for g in groups)
+            out += ["*A bill with more than {0} votes here is shown one row per article (or per kind of vote where "
+                    "no article is given); open a row to see each of its votes. Final and whole-bill votes are listed "
+                    "first.*".format(GROUP_OVER), ""]
+            if finals:
+                out += ["### Final and whole-bill votes ({0})".format(len(finals)), ""] + head + rows(finals) + [""]
+            out += ["### Amendments and other votes, by bill and article ({0} votes in {1} rows)".format(n, len(groups)),
+                    "", VOTE_GROUPS_TOKEN, ""]
+            if rest:
+                out += ["### Other votes ({0})".format(len(rest)), ""] + head + rows(rest)
         out += ["", "*A verdict, which way a vote cut for us, is shown only where one has been settled; "
                 "\"not decided\" means none has. What a Yes meant is the vote's own wording in English "
                 "(src/vote_meanings.py), never a verdict.*", ""]
@@ -650,20 +925,127 @@ def issue_page(data, name, country, today, not_collected=(), extra=""):
     return "\n".join(out)
 
 
+# Germany's own sections (moved here from src/de_issuepages.py on 20 October
+# 2026, when the older /de-issues.html pages it built were retired: these
+# pages carry everything they showed, and partner_site/vercel.json sends the
+# old addresses here). Read only, as there; the reasoning is kept with it.
+
+DE_DIRECTION = {2: "with us, strongly", 1: "with us", 0: "neutral or unclear",
+                -1: "against us", -2: "against us, strongly"}
+
+
+def de_seat(constituency, mandate_won):
+    """The seat a member HOLDS, never the one they stood in.
+
+    abgeordnetenwatch's `constituency` is where they were a candidate, and
+    mandate_won says whether they won it. Three members share "103 -
+    München-Giesing": one won it and two entered from the list. Printing the
+    constituency for all of them told a reader that Fabian Jacobi represents
+    Köln I -- he stood there and came in on the Landesliste, and a campaign
+    mobilising Köln I constituents to write to "their MP" would have been
+    writing to the wrong person.
+    """
+    if mandate_won == "constituency" and constituency:
+        return constituency
+    if mandate_won == "list":
+        return "list ({0})".format(constituency.split(" (")[0]) if constituency else "list"
+    return "-"
+
+
+def _de_has(row, area):
+    try:
+        return area in json.loads(row["areas"] or "[]")
+    except (TypeError, ValueError, IndexError, KeyError):
+        return False
+
+
+def _de_rows(conn, sql, params=()):
+    try:
+        return conn.execute(sql, params).fetchall()
+    except Exception:                                       # noqa: BLE001
+        return []                      # a table this store predates
+
+
+def german_collect(conn, area, today):
+    """Germany's own sections for one area: members who have SPOKEN on it
+    with their stance placement and the seat they hold, committee reports and
+    laid papers, the Constitutional Court's cases and the Bundestag's and
+    Länder's recorded votes (de_divisions). Read only."""
+    since = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
+    got = {}
+    got["voices"] = [r for r in _de_rows(
+        conn,
+        "SELECT s.speaker, s.party, s.date, s.excerpt, s.areas, st.stance, "
+        "m.constituency, m.mandate_won, m.profile_url "
+        "FROM de_speeches s "
+        "LEFT JOIN stance st ON st.ref = 'de-speech:' || s.speech_id "
+        "LEFT JOIN de_members m ON m.person_id = s.person_id "
+        "WHERE s.date >= ? AND s.areas IS NOT NULL ORDER BY s.date DESC",
+        (since,)) if _de_has(r, area)]
+    got["reports"] = [r for r in _de_rows(
+        conn, "SELECT * FROM de_committee_reports WHERE datum >= ? AND areas "
+        "IS NOT NULL ORDER BY datum DESC", (since,)) if _de_has(r, area)]
+    got["court"] = [r for r in _de_rows(
+        conn, "SELECT * FROM de_judgments WHERE areas IS NOT NULL "
+        "ORDER BY case_no") if _de_has(r, area)]
+    got["divisions"] = [r for r in _de_rows(
+        conn, "SELECT * FROM de_divisions WHERE areas IS NOT NULL "
+        "ORDER BY date DESC") if _de_has(r, area)]
+    return got
+
+
+def german_render(data):
+    """Germany's own sections in the issue page's Markdown, or "". No stance
+    placement of an individual is presented as a verdict, and what a
+    division meant is never inferred: tallies only."""
+    x = lambda s: " ".join((s or "").split()).replace("|", "/")   # noqa: E731
+    out = []
+    if data["voices"]:
+        out += ["## Who has spoken ({0})".format(len(data["voices"])), "",
+                "*A member's own words, with how the stance pass read them "
+                "and the seat they hold. A directly elected member answers to "
+                "a constituency; a list member does not, which changes who "
+                "can usefully write to them.*", "",
+                "| Date | Member | Fraktion | Seat | Read as | Said |",
+                "|---|---|---|---|---|---|"]
+        for v in data["voices"]:
+            out.append("| {0} | {1} | {2} | {3} | {4} | {5} |".format(
+                v["date"] or "?", x(v["speaker"]), x(v["party"]) or "-",
+                de_seat(v["constituency"], v["mandate_won"]),
+                DE_DIRECTION.get(v["stance"], "not yet scored"), x(v["excerpt"])[:150]))
+        out.append("")
+    if data["reports"]:
+        out += ["## Committee reports and laid papers ({0})".format(len(data["reports"])), "",
+                "| Date | Committee | Paper |", "|---|---|---|"]
+        for r in data["reports"]:
+            out.append("| {0} | {1} | {2} |".format(
+                r["datum"] or "?", x(r["committee"]) or "not yet published by DIP", x(r["titel"])[:130]))
+        out.append("")
+    if data["court"]:
+        out += ["## Before the Constitutional Court ({0})".format(len(data["court"])), "",
+                "*The court publishes a stage, never a judgment date.*", "",
+                "| Case | Senate | Stage | About |", "|---|---|---|---|"]
+        for c in data["court"]:
+            out.append("| {0} | {1} | {2} | {3} |".format(
+                c["case_no"], x(c["senat"]) or "?", x(c["stage"]) or "?", x(c["subject"])[:150]))
+        out.append("")
+    if data["divisions"]:
+        out += ["## Recorded votes ({0})".format(len(data["divisions"])), "",
+                "**No verdicts.** Tallies only: which way a German division "
+                "ran for us is a signed human judgement.", "",
+                "| Date | Parliament | Vote | Tally |", "|---|---|---|---|"]
+        for d in data["divisions"]:
+            out.append("| {0} | {1} | {2} | {3} yes / {4} no |".format(
+                d["date"] or "?", x(d["parliament_label"]) or "?", x(d["label"]), d["yes"] or 0, d["no"] or 0))
+        out.append("")
+    return "\n".join(out).strip()
+
+
 def german_extra(conn, area, name, today):
-    """What Germany's issue pages (src/de_issuepages.py) show that the
-    generic page does not: who has spoken, committee papers, the
-    Constitutional Court and the Bundestag's and Länder's recorded votes.
-    Drawn by de_issuepages.render itself, its title and banner left off."""
-    from src import de_issuepages
-    data = de_issuepages.collect(conn, area, today)
-    for k in ("bills", "scored", "petitions"):              # the generic page has these
-        data[k] = []
-    if not any(data[k] for k in ("voices", "reports", "court", "divisions")):
-        return ""
-    text = de_issuepages.render(data, name, today)
-    cut = text.find("\n## ")
-    return text[cut + 1:].strip() if cut >= 0 else ""
+    """What Germany's issue pages show that the generic page does not: who
+    has spoken, committee papers, the Constitutional Court and the
+    Bundestag's and Länder's recorded votes. "" when the store holds none."""
+    return german_render(german_collect(conn, area, today))
 
 
 # ---------------------------------------------------------------- the 5CA
@@ -1032,6 +1414,7 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     # Issue pages.
     docs, secleg = gov_doc_rows(conn, code, today), sec_leg_rows(conn, code, today)
     vmap = verdicts(conn, country_site.members(code)) if conn is not None else {}
+    arts = vote_articles(conn, gathered) if conn is not None else {}
     missing = collected(conn, code, gathered, pet_read, docs, secleg, qs)
     index = ["# Issues: {0}".format(country), "",
              "One page per campaign area: the bills we track, the edition's items, the recorded votes, debates, "
@@ -1042,11 +1425,10 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     n_issue = 0
     for area in sorted(a for a in labels if a not in HIDDEN):
         name = labels[area]
-        data = issue_data(area, name, tracker_items, gathered, qs, pet_rows, docs, secleg, vmap, today)
+        data = issue_data(area, name, tracker_items, gathered, qs, pet_rows, docs, secleg, vmap, today, arts)
         extra = german_extra(conn, area, name, today) if code == "de" and conn is not None else ""
         rel = "issue-{0}.html".format(slug(name))
-        files[os.path.join(base, rel)] = partner.to_html(
-            issue_page(data, name, country, today, missing, extra), "{0} - {1} issue page".format(name, country))
+        files[os.path.join(base, rel)] = issue_html(data, name, country, today, missing, extra)
         n_issue += 1
         index.append("| [{0}](/{1}/{2}) | {3} | {4} | {5} | {6} | {7} | {8} |".format(
             name, code, rel, len(data["bills"]), len(data["items"]), len(data["votes"]), len(data["debates"]),
