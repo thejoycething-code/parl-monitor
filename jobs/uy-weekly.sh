@@ -35,10 +35,12 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-# Since 20 October 2026 at most 35 minutes, less the decrees step's ten
-# (its cap, below, passed as the later budget): the laws' backfill is done
-# and a week's new laws take a few minutes.
-python3 tools/uy_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2100 "$SECONDS" 600)" || rc=$?
+# The decrees step's ten minutes (its cap, below) are passed as the later
+# budget. Christopher, 20 October 2026: keep the laws' 45-minute cap and raise
+# the job's limit instead: JOB_TIMEOUT 4800 in the plist (45 + 10 + the
+# 25 minutes collector_budget.sh keeps for the publish and later steps), 80
+# minutes on GitHub.
+python3 tools/uy_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 600)" || rc=$?
 # UY5 (10 October 2026): vote totals from the Diario de Sesiones PDFs
 # (tools/uy_diario.py, up to four new Diarios a run).
 # Gaps go to the store; a failure never stops the run.
