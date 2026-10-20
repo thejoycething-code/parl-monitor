@@ -202,10 +202,11 @@ class SchemaTests(unittest.TestCase):
             job = fh.read()
         # Positions at most 35 minutes, less on the Mini when the hour cannot
         # also hold the documents, the chamber step (11 October 2026) and the
-        # publish (tools/collector_budget.sh).
+        # publish (tools/collector_budget.sh), and since 19 October 2026 the
+        # amendment text step's 300 s.
         self.assertIn('--doc-budget-seconds 600 --budget-seconds '
                       '"$(bash tools/collector_budget.sh 2100 "$SECONDS" '
-                      '"$(( 600 + ${SK_CHAMBER_SECONDS:-300} ))")"', job)
+                      '"$(( 900 + ${SK_CHAMBER_SECONDS:-300} ))")"', job)
 
 
 def docx(*paragraphs):
