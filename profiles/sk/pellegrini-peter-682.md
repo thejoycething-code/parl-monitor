@@ -20,6 +20,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 Recorded positions (436): “P (proti)” 413, “Z (za)” 15, “? (zdržal sa)” 4, “0 (neprítomný)” 3, “N (nehlasoval)” 1.
 By area (every vote): sex-based rights: “? (zdržal sa)” 1; parental rights and education: “? (zdržal sa)” 1; religious freedom: “P (proti)” 14, “Z (za)” 4, “0 (neprítomný)” 1; marriage and family: “P (proti)” 399, “Z (za)” 11, “? (zdržal sa)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 429 vote(s): with their party's majority 429, against it 0.
 
 The latest 20:
 

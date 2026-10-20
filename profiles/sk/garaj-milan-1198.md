@@ -14,12 +14,13 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: SNS (first 8 December 2023, last 24 September 2026).
+- Recorded at votes in the store: SNS (first 8 December 2023, last 29 September 2026).
 
 ## Votes on our ground (777)
 
 Recorded positions (777): “P (proti)” 524, “Z (za)” 197, “? (zdržal sa)” 40, “0 (neprítomný)” 11, “N (nehlasoval)” 5.
-By area (every vote): abortion: “Z (za)” 20, “P (proti)” 12, “? (zdržal sa)” 10, “0 (neprítomný)” 1; gender medicine and children: “P (proti)” 13, “Z (za)” 13, “? (zdržal sa)” 4, “0 (neprítomný)” 1; sex-based rights: “Z (za)” 21, “P (proti)” 11, “? (zdržal sa)” 7, “0 (neprítomný)” 4; parental rights and education: “Z (za)” 84, “P (proti)” 51, “? (zdržal sa)” 22, “0 (neprítomný)” 2, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 38, “Z (za)” 36, “? (zdržal sa)” 3; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 452, “Z (za)” 109, “? (zdržal sa)” 20, “0 (neprítomný)” 7, “N (nehlasoval)” 5; surrogacy and embryology: “Z (za)” 11, “P (proti)” 4, “? (zdržal sa)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+By area (every vote): abortion: “Z (za)” 20, “P (proti)” 12, “? (zdržal sa)” 10, “0 (neprítomný)” 1; sex-based rights: “Z (za)” 21, “P (proti)” 11, “? (zdržal sa)” 7, “0 (neprítomný)” 4; parental rights and education: “Z (za)” 84, “P (proti)” 51, “? (zdržal sa)” 22, “0 (neprítomný)” 2, “N (nehlasoval)” 2; free speech and civil liberties: “P (proti)” 38, “Z (za)” 36, “? (zdržal sa)” 3; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 452, “Z (za)” 109, “? (zdržal sa)” 20, “0 (neprítomný)” 7, “N (nehlasoval)” 5; surrogacy and embryology: “Z (za)” 11, “P (proti)” 4, “? (zdržal sa)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 724 vote(s): with their party's majority 724, against it 0.
 
 The latest 20:
 

@@ -14,17 +14,19 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: SNS (first 15 September 2026, last 6 October 2026).
+- Recorded at votes in the store: SNS (first 15 September 2026, last 15 October 2026).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Z (za)” 7, “P (proti)” 3, “? (zdržal sa)” 1.
-By area (every vote): parental rights and education: “Z (za)” 2, “? (zdržal sa)” 1, “P (proti)” 1; marriage and family: “Z (za)” 7, “P (proti)” 3.
+Recorded positions (12): “Z (za)” 8, “P (proti)” 3, “? (zdržal sa)” 1.
+By area (every vote): parental rights and education: “Z (za)” 2, “? (zdržal sa)” 1, “P (proti)” 1; free speech and civil liberties: “Z (za)” 1; marriage and family: “Z (za)” 7, “P (proti)” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58479) · bill's areas | free speech and civil liberties |
 | 24 Sep 2026 | ? (zdržal sa) | SNS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Tiny GAŽOVIČOVEJ a V…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58367) | parental rights and education, tier 2 |
 | 23 Sep 2026 | P (proti) | SNS (at the vote) | [Hlasovanie o návrhu posl. Lackoviča nepokračovať v rokovaní o návrhu zákona. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58353) · bill's areas | marriage and family |
 | 23 Sep 2026 | Z (za) | SNS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠÁKOVEJ, A…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58354) · bill's areas | marriage and family |
