@@ -86,7 +86,11 @@ class Render(unittest.TestCase):
         left, right = cols[1], cols[2]
         self.assertEqual(re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", left)[:2],
                          ["What ministers were asked, and what they said", "Parliamentarians on our issues"])
-        side = [right.index(h) for h in ("<h2>What changed", "<h2>Statements and publications", 'class="decide"')]
+        side = [right.index(h) for h in ("<h2>Statements and publications", 'class="decide"')]
+        # What changed sits under the calendar, beside This week (20 October 2026).
+        top = page.split('<div class="wk2">', 1)[1].split('<div class="grid">', 1)[0]
+        self.assertLess(top.index('class="card cal"'), top.index("<h2>What changed"))
+        self.assertEqual(page.count("<h2>What changed"), 1)
         self.assertEqual(side, sorted(side))
         self.assertNotIn("<h2>Key questions", page)
         self.assertIn("Coverage notes", page)
