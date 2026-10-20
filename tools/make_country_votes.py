@@ -12,9 +12,16 @@ ships it):
   votes-countries.html   the multi-country tracker;
   bill-timelines.html    the watched bills' timelines.
 A country with no vote on our ground gets no page (a stale one is removed),
-so the partner index never links an empty page. With --country, only those
-countries are rebuilt and the tracker and timelines cover only them, so the
-weekly step runs without it.
+so the partner index never links an empty page; the exception is a country
+whose edition has no other vote page (country_votes.KEEP_EMPTY, Argentina,
+21 October 2026), whose page says what the store holds and why none of it is
+on our ground, and which joins the tracker only once it has a vote. With
+--country, only those countries are rebuilt and the tracker and timelines
+cover only them, so the weekly step runs without it.
+
+The older editions (Germany, the US, Ireland, Australia, the EU; 21 October
+2026, country_votes.OLDER) keep their own vote pages and tools; this step
+adds their bills to the timelines and the tracker sidecar, nothing else.
 
 Portraits (12 October 2026, src/portraits.py): for a country whose photo
 licence is OK, the thumbnails tools/fetch_portraits.py cached under
@@ -33,6 +40,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import os
+import re
 import sqlite3
 import sys
 import traceback
@@ -55,10 +63,27 @@ def _write(path, text):
     return len(text.encode("utf-8"))
 
 
+def _timelines(conn, cc, today, tls):
+    """One country's watched bills into `tls`; 1 when they failed."""
+    try:
+        tl = cv.timelines(conn, cc, today)
+    except Exception:
+        traceback.print_exc()
+        print("  [gap] bill timelines {0}: failed".format(cc))
+        tls.append((cc, cv.mp.country_name(cc), []))
+        return 1
+    tls.append((cc, cv.mp.country_name(cc), tl))
+    if cc in cv.OLDER or cc in cv.KEEP_EMPTY:
+        print("bill timelines {0}: {1} bill(s), {2} dated event(s), {3} vote(s)".format(
+            cc, len(tl), sum(len(b["events"]) for b in tl),
+            sum(1 for b in tl for e in b["events"] if e[1] == "vote")))
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--country", action="append", help="country code (repeatable); default "
-                    "every country: " + " ".join(cv.COUNTRIES))
+                    "every country: " + " ".join(cv.TIMELINE_COUNTRIES))
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--out", default=os.path.join(ROOT, "partner_site"))
     ap.add_argument("--date", default=datetime.date.today().isoformat())
@@ -67,10 +92,10 @@ def main(argv=None):
     ap.add_argument("--sample", action="store_true",
                     help="mark every page SAMPLE (a scoping store, never published)")
     args = ap.parse_args(argv)
-    countries = args.country or list(cv.COUNTRIES)
-    bad = [c for c in countries if c not in cv.COUNTRIES]
+    countries = args.country or list(cv.TIMELINE_COUNTRIES)
+    bad = [c for c in countries if c not in cv.TIMELINE_COUNTRIES]
     if bad:
-        ap.error("no vote page for: " + ", ".join(bad))
+        ap.error("no vote page or timeline for: " + ", ".join(bad))
     if not os.path.exists(args.db):
         print("country-votes: no store at {0}".format(args.db))
         return 1
@@ -79,6 +104,9 @@ def main(argv=None):
     rc, datas, tls = 0, [], []
     for cc in countries:
         path = os.path.join(args.out, cv.page_name(cc))
+        if cc in cv.OLDER:          # their own vote page and tool; timelines only here
+            rc |= _timelines(conn, cc, args.date, tls)
+            continue
         try:
             data = cv.build(conn, cc, args.date)
         except Exception:  # one country's failure never costs the others
@@ -86,7 +114,13 @@ def main(argv=None):
             print("  [gap] country-votes {0}: failed; last week's page stands".format(cc))
             rc = 1
             continue
-        if not data["divisions"]:
+        if not data["divisions"] and cc in cv.KEEP_EMPTY:
+            data["empty"] = cv.empty_note(conn, cc, args.date)
+            size = _write(path, cv.render_page(data, sample=args.sample))
+            print("country-votes {0}: no vote on our ground; the page says so -> {1} ({2:,} "
+                  "bytes): {3}".format(cc, os.path.relpath(path, ROOT) if path.startswith(ROOT)
+                                       else path, size, data["empty"]))
+        elif not data["divisions"]:
             if os.path.exists(path):
                 os.remove(path)
             print("country-votes {0}: no vote on our ground; no page".format(cc))
@@ -107,20 +141,13 @@ def main(argv=None):
                       os.path.relpath(path, ROOT) if path.startswith(ROOT) else path, size)
                   + ("; {0} portrait(s)".format(len(data["portraits"])) if data.get("portraits")
                      else ""))
-        try:
-            tl = cv.timelines(conn, cc, args.date)
-        except Exception:
-            traceback.print_exc()
-            print("  [gap] bill timelines {0}: failed".format(cc))
-            rc = 1
-            tl = []
-        tls.append((cc, cv.mp.country_name(cc), tl))
+        rc |= _timelines(conn, cc, args.date, tls)
     tracker = os.path.join(args.out, "votes-countries.html")
     size = _write(tracker, cv.render_tracker(datas, args.date, sample=args.sample))
     print("country-votes: tracker, {0} -> {1} ({2:,} bytes)".format(
         cv.plural(len(datas), "country", "countries"), tracker, size))
     timeline = os.path.join(args.out, "bill-timelines.html")
-    tls.sort(key=lambda t: t[1])
+    tls.sort(key=lambda t: re.sub(r"^the ", "", t[1]))    # "the European Union" among the Es
     size = _write(timeline, cv.render_timelines(tls, args.date, sample=args.sample))
     print("country-votes: bill timelines, {0} watched bill(s) -> {1} ({2:,} bytes)".format(
         sum(len(t) for _c, _n, t in tls), timeline, size))
