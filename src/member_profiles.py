@@ -1746,9 +1746,12 @@ def notes(data):
                    + (" Declared interests in Canada: the Conflict of Interest and Ethics "
                       "Commissioner's public registry (disclosure summaries, sponsored travel, "
                       "gifts), the member's own items only; spouses' and dependants' sections, "
-                      "and any item naming a relative, are never stored. Senators' declarations "
-                      "(the Senate Ethics Officer) are not read."
-                      if "ca-disclosure" in (intel.get("sources") or "") else ""))
+                      "and any item naming a relative, are never stored. Senators: the Senate Ethics "
+                      "Officer's public disclosure summaries (the latest of each senator, in the "
+                      "language the senator filed in); the family members' contracts section is "
+                      "never read, and a summary published only as a scanned image is not read."
+                      if "ca-disclosure" in (intel.get("sources") or "") or
+                      "ca-senate-disclosure" in (intel.get("sources") or "") else ""))
     att_info = data.get("attendance")
     if att_info:
         bits = []

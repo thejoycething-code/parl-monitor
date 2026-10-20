@@ -47,9 +47,40 @@ Parliament and active declarations, 30 a page:
     member's latest summary is kept;
   * Sponsored Travel: destination, sponsor, purpose, dates;
   * Gifts (Code): nature, source, circumstance, date.
-About 35 requests a week (12 + 12 + 10 pages). Senators file with the Senate
-Ethics Officer (seo-cse.sencanada.ca), one PDF per senator in their chosen
-language: not read (a gap, see docs/country-parity-handover.md).
+About 35 requests a week (12 + 12 + 10 pages).
+
+CANADA'S SENATORS (source 'ca-senate-disclosure', 20 October 2026). Senators
+file with the Senate Ethics Officer (Ethics and Conflict of Interest Code for
+Senators), whose public registry, seo-cse.sencanada.ca (robots.txt a 404:
+no rules; asked at run time), lists every public document by fiscal year
+through the call its own page makes, a plain keyless GET
+(/umbraco/surface/PublicRegistryContentAjax/GetDisclosureFiles?Lang=en&
+type=1: the Public Disclosure Summaries, 484 PDFs from 2012-13 on, 75
+senators' latest). Each link is /reports/<fiscal year>/<Surname, Given>_1_
+Public Disclosure Summary - Résumé public.pdf, so the senator and the year
+are read from the link; the name is the Senate's own "Surname, Given" form,
+matched to ca_senators.name (unique matches only). The latest summary of
+each senator is read with pypdf:
+  * the form is bilingual, the entries in the senator's chosen language,
+    each a "- " bullet under its heading: Part A outside activities (1
+    employment, 2 corporate positions, 3 not-for-profit and honorary
+    positions), Part B income over $2,000, Part C contracts with the
+    Government (1 the senator's own, 2 through a partnership or private
+    corporation), Part D assets and liabilities over $10,000, Part E trusts,
+    Part F other; "- None" / "- Aucun" are nothing;
+  * Part C 3, "Contracts or other business arrangements that family members
+    ... have with the Government", is a FAMILY section: skipped whole, with
+    everything under it (the family rule below); Parts G to J are
+    checkboxes and appendices (declarations, gifts "by the Senator or any
+    member of his or her family", travel, material changes): not read;
+  * about half the summaries are scanned images (an office printer's scan:
+    no text layer). They are NOT read (no OCR of a form whose family section
+    could not then be told apart reliably): the run counts them and the
+    profiles say a senator's summary is a scan.
+Each PDF read is stamped in mi_downloads, so a summary already read (rows
+kept by its URL) or found to be a scan is not downloaded again until the
+registry lists a newer one. Sponsored travel statements (fillable forms
+whose "guest" field can name a third person) are not read.
 
 THE FAMILY RULE (Chris's standing constraint): a spouse's, partner's or
 family member's entry is never stored. Applied at parse time, before a row
@@ -96,7 +127,12 @@ FAMILY = re.compile(
     r"children|mother|father|parents?|brother|brothers|sister|sisters|siblings?|"
     r"grandchild|grandchildren|grandmother|grandfather|aunt|uncle|cousin|nephew|niece|"
     r"family members?|relatives?)|"
-    r"family members?|relatives?)\b", re.I)
+    r"family members?|relatives?|"
+    # French (20 October 2026: senators file in their chosen language).
+    r"conjointe?s?|conjoints? de fait|époux|épouses?|"
+    r"(?:mon|ma|mes|son|sa|ses|notre|nos|leurs?|feue?)\s+(?:fils|filles?|enfants?|père|mère|parents|"
+    r"frères?|s(?:œ|oe)urs?|petits?-enfants?|grand-(?:père|mère)|famille)|"
+    r"membres? de (?:ma|la|sa) famille)\b", re.I)
 
 
 def family_entry(text):
@@ -442,6 +478,201 @@ def ca_rows(cards, source="ca-disclosure"):
     return [r for c in cards for r in fn(c)]
 
 
+CA_SEO = "https://seo-cse.sencanada.ca"
+CA_SEO_LIST = CA_SEO + "/umbraco/surface/PublicRegistryContentAjax/GetDisclosureFiles?Lang=en&type=1"
+CA_SEO_SOURCE = "ca-senate-disclosure"
+CA_SEO_LINK = re.compile(r'href="(/reports/(\d{4}-\d{4})/([^"/]+?)_1_[^"]*\.pdf)"')
+CA_SEO_MIN_CHARS = 2500        # a text summary carries ~18,000 characters; a scan's text is its stamp
+# The English headings of the summary's sections, in order: (pattern, label,
+# family?). A heading's French twin follows it in the text and is not a
+# heading here; Part C 3 is the family members' section.
+CA_SEO_SECTIONS = (
+    (r"^1\.\s+Any employment", "Outside activities: employment, profession or business", False),
+    (r"^2\.\s+Positions that the Senator holds as\s*$", "Outside activities: director or officer of a "
+     "corporation, income trust or trade union, or partner", False),
+    (r"^3\.\s+Positions that the Senator holds as\s*$", "Outside activities: director, officer, patron "
+     "or honorary positions in associations and not-for-profit organizations", False),
+    (r"^PART B\b", "Income over $2,000 (source and nature)", False),
+    (r"^1\.\s*\(a\)\s+The source and nature", "Contracts with the Government of Canada", False),
+    (r"^\(b\)\s+The source and nature", "Other business arrangements with the Government of Canada", False),
+    (r"^2\.\s*\(a\)\s+The source and nature", "Contracts with the Government of Canada through a "
+     "partnership or private corporation", False),
+    (r"^3\.\s+Contracts or other business", None, True),
+    (r"^1\.\s+ASSETS\b", "Assets over $10,000 (nature)", False),
+    (r"^2\.\s+LIABILITIES\b", "Liabilities over $10,000 (nature)", False),
+    (r"^PART E\b", "Trusts", False),
+    (r"^PART F\b", "Other information", False),
+    (r"^PART G\b", None, False),
+)
+CA_SEO_NIL = re.compile(r"^(none|nil|aucune?s?|n/a|néant|sans objet)\b[.;\s]*$", re.I)
+CA_SEO_STOP = re.compile(r"^(I declare that|Je déclare|_{5,}|Signature of Senator|COPIE CONFORME|"
+                         r"Original (?:document|certified)|\d{1,2}\s*$)", re.I)
+
+
+def parse_seo_list(markup):
+    """The registry's summaries list -> {name: (fiscal year, url)}, each
+    senator's latest summary."""
+    from urllib.parse import quote
+    out = {}
+    for path, fy, name in CA_SEO_LINK.findall(markup or ""):
+        name = " ".join(_html.unescape(name).split())
+        path = _html.unescape(path)
+        if name not in out or fy > out[name][0]:
+            out[name] = (fy, CA_SEO + quote(path))
+    return out
+
+
+def parse_seo_summary(text):
+    """A text summary -> [(category, item)]: the senator's own bullets, the
+    family section (Part C 3) skipped whole, nil entries dropped."""
+    out, label, family, cur = [], None, False, None
+    b_seen = 0
+
+    def close():
+        if cur and label and not family:
+            item = mi.clean(" ".join(cur).strip(" ;"))
+            if item and not CA_SEO_NIL.match(item):
+                out.append((label, item))
+
+    for raw in (text or "").splitlines():
+        ln = raw.strip()
+        if not ln:
+            continue
+        hit = None
+        for pat, lab, fam in CA_SEO_SECTIONS:
+            if re.match(pat, ln):
+                hit = (pat, lab, fam)
+                break
+        if hit:
+            close()
+            cur = None
+            pat, lab, fam = hit
+            if lab and lab.startswith("Other business arrangements"):
+                b_seen += 1
+                if b_seen > 1:
+                    lab = "Other business arrangements with the Government of Canada through a " \
+                          "partnership or private corporation"
+            if pat == r"^PART G\b":
+                break
+            label, family = lab, fam
+            continue
+        if re.match(r"^PARTI?E?\s+[A-J]\b", ln):
+            # Any other Part's heading (Part C's, the French twins) ends the
+            # item before it and opens no section of its own.
+            close()
+            cur, label = None, None
+            continue
+        if ln.startswith("-"):
+            close()
+            cur = [ln.lstrip("- ").strip()]
+            continue
+        if cur is not None:
+            if CA_SEO_STOP.match(ln):
+                close()
+                cur = None
+            else:
+                cur.append(ln)
+    close()
+    return out
+
+
+_MONTHS = {m: i for i, m in enumerate(
+    ("january february march april may june july august september october november december").split(), 1)}
+_MONTHS.update({m: i for i, m in enumerate(
+    ("janvier février mars avril mai juin juillet août septembre octobre novembre décembre").split(), 1)})
+
+
+def seo_as_of(text):
+    """The summary's 'As of - En date du: October 3, 2024' (or '15 septembre
+    2024') as ISO, or None."""
+    m = re.search(r"As of\s*[-–]\s*En date du\s*:\s*([^\n]+)", text or "")
+    if not m:
+        return None
+    words = re.findall(r"[A-Za-zÀ-ÿ]+|\d+", m.group(1).lower())
+    month = next((_MONTHS[w] for w in words if w in _MONTHS), None)
+    nums = [int(w) for w in words if w.isdigit()]
+    year = next((n for n in nums if n > 1900), None)
+    day = next((n for n in nums if 1 <= n <= 31), None)
+    try:
+        return datetime.date(year, month, day).isoformat() if month and year and day else None
+    except ValueError:
+        return None
+
+
+def seo_rows(name, fy, url, items, as_of=None):
+    """mi_interests rows for one senator's summary (the family rule applied)."""
+    return keep([mi.interest(member_ref=name, name=name, category=cat, text=item,
+                             declared=as_of, url=url) for cat, item in items])
+
+
+def senator_keys(conn):
+    """{folded 'Surname, Given': person_id} for senators whose name is unique."""
+    got = {}
+    try:
+        rows = conn.execute("SELECT person_id, name FROM ca_senators").fetchall()
+    except sqlite3.Error:
+        return {}
+    for pid, name in rows:
+        got.setdefault(_fold(name), set()).add(str(pid))
+    return {k: next(iter(v)) for k, v in got.items() if len(v) == 1}
+
+
+def fetch_ca_senators(conn, client, today, log=print, budget_s=600):
+    """Every senator's latest Public Disclosure Summary (module docstring)."""
+    import time
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    latest = parse_seo_list(g.get_text(CA_SEO_LIST, FEED, "seo-summaries", archive=False))
+    if not latest:
+        raise ValueError("the Senate Ethics Officer's registry listed no summaries")
+    keys = senator_keys(conn)
+    rows, read, kept, scans, waiting = [], 0, 0, [], 0
+    started = time.monotonic()
+    for name, (fy, url) in sorted(latest.items()):
+        old = [dict(r) for r in conn.execute(
+            "SELECT name, member_ref, category, text, role, paid, start, end, declared, url "
+            "FROM mi_interests WHERE cc='ca' AND source=? AND url=?", (CA_SEO_SOURCE, url))] \
+            if _has_table(conn, "mi_interests") else []
+        seen = mi.download_row(conn, url) if _has_table(conn, "mi_downloads") else None
+        if old:
+            rows += old
+            kept += 1
+            continue
+        if seen and seen[4]:
+            scans.append(name)           # read before and gave nothing: a scan (or all nil)
+            continue
+        if time.monotonic() - started > budget_s:
+            waiting += 1
+            continue
+        try:
+            raw = g.get_bytes(url, FEED, "seo-summary", archive=False)
+        except Exception as exc:                          # noqa: BLE001 - one PDF is a gap, not the run
+            log("  [gap] ca: senator summary {0}: {1}".format(name, str(exc)[:100]))
+            continue
+        read += 1
+        text = pdf_text(raw)
+        mi.record_download(conn, url, today, fetched=True)
+        if len(text) < CA_SEO_MIN_CHARS:
+            scans.append(name)
+            continue
+        rows += seo_rows(name, fy, url, parse_seo_summary(text), seo_as_of(text))
+    for r in rows:
+        r["member_key"] = keys.get(_fold(r["name"]))
+    log("  ca: senators: {0} latest summaries listed; {1} read now, {2} kept from earlier reads, "
+        "{3} scanned (no text, not read), {4} left for the next run; {5} item(s), {6} senator(s), "
+        "{7} matched".format(len(latest), read, kept, len(scans), waiting, len(rows),
+                             len({r["name"] for r in rows}),
+                             len({r["member_key"] for r in rows if r["member_key"]})))
+    note = "{0} summaries listed, {1} scanned and not read{2}".format(
+        len(latest), len(scans), ", {0} waiting".format(waiting) if waiting else "")
+    return {CA_SEO_SOURCE: ([], rows, not waiting, note)}
+
+
+def _has_table(conn, name):
+    return bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+                             (name,)).fetchone())
+
+
 def ca_keys(conn):
     """{folded name: person_id} for House members whose name is unique."""
     got = {}
@@ -480,4 +711,8 @@ def fetch_ca(conn, client, today, log=print, **_):
         if not cards:
             raise ValueError("the Ethics Commissioner's registry gave no {0} cards".format(source))
         out[source] = ([], rows, True, "{0} card(s), {1} page(s)".format(len(cards), page - 1))
+    try:
+        out.update(fetch_ca_senators(conn, client, today, log=log))
+    except Exception as exc:                              # noqa: BLE001 - the House's rows still stand
+        log("  [gap] ca: the Senate Ethics Officer's registry: {0}".format(str(exc)[:160]))
     return out
