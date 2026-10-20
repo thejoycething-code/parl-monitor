@@ -161,20 +161,25 @@ else
   # 21 to 63 in a sitting week and none in a recess; about 150 at worst.
   SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import country_whylines; print(country_whylines.PROMPT)')" \
     bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-200}" 20 || rc=1
-  # AUSTRALIA (20 October 2026): its edition is rendered by its own monitor
-  # (tools/au_monitor.py, Fridays), not by edition_judge --rerender, so when
-  # the why-lines above wrote any Australian line today, its latest edition
-  # of the last seven days is rewritten here (no DM; the Friday weekly sent
-  # it), as jobs/au-session-judge.sh rewrites it with the scores. The rewrite
-  # guard (src/monitor_countdown.write_guarded) keeps an edition built from a
-  # newer agenda run than this store's.
-  if python3 tools/country_whylines.py --wrote au; then
-    LATEST=$(ls editions/au-monitor-*.md 2>/dev/null | sort | tail -1 | sed 's/.*au-monitor-\(.*\)\.md/\1/')
-    WEEK_AGO=$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=7))')
-    if [ -n "$LATEST" ] && [[ ! "$LATEST" < "$WEEK_AGO" ]]; then
-      python3 tools/au_monitor.py --edition --date "$LATEST" || { echo "  [gap] the Australian edition was not rewritten with its why-lines"; rc=1; }
+  # AUSTRALIA AND CANADA (20 October 2026): their editions are rendered by
+  # their own monitors (tools/au_monitor.py, Fridays; tools/ca_monitor.py,
+  # Tuesdays), not by edition_judge --rerender, so when the why-lines above
+  # wrote any line for one of them today, its latest edition of the last
+  # seven days is rewritten here (no DM; the weekly sent it), so the Monday
+  # publish's country home page carries the lines. The rewrite guard
+  # (src/monitor_countdown.write_guarded) keeps an edition built from a newer
+  # agenda run than this store's. Germany needs none: its weekly runs on
+  # Sunday at 20:00, after this job, and renders with the lines.
+  WEEK_AGO=$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=7))')
+  for cc in au ca; do
+    if python3 tools/country_whylines.py --wrote "$cc"; then
+      LATEST=$(ls editions/$cc-monitor-*.md 2>/dev/null | sort | tail -1 | sed "s/.*$cc-monitor-\(.*\)\.md/\1/")
+      if [ -n "$LATEST" ] && [[ ! "$LATEST" < "$WEEK_AGO" ]]; then
+        python3 tools/${cc}_monitor.py --edition --date "$LATEST" \
+          || { echo "  [gap] the $cc edition was not rewritten with its why-lines"; rc=1; }
+      fi
     fi
-  fi
+  done
 fi
 
 if [ -z "$gap" ]; then
