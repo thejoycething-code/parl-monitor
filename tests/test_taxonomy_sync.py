@@ -112,7 +112,8 @@ class TaxonomySyncTests(unittest.TestCase):
         # v1.30 (20 October 2026): "stillbirth*" vetoed by the civil
         # registers' list, "parental rights" by the custody formula, and the
         # Irish agency readers' two noise rows; tests/test_v130_terms.py.
-        self.assertEqual(version, "1.30")
+        # v1.31 (20 October 2026): "Down syndrome" and "Down's syndrome" to tier 2.
+        self.assertEqual(version, "1.31")
         self.assertEqual(len(areas), 13)
         # v1.7 (17 Sept 2026): ePrivacy at tier 1. The Parliament's second
         # reading on the chat-control derogation ran to 28 roll calls on
