@@ -1,6 +1,7 @@
 """The staff site's home page (Christopher, 19 October 2026): the week's
 edition as a dashboard, Campaign styling, tools sidebar, UK edition switcher."""
 
+import json
 import os
 import re
 import shutil
@@ -65,7 +66,7 @@ class Render(unittest.TestCase):
         self.assertIn("Week of Monday 19 October 2026", page)
         for title in ("This week · Mon 19 to Sun 25 October", "Further afield",
                       "What ministers were asked, and what they said", "Courts", "Early day motions",
-                      "What changed since last Monday", "Decisions needed", "Statements and publications",
+                      "What changed since last Monday", "Statements and publications",
                       "Parliamentarians on our issues", "Bills we track, all legislatures"):
             self.assertIn(title, page, title)
         # Left off the home page since Christopher's markup, 19 October 2026.
@@ -86,7 +87,7 @@ class Render(unittest.TestCase):
         left, right = cols[1], cols[2]
         self.assertEqual(re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", left)[:2],
                          ["What ministers were asked, and what they said", "Parliamentarians on our issues"])
-        side = [right.index(h) for h in ("<h2>Statements and publications", 'class="decide"')]
+        side = [right.index(h) for h in ("<h2>Statements and publications", "<h2>Early day motions", "<h2>Courts")]
         # What changed sits under the calendar, beside This week (20 October 2026).
         top = page.split('<div class="wk2">', 1)[1].split('<div class="grid">', 1)[0]
         self.assertLess(top.index('class="card cal"'), top.index("<h2>What changed"))
@@ -230,7 +231,7 @@ class Render(unittest.TestCase):
         self.assertEqual(changed.count('class="chg new"'), 2)       # Courts and Tribunals, Health
         self.assertEqual(changed.count('class="chg up"'), 3)        # three bills moved
         self.assertIn("now at <b>Commons, Report stage</b>", changed)
-        merged = page[page.index("<h2>Statements and publications"):page.index('class="decide"')]
+        merged = page[page.index("<h2>Statements and publications"):page.index("<h2>Early day motions")]
         self.assertEqual(merged.count('class="sp"'), 8)            # 5 publications + 3 statements as written
         # Statements first, then publications: two open, the rest behind one tap (proposal 6).
         self.assertLess(merged.index("Statements to Parliament"), merged.index("Government and NHS, on our issues"))
@@ -309,6 +310,58 @@ class Render(unittest.TestCase):
             page = handle.read()
         self.assertNotIn("<script>alert(1)</script>", page)
         self.assertNotIn("—", page)
+
+
+class SiteSearch(unittest.TestCase):
+    """Christopher, 20 October 2026: "get that search working so we can
+    search questions, Bills, MPs, etc." """
+
+    def test_the_index(self):
+        import sqlite3
+        from src import site_search
+        tmp = tempfile.mkdtemp()
+        os.makedirs(os.path.join(tmp, "tracker"))
+        items = {"items": [{"id": "pq-1", "type": "pq", "title": "PQ 123 (Commons): Hospices, answered 2026-10-12",
+                            "where": "Commons, asked by A Member", "stage": "Answered 2026-10-12", "areas": ["Assisted dying"]},
+                           {"id": "bill-9", "type": "bill", "title": "Courts and Tribunals Bill", "where": "Lords", "stage": "2nd reading", "areas": []}]}
+        with open(os.path.join(tmp, "tracker", "index.html"), "w", encoding="utf-8") as handle:
+            handle.write("<script>\nconst DATA = " + json.dumps(items) + ";\n</script>")
+        with open(os.path.join(tmp, "issue-abortion.html"), "w", encoding="utf-8") as handle:
+            handle.write("<title>Abortion - issue page</title>")
+        db = os.path.join(tmp, "store.db")
+        conn = sqlite3.connect(db)
+        conn.execute("CREATE TABLE members (id, name, party, seat, current_mp, current_peer, list_as)")
+        conn.executemany("INSERT INTO members VALUES (?,?,?,?,?,?,?)", [
+            (4504, "Wes Streeting", "Labour", "Ilford North", 1, 0, "Streeting, Wes"),
+            (497, "Lord Blencathra", "Conservative", "Life peer", 0, 1, "Blencathra, L."),
+            (1, "Former Member", "Labour", "Nowhere", 0, 0, "Member, Former")])
+        conn.commit()
+        conn.close()
+        rows = json.load(open(site_search.write(tmp, db), encoding="utf-8"))
+        by = {r["t"]: r for r in rows}
+        self.assertEqual(by["Wes Streeting"]["u"], "/mp-votes.html#mp-4504")
+        self.assertEqual(by["Lord Blencathra"]["k"], "Peer")
+        self.assertNotIn("Former Member", by)                                    # sitting members only
+        self.assertEqual(by["PQ 123 (Commons): Hospices"]["u"], "/tracker/#item/pq-1")
+        self.assertEqual(by["PQ 123 (Commons): Hospices"]["x"], "Assisted dying")  # found by its issue
+        self.assertEqual(by["Courts and Tribunals Bill"]["k"], "Bill")
+        self.assertEqual(by["Abortion"]["u"], "/issue-abortion.html")
+        shutil.rmtree(tmp)
+
+    def test_the_box_searches_in_place(self):
+        page = home_page.render(home_page.parse(_edition("2026-10-19")))
+        self.assertIn('<input id="sq" type="search"', page)
+        self.assertIn("fetch('/search.json')", page)
+        self.assertNotIn('<a class="search" href="/tracker/#tracker/all">', page)
+
+    def test_decisions_off_and_edms_and_courts_on_the_right(self):
+        page = home_page.render(home_page.parse(_edition("2026-10-19")))
+        self.assertNotIn("<h2>Decisions needed", page)
+        self.assertNotIn('<div class="decide">', page)
+        right = page.split('<div class="grid">', 1)[1].split('<div class="col">')[2]
+        heads = re.findall(r"<h2>([^<]+?)\s*(?:<a|</h2>)", right)
+        self.assertLess(heads.index("Statements and publications"), heads.index("Early day motions"))
+        self.assertLess(heads.index("Early day motions"), heads.index("Courts"))
 
 
 class HomeOfTheSite(unittest.TestCase):
