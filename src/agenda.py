@@ -196,7 +196,16 @@ def _empty_watchlist():
 
 
 def bill_rows(conn, bills, keys):
-    """{key: (areas, tier, title)} for the keys present in the bill table."""
+    """{key: (areas, tier, title)} for the keys present in the bill table.
+    `bills` may also be a tuple of such specs (20 October 2026: Australia's
+    points name an instrument's Register ID or a bill's ParlInfo ID, two
+    tables): each is asked, the first that holds a key wins."""
+    if bills and isinstance(bills[0], (tuple, list)):
+        out = {}
+        for spec in bills:
+            for k, v in bill_rows(conn, spec, [k for k in keys if k not in out]).items():
+                out[k] = v
+        return out
     if not bills or not keys:
         return {}
     table, keycol, titlecol = bills[:3]

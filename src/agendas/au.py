@@ -2,13 +2,14 @@
 Parliament, in the shared agenda table (src/agenda.py), for the countdown
 layout of the Australian edition (tools/au_monitor.py, 19 October 2026).
 
-THE CALENDAR IS BLOCKED, as tools/au_schedule.py says at length: the APH
+THE APH CALENDAR IS BLOCKED, as tools/au_schedule.py says at length: the APH
 sitting calendar, both Notice Papers, the Daily Programs and committee
 deadlines live on www.aph.gov.au and ParlInfo, which refuse the laptop, the
-Mac Mini and GitHub's runners (an Azure WAF 403). They are not worked around,
-and no other official host mirrors them (data.gov.au, the Parliamentary
-Handbook API and the Federal Register of Legislation were checked on 9
-October 2026). So there is no order of business here: no bill is dated.
+Mac Mini and GitHub's runners (an Azure WAF 403). They are not worked around.
+Since 20 October 2026 the HOUSE's own calendar, Daily Program and Notice
+Paper are read from HouseLive (live.reps.gov.au, the House of
+Representatives' own site; src/au_houselive.py), so a House bill set down
+for a day is dated; the Senate's business still is not.
 
 WHAT IS HERE, from the store tools/au_schedule.py fills (no second request):
 
@@ -18,6 +19,11 @@ WHAT IS HERE, from the store tools/au_schedule.py fills (no second request):
     every sitting day (a day on which no clock ends is missing). One plenary
     point per House per day, 'Sitting day', which the sitting-days line reads
     and which is never on our ground by itself;
+  * THE HOUSE'S BUSINESS (au_house_business, 20 October 2026): one point per
+    Daily Program item (plenary, its time and rubric) and per Notice Paper
+    entry that links a bill (kind 'other', "may be called"), refs the
+    ParlInfo bill IDs it links ('r7553'), joined to au_bills for areas and
+    tier (BILLS names both tables);
   * DISALLOWANCE DEADLINES (au_instruments, open): one point per instrument
     and House whose last day to give notice of a disallowance motion is
     ahead, titled with the instrument's name verbatim and keyed by its
@@ -30,13 +36,15 @@ WHAT IS HERE, from the store tools/au_schedule.py fills (no second request):
 from __future__ import annotations
 
 import datetime
+import json
 
 from src import agenda
 
 CC = "au"
-SOURCE = ("the Federal Register of Legislation's disallowance clocks (sitting days and "
-          "last days to disallow), read by tools/au_schedule.py; the APH calendar is blocked")
-BILLS = ("au_instruments", "title_id", "name")
+SOURCE = ("HouseLive (the House's calendar, Daily Program and Notice Paper) and the Federal "
+          "Register of Legislation's disallowance clocks, read by tools/au_schedule.py; the Senate's "
+          "business is on aph.gov.au, which is blocked")
+BILLS = (("au_instruments", "title_id", "name"), ("au_bills", "bill_id", "title"))
 FEED = "au-schedule"
 HOUSE = {"house": "House of Representatives", "senate": "Senate"}
 FRL_TITLE = "https://www.legislation.gov.au/{0}/latest/text"
@@ -61,9 +69,9 @@ def read_store(conn, today, days, log=print):
     points = []
     for r in _rows(conn, "SELECT * FROM au_sitting_days WHERE last_seen = ? AND date >= ? AND "
                          "date <= ? ORDER BY date, chamber", (latest, today, until)) or []:
-        points.append(agenda.point("sitting-{0}-{1}".format(r["chamber"], r["date"]), r["date"],
-                                   "Sitting day ({0} instrument(s)' disallowance clocks end)".format(
-                                       r["instruments"] or 0),
+        what = ("Sitting day (the House's calendar)" if r["source"] == "houselive-calendar" else
+                "Sitting day ({0} instrument(s)' disallowance clocks end)".format(r["instruments"] or 0))
+        points.append(agenda.point("sitting-{0}-{1}".format(r["chamber"], r["date"]), r["date"], what,
                                    body=HOUSE.get(r["chamber"], r["chamber"]), kind="plenary",
                                    status="due to sit"))
     for r in _rows(conn, "SELECT * FROM au_instruments WHERE open = 1 AND last_seen = ?", (latest,)) or []:
@@ -76,9 +84,21 @@ def read_store(conn, today, days, log=print):
                 body="Last day to disallow ({0})".format(HOUSE[chamber]), kind="other",
                 refs=[r["title_id"]], url=FRL_TITLE.format(r["title_id"]),
                 status="disallowance deadline"))
-    sit = sorted(p["date"] for p in points if p["kind"] == "plenary")
-    log("au-agenda: {0} sitting day(s) and {1} disallowance deadline(s) in the window "
-        "(the Register, read {2})".format(len(sit), len(points) - len(sit), latest))
+    for r in _rows(conn, "SELECT * FROM au_house_business WHERE date >= ? AND date <= ? "
+                         "ORDER BY date, item_id", (today, until)) or []:
+        try:
+            bills = [b for b in json.loads(r["bills"] or "[]") if b]
+        except (TypeError, ValueError):
+            bills = []
+        points.append(agenda.point("house-" + r["item_id"], r["date"], r["text"], body=HOUSE["house"],
+                                   kind="plenary" if r["source"] == "program" else "other",
+                                   time=r["time"], refs=bills, url=r["url"], status=r["status"]))
+    sit = sorted({p["date"] for p in points if p["item_id"].startswith("sitting-")})
+    log("au-agenda: {0} sitting day(s), {1} House business line(s) and {2} disallowance deadline(s) "
+        "in the window (read {3})".format(
+            len(sit), sum(1 for p in points if p["item_id"].startswith("house-")),
+            sum(1 for p in points if p["item_id"].startswith("disallow-")), latest))
     return agenda.fetched(points, next_sitting=sit[0] if sit else None,
-                          note="sitting days are those on which a disallowance clock ends; the APH "
-                               "calendar and Notice Papers are blocked, so no business is dated")
+                          note="the House's days and business are HouseLive's (a Daily Program is up the "
+                               "afternoon before its sitting); the Senate's days are those on which a "
+                               "disallowance clock ends, and its business is on aph.gov.au, which is blocked")

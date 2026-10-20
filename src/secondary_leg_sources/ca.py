@@ -24,28 +24,98 @@ PARLIAMENTARY SCRUTINY. Every regulation stands permanently referred to the
 Standing Joint Committee for the Scrutiny of Regulations (Statutory
 Instruments Act, s. 19), which may report to both Houses recommending
 revocation (s. 19.1, the disallowance procedure of the Standing Orders).
-The committee's work is not published per instrument in any source we
-read: the House committee collector (tools/ca_committees.py,
-ca_committee_meetings) holds no REGS meetings (19 October 2026: none of
-4,793 stored), and the files the committee reviews are named only in its
-minutes and reports on www.parl.ca, not in an index by SOR number. Not
-tracked: a gap named in the coverage line, never guessed. Coming-into-force
+The House committee collector (tools/ca_committees.py) holds no REGS meeting
+(it reads ourcommons.ca; joint committees live on parl.ca), but the
+committee's MINUTES on www.parl.ca name every file it took, by its SOR or SI
+number, with what it decided (20 October 2026; robots.txt disallows only
+/diplomacy/.../search and /ErrorPage/):
+
+  * www.parl.ca/Committees/en/REGS/Meetings?parl=45&session=1, the session's
+    meetings, each with its date and its minutes link (6 meetings in 45-1,
+    20 October 2025 to 25 May 2026; "No upcoming meetings");
+  * each meeting's minutes, www.parl.ca/DocumentViewer/en/45-1/REGS/meeting-
+    N/minutes: "In the matter of SOR/2023-255, Regulations Amending the
+    Firearms Marking Regulations, it was agreed that committee counsel write
+    to ...", "... that the file be closed", and "The committee considered
+    the following statutory instruments without comment: SI/2022-31, ...".
+    75 distinct files in 45-1, 62 of them registered in ca_gazette_items.
+
+Each becomes a 'committee' step on the date of the meeting, its decision
+in the committee's own words as the detail, on the instrument the Gazette
+mirror built for that registration number (by the number, never a title).
+A file the Gazette mirror does not hold is not stored on its own (nothing
+here classifies it); the run note counts them. The committee's reports to
+Parliament are listed on its Work page; in 45-1 there is one, its standing
+first report, which names no instrument, so reports are not read. The
+supporting documents are scanned correspondence (no text). Coming-into-force
 dates are in each regulation's own text, which the collector does not keep
-for Part II; not tracked either.
+for Part II; not tracked.
 """
 
 from __future__ import annotations
 
 import collections
+import html as htmlmod
+import re
 
 from src import secondary_leg as SL
+from src.http import FetchError
 
 CC = "ca"
 PROCEDURE = ("Canada Gazette Part I comment period; permanent referral to the Standing Joint "
-             "Committee for the Scrutiny of Regulations (not tracked: no per-instrument source)")
+             "Committee for the Scrutiny of Regulations (its decisions read from its minutes)")
+SESSION = ("45", "1")
+REGS_MEETINGS = "https://www.parl.ca/Committees/en/REGS/Meetings?parl={0}&session={1}"
+REGS_MINUTES = "https://www.parl.ca/DocumentViewer/en/{0}-{1}/REGS/meeting-{2}/minutes"
+REGS_FEED = "ca-secleg-regs"
+_MEETING = re.compile(r'meeting-number">\s*Meeting (\d+)\s*</div>\s*<div class="the-time">\s*'
+                      r'<time datetime="(\d{4}-\d{2}-\d{2})')
+_FILE = re.compile(r"\b(?:SOR|SI)/\d{4}-\d+")
+_MATTER = re.compile(r"In the matter of (.+?)(?=In the matter of |The committee considered |At \d{1,2}:\d{2} |"
+                     r"It was agreed that the committee adjourn|\Z)", re.S)
+_WITHOUT = re.compile(r"The committee considered the following statutory instruments without comment:\s*(.+?)"
+                      r"(?=In the matter of |At \d{1,2}:\d{2} |\Z)", re.S)
 
 
-def build(rows):
+def _plain(markup):
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", markup or "", flags=re.S)
+    return " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", t)).split())
+
+
+def parse_regs_meetings(markup):
+    """The REGS meetings page -> [(number, ISO date)], once each."""
+    return sorted({(int(n), d) for n, d in _MEETING.findall(markup or "")})
+
+
+def parse_regs_minutes(markup):
+    """A REGS meeting's minutes -> [(file, decision)]: 'SOR/2023-255', 'it was
+    agreed that committee counsel write to ...' (the committee's words); a
+    file considered without comment says so."""
+    text = _plain(markup)
+    out = []
+    for m in _MATTER.finditer(text):
+        seg = m.group(1).strip()
+        said = seg.split("it was agreed that", 1)
+        decision = ("agreed that " + said[1].strip()) if len(said) > 1 else seg
+        # Every file the matter names, in its heading or in the decision
+        # ("... that the file and SOR/2018-139, ... be closed"), takes it.
+        for ref in dict.fromkeys(_FILE.findall(seg)):
+            out.append((ref, decision[:240]))
+    for m in _WITHOUT.finditer(text):
+        for ref in dict.fromkeys(_FILE.findall(m.group(1))):
+            out.append((ref, "considered without comment"))
+    seen, uniq = set(), []
+    for ref, d in out:
+        if ref not in seen:
+            seen.add(ref)
+            uniq.append((ref, d))
+    return uniq
+
+
+def build(rows, regs=None):
+    """Instruments from the Gazette rows; `regs` ({file: [(date, decision,
+    url)]}) adds the Scrutiny of Regulations committee's steps by number."""
+    regs = regs or {}
     out = {}
     proposals = [r for r in rows if r["part"] == 1 and "proposed" in (r["section"] or "").lower()]
     registered = [r for r in rows if r["part"] == 2]
@@ -82,7 +152,43 @@ def build(rows):
                              url=r["url"], areas=r["areas"], terms=r["matched_terms"], tier=r["tier"],
                              refs=[r["item_key"]], procedure=PROCEDURE)
         out[inst["inst_id"]] = inst
+    by_reg = {}
+    for inst in out.values():
+        for ref in inst["refs"] + [inst["inst_id"].split(":", 1)[1]]:
+            if _FILE.fullmatch(ref or ""):
+                by_reg.setdefault(ref, inst)
+    for ref, steps in regs.items():
+        inst = by_reg.get(ref)
+        if inst is None:
+            continue
+        inst["steps"] += [SL.step("committee", d, detail="Standing Joint Committee for the Scrutiny of "
+                                  "Regulations: {0}".format(decision), url=url) for d, decision, url in steps]
     return out
+
+
+def read_regs(client, log=print, session=SESSION):
+    """{file: [(date, decision, minutes url)]} for the session, and gap lines."""
+    if client is None:
+        return {}, ["no client to read the REGS minutes"]
+    try:
+        meetings = parse_regs_meetings(client.get_text(REGS_MEETINGS.format(*session), REGS_FEED,
+                                                       "regs-meetings-{0}-{1}".format(*session)))
+    except FetchError as exc:
+        return {}, ["REGS meetings: {0}".format(str(exc)[:160])]
+    if not meetings:
+        return {}, ["REGS meetings page lists no meeting (has it changed?)"]
+    out, gaps = {}, []
+    for n, date in meetings:
+        url = REGS_MINUTES.format(session[0], session[1], n)
+        try:
+            found = parse_regs_minutes(client.get_text(url, REGS_FEED, "regs-minutes-{0}".format(n)))
+        except FetchError as exc:
+            gaps.append("REGS meeting {0} minutes: {1}".format(n, str(exc)[:120]))
+            continue
+        for ref, decision in found:
+            out.setdefault(ref, []).append((date, decision, url))
+    log("  ca: REGS: {0} meeting(s), {1} file(s) named in the minutes".format(len(meetings), len(out)))
+    return out, gaps
 
 
 def read(conn, client, today, log):
@@ -99,13 +205,18 @@ def read(conn, client, today, log):
     if not rows:
         return SL.got([], gaps=["ca_gazette_items holds no proposed or registered regulations "
                                 "(has tools/ca_gazette.py run?)"])
-    insts = build(rows)
+    regs, gaps = read_regs(client, log)
+    insts = build(rows, regs)
     linked = sum(1 for i in insts.values() if any(s["step"] == "final" for s in i["steps"]))
-    return SL.got(insts.values(), note="mirrored from ca_gazette_items (latest issue {0}): {1} "
-                                       "proposal(s) linked to their Part II registration".format(last, linked))
+    held = {ref for i in insts.values() for ref in i["refs"] + [i["inst_id"].split(":", 1)[1]]}
+    note = ("mirrored from ca_gazette_items (latest issue {0}): {1} proposal(s) linked to their Part II "
+            "registration; the Scrutiny of Regulations committee's minutes name {2} file(s), {3} of them "
+            "registered in the Gazette mirror".format(last, linked, len(regs), sum(1 for r in regs if r in held)))
+    return SL.got(insts.values(), note=note, gaps=gaps)
 
 
 SOURCES = (
-    SL.Source(code="gazette", name="Canada Gazette Parts I and II (mirrored)",
+    SL.Source(code="gazette", name="Canada Gazette Parts I and II (mirrored) and the Scrutiny of "
+                                   "Regulations committee's minutes",
               url="https://gazette.gc.ca/", read=read, procedure=PROCEDURE),
 )

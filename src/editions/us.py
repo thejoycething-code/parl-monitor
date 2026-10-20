@@ -92,20 +92,31 @@ def floor_rows(conn, today, until, wl):
     first = _monday(today).isoformat()
     for r in ce.rows(conn, "SELECT s.*, b.title AS bill_title, b.areas AS bill_areas, b.tier AS bill_tier "
                            "FROM us_schedule s LEFT JOIN us_bills b ON b.bill_key = s.bill_key "
-                           "WHERE s.kind = 'floor' AND s.status = 'listed' AND s.week_of >= ? "
+                           "WHERE s.kind = 'floor' AND s.chamber = 'house' AND s.status = 'listed' "
+                           "AND s.week_of >= ? "
                            "AND s.week_of <= ? ORDER BY s.week_of, s.bill_key", (first, until)):
         areas = sorted(set(ce.areas_of(r["bill_areas"])) | set(ce.areas_of(r["own_areas"])))
         watched = r["bill_key"] in wl
         if not areas and not watched:
             continue
         d = datetime.date.fromisoformat(r["week_of"])
-        it = ce.item("us", "agenda", "floor:{0}:{1}".format(r["week_of"], r["bill_key"]), r["week_of"],
+        # The Majority Leader's weekly schedule dates most items (tools/us_schedule.py,
+        # 20 October 2026): the day, or "from" the day for "the balance of the week".
+        day = r["date"] if "date" in r.keys() else None
+        note = (r["day_note"] if "day_note" in r.keys() else None) or ""
+        if day:
+            dd = datetime.date.fromisoformat(day)
+            label = "{0}{1} {2} {3}".format("From " if "BALANCE OF THE WEEK" in note.upper() else "",
+                                            dd.strftime("%a"), dd.day, dd.strftime("%b"))
+        else:
+            label = "Week of {0} {1}".format(d.day, d.strftime("%b"))
+        it = ce.item("us", "agenda", "floor:{0}:{1}".format(r["week_of"], r["bill_key"]), day or r["week_of"],
                      "{0} {1}".format(bill_label(r["bill_key"]), ce.clean(r["bill_title"] or r["text"])),
                      areas, r["bill_tier"], watched, url=bill_url(r["bill_key"]),
                      terms=r["matched_terms"], body=r["text"] or "",
                      watch_key=r["bill_key"] if watched else None)
         it.update(where="HOUSE", detail=CATEGORY.get(r["category"], "floor list"), keys=[r["bill_key"]],
-                  running=True, running_label="Week of {0} {1}".format(d.day, d.strftime("%b")))
+                  running=True, running_label=label)
         out.append(it)
     return out
 

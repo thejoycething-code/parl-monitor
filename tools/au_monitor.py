@@ -273,8 +273,9 @@ def last_pull(conn):
 # --- coming up (tools/au_schedule.py) -------------------------------------------
 #
 # The APH sitting calendar, the Notice Papers and the Daily Programs are on
-# aph.gov.au, which refuses our collectors, so which bill comes up on which
-# day cannot be known here. What can: the sitting days the Federal Register
+# aph.gov.au, which refuses our collectors. Since 20 October 2026 the House's
+# own calendar, Daily Program and Notice Paper are read from HouseLive
+# (src/agendas/au.py); the Senate's remain out of reach. What can: the sitting days the Federal Register
 # of Legislation counts disallowance to (each last day for disallowance still
 # ahead is a day that House is due to sit), the instruments on our ground
 # whose disallowance window is open, any notice of a disallowance motion on
@@ -336,7 +337,10 @@ def coming_up(conn, today):
                                     "last_day_house, last_day_senate, '9999'), title_id")
             if visible(r["areas"])]
     parl = conn.execute("SELECT * FROM au_parliaments WHERE parliament=?", (PARLIAMENT,)).fetchone()
-    return {"read": read["last_run"], "days": days, "open": open_all, "ours": ours, "parl": parl}
+    house_cal = bool(conn.execute("SELECT 1 FROM au_sitting_days WHERE chamber='house' AND date >= ? "
+                                  "AND source='houselive-calendar' LIMIT 1", (today,)).fetchone())
+    return {"read": read["last_run"], "days": days, "open": open_all, "ours": ours, "parl": parl,
+            "house_calendar": house_cal}
 
 
 def _motions(r):
@@ -376,10 +380,12 @@ def render_coming_up(conn, today, names):
         return [head, "", "*The week ahead was not collected for this edition "
                           "(tools/au_schedule.py has not run on this store).*", ""]
     out = [head, "",
-           "*The sitting calendar, the Notice Papers and the Daily Programs are on aph.gov.au, "
-           "which refuses our collectors, so this cannot say which bill comes up or when. What "
-           "it can see, from the Federal Register of Legislation and the Parliamentary Handbook "
-           "(read {0}):*".format(c["read"]), ""]
+           "*The House's days are its own calendar on HouseLive (live.reps.gov.au), and its "
+           "Daily Program and Notice Paper items on our ground are in This week and Further "
+           "afield once each is up (usually the afternoon before a sitting). The Senate's calendar, "
+           "Notice Paper and Order of Business are only on aph.gov.au, which refuses our "
+           "collectors: its days are the Federal Register of Legislation's disallowance clock. "
+           "Read {0}:*".format(c["read"]), ""]
     parl = c["parl"]
     if parl is not None and parl["dissolution"]:
         out += ["**The {0}th Parliament was dissolved on {1}** (Parliamentary Handbook): every "
@@ -387,14 +393,16 @@ def render_coming_up(conn, today, names):
     for ch in ("house", "senate"):
         days = c["days"][ch]
         label = "House" if ch == "house" else "Senate"
+        src = ("the House's calendar" if ch == "house" and c.get("house_calendar")
+               else "disallowance clocks")
         if days:
-            out.append("- **{0}**: next sitting {1}; days due to sit in the next {2} days: "
-                       "{3}.".format(label, long_date(days[0]), AHEAD_DAYS, day_runs(days)))
+            out.append("- **{0}**: next sitting {1}; days due to sit in the next {2} days "
+                       "({4}): {3}.".format(label, long_date(days[0]), AHEAD_DAYS, day_runs(days), src))
         else:
             out.append("- **{0}**: no sitting day ahead is visible.".format(label))
-    out += ["", "*These are the days the Register counts disallowance to: every one is a sitting "
-                "day, but a sitting day on which no instrument's clock ends is missing, and "
-                "Senate estimates are not shown.*", ""]
+    out += ["", "*The Senate's days are those the Register counts disallowance to: every one is a "
+                "sitting day, but a sitting day on which no instrument's clock ends is missing, "
+                "and Senate estimates are not shown.*", ""]
     out.append("**Instruments open for disallowance on our ground: {0} of {1}.**".format(
         len(c["ours"]), c["open"]))
     if c["ours"]:
@@ -422,7 +430,9 @@ def coming_up_dm(conn, today):
     motions = sum(len(_motions(r)) for r in c["ours"])
     if motions:
         parts.append("{0} disallowance motion(s) on them".format(motions))
-    return "*Coming up:* " + "; ".join(parts) + " (from the Register; the APH calendar is blocked)."
+    return "*Coming up:* " + "; ".join(parts) + (
+        " (House: HouseLive; Senate: the Register's disallowance clock)."
+        if c.get("house_calendar") else " (from the Register; the APH calendar is blocked).")
 
 
 # --- debate (tools/au_debates.py) -----------------------------------------------
@@ -596,10 +606,10 @@ def render_classic(conn, today):
         out.append("- **{0}**: Parliament next sits (the House or the Senate; see the sitting-days line). "
                    "The last sitting day in the store is {1}.".format(
                        long_date(min(nxt)), last_sitting(conn) or "?"))
-    out += ["- **The sitting calendar and Senate estimates** are published on aph.gov.au, which "
-            "refuses our collectors; the sitting days in this edition are read from the Federal "
-            "Register of Legislation's disallowance clock, not the calendar. The last sitting "
-            "day in the store is {0}.".format(last_sitting(conn) or "?"), ""]
+    out += ["- **The Senate's calendar and Senate estimates** are published on aph.gov.au, which "
+            "refuses our collectors; the Senate's sitting days in this edition are read from the "
+            "Federal Register of Legislation's disallowance clock (the House's from its own "
+            "calendar on HouseLive). The last sitting day in the store is {0}.".format(last_sitting(conn) or "?"), ""]
     out += render_coming_up(conn, today, names)
 
     if week:
@@ -650,9 +660,10 @@ def render_classic(conn, today):
             "- **Blocked:** aph.gov.au and ParlInfo refuse our collectors (an Azure WAF block "
             "page on every request). So this edition has no bill texts, explanatory memoranda, "
             "bills digests or sponsors, no amendment sheets (committee-stage amendments read "
-            "\"bill only\"), no Votes and Proceedings or Journals of the Senate, no sitting "
-            "calendar (the sitting days in this edition are the Federal Register of Legislation's "
-            "disallowance clock), no Notice Papers or Daily Programs, no Senate estimates, no "
+            "\"bill only\"), no Votes and Proceedings or Journals of the Senate, no Senate "
+            "sitting calendar (the Senate's days in this edition are the Federal Register of "
+            "Legislation's disallowance clock), no Senate Notice Paper or Order of Business, "
+            "no Senate estimates, no "
             "committee inquiries or submissions, and no e-petitions. Divisions and bill stages come from the OpenAustralia Foundation's "
             "parse of the official Hansard; Acts from the Federal Register of Legislation.",
             "- **Debates:** {0} speech(es) and motion(s) on our ground from {1} Hansard day "
@@ -685,8 +696,9 @@ REFERENCE_ORDER = ("Top lines", "Dates that matter", "Instruments open for disal
 # notice of a disallowance motion.
 RENAMED = (("Coming up", "Instruments open for disallowance and the Parliament's state"),)
 DROPPED = ()
-APH_MISSING = ("the APH sitting calendar (aph.gov.au refuses our collectors; the days shown are the "
-               "Federal Register's disallowance clocks)",)
+APH_MISSING = ("the Senate's calendar and business (aph.gov.au refuses our collectors; the Senate's days "
+               "shown are the Federal Register's disallowance clocks; the House's are its own, from "
+               "HouseLive)",)
 
 
 def countdown(conn, today):
