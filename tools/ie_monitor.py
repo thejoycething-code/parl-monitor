@@ -785,7 +785,23 @@ def render_edition(conn, today):
     notes = mc.notes(conn, ie_edition.COUNTRY, today, cdn, ie_agenda.SOURCE)
     return mc.assemble(render_classic(conn, today), cdn, today, ie_edition.COUNTRY,
                        promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
-                       note_lines=notes)
+                       note_lines=notes, extra=publications_blocks(conn, today))
+
+
+def publications_blocks(conn, today):
+    """'Government publications' (Chris, 20 October 2026: "Show the Irish
+    draft bills and press releases in the edition"): gov_docs on our ground
+    published in the fortnight to today -- the General Schemes at
+    pre-legislative scrutiny (bill_draft), department and regulator press
+    releases and publications (src/gov_doc_sources/ie.py: dete, pls, cnam,
+    isb) -- through the countdown editions' own renderer
+    (src/country_countdown.publications, as Germany's monitor does). Open
+    consultations stay rows of the tables. Nothing on our ground: no block."""
+    from src import country_countdown as ccd
+    from src.editions import ie as ie_edition
+    since = (ccd.windows(today)[0] - datetime.timedelta(days=7)).isoformat()
+    pubs, _note = ccd.publications(conn, ie_edition.COUNTRY, since, today)
+    return (ccd.render_publications(pubs, ie_edition.COUNTRY),)
 
 
 def coverage_line(conn, feed, what):
