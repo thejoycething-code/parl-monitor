@@ -113,6 +113,26 @@ jobs:
             { echo "## Test gate RED"; echo '```'; grep -E "^(FAILED|ERROR) " /tmp/suite.log | head -20; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
             exit $rc
           fi
+      - name: Pull the onside choices and requests made on the site
+        # Debate packs items 1 and 2 (20 October 2026): partner_site/api/packs.js
+        # saves them in the site's private Blob store. Its key comes from the
+        # Vercel project's settings (vercel env pull), is masked, and never
+        # leaves this step. A failure here skips the copy; it never stops a deploy.
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: team_rpnwoDBcJ5Wz1K5P8UCTGY2k
+          VERCEL_PROJECT_ID: prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr
+        run: |
+          set +e
+          npx --yes vercel@latest env pull /tmp/site.env --environment=production --yes --token "$VERCEL_TOKEN" >/dev/null 2>&1
+          BLOB_READ_WRITE_TOKEN=$(grep '^BLOB_READ_WRITE_TOKEN=' /tmp/site.env 2>/dev/null | cut -d= -f2- | tr -d '"')
+          rm -f /tmp/site.env
+          if [ -z "$BLOB_READ_WRITE_TOKEN" ]; then echo "no Blob key in the site's settings: skipped"; exit 0; fi
+          echo "::add-mask::$BLOB_READ_WRITE_TOKEN"
+          export BLOB_READ_WRITE_TOKEN
+          mkdir -p /tmp/blobjs && npm i --prefix /tmp/blobjs --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1
+          cp tools/pull_pack_inputs.mjs /tmp/blobjs/ && node /tmp/blobjs/pull_pack_inputs.mjs "$PWD/data/packs" || echo "pull failed: skipped"
+          exit 0
       - name: Build the Debate packs library
         # One row per UK pack in data/packs/ (src/debate_packs.py, 20 October 2026).
         run: python3 tools/make_debate_packs.py partner_site
@@ -149,6 +169,8 @@ jobs:
           git config user.name "parl-monitor bot"
           git config user.email "bot@parl-monitor.invalid"
           git add data/raw.json docs/mp-votes.html partner_site/mp-votes.html 2>/dev/null || true
+          # Onside choices and requests made on the site (debate packs items 1 and 2).
+          git add data/packs/*/checklist.md data/packs/*/site-inputs.json data/packs/*/votes.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Deploy tracker: $(date -u +%FT%H:%MZ)"
           # Hardened (docs/mac-mini-runner.md, step 4): six tries with longer,
           # jittered waits, and never retry while stuck mid-rebase.

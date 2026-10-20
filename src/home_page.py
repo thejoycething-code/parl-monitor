@@ -247,7 +247,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^mp-votes\.html$", "/mp-votes.html"), (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(de-)?issues?(-.*)?\.html$", "/issues.html"),
-    (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(home|index)\.html$", "home"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
 
 )
 WRAP_CSS = """
@@ -273,6 +273,11 @@ def wrap(page, path):
     has it gets the current sidebar in place, so wrapping twice is harmless."""
     if 'id="side"' in page and ("data-cgo" in page or 'class="cgo-app"' in page):
         return global_bar(fca_bar(_refresh(page, path), path), path)      # ours: bring the sidebar up to date
+    if path in ("home.html", "index.html") and _NAV.search(page):
+        # This week keeps its own layout (no top bar) but gets today's sidebar,
+        # so a sidebar change (the key-debate badge and box, 20 October 2026)
+        # reaches it at the next deploy, not the next Monday.
+        return _refresh(page, path)
     if "cgo-app" in page or 'id="side"' in page:       # its own sidebar (the tracker, the home page)
         return page
     active, edition = country_site.page_edition(path, active_for(path))
@@ -475,14 +480,22 @@ def sidebar(active="home", counts=None, built=None, edition=None):
     {home}{cal}{track}
     <h6>Tools</h6>{tools}
   </div>
-  <div class="foot">{built}CitizenGO staff only</div>
+  <div class="foot">{built}CitizenGO staff only</div>{today}
 </nav>""".format(
         head=side_head(edition),
         home=nav("◉", "This week", base, None, active == "home"),
         cal=nav("▦", "Calendar", base + "tracker/#calendar", None, active == "calendar"),
         track=nav("≡", "Everything we track", base + "tracker/#tracker/all", counts.get("tracked"), active == "tracker"),
         tools=tools,
-        built="Built {0} · ".format(e(built)) if built else "")
+        built="Built {0} · ".format(e(built)) if built else "",
+        # Key debate today (debate packs 8A/8C, 20 October 2026): a badge on the
+        # Debate packs link and a box on This week, UK edition only.
+        today="" if edition else _today_script())
+
+
+def _today_script():
+    from src import debate_packs
+    return debate_packs.sidebar_script()
 
 
 def _card(title, body, link=None, sub=None):

@@ -579,6 +579,15 @@ details.journey > .passage{border-bottom:none;border-radius:0}
 .sc5.z{background:#F2F3F5;color:#8b9098}
 .sc5 i{font-style:normal;font-weight:400;opacity:.75}
 @media(max-width:640px){.stance{padding-left:18px;padding-right:18px}}
+/* "What they've said" row: debate pack quotes on each MP's card */
+.pksaid{padding:12px 28px 14px;border-bottom:1px solid var(--line);font-size:13.5px}
+.pksaid .sk{display:block;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8b9098;margin-bottom:6px}
+.pksaid ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.pksaid q{display:block;line-height:1.45}
+.pksaid .sw{display:block;font-size:12px;color:#8b9098;margin-top:2px}
+.pksaid .sw a{color:var(--blue-deep)}
+.pksaid details{margin-top:8px}.pksaid summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--blue-deep)}
+@media(max-width:640px){.pksaid{padding-left:18px;padding-right:18px}}
 /*__SHELL_CSS__*/
 </style>
 </head>
@@ -1192,6 +1201,17 @@ function fcaRow(m){
     `<span class="sc5 ${cls[r[1]]}" title="${esc(r[0])}: ${esc(r[2] || "")} placement">${sign(r[1])} ${esc(r[0])}${r[2] === "thin" ? " <i>thin</i>" : ""}</span>`).join("");
   return `<div class="stance"><span class="sk">Where they stand &middot; 5CA</span>${chips}${
     zero.length ? `<span class="sc5 z">0 ${esc(zero.join(" \u00b7 "))}</span>` : ""}<a href="/5ca.html">Open the 5CA &rarr;</a></div>`;
+}
+
+/* "What they've said": onside quotes from the debate packs, newest first
+   (DATA.said; Christopher, 20 October 2026). Three show, the rest fold. */
+function saidRow(m){
+  const rows = (DATA.said || {})[String(m.id)];
+  if (!rows || !rows.length) return "";
+  const one = r => `<li><q>${esc(r[0])}</q><span class="sw">${esc(r[2])} &middot; ${esc(r[1])} &middot; <a href="/debate-packs/${esc(r[3])}.html#quotes">Debate pack</a> &middot; <a href="${esc(r[4])}" target="_blank" rel="noopener">Hansard</a></span></li>`;
+  const more = rows.slice(3);
+  return `<div class="pksaid"><span class="sk">What they've said &middot; ${rows.length} quote${rows.length === 1 ? "" : "s"}</span><ul>${rows.slice(0, 3).map(one).join("")}</ul>${
+    more.length ? `<details><summary>${more.length} more</summary><ul>${more.map(one).join("")}</ul></details>` : ""}</div>`;
 }
 
 function renderMP(id){
@@ -1817,6 +1837,7 @@ function renderMP(id){
       `<div class="card-summary">Took part in <b>${took} of ${mineDivs.length}</b> tracked divisions${verdictLine ? " &middot; " + verdictLine : ""}${
         rebelled ? ` &middot; <span class="rebelsum">rebelled against their party's whip in ${rebelled}</span>` : ""}</div>`}
     ${fcaRow(m)}
+    ${saidRow(m)}
     ${band}
     ${band && rows ? `<div class="recdivider"><span>The record — ${mineDivs.length} division${mineDivs.length === 1 ? "" : "s"}, ${recSpan}</span></div>` : ""}
     ${rows}

@@ -18,7 +18,14 @@ import sys
 import urllib.parse
 import urllib.request
 
-ROOT_NAME = "Debate footage"
+ROOT_NAME = "Debate footage"            # the old home, in the Automated Briefs shared drive
+# Since 20 October 2026 (Christopher: "All Drive content for 1 debate should
+# live in a shared folder ... called parliamentary monitor. Each debate should
+# have its own unique folder"), every pack goes to its own folder at the top
+# of the Shared Drive of this name, which the service account is a member of.
+# A service account has no storage of its own, so it can't write to anyone's
+# My Drive: a Shared Drive is the one place it can own files.
+DRIVE_NAME = "Parliamentary Monitor"
 CHUNK = 8 * 1024 * 1024
 DELIVERABLES = ("report.md", "social.md", "selection.md", "social-cut.md", "speeches-cut.md", "sequence.md", "roundup.md")
 
@@ -30,7 +37,17 @@ def _token():
     token, why = pbd.load_credentials()
     if not token:
         raise SystemExit("Drive: " + why)
-    return token, pbd.FOLDER_ID, pbd.api
+    return token, find_drive(pbd.api, token), pbd.api
+
+
+def find_drive(api, token, name=DRIVE_NAME):
+    """The id of the Shared Drive called `name` that the service account can see."""
+    got = api(token, "https://www.googleapis.com/drive/v3/drives?pageSize=100&fields=drives(id,name)")
+    for d in got.get("drives", []):
+        if d.get("name", "").strip().lower() == name.lower():
+            return d["id"]
+    raise SystemExit("Drive: no Shared Drive called '%s' is shared with the service account. Create it and add "
+                     "parl-monitor-briefs@woven-answer-505621-b8.iam.gserviceaccount.com as a Content manager." % name)
 
 
 def find_or_create_folder(api, token, parent_id, name, drive_id):
@@ -156,6 +173,64 @@ def trash(api, token, file_id):
                {"trashed": True}, method="PATCH")
 
 
+def folder_name(state):
+    """One unique folder per debate: date, title, and where it sat when the
+    same title sat twice in a day ('2026-09-15 Immigration and Asylum Bill
+    (First sitting)' already carries it)."""
+    return "%s %s" % (state.get("date"), state.get("title"))
+
+
+def report_html(pack_dir):
+    """The pack's report (article.md, else report.md) as HTML, or None."""
+    from src import debate_packs
+    for name in ("article.md", "report.md"):
+        path = os.path.join(pack_dir, name)
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as handle:
+                return "<html><body>" + debate_packs.markdown(handle.read()) + "</body></html>"
+    return None
+
+
+def _multipart(meta, body, ctype):
+    boundary = "pmreport%d" % abs(hash(body) % 10 ** 8)
+    data = ("--{0}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{1}\r\n--{0}\r\nContent-Type: {2}\r\n\r\n".format(
+        boundary, json.dumps(meta), ctype)).encode("utf-8") + body + ("\r\n--%s--" % boundary).encode()
+    return data, "multipart/related; boundary=" + boundary
+
+
+def upload_doc(token, folder_id, name, html_text, file_id=None):
+    """Create (or, given file_id, replace the text of) a Google Doc from HTML.
+    Returns its id."""
+    body = html_text.encode("utf-8")
+    if file_id:
+        req = urllib.request.Request("https://www.googleapis.com/upload/drive/v3/files/%s?uploadType=media&supportsAllDrives=true" % file_id,
+                                     data=body, method="PATCH", headers={"Authorization": "Bearer " + token, "Content-Type": "text/html"})
+    else:
+        data, ctype = _multipart({"name": name, "mimeType": "application/vnd.google-apps.document", "parents": [folder_id]}, body, "text/html")
+        req = urllib.request.Request("https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&supportsAllDrives=true",
+                                     data=data, method="POST", headers={"Authorization": "Bearer " + token, "Content-Type": ctype})
+    with urllib.request.urlopen(req, timeout=120) as resp:
+        return json.load(resp)["id"]
+
+
+def report_doc(api, token, folder_id, pack_dir, state, previous=None, log=print):
+    """Debate packs item 11 (20 October 2026): the report as a Google Doc in
+    the debate's folder, so the spokesperson quote can be approved where the
+    comms team works. Rewritten only when the report changes; edits made in
+    the Doc are kept until then. Returns {"id", "url", "sha"} or None."""
+    import hashlib
+    text = report_html(pack_dir)
+    if not text:
+        return None
+    sha = hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+    if previous and previous.get("sha") == sha and previous.get("folder_id") == folder_id:
+        return previous
+    same_folder = previous and previous.get("folder_id") == folder_id
+    fid = upload_doc(token, folder_id, "Report: %s" % state.get("title", ""), text, previous["id"] if same_folder else None)
+    log("  %s the report as a Google Doc" % ("updated" if same_folder else "saved"))
+    return {"id": fid, "url": "https://docs.google.com/document/d/%s/edit" % fid, "sha": sha, "folder_id": folder_id}
+
+
 OURS = re.compile(r"^(speech-\d+-|social-cut-)")   # names only the cutters write
 
 
@@ -168,11 +243,10 @@ def publish(pack_dir, log=print, dry_run=False, api=None, token=None, drive_id=N
     state = json.load(open(os.path.join(pack_dir, "pack.json")))
     if api is None:
         token, drive_id, api = _token()
-    root_id, made = find_or_create_folder(api, token, drive_id, ROOT_NAME, drive_id)
+    sub = folder_name(state)
+    folder_id, made = find_or_create_folder(api, token, drive_id, sub, drive_id)
     if made:
-        log("  created the root folder '%s' in the shared drive" % ROOT_NAME)
-    sub = "%s %s" % (state.get("date"), state.get("title"))
-    folder_id, made = find_or_create_folder(api, token, root_id, sub, drive_id)
+        log("  created the folder '%s' in %s" % (sub, DRIVE_NAME))
     url = "https://drive.google.com/drive/folders/" + folder_id
     have = existing_files(api, token, folder_id, drive_id)
     done = []
@@ -197,7 +271,11 @@ def publish(pack_dir, log=print, dry_run=False, api=None, token=None, drive_id=N
                     log("  would bin %s (no longer in the pack)" % name); continue
                 trash(api, token, f["id"])
                 log("  binned %s (no longer in the pack)" % name)
+    doc = (state.get("drive") or {}).get("report_doc")
     if not dry_run:
-        state["drive"] = {"folder_id": folder_id, "url": url, "root": ROOT_NAME, "files": done}
+        doc = report_doc(api, token, folder_id, pack_dir, state, doc, log=log) or doc
+        state["drive"] = {"drive_id": drive_id, "folder_id": folder_id, "url": url, "root": DRIVE_NAME, "files": done}
+        if doc:
+            state["drive"]["report_doc"] = doc
         json.dump(state, open(os.path.join(pack_dir, "pack.json"), "w"), indent=1)
     return url, done
