@@ -102,7 +102,34 @@ positions version, made_on), every row `status = 'automatic'`: an automatic
 verdict is never a signed one, and every page that shows one says
 "automatic, not signed off". The rule rows are rewritten on every run (a
 reading signed since, or a direction changed, is followed at once); judge
-rows are written once per positions version.
+rows are written once per positions version, and again when what the judge
+read has changed (below).
+
+OFFERED AGAIN WHEN THE RECORD FILLS IN (20 October 2026, later; branch
+`verdicts-reoffer`). The first laptop batch recorded 3,508 UNCLEARs, most
+of them unclear only because the vote had nothing to read yet: a bare
+Slovak amendment number, a Dutch motion with no text, no meaning line, no
+bill direction. Chris: "Yes, make the fix". Every judge answer now stores
+`inputs_hash`, a fingerprint of what the judge was shown that carries
+information (`inputs_hash`: the wording and subject, the amendment or motion
+text, the meaning line, the bill direction on file and the vote's areas;
+not the positions, which `positions_version` covers, and nothing that only
+changes with an export date). `pending` offers a vote the judge has read
+under the current positions version again when:
+  * it was judged UNCLEAR and its fingerprint has changed (text arrived, a
+    meaning line was written, a bill gained a direction, its areas moved);
+  * it was judged YES or NO with NO amendment or motion text, and text has
+    since arrived (the fingerprint's first letter, 'n' or 't', records
+    whether there was text). A YES or NO is not re-offered for any other
+    change, so a meaning line rewritten or a direction drafted does not
+    churn answers the judge could already give.
+A group answer is fingerprinted per member vote, so a member whose text
+arrives is offered again on its own. Rows judged before the column existed
+(the batch) are BACKFILLED from the vote's current inputs the first time
+`pending` sees them, and so are not offered again until something changes;
+the backfill only fills an empty column, so it is idempotent. The hash is
+taken when an answer is APPLIED: text that lands between a queue's export
+and its application is counted as read (a few days at most; accepted).
 
 WHERE IT IS SHOWN: the country vote pages (src/country_votes.py: each vote's
 verdict, every member's with-us / against-us mark and tally, and each
@@ -150,12 +177,18 @@ SCHEMA_SQL = """CREATE TABLE IF NOT EXISTS vote_verdicts (
   positions_version TEXT NOT NULL,  -- config/settled_positions.yaml `version`
   status TEXT NOT NULL DEFAULT 'automatic',   -- never signed: always 'automatic'
   made_on TEXT,
+  inputs_hash TEXT,                 -- judge rows: what the judge read (`inputs_hash`); 20 Oct 2026
   PRIMARY KEY (cc, division_key)
 )"""
 
 
 def ensure_table(conn):
     conn.execute(SCHEMA_SQL)
+    # inputs_hash came on 20 October 2026 (branch verdicts-reoffer), after
+    # the table held the laptop batch's verdicts.
+    cols = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(TABLE))}
+    if "inputs_hash" not in cols:
+        conn.execute("ALTER TABLE {0} ADD COLUMN inputs_hash TEXT".format(TABLE))
 
 
 def clean(text):
@@ -312,6 +345,16 @@ class Source:
     def meaning(self, conn, key):
         return None
 
+    def meanings(self, conn, keys):
+        """{key: meaning} for many keys at once (inputs_hash)."""
+        out = {}
+        for k in keys:
+            try:
+                out[k] = self.meaning(conn, k)
+            except Exception:
+                out[k] = None
+        return out
+
 
 class SpecSource(Source):
     """A country with a src/country5ca.py Spec."""
@@ -382,6 +425,13 @@ class SpecSource(Source):
             return vm.lookup(conn, self.cc, key, wl=self.watchlist())
         except Exception:
             return None
+
+    def meanings(self, conn, keys):
+        from src import vote_meanings as vm
+        try:
+            return vm.lookup_many(conn, self.cc, keys, wl=self.watchlist())
+        except Exception:
+            return {}
 
 
 def _rows(conn, sql, params=()):
@@ -933,12 +983,56 @@ def write_rules(conn, cc, today=None, config_dir=None, log=print):
     return counts
 
 
-def write_judged(conn, cc, key, side, confidence, area, reason, today, version):
+def write_judged(conn, cc, key, side, confidence, area, reason, today, version, inputs=None):
+    """One judge answer; `inputs` is the vote's `inputs_hash` as the judge read it."""
     ensure_table(conn)
+    cols = COLS + ("inputs_hash",)
     conn.execute("INSERT OR REPLACE INTO {0} ({1}) VALUES ({2})".format(
-        TABLE, ", ".join(COLS), ",".join("?" * len(COLS))),
+        TABLE, ", ".join(cols), ",".join("?" * len(cols))),
         (cc, str(key), side, "judge", confidence, area, reason, SESSION_MODEL, version, AUTOMATIC,
-         today))
+         today, inputs))
+
+
+def inputs_hash(conn, cc, row, dirs, meaning):
+    """A fingerprint of what the judge is shown about one vote that carries
+    information: the wording and subject, the amendment or motion text, the
+    meaning line, the bill direction on file (its way and whether it is
+    signed, not its note) and the vote's areas. Not the positions
+    (positions_version covers them), the date, the tally or the export day.
+    'n' or 't' first: whether there was amendment or motion text."""
+    import hashlib
+    text = amendment_texts(conn, cc, row)
+    bkey, d = direction_for(row, dirs or {})
+    parts = {"wording": clean(row.get("question")), "on": clean(row.get("subject")),
+             "text": text or "",
+             "meaning": ([clean(meaning.get("yes")), clean(meaning.get("no"))]
+                         if meaning and meaning.get("yes") else None),
+             "direction": [bkey, d[0], bool(d[1])] if d else None,
+             "areas": sorted(int(a) for a in area_list(row.get("areas")))}
+    blob = json.dumps(parts, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    return ("t" if text else "n") + hashlib.sha1(blob).hexdigest()[:16]
+
+
+def judged_inputs(conn, cc):
+    """{division key: inputs_hash or None} of one country's judge rows."""
+    try:
+        got = conn.execute("SELECT division_key, inputs_hash FROM {0} WHERE cc=? AND basis='judge'"
+                           .format(TABLE), (cc,)).fetchall()
+    except sqlite3.OperationalError:
+        return {}
+    return {str(k): h for k, h in got}
+
+
+def reoffer(stored_row, old, new):
+    """Why a vote the judge read under the current positions is offered
+    again ('inputs' | 'text'), or None. See OFFERED AGAIN in the docstring."""
+    if not old or old == new:
+        return None
+    if stored_row["with_us_side"] is None:
+        return "inputs"
+    if old.startswith("n") and new.startswith("t"):
+        return "text"
+    return None
 
 
 def item_id(cc, key):
@@ -977,7 +1071,12 @@ def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=
     country's CURRENT TERM first (config/legislative_terms.yaml), then newer
     before older, then watched and tier 1. A vote the judge read under the
     current positions version is not offered again. `since` (an ISO date)
-    and `current_only` narrow it."""
+    and `current_only` narrow it.
+
+    Each row carries `_inputs`, its inputs_hash now; an item offered again
+    because its inputs changed carries `reoffered` ('inputs' | 'text').
+    A judge row with no inputs_hash yet is backfilled from the vote's
+    current inputs (idempotent: only an empty column is filled)."""
     pos = pos or load_positions()
     terms = terms if terms is not None else load_terms()
     extra = load_directions()
@@ -989,16 +1088,34 @@ def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=
             print("  [gap] vote-verdicts: {0}: {1}: {2}".format(cc, type(exc).__name__, exc))
             continue
         have = stored(conn, cc)
+        old = judged_inputs(conn, cc)
+        means = source(cc).meanings(conn, [r["key"] for r in judge]) if judge else {}
+        fill = []
+        for r in judge:
+            r["_inputs"] = inputs_hash(conn, cc, r, r.get("_dirs"), means.get(r["key"]))
+            if r["key"] in old and old[r["key"]] is None:
+                old[r["key"]] = r["_inputs"]
+                fill.append((r["_inputs"], cc, r["key"]))
+        if fill:
+            conn.executemany("UPDATE {0} SET inputs_hash=? WHERE cc=? AND division_key=? AND "
+                             "basis='judge' AND inputs_hash IS NULL".format(TABLE), fill)
+            conn.commit()
         for r in judge:
             h = have.get(r["key"])
+            why = None
             if h and h["basis"] == "judge" and h["positions_version"] == pos["version"]:
-                continue
+                why = reoffer(h, old.get(r["key"]), r["_inputs"])
+                if not why:
+                    continue
             cur = current_term(cc, r.get("date"), terms)
             if current_only and not cur:
                 continue
             if since and str(r.get("date") or "")[:10] < since:
                 continue
-            out.append({"cc": cc, "row": r, "current": cur})
+            item = {"cc": cc, "row": r, "current": cur}
+            if why:
+                item["reoffered"] = why
+            out.append(item)
     out.sort(key=lambda p: (0 if p["current"] else 1, _neg(p["row"].get("date")),
                             0 if p["row"].get("watch_key") else 1,
                             0 if p["row"].get("tier") == 1 else 1, p["cc"], p["row"]["key"]))
@@ -1509,7 +1626,7 @@ def queue_in(conn, path, today, ccs=None, log=print, config_dir=None):
                 len(targets)), MAX_REASON)
         for t in targets:
             write_judged(conn, cc, t["key"], side, conf, area if side else None, reason, today,
-                         pos["version"])
+                         pos["version"], t.get("_inputs"))
         done += 1
         votes += len(targets)
     conn.commit()

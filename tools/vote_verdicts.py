@@ -12,6 +12,7 @@ ground, from config/settled_positions.yaml (src/vote_verdicts.py).
     python3 tools/vote_verdicts.py --queue-out /tmp/q.md --limit 20   # for a session
     python3 tools/vote_verdicts.py --queue-in /tmp/q.md               # apply its verdicts
     python3 tools/vote_verdicts.py --pending                          # queue size, before and after grouping
+                                                                      # (and how many are offered again)
 
 The session flags are what tools/session_judge.sh drives (with
 SESSION_JUDGE_PROMPT set to src/vote_verdicts.VERDICT_PROMPT), DAILY on the
@@ -25,6 +26,13 @@ substance (src/vote_verdicts.group_pending): one answer applies to every
 member. --limit counts items, so a group costs one. The order: each
 country's current term first (config/legislative_terms.yaml), then newer
 before older.
+
+OFFERED AGAIN (20 October 2026, branch verdicts-reoffer): a vote judged
+UNCLEAR is queued again once what the judge reads about it has changed
+(amendment or motion text, meaning line, bill direction, areas), and one
+judged YES or NO with no text is queued again once text arrives
+(src/vote_verdicts.py, OFFERED AGAIN). --pending's first line says how many;
+the daily job needs no change to pick them up.
 
 A BATCH, scored anywhere and applied on the Mini (20 October 2026):
 
@@ -169,11 +177,16 @@ def main(argv=None):
     if args.pending:
         todo = vv.pending(conn, args.cc, since=args.since, current_only=args.current_term_only)
         groups = vv.group_pending(conn, todo)
-        print("Vote verdicts queue: {0} votes waiting for the judge ({1} in a current term); {2} "
-              "queue items after grouping ({3} groups covering {4} votes).".format(
+        again = [p for p in todo if p.get("reoffered")]
+        print("Vote verdicts queue: {0} votes waiting for the judge ({1} in a current term; {5} "
+              "offered again because what the judge reads has changed: {6} unclear, {7} judged "
+              "without text that now has text); {2} queue items after grouping ({3} groups "
+              "covering {4} votes).".format(
                   len(todo), sum(1 for p in todo if p["current"]), len(groups),
                   sum(1 for x in groups if len(x["members"]) > 1),
-                  sum(len(x["members"]) for x in groups if len(x["members"]) > 1)))
+                  sum(len(x["members"]) for x in groups if len(x["members"]) > 1),
+                  len(again), sum(1 for p in again if p["reoffered"] == "inputs"),
+                  sum(1 for p in again if p["reoffered"] == "text")))
         by = {}
         for x in groups:
             c = by.setdefault(x["cc"], [0, 0])
