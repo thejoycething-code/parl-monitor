@@ -49,6 +49,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_vote_briefs.py --country sv --send \
     || echo "  [gap] vote briefs failed for sv; the next run retries"
 fi
+# Government publications and secondary legislation (20 October 2026, branch
+# gaps-latam): El Salvador's Diario Oficial, each issue's SUMARIO (src/gov_doc_sources/sv.py: the
+# site's issue list and the issue PDFs; the free archive runs about three
+# weeks late) into gov_docs, then the instruments on our ground into
+# sec_leg (src/secondary_leg_sources/sv.py, a mirror). Never fatal: a source
+# that failed is a [gap] line and a gaps row.
+bash tools/gov_docs_step.sh sv
+bash tools/secondary_leg_step.sh sv
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/sv.json (committed with data/). Never stops the run.

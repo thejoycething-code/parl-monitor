@@ -38,6 +38,23 @@ rc=0
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 python3 tools/pa_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS")" || rc=$?
+# The plenary's vote tallies (20 October 2026, branch gaps-latam): the totals
+# each plenary acta prints, from Legispan's plenary records
+# (tools/pa_tallies.py; the Asamblea publishes no member positions), tied to
+# the bill the acta names. A few pages of about 3 MB; gaps go to the store;
+# a failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pa_tallies.py \
+    || echo "  [gap] pa-tallies recorded gaps or failed; the next run retries"
+fi
+# Government publications and secondary legislation (20 October 2026, branch
+# gaps-latam): Panama's Gaceta Oficial, each new issue's CONTENIDO (src/gov_doc_sources/pa.py: the
+# issue PDFs at their predictable address, walked from the ledger
+# data/gov-docs-state/pa.json, committed with data/) into gov_docs, then the instruments on our ground into
+# sec_leg (src/secondary_leg_sources/pa.py, a mirror). Never fatal: a source
+# that failed is a [gap] line and a gaps row.
+bash tools/gov_docs_step.sh pa
+bash tools/secondary_leg_step.sh pa
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/pa.json (committed with data/). Never stops the run.
