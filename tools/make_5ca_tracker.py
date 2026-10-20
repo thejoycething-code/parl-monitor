@@ -97,8 +97,8 @@ def render(data, banner, week, stats, stamp, shell=True):
     else:
         shell_open = shell_close = css = ""
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    from src import parties
-    return (parties.inject(page).replace("/*__SHELL_CSS__*/", css).replace("<!--__SHELL_OPEN__-->", shell_open)
+    from src import brand, parties
+    return (brand.inject(parties.inject(page)).replace("/*__SHELL_CSS__*/", css).replace("<!--__SHELL_OPEN__-->", shell_open)
                 .replace("<!--__SHELL_CLOSE__-->", shell_close).replace("__WEEK__", html.escape(week))
                 .replace("__BANNER__", banner).replace("__STATS__", stats)
                 .replace("__FOOT__", FOOT.format(stamp=html.escape(stamp)))

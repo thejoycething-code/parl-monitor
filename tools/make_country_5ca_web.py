@@ -136,7 +136,7 @@ code { font-size:.92em; }
 @media print { .switch { display:none; } .js .country { display:block; } }
 </style></head><body>
 <h1>__H1__ <span style="font-weight:400;font-size:.68em">week commencing __WEEK__</span></h1>
-<p class="banner">__BANNER__</p>
+
 
 <div class="switch"><label for="cc">Country</label>
 <select id="cc">__OPTIONS__</select>

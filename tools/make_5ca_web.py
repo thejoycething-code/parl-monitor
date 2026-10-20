@@ -44,7 +44,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, intel, parties, stance
+from src import brand, db, intel, parties, stance
 
 OUTPUTS = (os.path.join(ROOT, "partner_site", "5ca-sheets.html"),
            os.path.join(ROOT, "docs", "5ca-sheets.html"))
@@ -195,9 +195,10 @@ tfoot td.lab { font-weight:500; font-size:.94em; }
 .tip b { display:block; font-size:.9rem; }
 @media (max-width:860px) { .chamber-wrap { grid-template-columns:1fr; } .head .num { font-size:2.2rem; } }
 @media (max-width:600px) { .cards { grid-template-columns:repeat(2,1fr); } .prow { grid-template-columns:7rem 1fr 3rem; } }
+/*__BRAND_CSS__*/
 </style></head><body>
-<h1>Five Column Analysis <span style="font-weight:400;font-size:.7em">__SUBTITLE__</span></h1>
-<p class="banner">__BANNER__</p>
+<header class="b-head"><div class="b-ey">Five Column Analysis · __HOUSE_NAME__ · By issue</div>
+<h1 class="b-h1">Where __WHO__ stand, issue by issue</h1></header>
 
 <div class="top">
   <select id="area">__AREA_OPTIONS__</select>
@@ -623,7 +624,8 @@ def write_chamber(house, options, stamp, dataset):
         page = handle.read()
     day = datetime.date.fromisoformat(stamp)
     monday = day - datetime.timedelta(days=day.weekday())      # "week of" the Monday
-    page = (parties.inject(page).replace("__BANNER__", BANNER_PARTNER)
+    page = (brand.inject(parties.inject(page)).replace("__BANNER__", BANNER_PARTNER)
+                .replace("__HOUSE_NAME__", "House of Commons" if house == "Commons" else "House of Lords")
                 .replace("__HOUSE_LABEL__", "MPs" if house == "Commons" else "Peers")
                 .replace("__HOUSE__", house)
                 .replace("__AREA_OPTIONS__", options)
@@ -716,7 +718,9 @@ def main():
       for path, banner, dataset in ((outputs[0], BANNER_PARTNER, dataset_partner),
                                     (outputs[1], BANNER_INTERNAL, dataset_internal)):
           os.makedirs(os.path.dirname(path), exist_ok=True)
-          page = (parties.inject(PAGE).replace("__BANNER__", banner)
+          page = (brand.inject(parties.inject(PAGE)).replace("__BANNER__", banner)
+                      .replace("__HOUSE_NAME__", "House of Commons" if house == "Commons" else "House of Lords")
+                      .replace("__WHO__", "MPs" if house == "Commons" else "peers")
                       .replace("__PROFILE_PREFIX__",
                                "mp-votes.html#mp-" if house == "Commons" else "")
                       .replace("__TITLE__", title)

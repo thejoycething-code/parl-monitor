@@ -1273,11 +1273,14 @@ def render(doc, counts=None, built=None, extra=None):
     # above decisions"); key questions only when there is no written-answers
     # card to fold them into. Parliamentarians moved to the left column to
     # balance the two (docs/home-ui-mockups.html, proposal 3).
-    order = ["what changed", "statements", "decisions needed", "key questions"]
+    order = ["statements", "decisions needed", "key questions"]
     # A country edition (src/country_home.py) hands over its own "what changed"
     # rows and the words for its publications and 5CA cards; the UK, none.
-    side.append(("what changed", what_changed_card(extra["changed"], extra.get("changed_sub"))
-                 if extra.get("changed") is not None else _what_changed(doc, extra)))
+    # What changed sits under the calendar, beside This week (Christopher,
+    # 20 October 2026: "Move what changed since last Monday up to below the
+    # calendar").
+    changed = (what_changed_card(extra["changed"], extra.get("changed_sub"))
+               if extra.get("changed") is not None else _what_changed(doc, extra))
     side.append(("statements", _statements_and_publications(
         named.get("government publications"), named.get("statements and announcements"), extra.get("statements"),
         start.year if start else datetime.date.today().year, words=extra.get("pubs_words"))))
@@ -1322,9 +1325,9 @@ def render(doc, counts=None, built=None, extra=None):
         "THIS_WEEK": '<div class="wk2">{0}{1}</div>'.format(
             week_card(this_week, named.get("further afield"), start or datetime.date.today(), big_days,
                       [re.sub(r"\]\(.*", "", b["body"]).strip("*[") for b in bigs]),
-            _calendar(doc, start)) if this_week else "",
+            '<div class="wk2-side">{0}{1}</div>'.format(_calendar(doc, start), changed)) if this_week else "",
         "MAIN": "".join(h for _, h in main),
-        "SIDE": "".join(h for _, h in side),
+        "SIDE": ("" if this_week else changed) + "".join(h for _, h in side),     # no This week: keep it in the column
         "BOTTOM": _bills(bills) if bills else "",
         "COVERAGE": '<ul class="cov"><li><b>Coverage notes:</b> {0}</li></ul>'.format(
             "; ".join(md(c) for c in coverage)) if coverage else "",

@@ -124,9 +124,17 @@ tfoot td.lab { font-weight:500; font-size:.94em; }
 .tip b { display:block; font-size:.9rem; }
 @media (max-width:860px) { .chamber-wrap { grid-template-columns:1fr; } .head .num { font-size:2.2rem; } }
 @media (max-width:600px) { .cards { grid-template-columns:repeat(2,1fr); } .prow { grid-template-columns:7rem 1fr 3rem; } }
-</style></head><body>
-<h1>Five Column Analysis <span style="font-weight:400;font-size:.7em">peers</span></h1>
-<p class="banner"><strong>Internal.</strong> CitizenGO's own placements for named parliamentarians, derived from the evidence ledger. Suggestions for a campaigner to confirm.</p>
+
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+
+</style></head><body class="brand">
+<header class="b-head"><div class="b-ey">Five Column Analysis · House of Lords · By issue</div>
+<h1 class="b-h1">Where peers stand, issue by issue</h1></header>
 
 <div class="top">
   <select id="area"><option value="1">Abortion</option><option value="2">Assisted dying</option><option value="3">Gender medicine children</option><option value="4">Conversion practices</option><option value="5">Sex based rights</option><option value="6">Parental rights education</option><option value="7">Free speech, privacy and civil liberties</option><option value="8">Freedom of religion</option><option value="9">Marriage family</option><option value="10">Surrogacy embryology</option><option value="12">Prostitution, trafficking and sexual exploitation</option></select>

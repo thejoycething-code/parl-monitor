@@ -28,6 +28,10 @@ a { color:var(--blue); text-decoration:none; }
 .lbi { font-size:.62rem; font-weight:900; letter-spacing:.08em; text-transform:uppercase; color:#8A9097; margin-right:.3rem; }
 .focus button { border:1px solid #D6E4FD; border-radius:999px; padding:.22rem .7rem; font:700 .76rem Roboto, sans-serif; color:var(--blue); background:#fff; cursor:pointer; }
 .focus button.on { background:#2B2F33; color:#fff; border-color:#2B2F33; }
+.focus button[aria-pressed="true"]::before { content:"✓ "; }
+.foc { grid-column:1/-1; display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.35rem; }
+.fz { display:inline-flex; align-items:center; gap:.35rem; background:var(--bg); border-radius:9px; padding:.2rem .5rem .2rem .2rem; font-size:.78rem; font-weight:700; color:var(--head); }
+.fz i { display:inline-grid; place-items:center; min-width:2.2rem; height:1.5rem; border-radius:7px; font-style:normal; font-weight:900; font-size:.74rem; }
 .cbar { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; background:#fff; border-radius:14px; padding:.55rem .7rem; box-shadow:0 1px 3px #2B2F3314; margin-bottom:.9rem; position:relative; }
 .cbar input { flex:1; min-width:14rem; border:1px solid #E3E8F0; border-radius:999px; padding:.45rem .9rem; font:inherit; }
 .pill { border:1px solid #D6E4FD; background:#fff; color:var(--blue); border-radius:999px; padding:.4rem .85rem; font:700 .8rem Roboto, sans-serif; cursor:pointer; }
@@ -78,15 +82,15 @@ table.mx { border-collapse:separate; border-spacing:0; width:100%; font-size:.86
 .legend i { display:inline-block; width:1rem; height:1rem; border-radius:3px; margin:0 .25rem 0 .7rem; vertical-align:-.1rem; }
 .note { font-size:.78rem; color:#8A9097; max-width:60rem; }
 @media (max-width:760px) { .mxp h1 { font-size:1.45rem; } .mcs { grid-template-columns:1fr; } }
+/*__BRAND_CSS__*/
 </style></head><body>
 <div class="mxp">
-<div class="ey">Five Column Analysis · __HOUSE_LABEL__</div>
-<h1>Where __WHO__ stand on every issue</h1>
-<p class="banner">__BANNER__</p>
+<header class="b-head"><div class="b-ey">Five Column Analysis · __HOUSE_LABEL__ · Matrix</div>
+<h1 class="b-h1">Where __WHO__ stand on every issue</h1></header>
 
 <div class="qtabs" id="qtabs"></div>
 <p class="gdesc" id="gdesc"></p>
-<div class="focus" id="focus"><span class="lbi">Focus issue</span></div>
+<div class="focus" id="focus"><span class="lbi">Focus issues</span></div>
 
 <div class="cbar">
   <input type="search" id="q" placeholder="Find a member: name, constituency, party or postcode" autocomplete="off">
@@ -106,7 +110,6 @@ table.mx { border-collapse:separate; border-spacing:0; width:100%; font-size:.86
   <button class="pill" id="export">⇩ Export CSV</button>
 </div>
 
-<div class="key" id="key"></div>
 <div id="out"></div>
 
 <p class="legend"><b>Key:</b><i style="background:#1B7F3B"></i>++ strong ally<i style="background:#DDF1DE;box-shadow:inset 0 0 0 2px #1B7F3B"></i>+ leans our way<i style="background:#FBD85D"></i>0 mixed: evidence both ways<i style="background:#FBE1DF;box-shadow:inset 0 0 0 2px #B80000"></i>&minus; leans against<i style="background:#B80000"></i>&minus;&minus; strong opponent<i style="background:#C9CED6"></i>no evidence</p>
@@ -140,7 +143,10 @@ const GROUPS = [
   ["none", "No record", "No placement on any issue yet.", m => m.c.every(v => v === null || v === 2)]];
 const $ = id => document.getElementById(id);
 const q = $("q"), out = $("out"), sortSel = $("sort"), partyBtn = $("partybtn"), panel = $("partypanel"), pcnote = $("pcnote");
-let group = "all", focus = null, view = "cards", party = new Set(), pcConstituency = null, sortArea = null, sortDir = -1, limit = 60;
+// Focus issues: any number at once (Christopher, 20 October 2026: "I still
+// can't pick more than one issue at a time").
+const focus = new Set();
+let group = "all", view = "cards", party = new Set(), pcConstituency = null, sortArea = null, sortDir = -1, limit = 60;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function norm(s){ return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
 const name = m => PP ? '<a href="' + PP + m.i + '">' + esc(m.n) + '</a>' : esc(m.n);
@@ -148,8 +154,9 @@ const net = m => '<span class="nt ' + (m.t > 0 ? "pos" : m.t < 0 ? "neg" : "") +
 
 $("qtabs").innerHTML = GROUPS.map(([k, label, , f]) => '<button data-g="' + k + '" class="' + (k === group ? "on" : "") + '">' + label +
   '<em>' + DATA.members.filter(f).length + '</em></button>').join("");
-$("focus").innerHTML += '<button data-f="" class="on">None</button>' + ORD.map(i => '<button data-f="' + i + '">' + esc(SHORTA(DATA.areas[i])) + '</button>').join("");
-$("key").innerHTML = ORD.map((i, k) => '<span><b>' + (k + 1) + '</b>' + esc(SHORTA(DATA.areas[i])) + '</span>').join("");
+$("focus").innerHTML += '<button data-f="" class="on">None</button>' + ORD.map(i => '<button data-f="' + i + '" aria-pressed="false">' + esc(SHORTA(DATA.areas[i])) + '</button>').join("");
+// Placement as a score for sorting: ++ 2 ... -- -2; nothing recorded sorts last.
+const score = v => v === null ? -9 : 2 - v;
 
 function buildPartyPanel(){
   const counts = {};
@@ -174,11 +181,12 @@ function filtered(){
     if (pcConstituency) return norm(m.s) === pcConstituency;
     if (term) return norm(m.n).includes(term) || norm(m.s).includes(term) || norm(m.p).includes(term);
     return true; });
-  const key = sortArea !== null ? sortArea : focus;
   const mode = sortSel.value;
-  if (key !== null) rows.sort((a, b) => { const av = a.c[key], bv = b.c[key];
-      const ar = av === null ? -99 : 2 - av, br = bv === null ? -99 : 2 - bv;
-      return (br - ar) * (sortArea !== null ? sortDir : -1) || b.t - a.t || a.n.localeCompare(b.n); });
+  // A column heading clicked in the table sorts by that issue; otherwise the
+  // focus issues together (strongest with us across them first).
+  if (sortArea !== null) rows.sort((a, b) => (score(b.c[sortArea]) - score(a.c[sortArea])) * sortDir || b.t - a.t || a.n.localeCompare(b.n));
+  else if (focus.size) rows.sort((a, b) => { const fa = [...focus].reduce((t, i) => t + score(a.c[i]), 0), fb = [...focus].reduce((t, i) => t + score(b.c[i]), 0);
+      return fb - fa || b.t - a.t || a.n.localeCompare(b.n); });
   else if (mode === "name") rows.sort((a,b) => a.n.localeCompare(b.n));
   else if (mode === "party") rows.sort((a,b) => a.p.localeCompare(b.p) || a.n.localeCompare(b.n));
   else if (mode === "evidence") rows.sort((a,b) => b.e - a.e || a.n.localeCompare(b.n));
@@ -188,19 +196,21 @@ function filtered(){
 }
 function card(m){
   const strip = ORD.map(i => { const v = m.c[i];
-    return '<i class="' + (focus === i ? "fo" : "") + '" style="' + sqStyle(v) + '" title="' +
+    return '<i class="' + (focus.has(i) ? "fo" : "") + '" style="' + sqStyle(v) + '" title="' +
       esc(DATA.areas[i]) + ': ' + (v === null ? "nothing recorded" : SYM[v]) + '"></i>'; }).join("");
   const w = ORD.filter(i => m.c[i] === 0 || m.c[i] === 1).map(i => SHORTA(DATA.areas[i]));
   const a = ORD.filter(i => m.c[i] === 3 || m.c[i] === 4).map(i => SHORTA(DATA.areas[i]));
   return '<div class="mc"><img class="ph" loading="lazy" alt="" src="https://members-api.parliament.uk/api/Members/' + m.i + '/Thumbnail">' +
     '<div class="mci"><b>' + name(m) + '</b><small>' + ptag(m.p) + esc(m.s) + '</small></div>' + net(m) +
-    '<div class="strip' + (focus !== null ? " f" : "") + '">' + strip + '</div>' +
+    (focus.size ? '<div class="foc">' + ORD.filter(i => focus.has(i)).map(i => '<span class="fz"><i style="' + sqStyle(m.c[i]) + '">' +
+      (m.c[i] === null ? "" : SYM[m.c[i]]) + '</i>' + esc(SHORTA(DATA.areas[i])) + '</span>').join("") + '</div>' : "") +
+    '<div class="strip' + (focus.size ? " f" : "") + '">' + strip + '</div>' +
     (w.length || a.length ? '<div class="why2">' + (w.length ? '<span class="g">With us:</span> ' + esc(w.join(", ")) : "") +
       (w.length && a.length ? "<br>" : "") + (a.length ? '<span class="r">Against:</span> ' + esc(a.join(", ")) : "") + '</div>' : "") + '</div>';
 }
 function table(rows){
   let html = '<div class="tw"><table class="mx"><thead><tr><th class="who" data-sort="name">Member</th>' +
-    ORD.map(i => '<th class="ang' + (sortArea === i || (sortArea === null && focus === i) ? " on" : "") + '" data-area="' + i + '" title="' + esc(DATA.areas[i]) +
+    ORD.map(i => '<th class="ang' + (sortArea === i || (sortArea === null && focus.has(i)) ? " on" : "") + '" data-area="' + i + '" title="' + esc(DATA.areas[i]) +
       '"><span>' + esc(SHORTA(DATA.areas[i])) + '</span></th>').join("") + '<th data-sort="net">Total</th></tr></thead><tbody>' +
     rows.map(m => '<tr><td class="who">' + (PP ? name(m) : '<b>' + esc(m.n) + '</b>') + '<small>' + ptag(m.p) + esc(m.s) + '</small></td>' +
       ORD.map(i => { const v = m.c[i];
@@ -219,7 +229,6 @@ function render(){
   const rows = filtered();
   $("n").textContent = rows.length;
   $("gdesc").textContent = GROUPS.find(g => g[0] === group)[2];
-  $("key").style.display = view === "cards" ? "" : "none";
   if (!rows.length) { out.innerHTML = '<p class="note">No members match.</p>'; return; }
   if (view === "table") {
     out.innerHTML = table(rows);
@@ -242,8 +251,12 @@ async function postcode(v){
 }
 $("qtabs").querySelectorAll("button").forEach(b => b.onclick = () => { group = b.dataset.g; limit = 60;
   $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); render(); });
-$("focus").querySelectorAll("button").forEach(b => b.onclick = () => { focus = b.dataset.f === "" ? null : +b.dataset.f; sortArea = null;
-  $("focus").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+$("focus").querySelectorAll("button").forEach(b => b.onclick = () => {
+  if (b.dataset.f === "") focus.clear(); else { const i = +b.dataset.f; focus.has(i) ? focus.delete(i) : focus.add(i); }
+  sortArea = null;
+  $("focus").querySelectorAll("button").forEach(x => { const on = x.dataset.f === "" ? !focus.size : focus.has(+x.dataset.f);
+    x.classList.toggle("on", on); if (x.dataset.f !== "") x.setAttribute("aria-pressed", on); });
+  render(); });
 document.querySelectorAll(".vt button").forEach(b => b.onclick = () => { view = b.dataset.v;
   document.querySelectorAll(".vt button").forEach(x => x.classList.toggle("on", x === b)); render(); });
 q.addEventListener("input", async () => { pcConstituency = null; pcnote.textContent = ""; if (/\d/.test(q.value)) await postcode(q.value); limit = 60; render(); });
@@ -252,7 +265,7 @@ partyBtn.addEventListener("click", e => { e.stopPropagation(); const open = pane
   partyBtn.setAttribute("aria-expanded", open ? "true" : "false"); });
 document.addEventListener("click", e => { if (!panel.contains(e.target) && e.target !== partyBtn) panel.classList.remove("open"); });
 $("clear").addEventListener("click", () => { party.clear(); q.value = ""; pcConstituency = null; pcnote.textContent = "";
-  sortArea = null; sortSel.value = "net"; focus = null; group = "all"; limit = 60;
+  sortArea = null; sortSel.value = "net"; focus.clear(); group = "all"; limit = 60;
   $("focus").querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset.f === ""));
   $("qtabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x.dataset.g === "all"));
   buildPartyPanel(); syncPartyBtn(); render(); });
