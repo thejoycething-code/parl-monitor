@@ -62,6 +62,20 @@ class EUCommitteeAgendaTests(unittest.TestCase):
                 watched={"2025/2215(INI)"})
         self.assertEqual(len(A.upcoming(conn, "2026-10-10")), 1)
 
+    def test_points_reach_the_shared_agenda(self):
+        from src import db, eu_cmte_agenda as A
+        from src.agendas import eu as E
+        conn = db.init_db(db.connect(":memory:"))
+        rows = A.parse_agenda(json.loads(text("eu_oj_FEMM_2026_1012_1.json")), "FEMM(2026)1012_1")
+        A.store(conn, "FEMM(2026)1012_1", rows, "2026-10-10")
+        conn.execute("INSERT INTO eu_agenda (activity_id, date, label, activity_type, first_seen, last_seen) "
+                     "VALUES ('x', '2026-10-21', 'Debate', 'PLENARY_DEBATE', '2026-10-10', '2026-10-10')")
+        got = E.read_store(conn, "2026-10-10", 30, log=lambda *a: None)
+        pts = [p for p in got.points if p["kind"] == "committee"]
+        self.assertEqual(len(pts), 4)                    # the four items, no procedural points
+        self.assertIn("2026-2056", [r for p in pts for r in p["refs"]])
+        self.assertTrue(all(p["body"] == "Committee FEMM" for p in pts))
+
     def test_brussels_time(self):
         from src import eu_cmte_agenda as A
         import calendar
