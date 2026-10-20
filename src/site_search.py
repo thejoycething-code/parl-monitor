@@ -67,26 +67,33 @@ def _members(db_path):
              "u": "/mp-votes.html#mp-{0}".format(mid)} for mid, name, party, seat, mp in rows]
 
 
-def _issue_pages(site_dir):
+def _issue_pages(site_dir, base="/"):
     out = []
     for path in sorted(glob.glob(os.path.join(site_dir, "issue-*.html"))):
         with open(path, encoding="utf-8") as handle:
             m = re.search(r"<title>([^<]+)</title>", handle.read(2000))
         if m:
-            name = html.unescape(m.group(1)).replace(" - issue page", "").strip()
+            # "Abortion - issue page"; a country's "Abortion - Canada issue page"
+            name = re.sub(r" - (?:[^-]+ )?issue page$", "", html.unescape(m.group(1))).strip()
             out.append({"k": "Issue", "t": name, "s": "Issue page: everything on our ground",
-                        "u": "/" + os.path.basename(path)})
+                        "u": base + os.path.basename(path)})
     return out
 
 
-def build(site_dir, db_path, base="/"):
-    return _issue_pages(site_dir) + _tracker_items(site_dir, base) + _members(db_path)
+def build(site_dir, db_path, base="/", extra=None):
+    """extra: rows a country edition adds (its issue pages are found here;
+    its petitions, questions, debate packs and 5CA members come from
+    src/country_pages.py, which knows their pages). Issue rows found here
+    and in `extra` are kept once."""
+    rows = _issue_pages(site_dir, base) + _tracker_items(site_dir, base) + _members(db_path)
+    have = {(r["k"], r["u"]) for r in rows}
+    return rows + [r for r in extra or () if (r["k"], r["u"]) not in have]
 
 
-def write(site_dir, db_path, base="/"):
+def write(site_dir, db_path, base="/", extra=None):
     """base: where site_dir is served ("/" for the UK site, "/ca/" for a
     country edition, whose home page searches its own tracker)."""
-    rows = build(site_dir, db_path, base)
+    rows = build(site_dir, db_path, base, extra)
     path = os.path.join(site_dir, "search.json")
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(rows, handle, ensure_ascii=False, separators=(",", ":"))

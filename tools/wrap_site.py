@@ -25,6 +25,8 @@ from src import home_page  # noqa: E402
 
 def wrap_site(site_dir):
     """Returns (wrapped, already) counts."""
+    from src import country_site
+    country_site.use_site(site_dir)       # the country sidebars link the pages this site has
     wrapped = already = 0
     for base, _dirs, files in os.walk(site_dir):
         if os.path.relpath(base, site_dir).startswith((".vercel", "logos", "brand")):
