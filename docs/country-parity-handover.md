@@ -628,8 +628,9 @@ NOT BUILT, and why:
   * US Senate financial disclosures: efdsearch.senate.gov requires accepting
     its terms of use every session; we do not click through terms
     automatically. A gap, logged every run.
-  * Canadian senators: the Senate Ethics Officer publishes one PDF per
-    senator in their chosen language; not read this round.
+  * Canadian senators: BUILT 20 October 2026 (branch `gaps-anglo`, below):
+    each senator's latest public disclosure summary; the scanned ones (17 of
+    75) are not read.
   * Cross-party groups: Bundestag Parlamentariergruppen are bilateral
     friendship groups (none on our ground, as France's GA were left out);
     European Parliament intergroups are not in the EP's open data. Not built.
@@ -2126,3 +2127,143 @@ rows: the renderer should filter by ground.
   days would re-read them). Croatia, Belgium, Switzerland: nothing stored
   changes area (Croatia's 4 textbook rows would only rename their matched
   term; `HR_RECLASSIFY=true` optional).
+
+## Remaining gaps in Australia, Ireland, Canada and the US: legitimate routes (20 October 2026, branch `gaps-anglo`)
+
+Each gap was re-examined for an official or licensed route that answers us,
+robots.txt asked through `src/robots_guard` for every candidate (no block
+worked around, no key or account). Measured on a scratch copy of the store
+(sha cd398c87f1c2) on 20 October 2026. Closed / partly / not:
+
+**Australia** (aph.gov.au and ParlInfo still answer 403 to robots.txt; the
+APH request of 9 October is unanswered).
+
+- *Bills dated in the forward agenda*: **partly (House closed, Senate not)**.
+  HouseLive, `live.reps.gov.au`, the House of Representatives' own live site
+  (the Department of the House's domain; robots.txt a 404), carries the
+  House's sitting calendar for the year and, for each sitting day, the Daily
+  Program and Notice Paper with ParlInfo bill IDs. `tools/au_schedule.py`
+  now stores the calendar's days in `au_sitting_days` (source
+  `houselive-calendar`: 8 House days ahead, 26 to 29 October and 23 to 26
+  November) and the Daily Program and Notice Paper into `country_agenda`
+  (cc `au`, `src/agendas/au.py`), classified on their own words and by bill
+  ID against `au_bills`; the edition's Coming up lists the House's business
+  on our ground. Nothing for 26 October is published yet (it appears the
+  afternoon before); measured on the 14 and 15 October sitting: 113 points,
+  79 naming a stored bill, 9 on our ground (the Human Rights Bill, the Sex
+  Discrimination Amendment (Sex-based Rights) Bill, the Children Born Alive
+  Protection Bill, the Online Safety (Digital Duty of Care) Bill). The
+  Senate has no such site (`live.senate.gov.au` does not resolve; Notice
+  Paper, Order of Business and Dynamic Red are on aph.gov.au); its days stay
+  the disallowance clocks'. The PM&C sitting calendar PDF answers by direct
+  link but marks days only by cell colour and its index page is behind an
+  Incapsula challenge: not read. data.gov.au's CKAN API is now refused by
+  its robots.txt.
+- *Amendment votes moved on another day (385)*: **partly, 62 joined**.
+  `src/amendtext_au.py` follows the debate by the Parliament's own bill IDs
+  (`<bills><bill id>`) through the earlier sections of the same chamber,
+  same bill set and stage, on that day and up to 30 sitting days before
+  (the mirror's own listing), and takes a text only when ONE remains after
+  the mover the question names (the speaker's ID: surname for a senator,
+  electorate in `au_offices` for a member) and the kind it names (a second
+  reading amendment, an amendment, never the second reading motion); a
+  "stand as printed" question needs a request naming its schedule and every
+  item. 323 stay gaps, each said precisely: 210 motions with no bill in the
+  section (orders for the production of documents, references, notices of
+  motion "No. 791 standing in the name of": their text is on the Senate's
+  Notice Paper), 71 with no candidate (amendments moved in the Federation
+  Chamber, whose proceedings are not in the mirror; guillotined items), 38
+  sections with several divisions and no mover named, 3 with two candidates.
+  Of the 62, 5 matched the taxonomy (review only), 0 passed the gate. The
+  170 sheets printed only on aph.gov.au: **not** (no other host).
+- *Registers of interests, Questions on Notice, Senate Disallowance Alert*:
+  **not**. OpenAustralia's `members/links-register-of-interests.xml` gives
+  only links to aph.gov.au (with a last-updated date per senator); no other
+  copy of the registers, the written questions or the Alert was found. The
+  Federal Register's `parliamentaryScrutiny` stays the only disallowance
+  motion route (its search grammar has `disallowed(Full|Partial)`,
+  outcomes only).
+
+**Ireland.**
+
+- *Forward schedule*: **partly**. The Dáil's order paper app
+  (`dailbusinessapi.oir.ie/api/v1/dailbusiness/items`, keyless JSON,
+  robots.txt a 404) gives about two weeks of days with `isSittingDay`,
+  each work item with the Dáil's own bill number ("Bill 92 of 26": key
+  2026/92), and the Business Committee's Thursday-evening slots about five
+  weeks ahead; its Business Committee report PDF gives the day the Dáil
+  resumes. `tools/ie_schedule.py` fills only what the detailed schedule
+  leaves empty: live, 13 days (3 sitting), 4 Thursday slots to 26 November
+  (titles only, never joined), "Dáil Éireann resumes on Tuesday, 3 November
+  2026"; the edition's Coming up gains "Further ahead". Not: the Seanad (no
+  app), the sitting calendars (the Dáil's provisional calendar on
+  data.oireachtas.ie is a colour grid with no text per day), the Government
+  Legislation Programme (gov.ie and merrionstreet.ie answer 403; no copy on
+  a host that answers), committee work programmes (none published).
+- *SIs laid*: **not** for laying (the Oireachtas Library host
+  opac.oireachtas.ie disallows it in robots.txt; the docs-laid page is a
+  CAPTCHA; no API endpoint). **Partly** for affirmative instruments: the
+  order paper's "Motion re (Referral to Joint Committee of) Proposed
+  approval by Dáil Éireann of the ... Regulations 2026" lines are a
+  'motion' step (source `orderpaper` in `src/secondary_leg_sources/ie.py`):
+  2 this week, none on our ground.
+- *Amendment votes with several amendments in a section (42 gaps)*:
+  **partly, 19 read**. The division is nested in its debate section, in
+  order, so each "Amendment put:" division takes the last amendment moved
+  ("I move amendment No. 9", "Tairgim leasú Uimh. 9", "Debate resumed on
+  amendment No. 15") that no summary disposed of, when the section's
+  nested divisions and the store's votes on it agree in number; the words
+  are the mover's, else the numbered amendment list for that bill, House
+  and stage (the API's `amendmentLists`, PDF). 23 remain: motions moved on
+  another day with no reprint, amendments to amendments put as "Amendment
+  put:", Seanad amendments, sections whose divisions do not line up.
+
+**Canada.**
+
+- *Senators' ethics declarations*: **closed (text summaries), not for
+  scans**. `src/member_registers.py` reads the Senate Ethics Officer's
+  registry list (a keyless GET its page makes) and each senator's latest
+  Public Disclosure Summary (source `ca-senate-disclosure`): 75 listed, 58
+  read, 17 scanned images not read (no OCR of a form whose family section
+  could not then be told apart), 467 items for 56 senators, 51 matched to
+  `ca_senators`. THE FAMILY RULE: Part C 3 (family members' contracts) is
+  skipped whole, Parts G to J not read, any item naming a relative dropped;
+  `family_entry` now knows French ("mon conjoint", "ma fille", "épouse"),
+  since senators file in their own language. Never archived; each PDF is
+  read once (mi_downloads). Sponsored travel forms (a "guest" field that
+  can name a third person) are not read.
+- *Scrutiny of Regulations (REGS)*: **closed**. Its minutes on parl.ca name
+  every file by SOR/SI number with the committee's decision; the Gazette
+  mirror in `src/secondary_leg_sources/ca.py` adds a 'committee' step by
+  number: 6 meetings in 45-1, 147 files, 133 registered in the mirror, 1 on
+  our ground (SOR/2021-90). Reports: one in 45-1, naming no instrument.
+- *Written-question response text*: **not**. Hansard prints only "[For text
+  of questions and responses, see Written Questions website]", the Journals
+  give the sessional paper number, and the website's response text comes
+  from a token-gated call. The House's site search covers response text
+  (`text=`) but shows only the question: not used. The emailed request
+  stands.
+
+**United States.**
+
+- *House floor days*: **closed where the Majority Leader says**.
+  `tools/us_schedule.py` reads majorityleader.gov's weekly schedule
+  (robots.txt allows /schedule/): each bill line under "MONDAY, SEPTEMBER
+  14" or "TUESDAY, SEPTEMBER 15 AND THE BALANCE OF THE WEEK" dates its
+  floor row (`us_schedule.date`, the heading kept in `day_note`); on the
+  week of 14 September, 77 of 78 rows dated. The page carries hidden stale
+  fragments, dropped. The Clerk's floor XML gives the next sitting
+  (`next-legislative-day-convenes`: 22 October, 15:00).
+- *Senate schedule without GitHub*: **partly**. senate.gov, the cloakrooms
+  and the press galleries answer 403 to the laptop and the Mini. govinfo's
+  Congressional Record (RSS, MODS, the Daily Digest granule "Next Meeting of
+  the SENATE") gives the next sitting and its program with bill numbers:
+  the issue of 15 October names 19 October (past, so not stored); only the
+  next sitting, and only once the Record is out.
+
+**Weeklies.** No new step: every route lives in a step the weeklies already
+run (`au_schedule.py`, `ie_schedule.py`, `us_schedule.py`, `member_intel.py
+ca`, `secondary_leg_step.sh ca/ie`, `amendment_text.py --cc au/ie`); the
+job comments say what each now reads, and `ca-weekly.yml`'s comment with
+it. Tests: `tests/test_gaps_anglo.py`.
+
