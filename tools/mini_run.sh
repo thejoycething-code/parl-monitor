@@ -156,6 +156,22 @@ cd "$CLONE" || fail "no runner clone at $CLONE"
 git rebase --abort >/dev/null 2>&1
 git reset -q --hard HEAD
 git fetch -q origin "$REF" || fail "git fetch"
+# Untracked leftovers that origin now TRACKS block the checkout and rebase
+# below ("untracked working tree files would be overwritten"). On 17 October
+# 2026 fr-weekly lost the store race, left its briefs, editions and profiles
+# uncommitted, GitHub's backup committed the same paths, and every Mini job
+# after it failed here for 31 hours until the files were moved by hand. Move
+# them aside (never delete: the copy on origin wins, these are kept for a look).
+STRANDED=$(git ls-files --others --exclude-standard -z | while IFS= read -r -d '' f; do
+  git cat-file -e "origin/$REF:$f" 2>/dev/null && printf '%s\n' "$f"
+done)
+if [ -n "$STRANDED" ]; then
+  SDIR="$RUNNER/stranded-$(date -u +%Y-%m-%dT%H%M)-$JOB"
+  printf '%s\n' "$STRANDED" | while IFS= read -r f; do
+    mkdir -p "$SDIR/$(dirname "$f")" && mv "$f" "$SDIR/$f"
+  done
+  echo "  moved $(printf '%s\n' "$STRANDED" | wc -l | tr -d ' ') untracked file(s) that origin/$REF now tracks to $SDIR"
+fi
 git checkout -q "$REF" 2>/dev/null || git checkout -q -b "$REF" "origin/$REF" || fail "checkout $REF"
 git rebase -q "origin/$REF" || { git rebase --abort; fail "rebase onto origin/$REF"; }
 [ -f "jobs/$JOB.sh" ] || fail "no jobs/$JOB.sh on $REF"
