@@ -42,7 +42,7 @@ sys.path.insert(0, ROOT)
 
 from src import amendtext, db  # noqa: E402
 
-COUNTRIES = ("de", "fr", "nl", "it", "pt", "es", "br")
+COUNTRIES = ("de", "fr", "nl", "it", "pt", "es", "br", "cl")
 
 
 def make_reader(cc, client=None, log=print):

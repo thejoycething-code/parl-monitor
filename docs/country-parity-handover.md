@@ -1762,11 +1762,18 @@ the text and matches the country's own taxonomy over it.
   (votação detail -> `objetosPossiveis` -> the EMP/EMC/EMA's signed PDF; an
   MPV's emendas from the Senate's record) and Senate emenda votes through
   `/dadosabertos/processo/emenda`. Live: 332 votes, 320 read, 12 gaps, 3 past
-  the gate, none new. The other Latam parliaments were measured and have no
-  legitimate source of the voted text (Chile's resolutions behind Cloudflare,
-  Guatemala's and the Dominican Republic's amendments read aloud, Mexico's
-  reservas unnumbered): docs/brazil-scope.md, "Amendment text, the other
-  Latam parliaments".
+  the gate, none new. The other Latam parliaments were measured; apart from
+  Chile (below) none has a legitimate source of the voted text (Guatemala's
+  and the Dominican Republic's amendments read aloud, Mexico's reservas
+  unnumbered): docs/brazil-scope.md, "Amendment text, the other Latam
+  parliaments".
+- **Chile** (20 October 2026, same branch, `src/amendtext_cl.py`): the
+  Cámara's 600 votes on "Proyecto de Resolución / de Acuerdo N° ..." (no text
+  in its open data; www.camara.cl behind Cloudflare) read from the BCN's
+  session diaries (datos.bcn.cl SPARQL, 10 s between requests): by sitting
+  day and number, the Prosecretario's reading of the title as the purpose.
+  Live: 476 read, 54 gaps, 70 not yet published by the BCN, 4 newly flagged.
+  docs/chile-scope.md, "Resolutions and agreements".
 
 ## Government consultations and publications: gov_docs (16 October 2026, branch `country-govdocs`)
 

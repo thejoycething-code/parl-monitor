@@ -467,3 +467,70 @@ Reader: `src/gov_doc_sources/cl.py` (TAXONOMIES taxonomy-es for Chile), tests `t
 **Measured, live run 16 October 2026** (scratch store): 12 editions back to 2 October (16 pages asked, about 90 s: the host is slow), 165 norms listed, 0 on our ground; 3 laws and one consultation among them.
 
 **Examples (listed, not on our ground)**: "Resolución exenta número 545, de 2026.- Dispone efectuar consulta ciudadana en el marco de la elaboración de..." (regulation_draft, Ministerio de las Culturas, las Artes y el Patrimonio, 15 October); "Resolución exenta número 668, de 2026.- Determina tasas de interés de referencia..." (regulation, Ministerio de Hacienda, 16 October).
+
+## Resolutions and agreements: what the vote is ON (20 October 2026, branch `amendtext-latam`)
+
+The Cámara's open data records a vote on a resolution as "Proyecto de Resolución
+N° 72" and nothing else. On store sha 6875186d5594 that covers 544 such votes and
+56 "Proyecto de Acuerdo" votes, none of them with an area. The text is published
+on www.camara.cl, which answers us with a Cloudflare 403. That is never worked
+around, and Chris is asking the Cámara for access. opendata.camara.cl offers no
+resolutions operation: WSLegislativo, WSSala, WSComun, WSDiputado and WSComision
+were probed, and guessed service names answer an error page.
+
+**The legitimate alternative route: the BCN's session diaries.** The
+Biblioteca del Congreso Nacional publishes every Cámara session diary as linked
+data at datos.bcn.cl/sparql, a documented machine API. datos.bcn.cl's
+robots.txt allows us everything with a Crawl-delay of 10 s, and that delay is
+kept. Each diary is cut into Akoma Ntoso sections:
+- each resolution or agreement has its own section, titled with what it asks and
+  the Cámara's number, e.g. "... (SOLICITUD DE RESOLUCIÓN N° 22)";
+- the Prosecretario reads the title in full, a passage that states what the
+  Cámara resolves or asks;
+- the debate's speeches follow the reading.
+
+`src/amendtext_cl.py` reads all of this in one SPARQL query per sitting day, a
+step of `jobs/cl-weekly.sh` (the GitHub backup runs the same script).
+
+**The link** uses the vote's sitting date plus its kind and number. Exactly one
+top-level section that day must match. An item put without debate has no section
+of its own, so its one reading by number that day is used instead. Since 2026 the
+Cámara calls these items "solicitudes"; its open data still says "Proyecto de".
+
+**The BCN lags weeks behind.** The latest Cámara diary was of 21 July 2026, so a
+vote after the BCN's latest diary waits quietly and is never a gap.
+
+**The purpose** is the reading, from the ask onwards ("en virtud de la cual ...",
+"solicita ..."), with the authors' names skipped. When no reading is found, the
+diary's own heading for the item is used. The speeches are body and only ever
+reach review.
+
+**Mask:** the name of the Comisión de Gobierno Interior, Nacionalidad, Ciudadanía
+y Regionalización is taken out, because its "Nacionalidad" is not about
+nationality (resolution 1.424).
+
+**Measured live on 20 October 2026 (scratch store sha 6875186d5594):**
+
+| Outcome | Votes |
+|---|---|
+| Read | 476 |
+| Gaps | 54: 46 with no section or reading of that number on that day, 8 on days with no Cámara diary at the BCN |
+| Not yet published by the BCN (after 21 July 2026) | 70 |
+| Matched in the text | 79 |
+| Passed the gate, each gaining an area the vote lacked | 4 |
+
+The four newly flagged votes:
+- N° 1.167 (24 July 2024): backs "libertad de expresión" against the censorship
+  of Isabel Allende's books in the US. Area 7.
+- N° 1.363 (4 March 2025): asks for urgency on the bill amending Ley 19.638 on
+  churches and religious organisations. Area 8.
+- N° 1.571 (3 December 2025): asks for an auditorium for religious bands "como
+  expresión del derecho a la libertad de culto". Area 8.
+- N° 1.328 (17 December 2024): asks to close the northern border over
+  "migración irregular". Area 11, hidden.
+
+75 more matches are review only, mostly terms that appear in the speeches.
+
+The full backlog takes about 30 minutes at 10 s a request; the weekly step
+reads what 300 s allow. `jobs/amendtext-backfill.sh` with `AMENDTEXT_CC=cl`
+clears it in one run.
