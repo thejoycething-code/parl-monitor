@@ -59,7 +59,7 @@ TOOLS = (
     ("◎", "Issue pages", "/issues.html", "issues", False),
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
-    ("✦", "Debate packs", None, None, True),
+    ("✦", "Debate packs", "/debate-packs.html", None, False),     # UK library (src/debate_packs.py, 20 October 2026)
 )
 
 
@@ -247,7 +247,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^mp-votes\.html$", "/mp-votes.html"), (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(de-)?issues?(-.*)?\.html$", "/issues.html"),
-    (r"^petitions\.html$", "/petitions.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
 
 )
 WRAP_CSS = """

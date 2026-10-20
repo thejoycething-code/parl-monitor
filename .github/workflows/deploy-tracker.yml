@@ -113,6 +113,9 @@ jobs:
             { echo "## Test gate RED"; echo '```'; grep -E "^(FAILED|ERROR) " /tmp/suite.log | head -20; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
             exit $rc
           fi
+      - name: Build the Debate packs library
+        # One row per UK pack in data/packs/ (src/debate_packs.py, 20 October 2026).
+        run: python3 tools/make_debate_packs.py partner_site
       - name: Wrap every page in the sidebar
         # Pages rebuilt mid-week by other jobs (country votes, issue pages)
         # come back without the staff site's shared sidebar; idempotent

@@ -284,6 +284,20 @@ class FcaBrandAndFocus(unittest.TestCase):
         self.assertIn("focus.has(i) ? focus.delete(i) : focus.add(i)", t)
         self.assertNotIn('id="key"', t)                          # the numbered issue key is gone
 
+    def test_each_picked_issue_has_its_own_colour(self):
+        """Option C3 (Christopher, 20 October 2026): a colour per pick on the
+        selector, the card's chip and a bar under its square; none of the
+        stance colours (green, yellow, grey, red) among them."""
+        with open(os.path.join(ROOT, "templates", "fca_matrix.html"), encoding="utf-8") as handle:
+            t = handle.read()
+        colours = re.search(r"const FOCUS_COLOURS = \[([^\]]+)\]", t).group(1)
+        self.assertEqual(len(colours.split(",")), 12)
+        for stance in ("#1B7F3B", "#FBD85D", "#C9CED6", "#B80000"):
+            self.assertNotIn(stance, colours)
+        self.assertIn(".strip i.fo::after", t)
+        self.assertIn('.fz::after', t)
+        self.assertNotIn("outline:2px solid #2B2F33", t)          # the black outline is gone
+
 
 class GlobalBar(unittest.TestCase):
     """Christopher, 20 October 2026 ("a slim U5"): the site search and a way
