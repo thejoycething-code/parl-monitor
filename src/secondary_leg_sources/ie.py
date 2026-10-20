@@ -27,6 +27,19 @@ any other becomes an instrument of its own, keyed on its title. These are
 the motions that went to a division only; one agreed without a vote leaves
 no record we read.
 
+SCHEDULED MOTIONS (source 'orderpaper', 20 October 2026). An affirmative
+instrument's motion is on the Dáil's order paper before it is taken: the
+Dáil order paper app (tools/ie_schedule.py, ie_schedule rows) prints "Motion
+re Referral to Joint Committee of Proposed approval by Dáil Éireann of the
+Protection of Young Persons (Employment in Food and Beverage Services Sector)
+Regulations 2026" and "Motion re Proposed approval by Dáil Éireann of ...".
+Each becomes a 'motion' step on its scheduled date (detail: "scheduled on the
+Dáil order paper: referral to committee" or "... approval"), joined by the
+instrument's exact title (folded) to an SI the gov docs read holds, else an
+instrument of its own keyed on that title; areas are the line's own. It is
+the schedule, not the outcome: the outcome is the division (above) when
+there is one. Only Dáil lines: the Seanad has no order paper app.
+
 WHAT IS NOT, and why (a gap, named in the coverage line):
   * LAYING AND ANNULMENT. The Oireachtas lists documents laid before each
     House on www.oireachtas.ie/en/publications/, which robots.txt disallows
@@ -140,9 +153,59 @@ def read_motions(conn, client, today, log):
                   "went to a division".format(len(insts) + len(joined)))
 
 
+SCHEDULED = re.compile(r"Motion\s+re\s+(?P<what>Referral to (?:the )?(?:Joint |Select )?Committee of )?"
+                       r"(?:the )?Proposed approval by D[áa]il [ÉE]ireann (?:of|for) (?:the )?(?P<title>.+?\b"
+                       r"(?:Regulations|Order|Rules|Scheme)\b[^()]*?\b(?:19|20)\d\d)\b", re.I)
+
+
+def build_scheduled(rows, known):
+    """{inst_id: instrument} from Dáil order paper lines naming an affirmative
+    instrument's motion; steps on `known` (isb) instruments are added there."""
+    out = {}
+    for r, m in ((r, m) for r in rows for m in SCHEDULED.finditer(r["text"] or "")):
+        if re.search(r"\bRegulation \(EU\)|\bDirective\b", m.group("title")):
+            continue
+        title = m.group("title").strip()
+        step = SL.step("motion", r["date"], house="Dáil",
+                       detail="scheduled on the Dáil order paper: {0}".format(
+                           "referral to committee of the motion for approval" if m.group("what")
+                           else "motion for approval"),
+                       url=r["url"])
+        target = known.get(fold(title))
+        if target is not None:
+            if step not in target["steps"]:
+                target["steps"].append(step)
+            continue
+        inst = out.get("orderpaper:" + fold(title))
+        if inst is None:
+            inst = SL.instrument("orderpaper", fold(title), title, "Statutory instrument (affirmative)", [],
+                                 areas=r["own_areas"], terms=r["matched_terms"], procedure=PROCEDURE)
+            out[inst["inst_id"]] = inst
+        inst["steps"].append(step)
+    return out
+
+
+def read_scheduled(conn, client, today, log):
+    try:
+        cur = conn.execute("SELECT date, text, url, own_areas, matched_terms FROM ie_schedule "
+                           "WHERE chamber='dail' AND text LIKE '%approval by D%'")
+        cols = [c[0] for c in cur.description]
+        rows = [dict(zip(cols, r)) for r in cur.fetchall()]
+    except Exception as exc:                                # noqa: BLE001
+        return SL.got([], gaps=["ie_schedule unreadable: {0}".format(str(exc)[:160])])
+    known = {fold(i["title"]): i for i in read(conn, client, today, log).instruments}
+    insts = build_scheduled(rows, known)
+    joined = [i for i in known.values() if any(s["step"] == "motion" and "order paper" in (s["detail"] or "")
+                                               for s in i["steps"])]
+    return SL.got(list(insts.values()) + joined, note="mirrored from ie_schedule: {0} instrument motion(s) "
+                  "on the Dáil order paper".format(len(insts) + len(joined)))
+
+
 SOURCES = (
     SL.Source(code="isb", name="Irish Statute Book SIs (mirrored from gov docs)",
               url="https://www.irishstatutebook.ie/eli/", read=read, procedure=PROCEDURE),
     SL.Source(code="motions", name="Oireachtas divisions on motions about instruments (mirrored)",
               url="https://api.oireachtas.ie/", read=read_motions, procedure=PROCEDURE),
+    SL.Source(code="orderpaper", name="Instrument motions scheduled on the Dáil order paper (mirrored)",
+              url="https://dailbusiness.oir.ie/", read=read_scheduled, procedure=PROCEDURE),
 )

@@ -17,10 +17,15 @@ jobs/us-weekly.sh runs `tools/country_agenda.py us` AFTER it.
     ('119/hr/4615'), joined to us_bills for areas and tier;
   * SENATE FLOOR: the next sitting the floor schedule names ("2026-10-20:
     Convene for a pro forma session at 3:00 p.m.") as a plenary point;
-  * THE HOUSE FLOOR LIST IS BY WEEK and never says which day a bill comes
-    up, so it is NOT put here under an invented date: the edition's adapter
-    (src/editions/us.py, timeline_extra) shows its bills as "Week of 19 Oct"
-    rows, and the sitting-days line says whether a list was posted.
+  * THE HOUSE FLOOR LIST IS BY WEEK; the Majority Leader's weekly schedule
+    dates most of its items (us_schedule.date, 20 October 2026), and the
+    edition's adapter (src/editions/us.py, timeline_extra) shows them as
+    dated rows ("Mon 14 Sep", "From Tue 15 Sep" for the balance of the week),
+    the rest as "Week of 19 Oct"; they are not repeated here. The Clerk's next
+    House sitting (us_schedule_weeks, source 'clerk') is a plenary point;
+  * THE SENATE FLOOR from the Congressional Record (20 October 2026): a
+    dated Senate floor row (us_schedule, kind 'floor', chamber 'senate',
+    with a date) is a plenary point with its bill as ref.
 
 Classification is src/agenda.py's (the shared taxonomy, config/
 watchlist-us.yaml by key) on each point's own words, plus the stored areas of
@@ -36,8 +41,9 @@ import re
 from src import agenda
 
 CC = "us"
-SOURCE = ("the House's committee calendar and the Senate's committee and floor schedules, "
-          "read by tools/us_schedule.py")
+SOURCE = ("the House's committee calendar, the Clerk's next sitting, the Senate's committee and "
+          "floor schedules and the Congressional Record's next Senate meeting, read by "
+          "tools/us_schedule.py")
 BILLS = ("us_bills", "bill_key", "title")
 FEED = "us-schedule"
 _NOTE_DATE = re.compile(r"^(\d{4}-\d{2}-\d{2}):\s*(.+)$")
@@ -80,6 +86,17 @@ def read_store(conn, today, days, log=print):
             points.append(agenda.point("senate-floor-" + mt.group(1), mt.group(1), mt.group(2),
                                        body="Senate floor", kind="plenary",
                                        url="https://www.senate.gov/legislative/schedule/floor_schedule.htm"))
+    for w in _rows(conn, "SELECT note FROM us_schedule_weeks WHERE chamber='house' AND source='clerk'") or []:
+        mt = _NOTE_DATE.match(w["note"] or "")
+        if mt and today <= mt.group(1) <= until:
+            points.append(agenda.point("house-floor-" + mt.group(1), mt.group(1), mt.group(2),
+                                       body="House floor", kind="plenary",
+                                       url="https://clerk.house.gov/FloorSummary"))
+    for r in _rows(conn, "SELECT * FROM us_schedule WHERE chamber='senate' AND kind='floor' AND "
+                         "date >= ? AND date <= ? AND status='listed'", (today, until)) or []:
+        points.append(agenda.point(r["sched_key"], r["date"], r["text"] or "Senate floor",
+                                   body="Senate floor", kind="plenary", refs=[r["bill_key"]],
+                                   url=r["doc_url"]))
     monday = datetime.date.fromisoformat(today)
     monday = (monday - datetime.timedelta(days=monday.weekday())).isoformat()
     refused = _rows(conn, "SELECT COUNT(*) AS n FROM us_schedule_weeks WHERE chamber='senate' AND "

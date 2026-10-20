@@ -97,8 +97,12 @@ python3 tools/country_agenda.py ca || echo "  [gap] the week-ahead agenda step f
 # Member intelligence (tools/member_intel.py ca, src/member_registers.py,
 # 19 October 2026): the Ethics Commissioner's public registry (disclosure
 # summaries, sponsored travel, gifts) for MPs, about 35 requests, never
-# archived (the summaries carry spouses' sections, skipped at parse time).
-# Before the profiles, which show it. A failure is a [gap] line.
+# archived (the summaries carry spouses' sections, skipped at parse time);
+# since 20 October 2026 also the Senate Ethics Officer's public disclosure
+# summaries for senators (each senator's latest PDF, read once: about 75 on
+# the first run within a 10-minute budget, then only new ones; scans and the
+# family members' section never read). Before the profiles, which show it. A
+# failure is a [gap] line.
 python3 tools/member_intel.py ca \
   || echo "  [gap] member-intel: ca not fully read; last week's rows kept"
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ca/

@@ -780,3 +780,15 @@ protection regulations for the Commission of Investigation into the
 Handling of Historical Child Sexual Abuse in Day and Boarding Schools
 (Minister for Education and Youth, notified 24 July 2026): area 6 at tier
 2 ("child sexual abuse"), below the gate for a made regulation.
+
+## The Dáil order paper app, amendment numbers (20 October 2026, branch `gaps-anglo`)
+
+- `tools/ie_schedule.py` now also reads `dailbusinessapi.oir.ie` (the Dáil's
+  order paper app): sitting days, bill numbers, the Business Committee's
+  Thursday slots about five weeks ahead and the resumption date.
+- `src/amendtext_ie.py` tells a section's several amendment votes apart by
+  the nested divisions and the amendments moved and disposed of before
+  each: 19 of the 42 gaps read.
+- Affirmative SI motions on the order paper are a secondary legislation
+  step (source `orderpaper`). Laying stays unreadable (robots.txt).
+  Details: docs/country-parity-handover.md, last section.
