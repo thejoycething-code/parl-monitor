@@ -64,8 +64,10 @@ def store():
 
 
 def run(conn, client, acts_watch=None):
+    # The Register's and the Handbook's half; HouseLive (20 October 2026) is
+    # tested in tests/test_gaps_anglo.py.
     return aus.run(conn, client, TODAY, tax=TAX, log=lambda *_: None,
-                   acts_watch=acts_watch if acts_watch is not None else {})
+                   acts_watch=acts_watch if acts_watch is not None else {}, houselive=False)
 
 
 class ParsingTests(unittest.TestCase):

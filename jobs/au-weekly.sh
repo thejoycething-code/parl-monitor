@@ -83,7 +83,10 @@ if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
 fi
 
 # The week ahead (tools/au_schedule.py): the Register's open-for-disallowance
-# list and the Handbook's Parliaments, a few requests, about 20 seconds. After
+# list and the Handbook's Parliaments, and (20 October 2026) the House's own
+# calendar, Daily Program and Notice Paper from HouseLive (live.reps.gov.au,
+# robots.txt asked) into au_sitting_days and country_agenda (cc='au'): a few
+# requests, under a minute. After
 # the collector, because an instrument joins its enabling Act's bill through
 # au_bills. A failure is a gap, never a lost edition: the edition then says
 # when the week ahead was last read, or that it never was.

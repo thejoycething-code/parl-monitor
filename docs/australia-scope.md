@@ -818,3 +818,17 @@ Paper 1" and "In-home aged care consultations" (closes 14 December 2026)
 are all outside the taxonomy as it stands. As the phase 1 finding said,
 the shared taxonomy mostly misses Australian wording; the proposed
 Australian vocabulary above is the lever.
+
+## Routes around the APH block (20 October 2026, branch `gaps-anglo`)
+
+- **The House's own calendar and business: HouseLive** (`live.reps.gov.au`,
+  robots.txt a 404): the year's sitting days into `au_sitting_days`
+  (`houselive-calendar`), the Daily Program and Notice Paper into
+  `country_agenda` cc `au` (`src/agendas/au.py`), read by
+  `tools/au_schedule.py`. The Senate has no equivalent: its days remain the
+  disallowance clocks'.
+- **Amendments moved on another day**: joined by bill ID and the named
+  mover (`src/amendtext_au.py`): 62 of 385.
+- Not found anywhere else: the registers of interests, Questions on Notice,
+  the Senate Disallowance Alert, the Senate Notice Paper. Details:
+  docs/country-parity-handover.md, last section.
