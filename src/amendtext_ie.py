@@ -58,6 +58,28 @@ instruction "To insert after 'calls on the Government to' the following:
 ...") is its own purpose, from its opening (amendtext.PURPOSE_CHARS; for a
 substitution, the opening of the words it substitutes).
 
+SEVERAL AMENDMENTS IN ONE SECTION (20 October 2026). A Committee or Report
+Stage section moves amendment after amendment and the division's subject
+says only "Amendment put:", never which. 42 votes were gaps on 19 October,
+27 of them sections holding two or more amendments. The record itself says
+which, by the Oireachtas's own amendment numbers, when the section holds ONE
+division: each amendment is moved ("I move amendment No. 9:", "Tairgim leasú
+Uimh. 9:") and then disposed of in a summary ("Amendment put and declared
+lost.", "Amendment No. 4 not moved.", "Aontaíodh an leasú.", "Níor tairgeadh
+leasú Uimh. 6."); the one the division is on is the LAST amendment moved in
+the section that no summary disposed of (measured on the Residential
+Tenancies Bill's committee stage, 11 February 2026: No. 2 debated with 7 and
+8, 7 and 8 put and lost, No. 9 moved, "Question put.", the division). Its
+words are the mover's "I move amendment No. 9:" paragraphs when printed,
+else the numbered amendment list for that bill, House and stage (the
+section names both: refersTo="#bill.2026.11.dail.3_sub"), listed by the
+documented API (api.oireachtas.ie/v1/legislation?bill_no=&bill_year=:
+amendmentLists, the latest numbered list of that stage dated on or before
+the vote) as a PDF on data.oireachtas.ie, read with pypdf ("9. In page 5,
+... —Mover."). A section holding two or more divisions of the store is left
+a gap: which division took which amendment is not printed in the section,
+and it is not guessed from their order.
+
 Applied to ie_divisions: areas, matched_terms, tier AND own_areas (union),
 because src/ie_profiles.listed_areas places an amendment vote's member on an
 area only when that area is in the division's own_areas.
@@ -82,7 +104,7 @@ _MOTION_VOTE = re.compile(r"^Question (?:again )?put", re.I)
 _AS_AMENDED = re.compile(r"\bas amended\b", re.I)
 
 _MOVE_MOTION = re.compile(r"^I move\s*:?\s*$|^I move:\s*(?=That\b)", re.I)
-_MOVE_AMENDMENT = re.compile(r"^I move (?:the following )?amendments? No", re.I)
+_MOVE_AMENDMENT = re.compile(r"^(?:I move (?:the following )?amendments? No|Tairgim leasú (?:Uimh|uimhir))", re.I)
 _MOVED_MOTION = re.compile(r"^The following motion was moved\b", re.I)
 _MOVED_AMENDMENT = re.compile(r"^(?:Debates? resumed on amendment|The following amendments?\b(?: No\.? ?\d+)?"
                               r"(?: to amendment No\.? ?\d+)? (?:was|were) moved)\b", re.I)
@@ -90,6 +112,20 @@ _PROCEDURAL = re.compile(r"^(?:Debates? resumed|Amendment put|Question put|Quest
                          r"The Seanad divided|Sitting suspended|Debate adjourned|Amendment declared|"
                          r"Question declared|Cuireadh|Rinneadh|Atógadh|[-–—]\s*\((?:Deputy|Senator|Minister)\b)", re.I)
 _NUMBER = re.compile(r"amendment\s+No\.?\s*(\d+)", re.I)
+# The amendment moved, in English or Irish ("Tairgim leasú Uimh. 9:").
+_MOVED_NO = re.compile(r"^(?:I move (?:the following )?amendment No\.?|Tairgim leasú (?:Uimh\.?|uimhir))\s*(\d+)", re.I)
+# A summary that disposes of an amendment without a division of the store:
+# put and declared, agreed, not moved, withdrawn (English and Irish).
+_DISPOSED = re.compile(r"^(?:Amendments?\b.{0,80}?\b(?:declared (?:lost|carried)|agreed to|not moved|withdrawn)|"
+                       r"Aontaíodh an leasú|Níor tairgeadh leasú|Cuireadh an leasú agus|"
+                       r"Faisnéiseadh go rabhthas|Tarraingíodh siar|Leasú,? le cead,? tarraingthe)", re.I)
+# The Clerk's reprint of an amendment moved earlier ("Debate resumed on
+# amendment No. 15:", "Government amendment No. 45:").
+_SUMMARY_MOVED = re.compile(r"^(?:Debates? resumed on|Government) amendment No\.?\s*(\d+)", re.I)
+_SECTION_BILL = re.compile(r"#bill\.(\d{4})\.(\d+)\.(dail|seanad)\.(\d+)")
+LEGISLATION = "https://api.oireachtas.ie/v1/legislation?bill_no={0}&bill_year={1}&limit=1"
+_LIST_HEADER = re.compile(r"^\[No\. \d+ of \d{4}\]\s*\[[^\]]*\]\s*$")
+_LIST_ITEM = re.compile(r"^(\d{1,3})\.\s+(\S.*)$")
 _TO_AMENDMENT = re.compile(r"amendment\s+No\.?\s*\d+\s+to\s+amendment", re.I)
 _SUBSTITUTE_ALL = re.compile(r"^\W*To delete all words after\b.{0,40}?\band substitute\b", re.I | re.S)
 _SUBSTITUTE_HEAD = re.compile(r"^\W*To delete all words (?:after|from)\b.{0,300}?\bsubstitute(?: the following)?\s*:?\s*[\"\u201c]?",
@@ -128,7 +164,12 @@ def section_items(raw, section_id):
     for el in target:
         tag = _strip(el.tag)
         if tag == "debateSection":
-            continue                      # a child section is its own record
+            # A child section is its own record; a division nested in the
+            # section is kept as a marker, in its place (20 October 2026).
+            if el.get("name") == "division":
+                head = next((_text(c) for c in el if _strip(c.tag) == "summary"), "")
+                out.append(("division", ("", None), head))
+            continue
         if tag == "speech":
             speech_no += 1
             for p in el:
@@ -139,6 +180,68 @@ def section_items(raw, section_id):
         elif tag in ("voting", "division"):
             out.append(("voting", ("", None), ""))
     return out
+
+
+def section_bill(raw, section_id):
+    """(year, number, house, stage) the section's refersTo names, or None."""
+    root = ET.fromstring(raw)
+    for el in root.iter():
+        if _strip(el.tag) == "debateSection" and el.get("eId") == section_id:
+            m = _SECTION_BILL.search(el.get("refersTo") or "")
+            return (m.group(1), m.group(2), m.group(3), m.group(4)) if m else None
+    return None
+
+
+def put_numbers(items):
+    """(numbers, end): for each division nested in the section, in order, the
+    amendment it was on (the last moved that no summary or earlier division
+    disposed of; None when none stood), and the amendment left standing at
+    the section's end (module docstring)."""
+    last, out = None, []
+    for kind, (_cls, _speech), text in items:
+        if kind == "p":
+            m = _MOVED_NO.match(text)
+            if m:
+                last = (m.group(1), bool(_TO_AMENDMENT.search(text[:120])))
+        elif kind == "summary" and _SUMMARY_MOVED.match(text):
+            m = _SUMMARY_MOVED.match(text)
+            last = (m.group(1), bool(_TO_AMENDMENT.search(text[:120])))
+        elif kind == "summary" and last and _DISPOSED.match(text):
+            last = None
+        elif kind == "division":
+            out.append((last, text))
+            last = None
+    return out, last
+
+
+def put_number(items):
+    """The amendment number standing at the end of a section with no nested division."""
+    end = put_numbers(items)[1]
+    return end[0] if end else None
+
+
+def parse_numbered_list(text):
+    """A numbered amendment list's text (pypdf) -> {number: words}. An item
+    starts with 'N. ' after the 'Amendments' head or after the previous
+    item's mover line ('—Mover.'); the running page header is dropped."""
+    out, cur, ready = {}, None, False
+    for line in (text or "").splitlines():
+        line = " ".join(line.split())
+        if not line or _LIST_HEADER.match(line):
+            continue
+        if line in ("Amendments", "Leasuithe") and not out:
+            ready = True
+            continue
+        m = _LIST_ITEM.match(line)
+        if m and ready and (cur is None or int(m.group(1)) > int(cur)):
+            cur, ready = m.group(1), False
+            out[cur] = [m.group(2)]
+            continue
+        if cur is not None:
+            out[cur].append(line)
+            if line.startswith(("—", "-")) and line.endswith("."):
+                ready = True
+    return {n: " ".join(v).strip() for n, v in out.items()}
 
 
 def blocks(items):
@@ -163,7 +266,7 @@ def blocks(items):
             start = "motion"
         if start:
             close()
-            num = _NUMBER.search(text)
+            num = _NUMBER.search(text) or re.search(r"leasú (?:Uimh\.?|uimhir)\s*(\d+)", text, re.I)
             cur = {"kind": start, "number": num.group(1) if num else None,
                    "to_amendment": bool(_TO_AMENDMENT.search(text)), "lines": [], "head": text,
                    "source": kind, "speech": speech}
@@ -195,6 +298,8 @@ class IrelandReader(amendtext.Reader):
         self._tax = None
         self._records = {}
         self._carried = {}
+        self._per_section = {}
+        self._lists = {}
 
     def taxonomy(self):
         if self._tax is None:
@@ -213,7 +318,11 @@ class IrelandReader(amendtext.Reader):
             "outcome, amendment_text, areas FROM ie_divisions WHERE chamber IN ('dail', 'seanad') "
             "ORDER BY date DESC, division_key").fetchall()
         self._carried = {}
+        self._per_section = {}
         for r in rows:
+            self._per_section.setdefault((r[5], r[6]), []).append((_vote_no(r[3]), r[0], r[7] or ""))
+        for v in self._per_section.values():
+            v.sort()
             if _AMENDMENT_VOTE.match(r[7] or "") and (r[8] or "").lower() == "carried":
                 self._carried.setdefault((r[5], r[6]), []).append(r[0])
         out = []
@@ -269,6 +378,10 @@ class IrelandReader(amendtext.Reader):
             if num:
                 pick = [b for b in pick if b["number"] == num.group(1)]
             pick = _distinct(pick)
+            if len(pick) != 1 and not num and not want_sub:
+                found = self._by_number(row, raw, items, amends, public)
+                if found is not None:
+                    return Lookup_ok(refs, found) if not isinstance(found, amendtext.Lookup) else found
             if len(pick) != 1:
                 return amendtext.unreadable(refs, "{0}: {1} {2} in {3}; which was put is not said".format(
                     row["key"], len(pick), "amendment to an amendment" if want_sub else "amendment",
@@ -291,6 +404,82 @@ class IrelandReader(amendtext.Reader):
             return amendtext.Lookup("ok", refs=refs, texts=[self._entry(main[0], public)])
         return amendtext.Lookup("ok", refs=refs, texts=[self._entry(motions[0], public),
                                                         self._entry(main[0], public)])
+
+    def _by_number(self, row, raw, items, amends, public):
+        """The section's one division, by the amendment number the record
+        leaves standing (module docstring). An entry, an unreadable Lookup
+        naming why, or None when the record does not settle it."""
+        votes = self._per_section.get((row["debate_uri"], row["debate_section"]), [])
+        marks, end = put_numbers(items)
+        if marks:
+            # Each division nested in the section, in order, is a vote of the
+            # store pointing at it, in vote order: only when the counts agree
+            # and the k-th division is itself an amendment put.
+            keys = [k for _n, k, _s in votes]
+            if len(marks) != len(votes) or row["key"] not in keys:
+                return None
+            number, head = marks[keys.index(row["key"])]
+            if not _AMENDMENT_VOTE.match(head or ""):
+                return None
+        elif len(votes) == 1:
+            number = end
+        else:
+            return None
+        if number is None:
+            return None
+        number, to_amendment = number
+        if to_amendment:
+            # An amendment to an amendment, put as "Amendment put:": its own
+            # words only when printed in the section; never from a list.
+            moved = [b for b in amends if b["number"] == number and b["to_amendment"] and b["text"]]
+            if len(_distinct(moved)) == 1:
+                return self._entry(moved[0], public)
+            return None
+        moved = [b for b in amends if b["number"] == number and not b["to_amendment"] and b["text"]]
+        if len(_distinct(moved)) == 1:
+            return self._entry(moved[0], public)
+        bill = section_bill(raw, row["debate_section"])
+        if bill is None:
+            return amendtext.unreadable([row["debate_uri"], row["debate_section"]],
+                                        "{0}: amendment No. {1} was put, but the section names no bill to read "
+                                        "its amendment list".format(row["key"], number))
+        words, url = self._listed(bill, number, row.get("date"))
+        if not words:
+            return amendtext.unreadable([row["debate_uri"], row["debate_section"]],
+                                        "{0}: amendment No. {1} was put; its words are neither in the debate nor "
+                                        "in a numbered list of bill {2}/{3} ({4} stage {5}) read here".format(
+                                            row["key"], number, bill[0], bill[1], bill[2], bill[3]))
+        return self._entry({"kind": "amendment", "number": number, "to_amendment": False,
+                            "text": re.sub(r"\s*[—-][^—]{2,200}\.$", "", words)}, url)
+
+    def _listed(self, bill, number, date):
+        """(words, PDF url) of amendment `number` in the latest numbered list
+        of the bill's stage in that House dated on or before `date`."""
+        year, no, house, stage = bill
+        key = (year, no, house, stage, date)
+        if key not in self._lists:
+            got = ({}, None)
+            try:
+                payload = self.client.get_json(LEGISLATION.format(no, year), FEED,
+                                               "legislation-{0}-{1}".format(year, no))
+                lists = []
+                for res in payload.get("results") or []:
+                    for a in (res.get("bill") or {}).get("amendmentLists") or []:
+                        a = a.get("amendmentList") or {}
+                        uri = ((a.get("formats") or {}).get("pdf") or {}).get("uri")
+                        if (uri and str(a.get("stageNo")) == stage and "/{0}/".format(house) in uri
+                                and "numberedList" in uri and (not date or (a.get("date") or "") <= date)):
+                            lists.append((a.get("date") or "", uri))
+                if lists:
+                    from src.member_registers import pdf_text
+                    uri = sorted(lists)[-1][1]
+                    got = (parse_numbered_list(pdf_text(self.client.get_bytes(
+                        uri, FEED, "amendment-list-{0}-{1}".format(year, no), archive=False))), uri)
+            except Exception:                           # noqa: BLE001 - a gap, said by the caller
+                got = ({}, None)
+            self._lists[key] = got
+        found, url = self._lists[key]
+        return found.get(str(number)), url
 
     def _entry(self, block, url):
         text = block["text"]
@@ -326,6 +515,15 @@ def _distinct(blocks_):
             seen.add(key)
             out.append(b)
     return out
+
+
+def _vote_no(vote_id):
+    m = re.search(r"(\d+)$", vote_id or "")
+    return int(m.group(1)) if m else 0
+
+
+def Lookup_ok(refs, entry):
+    return amendtext.Lookup("ok", refs=refs, texts=[entry])
 
 
 def make_reader(client):

@@ -529,7 +529,31 @@ def render_coming_up(conn, today, names):
             else:
                 out.append("**{0}.** No business posted for these days.".format(label))
         out.append("")
+    later = further_ahead(conn, c["last"])
+    if later:
+        # 20 October 2026: the Business Committee's Thursday-evening slots,
+        # about five weeks ahead (tools/ie_schedule.py, the Dáil order paper app).
+        out.append("**Further ahead (Dáil, Business Committee).** Business already allotted "
+                   "past these days, as the order paper app prints it; a bill named without its "
+                   "number is not joined to the bill.")
+        out += ["- **{0}**: {1}.{2}".format(r["date"], clip(r["text"], 160).rstrip("."),
+                                             " *On our ground.*" if visible(r["bill_areas"]) or
+                                             visible(r["own_areas"]) else "")
+                for r in later]
+        out.append("")
     return out
+
+
+def further_ahead(conn, last, limit=12):
+    """Dáil lines dated after the Coming up window (the Business Committee's
+    Thursday slots): [] when there are none or the table is missing."""
+    if not _table(conn, "ie_schedule"):
+        return []
+    conn.row_factory = sqlite3.Row
+    return conn.execute(
+        "SELECT s.*, b.areas AS bill_areas FROM ie_schedule s LEFT JOIN ie_bills b "
+        "ON b.bill_key = s.bill_key WHERE s.chamber = 'dail' AND s.date > ? "
+        "ORDER BY s.date, s.item_key LIMIT ?", (last, limit)).fetchall()
 
 
 def coming_up_dm(conn, today):
