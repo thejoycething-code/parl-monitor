@@ -101,7 +101,31 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS pa_agenda_items_ficha ON pa_agenda_items (ficha)",
 )
 
-TABLES = ("pa_members", "pa_bills", "pa_bill_stages", "pa_agenda", "pa_agenda_items")
+# The plenary's vote tallies as its actas print them (20 October 2026, branch
+# gaps-latam): written only by tools/pa_tallies.py, from Legispan's plenary
+# actas. The Asamblea votes electronically and publishes only the totals,
+# which the Secretario General reads aloud and the acta prints; there are no
+# member positions. One row per tally read out, in the acta's order.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS pa_tallies (
+        acta_id      TEXT NOT NULL,       -- Legispan record id
+        seq          INTEGER NOT NULL,    -- the tally's order in the acta
+        acta         TEXT,                -- '2026_8_19_A_PLENO'
+        date         TEXT,                -- the sitting's date, ISO
+        favor        INTEGER,
+        contra       INTEGER,
+        abstencion   INTEGER,
+        proyecto     INTEGER,             -- the Proyecto de Ley the acta names last before the tally
+        stage        TEXT,                -- 'primer' / 'segundo' / 'tercer' debate, when named
+        ficha        INTEGER,             -- pa_bills.ficha of that proyecto in the current term
+        snippet      TEXT,                -- the acta's words around the tally
+        url          TEXT,                -- the acta's PDF
+        first_seen   TEXT,
+        PRIMARY KEY (acta_id, seq)
+    )""",
+)
+
+TABLES = ("pa_members", "pa_bills", "pa_bill_stages", "pa_agenda", "pa_agenda_items", "pa_tallies")
 
 
 def ensure_schema(conn):
