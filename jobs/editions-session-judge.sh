@@ -147,12 +147,17 @@ else
   # English lines the UK home and edition carry, for the countdown editions,
   # Germany and Canada: a row's why-line, a key question's two-sentence
   # summary, a speech's "what they argued" (the 5CA card). A budget of their
-  # own (COUNTRY_WHYLINES_MAX, 60 a week, 20 to a session), after the scores
+  # own (COUNTRY_WHYLINES_MAX, 200 a week, 20 to a session), after the scores
   # and meanings so they never starve the editions' own judge; before the
   # rewrite, so this week's editions carry them, and well before the Monday
   # publish (04:00), which draws the country home pages from those editions.
+  # 200, not 60 (20 October 2026): the editions show 60 to 77 new items a
+  # week (measured on store 75ab9c3204e0, Sundays 27 September to 18 October)
+  # and 198 were pending, so 60 never caught up. session_judge.sh stops when
+  # the queue is empty, so a normal week is three or four sessions of 20; the
+  # cap only bounds a backlog week (ten sessions at most). docs/mac-mini.md.
   SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import country_whylines; print(country_whylines.PROMPT)')" \
-    bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-60}" 20 || rc=1
+    bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-200}" 20 || rc=1
 fi
 
 if [ -z "$gap" ]; then
