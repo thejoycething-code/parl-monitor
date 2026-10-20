@@ -341,10 +341,12 @@ class Australia(unittest.TestCase):
                                                                  log=lambda *_: None)])
 
     def test_the_job_rewrites_the_australian_edition_after_its_lines(self):
+        # Australia and (20 October 2026) Canada: one loop over both monitors.
         text = open(os.path.join(ROOT, "jobs", "editions-session-judge.sh"), encoding="utf-8").read()
         lines = text.index("tools/country_whylines.py \"${COUNTRY_WHYLINES_MAX:-200}\"")
-        wrote = text.index("python3 tools/country_whylines.py --wrote au")
-        rewrite = text.index("python3 tools/au_monitor.py --edition --date \"$LATEST\"")
+        self.assertIn("for cc in au ca; do", text)
+        wrote = text.index("python3 tools/country_whylines.py --wrote \"$cc\"")
+        rewrite = text.index("python3 tools/${cc}_monitor.py --edition --date \"$LATEST\"")
         self.assertLess(lines, wrote)
         self.assertLess(wrote, rewrite)
         self.assertLess(rewrite, text.index("tools/db_state.py --push"))
