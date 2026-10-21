@@ -62,7 +62,7 @@ RUNS = "regional_agenda_runs"
 TBA = "to be announced"
 
 COUNTRIES = ("de", "at", "ch", "be", "ca", "au", "us", "es", "it", "br", "mx",
-             "pe", "pl", "ar")
+             "pe", "pl", "ar", "pt")
 
 
 # --- what a source module declares ------------------------------------------

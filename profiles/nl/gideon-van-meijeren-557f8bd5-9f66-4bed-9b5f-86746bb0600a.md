@@ -1,6 +1,6 @@
 # Gideon van Meijeren
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** FVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `557f8bd5-9f66-4bed-9b5f-86746bb0600a`
@@ -12,11 +12,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: FVD (31 March 2021 to now).
 
-## Votes on our ground (694)
+## Votes on our ground (717)
 
-Recorded positions (21): “Voor” 11, “Tegen” 9, “Niet deelgenomen” 1.
-DERIVED positions (673, from the group's vote, X5; not recorded per member): “Voor” 365, “Tegen” 299, “Niet deelgenomen” 9.
-By area (every vote): abortion: “Tegen” 30, “Voor” 26, “Niet deelgenomen” 9; assisted dying: “Voor” 31, “Tegen” 8; gender medicine and children: “Tegen” 12, “Voor” 7; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Tegen” 58, “Voor” 26, “Niet deelgenomen” 1; parental rights and education: “Tegen” 43, “Voor” 37; free speech and civil liberties: “Voor” 60, “Tegen” 47; religious freedom: “Tegen” 58, “Voor” 25; marriage and family: “Voor” 53, “Tegen” 26; surrogacy and embryology: “Voor” 39, “Tegen” 8; prostitution and trafficking: “Voor” 78, “Tegen” 42; organ donation: “Voor” 7, “Tegen” 1.
+Recorded positions (22): “Voor” 12, “Tegen” 9, “Niet deelgenomen” 1.
+DERIVED positions (695, from the group's vote, X5; not recorded per member): “Voor” 377, “Tegen” 309, “Niet deelgenomen” 9.
+By area (every vote): abortion: “Tegen” 31, “Voor” 26, “Niet deelgenomen” 9; assisted dying: “Voor” 31, “Tegen” 8; gender medicine and children: “Tegen” 12, “Voor” 7; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Tegen” 59, “Voor” 27, “Niet deelgenomen” 1; parental rights and education: “Tegen” 44, “Voor” 39; free speech and civil liberties: “Voor” 63, “Tegen” 53; religious freedom: “Tegen” 58, “Voor” 27; marriage and family: “Voor” 54, “Tegen” 26; surrogacy and embryology: “Voor” 39, “Tegen” 8; prostitution and trafficking: “Voor” 83, “Tegen” 45; organ donation: “Voor” 7, “Tegen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +45,7 @@ The latest 20:
 | 6 Oct 2026 | Voor (DERIVED) | FVD (group's vote on the day, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Voor (DERIVED) | FVD (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: to adopt a motion stating that, for some children, home education is the most suitable form of education, in the debate on inclusive education (read by the free session judge) | parental rights and education, tier 1 |
 
-674 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+697 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 

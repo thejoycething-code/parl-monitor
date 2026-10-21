@@ -1,6 +1,6 @@
 # Richardson, S.M.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `306ecdd8-bc7c-4311-aaf0-ccc29222313f`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (6 September 2022 to 27 October 2022); VVD (1 November 2022 to 27 November 2022); VVD (5 September 2023 to 5 December 2023); VVD (4 June 2025 to 11 November 2025).
 
-## Votes on our ground (144)
+## Votes on our ground (147)
 
 Recorded positions (2): “Tegen” 2.
-DERIVED positions (142, from the group's vote, X5; not recorded per member): “Voor” 76, “Tegen” 66.
-By area (every vote): abortion: “Tegen” 13, “Voor” 4; assisted dying: “Tegen” 9, “Voor” 6; gender medicine and children: “Voor” 2, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 20, “Tegen” 8; parental rights and education: “Voor” 5, “Tegen” 2; free speech and civil liberties: “Tegen” 7, “Voor” 7; religious freedom: “Tegen” 7, “Voor” 7; marriage and family: “Voor” 8, “Tegen” 7; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Voor” 21, “Tegen” 17.
+DERIVED positions (145, from the group's vote, X5; not recorded per member): “Voor” 79, “Tegen” 66.
+By area (every vote): abortion: “Tegen” 13, “Voor” 4; assisted dying: “Tegen” 9, “Voor” 6; gender medicine and children: “Voor” 2, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 20, “Tegen” 8; parental rights and education: “Voor” 6, “Tegen” 2; free speech and civil liberties: “Voor” 8, “Tegen” 7; religious freedom: “Tegen” 7, “Voor” 7; marriage and family: “Voor” 8, “Tegen” 7; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Voor” 22, “Tegen” 17.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +46,7 @@ The latest 20:
 | 30 Sep 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Wijen-Nass over een aanzienlijk hogere strafmaat voor huwelijken onder dwang](https://www.tweedekamer.nl/zoeken?qry=2025Z17521) | sex-based rights, marriage and family, tier 2 |
 | 30 Sep 2025 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Meijeren over onderzoeken welke motieven ten grondslag liggen aan moord- en doodslagzaken in Nederland](https://www.tweedekamer.nl/zoeken?qry=2025Z17520) · bill's areas | sex-based rights, tier 2 |
 
-124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (5)
 

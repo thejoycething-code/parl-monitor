@@ -132,7 +132,25 @@ FAMILY = re.compile(
     r"conjointe?s?|conjoints? de fait|époux|épouses?|"
     r"(?:mon|ma|mes|son|sa|ses|notre|nos|leurs?|feue?)\s+(?:fils|filles?|enfants?|père|mère|parents|"
     r"frères?|s(?:œ|oe)urs?|petits?-enfants?|grand-(?:père|mère)|famille)|"
-    r"membres? de (?:ma|la|sa) famille)\b", re.I)
+    r"membres? de (?:ma|la|sa) famille|"
+    # Portuguese, Spanish, Italian, German, Dutch and Croatian (21 October
+    # 2026, branch registers-groups: the registers of Brazil, Portugal,
+    # Argentina, Belgium and the European Parliament). A bare word for
+    # father or mother is not here ('Padre Cícero' is a town), only with a
+    # possessive; a spouse or a partner in the family sense is named outright.
+    r"c[ôo]njuges?|c[óo]nyuges?|coniuge|esposas?|esposos?|marido|moglie|marito|"
+    r"companheir[oa]s?|conviviente|convivente|uni[ãa]o est[áa]vel|uni[óo]n convivencial|"
+    r"grupo familiar|"
+    r"(?:meu|minha|meus|minhas|seu|sua|seus|suas|mi|mis|su|sus|mio|mia|miei|mie)\s+"
+    r"(?:filh[oa]s?|hij[oa]s?|figli[oa]?|figlie|pai|m[ãa]e|padre|madre|pap[aá]|mam[aá]|"
+    r"irm[ãa]os?|irm[ãa]s?|herman[oa]s?|fratell[oi]|sorell[ae]|net[oa]s?|niet[oa]s?|"
+    r"famil(?:ia|ía)|genitori|padres|pais)|"
+    r"filh[oa]s? menor(?:es)?|hij[oa]s? menor(?:es)?|"
+    r"ehefrau|ehemann|ehegatt(?:e|in)|ehepartner(?:in)?|lebenspartner(?:in)?|"
+    r"(?:meine[rsmn]?|seine[rsmn]?|ihre[rsmn]?)\s+(?:frau|mann|kinder|sohn|tochter|eltern|"
+    r"mutter|vater|bruder|schwester|familie)|"
+    r"echtgeno(?:ot|te)|"
+    r"supruga|suprug|bračn(?:i|og|om) drug\w*|izvanbračn\w*)\b", re.I)
 
 
 def family_entry(text):
@@ -716,3 +734,652 @@ def fetch_ca(conn, client, today, log=print, **_):
     except Exception as exc:                              # noqa: BLE001 - the House's rows still stand
         log("  [gap] ca: the Senate Ethics Officer's registry: {0}".format(str(exc)[:160]))
     return out
+
+
+# --- UK-parity package 6 (21 October 2026, branch registers-groups) -----------------
+#
+# Registers of interests for five more editions, each the parliament's (or the
+# state body's) own open publication, the member's own entries only, the
+# family rule applied before a row exists (family_entry above, extended the
+# same day to Portuguese, Spanish, Italian, German, Dutch and Croatian words).
+#
+# EUROPEAN PARLIAMENT (source 'eu-dci'). The Members' Declarations of private
+# interests (the DPI, Rule 11 and Annex I of the Rules of Procedure) are only on
+# www.europarl.europa.eu, which answers every program, robots.txt included,
+# with an AWS WAF challenge: never fetched, never worked around (the same
+# wall as docs/robots-runtime.md records for the committee agendas). What the
+# Parliament publishes as open data is the other declaration of the Code of
+# Conduct (Article 3): a Member's declaration of awareness of a conflict of
+# interest, made as rapporteur, shadow rapporteur, chair or delegation
+# officer, with the conflict described in the Member's own words. The EP Open
+# Data API (data.europarl.europa.eu/api/v2/, a documented API, exempt in
+# robots_guard.DOCUMENTED_APIS) serves them as /meps-declarations with
+# filter-output=awareness-of-conflict: 39 declared conflicts in the 10th term
+# on 21 October 2026 (of about 9,000 declarations, nearly all "no conflict").
+# One row per declared conflict: the description verbatim as `text`, the
+# capacity (role, body, file) as `role`, the date, and the PDF's address on
+# data.europarl.europa.eu as `url`. Keyed by the EP's own person id, which is
+# eu_meps.person_id. The EU edition has no member profiles yet: the rows are
+# collected and counted, shown when profiles come.
+#
+# PORTUGAL (source 'pt-ofertas'). The Assembleia's Registo de Interesses page
+# for each deputy says "Registo de interesses disponível em breve" for the
+# XVII legislature (21 October 2026: the declarations moved to the Entidade
+# para a Transparência under Lei 52/2019, which has no open register yet): a
+# gap until it is published. What the Assembleia does publish is the Registo
+# de Ofertas, Deslocações e Hospitalidades (Código de Conduta dos Deputados,
+# 2019): gifts over 150 euros, travel and hospitality offered to a deputy,
+# each with its description, value, offerer, date and what became of it. The
+# list page (ROfertasDHList.aspx) links each deputy with an entry this
+# legislature (10 on 21 October 2026), one page each (RDH.aspx?BID=<cad_id>),
+# 11 requests; parlamento.pt has no robots.txt (a 404: no rules), asked at
+# run time through the guard. Keyed by BID, which is pt_members.cad_id.
+#
+# BELGIUM (source 'be-mandaten'). Belgian members file a list of mandates,
+# offices and professions with the Court of Audit each year (laws of 2 May
+# 1995 and 26 June 2004; the asset declaration is sealed and never published).
+# Since the 2023 publication the Court publishes the lists on its own site,
+# not in the Moniteur (whose listing paths robots.txt disallows): one PDF of
+# every declarant, alphabetical (www.ccrek.be/nl/mandaten/publicaties links
+# it; 20260213_Mandatory2024.pdf, 91 MB, 4,389 pages, the mandates of 2024).
+# Each mandate is a line of five columns (institution, function, from, to,
+# remuneration as an amount or a band), read with pypdf's layout mode, which
+# keeps the columns where the header puts them. Only the Chamber's current
+# members are kept (be_members, by the printed "Surname Firstname"): about 150
+# of some 11,000 declarants. A list names no relative (it is the declarant's
+# own offices). The file is read once per publication: a run that finds the
+# same PDF linked keeps the rows it read (by URL), so a week costs one
+# request; a new year's PDF is read in about four and a half minutes. (So a
+# change to the parser reaches the store with the next publication, or when
+# the source's rows are deleted; Argentina's files are kept the same way.)
+#
+# BRAZIL (source 'br-tse-bens'). The Câmara does not publish its members'
+# asset declarations; the Tribunal Superior Eleitoral publishes every
+# candidate's declared assets (bem_candidato_<year>.zip, Lei 9.504/97 art.
+# 11 §1 IV) and the candidates (consulta_cand_<year>.zip) as open data on
+# cdn.tse.jus.br (no robots.txt: a 404, no rules; dadosabertos.tse.jus.br's
+# own API is disallowed and not used). The 2022 general election's files
+# (5 MB and 4 MB) are read; candidates for federal deputy and senator are
+# matched to br_members in office by their ballot name and state (unique
+# matches only), and each declared asset is a row: the TSE's type as
+# `category`, the description verbatim as `text`, the value as `paid`. The
+# candidate file's personal fields (CPF, voter number, e-mail) are never read
+# into a row. An asset described as held with a spouse is dropped whole (the
+# family rule). Senators elected in 2018 have 2018 declarations, not read.
+#
+# ARGENTINA (source 'ar-ddjj'). National legislators' Declaraciones Juradas
+# Patrimoniales Integrales are public (Ley 25.188 as amended by Ley 26.857);
+# the Senate's own page lists who filed and points to the Oficina
+# Anticorrupción, which publishes the public part as open data on
+# datos.jus.gob.ar (robots.txt: Crawl-delay 10, /api/ disallowed, the dataset
+# pages and downloads allowed). Two consolidated files of the latest year are
+# read (21 October 2026: 2024, consolidated 22 December 2025): the
+# declarations (totals of assets, debts and income) and their assets
+# (bienes). The dataset's third file, the declarant's family group
+# (grupo-familiar), is NEVER downloaded: a link naming "familiar" is refused
+# by fam_link(). Rows are kept for national senators and deputies (cargo and
+# organismo); senators are matched to ar_members (Senate roster) by name.
+# Deputies keep their printed name: the Chamber's roster is read only on the
+# Mini (hcdn.gob.ar), so they resolve when it is in the store. CUITs are never
+# stored. www.hcdn.gob.ar and datos.hcdn.gob.ar are never fetched here.
+#
+# NOT BUILT, and why (21 October 2026):
+#   * Italy: the Camera publishes each deputy's patrimonial and income
+#     documents on the deputy's page as scanned tax returns and declarations,
+#     with the spouse's and relatives' where they consented (Legge 441/1982):
+#     no text layer, family parts not separable; not read. The Senate's site
+#     refuses us (403).
+#   * Poland: the oświadczenia majątkowe and the Rejestr Korzyści are on
+#     www.sejm.gov.pl, whose robots.txt disallows everything for every agent
+#     but Googlebot; the Sejm API carries neither.
+#   * Croatia: the asset cards (imovinske kartice) are on
+#     www.sukobinteresa.hr/hr/crm-core/contact/..., which robots.txt
+#     disallows; the reusable export (registar_duznosnika.csv, open licence)
+#     lists offices only, no declared interest.
+#   * Mexico: the declaraciones patrimoniales are on senado.gob.mx and
+#     diputados.gob.mx, which refuse UK connections (403, timeouts).
+#   * The EP's Declarations of private interests: www.europarl.europa.eu's
+#     WAF challenge (above).
+
+def _stored(conn, cc, source, url=None):
+    """Rows a source stored earlier (all, or one URL's), as interest dicts."""
+    if not _has_table(conn, "mi_interests"):
+        return []
+    sql = ("SELECT member_key, member_ref, name, category, text, role, paid, start, end, declared, "
+           "url FROM mi_interests WHERE cc=? AND source=?")
+    args = [cc, source]
+    if url:
+        sql += " AND url=?"
+        args.append(url)
+    cols = ("member_key", "member_ref", "name", "category", "text", "role", "paid", "start", "end",
+            "declared", "url")
+    return [dict(zip(cols, r)) for r in conn.execute(sql, args)]
+
+
+def _keys_by_name(conn, sql, fold_name=None):
+    """{folded name: key} for names that are unique in the query's (key, name) rows."""
+    got = {}
+    try:
+        rows = conn.execute(sql).fetchall()
+    except sqlite3.Error:
+        return {}
+    for key, name in rows:
+        n = (fold_name or _fold)(name)
+        if n:
+            got.setdefault(n, set()).add(str(key))
+    return {k: next(iter(v)) for k, v in got.items() if len(v) == 1}
+
+
+# The European Parliament ----------------------------------------------------------
+
+EU_API = "https://data.europarl.europa.eu/api/v2/"
+EU_DCI = (EU_API + "meps-declarations?filter-output=awareness-of-conflict&parliamentary-term={0}"
+          "&format=application%2Fld%2Bjson&offset={1}&limit={2}")
+EU_SITE = "https://data.europarl.europa.eu/"
+EU_TERM = 10
+EU_PAGE = 500
+EU_SOURCE = "eu-dci"
+EU_CATEGORY = "Declaration of awareness of a conflict of interest"
+
+
+def _eu_role(capacity):
+    """'def/ep-roles/RAPPORTEUR_SHADOW' -> 'Rapporteur shadow'."""
+    word = (capacity or "").rsplit("/", 1)[-1].replace("_", " ").strip().lower()
+    return word[:1].upper() + word[1:] if word else None
+
+
+def parse_eu_dci(reply):
+    """mi_interests rows for the declared conflicts in one page of
+    /meps-declarations: the Member's own description, verbatim."""
+    out = []
+    for d in (reply or {}).get("data") or []:
+        if d.get("awarenessOfConflict") is not True:
+            continue
+        text = d.get("conflictDescription")
+        if isinstance(text, dict):
+            text = text.get("en") or next(iter(text.values()), None)
+        parts = [p for p in d.get("workHadParticipation") or []
+                 if str(p.get("participation_role", "")).endswith("AUTHOR")] or \
+            (d.get("workHadParticipation") or [])
+        if not text or not parts:
+            continue
+        p = parts[0]
+        person = ((p.get("had_participant_person") or [""])[0]).rsplit("/", 1)[-1] or None
+        cap = p.get("inCapacityOf") or {}
+        body = (cap.get("capacityOrganization") or "").rsplit("/", 1)[-1]
+        role = ", ".join(x for x in (_eu_role(cap.get("capacityRole")), body,
+                                      mi.clean(cap.get("capacityActivityLabel"))) if x)
+        title = (d.get("title_dcterms") or {}).get("en") or ""
+        bits = [b.strip() for b in title.split(" - ")]
+        name = bits[1] if len(bits) > 2 else None
+        url = None
+        for e in d.get("is_realized_by") or []:
+            for m in e.get("is_embodied_by") or []:
+                if m.get("is_exemplified_by"):
+                    url = EU_SITE + m["is_exemplified_by"].lstrip("/")
+                    break
+            if url:
+                break
+        out.append(mi.interest(member_key=person, member_ref=person, name=name,
+                               category=EU_CATEGORY, text=text, role=role or None,
+                               declared=d.get("document_date"), url=url))
+    return keep(out)
+
+
+def fetch_eu(conn, client, today, log=print, **_):
+    """The European Parliament's declared conflicts of interest (EP Open Data)."""
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    rows, offset = [], 0
+    while True:
+        # archive=False: a Member's own description could name a relative
+        # (the family rule drops the row; the raw archive is published).
+        got = g.get_json(EU_DCI.format(EU_TERM, offset, EU_PAGE), FEED,
+                         "eu-dci-{0}".format(offset), archive=False)
+        page = (got or {}).get("data") or []
+        rows += parse_eu_dci(got)
+        offset += EU_PAGE
+        if len(page) < EU_PAGE:
+            break
+    keys = mi.member_keys(conn, "SELECT person_id FROM eu_meps") or set()
+    matched = len({r["member_key"] for r in rows if r["member_key"] in keys})
+    log("  eu: {0} declared conflict(s) of interest in term {1}, {2} Member(s), {3} in eu_meps; "
+        "the Declarations of private interests are behind www.europarl.europa.eu's bot "
+        "check: [gap]".format(len(rows), EU_TERM, len({r["member_key"] for r in rows}), matched))
+    return {EU_SOURCE: ([], rows, True, "term {0}: declared conflicts of interest; the DPI register "
+                                       "is not reachable (WAF)".format(EU_TERM))}
+
+
+# Portugal ---------------------------------------------------------------------------
+
+PT_SITE = "https://www.parlamento.pt"
+PT_RDH_LIST = PT_SITE + "/RegistoDeslocacoesHospitalidades/Paginas/ROfertasDHList.aspx"
+PT_RDH = PT_SITE + "/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID={0}&lg={1}"
+PT_RDH_LINK = re.compile(r"RDH\.aspx\?BID=(\d+)&(?:amp;)?lg=([A-Z]+)")
+PT_RDH_FIELD = re.compile(r'_rpt([A-Za-z]+)_ctl(\d+)_lbl([A-Za-z]+)"[^>]*>([^<]*)<')
+PT_RDH_NAME = re.compile(r'_onome"[^>]*>\s*-?\s*([^<]+?)\s*<')
+PT_RDH_KINDS = {"ofertas": "Ofertas", "hdeslocacoes": "Deslocações", "deslocacoes": "Deslocações",
+                "hospitalidades": "Hospitalidades"}
+PT_RDH_LABELS = (("Local", "Local"), ("Origem", "Origem"), ("Destino", "Destino"),
+                 ("Ofertante", "Ofertante"), ("Entidade", "Entidade"), ("Duracao", "Duração"),
+                 ("Representacao", "Representação"), ("Decisao", "Destino final"))
+PT_SOURCE = "pt-ofertas"
+PT_LEG = "XVII"
+
+
+def pt_rdh_links(markup, leg=PT_LEG):
+    """[BID] of the deputies the list page links for one legislature."""
+    return list(dict.fromkeys(b for b, lg in PT_RDH_LINK.findall(markup or "") if lg == leg))
+
+
+def parse_pt_rdh(markup, bid, url=None):
+    """One deputy's gifts, travel and hospitality: a row per entry, the
+    description as `text` with the register's other fields after it."""
+    name = PT_RDH_NAME.search(markup or "")
+    name = mi.clean(_html.unescape(name.group(1))) if name else None
+    entries = {}
+    for rpt, idx, label, value in PT_RDH_FIELD.findall(markup or ""):
+        kind = PT_RDH_KINDS.get(rpt.lower())
+        if not kind:
+            continue
+        entries.setdefault((kind, int(idx)), {})[label] = mi.clean(_html.unescape(value))
+    out = []
+    for (kind, _), f in sorted(entries.items(), key=lambda kv: (kv[0][0], kv[0][1])):
+        desc = f.get("Descricao") or f.get("Descrição") or f.get("Motivo")
+        extra = ["{0}: {1}".format(word, f[lab]) for lab, word in PT_RDH_LABELS if f.get(lab)]
+        text = "; ".join(x for x in [desc] + extra if x)
+        if not text:
+            continue
+        out.append(mi.interest(member_key=str(bid), member_ref=str(bid), name=name, category=kind,
+                               text=text, paid=f.get("Valor"), declared=f.get("Data"), url=url))
+    return keep(out)
+
+
+def fetch_pt(conn, client, today, log=print, **_):
+    """Portugal's Registo de Ofertas, Deslocações e Hospitalidades."""
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    bids = pt_rdh_links(g.get_text(PT_RDH_LIST, FEED, "pt-rdh-list", archive=False))
+    keep_keys = mi.member_keys(conn, "SELECT cad_id FROM pt_members")
+    rows = []
+    for bid in bids:
+        url = PT_RDH.format(bid, PT_LEG)
+        rows += parse_pt_rdh(g.get_text(url, FEED, "pt-rdh-" + bid, archive=False), bid, url)
+    for r in rows:
+        if keep_keys is not None and r["member_key"] not in keep_keys:
+            r["member_key"] = None
+    log("  pt: {0} gift, travel or hospitality entr(ies) for {1} deputy(ies); the Registo de "
+        "Interesses itself says 'disponível em breve': [gap]".format(len(rows), len(bids)))
+    return {PT_SOURCE: ([], rows, True, "{0} deputies with entries in the {1} legislature; register "
+                                        "of interests not yet published".format(len(bids), PT_LEG))}
+
+
+# Belgium ----------------------------------------------------------------------------
+
+BE_CCREK = "https://www.ccrek.be"
+BE_MANDATES_PAGE = BE_CCREK + "/nl/mandaten/publicaties"
+BE_MANDATES_LINK = re.compile(r'href="((?:https://www\.ccrek\.be)?/sites/default/files/PDF/'
+                              r'(\d{8})_Mandatory(\d{4})\.pdf)"')
+BE_SOURCE = "be-mandaten"
+BE_COLUMNS = (("inst", "Instelling"), ("func", "Functie"), ("van", "Van - Du"),
+              ("tot", "Tot - Au"), ("bez", "Bezoldiging"))
+BE_FOOTER = re.compile(r"^\s*\d+/\d+\s*$")
+
+
+def be_mandates_link(markup):
+    """(pdf url, publication date, mandate year) of the newest full list, or None."""
+    got = sorted(BE_MANDATES_LINK.findall(markup or ""), key=lambda x: (x[2], x[1]))
+    if not got:
+        return None
+    path, pub, year = got[-1]
+    return (path if path.startswith("http") else BE_CCREK + path,
+            "{0}-{1}-{2}".format(pub[:4], pub[4:6], pub[6:]), year)
+
+
+def _be_columns(header):
+    cols = [(key, header.find(word)) for key, word in BE_COLUMNS]
+    return cols if all(pos > 0 for _, pos in cols) else None
+
+
+def parse_be_mandates(pages):
+    """{printed name: [{'inst', 'func', 'van', 'tot', 'bez'}]} from the
+    Court of Audit's list, one layout-mode text per page."""
+    out, name, cur, cols = {}, None, None, None
+    for page in pages:
+        lines = (page or "").splitlines()
+        for ln in lines:
+            if "Naam - Nom" in ln and "Instelling" in ln:
+                cols = _be_columns(ln) or cols
+                continue
+            if not cols or not ln.strip() or BE_FOOTER.match(ln) or ln.strip() == "Rémunération":
+                if not ln.strip():
+                    cur = None if cur is None or cur.get("bez") else cur
+                continue
+            chunks = [(m.start(), m.group(0).strip()) for m in re.finditer(r"\S+(?: \S+)*", ln)]
+            if chunks and chunks[0][0] < cols[0][1] - 3:
+                if len(chunks) == 1:          # a declarant's name line
+                    name = chunks[0][1]
+                    out.setdefault(name, [])
+                    cur = None
+                continue
+            if name is None:
+                continue
+            got = {}
+            for start, text in chunks:
+                key = None
+                for k, pos in cols:
+                    if start >= pos - 3:
+                        key = k
+                got.setdefault(key or "inst", []).append(text)
+            got = {k: " ".join(v) for k, v in got.items()}
+            if got.get("bez") or cur is None:
+                cur = {"inst": got.get("inst", ""), "func": got.get("func", ""),
+                       "van": got.get("van"), "tot": got.get("tot"), "bez": got.get("bez")}
+                out[name].append(cur)
+            else:
+                for k in ("inst", "func"):
+                    if got.get(k):
+                        cur[k] = (cur[k] + " " + got[k]).strip()
+    return out
+
+
+def be_rows(mandates, keys, url=None, published=None, year=None):
+    """mi_interests rows for the current Chamber members among the declarants."""
+    out = []
+    for printed, items in mandates.items():
+        key = keys.get(_fold(printed))
+        if not key:
+            continue
+        for it in items:
+            text = ", ".join(x for x in (it["func"], it["inst"]) if x)
+            if not text:
+                continue
+            # The dates go in `role`, as the list prints them: a mandate with a
+            # start and no end in a past year's list is not known to run "now".
+            when = " ".join(x for x in ("van {0}".format(it["van"]) if it.get("van") else None,
+                                        "tot {0}".format(it["tot"]) if it.get("tot") else None) if x)
+            out.append(mi.interest(member_key=key, member_ref=key, name=printed,
+                                   category="Mandaten, ambten en beroepen {0}".format(year or ""),
+                                   text=text, role=when or None, paid=it.get("bez"),
+                                   declared=published, url=url))
+    return keep(out)
+
+
+def pdf_layout_pages(raw, budget_s=None):
+    """Every page's layout-mode text (pypdf), or None past the budget."""
+    import time
+    import pypdf
+    started = time.monotonic()
+    reader = pypdf.PdfReader(io.BytesIO(raw))
+    out = []
+    for p in reader.pages:
+        if budget_s and time.monotonic() - started > budget_s:
+            return None
+        out.append(p.extract_text(extraction_mode="layout") or "")
+    return out
+
+
+def fetch_be(conn, client, today, log=print, budget_s=900, **_):
+    """Belgium: the Court of Audit's lists of mandates, for current Chamber members."""
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    link = be_mandates_link(g.get_text(BE_MANDATES_PAGE, FEED, "be-mandaten-page", archive=False))
+    if not link:
+        raise ValueError("the Court of Audit's publications page links no list of mandates")
+    url, published, year = link
+    keys = _keys_by_name(conn, "SELECT member_key, name FROM be_members WHERE current = 1")
+    old = _stored(conn, "be", BE_SOURCE, url)
+    if old:
+        log("  be: the {0} list of mandates (published {1}) read before: {2} row(s) kept".format(
+            year, published, len(old)))
+        return {BE_SOURCE: ([], old, True, "mandates {0}, published {1}".format(year, published))}
+    # archive=False: 91 MB, and the raw archive is published.
+    pages = pdf_layout_pages(g.get_bytes(url, FEED, "be-mandaten-pdf", archive=False, timeout=600),
+                             budget_s=budget_s)
+    if pages is None:
+        raise ValueError("the list of mandates was not read within {0} s".format(budget_s))
+    rows = be_rows(parse_be_mandates(pages), keys, url, published, year)
+    log("  be: {0} mandate(s) of {1} current Chamber member(s) from the {2} list ({3} pages, "
+        "published {4})".format(len(rows), len({r["member_key"] for r in rows}), year, len(pages),
+                                published))
+    if not rows:
+        raise ValueError("no current Chamber member found in the list of mandates")
+    return {BE_SOURCE: ([], rows, True, "mandates {0}, published {1}".format(year, published))}
+
+
+# Brazil -------------------------------------------------------------------------------
+
+BR_TSE = "https://cdn.tse.jus.br/estatistica/sead/odsele/{0}/{0}_{1}.zip"
+BR_TSE_YEAR = 2022
+BR_SOURCE = "br-tse-bens"
+BR_CARGOS = {"6": "camara", "5": "senado"}       # DEPUTADO FEDERAL, SENADOR
+
+
+def _tse_rows(raw, stem):
+    """The national file's rows (dicts) from a TSE zip: <stem>_BRASIL.csv."""
+    import csv
+    import zipfile
+    z = zipfile.ZipFile(io.BytesIO(raw))
+    name = next((n for n in z.namelist() if n.endswith("_BRASIL.csv")), None)
+    if not name:
+        raise ValueError("no national file in " + stem)
+    text = z.read(name).decode("latin-1")
+    return list(csv.DictReader(io.StringIO(text), delimiter=";"))
+
+
+def br_candidates(rows, members):
+    """{SQ_CANDIDATO: (member_key, printed name)} for candidates to the Câmara
+    or the Senate matched to one member in office by ballot name and state.
+    `members` is {(chamber, folded name, uf): member_key}. Only the name,
+    state and office are read; the file's personal fields never leave it."""
+    seen = {}
+    for r in rows:
+        chamber = BR_CARGOS.get(str(r.get("CD_CARGO")))
+        if not chamber:
+            continue
+        for field in ("NM_URNA_CANDIDATO", "NM_CANDIDATO"):
+            k = (chamber, _fold(r.get(field)), (r.get("SG_UF") or "").upper())
+            if k in members:
+                seen.setdefault(k, set()).add((r.get("SQ_CANDIDATO"), r.get("NM_URNA_CANDIDATO")))
+                break
+    return {next(iter(v))[0]: (members[k], next(iter(v))[1]) for k, v in seen.items() if len(v) == 1}
+
+
+def br_bens_rows(rows, cands, url=None, year=BR_TSE_YEAR):
+    out = []
+    for r in rows:
+        got = cands.get(r.get("SQ_CANDIDATO"))
+        if not got:
+            continue
+        value = (r.get("VR_BEM_CANDIDATO") or "").strip()
+        out.append(mi.interest(member_key=got[0], member_ref=r.get("SQ_CANDIDATO"), name=got[1],
+                               category=(r.get("DS_TIPO_BEM_CANDIDATO") or "").strip().capitalize(),
+                               text=r.get("DS_BEM_CANDIDATO"), paid=_money(value, "R$"),
+                               declared=str(year), url=url))
+    return keep(out)
+
+
+def br_members(conn):
+    got = {}
+    try:
+        rows = conn.execute("SELECT member_key, chamber, name, uf FROM br_members "
+                            "WHERE in_office = 1").fetchall()
+    except sqlite3.Error:
+        return {}
+    for key, chamber, name, uf in rows:
+        got.setdefault((chamber, _fold(name), (uf or "").upper()), set()).add(key)
+    return {k: next(iter(v)) for k, v in got.items() if len(v) == 1}
+
+
+def fetch_br(conn, client, today, log=print, **_):
+    """Brazil: the TSE's 2022 candidates' declared assets, for members in office."""
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    members = br_members(conn)
+    if not members:
+        raise ValueError("no Brazilian member in office in the store")
+    cands = br_candidates(_tse_rows(g.get_bytes(BR_TSE.format("consulta_cand", BR_TSE_YEAR), FEED,
+                                                "br-tse-cand", archive=False, timeout=300),
+                                    "consulta_cand"), members)
+    url = BR_TSE.format("bem_candidato", BR_TSE_YEAR)
+    rows = br_bens_rows(_tse_rows(g.get_bytes(url, FEED, "br-tse-bens", archive=False, timeout=300),
+                                  "bem_candidato"), cands, url)
+    log("  br: {0} declared asset(s) of {1} member(s) in office from the TSE's {2} candidate "
+        "files ({3} of {4} members matched)".format(len(rows), len({r["member_key"] for r in rows}),
+                                                    BR_TSE_YEAR, len(cands), len(members)))
+    return {BR_SOURCE: ([], rows, True, "TSE {0} candidates' declared assets".format(BR_TSE_YEAR))}
+
+
+# Argentina -----------------------------------------------------------------------------
+
+AR_DATASET = "https://datos.jus.gob.ar/dataset/declaraciones-juradas-patrimoniales-integrales"
+AR_LINK = re.compile(r'href="(https://datos\.jus\.gob\.ar/dataset/[^"]+/download/'
+                     r'declaraciones-juradas-(?:(bienes)-)?(\d{4})-consolidado[^"]*\.csv)"')
+AR_SOURCE = "ar-ddjj"
+AR_BODIES = {"HONORABLE SENADO DE LA NACION": "senado",
+             "HONORABLE CAMARA DE DIPUTADOS DE LA NACION": "diputados"}
+AR_CARGO = re.compile(r"^(senador|senadora|diputad[oa])\b", re.I)
+
+
+def fam_link(url):
+    """True for a link to the family group's file: never downloaded."""
+    return "familiar" in (url or "").lower()
+
+
+def ar_links(markup):
+    """(year, declarations csv, assets csv) of the newest consolidated year."""
+    got = {}
+    for url, kind, year in AR_LINK.findall(markup or ""):
+        if fam_link(url):
+            continue
+        got.setdefault(year, {})[kind or "ddjj"] = _html.unescape(url)
+    years = sorted(y for y, v in got.items() if "ddjj" in v and "bienes" in v)
+    if not years:
+        return None
+    y = years[-1]
+    return y, got[y]["ddjj"], got[y]["bienes"]
+
+
+def _money(value, unit):
+    """'50850000.00' or '852500,00' -> '<unit> 50.850.000,00'; empty -> None."""
+    v = (value or "").strip()
+    m = re.match(r"^(-?\d+)(?:[.,](\d{1,2}))?$", v)
+    if not m:
+        return "{0} {1}".format(unit, v) if v else None
+    return "{0} {1},{2}".format(unit, "{0:,}".format(int(m.group(1))).replace(",", "."),
+                                (m.group(2) or "00").ljust(2, "0"))
+
+
+def _ars(value):
+    """'207344565-45' (the OA's decimal mark) -> 'ARS 207.344.565,45'; '-00' -> None."""
+    v = (value or "").strip()
+    m = re.match(r"^(-?\d*)-(\d{2})$", v)
+    if not m or not m.group(1).strip("-0"):
+        return None
+    whole = int(m.group(1))
+    return "ARS {0},{1}".format("{0:,}".format(whole).replace(",", "."), m.group(2))
+
+
+def ar_declarants(rows):
+    """{dj_id: (printed name, chamber, type, year)} for national legislators."""
+    out = {}
+    for r in rows:
+        body = AR_BODIES.get((r.get("organismo") or "").strip())
+        if not body or not AR_CARGO.match((r.get("cargo") or "").strip()):
+            continue
+        out[r.get("dj_id")] = (mi.clean(r.get("funcionario_apellido_nombre")), body,
+                               mi.clean(r.get("tipo_declaracion_jurada_descripcion")),
+                               r.get("anio"))
+    return out
+
+
+def ar_rows(decl_rows, asset_rows, keys, url=None, assets_url=None):
+    """One summary row per legislator's declaration and one row per asset at
+    its closing date (periodo 'C'; the opening 'I' for an initial
+    declaration), the member's own only (the family file is never read)."""
+    who = ar_declarants(decl_rows)
+    out = []
+    for r in decl_rows:
+        got = who.get(r.get("dj_id"))
+        if not got:
+            continue
+        name, body, kind, year = got
+        key = keys.get(_fold(name)) if body == "senado" else None
+        if kind.lower() == "inicial":     # an initial declaration states the opening position
+            bits = [("Bienes al inicio", _ars(r.get("total_bienes_inicio"))),
+                    ("deudas al inicio", _ars(r.get("deudas_inicio")))]
+        else:
+            bits = [("Bienes al cierre", _ars(r.get("total_bienes_final"))),
+                    ("deudas al cierre", _ars(r.get("total_deudas_final"))),
+                    ("ingresos netos", _ars(r.get("total_ingreso_neto_c1234")))]
+        text = "; ".join("{0}: {1}".format(a, b) for a, b in bits if b) or "Sin importes declarados"
+        out.append(mi.interest(member_key=key, member_ref=r.get("dj_id"), name=name,
+                               category="Declaración jurada patrimonial integral {0} ({1})".format(
+                                   year, kind), text=text, role=mi.clean(r.get("cargo")),
+                               declared=year, url=url))
+    for r in asset_rows:
+        got = who.get(r.get("dj_id"))
+        if not got:
+            continue
+        name, body, kind, year = got
+        # The closing position ('C'); an initial declaration has only the opening ('I').
+        want = "I" if kind.lower() == "inicial" else "C"
+        if (r.get("periodo_inicio_cierre") or "").strip().upper() != want:
+            continue
+        key = keys.get(_fold(name)) if body == "senado" else None
+        r = {k.strip(): v for k, v in r.items() if k}
+        share = (r.get("bien_titularidad") or "").strip()
+        role = "; ".join(x for x in (
+            "origen: {0}".format(mi.clean(r.get("bien_origen_fondos"))) if r.get("bien_origen_fondos") else None,
+            "titularidad: {0}%".format(share) if share else None) if x)
+        amount = (r.get("bien_importe") or "").strip()
+        out.append(mi.interest(member_key=key, member_ref=r.get("dj_id"), name=name,
+                               category=mi.clean(r.get("bien_tipo")).capitalize() or "Bien",
+                               text=r.get("bien_descripcion"), role=role or None,
+                               paid=_money(amount, "ARS"),
+                               declared=year, url=assets_url))
+    return keep(out)
+
+
+def ar_keys(conn):
+    """{folded 'SURNAME NAME': member_key} for the Senate roster (ar_members)."""
+    return _keys_by_name(conn, "SELECT member_key, replace(name, ',', '') FROM ar_members "
+                               "WHERE chamber = 'senado'")
+
+
+def fetch_ar(conn, client, today, log=print, **_):
+    """Argentina: the Oficina Anticorrupción's consolidated declarations,
+    national legislators only; the family group's file is never read."""
+    import csv
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    links = ar_links(g.get_text(AR_DATASET, FEED, "ar-ddjj-dataset", archive=False))
+    if not links:
+        raise ValueError("the OA dataset page links no consolidated declarations")
+    year, url, assets_url = links
+    if fam_link(url) or fam_link(assets_url):          # belt and braces: never the family file
+        raise ValueError("refusing a family-group file")
+    old = _stored(conn, "ar", AR_SOURCE, url)
+    if old:
+        old += _stored(conn, "ar", AR_SOURCE, assets_url)
+        log("  ar: the OA's {0} declarations read before: {1} row(s) kept".format(year, len(old)))
+        return {AR_SOURCE: ([], old, True, "OA consolidated {0}".format(year))}
+
+    def table(u, slug, wanted=None):
+        # Streamed: the assets file is about 180 MB, a million rows, of which
+        # only the legislators' are kept.
+        raw = g.get_bytes(u, FEED, slug, archive=False, timeout=1800)
+        reader = csv.DictReader(io.TextIOWrapper(io.BytesIO(raw), encoding="utf-8-sig",
+                                                 errors="replace", newline=""))
+        return [r for r in reader if wanted is None or r.get("dj_id") in wanted]
+
+    decl = table(url, "ar-ddjj")
+    assets = table(assets_url, "ar-ddjj-bienes", wanted=set(ar_declarants(decl)))
+    rows = ar_rows(decl, assets, ar_keys(conn), url, assets_url)
+    who = ar_declarants(decl)
+    log("  ar: {0} row(s) from {1} declaration(s) of national legislators ({2} senators, {3} "
+        "deputies) in the OA's {4} file; {5} senator(s) matched".format(
+            len(rows), len(who), sum(1 for v in who.values() if v[1] == "senado"),
+            sum(1 for v in who.values() if v[1] == "diputados"), year,
+            len({r["member_key"] for r in rows if r["member_key"]})))
+    return {AR_SOURCE: ([], rows, True, "OA consolidated {0}".format(year))}

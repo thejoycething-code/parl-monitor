@@ -1,6 +1,6 @@
 # Vos de, L.G.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** FVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `0fa85a58-19e2-4a9e-8d13-0c2bf8ec38da`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: FVD (16 January 2025 to 31 March 2025); FVD (4 September 2025 to 5 August 2026).
 
-## Votes on our ground (229)
+## Votes on our ground (230)
 
 Recorded positions (11): “Niet deelgenomen” 6, “Voor” 3, “Tegen” 2.
-DERIVED positions (218, from the group's vote, X5; not recorded per member): “Voor” 120, “Tegen” 89, “Niet deelgenomen” 9.
-By area (every vote): abortion: “Niet deelgenomen” 10, “Tegen” 7, “Voor” 6; assisted dying: “Voor” 3, “Tegen” 1; gender medicine and children: “Voor” 3, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 21, “Tegen” 18; parental rights and education: “Voor” 18, “Tegen” 15; free speech and civil liberties: “Voor” 22, “Tegen” 21; religious freedom: “Tegen” 28, “Voor” 14; marriage and family: “Voor” 11, “Tegen” 4; surrogacy and embryology: “Voor” 18, “Niet deelgenomen” 6, “Tegen” 2; prostitution and trafficking: “Voor” 5, “Tegen” 1; organ donation: “Voor” 7.
+DERIVED positions (219, from the group's vote, X5; not recorded per member): “Voor” 121, “Tegen” 89, “Niet deelgenomen” 9.
+By area (every vote): abortion: “Niet deelgenomen” 10, “Tegen” 7, “Voor” 6; assisted dying: “Voor” 3, “Tegen” 1; gender medicine and children: “Voor” 3, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 21, “Tegen” 18; parental rights and education: “Voor” 18, “Tegen” 15; free speech and civil liberties: “Voor” 22, “Tegen” 21; religious freedom: “Tegen” 28, “Voor” 14; marriage and family: “Voor” 11, “Tegen” 4; surrogacy and embryology: “Voor” 18, “Niet deelgenomen” 6, “Tegen” 2; prostitution and trafficking: “Voor” 6, “Tegen” 1; organ donation: “Voor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +46,7 @@ The latest 20:
 | 16 Jun 2026 | Tegen (DERIVED) | FVD (group's vote on the day, X5) | [Motie van het lid Podt c.s. over signalen van discriminerende lhbtiq+-content door grote onlineplatforms betrekken bij het toezicht op de n…](https://www.tweedekamer.nl/zoeken?qry=2026Z12645) · their vote meant: to reject the motion on taking reports of discriminatory LGBTIQ+ content on large online platforms into account in Digital Services Act supervision (read by the free session judge) | sex-based rights, free speech and civil liberties, tier 1 |
 | 16 Jun 2026 | Tegen (DERIVED) | FVD (group's vote on the day, X5) | [Motie van het lid Clemminck over aandacht voor culturele en religieuze factoren als oorzaken van dalende acceptatie bij de monitoring van d…](https://www.tweedekamer.nl/zoeken?qry=2026Z12644) | sex-based rights, tier 2 |
 
-209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+210 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

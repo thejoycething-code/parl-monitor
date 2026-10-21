@@ -1,6 +1,6 @@
 # Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren
 
-Debate pack for Netherlands, debate date 2026-10-28, built 2026-10-20 by
+Debate pack for Netherlands, debate date 2026-10-28, built 2026-10-21 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in Dutch: the item and its bill, the

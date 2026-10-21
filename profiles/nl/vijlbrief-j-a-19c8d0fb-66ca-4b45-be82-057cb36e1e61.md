@@ -1,6 +1,6 @@
 # Vijlbrief, J.A.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** D66; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `19c8d0fb-66ca-4b45-be82-057cb36e1e61`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (31 March 2021 to 9 January 2022); D66 (6 December 2023 to 22 February 2026).
 
-## Votes on our ground (398)
+## Votes on our ground (409)
 
-Recorded positions (8): “Tegen” 4, “Voor” 4.
-DERIVED positions (390, from the group's vote, X5; not recorded per member): “Voor” 247, “Tegen” 143.
-By area (every vote): abortion: “Tegen” 18, “Voor” 15; assisted dying: “Voor” 18, “Tegen” 14; gender medicine and children: “Voor” 10, “Tegen” 6; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 47, “Tegen” 15; parental rights and education: “Voor” 18, “Tegen” 10; free speech and civil liberties: “Voor” 34, “Tegen” 18; religious freedom: “Voor” 35, “Tegen” 16; marriage and family: “Voor” 32, “Tegen” 15; surrogacy and embryology: “Tegen” 13, “Voor” 8; prostitution and trafficking: “Voor” 45, “Tegen” 29; organ donation: “Voor” 6, “Tegen” 2.
+Recorded positions (9): “Tegen” 5, “Voor” 4.
+DERIVED positions (400, from the group's vote, X5; not recorded per member): “Voor” 252, “Tegen” 148.
+By area (every vote): abortion: “Tegen” 18, “Voor” 16; assisted dying: “Voor” 18, “Tegen” 14; gender medicine and children: “Voor” 10, “Tegen” 6; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 47, “Tegen” 17; parental rights and education: “Voor” 19, “Tegen” 11; free speech and civil liberties: “Voor” 35, “Tegen” 19; religious freedom: “Voor” 36, “Tegen” 16; marriage and family: “Voor” 32, “Tegen” 16; surrogacy and embryology: “Tegen” 13, “Voor” 8; prostitution and trafficking: “Voor” 47, “Tegen” 32; organ donation: “Voor” 6, “Tegen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,13 +40,13 @@ The latest 20:
 | 18 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Dobbe over onderzoeken of volledige doorbetaling bij ouderschapsverlof een bijdrage levert aan het dichten van de loonklo…](https://www.tweedekamer.nl/zoeken?qry=2025Z22052) | marriage and family, tier 2 |
 | 18 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Podt en Hamstra over in het emancipatiebeleid expliciet aandacht hebben voor lhbti+-kinderen](https://www.tweedekamer.nl/zoeken?qry=2025Z22050) | sex-based rights, tier 2 |
 | 17 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Baarle over pleiten voor een EU-strategie tegen moslimhaat](https://www.tweedekamer.nl/zoeken?qry=2025Z22245) | religious freedom, tier 2 |
-| 16 Dec 2025 | Voor | D66 (at the vote) | [Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op…](https://www.tweedekamer.nl/zoeken?qry=2023Z15369) · **watched** · their vote meant: to pass 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Dec 2025 | Voor | D66 (at the vote) | [Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op…](https://www.tweedekamer.nl/zoeken?qry=2023Z15369) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Dec 2025 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Bikker en Diederik van Dijk ter vervanging van nr. 15 over inwerkingtreding gelijktijdig met de Wijziging van de Em…](https://www.tweedekamer.nl/zoeken?qry=2025Z21451) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Dec 2025 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Stoffer en Ceder over het terugdringen van de inzet van jeugdbescherming bij complexe scheidingen](https://www.tweedekamer.nl/zoeken?qry=2025Z21244) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Dobbe over ervaringsdeskundigheid vaker inzetten bij maatregelen in de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2025Z21222) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekweekte embryo's langjarig door laten g…](https://www.tweedekamer.nl/zoeken?qry=2025Z21126) · **watched** · their vote meant: to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-378 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+389 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

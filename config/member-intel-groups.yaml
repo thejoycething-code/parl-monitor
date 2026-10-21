@@ -222,3 +222,43 @@ de:
   - match: "menschenrechte"
     areas: [8]
     why: the human rights committee
+
+# The US's caucuses and Canada's associations and friendship groups (UK-parity
+# package 6, branch registers-groups): proposed 21 October 2026, APPROVED by
+# Chris on 21 October 2026 as listed. Read from the caucus's or group's NAME only: the
+# CHA's list of Congressional Member Organizations (officers only) and the
+# Parliament of Canada's friendship groups (chairs). Groups on both sides are
+# listed on purpose, as for Brazil.
+us:
+  - match: "pro-life caucus"
+    areas: [1]
+    why: the Congressional Pro-Life Caucus
+  - match: "pro-choice caucus"
+    areas: [1]
+    why: the Congressional Pro-Choice Caucus
+  - match: "^values action team$"
+    areas: [1, 8, 9]
+    why: the Values Action Team, the social conservatives' caucus
+  - match: "prayer caucus|religious freedom"
+    areas: [8]
+    why: a caucus on prayer or religious freedom
+  - match: "^congressional equality caucus$"
+    areas: [3, 4, 9]
+    why: the Congressional Equality Caucus (LGBTQ+ rights)
+  - match: "trafficking"
+    areas: [12]
+    why: a caucus on human trafficking
+  - match: "coalition on adoption|foster youth"
+    areas: [9]
+    why: a caucus on adoption or foster care
+  - match: "school choice"
+    areas: [6]
+    why: the Congressional School Choice Caucus
+
+ca:
+  - match: "modern slavery and human trafficking"
+    areas: [12]
+    why: the All Party Parliamentary Group to End Modern Slavery and Human Trafficking
+  - match: "holy see"
+    areas: [8]
+    why: the Canada-Holy See Parliamentary Friendship Group

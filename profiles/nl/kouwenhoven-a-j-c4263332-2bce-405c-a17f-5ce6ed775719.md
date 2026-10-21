@@ -1,6 +1,6 @@
 # Kouwenhoven, A.J.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** NSC; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `c4263332-2bce-405c-a17f-5ce6ed775719`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: Nieuw Sociaal Contract (14 May 2025 to 11 November 2025).
 
-## Votes on our ground (104)
+## Votes on our ground (105)
 
-Recorded positions (1): “Voor” 1.
+Recorded positions (2): “Tegen” 1, “Voor” 1.
 DERIVED positions (103, from the group's vote, X5; not recorded per member): “Voor” 82, “Tegen” 21.
-By area (every vote): abortion: “Voor” 7, “Tegen” 5; assisted dying: “Voor” 11, “Tegen” 1; gender medicine and children: “Voor” 2, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 19, “Tegen” 7; parental rights and education: “Voor” 3; free speech and civil liberties: “Voor” 10; religious freedom: “Voor” 9, “Tegen” 4; marriage and family: “Voor” 5, “Tegen” 1; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Voor” 24, “Tegen” 3.
+By area (every vote): abortion: “Voor” 7, “Tegen” 5; assisted dying: “Voor” 11, “Tegen” 1; gender medicine and children: “Voor” 2, “Tegen” 1; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 19, “Tegen” 7; parental rights and education: “Voor” 3; free speech and civil liberties: “Voor” 10; religious freedom: “Voor” 9, “Tegen” 4; marriage and family: “Voor” 5, “Tegen” 1; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Voor” 24, “Tegen” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +46,7 @@ The latest 20:
 | 30 Sep 2025 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Wijen-Nass over een aanzienlijk hogere strafmaat voor huwelijken onder dwang](https://www.tweedekamer.nl/zoeken?qry=2025Z17521) | sex-based rights, marriage and family, tier 2 |
 | 30 Sep 2025 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Motie van het lid Van Meijeren over onderzoeken welke motieven ten grondslag liggen aan moord- en doodslagzaken in Nederland](https://www.tweedekamer.nl/zoeken?qry=2025Z17520) · bill's areas | sex-based rights, tier 2 |
 
-84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

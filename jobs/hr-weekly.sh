@@ -96,7 +96,7 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   fi
 fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
-# member has sat, from the Sabor's member lists of the 10th and 11th sazivi, every four weeks;
+# member has sat, from the Sabor's member lists of the 10th and 11th sazivi, every four weeks, and since 21 October 2026 each current member's page for seat dates;
 # (the tool skips a read that is not due), before the profiles and vote pages read it.
 # A failure is a [gap] line; last run's rows stand and the store is still published.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then

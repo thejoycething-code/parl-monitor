@@ -1638,6 +1638,23 @@ CREATE TABLE IF NOT EXISTS eu_dossiers (
   areas TEXT, why TEXT,           -- from config/eu_watchlist.yaml
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
+-- The watched dossiers' dated history (21 October 2026, UK-parity package
+-- 14): every activity the EP Open Data procedure record lists (consists_of:
+-- referral, draft report and opinions tabled, committee votes, trilogues,
+-- plenary debate, vote and decision) and every plenary slot it was booked
+-- into (was_scheduled_in, foreseen = 1). tools/eu_dossiers.py already fetched
+-- this record weekly for the stage alone and threw the rest away; the bill
+-- timelines (src/country_votes.eu_events) now show it.
+CREATE TABLE IF NOT EXISTS eu_dossier_events (
+  process_id TEXT NOT NULL,       -- eu_dossiers.process_id ('2022-0155')
+  activity_id TEXT NOT NULL,      -- 'LIBE-PR-746811-DEPOT-2023-04-19'
+  date TEXT,                      -- activity_date (ISO)
+  activity_type TEXT,             -- terminal code: REFERRAL, PLENARY_VOTE ...
+  stage TEXT,                     -- occured_at_stage's code (RDG1...) or NULL
+  foreseen INTEGER NOT NULL DEFAULT 0,  -- 1: a booked plenary slot (was_scheduled_in)
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  PRIMARY KEY (process_id, activity_id)
+);
 -- Per-member verdicts for the Senedd and the Assembly, mirroring
 -- sp_scored: the config is the authority, this is its applied product.
 -- Written by tools/devolved_score.py; read by the tracker pages. An
@@ -1880,6 +1897,7 @@ TABLES = (
     "dg_consultations",
     "eu_consultations",
     "eu_dossiers",
+    "eu_dossier_events",
     "eu_agenda",
     "eu_texts",
     "eu_meps",
@@ -2038,6 +2056,10 @@ TABLES = (
     # kepviselo record (20 October 2026, the earlier-terms fill).
     "hu_mandates",
     "hu_group_spells",
+    # The committees, their seats (into mi_groups) and their meeting
+    # invitations (21 October 2026, UK-parity package 7, the W-API's bizottsag).
+    "hu_committees",
+    "hu_committee_meetings",
     # Italy's Parliament (tools/it_rollcalls.py), created by
     # src/it_store.ensure_schema -- declared from day one.
     "it_members",

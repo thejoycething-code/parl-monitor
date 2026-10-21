@@ -42,6 +42,13 @@ rc=0
   bash tools/secondary_leg_step.sh eu
   python3 tools/eu_speeches.py
   python3 tools/eu_meps_enrich.py
+  # Members' declared conflicts of interest (tools/member_intel.py eu,
+  # src/member_registers.py, 21 October 2026): the EP Open Data API's
+  # declarations of awareness of a conflict, into mi_interests. The
+  # Declarations of private interests are behind www.europarl.europa.eu's bot
+  # check: a [gap]. A failure is a [gap] line, never the run's.
+  python3 tools/member_intel.py eu \
+    || echo "  [gap] member-intel: eu not fully read; last week's rows kept"
   python3 tools/eu_triage.py
   # The shared agenda (tools/country_agenda.py eu, src/agendas/eu.py, 19 October
   # 2026): maps eu_agenda and eu_committees into country_agenda for the
@@ -51,6 +58,13 @@ rc=0
   python3 tools/make_eu_tracker.py
   python3 tools/make_eu_5ca.py
 ) || rc=1
+# Length of service (tools/member_service.py, src/member_service.py, 21 October
+# 2026): every EP term and dated political group of each MEP from the EP's open
+# data (one request an MEP at the API's Crawl-delay of 2 s, every four weeks,
+# within a 20-minute budget: MEPs not reached keep last run's rows). A failure
+# is a [gap] line and never costs the store.
+python3 tools/member_service.py eu \
+  || echo "  [gap] member-service: eu not fully read; last run's rows kept"
 # Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
 # October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
 # bill (this edition's own bill table, src/country_briefs.own_bills), NOT

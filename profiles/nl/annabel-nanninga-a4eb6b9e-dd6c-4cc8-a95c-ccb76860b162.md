@@ -1,6 +1,6 @@
 # Annabel Nanninga
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** JA21; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `a4eb6b9e-dd6c-4cc8-a95c-ccb76860b162`
@@ -17,6 +17,8 @@ Group spells, as the source dates them: JA21 (12 November 2025 to now).
 Recorded positions (9): “Voor” 6, “Tegen” 2, “Niet deelgenomen” 1.
 DERIVED positions (171, from the group's vote, X5; not recorded per member): “Voor” 106, “Tegen” 65.
 By area (every vote): abortion: “Tegen” 4, “Voor” 1; assisted dying: “Voor” 3; gender medicine and children: “Tegen” 2; sex-based rights: “Voor” 10, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Tegen” 16, “Voor” 12; free speech and civil liberties: “Voor” 21, “Tegen” 8; religious freedom: “Tegen” 20, “Voor” 13; marriage and family: “Voor” 13, “Tegen” 3; surrogacy and embryology: “Voor” 20, “Tegen” 7; prostitution and trafficking: “Voor” 25, “Tegen” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 2, against it 6.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

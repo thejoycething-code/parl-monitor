@@ -109,7 +109,7 @@ CHRIS = vote_brief.CHRISTOPHER
 REPO = vote_brief.REPO
 
 EDITIONS = ("it", "ch", "fr", "nl", "be", "pl", "hr", "sk", "es", "br", "ar", "mx", "at", "pt",
-            "de", "ca")
+            "de", "ca", "hu")    # Hungary from 21 October 2026 (the W-API, branch day-sweep-more)
 LATAM = ("cl", "pe", "ec", "do", "sv", "gt")
 COUNTRIES = EDITIONS + LATAM
 # Countries whose positions can arrive after the result: a vote without them

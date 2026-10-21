@@ -576,5 +576,78 @@ class TemplateAnchors(unittest.TestCase):
         self.assertIn("One pack per key debate in Parliament: the round-up", page)
 
 
+
+class DebateToday(unittest.TestCase):
+    """21 October 2026 (UK-parity package 15): the same-day countries get the
+    UK's debate-today.json shape, with the 16:45 read (data/debate-today/<cc>.json)
+    as `live`; the others get none."""
+
+    def setUp(self):
+        from src import agenda, country_live
+        self.tmp = tempfile.mkdtemp()
+        self.feeds = os.path.join(self.tmp, "debate-today")
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.row_factory = sqlite3.Row
+        agenda.ensure_schema(self.conn)
+        rows = (("nl", "p1", "2026-10-22", "Plenair", "Initiatiefwetsvoorstel euthanasie", "[2]", 1, "[]"),
+                ("nl", "p2", "2026-10-23", "Plenair", "Begroting Infrastructuur", "[]", None, "[]"),
+                ("nl", "p3", "2026-11-05", "Plenair", "Te laat", "[2]", 1, "[]"),
+                ("nl", "p4", "2026-10-21", "Commissie", "Gewatcht punt", "[]", None, '["36123"]'))
+        for cc, iid, date, body, title, areas, tier, watch in rows:
+            self.conn.execute("INSERT INTO country_agenda (cc, item_id, date, body, title, areas, tier, "
+                              "watch_keys, url) VALUES (?,?,?,?,?,?,?,?,?)",
+                              (cc, iid, date, body, title, areas, tier, watch, "https://example.nl/" + iid))
+        country_live.write_feed({"cc": "nl", "date": "2026-10-20", "documents": 3, "published": True,
+                                 "debates": [{"title": "Debat", "speakers": 6, "areas": [2]}],
+                                 "key": {"title": "Debat", "speakers": 6, "areas": [2]}}, self.feeds)
+
+    def tearDown(self):
+        self.conn.close()
+        shutil.rmtree(self.tmp)
+
+    def test_feed_for_a_same_day_country(self):
+        packs = [(None, {"date": "2026-10-19", "slug": "nl-2026-10-19-x", "title": "X", "place": "Tweede Kamer",
+                         "speakers": 5, "blank": 0, "yes": 2, "parts": ["Pack"]}),
+                 (None, {"date": "2026-09-01", "slug": "nl-2026-09-01-y", "title": "Y", "place": "Tweede Kamer",
+                         "speakers": 5, "blank": 0, "yes": 2, "parts": ["Pack"]})]
+        feed = country_pages.debate_today(self.conn, "nl", TODAY, packs, self.feeds)
+        self.assertEqual(feed["built"], "2026-10-20")
+        self.assertEqual([e["title"] for e in feed["events"]],
+                         ["Gewatcht punt", "Initiatiefwetsvoorstel euthanasie"])
+        self.assertEqual(feed["events"][1]["dates"], ["2026-10-22"])
+        self.assertTrue(feed["events"][0]["watched"])
+        self.assertEqual([p["slug"] for p in feed["packs"]], ["nl-2026-10-19-x"])
+        self.assertEqual(feed["live"]["key"]["title"], "Debat")
+        self.assertIsNone(feed["note"])
+        json.dumps(feed)
+
+    def test_stale_read_left_out(self):
+        later = TODAY + datetime.timedelta(days=5)
+        feed = country_pages.debate_today(self.conn, "nl", later, [], self.feeds)
+        self.assertIsNone(feed["live"])
+        self.assertIn("No same-day read", feed["note"])
+
+    def test_no_feed_without_a_same_day_source(self):
+        self.assertIsNone(country_pages.debate_today(self.conn, "pl", TODAY, [], self.feeds))
+
+    def test_the_build_writes_it_and_clear_removes_it(self):
+        site = os.path.join(self.tmp, "site")
+        with _on("nl"):
+            country_site.use_site(site)
+            try:
+                res = country_pages.build(site, self.conn, "nl", TODAY, _labels(), [], [],
+                                          os.path.join(self.tmp, "none"), os.path.join(self.tmp, "none"),
+                                          os.path.join(self.tmp, "none"), feed_dir=self.feeds)
+            finally:
+                country_site.use_site(SITE)
+        path = os.path.join(site, "nl", "debate-today.json")
+        self.assertIn(path, res["files"])
+        self.assertEqual(res["pages"]["debate today"], 1)
+        with open(path, encoding="utf-8") as h:
+            self.assertEqual(json.load(h)["live"]["date"], "2026-10-20")
+        country_pages.clear(site, "nl")
+        self.assertFalse(os.path.exists(path))
+
+
 if __name__ == "__main__":
     unittest.main()

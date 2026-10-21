@@ -1,6 +1,6 @@
 # Ark van, T.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `7f3c60c7-b846-4f3a-a9f4-a18abf37bb3a`
@@ -13,10 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (17 June 2010 to 25 October 2017); VVD (31 March 2021 to 2 September 2021).
 
-## Votes on our ground (35)
+## Votes on our ground (37)
 
-DERIVED positions (35, from the group's vote, X5; not recorded per member): “Voor” 23, “Tegen” 12.
-By area (every vote): abortion: “Tegen” 1; assisted dying: “Voor” 1; gender medicine and children: “Voor” 3, “Tegen” 1; sex-based rights: “Voor” 3, “Tegen” 1; parental rights and education: “Voor” 1; free speech and civil liberties: “Voor” 2, “Tegen” 1; religious freedom: “Voor” 5, “Tegen” 1; marriage and family: “Voor” 5, “Tegen” 4; prostitution and trafficking: “Voor” 6, “Tegen” 4.
+DERIVED positions (37, from the group's vote, X5; not recorded per member): “Voor” 24, “Tegen” 13.
+By area (every vote): abortion: “Tegen” 1; assisted dying: “Voor” 1; gender medicine and children: “Voor” 3, “Tegen” 1; sex-based rights: “Voor” 3, “Tegen” 1; parental rights and education: “Voor” 2, “Tegen” 1; free speech and civil liberties: “Voor” 2, “Tegen” 1; religious freedom: “Voor” 5, “Tegen” 1; marriage and family: “Voor” 5, “Tegen” 4; prostitution and trafficking: “Voor” 6, “Tegen” 4.
 
 The latest 20:
 
@@ -39,11 +39,11 @@ The latest 20:
 | 29 Jun 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Wiersma over een wettelijke grondslag voor het verwerken van persoonsgegevens van sekswerkers](https://www.tweedekamer.nl/zoeken?qry=2021Z11461) · their vote meant: to adopt the motion “Motie: Motie van het lid Wiersma over een wettelijke grondslag voor het verwerken van…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 29 Jun 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Bikker en Kuiken over uiterlijk dit najaar lokprofielen en de webcrawler inzetten](https://www.tweedekamer.nl/zoeken?qry=2021Z11458) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Bikker en Kuiken over uiterlijk dit najaar lokprofielen en de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 29 Jun 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid-Ceder over het niet langer toestaan van het schrappen van de afstammingsgegevens op verzoek van adoptiefouders; on:…](https://www.tweedekamer.nl/zoeken?qry=2021Z10302) | marriage and family, tier 2 |
+| 22 Jun 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Kwint over openbare instellingen als uitgangspunt bij bestuursoverdracht; on: Wijziging van de Wet educatie en beroe…](https://www.tweedekamer.nl/zoeken?qry=2021Z10062) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 8 Jun 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Simons c.s. over inkomensregelingen openstellen voor sekswerkers die onder een opting-inregeling werken](https://www.tweedekamer.nl/zoeken?qry=2021Z09662) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 8 Jun 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Simons c.s. over inkomenssteun voor alle zelfstandige sekswerkers](https://www.tweedekamer.nl/zoeken?qry=2021Z09661) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 8 Jun 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van het lid Bisschop c.s. over gerechtvaardigd onderscheid tussen religieuze groepen of levensovertuigingen (t.v.v. 35719-…](https://www.tweedekamer.nl/zoeken?qry=2021Z09625) · bill's areas · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Bisschop c.s. over gerechtvaardigd onderscheid tussen…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

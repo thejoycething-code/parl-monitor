@@ -1,6 +1,6 @@
 # Uitermark, J.J.M.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** NSC; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `3a24a34a-04ba-46ee-97a3-26267c000a8d`
@@ -13,10 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: Nieuw Sociaal Contract (6 December 2023 to 1 July 2024).
 
-## Votes on our ground (61)
+## Votes on our ground (62)
 
-DERIVED positions (61, from the group's vote, X5; not recorded per member): “Voor” 40, “Tegen” 21.
-By area (every vote): abortion: “Tegen” 2, “Voor” 2; assisted dying: “Voor” 6; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Tegen” 3, “Voor” 3; parental rights and education: “Voor” 4, “Tegen” 1; free speech and civil liberties: “Voor” 4; religious freedom: “Voor” 4, “Tegen” 1; marriage and family: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 15, “Tegen” 11.
+DERIVED positions (62, from the group's vote, X5; not recorded per member): “Voor” 41, “Tegen” 21.
+By area (every vote): abortion: “Tegen” 2, “Voor” 2; assisted dying: “Voor” 6; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Tegen” 4, “Voor” 3; parental rights and education: “Voor” 4, “Tegen” 1; free speech and civil liberties: “Voor” 4; religious freedom: “Voor” 4, “Tegen” 1; marriage and family: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 16, “Tegen” 11.
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 | 21 May 2024 | Voor (DERIVED) | NSC (group's vote on the day, X5) | [Amendement van het lid Michon-Derkzen over een verwijderingstermijn van maximaal 12 uur; on: Regels over een bestuursrechtelijke aanpak van…](https://www.tweedekamer.nl/zoeken?qry=2024Z08151) · bill's areas | prostitution and trafficking, tier 2 |
 | 21 May 2024 | Tegen (DERIVED) | NSC (group's vote on the day, X5) | [Amendement van het lid Michon-Derkzen over openbaarmaking van een last onder dwangsom; on: Regels over een bestuursrechtelijke aanpak van o…](https://www.tweedekamer.nl/zoeken?qry=2024Z08149) · bill's areas | prostitution and trafficking, tier 2 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (3)
 

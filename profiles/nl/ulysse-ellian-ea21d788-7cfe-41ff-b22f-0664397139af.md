@@ -1,6 +1,6 @@
 # Ulysse Ellian
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `ea21d788-7cfe-41ff-b22f-0664397139af`
@@ -12,11 +12,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (31 March 2021 to now).
 
-## Votes on our ground (694)
+## Votes on our ground (717)
 
-Recorded positions (21): “Tegen” 14, “Voor” 6, “Niet deelgenomen” 1.
-DERIVED positions (673, from the group's vote, X5; not recorded per member): “Voor” 363, “Tegen” 310.
-By area (every vote): abortion: “Tegen” 43, “Voor” 22; assisted dying: “Tegen” 21, “Voor” 18; gender medicine and children: “Voor” 10, “Tegen” 9; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 57, “Tegen” 27, “Niet deelgenomen” 1; parental rights and education: “Voor” 44, “Tegen” 36; free speech and civil liberties: “Voor” 58, “Tegen” 49; religious freedom: “Tegen” 45, “Voor” 38; marriage and family: “Voor” 44, “Tegen” 35; surrogacy and embryology: “Tegen” 25, “Voor” 22; prostitution and trafficking: “Voor” 72, “Tegen” 48; organ donation: “Tegen” 4, “Voor” 4.
+Recorded positions (22): “Tegen” 14, “Voor” 7, “Niet deelgenomen” 1.
+DERIVED positions (695, from the group's vote, X5; not recorded per member): “Voor” 376, “Tegen” 319.
+By area (every vote): abortion: “Tegen” 43, “Voor” 23; assisted dying: “Tegen” 21, “Voor” 18; gender medicine and children: “Voor” 10, “Tegen” 9; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 57, “Tegen” 29, “Niet deelgenomen” 1; parental rights and education: “Voor” 46, “Tegen” 37; free speech and civil liberties: “Voor” 62, “Tegen” 54; religious freedom: “Tegen” 45, “Voor” 40; marriage and family: “Voor” 44, “Tegen” 36; surrogacy and embryology: “Tegen” 25, “Voor” 22; prostitution and trafficking: “Voor” 78, “Tegen” 50; organ donation: “Tegen” 4, “Voor” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 1, against us 14 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +45,7 @@ The latest 20:
 | 6 Oct 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: against adopting that motion (read by the free session judge) | parental rights and education, tier 1 |
 
-674 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+697 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 
