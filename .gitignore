@@ -59,3 +59,10 @@ data/portraits/*/
 
 # robots.txt last good copies (src/prov_fetch.read_robots): per machine, 24 h max
 data/robots-cache/
+
+# Member profile pages on the staff site (src/country_pages.py, 21 October
+# 2026): ~9,300 pages derived from the committed profiles/<cc>/ Markdown and
+# rebuilt by both deploys (the Monday publish and the Deploy tracker), so the
+# Monday commit of partner_site/ does not carry a second copy of them.
+partner_site/*/members/
+partner_site/profile-pages.css

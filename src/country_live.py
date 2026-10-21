@@ -31,6 +31,46 @@ docs/debate-pack-social.md, "New countries"):
     at  no   provisional protocol speech files the next day or later
     others   no speech collector at all (questions only, or none)
 
+MORE COUNTRIES (21 October 2026, UK-parity package 10). Every remaining
+chamber with a speech source was measured on the evening of Wednesday 21
+October 2026, a sitting day for most of them, by asking each source for
+that day's record between 23:35 and 00:00 London time:
+
+    ie  yes  the Dáil's record for the day was online with 320 speeches,
+             Last-Modified 19:56 Irish time, its last recordedTime 16:50:
+             unrevised, about three hours behind, re-issued through the
+             day (src/ie_live.py reads it; the weekly is tools/ie_debates.py)
+    it  yes  the Camera's stenografico of sitting 730 (09:35 to 20:20)
+             was complete, 442 turns, by 00:44 Rome time the same night;
+             19 and 20 October's too. Whether it is published in parts
+             during the sitting is not yet measured: like France, a read
+             after the sitting, not mid-sitting
+    pl  no   the Sejm API listed 353 statements for Tuesday 20 October but
+             none for Wednesday 21 October by 00:45 Warsaw time
+    eu  no   the EP Open Data speeches for 19 and 20 October were there (253
+             and 500+), none for 21 October by 00:47 Brussels time; the
+             verbatim CRE on www.europarl.europa.eu answers an AWS WAF
+             challenge (HTTP 202, x-amzn-waf-action: challenge): never
+             worked around
+    de  no   DIP's Plenarprotokolle are the next morning at the earliest
+             (14 October's PDF stamped 15 October 06:22, 15 October's 20
+             October, 16 October's 19 October); no sitting this week
+    ca  no   the Commons' Hansard XML is the edited next-day Debates, and
+             the "blues" (the unedited same-day transcript) are not published
+             on any public route; www.ourcommons.ca answered 403 to this
+             laptop on 21 October (the Mini reads it for the weekly)
+    pt  no   the Diário da Assembleia follows the sitting by about three
+             weeks (unchanged)
+    at  no   unchanged (next day or later); the Nationalrat did not sit
+             this week, so not re-measured
+
+A country outside src/chamber_store.py (Ireland) is read through its own
+adapter module, OWN_READERS, which offers the same speeches(run) a chamber
+collector does. The live read (tools/country_live_debate.py) needs a
+src/country5ca.py spec to set words against votes, so it covers LIVE_READ,
+the qualifying countries that have one: Ireland has the feed, not the live
+read.
+
 HOW THE DAY IS READ. The country's own collector does the fetch and the
 parse, unchanged, against a THROWAWAY in-memory store (the real store is
 attached read-only, so France still finds its group roster): nothing is
@@ -87,25 +127,41 @@ QUALIFYING = {
            "when": "after the plenary, the same evening",
            "delay": "the Thursday plenary's record the same evening (8 October's stamped "
                     "18:54, 1 October's 19:05, 24 September's 18:24)"},
+    # 21 October 2026 (UK-parity package 10): measured that evening.
+    "ie": {"source": "Dáil and Seanad debate record (data.oireachtas.ie, unrevised)", "live": True,
+           "when": "unrevised, about three hours behind the chamber",
+           "delay": "21 October's Dáil record online the same day, re-issued through it: at "
+                    "19:56 Irish time it ran to 16:50 (320 speeches); revised the next day"},
+    "it": {"source": "resoconto stenografico (Camera dei deputati)", "live": False,
+           "when": "after the sitting, the same night",
+           "delay": "21 October's sitting (09:35 to 20:20) complete by 00:44 Rome time, 442 turns; "
+                    "whether parts appear during the sitting is not yet measured"},
 }
 NOT_QUALIFYING = {
     "at": "provisional protocol speech files appear the next day or later (Nationalrat "
           "28 September: every sampled speech stamped 29 September; Bundesrat 8 October: "
           "two of six sampled speeches still unpublished on 10 October)",
-    # Speeches collected since 11 October 2026 (branch gaps-speeches), but
-    # not measured as same-day sources, so no live read:
-    "pl": "speeches collected (tools/pl_chamber.py) but not measured as same-day: Thursday 8 "
-          "October's statements were published by Sunday 11 October, the delay unmeasured; "
-          "to confirm at the 20 October sitting",
+    # Speeches collected since 11 October 2026 (branch gaps-speeches); Poland
+    # measured as not same-day on 21 October 2026:
+    "pl": "speeches collected (tools/pl_chamber.py) but not published the same day: the Sejm "
+          "API listed Tuesday 20 October's 353 statements but none of Wednesday 21 October's "
+          "by 00:45 Warsaw time that night",
+    # Measured 21 October 2026 (UK-parity package 10), no chamber collector of this kind:
+    "de": "DIP's Plenarprotokolle come the next morning at the earliest (14 October's stamped "
+          "15 October 06:22; 15 and 16 October's on the 19th and 20th); no vorläufiges "
+          "protocol on an allowed route",
+    "eu": "the EP Open Data speeches lag at least a day (19 and 20 October's there, none of "
+          "21 October's by 00:47 Brussels time); the verbatim CRE pages answer an AWS WAF "
+          "challenge, never worked around",
+    "ca": "the Commons' Hansard is the edited Debates, the next day; the same-day 'blues' are "
+          "not published on any public route (and www.ourcommons.ca answered this laptop 403 "
+          "on 21 October 2026)",
     "br": "speeches collected (tools/br_chamber.py) from the Câmara's summaries, which follow "
           "the sitting by days",
     # Speeches collected since 21 October 2026 (branch speeches-questions):
     "pt": "speeches collected (tools/pt_chamber.py) from the Diário da Assembleia, which "
           "follows the sitting by about three weeks (the newest on 21 October 2026 was of "
           "30 September)",
-    "it": "speeches collected (tools/it_chamber.py) from the Camera's stenografico, up the "
-          "evening of the sitting (20 October's on the 21st), but not measured through a "
-          "sitting day; the Senate refuses us (403)",
     "ar": "speeches collected (tools/ar_chamber.py) from the Senate's versiones "
           "taquigráficas, which follow the sitting by weeks (the newest on 21 October 2026 "
           "was of 24 September); the Diputados' hosts are Mini-only (AR4)",
@@ -118,6 +174,12 @@ NOT_QUALIFYING = {
           "the delay from sitting to text not yet measured",
 }
 COUNTRIES = tuple(QUALIFYING)
+# A qualifying country with no chamber collector, read through its own module
+# (dotted path), which offers speeches(run) like tools/<cc>_chamber.py.
+OWN_READERS = {"ie": "src.ie_live"}
+# The live read sets words against votes through src/country5ca.py: only the
+# qualifying countries with a spec there.
+LIVE_READ = tuple(cc for cc in QUALIFYING if cc in c5.SPECS)
 
 KEY_SPEAKERS = 5        # speakers on our ground that make a key debate
 MIN_SPEAKERS = 2        # below this a debate is listed only when the agenda named it
@@ -166,15 +228,19 @@ def scratch_conn(cc, store=STORE):
     document reads as never read), with the real store attached read-only."""
     conn = sqlite3.connect(":memory:")
     conn.row_factory = sqlite3.Row
-    cs.ensure_schema(conn, [cc])
+    if cc in cs.COUNTRIES:
+        cs.ensure_schema(conn, [cc])
     if store and os.path.exists(store):
         conn.execute("ATTACH DATABASE ? AS store", ("file:{0}?mode=ro".format(store),))
     return conn
 
 
 def collector(cc):
-    """The country's tools/<cc>_chamber.py module."""
+    """The country's tools/<cc>_chamber.py module (or its OWN_READERS module)."""
+    import importlib
     import importlib.util
+    if cc in OWN_READERS:
+        return importlib.import_module(OWN_READERS[cc])
     path = os.path.join(ROOT, "tools", "{0}_chamber.py".format(cc))
     spec = importlib.util.spec_from_file_location("{0}_chamber_live".format(cc), path)
     mod = importlib.util.module_from_spec(spec)
@@ -196,7 +262,7 @@ def read_day(cc, date, client, store=STORE, budget_seconds=600.0, log=print, fet
         if hasattr(mod, "configure"):
             mod.configure(client)
     run = Capture(cc, conn, client, date, _minus(date, 1), drain.Budget(budget_seconds),
-                  cs.load_taxonomies(cc), dry_run=True, log=log)
+                  cs.load_taxonomies(cc) if cc in cs.COUNTRIES else [], dry_run=True, log=log)
     try:
         fetch(run)
     except Exception as exc:                                 # noqa: BLE001

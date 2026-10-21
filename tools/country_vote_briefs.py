@@ -20,8 +20,9 @@ FROM THE STORE (--country, repeatable): a step in each country's weekly
 DAILY (--daily): ONE pass for every country whose source publishes votes
 the same day cheaply and openly (the Netherlands, Poland, Switzerland,
 Brazil, Italy, from 16 October 2026 Germany's Bundestag and Canada's
-House, and from 21 October 2026 France, Hungary, Croatia, Belgium,
-Argentina's Senate and Austria), over the
+House, from 21 October 2026 France, Hungary, Croatia, Belgium,
+Argentina's Senate and Austria, and from 22 October 2026 the European
+Parliament's roll calls), over the
 last --days (default 3: late positions and a
 missed slot). Each reader fills one throwaway store in a temporary
 directory, never data/; it is deleted afterwards. A reader that fails is a

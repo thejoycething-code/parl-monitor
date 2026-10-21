@@ -209,6 +209,18 @@ jobs:
         run: |
           python3 tools/member_profiles.py eu | tee /tmp/eu-member-profiles.log \
             || echo "  [gap] member-profiles: the EU profiles failed to render; the store is still published" | tee -a /tmp/eu-member-profiles.log
+      - name: Same-day vote briefs (watched and tier-1 roll calls)
+        # tools/country_vote_briefs.py --country eu, as jobs/eu-weekly.sh runs
+        # it (22 October 2026): the roll calls the daily job has not briefed,
+        # one DM to Chris alone, and data/vote-briefs/eu-parents.json for the
+        # daily reader. A [gap] on failure, never a red run.
+        if: always() && steps.fetch.outcome == 'success'
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_DM_USER_ID: U05LJP0BT61
+        run: |
+          python3 tools/country_vote_briefs.py --country eu --send | tee /tmp/eu-vote-briefs.log \
+            || echo "  [gap] vote briefs failed for eu; the next run retries" | tee -a /tmp/eu-vote-briefs.log
       - name: Campaign brief drafts (watched and tier-1 bills)
         # tools/country_briefs.py, as jobs/eu-weekly.sh runs it (21 October
         # 2026): offline, writes briefs/ and data/country-briefs/, sends

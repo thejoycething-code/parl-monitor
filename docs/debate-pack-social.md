@@ -441,7 +441,7 @@ Manual commands; the only scheduled use is a step in the existing 16:45 net task
 
     python3 tools/country_debate_today.py --list            # which countries qualify, and why not
     python3 tools/country_debate_today.py nl                # today's key debate on our ground
-    python3 tools/country_debate_today.py --all --quiet     # all four (the net task's step)
+    python3 tools/country_debate_today.py --all --quiet     # all six (the net task's step)
     python3 tools/country_live_debate.py nl --debate <id>   # words next to votes
     python3 tools/country_live_debate.py nl --debate <id> --queue-out /tmp/reads.yaml
     python3 tools/country_live_debate.py nl --debate <id> --reads /tmp/reads.yaml --dm
@@ -459,6 +459,28 @@ from a source that publishes them the same day, measured on the live sources on
 | AT | provisional protocol, speech by speech | the next day or later (NR 28 Sep: sampled speeches all stamped 29 Sep; BR 8 Oct: two of six sampled still unpublished on 10 Oct) | no |
 | PL, BR, PT | questions only | no speech source | no |
 | IT, ES, HR, SK, HU, Latam | no speech collector | | no |
+
+**More countries (21 October 2026, UK-parity package 10).** Re-measured on the
+evening of Wednesday 21 October 2026, a sitting day, by asking each source for
+that day's record between 23:35 and 00:00 London time. Two more qualify:
+
+| Country | Source | Measured on 21 Oct 2026 | Qualifies |
+|---|---|---|---|
+| IE | the Dáil and Seanad record file on data.oireachtas.ie (src/ie_live.py; the weekly reads the same through the API, tools/ie_debates.py) | the day's Dáil record online with 320 speeches, Last-Modified 19:56 Irish time, last recordedTime 16:50: unrevised, about 3 h behind, re-issued through the day; 20 Oct's revised at 14:30 the next day | yes, during the day (feed only: no live read, as src/country5ca.py has no Irish spec) |
+| IT | Camera stenografico (tools/it_chamber.py) | sitting 730 (09:35 to 20:20) complete, 442 turns, by 00:44 Rome time; 19 and 20 Oct too. Parts during the sitting not yet measured | yes, after the sitting |
+| PL | Sejm API transcripts | 20 Oct's 353 statements listed; none of 21 Oct's by 00:45 Warsaw time | no |
+| EU | EP Open Data speeches | 19 and 20 Oct there, none of 21 Oct by 00:47 Brussels time; the CRE verbatim pages answer an AWS WAF challenge (not worked around) | no |
+| DE | DIP Plenarprotokolle | the next morning at the earliest (14 Oct's PDF stamped 15 Oct 06:22; 15 and 16 Oct's on the 20th and 19th); no sitting this week | no |
+| CA | Commons Hansard XML | the edited Debates, the next day; the same-day "blues" are not published on any public route (ourcommons.ca also answered this laptop 403) | no |
+| PT | Diário da Assembleia | about three weeks behind | no |
+| AT | provisional protocol | unchanged (the Nationalrat did not sit this week) | no |
+
+Italy's walk (tools/it_chamber.walk_start) used to need a recorded vote in the
+window, and dati.camera.it lists votes days late, so an empty scratch store
+found no sitting at all: it now starts from the newest voted sitting in the
+three weeks before the window and steps forward to the empty pages. The 16:45
+read sees Italy's sitting only once it has ended (as France's); read the day
+again in the evening with `--date`.
 
 **How the day is read.** The country's own collector (`tools/<cc>_chamber.py`)
 fetches and parses, unchanged, into a throwaway in-memory store with the real
