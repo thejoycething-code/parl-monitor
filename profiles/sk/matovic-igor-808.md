@@ -1,6 +1,6 @@
 # Matovič, Igor
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** SLOVENSKO; latest seen in the member list
 - **Constituency or region:** Trnavský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (778): “0 (neprítomný)” 366, “Z (za)” 247, “? (zdržal sa)” 75, “P (proti)” 74, “N (nehlasoval)” 16.
 By area (every vote): abortion: “Z (za)” 16, “0 (neprítomný)” 15, “? (zdržal sa)” 12; sex-based rights: “? (zdržal sa)” 15, “0 (neprítomný)” 13, “N (nehlasoval)” 8, “Z (za)” 6, “P (proti)” 1; parental rights and education: “Z (za)” 52, “0 (neprítomný)” 47, “? (zdržal sa)” 37, “P (proti)” 16, “N (nehlasoval)” 9; free speech and civil liberties: “P (proti)” 47, “0 (neprítomný)” 13, “? (zdržal sa)” 10, “Z (za)” 7, “N (nehlasoval)” 1; religious freedom: “Z (za)” 25, “? (zdržal sa)” 14, “0 (neprítomný)” 9, “P (proti)” 3, “N (nehlasoval)” 1; marriage and family: “0 (neprítomný)” 326, “Z (za)” 195, “? (zdržal sa)” 43, “P (proti)” 17, “N (nehlasoval)” 12; surrogacy and embryology: “N (nehlasoval)” 7, “? (zdržal sa)” 5, “Z (za)” 5, “0 (neprítomný)” 1, “P (proti)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “? (zdržal sa)” 9, “0 (neprítomný)” 7, “Z (za)” 6, “N (nehlasoval)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 335 vote(s): with their party's majority 332, against it 3.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2.
 
 The latest 20:
 

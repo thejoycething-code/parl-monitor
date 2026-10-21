@@ -94,14 +94,21 @@ SOURCES = {
     "sk": "Textový prepis rozpravy (nrsr.sk)",
     "pl": "Sejm transcripts (api.sejm.gov.pl)",
     "br": "Câmara plenary speeches (camara.leg.br)",
+    # Parity package 11 (21 October 2026, branch speeches-questions).
+    "it": "Camera resoconti stenografici (camera.it)",
+    "pt": "Diário da Assembleia da República, I Série (debates.parlamento.pt)",
+    "ar": "Senate versiones taquigráficas (senado.gob.ar)",
+    "hu": "Országgyűlés speeches (the W-API's felszólalások)",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
-             "br": "Portuguese"}
+             "br": "Portuguese", "it": "Italian", "pt": "Portuguese", "ar": "Spanish",
+             "hu": "Hungarian"}
 CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "fr": "Assemblée nationale", "be": "Chamber of Representatives",
             "hr": "Hrvatski sabor", "sk": "Národná rada", "pl": "Sejm",
-            "br": "Câmara dos Deputados"}
+            "br": "Câmara dos Deputados", "it": "Camera dei deputati",
+            "pt": "Assembleia da República", "ar": "Senado de la Nación", "hu": "Országgyűlés"}
 
 QUEUE_MARKER = "<!-- country-debate-report-translations v1 -->"
 PENDING = "[translation pending]"

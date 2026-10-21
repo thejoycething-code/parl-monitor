@@ -500,6 +500,7 @@ class IT:
         leg = itr.LEGISLATURE
         tax = itr.filt.load_taxonomy(itr.taxonomy_path(), country=itr.TAXONOMY_COUNTRY)
         wl = itr.empty_watchlist()
+        _throttle(client, itr.SENATO_HOST, itr.SENATO_INTERVAL)
         senate, camera, failed = [], [], []
         try:                  # the two chambers' sources fail apart (dati.senato.it 403, 10 Oct)
             hi = int(itr.sparql(client, itr.q_senate_max_sitting(leg),
@@ -508,8 +509,14 @@ class IT:
                 client, itr.q_senate_votes(leg, max(hi - 3, 0), hi + 1),
                 "brief-senate-votes-{0}".format(hi))).values() if (d["date"] or "") >= since]
         except (FetchError, ValueError, KeyError, IndexError, TypeError) as exc:
-            failed.append("Senate")
-            log("  [gap] it: the Senate's SPARQL endpoint did not answer: {0}".format(str(exc)[:100]))
+            log("  [gap] it: the Senate's SPARQL endpoint did not answer: {0}; the Senate's "
+                "votes from Openpolis instead".format(str(exc)[:100]))
+            try:
+                senate = IT.senate_from_openpolis(client, since, today, log)
+            except (FetchError, ValueError) as exc2:
+                failed.append("Senate")
+                log("  [gap] it: Openpolis did not give the Senate's votes either: {0}".format(
+                    str(exc2)[:100]))
         try:
             url = itr.OPENPOLIS.format(leg) + "votings/?branch=C&page_size={0}".format(IT.CAMERA_PAGE)
             data = client.get_json(url, itr.FEED, "brief-camera-votings-{0}".format(today))
@@ -529,7 +536,7 @@ class IT:
                 v["bill_key"], v["bill_inferred"] = bills.get(v["key"], (None, 0))
                 v["bill_keys"] = [v["bill_key"]] if v["bill_key"] else []
         fases = sorted({k.split("/", 1)[1] for d in senate + camera for k in itr._keys(d) if "/" in k})
-        if fases and "Senate" not in failed:
+        if fases and not itr.senato_gate(client).closed and "Senate" not in failed:
             try:
                 rows = itr.sparql(client, q_bills_by_fase(leg, fases), "brief-bills-{0}".format(today))
                 subj = itr.sparql(client, q_teseo_by_fase(leg, fases), "brief-teseo-{0}".format(today))
@@ -542,6 +549,33 @@ class IT:
         conn.commit()
         log("it: {0} Senate and {1} Camera vote(s) since {2}".format(len(senate), len(camera), since))
         return len(senate) + len(camera)
+
+    # At most this many Senate votes are read one by one from Openpolis a run
+    # (about 5 s each) when the Senate's endpoint refuses; the rest is a gap.
+    SENATE_DETAIL_CAP = 40
+
+    @staticmethod
+    def senate_from_openpolis(client, since, today, log=print):
+        """The Senate's votes since `since` from Openpolis (21 October 2026:
+        dati.senato.it refusing our address, tools/it_rollcalls.py). The list
+        names them; each is read once for its bills, as the Senate's own list
+        gives them, so its areas are the weekly's."""
+        import it_rollcalls as itr
+        url = itr.OPENPOLIS.format(itr.LEGISLATURE) + "votings/?branch=S&page_size={0}".format(
+            IT.CAMERA_PAGE)
+        data = client.get_json(url, itr.FEED, "brief-senate-votings-{0}".format(today))
+        idents = [r.get("identifier") for r in data.get("results") or []
+                  if ((r.get("sitting") or {}).get("date") or "") >= since and r.get("identifier")]
+        out = []
+        for ident in idents[:IT.SENATE_DETAIL_CAP]:
+            d, _p, _pub = itr.parse_openpolis_senate_detail(
+                itr.senate_detail_openpolis(client, ident), itr.LEGISLATURE)
+            if d:
+                out.append(d)
+        if len(idents) > IT.SENATE_DETAIL_CAP:
+            log("  [gap] it: {0} Senate vote(s) since {1} on Openpolis; the first {2} read, the "
+                "weekly reads the rest".format(len(idents), since, IT.SENATE_DETAIL_CAP))
+        return out
 
     @staticmethod
     def positions(conn, client, today, log=print, keys=None):
@@ -557,13 +591,17 @@ class IT:
         if any(r[1] == "senato" for r in todo):
             members, _ = itr.pull_senators(conn, client, today, log=log)
         done = 0
+        names = itr.SenatorNames(members)
         for key, chamber, date, _a, _k in todo:
             if chamber == "senato":
-                _, lg, sitting, num = key.split("-")
-                rows = itr.sparql(client, itr.q_senate_positions("{0}-{1}-{2}".format(lg, sitting, num)),
-                                  "senate-positions-" + key)
-                positions = [(m, p, itr.group_on((members.get(m) or {}).get("groups"), date))
-                             for m, p in itr.parse_senate_positions(rows)]
+                # the Senate's endpoint, else Openpolis (21 October 2026)
+                positions, used = itr.senate_positions(conn, client, today, key, date, members,
+                                                       names)
+                if positions is None:
+                    log("  it {0}: positions not yet on Openpolis".format(key))
+                    continue
+                conn.execute("UPDATE it_divisions SET positions_source=? WHERE division_key=?",
+                             (used, key))
             else:
                 ident = key[len("camera-"):]
                 rec = client.get_json(itr.OPENPOLIS.format(itr.LEGISLATURE) + "votings/{0}/".format(ident),

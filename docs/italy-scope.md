@@ -693,3 +693,44 @@ Reader: `src/gov_doc_sources/it.py` (run by `tools/country_gov_docs.py it`), tes
 **Routes tried**: the official RSS (`/rss/SG`, linked from the home page) is clean XML but carries only the latest issue (19 acts on 16 October), so the 30-day list is used instead; it reaches back 30 days, not the framework's 92, which the weekly cadence covers. Normattiva: no documented open-data API found; its search pages are disallowed and it duplicates the Gazzetta for new acts, so it is not read.
 
 **Live run, 16 October 2026** (`.probe/scratch-it.db`, 28 s): 279 listed in the window (276 Gazzetta acts from 25 issues, 3 ParteciPa consultations), 0 on our ground, 0 gaps. One tier-2 hit only (a Ministry of Economy decree on the state share of the otto per mille, area 8), held back by the precision gate. The three open ParteciPa consultations (Istat public value, biomass heat generators, the air quality directive) are not on our ground. Example rows as parsed: "DECRETO LEGISLATIVO 25 settembre 2026, n. 184: Recepimento della direttiva (UE) 2023/2864 ...", law, Governo (Consiglio dei Ministri), 15 October 2026; "DECRETO 17 settembre 2026: Termini e modalita' per la determinazione del contributo dei comuni italiani di frontiera", regulation, Ministero dell'Economia e delle Finanze.
+
+## Speeches, questions and answers (21 October 2026, parity packages 10 and 11, branch `speeches-questions`)
+
+Built: `tools/it_chamber.py` on the shared chamber layer (`src/chamber_store.py`, tables `it_speeches`, `it_questions`, `it_record_reads`) and `src/pq_answers_it.py`, one step of `jobs/it-weekly.sh` (`tools/chamber_step.sh it`). The Camera only: the Senate's site refuses us (403).
+
+- **Speeches**: the sittings come from dati.camera.it's SPARQL (the votes' `ocd:rif_seduta`; its own debate index, `ocd:discussione`/`ocd:intervento`, stopped at 17 June 2026 when measured), and the text from the stenografico, `www.camera.it/leg19/410?idSeduta=NNNN&tipo=stenografico` (robots.txt allows all). camera.it answers "format json not implemented yet" to a JSON-first Accept, so the pages are asked for as HTML. The record of a sitting is up the same evening (Tuesday 20 October's on the 21st). One speech per contribution, the chair, the secretaries and the House's bracketed reactions left out; question time keeps each question as its own debate.
+- **Questions**: `ocd:aic` of the Camera (the Senate's acts, IRI ending `_S`, share the dataset and the numbers and are left out), written, oral and in-committee interrogazioni and interpellanze, classified on the title and the opening of their own words.
+- **Answers**: the act's sicross page on documenti.camera.it (`testoAtto`, `testoRisposta`, `autoreRisposta`, "Attuale delegato a rispondere"); an oral question answered in the chamber is 'answered' with no text.
+- **Measured live** on a scratch copy of store sha 4432bac27535, 21 October 2026, from 1 September: 25 stenografici read (sittings 706 to 730), 1,401 contributions, **105 speeches on our ground**; 791 Camera questions and interpellations, **75 on our ground**; 38 of those outside the hidden area read for answers, **8 answered** (all 38 read, none unreadable).
+
+## The Senate refusing us (21 October 2026, branch `it-senato-fix`)
+
+Chris: "fix Italy's Senate". The it-weekly of 21 October read 399 Senate votes' positions from
+dati.senato.it/sparql between 09:40 and 09:50 UTC (about 40 requests a minute), then every
+request was refused: HTTP 403 from CloudFront with the Senate's "Pagina non accessibile" page,
+481 times, one [gap] line each, and the atti del Governo query after it. Hours later every path
+of dati.senato.it and www.senato.it, robots.txt included, still answered 403 to our address
+(the laptop and the Mini share one), with our honest User-Agent and with curl's own: an address
+refusal, most likely a rate rule tripped by the burst (runs at 22 to 31 a minute on 10, 12 and
+19 October were never refused). Not bypassed. What changed:
+
+- **Pace:** dati.senato.it at most once every 2.5 s (24 a minute), in the weekly and the daily briefs.
+- **Stop:** three refusals in a row close the Senate's endpoint for the rest of the run, with one
+  [gap] line; the positions loop (either chamber) stops after five failures in a row with one gap.
+- **Openpolis for the Senate:** its open API carries every Senate vote under the Senate's own
+  identifiers (`19-284-89`), with every senator's vote and the bills voted on. While the Senate
+  refuses, new Senate votes and owed positions come from there (`positions_source` 'openpolis';
+  'senato' when the Senate answered). Senators are matched to the Senate's keys by name (registry
+  names such as 'Sebastiano Musumeci' by family name); one that matches no single senator is
+  'SO:<Openpolis ID>'. On 19-232-24 all 190 rows equalled the Senate's own, and on 16 more
+  stored votes drawn at random all 3,045 rows did. Openpolis does not carry every Senate vote
+  (8,089 against the store's 8,400): it leaves out annulled votes and counter-checks (404), and
+  some others (sitting 453, 14 September 2026); those stay owed for the Senate's own endpoint,
+  logged but not a gap.
+- **Live, 21 October 2026, scratch store 952481f70a3a, 900 s, Senate only:** the endpoint was
+  asked 3 times (all 403) and never again; 836 Senate votes' positions (11 December 2024 to
+  12 March 2025, all off our ground: the 77 Senate votes on our ground already had theirs) read
+  from Openpolis, 156,679 rows; 6,088 older votes still owed, about 800 per quarter hour.
+- **Still a gap while the Senate refuses:** the bill readings of both chambers and their TESEO
+  subjects (only the Senate's endpoint has them), the senators list (the stored one is used),
+  the Senate's 'laid' step of an atto del Governo (one request a run, one short gap line).

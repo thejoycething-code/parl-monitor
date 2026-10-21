@@ -25,6 +25,9 @@ tables yet. Every source is open and keyless:
   * datos.hcdn.gob.ar (CKAN) -- the Diputados register of expedientes
     ("Proyectos Parlamentarios", updated daily) and the diputados with their
     bloc spells, both through CKAN's datastore SQL endpoint.
+  * es.wikipedia.org/wiki/Anexo:Diputados_nacionales_de_Argentina_(...) --
+    the sitting Cámara, only when datos.hcdn.gob.ar refuses the roster (a
+    gap all the same; "THE ROSTER'S SECOND ROUTE" below).
 
 DIPUTADOS ROLL CALLS ARE NOT COLLECTED. votaciones.hcdn.gob.ar, the only
 place HCDN publishes them since 2019, never completed a TLS handshake from
@@ -104,6 +107,28 @@ sitting chamber filtered by the mandate's end date), so it fits the ration.
 The cost is the register: one month a run, so its 45-day re-read and the
 backfill to FIRST_PROYECTOS_DATE now move a month a week, and in a week the
 roster or a watched key takes the request the register gets nothing.
+
+THE ROSTER'S SECOND ROUTE (21 October 2026, branch ar-roster-alt). That
+morning's weekly gave the roster its request and the portal refused it
+outright, so a refused roster is still a gap and then the sitting chamber
+is read from Spanish Wikipedia's list of the current Cámara
+(pull_diputados_fallback: es.wikipedia.org/wiki/Anexo:Diputados_nacionales_
+de_Argentina_(<start>-<end>), one page, robots.txt asked through
+robots_guard). No official source outside HCDN publishes the roster: the
+national portal datos.gob.ar holds no HCDN dataset (and its robots.txt
+disallows /api/), the Cámara Nacional Electoral publishes candidacy
+statistics and not who sits, and Wikidata's P39 statements for the Cámara
+mostly carry no dates (2 of the 760 open ones start on 10 December 2025),
+so it cannot say who sits today. The page (CC BY-SA 4.0) names all 257,
+and 256 of them match the HCDN roster the Mini read the same day (district
+and mandate end agreeing for every one); its blocs carry the page's own
+"actualizada al" date (14 May 2026 when built: it still printed Innovación
+Federal for the nine HCDN lists as Argentina Federal). A member already on
+the store under an HCDN key keeps it, and HCDN's spelling and bloc; the
+rest are stored as 'dip/wp-<name>' and handed to their HCDN key
+(retire_fallback_keys, votes included) the next time HCDN answers.
+datos.hcdn.gob.ar stays the preferred route: it is asked first whenever
+the roster is due.
 
 CLASSIFICATION. The English taxonomy is blind to Spanish (docs/germany-scope.md
 made the same finding for German). Until Christopher approves a Spanish term
@@ -973,8 +998,223 @@ def pull_diputados(conn, client, today):
                      bloc=_squash(r.get("BLOQUE")), province=_squash(r.get("DISTRITO")),
                      term_start=(r.get("INICIO") or "")[:10] or None,
                      term_end=(r.get("FIN") or "")[:10] or None, current=1)
+    retire_fallback_keys(conn)
     conn.commit()
     return len(current)
+
+
+# --- Diputados: the roster's fallback (21 October 2026) ------------------------
+#
+# When datos.hcdn.gob.ar refuses the roster, the sitting chamber is read from
+# Spanish Wikipedia's list of the current Cámara ("Anexo:Diputados nacionales
+# de Argentina (2025-2027)"), one page through robots_guard. Why that and not
+# an official source: the module docstring and docs/argentina-scope.md, "The
+# Diputados roster: a second route". The page gives every sitting diputado's
+# name (a Sortname template: surname, given names), district, bloc, legal
+# mandate and the date they actually took the seat.
+#
+# Keys. Wikipedia carries no HCDN ID, so a member is first matched to a
+# diputado the HCDN roster already gave the store (same_diputado: the same
+# folded name, else the same district with compatible surnames and a given
+# name in common, and only when exactly one matches) and refreshed under
+# that key, keeping HCDN's spelling and bloc. Anyone else is stored under
+# 'dip/wp-<folded name>'. When the HCDN roster next answers,
+# retire_fallback_keys moves each such member's votes to their HCDN key and
+# drops the stand-in row, so the two routes never leave one person twice.
+
+WIKI_ROSTER = "https://es.wikipedia.org/wiki/Anexo:Diputados_nacionales_de_Argentina_({0}-{1})"
+WIKI_LICENCE = "CC BY-SA 4.0, Wikipedia contributors"
+_NAME_PARTICLES = {"DE", "DEL", "LA", "LAS", "LOS", "Y"}
+_FOOTNOTE = re.compile(r"\[\s*[a-z0-9]{1,3}\s*\]")
+
+
+def chamber_period(today):
+    """(2025, 2027) for any day from 10 December 2025 to 9 December 2027: a
+    Cámara sits from 10 December of an odd year for two years."""
+    d = datetime.date.fromisoformat(today)
+    y = d.year if d.year % 2 else d.year - 1
+    if d < datetime.date(y, 12, 10):
+        y -= 2
+    return y, y + 2
+
+
+def diputado_name(name):
+    """'Martínez , Germán Pedro' -> 'MARTINEZ, GERMAN PEDRO': in capitals with
+    the vowel accents folded, HCDN's own printing. Ñ and Ü are KEPT
+    ('IBAÑEZ, MARIA CECILIA'): HCDN's datastore drops them ('IBAEZ'), and
+    tools/ar_hcdn_actas.py folds a stored Ñ to N and also reads an acta's
+    line with them dropped, so either acta spelling still finds the member."""
+    t = (htmllib.unescape(name or "").upper().replace("\u00d1", "\x00N").replace("\u00dc", "\x00U"))
+    t = ar_store.fold(t).replace("\x00N", "\u00d1").replace("\x00U", "\u00dc")
+    t = re.sub(r"\s*,\s*", ", ", t)
+    return _squash(t)
+
+
+def _variants(name):
+    """The printings a diputado's name can match under: as given, Ñ/Ü
+    folded to N/U, and Ñ/Ü dropped (HCDN's datastore)."""
+    t = diputado_name(name) or ""
+    return {t, _squash(ar_store.fold(t)), _squash(_lossy(t))} - {None, ""}
+
+
+def _district(name):
+    t = _squash(ar_store.fold(name or "").upper())
+    if not t:
+        return None
+    if t.startswith("CIUDAD") or t == "CABA":
+        return "CIUDAD DE BUENOS AIRES"
+    if t.startswith("TIERRA DEL FUEGO"):
+        return "TIERRA DEL FUEGO"
+    return t.replace("PROVINCIA DE ", "")
+
+
+def _dmy(text):
+    hit = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", text or "")
+    return "{2}-{1:0>2}-{0:0>2}".format(*hit.groups()) if hit else None
+
+
+def parse_wikipedia_roster(page, today):
+    """-> (members, the page's 'actualizada al' date for its blocs). Every row
+    of the members table (the wikitable with "Mandato real") whose real
+    mandate is open today."""
+    def bare(fragment):
+        return _squash(htmllib.unescape(re.sub(r"<[^>]+>", "", fragment or ""))) or ""
+
+    stamp = re.search(r"actualizada al (\d{1,2}/\d{1,2}/\d{4})", page or "")
+    out = []
+    for table in re.findall(r"<table[^>]*wikitable.*?</table>", page or "", re.S):
+        if "Mandato real" not in table:
+            continue
+        district = None
+        for row in re.findall(r"<tr.*?</tr>", table, re.S):
+            cells = re.findall(r"<td([^>]*)>(.*?)</td>", row, re.S)
+            if len(cells) == 9:            # a district's first row carries it (rowspan)
+                district = _text(cells[0][1])
+                cells = cells[1:]
+            if len(cells) != 8:
+                continue
+            raw = cells[1][1]
+            hidden = re.search(r'<span style="display:none;?"[^>]*>(.*?)</span>', raw, re.S)
+            name = diputado_name(bare(hidden.group(1) if hidden else raw))
+            legal_start, legal_end = _dmy(_text(cells[4][1])), _dmy(_text(cells[5][1]))
+            real_start = _dmy(_FOOTNOTE.sub("", _text(cells[6][1])))
+            real_end = _text(cells[7][1])
+            open_ = "en el cargo" in real_end.lower() or (_dmy(real_end) or "") >= today
+            # The seat on THIS Cámara: from the later of the legal start and
+            # the day taken (a substitute's); a re-elected member's real start
+            # is their first term's.
+            start = max([d for d in (legal_start, real_start) if d], default=None)
+            if not name or not open_ or (start or "") > today:
+                continue
+            out.append({"name": name, "district": _district(district),
+                        "bloc": _squash(ar_store.fold(_text(cells[3][1])).upper()),
+                        "term_start": start, "term_end": legal_end})
+    return out, (_dmy(stamp.group(1)) if stamp else None)
+
+
+def _name_parts(name):
+    """'SANTILLAN Y JUAREZ BRAHIM, JULIANA' -> ({SANTILLAN, JUAREZ, BRAHIM},
+    {JULIANA}); a quoted nickname, initials and particles are left out."""
+    t = re.sub(r'"[^"]*"|“[^”]*”', " ", ar_store.fold(name or "").upper())
+    surname, _, given = t.partition(",")
+
+    def words(s):
+        return {w for w in re.findall(r"[A-Z]+", s) if w not in _NAME_PARTICLES and len(w) > 1}
+    return words(surname), words(given)
+
+
+def _lossy(name):
+    """HCDN's datastore drops Ñ and Ü ('IBAEZ'): the same name, so dropped."""
+    return re.sub("[ÑñÜü]", "", name or "")
+
+
+def same_diputado(name, district, other, other_district):
+    """True when two printings name the same diputado: the same folded name
+    (with or without Ñ/Ü), or, in the same district, one surname's words
+    within the other's and a given name in common ('LEMOINE, LILIA' and
+    'BOLUKALO LEMOINE, LILIA ADELA'; 'VELAZQUEZ, M. ELENA' and 'VELAZQUEZ,
+    MARIA ELENA')."""
+    if _variants(name) & _variants(other):
+        return True
+    if not district or _district(district) != _district(other_district):
+        return False
+    for x in _variants(name):
+        for y in _variants(other):
+            (s1, g1), (s2, g2) = _name_parts(x), _name_parts(y)
+            if s1 and s2 and (s1 <= s2 or s2 <= s1) and g1 & g2:
+                return True
+    return False
+
+
+def _match_one(name, district, rows):
+    """The one key in rows (key, name, district) naming this diputado: an
+    exact folded name first, else the looser same_diputado; never a guess
+    between two."""
+    mine = _variants(name)
+    exact = {k for k, n, _d in rows if mine & _variants(n)}
+    keys = exact or {k for k, n, d in rows if same_diputado(name, district, n, d)}
+    return keys.pop() if len(keys) == 1 else None
+
+
+def _wp_key(name, taken):
+    slug = re.sub(r"[^a-z0-9]+", "-", ar_store.fold(name).lower()).strip("-")
+    key, n = "dip/wp-" + slug, 2
+    while key in taken:
+        key, n = "dip/wp-{0}-{1}".format(slug, n), n + 1
+    return key
+
+
+def pull_diputados_fallback(conn, client, today, log=print):
+    """The sitting chamber from Spanish Wikipedia (see above), one request.
+    Returns (sitting diputados stored, of which matched to an HCDN key)."""
+    start, end = chamber_period(today)
+    page = client.get_bytes(WIKI_ROSTER.format(start, end), FEED,
+                            "wp-diputados-{0}-{1}".format(start, end)).decode("utf-8")
+    members, blocs_as_of = parse_wikipedia_roster(page, today)
+    if len(members) < ROSTER_MIN_SITTING:
+        raise ValueError("Wikipedia listed {0} sitting diputados, expected 257".format(len(members)))
+    hcdn = conn.execute("SELECT member_key, name, province FROM ar_members WHERE "
+                        "chamber='diputados' AND member_key LIKE 'dip/HCDN%'").fetchall()
+    conn.execute("UPDATE ar_members SET current=0 WHERE chamber='diputados'")
+    taken, matched = set(), 0
+    for m in members:
+        key = _match_one(m["name"], m["district"], hcdn)
+        if key:
+            matched += 1
+            # HCDN's own spelling and bloc stand; the page confirms the seat.
+            store_member(conn, key, "diputados", today, province=m["district"],
+                         term_start=m["term_start"], term_end=m["term_end"], current=1)
+        else:
+            key = _wp_key(m["name"], taken)
+            store_member(conn, key, "diputados", today, name=m["name"], bloc=m["bloc"],
+                         province=m["district"], term_start=m["term_start"],
+                         term_end=m["term_end"], current=1)
+        taken.add(key)
+    conn.commit()
+    log("ar-rollcalls: {0} sitting diputados from es.wikipedia.org, the fallback for the HCDN "
+        "roster ({1}; blocs as of {2} by the page; {3} matched to an HCDN key)".format(
+            len(members), WIKI_LICENCE, blocs_as_of or "an undated note", matched))
+    return len(members), matched
+
+
+def retire_fallback_keys(conn):
+    """After an HCDN roster read: each 'dip/wp-' member who is one HCDN
+    diputado hands their votes to the HCDN key and the stand-in row goes.
+    Returns how many were retired; an unmatched one stays, not current."""
+    hcdn = conn.execute("SELECT member_key, name, province FROM ar_members WHERE "
+                        "chamber='diputados' AND member_key LIKE 'dip/HCDN%'").fetchall()
+    retired = 0
+    for key, name, district in conn.execute(
+            "SELECT member_key, name, province FROM ar_members "
+            "WHERE member_key LIKE 'dip/wp-%'").fetchall():
+        target = _match_one(name, district, hcdn)
+        if not target:
+            continue
+        conn.execute("UPDATE OR IGNORE ar_votes SET member_key=? WHERE member_key=?", (target, key))
+        conn.execute("DELETE FROM ar_votes WHERE member_key=?", (key,))
+        conn.execute("DELETE FROM ar_members WHERE member_key=?", (key,))
+        retired += 1
+    return retired
 
 
 def term_changes_between(after, upto):
@@ -1007,10 +1247,12 @@ def roster_due(conn, today, max_age=ROSTER_MAX_AGE_DAYS):
 
 
 def pull_datos(conn, client, today, tax, wl, members=True, proyectos=True, since=None,
-               log=print, wl_path=None, budget=None):
+               log=print, wl_path=None, budget=None, fallback_client=None):
     """This run's one datos.hcdn.gob.ar request (see the docstring): the
     roster when due, else the watched expedientes while one is missing, else
-    one month of the register. Returns (what was asked, gaps)."""
+    one month of the register. A refused roster is a gap, and then (with a
+    fallback_client) the roster is read from Spanish Wikipedia instead.
+    Returns (what was asked, gaps)."""
     due = roster_due(conn, today) if members else None
     if due:
         log("ar-rollcalls: datos.hcdn.gob.ar request: the Diputados roster ({0}); the "
@@ -1020,7 +1262,16 @@ def pull_datos(conn, client, today, tax, wl, members=True, proyectos=True, since
         except (FetchError, ValueError, KeyError, TypeError) as exc:
             _gap(conn, today, "members diputados: {0}".format(exc))
             conn.commit()
-            log("  [gap] members diputados: {0}".format(str(exc)[:80]))
+            log("  [gap] members diputados: {0}".format(str(exc)[:300]))
+            if fallback_client is None:
+                return "roster", 1
+            try:
+                pull_diputados_fallback(conn, fallback_client, today, log=log)
+            except (FetchError, ValueError, KeyError, TypeError, UnicodeDecodeError) as exc2:
+                _gap(conn, today, "members diputados (Wikipedia fallback): {0}".format(exc2))
+                conn.commit()
+                log("  [gap] members diputados (Wikipedia fallback): {0}".format(str(exc2)[:300]))
+                return "roster", 2
             return "roster", 1
         log("ar-rollcalls: {0} sitting diputados".format(n))
         return "roster", 0
@@ -1182,7 +1433,7 @@ def main():
     # register (the docstring, 21 October 2026).
     _, g = pull_datos(conn, make_client(args.raw_dir, retries=0), today, tax, wl,
                       members=not args.no_members, proyectos=not args.no_proyectos,
-                      since=args.since, budget=budget)
+                      since=args.since, budget=budget, fallback_client=client)
     gaps += g
     if not args.no_senate:
         s = pull_senate(conn, client, today, args.years or senate_years(conn, today), tax, wl,

@@ -128,11 +128,12 @@ class Base(unittest.TestCase):
 
 class GatherTests(Base):
     def test_countries_are_the_speech_and_vote_ones(self):
-        # HR, SK, PL and BR since their speeches (11 October 2026, gaps-speeches).
+        # HR, SK, PL and BR since their speeches (11 October 2026, gaps-speeches);
+        # IT, PT, AR and HU since theirs (21 October 2026, speeches-questions).
         self.assertEqual(set(sv.COUNTRIES), {"nl", "ch", "at", "fr", "be", "hr", "sk", "pl",
-                                             "br"})
+                                             "br", "it", "pt", "ar", "hu"})
         with self.assertRaises(ValueError):
-            sv.gather(None, "pt")                   # questions only
+            sv.gather(None, "ca")                   # questions only (its speeches are its own)
 
     def test_last_vote_is_the_final_on_the_day_and_only_later_words_count(self):
         got = self.gather()

@@ -534,3 +534,7 @@ The four newly flagged votes:
 The full backlog takes about 30 minutes at 10 s a request; the weekly step
 reads what 300 s allow. `jobs/amendtext-backfill.sh` with `AMENDTEXT_CC=cl`
 clears it in one run.
+
+## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
+
+No legitimate current source answered. www.camara.cl answers a Cloudflare "Attention Required" challenge (403), never worked around; the Senate's `wspublico/sesiones.php` gives each sitting's IDIARIO, but `diariosesion.php` returns an image, the appsenado getDocto route 0 bytes, and the new senado.cl JSON:API has no diario type; diarios exist only up to 23 September (IDIARIO 0 since). BCN's `datos.bcn.cl` has the Diarios de Sesión as Akoma Ntoso XML (SPARQL `bcnres:DiarioDeSesion`, crawl-delay 10 s) but the newest was of 5 August 2026 (eleven weeks behind) and its 2026 files carry no speech markup (`debateSection`/`p` only). A gap.

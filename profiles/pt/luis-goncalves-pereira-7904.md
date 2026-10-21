@@ -1,6 +1,6 @@
 # Luís Gonçalves Pereira
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** CH; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Lisboa
@@ -38,6 +38,12 @@ Every vote:
 | 9 Feb 2026 | [Recomenda ao Governo que crie um Plano Nacional de Apoio à Saída de Mulheres da Prostituição](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356093) | XVII/R/557 | author | prostitution and trafficking, **watched** |
 | 4 Feb 2026 | [Recomenda ao Governo o restabelecimento da educação para a Segurança, a Defesa e a Paz no âmbito da Estratégia Nacional de Educação para a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356075) | XVII/R/551 | author | parental rights and education |
 | 21 Jan 2026 | [Actualiza a regulação do procedimento de mudança de sexo e de nome próprio no registo civil, em particular no que diz respeito à protecção…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=346025) | XVII/J/391 | author | sex-based rights, **watched** |
+
+## Attendance
+
+- **Plenary**: present at 6 of 6 sitting(s), 2026-01-21 to 2026-01-30.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

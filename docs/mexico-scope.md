@@ -529,3 +529,7 @@ reservas (30 desechadas, 12 retiradas, 3 aceptadas), tied to dip-66-119
 - **The Senate** (www.senado.gob.mx) stays out: Imperva challenge and the `Disallow: /#test` question still Waiting on Chris (above).
 - **The Chamber's Gaceta** lists the rare iniciativas ciudadanas among its iniciativas, which the GitHub-run collector already stores as bills; its hosts refuse UK connections, so no petitions reader could be verified from here.
 - Government consultations (CONAMER, DOF draft NOMs) are consultations, already in `src/gov_doc_sources/mx.py`.
+
+## Written questions: not built (21 October 2026, parity package 10, branch `speeches-questions`)
+
+The Gaceta's preguntas (and proposiciones asking the Executive for information) are on gaceta.diputados.gob.mx, which refuses UK addresses (TCP timeout from the laptop again on 21 October 2026) and answers only GitHub's runners; www.senado.gob.mx answered 403. Nothing could be measured from here and no workflow may be dispatched from a session, so no collector was built blind. A gap until a runner-side probe is run.

@@ -174,9 +174,13 @@
 "10/3172": "10/3172",
 "10/319": "10/319",
 "10/3202": "10/611",
+"10/3202-A": "10/611",
 "10/3203": "10/223",
+"10/3203-A": "10/223",
 "10/3206": "10/3206",
 "10/3211": "10/671",
+"10/3223": "10/671",
+"10/3231": "10/3231",
 "10/326": "10/326",
 "10/343": "10/343",
 "10/376": "10/319",
@@ -1682,6 +1686,17 @@
 "term": 10,
 "tier": 2,
 "title": "Wnioskek z dnia 27 czerwca 2025 r. Komisji Śledczej do zbadania legalności, prawidłowości oraz celowości czynności operacyjno-rozpoznawczych podejmowanych m.in. z wykorzystaniem oprogramowania Pegasus przez członków Rady Ministrów, służby specjalne, Policję, organy kontroli skarbowej oraz celno-skarbowej, organy powołane do ścigania przestępstw i prokuraturę w okresie od dnia 16 listopada 2015 r. do dnia 20 listopada 2023 r. o wyrażenie przez Sejm zgody na zatrzymanie i przymusowe doprowadzenie na posiedzenie Sejmowej Komisji Śledczej posła Zbigniewa Ziobry"
+},
+{
+"areas": "[9]",
+"document_type": "projekt ustawy",
+"matched_terms": "[\"rodzicielstw*\"]",
+"number": "3231",
+"process_key": "10/3231",
+"start_date": "2026-10-08",
+"term": 10,
+"tier": 2,
+"title": "Rządowy projekt ustawy o zmianie ustawy - Prawo o szkolnictwie wyższym i nauce oraz niektórych innych ustaw"
 }
 ]
 }

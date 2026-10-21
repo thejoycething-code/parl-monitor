@@ -1,6 +1,6 @@
 # Fabian Figueiredo
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** BE; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Lisboa
@@ -15,15 +15,18 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: BE (25 October 2019 to 28 March 2022); BE (26 March 2024 to 16 October 2026).
 
-## Votes on our ground (54)
+## Votes on our ground (57)
 
-DERIVED positions (54, from the group's vote, X5; not recorded per member): “A Favor” 29, “Contra” 13, “Abstenção” 12.
-By area (every vote): assisted dying: “A Favor” 11, “Abstenção” 2; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “Abstenção” 6, “Contra” 1; free speech and civil liberties: “A Favor” 2, “Abstenção” 1, “Contra” 1; religious freedom: “A Favor” 5, “Contra” 2; marriage and family: “Contra” 6, “A Favor” 4, “Abstenção” 3; prostitution and trafficking: “A Favor” 5.
+DERIVED positions (57, from the group's vote, X5; not recorded per member): “A Favor” 30, “Abstenção” 14, “Contra” 13.
+By area (every vote): assisted dying: “A Favor” 11, “Abstenção” 2; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “Abstenção” 6, “Contra” 1; free speech and civil liberties: “A Favor” 2, “Abstenção” 1, “Contra” 1; religious freedom: “A Favor” 5, “Contra” 2; marriage and family: “Contra” 6, “A Favor” 4, “Abstenção” 3; surrogacy and embryology: “Abstenção” 2, “A Favor” 1; prostitution and trafficking: “A Favor” 5.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Oct 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em ca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) · **watched** · bill's areas | surrogacy and embryology |
 | 17 Jul 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto de substituição, apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias, relat…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356841) · bill's areas | prostitution and trafficking |
 | 17 Jul 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na especialidade: Texto de substituição, apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias, r…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356841) · bill's areas | prostitution and trafficking |
 | 17 Jul 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade: Texto de substituição, apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias, re…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356841) · bill's areas | prostitution and trafficking |
@@ -41,11 +44,8 @@ The latest 20:
 | 19 Jun 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Alarga a licença parental inicial, reforça os períodos exclusivos da mãe e do pai e protege as famílias monopa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356901) · bill's areas | marriage and family |
 | 12 Jun 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto final, apresentado pela Comissão de Educação e Ciência, relativo aos Projetos de Resolução n.os 26/XVII/1.ª (CD…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315666) · bill's areas | parental rights and education |
 | 12 Jun 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto final, apresentado pela Comissão de Educação e Ciência, relativo aos Projetos de Resolução n.os 26/XVII/1.ª (CD…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315358) · bill's areas | parental rights and education |
-| 12 Jun 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto final, apresentado pela Comissão de Educação e Ciência, relativo aos Projetos de Resolução n.os 26/XVII/1.ª (CD…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315083) · bill's areas | parental rights and education |
-| 12 Jun 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Reforça o enquadramento penal dos crimes de ódio em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356803) · **watched** · bill's areas · their vote meant: to approve XVII/J/628 (Strengthens the criminal framework for hate crimes) on the general principle (first stage) (by rule, from the vote's wording and the bill) | free speech and civil liberties |
-| 12 Jun 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Altera o Código Penal, reforçando o combate à discriminação e aos crimes praticados em razão da origem étnico-…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315760) · bill's areas | sex-based rights, religious freedom |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (5)
 
@@ -57,9 +57,17 @@ The latest 20:
 | 13 Feb 2026 | [Reforço dos cuidados paliativos pediátricos no Serviço Nacional Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356160) | XVII/R/597 | author | assisted dying |
 | 2 Jan 2026 | [Recomenda ao Governo reforço dos meios operacionais e tecnológicos para o combate efetivo à exploração laboral e ao tráfico de seres humanos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=335926) | XVII/R/468 | author | prostitution and trafficking |
 
+## Committees and groups (17)
+
+- **Committees:** Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (Efetivo, since 2 October 2026); Comissão de Infraestruturas, Mobilidade e Habitação (Efetivo, since 2 October 2026); Comissão de Orçamento, Finanças e Administração Pública (CGP, since 2 October 2026); Comissão de Saúde (Efetivo, since 2 October 2026); Comissão de Trabalho, Segurança Social e Inclusão (CGP, since 2 October 2026); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Efetivo, since 2 October 2026); Subcomissão para a Igualdade e Não Discriminação (Efetivo, since 2 October 2026); Subcomissão para a Reinserção Social e Assuntos Prisionais (Efetivo, since 2 October 2026).
+- **Inquiries:** Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 (CGP, since 14 October 2026).
+- **Other bodies:** Grupo de Trabalho - Alargamento da Licença Parental Inicial (Efetivo, since 2 October 2026); Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 2 October 2026); Grupo de Trabalho - Audiências e Audição de Peticionários (Efetivo, since 2 October 2026); Grupo de Trabalho - Inclusão e Direitos das Pessoas com Deficiência (Efetivo, since 2 October 2026); Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado (Efetivo, since 2 October 2026); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 2 October 2026); Grupo de Trabalho para Avaliação dos Benefícios Fiscais (Efetivo, since 2 October 2026); GT - Júri do Prémio Direitos Humanos 2026 (Efetivo, since 2 October 2026).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
-- **Plenary**: present at 32 of 32 sitting(s), 2026-05-06 to 2026-10-15.
+- **Plenary**: present at 72 of 72 sitting(s), 2026-01-21 to 2026-10-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

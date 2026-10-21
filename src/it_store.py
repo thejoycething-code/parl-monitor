@@ -48,7 +48,9 @@ keeps the Camera's own deputy ID ('302422') once matched, and a deputy who
 matches no Openpolis member is keyed 'CD:<Camera deputy ID>' rather than
 guessed. `it_divisions.positions_source` says where a division's positions
 came from ('openpolis' / 'camera'). Added 10 October 2026, additively
-(ADDED_COLUMNS).
+(ADDED_COLUMNS). A Senate division says 'senato' or 'openpolis' since 21
+October 2026 (tools/it_rollcalls.py: the Senate's endpoint refused us), and
+a senator Openpolis names who matches no Senate key is 'SO:<Openpolis ID>'.
 
 THE REGIONAL COUNCILS (IT3, 12 October 2026). `it_reg_acts` holds the bills
 and motions of the councils with a usable source (tools/it_regions.py,
@@ -237,7 +239,7 @@ TABLES = ("it_members", "it_bills", "it_divisions", "it_votes", "it_reg_acts",
 # IT2 (10 October 2026): the dati.camera.it backup for the Camera.
 ADDED_COLUMNS = (
     ("it_members", "camera_id", "TEXT"),            # the Camera's deputy ID, '302422'
-    ("it_divisions", "positions_source", "TEXT"),   # 'openpolis' / 'camera'
+    ("it_divisions", "positions_source", "TEXT"),   # 'openpolis' / 'camera' / 'senato'
 )
 
 

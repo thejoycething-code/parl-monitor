@@ -450,6 +450,7 @@ stored this week.
 | src/agendas/hr.py (20 October 2026) | www.sabor.hr/hr/press/najave, /hr/press/<sitting>, /hr/sjednice/dnevni-red | scraper | yes | allowed |
 | src/agendas/it.py committee convocations (20 October 2026) | www.camera.it/leg19/76 (weekly tab), /leg19/1099 | scraper | yes | allowed (robots.txt has no rules) |
 | www.nrsr.sk (20 October 2026) | the whole site, open data included | blocked | — | BunkerWeb "Bot Detection" page to the laptop and a robots.txt that disallows `/`; the open data is a documented API and still answered the Mini on 20 October. Committee pages (sid=vybory) not read: never worked around |
+| api-gateway.slov-lex.sk/internal/elegislativa (21 October 2026, tools/sk_slovlex.py) | legislative materials at the Národná rada | allowed (no robots.txt; www.slov-lex.sk `Disallow:` empty) | — | the partial route around nrsr.sk's bot check: bills' stage, result and Collection number; undocumented backend of Slov-Lex's own pages. data.slovensko.sk's NR SR datasets only link back to www.nrsr.sk (not used) |
 | vote_brief_sources (via country_vote_briefs) | api.sejm, dadosabertos, dati.camera.it/sparql; www.abgeordnetenwatch.de/api/v2/ (DE, since 16 October 2026) | API | API; abgeordnetenwatch under written permission | API only; DE reads the guarded client as it comes (no unwrapping), 2.5 s apart |
 
 ### tools/*_rollcalls.py
@@ -458,6 +459,7 @@ stored this week.
 |---|---|---|---|---|
 | ar | www.senado.gob.ar | scraper | yes | actas, detalle, verExp, ordenDelDiaResultadoLink (21 Oct 2026), DatosAbiertos export pages; allowed |
 | ar | datos.hcdn.gob.ar/api/ | API | API | CKAN |
+| ar | es.wikipedia.org/wiki/ | scraper | yes | the Diputados roster's fallback when datos.hcdn.gob.ar refuses it (21 Oct 2026): one page, the current Cámara's list; robots.txt allows /wiki/ |
 | ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known; TLS handshake timeout from the laptop and the Mini, 21 Oct 2026) |
 | ar (tools/ar_hcdn_actas.py) | www.hcdn.gob.ar | scraper | yes | the Diputados actas probe (21 Oct 2026): Mac Mini only (AR4), robots.txt and Crawl-delay asked every run, no retries, at most a listing (plus the home page once) and three actas; never fetched by a Claude session, so unmeasured until its first scheduled run |
 | au | data.openaustralia.org.au, handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | API only |

@@ -1,6 +1,6 @@
 # Dušenka, Igor
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** SLOVENSKO; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (113): “? (zdržal sa)” 57, “Z (za)” 37, “P (proti)” 15, “0 (neprítomný)” 4.
 By area (every vote): abortion: “? (zdržal sa)” 16, “Z (za)” 3; sex-based rights: “? (zdržal sa)” 14, “Z (za)” 3, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 22, “? (zdržal sa)” 15, “P (proti)” 9, “0 (neprítomný)” 1; free speech and civil liberties: “? (zdržal sa)” 7, “Z (za)” 7, “P (proti)” 2, “0 (neprítomný)” 1; religious freedom: “? (zdržal sa)” 1; marriage and family: “? (zdržal sa)” 45, “Z (za)” 28, “P (proti)” 13, “0 (neprítomný)” 3; surrogacy and embryology: “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “? (zdržal sa)” 5, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 51, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1.
 
 The latest 20:
 

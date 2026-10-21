@@ -547,6 +547,43 @@ class DailyReaderTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             vs.IT.collect(scratch(), FakeClient([]), "2023-07-31", "2023-07-31", log=said.append)
 
+    def test_italy_senate_refusing_reads_the_senates_votes_from_openpolis(self):
+        """21 October 2026: dati.senato.it answers 403 to our address. The
+        Senate's votes and positions come from Openpolis, the Senate's own
+        identifiers, the readings from Openpolis's bills."""
+        import urllib.error
+
+        def refuse(url):
+            raise FetchError(url, "test", "x", 1,
+                             urllib.error.HTTPError(url, 403, "Forbidden", None, None))
+        detail = _json("it", "openpolis_senate_voting_19-232-24.json")
+        page = {"results": [{"identifier": "19-232-24",
+                             "sitting": {"number": 232, "branch": "S", "date": "2024-10-16"}},
+                            {"identifier": "19-200-1",
+                             "sitting": {"number": 200, "branch": "S", "date": "2024-07-01"}}]}
+        client = FakeClient([("dati.senato.it", refuse), ("votings/?branch=S", page),
+                             ("votings/19-232-24/", detail), ("votings/?branch=C", {"results": []})])
+        conn = scratch()
+        import it_rollcalls as itr
+        for m in itr.parse_senators([{k: v.get("value") for k, v in b.items()} for b in json.loads(
+                _bytes("it", "senato_senators.json").decode("utf-8"),
+                strict=False)["results"]["bindings"]]).values():
+            itr.upsert_member(conn, m["key"], "senato", m["name"], m["grp"], m["groups"], TODAY)
+        said = []
+        n = vs.IT.collect(conn, client, "2024-10-16", "2024-10-16", log=said.append)
+        self.assertEqual(n, 1)
+        self.assertTrue(any("from Openpolis instead" in s for s in said))
+        row = conn.execute("SELECT bill_keys FROM it_divisions WHERE division_key="
+                           "'senato-19-232-24'").fetchone()
+        self.assertIn("19/S.824", json.loads(row[0]))
+        done = vs.IT.positions(conn, client, "2024-10-17", log=said.append,
+                               keys={"senato-19-232-24"})
+        self.assertEqual(done, 1)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM it_votes WHERE division_key="
+                                      "'senato-19-232-24' AND member_key LIKE 'S:%'").fetchone()[0], 190)
+        senato_asks = [u for u, _a in client.calls if "dati.senato.it" in u]
+        self.assertLessEqual(len(senato_asks), 3)
+
     def test_a_failing_reader_is_a_gap_and_costs_the_others_nothing(self):
         said = []
         broken = FakeClient([])

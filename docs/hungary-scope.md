@@ -722,3 +722,11 @@ Draft email (for Christopher to send, if he wants the route):
 >
 > Kind regards,
 > Christopher Joyce, CitizenGO
+
+## Speeches through the W-API (21 October 2026, parity package 11, branch `speeches-questions`)
+
+Built: `tools/hu_chamber.py` (tables `hu_speeches`, `hu_record_reads`), a step of `jobs/hu-weekly.sh`: `ulesnap` for the sitting days, `felszolalasok` (p_ckl, p_nap) for each day's list and `felszolalas` (p_ckl, p_uln, p_felsz) for each substantive speech's text (karzat's list of substantive kinds), drained a day at a time at one request a second.
+
+**The token never reached the 21 October run.** `~/runner/env` holds `HU_WAPI_TOKEN=...` as a plain assignment and `tools/mini_run.sh` sources it without exporting, so the 02:00 run logged "no W-API token (HU_WAPI_TOKEN is not set)". `jobs/hu-weekly.sh` now sources the file with `set -a` when the variable is missing (Mini only); the lasting fix is `export` in the file or `set -a` in mini_run.sh.
+
+**Measured live** on the Mac Mini on 21 October 2026, read-only (a scratch SQLite in /tmp and a copy of the branch's code, nothing near the store or its lock; both deleted after): 4 sitting days since 1 October; day 37 (19 October) 98 speeches, all read, 26 on our ground; day 36 (14 October) 39 of 56 read within the 240 s budget, 9 on our ground: **35 speeches on our ground** from 137 read.
