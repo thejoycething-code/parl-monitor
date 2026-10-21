@@ -312,6 +312,22 @@ def record_run(conn, cc, today, result, n_ground):
     conn.commit()
 
 
+def adapter_or_latam(cc):
+    """The country's edition adapter (src/editions/<cc>.py) or, for a Latam
+    country, which has none (its edition is the monthly src/latam.py), a
+    minimal one: taxonomy-es for its code and config/watchlist-<cc>.yaml
+    (added 21 October 2026 for Colombia, src/agendas/co.py)."""
+    from src import country_edition as ce
+    from src import latam
+    try:
+        return ce.adapter(cc)
+    except ImportError:
+        if cc not in latam.COLLECTED:
+            raise
+    return ce.Country(cc=cc, name=latam.NAMES.get(cc, cc), chamber="", language="es",
+                      taxonomies=(("taxonomy-es.yaml", cc),), items=lambda *a, **k: [])
+
+
 def collect(conn, cc, client, today, days=FETCH_DAYS, config_dir=None, log=print,
             mod=None, country=None):
     """One country's agenda: fetch, classify, store. Returns (points, on
@@ -319,7 +335,7 @@ def collect(conn, cc, client, today, days=FETCH_DAYS, config_dir=None, log=print
     from src import country_edition as ce
     from src import db
     mod = mod or module(cc)
-    country = country or ce.adapter(cc)
+    country = country or adapter_or_latam(cc)
     ensure_schema(conn)
     if hasattr(mod, "read_store"):
         result = mod.read_store(conn, today, days, log)

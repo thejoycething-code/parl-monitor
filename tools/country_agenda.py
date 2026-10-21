@@ -40,8 +40,10 @@ from src.robots_guard import guard  # noqa: E402
 # au_schedule.py or eu_agenda.py and eu_committees.py, before the edition.
 # Croatia (20 October 2026, UK-parity package 5): the Sabor's committee
 # sittings announced ahead and the plenary's convened days (src/agendas/hr.py).
+# Colombia (21 October 2026): both chambers' sittings ahead (src/agendas/co.py),
+# read by jobs/co-weekly.sh for the Latam monitor's countdown.
 COUNTRIES = ("nl", "pl", "ch", "br", "it", "fr", "at", "es", "ar", "be", "pt", "sk", "de", "ca",
-             "ie", "us", "au", "eu", "hu", "hr")
+             "ie", "us", "au", "eu", "hu", "hr", "co")
 
 
 def main(argv=None):

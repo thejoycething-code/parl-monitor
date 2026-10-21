@@ -608,3 +608,90 @@ see them; they reach the vote page, the profiles and the party line.
 reads the file whole, so the day it moves the log's "latest" moves. The
 2026-2030 Congress's votes stay in the Gaceta as images (above, "Votes: the
 gap"); CO3 ("no votes for now") is unchanged for current votes.
+
+## Committee seats and the sittings ahead (21 October 2026, branch `co-committees`)
+
+UK-parity package 7 for Colombia: who sits on which committee, in both
+chambers, and what each chamber's plenary and committees sit on in the coming
+weeks. Every request goes through `src/robots_guard` (robots.txt asked at run
+time, every redirect hop checked); no key, no account, no bot check.
+
+**Committee seats** (`tools/member_intel.py co`, `src/member_intel.fetch_co`,
+into `mi_groups` as `co-camara-comisiones` and `co-senado-comisiones`):
+
+- **Cámara**: each committee's "Integrantes" page on www.camara.gov.co (found
+  through the site's WordPress search and pages API, `/wp-json/wp/v2/`)
+  loads its seats from `admin-ajax.php` (`action=cargar_contenido_legislatura`,
+  the page's `comision_id` and the legislatura it selects, 2026-2027). The
+  robots.txt disallows `/wp-admin/` but allows `admin-ajax.php` by name, the
+  route the bill register already uses. The reply carries each seat as
+  GeoJSON: name, cargo (Presidente, Vicepresidente, Integrante) and whether
+  the person is the committee's staff (left out). Telephones, e-mails and
+  offices are in the reply and are not read.
+- **Senate**: www.senado.gov.co's committee pages (`/index.php/comisiones/...`,
+  27 linked from the committee menu), the Mesa Directiva and the members as
+  each page prints them (five layouts; the bicameral committees print
+  "Honorable Representante a la Cámara" or "H.R." before the Cámara's
+  members, and those seats are matched to the Cámara's roster).
+- **Not used**: datos.gov.co's member files are stale (`sjwx-dr6n` senators
+  2018-2022 with their committees, `5pt5-nxdp` representatives 2024-2025 with
+  shifted columns); Congreso Visible is not built on (above).
+- **Member keys**: `co_members` keys a member by chamber and folded name. A
+  seat takes the key when exactly one member of that chamber has the name
+  (folded, the same words in any order, or every word of a printed name of
+  two words or more, `src/member_profiles.Roster`), otherwise `member_key`
+  is NULL and the printed name stands (the Cámara's seats also carry its
+  profile slug as `member_ref`).
+
+**Sittings ahead** (`tools/country_agenda.py co`, `src/agendas/co.py`, into
+`country_agenda`; the Latam monitor's countdown reads it, `src/latam_countdown.py`):
+
+- **Cámara**: the website's events calendar through WordPress REST
+  (`/wp-json/wp/v2/evento`, newest 100 to 300 events): each sitting's date and
+  time, committee or plenary, state (postponed and cancelled sittings left
+  out) and its attached order of the day (a PDF, read with pypdf for the
+  bills it lists and their quoted titles). Room bookings, ceremonies and
+  caucus meetings ('Eventos') are left out. Some orders of the day are scans
+  with no text layer: those points carry the event's title only.
+- **Senate**: the press office's weekly "Agenda Legislativa" PDF (one a week,
+  published by the Monday; www.senado.gov.co, `/index.php/documentos/
+  senado-prensa/agenda-legislativa-actual/<id>-.../file`), each sitting
+  under its day heading with its time and business. It reaches the end of
+  its week only, so the Thursday weekly sees the Senate's Thursday and
+  Friday sittings (and the next week's when the PDF is already out); the
+  Cámara posts its sittings a few days to a week ahead.
+- **Not read**: secretariasenado.gov.co (the plenary's orden del día linked in
+  the scoping): its robots.txt timed out on four tries for both host names
+  from the laptop on 21 October 2026, which the guard reads as Disallow: /,
+  so it is never fetched. The Senate's weekly agenda carries the plenary.
+  The Senate's committee pages list orders of the day from 2023 only.
+- **Refs**: '296 de 2026 Senado', '041/26 Cámara', 'P.L. 216-2026C' become
+  `co_bills` keys (`senado/2026/296`, `camara/2026/41`), matched by key and
+  against `config/watchlist-co.yaml`; a Gaceta number is never a bill. A
+  point is classified with taxonomy-es (`co`) on its title and the quoted
+  titles of the bills it lists.
+
+**Weekly** (`jobs/co-weekly.sh`, Thursdays 09:30 London on the Mini, GitHub
+as the backup, which now installs pypdf): both steps after the collector,
+which keeps five minutes back for them; each is skipped with a `[gap]` line
+when a minute or less is left, and a failure is a `[gap]` line (the agenda's
+also a `co-agenda` gaps row). Last week's rows stand.
+
+**Measured live, 21 October 2026** (laptop, scratch copy of store
+f02f7d518941: its `co_members` and `co_bills`):
+
+| | Read | Matched |
+|---|---|---|
+| Cámara committee seats | 317 on 17 of 21 committees (195 people) | 287 seats to a `co_members` key (173 members) |
+| Senate committee seats | 224 on 16 of 27 pages (189 people; 52 of them representatives' seats on bicameral committees) | 102 (57 senators' seats, 45 representatives') |
+| Sittings ahead, 21 to 29 October | 14 (Cámara 10, Senate 4; 11 committee, 3 hearings) | 6 name a bill found in `co_bills` |
+| On our ground or watched | 0 | |
+
+About 50 requests for the seats (two minutes) and 15 for the agenda (45
+seconds). Most of the 2026-2030 senators have no `co_members` key: its
+senators come from the 2017-2024 roll-call file, so their seats keep the
+printed name until a current Senate roster is collected. Eleven Senate pages
+and four Cámara committees list nobody this week (the member-intel
+docstring names them). No sitting on our ground was on either chamber's paper
+for 21 to 29 October; the classification was checked on fixtures (a
+watchlisted bill's key, "eutanasia" in a bill's title).

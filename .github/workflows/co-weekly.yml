@@ -83,8 +83,13 @@ jobs:
     # October 2026 the Senate roll calls' bills are titled once (one more
     # datos.gov.co request, Senate register searches only for bills the
     # Cámara register lacks, at most eight a run) and classified on those
-    # words; reclassify re-derives the divisions too.
-    timeout-minutes: 30
+    # words; reclassify re-derives the divisions too. Since 21 October 2026
+    # the script also reads both chambers' committee seats (about 50
+    # requests, two minutes) and their sittings ahead (about 15, under a
+    # minute) after the collector, within five minutes it keeps back on the
+    # Mini; here collector_budget.sh prints the 30-minute cap unchanged, so
+    # the job's limit is five minutes longer for those two steps.
+    timeout-minutes: 35
     env:
       PYTHONUNBUFFERED: "1"
     steps:
@@ -95,7 +100,9 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install dependencies
-        run: pip install pyyaml
+        # pypdf pinned as in pe-weekly.yml: the Cámara's orders of the day and the Senate's weekly
+        # agenda are PDFs (src/agendas/co.py, 21 October 2026).
+        run: pip install pyyaml pypdf==6.14.2
       - name: Fetch the store
         id: fetch
         env:
@@ -105,7 +112,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/raw_state.py --pull
-      - name: Bills, attendance and Senate roll calls (Congress 2026-2030)
+      - name: Bills, attendance, Senate roll calls, committee seats and sittings ahead (Congress 2026-2030)
         # jobs/co-weekly.sh is shared with the Mac Mini runner. Here it only
         # collects (CO_PUBLISH=false); the two publish steps below run under
         # the commit step's condition, as in every store workflow.
@@ -122,7 +129,7 @@ jobs:
           {
             echo "## Colombia weekly"
             echo '```'
-            grep -hE "co-rollcalls:|store:|\[gap\]" /tmp/co-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
+            grep -hE "co-rollcalls:|co-agenda:|member-intel co:|store:|\[gap\]" /tmp/co-weekly.log 2>/dev/null | head -25 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/co-weekly.log 2>/dev/null \
                       || true; } | awk '{s+=$1} END {print s+0}')

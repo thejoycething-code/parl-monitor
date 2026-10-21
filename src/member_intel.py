@@ -103,6 +103,16 @@ own publication; the HTML ones are asked through src/robots_guard:
   cl  (21 October 2026, package 7) Senado, tramitacion.senado.cl/wspublico/
       comisiones.php: every Senate committee with its members, one request;
       senators keyed 'S-<PARLID>' = cl_members.
+  co  (21 October 2026, branch co-committees) both chambers' own sites:
+      the Cámara's committee pages (each committee's "Integrantes" page
+      loads its seats from www.camara.gov.co/wp-admin/admin-ajax.php, which
+      robots.txt allows by name; 21 committees, 317 seats on the day) and
+      the Senate's (www.senado.gov.co/index.php/comisiones/..., 27 pages, 16
+      of which list members: 224 seats, the bicameral committees' 52
+      representatives' seats among them). Members matched to co_members by name,
+      exactly one or none (fetch_co's comment). About 50 requests. Colombia
+      publishes no committee seats as open data (datos.gov.co's member files
+      are 2018-22 and 2024-25).
   sk  NOT BUILT: the Národná rada's committee pages (sid=vybory) are not in
       its open data, and since 20 October 2026 www.nrsr.sk answers with a
       BunkerWeb bot check and a robots.txt that disallows everything. Never
@@ -119,6 +129,15 @@ NOT BUILT, and why (docs/country-parity-handover.md has the table):
     bicameral bodies on the Senate's pages, above).
   * Chile's Cámara: its committee service still lists the 2022-26 members
     (the Senate's own service is read since 21 October 2026, above).
+  * Colombia: eleven of the Senate's 27 committee pages list nobody on 21
+    October 2026 (the five accidental committees, Crédito Público,
+    Relaciones Exteriores, Acreditación Documental, Infancia y Adolescencia,
+    Vigilancia de Organismos de Control, Parlamento Andino), and four of the Cámara's
+    21 (Víctimas, Enfoque Territorial, Organismo Electoral, Afro) list no
+    member for 2026-2027: their seats are read the week they are printed.
+    Most senators of 2026-2030 have no co_members key (its senators come
+    from the 2017-2024 roll-call file), so their seats carry the printed
+    name only.
   * Whip lines: only Brazil publishes one (the Câmara's orientação de
     bancada per vote, already in br_orientations); the profiles show it
     beside each Brazilian position. No other country publishes a whip.
@@ -147,6 +166,7 @@ transaction); a source that fails leaves last run's rows standing and is a
 
 from __future__ import annotations
 
+import collections
 import datetime
 import io
 import json
@@ -1327,6 +1347,384 @@ def fetch_cl(conn, client, today, log=print, **_):
     return {"cl-senado-comisiones": (rows, [], True, "{0} committees read".format(bodies))}
 
 
+# Colombia (21 October 2026, branch co-committees) ---------------------------------------------
+#
+# Both chambers' own sites, asked through src/robots_guard. Neither publishes
+# committee seats as open data: datos.gov.co's member files are the 2018-22
+# Senate (sjwx-dr6n) and the 2024-25 Cámara (5pt5-nxdp), so neither is read.
+#
+# THE CÁMARA. Each committee's "Integrantes" page (a WordPress page, found
+# through the site's own search, /wp-json/wp/v2/search, and read through
+# /wp-json/wp/v2/pages) loads its members from admin-ajax.php (action
+# cargar_contenido_legislatura, the page's comision_id and the legislatura it
+# selects by default). robots.txt disallows /wp-admin/ but allows
+# admin-ajax.php by name, the route the bill register already uses
+# (tools/co_rollcalls.py). The reply is HTML with the seats as GeoJSON
+# (geojsonData): a feature per seat with the member's name, cargo
+# ('Presidente', 'Vicepresidente', 'Integrante'), agrupación and es_secretaria
+# (1 for the committee's staff, left out). Telephone numbers, e-mails and
+# offices are in the reply and are not read. 21 committees on 21 October 2026.
+#
+# THE SENATE. www.senado.gov.co's committee pages (Joomla; /index.php/
+# comisiones/<group>/<slug>, every one linked from /index.php/comisiones):
+# the Mesa Directiva (Presidente/a, Vicepresidente/a) and the members as the
+# page prints them, in one of four layouts ('* Name — Party', '• Name —
+# Party', 'Honorable Senadora Name' / 'Honorable Representante a la Cámara
+# Name' on the bicameral ones, or an 'Integrantes:' list of upper-case names
+# each followed by its party). Secretaries and coordinators are staff, left
+# out. Party is not stored (the member list has it).
+#
+# MEMBER KEYS. co_members keys a member by chamber and folded name
+# ('camara/abasolo gomez alejandra gabriela', tools/co_rollcalls.name_key),
+# and no source prints an id both share. A seat takes the key only when
+# exactly one listed member of that chamber has the name (folded, the same
+# words in any order, or every word of a printed name of two words or more:
+# src/member_profiles.Roster); otherwise member_key stays NULL with the
+# printed name, and the profiles resolve it the same way at render. Senators
+# of 2026-2030 are mostly not in co_members (its senators come from the
+# 2017-2024 roll-call file), so most Senate seats stay unkeyed.
+CO_CAMARA = "https://www.camara.gov.co"
+CO_CAMARA_SEARCH = CO_CAMARA + "/wp-json/wp/v2/search?search=integrantes&subtype=page&per_page=100"
+CO_CAMARA_PAGES = CO_CAMARA + "/wp-json/wp/v2/pages?include={0}&per_page=100&_fields=id,link,title,content"
+CO_CAMARA_AJAX = CO_CAMARA + "/wp-admin/admin-ajax.php"
+CO_SENADO = "https://www.senado.gov.co"
+CO_SENADO_LIST = CO_SENADO + "/index.php/comisiones"
+_CO_SENADO_LINK = re.compile(
+    r'href="(?:https://www\.senado\.gov\.co)?/index\.php/comisiones/'
+    r'(constitucionales|comisiones-legales|especiales|accidentales)/([a-z0-9-]+)"')
+_CO_SENADO_GROUP = {"constitucionales": "Comisión constitucional permanente del Senado",
+                    "comisiones-legales": "Comisión legal del Senado",
+                    "especiales": "Comisión especial del Senado",
+                    "accidentales": "Comisión accidental del Senado"}
+_CO_MESA = re.compile(r"^(presidente|presidenta|presidencia|(?:primer |primera |segundo |segunda )?"
+                      r"vicepresidente|(?:primer |primera |segundo |segunda )?vicepresidenta|"
+                      r"vicepresidencia)"
+                      r"\s*(?::\s*(.*))?$", re.I)
+_CO_STAFF = re.compile(r"^(secretari|subsecretari|coordinador|asesor|conductor|mecan[óo]graf|"
+                       r"auxiliar|jefe|profesional|t[ée]cnic)", re.I)
+# 'H.S.', 'H.R', 'HH.SS.', 'H. ', 'H: ', 'H.- ', 'Honorable ' before a name, then
+# 'Senador(a)' / 'Representante a la Cámara'.
+_CO_PREFIX = re.compile(r"^(?:hh?\s*[.:\-]+\s*(?:(?:ss?|rr?)\b\s*\.?\s*)?|hh?\.?\s*(?:ss?|rr?)\b\.?\s*|"
+                        r"honorables?\s+)", re.I)
+_CO_TITLE = re.compile(r"^(?:senador(?:a|es)?|representantes?(?:\s+a\s+la\s+c[áa]mara)?)\b\s*[.:]?\s*",
+                       re.I)
+_CO_STOP = re.compile(r"^(direcci[óo]n|ubicaci[óo]n|tel[ée]fono|correo|contacto|canales|conmutador|"
+                      r"extensi[óo]n|horario|p[áa]gina web|capitolio nacional|ir a comisiones|"
+                      r"informe|rendici[óo]n|dependencias)", re.I)
+_CO_NOT_NAME = re.compile(r"\b(comisi[óo]n|senado|c[áa]mara|congreso|edificio|ley|art[íi]culo|"
+                          r"rep[úu]blica|integra\w*|mesa|directiva|sesi[óo]n|legislatura|comunicado|prensa|"
+                          r"bolet[íi]n|noticias?|documentos?|resoluci[óo]n|informaci[óo]n)\b", re.I)
+
+
+def co_html_lines(page):
+    """The text of an HTML page as stripped lines, one per block."""
+    import html as _html
+    t = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", page or "")
+    t = re.sub(r"(?i)<br\s*/?>|</(p|li|div|h\d|td|tr|span|strong|b)>", "\n", t)
+    t = _html.unescape(re.sub(r"<[^>]+>", " ", t)).replace("\xa0", " ")
+    return [clean(line) for line in t.split("\n") if clean(line)]
+
+
+def co_chamber_of(printed, default):
+    """'camara' or 'senado' from the honorific a page prints before a name."""
+    p = fold(re.sub(r"^\s*\d{1,2}[.)]\s*|^[*•·]\s*", "", printed or ""))
+    if re.match(r"^hh?[\s.:\-]*rr?\b", p) or re.match(r"^(\S+\s+){0,2}representantes?\b", p):
+        return "camara"
+    if re.match(r"^hh?[\s.:\-]*ss?\b", p) or re.match(r"^(\S+\s+){0,2}senador", p):
+        return "senado"
+    return default
+
+
+def co_plain_name(printed):
+    """'H.S. Andrés Eduardo Forero Molina — Centro Democrático' -> the name;
+    'Honorable Representante a la Cámara Arledy Alvarado Patiño' -> the name;
+    '1. H. Senador SELMEN DAVID ARANA CANO (Cambio Radical)' -> 'Selmen David
+    Arana Cano' (a name printed in capitals is title-cased)."""
+    name = re.split(r"\s+[—–]\s+|\s+-\s+", printed or "", maxsplit=1)[0]
+    name = re.sub(r"^\s*\d{1,2}[.)]\s*|^[*•·\-]\s*", "", name.strip())
+    name = re.sub(r"[“\"][^”\"]*[”\"]", " ", name)          # a nickname: 'Pulido “Jota Pe”'
+    name = re.sub(r"\([^)]*\)", " ", name)                 # the party: 'Guevara Villabón (Partido MIRA)'
+    for _ in range(2):
+        name = _CO_TITLE.sub("", _CO_PREFIX.sub("", name.strip()))
+    name = clean(name.strip(" .,;:"))
+    return name.title() if name == name.upper() else name
+
+
+def _co_looks_like_name(text):
+    words = (text or "").split()
+    if not 2 <= len(words) <= 8 or len(text) > 70 or re.search(r"[\d:@/()]", text):
+        return False
+    if _CO_NOT_NAME.search(text):
+        return False
+    return all(w[:1].isupper() or w.lower() in ("de", "del", "la", "las", "los", "y", "da")
+               for w in words)
+
+
+def co_name_keys(conn):
+    """{chamber: Roster} over co_members, or {} when the table is absent."""
+    from src.member_profiles import Roster
+    try:
+        rows = conn.execute("SELECT member_key, chamber, name FROM co_members").fetchall()
+    except sqlite3.Error:
+        return {}
+    member = collections.namedtuple("member", "key name")
+    by = {}
+    for key, chamber, name in rows:
+        by.setdefault(chamber, []).append(member(key, name or key.split("/", 1)[-1]))
+    return {chamber: Roster(members) for chamber, members in by.items()}
+
+
+def co_match(rosters, chamber, name):
+    """co_members' key for a printed name: exactly one listed member of that
+    chamber (src/member_profiles.Roster.by_name), else None."""
+    roster = (rosters or {}).get(chamber)
+    return roster.by_name(name) if roster and name else None
+
+
+def co_camara_committee_pages(pages):
+    """[(comision_id, legislatura_id, legislatura, name)] from the WordPress
+    pages that load a committee's members (`var comision_id`); the staff
+    pages ('Integrantes Secretaría General') carry none and are skipped."""
+    import html as _html
+    out = []
+    for p in pages or []:
+        body = ((p.get("content") or {}).get("rendered") or "")
+        cid = re.search(r"var comision_id\s*=\s*'(\d+)'", body)
+        if not cid:
+            continue
+        sel = re.search(r"<option value=\"(\d+)\"\s+selected=['\"]selected['\"]\s*>\s*([\d-]+)", body)
+        head = re.search(r"(?s)<h[12][^>]*>(.*?)</h[12]>", body)
+        name = clean(_html.unescape(re.sub(r"<[^>]+>", " ", head.group(1)))) if head else ""
+        if not name:
+            name = clean(_html.unescape(re.sub(r"<[^>]+>", " ", (p.get("title") or {}).get("rendered", ""))))
+        name = clean(re.sub(r"^integrantes\s*[-–—:]?\s*", "", name, flags=re.I))
+        if name and not name.lower().startswith("comisi"):
+            name = "Comisión " + name[:1].upper() + name[1:]
+        if sel:
+            out.append((cid.group(1), sel.group(1), sel.group(2), name))
+    return out
+
+
+def co_camara_group_type(name):
+    low = fold(name)
+    if re.search(r"\b(primera|segunda|tercera|cuarta|quinta|sexta|septima)\b", low) and \
+            "legal" not in low and "especial" not in low:
+        return "Comisión constitucional permanente de la Cámara"
+    for word, label in (("legal", "Comisión legal de la Cámara"),
+                        ("especial", "Comisión especial de la Cámara"),
+                        ("accidental", "Comisión accidental de la Cámara")):
+        if word in low:
+            return label
+    return "Comisión de la Cámara"
+
+
+def parse_co_camara_committee(reply, comision_id, name, rosters=None):
+    """Seats on one Cámara committee from admin-ajax's reply: the geojsonData
+    features with a name that are not the committee's staff."""
+    i = (reply or "").find("geojsonData = ")
+    if i < 0:
+        return []
+    try:
+        data, _end = json.JSONDecoder().raw_decode(reply[i + len("geojsonData = "):])
+    except ValueError:
+        return []
+    seen, out = {}, []
+    for f in data.get("features") or []:
+        p = f.get("properties") or {}
+        printed = clean(p.get("nombre"))
+        if not printed or p.get("es_secretaria") in (1, "1"):
+            continue
+        role = clean(p.get("cargo")) or "Integrante"
+        k = fold(printed)
+        if k in seen:                          # the Mesa Directiva also sits among the members
+            if seen[k]["role"] == "Integrante" and role != "Integrante":
+                seen[k]["role"] = role
+            continue
+        ref = re.sub(r"^.*/representantes/", "", (p.get("url_perfil") or "").rstrip("/")) or None
+        key = co_match(rosters, "camara", printed)
+        g = group(member_key=key, member_ref=key or ref, name=printed, kind="committee",
+                  group_type=co_camara_group_type(name), group_key="camara/{0}".format(comision_id),
+                  group_name=name, role=role)
+        seen[k] = g
+        out.append(g)
+    return out
+
+
+def co_senado_committee_links(page):
+    """[(group, slug)] of every committee the Senate's committee menu links."""
+    out = []
+    for grp, slug in _CO_SENADO_LINK.findall(page or ""):
+        if (grp, slug) not in out:
+            out.append((grp, slug))
+    return out
+
+
+def co_senado_committee_name(page):
+    import html as _html
+    m = re.search(r"(?s)<title>\s*(.*?)\s*</title>", page or "")
+    name = clean(_html.unescape(m.group(1))) if m else ""
+    return re.sub(r"\s*[-|]\s*Senado.*$", "", name, flags=re.I)
+
+
+def parse_co_senado_committee(page, grp, slug, rosters=None):
+    """Seats on one Senate committee page (layouts in the comment above)."""
+    lines = co_html_lines(page)
+    start = next((i for i, line in enumerate(lines) if line.startswith("Está aquí")), 0)
+    end = next((i for i, line in enumerate(lines) if i > start and
+                re.match(r"(?i)^(capitolio nacional\. plaza|ir a comisiones)", line)), len(lines))
+    lines = lines[start:end]                     # the article: no menus, no footer
+    name = co_senado_committee_name(page)
+    if "Descripción" in lines:
+        j = lines.index("Descripción")
+        if j > 0 and lines[j - 1].lower().startswith("comisi"):
+            name = lines[j - 1]
+    mesa, members = {}, []                       # folded name -> role; [(printed, chamber)]
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if _CO_STOP.match(line) and members:
+            break
+        m = _CO_MESA.match(line)
+        if m:
+            who = m.group(2) or (lines[i + 1] if i + 1 < len(lines) else "")
+            plain = co_plain_name(who)
+            if _co_looks_like_name(plain) and not _CO_STAFF.match(plain):
+                mesa[fold(plain)] = (m.group(1).capitalize(), co_chamber_of(who, "senado"), plain)
+            i += 1 if m.group(2) else 2
+            continue
+        if _CO_STAFF.match(line):
+            i += 1
+            continue
+        if re.match(r"^([*•·]|\d{1,2}[.)])\s*\S", line) or \
+                re.match(r"(?i)^(honorables?\s+(senador|representante)|hh?[\s.:\-]*(ss?|rr?)\b[\s.]|"
+                         r"h[\s.:\-]+(senador|representante))", line) or re.search(r"\s[—–]\s", line):
+            plain = co_plain_name(line)
+            if _co_looks_like_name(plain):
+                members.append((plain, co_chamber_of(re.sub(r"^[*•·]\s*", "", line), "senado")))
+        i += 1
+    if not members:
+        # The list layout: under 'Integrantes:' or 'Honorables Senadores que
+        # la integran:', a name (upper case on some pages), then its party on
+        # the next line. The last such heading is the list (the first is the
+        # page's tab).
+        heads = [k for k, line in enumerate(lines)
+                 if re.match(r"(?i)^(integrantes|honorables? senador\w* que la integran)\s*:?$", line)]
+        k = heads[-1] + 1 if heads else len(lines)
+        while k < len(lines) and not _CO_STOP.match(lines[k]):
+            plain = co_plain_name(lines[k])
+            if not _co_looks_like_name(plain):
+                break
+            members.append((plain, co_chamber_of(lines[k], "senado")))
+            k += 2
+    if not members:
+        # A bare list of names in capitals ('ÁVILA MARTÍNEZ ARIEL FERNANDO'),
+        # surname first, one a line: the longest run of three or more.
+        run, best = [], []
+        for line in lines:
+            plain = co_plain_name(line)
+            if line == line.upper() and re.search(r"[A-ZÁÉÍÓÚÑ]", line) and _co_looks_like_name(plain) \
+                    and fold(plain) not in mesa and not _CO_STAFF.match(plain):
+                run.append(plain)
+                continue
+            best = run if len(run) > len(best) else best
+            run = []
+        best = run if len(run) > len(best) else best
+        if len(best) >= 3:
+            members = [(plain, "senado") for plain in best]
+    out, seen = [], set()
+    for plain, chamber in members + [(v[2], v[1]) for v in mesa.values()]:
+        k = fold(plain)
+        if k in seen:
+            continue
+        seen.add(k)
+        role = mesa.get(k, ("Integrante",))[0]
+        if role == "Integrante":                  # 'Nicolás Gómez Medina' and 'José Nicolás Gómez Medina'
+            hit = [mk for mk in mesa if set(mk.split()) <= set(k.split()) or
+                   set(k.split()) <= set(mk.split())]
+            if len(hit) == 1:
+                role = mesa[hit[0]][0]
+                seen.add(hit[0])
+        key = co_match(rosters, chamber, plain)
+        out.append(group(member_key=key, member_ref=key, name=plain, kind="committee",
+                         group_type=_CO_SENADO_GROUP.get(grp, "Comisión del Senado") +
+                         (" (Representante)" if chamber == "camara" else ""),
+                         group_key="senado/{0}".format(slug), group_name=name, role=role))
+    return out
+
+
+def fetch_co_camara(conn, client, today, log=print):
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    rosters = co_name_keys(conn)
+    hits = g.get_json(CO_CAMARA_SEARCH, FEED, "co-camara-integrantes-search")
+    ids = [str(h["id"]) for h in hits or [] if "integrantes" in (h.get("url") or "")
+           and "/representantes/" not in (h.get("url") or "")]
+    if not ids:
+        raise ValueError("the Cámara's search found no Integrantes page")
+    committees = co_camara_committee_pages(g.get_json(CO_CAMARA_PAGES.format(",".join(ids)), FEED,
+                                                      "co-camara-integrantes-pages"))
+    if not committees:
+        raise ValueError("no Integrantes page loads a committee's members")
+    rows, empty, legislaturas = [], [], set()
+    for cid, leg_id, leg, name in committees:
+        reply = g.post_form(CO_CAMARA_AJAX, {"action": "cargar_contenido_legislatura",
+                                             "legislatura_id": leg_id, "comision_id": cid},
+                            FEED, "co-camara-comision-{0}".format(cid), archive=True)
+        got = parse_co_camara_committee(reply, cid, name, rosters)
+        legislaturas.add(leg)
+        if not got:
+            empty.append(name)
+        rows += got
+    log("  co: {0} Cámara committee seat(s) on {1} of {2} committee(s) (legislatura {3}), {4} "
+        "matched to co_members; none listed on: {5}".format(
+            len(rows), len(committees) - len(empty), len(committees), ", ".join(sorted(legislaturas)),
+            sum(1 for r in rows if r["member_key"]), "; ".join(empty) or "none"))
+    return rows, "{0} of {1} committees list members, legislatura {2}".format(
+        len(committees) - len(empty), len(committees), ", ".join(sorted(legislaturas)))
+
+
+def fetch_co_senado(conn, client, today, log=print):
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    rosters = co_name_keys(conn)
+    links = co_senado_committee_links(g.get_text(CO_SENADO_LIST, FEED, "co-senado-comisiones"))
+    if not links:
+        raise ValueError("the Senate's committee menu links no committee")
+    rows, empty = [], []
+    for grp, slug in links:
+        page = g.get_text("{0}/index.php/comisiones/{1}/{2}".format(CO_SENADO, grp, slug), FEED,
+                          "co-senado-comision-{0}".format(slug))
+        got = parse_co_senado_committee(page, grp, slug, rosters)
+        if not got:
+            empty.append(slug)
+        rows += got
+    log("  co: {0} Senate committee seat(s) on {1} of {2} committee page(s), {3} matched to "
+        "co_members; none listed on: {4}".format(len(rows), len(links) - len(empty), len(links),
+                                                 sum(1 for r in rows if r["member_key"]),
+                                                 ", ".join(empty) or "none"))
+    return rows, "{0} of {1} committee pages list members".format(len(links) - len(empty), len(links))
+
+
+def fetch_co(conn, client, today, log=print, **_):
+    """Colombia: the Cámara's and the Senate's committee seats, two sources;
+    one failing is a [gap] line and leaves its last rows, never the other's.
+    Both failing raises, so the run says so (exit 3)."""
+    out, failed = {}, []
+    for source, fetch in (("co-camara-comisiones", fetch_co_camara),
+                          ("co-senado-comisiones", fetch_co_senado)):
+        try:
+            rows, note = fetch(conn, client, today, log=log)
+        except Exception as exc:              # noqa: BLE001 - one chamber is a gap, never the other's
+            log("  [gap] member-intel {0}: {1}; last run's rows kept".format(source, str(exc)[:160]))
+            failed.append(source)
+            continue
+        out[source] = (rows, [], True, note)
+    if not out:
+        raise ValueError("neither chamber's committee pages could be read ({0})".format(
+            ", ".join(failed)))
+    return out
+
+
 # Portugal (20 October 2026) ---------------------------------------------------------------
 
 PT_ORGANS = "/Cidadania/Paginas/DAComposicaoOrgaos.aspx"
@@ -2012,7 +2410,7 @@ def fetch_ar(conn, client, today, log=print, **kw):
 FETCHERS = {"br": fetch_br, "nl": fetch_nl, "ch": fetch_ch, "pl": fetch_pl, "fr": fetch_fr,
             "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca,
             "us": fetch_us, "hr": fetch_hr, "pt": fetch_pt, "be": fetch_be, "eu": fetch_eu,
-            "ar": fetch_ar, "cl": fetch_cl}
+            "ar": fetch_ar, "cl": fetch_cl, "co": fetch_co}
 COUNTRIES = tuple(FETCHERS)
 
 
