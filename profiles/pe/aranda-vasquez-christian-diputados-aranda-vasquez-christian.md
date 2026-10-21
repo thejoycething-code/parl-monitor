@@ -1,6 +1,6 @@
 # Aranda Vasquez, Christian
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** renovacion-popular; latest seen in the member list
 - **Constituency or region:** arequipa
@@ -17,10 +17,12 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 - Recorded at votes in the store: RP (first 5 August 2026, last 6 October 2026).
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (9)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE REGULA LA VIGILANCIA DE LAS ASOCIACIONES DE PADRES DE FAMILIA SOBRE LOS ALIMENTOS DE LOS PROGRAMAS SOCIALES DE… | 00622-2026-2031-CD | author | parental rights and education |
+| 19 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 2 DE LA LEY 29409, LEY QUE CONCEDE EL DERECHO DE LICENCIA POR PATERNIDAD A LOS TRABAJADORE… | 00609-2026-2031-CD | author | marriage and family |
 | 5 Oct 2026 | PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE RECONOCE EL DERECHO A LA ATENCIÓN PRIORITARIA Y DIGNA EN SALUD DE LAS PERSONAS CON EN… | 00506-2026-2031-CD | author | assisted dying |
 | 2 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABL… | 00502-2026-2031-CD | author | abortion, marriage and family, **watched** |
 | 1 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE PROTEGE LA SALUD MENTAL DE NIÑAS, NIÑOS Y ADOLESCENTES FRENTE A LOS RIESGOS DEL ENTORNO DIGITAL. | 00472-2026-2031-CD | author | parental rights and education |

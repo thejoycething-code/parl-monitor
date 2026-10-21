@@ -160,6 +160,7 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the PE store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `00281-2026-2031-CD`, no link, areas 8 (religious freedom).
+- Session judge: Peru's Congress is considering a compensable Saturday rest day for workers whose faith requires it. A concrete workplace protection for religious practice, so it belongs in the weekly edition.
 - Key dates: introduced 2026-09-16; last recorded event 2026-09-16; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `00281-2026-2031-CD`. Add a `bill_directions` line (direction with/against, why) to config/pe_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pe --confirm-direction 00281-2026-2031-CD --by NAME`.
@@ -172,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

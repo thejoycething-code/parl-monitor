@@ -38,6 +38,7 @@ if [ "${PE_RECLASSIFY:-}" = "true" ]; then
   python3 tools/pe_rollcalls.py --reclassify
   python3 tools/pe_regions.py --reclassify
   python3 tools/pe_questions.py --reclassify
+  python3 tools/country_petitions.py pe --reclassify
 fi
 rc=0
 # The collector's budget is what the job's limit leaves after the publish and
@@ -99,6 +100,12 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_vote_briefs.py --country pe --send \
     || echo "  [gap] vote briefs failed for pe; the next run retries"
 fi
+# Petitions and initiatives (tools/country_petitions.py, src/petitions.py,
+# src/petition_sources/pe.py; parity package 8, 21 October 2026): citizens'
+# legislative initiatives filed in the Congress, read into the store for the
+# monthly Latam edition (src/latam.py PETITIONS). Never fatal: a failure is a
+# [gap] line, never the run's.
+python3 tools/country_petitions.py pe || echo "  [gap] the petitions step failed"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into

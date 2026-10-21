@@ -349,6 +349,12 @@ function renderMember(id){
   const SHOW = 12;
   const sp = (DATA.speeches || {})[m.id];
   const fd = (DATA.disclosures || {})[m.id];
+  const svcBlock = mm => {
+    const ls = (DATA.service || {})[mm.id];
+    if (!ls || !ls.length) return "";
+    return `<h2 class="sec">Length of service</h2><ul class="lines">${ls.map(l =>
+      `<li>${esc(l).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")}</li>`).join("")}</ul>`;
+  };
   const nS = bills.filter(b => b[1] === "S").length, nC = bills.length - nS,
         nW = bills.filter(b => b[3]).length;
   document.getElementById("main").innerHTML = `
@@ -359,6 +365,8 @@ function renderMember(id){
         · ${m.in_office ? "In office" : "Not in office"} ·
         Bioguide <a href="https://bioguide.congress.gov/search/bio/${esc(m.id)}" rel="noopener">${esc(m.id)}</a></div>
     </div>
+
+    ${svcBlock(m)}
 
     <h2 class="sec">5CA placement by area</h2>
     <p class="secnote">Placed only from signed readings of votes and bills. Until a reading is signed,

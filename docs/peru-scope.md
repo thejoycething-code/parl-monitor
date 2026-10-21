@@ -522,3 +522,11 @@ reporte-web; robots.txt 404, no rules; asked through the guard) is keyless.
   The 2021-2026 Congress's 11,876 requests are not read (nothing after March
   2025 in the register; migrated answers unreachable). Interpelaciones and
   invitaciones are answered orally in the Pleno: not written answers.
+
+## Citizens' legislative initiatives (petitions step, 21 October 2026, branch `petitions-more`)
+
+Reader: `src/petition_sources/pe.py` (`tools/country_petitions.py pe`, a step of `jobs/pe-weekly.sh` before the Latam edition; shown through `src/latam.py` PETITIONS). Kind `initiative`, item id `ic:<proyectoLey>`.
+
+- **Source**: the Congress's bills JSON (api.congreso.gob.pe `spley-portal-service/proyecto-ley/lista-con-filtro`, the call `tools/pe_rollcalls.py` makes; robots.txt 404, no rules). The service returns no proponent id to filter on, so the current period (2026) is listed for the three chamber codes and the citizens' bills kept: a number ending `-IC`, or proponent "Iniciativas Ciudadanas" (backed by signatures of 0.3 per cent of the electorate, verified by RENIEC). Kept two years after filing.
+- **Rare**: 1 in 13,000 bills of the 2021-2026 Congress (11821/2024-IC, a constitutional reform barring a constituent assembly).
+- **Not covered**: ONPE signature drives still collecting (they name private promoters; no official list found); the Foro Legislativo Virtual (opinions, not petitions).

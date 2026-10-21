@@ -1277,6 +1277,42 @@ def house_floor_line(conn, today):
     return "House floor: " + "; ".join(bits) if bits else None
 
 
+_SENATE_NOTE = re.compile(r"^(\d{4}-\d{2}-\d{2}):\s*(.+)$")
+
+
+def senate_floor_line(conn, today, line=None):
+    """The Senate's part of the sitting-days line (21 October 2026, UK-parity
+    package 7), when the shared agenda gave none: the shared line names a
+    chamber only from its plenary points, and the Senate's floor schedule
+    names one session at a time (its next convening, us_schedule_weeks source
+    'floor'). So this says what that schedule last said: the session this
+    week, or that none ahead is announced and when it last met. Read only
+    from what tools/us_schedule.py stored; nothing guessed."""
+    from src import country_countdown as ccd
+    if line and "Senate" in line:
+        return None
+    ws, we = (d.isoformat() for d in ccd.windows(today)[:2])
+    try:
+        rows = conn.execute("SELECT note FROM us_schedule_weeks WHERE chamber='senate' AND "
+                            "source='floor' AND status='listed' ORDER BY week_of").fetchall()
+    except sqlite3.Error:
+        return None
+    dates = sorted({m.group(1): m.group(2) for m in (_SENATE_NOTE.match(r[0] or "") for r in rows)
+                    if m}.items())
+    if not dates:
+        return None
+    week = [(d, t) for d, t in dates if ws <= d <= we]
+    if week:
+        return "Senate floor: {0}".format("; ".join(
+            "{0}: {1}".format(long_date(d, weekday=True), t) for d, t in week))
+    ahead = [d for d, _t in dates if d > we]
+    if ahead:
+        return "Senate floor: next session {0}".format(long_date(ahead[0], weekday=True))
+    last, text = dates[-1]
+    return "Senate floor: no further session announced (last on the floor schedule {0}: {1})".format(
+        long_date(last, weekday=True), text)
+
+
 def senate_missing(conn, today):
     try:
         c = coming_up(conn, today)
@@ -1294,7 +1330,8 @@ def countdown(conn, today):
     cdn = mc.build(conn, us_edition.COUNTRY, today, extra_missing=senate_missing(conn, today))
     conn.row_factory = sqlite3.Row
     line = house_floor_line(conn, today)
-    cdn["extra_sitting"] = [line] if line else []
+    senate = senate_floor_line(conn, today, cdn["line"])
+    cdn["extra_sitting"] = [x for x in (line, senate) if x]
     return cdn
 
 

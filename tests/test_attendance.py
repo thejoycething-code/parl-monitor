@@ -77,6 +77,39 @@ class Brazil(unittest.TestCase):
         self.assertTrue(all(m["member_key"].startswith("camara-") for m in marks))
         self.assertEqual(len(marks), 12)
 
+    def test_presence_json_matches_the_csv(self):
+        self.assertEqual(att.parse_br_presence_json(js("br_presenca.json")),
+                         att.parse_br_presence(text("br_presenca.csv")))
+
+    def test_presence_asked_gzipped_as_json_with_the_csv_as_fallback(self):
+        from src.http import FetchError
+
+        class Client:
+            def __init__(self, fail_json):
+                self.fail_json, self.gzip, self.asked = fail_json, set(), []
+
+            def enable_gzip(self, host):
+                self.gzip.add(host)
+
+            def get_json(self, url, feed, slug, archive=True):
+                self.asked.append(url)
+                if self.fail_json:
+                    raise FetchError(url, feed, slug, 4, OSError("IncompleteRead"))
+                return js("br_presenca.json")
+
+            def get_bytes(self, url, feed, slug, archive=True):
+                self.asked.append(url)
+                return text("br_presenca.csv").encode("utf-8")
+
+        for fail in (False, True):
+            c = Client(fail)
+            att.gzip_br(c)
+            got = att.br_presence(c, "2026")
+            self.assertEqual(c.gzip, {"dadosabertos.camara.leg.br"})
+            self.assertEqual(sorted(got), ["80872", "80956", "80965"])
+            self.assertTrue(c.asked[0].endswith("eventosPresencaDeputados-2026.json"))
+            self.assertEqual(c.asked[-1].endswith(".csv"), fail)
+
     def test_only_deliberative_plenary_sessions_count(self):
         self.assertTrue(att.br_plenary_kind("Sessão Deliberativa"))
         self.assertTrue(att.br_plenary_kind("Sessão Deliberativa Extraordinária"))

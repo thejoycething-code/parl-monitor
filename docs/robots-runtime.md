@@ -352,6 +352,18 @@ names the client that is wrapped when it is not the collector's own.
 | nl | gegevensmagazijn.tweedekamer.nl/OData/ | API | API | |
 | pl | api.sejm.gov.pl | API | API | |
 | pt | www.parlamento.pt | scraper | yes | allowed |
+| pe | api.congreso.gob.pe/spley-portal-service/ | scraper | yes | robots.txt 404 (no rules); the bills JSON tools/pe_rollcalls.py reads (21 October 2026) |
+| sk | api-gateway.slov-lex.sk/internal/elegislativa/, /internal/sprava-pripomienok/ | scraper | yes | 404, no rules; the JSON Slov-Lex's public comment pages load (21 October 2026) |
+
+Petition routes refused or unreachable (21 October 2026, branch petitions-more; nothing
+read, nothing worked around): www.valasztas.hu (Hungary's National Election Office:
+robots.txt `User-agent: *` / `Disallow: /`, so its referendum-initiative pages are not
+read; vtr.valasztas.hu and static.valasztas.hu allow all but carry per-election results,
+not initiatives); www.vlada.gov.sk and vlada.gov.sk (connection reset on robots.txt from
+the UK laptop); www.prezident.sk (an F5 "Request Rejected" page for robots.txt and pages);
+www.nrsr.sk (BunkerWeb bot check, `Disallow: /`, not asked); www.ine.mx (its pages answer an
+AWS WAF `x-amzn-waf-action: challenge` with an empty body); www.registraduria.gov.co (403);
+sistemas.asamblea.gob.pa (robots.txt answers 500, so the host is skipped).
 
 ### src/gov_doc_sources (via tools/country_gov_docs.py, 16 October 2026)
 
@@ -434,6 +446,7 @@ stored this week.
 | member_intel (tools/member_intel.py) | api.sejm, dadosabertos, data.assemblee, dati.camera.it/sparql, gegevensmagazijn, ws.parlament.ch, www.parlament.gv.at/Filter/api/ | API | no | API only |
 | member_intel committee seats (src/member_intel.py fetch_hr, fetch_pt, fetch_be; 20 October 2026) | www.sabor.hr/hr/radna-tijela/, www.parlamento.pt (DAComposicaoOrgaos) and app.parlamento.pt/webutils/docs/, www.dekamer.be/kvvcr/ | scraper | yes (each fetcher wraps its client with `guard`) | allowed; dekamer.be's Crawl-delay 5 honoured |
 | member_intel ie/us committee seats (20 October 2026) | api.oireachtas.ie, unitedstates.github.io/congress-legislators/ | API | API | documented APIs |
+| member_intel registers and groups (UK-parity package 6, 21 October 2026: src/member_registers.py fetch_eu, fetch_pt, fetch_be, fetch_br, fetch_ar; src/member_intel.py fetch_de_groups, fetch_us_cmo, fetch_ca_groups, fetch_pt_groups) | data.europarl.europa.eu/api/v2/meps-declarations; www.parlamento.pt (ROfertasDHList, RDH, DAGPA) and app.parlamento.pt/webutils/docs/; www.ccrek.be (/nl/mandaten/publicaties, /sites/default/files/PDF/); cdn.tse.jus.br/estatistica/sead/odsele/; datos.jus.gob.ar/dataset/ (pages and downloads; never /api/); www.bundestag.de/europa_internationales/parlamentariergruppen; cha.house.gov (the CMO page and its PDF); www.parl.ca/diplomacy/en/ | API (EP) and scraper | yes (every fetcher wraps its client with `guard`; the EP API is exempt as before) | allowed; datos.jus.gob.ar's Crawl-delay 10 honoured; parl.ca's 404 for an interparliamentary group's members page redirects to /ErrorPage/, which robots.txt disallows: the hop is refused, so only the associations are read. Not fetched: www.europarl.europa.eu (AWS WAF challenge), www.sejm.gov.pl (Disallow: / for all but Googlebot), www.sukobinteresa.hr/hr/crm-core/contact/ (disallowed), dadosabertos.tse.jus.br/api/ (disallowed), datos.jus.gob.ar's family-group file (never, by rule) |
 | src/agendas/hr.py (20 October 2026) | www.sabor.hr/hr/press/najave, /hr/press/<sitting>, /hr/sjednice/dnevni-red | scraper | yes | allowed |
 | src/agendas/it.py committee convocations (20 October 2026) | www.camera.it/leg19/76 (weekly tab), /leg19/1099 | scraper | yes | allowed (robots.txt has no rules) |
 | www.nrsr.sk (20 October 2026) | the whole site, open data included | blocked | — | BunkerWeb "Bot Detection" page to the laptop and a robots.txt that disallows `/`; the open data is a documented API and still answered the Mini on 20 October. Committee pages (sid=vybory) not read: never worked around |
@@ -578,6 +591,10 @@ documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
 | member_intel | (see src/member_intel) | API | no | |
 | member_service | www.congreso.es, www.parlament.gv.at/person/ | scraper | yes | intermittent (congreso.es); AT also read robots.txt itself |
 | member_service | the national APIs | API | API | |
+| member_service (ca, 21 Oct 2026) | www.ourcommons.ca/Members/en/<id>/roles/xml | export | yes | allowed (robots.txt disallows only /Embed, /ParlDataWidgets, /PublicationSearch, /Search). Parlinfo (lop.parl.ca) answers a Cloudflare JavaScript challenge (403): never worked around, not read |
+| member_service (us, 21 Oct 2026) | unitedstates.github.io/congress-legislators/ | documented | no (DOCUMENTED_APIS) | |
+| member_service (eu, 21 Oct 2026) | data.europarl.europa.eu/api/v2/ (meps, corporate-bodies) | API | no (DOCUMENTED_APIS) | Crawl-delay 2 kept as the host throttle |
+| member_service (hr, 21 Oct 2026) | www.sabor.hr/hr/zastupnici/<slug> | scraper | yes | allowed; the page's birth date and place are never read into the store |
 | nic_gaceta | www.lagaceta.gob.ni | scraper | yes | robots.txt 404 |
 | nic_probe | verifica.asamblea.gob.ni | scraper | yes (probe_refusal) | allowed |
 | nl_eerstekamer | www.eerstekamer.nl | scraper | yes | allowed |

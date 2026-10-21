@@ -19,7 +19,9 @@ FROM THE STORE (--country, repeatable): a step in each country's weekly
 
 DAILY (--daily): ONE pass for every country whose source publishes votes
 the same day cheaply and openly (the Netherlands, Poland, Switzerland,
-Brazil, Italy, and from 16 October 2026 Germany's Bundestag), over the
+Brazil, Italy, from 16 October 2026 Germany's Bundestag and Canada's
+House, and from 21 October 2026 France, Hungary, Croatia, Belgium,
+Argentina's Senate and Austria), over the
 last --days (default 3: late positions and a
 missed slot). Each reader fills one throwaway store in a temporary
 directory, never data/; it is deleted afterwards. A reader that fails is a
@@ -33,7 +35,8 @@ Poland, Switzerland, Brazil, Italy, Austria, France (its agenda and new
 dossiers, once a day), Spain (from 23 December 2026), Belgium, Portugal,
 Croatia, Slovakia, Argentina, Germany (DIP's Vorgänge and the Bundestag's
 agenda, from 16 October 2026) and eight Latam countries (through the Latam
-alerts' path and ledger) into the same scratch store, and the run
+alerts' path and ledger), and from 21 October 2026 Canada, the US,
+Ireland, Australia and Hungary, into the same scratch store, and the run
 sends ONE DM: the vote briefs, then the new items; nothing when nothing.
 --no-sweep leaves it out; --sweep-only skips the votes.
 

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bizottsag
+        nev="A Spontán Privatizációt és a Közvagyon Elvesztését Feltáró Vizsgálóbizottság"
+        tipus="vizsgáló"
+        letrehozas="2026.05.28.">
+    <fobizottsag
+            id=""
+            nev=""/>
+    <elerhetoseg
+            email="spvb@parlament.hu"
+            telefon=""/>
+        <elnok
+                p_azon="003A"
+                nev="Lovkó Csaba"
+                frakcio="TISZA"/>
+    <alelnokok>
+                <alelnok
+                        p_azon="d040"
+                        nev="Dócs Dávid"
+                        frakcio="Mi Hazánk"/>
+                <alelnok
+                        p_azon="004T"
+                        nev="Szalai Piroska"
+                        frakcio="Fidesz"/>
+    </alelnokok>
+    <tagok>
+                <tag
+                        p_azon="0037"
+                        nev="Dr. Bóka Zsolt"
+                        frakcio="TISZA"/>
+                <tag
+                        p_azon="s011"
+                        nev="Dr. Simicskó István"
+                        frakcio="KDNP"/>
+                <tag
+                        p_azon="002Q"
+                        nev="Veres Ádám"
+                        frakcio="TISZA"/>
+    </tagok>
+    <albizottsagok>
+    </albizottsagok>
+        <meghivo_datum>2026.10.22.14:00:00</meghivo_datum>
+        <meghivo_URL>/web/guest/egy_bizottsagi_meghivo_mobil?meghivo=%7B%22meghivoId%22%3A%2256beb416-484d-4521-b17d-7f8121a6d5f6%22%7D</meghivo_URL>
+</bizottsag>

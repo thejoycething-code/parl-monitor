@@ -70,6 +70,13 @@ class FakeClient:
             if "p_izon=324" in url:
                 return fixture("iromany-324.xml")
             return b'<?xml version="1.0"?><x/>'
+        if service == "bizottsag":
+            for cid in ("002J", "003E", "0033"):
+                if "p_biz=" + cid in url:
+                    return fixture("bizottsag-{0}.xml".format(cid))
+            return b'<?xml version="1.0"?><x/>'
+        if service == "bizottsagok":
+            return self.replies.get(service) or fixture("bizottsagok-two.xml")
         if service == "kepviselo":
             for mid in ("a018", "h366"):
                 if "p_azon=" + mid in url:
@@ -454,6 +461,105 @@ class Collecting(unittest.TestCase):
         self.assertIn("W-API", hu.notice(self.conn, "2026-10-20", False))
 
 
+class Committees(unittest.TestCase):
+    """The bizottsagok and bizottsag services (21 October 2026, package 7)."""
+
+    def test_the_list_nests_sub_committees_under_their_committee(self):
+        got = hu_wapi.parse_committees(hu_wapi.ET.fromstring(fixture("bizottsagok.xml")))
+        self.assertEqual(len([c for c in got if c["parent_id"] is None]), 27)
+        self.assertIn({"committee_id": "003E", "name": "Ellenőrző Albizottság", "parent_id": "002J"},
+                      got)
+        self.assertEqual(got[0]["name"], "Agrár- és Élelmiszergazdasági Bizottság")
+
+    def test_one_committee_its_seats_and_no_office_contact(self):
+        b = hu_wapi.parse_committee(hu_wapi.ET.fromstring(fixture("bizottsag-002J.xml")), "002J")
+        self.assertEqual((b["kind"], b["created"], b["parent_id"]), ("állandó", "2026-05-09", None))
+        roles = [(x["member_id"], x["role"]) for x in b["seats"]]
+        self.assertEqual(roles[0], ("0038", "elnök"))
+        self.assertEqual(sum(1 for _m, r in roles if r == "alelnök"), 3)
+        self.assertEqual(sum(1 for _m, r in roles if r == "tag"), 5)
+        self.assertIn(("d040", "tag"), roles)
+        self.assertEqual(b["subcommittees"], [{"id": "003E", "name": "Ellenőrző Albizottság"}])
+        self.assertIsNone(b["meeting_date"])
+        self.assertNotIn("parlament.hu", repr(b["seats"]))       # no e-mail or telephone kept
+        self.assertNotIn("telefon", repr(b))
+
+    def test_a_sub_committee_names_its_parent(self):
+        b = hu_wapi.parse_committee(hu_wapi.ET.fromstring(fixture("bizottsag-003E.xml")), "003E")
+        self.assertEqual((b["kind"], b["parent_id"], len(b["seats"])), ("Albizottság", "002J", 3))
+
+    def test_the_next_meetings_invitation(self):
+        b = hu_wapi.parse_committee(hu_wapi.ET.fromstring(fixture("bizottsag-0033.xml")), "0033")
+        self.assertEqual((b["kind"], b["meeting_date"], b["meeting_time"]),
+                         ("vizsgáló", "2026-10-22", "14:00"))
+        self.assertTrue(b["invitation_url"].startswith(
+            "https://www.parlament.hu/web/guest/egy_bizottsagi_meghivo_mobil?meghivo="))
+        self.assertEqual(hr.committee_kind(b["kind"]), "inquiry")
+        self.assertEqual(hr.committee_kind("állandó"), "committee")
+
+    def test_not_a_committee(self):
+        self.assertIsNone(hu_wapi.parse_committee(hu_wapi.ET.fromstring(b"<x/>"), "0000"))
+        self.assertEqual(hu_wapi.iso_datetime(""), (None, None))
+
+
+class CommitteeCollecting(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.conn = db.connect(os.path.join(self.dir, "t.db"))
+        db.init_db(self.conn)
+        self.client = FakeClient()
+        self.api = hu_wapi.Wapi(self.client, token=TOKEN)
+
+    def run_once(self, today="2026-10-21"):
+        return hr.run(self.conn, self.api, today, drain.Budget(600), hu_store.load_taxonomy(),
+                      hu_store.watchlist(), log=lambda *a: None)
+
+    def test_seats_into_mi_groups_and_the_meeting_kept(self):
+        s = self.run_once()
+        self.assertEqual((s["committees"], s["meetings"]), (3, 1))
+        rows = self.conn.execute("SELECT member_ref, kind, group_key, role, member_key FROM mi_groups "
+                                 "WHERE cc='hu' AND source='hu-bizottsagok'").fetchall()
+        self.assertEqual(len(rows), s["committee_seats"])
+        self.assertIn(("0038", "committee", "002J", "elnök", None), [tuple(r) for r in rows])
+        # The store's key only for a member the store holds (the members' list fixture has d040).
+        self.assertIn(("d040", "committee", "002J", "tag", "d040"), [tuple(r) for r in rows])
+        self.assertTrue(any(r[1] == "inquiry" and r[2] == "0033" for r in rows))
+        self.assertEqual(self.conn.execute("SELECT parent_id FROM hu_committees WHERE committee_id='003E'")
+                         .fetchone()[0], "002J")
+        self.assertEqual(tuple(self.conn.execute("SELECT groups, full_ran FROM mi_runs WHERE cc='hu'")
+                               .fetchone()), (len(rows), "2026-10-21"))
+        # The invitation stays after the API has moved on to the next one.
+        self.client.replies["bizottsagok"] = (b'<?xml version="1.0"?><bizottsagok><bizottsag id="002J" '
+                                              b'title="x"><albizottsagok/></bizottsag></bizottsagok>')
+        s = self.run_once("2026-10-22")
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM hu_committee_meetings").fetchone()[0], 1)
+        self.assertEqual(self.conn.execute("SELECT COUNT(DISTINCT group_key) FROM mi_groups WHERE "
+                                           "cc='hu'").fetchone()[0], 1)
+
+    def test_a_partial_read_keeps_last_runs_seats(self):
+        self.run_once()
+        before = self.conn.execute("SELECT COUNT(*) FROM mi_groups WHERE cc='hu'").fetchone()[0]
+        self.client.replies["bizottsagok"] = (b'<?xml version="1.0"?><bizottsagok><bizottsag id="9999" '
+                                              b'title="x"><albizottsagok/></bizottsag></bizottsagok>')
+        s = self.run_once("2026-10-22")
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM mi_groups WHERE cc='hu'").fetchone()[0],
+                         before)
+        self.assertTrue(self.conn.execute("SELECT 1 FROM gaps WHERE detail LIKE '%bizottsag%'").fetchone())
+        self.assertGreater(s["gaps"], 0)
+
+    def test_the_meeting_is_a_committee_point_on_the_agenda(self):
+        self.run_once()
+        got = hu_agenda.read_store(self.conn, "2026-10-21", 14, log=lambda *a: None)
+        cm = [p for p in got.points if p["kind"] == "committee"]
+        self.assertEqual(len(cm), 1)
+        self.assertEqual((cm[0]["date"], cm[0]["time"], cm[0]["title"]),
+                         ("2026-10-22", "14:00", "Bizottsági ülés"))
+        self.assertIn("Vizsgálóbizottság", cm[0]["body"])
+        self.assertIn("meghivo", cm[0]["url"])
+        self.assertTrue(all(p["date"] >= "2026-10-21" for p in got.points))
+        self.assertNotEqual(got.next_sitting, "2026-10-22")       # a committee day is not a sitting
+
+
 class Amendments(unittest.TestCase):
     def test_identity_and_purpose(self):
         t = fixture("amendment-T-324-5.txt", "r")
@@ -550,6 +656,16 @@ class Agenda(unittest.TestCase):
         self.assertEqual(got.next_sitting, "2026-10-26")
         self.assertEqual(got.points[0]["refs"], ["T/700"])
         self.assertEqual(got.points[0]["title"], "Rendes ülésnap, 38. ülésnap")
+
+    def test_committee_meetings_stand_before_any_sitting_day_is_read(self):
+        conn = db.connect(os.path.join(tempfile.mkdtemp(), "t.db"))
+        db.init_db(conn)
+        conn.execute("INSERT INTO hu_committee_meetings (committee_id, date, time, name, url, source) "
+                     "VALUES ('002S', '2026-10-27', '09:00', 'Európai Ügyek Bizottsága', 'u', 'wapi')")
+        got = hu_agenda.read_store(conn, "2026-10-21", 14, log=lambda *a: None)
+        self.assertEqual([(p["date"], p["kind"], p["body"]) for p in got.points],
+                         [("2026-10-27", "committee", "Európai Ügyek Bizottsága")])
+        self.assertTrue(got.gaps)
 
     def test_no_day_ahead_says_why(self):
         conn = db.connect(os.path.join(tempfile.mkdtemp(), "t.db"))

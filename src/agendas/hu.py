@@ -22,6 +22,18 @@ has no agenda (napirend) service. So the agenda's horizon is usually today;
 the Coverage line says so ("the W-API lists sitting days as they are held;
 the last was ..."). The parliament's published agenda sits on its web pages,
 behind the CAPTCHA; it is not read.
+
+COMMITTEE MEETINGS (21 October 2026, UK-parity package 7). The W-API's
+`bizottsag` record names each committee's NEXT meeting (its invitation's date
+and time and a link to the invitation on parlament.hu), which
+tools/hu_rollcalls.py keeps in hu_committee_meetings (every invitation it has
+seen, so a meeting stays listed after the API moves on). One committee point
+per invitation dated from today to `days` on: body the committee's name
+verbatim, title "Bizottsági ülés" with the time, the invitation as its URL.
+The invitation's agenda (napirend) is on that page, behind the CAPTCHA, and
+is not read: a point has no refs and is on our ground only through the
+committee's own name, never guessed from what it might discuss. On 21
+October 2026, 3 of 28 bodies had an invitation out (22, 21 and 27 October).
 """
 
 from __future__ import annotations
@@ -31,7 +43,8 @@ import datetime
 from src import agenda
 
 CC = "hu"
-SOURCE = "the Országgyűlés's W-API (sitting days and papers' events), read by tools/hu_rollcalls.py"
+SOURCE = ("the Országgyűlés's W-API (sitting days, papers' events and committees' meeting "
+          "invitations), read by tools/hu_rollcalls.py")
 BILLS = ("hu_papers", "paper_key", "title", "tier")
 SKIP_EVENTS = ("ülésvezetés", "felszólalás", "kétperces felszólalás", "vezérszónoki felszólalás",
                "Előadói válasz", "felkért szószóló")
@@ -43,11 +56,9 @@ def read_store(conn, today, days, log=print):
         latest = conn.execute("SELECT MAX(date), MAX(last_seen) FROM hu_sittings").fetchone()
     except Exception:                               # noqa: BLE001 - the table is missing
         latest = None
-    if not latest or not latest[0]:
-        return agenda.fetched([], gaps=["the Országgyűlés's sitting days have not been read into "
-                                        "this store (tools/hu_rollcalls.py)"])
-    last_day, read_on = latest
-    rows = conn.execute("SELECT date, day_no, kind, session, note FROM hu_sittings WHERE date >= ? "
+    no_days = not latest or not latest[0]
+    last_day, read_on = (None, None) if no_days else latest
+    rows = [] if no_days else conn.execute("SELECT date, day_no, kind, session, note FROM hu_sittings WHERE date >= ? "
                         "AND date <= ? ORDER BY date", (today, until)).fetchall()
     points = []
     for date, day_no, kind, session, note in rows:
@@ -59,12 +70,29 @@ def read_store(conn, today, days, log=print):
         points.append(agenda.point("hu-ulesnap-{0}".format(date), date, title.strip(),
                                    body="Országgyűlés", kind="plenary", detail=note or session,
                                    refs=refs, url="https://www.parlament.hu/"))
-    nxt = next((p["date"] for p in points if p["date"] >= today), None)
+    try:
+        meetings = conn.execute(
+            "SELECT m.committee_id, m.date, m.time, COALESCE(c.name, m.name), m.url, c.kind "
+            "FROM hu_committee_meetings m LEFT JOIN hu_committees c USING (committee_id) "
+            "WHERE m.date >= ? AND m.date <= ? ORDER BY m.date, m.time", (today, until)).fetchall()
+    except Exception:                               # noqa: BLE001 - an older store: no committees yet
+        meetings = []
+    for cid, date, time_, name, url, kind in meetings:
+        points.append(agenda.point("hu-bizottsag-{0}-{1}{2}".format(cid, date, (
+            "-" + time_.replace(":", "")) if time_ else ""), date, "Bizottsági ülés", body=name,
+            kind="committee", time=time_ or None, detail=kind, url=url))
+    if no_days:
+        # The committees' invitations stand on their own (the sitting days come
+        # from the same collector's ulesnap step, which may not have run yet).
+        return agenda.fetched(points, horizon=max([p["date"] for p in points] or [today]),
+                              gaps=["the Országgyűlés's sitting days have not been read into "
+                                    "this store (tools/hu_rollcalls.py)"])
+    nxt = next((p["date"] for p in points if p["date"] >= today and p["kind"] == "plenary"), None)
     note = ("the W-API lists sitting days as they are held, not ahead; the last was {0}"
             .format(last_day) if not nxt or nxt == today else None)
     if read_on and read_on < today:
         note = ((note + "; ") if note else "") + "the sitting days were read {0}".format(read_on)
-    log("hu-agenda: {0} sitting day(s) from {1}; last sitting day on record {2}".format(
-        len(points), today, last_day))
+    log("hu-agenda: {0} sitting day(s) and {1} committee meeting(s) from {2}; last sitting day "
+        "on record {3}".format(len(rows), len(meetings), today, last_day))
     return agenda.fetched(points, horizon=max([p["date"] for p in points] or [today]),
                           next_sitting=nxt, note=note)

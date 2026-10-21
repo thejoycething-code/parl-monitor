@@ -312,8 +312,9 @@ def report(cc, date, rows, points, docs, gaps=(), key=KEY_SPEAKERS):
     return "\n".join(lines)
 
 
-def day(cc, date, client, store=STORE, key=KEY_SPEAKERS, log=print, fetch=None, budget=600.0):
-    """(text, rows, published): the whole debate_today pass for one country."""
+def day_read(cc, date, client, store=STORE, key=KEY_SPEAKERS, log=print, fetch=None, budget=600.0):
+    """The whole debate_today pass for one country, as a dict: text (the
+    report), rows (debates), points (agenda), docs, gaps, published."""
     speeches, docs, gaps = read_day(cc, date, client, store, budget, log=log, fetch=fetch)
     rows = debates(speeches)
     conn = None
@@ -324,7 +325,102 @@ def day(cc, date, client, store=STORE, key=KEY_SPEAKERS, log=print, fetch=None, 
         conn.close()
     for d in rows:
         d["agenda"] = agenda_link(d, points)
-    return report(cc, date, rows, points, docs, gaps, key), rows, bool(docs)
+    return {"text": report(cc, date, rows, points, docs, gaps, key), "rows": rows, "points": points,
+            "docs": docs, "gaps": list(gaps), "published": bool(docs)}
+
+
+def day(cc, date, client, store=STORE, key=KEY_SPEAKERS, log=print, fetch=None, budget=600.0):
+    """(text, rows, published): the whole debate_today pass for one country."""
+    r = day_read(cc, date, client, store, key, log=log, fetch=fetch, budget=budget)
+    return r["text"], r["rows"], r["published"]
+
+
+# --- the feed (21 October 2026) ----------------------------------------------------------
+#
+# UK-parity package 15: the 16:45 read kept nothing a page could show, so the
+# country sections had no "key debate today" feed (the UK's debate-today.json,
+# src/debate_packs.today_data). WHERE IT IS KEPT. The 16:45 read is a step of
+# the debate-day-net scheduled task (ops/scheduled-tasks/debate-day-net.md),
+# a Claude Code task in the dev clone that must never touch
+# data/parl-monitor.db: only the Mac Mini's jobs write and publish the store,
+# one writer at a time, and a 16:45 write would race whichever weekly holds it.
+# So the read is kept as a small committed file per country,
+# data/debate-today/<cc>.json (FEED_DIR), written by
+# `tools/country_debate_today.py --write` and committed by the task with its
+# watch file; src/country_pages.py publishes it as
+# partner_site/<cc>/debate-today.json. One file per country, rewritten each
+# weekday: the latest read only, not a history (the store's chamber tables
+# hold the speeches once the weekly collects them).
+#
+# WHAT IT HOLDS. The day, when it was read, the source, how many documents
+# were read, the agenda points on our ground that day, each debate on our
+# ground with its speaker COUNT and areas, the key debate (verdict()), and
+# any [gap] lines. No member's name and nothing any member said: the live
+# read (tools/country_live_debate.py) stays a manual step, and no verdict
+# is ever implied. A read that found no document never replaces an earlier
+# read of the same day that did (a source that stopped answering at 16:45
+# must not blank the morning's record).
+FEED_DIR = os.path.join(ROOT, "data", "debate-today")
+
+
+def feed_record(cc, date, read, key=KEY_SPEAKERS, read_at=None):
+    """The feed record for one country's day (day_read's dict)."""
+    rows, points = read["rows"], read["points"]
+
+    def debate(d):
+        return {"chamber": d["chamber"] or None, "title": d["title"], "debate_id": d["debate_id"],
+                "speakers": len(d["speakers"]), "speeches": d["n_speeches"], "areas": d["areas"],
+                "tier": d["tier"], "url": d["url"], "agenda_point": bool(d.get("agenda"))}
+
+    top = verdict(rows, key)
+    shown = [d for d in rows if len(d["speakers"]) >= MIN_SPEAKERS or d.get("agenda")]
+    return {
+        "cc": cc, "date": date,
+        "read_at": read_at or datetime.datetime.now().isoformat(timespec="minutes"),
+        "source": QUALIFYING[cc]["source"], "live": QUALIFYING[cc]["live"],
+        "documents": read["docs"], "published": read["published"],
+        "agenda": None if points is None else [
+            {"time": p.get("time"), "title": p.get("title"), "body": p.get("body"),
+             "areas": [a for a in p.get("areas") or [] if a not in dp.HIDDEN_AREAS],
+             "watched": bool(p.get("watch_keys")), "url": p.get("url")} for p in points
+            # A point on migration alone (area 11) is hidden, as everywhere.
+            if p.get("watch_keys") or [a for a in p.get("areas") or [] if a not in dp.HIDDEN_AREAS]],
+        "debates": [debate(d) for d in shown],
+        "key": debate(top) if top else None,
+        "key_speakers": key,
+        "gaps": read["gaps"],
+    }
+
+
+def feed_path(cc, feed_dir=None):
+    return os.path.join(feed_dir or FEED_DIR, "{0}.json".format(cc))
+
+
+def load_feed(cc, feed_dir=None):
+    """The kept record for a country, or None."""
+    import json
+    try:
+        with open(feed_path(cc, feed_dir), encoding="utf-8") as fh:
+            got = json.load(fh)
+    except (OSError, ValueError):
+        return None
+    return got if isinstance(got, dict) and got.get("cc") == cc else None
+
+
+def write_feed(record, feed_dir=None):
+    """Write the record unless it would blank a better read of the same day;
+    returns the path written, or None when the earlier read was kept."""
+    import json
+    old = load_feed(record["cc"], feed_dir)
+    if (old and old.get("date") == record["date"] and old.get("documents")
+            and not record.get("documents")):
+        return None
+    path = feed_path(record["cc"], feed_dir)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(record, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+    return path
 
 
 # --- the live read -----------------------------------------------------------------------

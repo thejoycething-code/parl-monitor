@@ -1,6 +1,6 @@
 # Quispe Candia, Luis Eliseo
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** partido-del-buen-gobierno; latest seen in the member list
 - **Constituency or region:** lima-metropolitana

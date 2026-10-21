@@ -41,6 +41,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Slovakia weekly}"
 if [ "${SK_RECLASSIFY:-}" = "true" ]; then
   python3 tools/sk_rollcalls.py --reclassify
   python3 tools/sk_chamber.py --reclassify
+  python3 tools/country_petitions.py sk --reclassify
 fi
 rc=0
 # SK6 (10 October 2026): the bill documents take the first 10 minutes of the
@@ -94,6 +95,14 @@ fi
 # is gaps recorded. Never fatal: a failure is a [gap] line.
 python3 tools/country_courts.py sk --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
   || echo "  [gap] sk-courts recorded gaps or failed; the next run retries"
+# Petitions (tools/country_petitions.py, src/petitions.py,
+# src/petition_sources/sk.py; parity package 8, 21 October 2026): the
+# public's collective comments (hromadné pripomienky) on Slov-Lex, with their
+# supporter counts against the 500 that oblige a dispute meeting, before the
+# edition. Slov-Lex, not nrsr.sk: it runs whatever the collector's exit code
+# (the NR SR's bot check since 20 October). Never fatal: a failure is a
+# [gap] line.
+python3 tools/country_petitions.py sk || echo "  [gap] the petitions step failed"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into
