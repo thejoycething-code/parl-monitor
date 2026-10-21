@@ -19,7 +19,8 @@ _Legislative Assembly of Manitoba. 1 speaker-debate in Hansard. Latest division 
 
 **Hansard on our ground (1 speaker-debate(s); one line each, never the speech)**
 
-- **Nellie Kennedy** (NDP) · 14 Oct · Islamic Heritage Month: “Within that plan, our department of education explicitly recognized anti‑Palestinian racism. This recognition is crucial because we cannot fully confront Islam…” (Free speech, privacy and civil liberties) [Hansard](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_72/h72.html) _(collected late)_
+- **[1]** **Nellie Kennedy** (NDP) · 14 Oct · Islamic Heritage Month: “Within that plan, our department of education explicitly recognized anti‑Palestinian racism. This recognition is crucial because we cannot fully confront Islam…” (Free speech, privacy and civil liberties) [Hansard](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_72/h72.html) _(collected late)_
+  _A ministerial statement marking a heritage month, with Manitoba education now recognising anti-Palestinian racism. Background on religion in schools only, with no bill, policy change or vote to act on._
 
 **5CA, signed readings only:** 6 confirmed division reading(s).
 - Abortion: ++ 18 · + 0 · 0 (not placed) 8 · - 0 · -- 31 (of 57 sitting)
@@ -41,7 +42,7 @@ _Legislative Assembly of Manitoba. 1 speaker-debate in Hansard. Latest division 
 - **Bill stages:** Manitoba, Ontario and Saskatchewan bill pages give the store no dated stages, so their bills show here only through a division; Nova Scotia's are dated for the bills read since its build.
 - **Nova Scotia** has divisions and bills but no Hansard speeches reader.
 - **Fallen bills** are shown the week a province's next session first appears in the store; a dissolution with no new session yet (Quebec's, for the 5 October 2026 election) shows when the new legislature's first session is collected.
-- **Judge:** 377 item(s) scored so far (tools/prov_triage.py; the session judge, jobs/prov-session-judge.sh, is the free default).
+- **Judge:** 379 item(s) scored so far (tools/prov_triage.py; the session judge, jobs/prov-session-judge.sh, is the free default).
 - **Noise filter** (config/prov-noise.yaml): nothing muted this week. It takes measured false positives off an item's areas, never a watched item or one a signed reading covers.
 - **5CA sheets** are rebuilt every week (data/5ca/prov-5ca-*.csv); only confirmed readings in config/prov_stance.yaml place anyone.
 - **Migration** is matched and stored but not shown, as in every edition here.
