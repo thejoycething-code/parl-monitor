@@ -154,6 +154,24 @@ ch:
   - match: "pink cross|lgbt|transgender|sexuelle gesundheit"
     areas: [3, 4]
     why: an LGBT or sexual-health organisation
+  # Switzerland's parlamentarische Gruppen (the register under Article 63 ParlG,
+  # src/member_intel.fetch_ch_groups, UK-parity package 8): PROPOSED 21 October
+  # 2026 (branch groups-registers-more), for Chris's approval. Read from the
+  # group's German NAME only, as the register prints it. The rules above (the
+  # Interessenbindungen) already flag the groups "LGBTI" and "Sexuelle
+  # Gesundheit und Rechte" (lgbt, sexuelle gesundheit: areas 3 and 4).
+  - match: "^christ\\+politik$"
+    areas: [8, 9]
+    why: the parliamentary group Christ+Politik (Christian politics)
+  - match: "^familienpolitik$"
+    areas: [6, 9]
+    why: the parliamentary group on family policy
+  - match: "^menschenhandel$"
+    areas: [12]
+    why: the parliamentary group on human trafficking
+  - match: "^patientenverfugung und selbstbestimmung$"
+    areas: [2]
+    why: the parliamentary group on advance directives and self-determination
 
 pl:
   - match: "polityki spolecznej i rodziny"
@@ -262,3 +280,4 @@ ca:
   - match: "holy see"
     areas: [8]
     why: the Canada-Holy See Parliamentary Friendship Group
+
