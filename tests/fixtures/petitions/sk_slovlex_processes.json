@@ -1,0 +1,79 @@
+{
+ "totalElements": 6,
+ "number": 0,
+ "size": 1000,
+ "legMaterialList": [
+  {
+   "uuid": "eafec1fb-0f37-46e2-bc7d-5ac73d409026",
+   "typNazov": "Akt EÚ",
+   "cisloLegislativnehoMaterialu": "LPEU/2026/91",
+   "nazov": "COM(2025)984 Návrh NARIADENIE EURÓPSKEHO PARLAMENTU A RADY o urýchlení environmentálnych hodnotení",
+   "stadium": {
+    "hodnota": "MPK",
+    "nazov": "Pripomienkové konanie"
+   },
+   "zaciatokStadia": "2026-10-20",
+   "datumUkonceniaPkMpk": "2026-11-02"
+  },
+  {
+   "uuid": "b348aee1-7e0a-4d19-ab34-74ae25b641cb",
+   "typNazov": "Nelegislatívny všeobecný materiál",
+   "cisloLegislativnehoMaterialu": "LP/2026/467",
+   "nazov": "Návrh na zrušenie uznesenia vlády Slovenskej republiky č. 195 zo 6. mája 2026 a niektorých úloh z uznesení vlády Slovenskej republiky",
+   "stadium": {
+    "hodnota": "SPRACOVANIE_PREDKLADATEL",
+    "nazov": "Spracovanie predkladateľom"
+   },
+   "zaciatokStadia": "2026-10-20",
+   "datumUkonceniaPkMpk": "2026-09-24"
+  },
+  {
+   "uuid": "0ebce2b7-2cdc-4d96-976c-a724042d1443",
+   "typNazov": "Vyhláška",
+   "cisloLegislativnehoMaterialu": "LP/2026/556",
+   "nazov": "Návrh vyhlášky Úradu pre územné plánovanie a výstavbu Slovenskej republiky o poskytovaní dotácií zo štátneho rozpočtu obciam na úhradu nákladov preneseného výkonu štátnej správy na úseku výstavby",
+   "stadium": {
+    "hodnota": "MPK",
+    "nazov": "Pripomienkové konanie"
+   },
+   "zaciatokStadia": "2026-10-20",
+   "datumUkonceniaPkMpk": "2026-11-09"
+  },
+  {
+   "uuid": "580a9c88-141f-4713-8ff0-5c2ced039eaf",
+   "typNazov": "Zákon",
+   "cisloLegislativnehoMaterialu": "LP/2026/507",
+   "nazov": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 581/2004 Z. z. o zdravotných poisťovniach, dohľade nad zdravotnou starostlivosťou a o zmene a doplnení niektorých zákonov v znení neskorších predpisov",
+   "stadium": {
+    "hodnota": "MPK",
+    "nazov": "Pripomienkové konanie"
+   },
+   "zaciatokStadia": "2026-10-01",
+   "datumUkonceniaPkMpk": "2026-10-21"
+  },
+  {
+   "uuid": "81b4d5c2-cfb1-4f36-8b8d-2ca8c2a7ea50",
+   "typNazov": "Zákon",
+   "cisloLegislativnehoMaterialu": "LP/2026/441",
+   "nazov": "Návrh zákona o e-Governmente",
+   "stadium": {
+    "hodnota": "VYHODNOTENIE_MPK",
+    "nazov": "Vyhodnotenie pripomienkového konania"
+   },
+   "zaciatokStadia": "2026-09-22",
+   "datumUkonceniaPkMpk": "2026-09-21"
+  },
+  {
+   "uuid": "08f29a68-c95b-4736-870c-68c63989ad88",
+   "typNazov": "Zákon",
+   "cisloLegislativnehoMaterialu": "LP/2026/134",
+   "nazov": "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 448/2008 Z. z. o sociálnych službách a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony",
+   "stadium": {
+    "hodnota": "VYHLASENE_V_ZBIERKE",
+    "nazov": "Vyhlásené v Zbierke zákonov SR"
+   },
+   "zaciatokStadia": "2026-10-14",
+   "datumUkonceniaPkMpk": "2026-04-10"
+  }
+ ]
+}
