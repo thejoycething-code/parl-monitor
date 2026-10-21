@@ -47,13 +47,50 @@ Measured costs per run on a sitting day (9-10 October 2026 shapes):
       publishes its votes on web pages read by the weekly: its votes come
       with the Canada weekly (Tuesdays).
 
-France is NOT read daily: the Assemblée publishes its scrutins only as one
-27 MB nightly zip (docs/france-scope.md), so French votes are briefed after
-the Saturday collection (jobs/fr-weekly.sh). Reading only the zip's newest
-members by HTTP range was tried on 10 October 2026 (the server honours
-Range): its CDN answered two successive range requests from two different
-builds of the file (26,987,736 and 26,960,828 bytes, no ETag check
-possible across them), so a partial read cannot be trusted to be one file.
+France's open data is one 27 MB nightly zip (docs/france-scope.md), and
+reading only its newest members by HTTP range was tried on 10 October 2026
+and refused (its CDN answered two successive range requests from two
+different builds of the file, 26,987,736 and 26,960,828 bytes), so until
+21 October French votes were briefed only after the Saturday collection.
+
+ADDED ON BRANCH day-sweep-more (21 October 2026, parity package 4: the
+countries briefed only after their weekly), measured from the laptop:
+
+  fr  the Assemblée's own scrutin pages, not the zip: the list, newest
+      first, 100 a page (756 KB; 100 scrutins were the three PLFSS sitting
+      days to 20 October), each classified on its title and joined to its
+      dossier by the text's name against data/vote-briefs/fr-parents.json
+      (the weekly writes it); then the scrutin's own page (172 KB, every
+      deputy by group and position, PA ids as the zip's acteurRef) for the
+      votes the brief would send, at most FR_POSITIONS a run. robots.txt asks
+      30 s between requests: 1 list page and nothing else on a quiet day
+      (33 s); 29 scrutins in the window to 21 October, none tier 1.
+  hu  the W-API (token on the Mini alone): the paper list, szavazasok day by
+      day over the window (3-4 requests), the member list and szavazas for
+      each open vote on our ground. Not run from the laptop (no token): built
+      on the fixtures in tests/fixtures/hu/wapi.
+  hr  the current session's agenda page (181 KB, 8 s), the sessions from
+      data/vote-briefs/hr-parents.json (the 1.3 MB index, 38 s, only
+      without it), then the vote record and item page for each voted item
+      on our ground the weekly does not hold yet (1 on 21 October).
+  be  the plenary listing, the two member lists and the newest two plenary
+      records (Crawl-delay 5 s): about 30 s; sittings 144 and 145 (13 and 15
+      October) on 21 October.
+  ar  the Senate's actas listing for the year (one POST), and for each acta
+      in the window its detail page and the expedientes it names, all on
+      www.senado.gob.ar (never hcdn, AR4); no acta since 18 October on 21
+      October (43 in the 40 days before, 4 minutes).
+  at  the Termine of the window (one POST), each plenary Tagesordnung, and
+      the history page of each item on our ground they take (Klub votes):
+      5-9 s; the Bundesrat's 8 October vote on XXVIII/I/590 found that way.
+
+NOT DAILY: Portugal. Its only same-day record of plenary votes is a PDF per
+sitting ("Resultado de Votações", a grid of X marks per group that only a
+layout-aware extraction reads), and its votes carry no identifier the
+weekly's open-data record (Iniciativas<LEG>_json.txt, 97 MB) uses: a daily
+brief could not be keyed as the weekly keys it, so the two would brief the
+same vote twice. Portugal stays briefed after its weekly. Slovakia (nrsr.sk
+behind a bot check) and Mexico (hosts refuse UK connections) are not read.
 """
 
 from __future__ import annotations
@@ -71,7 +108,7 @@ if TOOLS not in sys.path:
 
 from src.http import FetchError  # noqa: E402
 
-DAILY = ("nl", "pl", "ch", "br", "it", "de", "ca")
+DAILY = ("nl", "pl", "ch", "br", "it", "de", "ca", "hu", "fr", "hr", "be", "ar", "at")
 
 
 def _ground(areas_json, *watched):
@@ -90,6 +127,14 @@ def _wanted(keys, key, areas_json, *watched):
     if keys is not None:
         return key in keys
     return _ground(areas_json, *watched)
+
+
+
+def _throttle(client, host, seconds):
+    """The collector's per-host spacing on the daily client, where it has one."""
+    setter = getattr(client, "set_host_throttle", None)
+    if setter:
+        setter(host, seconds)
 
 
 class NoArchive:
@@ -659,6 +704,605 @@ class DE:
         return 0                      # they come with the vote
 
 
+
+# --- Hungary (21 October 2026, branch day-sweep-more) ---------------------------
+
+HU_POSITIONS = 25        # szavazas records a run, one a second (only the votes on our ground)
+
+
+def _days(since, today):
+    """Every calendar day after `since` up to `today`, ISO."""
+    import datetime
+    d, end, out = (datetime.date.fromisoformat(since) + datetime.timedelta(days=1),
+                   datetime.date.fromisoformat(today), [])
+    while d <= end:
+        out.append(d.isoformat())
+        d += datetime.timedelta(days=1)
+    return out
+
+
+class HU:
+    """The Országgyűlés's W-API (src/hu_wapi.py), as tools/hu_rollcalls.py
+    reads it: the paper list (iromanyok, one request: the titles a vote is
+    classified by, joined by the paper's number in the term, never by
+    title), the votes of each day in the window (szavazasok, asked DAY BY DAY
+    as the weekly asks them: karzat met a 400-row cap), stored and linked by
+    the collector's own store_division and link_divisions; then each open
+    vote on our ground, watched or under HU4 gets its record (szavazas: every
+    member's position by name and group), joined to the sitting members
+    (kepviselok, one request) by name, at most HU_POSITIONS a run. A secret
+    ballot has no positions. The token (HU_WAPI_TOKEN) is on the Mac Mini
+    alone, never written down or logged (src/hu_wapi.redact); without it the
+    reader is a [gap] line. The W-API answers the Mini (its IP is exempt from
+    the CAPTCHA in front of www.parlament.hu); a CAPTCHA page is a gap, never
+    worked around (hu_wapi.Blocked)."""
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import hu_rollcalls as hur
+        from src import hu_store, hu_wapi
+        api = hu_wapi.Wapi(client, log=log)
+        if not api.token:
+            raise ValueError("no W-API token ({0}): the Mini's ~/runner/env holds it".format(
+                hu_wapi.TOKEN_ENV))
+        tax, wl = hu_store.load_taxonomy(), hu_store.watchlist()
+        try:
+            for p in hu_wapi.parse_papers(api.get("iromanyok", archive=False)):
+                hur.store_paper_row(conn, p, tax, wl, today)
+            izon = hur.by_izon(conn)
+            n = 0
+            for day in _days(since, today):
+                got = hu_wapi.parse_vote_list(api.get(
+                    "szavazasok", p_datum_tol=hu_wapi.api_date(day), p_datum_ig=hu_wapi.api_date(day)))
+                if len(got) >= 400:
+                    log("  [gap] hu: szavazasok {0}: {1} rows, at the API's cap".format(day, len(got)))
+                for v in got:
+                    hur.store_division(conn, v, tax, wl, today, izon)
+                    n += 1
+            conn.commit()
+            hur.link_divisions(conn, tax, wl)
+            todo = [r[0] for r in conn.execute(
+                "SELECT vote_ts FROM hu_divisions WHERE secret = 0 AND COALESCE(positions_read, 0) = 0 "
+                "AND (areas != '[]' OR rule IS NOT NULL OR watched = 1) ORDER BY vote_ts DESC")]
+            read = 0
+            if todo:
+                listed = hu_wapi.parse_members(api.get("kepviselok", archive=False))
+                hur.store_members(conn, listed, today)
+                index = hur.member_index(conn, listed)
+                for ts in todo[:HU_POSITIONS]:
+                    v = hu_wapi.parse_vote(api.get("szavazas", p_szavdatum=ts))
+                    if v and v["ts"] == ts:
+                        hur.store_positions(conn, v, index, today)
+                        read += 1
+                if len(todo) > HU_POSITIONS:
+                    log("  hu: {0} vote(s) on our ground left for the weekly".format(
+                        len(todo) - HU_POSITIONS))
+            conn.commit()
+        except hu_wapi.WapiError as exc:      # its message is redacted; FetchError's is not
+            raise ValueError("the W-API: {0}".format(exc)) from None
+        log("hu: {0} vote(s) since {1}; positions read for {2} on our ground".format(n, since, read))
+        return n
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        return 0                      # read with the votes, for those on our ground
+
+
+# --- France (21 October 2026, branch day-sweep-more) ----------------------------
+
+FR_LIST = "https://www.assemblee-nationale.fr/dyn/{0}/scrutins?page={1}&limit={2}"
+FR_SCRUTIN = "https://www.assemblee-nationale.fr/dyn/{0}/scrutins/{1}"
+FR_PAGE = 100            # 756 KB a page; 100 scrutins were three sitting days of the PLFSS
+FR_MAX_PAGES = 2         # robots.txt asks 30 s between requests to the host
+FR_POSITIONS = 3         # scrutin pages a run (30 s each); the rest are held and read next run
+FR_MONTHS = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5,
+             "juin": 6, "juillet": 7, "août": 8, "aout": 8, "septembre": 9, "octobre": 10,
+             "novembre": 11, "décembre": 12, "decembre": 12}
+_FR_BLOC = re.compile(r'data-id="VTANR5L(\d+)V(\d+)\s*/')
+_FR_HEAD = re.compile(r"^Scrutin public (?:(solennel|ordinaire) )?n°\s*(\d+)\s+(?:sur\s+)?(.*)$",
+                      re.I | re.S)
+_FR_SEANCE = re.compile(r"séance du \w+ (\d{1,2})(?:er)? (\w+) (\d{4})", re.I)
+_FR_COUNT = {"pour": re.compile(r"Pour l'adoption\s*:\s*(\d+)"),
+             "contre": re.compile(r"Contre\s*:\s*(\d+)"),
+             "abstentions": re.compile(r"Abstentions?\s*:\s*(\d+)")}
+_FR_RESULT = re.compile(r"L'Assembl[ée]e nationale (a adopté|n'a pas adopté)")
+_FR_GROUP = re.compile(r'<li class="_no-border" data-organe-id="(PO\d+)">.*?<a class="h5"[^>]*>([^<]+)</a>',
+                       re.S)
+_FR_POS = re.compile(r'<span class="h6 [^"]*">\s*(Pour|Contre|Abstentions?|Non[- ]votants?(?: volontaires?)?)\s*</span>',
+                     re.I)
+_FR_DEPUTE = re.compile(r'data-acteur-id="(PA\d+)[^"]*">\s*<a href="/dyn/deputes/PA\d+"[^>]*>([^<]+)</a>')
+_FR_ANCHOR = re.compile(r'<ul id="groupe([A-Za-z0-9-]+)"')
+FR_WORDS = {"pour": "pour", "contre": "contre", "abstention": "abstention",
+            "non votant": "nonVotant", "non votant volontaire": "nonVotantVolontaire"}
+FR_MISES = re.compile(r"Mises au point", re.I)
+
+
+def fr_word(heading):
+    """'Non-votants' / 'Non votant' -> 'nonVotant', as the zip stores it."""
+    w = re.sub(r"s\b", "", heading.lower().replace("-", " "))
+    return FR_WORDS.get(" ".join(w.split()))
+
+
+def _fr_text(fragment):
+    import html as htmlmod
+    t = re.sub(r"<[^>]+>", " ", fragment or "")
+    return " ".join(htmlmod.unescape(t).replace("’", "'").replace("\xa0", " ").split())
+
+
+def fr_scrutins(markup, legislature):
+    """The AN's scrutin list (newest first) -> [scrutin dict], in the shape of
+    tools/fr_rollcalls.parse_scrutin without positions: number, date (the
+    sitting's), title (the zip's titre: what follows "Scrutin public n° N
+    sur"), vote type (SPS for a solemn vote, else SPO), result and the
+    tallies the list prints."""
+    out = []
+    starts = [m for m in _FR_BLOC.finditer(markup)]
+    for i, m in enumerate(starts):
+        seg = markup[m.start(): starts[i + 1].start() if i + 1 < len(starts) else len(markup)]
+        if int(m.group(1)) != int(legislature):
+            continue
+        text = _fr_text(re.sub(r'data-dataJson="[^"]*"', "", seg))
+        link = re.search(r'<a class="link h6"[^>]*>(.*?)</a>', seg, re.S)
+        head = _FR_HEAD.match(_fr_text(link.group(1)) if link else "")
+        day = _FR_SEANCE.search(text)
+        if not head or not day or day.group(2).lower() not in FR_MONTHS:
+            continue
+        counts = {k: (int(rx.search(text).group(1)) if rx.search(text) else None)
+                  for k, rx in _FR_COUNT.items()}
+        res = _FR_RESULT.search(text)
+        title = head.group(3).strip()
+        out.append({"uid": "VTANR5L{0}V{1}".format(legislature, m.group(2)),
+                    "legislature": int(legislature), "number": int(m.group(2)),
+                    "date": "{0}-{1:02d}-{2:02d}".format(int(day.group(3)),
+                                                         FR_MONTHS[day.group(2).lower()],
+                                                         int(day.group(1))),
+                    "vote_type": "SPS" if (head.group(1) or "").lower() == "solennel" else "SPO",
+                    "result": ("adopté" if res.group(1) == "a adopté" else "rejeté") if res else None,
+                    "title": title[0].lower() + title[1:] if title else None,
+                    "dossier_ref": None, "pour": counts["pour"], "contre": counts["contre"],
+                    "abstentions": counts["abstentions"], "non_votants": None, "positions": []})
+    return out
+
+
+def fr_positions(markup):
+    """A scrutin's page -> ([(acteur_ref, name, group_ref, position)],
+    {group_ref: (abbr, label)}): every deputy under their group as the page
+    lays it out ("Répartition des votes par groupe")."""
+    votes, groups = [], {}
+    blocks = list(_FR_ANCHOR.finditer(markup))
+    for i, b in enumerate(blocks):
+        seg = markup[b.start(): blocks[i + 1].start() if i + 1 < len(blocks) else len(markup)]
+        cut = FR_MISES.search(seg)          # the corrections after the last group are not votes
+        seg = seg[:cut.start()] if cut else seg
+        g = _FR_GROUP.search(seg)
+        if not g:
+            continue
+        ref, label = g.group(1), _fr_text(g.group(2))
+        groups[ref] = (b.group(1), label)
+        heads = list(_FR_POS.finditer(seg))
+        for j, h in enumerate(heads):
+            part = seg[h.end(): heads[j + 1].start() if j + 1 < len(heads) else len(seg)]
+            word = fr_word(h.group(1))
+            for acteur, name in _FR_DEPUTE.findall(part):
+                votes.append((acteur, _fr_text(name), ref, word))
+    return votes, groups
+
+
+class FR:
+    """The Assemblée nationale's own pages (robots.txt read through the guard;
+    it asks 30 s between requests, which src/robots_guard honours): the
+    scrutin list, newest first, 100 a page (756 KB), read until a page
+    reaches scrutins of the window's start, at most FR_MAX_PAGES; each
+    scrutin is classified on its own title by tools/fr_rollcalls.store_division
+    (config/taxonomy-fr.yaml, the false friends masked) and joined to its
+    dossier by the text's name against the dossiers the weekly exports
+    (data/vote-briefs/fr-parents.json: every dossier on our ground or
+    watched, its title and its texts' titles; written by the weekly's brief
+    step), so a watched dossier's amendment votes are watched here too.
+    Positions: the scrutin's own page (every deputy by group and position,
+    the deputy's PA id the zip's acteurRef), only for the votes the brief
+    would send, at most FR_POSITIONS a run; a vote whose page is not read
+    yet is held (POSITIONS_LATER) and read next run. The 27 MB nightly zip
+    stays the weekly's (FR3). Measured 21 October 2026: 30-33 s a request."""
+
+    PARENTS = "fr-parents.json"
+
+    @staticmethod
+    def export(conn):
+        wl = _watch("fr")
+        out = []
+        for r in conn.execute("SELECT dossier_ref, legislature, title, doc_titles, areas, "
+                              "matched_terms, tier FROM fr_dossiers"):
+            if not _ground(r[4], r[0] in wl):
+                continue
+            docs = [t for t in json.loads(r[3] or "[]") if re.match(r"^\s*(?:projet|proposition) de",
+                                                                    t, re.I)]
+            out.append({"uid": r[0], "legislature": r[1], "title": r[2], "doc_titles": docs,
+                        "areas": r[4], "matched_terms": r[5], "tier": r[6]})
+        return {"dossiers": out}
+
+    @staticmethod
+    def seed(conn, parents, today):
+        dossiers = {}
+        for d in (parents or {}).get("dossiers") or []:
+            conn.execute("INSERT OR REPLACE INTO fr_dossiers (dossier_ref, legislature, title, "
+                         "doc_titles, areas, matched_terms, tier, first_seen, last_seen) "
+                         "VALUES (?,?,?,?,?,?,?,?,?)",
+                         (d["uid"], d.get("legislature"), d.get("title"),
+                          json.dumps(d.get("doc_titles") or [], ensure_ascii=False),
+                          d.get("areas"), d.get("matched_terms"), d.get("tier"), today, today))
+            dossiers[d["uid"]] = {"title": d.get("title"), "doc_titles": d.get("doc_titles") or []}
+        return dossiers
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print, parents_dir=None):
+        import fr_rollcalls as frr
+        from src import filter as filt
+        leg = frr.LEGISLATURE
+        tax = filt.load_taxonomy(frr.taxonomy_path(), country=frr.TAXONOMY_COUNTRY)
+        wl = frr.empty_watchlist()
+        parents = load_parents("fr", parents_dir)
+        index = frr.title_index(FR.seed(conn, parents, today))
+        if parents is None:
+            log("  fr: no {0} yet (the weekly writes it); votes classified on their own "
+                "words".format(FR.PARENTS))
+        n = 0
+        for page in range(1, FR_MAX_PAGES + 1):
+            got = fr_scrutins(client.get_text(FR_LIST.format(leg, page, FR_PAGE), frr.FEED,
+                                              "brief-list-{0}-p{1}".format(leg, page),
+                                              archive=False), leg)
+            if not got and page == 1:
+                raise ValueError("the scrutin list has changed: no scrutin found on page 1")
+            for s in got:
+                if s["date"] <= since:
+                    continue
+                frr.store_division(conn, s, tax, wl, today, index)
+                n += 1
+            if len(got) < FR_PAGE or got[-1]["date"] <= since:
+                break                       # the list's end, or the window's start reached
+        else:
+            log("  fr: {0} pages read; older scrutins of the window wait for the weekly".format(
+                FR_MAX_PAGES))
+        conn.commit()
+        log("fr: {0} scrutin(s) since {1}".format(n, since))
+        return n
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        import fr_rollcalls as frr
+        todo = [r for r in conn.execute(
+            "SELECT d.division_key, d.legislature, d.number, d.areas, d.dossier_ref FROM fr_divisions d "
+            "WHERE d.chamber = 'an' AND NOT EXISTS (SELECT 1 FROM fr_votes v WHERE "
+            "v.division_key = d.division_key) ORDER BY d.number DESC").fetchall()
+            if _wanted(keys, r[0], r[3], r[4] in _watch("fr"))]
+        done = 0
+        for key, leg, number, _a, _d in todo[:FR_POSITIONS]:
+            try:
+                votes, groups = fr_positions(client.get_text(
+                    FR_SCRUTIN.format(leg, number), frr.FEED, "brief-scrutin-{0}".format(key)))
+            except FetchError as exc:
+                log("  [gap] fr {0}: positions not read: {1}".format(key, str(exc)[:120]))
+                continue
+            if not votes:
+                log("  [gap] fr {0}: the scrutin page lists no deputy".format(key))
+                continue
+            for ref, (abbr, label) in groups.items():
+                conn.execute("INSERT OR IGNORE INTO fr_groups (organe_ref, chamber, abbr, label) "
+                             "VALUES (?,?,?,?)", (ref, "an", abbr, label))
+            for acteur, name, group, word in votes:
+                conn.execute("INSERT OR IGNORE INTO fr_members (acteur_ref, chamber, name, group_ref, "
+                             "current, as_of, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?)",
+                             (acteur, "an", name, group, 1, today, today, today))
+                conn.execute("INSERT OR REPLACE INTO fr_votes (division_key, acteur_ref, position, "
+                             "group_ref, by_delegation, cause, intended) VALUES (?,?,?,?,?,?,?)",
+                             (key, acteur, word, group, 0, None, None))
+            done += 1
+        if len(todo) > FR_POSITIONS:
+            log("  fr: {0} scrutin page(s) left for the next run".format(len(todo) - FR_POSITIONS))
+        conn.commit()
+        return done
+
+
+# --- Croatia (21 October 2026, branch day-sweep-more) ---------------------------
+
+HR_VOTES = 30            # vote records a run (the items on our ground, voted, not yet held)
+
+
+class HR:
+    """The Sabor's own pages and the vote service its item pages call
+    (tools/hr_rollcalls.py; robots.txt read through the guard, 1 s apart). The
+    current session's agenda (one page, 181 KB, 8 s on 21 October 2026; the
+    session index the weekly reads first is 1.3 MB and 38 s, so the daily
+    pass takes the sessions from data/vote-briefs/hr-parents.json, which the
+    weekly's brief step writes, and reads the index only without it), each
+    item stored and classified by the collector (config/taxonomy-hr.yaml,
+    config/watchlist-hr.yaml by bill and agenda item); then, for each item
+    whose status says the vote was held ("Glasovanje provedeno") and that is
+    on our ground or watched and not already held by the weekly (the
+    parents' list), its vote record (every member's position) and its item
+    page's status sentence (whether Za meant rejecting the bill: a
+    conclusion not to accept it). A vote taken before the window is stored
+    and left to the window's filter. A session opened since the weekly is
+    met only through the index, without the parents file."""
+
+    PARENTS = "hr-parents.json"
+
+    @staticmethod
+    def export(conn):
+        sessions = [list(r) for r in conn.execute(
+            "SELECT session_id, session_no FROM hr_items WHERE session_id IS NOT NULL "
+            "GROUP BY session_id ORDER BY session_id DESC LIMIT 2")]
+        ids = [s[0] for s in sessions]
+        voted = [r[0] for r in conn.execute(
+            "SELECT DISTINCT i.tid FROM hr_items i JOIN hr_divisions d ON d.tid = i.tid "
+            "WHERE i.session_id IN ({0})".format(",".join("?" * len(ids)) or "NULL"), ids)]
+        return {"sessions": sessions, "voted": sorted(voted)}
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print, parents_dir=None):
+        import hr_rollcalls as hr
+        _throttle(client, "www.sabor.hr", hr.THROTTLE_S)
+        saziv, node = hr.CURRENT_SAZIV, hr.SAZIV_NODE[hr.CURRENT_SAZIV]
+        tax = hr.load_taxonomy()
+        parents = load_parents("hr", parents_dir) or {}
+        sessions = [(int(s[0]), s[1], "{0}. sjednica".format(s[1])) for s in
+                    parents.get("sessions") or []]
+        if not sessions:
+            log("  hr: no {0} yet (the weekly writes it); the session index is read".format(
+                HR.PARENTS))
+            sessions = hr.parse_sessions(client.get_text(hr.AGENDA_INDEX.format(node), hr.FEED,
+                                                         "brief-agenda-index-{0}".format(saziv),
+                                                         archive=False))[:1]
+            if not sessions:
+                raise ValueError("the agenda index names no session")
+        held = {int(t) for t in parents.get("voted") or []}
+        items = 0
+        for sid, sno, label in sessions[:1]:
+            page = client.get_text(hr.AGENDA.format(node, sid), hr.FEED,
+                                   "brief-agenda-{0}-{1}".format(saziv, sid), archive=False)
+            got, declared = hr.parse_agenda(page)
+            if not got:
+                raise ValueError("agenda {0}: no item parsed".format(label))
+            for it in got:
+                hr.store_item(conn, it, saziv, sid, sno, tax, today)
+            items += len(got)
+        conn.commit()
+        todo = [r[0] for r in conn.execute(
+            "SELECT tid FROM hr_items WHERE status_id = ? AND areas IS NOT NULL AND areas != '[]' "
+            "ORDER BY tid DESC", (hr.VOTED,)) if r[0] not in held]
+        stored = 0
+        for tid in todo[:HR_VOTES]:
+            try:
+                v = hr.parse_vote(client.get_json(hr.VOTE.format(tid), hr.FEED,
+                                                  "vote-{0}".format(tid)))
+            except (FetchError, ValueError) as exc:
+                log("  [gap] hr: vote {0} not read: {1}".format(tid, str(exc)[:100]))
+                continue
+            if v is None:
+                continue
+            hr.store_vote(conn, tid, v, saziv, today)
+            stored += 1
+        conn.commit()
+        recent = conn.execute("SELECT COUNT(*) FROM hr_divisions WHERE substr(voted_at,1,10) > ? "
+                              "AND substr(voted_at,1,10) <= ?", (since, today)).fetchone()[0]
+        if recent:
+            hr.pull_outcomes(conn, client, today, log=log)
+        log("hr: {0} agenda item(s) read; {1} vote(s) on our ground read, {2} since {3}".format(
+            items, stored, recent, since))
+        return recent
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        return 0                      # they come with the vote record
+
+
+# --- Belgium (21 October 2026, branch day-sweep-more) ---------------------------
+
+BE_SITTINGS = 2          # the newest plenary records read a run (Crawl-delay 5 s)
+
+
+class BE:
+    """The Chamber's own website (tools/be_rollcalls.py; robots.txt asks 5 s
+    between requests, which the guard honours): the plenary listing (one
+    request), the newest BE_SITTINGS records (the Integraal Verslag / Compte
+    rendu intégral, whose annex lists every member's position by name), each
+    parsed and stored by the collector's own parse_sitting and store_sitting
+    (the division's own Dutch and French headings classified with
+    taxonomy-nl and taxonomy-fr, the dossier by config/watchlist-be.yaml),
+    and the two member lists (sitting and legislature) the names are
+    resolved against, with each member's group. A record dated before the
+    window is read and left to the window's filter. The Chamber publishes the
+    record of a Thursday sitting the next day or so; what is not up yet
+    comes the next run."""
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import be_rollcalls as be
+        _throttle(client, "www.lachambre.be", be.CRAWL_DELAY_S)
+        leg = be.CURRENT_LEGISLATURE
+        listed = be.parse_sitting_list(be.decode(client.get_bytes(be.CRI_LIST, be.FEED,
+                                                                   "brief-cri-list", archive=False)), leg)
+        if not listed:
+            raise ValueError("the plenary listing names no sitting of legislature {0}".format(leg))
+        be.pull_members(conn, client, today, leg)
+        index = be.member_index(conn)
+        n, dates = 0, []
+        for number in listed[-BE_SITTINGS:]:
+            raw = client.get_bytes(be.CRIV.format(leg, number), be.FEED,
+                                   "criv-{0}-{1}".format(leg, number))
+            parsed = be.parse_sitting(raw, leg, number)
+            dates.append(parsed["date"])
+            if (parsed["date"] or "") <= since:
+                continue
+            for problem in parsed["problems"]:
+                log("  [gap] be: " + problem)
+            got, unresolved = be.store_sitting(conn, leg, number, raw, parsed, today, index)
+            n += got
+            if unresolved:
+                log("  [gap] be: {0} name(s) matched no member".format(len(unresolved)))
+        conn.commit()
+        log("be: sittings {0} ({1}); {2} division(s) since {3}".format(
+            ", ".join(str(x) for x in listed[-BE_SITTINGS:]), ", ".join(d or "?" for d in dates),
+            n, since))
+        return n
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        return 0                      # they come with the record
+
+
+# --- Argentina, the Senate (21 October 2026, branch day-sweep-more) -------------
+
+class AR:
+    """The Senate's own pages (tools/ar_rollcalls.py; never www.hcdn.gob.ar or
+    datos.hcdn.gob.ar, AR4: Diputados votes are not published openly, AR2):
+    the year's actas listing (one form POST, as the weekly asks it), each
+    acta dated in the window with its detail page (every senator's position,
+    bloc and province), the expedientes it names (or those of the Orden del
+    Día it names) from the Senate's verExp pages, classified on their titles
+    (config/taxonomy-es.yaml for country "ar"), and the sitting Senate (one
+    request) the positions are joined to. Stored by the collector's own
+    store_division."""
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import ar_rollcalls as arr
+        from src import filter as filt
+        _throttle(client, "www.senado.gob.ar", arr.SENADO_THROTTLE_S)
+        tax = filt.load_taxonomy(arr.TAXONOMY_ES, country=arr.TAXONOMY_COUNTRY)
+        wl = arr.empty_watchlist()
+        year = int(today[:4])
+        page = client.post_form(arr.ACTAS, {"busqueda_actas[anio]": str(year),
+                                            "busqueda_actas[titulo]": ""},
+                                arr.FEED, "brief-senado-actas-{0}".format(year), archive=False)
+        actas = [a for a in arr.parse_actas(page) if a["date"] > since]
+        if not actas:
+            if "detalleActa" not in page and "<tr>" not in page:
+                raise ValueError("the actas listing has changed shape")
+            log("ar: no Senate acta since {0}".format(since))
+            return 0
+        try:
+            arr.pull_senators(conn, client, today)
+        except (FetchError, ValueError) as exc:     # the acta names each senator anyway
+            log("  [gap] ar: the sitting Senate not read: {0}".format(str(exc)[:100]))
+        resolve = arr.HistoricRoster(client)
+        n = 0
+        for a in actas:
+            if not a["exps"] and a["orders"]:
+                exps, _read, _gaps = arr.orden_expedientes(conn, client, today, a["orders"], log=log)
+                a = dict(a, exps=exps)
+            for exp_key, number, origin, eyear, tipo in a["exps"]:
+                if not conn.execute("SELECT 1 FROM ar_bills WHERE exp_key = ? AND title IS NOT NULL",
+                                    (exp_key,)).fetchone():
+                    arr.fetch_senate_expediente(conn, client, today, tax, wl, exp_key, number,
+                                                origin, eyear, tipo, log)
+            detail = None
+            if a["has_detail"]:
+                try:
+                    detail = arr.parse_acta_detail(client.get_text(
+                        arr.ACTA_DETAIL.format(a["acta_id"]), arr.FEED,
+                        "senado-acta-{0}".format(a["acta_id"])))
+                except FetchError as exc:            # not stored: the weekly reads it
+                    log("  [gap] ar: acta {0} not read: {1}".format(a["acta_id"], str(exc)[:100]))
+                    continue
+                if not detail["votes"]:
+                    log("  [gap] ar: acta {0}: no positions parsed".format(a["acta_id"]))
+                    continue
+            _areas, dropped = arr.store_division(conn, a, detail, tax, wl, today, resolve=resolve)
+            if dropped:
+                log("  [gap] ar: acta {0}: {1} unidentified senator(s)".format(a["acta_id"],
+                                                                              len(dropped)))
+            n += 1
+        conn.commit()
+        log("ar: {0} Senate acta(s) since {1}".format(n, since))
+        return n
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        return 0                      # they come with the acta
+
+
+# --- Austria (21 October 2026, branch day-sweep-more) ---------------------------
+
+AT_SITTINGS = 4          # plenary Tagesordnungen read a run (both chambers)
+AT_DETAILS = 25          # history pages a run (the items on our ground the sittings took)
+
+
+class AT:
+    """The Parliament's Open Data (www.parlament.gv.at, CC BY 4.0, robots.txt
+    asked through the guard, which also refuses the few hundred history pages
+    it disallows): the Termine list for the window (filter 600, one POST, as
+    src/agendas/at.py asks it for the days ahead), the Tagesordnung of each
+    plenary sitting held in it (one HTML document each, parsed by
+    src/agendas/at.parse_to into points and the item keys they print: '(620
+    d.B.)' is 'XXVIII/I/620'), each point classified on its own words with
+    config/taxonomy-atch.yaml and config/watchlist-at.yaml by key; then the
+    history page of each item on our ground or watched (?json=TRUE), whose
+    stages carry every vote taken on it by Klub, stored by the collector's
+    own store_page. Klub votes: member positions are derived (X5), never
+    named. The weekly's whole-period list (17 MB) is not read."""
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print):
+        import datetime
+        import at_rollcalls as atr
+        from src.agendas import at as at_agenda
+        _throttle(client, atr.HOST, atr.THROTTLE_S)
+        start = (datetime.date.fromisoformat(since) + datetime.timedelta(days=1)).isoformat()
+        body = json.dumps({"GREMIUM": at_agenda.GREMIEN, "DATERANGE": [start, today]})
+        entries = at_agenda.parse_termine(client.post_json(
+            at_agenda.TERMINE, body, at_agenda.FEED, "brief-termine-{0}".format(start), timeout=120))
+        plenary = [e for e in entries if (e.get("type") or "").startswith("Plenar")
+                   and e["to_path"] and e["date"] and start <= e["date"] <= today]
+        if not plenary:
+            log("at: no plenary sitting since {0}".format(since))
+            return 0
+        tax = atr.filt.load_taxonomy(atr.TAXONOMY, country=atr.TAXONOMY_COUNTRY)
+        wl = atr.empty_watchlist()
+        wanted = {}
+        for e in plenary[:AT_SITTINGS]:
+            page = client.get_text(at_agenda.HOST + e["to_path"], at_agenda.FEED,
+                                   "to-" + e["to_path"], archive=False)
+            # A Bundesrat agenda prints the Nationalrat's documents ('590 d.B.'),
+            # whose history pages carry the Bundesrat's votes too: keyed in the
+            # legislative period, not under 'BR'.
+            for pt in at_agenda.parse_to(page, dict(e, gp=atr.CURRENT_GP)):
+                for ref in pt["refs"]:
+                    res = atr.classify_item(tax, wl, ref, pt["title"])
+                    if atr.on_our_ground(res.issue_areas) or res.watchlist_hits:
+                        wanted.setdefault(ref, (pt["title"], res, e["gremium"]))
+        n = 0
+        for ref, (title, res, gremium) in list(wanted.items())[:AT_DETAILS]:
+            chamber = "BR" if ref.startswith("BR/") else "NR"
+            try:
+                page = client.get_json(atr.DETAIL.format("/gegenstand/" + ref), atr.FEED,
+                                       "detail-" + ref)
+            except FetchError as exc:
+                log("  [gap] at {0}: history page not read: {1}".format(ref, str(exc)[:100]))
+                continue
+            content = (page or {}).get("content") or {}
+            own = atr.strip_tags(content.get("title")) if isinstance(content, dict) else None
+            areas = atr.at_store.dumps(res.issue_areas)
+            conn.execute(
+                "INSERT OR IGNORE INTO at_items (item_key, gp, chamber, ityp, title, areas, "
+                "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                (ref, ref.split("/")[0], chamber, ref.split("/")[1] if "/" in ref else None,
+                 own or title, areas,
+                 atr.at_store.dumps((res.matched_terms or []) + (res.watchlist_hits or [])),
+                 res.tier, today, today))
+            atr.store_page(conn, ref, chamber, page, areas, today)
+            n += 1
+        conn.commit()
+        recent = conn.execute("SELECT COUNT(*) FROM at_divisions WHERE substr(date,1,10) > ? "
+                              "AND substr(date,1,10) <= ?", (since, today)).fetchone()[0]
+        log("at: {0} plenary sitting(s) since {1}; {2} item(s) on our ground read, {3} vote(s) "
+            "in the window".format(len(plenary), since, n, recent))
+        return recent
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        return 0                      # Klub votes come with the history page
+
 def save_parents(cc, conn, directory=None):
     """Write data/vote-briefs/<cc>-parents.json from the store, for a reader
     that has an `export`. Returns the path, or None."""
@@ -680,7 +1324,8 @@ def _watch(cc):
     return {str(k) for k in latam.watchlist(cc)}
 
 
-READERS = {"nl": NL, "pl": PL, "ch": CH, "br": BR, "it": IT, "de": DE, "ca": CA}
+READERS = {"nl": NL, "pl": PL, "ch": CH, "br": BR, "it": IT, "de": DE, "ca": CA,
+           "hu": HU, "fr": FR, "hr": HR, "be": BE, "ar": AR, "at": AT}
 
 
 def urlencode(**kw):
