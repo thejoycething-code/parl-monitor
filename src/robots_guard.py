@@ -55,6 +55,15 @@ robots.txt read, by every GuardedClient (with or without the DOCUMENTED_APIS
 exemption) and by probe_refusal; every other URL on the same host is still
 asked. A permission is never inferred: only a prefix listed here skips the
 check.
+
+OWNER SCOPES (21 October 2026). The other way round: OWNER_SCOPES records a
+host whose owner has told us in writing which of its paths programs may read
+(www.nrsr.sk: /opendata/ only, the Kancelária NR SR, 21 October 2026). Any
+other URL on that host is refused before it is requested, robots.txt
+unasked, by every GuardedClient (GuardedClient.check, allowed and
+scope_refusal), on every redirect hop and by probe_refusal; no documented
+API and no written permission overrides it. The refusal is a RobotsRefused,
+so collectors record it as a gap as they do any other.
 """
 
 from __future__ import annotations
@@ -245,6 +254,66 @@ PERMISSIONS = (
 )
 
 
+# OWNER SCOPES (21 October 2026). The reverse of a written permission: a host
+# whose owner has said in writing which part of it programs may read. Every
+# other URL on the host is refused before any request, whatever robots.txt
+# says (www.nrsr.sk's robots.txt of 21 October names AI crawlers only, so it
+# would let us through), by every GuardedClient, on every redirect hop and in
+# probe_refusal. Nothing overrides a scope: not DOCUMENTED_APIS, not a
+# PERMISSION. Found on the Mini's Slovak weekly of 21 October 2026, which,
+# a day after the Kancelária NR SR put its site behind a BunkerWeb bot check
+# and on the day its ICT director allowed programs the open data only,
+# asked for 792 vote pages under /web/ and got the bot check's page back
+# each time ("page carried no positions").
+class Scope:
+    """The paths of a host its owner lets programs read; nothing else."""
+
+    __slots__ = ("hosts", "paths", "granted_by", "date", "condition", "docs")
+
+    def __init__(self, hosts, paths, granted_by, date, condition, docs):
+        self.hosts = tuple(h.lower() for h in hosts)
+        self.paths = tuple(paths)
+        self.granted_by = granted_by
+        self.date = date
+        self.condition = condition
+        self.docs = docs
+
+    def governs(self, url):
+        return (urlsplit(url).hostname or "").lower() in self.hosts
+
+    def admits(self, url):
+        return any((urlsplit(url).path or "/").startswith(p) for p in self.paths)
+
+    def __repr__(self):
+        return "Scope({0}, {1})".format(self.hosts[0], self.date)
+
+
+OWNER_SCOPES = (
+    # Slovakia: since 20 October 2026 www.nrsr.sk answers programs with a
+    # BunkerWeb bot check. On 21 October 2026 Radim Fajkus, the Kancelária
+    # NR SR's ICT director, wrote that automated access would be permitted to
+    # the /opendata/ section only. Any scheme (the site sends some https URLs
+    # to plain http). tv.nrsr.sk is another host and not covered.
+    Scope(
+        ("www.nrsr.sk", "nrsr.sk"),
+        ("/opendata/",),
+        "Kancelária Národnej rady SR: Radim Fajkus, ICT director (Radim.Fajkus@nrsr.sk)",
+        "2026-10-21",
+        "Automated access is permitted to the /opendata/ section only. (Paraphrased.)",
+        "docs/robots-runtime.md#owner-scopes"),
+)
+
+
+def scope_refusal(url, scopes=None):
+    """None when no owner scope governs `url`'s host or the scope admits it;
+    else why it is refused. Never fetched, never asked of robots.txt."""
+    for sc in (OWNER_SCOPES if scopes is None else scopes):
+        if sc.governs(url) and not sc.admits(url):
+            return ("{0} lets programs read {1} only ({2}, {3}); {4} not fetched".format(
+                sc.hosts[0], " and ".join(sc.paths), sc.granted_by.split(":")[0], sc.date, url))
+    return None
+
+
 def permission_for(url, permissions=None):
     """The Permission that lets `url` skip the robots.txt read, or None. A
     permission given by changing robots.txt (asks_robots) never does."""
@@ -282,6 +351,20 @@ class RobotsGuard(Context):
             # here the collector's own throttle stands.
             client.throttle = keep
 
+    def refusal(self, url):
+        why = scope_refusal(url, getattr(self, "scopes", None))
+        if why:
+            return why, False
+        return super().refusal(url)
+
+    def redirect_refusal(self, url, origin):
+        # An owner scope refuses a hop even under a documented API or a
+        # written permission (redirect_exempt).
+        why = scope_refusal(url, getattr(self, "scopes", None))
+        if why:
+            return "{0} (redirected from {1})".format(why, origin), False
+        return super().redirect_refusal(url, origin)
+
     def gap(self, detail):
         # The caller records the gap (it owns the store and the feed); the
         # unreachable reason comes back through refusal().
@@ -314,9 +397,13 @@ class GuardedClient:
     else (throttles, user_agent, raw_dir) passes through to the client."""
 
     def __init__(self, client, feed, log=print, exempt=(), budget=None, permissions=None,
-                 **robots_kwargs):
+                 scopes=None, **robots_kwargs):
         self._client = client
         self.robots = RobotsGuard(client, feed, log=log, budget=budget, **robots_kwargs)
+        # Owner scopes (OWNER_SCOPES unless a test passes its own): asked
+        # before anything else, on the first URL and on every redirect hop.
+        self.scopes = OWNER_SCOPES if scopes is None else tuple(scopes)
+        self.robots.scopes = self.scopes
         # URL prefixes fetched with no robots.txt read (documented APIs).
         self.exempt = tuple(exempt or ())
         # Written permissions (PERMISSIONS unless a test passes its own).
@@ -344,7 +431,16 @@ class GuardedClient:
     def __getattr__(self, name):
         return getattr(self._client, name)
 
+    def scope_refusal(self, url):
+        """Why an owner scope refuses `url`, or None. A collector can ask
+        once before a loop over one kind of page, rather than record a
+        refusal per page."""
+        return scope_refusal(url, self.scopes)
+
     def check(self, url, feed=None, slug=""):
+        why = self.scope_refusal(url)
+        if why:
+            raise RobotsRefused(url, feed or self.robots.feed, slug, why, False)
         if self.exempt and is_documented_api(url, self.exempt):
             return
         if self._permitted(url):
@@ -355,6 +451,8 @@ class GuardedClient:
             raise RobotsRefused(url, feed or self.robots.feed, slug, reason, host_skipped)
 
     def allowed(self, url):
+        if self.scope_refusal(url):
+            return False
         if self.exempt and is_documented_api(url, self.exempt):
             return True
         if permission_for(url, self.permissions) is not None:
@@ -412,6 +510,9 @@ def probe_refusal(url, feed="robots-probe"):
     ve_news_crawl.py), which have no HttpClient to wrap: None when robots.txt
     allows `url`, else the reason. robots.txt is read once per host per run,
     through an HttpClient (same UA), with the same rules as guard()."""
+    why = scope_refusal(url)
+    if why:
+        return why
     if is_documented_api(url) or permission_for(url) is not None:
         return None
     if feed not in _PROBE_GUARDS:

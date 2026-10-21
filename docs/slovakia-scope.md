@@ -597,3 +597,36 @@ Reader: `src/petition_sources/sk.py` (`tools/country_petitions.py sk`, a step of
 - **Stored** in `country_petitions` (kind `petition`, id `hp:<uuid>`): the process's title and number, the comment's own text (for classification) without the lines naming or reaching the public's representative or a contact, the supporter count as signatures against the threshold of 500, the MPK closing date, the filing organisation (none for "Verejnosť", the public). Not the consultations themselves: those are `src/gov_doc_sources/sk.py`'s.
 - **Measured, live run 21 October 2026** (scratch store, sidecar sha256 4432bac2...): 79 processes asked, 4 collective comments listed (the e-Government bill twice, the health insurance bill, the population register act), 0 on our ground, 0 to 4 supporters on the portal. A "test" row is skipped. About 90 seconds a run at the client's one request a second.
 - **Not covered**: the Národná rada's petitions and petition committee (www.nrsr.sk bot check since 20 October); referendum petitions to the President (www.prezident.sk answers an F5 "Request Rejected" page to every request); the Government Office's petition-outcome notices under the Petition Act (www.vlada.gov.sk resets the connection on robots.txt from the UK laptop; worth one retry from the Mini before writing to the Úrad vlády).
+
+## The open data after the bot check (21 October 2026, branch `sk-opendata`)
+
+On 21 October 2026 Radim Fajkus, ICT director of the Kancelária NR SR, wrote that programs may read www.nrsr.sk's `/opendata/` section only. The Mini's weekly that day read the open data in full (194 members, 1,558 prints, 4,654 votes, 366 interpellations, 224 agenda points) and then asked for **792 vote pages under `/web/`**, getting the bot check's page back each time ("page carried no positions"); the interpellation pages and committees' joint reports went the same way. So the scope is now enforced in code: `src/robots_guard.OWNER_SCOPES` refuses every www.nrsr.sk URL outside `/opendata/` before it is asked, for every guarded collector, every redirect hop and the probes (docs/robots-runtime.md, "Owner scopes").
+
+**What the open data carries, probed from the Mini on 21 October 2026** (honest user agent, read-only, 3 seconds apart, no `/web/` page):
+
+| Endpoint | Term 9 | Notes |
+|---|---|---|
+| `General/ParliamentaryTerms` | 9 terms | |
+| `General/Meetings?termNr=9` | 64 sittings | |
+| `General/MeetingProgram?termNr=9&meetingNr=<n>` | the programme | read by the weekly (224 points on 21 October) |
+| `MP/MembersOfParliament?termNr=9` | 194 members | mpId, personKey, list party, latest club, region |
+| `MP/Clubs?termNr=9` | 7 clubs | |
+| `Committee/Committees?termNr=9` | **19 committees** (new to us) | name, shortcut, member counts, validity; no members, no sittings |
+| `Bill/Bills?termNr=9` | 1,558 prints | |
+| `Bill/Documents?id=<print's open-data id>` | **a print's documents** (new to us) | name, type, file name, size; **no file**: the download is `/web/Dynamic/Download.aspx`, outside the scope |
+| `Voting/Votings?termNr=9` | 4,654 votes, newest 15 October 2026 (36 secret) | **totals only**; 3.2 MB, 48 s |
+| `Interpellation/Interpellations?termNr=9` | 366 interpellations, 296 answered | the answer's date, registration number, print (`answerBillNr`, 345), the sitting and vote on it, and whether the House found it satisfactory; no text |
+
+**Not in the open data:** who voted how. No endpoint answers for per-member or per-club positions: about forty names tried since 9 October (this time `Voting/Voting`, `VotingDetail`, `VotingMembers`, `MembersVotings`, `VotingsOfMP`, `MP/Votings`, `ClubVotings`, `Results`, `Members`, `MPs`, `Clubs`, `Positions`, `VotingResults`, `Documents`), all 404. Nor any document file (bill texts, explanatory memoranda, joint reports, interpellation and answer scans), committee members or sittings, debate records, or a bill's stages.
+
+**BunkerWeb banned the address for guessing.** After about 25 404s in four minutes the next seven requests, and a known-good one fifteen minutes later, got BunkerWeb's 403 "Your Client Forbidden" page: its bad-behaviour rule bans an address that collects many 4xx answers. The laptop and the Mini share an address, so the ban covers the Mini's open-data reads until it lapses (BunkerWeb's default is a day). **Never probe nrsr.sk by guessing endpoint names again**: ask the Kancelária.
+
+**What changed:**
+
+- `tools/sk_rollcalls.py` reads members, prints, votes (totals) and interpellations from the open data as before, same keys and shapes. The vote pages and the print documents are not asked: each is ONE gap line with the count owed (`positions of N vote(s) not read (M on our ground): the open data has no per-member positions and www.nrsr.sk lets programs read /opendata/ only ...`). `positions_at` and `docs_read` stay NULL, so the drain resumes, our ground first, the day a route opens. The 346,945 positions stored up to 20 October (2,313 votes) stand.
+- `src/pq_answers_sk.py` answers from the open data alone (`from_open_data`): an answered interpellation is stored as answered, with the date, the ministry and the minister, and the answer's registration number and print in refs, with no text (pq_answers re-checks such a row weekly); an unanswered one is unanswered with its due date. On 21 October each of the 13 answered on our ground was a gap blaming "no answer document on the page", which was the bot check's page.
+- Everything else that asks `/web/` (the committees' joint reports, `src/amendtext_sk.py`; the debate record, `tools/sk_chamber.py`; the backfill jobs `jobs/sk-positions-backfill.sh` and `jobs/sk-docs-backfill.sh`) is refused by the guard before any request and records its gap as for any refusal.
+
+**Asked of the Kancelária (draft for Chris, not sent):** whether the vote results pages (`sid=schodze/hlasovanie/hlasklub`) could be allowed too, or the per-member results published in the open data; and the same for the documents (`Dynamic/Download.aspx`). Tests: `tests/test_sk_open_data_only.py`.
+
+**Measured offline, 21 October 2026** (scratch store sha 1bb53b0adf4d, the readers fed the open data fetched from the Mini that day, through the real guard): 194 members, 4,654 votes (881 on our ground), 366 interpellations (15 on our ground); positions owed on 2,305 votes, none on our ground (all 881 were filled before 20 October), recorded as one gap; no print documents owed; the 15 interpellations on our ground read as 14 answered (date, ministry, minister) and 1 unanswered, with no gap; no URL outside `/opendata/` asked.

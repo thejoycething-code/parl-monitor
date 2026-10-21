@@ -86,6 +86,24 @@ Slower (Crawl-delay now honoured):
 
 Every other scraper host answered and allows every sample URL.
 
+## Owner scopes
+
+21 October 2026. The reverse of a written permission: a host whose owner has
+told us in writing which part of it programs may read.
+`src/robots_guard.OWNER_SCOPES` records the host, the paths admitted, who
+said so, when, and their condition. Any other URL on the host is refused
+before it is requested, with robots.txt unasked, by every `GuardedClient`
+(`check`, `allowed`, `scope_refusal`), on every redirect hop (`RobotsGuard.
+redirect_refusal`) and by `probe_refusal`. Nothing overrides a scope: not
+`DOCUMENTED_APIS`, not a `PERMISSIONS` entry (tested). The refusal is a
+`RobotsRefused`, so a collector records it as a gap; a collector that loops
+over one kind of page asks `client.scope_refusal(url)` once first and
+records one gap with the count owed, not one per page.
+
+| Host | Admitted | Said by | Date | Condition | Our side |
+|---|---|---|---|---|---|
+| www.nrsr.sk (and nrsr.sk, any scheme; tv.nrsr.sk is another host and not covered) | `/opendata/` | Radim Fajkus, ICT director, Kancelária Národnej rady SR (Radim.Fajkus@nrsr.sk) | 21 Oct 2026 | Since 20 October the site answers programs with a BunkerWeb bot check; automated access is permitted to the `/opendata/` section only. (Paraphrased.) Its robots.txt of 21 October names AI crawlers only and would not refuse us, which is why the scope is needed. | The open data is read as before (`tools/sk_rollcalls.py`, `src/agendas/sk.py`, `src/pq_answers_sk.py`, the day sweep, member service). The vote pages, print pages and documents, interpellation pages and scans, debate records and committees' joint reports under `/web/` are not asked: each reader records one gap. The Mini's weekly of 21 October, before this, had asked for 792 vote pages and got the bot check back each time. Never probe the open data by guessing endpoint names: BunkerWeb bans the address after a burst of 404s (it did on 21 October, see docs/slovakia-scope.md) |
+
 ## Written permissions
 
 13 October 2026. Some hosts whose robots.txt refuses programs answered a
@@ -493,7 +511,7 @@ stored this week.
 | pl | api.sejm.gov.pl | API | no | API only |
 | pt | www.parlamento.pt | scraper | yes | allowed |
 | sk | www.nrsr.sk/opendata/ | API | API | |
-| sk | www.nrsr.sk/web/ | scraper | yes | vote, print and document pages; allowed |
+| sk | www.nrsr.sk/web/ | scraper | refused | vote, print, interpellation and document pages: outside the owner's scope since 21 Oct 2026 (see "Owner scopes"), never asked |
 | sv | www.asamblea.gob.sv | scraper | yes | allowed |
 | us | api.congress.gov, www.govinfo.gov/bulkdata/, unitedstates.github.io | API | API | |
 | us | clerk.house.gov/evs/, www.senate.gov/legislative/LIS/ | scraper | yes | roll-call XML on websites; allowed |
@@ -517,7 +535,7 @@ stored this week.
 | nl | gegevensmagazijn.tweedekamer.nl/OData/ | API | API | API only |
 | pl | api.sejm.gov.pl | API | API | API only |
 | pt | www.parlamento.pt | scraper | yes | allowed |
-| sk | www.nrsr.sk/web/ | scraper | yes | allowed |
+| sk | www.nrsr.sk/web/ | scraper | refused | outside the owner's scope since 21 Oct 2026 (see "Owner scopes") |
 
 ### tools/*_courts.py
 
