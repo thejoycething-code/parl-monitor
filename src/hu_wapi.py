@@ -26,7 +26,12 @@ the manual's, as karzat's client transcribes them, and were checked live on
     iromany     p_izon               one paper: properties, events, the votes
                                      on the paper itself, committees, the PDF
     ulesnap     p_ckl                the sitting days of a term ('43')
-    bizottsagok/bizottsag, felszolalasok/felszolalas, szoszolok (not read yet)
+    bizottsagok                      the standing, inquiry and ad hoc committees
+                                     and their sub-committees (id, title)
+    bizottsag   p_biz                one committee: kind, parent, chair, vice-
+                                     chairs, members (p_azon, name, group), the
+                                     next meeting's invitation (21 October 2026)
+    felszolalasok/felszolalas, szoszolok (not read yet)
 
 THE TOKEN IS NEVER WRITTEN DOWN. It is read from the environment
 (HU_WAPI_TOKEN: ~/runner/env on the Mini, the Actions secret of the same name
@@ -537,3 +542,89 @@ def parse_paper(root):
             "text_url": _abs(p.get("Irományszöveg#href")), "page_url": _abs(root.get("href")),
             "last_sub": _int(st.get("utolso_sorszam")) if st is not None else None,
             "events": events, "votes": votes, "committees": committees, "substats": stats}
+
+
+# --- committees (21 October 2026, UK-parity package 7) ------------------------------
+#
+# MEASURED on 21 October 2026 (the Mini, term 43). `bizottsagok` (no
+# parameter) lists 27 committees, each with its sub-committees nested:
+#
+#     <bizottsag id="002J" title="Agrár- és Élelmiszergazdasági Bizottság">
+#         <albizottsagok><albizottsag id="003E" title="Ellenőrző Albizottság"/>
+#
+# and `bizottsag` takes the id as p_biz (p_azon, p_biz_azon and p_id answer
+# 404) and gives one committee or sub-committee:
+#
+#     <bizottsag nev="..." tipus="állandó" letrehozas="2026.05.09.">
+#         <fobizottsag id="" nev=""/>            the parent of a sub-committee
+#         <elerhetoseg email="..." telefon="..."/>  the committee office (not kept)
+#         <elnok p_azon="0038" nev="Kovács Petra Judit" frakcio="TISZA"/>
+#         <alelnokok><alelnok p_azon=... nev=... frakcio=.../>...
+#         <tagok><tag p_azon=... nev=... frakcio=.../>...
+#         <albizottsagok><albizottsag id="003E" nev="..."/>...
+#         <meghivo_datum>2026.10.27.09:00:00</meghivo_datum>
+#         <meghivo_URL>/web/guest/egy_bizottsagi_meghivo_mobil?meghivo=...</meghivo_URL>
+#
+# The kinds (tipus) seen: állandó (19 standing), vizsgáló (5 inquiry),
+# Albizottság, nemzetiségi, törvényalkotási, eseti (ad hoc). p_azon is the
+# kepviselok key (hu_members.member_id). The meghivo is the NEXT meeting's
+# invitation only (3 of the 28 bodies had one that day): a date and a link to
+# the invitation page on parlament.hu, which carries the agenda but sits
+# behind the CAPTCHA and is not read; the collector keeps every invitation it
+# has seen (hu_committee_meetings), so a meeting stays on the agenda after the
+# API has moved on to the next one.
+
+ROLE_CHAIR, ROLE_VICE, ROLE_MEMBER = "elnök", "alelnök", "tag"
+INQUIRY_KINDS = ("vizsgáló",)
+
+
+def parse_committees(root):
+    """bizottsagok -> [{committee_id, name, parent_id}], committees first,
+    each followed by its sub-committees."""
+    out = []
+    for b in root.findall("bizottsag") if root is not None else ():
+        cid = _t(b.get("id"))
+        if not cid:
+            continue
+        out.append({"committee_id": cid, "name": _t(b.get("title") or b.get("nev")), "parent_id": None})
+        for a in b.iter("albizottsag"):
+            if _t(a.get("id")):
+                out.append({"committee_id": _t(a.get("id")),
+                            "name": _t(a.get("title") or a.get("nev")), "parent_id": cid})
+    return out
+
+
+def iso_datetime(value):
+    """'2026.10.27.09:00:00' -> ('2026-10-27', '09:00'); (None, None) when it is not one."""
+    d = iso(value)
+    if not d:
+        return None, None
+    m = re.search(r"(\d{1,2}):(\d{2})(?::\d{2})?\s*$", value or "")
+    return d, ("{0:0>2}:{1}".format(*m.groups()) if m else None)
+
+
+def parse_committee(root, committee_id):
+    """bizottsag -> {committee_id, name, kind, created, parent_id, parent_name,
+    seats [{member_id, name, faction, role}], subcommittees [{id, name}],
+    meeting_date, meeting_time, invitation_url}; None when the reply holds no
+    committee. The office's e-mail and telephone are not read."""
+    if root is None or root.tag != "bizottsag" or not _t(root.get("nev")):
+        return None
+    parent = root.find("fobizottsag")
+    seats = []
+    for tag, role in (("elnok", ROLE_CHAIR), ("alelnok", ROLE_VICE), ("tag", ROLE_MEMBER)):
+        for e in root.iter(tag):
+            mid = _t(e.get("p_azon"))
+            if mid or _t(e.get("nev")):
+                seats.append({"member_id": mid or None, "name": _t(e.get("nev")),
+                              "faction": _t(e.get("frakcio")) or None, "role": role})
+    date, time_ = iso_datetime(root.findtext("meghivo_datum"))
+    return {"committee_id": committee_id, "name": _t(root.get("nev")),
+            "kind": _t(root.get("tipus")) or None, "created": iso(root.get("letrehozas")),
+            "parent_id": (_t(parent.get("id")) or None) if parent is not None else None,
+            "parent_name": (_t(parent.get("nev")) or None) if parent is not None else None,
+            "seats": seats,
+            "subcommittees": [{"id": _t(a.get("id")), "name": _t(a.get("nev") or a.get("title"))}
+                              for a in root.iter("albizottsag") if _t(a.get("id"))],
+            "meeting_date": date, "meeting_time": time_,
+            "invitation_url": _abs(root.findtext("meghivo_URL")) if date else None}

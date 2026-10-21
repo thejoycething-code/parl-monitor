@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bizottsag
+        nev="Ellenőrző Albizottság"
+        tipus="Albizottság"
+        letrehozas="2026.09.16.">
+    <fobizottsag
+            id="002J"
+            nev="Agrár- és Élelmiszergazdasági Bizottság"/>
+    <elerhetoseg
+            email=""
+            telefon=""/>
+        <elnok
+                p_azon="003U"
+                nev="Ujvári Szilvia"
+                frakcio="TISZA"/>
+    <alelnokok>
+    </alelnokok>
+    <tagok>
+                <tag
+                        p_azon="004W"
+                        nev="Papp Zsolt"
+                        frakcio="Fidesz"/>
+                <tag
+                        p_azon="001H"
+                        nev="Varga Lőrinc Mihály"
+                        frakcio="TISZA"/>
+    </tagok>
+    <albizottsagok>
+    </albizottsagok>
+        <meghivo_datum></meghivo_datum>
+        <meghivo_URL></meghivo_URL>
+</bizottsag>
