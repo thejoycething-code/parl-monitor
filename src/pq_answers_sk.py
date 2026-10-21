@@ -38,6 +38,19 @@ answer (scanned PDF with no text layer; OCR not available here ...)", never
 even when its own scan cannot be read (the open data's state and dates say
 so; refs records why the question text is missing).
 
+OPEN DATA ONLY (21 October 2026). Since 20 October www.nrsr.sk answers
+programs with a BunkerWeb bot check, and on 21 October the Kancelária NR SR
+let programs read /opendata/ only (robots_guard.OWNER_SCOPES). The
+interpellation pages and the scans are outside that, so the reader no
+longer asks for them (on 21 October each one came back as the bot check's
+page, read as "no answer document": a gap that blamed the wrong thing).
+It answers from the open data alone (from_open_data): answered, with the
+date, the ministry and the minister, or unanswered with the due date; no
+question or answer text, and refs say why. The open data's record also
+names the answer's print (answerBillNr), the sitting that debated it and
+the vote on it; Bill/Documents?id=<print's open-data id> lists that print's
+documents by name, but the open data serves no file.
+
 STATUS. answered: the open data gives answerDeliveryDate, and the page lists
 the answer document. unanswered: no answer date; due 30 days after the
 interpellation was sent to the government (Ústava SR čl. 80 ods. 1;
@@ -145,6 +158,9 @@ class SlovakiaReader(pq_answers.Reader):
             return pq_answers.unreadable("interpellation {0} is not in the open data of term {1}"
                                          .format(iid, TERM))
         url = WEB.format(iid)
+        why = self.web_refusal(url)
+        if why:
+            return self.from_open_data(rec, url, why)
         page = self.client.get_text(url, FEED, "interpelacia-{0}".format(iid), timeout=TIMEOUT)
         docs = documents(page)
         refs = ["int:{0}".format(iid)] + ["doc:{0}".format(d) for d, k, _ in docs if k != "other"]
@@ -182,6 +198,48 @@ class SlovakiaReader(pq_answers.Reader):
             a.refs.append("ocr:tesseract")
         a.status = "answered"
         a.answer_text = "\n\n".join(texts)
+        a.answered = answered
+        a.ministry = rec.get("respondentPostName") or rec.get("addresseePostName")
+        a.answered_by = rec.get("respondentPersonName")
+        return a
+
+
+    def web_refusal(self, url):
+        """Why the owner's scope refuses the interpellation's web page
+        (robots_guard.OWNER_SCOPES), or None; a client with no scopes
+        refuses nothing."""
+        ask = getattr(self.client, "scope_refusal", None)
+        return ask(url) if callable(ask) else None
+
+    def from_open_data(self, rec, url, why):
+        """The answer as far as the open data alone says (21 October 2026).
+
+        The page and its scans are under www.nrsr.sk/web/, outside what the
+        Kancelária NR SR lets programs read, so no text is read. The open
+        data still says whether and when the government answered, who
+        answered for which ministry, and the answer's own registration
+        number and print (answerBillNr), so an answered interpellation is
+        stored as answered with no text (pq_answers re-checks such a row
+        every week, so its text is read the day a route opens) and an
+        unanswered one is unanswered with its due date. The reason the text
+        is missing is in refs, never silent."""
+        iid = int(rec["id"])
+        refs = ["int:{0}".format(iid)]
+        for k in ("registrationNrInt", "answerRegNumber"):
+            if rec.get(k):
+                refs.append(rec[k])
+        if rec.get("answerBillNr"):
+            refs.append("answer print {0}".format(str(rec["answerBillNr"]).strip()))
+        refs.append("text not read: {0}".format(why.split(";")[0]))
+        mp = self.members().get(rec.get("questionerPersonKey"))
+        a = pq_answers.Answer("unanswered", asker=rec.get("questionerPersonName"),
+                              asker_id=None if mp is None else str(mp), url=url, refs=refs,
+                              language="sk")
+        answered = iso(rec.get("answerDeliveryDate"))
+        if not answered:
+            a.due = plus_days(rec.get("expeditionDateInt") or rec.get("submissionDateInt"), DUE_DAYS)
+            return a
+        a.status = "answered"
         a.answered = answered
         a.ministry = rec.get("respondentPostName") or rec.get("addresseePostName")
         a.answered_by = rec.get("respondentPersonName")
