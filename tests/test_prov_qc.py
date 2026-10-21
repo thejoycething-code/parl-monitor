@@ -317,6 +317,44 @@ class RosterTests(unittest.TestCase):
         self.assertEqual([(t["start"], t["end"], t["legislature"]) for t in terms],
                          [("2018-10-01", "2022-10-02", 42), ("2022-10-03", None, 43)])
 
+    def test_a_former_member_keeps_the_id_the_store_gave_him(self):
+        """21 October 2026: off the roster after the general election, the
+        Arthabaska by-election row (printed without a link) minted
+        'x-boissonneault-alex' beside the stored 20141, and 'Boissonneault
+        (PQ)' became ambiguous in six divisions of 11 June 2026."""
+        ridings = {"ARTHABASKA": [{"year": 2025, "by_election": True, "member_id": None,
+                                   "surname": "BOISSONNEAULT", "given": "Alex",
+                                   "party": "Parti québécois", "remark": ""}]}
+        qc.link_ids(ridings, {}, {("boissonneault", "alex"): "20141"})
+        self.assertEqual(ridings["ARTHABASKA"][0]["member_id"], "20141")
+        conn = db.init_db(db.connect(":memory:"))
+        for key in ("20141", "x-boissonneault-alex", "x-tremblay-luc", "x-roy-ann"):
+            sur, giv = key.split("-")[1:] if key.startswith("x-") else ("Boissonneault", "Alex")
+            ps.upsert_member(conn, "qc", key, name="{0} {1}".format(giv, sur), surname=sur.title(),
+                             given=giv.title())
+        self.assertEqual(qc.known_ids(conn), {("boissonneault", "alex"): "20141"})
+        conn.execute("INSERT INTO prov_votes (division_key, position, ordinal, raw_label, member_key) "
+                     "VALUES ('d', 'yea', 1, 'Roy', 'x-roy-ann')")
+        terms = {"20141": ({"surname": "BOISSONNEAULT", "given": "Alex"}, []),
+                 "9": ({"surname": "Roy", "given": "Ann"}, []),
+                 "x-tremblay-luc": ({"surname": "Tremblay", "given": "Luc"}, [])}
+        gone = qc.drop_superseded(conn, terms, log=lambda *a: None)
+        self.assertEqual(gone, ["x-boissonneault-alex"])     # a vote still names x-roy-ann
+        left = {r[0] for r in conn.execute("SELECT member_key FROM prov_members")}
+        self.assertEqual(left, {"20141", "x-tremblay-luc", "x-roy-ann"})
+
+    def test_a_new_members_page_names_the_riding_with_its_article(self):
+        """The members first elected on 5 October 2026: "de la circonscription
+        des Plaines" (the roster's Les Plaines), "des Chutes-de-la-Chaudière"."""
+        page = ("<p>Élu député de la circonscription des Plaines aux élections générales du "
+                "5 octobre 2026</p><p>Élue députée de la circonscription du Lac-Saint-Jean aux "
+                "élections partielles du 17 mars 2025</p>")
+        self.assertEqual(qc.parse_mandates(page), [("Lac-Saint-Jean", "2025-03-17", True),
+                                                   ("Plaines", "2026-10-05", False)])
+        self.assertTrue(qc.same_riding("Plaines", "Les Plaines"))
+        self.assertTrue(qc.same_riding("Chutes-de-la-Chaudière", "Chutes-de-la-Chaudière"))
+        self.assertFalse(qc.same_riding("Plaines", "La Pinière"))
+
     def test_display_case_never_matters_for_matching(self):
         self.assertEqual(qc.display_case("SAINT-HENRI–SAINTE-ANNE"), "Saint-Henri–Sainte-Anne")
         self.assertEqual(qc.display_case("D'AMOURS"), "D'Amours")

@@ -476,8 +476,13 @@ def parse_current_roster(page):
     return out
 
 
+# The riding after "de", "d'", or (21 October 2026, the members first elected
+# on 5 October 2026) the article joined to it: "de la circonscription des
+# Plaines" (the riding Les Plaines), "des Chutes-de-la-Chaudière"
+# (Chutes-de-la-Chaudière), "du Lac-Saint-Jean". The riding is captured
+# without the article; fetch_roster names it as the roster does.
 _MANDATE = re.compile(
-    r"(?:Réélue?|Élue?)\s+députée?\s+de\s+la\s+circonscription\s+d(?:e\s+|')(?P<riding>.+?)\s+"
+    r"(?:Réélue?|Élue?)\s+députée?\s+de\s+la\s+circonscription\s+d(?:es\s+|u\s+|e\s+|['’])(?P<riding>.+?)\s+"
     r"(?:aux|à\s+l')\s+élections?\s+(?P<kind>générales|partielles?)\s+du\s+"
     r"(?P<date>\d{1,2}(?:er)?\s+\S+\s+\d{4})")
 
@@ -543,6 +548,17 @@ def parse_bio_mandates(page, elections):
     return sorted(set(out), key=lambda x: x[1]), left
 
 
+_ARTICLE = re.compile(r"^(?:les|la|le|l['’])\s*", re.I)
+
+
+def same_riding(printed, roster):
+    """True when a member page's riding ("Plaines", from "des Plaines") is
+    the roster's ("Les Plaines"), its article aside."""
+    def bare(r):
+        return pn.fold(_ARTICLE.sub("", (r or "").strip()))
+    return bool(printed and roster) and bare(printed) == bare(roster)
+
+
 def mandate_terms(mandates, elections, party, legislatures=None, since=None, left=None):
     """Terms from a member page's mandates: each runs to the day before the
     next mandate or the next general election, whichever is first, and
@@ -566,10 +582,22 @@ def mandate_terms(mandates, elections, party, legislatures=None, since=None, lef
     return out
 
 
-def link_ids(ridings, current):
+def link_ids(ridings, current, known=None):
     """Give a depcir row printed without a member link an id: the same
-    name elsewhere in depcir WITH a link, else the current roster's, else a
-    name key 'x-<surname>-<given>' (stable, never another member's id)."""
+    name elsewhere in depcir WITH a link, else the current roster's, else
+    the id the store already holds for that name (`known`, {(folded
+    surname, folded given): id}), else a name key 'x-<surname>-<given>'
+    (stable, never another member's id).
+
+    THE STORE'S ID (21 October 2026). Alex Boissonneault won Arthabaska at
+    the by-election of 11 August 2025; depcir prints that row without a
+    link, so his id (20141) came from the roster while he sat. After the
+    general election of 5 October 2026 he is not on the roster, the row got
+    'x-boissonneault-alex', and the store then held two members of that
+    name, both sitting on 11 June 2026: 'Boissonneault (PQ)' was ambiguous
+    and six divisions of that day failed their tally check, failing the
+    provinces weekly of 14 and 21 October. The id a member was once given
+    stays theirs."""
     by_name = {}
     for rows in ridings.values():
         for r in rows:
@@ -577,12 +605,57 @@ def link_ids(ridings, current):
                 by_name.setdefault((pn.fold(r["surname"]), pn.fold(r["given"])), r["member_id"])
     for mid, (surname, given, *_rest) in current.items():
         by_name.setdefault((pn.fold(surname), pn.fold(given)), mid)
+    for name, mid in (known or {}).items():
+        by_name.setdefault(name, mid)
     for rows in ridings.values():
         for r in rows:
             if "unparsed" in r or r.get("member_id"):
                 continue
             key = (pn.fold(r["surname"]), pn.fold(r["given"]))
             r["member_id"] = by_name.get(key) or "x-" + re.sub(r"[^a-z0-9]+", "-", " ".join(key)).strip("-")
+
+
+def known_ids(conn):
+    """{(folded surname, folded given): id} for the store's members with a
+    real Assemblée id; a name two ids share is left out (never guessed)."""
+    seen = {}
+    for key, surname, given in conn.execute(
+            "SELECT member_key, surname, given FROM prov_members WHERE prov=? AND member_key NOT LIKE 'x-%'",
+            (PROV,)):
+        seen.setdefault((pn.fold(surname), pn.fold(given)), set()).add(key)
+    return {name: keys.pop() for name, keys in seen.items() if len(keys) == 1}
+
+
+def drop_superseded(conn, terms, log=print):
+    """Remove an 'x-' member the roster read has just given a real id
+    (link_ids): the same name now stands under that id, and the x- row
+    would make every label of that name ambiguous. Only a row nothing
+    points at (no vote, no speech) is removed; one that is pointed at is
+    left, and said. Returns the keys removed."""
+    real = {}
+    for key, (m, _ts) in terms.items():
+        if not str(key).startswith("x-"):
+            real[(pn.fold(m.get("surname")), pn.fold(m.get("given")))] = key
+    gone = []
+    for key, surname, given in conn.execute(
+            "SELECT member_key, surname, given FROM prov_members WHERE prov=? AND member_key LIKE 'x-%'",
+            (PROV,)).fetchall():
+        if key in terms:
+            continue
+        now = real.get((pn.fold(surname), pn.fold(given)))
+        if not now:
+            continue
+        used = conn.execute("SELECT 1 FROM prov_votes WHERE member_key=? LIMIT 1", (key,)).fetchone() or \
+            conn.execute("SELECT 1 FROM prov_speeches WHERE prov=? AND member_key=? LIMIT 1",
+                         (PROV, key)).fetchone()
+        if used:
+            log("  qc roster: {0} is now {1}, but votes or speeches still name {0}; left".format(key, now))
+            continue
+        conn.execute("DELETE FROM prov_member_terms WHERE prov=? AND member_key=?", (PROV, key))
+        conn.execute("DELETE FROM prov_members WHERE prov=? AND member_key=?", (PROV, key))
+        log("  qc roster: {0} removed, the same member as {1}".format(key, now))
+        gone.append(key)
+    return gone
 
 
 def recheck_page_terms(ctx, elections, legislatures):
@@ -652,7 +725,7 @@ def fetch_roster(ctx):
             ridings.setdefault(k, []).extend(v)
         todo.extend(u for u in (urljoin(url, l) for l in links) if u not in done and u not in todo)
     current = parse_current_roster(ctx.text(ROSTER, "roster") or "")
-    link_ids(ridings, current)
+    link_ids(ridings, current, known_ids(ctx.conn))
     gaps = []
     rows = build_terms(ridings, elections, byelections, gaps, legislatures)
     for g in gaps:
@@ -687,6 +760,9 @@ def fetch_roster(ctx):
         extra = mandate_terms(mandates, elections, party_code(cur[3]), legislatures,
                               since=max([t["start"] for t in have] or ["0"]) if have else None)
         extra = [t for t in extra if not any(t["start"] == h["start"] for h in have)]
+        for t in extra:
+            if same_riding(t["riding"], cur[2]):
+                t["riding"] = cur[2]
         m = {"surname": cur[0], "given": cur[1], "name": "{0} {1}".format(cur[1], cur[0])}
         terms[key] = (terms.get(key, (m, []))[0] or m, have + extra)
         supplemented += 1
@@ -699,6 +775,7 @@ def fetch_roster(ctx):
                          party=last["party"], sitting=1 if cur else (0 if current else None),
                          page_url=cur[4] if cur else m.get("href"))
         ps.replace_terms(ctx.conn, PROV, key, ts, "depcir")
+    drop_superseded(ctx.conn, terms, log=ctx.log)
     recheck_page_terms(ctx, elections, legislatures)
     ctx.page_terms_checked = True
     ctx.conn.commit()

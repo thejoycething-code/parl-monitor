@@ -254,6 +254,17 @@ class RunnerTests(unittest.TestCase):
         self.assertEqual([a[0] for a in mod.asked], ["31-2"])
         self.assertEqual(gaps, [])
 
+    def test_a_session_just_closed_is_still_read_before_the_current_one(self):
+        """New Brunswick, 21 October 2026: 61-3 is current, 61-2's last
+        Journal not yet listed (STILL_READ)."""
+        mod = _Mod([{"code": "31-2", "start": "2025-01-01", "end": "2026-10-20"},
+                    {"code": "31-3", "start": "2026-10-21", "end": None}])
+        mod.CURRENT_SESSION, mod.STILL_READ = "31-3", ("31-2", "31-3")
+        self.runner.module_for = lambda prov: mod
+        _stats, gaps = self.runner.run(_conn(), None, "ab", log=lambda *a: None)
+        self.assertEqual([a[0] for a in mod.asked], ["31-2", "31-3"])
+        self.assertEqual(gaps, [])
+
     def test_all_sessions_reads_every_listed_session_touching_the_window_oldest_first(self):
         mod = _Mod(ab.parse_sessions(fx("ab_vp_session_menu.html")))
         self.runner.module_for = lambda prov: mod
