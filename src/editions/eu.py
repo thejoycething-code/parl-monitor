@@ -93,6 +93,69 @@ def watchlist(config_dir=None):
     return {str(d["process_id"]): d for d in raw.get("dossiers") or [] if d.get("process_id")}
 
 
+# THE SAME-DAY VOTE BRIEF (22 October 2026, UK-parity package 11, branch
+# eu-vote-briefs). src/country_vote_brief.py reads Parliament roll calls
+# through items() like any country's votes, so each vote now also carries:
+#   * `positions`: every MEP's recorded position (eu_votes: favor, against,
+#     abstention) with the political group as the roster stands (eu_meps,
+#     tools/eu_meps_enrich.py: the CURRENT group, so an MEP who changed group
+#     since the vote shows the new one; said in `rebels_note`), and
+#     `rebels`, the MEPs who voted against their group's majority (the
+#     non-attached have no line to break). A vote with no names (an
+#     electronic vote without a roll call) says so instead.
+#   * `group` and `group_title`: the vote item's subject (the label before
+#     " — "), so a report's dozens of split and amendment votes make ONE brief
+#     a day (the brief groups by group and date), not one each; `final` marks the vote on the text as a whole (or
+#     the provisional agreement), which the brief puts first.
+# The tally line now carries the Parliament's own outcome ("ADOPTED" /
+# "REJECTED") as the record words it, never derived from the numbers, and
+# the item links the sitting's roll-call annex (RCV_URL).
+POS_YES, POS_NO, POS_ABSTAIN = ("favor",), ("against",), ("abstention",)
+GROUP_SHORT = {
+    "Group of the European People's Party (Christian Democrats)": "EPP",
+    "Group of the Progressive Alliance of Socialists and Democrats in the European Parliament": "S&D",
+    "Patriots for Europe Group": "PfE",
+    "European Conservatives and Reformists Group": "ECR",
+    "Renew Europe Group": "Renew",
+    "Group of the Greens/European Free Alliance": "Greens/EFA",
+    "The Left group in the European Parliament - GUE/NGL": "The Left",
+    "Europe of Sovereign Nations Group": "ESN",
+    "Non-attached Members": "NI",
+}
+NON_ATTACHED = ("NI",)
+# The sitting's roll-call annex to the minutes (every roll call with each
+# MEP's vote), the record a reader opens; the brief links it, as Germany's
+# links its poll. Only a link for people: our readers use the Open Data API
+# (www.europarl.europa.eu answers our client a bot challenge).
+RCV_URL = "https://www.europarl.europa.eu/doceo/document/PV-10-{0}-RCV_EN.html"
+GROUP_NOTE = "Group as the Parliament's roster stands now (eu_meps), not necessarily at the vote."
+NO_NAMES = "No MEP is named: the record holds the tally only (an electronic vote without a roll call)."
+FINAL = re.compile(r"as a whole|ensemble du texte|single vote|vote unique|provisional agreement|"
+                   r"accord provisoire|vorläufige einigung", re.I)
+
+
+def short_group(label):
+    return GROUP_SHORT.get((label or "").strip(), ce.clean(label) or None)
+
+
+def positions(conn, vote_id):
+    """[(name, group, position)] as stored for one roll call."""
+    try:
+        got = ce.rows(conn, "SELECT COALESCE(m.name, v.person_id) AS name, m.group_label AS grp, "
+                            "v.position FROM eu_votes v LEFT JOIN eu_meps m ON m.person_id = "
+                            "v.person_id WHERE v.vote_id = ? ORDER BY m.name", (vote_id,))
+    except Exception:                                   # noqa: BLE001 - a store without the tables
+        return []
+    return [(ce.clean(r["name"]), short_group(r["grp"]), r["position"]) for r in got]
+
+
+def subject_of(label):
+    """(the vote item's subject, the decision's own words) from a stored label
+    'Subject — A10-0220/2026 - Name - § 85/2'."""
+    head, _, tail = (label or "").partition(" \u2014 ")
+    return head.strip(), tail.strip()
+
+
 def items(conn, since, until, wl):
     from src.agendas import eu as eu_agenda
     out = []
@@ -103,10 +166,20 @@ def items(conn, since, until, wl):
         watched = any(k in wl for k in refs)
         if not areas and not watched:
             continue
-        tally = "Tally: {0} for, {1} against, {2} abstaining".format(
-            r["favor"] or 0, r["against"] or 0, r["abstention"] or 0)
+        outcome = r["outcome"] if "outcome" in r.keys() else None
+        tally = ce.tally_line(r["favor"] or 0, r["against"] or 0, r["abstention"] or 0,
+                              (outcome or "").lower() or None)
+        pos = positions(conn, r["vote_id"])
+        subject, decision = subject_of(r["label"])
         out.append(ce.vote("eu", r["vote_id"], r["date"], ce.clean(r["label"]), areas, r["tier"],
-                           watched, [tally], watch_key=refs[0] if refs else None))
+                           watched, [tally], watch_key=refs[0] if refs else None,
+                           url=RCV_URL.format(r["date"]) if r["date"] else None,
+                           group=subject or None,
+                           group_title=subject or None,
+                           final=bool(FINAL.search(decision or "")),
+                           positions=pos or None,
+                           rebels=ce.rebels(pos, POS_YES, POS_NO, skip=NON_ATTACHED) if pos else None,
+                           rebels_note=GROUP_NOTE if pos else NO_NAMES))
     return out
 
 

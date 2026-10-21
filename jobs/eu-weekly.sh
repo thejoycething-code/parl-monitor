@@ -78,6 +78,15 @@ python3 tools/member_service.py eu \
 # never posted or DMed. A failure is a [gap] line and never costs the store.
 python3 tools/member_profiles.py eu \
   || echo "  [gap] member-profiles: the EU profiles failed to render; the store is still published"
+# Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py,
+# 22 October 2026, UK-parity package 11): the Parliament's watched and tier-1
+# roll calls not briefed yet (the daily job, jobs/vote-briefs-daily.sh, briefs
+# most of them the day they are taken), one DM to Chris alone, de-duplicated in
+# data/vote-briefs/eu.json; and data/vote-briefs/eu-parents.json for the daily
+# reader (MEP names and groups, recent adopted texts). A failure is a [gap].
+export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
+python3 tools/country_vote_briefs.py --country eu --send \
+  || echo "  [gap] vote briefs failed for eu; the next run retries"
 # Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
 # October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
 # bill (this edition's own bill table, src/country_briefs.own_bills), NOT

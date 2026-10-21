@@ -86,6 +86,18 @@ and a vote whose positions did not arrive is held, not briefed bare. The
 Irish and Australian briefs do; the closing line names tools/ca_5ca.py, not
 the new countries' signing guide (SIGNING).
 
+THE EUROPEAN PARLIAMENT (additive, 22 October 2026, UK-parity package 11,
+branch eu-vote-briefs): plenary roll calls, through the reader adapter
+src/editions/eu.py (the EU edition itself stays tools/eu_monitor.py's).
+Daily from the Parliament's Open Data API (src/vote_brief_sources.EU, the
+collector tools/eu_rollcalls.py's parsing) and after the Saturday EU weekly
+(jobs/eu-weekly.sh). A report's split and amendment votes are ONE brief a
+day (grouped on the voted item's subject), the vote on the text as a whole
+first. Every MEP's position comes with the decision, so nothing is held.
+The 5CA line reads config/eu_divisions.yaml, the EU's own verdict file
+(signed_off per division by Christopher; tools/make_eu_5ca.py applies it),
+not a stance file.
+
 Briefs are written to data/briefs/<cc>-votes-<date>-<key>.md: one per bill
 (or vote group) per day, its decisive vote first.
 """
@@ -109,7 +121,8 @@ CHRIS = vote_brief.CHRISTOPHER
 REPO = vote_brief.REPO
 
 EDITIONS = ("it", "ch", "fr", "nl", "be", "pl", "hr", "sk", "es", "br", "ar", "mx", "at", "pt",
-            "de", "ca", "hu")    # Hungary from 21 October 2026 (the W-API, branch day-sweep-more)
+            "de", "ca", "hu",    # Hungary from 21 October 2026 (the W-API, branch day-sweep-more)
+            "eu")                # the European Parliament from 22 October 2026 (eu-vote-briefs)
 LATAM = ("cl", "pe", "ec", "do", "sv", "gt")
 COUNTRIES = EDITIONS + LATAM
 # Countries whose positions can arrive after the result: a vote without them
@@ -131,7 +144,14 @@ SIGNING = {"de": "config/de_stance.yaml is signed by a person (tools/de_stance.p
                  "tools/de_5ca.py builds the sheets from signed readings only)",
            # Canada's own 5CA (16 October 2026).
            "ca": "config/ca_stance.yaml is signed in that file (its header records how) "
-                 "and applied by tools/ca_5ca.py"}
+                 "and applied by tools/ca_5ca.py",
+           # The EP's own verdict file (22 October 2026).
+           "eu": "config/eu_divisions.yaml is signed off per division by Christopher "
+                 "(docs/5ca-eu-readings.md; tools/make_eu_5ca.py applies it)"}
+# A country whose readings live somewhere other than config/<cc>_stance.yaml.
+STANCE_FILE = {"eu": "config/eu_divisions.yaml"}
+# A country whose adapter's name reads badly at the head of a brief.
+BRIEF_NAMES = {"eu": "European Parliament"}
 X6 = "No member is named against their party until party history is sourced (X6)."
 
 # Latam: (name, group, position) per vote, read from the store. `None` for
@@ -162,6 +182,8 @@ NO = tuple(sorted(latam.NO))
 def country_name(cc):
     if cc in LATAM:
         return latam.NAMES.get(cc, cc)
+    if cc in BRIEF_NAMES:
+        return BRIEF_NAMES[cc]
     return ce.adapter(cc).name
 
 
@@ -319,7 +341,22 @@ _STANCES = {}
 
 
 def stance_path(cc):
-    return os.path.join(ROOT, "config", "{0}_stance.yaml".format(cc))
+    return os.path.join(ROOT, STANCE_FILE.get(cc) or os.path.join("config", "{0}_stance.yaml".format(cc)))
+
+
+def eu_divisions(path):
+    """{decision id: entry} from the EP verdict file (config/eu_divisions.yaml
+    keys its divisions by decision id; make_eu_5ca counts only signed_off)."""
+    import yaml
+    with open(path, encoding="utf-8") as fh:
+        return {str(k): v or {} for k, v in ((yaml.safe_load(fh) or {}).get("divisions") or {}).items()}
+
+
+def eu_status(entry):
+    """'confirmed' when signed off, 'draft' for anything else, 'none' when absent."""
+    if not entry:
+        return "none"
+    return "confirmed" if entry.get("signed_off") else "draft"
 
 
 def stance_status(cc, key):
@@ -329,9 +366,13 @@ def stance_status(cc, key):
     path = stance_path(cc)
     stamp = os.path.getmtime(path) if os.path.exists(path) else None
     if path not in _STANCES or _STANCES[path][0] != stamp:
-        _STANCES[path] = (stamp, r5.load_stance(path, "divisions") if stamp else {})
+        _STANCES[path] = (stamp, ({} if not stamp else eu_divisions(path) if cc in STANCE_FILE
+                                  else r5.load_stance(path, "divisions")))
     rel = os.path.relpath(path, ROOT)
-    status = r5.status(_STANCES[path][1].get(str(key)))
+    if cc in STANCE_FILE:
+        status = eu_status(_STANCES[path][1].get(str(key)))
+    else:
+        status = r5.status(_STANCES[path][1].get(str(key)))
     return {
         "none": "no 5CA reading for this vote yet ({0} has no entry).".format(rel),
         "draft": "reading awaiting sign-off (a draft in {0}).".format(rel),
@@ -416,11 +457,12 @@ def brief_markdown(cc, votes, reasons, generated=None, sample=False):
                                              country_name(cc), ce.clip(topic, 160)), ""]
     out.append("*{0}, {1}. {2} recorded vote{3} on our ground. Generated {4}. Facts of the "
                "record only: which side is CitizenGO's is a signed human reading "
-               "(config/{5}_stance.yaml), never this brief's; the meaning lines say only what "
+               "({5}), never this brief's; the meaning lines say only what "
                "each lobby voted for.*".format(
                    chamber(cc), ce.long_date(head["date"]), len(votes),
                    "" if len(votes) == 1 else "s",
-                   generated or datetime.datetime.now().isoformat(timespec="minutes"), cc))
+                   generated or datetime.datetime.now().isoformat(timespec="minutes"),
+                   STANCE_FILE.get(cc) or "config/{0}_stance.yaml".format(cc)))
     out.append("")
     reasons = sorted(set(reasons))
     out.append("**Why it is here:** {0}. Areas: {1}.{2}".format(

@@ -84,6 +84,17 @@ countries briefed only after their weekly), measured from the laptop:
       the history page of each item on our ground they take (Klub votes):
       5-9 s; the Bundesrat's 8 October vote on XXVIII/I/590 found that way.
 
+ADDED ON BRANCH eu-vote-briefs (22 October 2026, parity package 11):
+
+  eu  the European Parliament's plenary roll calls (the Open Data API): the
+      year's meetings (one 576 KB call; nothing more on a day with no sitting
+      in the window), each sitting's vote results (one call, 62-164 KB) and
+      one decision call per vote under a tier-1 or watched item (at most
+      EU_EVENTS a run, none already briefed). Measured from the laptop: 46 s
+      for 19-22 October 2026 (three sittings, 21 voted items, none on our
+      ground); a replay of 16-17 September 2026 read 2 decisions and 1,113
+      positions and briefed the Hong Kong resolution, in 59 s.
+
 NOT DAILY: Portugal. Its only same-day record of plenary votes is a PDF per
 sitting ("Resultado de Votações", a grid of X marks per group that only a
 layout-aware extraction reads), and its votes carry no identifier the
@@ -108,7 +119,7 @@ if TOOLS not in sys.path:
 
 from src.http import FetchError  # noqa: E402
 
-DAILY = ("nl", "pl", "ch", "br", "it", "de", "ca", "hu", "fr", "hr", "be", "ar", "at")
+DAILY = ("nl", "pl", "ch", "br", "it", "de", "ca", "hu", "fr", "hr", "be", "ar", "at", "eu")
 
 
 def _ground(areas_json, *watched):
@@ -743,6 +754,120 @@ class DE:
 
 
 
+# --- the European Parliament (22 October 2026, branch eu-vote-briefs) ----------
+
+EU_EVENTS = 60           # decision (roll call) fetches a run, at most
+EU_TEXT_DAYS = 28        # adopted texts the weekly exports, for votes that inherit their areas
+
+
+class EU:
+    """Plenary roll calls from the Parliament's Open Data API (UK-parity
+    package 11), through tools/eu_rollcalls.pull, the weekly's and the EU day
+    sweep's own collector: the year's meetings (one 576 KB call, which also
+    says whether any sitting fell in the window), then for each sitting in the
+    window its vote results (one call: every voted item with its labels and
+    decision ids, 160 KB on a Strasbourg Tuesday) and, for the items the brief
+    could send, each decision (one call: the tallies, the outcome as the
+    Parliament words it, and every MEP's position when it was a roll call).
+
+    SAME DAY. Measured on 21 October 2026: the day's vote results (10 voted
+    items, 400 decisions on the budget day) were in the API by 00:35 Brussels
+    time that night, and 20 October's the evening before; the 21:40 London
+    run reads the day's votes. The labels are French or multilingual until
+    the English arrives a day or two later (src/eulabel.english_label picks
+    the English segment of the multilingual label), so a vote may be briefed
+    under its provisional label; the weekly heals the store's labels.
+
+    ONLY WHAT THE BRIEF COULD SEND. A decision is fetched only under a voted
+    item that is tier 1 on our ground or names a watched dossier
+    (config/eu_watchlist.yaml, by procedure id): the brief sends nothing
+    else. Decisions already briefed (data/vote-briefs/eu.json) are never
+    fetched again, and at most EU_EVENTS are fetched a run, so a report with
+    a hundred split votes costs about two minutes at most; the rest are read
+    by the next run (06:40 or 21:40) and the Saturday weekly's brief step.
+
+    WHAT THE THROWAWAY STORE CANNOT KNOW, the weekly's export gives it
+    (data/vote-briefs/eu-parents.json, written by the EU weekly's brief step):
+    each MEP's name and political group (eu_meps, which would otherwise cost
+    one request an MEP), and the adopted texts of the last EU_TEXT_DAYS
+    (eu_texts), from which a vote whose own label matches nothing inherits
+    its areas (tools/eu_rollcalls.inherit_from_text). A text adopted this
+    week is not in it yet, so such a vote waits for the weekly."""
+
+    PARENTS = "eu-parents.json"
+    HOST = "data.europarl.europa.eu"
+
+    @staticmethod
+    def export(conn):
+        meps = {str(r[0]): [r[1], r[2]] for r in conn.execute(
+            "SELECT person_id, name, group_label FROM eu_meps")}
+        cut = conn.execute("SELECT date('now', ?)", ("-{0} days".format(EU_TEXT_DAYS),)).fetchone()[0]
+        texts = [dict(r) for r in conn.execute(
+            "SELECT identifier, date, title, procedure, areas, matched_terms, tier, body_read, "
+            "triage_score FROM eu_texts WHERE date >= ? AND body_read IS NOT NULL AND areas IS "
+            "NOT NULL AND areas != '[]'", (cut,))]
+        return {"meps": meps, "texts": texts}
+
+    @staticmethod
+    def seed(conn, parents, today):
+        import eu_meps_enrich
+        eu_meps_enrich.ensure_columns(conn)       # group_label is the enricher's column
+        for pid_, (name, group) in (parents.get("meps") or {}).items():
+            conn.execute("INSERT OR REPLACE INTO eu_meps (person_id, name, group_label, first_seen, "
+                         "last_seen) VALUES (?,?,?,?,?)", (pid_, name, group, today, today))
+        for t in parents.get("texts") or []:
+            conn.execute("INSERT OR REPLACE INTO eu_texts (identifier, date, title, procedure, areas, "
+                         "matched_terms, tier, body_read, triage_score, first_seen, last_seen) "
+                         "VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                         (t["identifier"], t.get("date"), t.get("title"), t.get("procedure"),
+                          t.get("areas"), t.get("matched_terms"), t.get("tier"), t.get("body_read"),
+                          t.get("triage_score"), today, today))
+
+    @staticmethod
+    def briefed(ledger_dir=None):
+        """The decision ids already briefed, from the ledger's keys
+        ('eu|<decision id>|<date>|<title hash>')."""
+        from src import country_vote_brief as cvb
+        return {k.split("|")[1] for k in cvb.load("eu", ledger_dir)["sent"] if k.count("|") >= 3}
+
+    @staticmethod
+    def collect(conn, client, since, today, log=print, parents_dir=None, ledger_dir=None):
+        import datetime
+        import eu_rollcalls as eur
+        from src.agendas import eu as eu_agenda
+        from src.editions import eu as eu_edition
+        _throttle(client, EU.HOST, 0.65)
+        days = max(1, (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(since)).days)
+        sittings = [(sid, d) for sid, d in eur.past_sittings(client, today, days) if d > since]
+        if not sittings:
+            log("eu: no plenary sitting since {0}".format(since))
+            return 0
+        parents = load_parents("eu", parents_dir)
+        if parents is None:
+            log("  eu: no {0} yet (the weekly writes it): MEPs unnamed, no inherited areas".format(
+                EU.PARENTS))
+        else:
+            EU.seed(conn, parents, today)
+        watch = set(eu_edition.watchlist())
+
+        def only(label, tier, areas):
+            return tier == 1 or bool(set(eu_agenda.refs_of(label)) & watch)
+
+        seen, matched, gaps = eur.pull(conn, client, today, log=log, sittings=sittings,
+                                       skip=EU.briefed(ledger_dir), only=only,
+                                       max_events=EU_EVENTS)
+        if gaps and not matched and not seen:
+            raise ValueError("the Parliament's vote results were not read ({0} gap(s))".format(gaps))
+        (n,) = conn.execute("SELECT COUNT(*) FROM eu_divisions").fetchone()
+        log("eu: {0} voted item(s) at {1} sitting(s) since {2}; {3} on our ground to brief, "
+            "{4} decision(s) read".format(seen, len(sittings), since, matched, n))
+        return n
+
+    @staticmethod
+    def positions(conn, client, today, log=print, keys=None):
+        return 0                      # they come with the decision
+
+
 # --- Hungary (21 October 2026, branch day-sweep-more) ---------------------------
 
 HU_POSITIONS = 25        # szavazas records a run, one a second (only the votes on our ground)
@@ -1363,7 +1488,7 @@ def _watch(cc):
 
 
 READERS = {"nl": NL, "pl": PL, "ch": CH, "br": BR, "it": IT, "de": DE, "ca": CA,
-           "hu": HU, "fr": FR, "hr": HR, "be": BE, "ar": AR, "at": AT}
+           "hu": HU, "fr": FR, "hr": HR, "be": BE, "ar": AR, "at": AT, "eu": EU}
 
 
 def urlencode(**kw):
