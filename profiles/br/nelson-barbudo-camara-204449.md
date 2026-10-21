@@ -1,6 +1,6 @@
 # Nelson Barbudo
 
-Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PODE; latest seen in the member list
 - **Constituency or region:** MT
@@ -15,27 +15,47 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 21 May 2024, last 4 March 2026); PODE (first 15 April 2026, last 3 September 2026).
+- Recorded at votes in the store: PL (first 21 May 2024, last 4 March 2026); PODE (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (9)
+## Votes on our ground (12)
 
-Recorded positions (9): “Sim” 7, “Não” 2.
-By area (every vote): free speech and civil liberties: “Não” 1; religious freedom: “Sim” 6, “Não” 1; gambling and betting: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+Recorded positions (12): “Sim” 9, “Não” 3.
+By area (every vote): sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 6, “Não” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jul 2026 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Jul 2026 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 28 May 2026 | Não | PODE (at the vote) | [Rejeitado o Requerimento. Sim: 102; Não: 322; Abstenção: 1; Total: 425.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Fede…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PODE (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 5, de 2023. Sim: 368; Não: 96; Abstenção: 7; Total: 471.; on: PEC 5/2023…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the second and final round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 335; Não: 117; Abstenção: 5; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 342; Não: 113; Abstenção: 5; Total: 460.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 28 May 2026 | Sim | PODE (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PODE (at the vote) | [Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 5, de 2023. Sim: 368; Não: 96; Abstenção: 7; Total: 471.; on: PEC 5/2023…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the second and final round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 335; Não: 117; Abstenção: 5; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 342; Não: 113; Abstenção: 5; Total: 460.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 340; Não: 110; Abstenção: 7; Total: 457.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal, para…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to keep the challenged part of PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) as drafted (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 28 May 2026 | Sim | PODE (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 28 May 2026 | Sim | PODE (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 16 Dec 2025 | Sim | PL (at the vote) | [Rejeitado o Requerimento. Sim: 114; Não: 319; Abstenção: 2; Total: 435.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concess…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 26 May 2026 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
+| 26 Nov 2024 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas · party line: Sim | free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 26 Nov 2024 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 16 Oct 2024 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
+
+## Committees and groups (4)
+
+- **Committees:** Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural (Suplente, since 28 April 2026); Comissão de Defesa dos Direitos da Pessoa Idosa (Suplente, since 10 February 2026); Comissão de Desenvolvimento Econômico (Suplente, since 3 February 2026).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary**: present at 48 of 71 sitting(s), 2026-02-09 to 2026-10-15.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 6 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-09-02.
+- **Comissão de Desenvolvimento Econômico**: attended 2 of 29 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-10-14.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 0 of 19 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-08-12.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

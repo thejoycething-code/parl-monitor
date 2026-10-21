@@ -1,6 +1,6 @@
 # Jones Moura
 
-Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PSD; latest seen in the member list
 - **Constituency or region:** RJ
@@ -13,26 +13,35 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 14 June 2023, last 21 December 2023).
+- Recorded at votes in the store: PSD (first 31 May 2023, last 21 December 2023).
 
-## Votes on our ground (9)
+## Votes on our ground (12)
 
-Recorded positions (9): “Sim” 5, “Não” 4.
-By area (every vote): abortion: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4.
+Recorded positions (12): “Sim” 8, “Não” 4.
+By area (every vote): abortion: “Sim” 4; marriage and family: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Dec 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Dispõe sobre a mod…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 120; não: 261; abstenção: 1; total: 382.; on: PL 3626/2023: Dispõe sobre a modalidade lotér…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 21 Dec 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Altera a Medida Pr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 120; não: 261; abstenção: 1; total: 382.; on: PL 3626/2023: Altera a Medida Provisória nº 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Sim | PSD (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apostas de quota…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apostas de quota…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Sim | PSD (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apost…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Sim | PSD (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apostas d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 100; não: 275; total: 375.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 21 Dec 2023 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 30 Oct 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
+| 30 Oct 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
+| 13 Sep 2023 | Sim | PSD (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.”) on the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
+| 13 Sep 2023 | Sim | PSD (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 13 Sep 2023 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 1 Aug 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
+| 14 Jun 2023 | Sim | PSD (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
+
+## Committees and groups (1)
+
+- **Cross-party groups:** Frente Parlamentar Mista em Defesa e Apoio aos Despachantes Documentalistas do Brasil (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # Roseana Sarney
 
-Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** MDB; latest seen in the member list
 - **Constituency or region:** MA
@@ -15,19 +15,35 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Recorded at votes in the store: MDB (first 6 July 2023, last 12 August 2026).
 
-## Votes on our ground (4)
+## Votes on our ground (8)
 
-Recorded positions (4): “Sim” 3, “Não” 1.
-By area (every vote): abortion: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
+Recorded positions (8): “Sim” 6, “Não” 2.
+By area (every vote): abortion: “Sim” 2; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Sep 2023 | Sim | MDB (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apost…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica denominada apostas d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
-| 13 Sep 2023 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Dispõe sobre a modalidade lotérica de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
+| 26 Nov 2024 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
+| 16 Oct 2024 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
+| 30 Oct 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
+| 13 Sep 2023 | Sim | MDB (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.”) on the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
+| 13 Sep 2023 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+| 13 Sep 2023 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 1 Aug 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
+
+## Committees and groups (2)
+
+- **Cross-party groups:** Frente Parlamentar em Defesa da Arte e Cultura Periférica (Membro); Frente Parlamentar Mista em Defesa dos Agentes Comunitários de Saúde, e dos Agentes de Combate às Endemias. (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary**: present at 4 of 11 sitting(s), 2026-08-11 to 2026-10-15.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

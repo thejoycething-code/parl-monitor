@@ -1,6 +1,6 @@
 # Ireneu Orth
 
-Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PP; latest seen in the member list
 - **Constituency or region:** RS

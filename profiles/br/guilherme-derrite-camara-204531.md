@@ -1,6 +1,6 @@
 # Guilherme Derrite
 
-Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Brazil members](index.md).
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
 - **Party:** PP; latest seen in the member list
 - **Constituency or region:** SP
@@ -15,22 +15,36 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 12 March 2024, last 19 March 2024); PP (first 12 November 2025, last 3 September 2026).
+- Recorded at votes in the store: PL (first 12 March 2024, last 19 March 2024); PP (first 12 November 2025, last 14 October 2026).
 
-## Votes on our ground (5)
+## Votes on our ground (3)
 
-Recorded positions (5): “Não” 3, “Sim” 2.
-By area (every vote): free speech and civil liberties: “Não” 1; gambling and betting: “Não” 2, “Sim” 1; drug decriminalisation: “Sim” 1.
+Recorded positions (3): “Não” 2, “Sim” 1.
+By area (every vote): free speech and civil liberties: “Não” 2; religious freedom: “Não” 1; drug decriminalisation: “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Jul 2026 | Não | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, tier 2 |
+| 1 Jul 2026 | Não | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 293; Não: 158; Abstenção: 3; Total: 454.; on: PL 896/2023: Altera a Lei nº 7.7…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
+| 16 Mar 2026 | Não | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 3 Mar 2026 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
-| 16 Dec 2025 | Não | PP (at the vote) | [Mantido o texto. Sim: 286; Não: 116; Total: 402.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concessão de incentivos e bene…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 16 Dec 2025 | Não | PP (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei Complementar nº 128, de 2025, adotada pelo relator da Comissão de Desenvolviment…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
-| 16 Dec 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 276; Não: 67; Total: 343.; on: PLP 128/2025: Dispõe sobre a redução e os critérios de concessão de incentivos…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670) · bill's areas | gambling and betting, tier 2 |
+
+## Committees and groups (5)
+
+- **Committees:** Comissão de Constituição e Justiça e de Cidadania (Suplente, since 9 February 2026); Comissão de Segurança Pública e Combate ao Crime Organizado (Titular, since 3 February 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (1º Vice-Presidente, since 12 August 2026); Comissão Especial sobre Maioridade Penal (PEC 032/15) (Titular, since 11 August 2026).
+- **Cross-party groups:** Frente Parlamentar da Agropecuária - FPA (Membro).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary**: present at 45 of 73 sitting(s), 2026-02-02 to 2026-10-15.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 43 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-09-01.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 5 of 28 sitting(s), 2026-02-03 to 2026-09-01.
+- **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.
+
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
