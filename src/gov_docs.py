@@ -116,6 +116,45 @@ EXCERPT_CAP = 300
 Fetched = collections.namedtuple("Fetched", "entries note gaps answered", defaults=(False,))
 
 
+# CATCH-UP (21 October 2026, the parity audit's package 3). The gazette
+# readers look back only as far as a weekly run needs (the Journal officiel
+# 21 days, the BOE 31, the Staatsblad 35, the DOF 62), and gov_docs keeps
+# only what is on our ground, so a reader that started on 16 October never
+# held the rest of the WINDOW_DAYS window, and the secondary-legislation
+# mirror (src/secondary_leg.from_gov_docs, a year's window) had nothing to
+# mirror. Measured on 21 October 2026: reading the Journal officiel back 92
+# days instead of 21 found 4 acts on our ground where the weekly read found
+# none (an arrêté on embryos and gametes, a décret on filiation, the aide à
+# mourir and social-networks laws); the BOE back 92 days found 2 where 31
+# found none. So a Source with catch_up=True reads back the whole window ONCE:
+# on a run where it has no ok run that already did (a note with CATCH_UP_MARK)
+# and none old enough to have covered it. catch_up_days() is what such a
+# reader asks for its lookback; it is the reader's own number on every other
+# run.
+CATCH_UP_MARK = "catch-up"
+CATCH_UP_DAYS = None
+
+
+def catch_up_days(days):
+    """The lookback a catch_up reader uses this run: its own `days`, or the
+    window when collect() is catching it up."""
+    return max(days, CATCH_UP_DAYS or 0)
+
+
+def needs_catch_up(conn, cc, source, today, window_days=None):
+    """True when no ok run of the source caught up, and none is old enough
+    to have read the window's start in its own lookback."""
+    start = window_start(today, window_days or WINDOW_DAYS)
+    try:
+        row = conn.execute(
+            "SELECT 1 FROM gov_doc_runs WHERE cc = ? AND source = ? AND ok = 1 AND run_date < ? "
+            "AND (run_date <= ? OR note LIKE ?) LIMIT 1",
+            (cc, source, today, start, "%" + CATCH_UP_MARK + "%")).fetchone()
+    except Exception:                                   # noqa: BLE001 - table absent: nothing ran
+        return True
+    return row is None
+
+
 @dataclasses.dataclass
 class Source:
     code: str
@@ -123,6 +162,7 @@ class Source:
     fetch: Optional[Callable] = None
     url: str = ""
     mirror: Optional[Callable] = None     # fn(conn, cc, today) -> fetched(...)
+    catch_up: bool = False                # the reader honours catch_up_days() (CATCH-UP above)
 
 
 def fetched(entries, note=None, gaps=(), answered=False):
@@ -444,6 +484,7 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
     what title and summary missed (read_text; off in the readers' own tests,
     whose fixture clients serve listings, not documents), keep what is on our
     ground, store. Returns (listed, kept, gaps)."""
+    global CATCH_UP_DAYS
     from src import db
     mod = mod or module(cc)
     taxes = taxonomies(cc, config_dir, mod)
@@ -454,6 +495,12 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
     for src in mod.SOURCES:
         feed = feed_name(cc, src.code)
         started = time.monotonic()
+        catching = (src.catch_up and src.mirror is None
+                    and needs_catch_up(conn, cc, src.code, today, window_days))
+        CATCH_UP_DAYS = window_days if catching else None
+        if catching:
+            log("  {0}: catch-up run, reading back {1} days (src/gov_docs.py CATCH-UP)".format(
+                feed, window_days))
         try:
             if src.mirror is not None:
                 result = src.mirror(conn, cc, today)
@@ -462,6 +509,11 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
         except Exception as exc:                        # noqa: BLE001
             result = fetched([], gaps=["read failed: {0}: {1}".format(
                 type(exc).__name__, str(exc)[:200])])
+        finally:
+            CATCH_UP_DAYS = None
+        if catching:
+            result = result._replace(note="{0}{1} run: read back {2} days".format(
+                (result.note + "; ") if result.note else "", CATCH_UP_MARK, window_days))
         gaps = list(result.gaps)
         if not result.entries and not gaps and src.mirror is None and not result.answered:
             gaps.append("answered but nothing parsed (layout changed?)")

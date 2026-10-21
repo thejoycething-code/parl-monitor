@@ -114,9 +114,11 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(rows["stb:2026-294"]["doc_type"], "law")
         self.assertIn("stb:2026-312", rows)
         self.assertNotIn("stb:2026-322", rows)             # nuclear energy: not our ground
-        # The walk is bounded by its page budget.
+        # The walk is bounded by its page budget: on this first run (no run
+        # recorded, so a catch-up of the 92-day window, src/gov_docs.py
+        # CATCH-UP, 21 October 2026) in proportion to the longer lookback.
         stb_pages = [u for u in client.urls if "/stb-" in u]
-        self.assertLessEqual(len(stb_pages), nl.STB_MAX_PAGES)
+        self.assertLessEqual(len(stb_pages), int(nl.STB_MAX_PAGES * G.WINDOW_DAYS / nl.STB_LOOKBACK_DAYS))
         self.assertTrue(any("skiptoken" in u for u in client.urls))   # paged by nextLink
         runs = {r[0]: r for r in conn.execute("SELECT source, ok, listed, kept FROM gov_doc_runs")}
         self.assertEqual(runs["kb"][1], 1)

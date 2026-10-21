@@ -378,8 +378,14 @@ def render_edition(conn, today, since=None, sample=False, ledger=None, config_di
     classic = render_classic(conn, today, since, sample, ledger, config_dir, review, draft_until)
     conn.row_factory = sqlite3.Row
     cdn = lcd.build(conn, today, config_dir)
+    # Secondary legislation (21 October 2026, the parity audit's package 3):
+    # the members' instruments on our ground, moved in the window or still
+    # live, one table with a Country column (src/country_countdown.secondary_leg_block).
+    from src import country_countdown as ccd
+    start, _until = window(today, since)
+    sl = ccd.secondary_leg_block(conn, list(latam.COLLECTED), start, today, names=latam.NAMES)
     text = mc.assemble(classic, cdn, today, None, reference_order=("This month",),
-                       note_lines=lcd.notes(conn, today, cdn), board=False)
+                       note_lines=lcd.notes(conn, today, cdn), board=False, extra=(sl,))
     refuse_ownerless_act(text)
     return text
 
