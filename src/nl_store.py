@@ -154,8 +154,15 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS nl_ek_divisions_dossier ON nl_ek_divisions (dossier)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py nl.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("nl")
+
 TABLES = ("nl_fracties", "nl_members", "nl_zaken", "nl_divisions", "nl_votes",
-          "nl_ek_bills", "nl_ek_divisions", "nl_ek_votes")
+          "nl_ek_bills", "nl_ek_divisions", "nl_ek_votes",
+          "nl_rulings")
 
 
 def ensure_schema(conn):

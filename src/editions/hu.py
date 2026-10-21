@@ -50,6 +50,7 @@ from __future__ import annotations
 import json
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 from src import hu_store
 
@@ -386,7 +387,7 @@ COUNTRY = ce.Country(
     cc="hu", name="Hungary", chamber="Országgyűlés (its W-API) and the Magyar Közlöny",
     language="Hungarian",
     taxonomies=(("taxonomy-hu.yaml", "hu"),),
-    items=items, watchlist=watchlist, flag=":flag-hu:",
+    items=courts.with_rulings("hu", items), watchlist=watchlist, flag=":flag-hu:",
     kinds=("law", "gazette", "vote", "new", "question"),
     members_note="Every member's position on every recorded vote, from the Országgyűlés's own "
                  "record (its W-API, by name, joined to the members' list), the group as the "

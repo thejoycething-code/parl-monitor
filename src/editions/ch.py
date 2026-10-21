@@ -52,6 +52,7 @@ import re
 
 from src import agenda
 from src import ch_store
+from src import courts
 from src import country_edition as ce
 
 CURIA = "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId={0}"
@@ -452,7 +453,7 @@ def cantons(conn, since, until, wl):
 COUNTRY = ce.Country(
     cc="ch", name="Switzerland", chamber="Nationalrat and Ständerat", language="German or French",
     taxonomies=(("taxonomy-atch.yaml", "ch"), ("taxonomy-fr.yaml", "ch")),
-    items=items, watchlist=watchlist, flag=":flag-ch:",
+    items=courts.with_rulings("ch", items), watchlist=watchlist, flag=":flag-ch:",
     week_ahead=agenda.week_ahead_fn("ch"), ahead_note=agenda.ahead_note_fn("ch"),
     members_note=("Both councils record every member's position, with the Fraktion at the vote; "
                   "the Nationalrat's tallies are counted from those positions"),

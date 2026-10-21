@@ -20,6 +20,7 @@ Read-only on the store.
 from __future__ import annotations
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 CHAMBER = {"dail": "Dáil", "seanad": "Seanad", "committee": "Committee"}
@@ -45,7 +46,7 @@ def items(conn, since, until, wl):
 COUNTRY = ce.Country(
     cc="ie", name="Ireland", chamber="Dáil and Seanad", language="English",
     taxonomies=(("taxonomy.yaml", None),),
-    items=items, flag=":flag-ie:",
+    items=courts.with_rulings("ie", items), flag=":flag-ie:",
     week_ahead=agenda.week_ahead_fn("ie"), ahead_note=agenda.ahead_note_fn("ie"),
     members_note="Divisions record every member's vote with the party at the vote.",
     coverage=("A reader for the shared frameworks (the countdown and the shared agenda); "

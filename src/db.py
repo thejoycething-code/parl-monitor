@@ -2097,6 +2097,21 @@ TABLES = (
     # X8 constitutional courts (tools/<cc>_courts.py; src/courts.py), created
     # by each country's store module -- declared from day one.
     "pt_rulings",
+    "pl_rulings",                 # tools/country_courts.py (parity package 6)
+    "mx_rulings",                 # tools/country_courts.py (parity package 6)
+    "ar_rulings",                 # tools/country_courts.py (parity package 6)
+    "br_rulings",                 # tools/country_courts.py (parity package 6)
+    "ie_rulings",                 # tools/country_courts.py (parity package 6)
+    "ch_rulings",                 # tools/country_courts.py (parity package 6)
+    "hr_rulings",                 # tools/country_courts.py (parity package 6)
+    "sk_rulings",                 # tools/country_courts.py (parity package 6)
+    "hu_rulings",                 # tools/country_courts.py (parity package 6)
+    "be_rulings",                 # tools/country_courts.py (parity package 6)
+    "it_rulings",                 # tools/country_courts.py (parity package 6)
+    "at_rulings",                 # tools/country_courts.py (parity package 6)
+    "nl_rulings",                 # tools/country_courts.py (parity package 6)
+    "es_rulings",                 # tools/country_courts.py (parity package 6)
+    "fr_rulings",                 # tools/country_courts.py (parity package 6)
     # Slovakia's Národná rada (tools/sk_rollcalls.py), created by
     # src/sk_store.ensure_schema -- declared from day one.
     "sk_members",

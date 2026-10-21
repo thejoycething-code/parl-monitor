@@ -133,7 +133,13 @@ SCHEMA = (
     )""",
 )
 
-TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes", "ar_reads")
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py ar.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("ar")
+
+TABLES = ("ar_members", "ar_bills", "ar_divisions", "ar_votes", "ar_reads", "ar_rulings")
 
 
 def ensure_schema(conn):

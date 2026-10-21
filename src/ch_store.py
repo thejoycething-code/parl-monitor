@@ -202,8 +202,15 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS ch_votes_member ON ch_votes (person_number)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py ch.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("ch")
+
 TABLES = ("ch_members", "ch_sessions", "ch_businesses", "ch_divisions", "ch_votes",
-          "ch_canton_acts", "ch_canton_divisions", "ch_canton_votes")
+          "ch_canton_acts", "ch_canton_divisions", "ch_canton_votes",
+          "ch_rulings")
 
 # Columns added after a table was first shipped: (table, column, type).
 # CH6 (10 October 2026): the Italian pass.

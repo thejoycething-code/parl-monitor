@@ -36,6 +36,7 @@ import json
 import re
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 from src.filter import _fold
 
@@ -458,7 +459,7 @@ def post_render(conn, country, today, text, wl):
 
 COUNTRY = ce.Country(
     cc=CC, name="Argentina", chamber="Senado and Cámara de Diputados de la Nación",
-    language="Spanish", taxonomies=(("taxonomy-es.yaml", "ar"),), items=items,
+    language="Spanish", taxonomies=(("taxonomy-es.yaml", "ar"),), items=courts.with_rulings("ar", items),
     flag=":flag-ar:", post_render=post_render,
     week_ahead=agenda.week_ahead_fn(CC), ahead_note=agenda.ahead_note_fn(CC),
     members_note=("Senate roll calls carry every senator's position and bloc at the vote; "

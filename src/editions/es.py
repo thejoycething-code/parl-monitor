@@ -31,6 +31,7 @@ import re
 import sys
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 CC = "es"
@@ -508,7 +509,7 @@ def regional_dm_line(conn, today, directory=None):
 COUNTRY = ce.Country(
     cc=CC, name="Spain", chamber="Congreso de los Diputados", language="Spanish",
     taxonomies=(("taxonomy-es.yaml", "es"),),
-    items=items, notice=edition_notice, post_render=post_render,
+    items=courts.with_rulings("es", items), notice=edition_notice, post_render=post_render,
     week_ahead=agenda.week_ahead_fn(CC), ahead_note=agenda.ahead_note_fn(CC),
     members_note=("Member positions are the Congreso's own, by name, with the parliamentary "
                   "group printed in each vote file, so a member against their group's majority "

@@ -36,6 +36,7 @@ import json
 import re
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 POS_YES, POS_NO, POS_ABST = ("aye",), ("no",), ("abstain",)
@@ -261,7 +262,7 @@ def post_render(conn, country, today, text, wl):
 COUNTRY = ce.Country(
     cc="it", name="Italy", chamber="Senato and Camera dei Deputati", language="Italian",
     taxonomies=(("taxonomy-it.yaml", "it"),),
-    items=items, flag=":flag-it:", post_render=post_render,
+    items=courts.with_rulings("it", items), flag=":flag-it:", post_render=post_render,
     week_ahead=agenda.week_ahead_fn("it"), ahead_note=agenda.ahead_note_fn("it"),
     members_note=("Both chambers record every member's position, with the group at the vote; "
                   "nothing is derived"),

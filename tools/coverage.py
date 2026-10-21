@@ -801,6 +801,31 @@ from src import chamber_store as _chamber  # noqa: E402
 # "member-intel <cc>:" line says what it read.
 # Germany joined on 16 October 2026 (branch de-ca-gaps): the Bundestag's
 # committee seats, a step of the Germany weekly.
+# Parity package 6 (21 October 2026): the constitutional and supreme courts
+# of sixteen more editions (tools/country_courts.py, src/court_sources/).
+# Each weekly run re-reads a four-week window (or, for Slovakia, the whole
+# year's register, and for Hungary, Ireland and Mexico the source's whole
+# list) and re-stamps every row it sees, so a live run moves last_seen
+# whenever the court decided anything in the last four weeks. Courts with
+# long recesses or few decisions (Austria, Poland, Slovakia) get a month.
+FEEDS += [("{0}_rulings".format(cc), "last_seen", days, 4,
+           "{0} rulings, tools/country_courts.py ({1})".format(court, weekly))
+          for cc, days, court, weekly in (
+              ("fr", 14, "Conseil constitutionnel", "France weekly"),
+              ("es", 14, "Tribunal Constitucional", "Spain weekly"),
+              ("it", 7, "Corte costituzionale", "Italy weekly"),
+              ("nl", 7, "Hoge Raad", "Netherlands weekly"),
+              ("be", 14, "Cour constitutionnelle", "Belgium weekly"),
+              ("at", 31, "Verfassungsgerichtshof", "Austria weekly"),
+              ("ch", 7, "Bundesgericht", "Switzerland weekly"),
+              ("pl", 31, "Trybunał Konstytucyjny", "Poland weekly"),
+              ("sk", 31, "Ústavný súd", "Slovakia weekly"),
+              ("hr", 14, "Ustavni sud", "Croatia weekly"),
+              ("hu", 7, "Alkotmánybíróság", "Hungary weekly"),
+              ("ie", 14, "Supreme Court and Court of Appeal", "Ireland weekly"),
+              ("br", 7, "Supremo Tribunal Federal", "Brazil weekly"),
+              ("ar", 14, "Corte Suprema", "Argentina weekly"),
+              ("mx", 21, "Suprema Corte", "Mexico weekly, fortnightly"))]
 FEEDS += [("mi_runs", "last_seen", 7, 4,
            "member intelligence: committees, groups, interests (BR NL CH PL FR IT AT DE weeklies)")]
 

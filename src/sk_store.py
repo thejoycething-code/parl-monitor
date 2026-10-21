@@ -128,7 +128,13 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS sk_votes_member ON sk_votes (mp_id)",
 )
 
-TABLES = ("sk_members", "sk_bills", "sk_divisions", "sk_votes", "sk_interpellations")
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py sk.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("sk")
+
+TABLES = ("sk_members", "sk_bills", "sk_divisions", "sk_votes", "sk_interpellations", "sk_rulings")
 
 # Columns added after a table was first shipped: (table, column, type).
 # SK6 (10 October 2026): the bill documents.

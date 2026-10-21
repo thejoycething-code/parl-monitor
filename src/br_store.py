@@ -115,7 +115,13 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS br_votes_member ON br_votes (member_key)",
 )
 
-TABLES = ("br_members", "br_bills", "br_divisions", "br_votes", "br_orientations")
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py br.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("br")
+
+TABLES = ("br_members", "br_bills", "br_divisions", "br_votes", "br_orientations", "br_rulings")
 
 MEMBER_UPSERT = (
     "INSERT INTO br_members (member_key, chamber, source_id, name, party, uf, in_office, "
