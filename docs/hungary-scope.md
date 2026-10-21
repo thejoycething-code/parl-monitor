@@ -692,3 +692,26 @@ Chris, 20 October 2026: "Build the kepviselo earlier-terms mandate fill". The W-
 - **Length of service:** `src/member_service.from_hu_store` turns the rows into day-precision periods (term, seat, the groups during it) and dated group spells, source `hu-wapi`; a member not read yet keeps the current-term period (`hu-karzat`) as before. `hu-wapi` is a FULL_HISTORY source: for its members the profile adds **First elected** (the year and date of the first mandate in the record, and its term), **Terms served** and **Years of service** (the days of every mandate added up, to the reading date), and says the record holds every term from 1990; the vote pages' member card adds "first elected 1990; 8 terms, 27.9 years". Other countries' sources are unchanged and still say nothing about a first term.
 - **Measured live** (Mac Mini, scratch copy in /tmp of store sha 6dde27e405d3, 20 October 2026; nothing published, the scratch deleted after): 203 member records read in the run (199 sitting, 4 former: Lázár János, Szijjártó Péter, Dr. Budai Gyula, Dr. Orbán Balázs, whose term-43 mandates ended between 15 July and 22 September 2026), 371 mandates and 376 group spells, every record with at least one mandate, every seat name classified (208 constituency, 143 national list, 20 county list), every term numbered, no gap. Earliest: term 34, from 2 May 1990 (2 sitting members, Németh Zsolt with all ten terms). Terms served by the 199 sitting members: 1 term 160, 2: 7, 3: 7, 4: 5, 5: 6, 6: 4, 7: 1, 8: 8, 10: 1. First term of the sitting members: 34: 2, 36: 8, 38: 4, 39: 9, 40: 3, 41: 6, 42: 7, 43: 160. Four members took a seat after 9 May 2026; five changed group within a term. A second pass the same day queues nothing.
 - **Gaps:** the record starts in 1990 (the 34th term): a member of the 1985-1990 Parliament would not show that service, and the profile says so. The record gives no party or list name for a list mandate beyond the seat's name, so "how elected" is constituency / county list / national list, not which party's list. A group spell the record ends without a successor (a member who left a group) leaves no group after it; nothing is inferred.
+
+## Petitions, citizens' and referendum initiatives (21 October 2026, branch `petitions-more`)
+
+**Not built: the one official source disallows us.**
+
+- **National referendum initiatives** (országos népszavazási kezdeményezés): every question submitted, the Nemzeti Választási Bizottság's decision to certify or refuse it, and the signature sheets' approval and deadline are published by the National Election Office on **www.valasztas.hu**, whose robots.txt reads `# No robots allowed.` / `User-agent: *` / `Disallow: /`. Nothing there was requested. `vtr.valasztas.hu` and `static.valasztas.hu` allow all, but carry each election's and referendum's results (`/ep2024`, `/nemz2024`, `/onk2024`), not the initiatives. A written permission from the Nemzeti Választási Iroda (as the OGYH gave for the W-API) is the legitimate route; draft below, not sent.
+- **Petitions** (panasz, közérdekű bejelentés, javaslat) go to the authorities or the Commissioner for Fundamental Rights (www.ajbh.hu), case by case: no public list.
+- **The Országgyűlés** has no e-petition system; a referendum it orders is a resolution (H/ number) that reaches the store through the W-API like any other bill.
+- **Nemzeti konzultáció** is a government questionnaire, not a petition.
+
+Draft email (for Christopher to send, if he wants the route):
+
+> To: the Nemzeti Választási Iroda (the contact address on its website; not read here, as robots.txt disallows the site)
+> Subject: Automated reading of the published referendum initiatives on valasztas.hu
+>
+> Dear Sir or Madam,
+>
+> CitizenGO runs a parliamentary monitor that reads public parliamentary and government sources once a week and summarises them for our staff. We would like to follow national referendum initiatives (the questions submitted, the NVB's certification decisions and the signature-collection deadlines) as published on www.valasztas.hu.
+>
+> Your robots.txt disallows all automated access, which we respect. Would you allow our reader to fetch those pages, at most once a week and one request at a time, identifying itself as "CitizenGO-ParlMonitor/1.0 (contact: cjoyce@citizengo.net)"? If you publish the same information as open data or a feed, we would gladly use that instead.
+>
+> Kind regards,
+> Christopher Joyce, CitizenGO
