@@ -239,11 +239,23 @@ def heal_labels(conn, labels, label, known_events):
     return n
 
 
-def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
+def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
+         skip=None, only=None, max_events=None, sittings=None):
+    """(votes seen, matched, gaps).
+
+    For the same-day vote brief (22 October 2026, src/vote_brief_sources.EU),
+    which reads into a throwaway store: `skip` holds decision ids already
+    briefed (never fetched again), `only(label, tier, areas)` says whether a
+    matched vote item's decisions are worth fetching at all (the brief sends
+    only watched or tier-1 votes), `max_events` caps the decision fetches of
+    one run (the rest are disclosed and read by the next), and `sittings`
+    passes the window's [(sitting id, date)] already read. The weekly passes
+    none of them and is unchanged."""
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     try:
-        sittings = past_sittings(client, today, days)
+        if sittings is None:
+            sittings = past_sittings(client, today, days)
     except (FetchError, ValueError) as exc:
         conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) "
                      "VALUES (?,?,?)", (today, "eu-rollcalls", str(exc)))
@@ -256,7 +268,9 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
     # event was fetched again and the new field stayed NULL on all 149. A new
     # column needs one pass that ignores the skip.
     known = set() if refetch else {r[0] for r in conn.execute("SELECT vote_id FROM eu_divisions")}
+    known |= set(skip or ())
     seen = matched = gaps = 0
+    fetched = held = 0
     if on_day:
         # One sitting day only: the per-day sweep (src/eudaysweep.py) aims this
         # at the day that has just finished voting instead of re-walking a
@@ -297,6 +311,8 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
                 areas = json.loads(text[2] or "[]")
                 terms, tier, inherited = json.loads(text[3] or "[]"), text[4], text[0]
                 log("  inherited from {0}: {1}".format(text[0], label[:60]))
+            if only is not None and not only(label, tier, areas):
+                continue
             matched += 1
             # EVERY decision event under the matched subject, not just the
             # first: one vote-results item can carry several decisions (a
@@ -317,6 +333,10 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
             for full_id in events:
                 if full_id in known:
                     continue
+                if max_events is not None and fetched >= max_events:
+                    held += 1
+                    continue
+                fetched += 1
                 fav = agn = abst = None
                 ev_label = label
                 try:
@@ -367,6 +387,9 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None):
                      json.dumps(areas), json.dumps(terms),
                      tier, inherited, today, today))
     conn.commit()
+    if held:
+        log("  eu-rollcalls: {0} decision(s) not fetched this run (max_events {1}); the next "
+            "run reads them".format(held, max_events))
     return seen, matched, gaps
 
 
