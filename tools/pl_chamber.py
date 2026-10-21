@@ -48,6 +48,54 @@ part-read is 'partial' and finished next run. The step runs after the
 questions. Not a same-day source as measured (the record of Thursday 8
 October was there on Sunday 11 October; the delay was not measured), so no
 live read.
+
+THE DAY'S RECORD AT ONCE (21 October 2026, branch pl-speeches-fast). A
+statement at a time read about one a second: the Mini's run of 21 October
+read 789 statements in its 600 seconds and stopped part-way through the
+third of six days. The API also serves each sitting day's whole
+stenographic record as ONE PDF (/proceedings/<n>/<date>/transcripts/pdf,
+the documented endpoint beside the statement list; 3.3 MB and 180 pages
+for 8 October, about ten seconds to fetch and ten to read with pypdf). So
+a day with work left is now read from that PDF: the statement list still
+says who spoke, in order, with their API member id, office and whether
+they spoke, and the PDF is cut at each speaker's heading as it prints it
+("Poseł Janusz Cichoń:", "Minister Finansów i Gospodarki / Andrzej
+Domański:", "Poseł Sprawozdawca Iwona Karolewska:"), found in the list's
+order. A statement runs to the next listed speaker's heading or the
+chair's ("Wicemarszałek Szymon Hołownia:", "Marszałek:"), whichever comes
+first, so the chair's words are never a member's. The page furniture (page
+numbers, "66. posiedzenie Sejmu w dniu ...", the running head) is cut and
+the typesetter's line-end hyphens are joined. Statements handed in for the
+record ('unspoken') are printed in the day's appendix ("Załącznik -- Teksty
+wystąpień niewygłoszonych") under "Poseł X" and their club, grouped under
+the agenda point ("-- punkt 31. porządku dziennego"); they are cut the
+same way, and the point's title printed above each group is cut off the
+statement before it.
+  The AGENDA POINT is the one thing the PDF does not print per statement,
+and the edition groups speeches by it, so it still comes from the
+statement's own HTML, exactly as before: that page is fetched for the
+first statement of the day and wherever the point may change (the running
+head changes, or the chair's words before the statement name a point of
+the agenda: "Przystępujemy do rozpatrzenia punktu ... porządku
+dziennego"), and every statement after it takes the same point. An
+appendix statement takes the point its group names, once a spoken
+statement has shown that number's title; else its own page is fetched.
+Measured on 8 October: 243 of 243 spoken statements found, 26 pages
+fetched for their points; the texts matched the statement pages word for
+word to 97 to 100% (the PDF prints en dashes and curly quotes the HTML
+does not). Measured live on 21 October 2026 from the laptop, on a fresh
+scratch store: the five sitting days since 30 September (6 to 9 and 20
+October), 1,546 statements, all of them read in 270 seconds (1,453 from
+the PDFs, 93 statement pages), 100 on our ground; the statement-by-statement
+route had read 789 in its 600 seconds on the Mini that morning. The
+matches agree with that route's on the days both read whole (18 on 8
+October, 4 on 9 October).
+  FALLBACK. Any statement the PDF does not yield (its heading not found in
+order, or nothing between it and the next one) is read the old way, its
+own HTML page, and so is the whole day when the PDF cannot be fetched or
+read (a [gap]-free log line: the statement route still answers). A day
+with fewer than PDF_MIN statements left reads them one at a time: the PDF
+costs more than a few pages.
 """
 
 from __future__ import annotations
@@ -63,6 +111,7 @@ import re  # noqa: E402
 
 from src import chamber_store as cs  # noqa: E402
 from src.http import FetchError  # noqa: E402
+from src.prov_fetch import Unreadable, pdf_text  # noqa: E402
 
 CC = "pl"
 FEED = "pl-chamber"
@@ -176,8 +225,10 @@ def parse_statement(page):
         t = _NOISE.sub(" ", _plain(p)).strip()
         if t:
             paras.append(" ".join(t.split()))
+    numbers = _plain(point.group(1) or point.group(3)) if point else ""
     return {"point": debate, "label": _plain(speaker.group(1)).rstrip(":") if speaker else None,
-            "text": "\n".join(paras)}
+            "text": "\n".join(paras),
+            "points": tuple(int(n) for n in re.findall(r"(\d+)\.", numbers))}
 
 
 def sitting_days(run):
@@ -210,6 +261,223 @@ def role_of(st):
     return role
 
 
+# --- the day's record at once (21 October 2026) --------------------------------------
+
+DAY_PDF_TIMEOUT = 180
+# Below this many statements left in a day, read them one at a time: the
+# PDF is about twenty seconds, a statement page under one.
+PDF_MIN = 25
+_PAGE_BREAK = "\n=====PAGE\n"
+_PAGE_NO = re.compile(r"^\s*\d{1,4}\s*$")
+_SITTING_LINE = re.compile(r"^\s*\d+\.\s+posiedzenie\s+Sejmu\s+w\s+dniu\s.*r\.\s*$")
+# The appendix's own running head, wherever pypdf puts it on the page.
+_APPENDIX_FURNITURE = re.compile(r"^\s*(?:Teksty wystąpień niewygłoszonych|Załącznik)\s*$")
+# The sitting's agenda, printed after the last day's appendix ("Porządek
+# dzienny / 66. posiedzenia Sejmu ..."): it and every page after it are cut.
+_AGENDA_ANNEX = re.compile(r"(?m)^Porządek dzienny\s*\n\s*\d+\.\s+posiedzenia\s+Sejmu")
+# The back cover ("TŁOCZONO Z POLECENIA MARSZAŁKA SEJMU ...").
+_COLOPHON = re.compile(r"(?m)^TŁOCZONO Z POLECENIA")
+# The chair: "Marszałek:", "Wicemarszałek Szymon Hołownia:", "Marszałek Senior X:".
+_CHAIR = re.compile(r"(?m)^(?:Wice)?[Mm]arszałek(?:\s+[^\n:.]{3,60})?:\s*$")
+# An appendix group: "– punkt 31. porządku dziennego", "– punkty 29. i 30. ...",
+# or the members' statements at the day's end ("Oświadczenia poselskie").
+_GROUP = re.compile(r"(?m)^(?:[–-]\s*punkty?\s+([\d.,\si]+?)\s*porządku\s+dziennego|"
+                    r"(Oświadczenia)\s+poselskie)\s*$")
+# The agenda point of the members' statements, which has no number.
+STATEMENTS_POINT = "Oświadczenia"
+_LINE_HYPHEN = re.compile(r"(\w) ?-\s*\n(?=[a-ząćęłńóśźż])")
+_LINE_COMPOUND = re.compile(r"-\s*\n(?=[A-ZĄĆĘŁŃÓŚŹŻ])")
+# What a statement's first appendix lines may be: the club and the kind of text.
+_CLUB = re.compile(r"^(?:\w+\s+)?(?:Klub|Koło)\b")
+
+
+def day_text(raw):
+    """The day's PDF as text, its pages joined by _PAGE_BREAK (Unreadable
+    when it is not a whole PDF)."""
+    return pdf_text(raw, joiner=_PAGE_BREAK)
+
+
+def _layout(text):
+    """(body, [(offset, running head)]): the day's text with the page
+    furniture cut, and where each page starts with the running head it
+    printed (None on a page without one)."""
+    body, heads = [], []
+    at = 0
+    for page in (text or "").split(_PAGE_BREAK):
+        if _AGENDA_ANNEX.search(page):
+            break
+        if _COLOPHON.search(page):
+            continue
+        lines = page.split("\n")
+        head, keep, skip = None, [], set()
+        for i, line in enumerate(lines):
+            if i in skip or _PAGE_NO.match(line) or _APPENDIX_FURNITURE.match(line):
+                continue
+            if _SITTING_LINE.match(line):
+                j = i + 1
+                while j < len(lines) and _PAGE_NO.match(lines[j]):
+                    j += 1
+                if j < len(lines) and lines[j].strip():
+                    head = lines[j].strip()
+                    skip.add(j)
+                continue
+            keep.append(line)
+        chunk = "\n".join(keep) + "\n"
+        heads.append((at, head))
+        body.append(chunk)
+        at += len(chunk)
+    return "".join(body), heads
+
+
+def _heading(st, appendix=False):
+    """The speaker's heading as the record prints it: office then name, on
+    one line or two, a rapporteur's office with "Sprawozdawca"; a colon in
+    the debate, none in the appendix."""
+    func = r"\s+".join(re.escape(w) for w in (st.get("function") or "").split())
+    name = r"\s+".join(re.escape(w) for w in (st.get("name") or "").split())
+    if not name:
+        return None
+    lead = func + r"\s+(?:Sprawozdawc[ay]\s+)?" if func else ""
+    return re.compile(r"(?m)^" + lead + name + (r"[ \t]*\n" if appendix else r"\s*:\s*$"))
+
+
+def _words(raw):
+    """A cut of the record as one line of words: line-end hyphens joined
+    ("po -\nsłowie", "Leśnic-\ntwa"), a compound's kept ("Gosek-\nPopiołek"),
+    the House's interjections cut as on the statement pages."""
+    t = _LINE_HYPHEN.sub(r"\1", raw or "")
+    t = _LINE_COMPOUND.sub("-", t)
+    t = " ".join(t.split())
+    return " ".join(_NOISE.sub(" ", t).split())
+
+
+def _group_key(m):
+    """An appendix group's key: its point numbers, or the members' statements."""
+    if m.group(2):
+        return (STATEMENTS_POINT,)
+    return tuple(int(n) for n in re.findall(r"\d+", m.group(1)))
+
+
+def _strip_club(raw):
+    """An appendix statement's first lines are its club, on one line or
+    more ("Klub Parlamentarny Koalicja Obywatelska – Plat-" / "forma
+    Obywatelska, Nowoczesna, Inicjatywa Polska," / "Zieloni"; "Koalicyjny
+    Klub Parlamentarny Lewicy (Nowa" / "Lewica, PPS, Unia Pracy)"), then
+    perhaps the kind of text on a line of its own ("Pytania"); the words
+    start after them."""
+    lines = raw.split("\n")
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    if not lines or not _CLUB.match(lines[0]):
+        return raw
+    club = lines.pop(0)
+    while lines and (club.rstrip().endswith(("-", "–", ",")) or club.count("(") > club.count(")")):
+        club += " " + lines.pop(0)
+    if lines and len(lines[0].split()) == 1:
+        lines.pop(0)
+    return "\n".join(lines)
+
+
+def _title_block_start(raw):
+    """Where the next group's printed title starts inside an appendix cut
+    (the lines before "– punkt N. porządku dziennego" that do not end a
+    sentence), else None."""
+    m = _GROUP.search(raw)
+    if not m:
+        return None
+    lines = raw[:m.start()].split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    at = m.start()
+    while lines:
+        line = lines[-1]
+        if line.rstrip().endswith((".", "?", "!", ")", "”", "\"", "…", ":", ";")):
+            break
+        at -= len(line) + 1
+        lines.pop()
+    return max(at, 0)
+
+
+def split_day(text, statements):
+    """{statement num: {'text', 'head', 'before', 'points'}} cut from the
+    day's record, for every listed statement the record yields. 'head' is
+    the page's running head where the statement starts, 'before' the words
+    between it and the statement before (the chair's, usually); 'points' is
+    the appendix group's point numbers (an unspoken statement), else ()."""
+    body, heads = _layout(text)
+
+    def head_at(pos):
+        last = None
+        for at, head in heads:
+            if at > pos:
+                break
+            last = head or last
+        return last
+
+    chairs = [m.start() for m in _CHAIR.finditer(body)]
+    numbered = [st for st in statements if st.get("num")]
+    spoken = [st for st in numbered if not st.get("unspoken")]
+    unspoken = [st for st in numbered if st.get("unspoken")]
+    out, located, cursor = {}, [], 0
+    for st in spoken:
+        rx = _heading(st)
+        m = rx.search(body, cursor) if rx else None
+        if m:
+            located.append((st, m.start(), m.end()))
+            cursor = m.end()
+    prev_end = 0
+    for k, (st, start, end) in enumerate(located):
+        stop = located[k + 1][1] if k + 1 < len(located) else len(body)
+        chair = next((c for c in chairs if c > end), None)
+        if chair is not None and chair < stop:
+            stop = chair
+        words = _words(body[end:stop])
+        if words:
+            out[st["num"]] = {"text": words, "head": head_at(start), "points": (),
+                              "before": " ".join(body[prev_end:start].split())}
+        prev_end = stop
+    # The appendix: after the day's last chair heading and last spoken
+    # statement. It is printed by agenda point, not in the list's order (8
+    # October 2026: the last listed, a correction of a vote, sits in the
+    # middle), so each speaker's k-th listed statement is their k-th
+    # heading there, and a statement runs to the next heading of anyone's.
+    # It opens with its first group's point line; a "Poseł X" line before
+    # that is the debate's footnote to an unspoken text, not the text.
+    cursor = max([cursor] + chairs)
+    groups = [(m.start(), _group_key(m)) for m in _GROUP.finditer(body, cursor)]
+    if groups:
+        cursor = groups[0][0]
+    seen, found = {}, []
+    for st in unspoken:
+        rx = _heading(st, appendix=True)
+        if rx is None:
+            continue
+        key = rx.pattern
+        hits = seen.setdefault(key, [(m.start(), m.end()) for m in rx.finditer(body, cursor)])
+        k = sum(1 for other, _s, _e in found if _heading(other, appendix=True).pattern == key)
+        if k < len(hits):
+            found.append((st, hits[k][0], hits[k][1]))
+    starts = sorted(start for _st, start, _end in found)
+    for st, start, end in found:
+        stop = next((x for x in starts if x > start), len(body))
+        raw = _strip_club(body[end:stop])
+        cut = _title_block_start(raw)
+        if cut is not None:
+            raw = raw[:cut]
+        words = _words(raw)
+        points = next((p for at, p in reversed(groups) if at < start), ())
+        if words:
+            out[st["num"]] = {"text": words, "head": None, "points": points, "before": ""}
+    return out
+
+
+def point_changes(seg, last_head):
+    """True where the agenda point may change before a spoken statement:
+    the running head differs from the statement before's, or the words
+    before it name a point of the agenda."""
+    return seg["head"] != last_head or "porządku dziennego" in (seg["before"] or "")
+
+
 def speeches(run):
     roster = members(run.conn)
     try:
@@ -236,32 +504,73 @@ def speeches(run):
                 continue
             run.gap("statement list {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
             continue
-        statements = [st for st in (listed or {}).get("statements") or [] if wanted(st)]
+        everyone = (listed or {}).get("statements") or []
+        statements = [st for st in everyone if wanted(st)]
         if not statements:
             # Listed before its record is published (Friday 9 October 2026 on
             # the Sunday after): not read, so the next run asks again.
             run.log("  [posiedzenie] {0}: no statements published yet".format(doc_id))
             continue
-        titles, matched, done, chars = {}, 0, 0, 0
+        left = [st for st in statements
+                if cs.read_state(run.conn, CC, "{0}#{1}".format(doc_id, st["num"]))[1] != "read"]
+        cut, from_pdf = {}, 0
+        if len(left) >= PDF_MIN:
+            try:
+                raw = run.client.get_bytes(base + "/pdf", FEED, "transcript-pdf-{0}-{1}".format(
+                    num, date), timeout=DAY_PDF_TIMEOUT)
+                cut = split_day(day_text(raw), everyone)
+            except (FetchError, Unreadable) as exc:
+                if not cs.not_found(exc):
+                    run.log("  [posiedzenie] {0}: the day's PDF not read ({1}); statement by "
+                            "statement".format(doc_id, str(exc)[:100]))
+        titles, matched, done, chars, pages = {}, 0, 0, 0, 0
+        point, by_number, last_head = None, {}, object()
         for st in statements:
             file_id = "{0}#{1}".format(doc_id, st["num"])
+            seg = cut.get(st["num"])
+            changes = seg is not None and not st.get("unspoken") and point_changes(seg, last_head)
+            if seg is not None and not st.get("unspoken"):
+                last_head = seg["head"]
             if cs.read_state(run.conn, CC, file_id)[1] == "read":
                 done += 1
+                if changes:
+                    point = None              # a later statement learns it again
                 continue
             if run.out_of_time("speeches", fetched):
                 break
             url = "{0}/{1}".format(base, st["num"])
-            try:
-                page = run.client.get_text(url, FEED, "transcript-{0}-{1}-{2}".format(
-                    num, date, st["num"]), timeout=STATEMENT_TIMEOUT)
-            except FetchError as exc:
-                if cs.not_found(exc):
+            debate = None
+            if seg is not None:
+                if st.get("unspoken"):
+                    named = {by_number.get(n) for n in seg["points"]}
+                    debate = named.pop() if len(named) == 1 and None not in named else None
+                elif not changes and point is not None:
+                    debate = point
+            source = None
+            if seg is not None and debate is not None:
+                got = {"text": seg["text"], "point": debate, "label": None}
+                from_pdf += 1
+                fetched += 1
+                source = "day-pdf"
+            else:
+                try:
+                    page = run.client.get_text(url, FEED, "transcript-{0}-{1}-{2}".format(
+                        num, date, st["num"]), timeout=STATEMENT_TIMEOUT)
+                except FetchError as exc:
+                    if cs.not_found(exc):
+                        continue
+                    run.gap("statement {0} unreadable: {1}".format(file_id, str(exc)[:80]))
                     continue
-                run.gap("statement {0} unreadable: {1}".format(file_id, str(exc)[:80]))
-                continue
-            fetched += 1
+                fetched += 1
+                pages += 1
+                got = parse_statement(page)
+                if got["point"]:
+                    for n in got.get("points") or ((STATEMENTS_POINT,) if got["point"] ==
+                                                   STATEMENTS_POINT else ()):
+                        by_number[n] = got["point"]
+                    if not st.get("unspoken"):
+                        point = got["point"]
             done += 1
-            got = parse_statement(page)
             chars += len(got["text"])
             debate = got["point"] or "(agenda point not printed)"
             if debate not in titles:
@@ -281,7 +590,7 @@ def speeches(run):
                             "text": got["text"], "url": url,
                             "title_areas": titles[debate].areas}, m)
             if not run.dry_run:
-                cs.mark_read(run.conn, CC, file_id, "speech-file", date, None, 1, hit,
+                cs.mark_read(run.conn, CC, file_id, "speech-file", date, source, 1, hit,
                              len(got["text"]), run.today)
         complete = done >= len(statements)
         prior = run.conn.execute("SELECT matched FROM pl_record_reads WHERE doc_id=?",
@@ -289,9 +598,10 @@ def speeches(run):
         run.read(doc_id, "speeches", date, None, len(statements),
                  matched + ((prior[0] or 0) if prior else 0), chars,
                  "read" if complete else "partial")
-        run.log("  [posiedzenie] {0}: {1} statement(s), {2} read this run, {3} on our ground{4}"
-                .format(doc_id, len(statements), done, matched,
-                        "" if complete else "; part-read, the rest next run"))
+        run.log("  [posiedzenie] {0}: {1} statement(s), {2} read this run ({3} from the day's "
+                "PDF, {4} statement page(s)), {5} on our ground{6}".format(
+                    doc_id, len(statements), from_pdf + pages, from_pdf, pages, matched,
+                    "" if complete else "; part-read, the rest next run"))
         if not complete and run.stopped:
             return
 
