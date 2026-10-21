@@ -125,6 +125,19 @@ reads file is passed): every row reads "awaiting sign-off", "words not read"
 or, for a group's vote (X5), "no drift named". Off by default; a country
 without speeches, or a call without the flag, renders exactly as before.
 
+THE EUROPEAN PARLIAMENT (21 October 2026, UK-parity package 12, branch
+eu-profiles): the EU was the only edition without profiles. Its Spec reads
+the MEP roster (eu_meps), each recorded roll-call position on our ground
+(eu_votes) with the automatic verdicts (vote_verdicts) and the group ON THE
+DAY from the EP's dated group memberships (member_service), the national
+party (the same record's dated national-party memberships), questions
+(eu_pqs), declared conflicts of interest (mi_interests 'eu-dci', the
+member's own words) and, through the Spec's new `placement` hook, the
+MEP's row of the EP's 5CA grid (briefs/eu-5ca.csv): "## 5CA placement"
+on the profile and a 5CA column on the index. A Spec's `members` and
+`extra` may now be a function of the store as well as SQL (the EU's
+sitting test reads the service rows when they are there).
+
 SPECS. One `Spec` per country below, each a few SQL statements over that
 country's own tables; adding a country is adding a Spec. Read-only on the
 store.
@@ -231,6 +244,7 @@ class Member:
     attendance: list = dataclasses.field(default_factory=list)   # src/attendance.py summary rows
     participation: Optional[dict] = None                         # derived plenary vote participation
     since_vote: list = dataclasses.field(default_factory=list)   # src/country_since_vote.py rows
+    placement: Optional[dict] = None    # the country's 5CA row (the EU's briefs/eu-5ca.csv)
 
 
 class Roster:
@@ -343,6 +357,7 @@ class Spec:
     position_words: Optional[dict] = None  # a source's position CODES, spelt out beside them
     party_line: Optional[Callable] = None  # fn(conn) -> fn(division, party) -> (bloc, orientation)
     listed_line: bool = False            # derive the party line from the as-listed party (DE)
+    placement: Optional[Callable] = None # fn(conn, roster) -> ({member_key: row}, meta) (EU 5CA)
 
 
 def sql_positions(sql):
@@ -651,6 +666,106 @@ def _ca_authored(conn, wl):
         url=lambda r: ca.bill_url(r["parliament"], r["session"], r["number"]))
 
 
+# The European Parliament (21 October 2026, UK-parity package 12, branch
+# eu-profiles): the EU was the only edition without member profiles. MEPs
+# are eu_meps (the EP open data's term-10 roster, with the country and the
+# current political group from tools/eu_meps_enrich.py); every recorded
+# position on a roll call on our ground (eu_votes) through the reader adapter
+# src/editions/eu.py. The roll call names no group, so the group shown is the
+# MEP's group ON THE DAY from the EP's dated group memberships
+# (src/member_service.py, source eu-ep-meps), else the current group, as
+# listed (X6). The national party is the EP's own dated NATIONAL_POLITICAL_
+# GROUP membership (the same record, since 21 October 2026). Sitting means
+# an open term-10 seat in that record; an MEP not read there yet is "not
+# known". The 5CA placement is the published grid's (briefs/eu-5ca.csv,
+# tools/make_eu_5ca.py), matched by name and country.
+
+def _has_table(conn, name):
+    return bool(_rows(conn, "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (name,)))
+
+
+def _eu_members(conn):
+    """key, name, group, chamber, country, sitting: sitting is True with an
+    open term-10 EP seat in the service rows, False with only closed ones,
+    None for an MEP the service source has not read."""
+    seats = {}
+    if _has_table(conn, "ms_periods"):
+        for key, end in _rows(conn, "SELECT member_key, end FROM ms_periods WHERE cc='eu' AND "
+                                    "chamber='EP' AND term='10'"):
+            seats[str(key)] = seats.get(str(key), False) or end is None
+    out = []
+    for r in _rows(conn, "SELECT person_id, name, group_label, country FROM eu_meps"):
+        out.append((r[0], r[1], r[2], "European Parliament", r[3], seats.get(str(r[0]))))
+    return out
+
+
+def _eu_extra(conn):
+    """The national party now (an open spell), from the EP's own record."""
+    if not _has_table(conn, "ms_party"):
+        return []
+    got = {}
+    for key, party, start in _rows(conn, "SELECT member_key, party, start FROM ms_party WHERE "
+                                         "cc='eu' AND kind='party' AND end IS NULL "
+                                         "ORDER BY start"):
+        got[str(key)] = party
+    return [(k, "National party", v) for k, v in sorted(got.items())]
+
+
+def _eu_questions(conn, wl):
+    """MEPs' written, priority and oral questions on our ground (eu_pqs,
+    keyed by the asker's EP person id), as the edition lists them: an
+    unwatched question the EU judge scored 0 is left out."""
+    from src.editions import eu
+    cols = {r[1] for r in _rows(conn, "PRAGMA table_info(eu_pqs)")}
+    score = "triage_score" if "triage_score" in cols else "NULL"
+    rows = _authored_rows(
+        conn, wl, "SELECT identifier AS key, date, title, areas, tier, asker, {0} AS score "
+                  "FROM eu_pqs WHERE asker IS NOT NULL".format(score),
+        ids=lambda r: [r["asker"]] if r["score"] != 0 or str(r["key"]) in wl else [],
+        role=lambda r: eu.PQ_KIND.get((r["key"] or "?")[:1], "Question").lower(),
+        url=lambda r: eu.PQ_PAGE.format(r["key"]))
+    return rows
+
+
+EU_5CA = os.path.join(ce.ROOT, "briefs", "eu-5ca.csv")
+
+
+def _eu_placement(conn, ros, path=None):
+    """({member key: {column, comments, automatic}}, {evidence, path}) from
+    the EP's 5CA grid (briefs/eu-5ca.csv), matched by the name and country
+    eu_meps gives (the grid is built from them): one row to one MEP, or
+    nothing. ({}, None) without the sheet."""
+    import csv
+    path = path or EU_5CA
+    if not os.path.exists(path):
+        return {}, None
+    by = {}
+    for key, name, country in _rows(conn, "SELECT person_id, name, country FROM eu_meps"):
+        k = (" ".join((name or "").split()), (country or "").strip())
+        by[k] = None if k in by else str(key)
+    csv.field_size_limit(1 << 24)
+    out, evidence = {}, None
+    with open(path, encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh)
+        evidence = next((f for f in reader.fieldnames or [] if f.startswith("Evidence")), None)
+        for r in reader:
+            who = " ".join((r.get("Decision-Maker") or "").split())
+            automatic = who.endswith("[AUTOMATIC]")
+            name = re.sub(r"\s*\[[A-Z]+\]$", "", who).strip()
+            key = by.get((name, (r.get("Country") or "").strip()))
+            if key and key in ros.by_key:
+                out[key] = {"column": (r.get("Column") or "").strip(),
+                            "comments": ce.clean(r.get("Comments")), "automatic": automatic}
+    signed = 0
+    if evidence:
+        body = evidence.split(":", 1)[-1]
+        body = re.sub(r";?\s*plus \d+ AUTOMATIC verdict\(s\), not signed off\s*$", "", body)
+        signed = len([x for x in re.split(r"\);\s*", body) if x.strip()])
+    auto = re.search(r"plus (\d+) AUTOMATIC", evidence or "")
+    return out, {"path": os.path.relpath(path, ce.ROOT), "signed": signed,
+                 "automatic": int(auto.group(1)) if auto else 0}
+
+
 AS_LISTED_ROSTER = "as listed on the member roster, not party at the vote, X6"
 
 SPECS = {
@@ -934,6 +1049,32 @@ SPECS = {
         party_note="The caucus the House of Commons prints for each member on the division "
                    "itself, and for senators the affiliation the Senate's vote page names: "
                    "party at the vote. Paired members place nobody."),
+    "eu": Spec(
+        "eu", _eu_members,
+        sql_positions("SELECT v.person_id, m.name, NULL, v.position FROM eu_votes v "
+                      "LEFT JOIN eu_meps m USING (person_id) WHERE v.vote_id = ?"),
+        basis="as_listed",
+        listed_label="the MEP's current political group, as listed, not party at the vote, X6",
+        extra=_eu_extra, questions=_eu_questions, placement=_eu_placement,
+        party_note="The European Parliament's roll calls record each MEP's vote but name no "
+                   "group. The political group shown at a vote is the MEP's group on that day, "
+                   "from the EP's own dated group memberships (open data); where those are not "
+                   "read yet, the current group, as listed, not the group at the vote (X6). "
+                   "The national party is the EP's own record of the party the MEP sits for. "
+                   "Positions are the EP's codes: favor, against, abstention.",
+        notes=("5CA placement: the EP's 5CA grid (briefs/eu-5ca.csv, tools/make_eu_5ca.py), "
+               "matched by name and country. A column comes from the roll calls on our ground "
+               "a named person signed off; an MEP who attended none is placed at + or - only "
+               "by AUTOMATIC verdicts from our settled positions, marked so, never ++ or --.",
+               "Declared conflicts of interest: the declarations of awareness of a conflict "
+               "of interest that MEPs make as rapporteur, shadow rapporteur, chair or "
+               "delegation officer (Code of Conduct, Article 3), the Member's own words, from "
+               "the EP Open Data API. The Declarations of private interests are only on "
+               "www.europarl.europa.eu, behind a bot check we do not work around: not read.",
+               "Committee seats: each MEP's current seats (member, substitute, chair, "
+               "vice-chair) from the EP's own record of the MEP (open data; src/member_service.py, "
+               "source eu-ep-committees), committees named by the EP's acronym and its English "
+               "name.")),
     "uy": Spec(
         "uy", "SELECT name, name, party, chamber, departamento, NULL FROM uy_members",
         None, basis="as_listed", listed_label="as listed on the member roster",
@@ -989,9 +1130,14 @@ def vote_items(conn, cc, today, config_dir=None):
     return [it for it in got if it["kind"] == "vote"]
 
 
+def _query(conn, q):
+    """A Spec's SQL, or its function of the store (the EU's)."""
+    return q(conn) if callable(q) else _rows(conn, q)
+
+
 def roster(conn, spec):
     out = []
-    for r in _rows(conn, spec.members):
+    for r in _query(conn, spec.members):
         if r[0] is None:
             continue
         cur = r[5]
@@ -1002,7 +1148,7 @@ def roster(conn, spec):
                           None if cur is None else bool(cur)))
     ros = Roster(out)
     if spec.extra:
-        for key, label, value, *_ in _rows(conn, spec.extra):
+        for key, label, value, *_ in _query(conn, spec.extra):
             m = ros.by_key.get(str(key))
             if m and ce.clean(value):
                 m.extra = m.extra + ((label, ce.clean(value)),)
@@ -1077,10 +1223,19 @@ def build(conn, cc, today, config_dir=None, since_vote=False):
             lst.sort(key=lambda v: (v["date"] or "", v["key"]), reverse=True)
         m.at_votes.sort(key=lambda p: (p[1] or "", p[0]))
     intel = attach_intel(conn, cc, ros, config_dir)
+    placement = None
+    if spec.placement:
+        rows, placement = spec.placement(conn, ros)
+        for key, row in rows.items():
+            ros.by_key[key].placement = row
+        if placement is not None:
+            placement["placed"] = len(rows)
     attendance = attach_attendance(conn, cc, ros, today)
     since = attach_since_vote(conn, cc, ros, config_dir) if since_vote else None
-    return {"cc": cc, "since_vote": since, "name": country_name(cc), "today": today, "spec": spec,
-            "intel": intel, "service": service, "attendance": attendance,
+    # 'the European Union' reads 'the the European Union edition' in the notes.
+    name = re.sub(r"^the\s+", "", country_name(cc))
+    return {"cc": cc, "since_vote": since, "name": name, "today": today, "spec": spec,
+            "intel": intel, "service": service, "attendance": attendance, "placement": placement,
             "members": ros.by_key, "votes": len(items), "unresolved": unresolved,
             "unmatched": unmatched,
             "attribution": attribution(conn, cc)}
@@ -1457,6 +1612,7 @@ def render_member(data, m, sample=False):
     out += ["- **{0}:** {1}".format(k, v) for k, v in ident]
     out.append("")
     out += render_service(data, m)
+    out += render_placement(data, m)
     if m.history or m.at_votes:
         out += ["## Party history", ""]
         for party, start, end, source in m.history:
@@ -1533,6 +1689,39 @@ def render_member(data, m, sample=False):
     if data.get("attribution"):
         out.append("- Source attribution: {0}.".format(data["attribution"].rstrip(".")))
     return "\n".join(out).rstrip() + "\n"
+
+
+FCA_WORDS = {"++": "with us, strongly", "+": "with us", "0": "not placed", "-": "against us",
+             "--": "against us, strongly"}
+
+
+def render_placement(data, m):
+    """'## 5CA placement' from the country's 5CA grid (the EU's
+    briefs/eu-5ca.csv): the column and the grid's own comment, verbatim;
+    an automatic placement says so. Nothing for a country without a grid."""
+    meta = data.get("placement")
+    if not meta:
+        return []
+    p = m.placement
+    out = ["## 5CA placement", ""]
+    if not p or not p.get("column"):
+        out += ["Not in the 5CA grid ({0}).".format(meta["path"]), ""]
+        return out
+    col = p["column"]
+    line = "**{0}** ({1})".format(md(col), FCA_WORDS.get(col, "as the grid gives it"))
+    if p.get("automatic"):
+        line += ": AUTOMATIC, placed by automatic verdicts from our settled positions only, " \
+                "not signed off"
+    elif col != "0":
+        line += ": from the roll calls on our ground a named person signed off"
+    out.append("- Column: " + line + ".")
+    if p.get("comments"):
+        out.append("- The grid's comment: " + md(p["comments"]).rstrip(".") + ".")
+    out += ["- From [the grid]({0}) over {1} signed reading(s){2}.".format(
+        "../../" + meta["path"], meta["signed"],
+        " and {0} AUTOMATIC verdict(s)".format(meta["automatic"]) if meta.get("automatic") else ""),
+        ""]
+    return out
 
 
 def full_note(runs):
@@ -1758,8 +1947,13 @@ def notes(data):
            "'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the "
            "position is DERIVED from the group's vote, never recorded per member), or the "
            "party-history source that covers the day.",
-           "No verdicts: which way a vote cut for our side is a signed judgement (5CA) that "
-           "this country does not have yet.",
+           ("Verdicts: a recorded Yes or No is marked with us or against us only where the "
+            "vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our "
+            "settled positions (src/vote_verdicts.py), which every line marks as automatic and "
+            "not signed off. A DERIVED (X5) position is never marked."
+            if any(v.get("with_us") for m in data["members"].values() for v in m.votes) else
+            "No verdicts: which way a vote cut for our side is a signed judgement (5CA) or an "
+            "automatic verdict from our settled positions, and no vote here has either yet."),
            "'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, "
            "in English, by rule from the vote's wording and the bill, by the free session judge, "
            "or as a person wrote it in config/vote-meanings-{0}.yaml (which wins); it is what "
@@ -1865,9 +2059,10 @@ def render_index(data, written, sample=False):
                    "exactly one member); they are not attributed.".format(data["unmatched"]))
     service = data.get("service") or {}
     since = bool(service.get("runs"))
+    fca = bool(data.get("placement"))
     out += ["", "| Member | Party | Chamber | Constituency or region | {0}Votes | Authored | "
-                "Questions |".format("Service | " if since else ""),
-            "|---|---|---|---|---|---|---|" + ("---|" if since else "")]
+                "Questions |{1}".format("Service | " if since else "", " 5CA |" if fca else ""),
+            "|---|---|---|---|---|---|---|" + ("---|" if since else "") + ("---|" if fca else "")]
     for m in members:
         name = "[{0}]({1})".format(md(m.name), written[m.key]) if m.key in written else md(m.name)
         cell = ""
@@ -1875,9 +2070,14 @@ def render_index(data, written, sample=False):
             from src import member_service as ms
             cell = (md(ms.short(data["cc"], m.service, service["covers"], data["today"],
                                 m.current) or "") if m.service is not None else "") + " | "
-        out.append("| {0} | {1} | {2} | {3} | {7}{4} | {5} | {6} |".format(
+        tail = ""
+        if fca:
+            p = m.placement or {}
+            tail = " {0}{1} |".format(md(p.get("column") or ""),
+                                      " (auto)" if p.get("automatic") else "")
+        out.append("| {0} | {1} | {2} | {3} | {7}{4} | {5} | {6} |{8}".format(
             name, md(m.party) or "", md(m.chamber) or "", md(m.region) or "",
-            len(m.votes) or "", len(m.authored) or "", len(m.questions) or "", cell))
+            len(m.votes) or "", len(m.authored) or "", len(m.questions) or "", cell, tail))
     out += [""] + render_rebels(data, written) + render_flagged(data, written)
     out += ["## Notes", ""] + ["- " + n for n in notes(data)]
     return "\n".join(out).rstrip() + "\n"

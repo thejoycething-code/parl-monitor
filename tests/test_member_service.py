@@ -499,6 +499,45 @@ class SeatDates(unittest.TestCase):
         self.assertIsNone(got["since"])                                   # left in 2024
         self.assertEqual(got["ended"], "2024-07-15")
 
+    def test_eu_national_parties_are_dated_party_spells(self):
+        reply = fixture("eu-mep-124831.json")
+        self.assertEqual(set(ms.ep_national_refs(reply)), {"org/5262", "org/4083", "org/5268"})
+        body = {"data": [{"id": "org/6878", "label": "LFI", "altLabel": {
+            "fr": "La France Insoumise", "it": "La France Insoumise", "de": "La France Insoumise"}}]}
+        self.assertEqual(ms.parse_ep_body(body), "La France Insoumise (LFI)")
+        self.assertEqual(ms.parse_ep_body({"data": [{"label": "PD", "altLabel": {
+            "en": "Democratic Party", "it": "Partito Democratico"}}]}), "Democratic Party (PD)")
+        self.assertEqual(ms.parse_ep_body({"data": [{"label": "Fidesz"}]}), "Fidesz")
+        groups = ms.parse_ep_groups(fixture("eu-ep-groups.json"))
+        # org/5268 is not named: its spell is left out, never shown as 'org/5268'.
+        periods, spells = ms.parse_ep_mep("124831", reply, groups,
+                                          {"org/5262": "Forza Italia (FI)", "org/4083": "Old (O)"})
+        party = [(s["party"], s["start"], s["end"]) for s in spells if s["kind"] == "party"]
+        self.assertEqual(sorted(party), [("Forza Italia (FI)", "2021-04-29", "2024-07-15"),
+                                         ("Old (O)", "2014-07-01", "2019-07-01")])
+        self.assertEqual(ms.party_on(spells, "2022-01-01", "party")["party"], "Forza Italia (FI)")
+        self.assertEqual(ms.party_on(spells, "2022-01-01")["party"], "PPE")   # the group
+        by_term = {p["term"]: p for p in periods}
+        self.assertEqual(by_term["9"]["party"], "Forza Italia (FI)")
+        self.assertEqual(by_term["8"]["party"], "Old (O)")
+        self.assertEqual(by_term["9"]["grp"], "NI / PPE")
+        # Without a name map the record reads as before: groups only.
+        _p, plain = ms.parse_ep_mep("124831", reply, groups)
+        self.assertFalse([s for s in plain if s["kind"] == "party"])
+
+    def test_eu_current_committee_seats(self):
+        reply = fixture("eu-mep-124831.json")
+        committees = {"org/6363": "FEMM", "org/6357": "LIBE", "org/3957": "XXXX"}
+        got = ms.parse_ep_committees("124831", reply, committees, "2023-06-01")
+        self.assertEqual(sorted((g["group_name"], g["group_key"]) for g in got),
+                         [("Civil Liberties, Justice and Home Affairs (LIBE)", "LIBE"),
+                          ("Women's Rights and Gender Equality (FEMM)", "FEMM")])
+        self.assertTrue(all(g["member_key"] == "124831" and g["kind"] == "committee" for g in got))
+        self.assertEqual(ms.parse_ep_committees("124831", reply, committees, TODAY), [])  # left
+        self.assertEqual(ms.parse_ep_committee_list({"data": [{"id": "org/31", "label": "DEVE"}]}),
+                         {"org/31": "DEVE"})
+        self.assertEqual(ms.committee_name("ZZZZ"), "ZZZZ")
+
     def test_croatia_seat_dates_from_the_member_page(self):
         self.assertEqual(ms.parse_hr_member("androvic-igor-11-saziv",
                                             self.read("hr-member-androvic-igor-11-saziv.html"), 11),

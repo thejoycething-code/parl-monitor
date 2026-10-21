@@ -58,6 +58,17 @@ carries each House Member's own entries from their latest annual report
 stored) and `fd_notice` the 5 U.S.C. 13107(c) notice the member view prints
 above them. Senators' reports are not read (the Senate's site requires
 accepting its terms every session).
+CAUCUSES AND COMMITTEES (21 October 2026, branch eu-profiles): `groups`
+carries each member's caucus officer seats (mi_groups source 'us-cmo': the
+Committee on House Administration's list of Congressional Member
+Organizations, which names each caucus's chairs and co-chairs, PR #321) and
+committee and subcommittee seats (source 'us-committees',
+congress-legislators), each flagged on our ground only by the caucus's or
+committee's NAME through the approved config/member-intel-groups.yaml
+(src/member_intel.flag; approved by Chris on 11 October 2026). A flag says
+the group works on our ground, never which side the member is on. The CMO
+list names officers only, never a caucus's ordinary members, and the page
+says so.
 """
 
 from __future__ import annotations
@@ -366,6 +377,7 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         "speeches": {pid: s for pid, s in speeches.items() if pid in index},
         "placements": out_place,
         "disclosures": member_disclosures(conn, index),
+        "groups": member_groups(conn, index),
         "service": member_service(conn, index, today),
         "fd_notice": FD_NOTICE,
         "readings": {"divisions_signed": signed,
@@ -427,4 +439,43 @@ def member_disclosures(conn, index):
                                            ": " + detail if detail else "")
         rec["items"].append([r["category"], " ".join((r["text"] or "").split())[:300],
                              detail[:200]])
+    return out
+
+
+GROUP_SOURCES = ("us-cmo", "us-committees")
+
+
+def member_groups(conn, index, config_path=None):
+    """{bioguide: {"caucus": [[name, role, flag]], "committees": [[name, role,
+    flag]]}} from mi_groups (cc 'us'): the caucus officer seats (source
+    'us-cmo') and the committee and subcommittee seats ('us-committees').
+    `flag` is [[areas], why] when config/member-intel-groups.yaml reads the
+    group's name as on our ground, else null. Flagged first, then by name.
+    {} without the table or rows."""
+    from src import member_intel as mi
+    try:
+        rows = conn.execute(
+            "SELECT member_key, source, group_name, role, group_type FROM mi_groups WHERE cc='us' "
+            "AND source IN ({0}) AND member_key IS NOT NULL".format(
+                ",".join("?" * len(GROUP_SOURCES))), GROUP_SOURCES).fetchall()
+    except Exception:
+        return {}
+    flags = mi.load_flags(config_path or mi.CONFIG)
+    out, seen = {}, set()
+    for key, source, name, role, _type in rows:
+        if key not in index or (key, source, name, role) in seen:
+            continue
+        seen.add((key, source, name, role))
+        f = mi.flag(flags, "us", name)
+        if f and not [a for a in f[0] if a not in HIDDEN_AREAS]:
+            f = None                      # migration only: hidden, as everywhere
+        if f:
+            f = ([a for a in f[0] if a not in HIDDEN_AREAS], f[1])
+        slot = "caucus" if source == "us-cmo" else "committees"
+        out.setdefault(key, {"caucus": [], "committees": []})[slot].append(
+            [" ".join((name or "").split()), " ".join((role or "").split()),
+             [list(f[0]), f[1]] if f else None])
+    for rec in out.values():
+        for lst in rec.values():
+            lst.sort(key=lambda g: (g[2] is None, g[0].lower(), g[1]))
     return out

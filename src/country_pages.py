@@ -80,6 +80,15 @@ the edition and the tracker that country_site writes):
                  big debates of the coming fortnight
                  (src/country_packs_auto.py), and their English staff
                  summary (summary.md) heads the page.
+  members/index.html, members/<file>.html
+                 the member profiles (src/member_profiles.py's
+                 profiles/<cc>/, written by the weekly) as pages: the index
+                 with every member, then one page per member with a record on
+                 our ground, links between them made the site's. Since 21
+                 October 2026, for the countries in PROFILE_PAGES: the
+                 European Parliament (its 720 sitting MEPs; the EU was the
+                 one edition without profiles). The sidebar links them as
+                 "Member profiles"; the search index gains a row per profile.
   archive/index.html, archive/<date>.html
                  every past edition (editions/<code>-monitor-<date>.md,
                  samples left out), as the UK's archive/; the edition page
@@ -1415,6 +1424,87 @@ def pack_page(code, folder, row):
     return parties.inject(brand.inject(page))
 
 
+# ---------------------------------------------------------------- member profiles
+
+# Member profiles on the staff site (21 October 2026, branch eu-profiles,
+# UK-parity package 12): profiles/<cc>/ (src/member_profiles.py, written by
+# each weekly) drawn as pages under /<code>/members/, the index first, and
+# linked from the country's sidebar ("Member profiles") only when they are
+# there. Switched on for the European Parliament, the edition built with
+# them; every other country's profiles are Markdown in the repository as
+# before (some 9,000 files: adding them to the deployed site is one entry in
+# PROFILE_PAGES each, once the deploy's size is agreed).
+PROFILES_DIR = os.path.join(ROOT, "profiles")
+PROFILE_PAGES = ("eu",)
+_MD_LINK = re.compile(r"\]\(([^)\s]+?)\.md(#[\w-]+)?\)")
+
+
+def profile_files(code, directory=None):
+    """[(cc, index path, [profile paths])] of the edition's real profiles: a
+    directory whose index says SAMPLE is left out, as is a country not in
+    PROFILE_PAGES."""
+    from src import country_site
+    directory = directory or PROFILES_DIR
+    out = []
+    for cc in country_site.members(code):
+        if cc not in PROFILE_PAGES:
+            continue
+        index = os.path.join(directory, cc, "index.md")
+        if not os.path.exists(index):
+            continue
+        with open(index, encoding="utf-8") as handle:
+            if "SAMPLE PROFILE" in handle.read(3000):
+                continue
+        files = sorted(p for p in glob.glob(os.path.join(directory, cc, "*.md"))
+                       if os.path.basename(p) != "index.md")
+        out.append((cc, index, files))
+    return out
+
+
+def profile_markdown(code, text, fca_page=None):
+    """A profile's Markdown with its links made the site's: another profile
+    ('x.md', 'index.md#notes') -> /<code>/members/x.html; the 5CA grid's CSV
+    -> the edition's 5CA sheets page, where it has one. The escapes the
+    Markdown keeps for GitHub (\\_, `code`) are dropped: the site's renderer
+    reads neither."""
+    base = "/{0}/members/".format(code)
+    text = _MD_LINK.sub(lambda m: "]({0}{1}.html{2})".format(
+        base, os.path.basename(m.group(1)), m.group(2) or ""), text)
+    grid = re.compile(r"\[([^\]]+)\]\((?:\.\./)+briefs/[\w.-]+\.csv\)")
+    text = grid.sub(lambda m: "[{0}]({1})".format(m.group(1), fca_page) if fca_page
+                    else m.group(1), text)
+    return text.replace("\\_", "_").replace("`", "")
+
+
+def profile_pages(code, directory=None, fca=None):
+    """{relative path: page} and search rows for the edition's member
+    profiles: /<code>/members/index.html and one page per profile. `fca` is
+    the 5CA sheets page the grid link goes to (this build's, else what is on
+    disk)."""
+    from src import country_site, partner
+    pages, search = {}, []
+    country = country_site.name_of(code)
+    fca = fca or country_site.fiveca_sheets_page(code)
+    for cc, index, files in profile_files(code, directory):
+        with open(index, encoding="utf-8") as handle:
+            md = profile_markdown(code, handle.read(), fca)
+        pages["{0}/members/index.html".format(code)] = partner.to_html(
+            md, "Member profiles - {0}".format(country))
+        for path in files:
+            with open(path, encoding="utf-8") as handle:
+                raw = handle.read()
+            name = next((ln[2:].strip() for ln in raw.splitlines() if ln.startswith("# ")),
+                        os.path.basename(path)[:-3])
+            rel = "{0}/members/{1}.html".format(code, os.path.basename(path)[:-3])
+            pages[rel] = partner.to_html(profile_markdown(code, raw, fca),
+                                         "{0} - {1} member profile".format(name, country))
+            party = re.search(r"^- \*\*Party:\*\* ([^;\n]+)", raw, re.M)
+            search.append({"k": "Member", "t": name.replace("\\_", "_"), "s": " · ".join(
+                x for x in ("Member profile", party.group(1).strip() if party else None) if x),
+                "u": "/" + rel})
+    return pages, search
+
+
 def country_name(code):
     from src import country_site
     return country_site.name_of(code)
@@ -1534,7 +1624,7 @@ def collected(conn, code, gathered, petitions_read, docs, secleg, questions):
 
 
 def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions_dir=None,
-          fiveca_dir=None, packs_dir=None, feed_dir=None, eu_5ca=None):
+          fiveca_dir=None, packs_dir=None, feed_dir=None, eu_5ca=None, profiles_dir=None):
     """Write the edition's reference pages under site_dir/<code>/. Returns
     {"files": [paths], "pages": {kind: count}, "gaps": [lines], "search": [rows]}."""
     from src import country_site, home_page, partner
@@ -1599,8 +1689,9 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     pages["issues"] = n_issue + 1
 
     # The 5CA.
-    n_fca = 0
+    n_fca, first_sheets = 0, None
     for ch in fiveca_sheets(code, labels, fiveca_dir, eu_path=eu_5ca, conn=conn):
+        first_sheets = first_sheets or "/{0}/5ca-sheets-{1}.html".format(code, ch["key"])
         for name, page in fiveca_pages(code, ch, today).items():
             files[os.path.join(base, name)] = page
             n_fca += 1
@@ -1628,6 +1719,13 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
                                                                     separators=(",", ":"))
     pages["debate today"] = 1 if feed is not None else 0
 
+    # Member profiles (21 October 2026): profiles/<cc>/ as pages, where on.
+    prof, prof_search = profile_pages(code, profiles_dir, first_sheets)
+    for rel, page in prof.items():
+        files[os.path.join(site_dir, rel)] = page
+    search += prof_search
+    pages["member profiles"] = len(prof)
+
     # The archive.
     eds = editions(code, editions_dir)
     arch = archive_pages(code, eds) if eds else {}
@@ -1652,5 +1750,5 @@ def clear(site_dir, code):
                     "debate-packs.html", "debate-today.json"):
         for p in glob.glob(os.path.join(base, pattern)):
             os.remove(p)
-    for sub in ("debate-packs", "archive"):
+    for sub in ("debate-packs", "archive", "members"):
         shutil.rmtree(os.path.join(base, sub), ignore_errors=True)
