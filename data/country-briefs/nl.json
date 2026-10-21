@@ -10,6 +10,17 @@
   "sha": "0aa18765cb0f5d0f7ee72920bd24021e2d5837f1884b51fb0c6e932781598a81",
   "title": "Antwoorden op vragen commissie inzake Maximumaantal kinderen per spermadonor volgens het CBO-advies (20486-42)"
  },
+ "nl-appreciatie-van-het-amendement-van-de-leden-fabe-2026p16137": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a8c364623a9ac21438ebfbf5cc9692e8c421aa9d7c579ee52eaf5987a058dfa1",
+  "generated": "2026-10-21",
+  "key": "2026P16137",
+  "ready": false,
+  "sha": "d056eef672b5758aa18ce7056f198478c2729d600d8c1a179034e7f9d51c1115",
+  "title": "Appreciatie van het amendement van de leden Faber en Diederik van Dijk over het schrappen van 'oogmerk' als bestanddeel van de delictsomschrijving van mensenhandel (Kamerstuk 36835-30)"
+ },
  "nl-igj-jaarrapportage-2025-wet-afbreking-zwangersch-2026p16709": {
   "changelog": [
    "2026-10-15 tools/country_briefs.py drafted every cell",
@@ -55,5 +66,16 @@
   "ready": false,
   "sha": "5798ac75c7db06cfe659498ddb35a809bcaf850d24fb51897353c3a17dfc0b29",
   "title": "Moties ingediend bij het tweeminutendebat Maximumaantal kinderen per spermadonor volgens het CBO-advies"
+ },
+ "nl-reactie-op-motie-van-de-leden-diederik-van-dijk-2026p16138": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2dd526200cac70cc8eefd90e3c38610d2efef3ae7685514b66deede197241e94",
+  "generated": "2026-10-21",
+  "key": "2026P16138",
+  "ready": false,
+  "sha": "b6b15fbf41708d31706ab917af5cb489d775540eab58d075d49add248a94cd3f",
+  "title": "Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind (Kamerstuk 36835-22)"
  }
 }

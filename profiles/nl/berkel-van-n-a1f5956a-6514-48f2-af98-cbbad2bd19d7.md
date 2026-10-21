@@ -1,6 +1,6 @@
 # Berkel van, N.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** D66; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `a1f5956a-6514-48f2-af98-cbbad2bd19d7`
@@ -18,6 +18,8 @@ Group spells, as the source dates them: D66 (12 November 2025 to 16 February 202
 Recorded positions (2): “Tegen” 1, “Voor” 1.
 DERIVED positions (30, from the group's vote, X5; not recorded per member): “Voor” 16, “Tegen” 14.
 By area (every vote): sex-based rights: “Voor” 3, “Tegen” 1; parental rights and education: “Tegen” 3, “Voor” 1; free speech and civil liberties: “Voor” 1; religious freedom: “Voor” 5, “Tegen” 2; marriage and family: “Voor” 2, “Tegen” 1; surrogacy and embryology: “Tegen” 7, “Voor” 5; prostitution and trafficking: “Tegen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +40,7 @@ The latest 20:
 | 18 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Dobbe over onderzoeken of volledige doorbetaling bij ouderschapsverlof een bijdrage levert aan het dichten van de loonklo…](https://www.tweedekamer.nl/zoeken?qry=2025Z22052) | marriage and family, tier 2 |
 | 18 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Podt en Hamstra over in het emancipatiebeleid expliciet aandacht hebben voor lhbti+-kinderen](https://www.tweedekamer.nl/zoeken?qry=2025Z22050) | sex-based rights, tier 2 |
 | 17 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Baarle over pleiten voor een EU-strategie tegen moslimhaat](https://www.tweedekamer.nl/zoeken?qry=2025Z22245) | religious freedom, tier 2 |
-| 16 Dec 2025 | Voor | D66 (at the vote) | [Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op…](https://www.tweedekamer.nl/zoeken?qry=2023Z15369) · **watched** · their vote meant: to pass 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Dec 2025 | Voor | D66 (at the vote) | [Voorstel van wet van de leden Paternotte en Bevers tot wijziging van de Embryowet in verband met de afschaffing van het tijdelijk verbod op…](https://www.tweedekamer.nl/zoeken?qry=2023Z15369) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) as a whole (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Dec 2025 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Bikker en Diederik van Dijk ter vervanging van nr. 15 over inwerkingtreding gelijktijdig met de Wijziging van de Em…](https://www.tweedekamer.nl/zoeken?qry=2025Z21451) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Dec 2025 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Stoffer en Ceder over het terugdringen van de inzet van jeugdbescherming bij complexe scheidingen](https://www.tweedekamer.nl/zoeken?qry=2025Z21244) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Dobbe over ervaringsdeskundigheid vaker inzetten bij maatregelen in de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2025Z21222) | parental rights and education, tier 2 |

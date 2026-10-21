@@ -1,6 +1,6 @@
 # Segers, G.J.M.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** ChristenUnie; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `1bdd5fcc-6231-4781-a4b6-413ae942af01`
@@ -13,22 +13,27 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: ChristenUnie (20 September 2012 to 24 January 2023).
 
-## Votes on our ground (186)
+## Votes on our ground (199)
 
 Recorded positions (5): “Tegen” 3, “Voor” 2.
-DERIVED positions (181, from the group's vote, X5; not recorded per member): “Voor” 112, “Tegen” 69.
-By area (every vote): abortion: “Voor” 24, “Tegen” 13; assisted dying: “Voor” 5, “Tegen” 1; gender medicine and children: “Tegen” 9; conversion practices: “Tegen” 1; sex-based rights: “Tegen” 15, “Voor” 5; parental rights and education: “Voor” 6, “Tegen” 5; free speech and civil liberties: “Voor” 16, “Tegen” 5; religious freedom: “Tegen” 13, “Voor” 12; marriage and family: “Voor” 31, “Tegen” 15; surrogacy and embryology: “Voor” 2, “Tegen” 1; prostitution and trafficking: “Voor” 14, “Tegen” 3; organ donation: “Voor” 2.
+DERIVED positions (194, from the group's vote, X5; not recorded per member): “Voor” 121, “Tegen” 73.
+By area (every vote): abortion: “Voor” 24, “Tegen” 14; assisted dying: “Voor” 5, “Tegen” 1; gender medicine and children: “Tegen” 9, “Voor” 1; conversion practices: “Tegen” 1; sex-based rights: “Tegen” 16, “Voor” 6; parental rights and education: “Voor” 8, “Tegen” 7; free speech and civil liberties: “Voor” 17, “Tegen” 7; religious freedom: “Voor” 14, “Tegen” 13; marriage and family: “Voor” 31, “Tegen” 15; surrogacy and embryology: “Voor” 2, “Tegen” 1; prostitution and trafficking: “Voor” 17, “Tegen” 3; organ donation: “Voor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Amendement van het lid Leijten over een evaluatie drie jaar na inwerkingtreding; on: Regels ter uitvoering van Verordening (EU) 2021/784 va…](https://www.tweedekamer.nl/zoeken?qry=2022Z26018) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Leijten over een evaluatie drie…”) on the text “["Regels ter uitvoering van Verordening (EU) 2021/784 van het Europees Parlement en de…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 22 Dec 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Amendement van het lid Leijten over het onder andere regelen dat er een beroepsmogelijkheid komt bij de Autoriteit bij een geschil over te…](https://www.tweedekamer.nl/zoeken?qry=2022Z26008) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 22 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van de leden Grinwis en Van Weyenberg over een meldpunt voor binnenlandse PEP's over onjuiste toepassing van de Wwft](https://www.tweedekamer.nl/zoeken?qry=2022Z17917) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Grinwis en Van Weyenberg over een meldpunt voor binnenlandse…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 20 Dec 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Raemakers over het stimuleren van aanbieders en gemeenten om professionals te scholen om lhbti+-sensitief te begeleiden](https://www.tweedekamer.nl/zoeken?qry=2022Z25229) | sex-based rights, tier 2 |
 | 20 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over te allen tijde met alle mogelijke middelen voorkomen dat de Europese digitale identiteit gekoppeld w…](https://www.tweedekamer.nl/zoeken?qry=2022Z25097) · their vote meant: to adopt the motion “Motie: Motie van het lid Van Houwelingen over te allen tijde met alle mogelijke middelen…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Dec 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Van Nispen over het afzien van hoger beroep en cassatie in zaken tegen geadopteerden die door de rechter na een lange sle…](https://www.tweedekamer.nl/zoeken?qry=2022Z24326) · bill's areas | marriage and family, tier 2 |
 | 8 Dec 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Beertema over uitspreken dat seksuele opvoeding nadrukkelijk een taak is van ouders en niet van overheid of school](https://www.tweedekamer.nl/zoeken?qry=2022Z24088) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 8 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Bisschop over het thema prostitutie opnemen in de Emancipatienota en de voortgangsrapportages](https://www.tweedekamer.nl/zoeken?qry=2022Z24084) · their vote meant: to adopt the motion “Motie: Motie van het lid Bisschop over het thema prostitutie opnemen in de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 8 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Amendement van het lid Bikker c.s. ter vervanging van nr. 47 over extra middelen voor het Team Bestrijding Kinderporno en Kindersekstoerism…](https://www.tweedekamer.nl/zoeken?qry=2022Z22286) | prostitution and trafficking, tier 2 |
+| 8 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Amendement van het lid Bikker c.s. ter vervanging van nr. 47 over extra middelen voor het Team Bestrijding Kinderporno en Kindersekstoerism…](https://www.tweedekamer.nl/zoeken?qry=2022Z22286) · their vote meant: to adopt amendment 47 to the text “["Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI)…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 8 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Amendement van het lid Hammelburg c.s. over extra ondersteuning van LHBTIQ+-organisaties in de regio Oost-, Centraal Europa en de Kaukasus;…](https://www.tweedekamer.nl/zoeken?qry=2022Z20693) | sex-based rights, tier 2 |
 | 8 Dec 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Amendement van het lid Van Baarle over een nationaal onderzoek inzake moslimdiscriminatie; on: Vaststelling van de begrotingsstaten van het…](https://www.tweedekamer.nl/zoeken?qry=2022Z19410) | religious freedom, tier 2 |
 | 6 Dec 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Van der Plas over onderzoeken of de loondoorbetaling tijdens ouderschapsverlof verhoogd kan worden naar 100%](https://www.tweedekamer.nl/zoeken?qry=2022Z23846) | marriage and family, tier 2 |
@@ -40,11 +45,8 @@ The latest 20:
 | 29 Nov 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van de leden Ceder en Dekker-Abdulaziz over een wettelijke borging en volledige uitwerking van de Code voor Kinderrechten](https://www.tweedekamer.nl/zoeken?qry=2022Z21959) | parental rights and education, tier 2 |
 | 22 Nov 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Sylvana Simons over sekswerk beschouwen en beschermen als volwaardige branche en de arbeidsgerelateerde aspecten onderbre…](https://www.tweedekamer.nl/zoeken?qry=2022Z22397) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 22 Nov 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Sylvana Simons over de naleving van het demonstratierecht jaarlijks laten toetsen door onafhankelijke mensenrechtenorgani…](https://www.tweedekamer.nl/zoeken?qry=2022Z22395) | free speech and civil liberties, tier 2 |
-| 22 Nov 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Michon-Derkzen over onderzoeken of de Wet openbare manifestaties voldoende aansluit bij de verantwoordelijkheid van burge…](https://www.tweedekamer.nl/zoeken?qry=2022Z22344) | free speech and civil liberties, tier 2 |
-| 10 Nov 2022 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Gewijzigd amendement van het lid Maatoug c.s. ter vervanging van nr. 11 over het schrappen van de voorgenomen verruiming van het lage-inkom…](https://www.tweedekamer.nl/zoeken?qry=2022Z21608) · bill's areas | marriage and family, tier 2 |
-| 10 Nov 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Tony van Dijck ter vervanging van nr. 9 over het behouden van de IOAOW; on: Wijziging van de Wet op…](https://www.tweedekamer.nl/zoeken?qry=2022Z21512) · bill's areas | marriage and family, tier 2 |
 
-166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (14)
 

@@ -1,6 +1,6 @@
 # Korte de, M.C.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** NSC; latest seen in the member list (the group used for derived positions)
 - **Source id:** `75775cb1-c9a7-484d-aaa1-cd7acf3e41d9`
@@ -9,11 +9,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 - Not in the service source read (nl-fractiezetels, 19 October 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
 
-## Votes on our ground (278)
+## Votes on our ground (286)
 
-Recorded positions (4): “Tegen” 3, “Voor” 1.
-DERIVED positions (274, from the group's vote, X5; not recorded per member): “Voor” 180, “Tegen” 94.
-By area (every vote): abortion: “Tegen” 14, “Voor” 13; assisted dying: “Voor” 22, “Tegen” 5; gender medicine and children: “Voor” 6, “Tegen” 4; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 31, “Tegen” 16; parental rights and education: “Voor” 15, “Tegen” 7; free speech and civil liberties: “Voor” 25, “Tegen” 15; religious freedom: “Voor” 19, “Tegen” 13; marriage and family: “Voor” 10, “Tegen” 8; surrogacy and embryology: “Tegen” 3, “Voor” 3; prostitution and trafficking: “Voor” 42, “Tegen” 17; organ donation: “Voor” 7.
+Recorded positions (5): “Tegen” 4, “Voor” 1.
+DERIVED positions (281, from the group's vote, X5; not recorded per member): “Voor” 184, “Tegen” 97.
+By area (every vote): abortion: “Tegen” 14, “Voor” 13; assisted dying: “Voor” 22, “Tegen” 5; gender medicine and children: “Voor” 6, “Tegen” 4; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 31, “Tegen” 17; parental rights and education: “Voor” 15, “Tegen” 7; free speech and civil liberties: “Voor” 26, “Tegen” 16; religious freedom: “Voor” 19, “Tegen” 13; marriage and family: “Voor” 10, “Tegen” 9; surrogacy and embryology: “Tegen” 3, “Voor” 3; prostitution and trafficking: “Voor” 45, “Tegen” 19; organ donation: “Voor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +42,7 @@ The latest 20:
 | 30 Sep 2025 | Voor (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Wijen-Nass over een aanzienlijk hogere strafmaat voor huwelijken onder dwang](https://www.tweedekamer.nl/zoeken?qry=2025Z17521) | sex-based rights, marriage and family, tier 2 |
 | 30 Sep 2025 | Tegen (DERIVED) | NSC (group's vote, X5) | [Motie van het lid Van Meijeren over onderzoeken welke motieven ten grondslag liggen aan moord- en doodslagzaken in Nederland](https://www.tweedekamer.nl/zoeken?qry=2025Z17520) · bill's areas | sex-based rights, tier 2 |
 
-258 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+266 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

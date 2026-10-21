@@ -1,6 +1,6 @@
 # Neef de, D.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `2b223ce1-e251-462b-a5fc-971c92bbf37c`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (31 March 2021 to 5 September 2022).
 
-## Votes on our ground (121)
+## Votes on our ground (127)
 
 Recorded positions (5): “Niet deelgenomen” 3, “Voor” 2.
-DERIVED positions (116, from the group's vote, X5; not recorded per member): “Voor” 60, “Tegen” 56.
-By area (every vote): abortion: “Tegen” 11, “Voor” 10, “Niet deelgenomen” 3; assisted dying: “Voor” 3, “Tegen” 2; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 4; parental rights and education: “Voor” 4, “Tegen” 3; free speech and civil liberties: “Voor” 9, “Tegen” 6; religious freedom: “Tegen” 9, “Voor” 5; marriage and family: “Voor” 15, “Tegen” 14; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 8, “Tegen” 5; organ donation: “Tegen” 1.
+DERIVED positions (122, from the group's vote, X5; not recorded per member): “Voor” 64, “Tegen” 58.
+By area (every vote): abortion: “Tegen” 11, “Voor” 11, “Niet deelgenomen” 3; assisted dying: “Voor” 3, “Tegen” 2; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 5; parental rights and education: “Voor” 5, “Tegen” 4; free speech and civil liberties: “Voor” 9, “Tegen” 7; religious freedom: “Tegen” 9, “Voor” 6; marriage and family: “Voor” 15, “Tegen” 14; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 10, “Tegen” 5; organ donation: “Tegen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,14 +39,14 @@ The latest 20:
 | 7 Jun 2022 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Van Baarle en Azarkan over een extern onderzoek naar het heimelijk onderzoeken van moskeeën](https://www.tweedekamer.nl/zoeken?qry=2022Z11097) | religious freedom, tier 2 |
 | 2 Jun 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Ceder en Dekker-Abdulaziz over de inzet voor het voorstel voor een raamwerk voor een Europese Digitale identiteit](https://www.tweedekamer.nl/zoeken?qry=2022Z11047) · their vote meant: to adopt the motion “Motie: Motie van de leden Ceder en Dekker-Abdulaziz over de inzet voor het voorstel voor…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 17 May 2022 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Van Haga en Smolders over afschuw uitspreken over het verbod voor moeders om op sociale media foto's van hun verdwenen k…](https://www.tweedekamer.nl/zoeken?qry=2022Z09299) | parental rights and education, tier 2 |
+| 19 Apr 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Kuik en Bikker over de aangiftebereidheid onder minderjarigen vergroten](https://www.tweedekamer.nl/zoeken?qry=2022Z07608) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Kuik en Bikker over de aangiftebereidheid onder minderjarigen…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 15 Mar 2022 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigd amendement van het lid Palland ter vervanging van nr. 16 over de medicamenteuze afbreking van de zwangerschap via de huisarts bij…](https://www.tweedekamer.nl/zoeken?qry=2022Z04847) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 15 Mar 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van de leden Stoffer en Bikker over overleg met de IGJ over toezicht op en handhaving van het verbod op het (online) verko…](https://www.tweedekamer.nl/zoeken?qry=2022Z04840) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van de leden Stoffer en Bikker over overleg met de IGJ over…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 15 Mar 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van het lid Hijink over de (financiële) effecten van het initiatiefwetsvoorstel op de abortusklinieken goed monitoren (t.v…](https://www.tweedekamer.nl/zoeken?qry=2022Z04831) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Hijink over de (financiële) effecten van het…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 15 Mar 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Stoffer en Ceder over zich maximaal inspannen voor veilige humanitaire corridors naar het westen](https://www.tweedekamer.nl/zoeken?qry=2022Z04592) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Stoffer en Ceder over zich maximaal inspannen voor veilige…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 15 Mar 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Palland ter vervanging van nr. 15 over een zevenjaarlijkse evaluatie van de Wet afbreking zwangersch…](https://www.tweedekamer.nl/zoeken?qry=2022Z04552) · their vote meant: to adopt amendment 15 to the text “["Voorstel van wet van de leden Ellemeet, Ploumen, Paternotte en Van Wijngaarden tot…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 15 Mar 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Palland en Bikker over bezien hoe het aantal herhaalabortussen kan worden verminderd](https://www.tweedekamer.nl/zoeken?qry=2022Z04532) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Palland en Bikker over bezien hoe het aantal herhaalabortussen…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 15 Mar 2022 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Westerveld c.s. over de begrotingssystematiek voor de subsidieregeling abortusklinieken tot de volgende wetsevaluatie nie…](https://www.tweedekamer.nl/zoeken?qry=2022Z04522) · their vote meant: to adopt the motion “Motie: Motie van het lid Westerveld c.s. over de begrotingssystematiek voor de…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
-101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

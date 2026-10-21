@@ -1,6 +1,6 @@
 # Ranjith Clemminck
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** JA21; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `cf6c0969-6741-4130-bd75-ee65ad71ad1d`
@@ -17,6 +17,8 @@ Group spells, as the source dates them: JA21 (12 November 2025 to now).
 Recorded positions (9): “Tegen” 5, “Voor” 3, “Niet deelgenomen” 1.
 DERIVED positions (171, from the group's vote, X5; not recorded per member): “Voor” 106, “Tegen” 65.
 By area (every vote): abortion: “Tegen” 5; assisted dying: “Voor” 3; gender medicine and children: “Tegen” 2; sex-based rights: “Voor” 10, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Tegen” 16, “Voor” 12; free speech and civil liberties: “Voor” 21, “Tegen” 8; religious freedom: “Tegen” 20, “Voor” 13; marriage and family: “Voor” 13, “Tegen” 3; surrogacy and embryology: “Voor” 17, “Tegen” 10; prostitution and trafficking: “Voor” 25, “Tegen” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 7, against it 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 1, against us 6 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

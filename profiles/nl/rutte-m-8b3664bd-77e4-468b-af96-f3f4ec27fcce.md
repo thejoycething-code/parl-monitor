@@ -1,6 +1,6 @@
 # Rutte, M.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `8b3664bd-77e4-468b-af96-f3f4ec27fcce`
@@ -13,11 +13,11 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (30 January 2003 to 26 May 2003); VVD (28 June 2006 to 13 October 2010); VVD (20 September 2012 to 4 November 2012); VVD (23 March 2017 to 23 October 2017); VVD (31 March 2021 to 9 January 2022).
 
-## Votes on our ground (87)
+## Votes on our ground (90)
 
 Recorded positions (1): “Niet deelgenomen” 1.
-DERIVED positions (86, from the group's vote, X5; not recorded per member): “Voor” 44, “Tegen” 42.
-By area (every vote): abortion: “Tegen” 5, “Voor” 1; assisted dying: “Voor” 3, “Tegen” 2; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 7, “Tegen” 4; parental rights and education: “Tegen” 1, “Voor” 1; free speech and civil liberties: “Voor” 7, “Tegen” 3; religious freedom: “Tegen” 7, “Voor” 5; marriage and family: “Tegen” 13, “Voor” 12, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 8, “Tegen” 5; organ donation: “Tegen” 1.
+DERIVED positions (89, from the group's vote, X5; not recorded per member): “Voor” 46, “Tegen” 43.
+By area (every vote): abortion: “Tegen” 5, “Voor” 2; assisted dying: “Voor” 3, “Tegen” 2; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 7, “Tegen” 5; parental rights and education: “Tegen” 2, “Voor” 2; free speech and civil liberties: “Voor” 7, “Tegen” 3; religious freedom: “Tegen” 7, “Voor” 6; marriage and family: “Tegen” 13, “Voor” 12, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 8, “Tegen” 5; organ donation: “Tegen” 1.
 
 The latest 20:
 
@@ -35,16 +35,16 @@ The latest 20:
 | 7 Dec 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Palland en Ceder over onderzoeken ten behoeve van een nieuwe nota Gezinsbeleid](https://www.tweedekamer.nl/zoeken?qry=2021Z22348) · their vote meant: to adopt the motion “Motie: Motie van de leden Palland en Ceder over onderzoeken ten behoeve van een nieuwe…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 7 Dec 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Beukering-Huijbregts c.s. over het toetsen op de verblijfsstatus van het kind bij toekenning van het kindgebonden bud…](https://www.tweedekamer.nl/zoeken?qry=2021Z22344) | marriage and family, tier 2 |
 | 7 Dec 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Kwint en Kuiken over het aantal uithuisplaatsingen verminderen door betere jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2021Z21917) | parental rights and education, tier 2 |
+| 7 Dec 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Ceder c.s. over middelen voor het beschermen en ondersteunen van slachtoffers van religieuze vervolging; on: Vastste…](https://www.tweedekamer.nl/zoeken?qry=2021Z20760) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Ceder c.s. over middelen voor het…”) on the text “["Vaststelling van de begrotingsstaat van het Ministerie van Buitenlandse Zaken (V) voor…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 7 Dec 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van de leden Tellegen en Paulusma ter vervanging van nr. 39 over middelen voor palliatieve zorg; on: Vaststelling van de begroti…](https://www.tweedekamer.nl/zoeken?qry=2021Z18857) | assisted dying, tier 2 |
-| 7 Dec 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van de leden Simons en Gündoğan over middelen voor genderzorg; on: Vaststelling van de begrotingsstaten van het Ministerie van V…](https://www.tweedekamer.nl/zoeken?qry=2021Z18766) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
+| 7 Dec 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van de leden Simons en Gündoğan over middelen voor genderzorg; on: Vaststelling van de begrotingsstaten van het Ministerie van V…](https://www.tweedekamer.nl/zoeken?qry=2021Z18766) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
 | 7 Dec 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigd amendement van het lid Ellemeet ter vervanging van nr. 18 over middelen voor scholing, onderzoek en ondersteuning omtrent euthana…](https://www.tweedekamer.nl/zoeken?qry=2021Z18763) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Dec 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Ellemeet c.s. over middelen voor het kosteloos ter beschikking stellen van anticonceptie; on: Vaststelling van de be…](https://www.tweedekamer.nl/zoeken?qry=2021Z16766) | abortion, tier 2 |
-| 30 Nov 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Koekkoek c.s. over het instellen van lhbti-units in azc's](https://www.tweedekamer.nl/zoeken?qry=2021Z21651) | sex-based rights, tier 2 |
+| 30 Nov 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Koekkoek c.s. over het instellen van lhbti-units in azc's](https://www.tweedekamer.nl/zoeken?qry=2021Z21651) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 30 Nov 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Van Nispen en Van der Staaij over geen beroep doen op verjaringstermijnen bij rechtszaken rond binnenlandse adopties](https://www.tweedekamer.nl/zoeken?qry=2021Z21620) | marriage and family, tier 2 |
 | 30 Nov 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van het lid Ceder over een gezamenlijke bestrijding van mensenhandel in het Caribisch deel van het Koninkrijk (t.v.v. 3592…](https://www.tweedekamer.nl/zoeken?qry=2021Z21560) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Ceder over een gezamenlijke bestrijding van…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 30 Nov 2021 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Stoffer over geen drang en dwang bij abortussen die door Nederland gefinancierd worden](https://www.tweedekamer.nl/zoeken?qry=2021Z21545) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

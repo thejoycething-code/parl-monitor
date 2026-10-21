@@ -1,6 +1,6 @@
 # Groot de, T.C. (Tjeerd)
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** D66; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `762e0f40-f100-4896-85a2-b1d8818fae41`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (23 March 2017 to 30 March 2021); D66 (1 April 2021 to 5 December 2023); D66 (12 December 2023 to 28 March 2024).
 
-## Votes on our ground (298)
+## Votes on our ground (317)
 
 Recorded positions (7): “Tegen” 4, “Voor” 3.
-DERIVED positions (291, from the group's vote, X5; not recorded per member): “Voor” 166, “Tegen” 125.
-By area (every vote): abortion: “Tegen” 23, “Voor” 23; assisted dying: “Tegen” 5, “Voor” 5; gender medicine and children: “Voor” 8, “Tegen” 7; conversion practices: “Voor” 1; sex-based rights: “Voor” 22, “Tegen” 5; parental rights and education: “Voor” 19, “Tegen” 12; free speech and civil liberties: “Tegen” 24, “Voor” 15; religious freedom: “Voor” 16, “Tegen” 12; marriage and family: “Voor” 31, “Tegen” 23; surrogacy and embryology: “Voor” 10, “Tegen” 4; prostitution and trafficking: “Voor” 29, “Tegen” 18; organ donation: “Tegen” 1, “Voor” 1.
+DERIVED positions (310, from the group's vote, X5; not recorded per member): “Voor” 182, “Tegen” 128.
+By area (every vote): abortion: “Voor” 24, “Tegen” 23; assisted dying: “Tegen” 5, “Voor” 5; gender medicine and children: “Voor” 9, “Tegen” 7; conversion practices: “Voor” 1; sex-based rights: “Voor” 23, “Tegen” 7; parental rights and education: “Voor” 23, “Tegen” 13; free speech and civil liberties: “Tegen” 26, “Voor” 20; religious freedom: “Voor” 18, “Tegen” 12; marriage and family: “Voor” 31, “Tegen” 23; surrogacy and embryology: “Voor” 10, “Tegen” 4; prostitution and trafficking: “Voor” 33, “Tegen” 18; organ donation: “Tegen” 1, “Voor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,19 +34,19 @@ The latest 20:
 | 19 Mar 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Synhaeve over de mogelijkheid van fysieke centra voor seksueel geweld verkennen naar voorbeeld van België](https://www.tweedekamer.nl/zoeken?qry=2024Z04089) · bill's areas | prostitution and trafficking, tier 2 |
 | 19 Mar 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Omtzigt en Mutluer over bij de herziening van de Wiv voorstellen dat de CTIVD functioneel toezicht houdt op alle activit…](https://www.tweedekamer.nl/zoeken?qry=2024Z01005) | free speech and civil liberties, tier 2 |
 | 27 Feb 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Hertzberger over een onderzoek naar de fysieke en mentale gezondheidsuitkomsten na behandeling met de "Dutch protocol"-me…](https://www.tweedekamer.nl/zoeken?qry=2024Z02611) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
-| 27 Feb 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Diederik van Dijk en Bikker over bij de doorontwikkeling van het kwaliteitskader nadrukkelijk rekenschap geven van de te…](https://www.tweedekamer.nl/zoeken?qry=2024Z02609) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
+| 27 Feb 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Diederik van Dijk en Bikker over bij de doorontwikkeling van het kwaliteitskader nadrukkelijk rekenschap geven van de te…](https://www.tweedekamer.nl/zoeken?qry=2024Z02609) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
 | 27 Feb 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Diederik van Dijk en Bikker over nauwe betrokkenheid van zorgverzekeraars bij de herziening van de kwaliteitsstandaard T…](https://www.tweedekamer.nl/zoeken?qry=2024Z02608) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
 | 27 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Tielen over bredere zorgprotocollen voor transgenderzorg aan jongeren](https://www.tweedekamer.nl/zoeken?qry=2024Z02607) · their vote meant: to adopt the motion “Motie: Motie van het lid Tielen over bredere zorgprotocollen voor transgenderzorg aan…” (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
 | 15 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Dobbe en Hirsch ter vervanging van nr. 13 over structureel extra middelen voor vrouwenrechten en gendergelijkheid;…](https://www.tweedekamer.nl/zoeken?qry=2024Z02432) | sex-based rights, tier 2 |
 | 15 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van het lid Bikker over extra middelen voor de aanpak Samen tegen mensenhandel; on: Vaststelling van de begrotingsstaten van het…](https://www.tweedekamer.nl/zoeken?qry=2024Z01887) · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Bikker over extra middelen voor de…”) on the text “["Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI)…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Ellian en Wilders over vanaf 2025 het budget van de DJI structureel met 2 miljoen euro verhogen voor de verbouwing van d…](https://www.tweedekamer.nl/zoeken?qry=2024Z02107) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Ellian en Wilders over vanaf 2025 het budget van de DJI…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 13 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Nordkamp c.s. over een onderzoek naar versterking van de stabiliteit en weerbaarheid van de samenleving en de bestrijding…](https://www.tweedekamer.nl/zoeken?qry=2024Z01965) | free speech and civil liberties, tier 2 |
 | 6 Feb 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Ram over stoppen met het beleid van SDG 5-doel gendergelijkheid in combinatie- en ontwikkelingslanden](https://www.tweedekamer.nl/zoeken?qry=2024Z01534) | sex-based rights, tier 2 |
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Diederik van Dijk en Bikker over redenen voor een abortus of een abortusverzoek registreren en deze informatie jaarlijks…](https://www.tweedekamer.nl/zoeken?qry=2024Z01175) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over een advies van de Gezondheidsraad over in hoeverre de huidige benadering van genderbevestigende be…](https://www.tweedekamer.nl/zoeken?qry=2024Z01174) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bikker c.s. over een onafhankelijk onderzoek naar de oorzaken van de absolute en relatieve stijging van het aantal euthan…](https://www.tweedekamer.nl/zoeken?qry=2024Z01156) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 Dec 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Mutluer c.s. over met betrokken gemeenten en de VNG overleggen op welke wijze de continuering van het Eindhovense inlooph…](https://www.tweedekamer.nl/zoeken?qry=2023Z20874) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Mutluer c.s. over met betrokken gemeenten en de VNG overleggen…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
-278 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

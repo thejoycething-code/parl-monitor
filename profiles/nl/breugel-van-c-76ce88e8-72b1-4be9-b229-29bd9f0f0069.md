@@ -1,6 +1,6 @@
 # Breugel van, C.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** D66; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `76ce88e8-72b1-4be9-b229-29bd9f0f0069`
@@ -13,10 +13,10 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (25 October 2023 to 5 December 2023).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-DERIVED positions (12, from the group's vote, X5; not recorded per member): “Tegen” 7, “Voor” 5.
-By area (every vote): abortion: “Tegen” 4; assisted dying: “Tegen” 2, “Voor” 1; parental rights and education: “Voor” 3; marriage and family: “Tegen” 1, “Voor” 1.
+DERIVED positions (13, from the group's vote, X5; not recorded per member): “Tegen” 7, “Voor” 6.
+By area (every vote): abortion: “Tegen” 4; assisted dying: “Tegen” 2, “Voor” 1; parental rights and education: “Voor” 4; marriage and family: “Tegen” 1, “Voor” 1.
 
 Every vote:
 
@@ -30,6 +30,7 @@ Every vote:
 | 26 Oct 2023 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over ook gedetailleerde informatie verschaffen over de uitvoering van een abortus](https://www.tweedekamer.nl/zoeken?qry=2023Z18417) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Oct 2023 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over ook voorlichting geven over de mogelijke psychologische en emotionele gevolgen van een abortus](https://www.tweedekamer.nl/zoeken?qry=2023Z18416) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Oct 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Kwint en Westerveld over vrijstelling van de leerplicht alleen toestaan voor leerlingen die om lichamelijke of psychisch…](https://www.tweedekamer.nl/zoeken?qry=2023Z18408) | parental rights and education, tier 2 |
+| 26 Oct 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Slootweg en Bisschop over een pilot waarin gewerkt wordt conform de beoogde wettelijke kaders](https://www.tweedekamer.nl/zoeken?qry=2023Z18406) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Slootweg en Bisschop over een pilot waarin gewerkt wordt…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 26 Oct 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Hagen over kwalitatief onderzoek naar de beweegredenen bij het vrijstellen van de leerplicht wegens richtingbezwaren](https://www.tweedekamer.nl/zoeken?qry=2023Z18405) | parental rights and education, tier 2 |
 | 26 Oct 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Bisschop en Drost over onderzoek doen naar de inhoud en het functioneren van bestaande kwaliteitswaarborgen in het parti…](https://www.tweedekamer.nl/zoeken?qry=2023Z18403) · their vote meant: to adopt the motion “Motie: Motie van de leden Bisschop en Drost over onderzoek doen naar de inhoud en het…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 26 Oct 2023 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van het lid Tony van Dijck over het in 2024 handhaven van de IOAOW op 25 euro per maand; on: Wijziging van de Wet op het kindgeb…](https://www.tweedekamer.nl/zoeken?qry=2023Z17828) · bill's areas | marriage and family, tier 2 |

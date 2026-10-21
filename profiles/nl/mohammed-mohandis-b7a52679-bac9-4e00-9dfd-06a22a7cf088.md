@@ -1,6 +1,6 @@
 # Mohammed Mohandis
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** PRO; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `b7a52679-bac9-4e00-9dfd-06a22a7cf088`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: PvdA (20 September 2012 to 22 March 2017); PvdA (2 June 2022 to 26 October 2023); GroenLinks-PvdA (27 October 2023 to 9 June 2026); PRO (10 June 2026 to now).
 
-## Votes on our ground (586)
+## Votes on our ground (603)
 
-Recorded positions (16): “Tegen” 10, “Voor” 6.
-DERIVED positions (570, from the group's vote, X5; not recorded per member): “Voor” 382, “Tegen” 188.
-By area (every vote): abortion: “Voor” 21, “Tegen” 20; assisted dying: “Voor” 25, “Tegen” 9; gender medicine and children: “Tegen” 7, “Voor” 6; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 51, “Tegen” 22; parental rights and education: “Voor” 56, “Tegen” 21; free speech and civil liberties: “Voor” 61, “Tegen” 36; religious freedom: “Voor” 44, “Tegen” 26; marriage and family: “Voor” 39, “Tegen” 14; surrogacy and embryology: “Tegen” 22, “Voor” 22; prostitution and trafficking: “Voor” 74, “Tegen” 33; organ donation: “Voor” 6, “Tegen” 1.
+Recorded positions (17): “Tegen” 11, “Voor” 6.
+DERIVED positions (586, from the group's vote, X5; not recorded per member): “Voor” 391, “Tegen” 195.
+By area (every vote): abortion: “Voor” 21, “Tegen” 20; assisted dying: “Voor” 25, “Tegen” 9; gender medicine and children: “Tegen” 7, “Voor” 6; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 51, “Tegen” 23; parental rights and education: “Voor” 56, “Tegen” 22; free speech and civil liberties: “Voor” 67, “Tegen” 38; religious freedom: “Voor” 45, “Tegen” 26; marriage and family: “Voor” 39, “Tegen” 15; surrogacy and embryology: “Tegen” 22, “Voor” 22; prostitution and trafficking: “Voor” 76, “Tegen” 37; organ donation: “Voor” 6, “Tegen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 1, against us 11 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +38,7 @@ The latest 20:
 | 13 Oct 2026 | Voor (DERIVED) | PRO (group's vote on the day, X5) | [Motie van het lid Abdi over onderzoeken hoe de veiligheid van journalisten op demonstraties beter beschermd kan worden](https://www.tweedekamer.nl/zoeken?qry=2026Z21290) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Tegen (DERIVED) | PRO (group's vote on the day, X5) | [Motie van het lid Van der Plas over waarborgen dat de bevoegdheid tot bestuurlijke verplaatsing geen vervanging wordt voor strafrechtelijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z21289) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | PRO (group's vote on the day, X5) | [Motie van het lid Van der Plas over bij vernielingen tijdens demonstraties de schade op de veroorzakers verhalen](https://www.tweedekamer.nl/zoeken?qry=2026Z21288) · bill's areas | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | Voor | PRO (at the vote) | [Motie van het lid Piri c.s. over aanstaande zondag de regenboogvlag boven het Kamergebouw hijsen](https://www.tweedekamer.nl/zoeken?qry=2026Z21728) · **watched** · their vote meant: to adopt the motion 2026Z21728 (Motion (Piri c.s.) to fly the rainbow flag over the Kamer building; roll-call vote of 8 October 2026, adopted…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
+| 8 Oct 2026 | Voor | PRO (at the vote) | [Motie van het lid Piri c.s. over aanstaande zondag de regenboogvlag boven het Kamergebouw hijsen](https://www.tweedekamer.nl/zoeken?qry=2026Z21728) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt the motion 2026Z21728 (Motion (Piri c.s.) to fly the rainbow flag over the Kamer building; roll-call vote of 8 October 2026, adopted…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Voor (DERIVED) | PRO (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van…](https://www.tweedekamer.nl/zoeken?qry=2026Z21153) · their vote meant: to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | PRO (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 27 over het schrappen van 'oogmerk' als bestandde…](https://www.tweedekamer.nl/zoeken?qry=2026Z21007) · their vote meant: to adopt an amendment removing the element of intent ("oogmerk") from the legal definition of human trafficking in the bill (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Tegen (DERIVED) | PRO (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 24 over het trapsgewijs verhogen van de leeftijd…](https://www.tweedekamer.nl/zoeken?qry=2026Z21006) · their vote meant: against adopting that amendment, leaving the minimum age as the bill had it (read by the free session judge) | prostitution and trafficking, tier 1 |
@@ -44,7 +46,7 @@ The latest 20:
 | 6 Oct 2026 | Tegen (DERIVED) | PRO (group's vote on the day, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Tegen (DERIVED) | PRO (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: against adopting that motion (read by the free session judge) | parental rights and education, tier 1 |
 
-566 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+583 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

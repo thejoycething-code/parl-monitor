@@ -1,6 +1,6 @@
 # Groningen van, D.A.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `afc7a846-0edb-4172-a6ac-f924caf1b69b`
@@ -18,6 +18,8 @@ Group spells, as the source dates them: VVD (11 September 2025 to 11 November 20
 Recorded positions (6): “Tegen” 5, “Voor” 1.
 DERIVED positions (89, from the group's vote, X5; not recorded per member): “Voor” 47, “Tegen” 42.
 By area (every vote): abortion: “Tegen” 12, “Voor” 3; assisted dying: “Voor” 2; sex-based rights: “Voor” 14, “Tegen” 4; parental rights and education: “Tegen” 5, “Voor” 4; free speech and civil liberties: “Voor” 10, “Tegen” 4; religious freedom: “Tegen” 15, “Voor” 7; marriage and family: “Voor” 4, “Tegen” 3; surrogacy and embryology: “Voor” 7, “Tegen” 6; prostitution and trafficking: “Tegen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5.
 
 The latest 20:
 

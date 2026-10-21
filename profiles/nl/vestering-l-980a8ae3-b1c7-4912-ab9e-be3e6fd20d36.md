@@ -1,6 +1,6 @@
 # Vestering, L.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** PvdD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `980a8ae3-b1c7-4912-ab9e-be3e6fd20d36`
@@ -13,17 +13,19 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: PvdD (31 March 2021 to 8 May 2023); PvdD (29 August 2023 to 26 September 2023).
 
-## Votes on our ground (169)
+## Votes on our ground (179)
 
 Recorded positions (6): “Niet deelgenomen” 4, “Tegen” 2.
-DERIVED positions (163, from the group's vote, X5; not recorded per member): “Voor” 134, “Tegen” 29.
-By area (every vote): abortion: “Voor” 14, “Tegen” 8, “Niet deelgenomen” 4; assisted dying: “Voor” 5, “Tegen” 1; gender medicine and children: “Voor” 6, “Tegen” 1; sex-based rights: “Voor” 17, “Tegen” 1; parental rights and education: “Voor” 9, “Tegen” 5; free speech and civil liberties: “Voor” 21, “Tegen” 7; religious freedom: “Voor” 14, “Tegen” 2; marriage and family: “Voor” 36, “Tegen” 5; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 16, “Tegen” 1; organ donation: “Voor” 1.
+DERIVED positions (173, from the group's vote, X5; not recorded per member): “Voor” 142, “Tegen” 31.
+By area (every vote): abortion: “Voor” 15, “Tegen” 8, “Niet deelgenomen” 4; assisted dying: “Voor” 5, “Tegen” 1; gender medicine and children: “Voor” 6, “Tegen” 1; sex-based rights: “Voor” 18, “Tegen” 1; parental rights and education: “Voor” 10, “Tegen” 6; free speech and civil liberties: “Voor” 24, “Tegen” 7; religious freedom: “Voor” 15, “Tegen” 3; marriage and family: “Voor” 36, “Tegen” 5; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 19, “Tegen” 1; organ donation: “Voor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 26 Sep 2023 | Tegen | PvdD (at the vote) | [Motie van het lid Baudet over behandelingen met puberteitsremmers en hormoonblokkers verbieden voor minderjarigen](https://www.tweedekamer.nl/zoeken?qry=2023Z15681) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
+| 26 Sep 2023 | Tegen | PvdD (at the vote) | [Motie van het lid Baudet over behandelingen met puberteitsremmers en hormoonblokkers verbieden voor minderjarigen](https://www.tweedekamer.nl/zoeken?qry=2023Z15681) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
 | 21 Sep 2023 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Stoffer c.s. over de kinderbijslag structureel verhogen met 250 miljoen euro](https://www.tweedekamer.nl/zoeken?qry=2023Z15696) | marriage and family, tier 2 |
 | 21 Sep 2023 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Klaver c.s. over het minimumloon per 2024 met 1,7% extra verhogen en de verlaging van het afbouwpunt van het kindgebonden…](https://www.tweedekamer.nl/zoeken?qry=2023Z15670) | marriage and family, tier 2 |
 | 18 Apr 2023 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Nader gewijzigde motie van de leden Sjoerdsma en Van Wijngaarden over de vergaande abortussenwetten en de toegang tot normale rechtsgang op…](https://www.tweedekamer.nl/zoeken?qry=2023Z06999) · their vote meant: to adopt the motion “Motie: Nader gewijzigde motie van de leden Sjoerdsma en Van Wijngaarden over de vergaande…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
@@ -41,10 +43,10 @@ The latest 20:
 | 7 Feb 2023 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van de leden Van der Staaij en Kuik ter vervanging van nr. 9 over een strafverhogingsgrond voor doxing ten aanzien van ambts- en…](https://www.tweedekamer.nl/zoeken?qry=2023Z01672) | free speech and civil liberties, tier 2 |
 | 7 Feb 2023 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Michon-Derkzen over het verlagen van de grens voor strafbaarheid van doxing; on: Wijziging van het Wetboek van Straf…](https://www.tweedekamer.nl/zoeken?qry=2023Z01595) | free speech and civil liberties, tier 2 |
 | 7 Feb 2023 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van de leden Van Baarle en Westerveld over een beeld krijgen van de aantallen leerplichtige vluchtelingen en vluchtelingenkinderen di…](https://www.tweedekamer.nl/zoeken?qry=2023Z01542) | parental rights and education, tier 2 |
-| 20 Dec 2022 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Raemakers over het stimuleren van aanbieders en gemeenten om professionals te scholen om lhbti+-sensitief te begeleiden](https://www.tweedekamer.nl/zoeken?qry=2022Z25229) | sex-based rights, tier 2 |
-| 20 Dec 2022 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over te allen tijde met alle mogelijke middelen voorkomen dat de Europese digitale identiteit gekoppeld w…](https://www.tweedekamer.nl/zoeken?qry=2022Z25097) · their vote meant: to adopt the motion “Motie: Motie van het lid Van Houwelingen over te allen tijde met alle mogelijke middelen…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 22 Dec 2022 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Leijten over een evaluatie drie jaar na inwerkingtreding; on: Regels ter uitvoering van Verordening (EU) 2021/784 va…](https://www.tweedekamer.nl/zoeken?qry=2022Z26018) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Leijten over een evaluatie drie…”) on the text “["Regels ter uitvoering van Verordening (EU) 2021/784 van het Europees Parlement en de…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 22 Dec 2022 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Leijten over het onder andere regelen dat er een beroepsmogelijkheid komt bij de Autoriteit bij een geschil over te…](https://www.tweedekamer.nl/zoeken?qry=2022Z26008) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Leijten over het onder andere…”) on the text “["Regels ter uitvoering van Verordening (EU) 2021/784 van het Europees Parlement en de…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

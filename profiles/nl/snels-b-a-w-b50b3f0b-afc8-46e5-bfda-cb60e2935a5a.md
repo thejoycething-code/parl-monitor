@@ -1,6 +1,6 @@
 # Snels, B.A.W.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** GroenLinks; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `b50b3f0b-afc8-46e5-bfda-cb60e2935a5a`
@@ -13,11 +13,11 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: GL (23 March 2017 to 26 October 2021).
 
-## Votes on our ground (89)
+## Votes on our ground (94)
 
 Recorded positions (1): “Niet deelgenomen” 1.
-DERIVED positions (88, from the group's vote, X5; not recorded per member): “Voor” 71, “Tegen” 17.
-By area (every vote): abortion: “Voor” 13, “Tegen” 3; assisted dying: “Tegen” 1, “Voor” 1; gender medicine and children: “Voor” 5, “Tegen” 2; conversion practices: “Voor” 1; sex-based rights: “Voor” 6, “Tegen” 2; parental rights and education: “Voor” 2; free speech and civil liberties: “Voor” 4; religious freedom: “Voor” 8, “Tegen” 7; marriage and family: “Voor” 25, “Tegen” 5, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 10; organ donation: “Voor” 1.
+DERIVED positions (93, from the group's vote, X5; not recorded per member): “Voor” 76, “Tegen” 17.
+By area (every vote): abortion: “Voor” 13, “Tegen” 3; assisted dying: “Tegen” 1, “Voor” 1; gender medicine and children: “Voor” 6, “Tegen” 2; conversion practices: “Voor” 1; sex-based rights: “Voor” 7, “Tegen” 2; parental rights and education: “Voor” 6; free speech and civil liberties: “Voor” 4; religious freedom: “Voor” 8, “Tegen” 7; marriage and family: “Voor” 25, “Tegen” 5, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 10; organ donation: “Voor” 1.
 
 The latest 20:
 
@@ -44,7 +44,7 @@ The latest 20:
 | 14 Sep 2021 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Koekkoek c.s. over de structurele problemen met betrekking tot persvrijheid analyseren](https://www.tweedekamer.nl/zoeken?qry=2021Z15267) | free speech and civil liberties, tier 2 |
 | 8 Jul 2021 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Gewijzigde motie van het lid Simons over decentralisatie van de transgenderzorg (t.v.v. 31765-600)](https://www.tweedekamer.nl/zoeken?qry=2021Z13409) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Simons over decentralisatie van de transgenderzorg…” (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
