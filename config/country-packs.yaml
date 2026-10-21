@@ -1,0 +1,35 @@
+# How far ahead each country's weekly makes debate packs
+# (src/country_packs_auto.py, tools/country_debate_packs.py), in days from
+# the run's day. 21 October 2026, branch packs-window.
+#
+# The default is the UK's trigger window, a fortnight. Since the packs came
+# from every countdown weekly (PR #306), France, Spain, Portugal, Austria,
+# Switzerland, Croatia, Brazil, Mexico and Argentina had nothing meeting a
+# trigger in the fortnight: their agendas are published weeks ahead (the
+# Assemblée's and the Cortes' conferences of presidents, the Câmara's
+# pauta), or their chambers sit rarely (the Swiss sessions, four a year;
+# the Nationalrat's plenary weeks, about one a month; the Sabor's and the
+# Assembleia's long recesses), or the Latin American congresses are in
+# their electoral or budget season. Those editions look eight weeks ahead,
+# the countdown's own horizon (src/countdown.HORIZON_WEEKS), so a pack is
+# ready when the date is first announced and is refreshed weekly until the
+# debate. The trigger rules themselves (big date, watched bill, plenary on
+# our issues) do not change.
+#
+# The UK's packs are made elsewhere and are not read from here; Germany
+# keeps the fortnight (not listed). An edition not listed takes the
+# default. --days on tools/country_debate_packs.py overrides this for a
+# one-off run.
+
+default_days: 14
+
+window_days:
+  fr: 56
+  es: 56
+  pt: 56
+  at: 56
+  ch: 56
+  hr: 56
+  br: 56
+  mx: 56
+  ar: 56

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """The weekly's debate-pack step: a pack for each big debate on our ground in
-the next fortnight (src/country_packs_auto.py).
+the edition's look-ahead window, a fortnight unless config/country-packs.yaml
+gives it longer (src/country_packs_auto.py).
 
     python3 tools/country_debate_packs.py --cc fr [--cc pl ...] [--all]
-        [--today YYYY-MM-DD] [--days 14] [--max 3] [--db PATH] [--out DIR]
+        [--today YYYY-MM-DD] [--days N] [--max 3] [--db PATH] [--out DIR]
         [--ledger-dir DIR] [--config-dir DIR] [--dry-run]
 
 Run by each country's weekly after its agenda and edition (jobs/<cc>-weekly.sh
@@ -40,7 +41,9 @@ def main(argv=None):
     ap.add_argument("--cc", action="append", default=[], help="country code (repeatable)")
     ap.add_argument("--all", action="store_true", help="every country with a countdown")
     ap.add_argument("--today", default=datetime.date.today().isoformat())
-    ap.add_argument("--days", type=int, default=auto.FORTNIGHT)
+    ap.add_argument("--days", type=int, default=None,
+                    help="look-ahead in days for this run (default: the edition's, "
+                         "config/country-packs.yaml)")
     ap.add_argument("--max", type=int, default=auto.MAX_PER_RUN, help="packs per country per run")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--out", help="packs directory (default data/packs/)")
@@ -70,7 +73,7 @@ def main(argv=None):
                 continue
             print("country-debate-packs {0}: {1} trigger(s) in {2} days; {3} made, {4} refreshed, "
                   "{5} earlier kept, {6} without a subject".format(
-                      cc, got["triggers"], args.days, len(got["made"]), len(got["refreshed"]),
+                      cc, got["triggers"], got["days"], len(got["made"]), len(got["refreshed"]),
                       len(got["kept"]), len(got["missed"])))
             for f in got["made"] + got["refreshed"]:
                 print("  pack: {0}".format(os.path.relpath(f, ROOT) if f.startswith(ROOT) else f))
