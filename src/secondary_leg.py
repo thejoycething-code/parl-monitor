@@ -76,6 +76,49 @@ everywhere. Only instruments on our ground or watched are stored.
 COUNTRIES WITHOUT A SOURCE are named in GAPS with the reason, and the
 coverage line says so; nothing is guessed.
 
+WHY SOME ADAPTERS RAN EMPTY (21 October 2026, the parity audit's package 3:
+AU, EU, FR, AT, CH and AR stored nothing on their first run; NL, PT, ES, BR,
+HR, MX and PL one or two). Each was checked against its official source,
+through src/robots_guard, on the store of that day (sha 1bb53b0adf4d):
+
+  * WINDOW TOO SHORT (ours, fixed): the gov docs readers of the gazettes
+    look back only as far as a weekly run needs (the Journal officiel 21
+    days, the BOE 31, the Staatsblad 35) and gov_docs keeps only what is on
+    our ground, so readers that started on 16 October never held the rest of
+    the window this module mirrors. src/gov_docs.py CATCH-UP now reads the
+    whole gov docs window once: the Journal officiel back 92 days found 4
+    acts on our ground where 21 days found none, the BOE 2 where 31 found none.
+  * NOTHING ON OUR GROUND IN WHAT WAS READ (genuine): Australia's 264
+    instruments open for disallowance and 401 made in the window (the
+    Register's own API): only migration instruments match; the EU's 117 most
+    recent delegated acts and RPS measures (the EP's API): fisheries,
+    financial standards, chemicals, food; Switzerland's 110 acts and
+    ordinances in the AS (fedlex) and 34 drafts in Vernehmlassung; Austria's
+    13 drafts in Begutachtung (made Verordnungen are not readable: RIS is
+    Disallow: /); Italy's 261 acts in the Gazzetta's 30-day list (the only
+    listing it publishes); Croatia's 207 Narodne novine acts and Poland's 218
+    Dziennik Ustaw acts (tier 2 matches only: textbooks, a maternity
+    benefit form, a housing price decree, which the precision gate keeps
+    out, as for every country).
+  * THE MADE-REGULATION GATE: a made regulation needs a tier 1 term (or a
+    watchlist key) in its title, a draft any match (src/gov_docs.on_ground).
+    Kept as it is: the tier 2 matches seen were not ours.
+  * SOURCES OUT OF REACH (honest gaps, unchanged): the French consultations
+    site answered a maintenance page on 21 October (now named as such, not
+    "layout changed?"); Argentina's Boletín is read a week at a time with at
+    most 40 avisos opened for their words, and the Bicameral committee's
+    dictámenes in the Diputados' open data stop at June 2025, most not yet
+    joinable to a decree because the register's backfill is short; Brazil's
+    DOU is Disallow: / (only numbered decrees, through the Senate's API);
+    Portugal's Diário feeds carry only the latest issue (the daily ledger
+    keeps 35 days); the Senato's SPARQL endpoint refused Italy's atti del
+    Governo read on 21 October (handled by its own gate).
+
+A mirror that kept nothing now says what its gov docs readers listed
+(gov_docs_reads), so the coverage line tells "read, nothing ours" from
+"never read". The editions' block shows the instruments still live, not
+only those that moved this week (board_rows).
+
 FAILING LOUD. A source that failed is a [gap] line, a gaps row under
 '<cc>-secleg-<source>' and an ok=0 run row; tools/country_secondary_leg.py
 exits 3 (stored with gaps) or 1 (nothing stored). The weekly step never
@@ -444,6 +487,51 @@ def recent_rows(conn, cc, since, until, limit=10):
     return rows[:limit]
 
 
+# THE BLOCK SHOWS WHAT IS LIVE, NOT ONLY WHAT MOVED (21 October 2026, the
+# parity audit's package 3). recent_rows alone gave an edition a block only in
+# a week when an instrument took a dated step, so Hungary's 32 instruments and
+# Italy's 7 printed a coverage line and no block, where the UK's "Secondary
+# legislation" section (src/digest.render_si) lists the instruments in hand
+# with their procedure and status. board_rows adds the instruments still
+# live: a deadline ahead (a comment or scrutiny period still running), or a
+# dated step in the last LIVE_DAYS. Each row says which; nothing is inferred,
+# and the status is still read from recorded steps.
+LIVE_DAYS = 92
+
+
+def board_rows(conn, cc, since, until, limit=10, live_days=LIVE_DAYS):
+    """Instruments on our ground for the edition's block: those that moved in
+    (since, until] first (in_window True, newest step first, as recent_rows),
+    then those still live at `until`: a deadline ahead, soonest first, then a
+    non-deadline step in the last `live_days`, newest first. Each row carries
+    'in_window', 'live' ('moved', 'deadline' or 'recent') and 'moved' (the
+    date of its latest non-deadline step)."""
+    from src import latam
+    moved = recent_rows(conn, cc, since, until, limit=limit)
+    seen = {r["inst_id"] for r in moved}
+    out = [dict(r, in_window=True, live="moved") for r in moved]
+    start = (datetime.date.fromisoformat(until) - datetime.timedelta(days=live_days)).isoformat()
+    marks = ",".join("?" * len(DEADLINE_STEPS))
+    try:
+        rows = [dict(r) for r in conn.execute(
+            "SELECT l.*, (SELECT MAX(s.date) FROM sec_leg_steps s WHERE s.cc = l.cc AND s.inst_id = l.inst_id "
+            "AND s.step NOT IN ({0}) AND s.date <= ?) AS moved FROM sec_leg l WHERE l.cc = ?".format(marks),
+            DEADLINE_STEPS + (until, cc)).fetchall()]
+    except Exception:                                   # noqa: BLE001 - table absent in an old store
+        rows = []
+    dated, recent = [], []
+    for r in rows:
+        if r["inst_id"] in seen or not (latam.areas_of(r["areas"]) or loads(r.get("watch_keys"))):
+            continue
+        if r.get("deadline") and r["deadline"] >= until:
+            dated.append(dict(r, in_window=False, live="deadline"))
+        elif start <= (r.get("moved") or "") <= until:
+            recent.append(dict(r, in_window=False, live="recent"))
+    dated.sort(key=lambda r: (r["deadline"], r["inst_id"]))
+    recent.sort(key=lambda r: (r["moved"], r["inst_id"]), reverse=True)
+    return (out + dated + recent)[:limit]
+
+
 def coverage_lines(conn, cc):
     """One Coverage line: each source's latest run, or the country's gap."""
     try:
@@ -468,6 +556,9 @@ def coverage_lines(conn, cc):
             names.get(source, source), run_date, listed or 0, kept or 0)
         if not ok:
             bit += " (gap: {0})".format((note or "partial read").rstrip("."))
+        elif not kept and note and "gov docs last read" in note:
+            # a mirror that kept nothing says what its readers listed (gov_docs_reads)
+            bit += " ({0})".format(note[note.index("gov docs last read"):].rstrip("."))
         bits.append(bit)
     return ["Secondary legislation: " + "; ".join(bits) + "."]
 
@@ -536,8 +627,34 @@ def from_gov_docs(conn, cc, today, source_code="gd", sources=None, procedure=Non
                           watch_keys=loads(r["watch_keys"]), refs=[r["doc_id"]], procedure=procedure)
         out[inst["inst_id"]] = inst
     n_d = sum(1 for r in rows if r["doc_type"] == "regulation_draft")
-    return got(out.values(), note="mirrored from gov_docs: {0} draft(s), {1} made".format(
-        n_d, len(rows) - n_d))
+    note = "mirrored from gov_docs: {0} draft(s), {1} made".format(n_d, len(rows) - n_d)
+    read = gov_docs_reads(conn, cc, sources)
+    if read:
+        note += "; " + read
+    return got(out.values(), note=note)
+
+
+def gov_docs_reads(conn, cc, sources=None):
+    """What the gov docs readers this mirror depends on last read, in words
+    (21 October 2026): gov_docs stores only what is on our ground, so a
+    mirror that lists nothing cannot by itself tell "the gazette was read
+    and nothing was ours" from "nothing was read". This says which:
+    'gov docs last read 2026-10-21: jorf 474 listed, 0 on our ground; ...'."""
+    try:
+        rows = conn.execute(
+            "SELECT r.source, r.run_date, r.ok, r.listed, r.kept FROM gov_doc_runs r WHERE r.cc = ? AND "
+            "r.run_date = (SELECT MAX(run_date) FROM gov_doc_runs s WHERE s.cc = r.cc AND s.source = r.source) "
+            "ORDER BY r.source", (cc,)).fetchall()
+    except Exception:                                   # noqa: BLE001 - table absent in an old store
+        return ""
+    rows = [r for r in rows if not sources or r[0] in sources]
+    if not rows:
+        return "no gov docs run recorded"
+    last = max(r[1] for r in rows)
+    bits = ["{0} {1} listed, {2} on our ground{3}".format(src, listed or 0, kept or 0,
+                                                         "" if ok else " (with gaps)")
+            for src, _run, ok, listed, kept in rows]
+    return "gov docs last read {0}: {1}".format(last, "; ".join(bits))
 
 
 def gov_docs_source(cc, name, procedure=None, sources=None):
