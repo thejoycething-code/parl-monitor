@@ -2141,6 +2141,7 @@ TABLES = (
     "sk_divisions",
     "sk_votes",
     "sk_interpellations",
+    "sk_slovlex",                 # tools/sk_slovlex.py (Slov-Lex, parity package 17)
     # Croatia's Sabor (tools/hr_rollcalls.py), created by
     # src/hr_store.ensure_schema -- declared from day one.
     "hr_members",

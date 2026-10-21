@@ -450,6 +450,7 @@ stored this week.
 | src/agendas/hr.py (20 October 2026) | www.sabor.hr/hr/press/najave, /hr/press/<sitting>, /hr/sjednice/dnevni-red | scraper | yes | allowed |
 | src/agendas/it.py committee convocations (20 October 2026) | www.camera.it/leg19/76 (weekly tab), /leg19/1099 | scraper | yes | allowed (robots.txt has no rules) |
 | www.nrsr.sk (20 October 2026) | the whole site, open data included | blocked | — | BunkerWeb "Bot Detection" page to the laptop and a robots.txt that disallows `/`; the open data is a documented API and still answered the Mini on 20 October. Committee pages (sid=vybory) not read: never worked around |
+| api-gateway.slov-lex.sk/internal/elegislativa (21 October 2026, tools/sk_slovlex.py) | legislative materials at the Národná rada | allowed (no robots.txt; www.slov-lex.sk `Disallow:` empty) | — | the partial route around nrsr.sk's bot check: bills' stage, result and Collection number; undocumented backend of Slov-Lex's own pages. data.slovensko.sk's NR SR datasets only link back to www.nrsr.sk (not used) |
 | vote_brief_sources (via country_vote_briefs) | api.sejm, dadosabertos, dati.camera.it/sparql; www.abgeordnetenwatch.de/api/v2/ (DE, since 16 October 2026) | API | API; abgeordnetenwatch under written permission | API only; DE reads the guarded client as it comes (no unwrapping), 2.5 s apart |
 
 ### tools/*_rollcalls.py

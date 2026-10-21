@@ -547,6 +547,33 @@ Examples:
 - "Návrh Opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky o ustanovení ...", `regulation_draft`, the same ministry, closes 2 November 2026 (LP/2026/511).
 - "Návrh zákona, ktorým sa mení a dopĺňa zákon č. 305/2005 Z. z. o sociálnoprávnej ochrane detí ...", `bill_draft`, comment closed 10 July 2026, now before the government (LP/2026/357).
 
+## Routes around nrsr.sk's bot check (21 October 2026, branch `sk-alt-routes`, parity package 17)
+
+Since 20 October 2026 www.nrsr.sk, open data included, answers with a BunkerWeb bot check and a robots.txt that disallows `/`. It is never worked around. We looked for any official route to the Národná rada's record that does not go through nrsr.sk. Nothing was fetched from nrsr.sk for this.
+
+| Route | What it carries | Usable? |
+|---|---|---|
+| data.slovensko.sk (data.gov.sk redirects there; robots.txt `Allow: /`; CKAN replaced by a JSON search, `POST /datasets/search`) | The Kancelária NR SR publishes 14 datasets: programmes of sittings, MPs, sittings and prints for terms 7 to 9, terms and legislatures. | **No.** Every distribution, about 200, is a link to `www.nrsr.sk/opendata/1/sk/...`, and the catalogue keeps no copy (`isHarvested: false`), so it is the same blocked host. Last updated between September 2023 and February 2024. No votes or interpellations dataset. The publisher record has no contact. |
+| Slov-Lex eLegislatíva (`api-gateway.slov-lex.sk/internal/elegislativa`, the JSON its own pages load; robots.txt: none) | Every government bill's stage into and through the Národná rada (`ROKOVANIE_NRSR`, then promulgated or ended), the Národná rada's result (`vysledokNrSr`) and the Collection of Laws number. Also each MP's bill the government gives its opinion on (§ 70(2)), with the print number in the title. | **Partly. Built:** `tools/sk_slovlex.py`, table `sk_slovlex`. |
+| rokovania.gov.sk (Government Office; robots.txt 404) | Cabinet materials, agendas and resolutions, including the government's opinions on MP bills. | Not built. It holds the government's side only, and its RSS is sparse. |
+| www.vlada.gov.sk | Not checked. Its WAF resets our honest user agent, robots.txt included. | No. |
+| IPEX, volby.statistics.sk | EU-document scrutiny only; the MPs elected at the 2023 election only. | No. |
+
+**Still gaps, with no legitimate route:** recorded votes by member, readings and committee stages, interpellations and questions, the plenary agenda, the current roster and seat changes, registers and groups. A request to the Kancelária NR SR for an allow-listed route to the open data (as Hungary's Országgyűlés Hivatala gave a W-API token) is drafted for Chris. It has not been sent.
+
+**What `tools/sk_slovlex.py` does.** One `POST /legislativne-materialy/filter` per Národná rada stage, with body `{"stadium": "<code>"}`. Then the newest two pages of the whole list, keeping MP bills. Then `GET /legislativne-materialy/LP/<year>/<n>` for each stored material not yet promulgated or ended. One request every 2 seconds, within a 5-minute budget, and the first failure is one gap. A print number in the title links the row to `sk_bills` (`bill_key` '9/<tlač>'). Areas come from the Slovak taxonomy over the title. Weekly step in `jobs/sk-weekly.sh`, after the collector.
+
+**Measured, live, 21 October 2026** (scratch store, sha 4432bac27535):
+
+- 51 materials listed and 47 details read, with no gaps:
+  - 37 government bills in "Rokovanie Národnej rady SR";
+  - the rest MP bills in the government's opinion round or with their process ended.
+- 13 rows name their print, and all 13 match a stored `sk_bills` row.
+- 2 rows are on our ground: Paula Puškárová's bills amending the Family Act 36/2005, prints 1252 and 1254.
+- No row had the Národná rada's result yet. Results appear as the stored bills leave the Národná rada.
+
+The path says "internal" and is undocumented, so it may change without notice. A change shows up as a gap line, not as silence.
+
 ## Petitions: the public's collective comments on Slov-Lex (21 October 2026, branch `petitions-more`)
 
 Reader: `src/petition_sources/sk.py` (`tools/country_petitions.py sk`, a step of `jobs/sk-weekly.sh` before the edition, run whatever the nrsr.sk collector's exit code; `SK_RECLASSIFY=true` re-derives the rows offline). Tests in `tests/test_country_petitions.py` (SlovakiaParsers), fixtures `tests/fixtures/petitions/sk_slovlex_*.json` (live replies of 21 October with the public representatives' names replaced).
