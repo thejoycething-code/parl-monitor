@@ -1,6 +1,6 @@
 # Eva Herzog
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SP; latest seen in the member list
 - **Constituency or region:** Basel-Stadt
@@ -21,10 +21,12 @@ Party spells, as the source dates them: SP (2 December 2019 to now).
 
 - Recorded at votes in the store: S (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Ja” 40, “Nein” 26, “Präsident” 26, “Nicht teilgenommen” 5, “Entschuldigt” 4.
-By area (every vote): abortion: “Präsident” 7; assisted dying: “Nicht teilgenommen” 2, “Präsident” 1; gender medicine and children: “Ja” 1; sex-based rights: “Präsident” 9, “Entschuldigt” 2, “Nein” 2, “Ja” 1; parental rights and education: “Nein” 2; free speech and civil liberties: “Präsident” 6, “Nein” 3, “Ja” 2, “Nicht teilgenommen” 1; religious freedom: “Präsident” 1; marriage and family: “Ja” 37, “Nein” 20, “Präsident” 15, “Entschuldigt” 2, “Nicht teilgenommen” 2; prostitution and trafficking: “Präsident” 8.
+Recorded positions (102): “Ja” 40, “Präsident” 27, “Nein” 26, “Nicht teilgenommen” 5, “Entschuldigt” 4.
+By area (every vote): abortion: “Präsident” 7; assisted dying: “Nicht teilgenommen” 2, “Präsident” 1; gender medicine and children: “Ja” 1; sex-based rights: “Präsident” 9, “Entschuldigt” 2, “Nein” 2, “Ja” 1; parental rights and education: “Nein” 2; free speech and civil liberties: “Präsident” 6, “Nein” 3, “Ja” 2, “Nicht teilgenommen” 1; religious freedom: “Präsident” 1; marriage and family: “Ja” 37, “Nein” 20, “Präsident” 16, “Entschuldigt” 2, “Nicht teilgenommen” 2; prostitution and trafficking: “Präsident” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 65, against it 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +53,7 @@ The latest 20:
 | 23 Sep 2025 | Nein | S (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 put forward by Michel as an individual proposal (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Ja | S (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the committee majority's wording of article 160 in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

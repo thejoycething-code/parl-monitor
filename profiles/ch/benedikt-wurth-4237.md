@@ -1,6 +1,6 @@
 # Benedikt Würth
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** M-E; latest seen in the member list
 - **Constituency or region:** St. Gallen
@@ -21,10 +21,12 @@ Party spells, as the source dates them: CVP (3 June 2019 to 3 December 2023); M-
 
 - Recorded at votes in the store: M-E (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Ja” 67, “Nein” 26, “Nicht teilgenommen” 5, “Enthaltung” 3.
-By area (every vote): abortion: “Nein” 3, “Enthaltung” 2, “Ja” 2; assisted dying: “Ja” 3; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 6, “Nein” 5, “Enthaltung” 2, “Nicht teilgenommen” 1; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 10, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Nicht teilgenommen” 1; marriage and family: “Ja” 48, “Nein” 24, “Enthaltung” 2, “Nicht teilgenommen” 2; prostitution and trafficking: “Ja” 3, “Nein” 3, “Enthaltung” 2.
+Recorded positions (102): “Ja” 67, “Nein” 27, “Nicht teilgenommen” 5, “Enthaltung” 3.
+By area (every vote): abortion: “Nein” 3, “Enthaltung” 2, “Ja” 2; assisted dying: “Ja” 3; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 6, “Nein” 5, “Enthaltung” 2, “Nicht teilgenommen” 1; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 10, “Enthaltung” 1, “Nicht teilgenommen” 1; religious freedom: “Nicht teilgenommen” 1; marriage and family: “Ja” 48, “Nein” 25, “Enthaltung” 2, “Nicht teilgenommen” 2; prostitution and trafficking: “Ja” 3, “Nein” 3, “Enthaltung” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 89, against it 5.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 11, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +40,7 @@ The latest 20:
 | 16 Mar 2026 | Ja | M-E (at the vote) | [Abstimmung über alle noch offenen Bestimmungen; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording, matching the National Council, for the remaining provisions of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
 | 10 Mar 2026 | Ja | M-E (at the vote) | [Abstimmung über die Motion; on: Häusliche Gewalt. Täterprävention und -monitoring verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254558) | sex-based rights, tier 2 |
 | 10 Mar 2026 | Ja | M-E (at the vote) | [Abstimmung über die Motion; on: Rahmengesetz für den Schutz vor häuslicher Gewalt. Schutz, Prävention und Ahndung verbindlich regeln](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
-| 5 Mar 2026 | Ja | M-E (at the vote) | [Abstimmung über die Motion; on: Datenlage zur Umsetzung der Kinderrechte verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224505) · bill's areas | parental rights and education |
+| 5 Mar 2026 | Ja | M-E (at the vote) | [Abstimmung über die Motion; on: Datenlage zur Umsetzung der Kinderrechte verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224505) · bill's areas · **against their party's majority** (derived from the roll call) | parental rights and education |
 | 4 Mar 2026 | Ja | M-E (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
 | 4 Mar 2026 | Ja | M-E (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
 | 19 Dec 2025 | Ja | M-E (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
@@ -51,7 +53,7 @@ The latest 20:
 | 23 Sep 2025 | Ja | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

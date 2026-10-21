@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: Ne pas tolérer les systèmes d'IA destinés à la création de matériel pédopornographique. Who: [CAMPAIGNER: who brought it]. The decision lies with the Bundesversammlung. Where it stands: Eingereicht (last recorded event: 2026-10-01). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Ne pas tolérer les systèmes d'IA destinés à la création de matériel pédopornographique. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: Eingereicht (last recorded event: 2026-10-01). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 127 with us, 56 against, 18 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Ne pas tolérer les systèmes d'IA destinés à la création de matériel pédopornographique (26.4507)
-- Who: [CAMPAIGNER: who brought it]; Bundesversammlung
+- Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: Eingereicht (2026-10-01)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11. seats in the Ständerat: M-E 15, RL 12, S 7, V 7, G 3, FRAKTIONSLOS 1, GL 1.
+- 5CA summary: 127 with us, 56 against, 18 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 Method:
 1. emails to the Ratsmitglieder during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Bundesversammlung and a PDF of the total for every member
+3. a photographed handover at the Nationalrat and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Bundesversammlung on 2026-11-04. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Nationalrat on 2026-11-04. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own Ratsmitglieder in the week before 2026-11-04. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Bundesversammlung. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Nationalrat. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-04. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Bundesversammlung on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Nationalrat on the eve of 2026-11-04, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,7 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Bundesversammlung (Ratsmitglieder).
+All members of the Nationalrat (Ratsmitglieder).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 18; allies (++): 127; firm opponents (--): 56, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Bundesversammlung (Ratsmitglieder).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11. seats in the Ständerat: M-E 15, RL 12, S 7, V 7, G 3, FRAKTIONSLOS 1, GL 1.
+1. **Vote arithmetic:** 127 with us, 56 against, 18 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -133,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Bundesversammlung in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Nationalrat in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Nationalrat): ++ x127  + x0  0 x18  - x0  -- x56. Targets (Y): 18. The sheet is beside this file: ch-ne-pas-tolerer-les-systemes-d-ia-destines-a-la-c-26-4507-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,6 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `26.4507`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 26.4507 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: NR free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 1 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -175,3 +177,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

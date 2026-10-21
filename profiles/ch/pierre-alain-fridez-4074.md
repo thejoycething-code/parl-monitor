@@ -1,6 +1,6 @@
 # Pierre-Alain Fridez
 
-Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SP; latest seen in the member list
 - **Constituency or region:** Jura
@@ -22,17 +22,19 @@ Party spells, as the source dates them: SP (5 December 2011 to 26 April 2026).
 
 - Recorded at votes in the store: S (first 4 December 2023, last 20 March 2026).
 
-## Votes on our ground (171)
+## Votes on our ground (173)
 
-Recorded positions (171): “Ja” 89, “Entschuldigt” 42, “Nein” 34, “Nicht teilgenommen” 4, “Enthaltung” 2.
-By area (every vote): abortion: “Ja” 8, “Nein” 4, “Nicht teilgenommen” 2, “Entschuldigt” 1; assisted dying: “Ja” 4; gender medicine and children: “Ja” 1, “Nein” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 19, “Entschuldigt” 4, “Nein” 2, “Nicht teilgenommen” 2; parental rights and education: “Ja” 5, “Nein” 2, “Entschuldigt” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 9, “Entschuldigt” 4, “Nein” 2; religious freedom: “Ja” 6, “Entschuldigt” 4, “Nein” 4; marriage and family: “Ja” 51, “Entschuldigt” 31, “Nein” 22, “Nicht teilgenommen” 3, “Enthaltung” 2; prostitution and trafficking: “Ja” 6, “Entschuldigt” 2, “Nicht teilgenommen” 2, “Nein” 1; organ donation: “Nein” 1.
+Recorded positions (173): “Ja” 89, “Entschuldigt” 44, “Nein” 34, “Nicht teilgenommen” 4, “Enthaltung” 2.
+By area (every vote): abortion: “Ja” 8, “Nein” 4, “Nicht teilgenommen” 2, “Entschuldigt” 1; assisted dying: “Ja” 4; gender medicine and children: “Ja” 1, “Nein” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 19, “Entschuldigt” 4, “Nein” 2, “Nicht teilgenommen” 2; parental rights and education: “Ja” 5, “Nein” 2, “Entschuldigt” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 9, “Entschuldigt” 4, “Nein” 2; religious freedom: “Ja” 6, “Entschuldigt” 4, “Nein” 4; marriage and family: “Ja” 51, “Entschuldigt” 33, “Nein” 22, “Nicht teilgenommen” 3, “Enthaltung” 2; prostitution and trafficking: “Ja” 6, “Entschuldigt” 2, “Nicht teilgenommen” 2, “Nein” 1; organ donation: “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 122, against it 1.
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 2, against us 18 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 20 Mar 2026 | Ja | S (at the vote) | [Vote final; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passes the bill allowing couples to use double-barrelled surnames when they marry, in the final vote (read by the free session judge) | marriage and family, tier 1 |
-| 20 Mar 2026 | Nein | S (at the vote) | [Proposition de la commission (ne pas donner suite); on: Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240321) · bill's areas | free speech and civil liberties |
+| 20 Mar 2026 | Nein | S (at the vote) | [Proposition de la commission (ne pas donner suite); on: Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240321) · bill's areas · **against their party's majority** (derived from the roll call) | free speech and civil liberties |
 | 18 Mar 2026 | Nein | S (at the vote) | [Adopter la motion; on: Ablehnung des Entwurfes des CA+ der WHO und der Änderung der IGV 2005, welche die Souveränität der Schweiz verletzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243038) · bill's areas | free speech and civil liberties |
 | 17 Mar 2026 | Ja | S (at the vote) | [Proposition de la majorité et du Conseil fédéral (adopter la motion); on: Dem Antisemitismusbericht Rechnung tragen und Massnahmen gegen Ra…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253807) · bill's areas | religious freedom |
 | 12 Mar 2026 | Ja | S (at the vote) | [Adopter le postulat; on: Bekämpfung von Desinformation und Beeinflussungstätigkeiten. Der Bundesrat soll einen Antrag der Schweiz auf Beoba…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244626) · bill's areas | free speech and civil liberties |
@@ -52,7 +54,7 @@ The latest 20:
 | 9 Dec 2025 | Nein | S (at the vote) | [Proposition de la majorité (selon CE = biffer); on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · bill's areas | marriage and family |
 | 8 Dec 2025 | Nein | S (at the vote) | [A231.0247 Protection et droits de l’enfant; on: Voranschlag 2026 mit integriertem Aufgaben- und Finanzplan 2027-2029](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250041) | parental rights and education, tier 2 |
 
-151 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

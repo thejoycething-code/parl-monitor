@@ -1,6 +1,6 @@
 # Beat Rieder
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** M-E; latest seen in the member list
 - **Constituency or region:** Wallis
@@ -21,10 +21,12 @@ Party spells, as the source dates them: CVP (30 November 2015 to 3 December 2023
 
 - Recorded at votes in the store: M-E (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Ja” 51, “Nicht teilgenommen” 26, “Nein” 23, “Enthaltung” 1.
-By area (every vote): abortion: “Nein” 4, “Ja” 3; assisted dying: “Ja” 3; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 7, “Nein” 7; parental rights and education: “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 9, “Enthaltung” 1, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 35, “Nicht teilgenommen” 23, “Nein” 18; prostitution and trafficking: “Nein” 5, “Ja” 3.
+Recorded positions (102): “Ja” 51, “Nicht teilgenommen” 26, “Nein” 24, “Enthaltung” 1.
+By area (every vote): abortion: “Nein” 4, “Ja” 3; assisted dying: “Ja” 3; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 7, “Nein” 7; parental rights and education: “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 9, “Enthaltung” 1, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 35, “Nicht teilgenommen” 23, “Nein” 19; prostitution and trafficking: “Nein” 5, “Ja” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 66, against it 9.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 11, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +53,7 @@ The latest 20:
 | 23 Sep 2025 | Ja | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

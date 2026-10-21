@@ -1,6 +1,6 @@
 # Marianne Binder-Keller
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** M-E; latest seen in the member list
 - **Constituency or region:** Aargau
@@ -22,10 +22,12 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 
 - Recorded at votes in the store: M-E (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Ja” 76, “Nein” 20, “Nicht teilgenommen” 5.
-By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Ja” 3; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Nein” 2; free speech and civil liberties: “Ja” 10, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 57, “Nein” 16, “Nicht teilgenommen” 3; prostitution and trafficking: “Ja” 7, “Nein” 1.
+Recorded positions (102): “Ja” 76, “Nein” 21, “Nicht teilgenommen” 5.
+By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Ja” 3; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 10, “Nein” 3, “Nicht teilgenommen” 1; parental rights and education: “Nein” 2; free speech and civil liberties: “Ja” 10, “Nein” 1, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 57, “Nein” 17, “Nicht teilgenommen” 3; prostitution and trafficking: “Ja” 7, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 84, against it 13.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 10, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,12 +54,13 @@ The latest 20:
 | 23 Sep 2025 | Ja | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | M-E (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 1 Oct 2026 | [Schutz der Demokratie vor den Risiken künstlicher Intelligenz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264476) | 26.4476 | submitted by | free speech and civil liberties |
 | 1 Oct 2026 | [Wirkungsvolle Kompetenzen gegen Desinformation: Welche konkreten Massnahmen folgen?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264450) | 26.4450 | submitted by | free speech and civil liberties |
 | 20 Jun 2025 | [Aktualisierung des 2015 erstellten Berichtes zu Menschenhandel und Prostitution](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253808) | 25.3808 | submitted by | prostitution and trafficking |
 | 20 Jun 2025 | [Dem Antisemitismusbericht Rechnung tragen und Massnahmen gegen Rassismus und Antisemitismus entsprechend sicherstellen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253807) | 25.3807 | submitted by | religious freedom |

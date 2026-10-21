@@ -1,6 +1,6 @@
 # Jakob Stark
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SVP; latest seen in the member list
 - **Constituency or region:** Thurgau
@@ -21,10 +21,12 @@ Party spells, as the source dates them: SVP (2 December 2019 to now).
 
 - Recorded at votes in the store: V (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Nein” 60, “Ja” 40, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Nein” 6, “Ja” 1; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Nein” 1; sex-based rights: “Nein” 11, “Ja” 3; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 8, “Nein” 4; religious freedom: “Nein” 1; marriage and family: “Nein” 47, “Ja” 28, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 7, “Ja” 1.
+Recorded positions (102): “Nein” 61, “Ja” 40, “Nicht teilgenommen” 1.
+By area (every vote): abortion: “Nein” 6, “Ja” 1; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Nein” 1; sex-based rights: “Nein” 11, “Ja” 3; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 8, “Nein” 4; religious freedom: “Nein” 1; marriage and family: “Nein” 48, “Ja” 28, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 7, “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 100 vote(s): with their party's majority 100, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 9, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +53,7 @@ The latest 20:
 | 23 Sep 2025 | Ja | V (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | V (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

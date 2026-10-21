@@ -163,6 +163,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the CH store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `25.405`, https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405, areas 10 (surrogacy and embryology).
 - Store takeaway: Parliamentary initiative 25.405 in the Nationalrat; status changed on 16 October 2026
+- Session judge: A Swiss initiative to extend the storage limit for frozen eggs has moved to committee. It reshapes reproductive medicine rules, so it belongs in the weekly edition as the law is watched.
 - Key dates: introduced 2025-02-21; last recorded event 2026-10-16; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `25.405`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 25.405 --by NAME`.
@@ -176,3 +177,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

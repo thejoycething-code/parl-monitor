@@ -1,6 +1,6 @@
 # Beat Flach
 
-Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** glp; latest seen in the member list
 - **Constituency or region:** Aargau
@@ -22,22 +22,24 @@ Party spells, as the source dates them: glp (5 December 2011 to 31 May 2026).
 
 - Recorded at votes in the store: GL (first 4 December 2023, last 30 April 2026).
 
-## Votes on our ground (179)
+## Votes on our ground (181)
 
-Recorded positions (179): “Ja” 131, “Nein” 38, “Enthaltung” 5, “Nicht teilgenommen” 3, “Entschuldigt” 2.
-By area (every vote): abortion: “Ja” 14, “Nein” 3; assisted dying: “Nein” 3, “Ja” 2, “Enthaltung” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 1; sex-based rights: “Ja” 25, “Nein” 2, “Enthaltung” 1; parental rights and education: “Ja” 8, “Nein” 4; free speech and civil liberties: “Ja” 14, “Nein” 3; religious freedom: “Ja” 10, “Nein” 2, “Entschuldigt” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 83, “Nein” 21, “Enthaltung” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; prostitution and trafficking: “Ja” 12; organ donation: “Nein” 1.
+Recorded positions (181): “Ja” 132, “Nein” 39, “Enthaltung” 5, “Nicht teilgenommen” 3, “Entschuldigt” 2.
+By area (every vote): abortion: “Ja” 14, “Nein” 3; assisted dying: “Nein” 3, “Ja” 2, “Enthaltung” 1; gender medicine and children: “Ja” 2; conversion practices: “Ja” 1; sex-based rights: “Ja” 25, “Nein” 2, “Enthaltung” 1; parental rights and education: “Ja” 8, “Nein” 4; free speech and civil liberties: “Ja” 14, “Nein” 3; religious freedom: “Ja” 10, “Nein” 2, “Entschuldigt” 1, “Nicht teilgenommen” 1; marriage and family: “Ja” 84, “Nein” 22, “Enthaltung” 3, “Nicht teilgenommen” 2, “Entschuldigt” 1; prostitution and trafficking: “Ja” 12; organ donation: “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 171 vote(s): with their party's majority 169, against it 2.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 4, against us 19 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 30 Apr 2026 | Nein | GL (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
-| 29 Apr 2026 | Nein | GL (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas | abortion |
+| 29 Apr 2026 | Nein | GL (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 29 Apr 2026 | Ja | GL (at the vote) | [Adopter la motion; on: Zugang zu Notfallverhütungsmitteln vereinfachen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244238) · bill's areas | abortion |
 | 29 Apr 2026 | Enthaltung | GL (at the vote) | [Adopter la motion; on: Sarco-Sterbekapsel. Die rechtlichen Voraussetzungen sind zu klären](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244093) · bill's areas | assisted dying |
 | 29 Apr 2026 | Ja | GL (at the vote) | [Adopter la motion; on: Verstärkung der Präventionskampagnen zu neuen Medien](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244090) · bill's areas | parental rights and education, free speech and civil liberties |
 | 29 Apr 2026 | Nein | GL (at the vote) | [Adopter la motion; on: Familienzulagen für Grenzgängerinnen und Grenzgänger. Anpassung an die italienischen und nicht an die schweizerische…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243650) · bill's areas | marriage and family |
-| 29 Apr 2026 | Ja | GL (at the vote) | [Adopter le postulat; on: Besserer Schutz Minderjähriger vor Online-Pornografie mittels verbindlicher Altersverifikation (z. B. durch E-ID)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254892) · **watched** · bill's areas · their vote meant: for adopting 25.4892 (Po. 25.4892 binding age verification against online pornography for minors) (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, prostitution and trafficking |
+| 29 Apr 2026 | Ja | GL (at the vote) | [Adopter le postulat; on: Besserer Schutz Minderjähriger vor Online-Pornografie mittels verbindlicher Altersverifikation (z. B. durch E-ID)](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254892) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: for adopting 25.4892 (Po. 25.4892 binding age verification against online pornography for minors) (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, prostitution and trafficking |
 | 29 Apr 2026 | Ja | GL (at the vote) | [Adopter le postulat; on: Verminderung von Gewalt an Frauen durch ganzheitliche Lösungsansätze](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254842) · bill's areas | sex-based rights, parental rights and education |
 | 20 Mar 2026 | Ja | GL (at the vote) | [Vote final; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passes the bill allowing couples to use double-barrelled surnames when they marry, in the final vote (read by the free session judge) | marriage and family, tier 1 |
 | 20 Mar 2026 | Ja | GL (at the vote) | [Proposition de la commission (ne pas donner suite); on: Annexion von Bergkarabach. Freilassung der politischen Gefangenen in Aserbaidschan](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240321) · bill's areas | free speech and civil liberties |
@@ -52,7 +54,7 @@ The latest 20:
 | 2 Mar 2026 | Nein | GL (at the vote) | [Premier vote; on: Kein Verbot von internationalen Adoptionen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20253430) · bill's areas | marriage and family |
 | 19 Dec 2025 | Ja | GL (at the vote) | [Vote final; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · bill's areas | marriage and family |
 
-159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+161 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (5)
 

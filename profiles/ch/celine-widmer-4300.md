@@ -1,6 +1,6 @@
 # Céline Widmer
 
-Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SP; latest seen in the member list
 - **Constituency or region:** Zürich
@@ -22,10 +22,12 @@ Party spells, as the source dates them: SP (2 December 2019 to 26 April 2026).
 
 - Recorded at votes in the store: S (first 4 December 2023, last 20 March 2026).
 
-## Votes on our ground (171)
+## Votes on our ground (173)
 
-Recorded positions (171): “Ja” 125, “Nein” 45, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Ja” 11, “Nein” 4; assisted dying: “Ja” 3, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 1, “Nein” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 25, “Nein” 2; parental rights and education: “Ja” 7, “Nein” 2; free speech and civil liberties: “Ja” 12, “Nein” 3; religious freedom: “Ja” 11, “Nein” 3; marriage and family: “Ja” 76, “Nein” 33; prostitution and trafficking: “Ja” 10, “Nein” 1; organ donation: “Nein” 1.
+Recorded positions (173): “Ja” 125, “Nein” 47, “Nicht teilgenommen” 1.
+By area (every vote): abortion: “Ja” 11, “Nein” 4; assisted dying: “Ja” 3, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 1, “Nein” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 25, “Nein” 2; parental rights and education: “Ja” 7, “Nein” 2; free speech and civil liberties: “Ja” 12, “Nein” 3; religious freedom: “Ja” 11, “Nein” 3; marriage and family: “Ja” 76, “Nein” 35; prostitution and trafficking: “Ja” 10, “Nein” 1; organ donation: “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 172 vote(s): with their party's majority 169, against it 3.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 3, against us 19 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +54,7 @@ The latest 20:
 | 9 Dec 2025 | Nein | S (at the vote) | [Proposition de la majorité (selon CE = biffer); on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) · bill's areas | marriage and family |
 | 8 Dec 2025 | Nein | S (at the vote) | [A231.0247 Protection et droits de l’enfant; on: Voranschlag 2026 mit integriertem Aufgaben- und Finanzplan 2027-2029](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250041) | parental rights and education, tier 2 |
 
-151 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

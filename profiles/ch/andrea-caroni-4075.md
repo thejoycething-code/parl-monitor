@@ -1,6 +1,6 @@
 # Andrea Caroni
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** FDP-Liberale; latest seen in the member list
 - **Constituency or region:** Appenzell A.-Rh.
@@ -22,10 +22,12 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 
 - Recorded at votes in the store: RL (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Präsident” 49, “Ja” 26, “Nein” 19, “Nicht teilgenommen” 6, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 5, “Nein” 2; assisted dying: “Präsident” 2, “Ja” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 7, “Nein” 6, “Präsident” 1; parental rights and education: “Ja” 1, “Präsident” 1; free speech and civil liberties: “Ja” 7, “Präsident” 4, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Präsident” 42, “Nein” 15, “Ja” 14, “Nicht teilgenommen” 5; prostitution and trafficking: “Ja” 5, “Nein” 2, “Enthaltung” 1.
+Recorded positions (102): “Präsident” 49, “Ja” 27, “Nein” 19, “Nicht teilgenommen” 6, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 5, “Nein” 2; assisted dying: “Präsident” 2, “Ja” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 7, “Nein” 6, “Präsident” 1; parental rights and education: “Ja” 1, “Präsident” 1; free speech and civil liberties: “Ja” 7, “Präsident” 4, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Präsident” 42, “Ja” 15, “Nein” 15, “Nicht teilgenommen” 5; prostitution and trafficking: “Ja” 5, “Nein” 2, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 42, against it 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +54,7 @@ The latest 20:
 | 23 Sep 2025 | Präsident | RL (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) | marriage and family, tier 1 |
 | 23 Sep 2025 | Präsident | RL (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

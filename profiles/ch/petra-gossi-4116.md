@@ -1,6 +1,6 @@
 # Petra Gössi
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** FDP-Liberale; latest seen in the member list
 - **Constituency or region:** Schwyz
@@ -22,10 +22,12 @@ Party spells, as the source dates them: FDP-Liberale (5 December 2011 to now).
 
 - Recorded at votes in the store: RL (first 5 December 2023, last 2 October 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “Ja” 61, “Nein” 39, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 4, “Nein” 3; assisted dying: “Nein” 2, “Enthaltung” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 7, “Nein” 7; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 9, “Nein” 3; religious freedom: “Ja” 1; marriage and family: “Ja” 46, “Nein” 30; prostitution and trafficking: “Ja” 4, “Nein” 4.
+Recorded positions (102): “Ja” 62, “Nein” 39, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 4, “Nein” 3; assisted dying: “Nein” 2, “Enthaltung” 1; gender medicine and children: “Nein” 1; sex-based rights: “Ja” 7, “Nein” 7; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 9, “Nein” 3; religious freedom: “Ja” 1; marriage and family: “Ja” 47, “Nein” 30; prostitution and trafficking: “Ja” 4, “Nein” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 92, against it 4.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 2, against us 13 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +54,7 @@ The latest 20:
 | 23 Sep 2025 | Ja | RL (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Nein | RL (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

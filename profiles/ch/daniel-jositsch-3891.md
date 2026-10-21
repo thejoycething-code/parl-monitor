@@ -1,6 +1,6 @@
 # Daniel Jositsch
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Zürich
@@ -14,7 +14,7 @@ Switzerland, Ständerat. From the parliamentary monitor's store; positions are a
 - **Earlier periods:** 3 December 2007 to 7 December 2015 (Nationalrat; S)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: S (3 December 2007 to now); FRAKTIONSLOS (4 December 2023 to now).
+Group spells, as the source dates them: S (3 December 2007 to 3 December 2023); FRAKTIONSLOS (4 December 2023 to now); S (4 December 2023 to now).
 
 Party spells, as the source dates them: SP (3 December 2007 to now).
 
@@ -22,10 +22,12 @@ Party spells, as the source dates them: SP (3 December 2007 to now).
 
 - Recorded at votes in the store: S (first 5 December 2023, last 4 June 2026); Fraktionslos (first 14 September 2026, last 2 October 2026).
 
-## Votes on our ground (100)
+## Votes on our ground (101)
 
-Recorded positions (100): “Ja” 68, “Nein” 25, “Nicht teilgenommen” 5, “Enthaltung” 2.
-By area (every vote): abortion: “Ja” 5, “Enthaltung” 1, “Nein” 1; assisted dying: “Ja” 2, “Nein” 1; gender medicine and children: “Ja” 1; sex-based rights: “Ja” 11, “Nein” 2, “Enthaltung” 1; parental rights and education: “Nein” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 8, “Nicht teilgenommen” 2, “Enthaltung” 1, “Nein” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 51, “Nein” 21, “Nicht teilgenommen” 2, “Enthaltung” 1; prostitution and trafficking: “Ja” 6, “Enthaltung” 1, “Nein” 1.
+Recorded positions (101): “Ja” 69, “Nein” 25, “Nicht teilgenommen” 5, “Enthaltung” 2.
+By area (every vote): abortion: “Ja” 5, “Enthaltung” 1, “Nein” 1; assisted dying: “Ja” 2, “Nein” 1; gender medicine and children: “Ja” 1; sex-based rights: “Ja” 11, “Nein” 2, “Enthaltung” 1; parental rights and education: “Nein” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 8, “Nicht teilgenommen” 2, “Enthaltung” 1, “Nein” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 52, “Nein” 21, “Nicht teilgenommen” 2, “Enthaltung” 1; prostitution and trafficking: “Ja” 6, “Enthaltung” 1, “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 86, against it 5.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 2, against us 12 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +42,7 @@ The latest 20:
 | 10 Mar 2026 | Ja | S (at the vote) | [Abstimmung über die Motion; on: Rahmengesetz für den Schutz vor häuslicher Gewalt. Schutz, Prävention und Ahndung verbindlich regeln](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556) · bill's areas | sex-based rights |
 | 5 Mar 2026 | Nein | S (at the vote) | [Abstimmung über die Motion; on: Datenlage zur Umsetzung der Kinderrechte verbessern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224505) · bill's areas | parental rights and education |
 | 4 Mar 2026 | Ja | S (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
-| 4 Mar 2026 | Ja | S (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
+| 4 Mar 2026 | Ja | S (at the vote) | [Art. 30a; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · **against their party's majority** (derived from the roll call) · their vote meant: backing the committee majority's wording of article 30a of the double-surname marriage law (read by the free session judge) | marriage and family, tier 1 |
 | 19 Dec 2025 | Ja | S (at the vote) | [Schlussabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 | 10 Dec 2025 | Nein | S (at the vote) | [Abstimmung über die Motion; on: Kein Familiennachzug bei Stellvertreterehen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254039) · bill's areas · their vote meant: to reject that motion, as the Federal Council recommended (read by the free session judge) | marriage and family, tier 1 |
 | 9 Dec 2025 | Nein | S (at the vote) | [Abstimmung über die Motion; on: Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentar…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) | free speech and civil liberties, tier 2 |
@@ -48,11 +50,11 @@ The latest 20:
 | 24 Sep 2025 | Ja | S (at the vote) | [Gesamtabstimmung; on: Landwirtschaftsgesetz (Entschädigung im Scheidungsfall). Änderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240094) · bill's areas | marriage and family |
 | 23 Sep 2025 | Ja | S (at the vote) | [Gesamtabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: to adopt, in the overall vote, the federal law allowing double surnames at marriage (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Ja | S (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
-| 23 Sep 2025 | Ja | S (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
-| 23 Sep 2025 | Nein | S (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
+| 23 Sep 2025 | Ja | S (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · **against their party's majority** (derived from the roll call) · their vote meant: for the wording of article 160 proposed by committee minority I (Rieder) in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
+| 23 Sep 2025 | Nein | S (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · **against their party's majority** (derived from the roll call) · their vote meant: for the alternative wording of article 160 proposed by committee minority I (Rieder) (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Ja | S (at the vote) | [Abstimmung über das Eintreten; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: to go ahead and debate the bill allowing double surnames at marriage, as the committee majority proposed (read by the free session judge) | marriage and family, tier 1 |
 
-80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

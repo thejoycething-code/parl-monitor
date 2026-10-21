@@ -1,46 +1,50 @@
 {
  "ch-ausgeburgert-durch-heirat-aufarbeitung-und-wiede-26-433": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4c0011cb4c462dd1cda830012c0c500f73f21f91565696ad37c2b655a9f51328",
+  "content": "582417366e6a66fc736beda7f5edd49ca1837da537f0d13cf4574e11cd6bf4ae",
   "generated": "2026-10-11",
   "key": "26.433",
   "ready": false,
-  "sha": "fa68d7c84e7b359f57cb9e62f1f3671108b310dc647c89719d38e917c5b6f50d",
+  "sha": "04a1b91282c48cafebbeeb5c64984d71b8479999a3c78aa49a73c7577efca5bd",
   "title": "Ausgebürgert durch Heirat. Aufarbeitung und Wiedergutmachung für betroffene Schweizerinnen"
  },
  "ch-familiennachzug-verlasslicher-nachweis-von-ident-26-3599": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "619a0e7993e410b4fcd42071b191980b04a5d29a98391dbda631ef8bdecac840",
+  "content": "21017e4f0c2f363b2a02ffb6539de8872377edcaffcdc5f3039048c8079fe632",
   "generated": "2026-10-12",
   "key": "26.3599",
   "ready": false,
-  "sha": "5cdb8029d488baa0c8d21de3bffd628545ca11523aa77c865e77093b025d13c6",
+  "sha": "f2633bab0db4a29154561fc24aecb195cca00f54064d18bde69a641793d796ec",
   "title": "Familiennachzug. Verlässlicher Nachweis von Identität und Abstammung zur Verhinderung von Missbrauch"
  },
  "ch-gesetzliche-regelung-zur-verbindlichen-altersver-25-2046": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "b2b84310b79bf34ff79f2a464d20f7ee2dc6dac6ec54aa59fb6552233632a467",
+  "content": "60abd8099a619980f7903c26ffefd7ee324b04946835454858720c84c40053aa",
   "generated": "2026-10-11",
   "key": "25.2046",
   "ready": false,
-  "sha": "da842609bcd268382345517728866cf8cd1961fab92d4e7346d696f91f732ca5",
+  "sha": "b7cbb270795f2ee1373f3a879e815c7e8ccd75c2c4e30aeeb82c0ec29ee9b798",
   "title": "Gesetzliche Regelung zur verbindlichen Altersverifikation im Internet"
  },
  "ch-hassreden-und-demokratische-teilhabe-26-3935": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d18f2f1a3824ad2d7a47ccd26f0f123ff5ed829c29b7779b05c30abe52e84bfc",
+  "content": "a1b93565fddc3a2101011ee635de9baddea37b21ce2c0a459e10ef797695b771",
   "generated": "2026-10-12",
   "key": "26.3935",
   "ready": false,
-  "sha": "c3b560302a2b4a9e0b156dc94a464afb8ceb2720a538d6976aa1775ecd2cebdc",
+  "sha": "485c757c7df6ab4ee8d689731749024a9d265c5bbaf39b2eab133dc5f081a7af",
   "title": "Hassreden und demokratische Teilhabe"
  },
  "ch-klare-integrationspflichten-gegen-hausliche-gewa-25-4557": {
@@ -56,24 +60,26 @@
  },
  "ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3652": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "83b0eccead682a491a1ac499c888b24ec53095df5c1614057d4be691d10de346",
+  "content": "e999cc5d882e5c6dba82ae202a0913cbff95e8cb39948ee5808392bac13a5caf",
   "generated": "2026-10-12",
   "key": "26.3652",
   "ready": false,
-  "sha": "4bea6f33b02af10716cb22418f617a72d52ca8cfd6c8a1e96472eb48b8417fcc",
+  "sha": "5f2a113a6e46d2a9aaed7c4c97c28395e7978e472dec9785e0a010756a088bc6",
   "title": "Lebensende. Geltendes Recht und mögliche Entwicklungen"
  },
  "ch-lebensende-geltendes-recht-und-mogliche-entwickl-26-3653": {
   "changelog": [
-   "2026-10-12 tools/country_briefs.py drafted every cell"
+   "2026-10-12 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8285122d5f9c2953e462e84a2b95530f1dbe57c2f545ea0934b2ef64f02c2c4e",
+  "content": "6d55d8622344bd56704f80af03befffb3f1e1851b6d291a78abe70e13cb5dd78",
   "generated": "2026-10-12",
   "key": "26.3653",
   "ready": false,
-  "sha": "bd4c1cede0f4ecdd6cc3b7ec1dc0c50209052308776a3944c026c9ecdbb280f4",
+  "sha": "e0c54bb650f5fea59066967b3ca6ffc31e5525ac7fec798c24e070546474653b",
   "title": "Lebensende. Geltendes Recht und mögliche Entwicklungen"
  },
  "ch-menschenhandel-effektiv-bekampfen-schweizer-mode-26-4624": {
@@ -86,6 +92,17 @@
   "ready": false,
   "sha": "a1c1a9cf632d69be55d1f9fa32fd63b951619011eef30fe8c46f7cc0067ed6aa",
   "title": "Menschenhandel effektiv bekämpfen - Schweizer Modell zum Schutz vor sexueller Ausbeutung"
+ },
+ "ch-menschenrechtslage-der-serbischen-gemeinschaft-u-26-4115": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b53289240430a82c4f1eae3fa6bc7f65b17e525bac3338820708301a2e5131f2",
+  "generated": "2026-10-21",
+  "key": "26.4115",
+  "ready": false,
+  "sha": "dc696e7eb9e259bffa5995ad8613d52ebc3baee0f553ec754adcd41b754a27c9",
+  "title": "Menschenrechtslage der serbischen Gemeinschaft und der anderen Minderheiten in Kosovo - Handlungsmöglichkeiten und Aktionsplan der Schweiz"
  },
  "ch-moderne-strafverfolgung-ermoglichen-klare-rechts-26-4288": {
   "changelog": [
@@ -100,14 +117,26 @@
  },
  "ch-ne-pas-tolerer-les-systemes-d-ia-destines-a-la-c-26-4507": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "69351604b2bd2c157eea75f2bf1ba2cf03e50e954a904a9c38833760e51385b7",
+  "content": "2593e08670844234410a412d71a3b1dda8f4b2c04755b69b7afa0ff3901747b9",
   "generated": "2026-10-11",
   "key": "26.4507",
   "ready": false,
-  "sha": "d5f47e88b8b23fd998078265f595c228bcbf9149dcff0de8ced984c19ee38775",
+  "sha": "4673a858f769ab3881fd265b7414d5c616405a52253e1b3a7bb31542b1fa4bc8",
   "title": "Ne pas tolérer les systèmes d'IA destinés à la création de matériel pédopornographique"
+ },
+ "ch-schutz-der-demokratie-vor-den-risiken-kunstliche-26-4476": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "41da8d34d5b10c19707b75e645402bf443168b5fb47a261005829b9fff02c14a",
+  "generated": "2026-10-21",
+  "key": "26.4476",
+  "ready": false,
+  "sha": "3987d9cd00f0114a8833cfb55f68a12fe9f333d03c29336cad04ad6df52f63e4",
+  "title": "Schutz der Demokratie vor den Risiken künstlicher Intelligenz"
  },
  "ch-situation-des-droits-de-l-homme-de-la-communaute-26-4115": {
   "changelog": [
@@ -211,36 +240,39 @@
  },
  "ch-ubergangsregelung-zur-verlangerung-der-lagerfris-25-405": {
   "changelog": [
-   "2026-10-17 tools/country_briefs.py drafted every cell"
+   "2026-10-17 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "7014405ed4c7007e56f6aa3602422c3574fd2d2bef9863dba3312db0b33b1383",
+  "content": "52d8c90f52ac3940d990fbe4fdb31dbc38fc4e8a4af421efc4544bdc89ca1a05",
   "generated": "2026-10-17",
   "key": "25.405",
   "ready": false,
-  "sha": "424f353c0e536b3d1960bcec58b6bf5256ba09742338e22fc5c69401584320af",
+  "sha": "32941ca7c6e04735cdc9db8d7ad012db2c8b55f8b127c2afcee99370f572af41",
   "title": "Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen"
  },
  "ch-verfahren-betreffend-kinder-unverheirateter-elte-26-4058": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "da7335895137608921a814cb2d2b917eea1eb98b3307675ab3d557ca01d942d6",
+  "content": "d87a6c6072845e4eb35bc7091c5e8e43c194ef54e0df285ec2137f71f5e5b3c7",
   "generated": "2026-10-10",
   "key": "26.4058",
   "ready": false,
-  "sha": "c9e296a6d184947e18e09a48e1c1874ebd208642c6a0815db29695f7a8cce734",
+  "sha": "82ecba33e87a95132d6bca1c9d6a96c3ef465736b2b640649c686b926e4d4396",
   "title": "Verfahren betreffend Kinder unverheirateter Eltern. Zugang für zivile Justizbehörden zu Steuerdaten"
  },
  "ch-von-danemark-und-schweden-lernen-familiennachzug-26-3811": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f60b8d4a2b70c345da3cdf49d34df5052a4e17b80ce93d91122542c0e6e1c5c1",
+  "content": "cd2095ca9ae35300cccb678a3194417b0d38246d4a29680e0fcf461972f69933",
   "generated": "2026-10-11",
   "key": "26.3811",
   "ready": false,
-  "sha": "050b57082e1b07f3dde29d0af18cb965196d4223b3eaeeea64e6ca4af84dcab9",
+  "sha": "d7f968b9d31976fe999fe1c674cbdeda5f2a40423394505c72d46133227d8217",
   "title": "Von Dänemark und Schweden lernen. Familiennachzug auf die Interessen der Schweiz ausrichten"
  }
 }

@@ -1,6 +1,6 @@
 # Pierre-André Page
 
-Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** SVP; latest seen in the member list
 - **Constituency or region:** Freiburg
@@ -21,10 +21,12 @@ Party spells, as the source dates them: SVP (30 November 2015 to now).
 
 - Recorded at votes in the store: V (first 4 December 2023, last 2 October 2026).
 
-## Votes on our ground (197)
+## Votes on our ground (199)
 
-Recorded positions (197): “Nein” 91, “Ja” 55, “Präsident” 46, “Entschuldigt” 5.
-By area (every vote): abortion: “Nein” 11, “Präsident” 4, “Ja” 3, “Entschuldigt” 1; assisted dying: “Präsident” 3, “Nein” 2, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Entschuldigt” 1, “Nein” 1; conversion practices: “Nein” 1; sex-based rights: “Nein” 21, “Präsident” 9, “Entschuldigt” 2, “Ja” 1; parental rights and education: “Präsident” 7, “Nein” 6, “Ja” 2, “Entschuldigt” 1; free speech and civil liberties: “Präsident” 7, “Ja” 6, “Nein” 6; religious freedom: “Nein” 7, “Ja” 5, “Entschuldigt” 1, “Präsident” 1; marriage and family: “Nein” 58, “Ja” 38, “Präsident” 18; surrogacy and embryology: “Präsident” 1; prostitution and trafficking: “Nein” 10, “Präsident” 2, “Ja” 1; organ donation: “Ja” 1.
+Recorded positions (199): “Nein” 91, “Ja” 57, “Präsident” 46, “Entschuldigt” 5.
+By area (every vote): abortion: “Nein” 11, “Präsident” 4, “Ja” 3, “Entschuldigt” 1; assisted dying: “Präsident” 3, “Nein” 2, “Entschuldigt” 1, “Ja” 1; gender medicine and children: “Entschuldigt” 1, “Nein” 1; conversion practices: “Nein” 1; sex-based rights: “Nein” 21, “Präsident” 9, “Entschuldigt” 2, “Ja” 1; parental rights and education: “Präsident” 7, “Nein” 6, “Ja” 2, “Entschuldigt” 1; free speech and civil liberties: “Präsident” 7, “Ja” 6, “Nein” 6; religious freedom: “Nein” 7, “Ja” 5, “Entschuldigt” 1, “Präsident” 1; marriage and family: “Nein” 58, “Ja” 40, “Präsident” 18; surrogacy and embryology: “Präsident” 1; prostitution and trafficking: “Nein” 10, “Präsident” 2, “Ja” 1; organ donation: “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 148 vote(s): with their party's majority 148, against it 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 14, against us 5 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +53,7 @@ The latest 20:
 | 30 Apr 2026 | Präsident | V (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
 | 29 Apr 2026 | Präsident | V (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas | abortion |
 
-177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

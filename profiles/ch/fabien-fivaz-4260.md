@@ -1,6 +1,6 @@
 # Fabien Fivaz
 
-Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Switzerland members](index.md).
+Switzerland, Ständerat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Switzerland members](index.md).
 
 - **Party:** GRÜNE; latest seen in the member list
 - **Constituency or region:** Neuenburg
@@ -22,10 +22,12 @@ Party spells, as the source dates them: GPS (2 December 2019 to 3 December 2023)
 
 - Recorded at votes in the store: G (first 4 December 2023, last 2 October 2026).
 
-## Votes on our ground (170)
+## Votes on our ground (172)
 
-Recorded positions (170): “Ja” 125, “Nein” 43, “Enthaltung” 2.
-By area (every vote): abortion: “Ja” 11, “Nein” 4; assisted dying: “Ja” 4, “Nein” 1; gender medicine and children: “Ja” 2, “Nein” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 25, “Nein” 3; parental rights and education: “Ja” 5, “Nein” 3; free speech and civil liberties: “Ja” 8, “Nein” 2; religious freedom: “Ja” 7, “Nein” 3; marriage and family: “Ja” 85, “Nein” 29, “Enthaltung” 2; prostitution and trafficking: “Ja” 10, “Nein” 1; organ donation: “Nein” 1.
+Recorded positions (172): “Ja” 125, “Nein” 45, “Enthaltung” 2.
+By area (every vote): abortion: “Ja” 11, “Nein” 4; assisted dying: “Ja” 4, “Nein” 1; gender medicine and children: “Ja” 2, “Nein” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 25, “Nein” 3; parental rights and education: “Ja” 5, “Nein” 3; free speech and civil liberties: “Ja” 8, “Nein” 2; religious freedom: “Ja” 7, “Nein” 3; marriage and family: “Ja” 85, “Nein” 31, “Enthaltung” 2; prostitution and trafficking: “Ja” 10, “Nein” 1; organ donation: “Nein” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 169, against it 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 3, against us 16 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +54,7 @@ The latest 20:
 | 23 Sep 2025 | Nein | G (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the alternative wording of article 160 put forward by Michel as an individual proposal (read by the free session judge) | marriage and family, tier 1 |
 | 23 Sep 2025 | Ja | G (at the vote) | [Art. 160 (gilt auch für die Bestimmungen in der Klammer); on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: for the committee majority's wording of article 160 in the double-surnames marriage bill (read by the free session judge) | marriage and family, tier 1 |
 
-150 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+152 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
