@@ -702,3 +702,27 @@ Built: `tools/it_chamber.py` on the shared chamber layer (`src/chamber_store.py`
 - **Questions**: `ocd:aic` of the Camera (the Senate's acts, IRI ending `_S`, share the dataset and the numbers and are left out), written, oral and in-committee interrogazioni and interpellanze, classified on the title and the opening of their own words.
 - **Answers**: the act's sicross page on documenti.camera.it (`testoAtto`, `testoRisposta`, `autoreRisposta`, "Attuale delegato a rispondere"); an oral question answered in the chamber is 'answered' with no text.
 - **Measured live** on a scratch copy of store sha 4432bac27535, 21 October 2026, from 1 September: 25 stenografici read (sittings 706 to 730), 1,401 contributions, **105 speeches on our ground**; 791 Camera questions and interpellations, **75 on our ground**; 38 of those outside the hidden area read for answers, **8 answered** (all 38 read, none unreadable).
+
+## The Senate refusing us (21 October 2026, branch `it-senato-fix`)
+
+Chris: "fix Italy's Senate". The it-weekly of 21 October read 399 Senate votes' positions from
+dati.senato.it/sparql between 09:40 and 09:50 UTC (about 40 requests a minute), then every
+request was refused: HTTP 403 from CloudFront with the Senate's "Pagina non accessibile" page,
+481 times, one [gap] line each, and the atti del Governo query after it. Hours later every path
+of dati.senato.it and www.senato.it, robots.txt included, still answered 403 to our address
+(the laptop and the Mini share one), with our honest User-Agent and with curl's own: an address
+refusal, most likely a rate rule tripped by the burst (runs at 22 to 31 a minute on 10, 12 and
+19 October were never refused). Not bypassed. What changed:
+
+- **Pace:** dati.senato.it at most once every 2.5 s (24 a minute), in the weekly and the daily briefs.
+- **Stop:** three refusals in a row close the Senate's endpoint for the rest of the run, with one
+  [gap] line; the positions loop (either chamber) stops after five failures in a row with one gap.
+- **Openpolis for the Senate:** its open API carries every Senate vote under the Senate's own
+  identifiers (`19-284-89`), with every senator's vote and the bills voted on. While the Senate
+  refuses, new Senate votes and owed positions come from there (`positions_source` 'openpolis';
+  'senato' when the Senate answered). Senators are matched to the Senate's keys by name (registry
+  names such as 'Sebastiano Musumeci' by family name); one that matches no single senator is
+  'SO:<Openpolis ID>'. On 19-232-24 all 190 rows equalled the Senate's own.
+- **Still a gap while the Senate refuses:** the bill readings of both chambers and their TESEO
+  subjects (only the Senate's endpoint has them), the senators list (the stored one is used),
+  the Senate's 'laid' step of an atto del Governo (one request a run, one short gap line).
