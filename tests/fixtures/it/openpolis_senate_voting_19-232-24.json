@@ -1,0 +1,3381 @@
+{
+"url": "https://service.opdm.openpolis.io/api-openparlamento/v1/19/votings/19-232-24/",
+"sitting": {
+"id": 1802,
+"date": "2024-10-16",
+"number": 232,
+"branch": "S"
+},
+"title": "Introduzione della maternità surrogata come reato universale",
+"slug": "19-232-24",
+"sub_vote_type": "Atto intero",
+"outcome": "Approvata",
+"members_votes": [
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 4,
+"slug": "maria-elisabetta-alberti-casellati-1946-08-12",
+"family_name": "Alberti Casellati",
+"given_name": "Maria Elisabetta"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 5,
+"slug": "alessandro-alfieri-1972-02-02",
+"family_name": "Alfieri",
+"given_name": "Alessandro"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 6,
+"slug": "vincenza-aloisio-1946-12-15",
+"family_name": "Aloisio",
+"given_name": "Vincenza"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 7,
+"slug": "paola-ambrogio-1970-12-02",
+"family_name": "Ambrogio",
+"given_name": "Paola"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 8,
+"slug": "bartolomeo-amidei-1961-05-23",
+"family_name": "Amidei",
+"given_name": "Bartolomeo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 9,
+"slug": "renato-giuseppe-ancorotti-1956-03-19",
+"family_name": "Ancorotti",
+"given_name": "Renato Giuseppe"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 203,
+"slug": "alberto-balboni-1959-06-19",
+"family_name": "Balboni",
+"given_name": "Alberto"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 11,
+"slug": "alberto-barachini-1972-08-21",
+"family_name": "Barachini",
+"given_name": "Alberto"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 12,
+"slug": "michele-barcaiuolo-1979-02-07",
+"family_name": "Barcaiuolo",
+"given_name": "Michele"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 13,
+"slug": "lorenzo-basso-1976-02-19",
+"family_name": "Basso",
+"given_name": "Lorenzo"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 14,
+"slug": "alfredo-bazoli-1969-12-15-2",
+"family_name": "Bazoli",
+"given_name": "Alfredo"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 15,
+"slug": "giorgio-maria-bergesio-1963-11-22",
+"family_name": "Bergesio",
+"given_name": "Giorgio Maria"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 17,
+"slug": "anna-maria-bernini-1965-08-17",
+"family_name": "Bernini",
+"given_name": "Anna Maria"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 18,
+"slug": "giovanni-berrino-1964-05-07",
+"family_name": "Berrino",
+"given_name": "Giovanni"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 19,
+"slug": "dolores-bevilaqua-1974-08-27",
+"family_name": "Bevilacqua",
+"given_name": "Dolores"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 20,
+"slug": "michaela-biancofiore-1970-12-28",
+"family_name": "Biancofiore",
+"given_name": "Michaela"
+},
+"group": {
+"id": 8,
+"acronym": "Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 21,
+"slug": "anna-bilotti-1982-06-15",
+"family_name": "Bilotti",
+"given_name": "Anna"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 22,
+"slug": "mara-bizzotto-1972-06-03",
+"family_name": "Bizzotto",
+"given_name": "Mara"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 23,
+"slug": "francesco-boccia-1968-03-18-2",
+"family_name": "Boccia",
+"given_name": "Francesco"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 24,
+"slug": "giulia-bongiorno-1966-03-22",
+"family_name": "Bongiorno",
+"given_name": "Giulia"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 25,
+"slug": "mario-alejandro-borghese-1981-04-14-2",
+"family_name": "Borghese",
+"given_name": "Mario Alejandro"
+},
+"group": {
+"id": 8,
+"acronym": "Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 26,
+"slug": "stefano-borghesi-1977-09-16",
+"family_name": "Borghesi",
+"given_name": "Stefano"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 201,
+"slug": "claudio-borghi-1970-06-06",
+"family_name": "Borghi",
+"given_name": "Claudio"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 27,
+"slug": "enrico-borghi-1967-08-06",
+"family_name": "Borghi",
+"given_name": "Enrico"
+},
+"group": {
+"id": 9,
+"acronym": "IV-CR",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 28,
+"slug": "lucia-borgonzoni-1976-09-19",
+"family_name": "Borgonzoni",
+"given_name": "Lucia"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 29,
+"slug": "carmela-bucalo-1963-06-27",
+"family_name": "Bucalo",
+"given_name": "Carmela"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 30,
+"slug": "alessio-butti-1964-10-15",
+"family_name": "Butti",
+"given_name": "Alessio"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 31,
+"slug": "nicola-calandrini-1966-11-05",
+"family_name": "Calandrini",
+"given_name": "Nicola"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 32,
+"slug": "roberto-calderoli-1956-04-18",
+"family_name": "Calderoli",
+"given_name": "Roberto"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 197,
+"slug": "carlo-calenda-none",
+"family_name": "Calenda",
+"given_name": "Carlo"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 33,
+"slug": "susanna-donatella-campione-1966-02-03",
+"family_name": "Campione",
+"given_name": "Susanna Donatella"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 34,
+"slug": "susanna-camusso-1955-08-14",
+"family_name": "Camusso",
+"given_name": "Susanna"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 35,
+"slug": "gianluca-cantalamessa-1968-02-02-2",
+"family_name": "Cantalamessa",
+"given_name": "Gianluca"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 198,
+"slug": "maria-cristina-cantu-1964-12-21",
+"family_name": "Cantù",
+"given_name": "Maria Cristina"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 36,
+"slug": "pier-ferdinando-casini-1955-12-03",
+"family_name": "Casini",
+"given_name": "Pier Ferdinando"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 192,
+"slug": "guido-castelli-1965-11-30",
+"family_name": "Castelli",
+"given_name": "Guido"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 37,
+"slug": "maria-domenica-castellone-1975-04-03",
+"family_name": "Castellone",
+"given_name": "Maria Domenica"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 38,
+"slug": "francesco-castiello-1942-10-13",
+"family_name": "Castiello",
+"given_name": "Francesco"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 39,
+"slug": "roberto-cataldi-1960-04-15",
+"family_name": "Cataldi",
+"given_name": "Roberto"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 184,
+"slug": "elena-cattaneo-1962-10-22",
+"family_name": "Cattaneo",
+"given_name": "Elena"
+},
+"group": {
+"id": 6,
+"acronym": "Aut (SVP-PATT, Cb)",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "PRES",
+"is_rebel": false,
+"membership": {
+"id": 40,
+"slug": "gian-marco-centinaio-1971-10-31",
+"family_name": "Centinaio",
+"given_name": "Gian Marco"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 41,
+"slug": "luca-ciriani-1967-01-26",
+"family_name": "Ciriani",
+"given_name": "Luca"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 42,
+"slug": "giulia-cosenza-1968-01-25",
+"family_name": "Cosenza",
+"given_name": "Giulia"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 43,
+"slug": "stefania-gabriella-anastasia-craxi-1960-10-25",
+"family_name": "Craxi",
+"given_name": "Stefania Gabriella Anastasia"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 44,
+"slug": "andrea-crisanti-1954-09-14",
+"family_name": "Crisanti",
+"given_name": "Andrea"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 45,
+"slug": "marco-croatti-1972-09-17",
+"family_name": "Croatti",
+"given_name": "Marco"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 46,
+"slug": "ilaria-cucchi-1974-06-22",
+"family_name": "Cucchi",
+"given_name": "Ilaria"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 47,
+"slug": "concetta-damante-1972-02-05",
+"family_name": "Damante",
+"given_name": "Concetta"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 48,
+"slug": "dario-damiani-1974-06-21",
+"family_name": "Damiani",
+"given_name": "Dario"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 49,
+"slug": "luca-de-carlo-1972-08-07",
+"family_name": "De Carlo",
+"given_name": "Luca"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 51,
+"slug": "peppe-de-cristofaro-1971-06-26",
+"family_name": "De Cristofaro",
+"given_name": "Giuseppe"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 50,
+"slug": "cecilia-delia-1963-07-31",
+"family_name": "D'Elia",
+"given_name": "Cecilia"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 52,
+"slug": "costanzo-della-porta-1975-10-29",
+"family_name": "Della Porta",
+"given_name": "Costanzo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 53,
+"slug": "graziano-delrio-1960-04-27",
+"family_name": "Delrio",
+"given_name": "Graziano"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 54,
+"slug": "antonio-de-poli-1960-10-04",
+"family_name": "De Poli",
+"given_name": "Antonio"
+},
+"group": {
+"id": 8,
+"acronym": "Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 55,
+"slug": "andrea-de-priamo-1971-05-24",
+"family_name": "De Priamo",
+"given_name": "Andrea"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 56,
+"slug": "raffaele-de-rosa-1978-06-20",
+"family_name": "De Rosa",
+"given_name": "Raffaele"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 57,
+"slug": "gabriella-di-girolamo-1977-05-15",
+"family_name": "Di Girolamo",
+"given_name": "Gabriella"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 58,
+"slug": "marco-dreosto-1969-03-18",
+"family_name": "Dreosto",
+"given_name": "Marco"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 59,
+"slug": "claudio-durigon-1971-09-10",
+"family_name": "Durigon",
+"given_name": "Claudio"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 60,
+"slug": "meinhard-durnwalder-1976-12-12",
+"family_name": "Durnwalder",
+"given_name": "Meinhard"
+},
+"group": {
+"id": 6,
+"acronym": "Aut (SVP-PATT, Cb)",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 61,
+"slug": "annamaria-fallucchi-1968-05-19",
+"family_name": "Fallucchi",
+"given_name": "Annamaria"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 62,
+"slug": "marta-farolfi-1962-01-01",
+"family_name": "Farolfi",
+"given_name": "Marta"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 186,
+"slug": "giovanbattista-fazzolari-1972-02-24",
+"family_name": "Fazzolari",
+"given_name": "Giovanbattista"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 63,
+"slug": "claudio-fazzone-1961-10-07",
+"family_name": "Fazzone",
+"given_name": "Claudio"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 64,
+"slug": "michele-fina-1978-09-30",
+"family_name": "Fina",
+"given_name": "Michele"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 65,
+"slug": "aurora-floridia-1967-05-06",
+"family_name": "Floridia",
+"given_name": "Aurora"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 66,
+"slug": "barbara-floridia-1977-02-05",
+"family_name": "Floridia",
+"given_name": "Barbara"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 67,
+"slug": "silvio-franceschelli-1970-08-16",
+"family_name": "Franceschelli",
+"given_name": "Silvio"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 68,
+"slug": "dario-franceschini-1958-10-19",
+"family_name": "Franceschini",
+"given_name": "Dario"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 69,
+"slug": "silvia-fregolent-1972-01-25",
+"family_name": "Fregolent",
+"given_name": "Silvia"
+},
+"group": {
+"id": 9,
+"acronym": "IV-CR",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 70,
+"slug": "annamaria-furlan-1958-04-24",
+"family_name": "Furlan",
+"given_name": "Annamaria"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 1608,
+"slug": "adriano-galliani-1944-07-30",
+"family_name": "Galliani",
+"given_name": "Adriano"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 71,
+"slug": "massimo-garavaglia-1968-04-08",
+"family_name": "Garavaglia",
+"given_name": "Massimo"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 72,
+"slug": "daniela-garnero-santanche-1961-04-07",
+"family_name": "Garnero Santanchè",
+"given_name": "Daniela"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 73,
+"slug": "maurizio-gasparri-1956-07-18",
+"family_name": "Gasparri",
+"given_name": "Maurizio"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 74,
+"slug": "matteo-gelmetti-1975-06-12",
+"family_name": "Gelmetti",
+"given_name": "Matteo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 75,
+"slug": "mariastella-gelmini-1973-07-01",
+"family_name": "Gelmini",
+"given_name": "Mariastella"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 76,
+"slug": "antonino-germana-1976-04-12",
+"family_name": "Germanà",
+"given_name": "Antonino"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 193,
+"slug": "francesco-giacobbe-1958-07-10",
+"family_name": "Giacobbe",
+"given_name": "Francesco"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 204,
+"slug": "andrea-giorgis-1965-04-12",
+"family_name": "Giorgis",
+"given_name": "Andrea"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 77,
+"slug": "antonio-guidi-1945-06-13",
+"family_name": "Guidi",
+"given_name": "Antonio"
+},
+"group": {
+"id": 8,
+"acronym": "Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 78,
+"slug": "barbara-guidolin-1975-09-21",
+"family_name": "Guidolin",
+"given_name": "Barbara"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 79,
+"slug": "antonio-iannone-1975-09-18",
+"family_name": "Iannone",
+"given_name": "Antonio"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 80,
+"slug": "nicola-irto-1982-01-05",
+"family_name": "Irto",
+"given_name": "Nicola"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 202,
+"slug": "francesca-la-marca-1975-10-30",
+"family_name": "La Marca",
+"given_name": "Francesca"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 81,
+"slug": "patrizio-giacomo-la-pietra-1961-04-10",
+"family_name": "La Pietra",
+"given_name": "Patrizio Giacomo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 82,
+"slug": "ignazio-la-russa-1947-07-18",
+"family_name": "La Russa",
+"given_name": "Ignazio"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 83,
+"slug": "elena-leonardi-1975-05-03",
+"family_name": "Leonardi",
+"given_name": "Elena"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 84,
+"slug": "ettore-antonio-licheri-1963-10-11",
+"family_name": "Licheri",
+"given_name": "Ettore Antonio"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 85,
+"slug": "sabrina-licheri-1971-06-04",
+"family_name": "Licheri",
+"given_name": "Sabrina"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 86,
+"slug": "guido-quintino-liris-1979-06-12",
+"family_name": "Liris",
+"given_name": "Guido Quintino"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 87,
+"slug": "marco-lisei-1977-03-15",
+"family_name": "Lisei",
+"given_name": "Marco"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 88,
+"slug": "marco-lombardo-1981-01-02",
+"family_name": "Lombardo",
+"given_name": "Marco"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 89,
+"slug": "ada-lopreiato-1971-09-06",
+"family_name": "Lopreiato",
+"given_name": "Ada"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 90,
+"slug": "pietro-lorefice-1967-07-18",
+"family_name": "Lorefice",
+"given_name": "Pietro"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 91,
+"slug": "beatrice-lorenzin-1971-10-14",
+"family_name": "Lorenzin",
+"given_name": "Beatrice"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 92,
+"slug": "alberto-losacco-1970-07-01-2",
+"family_name": "Losacco",
+"given_name": "Alberto"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 93,
+"slug": "claudio-lotito-1957-05-09",
+"family_name": "Lotito",
+"given_name": "Claudio"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 187,
+"slug": "gianpietro-maffoni-1951-11-02",
+"family_name": "Maffoni",
+"given_name": "Gianpietro"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 94,
+"slug": "celestino-magni-1947-06-29",
+"family_name": "Magni",
+"given_name": "Celestino"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 95,
+"slug": "alessandra-maiorino-1974-07-24",
+"family_name": "Maiorino",
+"given_name": "Alessandra"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 96,
+"slug": "lucio-malan-1960-07-30",
+"family_name": "Malan",
+"given_name": "Lucio"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 188,
+"slug": "simona-flavia-malpezzi-1972-08-22",
+"family_name": "Malpezzi",
+"given_name": "Simona Flavia"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 97,
+"slug": "daniele-manca-1969-05-16",
+"family_name": "Manca",
+"given_name": "Daniele"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 98,
+"slug": "paola-mancini-1973-11-04",
+"family_name": "Mancini",
+"given_name": "Paola"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 99,
+"slug": "paolo-marcheschi-1961-03-23",
+"family_name": "Marcheschi",
+"given_name": "Paolo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 100,
+"slug": "andrea-martella-1968-08-27",
+"family_name": "Martella",
+"given_name": "Andrea"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 101,
+"slug": "roberto-marti-1974-06-11",
+"family_name": "Marti",
+"given_name": "Roberto"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 102,
+"slug": "bruno-marton-1969-09-28",
+"family_name": "Marton",
+"given_name": "Bruno"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 103,
+"slug": "domenico-matera-1965-05-19",
+"family_name": "Matera",
+"given_name": "Domenico"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 104,
+"slug": "orfeo-mazzella-1965-09-30",
+"family_name": "Mazzella",
+"given_name": "Orfeo"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 105,
+"slug": "filippo-melchiorre-1966-05-07",
+"family_name": "Melchiorre",
+"given_name": "Filippo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 194,
+"slug": "marco-meloni-1971-06-16",
+"family_name": "Meloni",
+"given_name": "Marco"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 106,
+"slug": "roberto-menia-1961-12-03",
+"family_name": "Menia",
+"given_name": "Roberto"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 107,
+"slug": "lavinia-mennuni-1976-04-17",
+"family_name": "Mennuni",
+"given_name": "Lavinia"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 109,
+"slug": "ester-mieli-1976-04-22",
+"family_name": "Mieli",
+"given_name": "Ester"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 110,
+"slug": "clotilde-minasi-1960-07-24",
+"family_name": "Minasi",
+"given_name": "Clotilde"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 111,
+"slug": "franco-mirabelli-1960-02-09",
+"family_name": "Mirabelli",
+"given_name": "Franco"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 112,
+"slug": "antonio-misiani-1968-09-04",
+"family_name": "Misiani",
+"given_name": "Antonio"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 189,
+"slug": "mario-monti-1943-03-19",
+"family_name": "Monti",
+"given_name": "Mario"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 113,
+"slug": "alessandro-morelli-1977-05-09",
+"family_name": "Morelli",
+"given_name": "Alessandro"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 114,
+"slug": "elena-murelli-1975-07-29-2",
+"family_name": "Murelli",
+"given_name": "Elena"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 115,
+"slug": "dafne-musolino-1974-12-04",
+"family_name": "Musolino",
+"given_name": "Dafne"
+},
+"group": {
+"id": 9,
+"acronym": "IV-CR",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 121,
+"slug": "sebastiano-musumeci-1955-01-21",
+"family_name": "Musumeci",
+"given_name": "Sebastiano"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 116,
+"slug": "gaetano-nastri-1968-03-18",
+"family_name": "Nastri",
+"given_name": "Gaetano"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 117,
+"slug": "gisella-naturale-1969-06-03",
+"family_name": "Naturale",
+"given_name": "Gisella"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 118,
+"slug": "luigi-nave-1970-05-13",
+"family_name": "Nave",
+"given_name": "Luigi"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 119,
+"slug": "antonio-nicita-1968-02-10",
+"family_name": "Nicita",
+"given_name": "Antonio"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 205,
+"slug": "vita-maria-nocco-1974-12-12",
+"family_name": "Nocco",
+"given_name": "Vita Maria"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 120,
+"slug": "mario-occhiuto-1964-01-06",
+"family_name": "Occhiuto",
+"given_name": "Mario"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 190,
+"slug": "fausto-orsomarso-1971-08-18",
+"family_name": "Orsomarso",
+"given_name": "Fausto"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 122,
+"slug": "andrea-ostellari-1974-03-17",
+"family_name": "Ostellari",
+"given_name": "Andrea"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 123,
+"slug": "andrea-paganella-1974-12-03",
+"family_name": "Paganella",
+"given_name": "Andrea"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 124,
+"slug": "raffaella-paita-1974-11-23",
+"family_name": "Paita",
+"given_name": "Raffaella"
+},
+"group": {
+"id": 9,
+"acronym": "IV-CR",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 125,
+"slug": "adriano-paroli-1962-03-30",
+"family_name": "Paroli",
+"given_name": "Adriano"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 126,
+"slug": "dario-parrini-1973-10-17",
+"family_name": "Parrini",
+"given_name": "Dario"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 127,
+"slug": "pietro-patton-1957-12-28",
+"family_name": "Patton",
+"given_name": "Pietro"
+},
+"group": {
+"id": 6,
+"acronym": "Aut (SVP-PATT, Cb)",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 128,
+"slug": "stefano-patuanelli-1974-06-08",
+"family_name": "Patuanelli",
+"given_name": "Stefano"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 1606,
+"slug": "cinzia-pellegrino-1975-07-17",
+"family_name": "Pellegrino",
+"given_name": "Cinzia"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 129,
+"slug": "marcello-pera-1943-01-28",
+"family_name": "Pera",
+"given_name": "Marcello"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 130,
+"slug": "giovanna-petrenga-1956-07-06",
+"family_name": "Petrenga",
+"given_name": "Giovanna"
+},
+"group": {
+"id": 8,
+"acronym": "Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 131,
+"slug": "simona-petrucci-1971-04-17",
+"family_name": "Petrucci",
+"given_name": "Simona"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 1,
+"slug": "renzo-piano-1937-09-14",
+"family_name": "Piano",
+"given_name": "Renzo"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": null
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 132,
+"slug": "luca-pirondini-1981-06-08",
+"family_name": "Pirondini",
+"given_name": "Luca"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 133,
+"slug": "daisy-pirovano-1977-12-19",
+"family_name": "Pirovano",
+"given_name": "Daisy"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 134,
+"slug": "elisa-pirro-1973-07-15",
+"family_name": "Pirro",
+"given_name": "Elisa"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 135,
+"slug": "salvatore-domenico-antonio-pogliese-1972-03-03",
+"family_name": "Pogliese",
+"given_name": "Salvatore Domenico Antonio"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 136,
+"slug": "manfredi-potenti-1976-07-21-2",
+"family_name": "Potenti",
+"given_name": "Manfredi"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 137,
+"slug": "stefania-pucciarelli-1967-03-06",
+"family_name": "Pucciarelli",
+"given_name": "Stefania"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 138,
+"slug": "vincenza-rando-1958-06-09",
+"family_name": "Rando",
+"given_name": "Vincenza"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 139,
+"slug": "ernesto-rapani-1967-05-02",
+"family_name": "Rapani",
+"given_name": "Ernesto"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 195,
+"slug": "sergio-rastrelli-1966-01-17",
+"family_name": "Rastrelli",
+"given_name": "Sergio"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 140,
+"slug": "isabella-rauti-1962-11-17",
+"family_name": "Rauti",
+"given_name": "Isabella"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 141,
+"slug": "matteo-renzi-1975-01-11",
+"family_name": "Renzi",
+"given_name": "Matteo"
+},
+"group": {
+"id": 9,
+"acronym": "IV-CR",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 142,
+"slug": "tatjana-rojc-1961-10-26",
+"family_name": "Rojc",
+"given_name": "Tatjana"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 143,
+"slug": "massimiliano-romeo-1971-01-22",
+"family_name": "Romeo",
+"given_name": "Massimiliano"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 144,
+"slug": "licia-ronzulli-1975-09-14",
+"family_name": "Ronzulli",
+"given_name": "Licia"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 145,
+"slug": "gianni-rosa-1965-03-27",
+"family_name": "Rosa",
+"given_name": "Gianni"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 146,
+"slug": "roberto-rosso-1967-08-16",
+"family_name": "Rosso",
+"given_name": "Roberto"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 199,
+"slug": "anna-rossomando-1963-06-30",
+"family_name": "Rossomando",
+"given_name": "Anna"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 2,
+"slug": "carlo-rubbia-1934-03-31",
+"family_name": "Rubbia",
+"given_name": "Carlo"
+},
+"group": {
+"id": 6,
+"acronym": "Aut (SVP-PATT, Cb)",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 147,
+"slug": "raoul-russo-1971-03-03",
+"family_name": "Russo",
+"given_name": "Raoul"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 148,
+"slug": "salvatore-sallemi-1977-01-31",
+"family_name": "Sallemi",
+"given_name": "Salvatore"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 149,
+"slug": "matteo-salvini-1973-03-09",
+"family_name": "Salvini",
+"given_name": "Matteo"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 150,
+"slug": "giorgio-salvitti-1968-02-10",
+"family_name": "Salvitti",
+"given_name": "Giorgio"
+},
+"group": {
+"id": 8,
+"acronym": "Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 151,
+"slug": "giovanni-satta-1965-01-22",
+"family_name": "Satta",
+"given_name": "Giovanni"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 152,
+"slug": "daniela-sbrollini-1971-09-30",
+"family_name": "Sbrollini",
+"given_name": "Daniela"
+},
+"group": {
+"id": 9,
+"acronym": "IV-CR",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 153,
+"slug": "ivan-scalfarotto-1965-08-16-2",
+"family_name": "Scalfarotto",
+"given_name": "Ivan"
+},
+"group": {
+"id": 9,
+"acronym": "IV-CR",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 154,
+"slug": "roberto-maria-ferdinando-scarpinato-1952-01-14",
+"family_name": "Scarpinato",
+"given_name": "Roberto Maria Ferdinando"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 155,
+"slug": "marco-scurria-1967-05-18",
+"family_name": "Scurria",
+"given_name": "Marco"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 191,
+"slug": "liliana-segre-1930-09-10",
+"family_name": "Segre",
+"given_name": "Liliana"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": null
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 1605,
+"slug": "filippo-sensi-1968-03-04",
+"family_name": "Sensi",
+"given_name": "Filippo"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 156,
+"slug": "etelwardo-sigismondi-1974-09-29",
+"family_name": "Sigismondi",
+"given_name": "Etelwardo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 157,
+"slug": "francesco-silvestro-1971-10-22",
+"family_name": "Silvestro",
+"given_name": "Francesco"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 158,
+"slug": "marco-silvestroni-1962-11-08",
+"family_name": "Silvestroni",
+"given_name": "Marco"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 159,
+"slug": "elena-sironi-1961-02-18",
+"family_name": "Sironi",
+"given_name": "Elena"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 160,
+"slug": "sandro-sisler-1968-04-12",
+"family_name": "Sisler",
+"given_name": "Sandro"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 161,
+"slug": "francesco-paolo-sisto-1955-04-27",
+"family_name": "Sisto",
+"given_name": "Francesco Paolo"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 162,
+"slug": "luigi-spagnolli-1960-02-10",
+"family_name": "Spagnolli",
+"given_name": "Luigi"
+},
+"group": {
+"id": 6,
+"acronym": "Aut (SVP-PATT, Cb)",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 163,
+"slug": "nicoletta-spelgatti-1971-07-28",
+"family_name": "Spelgatti",
+"given_name": "Nicoletta"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 164,
+"slug": "raffaele-speranzon-1971-10-07",
+"family_name": "Speranzon",
+"given_name": "Raffaele"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 165,
+"slug": "domenica-spinelli-1969-01-08",
+"family_name": "Spinelli",
+"given_name": "Domenica"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 166,
+"slug": "erika-stefani-1971-07-18",
+"family_name": "Stefani",
+"given_name": "Erika"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 1607,
+"slug": "cristina-tajani-1978-11-28",
+"family_name": "Tajani",
+"given_name": "Cristina"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 1604,
+"slug": "daniela-ternullo-1975-05-09",
+"family_name": "Ternullo",
+"given_name": "Daniela"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 200,
+"slug": "giuliomaria-terzi-di-santagata-1946-06-09",
+"family_name": "Terzi Di Sant'Agata",
+"given_name": "Giuliomaria"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 167,
+"slug": "elena-testor-1973-07-20",
+"family_name": "Testor",
+"given_name": "Elena"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 168,
+"slug": "paolo-tosato-1972-09-08",
+"family_name": "Tosato",
+"given_name": "Paolo"
+},
+"group": {
+"id": 3,
+"acronym": "LSP-PSd'Az",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 169,
+"slug": "antonio-salvatore-trevisi-1976-01-26",
+"family_name": "Trevisi",
+"given_name": "Antonio Salvatore"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 170,
+"slug": "francesca-tubetti-1982-08-06",
+"family_name": "Tubetti",
+"given_name": "Francesca"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 171,
+"slug": "mario-turco-1968-06-14",
+"family_name": "Turco",
+"given_name": "Mario"
+},
+"group": {
+"id": 4,
+"acronym": "M5S",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 172,
+"slug": "juliane-unterberger-1962-09-05",
+"family_name": "Unterberger",
+"given_name": "Juliane"
+},
+"group": {
+"id": 6,
+"acronym": "Aut (SVP-PATT, Cb)",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 173,
+"slug": "adolfo-urso-1957-07-12",
+"family_name": "Urso",
+"given_name": "Adolfo"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 174,
+"slug": "valeria-valente-1976-09-16",
+"family_name": "Valente",
+"given_name": "Valeria"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 175,
+"slug": "francesco-verducci-1972-10-05",
+"family_name": "Verducci",
+"given_name": "Francesco"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "PNV",
+"is_rebel": false,
+"membership": {
+"id": 176,
+"slug": "walter-verini-1956-01-17",
+"family_name": "Verini",
+"given_name": "Walter"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 177,
+"slug": "giuseppina-versace-1977-05-20-2",
+"family_name": "Versace",
+"given_name": "Giuseppina"
+},
+"group": {
+"id": 7,
+"acronym": "Misto",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 178,
+"slug": "francesco-zaffini-1955-03-09",
+"family_name": "Zaffini",
+"given_name": "Francesco"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "NO",
+"is_rebel": false,
+"membership": {
+"id": 179,
+"slug": "ylenia-zambito-1974-06-27",
+"family_name": "Zambito",
+"given_name": "Ylenia"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "ABSE",
+"is_rebel": false,
+"membership": {
+"id": 180,
+"slug": "sandra-zampa-1956-05-16",
+"family_name": "Zampa",
+"given_name": "Sandra"
+},
+"group": {
+"id": 5,
+"acronym": "PD-IDP",
+"branch": "senato"
+},
+"supports_majority": false
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 181,
+"slug": "pierantonio-zanettin-1961-07-13-2",
+"family_name": "Zanettin",
+"given_name": "Pierantonio"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "MIS",
+"is_rebel": false,
+"membership": {
+"id": 206,
+"slug": "paolo-zangrillo-1961-12-03-2",
+"family_name": "Zangrillo",
+"given_name": "Paolo"
+},
+"group": {
+"id": 1,
+"acronym": "FI-BP-PPE",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 182,
+"slug": "antonella-zedda-1976-01-17",
+"family_name": "Zedda",
+"given_name": "Antonella"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+},
+{
+"vote": "AYE",
+"is_rebel": false,
+"membership": {
+"id": 183,
+"slug": "ignazio-zullo-1959-08-20",
+"family_name": "Zullo",
+"given_name": "Ignazio"
+},
+"group": {
+"id": 2,
+"acronym": "FdI",
+"branch": "senato"
+},
+"supports_majority": true
+}
+],
+"bills": [
+{
+"id": 806,
+"slug": "S_163",
+"title": "Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'estero",
+"source_url": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/55340.htm",
+"identifier": "S.163",
+"date_presenting": "2022-10-13",
+"type": "Legge ordinaria",
+"status": {
+"date": "2024-10-16",
+"phase": "Assorbito"
+},
+"branch": "Senato"
+},
+{
+"id": 897,
+"slug": "S_245",
+"title": "Modifica all'articolo 12 della legge 19 febbraio 2004, n. 40, in materia di perseguibilità del reato di surrogazione di maternità commesso all'estero da cittadino italiano",
+"source_url": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/55883.htm",
+"identifier": "S.245",
+"date_presenting": "2022-10-26",
+"type": "Legge ordinaria",
+"status": {
+"date": "2024-10-16",
+"phase": "Assorbito"
+},
+"branch": "Senato"
+},
+{
+"id": 54685,
+"slug": "S_475",
+"title": "Norme in materia di contrasto alla surrogazione di maternità",
+"source_url": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/56460.htm",
+"identifier": "S.475",
+"date_presenting": "2023-01-19",
+"type": "Legge ordinaria",
+"status": {
+"date": "2024-10-16",
+"phase": "Assorbito"
+},
+"branch": "Senato"
+},
+{
+"id": 55580,
+"slug": "S_824",
+"title": "Introduzione della maternità surrogata come reato universale",
+"source_url": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/57364.htm",
+"identifier": "S.824",
+"date_presenting": "2023-02-15",
+"type": "Legge ordinaria",
+"status": {
+"date": "2024-10-16",
+"phase": "Approvato definitivamente legge"
+},
+"branch": "Senato"
+}
+],
+"created_at": "2024-10-17T02:24:43.399380+02:00",
+"updated_at": "2026-04-18T02:34:56.119022+02:00",
+"number": 24,
+"identifier": "19-232-24",
+"original_title": "Votazione finale",
+"description_title": "Norme in materia di contrasto alla surrogazione di maternità",
+"public_title": "Introduzione della maternità surrogata come reato universale",
+"n_present": 143,
+"n_voting": 142,
+"n_majority": 72,
+"n_absent": 14,
+"n_mission": 35,
+"n_abstained": 0,
+"n_ayes": 84,
+"n_nos": 58,
+"n_present_not_voting": 13,
+"n_requiring_not_voting": 0,
+"n_not_voting": null,
+"n_rebels": 0,
+"n_margin": 12,
+"is_final": true,
+"is_confidence": false,
+"is_majority_saved": null,
+"is_secret": false,
+"is_key_vote": true,
+"majority_cohesion_rate": 70.94,
+"minority_cohesion_rate": 66.67,
+"type": "ALL"
+}

@@ -49,7 +49,13 @@ scrutiny date that matters. Read:
     2026), so the Senate contributes a 'laid' step only. When the endpoint
     refuses us (it answered 403 to every query from the laptop on the
     afternoon of 20 October 2026, after answering all morning) that is a
-    gap and the Camera's record stands.
+    gap and the Camera's record stands. 21 October 2026: the refusal is
+    CloudFront refusing our address on every path of dati.senato.it and
+    www.senato.it (tools/it_rollcalls.py says how it was measured); the
+    query stays ONE request a run, never retried on a 403, and its gap line
+    is one short line (senato_gap). Openpolis, the alternative the votes
+    use, carries decreti-legge and implementing decrees but not the atti
+    del Governo, so there is no second source for this step.
 
 The Camera's own SPARQL endpoint (dati.camera.it) was probed first: its
 ocd:richiestaParere records are committee opinions on BILLS in sede
@@ -304,6 +310,17 @@ def _sparql_rows(client, query):
     return [{k: v.get("value") for k, v in b.items()} for b in (data.get("results") or {}).get("bindings") or []]
 
 
+def senato_gap(exc):
+    """ONE short gap line for the Senate's query (21 October 2026). The query
+    is a single request a run and a refusal (403) is never retried
+    (src/http.py), so a refusing Senate costs one request; the line now says
+    the status instead of 140 characters of the query string."""
+    hit = re.search(r"HTTP Error (\d{3})[^)]*", str(exc))
+    why = hit.group(0) if hit else str(exc)[-140:]
+    return ("Senato open data (atti del Governo) unreadable: dati.senato.it answered {0}; "
+            "the Camera's record stands, no Senate 'laid' step this run".format(why))
+
+
 def _final_known(conn, inst_id):
     """The refs already stored for an atto whose final decree is recorded
     (its scheda is not read again), else None."""
@@ -334,7 +351,7 @@ def read_atti(conn, client, today, log, taxes=None, wl=None):
     try:
         senato = parse_senato(_sparql_rows(client, SENATO_QUERY.format(LEGISLATURE, start)))
     except Exception as exc:                                # noqa: BLE001
-        gaps.append("Senato open data (atti del Governo) unreadable: {0}".format(str(exc)[:140]))
+        gaps.append(senato_gap(exc))
     out, wanted, read_n, started = [], 0, 0, time.monotonic()
     for atto in atti:
         classified = classify(atto, taxes, wl)
