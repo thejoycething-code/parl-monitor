@@ -77,7 +77,7 @@
 | **[2]** [H.R. 1744](https://www.congress.gov/bill/119th-congress/house-bill/1744) United States Commission on International Religious Freedom Reauthorization Act of 2026 | Freedom of religion | Passed one chamber; floor 1 | Rep. Smith (R-NJ-4), 11 cosponsor(s) | Reauthorises the US body monitoring global religious freedom, a key tool for tracking persecution and advocacy abroad. |
 | **[2]** [H.R. 6359](https://www.congress.gov/bill/119th-congress/house-bill/6359) Pregnant Students’ Rights Act | Abortion | Passed one chamber | Rep. Hinson (R-IA-2), 3 cosponsor(s) | Requires colleges to inform pregnant students of resources to carry to term, reinforcing support for life over abortion on campuses nationwide. |
 | **[2]** [H.R. 3838](https://www.congress.gov/bill/119th-congress/house-bill/3838) Streamlining Procurement for Effective Execution and Delivery and National Defense Author… | Abortion, Free speech, privacy and civil liberties | Passed one chamber | Rep. Rogers (R-AL-3), 1 cosponsor(s) | NDAA riders often carry border security, conscience and social-policy provisions; vast defence bill warrants monitoring for such attachments despite its size. |
-| **[2]** [H.R. 7757](https://www.congress.gov/bill/119th-congress/house-bill/7757) KIDS Act | Parental rights education, Free speech, privacy and civil liberties | Passed one chamber; floor 1 | Rep. Guthrie (R-KY-2), 1 cosponsor(s) | Mandated online safeguards for minors could expand platform censorship and age-verification regimes, affecting parental authority and free speech. |
+| **[2]** [H.R. 7757](https://www.congress.gov/bill/119th-congress/house-bill/7757) KIDS Act | Parental rights education, Free speech, privacy and civil liberties | Passed one chamber | Rep. Guthrie (R-KY-2), 1 cosponsor(s) | Mandated online safeguards for minors could expand platform censorship and age-verification regimes, affecting parental authority and free speech. |
 | **[2]** [H.R. 8800](https://www.congress.gov/bill/119th-congress/house-bill/8800) National Defense Authorization Act for Fiscal Year 2027 | Freedom of religion | Passed one chamber; floor 6 | Rep. Rogers (R-AL-3), 1 cosponsor(s) | NDAA riders often carry abortion, gender medicine or religious liberty provisions; must check final text for such amendments before passage. |
 | **[2]** [S. 2296](https://www.congress.gov/bill/119th-congress/senate-bill/2296) National Defense Authorization Act for Fiscal Year 2026 | Abortion, Parental rights education, Free speech, privacy and civil liberties | Passed one chamber | Sen. Wicker (R-MS), 0 cosponsor(s) | NDAA vehicle can carry riders on conscience protections, family policy or border provisions; watch final text for amendments touching core issues. |
 | **[2]** [H.R. 9770](https://www.congress.gov/bill/119th-congress/house-bill/9770) Continuing Appropriations Act, 2027 | Abortion, Parental rights education | Passed one chamber; floor 2 | Rep. Cole (R-OK-4), 0 cosponsor(s) | Stopgap funding bill listing abortion among subjects. Likely carries Hyde-style riders; worth tracking for conscience or Planned Parenthood funding language. |
@@ -140,11 +140,11 @@ _...and 77 more._
 
 *A count of speeches, not a stance: who speaks on these issues, for or against. Groundwork for a US 5CA sheet.*
 
-- John Thune (R-SD): 5
 - Richard J. Durbin (D-IL): 5
-- Betty McCollum (D-MN): 3
+- John Thune (R-SD): 4
 - Cleo Fields (D-LA): 3
 - Marsha Blackburn (R-TN): 3
+- Betty McCollum (D-MN): 2
 - Chip Roy (R-TX): 2
 - Henry Cuellar (D-TX): 2
 - Ilhan Omar (D-MN): 2
@@ -190,11 +190,13 @@ _...and 77 more._
 
 ### The states
 
-*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state. Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from the Kansas Legislature's KLISS API (68 bill(s)), the Massachusetts Legislature's API (80 bill(s)), the New Jersey Legislature's data downloads (343 bill(s)), the Pennsylvania LDPC's bill history export (126 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
+*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state. Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from the Kansas Legislature's KLISS API (68 bill(s)), the Massachusetts Legislature's API (143 bill(s)), the New Jersey Legislature's data downloads (343 bill(s)), the Pennsylvania LDPC's bill history export (126 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
 
-**0 signed into law, 0 passed a chamber, 0 introduced**, in 0 state(s).
+**0 signed into law, 0 passed a chamber, 1 introduced**, in 1 state(s).
 
-*Nothing on our ground moved in the states this week.* 3 of 50 legislatures read; 7 with a session open today by Open States' dates (CA, GA, MI, NJ, NY, OH, PA).
+#### Massachusetts
+
+- · [MA HD 6396](https://malegislature.gov/Bills/194/HD6396): An Act protecting long-term care residents from health insurance solicitation and coercion. *Introduced 2026-10-15; areas: Assisted dying.*
 
 ### Coverage
 
@@ -202,12 +204,12 @@ _...and 77 more._
 - The agenda's own state: the House posted no floor list for the week of 2026-10-26 (it is not sitting).
 - Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-10-21, 3175 in the window, 26 on our ground.
-- **Collected:** 39025 bills and resolutions (1593 on our ground), 1917 House and 915 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-10-16.
+- **Collected:** 39025 bills and resolutions (1593 on our ground), 1917 House and 915 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-10-21.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
 - **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 637 of 637 House amendment votes carry one (0 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (170 of 171). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
 - **Executive and Court:** 8128 Federal Register documents since 20 January 2025 (64 on our ground); 141 Supreme Court opinions and 119 certiorari grants (23 on our ground).
-- **Floor debate** (tools/us_record.py): 50 day(s) of the Congressional Record read (2026-07-13 to 2026-10-19), 3848 member speech(es) read, 107 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
-- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 761 bills on our ground kept from 5 state(s), 157 recorded votes with every legislator's position; 3 of 50 legislatures read, the last on 2026-10-16.
+- **Floor debate** (tools/us_record.py): 44 day(s) of the Congressional Record read (2026-07-21 to 2026-10-19), 3194 member speech(es) read, 97 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
+- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 761 bills on our ground kept from 5 state(s), 157 recorded votes with every legislator's position; 3 of 50 legislatures read, the last on 2026-10-21.
 - **Not yet collected:** Federal Register notices (only presidential documents and rules are read), and Supreme Court dockets beyond the granted cases.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/us-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/us-scope.md).

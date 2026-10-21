@@ -10,6 +10,28 @@
   "sha": "e58653bfed1ac99237c0641a8468fc59aff86e5b7db64c9064748af70a26df57",
   "title": "H.Con.Res. 121: Expressing the sense of the Congress that assisted suicide (sometimes referred to using other terms) puts everyone, including those most vulnerable, at risk of deadly harm."
  },
+ "us-h-r-10052-right-to-worship-act-119-hr-10052": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "2a294d15c8a546e5ed5584cb9a9c99137a4fb4b344c45c4b5a7cf2d3c6a50b2c",
+  "generated": "2026-10-21",
+  "key": "119/hr/10052",
+  "ready": false,
+  "sha": "fec2a11cf912693b004e665303e908b5e6c2ad7c6e040e03ab243c70c3aad772",
+  "title": "H.R. 10052: Right to Worship Act"
+ },
+ "us-h-r-10127-trans-government-research-act-119-hr-10127": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6338cc54326e72aa92bf8ede79b191232eb0e63cb7c9881e50edcfa543099619",
+  "generated": "2026-10-21",
+  "key": "119/hr/10127",
+  "ready": false,
+  "sha": "340faa6ff55151fabf2a7768aa2f4cd7bc137f88651ee5b1238bb6023d4f90ff",
+  "title": "H.R. 10127: TRANS Government Research Act"
+ },
  "us-h-r-10600-abortion-is-health-care-everywhere-act-119-hr-10600": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
@@ -32,6 +54,17 @@
   "sha": "488144b87e90e2230358097f7db9b18af2defab55ec8632dc47471395bf853b5",
   "title": "H.R. 10734: Title IX Take Responsibility Act of 2026"
  },
+ "us-h-r-8781-title-ix-clarification-act-of-2026-119-hr-8781": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "4dff67e277b78c14f9721d7c4822d1e5e7752709d6397c20cfc9dd514dfabb6f",
+  "generated": "2026-10-21",
+  "key": "119/hr/8781",
+  "ready": false,
+  "sha": "0e31990f2bc1dd50734b57b6f9c2f8719ea4256944843bd6ed08ebec41d245eb",
+  "title": "H.R. 8781: Title IX Clarification Act of 2026"
+ },
  "us-h-res-1584-recognizing-the-50th-anniversary-of-t-119-hres-1584": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
@@ -43,6 +76,17 @@
   "sha": "9792414a021d4a7094c927f07f37e0fad2dee113c657056b93653b79e48d5fdb",
   "title": "H.Res. 1584: Recognizing the 50th anniversary of the Hyde Amendment and its enduring legacy of saving the lives of more than 2,600,000 unborn children and respecting the conscience rights of the American people."
  },
+ "us-s-1748-kids-online-safety-act-119-s-1748": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1ce550ee97f3bfa40c47df33735cf1fdee42b48d43e9ba0df03f8bd83e26e850",
+  "generated": "2026-10-21",
+  "key": "119/s/1748",
+  "ready": false,
+  "sha": "256b1f87796a680d9eb540f28a193532a84c06bb8c876687d1334c6f016a4391",
+  "title": "S. 1748: Kids Online Safety Act"
+ },
  "us-s-4009-falun-gong-and-victims-of-forced-organ-ha-119-s-4009": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
@@ -53,6 +97,50 @@
   "ready": false,
   "sha": "791e137cd52b08ac11db35bdfbf4badc7c0754db0a771702ae120a757db44510",
   "title": "S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act"
+ },
+ "us-s-4407-chatbot-act-119-s-4407": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a74d8383a34339d88c5ad3a7cf15ec95a03474ff77d2bf0079c24ac8ae27890a",
+  "generated": "2026-10-21",
+  "key": "119/s/4407",
+  "ready": false,
+  "sha": "637f4721cfb0006b29b13493cd10f4ec2e26660a3d88f317744955d7ab3debef",
+  "title": "S. 4407: CHATBOT Act"
+ },
+ "us-s-5179-title-ix-clarification-act-of-2026-119-s-5179": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "92dd688529e5f11ea8c35c17113d806e08ea0a11cce2d18ccbf6d3a0cc1ec039",
+  "generated": "2026-10-21",
+  "key": "119/s/5179",
+  "ready": false,
+  "sha": "eef3baa416da13470434d3cfa3d67e3d0bbfeb33808f553b8638e03ede3fc72d",
+  "title": "S. 5179: Title IX Clarification Act of 2026"
+ },
+ "us-s-5226-parental-approval-for-youth-social-media-119-s-5226": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ee0b7ae1af8b1c791f1e5234306f937d9d85d651931c3dfc0a6d815c2ce0434a",
+  "generated": "2026-10-21",
+  "key": "119/s/5226",
+  "ready": false,
+  "sha": "89540d8268c218343cc79ca8062afa56957a94ade7f2118d24eab979291b8070",
+  "title": "S. 5226: Parental Approval for Youth Social Media Act of 2026"
+ },
+ "us-s-5289-right-to-worship-act-119-s-5289": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ebc88fbdd3560060d6ae16a56a3559ed5ec6db94523a6f74273ab41e2bf5aeea",
+  "generated": "2026-10-21",
+  "key": "119/s/5289",
+  "ready": false,
+  "sha": "b4f1169cd7a01fa320d512641af74b058c5137212b3fe8f340844eeb9ec3e129",
+  "title": "S. 5289: Right to Worship Act"
  },
  "us-s-5565-abortion-is-health-care-everywhere-act-of-119-s-5565": {
   "changelog": [
