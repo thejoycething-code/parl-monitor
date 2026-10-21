@@ -132,12 +132,22 @@ class Base(unittest.TestCase):
 class QualifyTests(unittest.TestCase):
     def test_every_qualifying_country_has_a_speech_collector(self):
         for cc in cl.QUALIFYING:
+            if cc in cl.OWN_READERS:
+                # Read through its own adapter (Ireland: src/ie_live.py).
+                self.assertTrue(callable(cl.collector(cc).speeches), cc)
+                continue
             self.assertIn("speeches", cs.COUNTRIES[cc], cc)
             self.assertTrue(os.path.exists(os.path.join(ROOT, "tools", cc + "_chamber.py")))
             self.assertIn(cc, c5.SPECS)
 
+    def test_live_read_only_where_votes_can_be_read(self):
+        self.assertEqual(set(cl.LIVE_READ), {cc for cc in cl.QUALIFYING if cc in c5.SPECS})
+        self.assertIn("ie", cl.QUALIFYING)
+        self.assertNotIn("ie", cl.LIVE_READ)
+        self.assertIn("it", cl.LIVE_READ)
+
     def test_austria_and_question_only_countries_do_not(self):
-        for cc in ("at", "pl", "br", "pt"):
+        for cc in ("at", "pl", "br", "pt", "de", "eu", "ca"):
             self.assertNotIn(cc, cl.QUALIFYING)
             self.assertIn(cc, cl.NOT_QUALIFYING)
         with self.assertRaises(ValueError):

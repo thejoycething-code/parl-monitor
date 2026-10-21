@@ -105,6 +105,7 @@ ACCEPT = {"Accept": "text/html,application/xhtml+xml"}
 REREAD_DAYS = 7           # a sitting this recent is read again (the record is revised)
 EMPTY_STOP = 2            # consecutive empty pages past the newest sitting end the walk
 MAX_WALK = 60             # sittings read in one run, at most (a first run from September)
+LOOKBACK_DAYS = 21        # an empty store's walk starts from the newest voted sitting this far back
 QUESTION_WORDS = cs.QUESTION_TEXT_CAP   # the opening of a question kept and classified
 KINDS = {
     "INTERROGAZIONE A RISPOSTA SCRITTA": "written",
@@ -271,7 +272,8 @@ def turns_of(page):
 def walk_start(run, known):
     """(the sitting number to start from, the numbers with a vote in the
     window): the lowest sitting with a vote in the window, else the newest
-    already read; (None, []) when neither is known."""
+    already read, else the newest with a vote in the LOOKBACK_DAYS before
+    the window; (None, []) when none is known."""
     try:
         rows = sparql(run, q_sittings(run.since), "sedute-{0}".format(run.since))
     except (FetchError, ValueError) as exc:
@@ -281,7 +283,25 @@ def walk_start(run, known):
     nums = sorted({n for n in (sitting_number(r.get("s")) for r in rows) if n})
     if nums:
         return nums[0], nums
-    return (max(known) if known else None), []
+    if known:
+        return max(known), []
+    # NOTHING KNOWN AND NO VOTE IN THE WINDOW (21 October 2026). The same-day
+    # read (src/country_live.py) starts from an empty scratch store with a
+    # one-day window, and dati.camera.it lists a sitting's votes days late (on
+    # the evening of 21 October its newest was 14 October's, while the
+    # stenografici of 19, 20 and 21 October were up). So the walk starts from
+    # the newest sitting with a vote in the LOOKBACK_DAYS before the window and
+    # steps forward until EMPTY_STOP empty pages; only sittings dated in the
+    # window are kept (speeches()).
+    since = (datetime.date.fromisoformat(run.since)
+             - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
+    try:
+        rows = sparql(run, q_sittings(since), "sedute-{0}".format(since))
+    except (FetchError, ValueError) as exc:
+        run.gap("dati.camera.it sittings since {0} unreadable: {1}".format(since, str(exc)[:100]))
+        return None, []
+    wider = [n for n in (sitting_number(r.get("s")) for r in rows) if n]
+    return (max(wider) if wider else None), []
 
 
 def known_sittings(conn):
