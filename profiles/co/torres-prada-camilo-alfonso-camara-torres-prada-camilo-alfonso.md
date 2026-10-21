@@ -1,16 +1,17 @@
 # TORRES PRADA CAMILO ALFONSO
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** PACTO HISTÓRICO; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** SANTANDER
 - **Source id:** `camara/torres prada camilo alfonso`
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
+|  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
 ## Attendance
 

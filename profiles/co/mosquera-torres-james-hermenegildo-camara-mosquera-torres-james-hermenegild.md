@@ -1,6 +1,6 @@
 # MOSQUERA TORRES JAMES HERMENEGILDO
 
-Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Colombia members](index.md).
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
 
 - **Party:** CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** CHOCO - ANTIOQUIA
