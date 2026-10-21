@@ -156,7 +156,7 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   fi
 fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
-# member has sat, from the Senate roster's mandate terms already in the store, no fetch;
+# member has sat, from the rosters' own mandate dates already in the store, no fetch;
 # (the tool skips a read that is not due), before the profiles and vote pages read it.
 # A failure is a [gap] line; last run's rows stand and the store is still published.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then

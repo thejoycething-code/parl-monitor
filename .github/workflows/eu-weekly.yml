@@ -184,6 +184,13 @@ jobs:
         run: python3 tools/make_eu_tracker.py | tee /tmp/eu-tracker.log
       - name: Refresh the EU 5CA (signed divisions only)
         run: python3 tools/make_eu_5ca.py | tee /tmp/eu-5ca.log
+      - name: Length of service (EP terms and groups)
+        # tools/member_service.py eu, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): the EP's open data, one request an MEP, every four weeks,
+        # within a 20-minute budget. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/member_service.py eu | tee /tmp/eu-member-service.log \
+            || echo "  [gap] member-service: eu not fully read; last run's rows kept" | tee -a /tmp/eu-member-service.log
       - name: Campaign brief drafts (watched and tier-1 bills)
         # tools/country_briefs.py, as jobs/eu-weekly.sh runs it (21 October
         # 2026): offline, writes briefs/ and data/country-briefs/, sends

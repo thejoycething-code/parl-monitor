@@ -122,6 +122,13 @@ python3 tools/country_agenda.py ca || echo "  [gap] the week-ahead agenda step f
 # failure is a [gap] line.
 python3 tools/member_intel.py ca \
   || echo "  [gap] member-intel: ca not fully read; last week's rows kept"
+# Length of service (tools/member_service.py, src/member_service.py, 21 October 2026):
+# every House of Commons seat of each sitting MP from the House's own member roles
+# (one request a member, every four weeks, within a 10-minute budget: members not
+# reached keep last run's rows), before the profiles read it. A failure is a
+# [gap] line; last run's rows stand.
+python3 tools/member_service.py ca \
+  || echo "  [gap] member-service: ca not fully read; last run's rows kept"
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ca/
 # rewritten from the store just collected; never posted or DMed. A failure
 # is a [gap] line and never costs the store.

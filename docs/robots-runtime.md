@@ -577,6 +577,10 @@ documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
 | member_intel | (see src/member_intel) | API | no | |
 | member_service | www.congreso.es, www.parlament.gv.at/person/ | scraper | yes | intermittent (congreso.es); AT also read robots.txt itself |
 | member_service | the national APIs | API | API | |
+| member_service (ca, 21 Oct 2026) | www.ourcommons.ca/Members/en/<id>/roles/xml | export | yes | allowed (robots.txt disallows only /Embed, /ParlDataWidgets, /PublicationSearch, /Search). Parlinfo (lop.parl.ca) answers a Cloudflare JavaScript challenge (403): never worked around, not read |
+| member_service (us, 21 Oct 2026) | unitedstates.github.io/congress-legislators/ | documented | no (DOCUMENTED_APIS) | |
+| member_service (eu, 21 Oct 2026) | data.europarl.europa.eu/api/v2/ (meps, corporate-bodies) | API | no (DOCUMENTED_APIS) | Crawl-delay 2 kept as the host throttle |
+| member_service (hr, 21 Oct 2026) | www.sabor.hr/hr/zastupnici/<slug> | scraper | yes | allowed; the page's birth date and place are never read into the store |
 | nic_gaceta | www.lagaceta.gob.ni | scraper | yes | robots.txt 404 |
 | nic_probe | verifica.asamblea.gob.ni | scraper | yes (probe_refusal) | allowed |
 | nl_eerstekamer | www.eerstekamer.nl | scraper | yes | allowed |
