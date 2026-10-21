@@ -102,6 +102,8 @@ WHERE = {
     "hr": (), "hr_default": "SABOR",
     "hu": (), "hu_default": "ORSZÁGGYŰLÉS",
     "mx": ((r"senado", "SENADO"),), "mx_default": "DIPUTADOS",
+    # Colombia (21 October 2026, src/agendas/co.py): 'Senado, ...' / 'Cámara, ...'.
+    "co": ((r"^senado", "SENADO"),), "co_default": "CÁMARA",
     # Germany (16 October 2026, tools/de_monitor.py): the shared agenda reads
     # the Bundestag only (src/agendas/de.py); a Bundesrat row would say so.
     "de": ((r"^bundesrat", "BUNDESRAT"),), "de_default": "BUNDESTAG",
@@ -259,7 +261,7 @@ def _detail(body, kind):
         return "plenary" if low in ("plenary", "pleno", "plenário", "plenaire", "assembly", "plenum", "") \
             else b
     # 'Câmara, Comissão de ...' / 'Senado, committee': the chamber is the tag.
-    b = re.sub(r"^(câmara|senado|camera|senato|nationalrat|bundesrat)\s*,\s*", "", b, flags=re.I)
+    b = re.sub(r"^(câmara|cámara|senado|camera|senato|nationalrat|bundesrat)\s*,\s*", "", b, flags=re.I)
     # 'House committee: Health (HESA)' (Canada): the chamber is the tag.
     b = re.sub(r"^(house|senate) committee:\s*", "", b, flags=re.I)
     return b or kind or None

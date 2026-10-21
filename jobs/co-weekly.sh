@@ -1,7 +1,8 @@
 #!/bin/bash
 # Colombia weekly: both chambers' bill registers, Cámara plenary attendance
-# and the Senate's published roll calls (tools/co_rollcalls.py), then publish
-# the raw archive and the store.
+# and the Senate's published roll calls (tools/co_rollcalls.py), both
+# chambers' committee seats and their sittings ahead (since 21 October 2026),
+# then publish the raw archive and the store.
 #
 # Called by .github/workflows/co-weekly.yml and, on the Mac Mini, by
 # tools/mini_run.sh co-weekly. One script, two callers. Both callers fetch
@@ -42,13 +43,38 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 30 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/co_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 1800 "$SECONDS")" || rc=$?
+# Since 21 October 2026 five minutes are kept back from it (the third argument)
+# for the committee seats and the agenda below.
+python3 tools/co_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 1800 "$SECONDS" 300)" || rc=$?
 # X8/CO4 (10 October 2026): the Corte Constitucional's exhortations to
 # Congress (tools/co_courts.py, one request).
 # Gaps go to the store; a failure never stops the run.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/co_courts.py \
     || echo "  [gap] co-courts recorded gaps or failed; the next run retries"
+fi
+# Committee seats (tools/member_intel.py co, src/member_intel.fetch_co, 21
+# October 2026): both chambers' committees with their members, from the
+# Cámara's committee pages and the Senate's (about 50 requests, two minutes),
+# into mi_groups before the profiles read them. Then the sittings ahead
+# (tools/country_agenda.py co, src/agendas/co.py): the Cámara's events
+# calendar and the Senate's weekly agenda into country_agenda, after the
+# collector so the bills they name match this week's co_bills, for the Latam
+# monitor's countdown (about 15 requests, under a minute). Each within the
+# five minutes kept back above; with a minute or less left a step is skipped.
+# A failure or a skip is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  if [ "$(bash tools/collector_budget.sh 180 "$SECONDS")" -le 60 ]; then
+    echo "  [gap] member-intel: co skipped, no time left this run (${SECONDS}s spent); last week's rows kept"
+  else
+    python3 tools/member_intel.py co \
+      || echo "  [gap] member-intel: co not fully read; last week's rows kept"
+  fi
+  if [ "$(bash tools/collector_budget.sh 120 "$SECONDS")" -le 60 ]; then
+    echo "  [gap] co-agenda: skipped, no time left this run (${SECONDS}s spent); last week's points kept"
+  else
+    python3 tools/country_agenda.py co || echo "  [gap] the week-ahead agenda step failed"
+  fi
 fi
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
