@@ -223,8 +223,9 @@ it:
   terms: >-
     The Camera's legal notice reserves its multimedia under Law 633/1941
     (original content reproducible with the source credited, video not
-    clearly covered); and no Italian speeches in the store (the Senate's
-    SPARQL refuses us, the Camera's debates not collected).
+    clearly covered). The Camera's speeches are collected from 21 October
+    2026 (tools/it_chamber.py, branch speeches-questions); the clip step is
+    not built while the video terms are unclear.
 
 es:
   status: not-built
@@ -232,3 +233,30 @@ es:
   terms: >-
     No video reuse terms found on 11 October 2026; the Cortes are dissolved
     until 23 December and there is no Spanish speech collector.
+
+# Speeches collected from 21 October 2026 (branch speeches-questions); no
+# clip tool for any of them, and their video terms were not looked for.
+pt:
+  status: not-built
+  source: "ARTV / Canal Parlamento (canal.parlamento.pt)"
+  terms: >-
+    Speeches are collected from 21 October 2026 from the Diário da
+    Assembleia (tools/pt_chamber.py); the video's reuse terms were not looked
+    for. Not built.
+
+ar:
+  status: not-built
+  source: "Senado TV (senado.gob.ar)"
+  terms: >-
+    Senate speeches are collected from 21 October 2026 from the versiones
+    taquigráficas (tools/ar_chamber.py); the video's reuse terms were not
+    looked for. Not built.
+
+hu:
+  status: not-built
+  source: "Országgyűlés video archive (parlament.hu)"
+  terms: >-
+    Speeches are collected from 21 October 2026 through the W-API
+    (tools/hu_chamber.py); www.parlament.hu sits behind a CAPTCHA for anyone
+    but the Mac Mini, and the video's reuse terms were not looked for. Not
+    built.

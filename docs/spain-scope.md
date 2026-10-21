@@ -627,3 +627,7 @@ Doc types: consulta pública previa = 'consultation'; audiencia e información p
 - igualdad: 1 in the window, 1 kept: "Audiencia e información pública del proyecto de Real Decreto por el que se regula la información previa al consentimiento en la interrupción voluntaria del embarazo y el comité clínico ...", regulation_draft, Ministerio de Igualdad, 7 to 19 October 2026 (area 1).
 - sanidad: 7 in the window, 1 kept: consulta pública previa on the "Proyecto de Real Decreto por el que se modifican el Real Decreto 1277/2003 ... y el Real Decreto 831/2010 ... de garantía de la calidad asistencial de la prestación a la interrupción voluntaria del embarazo", consultation, Ministerio de Sanidad, 1 to 20 October 2026 (area 1).
 - mpr 1, justicia 3 (Reglamento del Registro Civil, regulation_draft, closes 2 November 2026), educacion 10 (all FP curricula and school requirements; none on our ground, so no item page read).
+
+## Speeches and questions (21 October 2026, parity packages 10 and 11)
+
+Not built: the Cortes are dissolved until 23 December 2026. The Congreso's Diario de Sesiones and its preguntas (XVI legislature) are the sources to build from then.

@@ -287,17 +287,32 @@ class PullTests(unittest.TestCase):
         # Only the 17th, whose earlier read was a gap.
         self.assertEqual([m.split("/")[-2] for m in mods], ["CREC-2026-09-17"])
 
-    def test_missing_key_is_one_gap(self):
-        import subprocess
-        env = dict(os.environ, CONGRESS_API_KEY="")
-        # The secrets file may hold a key; point the loader at none.
-        code = ("import sys; sys.argv=['x','--db',':memory:']; sys.path.insert(0, %r);"
-                "from src import publish; publish.SECRETS_PATH='/nonexistent';"
-                "import runpy; runpy.run_path(%r, run_name='__main__')") % (
-            ROOT, os.path.join(ROOT, "tools", "us_record.py"))
-        out = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True, text=True)
-        self.assertEqual(out.stdout.count("[gap]"), 1, out.stdout + out.stderr)
-        self.assertIn("no congress_api_key", out.stdout)
+    def test_missing_key_lists_from_the_sitemap(self):
+        # 21 October 2026: the Mini has no key; GovInfo's keyless CREC sitemap
+        # lists the days instead, and the read is the same.
+        sitemap = ("<urlset><url>  <loc>https://www.govinfo.gov/app/details/CREC-2026-09-16</loc>"
+                   "  <lastmod>2026-09-17T09:26:00.013Z</lastmod>  <changefreq>monthly</changefreq>"
+                   "</url><url>  <loc>https://www.govinfo.gov/app/details/CREC-2026-10-19</loc>"
+                   "  <lastmod>2026-10-21T05:49:00.019Z</lastmod></url></urlset>").encode()
+
+        class SitemapClient(FakeClient):
+            def get_bytes(self, url, feed, slug, timeout=None, archive=True, headers=None, **kw):
+                if "/sitemap/CREC_" in url:
+                    self.asked.append((url, headers))
+                    return sitemap
+                return super().get_bytes(url, feed, slug, timeout, archive, headers, **kw)
+
+        got = rec.parse_sitemap(sitemap.decode())
+        self.assertEqual([p["packageId"] for p in got], ["CREC-2026-09-16", "CREC-2026-10-19"])
+        self.assertEqual(got[0]["congress"], 119)
+        conn = store()
+        client = SitemapClient()
+        days, ours, gaps = rec.pull(conn, client, "2026-10-09", None, since="2026-09-16",
+                                    until="2026-09-17", tax=TAX, log=lambda *_: None)
+        self.assertEqual((days, gaps), (1, 0))
+        self.assertTrue(any("/sitemap/CREC_2026_sitemap.xml" in u for u, _h in client.asked))
+        self.assertFalse(any("api.govinfo.gov" in u for u, _h in client.asked))
+        self.assertTrue(all(h is None for u, h in client.asked))   # no key anywhere
 
     def test_key_cleaned(self):
         self.assertEqual(us_store.clean_key("`abc123`"), "abc123")

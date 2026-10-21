@@ -819,3 +819,12 @@ Nothing new built. The national consultations reader (`src/petition_sources/ar.p
 - **Iniciativa popular** (Law 24.747) is filed in the Chamber of Deputies, whose hosts we never read (AR4: never www.hcdn.gob.ar or datos.hcdn.gob.ar).
 - **The Senate** (www.senado.gob.ar, robots.txt allows all) files citizens' communications as "asuntos particulares" inside the Asuntos Entrados of each session; its open data (`/micrositios/DatosAbiertos/ExportarListadoAsuntosEntrados/json`, 457 rows) only links each session's PDF. Those entries name private petitioners and carry no signatures or deadlines: not collected.
 - No national e-petition platform.
+
+
+## Senate speeches and pedidos de informes (21 October 2026, parity packages 10 and 11, branch `speeches-questions`)
+
+Built: `tools/ar_chamber.py` (tables `ar_speeches`, `ar_questions`, `ar_record_reads`), a step of `jobs/ar-weekly.sh`. **The Senate only**: under AR4 the Cámara's hosts (www.hcdn.gob.ar, datos.hcdn.gob.ar) are read only by the Mini's own steps, once a run, and never by this collector, so Diputados' speeches and pedidos de informes are a recorded gap.
+
+- **Speeches**: the Senate's open data lists every versión taquigráfica (`ExportarListadoVersionesTac/json`, whose "JSON" has trailing commas, stripped before parsing); each is a PDF with a text layer, its ÍNDICE giving the agenda items and each contribution opening "Sr. Apellido.-". The chair and the Secretaries are left out; a senator is joined to `ar_members` only when one sitting senator carries the surname (and given names where printed). The newest on 21 October 2026 was of 24 September.
+- **Pedidos de informes**: the Asuntos Entrados of each sitting (`ExportarListadoAsuntosEntrados/json`, a PDF each): every "De Comunicación / De Resolución del Senador X, que solicita informe ..." entry, keyed by its S. number. The Executive's replies are not published against the expediente in any list read, so `answered` is 'untracked'.
+- **Measured live** on a scratch copy of store sha 4432bac27535, from 1 September: 2 versiones taquigráficas (17 and 24 September), 298 contributions, **2 speeches on our ground**; 32 pedidos de informes in 2 Asuntos Entrados, **0 on our ground**.

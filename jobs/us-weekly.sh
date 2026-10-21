@@ -327,8 +327,8 @@ python3 tools/regional_agenda.py us --budget-seconds "$RA_BUDGET" | tee "$LOG/us
 
 # The Congressional Record (phase 3a, 9 October 2026): floor speeches on our
 # ground, before the judge (which scores them) and the edition (its Floor
-# debate section). Keyed: without CONGRESS_API_KEY it is one [gap] line and
-# the edition says what it already holds. The 119th Congress's backfill is
+# debate section). Keyed when CONGRESS_API_KEY is set; without it (the Mini has none)
+# the days come from GovInfo's keyless CREC sitemap (21 October 2026). The 119th Congress's backfill is
 # about 20,000 granule pages at three or four a second, some 95 minutes; it
 # drains newest first, so recent weeks are read first and the rest arrive
 # over the following weeks.
