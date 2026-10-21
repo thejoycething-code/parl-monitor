@@ -1,6 +1,6 @@
 ---
 name: debate-day-net
-description: Every weekday at 16:45 run tools/debate_watch.py net: flag in config/debate_watch.yaml any debate on our ground that Hansard already shows with 8+ speakers and no watch covers, commit and push the file; then run tools/country_debate_today.py --all --write for the new countries that publish the same day (NL, CH, FR, BE), commit and push their reads (data/debate-today/); DM Christopher one line only when something was flagged or a country has a key debate. Nothing: no DM.
+description: Every weekday at 16:45 run tools/debate_watch.py net: flag in config/debate_watch.yaml any debate on our ground that Hansard already shows with 8+ speakers and no watch covers, commit and push the file; then run tools/country_debate_today.py --all --write for the new countries that publish the same day (NL, CH, FR, BE), commit and push their reads (data/debate-today/) on the days each chamber sat; DM Christopher one line only when something was flagged or a country has a key debate. Nothing: no DM.
 ---
 
 You are working in the CitizenGO UK Parliamentary Monitor repo at /Users/chrisjoyce/parl-monitor (private GitHub repo thejoycething-code/parl-monitor). Christopher (cjoyce@citizengo.net; Slack DM recipient configured in config/secrets.yaml as slack_dm_user_id) set this up on 17 September 2026 as the SAME-DAY NET for the standing evening task "Debate day" (18:30 weekdays), which packs only the debates flagged in config/debate_watch.yaml. This task's one job is to flag, by 17:00, a debate on our ground that nobody saw coming: an urgent question that grew, a statement that became a debate, a Westminster Hall day the week-ahead did not name. Read docs/debate-pack-social.md ("The standing evening task", the Flagging paragraphs) if anything is unclear. Today's date is the London date when this runs.
@@ -18,14 +18,22 @@ STEP 1B (added 10 October 2026: the new countries). From the repo root:
   python3 tools/country_debate_today.py --all --quiet --write
 It reads the Netherlands, Switzerland, France and Belgium (the countries whose chamber publishes the day's speeches the same day; docs/debate-pack-social.md, "New countries") into a throwaway in-memory store: it never writes data/parl-monitor.db and only reads it. It prints one block per country, each ending in a line "KEY DEBATE: <cc> | ...", and (--write, added 21 October 2026) keeps each country's read in data/debate-today/<cc>.json, the feed the staff site publishes as that country's debate-today.json. Keep only the KEY DEBATE lines that are not "| none" (a "none (agenda names a watched point: ...)" line counts too: keep it). A "[gap]" line means a source did not answer: mention it in the DM only if you are sending one anyway. Never run tools/country_live_debate.py here and never name what any member said or how they voted: that is a manual step.
 
-STEP 1C (added 21 October 2026). Commit and push the countries' reads whatever STEP 1B found (a quiet day is a feed that says so), but only the files under data/debate-today/; never data/parl-monitor.db, never anything else under data/:
-  git add data/debate-today/*.json
+STEP 1C (added 21 October 2026; sitting days only, Christopher 21 October 2026). Commit and push a country's read only when that chamber sat or had business today: its file says "published": true (the day's record is out) or carries a non-empty "agenda". A country that did not sit keeps its last committed file untouched (the feed's own "date" says how old it is). Only files under data/debate-today/; never data/parl-monitor.db, never anything else under data/:
+  python3 -c "import glob,json,subprocess as sp
+for p in sorted(glob.glob('data/debate-today/*.json')):
+    d = json.load(open(p))
+    if d.get('published') or d.get('agenda'):
+        sp.run(['git', 'add', p])
+    elif sp.run(['git', 'ls-files', '--error-unmatch', p], capture_output=True).returncode == 0:
+        sp.run(['git', 'checkout', '--', p])
+    else:
+        sp.run(['rm', '-f', p])"
   if ! git diff --cached --quiet; then
     printf 'Debate today: country reads for %s\n\nCo-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>\n' "<today>" > /tmp/msg-today.txt
     git commit -q -F /tmp/msg-today.txt
     for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin main && break; sleep 5; done
   fi
-If that push fails, leave the commit local and say so only if you are sending a DM anyway.
+No country sat: nothing is staged and there is no commit. If that push fails, leave the commit local and say so only if you are sending a DM anyway.
 If the NET found nothing AND no country has a key debate: STOP. No DM.
 
 STEP 2. Commit and push the watch file so the evening task (which pulls before it reads) and the record have it:
