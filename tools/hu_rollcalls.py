@@ -47,6 +47,14 @@ A RUN, in order, one request at least every second (src/hu_wapi.THROTTLE_S):
      (former members included); a name that joins nothing is a gap, never a
      guess. Votes on our ground first, then the rest, newest first (X15: every
      position is stored). Secret ballots and quorum calls have none.
+  4b. bizottsagok, then bizottsag per committee and sub-committee (21 October
+     2026, UK-parity package 7; about 40 requests, every run): each body's
+     kind, parent and seats (chair, vice-chairs, members by p_azon) into
+     hu_committees and the shared mi_groups table (src/member_intel.py,
+     source 'hu-bizottsagok': the profiles' committee lines), replaced whole
+     only when every body was read; and the next meeting's invitation, when
+     the record names one, into hu_committee_meetings (kept after the API
+     moves on), from which src/agendas/hu.py dates committee points.
   6. iromany, per paper: properties, events (hu_paper_events), promulgation.
      Papers named by a vote and bills, resolutions, reports and
      interpellations first; a paper still in progress is read again when its
@@ -414,6 +422,60 @@ def link_divisions(conn, tax, wl):
     return n
 
 
+COMMITTEE_SOURCE = "hu-bizottsagok"     # mi_groups.source
+
+
+def committee_kind(kind):
+    """mi_groups.kind for the record's tipus: an inquiry committee
+    (vizsgálóbizottság) is 'inquiry', every other body a 'committee'."""
+    return "inquiry" if (kind or "").lower() in hu_wapi.INQUIRY_KINDS else "committee"
+
+
+def store_committees(conn, bodies, today, complete=True):
+    """Each committee read (hu_wapi.parse_committee dicts) into hu_committees
+    and its invitation into hu_committee_meetings; the seats into mi_groups
+    (source COMMITTEE_SOURCE), replaced only when `complete` (every listed
+    body read: a partial read leaves last run's seats standing). Returns
+    (bodies, seats, meetings)."""
+    from src import member_intel as mi
+    mi.ensure(conn)
+    # The store's key only for a member we hold (step 1 ran first this run);
+    # the nationality advocates (nemzetiségi szószólók), who sit on the
+    # Nationalities Committee without being members, keep their p_azon as the
+    # source's id and their printed name only.
+    known = {r[0] for r in conn.execute("SELECT member_id FROM hu_members")}
+    meetings = 0
+    groups = []
+    for b in bodies:
+        conn.execute(
+            "INSERT INTO hu_committees (committee_id, name, kind, parent_id, created, seats, "
+            "next_meeting, source, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "
+            "ON CONFLICT(committee_id) DO UPDATE SET name=excluded.name, kind=excluded.kind, "
+            "parent_id=excluded.parent_id, created=excluded.created, seats=excluded.seats, "
+            "next_meeting=excluded.next_meeting, source=excluded.source, last_seen=excluded.last_seen",
+            (b["committee_id"], b["name"], b["kind"], b["parent_id"], b["created"], len(b["seats"]),
+             b["meeting_date"], SOURCE, today, today))
+        if b["meeting_date"]:
+            conn.execute(
+                "INSERT INTO hu_committee_meetings (committee_id, date, time, name, url, source, "
+                "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(committee_id, date, time) "
+                "DO UPDATE SET name=excluded.name, url=excluded.url, last_seen=excluded.last_seen",
+                (b["committee_id"], b["meeting_date"], b["meeting_time"] or "", b["name"],
+                 b["invitation_url"], SOURCE, today, today))
+            meetings += 1
+        for seat in b["seats"]:
+            groups.append(mi.group(member_key=seat["member_id"] if seat["member_id"] in known
+                                   else None, member_ref=seat["member_id"],
+                                   name=seat["name"], kind=committee_kind(b["kind"]),
+                                   group_type=b["kind"], group_key=b["committee_id"],
+                                   group_name=b["name"], role=seat["role"]))
+    if complete:
+        mi.replace(conn, "hu", COMMITTEE_SOURCE, today, groups, (), full=True,
+                   note="{0} committee(s) and sub-committee(s) read".format(len(bodies)))
+    conn.commit()
+    return len(bodies), len(groups), meetings
+
+
 def record_source(conn, today):
     one = lambda sql: conn.execute(sql, (SOURCE,)).fetchone()[0]  # noqa: E731
     counts = {"members": one("SELECT COUNT(*) FROM hu_members WHERE source = ?"),
@@ -495,7 +557,8 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None):
          "unknown_seats": set(), "unnumbered_terms": set(), "left_mandates": 0,
          "sittings": 0, "days": 0, "votes": 0, "positions_read": 0,
          "positions": 0, "papers": 0, "details": 0, "gaps": 0, "unplaced": set(),
-         "unknown_words": set(), "left_positions": 0, "left_details": 0, "blocked": None}
+         "unknown_words": set(), "left_positions": 0, "left_details": 0, "blocked": None,
+         "committees": 0, "committee_seats": 0, "meetings": 0}
 
     def gap(detail):
         s["gaps"] += 1
@@ -566,6 +629,28 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None):
                 store_paper_row(conn, p, tax, wl, today)
                 s["papers"] += 1
             conn.commit()
+    # 4b. The committees, their seats and their next meetings (every run).
+    if not s["blocked"]:
+        root = ask("bizottsagok")
+        if root is not None:
+            listed_bodies, bodies = hu_wapi.parse_committees(root), []
+            for c in listed_bodies:
+                if s["blocked"] or budget.exhausted():
+                    break
+                got = ask("bizottsag", p_biz=c["committee_id"])
+                b = hu_wapi.parse_committee(got, c["committee_id"]) if got is not None else None
+                if b is None:
+                    if got is not None:
+                        gap("bizottsag {0}: the reply holds no committee".format(c["committee_id"]))
+                    continue
+                b["parent_id"] = b["parent_id"] or c["parent_id"]
+                bodies.append(b)
+            complete = bool(listed_bodies) and len(bodies) == len(listed_bodies)
+            n, seats, meetings = store_committees(conn, bodies, today, complete=complete)
+            s["committees"], s["committee_seats"], s["meetings"] = n, seats, meetings
+            if not complete:
+                gap("bizottsag: {0} of {1} committee(s) read; last run's seats kept".format(
+                    n, len(listed_bodies)))
     izon = by_izon(conn)
     for day in ([] if s["blocked"] else days_to_read(conn, today, since, sittings)):
         root = ask("szavazasok", p_datum_tol=hu_wapi.api_date(day), p_datum_ig=hu_wapi.api_date(day))
@@ -677,6 +762,11 @@ def measure(conn):
         "with_mandates": one("SELECT COUNT(DISTINCT member_id) FROM hu_mandates"),
         "mandate_rows": one("SELECT COUNT(*) FROM hu_mandates"),
         "first_term": one("SELECT MIN(term) FROM hu_mandates"),
+        "committees": one("SELECT COUNT(*) FROM hu_committees"),
+        "committee_seats": one("SELECT COUNT(*) FROM mi_groups WHERE cc = 'hu' AND source = ?",
+                               COMMITTEE_SOURCE) if one(
+            "SELECT COUNT(*) FROM sqlite_master WHERE name = 'mi_groups'") else 0,
+        "meetings": one("SELECT COUNT(*) FROM hu_committee_meetings"),
         "from": one("SELECT MIN(date) FROM hu_divisions WHERE source = ?", SOURCE),
         "to": one("SELECT MAX(date) FROM hu_divisions WHERE source = ?", SOURCE),
     }
@@ -689,7 +779,8 @@ def summary_line(m):
             "ground of all sources, {amendment_votes} amendment votes; {divisions_karzat} still "
             "karzat's), positions read for {positions_read} ({positions} positions, {unplaced} "
             "unplaced name(s)); {papers} paper(s), {papers_detailed} with their record, "
-            "{papers_ours} on our ground, {events} event(s)").format(**m)
+            "{papers_ours} on our ground, {events} event(s); {committees} committee(s) with "
+            "{committee_seats} seat(s), {meetings} meeting invitation(s)").format(**m)
 
 
 def reclassify(conn, tax, wl):
@@ -740,7 +831,8 @@ def main(argv=None):
             limit=args.limit)
     print("hu-rollcalls: {members} member(s), {mandates} member record(s) read ({mandate_rows} "
           "mandate(s)), {sittings} sitting day(s), {days} day(s) of votes "
-          "read ({votes} vote(s)), {papers} paper(s) listed; positions of {positions_read} vote(s) "
+          "read ({votes} vote(s)), {papers} paper(s) listed, {committees} committee(s) "
+          "({committee_seats} seat(s), {meetings} invitation(s)); positions of {positions_read} vote(s) "
           "({positions} positions), {details} paper record(s); {gaps} gap(s); {req} request(s) "
           "in {secs:.0f}s".format(req=api.requests, secs=time.monotonic() - started, **s))
     print(summary_line(measure(conn)))

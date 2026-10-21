@@ -49,6 +49,9 @@ THE PARTY LINE (additive, 19 October 2026, branch country-member-records):
 each roll call's `against` lists the members whose Yea or Nay went against
 their party's majority on it, DERIVED from the roll call by
 src/party_line.py (no whip is published; independents, 'I', never counted).
+LENGTH OF SERVICE (21 October 2026, parity package 12): `service` carries
+each member's service lines from src/member_service.py (every term in
+Congress, congress-legislators), shown under the member card.
 FINANCIAL DISCLOSURES (Chris's decision of 20 October 2026): `disclosures`
 carries each House Member's own entries from their latest annual report
 (src/us_disclosures.py; spouse's, dependent child's and joint entries never
@@ -363,6 +366,7 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         "speeches": {pid: s for pid, s in speeches.items() if pid in index},
         "placements": out_place,
         "disclosures": member_disclosures(conn, index),
+        "service": member_service(conn, index, today),
         "fd_notice": FD_NOTICE,
         "readings": {"divisions_signed": signed,
                      "divisions_awaiting": sum(1 for d in out_divs
@@ -381,6 +385,19 @@ def derived_against(rows):
     rows = [(i, None if (party or "").strip().upper() in ("I", "ID") else party, c)
             for i, party, c in rows]
     return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))
+
+
+def member_service(conn, index, today):
+    """{bioguide: [line]} of each member's length of service (21 October 2026,
+    parity package 12): src/member_service.lines over the congress-legislators
+    terms (tools/member_service.py us), Markdown bold kept for the page to
+    render. {} when the store has no US service rows yet."""
+    from src import member_service as ms
+    svc = ms.load(conn, "us")
+    if not svc:
+        return {}
+    return {k: ms.lines("us", s, svc["covers"], today) for k, s in svc["by_key"].items()
+            if k in index}
 
 
 def member_disclosures(conn, index):

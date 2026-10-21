@@ -1,6 +1,6 @@
 # Kamminga, R.J.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `f23be4bd-7b2b-45dd-be84-4f76f11b624a`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: VVD (31 March 2021 to 3 June 2025).
 
-## Votes on our ground (414)
+## Votes on our ground (437)
 
-Recorded positions (11): “Tegen” 6, “Voor” 4, “Niet deelgenomen” 1.
-DERIVED positions (403, from the group's vote, X5; not recorded per member): “Voor” 212, “Tegen” 191.
-By area (every vote): abortion: “Tegen” 30, “Voor” 18; assisted dying: “Tegen” 13, “Voor” 12; gender medicine and children: “Tegen” 8, “Voor” 7; sex-based rights: “Voor” 27, “Tegen” 16; parental rights and education: “Voor” 28, “Tegen” 21; free speech and civil liberties: “Tegen” 37, “Voor” 30, “Niet deelgenomen” 1; religious freedom: “Tegen” 19, “Voor” 18; marriage and family: “Voor” 32, “Tegen” 25; surrogacy and embryology: “Voor” 10, “Tegen” 9; prostitution and trafficking: “Voor” 40, “Tegen” 23; organ donation: “Tegen” 4, “Voor” 4.
+Recorded positions (12): “Tegen” 6, “Voor” 5, “Niet deelgenomen” 1.
+DERIVED positions (425, from the group's vote, X5; not recorded per member): “Voor” 225, “Tegen” 200.
+By area (every vote): abortion: “Tegen” 30, “Voor” 19; assisted dying: “Tegen” 13, “Voor” 12; gender medicine and children: “Tegen” 8, “Voor” 7; sex-based rights: “Voor” 27, “Tegen” 18; parental rights and education: “Voor” 30, “Tegen” 22; free speech and civil liberties: “Tegen” 42, “Voor” 34, “Niet deelgenomen” 1; religious freedom: “Voor” 20, “Tegen” 19; marriage and family: “Voor” 32, “Tegen” 26; surrogacy and embryology: “Voor” 10, “Tegen” 9; prostitution and trafficking: “Voor” 46, “Tegen” 25; organ donation: “Tegen” 4, “Voor” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,7 +29,8 @@ The latest 20:
 | 3 Jun 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van der Werf c.s. over handvatten voor ouders en kinderen om online seksueel misbruik te herkennen](https://www.tweedekamer.nl/zoeken?qry=2025Z10789) | prostitution and trafficking, tier 2 |
 | 3 Jun 2025 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Dassen en Nordkamp over verkennen of ontslagen Amerikaanse transgender militairen in Nederland aan de slag kunnen gaan a…](https://www.tweedekamer.nl/zoeken?qry=2025Z10667) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
 | 27 May 2025 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Ceder en Westerveld over het beter borgen van suïcidepreventie op scholen](https://www.tweedekamer.nl/zoeken?qry=2025Z10185) | assisted dying, tier 2 |
-| 13 May 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Dral en Michon-Derkzen over een snellere notice-and-take-downprocedure bij zeer ernstige privacyinbreuken door deepfakes](https://www.tweedekamer.nl/zoeken?qry=2025Z07575) | free speech and civil liberties, tier 2 |
+| 20 May 2025 | Voor | VVD (at the vote) | [Motie van het lid Ram over ngo's die een rol spelen als schakel binnen mensensmokkel verbieden en/of uitsluiten van financiering uit de EU](https://www.tweedekamer.nl/zoeken?qry=2025Z09526) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Ram over ngo's die een rol spelen als schakel binnen…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 May 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Dral en Michon-Derkzen over een snellere notice-and-take-downprocedure bij zeer ernstige privacyinbreuken door deepfakes](https://www.tweedekamer.nl/zoeken?qry=2025Z07575) · their vote meant: to adopt the motion “Motie: Motie van de leden Dral en Michon-Derkzen over een snellere…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 24 Apr 2025 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Kröger over een strategie voor het tegengaan van desinformatie over klimaatverandering](https://www.tweedekamer.nl/zoeken?qry=2025Z08031) | free speech and civil liberties, tier 2 |
 | 8 Apr 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Sneller over wetteksten en beleidsregels zo formuleren dat ze alvast geschikt zijn voor meerouderschap en meeroudergezag](https://www.tweedekamer.nl/zoeken?qry=2025Z06461) · their vote meant: to adopt the motion “Motie: Motie van het lid Sneller over wetteksten en beleidsregels zo formuleren dat ze…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 8 Apr 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Sneller en Tseggai over nog dit jaar een voorstel indienen voor erkenning van meerouderschap en meeroudergezag](https://www.tweedekamer.nl/zoeken?qry=2025Z06460) · their vote meant: to adopt the motion “Motie: Motie van de leden Sneller en Tseggai over nog dit jaar een voorstel indienen voor…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
@@ -42,9 +45,8 @@ The latest 20:
 | 25 Mar 2025 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Baarle over 15 maart uitroepen als landelijke dag tegen moslimhaat](https://www.tweedekamer.nl/zoeken?qry=2025Z05052) | religious freedom, tier 2 |
 | 25 Mar 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Koekkoek en Kathmann over verspreiding van desinformatie en politieke schaduwadvertenties voorkomen](https://www.tweedekamer.nl/zoeken?qry=2025Z05030) | free speech and civil liberties, tier 2 |
 | 25 Mar 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van de leden Slagt-Tichelman en White over een meldpunt voor de openbare lichamen BES; on: Wijziging van de Wet veiligheid en kw…](https://www.tweedekamer.nl/zoeken?qry=2025Z04770) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van de leden Slagt-Tichelman en White over een…”) on the text “["Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
-| 25 Mar 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Slagt-Tichelman en Krul over uitspreken dat er duidelijkheid moet komen over de ratificatie van het verdrag tegen de han…](https://www.tweedekamer.nl/zoeken?qry=2025Z04597) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Slagt-Tichelman en Krul over uitspreken dat er duidelijkheid…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 
-394 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+417 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

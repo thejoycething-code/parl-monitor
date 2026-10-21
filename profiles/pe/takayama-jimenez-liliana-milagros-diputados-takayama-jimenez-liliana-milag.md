@@ -1,6 +1,6 @@
 # Takayama Jimenez, Liliana Milagros
 
-Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Peru members](index.md).
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
 
 - **Party:** fuerza-popular; latest seen in the member list
 - **Constituency or region:** lambayeque
@@ -17,10 +17,11 @@ Peru, Cámara de Diputados. From the parliamentary monitor's store; positions ar
 
 - Recorded at votes in the store: FP (first 5 August 2026, last 6 October 2026).
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 19 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 108-B DEL CÓDIGO PENAL PARA FORTALECER LA PROTECCIÓN DE LAS NIÑAS, NIÑOS Y ADOLESCENTES EX… | 00606-2026-2031-CD | author | sex-based rights |
 | 12 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY 26497, LEY ORGÁNICA DEL REGISTRO NACIONAL DE IDENTIFICACIÓN Y ESTADO CIVIL, CON EL FIN DE OPTIM… | 00571-2026-2031-CD | author | marriage and family |
 
 ## Attendance

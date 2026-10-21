@@ -1,6 +1,6 @@
 # Lisa Vliegenthart
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** PRO; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `a6a6861d-5972-4650-bc4f-38ba958c6bdc`
@@ -17,6 +17,8 @@ Group spells, as the source dates them: GroenLinks-PvdA (12 November 2025 to 9 J
 Recorded positions (9): “Tegen” 6, “Voor” 2, “Niet deelgenomen” 1.
 DERIVED positions (171, from the group's vote, X5; not recorded per member): “Voor” 104, “Tegen” 67.
 By area (every vote): abortion: “Voor” 3, “Tegen” 2; assisted dying: “Voor” 3; gender medicine and children: “Tegen” 1, “Voor” 1; sex-based rights: “Tegen” 9, “Voor” 8, “Niet deelgenomen” 1; parental rights and education: “Voor” 19, “Tegen” 9; free speech and civil liberties: “Voor” 20, “Tegen” 9; religious freedom: “Voor” 22, “Tegen” 11; marriage and family: “Voor” 11, “Tegen” 5; surrogacy and embryology: “Tegen” 18, “Voor” 9; prostitution and trafficking: “Voor” 16, “Tegen” 15.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -85,12 +85,22 @@ the edition and the tracker that country_site writes):
                  issue pages, petitions, questions, debate packs and the
                  members its 5CA sheets list.
 
+  debate-today.json
+                 the UK's "key debate today" feed (src/debate_packs.today_data:
+                 built, events, packs), for the countries whose chamber
+                 publishes the day's speeches the same day (src/country_live.
+                 QUALIFYING: the Netherlands, Switzerland, France, Belgium;
+                 21 October 2026, UK-parity package 15). `events` are the
+                 country's agenda points on our ground or watched in the next
+                 eight days (country_agenda), in the UK's shape; `packs` its
+                 packs of the last two days; and `live` the 16:45 read of
+                 the day (tools/country_debate_today.py --write keeps it in
+                 data/debate-today/<cc>.json, a committed file, not the
+                 store: country_live's FEED note says why), when it is at most
+                 two days old: the debates on our ground with their speaker
+                 counts and the key debate. No member is named.
+
 WHAT IS NOT BUILT, AND WHY
-  * debate-today.json, the UK's "key debate today" feed: the country live
-    watch (src/country_live.py, tools/country_debate_today.py) runs as the
-    16:45 weekday scheduled task for the Netherlands, Switzerland, France and
-    Belgium, into a throwaway in-memory store, and keeps nothing a page could
-    read. Until it stores its result there is no feed to publish.
   * social clips: Christopher, 20 October 2026, "not yet".
 
 VERDICTS. A vote's verdict (which way it cut for CitizenGO) is a signed
@@ -1323,6 +1333,51 @@ def country_name(code):
     return country_site.name_of(code)
 
 
+# ---------------------------------------------------------------- key debate today
+
+TODAY_DAYS = 8                  # the UK feed's events window (debate_packs.today_data)
+LIVE_MAX_AGE = 2                # days a 16:45 read stays in the feed
+
+
+def debate_today(conn, code, today, packs, feed_dir=None):
+    """The country's debate-today.json (the UK's shape plus `live`), or None
+    for a country with no same-day source (src/country_live.QUALIFYING)."""
+    from src import country_debatepack, country_live, country_site, debate_packs
+    ccs = [cc for cc in country_site.members(code) if cc in country_live.QUALIFYING]
+    if not ccs:
+        return None
+    names = debate_packs._area_names()
+    end = (today + datetime.timedelta(days=TODAY_DAYS)).isoformat()
+    events = []
+    for cc in ccs:
+        pts = (country_debatepack.agenda_points(conn, cc, today.isoformat(), end) or []) if conn is not None else []
+        for p in pts:
+            areas = [a for a in p.get("areas") or [] if a not in HIDDEN]
+            if not (p.get("watch_keys") or (p.get("tier") and areas)):
+                continue
+            events.append({"dates": [p["date"]], "title": p.get("title") or "", "where": p.get("body") or "",
+                           "house": p.get("body") or "", "lead": None,
+                           "areas": [debate_packs.short_area(names[a]) for a in areas if a in names],
+                           "url": p.get("url"), "time": p.get("time"), "watched": bool(p.get("watch_keys"))})
+    since = (today - datetime.timedelta(days=2)).isoformat()
+    recent = [{"date": r["date"], "slug": r["slug"], "title": r["title"], "place": r["place"],
+               "speakers": r["speakers"], "blank": r["blank"], "yes": r["yes"], "parts": r["parts"]}
+              for _f, r in packs if r["date"] >= since]
+    live = {}
+    oldest = (today - datetime.timedelta(days=LIVE_MAX_AGE)).isoformat()
+    for cc in ccs:
+        rec = country_live.load_feed(cc, feed_dir)
+        if rec and (rec.get("date") or "") >= oldest:
+            rec = dict(rec)
+            for d in rec.get("debates") or []:
+                d["area_names"] = [debate_packs.short_area(names[a]) for a in d.get("areas") or [] if a in names]
+            live[cc] = rec
+    return {"built": today.isoformat(), "cc": code, "events": events, "packs": recent,
+            "live": live.get(code) if len(ccs) == 1 else live,
+            "note": None if live else "No same-day read in the last {0} days (the 16:45 read keeps "
+                                      "data/debate-today/<cc>.json).".format(LIVE_MAX_AGE)}
+
+
 # ---------------------------------------------------------------- archive
 
 def editions(code, directory=None):
@@ -1392,7 +1447,7 @@ def collected(conn, code, gathered, petitions_read, docs, secleg, questions):
 
 
 def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions_dir=None,
-          fiveca_dir=None, packs_dir=None):
+          fiveca_dir=None, packs_dir=None, feed_dir=None):
     """Write the edition's reference pages under site_dir/<code>/. Returns
     {"files": [paths], "pages": {kind: count}, "gaps": [lines], "search": [rows]}."""
     from src import country_site, home_page, partner
@@ -1479,6 +1534,13 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
                            "u": "/{0}/debate-packs/{1}.html".format(code, row["slug"])})
     pages["debate packs"] = len(packs) + (1 if packs else 0)
 
+    # Key debate today (the UK's debate-today.json), for the same-day countries.
+    feed = debate_today(conn, code, today, packs, feed_dir)
+    if feed is not None:
+        files[os.path.join(base, "debate-today.json")] = json.dumps(feed, ensure_ascii=False,
+                                                                    separators=(",", ":"))
+    pages["debate today"] = 1 if feed is not None else 0
+
     # The archive.
     eds = editions(code, editions_dir)
     arch = archive_pages(code, eds) if eds else {}
@@ -1500,7 +1562,7 @@ def clear(site_dir, code):
     chamber that has gone must not linger)."""
     base = os.path.join(site_dir, code)
     for pattern in ("issue-*.html", "issues.html", "petitions.html", "questions.html", "5ca-*.html",
-                    "debate-packs.html"):
+                    "debate-packs.html", "debate-today.json"):
         for p in glob.glob(os.path.join(base, pattern)):
             os.remove(p)
     for sub in ("debate-packs", "archive"):

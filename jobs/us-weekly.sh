@@ -394,6 +394,13 @@ US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
   python3 tools/member_intel.py us | tee "$LOG/us-member-intel.log" \
   || echo "  [gap] member-intel: us not fully read; last run's rows kept"
 
+# Length of service (tools/member_service.py, src/member_service.py, 21 October
+# 2026): every term in Congress of each sitting member from congress-legislators
+# (one request, weekly), before the member pages read it. A failure is a [gap]
+# line; last run's rows stand.
+python3 tools/member_service.py us | tee "$LOG/us-member-service.log" \
+  || echo "  [gap] member-service: us not fully read; last run's rows kept"
+
 # The vote tracker and member profiles (tools/make_us_votes.py ->
 # partner_site/us-votes.html and docs/us-votes.html): offline, from the same
 # store, seconds, AFTER the 5CA step because profiles show 5CA placements and

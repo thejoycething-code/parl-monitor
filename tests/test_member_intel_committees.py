@@ -1,5 +1,6 @@
 """Committee seats for Croatia, Portugal, Belgium, Ireland and the US
-(src/member_intel.py, 20 October 2026, UK-parity package 5). Fixtures
+(src/member_intel.py, 20 October 2026, UK-parity package 5), and Argentina's
+Senate (21 October 2026, package 7; its pages saved whole, gzipped). Fixtures
 saved from the live sources that day, trimmed (tests/fixtures/member_intel/)."""
 import collections
 import gzip
@@ -25,6 +26,73 @@ def text(name):
 
 def js(name):
     return json.loads(text(name))
+
+
+class Argentina(unittest.TestCase):
+    def test_the_list_links_49_bodies(self):
+        links = mi.ar_committee_links(text("ar-comisiones.html.gz"))
+        self.assertEqual(len(links), 49)
+        self.assertIn(("50", "De Asuntos Constitucionales"), links)
+        self.assertIn(("100", "Bicameral Permanente Mixta Revisora de Cuentas"), links)
+
+    def test_a_senate_committee_keys_senators(self):
+        rows = mi.parse_ar_committee(text("ar-comision-50.html.gz"), "50", "De Asuntos Constitucionales")
+        self.assertEqual(len(rows), 19)
+        self.assertEqual((rows[0]["member_key"], rows[0]["role"], rows[0]["group_type"]),
+                         ("sen/595", "Presidente", "Comisión del Senado"))
+        self.assertEqual(collections.Counter(r["role"] for r in rows)["Vocal"], 16)
+        kept = mi.parse_ar_committee(text("ar-comision-50.html.gz"), "50", "x", keep={"sen/595"})
+        self.assertEqual([r["member_key"] for r in kept if r["member_key"]], ["sen/595"])
+        self.assertEqual(len(kept), 19)                        # the rest by printed name
+
+    def test_a_bicameral_body_keeps_deputies_by_name(self):
+        rows = mi.parse_ar_committee(text("ar-comision-100.html.gz"), "100", "Bicameral")
+        dips = [r for r in rows if r["group_type"] == "Comisión bicameral (Diputados)"]
+        self.assertEqual((len(rows), len(dips)), (12, 6))
+        self.assertTrue(all(r["member_key"] is None and r["name"] for r in dips))
+        self.assertEqual(mi.parse_ar_committee("<html></html>", "1", "x"), [])
+
+    def test_fetch_through_the_guard(self):
+        client = FakeClient({"info/50": text("ar-comision-50.html.gz"),
+                             "info/100": text("ar-comision-100.html.gz"),
+                             "info/": "<html></html>",
+                             "/parlamentario/comisiones/": text("ar-comisiones.html.gz"),
+                             "robots.txt": "User-agent: *\nDisallow:\n"})
+        conn = mi.ensure(sqlite3.connect(":memory:"))
+        got = mi.fetch_ar(conn, client, "2026-10-21", log=lambda *a: None)
+        rows, _i, full, note = got["ar-senado-comisiones"]
+        self.assertEqual(len(rows), 31)
+        self.assertEqual(note, "2 of 49 bodies list members")
+        self.assertNotIn("hcdn", " ".join(getattr(client, "asked", []) or []))
+
+
+class ChileSenate(unittest.TestCase):
+    def raw(self):
+        with gzip.open(os.path.join(FIX, "cl-senado-comisiones.xml.gz"), "rb") as fh:
+            return fh.read()
+
+    def test_senators_keyed_deputies_by_name_no_email(self):
+        rows = mi.parse_cl_senate_committees(self.raw())
+        self.assertEqual(len(rows), 49)
+        self.assertEqual(len({r["group_key"] for r in rows}), 3)
+        first = rows[0]
+        self.assertEqual((first["member_key"], first["role"], first["group_name"]),
+                         ("S-1500", "Presidente", "Comisión de Gobierno, Descentralización y Regionalización"))
+        deps = [r for r in rows if r["role"] in ("Diputado", "Diputada")]
+        self.assertTrue(deps and all(r["member_key"] is None for r in deps))
+        self.assertNotIn("@", repr(rows))
+        kept = mi.parse_cl_senate_committees(self.raw(), keep={"S-1500"})
+        self.assertEqual({r["member_key"] for r in kept if r["member_key"]}, {"S-1500"})
+
+    def test_fetch(self):
+        class Client(FakeClient):
+            def get_bytes(self, url, feed, slug, timeout=None, archive=True, **kw):
+                return self._find(url)
+        client = Client({"comisiones.php": self.raw(), "robots.txt": "User-agent: *\nDisallow:\n"})
+        conn = mi.ensure(sqlite3.connect(":memory:"))
+        rows, _i, full, note = mi.fetch_cl(conn, client, "2026-10-21", log=lambda *a: None)[
+            "cl-senado-comisiones"]
+        self.assertEqual((len(rows), full, note), (49, True, "3 committees read"))
 
 
 class Croatia(unittest.TestCase):

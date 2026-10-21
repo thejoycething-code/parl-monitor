@@ -887,6 +887,68 @@ def eu_texts(conn):
     return out
 
 
+# The watched dossiers' dated history (21 October 2026, UK-parity package 14):
+# tools/eu_dossiers.py keeps every activity of the EP procedure record in
+# eu_dossier_events, which until then held nothing but the current stage (one
+# of three watched dossiers had a dated event). Each is one timeline event in
+# plain words; the committee's acronym is read off the activity id
+# ('LIBE-PR-746811-DEPOT-2023-04-19', '2022-0155-DEC-ADCP-IMCO-2023-06-29').
+# Amendments tabled the same day in the same committee are one event. A booked
+# plenary slot (foreseen) is an agenda event unless the activity it booked is
+# already held that day. Plenary votes stay stage events here: the tallies are
+# eu_texts' adopted-text votes (eu_texts above).
+EU_ACTIVITIES = {
+    "REFERRAL": ("introduced", "Referred to committee (announced in plenary)"),
+    "COMMITTEE_TABLING_REPORT": ("stage", "Draft report tabled in committee{c}"),
+    "COMMITTEE_TABLING_AMENDMENT": ("stage", "Amendments tabled in committee{c}"),
+    "COMMITTEE_TABLING_OPINION": ("stage", "Draft opinion tabled{c}"),
+    "COMMITTEE_ADOPTING_OPINION": ("stage", "Opinion adopted{c}"),
+    "COMMITTEE_ADOPTING_REPORT": ("stage", "Report adopted in committee{c}"),
+    "COMMITTEE_DECISION_INTERINSTITUTIONAL_NEGOTIATIONS":
+        ("stage", "Committee decision to open interinstitutional negotiations{c}"),
+    "TABLING_PLENARY": ("stage", "Report tabled for plenary"),
+    "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS":
+        ("stage", "Plenary endorsed the committee's mandate to negotiate"),
+    "INTERINSTITUTIONAL_NEGOTIATION": ("stage", "Trilogue (interinstitutional negotiation)"),
+    "PLENARY_DEBATE": ("stage", "Debated in plenary"),
+    "PLENARY_VOTE": ("stage", "Voted in plenary"),
+    "PLENARY_VOTE_RESULTS": ("stage", "Voted in plenary"),
+    "PLENARY_DECISION": ("stage", "Plenary decision: Parliament's position adopted"),
+}
+_EU_CMTE = re.compile(r"^([A-Z]{2,5}\d{0,2})-(?:PR|AM|PA|AD|RR)-|-DEC-ADCP-([A-Z]{2,5}\d{0,2})-")
+
+
+def eu_activity_text(kind, activity_id):
+    """(timeline kind, plain words) for one EP activity."""
+    m = _EU_CMTE.search(activity_id or "")
+    cmte = (m.group(1) or m.group(2)) if m else None
+    tl, words = EU_ACTIVITIES.get(kind or "", ("stage", (kind or "Activity").replace("_", " ")
+                                                .capitalize()))
+    return tl, words.format(c=" ({0})".format(cmte) if cmte else "")
+
+
+def eu_events(conn):
+    """{process_id: [events]} from eu_dossier_events; {} while the table is
+    absent (a store from before 21 October 2026)."""
+    out, held = {}, set()
+    got = mp._rows(conn, "SELECT process_id, activity_id, date, activity_type, foreseen "
+                         "FROM eu_dossier_events ORDER BY foreseen, date")
+    for pid, aid, date, kind, foreseen in got:
+        if not date:
+            continue
+        if foreseen:
+            if (pid, date, kind) in held:
+                continue
+            what = {"PLENARY_DEBATE": "debate", "PLENARY_VOTE": "vote"}.get(kind, "item")
+            out.setdefault(str(pid), []).append(
+                (ce.day(date), "agenda", "Plenary agenda: {0}".format(what), None))
+            continue
+        held.add((pid, date, kind))
+        tl, words = eu_activity_text(kind, aid)
+        out.setdefault(str(pid), []).append((ce.day(date), tl, words, None))
+    return out
+
+
 US_TYPES = {"hr": "house-bill", "s": "senate-bill", "hres": "house-resolution",
             "sres": "senate-resolution", "hjres": "house-joint-resolution",
             "sjres": "senate-joint-resolution", "hconres": "house-concurrent-resolution",
@@ -955,6 +1017,8 @@ def timelines(conn, cc, today, config_dir=None):
     ground = ground_bills(conn, cc) if older else {}
     own_agenda = older_agenda(conn, cc) if older else {}
     extra = eu_texts(conn) if cc == "eu" else {}
+    for key, evs in (eu_events(conn) if cc == "eu" else {}).items():
+        extra.setdefault(key, []).extend(evs)
     conn.row_factory = sqlite3.Row
     items = {}
     try:
@@ -1034,7 +1098,8 @@ def timelines(conn, cc, today, config_dir=None):
             "key": key, "title": ce.clean(title) or key, "url": url,
             "areas": areas or [a for a in (entry.get("areas") or []) if isinstance(a, int)
                                and a not in ce.HIDDEN_AREAS] or ground.get(key, []),
-            "introduced": ce.day(row[1]) if row and row[1] else None,
+            "introduced": ce.day(row[1]) if row and row[1] else next(
+                (e[0] for e in dated if e[1] == "introduced"), None),
             "stage": ce.clean(EU_STAGES.get(stage, stage) if cc == "eu" else stage) or None,
             "stage_date": ce.day(row[3]) if row and row[3] else None,
             "upcoming": [e for e in dated if e[0] > today],

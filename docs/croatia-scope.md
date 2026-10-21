@@ -596,3 +596,14 @@ Reader: `src/gov_doc_sources/hr.py`, run by `tools/country_gov_docs.py hr` (fram
 Example: "Savjetovanje o Prijedlogu pravilnika o jednostavnoj nabavi Ministarstva rada, mirovinskoga sustava, obitelji i socijalne politike", `regulation_draft`, Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike, closed 13 August 2026 (a weak match: the ministry's name carries "obitelji").
 
 Taxonomy note for whoever owns `config/taxonomy-hr.yaml`: the tier-2 term `udžbenic*` does not match "udžbenika" (stem udžbenik-), so the open consultations on funding school textbooks ("Odluka o financiranju obveznih udžbenika") are not caught; `udžbeni*` would.
+
+## Petitions, citizens' and referendum initiatives (21 October 2026, branch `petitions-more`)
+
+**Not built: no official listing exists.** Checked through the guarded client (robots.txt asked):
+
+- **Hrvatski sabor**: petitions (predstavke, pritužbe i prijedlozi) go to the Odbor za predstavke i pritužbe (`/hr/radna-tijela/odbor-za-predstavke-i-prituzbe-11-saziv`), which considers them and reports once a year; the page gives its remit and contacts, no list of petitions, counts or deadlines. Its annual report reaches the store as a Sabor act like any other.
+- **Referendum initiatives** (narodna inicijativa, 10 per cent of the electorate): the signatures are counted by the ministry and the Sabor decides; the State Electoral Commission (www.izbori.hr, robots.txt allows all) publishes the rules and the results of referendums held, not initiatives collecting signatures. Rare (2013, 2014 and two in 2018) and announced in the press first.
+- **e-Savjetovanja** (government consultations) is a consultation, not a petition: already read by `src/gov_doc_sources/hr.py`.
+- No national e-petition platform (the European Citizens' Initiative is the EU edition's).
+
+Revisit if the Sabor publishes its petitions or the government opens a petitions portal.

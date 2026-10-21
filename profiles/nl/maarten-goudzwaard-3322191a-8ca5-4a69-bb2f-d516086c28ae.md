@@ -1,6 +1,6 @@
 # Maarten Goudzwaard
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** JA21; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `3322191a-8ca5-4a69-bb2f-d516086c28ae`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: JA21 (10 March 2022 to 29 June 2022); JA21 (12 November 2025 to now).
 
-## Votes on our ground (192)
+## Votes on our ground (195)
 
 Recorded positions (10): “Tegen” 5, “Voor” 4, “Niet deelgenomen” 1.
-DERIVED positions (182, from the group's vote, X5; not recorded per member): “Voor” 114, “Tegen” 68.
-By area (every vote): abortion: “Tegen” 6, “Voor” 6; assisted dying: “Voor” 3; gender medicine and children: “Tegen” 2; sex-based rights: “Voor” 11, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Tegen” 16, “Voor” 13; free speech and civil liberties: “Voor” 22, “Tegen” 8; religious freedom: “Tegen” 21, “Voor” 13; marriage and family: “Voor” 13, “Tegen” 4; surrogacy and embryology: “Voor” 17, “Tegen” 10; prostitution and trafficking: “Voor” 25, “Tegen” 6.
+DERIVED positions (185, from the group's vote, X5; not recorded per member): “Voor” 116, “Tegen” 69.
+By area (every vote): abortion: “Tegen” 6, “Voor” 6; assisted dying: “Voor” 3; gender medicine and children: “Tegen” 2; sex-based rights: “Voor” 11, “Tegen” 7, “Niet deelgenomen” 1; parental rights and education: “Tegen” 16, “Voor” 13; free speech and civil liberties: “Voor” 22, “Tegen” 9; religious freedom: “Tegen” 21, “Voor” 13; marriage and family: “Voor” 13, “Tegen” 4; surrogacy and embryology: “Voor” 17, “Tegen” 10; prostitution and trafficking: “Voor” 27, “Tegen” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 8, against it 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 1, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +46,7 @@ The latest 20:
 | 6 Oct 2026 | Voor (DERIVED) | JA21 (group's vote on the day, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Tegen (DERIVED) | JA21 (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: against adopting that motion (read by the free session judge) | parental rights and education, tier 1 |
 
-172 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

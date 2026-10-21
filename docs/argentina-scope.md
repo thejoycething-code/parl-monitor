@@ -848,3 +848,11 @@ November, 28 November August (backfill), 5 December December, 12 December
 November (late), 19 December July (backfill), and so on.
 Tested offline (`tests/test_ar_rollcalls.py`, `RegisterRotationTests`);
 nothing was fetched from datos.hcdn.gob.ar for this change.
+
+## Petitions and initiatives: second look (21 October 2026, branch `petitions-more`)
+
+Nothing new built. The national consultations reader (`src/petition_sources/ar.py`) stands.
+
+- **Iniciativa popular** (Law 24.747) is filed in the Chamber of Deputies, whose hosts we never read (AR4: never www.hcdn.gob.ar or datos.hcdn.gob.ar).
+- **The Senate** (www.senado.gob.ar, robots.txt allows all) files citizens' communications as "asuntos particulares" inside the Asuntos Entrados of each session; its open data (`/micrositios/DatosAbiertos/ExportarListadoAsuntosEntrados/json`, 457 rows) only links each session's PDF. Those entries name private petitioners and carry no signatures or deadlines: not collected.
+- No national e-petition platform.

@@ -1,6 +1,6 @@
 # André Flach
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** SGP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `2bea63db-715f-401f-b710-e91c7650df0c`
@@ -12,11 +12,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: SGP (6 December 2023 to now).
 
-## Votes on our ground (459)
+## Votes on our ground (467)
 
-Recorded positions (14): “Voor” 8, “Tegen” 6.
-DERIVED positions (445, from the group's vote, X5; not recorded per member): “Voor” 292, “Tegen” 153.
-By area (every vote): abortion: “Tegen” 16, “Voor” 16; assisted dying: “Voor” 27, “Tegen” 3; gender medicine and children: “Voor” 8, “Tegen” 4; conversion practices: “Voor” 3, “Tegen” 2; sex-based rights: “Tegen” 35, “Voor” 30; parental rights and education: “Voor” 27, “Tegen” 23; free speech and civil liberties: “Voor” 43, “Tegen” 27; religious freedom: “Voor” 35, “Tegen” 30; marriage and family: “Voor” 23, “Tegen” 11; surrogacy and embryology: “Voor” 26, “Tegen” 7; prostitution and trafficking: “Voor” 78, “Tegen” 12; organ donation: “Voor” 5, “Tegen” 2.
+Recorded positions (15): “Voor” 9, “Tegen” 6.
+DERIVED positions (452, from the group's vote, X5; not recorded per member): “Voor” 296, “Tegen” 156.
+By area (every vote): abortion: “Tegen” 16, “Voor” 16; assisted dying: “Voor” 27, “Tegen” 3; gender medicine and children: “Voor” 8, “Tegen” 4; conversion practices: “Voor” 3, “Tegen” 2; sex-based rights: “Tegen” 35, “Voor” 31; parental rights and education: “Voor” 27, “Tegen” 23; free speech and civil liberties: “Voor” 44, “Tegen” 28; religious freedom: “Voor” 35, “Tegen” 30; marriage and family: “Voor” 24, “Tegen” 11; surrogacy and embryology: “Voor” 26, “Tegen” 7; prostitution and trafficking: “Voor” 81, “Tegen” 14; organ donation: “Voor” 5, “Tegen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,7 +37,7 @@ The latest 20:
 | 13 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Abdi over onderzoeken hoe de veiligheid van journalisten op demonstraties beter beschermd kan worden](https://www.tweedekamer.nl/zoeken?qry=2026Z21290) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van der Plas over waarborgen dat de bevoegdheid tot bestuurlijke verplaatsing geen vervanging wordt voor strafrechtelijk…](https://www.tweedekamer.nl/zoeken?qry=2026Z21289) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van der Plas over bij vernielingen tijdens demonstraties de schade op de veroorzakers verhalen](https://www.tweedekamer.nl/zoeken?qry=2026Z21288) · bill's areas | free speech and civil liberties, tier 2 |
-| 8 Oct 2026 | Tegen | SGP (at the vote) | [Motie van het lid Piri c.s. over aanstaande zondag de regenboogvlag boven het Kamergebouw hijsen](https://www.tweedekamer.nl/zoeken?qry=2026Z21728) · **watched** · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
+| 8 Oct 2026 | Tegen | SGP (at the vote) | [Motie van het lid Piri c.s. over aanstaande zondag de regenboogvlag boven het Kamergebouw hijsen](https://www.tweedekamer.nl/zoeken?qry=2026Z21728) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Boomsma c.s. ter vervanging van nr. 23 over het expliciteren van relationele uitbuiting als vorm van…](https://www.tweedekamer.nl/zoeken?qry=2026Z21153) · their vote meant: to adopt an amendment spelling out relational exploitation (exploitation within a manipulated relationship) as a form of human trafficking in the bill (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 27 over het schrappen van 'oogmerk' als bestandde…](https://www.tweedekamer.nl/zoeken?qry=2026Z21007) · their vote meant: to adopt an amendment removing the element of intent ("oogmerk") from the legal definition of human trafficking in the bill (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Nader gewijzigd amendement van de leden Faber en Diederik van Dijk ter vervanging van nr. 24 over het trapsgewijs verhogen van de leeftijd…](https://www.tweedekamer.nl/zoeken?qry=2026Z21006) · their vote meant: to adopt an amendment raising the minimum age for prostitution in steps from 18 to 21 (read by the free session judge) | prostitution and trafficking, tier 1 |
@@ -43,7 +45,7 @@ The latest 20:
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Stoffer over bij de beleidsuitwerking op vrouwenrechten en gendergelijkheid aandacht besteden aan gezinsversterking en ou…](https://www.tweedekamer.nl/zoeken?qry=2026Z20822) | sex-based rights, tier 2 |
 | 6 Oct 2026 | Voor (DERIVED) | SGP (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over uitspreken dat in sommige gevallen voor kinderen thuisonderwijs de meest passende vorm van onderwijs…](https://www.tweedekamer.nl/zoeken?qry=2026Z20638) · their vote meant: to adopt a motion stating that, for some children, home education is the most suitable form of education, in the debate on inclusive education (read by the free session judge) | parental rights and education, tier 1 |
 
-439 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+447 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
