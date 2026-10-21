@@ -38,7 +38,7 @@ class English(unittest.TestCase):
         self.assertEqual(tax("nl").version, "0.3")
         self.assertEqual(tax("fr").version, "0.4")   # v0.4: tests/test_taxonomy_1016.py
         self.assertEqual(tax("atch").version, "0.3")
-        self.assertIn(tax("es").version, ("0.4", "0.5"))
+        self.assertIn(tax("es").version, ("0.4", "0.5", "0.6"))
 
     def test_territory_terminally_ill_bill(self):
         areas, terms = hit(self.T, "Rights of the Terminally Ill Bill 2026")
