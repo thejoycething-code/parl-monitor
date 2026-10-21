@@ -193,7 +193,7 @@ class EuProfiles(unittest.TestCase):
             self.assertNotIn("Member profiles", [t[1] for t in country_site.edition("pl")["tools"]])
         finally:
             country_site.use_site(old)
-        # A country not switched on gets no pages.
+        # A country with no profiles gets no pages.
         self.assertEqual(country_pages.profile_pages("pl", prof), ({}, []))
 
     def test_grid_links_become_the_sheets_page_or_text(self):
