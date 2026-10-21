@@ -652,6 +652,29 @@ def changed_rows(change_list, items, prev_date):
     return rows
 
 
+def dated_rows(items, today, days=7):
+    """(rows, since): the UK card's rows from the tracker items dated in the
+    last `days` days, newest first, for an edition with no snapshot yet."""
+    from src import home_page
+    e = home_page.e
+    t = today if isinstance(today, datetime.date) else datetime.date.fromisoformat(str(today)[:10])
+    since = (t - datetime.timedelta(days=days)).isoformat()
+    label = {"vote": ("up", "VOTE"), "bill": ("", "BILL"), "pq": ("", "QUESTION"), "event": ("", "DEBATE"),
+             "pet": ("", "PETITION"), "judgment": ("", "COURT"), "consult": ("", "CONSULTATION")}
+    rows = []
+    for it in sorted(items, key=lambda i: i.get("date") or "", reverse=True):
+        d = it.get("date") or ""
+        if not (since <= d <= t.isoformat()):
+            continue
+        cls, word = label.get(it.get("type"), ("", (it.get("type") or "item").upper()))
+        title = _clip(it.get("title") or "an item", 120)
+        link = '<a href="{0}">{1}</a>'.format(e(it["url"]), e(title)) if it.get("url") else "<b>{0}</b>".format(e(title))
+        stage = it.get("stage") or ""
+        rows.append('<div><span class="chg {0}">{1}</span> {2}{3} <span class="mu">({4})</span></div>'.format(
+            cls, word, link, ": " + e(stage) if stage and stage.lower() not in title.lower() else "", e(_day(d))))
+    return rows[:12], since
+
+
 # ---------------------------------------------------------------- 9. decisions
 
 def decisions_section(code, today, items, config_dir=None):
@@ -841,9 +864,17 @@ def enrich(doc, conn, code, today, labels, items, change_list=None, prev_date=No
     report["ministers"] = (q or None, note)
     # 8. what changed
     rows = changed_rows(change_list or [], items, prev_date) if prev_date else []
+    since = None
+    if not prev_date:
+        # No snapshot to compare with yet (the deploy keeps them from 21
+        # October 2026): the card shows the tracker's items dated in the
+        # last seven days instead, so a country home never opens empty.
+        rows, since = dated_rows(items, today)
+        if not rows:                                   # a quiet week: the last month instead
+            rows, since = dated_rows(items, today, days=30)
     report["what changed"] = (len(rows) or None, (
         "nothing moved since the tracker's snapshot of {0}".format(prev_date) if prev_date else
-        "no earlier tracker snapshot for this edition yet (the first build writes it)"))
+        "no snapshot yet: {0} item(s) dated since {1}".format(len(rows), since)))
     # 9. decisions
     sec, note = decisions_section(code, today, items, config_dir)
     _drop(doc, "decisions needed")
@@ -859,7 +890,9 @@ def enrich(doc, conn, code, today, labels, items, change_list=None, prev_date=No
     from src import country_site
     extra = {
         "changed": rows,
-        "changed_sub": "From the tracker, against its snapshot of {0}.".format(_day(prev_date)) if prev_date else None,
+        "changed_sub": ("From the tracker, against its snapshot of {0}.".format(_day(prev_date)) if prev_date else
+                        "From the tracker's items dated since {0}. The week-on-week comparison starts once a "
+                        "week of snapshots has been kept.".format(_day(since))),
         "pubs_words": {"group": "Government, on our issues",
                        "sub": "From the last {0} weeks, newest first, each with its source.".format(PUBLICATIONS_DAYS // 7)},
         "people_words": {"link": country_site.fiveca_page(code),

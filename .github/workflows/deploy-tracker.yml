@@ -171,6 +171,9 @@ jobs:
           git add data/raw.json docs/mp-votes.html partner_site/mp-votes.html 2>/dev/null || true
           # Onside choices and requests made on the site (debate packs items 1 and 2).
           git add data/packs/*/checklist.md data/packs/*/site-inputs.json data/packs/*/votes.json 2>/dev/null || true
+          # Each country's tracker snapshot, so "What changed since last Monday"
+          # has last week to compare with (21 October 2026).
+          git add data/tracker/countries 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Deploy tracker: $(date -u +%FT%H:%MZ)"
           # Hardened (docs/mac-mini-runner.md, step 4): six tries with longer,
           # jittered waits, and never retry while stuck mid-rebase.

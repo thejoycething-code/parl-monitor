@@ -309,7 +309,7 @@ class GlobalBar(unittest.TestCase):
         page = home_page.wrap(self.PAGE, "issues.html")
         self.assertEqual(page.count('class="gbar"'), 1)
         self.assertIn('data-index="/search.json"', page)
-        self.assertIn('<a class="home" href="/">', page)
+        self.assertNotIn('class="home"', page)                   # no home link in the bar (21 October 2026)
         self.assertLess(page.index('<div class="cgo-main">'), page.index('class="gbar"'))
         self.assertEqual(home_page.wrap(page, "issues.html"), page)       # idempotent
 
@@ -321,7 +321,7 @@ class GlobalBar(unittest.TestCase):
         self.assertEqual(home_page.site_base("ca/tracker/index.html"), "/ca/")
         page = home_page.global_bar('<div class="main"></div>', "ca/tracker/index.html", marker='<div class="main">')
         self.assertIn('data-index="/ca/search.json"', page)
-        self.assertIn('<a class="home" href="/ca/">', page)
+        self.assertNotIn('class="home"', page)
 
     def test_the_logo_goes_home(self):
         self.assertIn('<a class="logo" href="/" title="This week">', home_page.side_head())

@@ -1,6 +1,7 @@
 """The staff site's home page (Christopher, 19 October 2026): the week's
 edition as a dashboard, Campaign styling, tools sidebar, UK edition switcher."""
 
+import datetime
 import json
 import os
 import re
@@ -390,3 +391,34 @@ class HomeOfTheSite(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CountryHomesLikeTheUK(unittest.TestCase):
+    """Christopher, 21 October 2026: "make it so each country loads like the
+    UK homepage but with its own data"."""
+
+    def test_an_empty_window_folds_as_no_rows(self):
+        sec = {"tables": [], "items": [], "paras": ["*Nothing on our issues in the published agendas yet.*"]}
+        self.assertEqual(home_page._rows(sec), [])
+        self.assertIsNone(home_page._rows({"tables": [], "items": [], "paras": ["Some prose."]}))
+
+    def test_a_country_home_shows_only_the_uk_cards(self):
+        md = ("# Monitor\n\n## This week · Mon 19 to Sun 25 October\n\n| When | Where | What | Issue |\n|---|---|---|---|\n"
+              "| Wed 21 Oct | DÁIL | A Bill | abortion |\n\n## Further afield · Mon 26 October to 20 December\n\n"
+              "*Nothing on our issues in the published agendas yet.*\n\n## Top lines\n\n- A line\n\n## Divisions\n\n- A vote\n")
+        doc = home_page.parse(md)
+        uk = home_page.render(doc, extra={"changed": []})
+        country = home_page.render(home_page.parse(md), extra={"changed": [], "uk_layout": True})
+        self.assertIn("Divisions", uk)
+        self.assertNotIn("<h2>Divisions", country)
+        self.assertNotIn("<h2>Top lines", country)
+        self.assertIn('class="fa fa-none"', country)            # empty Further afield folded as one line
+
+    def test_what_changed_falls_back_to_dated_items(self):
+        from src import country_home
+        items = [{"type": "vote", "title": "A vote", "date": "2026-10-19", "url": "https://x/1"},
+                 {"type": "bill", "title": "Old bill", "date": "2026-08-01"}]
+        rows, since = country_home.dated_rows(items, datetime.date(2026, 10, 21))
+        self.assertEqual(len(rows), 1)
+        self.assertIn("VOTE", rows[0])
+        self.assertEqual(since, "2026-10-14")
