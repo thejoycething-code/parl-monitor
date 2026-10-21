@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: Paulon, Esteban; Congreso de la Nación
 - Stage: ? (2026-10-05)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Senado de la Nación: LA LIBERTAD AVANZA 21, JUSTICIALISTA 21, UCR - UNIÓN CÍVICA RADICAL 10, CONVICCIÓN FEDERAL 3, FRENTE PRO 3, MOVIMIENTO POR MISIONES 2, MOVERE SANTA CRUZ 2, PROVINCIAS UNIDAS 2, FRENTE CÍVICO POR SANTIAGO 2, JUSTICIA SOCIAL FEDERAL 2, INDEPENDENCIA 1, LA NEUQUINIDAD 1, PRIMERO LOS SALTEÑOS 1, DESPIERTA CHUBUT 1.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Senado de la Nación: JUSTICIALISTA 21, LA LIBERTAD AVANZA 20, UCR - UNIÓN CÍVICA RADICAL 14, UNIDAD CIUDADANA 8, FRENTE PRO 5, FRENTE NACIONAL Y POPULAR 4, CONVICCIÓN FEDERAL 3, MOVIMIENTO POR MISIONES 2, MOVERE SANTA CRUZ 2, PROVINCIAS UNIDAS 2, FRENTE CÍVICO POR SANTIAGO 2, JUSTICIA SOCIAL FEDERAL 2, INDEPENDENCIA 1, LA NEUQUINIDAD 1, PRIMERO LOS SALTEÑOS 1, DESPIERTA CHUBUT 1, CAMBIO FEDERAL 1, JUNTOS SOMOS RÍO NEGRO 1, MOVIMIENTO NEUQUINO 1, UNIDAD FEDERAL 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Congreso de la Nación (legisladores).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Senado de la Nación: LA LIBERTAD AVANZA 21, JUSTICIALISTA 21, UCR - UNIÓN CÍVICA RADICAL 10, CONVICCIÓN FEDERAL 3, FRENTE PRO 3, MOVIMIENTO POR MISIONES 2, MOVERE SANTA CRUZ 2, PROVINCIAS UNIDAS 2, FRENTE CÍVICO POR SANTIAGO 2, JUSTICIA SOCIAL FEDERAL 2, INDEPENDENCIA 1, LA NEUQUINIDAD 1, PRIMERO LOS SALTEÑOS 1, DESPIERTA CHUBUT 1.
+1. **Vote arithmetic:** seats in the Senado de la Nación: JUSTICIALISTA 21, LA LIBERTAD AVANZA 20, UCR - UNIÓN CÍVICA RADICAL 14, UNIDAD CIUDADANA 8, FRENTE PRO 5, FRENTE NACIONAL Y POPULAR 4, CONVICCIÓN FEDERAL 3, MOVIMIENTO POR MISIONES 2, MOVERE SANTA CRUZ 2, PROVINCIAS UNIDAS 2, FRENTE CÍVICO POR SANTIAGO 2, JUSTICIA SOCIAL FEDERAL 2, INDEPENDENCIA 1, LA NEUQUINIDAD 1, PRIMERO LOS SALTEÑOS 1, DESPIERTA CHUBUT 1, CAMBIO FEDERAL 1, JUNTOS SOMOS RÍO NEGRO 1, MOVIMIENTO NEUQUINO 1, UNIDAD FEDERAL 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -162,6 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the AR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `dip/5270-D-2026`, https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=5270-D-2026, areas 6 (parental rights and education).
 - Store takeaway: Diputados draft resolution: a motion of approval or recognition. Filed by Paulon, Esteban
+- Session judge: A second non-binding anniversary resolution celebrating the ESI law. Two filings in a week show organised pressure for the curriculum, but nothing binding changes, so background only.
 - Key dates: introduced 2026-10-05; last recorded event 2026-10-05; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `dip/5270-D-2026`. Add a `bill_directions` line (direction with/against, why) to config/ar_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ar --confirm-direction dip/5270-D-2026 --by NAME`.
@@ -173,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
