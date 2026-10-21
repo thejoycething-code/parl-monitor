@@ -1,6 +1,6 @@
 # Lindner Mario
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: SPÖ (16 June 2015 to 22 October 2019); 
 ## Votes on our ground (144)
 
 DERIVED positions (144, from the group's vote, X5; not recorded per member): “Dafür” 99, “Dagegen” 45.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 21, “Dagegen” 18; parental rights and education: “Dafür” 2, “Dagegen” 1; free speech and civil liberties: “Dafür” 4, “Dagegen” 1; religious freedom: “Dafür” 12, “Dagegen” 6; marriage and family: “Dafür” 39, “Dagegen” 12; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 1, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 21, “Dagegen” 18; parental rights and education: “Dafür” 2, “Dagegen” 1; free speech and civil liberties: “Dafür” 4, “Dagegen” 1; religious freedom: “Dafür” 12, “Dagegen” 6; marriage and family: “Dafür” 39, “Dagegen” 12; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 1, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 

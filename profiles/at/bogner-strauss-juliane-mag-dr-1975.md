@@ -1,6 +1,6 @@
 # Bogner-Strauß Juliane, Mag. Dr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: ÖVP (9 November 2017 to 22 January 2018
 ## Votes on our ground (77)
 
 DERIVED positions (77, from the group's vote, X5; not recorded per member): “Dafür” 46, “Dagegen” 31.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 13, “Dafür” 10; parental rights and education: “Dafür” 1; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dagegen” 6, “Dafür” 5; marriage and family: “Dafür” 19, “Dagegen” 9; surrogacy and embryology: “Dafür” 4; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 13, “Dafür” 10; parental rights and education: “Dafür” 1; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dagegen” 6, “Dafür” 5; marriage and family: “Dafür” 19, “Dagegen” 9; surrogacy and embryology: “Dafür” 4; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (SPÖ, ÖVP, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 | 19 Feb 2024 | [Volksbegehren "anti-gendern-Volksbegehren"](https://www.parlament.gv.at/gegenstand/XXVII/I/2435) | XXVII/I/2435 | named on the item (Ausschussbericht) | sex-based rights |
 
 ## Committees and groups (13)

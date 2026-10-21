@@ -1,6 +1,6 @@
 # Gasser Johannes, BA Bakk. MSc
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 8 Vorarlberg (V)
@@ -49,9 +49,9 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
-| 10 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/70) | XXVIII/AA/70 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
-| 2 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/42) | XXVIII/AAA/42 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
+| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
+| 10 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/70) | XXVIII/AA/70 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 2 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/42) | XXVIII/AAA/42 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
 
 ## Committees and groups (9)
 

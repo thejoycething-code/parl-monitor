@@ -1,6 +1,6 @@
 # Schwaighofer Sebastian
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (the group used for derived positions)
 - **Constituency or region:** 5C Lungau/Pinzgau/Pongau (S)
@@ -13,7 +13,7 @@ Austria, Nationalrat. From the parliamentary monitor's store; positions are as t
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -48,9 +48,9 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Jun 2026 | [Sexuelle Ausbeutung minderjähriger Mädchen durch organisierte Drogenkriminalität - Strafverfolgung, Strafrahmen und aufenthaltsbeendende Ma…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6278) | XXVIII/J/6278 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 24 Apr 2026 | [Sexuelle Ausbeutung minderjähriger Mädchen durch organisierte Drogenkriminalität - Ermittlungsstand, Täterprofil und Schutzmaßnahmen - bean…](https://www.parlament.gv.at/gegenstand/XXVIII/J/5960) | XXVIII/J/5960 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4585) | XXVIII/J/4585 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4584) | XXVIII/J/4584 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4583) | XXVIII/J/4583 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4585) | XXVIII/J/4585 | named on the item (Schriftliche Anfrage) | sex-based rights, marriage and family |
+| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4584) | XXVIII/J/4584 | named on the item (Schriftliche Anfrage) | sex-based rights, marriage and family |
+| 20 Jan 2026 | [NGO-Business: Staatliche Förderung für den queer-feministischen Verein "Frauenhetz" zur Zerschlagung herkömmlicher Familienstrukturen - bea…](https://www.parlament.gv.at/gegenstand/XXVIII/J/4583) | XXVIII/J/4583 | named on the item (Schriftliche Anfrage) | sex-based rights, marriage and family |
 | 25 Apr 2025 | [gesetzliche Verankerung der Obsorge für unbegleitete Minderjährige (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/M/20) | XXVIII/M/20 | named on the item (Mündliche Anfrage) | marriage and family |
 
 ## Committees and groups (8)

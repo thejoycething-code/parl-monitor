@@ -1,6 +1,6 @@
 # Wöginger August
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4B Innviertel (O)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: ÖVP (20 December 2002 to now).
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 127, “Dagegen” 58.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 2 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/42) | XXVIII/AAA/42 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
+| 2 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/42) | XXVIII/AAA/42 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
 | 20 Sep 2023 | [Der Turbo für die Kinderbetreuung - 4,5 Milliarden Euro bringen echte Wahlfreiheit für die Eltern.](https://www.parlament.gv.at/gegenstand/XXVII/AS/51) | XXVII/AS/51 | named on the item (Aktuelle Stunde) | marriage and family |
 | 24 Feb 2022 | [Hospiz- und Palliativfondsgesetz - HosPalFG](https://www.parlament.gv.at/gegenstand/XXVII/AA/225) | XXVII/AA/225 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
 

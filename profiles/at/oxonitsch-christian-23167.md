@@ -1,6 +1,6 @@
 # Oxonitsch Christian
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9F Wien Nord-West (W)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: SPÖ (15 December 2022 to now).
 ## Votes on our ground (94)
 
 DERIVED positions (94, from the group's vote, X5; not recorded per member): “Dafür” 63, “Dagegen” 31.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dafür” 14, “Dagegen” 12; parental rights and education: “Dafür” 2; free speech and civil liberties: “Dafür” 3, “Dagegen” 1; religious freedom: “Dafür” 9, “Dagegen” 6; marriage and family: “Dafür” 26, “Dagegen” 8; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dafür” 14, “Dagegen” 12; parental rights and education: “Dafür” 2; free speech and civil liberties: “Dafür” 3, “Dagegen” 1; religious freedom: “Dafür” 9, “Dagegen” 6; marriage and family: “Dafür” 26, “Dagegen” 8; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -49,11 +49,11 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
-| 20 May 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/68) | XXVIII/AA/68 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 20 May 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/68) | XXVIII/AA/68 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
 | 14 Apr 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G](https://www.parlament.gv.at/gegenstand/XXVIII/I/458) | XXVIII/I/458 | named on the item (Ausschussbericht) | marriage and family |
-| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
-| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
+| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
+| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
 | 6 Mar 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz](https://www.parlament.gv.at/gegenstand/XXVIII/I/31) | XXVIII/I/31 | named on the item (Ausschussbericht) | marriage and family |
 
 ## Questions on our ground (2)

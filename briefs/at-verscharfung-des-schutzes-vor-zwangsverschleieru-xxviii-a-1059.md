@@ -35,13 +35,13 @@ Freedom
 
 What: Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-28). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 56 with us, 125 against, 2 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ) (XXVIII/A/1059)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: ? (2026-09-28)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+- 5CA summary: 56 with us, 125 against, 2 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,16 +81,18 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Abgeordneten).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 2; allies (++): 56; firm opponents (--): 125, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
 
 Vote for Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhü... at its next vote.
+Segment asks (if split): undecided: Vote for Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhü... at its next vote; allies: speak in the debate and use your constituents' numbers.
 
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+1. **Vote arithmetic:** 56 with us, 125 against, 2 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Nationalrat): ++ x56  + x0  0 x2  - x0  -- x125. Targets (Y): 2. The sheet is beside this file: at-verscharfung-des-schutzes-vor-zwangsverschleieru-xxviii-a-1059-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,6 +169,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `XXVIII/A/1059` = with, confirmed by Christopher Joyce on 2026-10-12.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: NR religious freedom, from CONFIRMED readings only. Readings for area 8: 2 signed, 9 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -176,3 +179,4 @@ Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
 - 2026-10-17 tools/country_briefs.py refreshed by the builder; now READY (stances confirmed)
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

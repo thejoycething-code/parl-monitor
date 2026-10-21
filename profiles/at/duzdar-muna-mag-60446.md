@@ -1,6 +1,6 @@
 # Duzdar Muna, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: SPÖ (28 January 2010 to 18 November 201
 ## Votes on our ground (78)
 
 DERIVED positions (78, from the group's vote, X5; not recorded per member): “Dafür” 50, “Dagegen” 28.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dafür” 13, “Dagegen” 12; parental rights and education: “Dafür” 1; free speech and civil liberties: “Dafür” 1; religious freedom: “Dafür” 5, “Dagegen” 5; marriage and family: “Dafür” 21, “Dagegen” 7; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dafür” 13, “Dagegen” 12; parental rights and education: “Dafür” 1; free speech and civil liberties: “Dafür” 1; religious freedom: “Dafür” 5, “Dagegen” 5; marriage and family: “Dafür” 21, “Dagegen” 7; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 

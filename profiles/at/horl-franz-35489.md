@@ -1,6 +1,6 @@
 # Hörl Franz
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: ÖVP (30 October 2006 to 28 October 2013
 ## Votes on our ground (175)
 
 DERIVED positions (175, from the group's vote, X5; not recorded per member): “Dafür” 121, “Dagegen” 54.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 31, “Dagegen” 20; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 14, “Dagegen” 6; marriage and family: “Dafür” 39, “Dagegen” 18; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 31, “Dagegen” 20; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 14, “Dagegen” 7; marriage and family: “Dafür” 39, “Dagegen” 18; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 

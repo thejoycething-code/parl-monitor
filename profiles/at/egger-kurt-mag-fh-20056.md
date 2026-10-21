@@ -1,6 +1,6 @@
 # Egger Kurt, Mag. (FH)
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6 Steiermark (St)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: ÖVP (1 October 2021 to now).
 ## Votes on our ground (128)
 
 DERIVED positions (128, from the group's vote, X5; not recorded per member): “Dafür” 84, “Dagegen” 44.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 1; conversion practices: “Dafür” 1, “Dagegen” 1; sex-based rights: “Dafür” 16, “Dagegen” 15; parental rights and education: “Dafür” 2, “Dagegen” 1; free speech and civil liberties: “Dafür” 3, “Dagegen” 2; religious freedom: “Dafür” 9, “Dagegen” 6; marriage and family: “Dafür” 35, “Dagegen” 15; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 1, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dafür” 1, “Dagegen” 1; sex-based rights: “Dafür” 16, “Dagegen” 15; parental rights and education: “Dafür” 2, “Dagegen” 1; free speech and civil liberties: “Dafür” 3, “Dagegen” 2; religious freedom: “Dafür” 9, “Dagegen” 6; marriage and family: “Dafür” 35, “Dagegen” 15; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 1, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 

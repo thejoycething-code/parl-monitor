@@ -1,6 +1,6 @@
 # Auinger-Oberzaucher Gertraud, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3 Niederösterreich (N)
@@ -49,10 +49,10 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
-| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
-| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
-| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (GRÜNE, NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
+| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
+| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
+| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
 
 ## Committees and groups (10)
 

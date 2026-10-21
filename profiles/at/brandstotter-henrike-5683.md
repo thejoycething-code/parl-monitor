@@ -1,6 +1,6 @@
 # Brandstötter Henrike
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: NEOS (23 October 2019 to now).
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 122, “Dagegen” 63.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 17, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 18, “Dagegen” 7; marriage and family: “Dafür” 43, “Dagegen” 16; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 3 Jun 2026 | [Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Geschlecht](https://www.parlament.gv.at/gegenstand/XXVIII/I/509) | XXVIII/I/509 | named on the item (Ausschussbericht) | sex-based rights |
-| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
+| 10 Jul 2025 | ["She goes AI" - Für mehr Geschlechtergerechtigkeit in der KI! (SPÖ, ÖVP, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/380) | XXVIII/A/380 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 | 21 Nov 2023 | [Endlich aktiv werden und Abteilung gegen Desinformation einrichten!](https://www.parlament.gv.at/gegenstand/XXVII/A/3699) | XXVII/A/3699 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 21 Nov 2023 | [Schwangerschaftsabbrüche sicherstellen](https://www.parlament.gv.at/gegenstand/XXVII/A/3697) | XXVII/A/3697 | named on the item (Selbständiger Entschließungsantrag) | abortion |
 | 15 Dec 2022 | [Gewalt gegen Frauen - Forderung einer einheitlichen Definition des Begriffs "Femizid" zur verbesserten kriminalstatistischen Erfassung und…](https://www.parlament.gv.at/gegenstand/XXVII/UEA/985) | XXVII/UEA/985 | named on the item (Unselbständiger Entschließungsantrag) | sex-based rights |

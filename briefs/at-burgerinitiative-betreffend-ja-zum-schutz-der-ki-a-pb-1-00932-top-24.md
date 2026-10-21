@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Bürgerinitiative betreffend "JA zum Schutz der Kinderrechte. JA zum 3. Fakultativprotokoll (individuelles Beschwerderecht für Kinder). NEIN zu den IGV der WHO, die Kinder- und Elternrechte nicht explizit schützen." (33/BI) (Wiederaufnahme der am 25. Juni 2026 vertagten Verhandlungen). Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-22). What's next: on the agenda of the Nationalrat on 2026-10-22. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 56 with us, 126 against, 1 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Bürgerinitiative betreffend "JA zum Schutz der Kinderrechte. JA zum 3. Fakultativprotokoll (individuelles Beschwerderecht für Kinder). NEIN zu den IGV der WHO, die Kinder- und Elternrechte nicht explizit schützen." (33/BI) (Wiederaufnahme der am 25. Juni 2026 vertagten Verhandlungen) (A-PB/1/00932 TOP 24)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: ? (2026-10-22)
 - Next date: 2026-10-22
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+- 5CA summary: 56 with us, 126 against, 1 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Abgeordneten).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 1; allies (++): 56; firm opponents (--): 126, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Nationalrat (Abgeordneten).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Bundesrat: ÖVP 22, SPÖ 18, FPÖ 16, OF 4. seats in the Nationalrat: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, GRÜNE 16, OK 1.
+1. **Vote arithmetic:** 56 with us, 126 against, 1 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -154,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Nationalrat): ++ x56  + x0  0 x1  - x0  -- x126. Targets (Y): 1. The sheet is beside this file: at-burgerinitiative-betreffend-ja-zum-schutz-der-ki-a-pb-1-00932-top-24-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -169,6 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-21, latest 2026-10-06; delivery 2026-10-20. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `A-PB/1/00932 TOP 24`. Add a `bill_directions` line (direction with/against, why) to config/at_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc at --confirm-direction A-PB/1/00932 TOP 24 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: NR parental rights and education, from CONFIRMED readings only. Readings for area 6: 1 signed, 2 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -176,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

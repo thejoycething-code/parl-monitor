@@ -1,6 +1,6 @@
 # Spalt Thomas
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 8A Vorarlberg Nord (V)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: FPÖ (1 November 2022 to now).
 ## Votes on our ground (98)
 
 DERIVED positions (98, from the group's vote, X5; not recorded per member): “Dafür” 50, “Dagegen” 48.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 3, “Dagegen” 1; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 18, “Dafür” 8; parental rights and education: “Dagegen” 2; free speech and civil liberties: “Dafür” 3, “Dagegen” 1; religious freedom: “Dafür” 12, “Dagegen” 3; marriage and family: “Dagegen” 20, “Dafür” 18; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 3, “Dagegen” 1; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 18, “Dafür” 8; parental rights and education: “Dagegen” 2; free speech and civil liberties: “Dafür” 3, “Dagegen” 1; religious freedom: “Dafür” 12, “Dagegen” 3; marriage and family: “Dagegen” 20, “Dafür” 18; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 

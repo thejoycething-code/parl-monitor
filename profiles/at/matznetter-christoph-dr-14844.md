@@ -1,6 +1,6 @@
 # Matznetter Christoph, Dr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9 Wien (W)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: SPÖ (20 December 2002 to 15 January 200
 ## Votes on our ground (169)
 
 DERIVED positions (169, from the group's vote, X5; not recorded per member): “Dafür” 115, “Dagegen” 54.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 28, “Dagegen” 17; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 14, “Dagegen” 8; marriage and family: “Dafür” 41, “Dagegen” 14; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 28, “Dagegen” 17; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 15, “Dagegen” 8; marriage and family: “Dafür” 41, “Dagegen” 14; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 

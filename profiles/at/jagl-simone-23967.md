@@ -1,6 +1,6 @@
 # Jagl Simone
 
-Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** OF; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3 Niederösterreich (Niederösterreich)
@@ -22,7 +22,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Mar 2025 | Dafür (DERIVED) | OF (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (GRÜNE, NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
+| 13 Mar 2025 | Dafür (DERIVED) | OF (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/dokument/BR/BRSITZ/975/fnameorig_1708974.html#55) | marriage and family, tier 2 |
 
 ## Bills and items on our ground they authored or introduced (2)
 

@@ -1,6 +1,6 @@
 # Belakowitsch Dagmar, Dr.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: FPÖ (30 October 2006 to now).
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -57,19 +57,19 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2198/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2666) | XXVIII/J/2666 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2252/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2665) | XXVIII/J/2665 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2220/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2664) | XXVIII/J/2664 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2228/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2663) | XXVIII/J/2663 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2164/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2662) | XXVIII/J/2662 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2240/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2661) | XXVIII/J/2661 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2210/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2660) | XXVIII/J/2660 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2212/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2659) | XXVIII/J/2659 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2225/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2658) | XXVIII/J/2658 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2249/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2657) | XXVIII/J/2657 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2208/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2656) | XXVIII/J/2656 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2217/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2655) | XXVIII/J/2655 | named on the item (Schriftliche Anfrage) | sex-based rights |
-| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2215/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2654) | XXVIII/J/2654 | named on the item (Schriftliche Anfrage) | sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2198/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2666) | XXVIII/J/2666 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2252/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2665) | XXVIII/J/2665 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2220/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2664) | XXVIII/J/2664 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2228/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2663) | XXVIII/J/2663 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2164/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2662) | XXVIII/J/2662 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2240/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2661) | XXVIII/J/2661 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2210/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2660) | XXVIII/J/2660 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2212/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2659) | XXVIII/J/2659 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2225/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2658) | XXVIII/J/2658 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2249/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2657) | XXVIII/J/2657 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2208/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2656) | XXVIII/J/2656 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2217/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2655) | XXVIII/J/2655 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
+| 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2215/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2654) | XXVIII/J/2654 | named on the item (Schriftliche Anfrage) | gender medicine and children, sex-based rights |
 | 18 Jun 2025 | [Förderungen im Rahmen des Pride-Monats - beantwortet durch 2200/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2653) | XXVIII/J/2653 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 5 Jul 2023 | [Bäderhygienegesetz, Bäderhygieneverordnung und die Berücksichtigung des biologischen Geschlechts in den Badeordnungen - beantwortet durch 1…](https://www.parlament.gv.at/gegenstand/XXVII/J/15597) | XXVII/J/15597 | named on the item (Schriftliche Anfrage) | sex-based rights |
 | 14 Jun 2023 | [Berücksichtigung des biologischen Geschlechts in Bädern (zurückgezogen)](https://www.parlament.gv.at/gegenstand/XXVII/J/15324) | XXVII/J/15324 | named on the item (Schriftliche Anfrage) | sex-based rights |

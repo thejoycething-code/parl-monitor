@@ -1,6 +1,6 @@
 # Nussbaum Verena, Mag.a
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 6A Graz und Umgebung (St)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: SPÖ (9 November 2017 to now).
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 125, “Dagegen” 60.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 2, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 11, “Dagegen” 1; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 32, “Dagegen” 22; parental rights and education: “Dagegen” 4, “Dafür” 3; free speech and civil liberties: “Dafür” 6, “Dagegen” 4; religious freedom: “Dafür” 17, “Dagegen” 8; marriage and family: “Dafür” 44, “Dagegen” 15; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 10 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/70) | XXVIII/AA/70 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 10 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/70) | XXVIII/AA/70 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
 | 5 Jun 2026 | [Unterstützungsfondsgesetz - Alleinerziehende - UFG-AE](https://www.parlament.gv.at/gegenstand/XXVIII/I/511) | XXVIII/I/511 | named on the item (Ausschussbericht) | marriage and family |
 | 30 Apr 2026 | [Organtransplantationsgesetz](https://www.parlament.gv.at/gegenstand/XXVIII/I/478) | XXVIII/I/478 | named on the item (Ausschussbericht) | organ donation |
 

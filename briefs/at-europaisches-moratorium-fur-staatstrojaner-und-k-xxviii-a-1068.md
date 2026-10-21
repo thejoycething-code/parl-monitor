@@ -162,6 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the AT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XXVIII/A/1068`, https://www.parlament.gv.at/gegenstand/XXVIII/A/1068, areas 7 (free speech and civil liberties).
 - Store takeaway: Motion for a resolution (Entschließungsantrag), 1068/A(E); in progress (stage 3 of 5)
+- Session judge: A Green motion for an EU moratorium on state spyware is a surveillance and privacy issue, only loosely tied to free speech. Background on the civil liberties debate, not edition material.
 - Key dates: introduced 2026-10-14; last recorded event 2026-10-14; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XXVIII/A/1068`. Add a `bill_directions` line (direction with/against, why) to config/at_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc at --confirm-direction XXVIII/A/1068 --by NAME`.
@@ -174,3 +175,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

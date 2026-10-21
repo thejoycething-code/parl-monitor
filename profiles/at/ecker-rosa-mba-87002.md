@@ -1,6 +1,6 @@
 # Ecker Rosa, MBA
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4E Mühlviertel (O)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: FPÖ (23 October 2015 to now).
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 94, “Dagegen” 91.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 2, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 8, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dagegen” 4, “Dafür” 2; sex-based rights: “Dagegen” 33, “Dafür” 21; parental rights and education: “Dafür” 4, “Dagegen” 3; free speech and civil liberties: “Dagegen” 6, “Dafür” 4; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 30, “Dagegen” 29; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; prostitution and trafficking: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -83,8 +83,8 @@ The latest 20:
 | 22 Jun 2026 | [Maßnahmen zum Schutz von Sexarbeiterinnen und Sexarbeitern - beantwortet durch 5752/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6362) | XXVIII/J/6362 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 19 Jun 2026 | [Aktuelle Maßnahmen zum Schutz von Sexarbeitern und gegen Menschenhandel - beantwortet durch 5739/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6329) | XXVIII/J/6329 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 10 Jun 2026 | [Internationale Maßnahmen gegen Menschenhandel und sexuelle Ausbeutung - beantwortet durch 5668/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6264) | XXVIII/J/6264 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 3 Jun 2026 | [Zwangsheirat in Österreich - Daten 2025 - beantwortet durch 5634/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6242) | XXVIII/J/6242 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
-| 3 Jun 2026 | [Zwangsheirat in Österreich - Daten 2025 - beantwortet durch 5643/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6240) | XXVIII/J/6240 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
+| 3 Jun 2026 | [Zwangsheirat in Österreich - Daten 2025 - beantwortet durch 5634/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6242) | XXVIII/J/6242 | named on the item (Schriftliche Anfrage) | marriage and family, prostitution and trafficking |
+| 3 Jun 2026 | [Zwangsheirat in Österreich - Daten 2025 - beantwortet durch 5643/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6240) | XXVIII/J/6240 | named on the item (Schriftliche Anfrage) | marriage and family, prostitution and trafficking |
 | 28 May 2026 | [Kindesmissbrauch im Netz - Daten 2025 - beantwortet durch 5581/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6187) | XXVIII/J/6187 | named on the item (Schriftliche Anfrage) | prostitution and trafficking |
 | 27 May 2026 | [Kürzung des Kinderbetreuungsgeldes infolge fehlender Übermittlung der Eltern-Kind-Pass-Untersuchungen - beantwortet durch 5559/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6179) | XXVIII/J/6179 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 27 May 2026 | [Kürzung des Kinderbetreuungsgeldes infolge fehlender Übermittlung der Eltern-Kind-Pass-Untersuchungen - beantwortet durch 5568/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6178) | XXVIII/J/6178 | named on the item (Schriftliche Anfrage) | marriage and family |

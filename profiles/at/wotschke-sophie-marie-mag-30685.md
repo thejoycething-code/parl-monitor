@@ -1,6 +1,6 @@
 # Wotschke Sophie Marie, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** NEOS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** B Bundeswahlvorschlag (BWV)
@@ -49,10 +49,10 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
+| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
 | 2 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026](https://www.parlament.gv.at/gegenstand/XXVIII/I/567) | XXVIII/I/567 | named on the item (Ausschussbericht) | assisted dying, **watched** |
-| 30 Jun 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/51) | XXVIII/AAA/51 | named on the item (Abänderungsantrag im Ausschuss) | assisted dying, **watched** |
-| 20 May 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/68) | XXVIII/AA/68 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 30 Jun 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/51) | XXVIII/AAA/51 | named on the item (Abänderungsantrag im Ausschuss) | assisted dying, **watched** |
+| 20 May 2026 | [Obsorge für unbegleitete Minderjährige-Gesetz - ObUM-G (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/68) | XXVIII/AA/68 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
 
 ## Committees and groups (18)
 

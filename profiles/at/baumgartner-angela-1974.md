@@ -1,6 +1,6 @@
 # Baumgartner Angela
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3G Niederösterreich Ost (N)
@@ -16,7 +16,7 @@ Group spells, as the source dates them: ÖVP (9 November 2017 to now).
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 127, “Dagegen” 58.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 
 ## Committees and groups (16)
 
-- **Committees:** **Ausschuss für Familie und Jugend (Ersatzmitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Schriftführerin, since 26 February 2025)** (on our ground: the health committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Budgetausschuss (Mitglied, since 7 March 2025); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Hauptausschuss (Mitglied, since 24 October 2024); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Mitglied, since 30 April 2025); Rechnungshofausschuss (Schriftführerin, since 6 May 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 6 March 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 24 October 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Schriftführerin, since 26 February 2025).
+- **Committees:** **Ausschuss für Familie und Jugend (Ersatzmitglied, since 26 February 2025)** (on our ground: the family committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Gesundheitsausschuss (Mitglied, since 26 February 2025)** (on our ground: the health committee); **Gesundheitsausschuss (Schriftführerin, since 26 February 2025)** (on our ground: the health committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Budgetausschuss (Mitglied, since 7 March 2025); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Hauptausschuss (Mitglied, since 24 October 2024); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Rechnungshofausschuss (Mitglied, since 26 February 2025); Rechnungshofausschuss (Schriftführerin, since 6 May 2025); Ständiger Unterausschuss des Budgetausschusses (Ersatzmitglied, since 6 March 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Ersatzmitglied, since 24 October 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Mitglied, since 26 February 2025); Ständiger Unterausschuss des Rechnungshofausschusses (Schriftführerin, since 26 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -1,6 +1,6 @@
 # Linder Maximilian
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** FPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 2B Villach (K)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: Parlamentsklub des BZÖ (28 October 2008
 ## Votes on our ground (82)
 
 DERIVED positions (82, from the group's vote, X5; not recorded per member): “Dagegen” 45, “Dafür” 37.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 3, “Dagegen” 1; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 18, “Dafür” 7; parental rights and education: “Dagegen” 1; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dafür” 10, “Dagegen” 1; marriage and family: “Dagegen” 20, “Dafür” 11; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 3, “Dagegen” 1; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 18, “Dafür” 7; parental rights and education: “Dagegen” 1; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dafür” 10, “Dagegen” 1; marriage and family: “Dagegen” 20, “Dafür” 11; surrogacy and embryology: “Dafür” 2, “Dagegen” 2; organ donation: “Dafür” 2.
 
 The latest 20:
 

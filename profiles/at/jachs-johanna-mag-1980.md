@@ -1,6 +1,6 @@
 # Jachs Johanna, Mag.
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 4E Mühlviertel (O)
@@ -17,7 +17,7 @@ Group spells, as the source dates them: ÖVP (9 November 2017 to 23 October 2024
 ## Votes on our ground (185)
 
 DERIVED positions (185, from the group's vote, X5; not recorded per member): “Dafür” 127, “Dagegen” 58.
-By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 8; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
+By area (every vote): abortion: “Dafür” 3, “Dagegen” 1; assisted dying: “Dafür” 10, “Dagegen” 2; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 4, “Dagegen” 2; sex-based rights: “Dafür” 33, “Dagegen” 21; parental rights and education: “Dafür” 5, “Dagegen” 2; free speech and civil liberties: “Dafür” 8, “Dagegen” 2; religious freedom: “Dafür” 16, “Dagegen” 9; marriage and family: “Dafür” 40, “Dagegen” 19; surrogacy and embryology: “Dafür” 4; prostitution and trafficking: “Dafür” 3, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
@@ -50,11 +50,11 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
-| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
-| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
-| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
-| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
+| 23 Sep 2026 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/84) | XXVIII/AA/84 | named on the item (Abänderungsantrag im Plenum) | marriage and family |
+| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
+| 7 Jul 2026 | [Sterbeverfügungsgesetz-Novelle 2026 - StVfG-Nov 2026 (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AA/78) | XXVIII/AA/78 | named on the item (Abänderungsantrag im Plenum) | assisted dying, **watched** |
+| 1 Oct 2025 | [Familienlastenausgleichsgesetz 1967 und Kinderbetreuungsgeldgesetz (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/AAA/5) | XXVIII/AAA/5 | named on the item (Abänderungsantrag im Ausschuss) | marriage and family |
+| 24 Sep 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/A/414) | XXVIII/A/414 | named on the item (Selbständiger Antrag) | marriage and family |
 | 10 Dec 2021 | [Sterbeverfügungsgesetz, Suchtmittelgesetz und Strafgesetzbuch](https://www.parlament.gv.at/gegenstand/XXVII/I/1255) | XXVII/I/1255 | named on the item (Ausschussbericht) | assisted dying |
 | 6 Jul 2020 | [Datenerhebung und Forschung im Bereich häusliche Gewalt und Gewalt gegen Frauen](https://www.parlament.gv.at/gegenstand/XXVII/I/329) | XXVII/I/329 | named on the item (Ausschussbericht) | sex-based rights |
 

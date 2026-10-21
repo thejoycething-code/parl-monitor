@@ -1,6 +1,6 @@
 # Herzog Bernhard
 
-Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Nationalrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** SPÖ; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 9G Wien Nord (W)
@@ -49,8 +49,8 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
-| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (GRÜNE, NEOS, SPÖ, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
+| 9 Sep 2026 | [weitere Entbürokratisierung und Vereinfachung für Familien bei der Beantragung von Kinderbetreuungsgeld (ÖVP, SPÖ, NEOS)](https://www.parlament.gv.at/gegenstand/XXVIII/EAA/17) | XXVIII/EAA/17 | named on the item (Entschließungsantrag im Ausschuss) | marriage and family |
+| 26 Feb 2025 | [Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung (ÖVP, SPÖ, NEOS, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/23) | XXVIII/A/23 | named on the item (Selbständiger Antrag) | marriage and family |
 
 ## Committees and groups (9)
 

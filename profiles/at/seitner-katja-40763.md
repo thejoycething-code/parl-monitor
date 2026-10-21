@@ -1,6 +1,6 @@
 # Seitner Katja
 
-Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Austria members](index.md).
+Austria, Bundesrat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Austria members](index.md).
 
 - **Party:** ÖVP; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** 3 Niederösterreich (Niederösterreich)
@@ -24,9 +24,9 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag, keinen Einspruch zu erheben; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/gegenstand/XXVIII/I/590) | marriage and family, tier 2 |
 
-## Committees and groups (14)
+## Committees and groups (15)
 
-- **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Mitglied, since 30 September 2026)** (on our ground: the family committee); **Gesundheitsausschuss des Bundesrates (Mitglied, since 30 September 2026)** (on our ground: the health committee); **Gleichbehandlungsausschuss des Bundesrates (Mitglied, since 30 September 2026)** (on our ground: the equal treatment committee); **Justizausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten des Bundesrates (Ersatzmitglied, since 30 September 2026); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 30 September 2026); Finanzausschuss des Bundesrates (Mitglied, since 30 September 2026); Geschäftsordnungsausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026); Kinderrechteausschuss des Bundesrates (Mitglied, since 30 September 2026); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Mitglied, since 8 October 2026); Umweltausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026); Unterrichtsausschuss des Bundesrates (Mitglied, since 30 September 2026); Unvereinbarkeitsausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026); Wirtschaftsausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026).
+- **Committees:** **Ausschuss für Familie und Jugend des Bundesrates (Mitglied, since 30 September 2026)** (on our ground: the family committee); **Gesundheitsausschuss des Bundesrates (Mitglied, since 30 September 2026)** (on our ground: the health committee); **Gleichbehandlungsausschuss des Bundesrates (Mitglied, since 30 September 2026)** (on our ground: the equal treatment committee); **Justizausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten des Bundesrates (Ersatzmitglied, since 30 September 2026); Ausschuss für Tourismus, Kunst und Kultur des Bundesrates (Ersatzmitglied, since 30 September 2026); Finanzausschuss des Bundesrates (Mitglied, since 30 September 2026); Finanzausschuss des Bundesrates (Schriftführerin, since 20 October 2026); Geschäftsordnungsausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026); Kinderrechteausschuss des Bundesrates (Mitglied, since 30 September 2026); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 vom Bundesrat entsendet (Mitglied, since 8 October 2026); Umweltausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026); Unterrichtsausschuss des Bundesrates (Mitglied, since 30 September 2026); Unvereinbarkeitsausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026); Wirtschaftsausschuss des Bundesrates (Ersatzmitglied, since 30 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
