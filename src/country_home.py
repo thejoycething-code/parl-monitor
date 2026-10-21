@@ -84,7 +84,38 @@ THE SECTIONS, and where each comes from (read only, every one):
                  votes but no bills (Poland's regional acts, Germany's
                  Länder divisions) keeps its edition's regional card instead.
 
-No Slack, nothing posted, nothing written: this module only reads.
+THE THIN HOMES (21 October 2026, parity package 13). The UK-parity audit
+found the EU home without parliamentarians or bills cards, Croatia's and
+Argentina's with a header and bills only, Mexico's and Latin America's with
+publications and bills. Every addition reads what the store already holds,
+and a section with nothing to draw is still left out with its [gap] line:
+
+  parliamentarians  an edition whose published sheets lag its store (none
+                 in data/5ca for Croatia, Argentina, Mexico or Chile that
+                 day, though the store placed members in all four) reads the
+                 sheets src/country5ca.run_sheets would write now, into a
+                 scratch folder and through the same gate (confirmed
+                 readings and automatic verdicts); the card says when its
+                 placements are automatic. The EU reads its one grid
+                 (briefs/eu-5ca.csv, tools/make_eu_5ca.py). Latin America
+                 reads every member country's sheets, each chamber named
+                 with its country (Guatemala's sheet was never read before).
+  bills          the EU's "Dossier board" is its board; an edition with no
+                 board at all (Latin America) gets one from the tracker's
+                 watched bills, the nearest dated first (tracker_board).
+  courts         an edition with no court section reads its <cc>_rulings
+                 (src/courts.py) for the last COURTS_DAYS (court_section).
+  ministers      Latin America's request tables too (Bolivia, Peru,
+                 Uruguay: LATAM_QUESTIONS), over 45 days for a monthly.
+  header         with no sitting calendar (Mexico, Latin America), each
+                 chamber's last recorded vote in the store, said as such
+                 (last_votes), never a forecast.
+Croatia's and Argentina's question tables and gov_docs rows on our ground
+were empty in the window, and Croatia's and Argentina's court tables held
+nothing on our ground: those cards stay out, with their [gap] lines.
+
+No Slack, nothing posted, nothing written: this module only reads (the live
+5CA sheets go to a temporary folder, removed after the card is drawn).
 Migration (area 11) stays hidden, as in every country edition.
 """
 
@@ -96,6 +127,9 @@ import glob
 import json
 import os
 import re
+import shutil
+import sqlite3
+import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIVECA_DIR = os.path.join(ROOT, "data", "5ca")
@@ -104,6 +138,7 @@ HIDDEN = (11,)
 PUBLICATIONS_DAYS = 56          # eight weeks: gov_docs is thin (25 rows on 19 October 2026)
 QUESTIONS_DAYS = 21             # three weeks, as the editions' key questions (country_countdown)
 QUESTIONS_MAX = 12
+QUESTIONS_DAYS_MONTHLY = 45     # the Latin America monitor is monthly: a month and a half
 REGIONAL_DAYS = 365
 REGIONAL_MAX = 12
 
@@ -232,8 +267,41 @@ def ie_sitting(conn, today):
     return parts
 
 
+LAST_VOTE_DAYS = 60             # a chamber's last recorded vote older than this says nothing about now
+VOTE_CHAMBERS = {"diputados": "Chamber of Deputies", "camara": "Chamber of Deputies", "senado": "Senate",
+                 "senate": "Senate", "house": "House"}
+
+
+def last_votes(conn, code, today, days=LAST_VOTE_DAYS):
+    """Header parts for an edition with no sitting calendar: each chamber's
+    last recorded vote in the store (<cc>_divisions), from the last `days`
+    days, said as what it is ("last recorded vote 7 Oct"), never as a
+    sitting forecast. Mexico and the Latin America monitor collect no
+    forward calendar (21 October 2026, parity package 13)."""
+    from src import country_site
+    since = (today - datetime.timedelta(days=days)).isoformat()
+    parts = []
+    for cc in country_site.members(code):
+        table = "{0}_divisions".format(cc)
+        if not _table(conn, table) or "date" not in _cols(conn, table):
+            continue
+        chamber = "chamber" if "chamber" in _cols(conn, table) else "''"
+        got = conn.execute("SELECT {0}, MAX(substr(date,1,10)) FROM {1} WHERE substr(date,1,10) BETWEEN ? AND ? "
+                           "GROUP BY 1 ORDER BY 1".format(chamber, table), (since, today.isoformat())).fetchall()
+        for ch, last in got:
+            if not last:
+                continue
+            name = VOTE_CHAMBERS.get((ch or "").lower(), (ch or "").title() or "Congress")
+            if code == "latam":
+                name = "{0} {1}".format(country_site._cc_name(cc), name)
+            parts.append("{0}: last recorded vote {1}".format(name, _day(last)))
+    return parts
+
+
 def sitting(conn, code, today):
-    """(parts, note): the sitting line for an edition that has none."""
+    """(parts, note): the sitting line for an edition that has none. With no
+    sitting calendar, the chambers' last recorded votes (last_votes), and
+    the note says no calendar is collected."""
     if conn is None:
         return [], "no store"
     if code == "ie":
@@ -241,13 +309,17 @@ def sitting(conn, code, today):
         return parts, None if parts else "no Oireachtas schedule days stored for this week"
     country = _adapter(code)
     if country is None:
-        return [], "no sitting calendar is collected for this edition"
+        parts = last_votes(conn, code, today)
+        return parts, "no sitting calendar is collected for this edition" + (
+            "; the chambers' last recorded votes instead" if parts else "")
     from src import country_countdown as ccd
     from src import country_edition as ce
     rows = ccd.timeline(conn, country, today.isoformat(), ce.watchlist_of(country))
     line, missing = ccd.sitting_line(conn, country, today.isoformat(), rows)
     if not line:
-        return [], "no published sitting calendar read ({0})".format(", ".join(missing) or "none")
+        parts = last_votes(conn, code, today)
+        return parts, "no published sitting calendar read ({0}){1}".format(
+            ", ".join(missing) or "none", "; the chambers' last recorded votes instead" if parts else "")
     return [p.strip() for p in line.split(" · ") if p.strip()], None
 
 
@@ -314,7 +386,8 @@ def open_windows(doc):
 STRENGTH = (("++", "With us, strongly"), ("--", "Against us, strongly"), ("-", "Against us"), ("+", "With us"))
 CHAMBERS = {"commons": "Commons", "senate": "Senate", "bundestag": "Bundestag", "congreso": "Congreso",
             "an": "Assemblée nationale", "senat": "Sénat", "dail": "Dáil", "seanad": "Seanad", "sejm": "Sejm",
-            "house": "House", "lords": "Lords"}
+            "house": "House", "lords": "Lords", "camara": "Cámara", "diputados": "Diputados", "sabor": "Sabor",
+            "senado": "Senado"}
 _AGO = re.compile(r"(this week|(\d+) (day|week|month|year)s? ago|a (day|week|month|year) ago|today|yesterday)", re.I)
 _UNIT = {"day": 1, "week": 7, "month": 30, "year": 365}
 
@@ -340,17 +413,30 @@ def _sheet_parts(path, code):
     return chamber, m.group(2).replace("-", " ").capitalize()
 
 
-def placements(code, directory=None):
-    """Every placed member of the country's 5CA sheets, their strongest
-    placement first: [{name, meta, label, area, chamber, based_on,
-    confidence, evidence, profile, rank, age, areas}]."""
-    directory = directory or FIVECA_DIR
+def _order(best):
+    """Strongest first, then with us and against us in turn within a
+    strength: a vote that places forty members the same way would otherwise
+    fill the five cards with one side, in alphabetical order
+    (home_page._people keeps this order on a tie)."""
+    order = lambda p: (p["rank"], p["age"], -len(p["areas"]), -p["evidence"], p["who"])  # noqa: E731
+    got = sorted(best.values(), key=order)
+    out = []
+    for rank in (0, 1):
+        sides = [[p for p in got if p["rank"] == rank and p["label"].startswith(w)] for w in ("With", "Against")]
+        for k in range(max(len(sides[0]), len(sides[1]))):
+            out += [side[k] for side in sides if k < len(side)]
+    return out
+
+
+def _read_sheets(sheets, best):
+    """Fold the placed rows of [(path, cc, country)] into `best` {who: p}."""
     csv.field_size_limit(1 << 24)
-    best = {}
-    for path in sorted(glob.glob(os.path.join(directory, "{0}-5ca-*.csv".format(code)))):
-        chamber, area = _sheet_parts(path, code)
+    for path, cc, country in sheets:
+        chamber, area = _sheet_parts(path, cc)
         if not chamber:
             continue
+        if country:
+            chamber = "{0}, {1}".format(chamber, country)
         with open(path, encoding="utf-8", newline="") as handle:
             for r in csv.DictReader(handle):
                 col = next((c for c, _l in STRENGTH if (r.get(c) or "").strip() not in ("", "0")), None)
@@ -376,17 +462,109 @@ def placements(code, directory=None):
                     if key < (cur["rank"], cur["age"], -cur["evidence"]):
                         p["areas"] = cur["areas"]
                         best[who] = p
-    order = lambda p: (p["rank"], p["age"], -len(p["areas"]), -p["evidence"], p["who"])  # noqa: E731
-    got = sorted(best.values(), key=order)
-    # With us and against us in turn within a strength: a vote that places
-    # forty members the same way would otherwise fill the five cards with one
-    # side, in alphabetical order (home_page._people keeps this order on a tie).
-    out = []
-    for rank in (0, 1):
-        sides = [[p for p in got if p["rank"] == rank and p["label"].startswith(w)] for w in ("With", "Against")]
-        for k in range(max(len(sides[0]), len(sides[1]))):
-            out += [side[k] for side in sides if k < len(side)]
-    return out
+    return best
+
+
+def placements(code, directory=None):
+    """Every placed member of the country's 5CA sheets, their strongest
+    placement first: [{name, meta, label, area, chamber, based_on,
+    confidence, evidence, profile, rank, age, areas}]."""
+    directory = directory or FIVECA_DIR
+    sheets = [(path, code, None) for path in sorted(glob.glob(os.path.join(directory, "{0}-5ca-*.csv".format(code))))]
+    return _order(_read_sheets(sheets, {}))
+
+
+# The EU's 5CA is one grid over every MEP (tools/make_eu_5ca.py writes
+# briefs/eu-5ca.csv: Decision-Maker, Country, Group, Column, Comments, then one
+# column per division), not per-area sheets (21 October 2026, parity package 13).
+EU_GRID = os.path.join(ROOT, "briefs", "eu-5ca.csv")
+
+
+def eu_placements(path=None):
+    """Every MEP the EU grid places, in placements()' shape and order. A
+    member with a line of their own in Comments (with us against their group,
+    say) comes before one placed only with their group."""
+    path = path or EU_GRID
+    if not os.path.exists(path):
+        return []
+    csv.field_size_limit(1 << 24)
+    best = {}
+    with open(path, encoding="utf-8", newline="") as handle:
+        reader = csv.reader(handle)
+        next(reader, None)
+        for r in reader:
+            if len(r) < 4:
+                continue
+            col = r[3].strip()
+            if col not in dict(STRENGTH):
+                continue
+            name, country, group = _clean(r[0]), _clean(r[1]), _clean(r[2])
+            comment = _clean(r[4]) if len(r) > 4 else ""
+            who = "{0} ({1})".format(name, ", ".join(x for x in (group, country) if x)) if group or country else name
+            line = (comment[:1].upper() + comment[1:] + ".") if comment else \
+                "Placed with their group's votes on the grid's divisions."
+            best[who] = {"who": who, "label": dict(STRENGTH)[col], "area": "Our issues",
+                         "chamber": "European Parliament", "line": line + " From the EU 5CA grid.",
+                         "based_on": comment or "recorded plenary votes with their group",
+                         "confidence": "the EU 5CA grid",
+                         "evidence": 1 if comment else 0, "profile": "", "rank": 0 if col in ("++", "--") else 1,
+                         "age": 0, "areas": {"Our issues"}}
+    return _order(best)
+
+
+def live_sheets(conn, cc, out_dir):
+    """Write the country's 5CA sheets from the store into `out_dir` (a
+    scratch folder, never data/5ca) with src/country5ca.run_sheets, the same
+    gate as the published sheets: confirmed readings and, since 20 October
+    2026, automatic verdicts from the settled positions. For an edition whose
+    published sheets lag its store: on 21 October 2026 the store placed
+    members in Croatia, Argentina, Mexico and Chile while data/5ca held no
+    sheet for any of them (the automatic-only entries landed after the last
+    session-judge run). [] when the country has no 5CA spec."""
+    from src import country5ca
+    if conn is None or cc not in country5ca.COUNTRIES:
+        return []
+    factory = conn.row_factory
+    conn.row_factory = sqlite3.Row
+    try:
+        return country5ca.run_sheets(conn, cc, out_dir=out_dir, log=lambda *_a, **_k: None)
+    except Exception:                                   # noqa: BLE001 -- a home card never fails the build
+        return []
+    finally:
+        conn.row_factory = factory
+
+
+def edition_placements(code, directory=None, conn=None):
+    """(placements, source) for the edition: its published sheets; for a
+    member country with none, the sheets its store would write now
+    (live_sheets); for the EU, its grid. Latin America reads every member
+    country's sheets, each chamber named with its country."""
+    from src import country_site
+    if code == "eu":
+        got = eu_placements(os.path.join(directory, "eu-5ca.csv") if directory else None)
+        return got, "the EU 5CA grid (briefs/eu-5ca.csv)" if got else None
+    directory = directory or FIVECA_DIR
+    sheets, live = [], []
+    scratch = None
+    for cc in country_site.members(code):
+        country = country_site._cc_name(cc) if code == "latam" else None
+        mine = sorted(glob.glob(os.path.join(directory, "{0}-5ca-*.csv".format(cc))))
+        if not mine and conn is not None:
+            if scratch is None:
+                scratch = tempfile.mkdtemp(prefix="home-5ca-")
+            mine = sorted(live_sheets(conn, cc, scratch))
+            if mine:
+                live.append(cc)
+        sheets += [(path, cc, country) for path in mine]
+    try:
+        got = _order(_read_sheets(sheets, {}))
+    finally:
+        if scratch:
+            shutil.rmtree(scratch, ignore_errors=True)
+    if not got:
+        return [], None
+    return got, ("the 5CA sheets" + ("; from the store this build for {0} (no published sheet yet)".format(
+        ", ".join(c.upper() for c in live)) if live else ""))
 
 
 def _member_cell(who):
@@ -402,17 +580,21 @@ def _member_cell(who):
     return "{0} ({1})".format(_cell(name), _cell(meta)) if meta else _cell(name)
 
 
-def people_section(code, directory=None, limit=None):
+def people_section(code, directory=None, limit=None, conn=None):
     """The UK's "Parliamentarians on our issues" table (Member | Direction |
     What they argued) from the 5CA sheets, strongest first; None when no
-    sheet places anyone."""
-    got = placements(code, directory)
+    sheet places anyone. With `conn`, an edition with no published sheet
+    reads the sheets its store would write now (edition_placements)."""
+    if conn is None and code not in ("eu", "latam"):
+        got, source = placements(code, directory), "the 5CA sheets"
+    else:
+        got, source = edition_placements(code, directory, conn)
     if not got:
         return None, 0
     rows = []
     for p in got[:limit] if limit else got:
-        line = "{0} ({1}): placed on {2}; {3}.".format(p["area"], p["chamber"], p["based_on"] or "the sheet's evidence",
-                                                      p["confidence"] or "confidence not stated")
+        line = p.get("line") or "{0} ({1}): placed on {2}; {3}.".format(
+            p["area"], p["chamber"], p["based_on"] or "the sheet's evidence", p["confidence"] or "confidence not stated")
         more = len(p["areas"]) - 1
         if more:
             line += " Placed on {0} other issue{1} too.".format(more, "" if more == 1 else "s")
@@ -423,6 +605,9 @@ def people_section(code, directory=None, limit=None):
         rows.append([name, p["label"], _cell(line)])
     sec = _section("Parliamentarians on our issues", tables=[{"head": ["Member", "Direction", "What they argued"],
                                                             "rows": rows}])
+    sec["source"] = source
+    if any("automatic" in (p["confidence"] or "").lower() for p in (got[:limit] if limit else got)):
+        sec["automatic"] = True
     return sec, len(got)
 
 
@@ -444,6 +629,63 @@ def courts(doc):
         sec["name"] = "Courts"
         sec["level"] = 2
     return found
+
+
+COURTS_DAYS = 90                # three months: a court decides on our ground a few times a year
+
+
+def court_rows(conn, cc, since, until):
+    """Rulings on our ground (shown kinds, src/courts.SHOWN) decided in the
+    window, or undated and first read in it. Not courts.news_rows: that one
+    leaves out a table's first day so an edition's news is never flooded by
+    the seed, but the home's card lists what the store holds on our ground,
+    and Mexico's Supreme Court press notes carry no date and were all first
+    read on 21 October 2026, the seed day."""
+    from src import courts as ct
+    got = conn.execute(
+        "SELECT * FROM {0} WHERE kind IN ({1}) AND ((substr(date,1,10) > ? AND substr(date,1,10) <= ?) OR "
+        "((date IS NULL OR date = '') AND substr(first_seen,1,10) > ? AND substr(first_seen,1,10) <= ?)) "
+        "ORDER BY COALESCE(NULLIF(date, ''), first_seen) DESC".format(ct.table(cc), ",".join("?" * len(ct.SHOWN))),
+        ct.SHOWN + (since, until, since, until)).fetchall()
+    return [r for r in got if ct.on_ground(r["areas"])]
+
+
+def court_section(conn, code, today, days=COURTS_DAYS):
+    """(section, note) for an edition that prints no court section: the
+    rulings on our ground in the court tables the store already holds
+    (<cc>_rulings, src/courts.py, parity package 6), decided or first seen
+    in the last `days` days, in the court's own words. Croatia, Mexico and
+    the Latin America monitor's countries store their courts but their
+    editions print no court section (21 October 2026, parity package 13)."""
+    from src import country_site
+    from src import courts as ct
+    if conn is None:
+        return None, "no store"
+    since = (today - datetime.timedelta(days=days)).isoformat()
+    factory = conn.row_factory
+    conn.row_factory = sqlite3.Row
+    items, tables = [], []
+    try:
+        for cc in country_site.members(code):
+            if not _table(conn, ct.table(cc)):
+                continue
+            tables.append(ct.table(cc))
+            for r in court_rows(conn, cc, since, today.isoformat()):
+                title = _clip(_cell(r["title"] or r["ruling_key"]), 220)
+                link = "[{0}]({1})".format(title, r["url"]) if r["url"] else title
+                where = "" if code != "latam" else " ({0})".format(country_site._cc_name(cc))
+                when = _day(r["date"]) if r["date"] else "Undated (first read {0})".format(_day(r["first_seen"]))
+                items.append((r["date"] or r["first_seen"] or "", "{0} · {1}{2}. {3}".format(
+                    when, link, where, _cell(ct.takeaway(r)))))
+    finally:
+        conn.row_factory = factory
+    if not tables:
+        return None, "no court collector for this edition"
+    if not items:
+        return None, "no ruling on our ground in {0} in the last {1} days".format(", ".join(tables), days)
+    items.sort(key=lambda x: x[0], reverse=True)
+    return _section("Courts", intro=["Rulings on our issues from the last {0} months, newest first, from {1}.".format(
+        days // 30, ", ".join(tables))], items=[x[1] for x in items[:8]]), None
 
 
 # ---------------------------------------------------------------- 6. statements and publications
@@ -488,6 +730,44 @@ def _pq_answers(conn, ccs, since, until):
     rows = _select(conn, "pq_answers", cols, "WHERE cc IN ({0}) AND (substr(answered,1,10) BETWEEN ? AND ? "
                    "OR answered IS NULL)".format(",".join("?" * len(ccs))), tuple(ccs) + (since, until))
     return {(r["cc"], str(r["question_key"])): r for r in rows}
+
+
+# The Latin America monitor's question tables, each in its own shape (21
+# October 2026, parity package 13): Bolivia's peticiones de informe escrito,
+# Peru's pedidos de información, Uruguay's pedidos de informes. Each a
+# request to a ministry; an answer only where pq_answers holds one.
+LATAM_QUESTIONS = {
+    "bo": ("bo_questions", "question_key", "summary", "askers", "addressee", "url"),
+    "pe": ("pe_questions", "question_key", "summary", "askers", "addressee", "url"),
+    "uy": ("uy_questions", "question_key", "tema", "autores", "organismo", "url_oficio"),
+}
+
+
+def _names(raw):
+    try:
+        got = json.loads(raw) if (raw or "").startswith("[") else [raw]
+    except ValueError:
+        got = [raw]
+    return ", ".join(_clean(x) for x in got if x)
+
+
+def latam_questions(conn, cc, since, until):
+    """question_rows' dicts from a Latin America request table (LATAM_QUESTIONS)."""
+    spec = LATAM_QUESTIONS.get(cc)
+    if spec is None or not _table(conn, spec[0]):
+        return []
+    table, key, text, who, to, url = spec
+    out = []
+    for r in _select(conn, table, (key, "date", text, who, to, url, "areas"),
+                     "WHERE substr(date,1,10) >= ? AND substr(date,1,10) <= ?", (since, until)):
+        areas = _areas(r["areas"])
+        if not areas:
+            continue
+        out.append({"key": r[key], "title": _clip(r[text], 120) or "Request for information", "url": r[url],
+                    "who": _names(r[who]) or "A member", "dept": _clean(r[to]).title() if (r[to] or "").isupper()
+                    else (_clean(r[to]) or "the government"), "date": r["date"], "answered": False,
+                    "asked": r[text], "answer": None, "note": "", "why": "", "areas": areas})
+    return out
 
 
 def question_rows(conn, code, today, days=QUESTIONS_DAYS):
@@ -547,6 +827,14 @@ def question_rows(conn, code, today, days=QUESTIONS_DAYS):
                             "date": (a or {}).get("answered") if answer else r["date"], "answered": bool(answer),
                             "asked": (a or {}).get("question_text") or r["text"], "answer": answer, "note": "",
                             "why": "", "areas": areas})
+    for cc in ccs:                                      # the Latin America monitor's request tables
+        for r in latam_questions(conn, cc, since, t):
+            a = pqa.get((cc, str(r["key"])))
+            used.add((cc, str(r["key"])))
+            answer = answer_of(a)
+            r.update({"answered": bool(answer), "answer": answer,
+                      "date": (a or {}).get("answered") if answer else r["date"]})
+            out.append(r)
     if code == "de" and _table(conn, "de_vorgaenge"):
         for r in _select(conn, "de_vorgaenge", ("vorgang_id", "titel", "vorgangstyp", "initiative", "datum",
                                                  "stand", "areas", "triage_score", "why_it_matters"),
@@ -580,9 +868,10 @@ def ministers_section(conn, code, today, labels):
     home_page._ministers reads them) from question_rows; None when none."""
     if conn is None:
         return None, "no store"
-    qs = question_rows(conn, code, today)
+    days = QUESTIONS_DAYS_MONTHLY if code == "latam" else QUESTIONS_DAYS
+    qs = question_rows(conn, code, today, days)
     if not qs:
-        return None, "no question on our ground stored in the last {0} days".format(QUESTIONS_DAYS)
+        return None, "no question on our ground stored in the last {0} days".format(days)
     shown = qs[:QUESTIONS_MAX]
     answered = sum(1 for q in qs if q["answered"])
     groups = {}
@@ -608,8 +897,8 @@ def ministers_section(conn, code, today, labels):
                              else "*Answered:* " + _clip(q["answer"], 500))
             if q["why"]:
                 paras.append("*Why it matters:* " + _clip(q["why"], 300))
-    intro = "{0} question{1} on our issues from the last three weeks, {2} with an answer in the store".format(
-        len(qs), "" if len(qs) == 1 else "s", answered)
+    intro = "{0} question{1} on our issues from the last {2}, {3} with an answer in the store".format(
+        len(qs), "" if len(qs) == 1 else "s", "three weeks" if days == 21 else "{0} days".format(days), answered)
     if len(qs) > len(shown):
         intro += "; the {0} shown are the answered first, then the newest".format(len(shown))
     sec = _section("What ministers were asked - and what they said", intro=[intro + "."], paras=paras)
@@ -768,11 +1057,70 @@ def regional_rows(conn, code, today, labels):
     return rows[:REGIONAL_MAX], len(rows)
 
 
-def bills_section(doc, conn, code, today, labels):
+TRACKER_BOARD_MAX = 25
+
+
+def tracker_board(items):
+    """A board from the tracker's watched bills (country_site.bill_items:
+    country_votes.timelines), for an edition that prints none: the Latin
+    America monitor is written country by country and has no board (21
+    October 2026, parity package 13). [] when the tracker holds no bill."""
+    bills = [i for i in items if i.get("type") == "bill"]
+    dated = sorted((i for i in bills if i.get("next")), key=lambda i: i["next"])
+    rest = sorted((i for i in bills if not i.get("next")), key=lambda i: i.get("date") or "", reverse=True)
+    rows = []
+    for it in dated + rest:
+        name = _clip(_cell(it.get("title")) or "a bill", 160)
+        cell = "[{0}]({1})".format(name, it["url"]) if it.get("url") else name
+        nxt = "none set"
+        if it.get("next"):
+            nxt = "{0}: {1}".format(_day(it["next"]), _cell(it.get("next_label")) or "dated")
+        rows.append([cell, _cell(it.get("where") or it.get("country") or ""), _clip(_cell(it.get("stage")), 80) or "-",
+                     nxt, " · ".join(_cell(a) for a in it.get("areas") or [])])
+    return rows
+
+
+def _dossier_board(sec):
+    """The EU edition's "Dossier board" (Dossier | Why we track it | Stage |
+    Movement) as a bills board: the home's board renderer reads a first
+    column named for a bill (home_page._bills), and the dossiers sit in the
+    European Parliament and the Council."""
+    for t in sec["tables"]:
+        for r in t["rows"]:                     # OEIL's links end in "(COD)": the home's markdown stops at ")"
+            if r:
+                r[0] = re.sub(r"\]\((https?://[^\s]*?\([A-Z]+\))\)",
+                              lambda m: "]({0})".format(m.group(1).replace("(", "%28").replace(")", "%29")), r[0])
+        if t["head"] and "bill" not in t["head"][0].lower():
+            t["head"][0] = "Bill or dossier"
+        hi = [h.lower() for h in t["head"]]
+        if "where" not in hi:
+            t["head"].insert(1, "Where")
+            for r in t["rows"]:
+                r.insert(1, "European Parliament and Council")
+    return sec
+
+
+def bills_section(doc, conn, code, today, labels, items=None):
     """The edition's board as "Bills we track, all legislatures", with a
-    Stage column, and the regional bills (REGIONAL) added under their region."""
+    Stage column, and the regional bills (REGIONAL) added under their region.
+    The EU's "Dossier board" is its board; an edition with no board at all
+    gets one from the tracker's watched bills (tracker_board)."""
     secs = _find(doc, "bills we track", "active bills board")
+    if not secs:
+        secs = [_dossier_board(s) for s in _find(doc, "dossier board") if s["tables"]]
     board = secs[0] if secs else None
+    if board is None:
+        rows = tracker_board(items or [])
+        if rows:
+            note = "*From the tracker's watched bills: the edition prints no board.*"
+            if len(rows) > TRACKER_BOARD_MAX:
+                note = ("*From the tracker's watched bills (the edition prints no board): the {0} with the "
+                        "nearest dates, then the most recent, of {1}; every one is on the tracker.*").format(
+                            TRACKER_BOARD_MAX, len(rows))
+                rows = rows[:TRACKER_BOARD_MAX]
+            board = _section("Bills we track", tables=[{"head": ["Bill", "Where", "Stage", "Next", "Issue"],
+                                                         "rows": rows}], paras=[note])
+            doc["sections"].append(board)
     regional, total = regional_rows(conn, code, today, labels)
     if board is None and not regional:
         return None, 0
@@ -840,16 +1188,30 @@ def enrich(doc, conn, code, today, labels, items, change_list=None, prev_date=No
         rows = sum(len(t["rows"]) for s in _find(doc, "further afield") for t in s["tables"])
         report["further afield"] = (rows, None if rows else "nothing dated on our issues in the window (shown as such)")
     # 4. parliamentarians
-    sec, placed = people_section(code, fiveca_dir)
+    sec, placed = people_section(code, fiveca_dir, conn=conn)
+    people_sub = ("The five clearest placements on the 5CA sheets, strongest first: confirmed "
+                  "readings of recorded votes and speeches.")
+    if code == "eu":
+        people_sub = ("The five clearest placements on the EU 5CA grid, strongest first: signed plenary "
+                      "divisions and automatic verdicts from our settled positions.")
+    elif sec is not None and sec.get("automatic"):
+        people_sub += (" Placements marked automatic come from verdicts on our settled positions "
+                       "(config/settled_positions.yaml), not signed off.")
     if sec is not None:
         _put(doc, sec, "parliamentarians on our issues")
-        report["parliamentarians"] = (placed, None)
+        report["parliamentarians"] = (placed, sec.get("source"))
     else:
         _drop(doc, "parliamentarians on our issues")
         report["parliamentarians"] = (None, "no 5CA sheet places anyone yet (no confirmed reading)")
     # 5. courts
     found = courts(doc)
-    report["courts"] = (len(found) or None, "; ".join(found) if found else "no court section in the edition (no court collector)")
+    if found:
+        report["courts"] = (len(found), "; ".join(found))
+    else:
+        sec, note = court_section(conn, code, today)
+        if sec is not None:
+            doc["sections"].append(sec)
+        report["courts"] = (len(sec["items"]) if sec else None, note)
     # 6. publications
     sec, note = publications_section(conn, code, today, labels) if conn is not None else (None, "no store")
     _drop(doc, "government publications")
@@ -882,7 +1244,7 @@ def enrich(doc, conn, code, today, labels, items, change_list=None, prev_date=No
         doc["sections"].append(sec)
     report["decisions"] = (len(sec["items"]) if sec else None, note)
     # 10. bills
-    board, regional = bills_section(doc, conn, code, today, labels)
+    board, regional = bills_section(doc, conn, code, today, labels, items)
     report["bills"] = (sum(len(t["rows"]) for t in board["tables"]) if board else None,
                        "{0} regional or state bill(s) added".format(regional) if regional else
                        ("no regional bill table for this edition" if code not in REGIONAL else
@@ -896,8 +1258,7 @@ def enrich(doc, conn, code, today, labels, items, change_list=None, prev_date=No
         "pubs_words": {"group": "Government, on our issues",
                        "sub": "From the last {0} weeks, newest first, each with its source.".format(PUBLICATIONS_DAYS // 7)},
         "people_words": {"link": country_site.fiveca_page(code),
-                         "sub": "The five clearest placements on the 5CA sheets, strongest first: confirmed "
-                                "readings of recorded votes and speeches.",
+                         "sub": people_sub,
                          "more": country_site.fiveca_page(code),
                          "more_text": "All {0} placed on the 5CA sheets →"},
     }
