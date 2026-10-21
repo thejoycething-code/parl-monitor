@@ -12,7 +12,7 @@
 # (jobs/europe-session-judge.sh, Mondays 14:30). The edition is DMed, with the
 # secrets in config/secrets.yaml, as the workflow writes them.
 #
-# mini_run: commit editions partner_site docs briefs
+# mini_run: commit editions partner_site docs briefs profiles
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -70,6 +70,14 @@ rc=0
 # is a [gap] line and never costs the store.
 python3 tools/member_service.py eu \
   || echo "  [gap] member-service: eu not fully read; last run's rows kept"
+# Member profiles (tools/member_profiles.py, src/member_profiles.py, 21 October
+# 2026): profiles/eu/, one per MEP with a record on our ground (votes with the
+# verdicts, questions, declared conflicts of interest), with the national party,
+# the group on the day, length of service and the 5CA placement from
+# briefs/eu-5ca.csv (written above). Offline, from the store just collected;
+# never posted or DMed. A failure is a [gap] line and never costs the store.
+python3 tools/member_profiles.py eu \
+  || echo "  [gap] member-profiles: the EU profiles failed to render; the store is still published"
 # Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
 # October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
 # bill (this edition's own bill table, src/country_briefs.own_bills), NOT

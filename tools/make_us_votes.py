@@ -115,6 +115,14 @@ def main(argv=None):
               len(data["members"]), sitting, len(data["divisions"]), by_ch["house"],
               by_ch["senate"], rd["divisions_signed"], rd["divisions_awaiting"],
               len(data["member_bills"]), len(data["speeches"]), len(data["placements"])))
+    groups = data.get("groups") or {}
+    print("  caucuses and committees: {0} member(s) with a caucus officer seat ({1} seat(s)), {2} "
+          "with committee seats ({3} seat(s)); {4} seat(s) on our ground by name".format(
+              sum(1 for g in groups.values() if g["caucus"]),
+              sum(len(g["caucus"]) for g in groups.values()),
+              sum(1 for g in groups.values() if g["committees"]),
+              sum(len(g["committees"]) for g in groups.values()),
+              sum(1 for g in groups.values() for x in g["caucus"] + g["committees"] if x[2])))
     if not rd["file"]["confirmed"]:
         print("NO SIGNED READINGS in config/us_stance.yaml: the page shows the record and "
               "labels nobody.")

@@ -62,6 +62,9 @@ header .wrap{display:flex;justify-content:space-between;align-items:center}
   background:#fff4dc;border:1px solid #e0b860;border-radius:4px;padding:1px 6px;margin-left:6px}
 .signedtag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.06em;color:#fff;
   background:var(--blue-deep);border-radius:4px;padding:2px 7px;margin-left:8px;vertical-align:middle}
+.groundtag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.06em;color:#20242a;
+  background:#f0f1f3;border:1px solid #c9ced6;border-radius:4px;padding:1px 6px;margin-left:6px}
+h3.grph{font-size:15px;font-weight:500;margin:14px 0 4px}
 .whyline{font-size:13px;color:#6c727a;font-style:italic;margin-top:7px}
 .grouprow{font-size:12.5px;color:#6c727a;margin-top:8px}
 details summary{cursor:pointer;font-size:13px;font-weight:500;color:var(--blue-deep);margin-top:9px}
@@ -349,6 +352,14 @@ function renderMember(id){
   const SHOW = 12;
   const sp = (DATA.speeches || {})[m.id];
   const fd = (DATA.disclosures || {})[m.id];
+  const grp = (DATA.groups || {})[m.id] || {caucus: [], committees: []};
+  const grpLine = ([name, role, flag]) => `<li>${flag ? `<b>${esc(name)}</b>` : esc(name)}${
+    role ? ` <small>(${esc(role)})</small>` : ""}${flag ? ` <span class="groundtag">ON OUR GROUND</span>
+    <small>${esc(flag[0].map(areaName).join(", "))}: ${esc(flag[1])}</small>` : ""}</li>`;
+  const grpList = (lst) => `<ul class="lines">${lst.slice(0, SHOW).map(grpLine).join("")}</ul>${
+    lst.length > SHOW ? `<details><summary>${lst.length - SHOW} more</summary><ul class="lines">${
+      lst.slice(SHOW).map(grpLine).join("")}</ul></details>` : ""}`;
+  const nFlag = grp.caucus.concat(grp.committees).filter(g => g[2]).length;
   const svcBlock = mm => {
     const ls = (DATA.service || {})[mm.id];
     if (!ls || !ls.length) return "";
@@ -405,6 +416,19 @@ function renderMember(id){
         fd.items.slice(SHOW).map(([cat, text, detail]) => `<li><b>${esc(cat)}:</b> ${esc(text)}${
         detail ? `<br><small>${esc(detail)}</small>` : ""}</li>`).join("")}</ul></details>` : ""}`
       : `<p class="secnote">${m.chamber === "senate" ? "Senators' reports are not read: the Senate's site requires accepting its terms of use every session, which is not automated." : "No House annual report read for this Member yet."}</p>`}
+
+    <h2 class="sec">Caucuses and committees: ${grp.caucus.length} caucus officer seat${grp.caucus.length === 1 ? "" : "s"}, ${
+      grp.committees.length} committee seat${grp.committees.length === 1 ? "" : "s"}${nFlag ? `, ${nFlag} on our ground` : ""}</h2>
+    <p class="secnote">Caucus officer seats from the Committee on House Administration's list of Congressional
+      Member Organizations, which names each caucus's chairs and co-chairs, never its other members; committee and
+      subcommittee seats from congress-legislators. A caucus or committee is marked on our ground by its name only
+      (our approved list), never by how its members vote: membership is not a stance.</p>
+    <h3 class="grph">Caucus officer seats</h3>
+    ${grp.caucus.length ? grpList(grp.caucus) : `<p class="secnote">${m.chamber === "senate"
+      ? "None listed: the CMO list is the House's, and names a senator only where one co-chairs a caucus."
+      : "None listed: not a chair or co-chair of a caucus on the current CMO list."}</p>`}
+    <h3 class="grph">Committee and subcommittee seats</h3>
+    ${grp.committees.length ? grpList(grp.committees) : '<p class="secnote">None in the store for this member.</p>'}
 
     <p class="note">Positions come from the Clerk's and the Senate's roll calls; sponsorships from
     Congress.gov's bill status files. A roll call without a signed reading shows how the member

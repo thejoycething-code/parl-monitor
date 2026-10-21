@@ -1491,7 +1491,13 @@ def fetch_be(conn, client, today, log=print, **_):
 #       MEP's MEMBER_PARLIAMENT memberships of each term (org/ep-N, dated, with
 #       the member state represented) and the dated EU_POLITICAL_GROUP
 #       memberships, named through one /corporate-bodies listing. One request
-#       an MEP, monthly, within a time budget.
+#       an MEP, monthly, within a time budget. Since 21 October 2026 also the
+#       dated NATIONAL_POLITICAL_GROUP memberships of the same record (kind
+#       'party': the national party the MEP was elected for), each party named
+#       once through its own /corporate-bodies/<id> (the listing by that
+#       classification answers HTTP 500), a name kept in the store reused;
+#       and each MEP's CURRENT committee seats, into mi_groups (source
+#       'eu-ep-committees', src/member_intel.py's table) for the profiles.
 #   hr  sabor.hr, each current member's own page (/hr/zastupnici/<slug>):
 #       "Početak obnašanja zastupničkog mandata" (the day the mandate began)
 #       and "Promjene tijekom zastupničkog mandata" (the mandate put in
@@ -1514,6 +1520,7 @@ EP_API = "https://data.europarl.europa.eu/api/v2/"
 EP_MEP = EP_API + "meps/{0}?format=application%2Fld%2Bjson"
 EP_GROUPS = EP_API + ("corporate-bodies?body-classification=EU_POLITICAL_GROUP"
                       "&format=application%2Fld%2Bjson&offset=0&limit=500")
+EP_BODY = EP_API + "corporate-bodies/{0}?format=application%2Fld%2Bjson"
 HR_MEMBER = "https://www.sabor.hr/hr/zastupnici/{0}"
 US_RECORD = "us-congress-legislators"
 FULL_HISTORY[US_RECORD] = "1789"
@@ -1615,11 +1622,80 @@ def parse_ep_groups(reply):
     return out
 
 
-def parse_ep_mep(person_id, reply, groups=None):
+EP_NATIONAL = "def/ep-entities/NATIONAL_POLITICAL_GROUP"
+
+
+# National parties are named from the current term's start: a long-serving
+# MEP's record lists every party since 1979, and naming each would cost a
+# request apiece on the first run (measured 21 October 2026: about four
+# seconds a request at the API's pace). Earlier spells are kept only where a
+# name is already in the store.
+EP_PARTY_SINCE = "2024-07-16"           # the 10th term's first day
+
+
+def ep_national_refs(reply, since=None):
+    """The national parties ('org/6878') one MEP record names, in order;
+    with `since`, only memberships still running on or after that day."""
+    data = ((reply or {}).get("data") or [{}])[0]
+    out = []
+    for h in data.get("hasMembership") or []:
+        if h.get("membershipClassification") != EP_NATIONAL:
+            continue
+        end = iso((h.get("memberDuring") or {}).get("endDate"))
+        if since and end and end < since:
+            continue
+        out.append(h.get("organization"))
+    return _uniq(out)
+
+
+def parse_ep_body(reply):
+    """A national party's name from /corporate-bodies/<id>: 'La France
+    Insoumise (LFI)', the full name (English, else the name most languages
+    give) with the EP's short label after it where they differ; the short
+    label alone when there is no other; None when the reply names nothing."""
+    data = ((reply or {}).get("data") or [{}])[0]
+    short = clean(data.get("label")) or None
+
+    def pick(labels):
+        if isinstance(labels, str):
+            return clean(labels) or None
+        if not isinstance(labels, dict) or not labels:
+            return None
+        if clean(labels.get("en")) and fold_key(labels["en"]) != fold_key(short or ""):
+            return clean(labels["en"])
+        counts = {}
+        for v in labels.values():
+            if clean(v):
+                counts[clean(v)] = counts.get(clean(v), 0) + 1
+        return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0] if counts else None
+    # prefLabel carries the party's full name ('Partit Nazzjonalista'); the
+    # altLabel is often the acronym again in every language.
+    full = None
+    for labels in (data.get("prefLabel"), data.get("altLabel")):
+        got = pick(labels)
+        if got and fold_key(got) != fold_key(short or ""):
+            full = got
+            break
+    if full and short and fold_key(full) != fold_key(short):
+        return "{0} ({1})".format(full, short)
+    return full or short
+
+
+def fold_key(text):
+    return re.sub(r"[^a-z0-9]+", "", clean(text).lower())
+
+
+def parse_ep_mep(person_id, reply, groups=None, parties=None):
     """(periods, spells) for one MEP: each term's MEMBER_PARLIAMENT
     membership (chamber 'EP', term '10', day precision, the member state
-    as the seat) and each dated political-group membership."""
+    as the seat), each dated political-group membership (kind 'group')
+    and, since 21 October 2026, each dated national party membership
+    (kind 'party', named through `parties`, {'org/6878': 'La France
+    Insoumise (LFI)'}; one the map does not name is left out, never shown
+    as its bare reference). A period's `party` is the national party (or
+    parties) it overlaps, as its `grp` is the group."""
     groups = groups or {}
+    parties = parties or {}
     key = str(person_id)
     data = ((reply or {}).get("data") or [{}])[0]
     name = data.get("label")
@@ -1634,11 +1710,15 @@ def parse_ep_mep(person_id, reply, groups=None):
                                   None, None, seat))
         elif h.get("membershipClassification") == "def/ep-entities/EU_POLITICAL_GROUP" and start:
             spells.append(spell(key, key, name, "group", groups.get(org) or org, org, start, end))
+        elif h.get("membershipClassification") == EP_NATIONAL and start and parties.get(org):
+            spells.append(spell(key, key, name, "party", parties[org], org, start, end))
     for p in periods:
-        during = sorted((x for x in spells if x["start"] and p["start"] and
-                         (p["end"] is None or x["start"] <= p["end"]) and
-                         (x["end"] is None or x["end"] >= p["start"])), key=lambda x: x["start"])
-        p["grp"] = " / ".join(_uniq(x["party"] for x in during)) or None
+        for kind, field in (("group", "grp"), ("party", "party")):
+            during = sorted((x for x in spells if x["kind"] == kind and x["start"] and p["start"]
+                             and (p["end"] is None or x["start"] <= p["end"]) and
+                             (x["end"] is None or x["end"] >= p["start"])),
+                            key=lambda x: x["start"])
+            p[field] = " / ".join(_uniq(x["party"] for x in during)) or None
     return periods, spells
 
 
@@ -1735,28 +1815,177 @@ def fetch_us(conn, client, today, log=print, **_):
                   "congress-legislators (public domain), since 1789", "covers_from": None})}
 
 
+# Committee seats (21 October 2026): the same /meps/<id> record lists every
+# committee membership, dated, with the role. The current ones (no end, or an
+# end not yet reached) go to mi_groups (src/member_intel.py) as source
+# 'eu-ep-committees', where the profiles read every other parliament's
+# committees. The EP's corporate-bodies listings name a committee by its
+# acronym only, so the term-10 committees' names are written out here (the
+# EP's own English names); any other shows its acronym. Four listing
+# requests a run.
+EP_COMMITTEE_KINDS = ("COMMITTEE_PARLIAMENTARY_STANDING", "COMMITTEE_PARLIAMENTARY_SUB",
+                      "COMMITTEE_PARLIAMENTARY_SPECIAL", "COMMITTEE_PARLIAMENTARY_TEMPORARY")
+EP_COMMITTEE_LIST = EP_API + ("corporate-bodies?body-classification={0}"
+                              "&format=application%2Fld%2Bjson&offset=0&limit=500")
+EP_COMMITTEE_NAMES = {
+    "AFET": "Foreign Affairs", "DROI": "Human Rights", "SEDE": "Security and Defence",
+    "DEVE": "Development", "INTA": "International Trade", "BUDG": "Budgets",
+    "CONT": "Budgetary Control", "ECON": "Economic and Monetary Affairs", "FISC": "Tax Matters",
+    "EMPL": "Employment and Social Affairs", "ENVI": "Environment, Climate and Food Safety",
+    "SANT": "Public Health", "ITRE": "Industry, Research and Energy",
+    "IMCO": "Internal Market and Consumer Protection", "TRAN": "Transport and Tourism",
+    "REGI": "Regional Development", "AGRI": "Agriculture and Rural Development",
+    "PECH": "Fisheries", "CULT": "Culture and Education", "JURI": "Legal Affairs",
+    "LIBE": "Civil Liberties, Justice and Home Affairs", "AFCO": "Constitutional Affairs",
+    "FEMM": "Women's Rights and Gender Equality", "PETI": "Petitions",
+    "EUDS": "Special Committee on the European Democracy Shield",
+    "HOUS": "Special Committee on the Housing Crisis in the European Union"}
+EP_ROLE_WORDS = {"MEMBER": "Member", "MEMBER_SUBSTITUTE": "Substitute", "CHAIR": "Chair",
+                 "CHAIR_VICE": "Vice-Chair", "CHAIR_CO": "Co-Chair"}
+EU_COMMITTEE_SOURCE = "eu-ep-committees"
+
+
+def parse_ep_committee_list(reply):
+    """{'org/31': 'DEVE'} from one corporate-bodies listing."""
+    return {b["id"]: clean(b.get("label")) for b in (reply or {}).get("data") or []
+            if b.get("id") and clean(b.get("label"))}
+
+
+def committee_name(acronym):
+    """'FEMM' -> "Women's Rights and Gender Equality (FEMM)"; an unknown
+    acronym as it is."""
+    full = EP_COMMITTEE_NAMES.get(acronym)
+    return "{0} ({1})".format(full, acronym) if full else acronym
+
+
+def parse_ep_committees(person_id, reply, committees, today):
+    """mi_groups rows (src/member_intel.group) for one MEP's CURRENT
+    committee seats: each membership of a committee in `committees`
+    ({'org/31': 'DEVE'}) with no end or an end not yet reached, its role in
+    words (Member, Substitute, Chair, Vice-Chair)."""
+    from src import member_intel as mi
+    key = str(person_id)
+    data = ((reply or {}).get("data") or [{}])[0]
+    name = data.get("label")
+    out, seen = [], set()
+    for h in data.get("hasMembership") or []:
+        org = h.get("organization") or ""
+        if org not in committees:
+            continue
+        when = h.get("memberDuring") or {}
+        start, end = iso(when.get("startDate")), iso(when.get("endDate"))
+        if end and end < today:
+            continue
+        role = EP_ROLE_WORDS.get((h.get("role") or "").rsplit("/", 1)[-1],
+                                 (h.get("role") or "").rsplit("/", 1)[-1].replace("_", " ")
+                                 .capitalize() or None)
+        if (org, role) in seen:
+            continue
+        seen.add((org, role))
+        kind = (h.get("membershipClassification") or "").rsplit("/", 1)[-1]
+        out.append(mi.group(member_key=key, member_ref=key, name=name, kind="committee",
+                            group_type={"COMMITTEE_PARLIAMENTARY_SUB": "Subcommittee",
+                                        "COMMITTEE_PARLIAMENTARY_SPECIAL": "Special committee",
+                                        "COMMITTEE_PARLIAMENTARY_TEMPORARY":
+                                            "Committee of inquiry or temporary committee"}.get(
+                                kind, "Standing committee"),
+                            group_key=committees[org], group_name=committee_name(committees[org]),
+                            role=role, start=start, end=end))
+    return out
+
+
+def store_eu_committees(conn, today, rows, read, log=print):
+    """The committee seats into mi_groups (source 'eu-ep-committees'): this
+    run's for the MEPs read, last run's kept for the rest. Returns the count."""
+    from src import member_intel as mi
+    mi.ensure(conn)
+    kept = []
+    cols = ("member_key", "member_ref", "name", "kind", "group_type", "group_key", "group_name",
+            "role", "start", "end")
+    for r in conn.execute("SELECT {0} FROM mi_groups WHERE cc='eu' AND source=?".format(
+            ", ".join(cols)), (EU_COMMITTEE_SOURCE,)):
+        if r[0] not in read:
+            kept.append(dict(zip(cols, r)))
+    got = rows + kept
+    mi.replace(conn, "eu", EU_COMMITTEE_SOURCE, today, got, [], full=True,
+               note="current committee seats from the EP's /meps records; {0} MEP(s) read this "
+                    "run".format(len(read)))
+    log("  eu: {0} current committee seat(s) of {1} MEP(s) into mi_groups".format(
+        len(got), len({g["member_key"] for g in got})))
+    return len(got)
+
+
+def ep_party_names(conn):
+    """{'org/6878': 'La France Insoumise (LFI)'} of the national parties an
+    earlier run named (ms_party, cc 'eu', kind 'party')."""
+    if not has_tables(conn):
+        return {}
+    return {ref: party for ref, party in conn.execute(
+        "SELECT party_ref, party FROM ms_party WHERE cc='eu' AND kind='party' AND party_ref "
+        "IS NOT NULL AND party IS NOT NULL AND party != party_ref")}
+
+
 def fetch_eu(conn, client, today, log=print, budget=None, **_):
     members = sorted(keys(conn, "SELECT person_id FROM eu_meps") or ())
     client.set_host_throttle("data.europarl.europa.eu", 2.0)     # robots.txt: Crawl-delay 2
     groups = parse_ep_groups(client.get_json(EP_GROUPS, FEED, "eu-ep-groups"))
+    # National parties (21 October 2026): the EP names each by its own
+    # /corporate-bodies/<id> (the listing by classification answers 500 for
+    # national parties), so each is asked once, and a name read on an earlier
+    # run is reused from the store (ms_party kind 'party').
+    parties = ep_party_names(conn)
+    asked = 0
+    committees = {}
+    for kind in EP_COMMITTEE_KINDS:
+        try:
+            committees.update(parse_ep_committee_list(client.get_json(
+                EP_COMMITTEE_LIST.format(kind), FEED, "eu-ep-{0}".format(kind.lower()))))
+        except Exception as exc:                # noqa: BLE001  committees are a [gap], never the run
+            log("  [gap] member-service eu: {0} not listed ({1}); committee seats not "
+                "refreshed".format(kind, str(exc)[:120]))
+            committees = None
+            break
+    seats = []
     periods, spells, read = [], [], set()
     started = time.monotonic()
     for pid in read_order(conn, "eu", "eu-ep-meps", members):
         if budget and time.monotonic() - started > budget:
             break
-        p, s = parse_ep_mep(pid, client.get_json(EP_MEP.format(pid), FEED,
-                                                 "eu-mep-{0}".format(pid)), groups)
+        reply = client.get_json(EP_MEP.format(pid), FEED, "eu-mep-{0}".format(pid))
+        for ref in ep_national_refs(reply, EP_PARTY_SINCE):
+            if ref in parties or not ref.startswith("org/"):
+                continue
+            try:
+                parties[ref] = parse_ep_body(client.get_json(
+                    EP_BODY.format(ref[len("org/"):]), FEED, "eu-ep-body-{0}".format(
+                        ref[len("org/"):])))
+            except Exception as exc:            # noqa: BLE001  one name never costs the MEP
+                log("  [gap] member-service eu: national party {0} not named ({1})".format(
+                    ref, str(exc)[:120]))
+                parties[ref] = None
+            asked += 1
+        p, s = parse_ep_mep(pid, reply, groups, parties)
+        if committees:
+            seats += parse_ep_committees(pid, reply, committees, today)
         periods += p
         spells += s
         read.add(pid)
+    if committees:
+        try:
+            store_eu_committees(conn, today, seats, read, log)
+        except sqlite3.Error as exc:
+            log("  [gap] member-service eu: committee seats not stored ({0})".format(exc))
     kept = carry_over(conn, "eu", "eu-ep-meps", read)
     periods += kept[0]
     spells += kept[1]
-    log("  eu: {0} of {1} MEP(s) read; {2} period(s), {3} group spell(s)".format(
-        len(read), len(members), len(periods), len(spells)))
+    log("  eu: {0} of {1} MEP(s) read; {2} period(s), {3} group spell(s), {4} national party "
+        "spell(s) ({5} party name(s) asked this run)".format(
+            len(read), len(members), len(periods), sum(1 for x in spells if x["kind"] == "group"),
+            sum(1 for x in spells if x["kind"] == "party"), asked))
     return {"eu-ep-meps": (periods, spells, {
         "covers": "every European Parliament term of each MEP in the store (the EP's open data, "
-                  "from 1979), with the dated political groups", "covers_from": None,
+                  "from 1979), with the dated political groups and national parties",
+        "covers_from": None,
         "note": "{0} of {1} read this run".format(len(read), len(members))})}
 
 
