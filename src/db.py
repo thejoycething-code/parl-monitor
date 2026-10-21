@@ -2038,6 +2038,10 @@ TABLES = (
     # kepviselo record (20 October 2026, the earlier-terms fill).
     "hu_mandates",
     "hu_group_spells",
+    # The committees, their seats (into mi_groups) and their meeting
+    # invitations (21 October 2026, UK-parity package 7, the W-API's bizottsag).
+    "hu_committees",
+    "hu_committee_meetings",
     # Italy's Parliament (tools/it_rollcalls.py), created by
     # src/it_store.ensure_schema -- declared from day one.
     "it_members",
