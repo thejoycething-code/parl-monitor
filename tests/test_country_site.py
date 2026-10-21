@@ -394,3 +394,23 @@ class TemplateAnchors(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TimelinesLink(unittest.TestCase):
+    """The sidebar's Bill timelines link goes to the edition's own section
+    (21 October 2026), and Argentina's links its vote page."""
+
+    def setUp(self):
+        self.site = tempfile.mkdtemp()
+        with open(os.path.join(self.site, "bill-timelines.html"), "w", encoding="utf-8") as fh:
+            fh.write('<h2 id="us">United States</h2><h2 id="cl">Chile</h2>')
+        self.addCleanup(country_site.use_site, country_site.SITE_DIR)
+        country_site.use_site(self.site)
+
+    def test_anchors(self):
+        self.assertEqual(country_site.timelines_page("us"), "/bill-timelines.html#us")
+        self.assertEqual(country_site.timelines_page("latam"), "/bill-timelines.html#cl")
+        self.assertEqual(country_site.timelines_page("ar"), "/bill-timelines.html")
+        tools = dict((t[1], t[2]) for t in country_site.edition("us")["tools"])
+        self.assertEqual(tools["Bill timelines"], "/bill-timelines.html#us")
+        self.assertEqual(country_site.edition("ar")["tools"][0][2], "/ar-votes.html")

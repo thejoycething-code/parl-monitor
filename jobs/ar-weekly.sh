@@ -25,8 +25,9 @@
 # so a gap turns the GitHub step red and the failure alert hears of it.
 #
 # Diputados roll calls are NOT collected (votaciones.hcdn.gob.ar refuses every
-# client we have tried; docs/argentina-scope.md). The collector says so in one
-# line each run and does not count it as a gap.
+# client we have tried, re-tried from the laptop and the Mini on 21 October
+# 2026; the open-data set stops in 2019; docs/argentina-scope.md). The
+# collector says so in one line each run and does not count it as a gap.
 #
 # THE EDITION (10 October 2026): after the collector, the Argentine weekly
 # edition (tools/ar_monitor.py, src/editions/ar.py on
@@ -50,7 +51,10 @@ if [ "${AR_RECLASSIFY:-}" = "true" ]; then
 fi
 rc=0
 # AR6 (10 October 2026): AR_SENATE_BACKFILL=true also reads the 2024 and 2025
-# Senate actas (a one-off; the weekly reads the current year only).
+# Senate actas. Since 21 October 2026 the weekly does this on its own: after
+# the current year it walks back to 2023 (tools/ar_rollcalls.py senate_years),
+# a year at a time within the budget, until each earlier year is wholly
+# stored, and links actas that name only an Orden del Día to their bills.
 years=()
 if [ "${AR_SENATE_BACKFILL:-}" = "true" ]; then
   years=(--years 2024 2025 "$(date -u +%Y)")
@@ -167,6 +171,14 @@ fi
 # failure is a [gap] line and never costs the store.
 python3 tools/country_briefs.py --cc ar \
   || echo "  [gap] country-briefs failed for ar; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, from the store as it stands; sends nothing, no social clips. A
+# failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc ar \
+  || echo "  [gap] debate packs failed for ar; last week's packs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
 python3 tools/raw_state.py --push

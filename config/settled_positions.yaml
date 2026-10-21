@@ -8,7 +8,9 @@
 #
 # NOTHING HERE IS NEW. Every position line is QUOTED, verbatim, from a repo
 # source, with its provenance (file, line, and the sign-off that source
-# records). The positions are written in full only in the judges' system
+# records). Version 2 (20 October 2026) adds positions Chris set himself, in
+# his own words, recorded verbatim with the date in
+# docs/positions-2026-10-20.md and cited from there. The positions are written in full only in the judges' system
 # prompts (src/stance.py SYSTEM_PROMPT, src/triage.py SYSTEM_PROMPT and
 # src/debatereport.py, all copies of the handoff's triage prompt,
 # docs/claude-code-handoff-parl-monitor.md section 7), plus the UK's
@@ -35,10 +37,18 @@
 # A vote whose areas are all `none` (or hidden) gets no verdict. A vote with
 # any `partial` area goes to the judge, never to the rules. To CHANGE a
 # position, change it at its source first and quote it here; bump `version`
-# (every verdict records the version it was made under, and the judge is
-# offered again what an older version decided).
+# AND set the changed area's `changed_in` to the new version number.
+#
+# VERSIONED PER AREA (version 2, 20 October 2026). Every verdict records the
+# version it was made under. An area's `changed_in` (1 when absent) is the
+# version its position last changed in. A judge answer made under an older
+# version is offered again ONLY when one of the vote's areas changed after
+# it, and only when it was UNCLEAR: a YES or NO already given stands, and a
+# vote whose areas did not change is not offered again at all
+# (src/vote_verdicts.py, POSITIONS VERSIONED PER AREA). So a version bump no
+# longer re-judges everything.
 
-version: "1 (20 October 2026)"
+version: "2 (20 October 2026)"
 
 areas:
   1:
@@ -85,13 +95,16 @@ areas:
 
   4:
     name: Conversion practices
-    settled: partial
+    settled: full
+    changed_in: 2
     positions:
+      - text: "Conversion practice bans will harm parental rigts and free speech."
+        source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim, spelling as sent)"
+        signed: "Christopher, 20 October 2026"
+        note: "Against a conversion-practices ban: a vote against a ban, or narrowing one, is with us; a vote to bring in or widen one is against us."
       - text: "conversion practices bans (concerned re therapy/parental/religious freedom)"
         source: "src/stance.py:30-31; src/triage.py:25-26; docs/claude-code-handoff-parl-monitor.md:276"
         signed: "not dated (the handoff's triage prompt, 1 August 2026)"
-    not_covered:
-      - "A ban as such: no source says CitizenGO opposes a conversion-practices ban outright. Only a vote on whether a ban reaches therapy, parents' guidance or religious practice (prayer, pastoral care) maps onto the concern quoted."
 
   5:
     name: Sex-based rights and single-sex spaces
@@ -125,17 +138,20 @@ areas:
   7:
     name: Free speech, privacy and civil liberties
     settled: partial
+    changed_in: 2
     positions:
       - text: "free speech (defends; wary of online safety overreach)"
         source: "src/stance.py:32-33; src/debatereport.py"
         signed: "not dated"
+      - text: "in favour of privacy and against Digital ID, pandemic treaty measures on freedom grounds and chat control"
+        source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
+        signed: "Christopher, 20 October 2026"
     precedents:
       - text: "to abolish non-crime hate incidents (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:235"
         signed: "Christopher, 2026-08-31"
     not_covered:
       - "Blasphemy laws at home: DELIBERATELY UNSIGNED, 'Two coherent readings point opposite ways' (config/nia_votes.yaml:77-83, Christopher, 2026-09-06; config/ni_stance.yaml:22-26)."
-      - "Privacy, digital ID, the pandemic treaty and chat control: the taxonomy widened the area to them, with no stated direction."
 
   8:
     name: Freedom of religion or belief
@@ -150,26 +166,31 @@ areas:
   9:
     name: Marriage and family
     settled: full
+    changed_in: 2
     positions:
       - text: "marriage and family (supports)"
         source: "src/stance.py:33-34; src/debatereport.py"
         signed: "not dated"
+      - text: "We are against same-sex marriage."
+        source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
+        signed: "Christopher, 20 October 2026"
     precedents:
       - text: "Marriage (Same Sex Couples) Bill, Second and Third Reading: our_side no; Burrowes conscience and belief protections (new clauses 3, 6, 8): our_side aye"
         source: "config/vote_tracker.yaml, divisions 1015, 2189, 2184, 2185, 2186"
         signed: "Christopher, 2026-09-29 (the pre-2016 block)"
-    not_covered:
-      - "No written statement on same-sex marriage beyond the signed UK verdicts quoted as precedents."
 
   10:
     name: Surrogacy and embryology
-    settled: partial
+    settled: full
+    changed_in: 2
     positions:
       - text: "surrogacy (opposed to commercial surrogacy)"
         source: "src/stance.py:34; src/triage.py:28; docs/claude-code-handoff-parl-monitor.md:279"
         signed: "not dated (the handoff's triage prompt, 1 August 2026)"
-    not_covered:
-      - "Embryology, IVF, embryo research and fertility regulation: no stated position."
+      - text: "against embryology and IVF"
+        source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
+        signed: "Christopher, 20 October 2026"
+        note: "Embryology here is embryo research (creating, using or destroying human embryos for research); against IVF: a vote that funds, extends or eases IVF is against us, one that restricts it is with us."
 
   11:
     name: Migration
@@ -183,13 +204,16 @@ areas:
 
   12:
     name: Prostitution, trafficking and sexual exploitation
-    settled: partial
+    settled: full
+    changed_in: 2
     positions:
       - text: "to recognise coerced and controlled adults as victims of sexual exploitation (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:397"
         signed: "Christopher agreed the issue and signed off the division, 2026-09-11"
-    not_covered:
-      - "No area-level statement in any judge prompt. The Nordic model, sex-work regulation and minimum ages appear only in individual country readings, not as a written position."
+      - text: "Prostitution beyond coerced adults should be banned."
+        source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
+        signed: "Christopher, 20 October 2026"
+        note: "Coerced adults are victims (the line above); prostitution beyond them should be banned: a vote that licenses, regulates as work or decriminalises it is against us, one that bans or restricts it is with us."
 
   13:
     name: Organ donation and transplant ethics

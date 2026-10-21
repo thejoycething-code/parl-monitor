@@ -432,15 +432,20 @@ stored this week.
 | day_sweep_sources | www.parlamento.pt, www.sabor.hr | scraper | yes | allowed |
 | day_sweep_sources | the rollcall modules' sources | as below | as below | reuses tools/<cc>_rollcalls.py readers; same classification |
 | member_intel (tools/member_intel.py) | api.sejm, dadosabertos, data.assemblee, dati.camera.it/sparql, gegevensmagazijn, ws.parlament.ch, www.parlament.gv.at/Filter/api/ | API | no | API only |
+| member_intel committee seats (src/member_intel.py fetch_hr, fetch_pt, fetch_be; 20 October 2026) | www.sabor.hr/hr/radna-tijela/, www.parlamento.pt (DAComposicaoOrgaos) and app.parlamento.pt/webutils/docs/, www.dekamer.be/kvvcr/ | scraper | yes (each fetcher wraps its client with `guard`) | allowed; dekamer.be's Crawl-delay 5 honoured |
+| member_intel ie/us committee seats (20 October 2026) | api.oireachtas.ie, unitedstates.github.io/congress-legislators/ | API | API | documented APIs |
+| src/agendas/hr.py (20 October 2026) | www.sabor.hr/hr/press/najave, /hr/press/<sitting>, /hr/sjednice/dnevni-red | scraper | yes | allowed |
+| src/agendas/it.py committee convocations (20 October 2026) | www.camera.it/leg19/76 (weekly tab), /leg19/1099 | scraper | yes | allowed (robots.txt has no rules) |
+| www.nrsr.sk (20 October 2026) | the whole site, open data included | blocked | — | BunkerWeb "Bot Detection" page to the laptop and a robots.txt that disallows `/`; the open data is a documented API and still answered the Mini on 20 October. Committee pages (sid=vybory) not read: never worked around |
 | vote_brief_sources (via country_vote_briefs) | api.sejm, dadosabertos, dati.camera.it/sparql; www.abgeordnetenwatch.de/api/v2/ (DE, since 16 October 2026) | API | API; abgeordnetenwatch under written permission | API only; DE reads the guarded client as it comes (no unwrapping), 2.5 s apart |
 
 ### tools/*_rollcalls.py
 
 | Collector | Host | Kind | Wrapped | Note |
 |---|---|---|---|---|
-| ar | www.senado.gob.ar | scraper | yes | actas, detalle, verExp, DatosAbiertos export pages; allowed |
+| ar | www.senado.gob.ar | scraper | yes | actas, detalle, verExp, ordenDelDiaResultadoLink (21 Oct 2026), DatosAbiertos export pages; allowed |
 | ar | datos.hcdn.gob.ar/api/ | API | API | CKAN |
-| ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known) |
+| ar | votaciones.hcdn.gob.ar | scraper | yes | unreachable (known; TLS handshake timeout from the laptop and the Mini, 21 Oct 2026) |
 | au | data.openaustralia.org.au, handbookapi.aph.gov.au, api.prod.legislation.gov.au | API | no | API only |
 | be | www.lachambre.be | scraper | yes | CRI, flwb pages; Crawl-delay 5 |
 | bo | diputados.gob.bo/wp-json, apisi.senado.gob.bo | scraper | yes | WordPress and SPA backends; allowed |

@@ -140,5 +140,13 @@ fi
 # failure is a [gap] line and never costs the store.
 python3 tools/country_briefs.py --cc mx \
   || echo "  [gap] country-briefs failed for mx; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, from the store as it stands; sends nothing, no social clips. A
+# failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc mx \
+  || echo "  [gap] debate packs failed for mx; last week's packs stand"
 [ "$rc" -eq 3 ] && echo "mx-rollcalls recorded gaps; keeping what it stored"
 exit 0

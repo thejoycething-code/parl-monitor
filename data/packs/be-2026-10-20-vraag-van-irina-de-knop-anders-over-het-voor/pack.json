@@ -1,0 +1,41 @@
+{
+ "cc": "be",
+ "date": "2026-10-20",
+ "built": "2026-10-20",
+ "sample": false,
+ "subject": "agenda:53410561-107",
+ "title": "Vraag van Irina De Knop (Anders.) over \"Het voorontwerp van wet inzake euthanasie bij verworven wilsonbekwaamheid\" (56019750C)",
+ "ids": [
+  "agenda:53410561-107"
+ ],
+ "areas": [
+  2
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "56/143/5",
+  "56/143/4"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "53410561-107"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 135,
+ "watch": [
+  "06712",
+  "06383",
+  "07782"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "big",
+  "score": 3,
+  "where": "CHAMBER",
+  "matched_by": "agenda:53410561-107"
+ }
+}

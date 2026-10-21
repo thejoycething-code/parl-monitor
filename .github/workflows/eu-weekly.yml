@@ -184,6 +184,20 @@ jobs:
         run: python3 tools/make_eu_tracker.py | tee /tmp/eu-tracker.log
       - name: Refresh the EU 5CA (signed divisions only)
         run: python3 tools/make_eu_5ca.py | tee /tmp/eu-5ca.log
+      - name: Campaign brief drafts (watched and tier-1 bills)
+        # tools/country_briefs.py, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): offline, writes briefs/ and data/country-briefs/, sends
+        # nothing. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/country_briefs.py --cc eu | tee /tmp/eu-briefs.log \
+            || echo "  [gap] country-briefs failed for eu; last week's briefs stand" | tee -a /tmp/eu-briefs.log
+      - name: Debate packs (big debates on our ground in the next fortnight)
+        # tools/country_debate_packs.py, as jobs/eu-weekly.sh runs it (21
+        # October 2026): offline, writes data/packs/ and data/country-packs/,
+        # sends nothing. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/country_debate_packs.py --cc eu | tee /tmp/eu-packs.log \
+            || echo "  [gap] debate packs failed for eu; last week's packs stand" | tee -a /tmp/eu-packs.log
       - name: Health summary
         if: always()
         run: |

@@ -54,7 +54,7 @@ ORDER, per vote (the first that applies wins):
    settled positions of the vote's areas, quoted. It answers YES, NO or
    UNCLEAR, a confidence (high or medium), the area whose position it
    applied, and a reason. UNCLEAR is stored so the vote is not offered
-   again under the same positions version.
+   again until its areas' positions or what it reads change.
 
 FASTER (20 October 2026, later; branch `verdicts-faster`). About 3,900
 votes waited for the judge at 150 a week. Chris: judge them faster. Four
@@ -101,9 +101,11 @@ basis rules|judge, confidence, the position applied, the reason, the
 positions version, made_on), every row `status = 'automatic'`: an automatic
 verdict is never a signed one, and every page that shows one says
 "automatic, not signed off". The rule rows are rewritten on every run (a
-reading signed since, or a direction changed, is followed at once); judge
-rows are written once per positions version, and again when what the judge
-read has changed (below).
+reading signed since, or a direction changed, is followed at once), and a
+rule that now decides a vote replaces a judge's UNCLEAR on it (never a
+judge's YES or NO); judge rows are written once, and again when one of the
+vote's areas changes its position (POSITIONS VERSIONED PER AREA) or what the
+judge read has changed (OFFERED AGAIN).
 
 OFFERED AGAIN WHEN THE RECORD FILLS IN (20 October 2026, later; branch
 `verdicts-reoffer`). The first laptop batch recorded 3,508 UNCLEARs, most
@@ -123,6 +125,8 @@ under the current positions version again when:
     whether there was text). A YES or NO is not re-offered for any other
     change, so a meaning line rewritten or a direction drafted does not
     churn answers the judge could already give.
+These apply whatever positions version the answer was made under, once
+POSITIONS VERSIONED PER AREA (below) has not re-offered it.
 A group answer is fingerprinted per member vote, so a member whose text
 arrives is offered again on its own. Rows judged before the column existed
 (the batch) are BACKFILLED from the vote's current inputs the first time
@@ -130,6 +134,31 @@ arrives is offered again on its own. Rows judged before the column existed
 the backfill only fills an empty column, so it is idempotent. The hash is
 taken when an answer is APPLIED: text that lands between a queue's export
 and its application is counted as read (a few days at most; accepted).
+
+POSITIONS VERSIONED PER AREA (20 October 2026, later; branch
+`positions-v2`). Chris set positions himself that day (version 2,
+docs/positions-2026-10-20.md): against embryo research and IVF (area 10,
+now `full`), for privacy and against digital ID, pandemic treaty measures
+and chat control (area 7, still `partial`: blasphemy laws stay NOT
+COVERED), against conversion-practice bans (area 4, now `full`), for
+banning prostitution beyond coerced adults (area 12, now `full`), and
+against same-sex marriage (area 9, written now, not only UK precedents).
+Until then `pending` re-offered EVERY judge answer whenever the global
+version changed: about 3,900 votes judged again for five areas' change. Now
+each area in config/settled_positions.yaml carries `changed_in`, the
+version its position last changed in (1 when absent), and a judge row made
+under an older version (`positions_version`, its leading number) is offered
+again ONLY when:
+  * it was UNCLEAR, and
+  * one of the vote's areas has `changed_in` greater than the row's version
+    (`changed_since`, `reoffer_version`; `reoffered` = 'positions').
+A YES or NO stands: the old answer could not have been made under NOT
+COVERED (the judge is told to answer UNCLEAR there), and the new positions
+narrow nothing that was quoted before. A vote whose areas did not change is
+not offered again; its answer counts as current, so the OFFERED AGAIN rules
+above still apply to it. When the judge answers again, the row records the
+new version. To change a position later: bump `version`, set the area's
+`changed_in` to its number.
 
 WHERE IT IS SHOWN: the country vote pages (src/country_votes.py: each vote's
 verdict, every member's with-us / against-us mark and tally, and each
@@ -139,6 +168,25 @@ party's derived line, with us or against), the member profiles
 (src/country5ca.build_rows: an automatic verdict scores +/-1, never +/-2,
 and weighs less than a signed reading), and the per-country staff pages
 (`issue_votes`, the accessor branch country-site-pages calls).
+
+MORE COUNTRIES AND THE OLDER SHEETS (21 October 2026; branch
+`parity-verdicts`, the UK-parity audit's package 2). Four more sources:
+the European Parliament (`EUSource`, cc "eu": config/eu_divisions.yaml's
+signed and drafted readings, the EP's own roll-call labels read by
+`eu_kind`), the Canadian provinces (`ProvSource`, cc "prov": trusted
+recorded divisions only, config/prov_stance.yaml), the Australian states
+(`AusStatesSource`, cc "aus") and Colombia's Senate (`ColombiaSource`, cc
+"co"); provincial and state stages are read by `stage_kind`. A country code
+may now be two to four letters (`parse_id`). On the store of 20 October
+(sha 6bb784d5e0f4) that put 812 EP roll calls on our ground (12 signed, 1
+by rule, 799 for the judge), 418 provincial divisions (63 signed, 353 signed
+evidence only, 1 for the judge) and 13 state divisions (10 for the judge);
+Colombia has none tagged on our ground yet. And the older 5CA tools, which
+read signed readings only, now count automatic verdicts the same way
+(src/readings5ca.py `score`, `automatic_value`): tools/us_5ca.py, ie_5ca.py,
+au_5ca.py, ca_5ca.py, prov_5ca.py, de_5ca.py and make_eu_5ca.py; the newer
+countries' gate also lists a vote with a verdict but no stance entry
+(src/country5ca.with_automatic).
 
 Read-only on the store except `vote_verdicts`; no network; no paid AI.
 """
@@ -213,8 +261,16 @@ def fold(text):
 _POS_MEMO = {}
 
 
+def version_number(version):
+    """1 from '1 (20 October 2026)'; 0 when there is no leading number."""
+    m = re.match(r"\s*(\d+)", str(version or ""))
+    return int(m.group(1)) if m else 0
+
+
 def load_positions(path=None):
-    """{'version': str, 'areas': {int: area dict}} from config/settled_positions.yaml."""
+    """{'version': str, 'number': int, 'areas': {int: area dict}} from
+    config/settled_positions.yaml; each area's `changed_in` (an int, 1 when
+    absent) is the version its position last changed in."""
     import yaml
     path = path or POSITIONS_PATH
     with open(path, "rb") as fh:
@@ -226,8 +282,10 @@ def load_positions(path=None):
         for k, a in (cfg.get("areas") or {}).items():
             a = dict(a or {})
             a["settled"] = a.get("settled") if a.get("settled") in ("full", "partial") else "none"
+            a["changed_in"] = int(a.get("changed_in") or 1)
             areas[int(k)] = a
-        memo = (body, {"version": str(cfg.get("version") or "?"), "areas": areas})
+        version = str(cfg.get("version") or "?")
+        memo = (body, {"version": version, "number": version_number(version), "areas": areas})
         _POS_MEMO[path] = memo
     return memo[1]
 
@@ -255,7 +313,8 @@ def load_directions(path=None):
     bills = {}
     for b in cfg.get("bills") or []:
         if b.get("direction") in ("with", "against") and b.get("cc") and b.get("key"):
-            bills.setdefault(str(b["cc"]), {})[str(b["key"])] = (b["direction"], clean(b.get("quote")))
+            bills.setdefault(str(b["cc"]), {})[str(b["key"])] = (
+                b["direction"], clean(b.get("quote")), clean(b.get("position")))
     themes = []
     for t in cfg.get("themes") or []:
         if t.get("adopting") in ("with", "against") and t.get("words"):
@@ -288,6 +347,18 @@ def ground(pos, areas):
     if all(settled(pos, a) == "full" for a in live):
         return "rules", live
     return "judge", live
+
+
+def changed_since(pos, areas, version):
+    """The areas among `areas` whose position changed after `version` (a
+    stored positions_version): POSITIONS VERSIONED PER AREA."""
+    made = version_number(version)
+    out = []
+    for a in areas:
+        ar = pos["areas"].get(int(a))
+        if ar is not None and ar.get("changed_in", 1) > made:
+            out.append(int(a))
+    return out
 
 
 def position_line(pos, area, n=160):
@@ -551,6 +622,232 @@ class CanadaSource(OwnSource):
         return rows
 
 
+# --- the European Parliament, the provinces, the Australian states, Colombia --------------
+#
+# 21 October 2026 (branch `parity-verdicts`, the UK-parity audit's package 2).
+# These four held recorded votes on our ground with no verdict at all: the
+# EP's 812 roll calls, the provinces' 418 trusted recorded divisions, the
+# Australian states' 13 and Colombia's Senate votes (none tagged on our
+# ground yet). Each is one more Source; nothing else in this module changes.
+
+EU_FINAL = (r"motion for a resolution( \(as a whole\))?\s*$", r"ensemble du texte", r"\bas a whole\b",
+            r"vote unique", r"single vote", r"provisional agreement", r"accord provisoire",
+            r"proposition de resolution\s*$", r"draft (legislative )?resolution", r"commission proposal",
+            r"proposition de la commission", r"\bconsent\b", r"approbation")
+EU_PROCEDURAL = (r"request for an urgent decision", r"demande de decision d.urgence", r"\bpostpone",
+                 r"\breport du vote\b", r"\brenvoi en commission\b", r"referral back", r"request for a vote",
+                 r"decision to enter into interinstitutional")
+EU_REJECT = (r"motion to reject", r"proposal to reject", r"rejection proposal", r"proposition de rejet",
+             r"amendments? (to|seeking to) reject", r"rejet de la proposition")
+EU_AMENDMENT = (r"\bam(endment)?s?\.? ?\d", r"§ ?\d", r"\brecital\b", r"\bconsiderant\b", r"\bcitation\b",
+                r"\bvisa\b", r"\barticle \d", r"\bannex\b", r"\bpoint [a-z]{1,2}\b", r"\bparagraph \d")
+_EU_REF = re.compile(r"\b((?:RC-)?[ABC]\d{1,2}-\d{4}/\d{4})")
+
+
+def eu_kind(question):
+    """final | reject | amendment | procedural | other for an EP roll-call
+    label ('Title — A10-0237/2026 – Rapporteur – <what was put>'): read on
+    the part after the title, so a report titled 'Rejection of …' is not a
+    motion to reject. A label that is the title alone records nothing of
+    what was put: 'other', for the judge."""
+    q = " ".join(str(question or "").lower().split())
+    parts = re.split(r"\s+[—]\s+", q, maxsplit=1)
+    tail = parts[1] if len(parts) > 1 else ""
+    if not tail:
+        return "other"
+    tail = fold(tail)
+    for kind, pats in (("procedural", EU_PROCEDURAL), ("reject", EU_REJECT), ("final", EU_FINAL),
+                       ("amendment", EU_AMENDMENT)):
+        for p in pats:
+            if re.search(p, tail):
+                return kind
+    return "other"
+
+
+class EUSource(Source):
+    """The European Parliament: eu_divisions / eu_votes / eu_meps, and the
+    readings in config/eu_divisions.yaml (a MAPPING keyed by decision event,
+    `our_side` favor|against, signed by `signed_off: true`; src/eureadings.py).
+    A signed reading is the verdict; a draft with `our_side` and no `flag`
+    is imported by the rules on a settled-full area like any drafted
+    reading; the rest goes to the judge, with the draft's meaning lines."""
+
+    PATH = os.path.join(CONFIG, "eu_divisions.yaml")
+    DIV_SQL = ("SELECT vote_id AS key, 'plenary' AS chamber, date, label AS question, label AS subject, "
+               "areas, tier, outcome AS result, favor AS yes, against AS no, abstention AS abstain "
+               "FROM eu_divisions")
+    POS_SQL = ("SELECT v.person_id AS member_id, m.name, m.group_label AS party, v.position "
+               "FROM eu_votes v LEFT JOIN eu_meps m ON m.person_id = v.person_id WHERE v.vote_id = ?")
+    WORDS = {"favor": "yea", "favour": "yea", "for": "yea", "against": "nay", "abstention": "abstain"}
+
+    def __init__(self):
+        super().__init__("eu", "European Parliament", ("For", "Against"))
+
+    def path(self, config_dir=None):
+        return os.path.join(config_dir, "eu_divisions.yaml") if config_dir else self.PATH
+
+    def divisions(self, conn):
+        rows = _norm_rows(_rows(conn, self.DIV_SQL))
+        for r in rows:
+            refs = _EU_REF.findall(r.get("question") or "")
+            r["refs"] = [k for k in refs[:1] + [r["key"]] if k]
+            r["watch_key"] = None
+            r["hint"] = None
+        return rows
+
+    def entries(self, config_dir=None):
+        from src import eureadings
+        out = {}
+        for k, e in eureadings.load(self.path(config_dir)).items():
+            e = dict(e or {})
+            e["key"] = str(k)
+            # The EU file says what each lobby MEANT, not why: those lines are
+            # the reasons a rule verdict quotes.
+            e.setdefault("why_yea", e.get("meaning_favor"))
+            e.setdefault("why_nay", e.get("meaning_against"))
+            out[str(k)] = e
+        return out
+
+    def status(self, entry):
+        if not entry:
+            return "none"
+        from src import eureadings
+        return eureadings.status(entry)
+
+    def values(self, entry):
+        side = (entry or {}).get("our_side")
+        if side == "favor":
+            return 1, -1
+        if side == "against":
+            return -1, 1
+        return None, None
+
+    def side(self, word):
+        return self.WORDS.get(fold(word))
+
+    def kind(self, row):
+        return eu_kind(row.get("question"))
+
+    def positions(self, conn, key):
+        return [{"member_id": str(r["member_id"]), "name": r.get("name") or str(r["member_id"]),
+                 "party": r.get("party"), "position": r.get("position"), "derived": False}
+                for r in _rows(conn, self.POS_SQL, (key,))]
+
+    def meaning(self, conn, key):
+        e = self.entries().get(str(key)) or {}
+        if e.get("meaning_favor") and e.get("meaning_against"):
+            return {"yes": clean(e["meaning_favor"]), "no": clean(e["meaning_against"])}
+        return None
+
+    def meanings(self, conn, keys):
+        entries = self.entries()
+        out = {}
+        for k in keys:
+            e = entries.get(str(k)) or {}
+            out[k] = ({"yes": clean(e["meaning_favor"]), "no": clean(e["meaning_against"])}
+                      if e.get("meaning_favor") and e.get("meaning_against") else None)
+        return out
+
+
+# The Westminster stage words the provincial and Australian state records carry.
+STAGE_KIND = ((r"production of documents|contempt|adjourn|closure|time allocation|suspension of "
+               r"standing orders|procedur|quorum|motion de report|\bhoist\b|previous question", "procedural"),
+              (r"third reading|troisieme lecture|adoption du projet|^adoption$|passage", "final"),
+              (r"second reading|deuxieme lecture|adoption du principe", "final"),
+              (r"committee of the whole|in committee|consideration in detail|amendment|amendement|"
+               r"etude detaillee", "amendment"),
+              (r"^motion$", "final"))
+
+
+def stage_kind(stage, question):
+    """The kind of a provincial or Australian state division: its recorded
+    stage first, then the English wording."""
+    s = fold(stage)
+    if s:
+        for pat, kind in STAGE_KIND:
+            if re.search(pat, s):
+                return kind
+    return english_kind(question)
+
+
+class ProvSource(OwnSource):
+    """The Canadian provinces (prov_divisions, prov_votes; src/prov_store.py):
+    only RECORDED divisions whose tally check passed (positions_ok = 1),
+    the ones tools/prov_5ca.py trusts. Readings in config/prov_stance.yaml,
+    tools/prov_5ca.py's format (yea/nay, `draft: true`, `placeable: false`;
+    `bills:` sponsorship); its status follows tools/prov_5ca.status, where
+    `placeable: false` outranks a draft."""
+
+    def __init__(self):
+        super().__init__(
+            "prov", "Canadian provinces", ("Yea", "Nay"),
+            "SELECT d.division_key AS key, upper(d.prov) || ' legislature' AS chamber, d.date, "
+            "TRIM(COALESCE(d.stage, '') || ': ' || COALESCE(d.question, '')) AS question, "
+            "COALESCE(b.title_en, d.vote_on) AS subject, d.stage, d.areas, d.tier, d.bill_key, d.result, "
+            "d.yeas AS yes, d.nays AS no, d.abstentions AS abstain FROM prov_divisions d "
+            "LEFT JOIN prov_bills b ON b.bill_key = d.bill_key "
+            "WHERE d.kind = 'recorded' AND d.positions_ok = 1",
+            "SELECT v.member_key AS member_id, m.name, v.party_at_vote AS party, v.position "
+            "FROM prov_votes v LEFT JOIN prov_members m ON m.member_key = v.member_key "
+            "WHERE v.division_key = ? AND v.member_key IS NOT NULL",
+            {"yea": "yea", "nay": "nay", "abstain": "abstain", "pour": "yea", "contre": "nay",
+             "abstention": "abstain"})
+
+    def status(self, entry):
+        if not entry:
+            return "none"
+        if entry.get("placeable") is False:
+            return "unplaceable"
+        if entry.get("yea") is None and entry.get("nay") is None and entry.get("sponsored") is None:
+            return "unread"
+        if entry.get("draft"):
+            return "draft"
+        return "confirmed"
+
+    def kind(self, row):
+        return stage_kind(row.get("stage"), row.get("question"))
+
+
+class AusStatesSource(OwnSource):
+    """The Australian states and the ACT (aus_divisions, aus_votes;
+    tools/au_states.py). No stance file and no 5CA sheet yet: their verdicts
+    show wherever src/vote_verdicts.combined is read."""
+
+    def __init__(self):
+        super().__init__(
+            "aus", "Australian states", ("Aye", "No"),
+            "SELECT division_key AS key, upper(state) || ' ' || COALESCE(chamber, '') AS chamber, date, "
+            "TRIM(COALESCE(heading, '') || ' (' || COALESCE(stage, '') || '): ' || COALESCE(question, '')) "
+            "AS question, heading AS subject, stage, areas, NULL AS tier, bill_keys AS bill_ids, result, "
+            "ayes AS yes, noes AS no, NULL AS abstain FROM aus_divisions",
+            "SELECT v.member_key AS member_id, m.name, NULL AS party, v.vote AS position "
+            "FROM aus_votes v LEFT JOIN aus_members m ON m.member_key = v.member_key "
+            "WHERE v.division_key = ?",
+            {"aye": "yea", "no": "nay"}, refs=_au_refs)
+
+    def kind(self, row):
+        return stage_kind(row.get("stage"), row.get("question"))
+
+
+class ColombiaSource(OwnSource):
+    """Colombia's Senate (co_divisions, co_votes; tools/co_rollcalls.py). No
+    stance file and no 5CA sheet; no vote is tagged on our ground yet, so it
+    is offered nothing until the collector tags one."""
+
+    def __init__(self):
+        super().__init__(
+            "co", "Colombia", ("Sí", "No"),
+            "SELECT division_key AS key, chamber, date, question, question AS subject, areas, "
+            "NULL AS tier, bill_key, NULL AS result, yes, no, NULL AS abstain FROM co_divisions",
+            "SELECT v.member_key AS member_id, m.name, m.party, v.position FROM co_votes v "
+            "LEFT JOIN co_members m ON m.member_key = v.member_key WHERE v.division_key = ?",
+            {"yes": "yea", "si": "yea", "no": "nay"})
+
+    def kind(self, row):
+        from src import country5ca as c5
+        return c5.vote_kind(row.get("question"))[0]
+
+
 def _sources():
     from src import country5ca as c5
     out = {cc: SpecSource(cc) for cc in c5.COUNTRIES}
@@ -591,6 +888,10 @@ def _sources():
         "FROM de_divisions",
         "SELECT person_id AS member_id, NULL AS name, NULL AS party, position FROM de_votes "
         "WHERE vote_id = ?", {"yes": "yea", "no": "nay", "abstain": "abstain"}, refs=lambda r: [])
+    out["eu"] = EUSource()
+    out["prov"] = ProvSource()
+    out["aus"] = AusStatesSource()
+    out["co"] = ColombiaSource()
     return out
 
 
@@ -726,6 +1027,19 @@ def direction_for(row, dirs):
     return None, None
 
 
+def vote_direction(row, dirs):
+    """(bill, direction) that decides this vote: `direction_for`, except that
+    a motion filed under a dossier (it names its own id as well) is its own
+    text, so only a direction keyed by that id counts, never the dossier's
+    (the Dutch moties under an abortion bill's number)."""
+    bkey, d = direction_for(row, dirs)
+    if motion_like(row):
+        own = [k for k in row.get("refs") or [] if k and k not in (row["key"], bill_of(row))]
+        if own:
+            bkey, d = next(((k, dirs[k]) for k in own if k in dirs), (None, None))
+    return bkey, d
+
+
 def _cite(pos, areas):
     return "; ".join(position_line(pos, a, 110) for a in areas[:2])
 
@@ -793,8 +1107,10 @@ def bill_directions(src, rows=(), entries=None, config_dir=None, extra=None):
         if st and st[1]:
             signed.append((st[0], st[2], "the stance file, confirmed"))
         if b in conf:
+            # an entry's own `position` quote, else the file's bills_position (area 2)
+            quote = (conf[b][2] if len(conf[b]) > 2 else "") or extra.get("position") or ""
             signed.append((conf[b][0], "{0} ({1}: “{2}”)".format(
-                conf[b][1], "config/bill_directions.yaml", extra.get("position") or ""),
+                conf[b][1], "config/bill_directions.yaml", quote),
                 "config/bill_directions.yaml"))
         if b in fromread:
             signed.append((fromread[b], "the bill's own signed readings", "signed readings"))
@@ -822,7 +1138,10 @@ def drafted_conflict(src, row, entry, side, kind, dirs, themes):
     otherwise), or None. `side` is the lobby the draft puts with us."""
     sign = DIRECTION_KINDS.get(kind)
     if sign:
-        bkey, d = direction_for(row, dirs)
+        # the same direction the rules would follow (a motion's own, not its
+        # dossier's: 20 October 2026, positions-v2, when area 10 turned
+        # `full` and Dutch embryo motions met their Embryo Act dossier's)
+        bkey, d = vote_direction(row, dirs)
         if d and d[1]:
             want = "yes" if (d[0] == "with") == (sign > 0) else "no"
             if want != side:
@@ -870,14 +1189,7 @@ def rule_verdict(src, row, entry, dirs, pos, themes=None, notes=None):
     sign = DIRECTION_KINDS.get(kind)
     if not sign:
         return None
-    bkey, d = direction_for(row, dirs)
-    if motion_like(row):
-        # A motion filed under a dossier (it names its own id as well) is its
-        # own text: only a direction keyed by that id decides it, never the
-        # dossier's (the Dutch moties under an abortion bill's number).
-        own = [k for k in row.get("refs") or [] if k and k not in (row["key"], bill_of(row))]
-        if own:
-            bkey, d = next(((k, dirs[k]) for k in own if k in dirs), (None, None))
+    bkey, d = vote_direction(row, dirs)
     if d is None:
         return None
     direction, confirmed, what = d[0], d[1], d[2]
@@ -969,7 +1281,10 @@ def write_rules(conn, cc, today=None, config_dir=None, log=print):
     today = today or datetime.date.today().isoformat()
     rules, _judge, counts = plan(conn, cc, config_dir, pos)
     conn.execute("DELETE FROM {0} WHERE cc=? AND basis='rules'".format(TABLE), (cc,))
-    have = {k for k, v in stored(conn, cc).items() if v["basis"] == "judge"}
+    # A judge's YES or NO is kept; an UNCLEAR is no verdict, so a rule that
+    # now decides the vote (an area newly settled `full`) replaces it.
+    have = {k for k, v in stored(conn, cc).items()
+            if v["basis"] == "judge" and v["with_us_side"] in ("yes", "no")}
     rows = [(cc, k, v["with_us_side"], "rules", v["confidence"], v["position_area"], v["reason"],
              v["rule"], pos["version"], AUTOMATIC, today) for k, v in rules.items() if k not in have]
     conn.executemany("INSERT OR REPLACE INTO {0} ({1}) VALUES ({2})".format(
@@ -1035,6 +1350,18 @@ def reoffer(stored_row, old, new):
     return None
 
 
+def reoffer_version(pos, stored_row, areas):
+    """'positions' when a judge answer made under an older positions version
+    is offered again because one of the vote's areas changed since: only an
+    UNCLEAR (a YES or NO already given stands). See POSITIONS VERSIONED PER
+    AREA in the docstring."""
+    if stored_row["with_us_side"] is not None:
+        return None
+    if stored_row["positions_version"] == pos["version"]:
+        return None
+    return "positions" if changed_since(pos, areas, stored_row["positions_version"]) else None
+
+
 def item_id(cc, key):
     return "{0}:{1}".format(cc, key)
 
@@ -1050,7 +1377,7 @@ def group_id(cc, members):
     return "{0}:{1}+{2}@{3}".format(cc, keys[0], len(keys) - 1, h)
 
 
-_GID = re.compile(r"^(?P<cc>[a-z]{2}):(?P<key>.+?)(?:\+(?P<n>\d+)@(?P<h>[0-9a-f]{8}))?$")
+_GID = re.compile(r"^(?P<cc>[a-z]{2,4}):(?P<key>.+?)(?:\+(?P<n>\d+)@(?P<h>[0-9a-f]{8}))?$")
 
 
 def parse_id(iid):
@@ -1069,12 +1396,15 @@ def current_term(cc, date, terms):
 def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=False, terms=None):
     """What the judge is offered, in one order across countries: each
     country's CURRENT TERM first (config/legislative_terms.yaml), then newer
-    before older, then watched and tier 1. A vote the judge read under the
-    current positions version is not offered again. `since` (an ISO date)
+    before older, then watched and tier 1. A vote the judge has read is not
+    offered again unless its areas' positions changed since (an UNCLEAR
+    only) or what it reads has changed. `since` (an ISO date)
     and `current_only` narrow it.
 
     Each row carries `_inputs`, its inputs_hash now; an item offered again
-    because its inputs changed carries `reoffered` ('inputs' | 'text').
+    carries `reoffered`: 'positions' (an UNCLEAR whose areas' positions
+    changed since it was judged; POSITIONS VERSIONED PER AREA), 'inputs' or
+    'text' (OFFERED AGAIN).
     A judge row with no inputs_hash yet is backfilled from the vote's
     current inputs (idempotent: only an empty column is filled)."""
     pos = pos or load_positions()
@@ -1103,8 +1433,12 @@ def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=
         for r in judge:
             h = have.get(r["key"])
             why = None
-            if h and h["basis"] == "judge" and h["positions_version"] == pos["version"]:
-                why = reoffer(h, old.get(r["key"]), r["_inputs"])
+            if h and h["basis"] == "judge":
+                # Per area: an older version re-offers only an UNCLEAR whose
+                # areas changed since; otherwise the answer counts as current
+                # and only a change in what the judge reads re-offers it.
+                why = (reoffer_version(pos, h, area_list(r.get("areas")))
+                       or reoffer(h, old.get(r["key"]), r["_inputs"]))
                 if not why:
                     continue
             cur = current_term(cc, r.get("date"), terms)
@@ -1297,6 +1631,8 @@ def positions_block(pos, areas):
         out.append("- A{0} {1} (settled {2}):".format(a, ar.get("name"), ar["settled"]))
         for p in ar.get("positions") or []:
             out.append("    position: “{0}” ({1})".format(clean(p["text"]), clean(p.get("source"))))
+            if p.get("note"):
+                out.append("      how it applies: {0}".format(clean(p["note"])))
         for p in ar.get("precedents") or []:
             out.append("    signed UK precedent: {0}".format(clean(p["text"])))
         for n in ar.get("not_covered") or []:

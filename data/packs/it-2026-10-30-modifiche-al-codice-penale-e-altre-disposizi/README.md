@@ -1,9 +1,7 @@
 # Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso
 
-Debate pack for Italy, debate date 2026-10-30, built 2026-10-10 by
+Debate pack for Italy, debate date 2026-10-30, built 2026-10-20 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
-
-SAMPLE: built from a scoping store; never send.
 
   pack.md       for campaigners, in Italian: the item and its bill, the
                 agenda slot, the votes on the bill and on the topic, likely

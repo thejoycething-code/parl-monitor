@@ -149,6 +149,14 @@ if { [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; } && [ -z "${PT_LEGISLATURE:-}" ]; then
   python3 tools/country_attendance.py pt --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || echo "  [gap] attendance: pt not fully read; last week's rows kept"
 fi
+# Committee seats (tools/member_intel.py pt, src/member_intel.py, 20 October
+# 2026): the Assembleia's OrgaoComposicaoXVII open data (three requests),
+# every committee, sub-committee and working group seat, into mi_groups
+# before the profiles read them. A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py pt \
+    || echo "  [gap] member-intel: pt not fully read; last week's rows kept"
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/pt/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.
@@ -179,6 +187,14 @@ fi
 # failure is a [gap] line and never costs the store.
 python3 tools/country_briefs.py --cc pt \
   || echo "  [gap] country-briefs failed for pt; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, from the store as it stands; sends nothing, no social clips. A
+# failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc pt \
+  || echo "  [gap] debate packs failed for pt; last week's packs stand"
 # The archive before the store: a store that cites payloads the archive
 # lacks is the worse of the two failures. Both merge, never clobber.
 python3 tools/raw_state.py --push

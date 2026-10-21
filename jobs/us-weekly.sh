@@ -65,7 +65,7 @@
 # votes and its bills' final statuses still land; the edition then shows its
 # unenacted bills as fallen. tools/us_schedule.py derives the Congress itself.
 #
-# mini_run: commit editions partner_site docs
+# mini_run: commit editions partner_site docs briefs
 set -eo pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -387,7 +387,9 @@ python3 tools/us_5ca.py --all | tee "$LOG/us-5ca.log" \
 # before, within the budget (the rest next week, a [gap] line). The Member's
 # own entries only (SP, DC and JT rows dropped); PDFs never archived. The
 # Senate's eFD is not read (terms accepted each session). Before the vote
-# tracker, which shows them with the 5 U.S.C. 13107(c) notice.
+# tracker, which shows them with the 5 U.S.C. 13107(c) notice. Since 20
+# October 2026 also every committee and subcommittee seat (congress-legislators,
+# two requests) into mi_groups ('us-committees').
 US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
   python3 tools/member_intel.py us | tee "$LOG/us-member-intel.log" \
   || echo "  [gap] member-intel: us not fully read; last run's rows kept"
@@ -429,6 +431,22 @@ else
   python3 tools/us_monitor.py --edition --dm | tee "$LOG/us-monitor.log" \
     || echo "  [gap] the edition or its DM failed"
 fi
+# Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
+# October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
+# bill (this edition's own bill table, src/country_briefs.own_bills), NOT
+# READY until its direction is confirmed in config/us_stance.yaml; unedited
+# briefs are refreshed. Offline, from the store as it stands; sends nothing.
+# A failure is a [gap] line and never costs the store.
+python3 tools/country_briefs.py --cc us \
+  || echo "  [gap] country-briefs failed for us; last week's briefs stand"
+# Debate packs (tools/country_debate_packs.py, src/country_packs_auto.py, 21
+# October 2026): a pack in data/packs/ for each big date or watched bill on
+# this country's countdown in the next fortnight, in its language with an
+# English staff summary (summary.md), refreshed while the debate is ahead.
+# Offline, after the edition, from the store as it stands; sends nothing, no
+# social clips. A failure is a [gap] line and never costs the store.
+python3 tools/country_debate_packs.py --cc us \
+  || echo "  [gap] debate packs failed for us; last week's packs stand"
 
 # The raw archive before the store: a store citing payloads the archive
 # lacks is the worse failure. Both merge, never clobber.

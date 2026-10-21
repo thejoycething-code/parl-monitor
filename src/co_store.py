@@ -22,7 +22,10 @@ carries a stable member ID (docs/colombia-scope.md, "Members").
 AREAS ARE EMPTY UNTIL A SPANISH TAXONOMY IS APPROVED. The English taxonomy
 matched 2 of 2,405 Cámara bills of the last four legislaturas. Until
 config/taxonomy-es.yaml exists, `areas` holds only what
-config/watchlist-co.yaml gives a bill by its key.
+config/watchlist-co.yaml gives a bill by its key. (The Spanish list was
+approved and generated at the countries merge, 10 October 2026; since 21
+October 2026 a Senate division is classified on its bill's title and objeto,
+looked up once and stored on the division: see ADDED_COLUMNS.)
 """
 
 from __future__ import annotations
@@ -82,7 +85,7 @@ SCHEMA = (
         yes          INTEGER,
         no           INTEGER,
         source       TEXT,
-        areas        TEXT,                -- the bill's, by key
+        areas        TEXT,                -- JSON: the bill's words (bill_title, bill_objeto) + its rows' areas
         first_seen   TEXT,
         last_seen    TEXT
     )""",
@@ -103,9 +106,30 @@ from src import courts as _courts  # noqa: E402
 SCHEMA = SCHEMA + _courts.schema("co")
 
 
+# Added 21 October 2026 (branch ar-co-votes): the Senate file's questions
+# name a bill by number only ("Proyecto de Ley número 152 de 2016 Senado"),
+# and co_bills holds the live legislaturas only, so no 2017-2024 division
+# could inherit an area. The bill's title and objeto are looked up once in
+# the Cámara's open register (datos.gov.co kcxp-nxum, every legislatura since
+# 2010) or the Senate's register, stored on the division, and classified.
+ADDED_COLUMNS = (
+    ("co_divisions", "other_key", "TEXT"),      # the other chamber's number the question names
+    ("co_divisions", "bill_title", "TEXT"),     # '' = looked up, not found in either register
+    ("co_divisions", "bill_objeto", "TEXT"),
+    ("co_divisions", "bill_source", "TEXT"),    # where bill_title came from
+    ("co_divisions", "own_areas", "TEXT"),      # JSON: the taxonomy on the bill's words
+    ("co_divisions", "matched_terms", "TEXT"),  # JSON
+    ("co_divisions", "tier", "INTEGER"),
+)
+
+
 def ensure_schema(conn):
     for statement in SCHEMA:
         conn.execute(statement)
+    for table, column, kind in ADDED_COLUMNS:
+        have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
+        if column not in have:
+            conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, column, kind))
     conn.commit()
     return conn
 

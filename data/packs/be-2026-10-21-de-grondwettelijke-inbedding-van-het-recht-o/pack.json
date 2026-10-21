@@ -1,0 +1,36 @@
+{
+ "cc": "be",
+ "date": "2026-10-21",
+ "built": "2026-10-20",
+ "sample": false,
+ "subject": "agenda:53410921-1",
+ "title": "De grondwettelijke inbedding van het recht om over het eigen lichaam te beschikken (nrs. 895, 925, 1122 en 1266). (Rapporteurs: de dames Sophie Merckx en Caroline Désir en de heer Franky Demon).",
+ "ids": [
+  "agenda:53410921-1"
+ ],
+ "areas": [
+  8
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "56/95/21"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "53410921-1"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 1,
+ "members": 132,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "big",
+  "score": 3,
+  "where": "CHAMBER",
+  "matched_by": "agenda:53410921-1"
+ }
+}

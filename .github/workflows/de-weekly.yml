@@ -250,6 +250,14 @@ jobs:
             || echo "  [gap] member-profiles: the profiles failed to render" | tee -a /tmp/de-shared.log
           python3 tools/country_vote_briefs.py --country de --send | tee -a /tmp/de-shared.log \
             || echo "  [gap] vote briefs failed for de; the next run retries" | tee -a /tmp/de-shared.log
+      - name: Debate packs (big debates on our ground in the next fortnight)
+        # tools/country_debate_packs.py, as jobs/de-weekly.sh runs it (21
+        # October 2026): offline, writes data/packs/ and data/country-packs/,
+        # sends nothing. A [gap] on failure, never a red run.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/country_debate_packs.py --cc de | tee /tmp/de-packs.log \
+            || echo "  [gap] debate packs failed for de; last week's packs stand" | tee -a /tmp/de-packs.log
       - name: Health summary
         if: always()
         run: |
