@@ -1,6 +1,6 @@
 # Víctor Virgilio Jiménez
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** FP; latest seen in the member list
 - **Constituency or region:** Santo Domingo, Circunscripción 4
@@ -19,6 +19,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “Ausente para esta votación” 10, “SI” 6, “No Voto” 1.
 By area (every vote): abortion: “Ausente para esta votación” 4, “SI” 4; religious freedom: “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 1, “SI” 1; prostitution and trafficking: “Ausente para esta votación” 5, “SI” 2, “No Voto” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 
 Every vote:
 

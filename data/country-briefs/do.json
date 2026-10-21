@@ -33,6 +33,17 @@
   "sha": "5ba5c09bb7d1bfaa35dff8af71db3086d94c79844ddbed8749bfce952b291d1c",
   "title": "Proyecto de ley para la prevención del extremismo religioso de la sharía, la construcción de mezquitas y la protección de la identidad cultura dominicana."
  },
+ "do-proyecto-de-ley-para-la-prevencion-del-extremism-06496-2024-2028-cd": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "83f570e5d74920561c58edc10a543ca48f449a8de8c8ebf5df1445c7a96c4ceb",
+  "generated": "2026-10-21",
+  "key": "06496-2024-2028-CD",
+  "ready": false,
+  "sha": "f44905b2691aade810a3157b29c831773cb357c4542c57ce12a83c1d85de496f",
+  "title": "Proyecto de ley para la prevención del extremismo religioso de la Sharía, la construcción de mezquitas y la protección de la identidad cultura dominicana."
+ },
  "do-proyecto-de-ley-que-crea-la-jurisdiccion-especia-04855-2024-2028-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell"
@@ -159,13 +170,14 @@
  "do-proyecto-de-ley-que-regula-la-libertad-religiosa-06417-2024-2028-cd": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-11 tools/country_briefs.py refreshed by the builder"
+   "2026-10-11 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d9872666a674747ea969ca3c9698354019567916aca9ae6cec64f27c1b6ea2b0",
+  "content": "73817f203ac6f8746f4331924b5c6d2713066ccbceb3a6fd8684d368f9f09dcf",
   "generated": "2026-10-11",
   "key": "06417-2024-2028-CD",
   "ready": false,
-  "sha": "a24e6ef2798330b916b9f282acd0351ea10e1ca638df88b28f0c14720240d089",
+  "sha": "2c1f59c74fdba195ca4db9b46bc4382bf0808986fa464c8cb46755812db51b97",
   "title": "Proyecto de ley que regula la libertad religiosa de conciencia y de cultos; y crea el registro nacional de entidades religiosas."
  },
  "do-proyecto-de-ley-sobre-las-garantias-de-libertad-05714-2024-2028-cd": {

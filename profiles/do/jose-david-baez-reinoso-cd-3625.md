@@ -1,6 +1,6 @@
 # José David Báez Reinoso
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** FP; latest seen in the member list
 - **Constituency or region:** Santiago, Circunscripción 1
@@ -19,6 +19,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 14, “Ausente para esta votación” 2, “No Voto” 1.
 By area (every vote): abortion: “SI” 7, “No Voto” 1; religious freedom: “SI” 1; marriage and family: “SI” 2; prostitution and trafficking: “SI” 6, “Ausente para esta votación” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 
 Every vote:
 

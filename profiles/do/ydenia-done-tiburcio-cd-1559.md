@@ -1,6 +1,6 @@
 # Ydenia Doñé Tiburcio
 
-Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PLD; latest seen in the member list
 - **Constituency or region:** San Cristóbal, Circunscripción 1
@@ -19,6 +19,7 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 11, “Ausente para esta votación” 4, “No Voto” 2.
 By area (every vote): abortion: “SI” 5, “Ausente para esta votación” 2, “No Voto” 1; religious freedom: “SI” 1; marriage and family: “SI” 2; prostitution and trafficking: “SI” 5, “Ausente para esta votación” 2, “No Voto” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 
 Every vote:
 

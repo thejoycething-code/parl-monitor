@@ -1,6 +1,6 @@
 # Lidia Esther Pérez de Taveras
 
-Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRM; latest seen in the member list
 - **Constituency or region:** Puerto Plata, Circunscripción 1
@@ -19,6 +19,7 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 10, “Ausente para esta votación” 5, “NO” 1, “No Voto” 1.
 By area (every vote): abortion: “SI” 6, “Ausente para esta votación” 2; religious freedom: “SI” 1; marriage and family: “SI” 2; prostitution and trafficking: “Ausente para esta votación” 3, “SI” 3, “NO” 1, “No Voto” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 10, against it 1.
 
 Every vote:
 
@@ -35,7 +36,7 @@ Every vote:
 | 13 Mar 2025 | SI | PRM (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de una Comisión Bicameral. Nota de la R… | abortion |
 | 3 Dec 2024 | SI | PRM (at the vote) | Votación 021 (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.25 de este día). El diputado presidente… | religious freedom |
 | 12 Nov 2024 | SI | PRM (at the vote) | Sometida a votación la licencia por maternidad presentada por la diputada Daritza Felicidad Zapata Díaz. Nota de la Relatora-Taquígrafa Par… | abortion, marriage and family, tier 2 |
-| 23 Oct 2024 | NO | PRM (at the vote) | El diputado presidente propuso y sometió a votación las modificaciones introducidas por el Senado de la República al proyecto de ley, en ún… | prostitution and trafficking |
+| 23 Oct 2024 | NO | PRM (at the vote) | El diputado presidente propuso y sometió a votación las modificaciones introducidas por el Senado de la República al proyecto de ley, en ún… · **against their party's majority** (derived from the roll call) | prostitution and trafficking |
 | 2 Oct 2024 | No Voto | PRM (at the vote) | Sometido a votación, por segunda vez, el proyecto de ley, con su informe, en segunda discusión. | prostitution and trafficking |
 | 2 Oct 2024 | SI | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe, en segunda discusión. | prostitution and trafficking |
 | 26 Sep 2024 | Ausente para esta votación | PRM (at the vote) | Sometido a votación el proyecto de ley, con su informe, en primera discusión. Nota de la Relatora-Taquígrafa Parlamentaria: En la curul del… | prostitution and trafficking |

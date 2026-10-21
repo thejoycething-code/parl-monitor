@@ -1,6 +1,6 @@
 # Jorge Manuel Zorrilla González
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PCR; latest seen in the member list
 - **Constituency or region:** Nacional, n/a

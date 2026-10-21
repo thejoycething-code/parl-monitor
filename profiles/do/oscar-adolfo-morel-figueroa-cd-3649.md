@@ -1,6 +1,6 @@
 # Oscar Adolfo Morel Figueroa
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PLD; latest seen in the member list
 - **Constituency or region:** Monte Plata , n/a
@@ -19,6 +19,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 10, “Ausente para esta votación” 7.
 By area (every vote): abortion: “SI” 5, “Ausente para esta votación” 3; religious freedom: “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 1, “SI” 1; prostitution and trafficking: “SI” 5, “Ausente para esta votación” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 
 Every vote:
 

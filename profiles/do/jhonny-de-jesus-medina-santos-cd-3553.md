@@ -1,6 +1,6 @@
 # Jhonny de Jesús Medina Santos
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRM; latest seen in the member list
 - **Constituency or region:** Puerto Plata, Circunscripción 1
@@ -19,6 +19,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 7, “No Voto” 6, “Ausente para esta votación” 4.
 By area (every vote): abortion: “SI” 4, “No Voto” 3, “Ausente para esta votación” 1; religious freedom: “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 1, “SI” 1; prostitution and trafficking: “No Voto” 3, “SI” 3, “Ausente para esta votación” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 
 Every vote:
 

@@ -1,6 +1,6 @@
 # Jheyson Amir García Castillo
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRM; latest seen in the member list
 - **Constituency or region:** Santo Domingo, Circunscripción 3
@@ -19,6 +19,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 11, “Ausente para esta votación” 6.
 By area (every vote): abortion: “Ausente para esta votación” 4, “SI” 4; religious freedom: “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 1, “SI” 1; prostitution and trafficking: “SI” 7, “Ausente para esta votación” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
 
 Every vote:
 

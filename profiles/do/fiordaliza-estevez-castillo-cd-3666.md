@@ -1,6 +1,6 @@
 # Fiordaliza Estévez Castillo
 
-Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRSC; latest seen in the member list
 - **Constituency or region:** Puerto Plata, Circunscripción 2

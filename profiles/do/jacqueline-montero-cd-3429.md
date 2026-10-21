@@ -1,6 +1,6 @@
 # Jacqueline Montero
 
-Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRM; latest seen in the member list
 - **Constituency or region:** San Cristóbal, Circunscripción 3
@@ -19,6 +19,7 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “Ausente para esta votación” 10, “SI” 5, “No Voto” 2.
 By area (every vote): abortion: “SI” 4, “Ausente para esta votación” 2, “No Voto” 2; religious freedom: “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 1, “No Voto” 1; prostitution and trafficking: “Ausente para esta votación” 7, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 

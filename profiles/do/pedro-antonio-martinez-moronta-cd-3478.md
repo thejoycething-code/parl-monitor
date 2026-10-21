@@ -1,6 +1,6 @@
 # Pedro Antonio Martínez Moronta
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** ALPAIS; latest seen in the member list
 - **Constituency or region:** Nacional, n/a
@@ -19,6 +19,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 8, “No Voto” 6, “NO” 2, “Ausente para esta votación” 1.
 By area (every vote): abortion: “No Voto” 3, “SI” 3, “NO” 2; religious freedom: “SI” 1; marriage and family: “SI” 2; prostitution and trafficking: “SI” 4, “No Voto” 3, “Ausente para esta votación” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 7, against it 2.
 
 Every vote:
 
@@ -31,8 +32,8 @@ Every vote:
 | 1 Apr 2025 | SI | DXC-ALPAÍS (at the vote) | Sometido a votación el desapoderamiento de la Comisión Especial, para que fuese apoderada la Comisión Permanente de Relaciones Exteriores y… | abortion, marriage and family |
 | 19 Mar 2025 | No Voto | DXC-ALPAÍS (at the vote) | El diputado presidente propuso y sometió a votación la conformación de una Comisión Bicameral para el estudio del proyecto de Código Penal… | abortion, tier 2 |
 | 18 Mar 2025 | SI | DXC-ALPAÍS (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la Comisión Bicameral que estudia la… | abortion, tier 2 |
-| 13 Mar 2025 | NO | DXC-ALPAÍS (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la misma Comisión Bicameral a la que… | abortion |
-| 13 Mar 2025 | NO | DXC-ALPAÍS (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de una Comisión Bicameral. Nota de la R… | abortion |
+| 13 Mar 2025 | NO | DXC-ALPAÍS (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de la misma Comisión Bicameral a la que… · **against their party's majority** (derived from the roll call) | abortion |
+| 13 Mar 2025 | NO | DXC-ALPAÍS (at the vote) | El diputado presidente propuso y sometió a votación que el proyecto de ley fuese remitido a estudio de una Comisión Bicameral. Nota de la R… · **against their party's majority** (derived from the roll call) | abortion |
 | 3 Dec 2024 | SI | DXC-ALPAÍS (at the vote) | Votación 021 (Se continúa la numeración del archivo de votación iniciado en la sesión ordinaria No.25 de este día). El diputado presidente… | religious freedom |
 | 12 Nov 2024 | SI | DXC-ALPAÍS (at the vote) | Sometida a votación la licencia por maternidad presentada por la diputada Daritza Felicidad Zapata Díaz. Nota de la Relatora-Taquígrafa Par… | abortion, marriage and family, tier 2 |
 | 23 Oct 2024 | SI | DXC-ALPAÍS (at the vote) | El diputado presidente propuso y sometió a votación las modificaciones introducidas por el Senado de la República al proyecto de ley, en ún… | prostitution and trafficking |

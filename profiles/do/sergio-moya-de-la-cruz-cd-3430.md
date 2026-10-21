@@ -1,6 +1,6 @@
 # Sergio Moya de la Cruz
 
-Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRM; latest seen in the member list
 - **Constituency or region:** Distrito Nacional, Circunscripción 3
@@ -19,6 +19,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 8, “Ausente para esta votación” 7, “No Voto” 2.
 By area (every vote): abortion: “Ausente para esta votación” 5, “SI” 2, “No Voto” 1; religious freedom: “No Voto” 1; marriage and family: “Ausente para esta votación” 1, “SI” 1; prostitution and trafficking: “SI” 6, “Ausente para esta votación” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 Every vote:
 

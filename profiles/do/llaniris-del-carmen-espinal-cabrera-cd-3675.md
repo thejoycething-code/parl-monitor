@@ -1,6 +1,6 @@
 # Llaniris del Carmen Espinal Cabrera
 
-Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** FP; latest seen in the member list
 - **Constituency or region:** Santiago, Circunscripción 2
@@ -19,6 +19,7 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “SI” 11, “Ausente para esta votación” 3, “No Voto” 3.
 By area (every vote): abortion: “SI” 5, “Ausente para esta votación” 2, “No Voto” 1; religious freedom: “Ausente para esta votación” 1; marriage and family: “No Voto” 1, “SI” 1; prostitution and trafficking: “SI” 6, “No Voto” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
 
 Every vote:
 

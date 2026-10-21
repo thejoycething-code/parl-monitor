@@ -1,6 +1,6 @@
 # Carlixta Carolina Paula de la Cruz
 
-Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic, Diputada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRM; latest seen in the member list
 - **Constituency or region:** San Pedro de Macorís, n/a
@@ -19,6 +19,7 @@ Dominican Republic, Diputada. From the parliamentary monitor's store; positions 
 
 Recorded positions (17): “Ausente para esta votación” 14, “SI” 3.
 By area (every vote): abortion: “Ausente para esta votación” 6, “SI” 2; religious freedom: “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 2; prostitution and trafficking: “Ausente para esta votación” 7, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 

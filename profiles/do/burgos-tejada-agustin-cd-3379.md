@@ -1,6 +1,6 @@
 # BURGOS TEJADA AGUSTÍN
 
-Dominican Republic. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Dominican Republic members](index.md).
+Dominican Republic. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Dominican Republic members](index.md).
 
 - **Party:** PRM; latest seen in the member list
 - **Source id:** `cd/3379`
@@ -17,6 +17,7 @@ Dominican Republic. From the parliamentary monitor's store; positions are as the
 
 Recorded positions (17): “Ausente para esta votación” 10, “No Voto” 4, “SI” 3.
 By area (every vote): abortion: “Ausente para esta votación” 5, “SI” 2, “No Voto” 1; religious freedom: “Ausente para esta votación” 1; marriage and family: “Ausente para esta votación” 1, “SI” 1; prostitution and trafficking: “Ausente para esta votación” 4, “No Voto” 3, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
