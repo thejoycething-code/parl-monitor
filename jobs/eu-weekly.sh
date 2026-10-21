@@ -58,6 +58,13 @@ rc=0
   python3 tools/make_eu_tracker.py
   python3 tools/make_eu_5ca.py
 ) || rc=1
+# Length of service (tools/member_service.py, src/member_service.py, 21 October
+# 2026): every EP term and dated political group of each MEP from the EP's open
+# data (one request an MEP at the API's Crawl-delay of 2 s, every four weeks,
+# within a 20-minute budget: MEPs not reached keep last run's rows). A failure
+# is a [gap] line and never costs the store.
+python3 tools/member_service.py eu \
+  || echo "  [gap] member-service: eu not fully read; last run's rows kept"
 # Campaign brief drafts (tools/country_briefs.py, src/country_briefs.py, 21
 # October 2026): a draft RF4 brief in briefs/ for each new watched or tier-1
 # bill (this edition's own bill table, src/country_briefs.own_bills), NOT
