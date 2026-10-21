@@ -1,6 +1,6 @@
 # González Bella, María del Mar
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Popular en el Congreso; latest seen in the member list
 - **Constituency or region:** Zaragoza
@@ -24,6 +24,8 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 Recorded positions (36): “Sí” 25, “No” 7, “Abstención” 4.
 By area (every vote): abortion: “Abstención” 1; assisted dying: “No” 1; sex-based rights: “Sí” 4, “No” 1; parental rights and education: “Sí” 15; free speech and civil liberties: “Abstención” 2, “No” 2, “Sí” 2; marriage and family: “Abstención” 1, “No” 1, “Sí” 1; prostitution and trafficking: “No” 2, “Sí” 2; organ donation: “Sí” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1.
 
 The latest 20:
 

@@ -1,6 +1,6 @@
 # Rivera de la Cruz, Marta María
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Popular en el Congreso; latest seen in the member list
 - **Constituency or region:** Madrid
@@ -24,6 +24,7 @@ Group spells, as the source dates them: Grupo Parlamentario Ciudadanos (20 Janua
 
 Recorded positions (3): “No” 3.
 By area (every vote): free speech and civil liberties: “No” 1; marriage and family: “No” 1; prostitution and trafficking: “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 

@@ -1,6 +1,6 @@
 # García Bernal, Begoña
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Socialista; latest seen in the member list
 - **Constituency or region:** Cáceres
@@ -24,6 +24,7 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (28 Augus
 
 Recorded positions (1): “No” 1.
 By area (every vote): prostitution and trafficking: “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 

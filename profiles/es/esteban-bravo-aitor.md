@@ -1,6 +1,6 @@
 # Esteban Bravo, Aitor
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Vasco (EAJ-PNV); latest seen in the member list
 - **Constituency or region:** Bizkaia
@@ -24,6 +24,8 @@ Group spells, as the source dates them: Grupo Parlamentario Vasco (EAJ-PNV) (13 
 
 Recorded positions (44): “Abstención” 18, “No” 14, “Sí” 12.
 By area (every vote): abortion: “Sí” 1; assisted dying: “No” 1; sex-based rights: “No” 5, “Sí” 4, “Abstención” 3; parental rights and education: “Abstención” 15; free speech and civil liberties: “Sí” 4, “No” 2; marriage and family: “No” 2, “Sí” 2; prostitution and trafficking: “No” 3, “Sí” 1; organ donation: “No” 1, “Sí” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
 
 The latest 20:
 

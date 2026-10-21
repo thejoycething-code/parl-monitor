@@ -1,6 +1,6 @@
 # Bondía Pinós, María Elena
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Popular en el Congreso; latest seen in the member list
 - **Constituency or region:** Zaragoza
@@ -24,6 +24,7 @@ Group spells, as the source dates them: Grupo Parlamentario Popular en el Congre
 
 Recorded positions (2): “No” 2.
 By area (every vote): marriage and family: “No” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 

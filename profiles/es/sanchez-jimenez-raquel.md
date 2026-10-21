@@ -1,6 +1,6 @@
 # Sánchez Jiménez, Raquel
 
-Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** Grupo Parlamentario Socialista; latest seen in the member list
 - **Constituency or region:** Barcelona
@@ -24,6 +24,7 @@ Group spells, as the source dates them: Grupo Parlamentario Socialista (28 Augus
 
 Recorded positions (2): “No” 1, “Sí” 1.
 By area (every vote): free speech and civil liberties: “Sí” 1; prostitution and trafficking: “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 

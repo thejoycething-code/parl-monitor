@@ -1,6 +1,6 @@
 # Spain: member profiles
 
-Store read 19 October 2026. 398 member(s) listed (sitting, or with a record), 398 with a record on our ground (a profile each); 88 vote(s) on our ground in the store.
+Store read 21 October 2026. 398 member(s) listed (sitting, or with a record), 398 with a record on our ground (a profile each); 88 vote(s) on our ground in the store.
 65 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
@@ -404,6 +404,20 @@ Store read 19 October 2026. 398 member(s) listed (sitting, or with a record), 39
 | [Zaragoza Alonso, José](zaragoza-alonso-jose.md) | Grupo Parlamentario Socialista | Congreso de los Diputados | Barcelona | serving since 13 July 2016; 2 earlier period(s) from 2 December 2011 | 88 |  |  |
 | [Cuesta Rodríguez, María del Socorro](cuesta-rodriguez-maria-del-socorro-name-cuesta-rodriguez-maria-del-socorro.md) |  |  |  |  | 65 |  |  |
 
+## Votes against their party's majority on our ground
+
+DERIVED from each roll call, as the UK's whip lists are read: a party's line is the side most of its members who voted Yes or No took (parties of three or more, ties left out, members with no group line never counted). A free vote or an allowed split looks the same, so this is a record to read, never a verdict.
+
+| Member | Party | Against | Of votes with a line | Latest |
+|---|---|---|---|---|
+| [Pisarello Prados, Gerardo](pisarello-prados-gerardo.md) | GSUMAR | 2 | 59 | 30 Sep 2026: Votación de la enmienda a la totalidad de devolución al Proyecto de Ley Orgánic… |
+| [Álvaro Vidal, Francesc-Marc](alvaro-vidal-francesc-marc.md) | GR | 1 | 83 | 13 Jun 2024: Votación separada por puntos. Punto 8. Proposición no de Ley del Grupo Parlamen… |
+| [Argota Castro, Trinidad Carmen](argota-castro-trinidad-carmen.md) | GS | 1 | 70 | 23 Apr 2024: Propuesta de la Comisión de seguimiento y evaluación de los acuerdos del Pacto… |
+| [Granollers Cunillera, Inés](granollers-cunillera-ines.md) | GR | 1 | 83 | 13 Jun 2024: Votación separada por puntos. Punto 8. Proposición no de Ley del Grupo Parlamen… |
+| [Legarda Uriarte, Mikel](legarda-uriarte-mikel.md) | GV (EAJ-PNV) | 1 | 66 | 23 Apr 2024: Propuesta de la Comisión de seguimiento y evaluación de los acuerdos del Pacto… |
+| [Pozueta Fernández, Isabel](pozueta-fernandez-isabel.md) | GEH Bildu | 1 | 74 | 25 Jun 2026: Enmiendas presentadas por el Grupo Parlamentario Plurinacional SUMAR, el Grupo… |
+| [Vallugera Balañà, Pilar](vallugera-balana-pilar.md) | GR | 1 | 82 | 13 Jun 2024: Votación separada por puntos. Punto 8. Proposición no de Ley del Grupo Parlamen… |
+
 ## Notes
 
 - On our ground means what the Spain edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
@@ -411,6 +425,7 @@ Store read 19 October 2026. 398 member(s) listed (sitting, or with a record), 39
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
 - No verdicts: which way a vote cut for our side is a signed judgement (5CA) that this country does not have yet.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-es.yaml (which wins); it is what the vote did, never whose side it was on.
+- Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; es-diputados read 12 October 2026: every seat in the Congreso since the Constituent legislature (1977)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Congreso's records list 'No vota' (did not vote, present or not)); the 365 days to 2026-09-30. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.
