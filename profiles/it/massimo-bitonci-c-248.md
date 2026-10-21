@@ -1,6 +1,6 @@
 # Massimo Bitonci
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LEGA; latest seen in the member list
 - **Source id:** `C:248`
@@ -15,12 +15,13 @@ Group spells, as the source dates them: LEGA NORD PADANIA (5 May 2008 to 14 Marc
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 24 January 2023, last 18 December 2025).
+- Recorded at votes in the store: LEGA (first 23 November 2022, last 18 December 2025).
 
-## Votes on our ground (266)
+## Votes on our ground (341)
 
-Recorded positions (266): “mission” 260, “absent” 6.
-By area (every vote): abortion: “mission” 2, “absent” 1; assisted dying: “absent” 1; sex-based rights: “mission” 126; parental rights and education: “mission” 47; free speech and civil liberties: “absent” 4; religious freedom: “mission” 6; marriage and family: “mission” 40; surrogacy and embryology: “mission” 42; prostitution and trafficking: “mission” 5.
+Recorded positions (341): “mission” 321, “absent” 11, “no” 7, “abstain” 1, “aye” 1.
+By area (every vote): abortion: “mission” 13, “absent” 1; assisted dying: “mission” 7, “absent” 1, “no” 1; sex-based rights: “mission” 128, “no” 1; parental rights and education: “mission” 56, “absent” 4, “no” 4, “abstain” 1; free speech and civil liberties: “mission” 9, “absent” 4, “aye” 1; religious freedom: “mission” 7; marriage and family: “mission” 57, “absent” 1, “abstain” 1, “no” 1; surrogacy and embryology: “mission” 43, “no” 1; prostitution and trafficking: “mission” 12, “abstain” 1, “aye” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 The latest 20:
 
@@ -47,13 +48,13 @@ The latest 20:
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/9 - Votazione Ordine del giorno 9/2423-A E ABB/9; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/8 - Votazione Ordine del giorno 9/2423-A E ABB/8; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 
-246 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+321 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 1187 recorded vote(s) (1056 absent, 131 excused or on leave), 2025-10-15 to 2025-12-18.
+- **Plenary votes** (derived): cast a vote in 0 of 1175 recorded vote(s) (1044 absent, 131 excused or on leave), 2025-10-21 to 2025-12-18.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

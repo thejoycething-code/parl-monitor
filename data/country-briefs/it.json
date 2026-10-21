@@ -22,6 +22,17 @@
   "sha": "0ac3cdc27eb06e537ad977a0618aaad282328723975e6974f4ac49afc61719fd",
   "title": "Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso"
  },
+ "it-discussione-sulle-linee-generali-della-proposta-20261019-9-2": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d2be0a490f909bd1a1b12c4d6a645f5f9fea10926d4d3903ec54d0d6097fd82b",
+  "generated": "2026-10-21",
+  "key": "20261019-9-2",
+  "ready": false,
+  "sha": "f1b5fc9d36a8a3503f2b2b3f7d8d7269b20056a036e91e2fb16d2749e6786780",
+  "title": "Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso"
+ },
  "it-disposizioni-finalizzate-all-introduzione-di-per-19-s-979": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
@@ -132,16 +143,28 @@
   "sha": "e3051777bb9665d310c61c2d55d2d4f59fbe9e59e43bf6f70578bfd9613b7468",
   "title": "Modifica alla legge 20 agosto 2019, n. 92, in materia di introduzione dell'educazione all'emotività, all'affettività e alla sessualità nell'ambito dell'insegnamento trasversale dell'educazione civica"
  },
+ "it-modifiche-al-codice-penale-e-altre-disposizioni-comm-3501-2026-10-21-1": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b3acca5af2f26b5658ace3544311ba2feba8bb0537383870be45989a3d14e44a",
+  "generated": "2026-10-21",
+  "key": "comm-3501-2026-10-21-1",
+  "ready": false,
+  "sha": "7b2938291350ecbdf18b581b29e064b6fc686093eed5b27b8f04f254e7641255",
+  "title": "Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 1385 Iezzi, C. 2562 Kelany e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)"
+ },
  "it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003": {
   "changelog": [
    "2026-10-12 tools/country_briefs.py drafted every cell",
-   "2026-10-17 tools/country_briefs.py refreshed by the builder"
+   "2026-10-17 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3b5533dce960cf1cc252b951783abab9d072d9641ab4932048e34f0ac1871c94",
+  "content": "dc9aafc8f9d85004f5c2749d745a9e03b2ed0af0b56bbf94ebc8b84c76a23247",
   "generated": "2026-10-12",
   "key": "19/C.3003",
   "ready": false,
-  "sha": "6239797a67f56a438280fde9c764ff8d3b01cded006665b2377d34225cb423ad",
+  "sha": "8fa1071c7d58cd569af83942dce8de80df1d035592afdfc3329f5ac2d199f227",
   "title": "Modifiche alla legge 4 maggio 1983, n. 184, in materia di adozione dei minori da parte delle persone dello stesso sesso unite in unione civile, delle persone conviventi di fatto e delle persone singole"
  },
  "it-ratifica-ed-esecuzione-della-convenzione-del-con-19-s-1188": {
@@ -164,6 +187,17 @@
   "key": "20261014-8-7",
   "ready": false,
   "sha": "25c61bf78b6af192ab1e474a9ab683861f8a496d662692bf5dfdbc036749f482",
+  "title": "Seguito dell’esame della proposta di legge n. 218 e abbinate - Interventi per la prevenzione e la lotta contro il virus dell’immunodeficienza umana ( HIV ), la sindrome da immunodeficienza acquisita ( AIDS ), il papilloma virus umano ( HPV ) e le infezioni e malattie a trasmissione sessuale"
+ },
+ "it-seguito-dell-esame-della-proposta-di-legge-n-218-20261019-7-7": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "51d70a6236bfb06d83cca9b5eed192e8d27a4a466402966fd727b4b2333512af",
+  "generated": "2026-10-21",
+  "key": "20261019-7-7",
+  "ready": false,
+  "sha": "26d87d97d90558801e33e790e0260e0447069792e59cdc825af47322491ec161",
   "title": "Seguito dell’esame della proposta di legge n. 218 e abbinate - Interventi per la prevenzione e la lotta contro il virus dell’immunodeficienza umana ( HIV ), la sindrome da immunodeficienza acquisita ( AIDS ), il papilloma virus umano ( HPV ) e le infezioni e malattie a trasmissione sessuale"
  }
 }

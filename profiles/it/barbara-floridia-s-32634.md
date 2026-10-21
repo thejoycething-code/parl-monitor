@@ -1,6 +1,6 @@
 # Barbara Floridia
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** M5S; latest seen in the member list
 - **Source id:** `S:32634`
@@ -19,6 +19,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 Recorded positions (48): “aye” 35, “present” 10, “abstain” 2, “no” 1.
 By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 29, “abstain” 1, “present” 1; parental rights and education: “present” 9, “aye” 5; prostitution and trafficking: “abstain” 1, “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 36, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6.
 
 The latest 20:
 
@@ -26,10 +28,10 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Jun 2026 | present | M5S (at the vote) | [ODG G2.102, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | M5S (at the vote) | [ODG G1.1, De Cristofaro e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
-| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.106, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: adopted amendment 1.106, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.55, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: adopted amendment 1.55, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.53, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: adopted amendment 1.53, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.23 (1a parte) , D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: adopted the first part of amendment 1.23, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.106, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: adopted amendment 1.106, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.55, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: adopted amendment 1.55, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.53, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: adopted amendment 1.53, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | aye | M5S (at the vote) | [Em. 1.23 (1a parte) , D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: adopted the first part of amendment 1.23, an opposition amendment changing article 1 of the school informed-consent bill (read by the free session judge) | parental rights and education |
 | 4 Jun 2026 | present | M5S (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | M5S (at the vote) | [Em. 3.0.1, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | M5S (at the vote) | [Articolo 3; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
@@ -37,8 +39,8 @@ The latest 20:
 | 4 Jun 2026 | present | M5S (at the vote) | [Emm. 3.1 e 3.2; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | M5S (at the vote) | [Em. 2.0.104, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | M5S (at the vote) | [Em. 2.0.2 (1a parte) , D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
-| 4 Jun 2026 | aye | M5S (at the vote) | [Votazione questione pregiudiziale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: threw out the school informed-consent bill (parental consent for school sex education) outright on a preliminary objection, before debating its articles (read by the free session judge) | parental rights and education |
-| 3 Jun 2026 | no | M5S (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying |
+| 4 Jun 2026 | aye | M5S (at the vote) | [Votazione questione pregiudiziale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: threw out the school informed-consent bill (parental consent for school sex education) outright on a preliminary objection, before debating its articles (read by the free session judge) | parental rights and education |
+| 3 Jun 2026 | no | M5S (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | assisted dying |
 | 23 Jul 2025 | aye | M5S (at the vote) | [Votazione finale; on: Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti de…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54411.htm) · bill's areas | sex-based rights |
 | 12 Feb 2025 | aye | M5S (at the vote) | Mozione n. 109 (testo 2) (disp.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 12 Feb 2025 | abstain | M5S (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
@@ -51,7 +53,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 376 of 551 recorded vote(s) (175 present, not voting), 2025-10-22 to 2026-10-14.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

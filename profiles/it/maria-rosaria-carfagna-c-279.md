@@ -1,6 +1,6 @@
 # Maria Rosaria Carfagna
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** NM(N-C-U-I)-M; latest seen in the member list
 - **Source id:** `C:279`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: FORZA ITALIA (3 May 2006 to 28 April 200
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 24 January 2023, last 26 October 2023); NM-M-C (first 24 April 2025, last 14 October 2026); NM(N-C-U-I)-M (first 6 May 2025, last 14 October 2026).
+- Recorded at votes in the store: AZ-PER-RE (first 23 November 2022, last 18 September 2024); MISTO (first 25 September 2024, last 17 October 2024); NM(N-C-U-I)-M (first 19 November 2024, last 20 October 2026); NM-M-C (first 17 February 2025, last 14 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “absent” 185, “no” 64, “aye” 43, “secret” 2.
-By area (every vote): abortion: “no” 2, “absent” 1, “aye” 1; assisted dying: “no” 2; sex-based rights: “absent” 91, “no” 21, “aye” 15; parental rights and education: “absent” 32, “no” 16, “secret” 2, “aye” 1; free speech and civil liberties: “no” 4, “aye” 2; religious freedom: “aye” 15, “absent” 10; marriage and family: “absent” 41, “no” 2; surrogacy and embryology: “no” 20, “absent” 16, “aye” 7; prostitution and trafficking: “aye” 3, “no” 3, “absent” 1.
+Recorded positions (369): “absent” 213, “no” 72, “aye” 59, “mission” 16, “abstain” 7, “secret” 2.
+By area (every vote): abortion: “mission” 5, “absent” 4, “aye” 4, “no” 2; assisted dying: “no” 5, “absent” 3, “mission” 2; sex-based rights: “absent” 92, “no” 22, “aye” 16; parental rights and education: “absent” 40, “no” 18, “aye” 4, “abstain” 3, “mission” 2, “secret” 2; free speech and civil liberties: “no” 6, “absent” 5, “aye” 3, “mission” 2; religious freedom: “aye” 15, “absent” 10, “mission” 1; marriage and family: “absent” 45, “abstain” 6, “aye” 5, “mission” 4, “no” 3; surrogacy and embryology: “no” 20, “absent” 18, “aye” 7; prostitution and trafficking: “aye” 7, “no” 5, “absent” 3, “abstain” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 118, against it 8.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 37, against us 7 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | no | NM-M-C (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | aye | NM-M-C (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -56,9 +58,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2656 of 5170 recorded vote(s) (2514 absent), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 2675 of 5200 recorded vote(s) (2525 absent), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

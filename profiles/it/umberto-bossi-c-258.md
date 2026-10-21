@@ -1,6 +1,6 @@
 # Umberto Bossi
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LEGA; latest seen in the member list
 - **Source id:** `C:258`
@@ -15,12 +15,12 @@ Group spells, as the source dates them: LEGA NORD (30 April 1992 to 14 April 199
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 24 January 2023, last 11 March 2026).
+- Recorded at votes in the store: LEGA (first 23 November 2022, last 11 March 2026).
 
-## Votes on our ground (279)
+## Votes on our ground (354)
 
-Recorded positions (279): “absent” 279.
-By area (every vote): abortion: “absent” 4; assisted dying: “absent” 2; sex-based rights: “absent” 127; parental rights and education: “absent” 51; free speech and civil liberties: “absent” 6; religious freedom: “absent” 12; marriage and family: “absent” 41; surrogacy and embryology: “absent” 43; prostitution and trafficking: “absent” 7.
+Recorded positions (354): “absent” 354.
+By area (every vote): abortion: “absent” 15; assisted dying: “absent” 10; sex-based rights: “absent” 130; parental rights and education: “absent” 69; free speech and civil liberties: “absent” 16; religious freedom: “absent” 13; marriage and family: “absent” 61; surrogacy and embryology: “absent” 45; prostitution and trafficking: “absent” 17.
 
 The latest 20:
 
@@ -47,13 +47,13 @@ The latest 20:
 | 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/24 - Votazione Ordine del giorno 9/2423-A E ABB/24; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 | 2 Dec 2025 | absent | LEGA (at the vote) | [ODG 9/2423-A E ABB/23 - Votazione Ordine del giorno 9/2423-A E ABB/23; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 
-259 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+334 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 2307 recorded vote(s) (2307 absent), 2025-10-15 to 2026-03-11.
+- **Plenary votes** (derived): cast a vote in 0 of 2295 recorded vote(s) (2295 absent), 2025-10-21 to 2026-03-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

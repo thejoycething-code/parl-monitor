@@ -1,6 +1,6 @@
 # Alberto Di Rubba
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LEGA; latest seen in the member list
 - **Source id:** `C:1623`
@@ -14,7 +14,7 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (26 March 2026 to
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 31 March 2026, last 14 October 2026).
+- Recorded at votes in the store: LEGA (first 31 March 2026, last 20 October 2026).
 
 ## Votes on our ground (11)
 
@@ -45,9 +45,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 809 of 2830 recorded vote(s) (2021 absent), 2026-03-31 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 809 of 2872 recorded vote(s) (2063 absent), 2026-03-31 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

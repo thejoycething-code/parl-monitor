@@ -1,6 +1,6 @@
 # Stefania Pucciarelli
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LSP-PSd'Az; latest seen in the member list
 - **Source id:** `S:32697`
@@ -18,6 +18,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 Recorded positions (77): “mission” 39, “aye” 37, “no” 1.
 By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 34, “no” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 The latest 20:
 
@@ -38,7 +40,7 @@ The latest 20:
 | 4 Jun 2026 | mission | LSP-PSd'Az (at the vote) | [Em. 2.0.104, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | mission | LSP-PSd'Az (at the vote) | [Em. 2.0.2 (1a parte) , D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | mission | LSP-PSd'Az (at the vote) | [Votazione questione pregiudiziale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
-| 3 Jun 2026 | aye | LSP-PSd'Az (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas · their vote meant: to reject 19/S.104 (Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start of the legislature) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | assisted dying |
+| 3 Jun 2026 | aye | LSP-PSd'Az (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to reject 19/S.104 (Morte volontaria medicalmente assistita (Bazoli and others), in committee since the start of the legislature) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | assisted dying |
 | 23 Jul 2025 | aye | LSP-PSd'Az (at the vote) | [Votazione finale; on: Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti de…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54411.htm) · bill's areas | sex-based rights |
 | 12 Feb 2025 | aye | LSP-PSd'Az (at the vote) | Mozione n. 109 (testo 2) (disp.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 12 Feb 2025 | aye | LSP-PSd'Az (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
@@ -48,9 +50,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 513 of 609 recorded vote(s) (85 excused or on leave, 11 present, not voting), 2025-10-15 to 2026-10-15.
+- **Plenary votes** (derived): cast a vote in 512 of 608 recorded vote(s) (85 excused or on leave, 11 present, not voting), 2025-10-22 to 2026-10-15.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

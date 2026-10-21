@@ -1,6 +1,6 @@
 # Irene Gori
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** FDI; latest seen in the member list
 - **Source id:** `C:1619`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: FRATELLI D'ITALIA (3 December 2025 to no
 
 ## Party history
 
-- Recorded at votes in the store: ------ (first 3 December 2025, last 3 December 2025); FDI (first 4 December 2025, last 14 October 2026).
+- Recorded at votes in the store: ------ (first 3 December 2025, last 3 December 2025); FDI (first 4 December 2025, last 20 October 2026).
 
 ## Votes on our ground (32)
 
 Recorded positions (32): “aye” 24, “no” 8.
 By area (every vote): abortion: “aye” 1, “no” 1; assisted dying: “no” 1; sex-based rights: “no” 1; parental rights and education: “no” 4; free speech and civil liberties: “no” 3, “aye” 2; religious freedom: “aye” 19; marriage and family: “no” 2, “aye” 1; surrogacy and embryology: “no” 1; prostitution and trafficking: “aye” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,15 +29,15 @@ The latest 20:
 |---|---|---|---|---|
 | 14 Oct 2026 | no | FDI (at the vote) | RIS 6-300 - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
 | 30 Jun 2026 | no | FDI (at the vote) | MOZ 1-586 - Votazione · bill's areas | marriage and family, tier 1 |
-| 29 Apr 2026 | aye | FDI (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 2 - Votazione Articolo 2; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [ARTICOLO 2 - Votazione Articolo 2; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 25 Mar 2026 | aye | FDI (at the vote) | [DDL 2759 - ARTICOLO 1 - Votazione Articolo 1; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un imp…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
 | 25 Mar 2026 | aye | FDI (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un impianto agriv…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
 | 25 Mar 2026 | aye | FDI (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un impianto agriv…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
@@ -56,9 +58,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4266 of 4282 recorded vote(s) (16 absent), 2025-12-03 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 4308 of 4324 recorded vote(s) (16 absent), 2025-12-03 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

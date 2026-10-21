@@ -1,6 +1,6 @@
 # Bruno Astorre
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** PD-IDP; latest seen in the member list
 - **Source id:** `S:29040`
@@ -18,6 +18,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 Recorded positions (12): “aye” 12.
 By area (every vote): sex-based rights: “aye” 12.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 
 Every vote:
 

@@ -1,6 +1,6 @@
 # Antonio D'Alessio
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** AZ-PER-RE; latest seen in the member list
 - **Source id:** `C:319`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: AZIONE - ITALIA VIVA - RENEW EUROPE (18 
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 24 January 2023, last 14 October 2026); APERRE (first 24 April 2025, last 14 October 2026).
+- Recorded at votes in the store: AZ-PER-RE (first 23 November 2022, last 20 October 2026); APERRE (first 17 February 2025, last 14 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “aye” 171, “absent” 72, “no” 26, “abstain” 25.
-By area (every vote): abortion: “aye” 3, “no” 1; assisted dying: “aye” 1, “no” 1; sex-based rights: “absent” 72, “aye” 55; parental rights and education: “aye” 44, “no” 4, “abstain” 2, “absent” 1; free speech and civil liberties: “aye” 4, “abstain” 2; religious freedom: “aye” 25; marriage and family: “aye” 29, “abstain” 11, “no” 2, “absent” 1; surrogacy and embryology: “no” 20, “abstain” 12, “aye” 11; prostitution and trafficking: “aye” 6, “absent” 1.
+Recorded positions (369): “aye” 222, “absent” 76, “abstain” 36, “no” 35.
+By area (every vote): abortion: “aye” 11, “absent” 2, “no” 2; assisted dying: “aye” 6, “no” 3, “abstain” 1; sex-based rights: “absent” 72, “aye” 57, “abstain” 1; parental rights and education: “aye” 56, “abstain” 6, “no” 6, “absent” 1; free speech and civil liberties: “aye” 10, “abstain” 3, “no” 3; religious freedom: “aye” 26; marriage and family: “aye” 40, “abstain” 17, “absent” 3, “no” 3; surrogacy and embryology: “no” 20, “aye” 13, “abstain” 12; prostitution and trafficking: “aye” 11, “abstain” 3, “no” 2, “absent” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 252 vote(s): with their party's majority 246, against it 6.
+With us or against us, on the 86 recorded vote(s) with a verdict: with us 42, against us 44 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,15 +29,15 @@ The latest 20:
 |---|---|---|---|---|
 | 14 Oct 2026 | no | AZ-PER-RE (at the vote) | RIS 6-300 - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
 | 30 Jun 2026 | aye | AZ-PER-RE (at the vote) | MOZ 1-586 - Votazione · bill's areas | marriage and family, tier 1 |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 2 - Votazione Articolo 2; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 2 - Votazione Articolo 2; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 25 Mar 2026 | aye | AZ-PER-RE (at the vote) | [DDL 2759 - ARTICOLO 1 - Votazione Articolo 1; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un imp…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
 | 25 Mar 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un impianto agriv…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
 | 25 Mar 2026 | aye | AZ-PER-RE (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Ratifica ed esecuzione dell'Accordo tra la Repubblica Italiana e la Santa Sede per un impianto agriv…](https://www.camera.it/leg19/126?leg=19&idDocumento=2759) · bill's areas | religious freedom |
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | aye | APERRE (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | aye | APERRE (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -58,9 +60,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4954 of 5170 recorded vote(s) (66 absent, 150 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 4984 of 5200 recorded vote(s) (66 absent, 150 excused or on leave), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

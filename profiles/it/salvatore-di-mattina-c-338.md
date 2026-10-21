@@ -1,6 +1,6 @@
 # Salvatore Di Mattina
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LEGA; latest seen in the member list
 - **Source id:** `C:338`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (18 October 2022 
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: LEGA (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “absent” 165, “no” 87, “aye” 42.
-By area (every vote): abortion: “absent” 3, “aye” 1; assisted dying: “absent” 1, “no” 1; sex-based rights: “absent” 61, “no” 39, “aye” 27; parental rights and education: “absent” 37, “no” 14; free speech and civil liberties: “no” 3, “aye” 2, “absent” 1; religious freedom: “absent” 18, “aye” 7; marriage and family: “no” 33, “absent” 6, “aye” 4; surrogacy and embryology: “absent” 42, “no” 1; prostitution and trafficking: “absent” 4, “aye” 2, “no” 1.
+Recorded positions (369): “absent” 186, “no” 127, “aye” 55, “abstain” 1.
+By area (every vote): abortion: “absent” 10, “aye” 4, “no” 1; assisted dying: “no” 7, “absent” 3; sex-based rights: “absent” 61, “no” 42, “aye” 27; parental rights and education: “absent” 41, “no” 26, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 6, “aye” 5, “no” 5; religious freedom: “absent” 18, “aye” 7, “no” 1; marriage and family: “no” 43, “absent” 10, “aye” 9, “abstain” 1; surrogacy and embryology: “absent” 43, “no” 2; prostitution and trafficking: “no” 6, “absent” 5, “aye” 5, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 182 vote(s): with their party's majority 180, against it 2.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 16, against us 5 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,8 +29,8 @@ The latest 20:
 |---|---|---|---|---|
 | 14 Oct 2026 | no | LEGA (at the vote) | RIS 6-300 - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
 | 30 Jun 2026 | absent | LEGA (at the vote) | MOZ 1-586 - Votazione · bill's areas | marriage and family, tier 1 |
-| 29 Apr 2026 | aye | LEGA (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | LEGA (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
+| 29 Apr 2026 | aye | LEGA (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | LEGA (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
@@ -46,13 +48,13 @@ The latest 20:
 | 18 Feb 2026 | no | LEGA (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | aye | LEGA (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2075 of 5170 recorded vote(s) (3095 absent), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 2064 of 5200 recorded vote(s) (3136 absent), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

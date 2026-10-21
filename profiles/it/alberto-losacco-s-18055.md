@@ -1,6 +1,6 @@
 # Alberto Losacco
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** PD-IDP; latest seen in the member list
 - **Source id:** `S:18055`
@@ -18,6 +18,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 Recorded positions (60): “aye” 35, “present” 24, “abstain” 1.
 By area (every vote): sex-based rights: “aye” 33, “present” 1; surrogacy and embryology: “present” 23, “aye” 1; prostitution and trafficking: “abstain” 1, “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1.
 
 The latest 20:
 
@@ -48,9 +50,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 336 of 584 recorded vote(s) (181 excused or on leave, 67 present, not voting), 2025-10-15 to 2026-10-15.
+- **Plenary votes** (derived): cast a vote in 336 of 583 recorded vote(s) (181 excused or on leave, 66 present, not voting), 2025-10-22 to 2026-10-15.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

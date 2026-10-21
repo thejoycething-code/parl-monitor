@@ -1,6 +1,6 @@
 # Flavio Tosi
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** FI-PPE; latest seen in the member list
 - **Source id:** `C:579`
@@ -15,39 +15,41 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE - P
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 24 January 2023, last 26 October 2023).
+- Recorded at votes in the store: FI-PPE (first 23 November 2022, last 3 July 2024).
 
-## Votes on our ground (123)
+## Votes on our ground (168)
 
-Recorded positions (123): “absent” 71, “no” 38, “aye” 14.
-By area (every vote): abortion: “aye” 1, “no” 1; sex-based rights: “absent” 71, “aye” 9, “no” 1; parental rights and education: “absent” 1; marriage and family: “no” 2, “absent” 1, “aye” 1; surrogacy and embryology: “no” 37, “aye” 5; prostitution and trafficking: “absent” 1.
+Recorded positions (168): “absent” 78, “no” 61, “aye” 28, “abstain” 1.
+By area (every vote): abortion: “aye” 4, “absent” 3, “no” 3; assisted dying: “absent” 2, “no” 2; sex-based rights: “absent” 71, “aye” 9, “no” 2; parental rights and education: “no” 8, “absent” 3, “abstain” 1; free speech and civil liberties: “aye” 3, “no” 2; religious freedom: “no” 1; marriage and family: “no” 9, “aye” 7, “absent” 1, “abstain” 1; surrogacy and embryology: “no” 37, “aye” 6; prostitution and trafficking: “aye” 3, “no” 3, “absent” 1, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 88, against it 1.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 40, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 3 Jul 2024 | no | FI-PPE (at the vote) | [Ordine del giorno n. 9/1933/16 GIANASSI FEDERICO (PD-IDP) - Votazione Ordine del giorno 9/1933/16 DDL n. 1933; on: Conversione in legge, co…](https://www.camera.it/leg19/126?leg=19&idDocumento=1933) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 26 Jun 2024 | no | FI-PPE (at the vote) | Risoluzione n. 6-00124, ad eccezione dei capoversi secondo, sesto ed ottavo della parte dispositiva, ZANELLA LUANA (AVS) ed altri - Votazio… · bill's areas | abortion, tier 1 |
+| 26 Jun 2024 | aye | FI-PPE (at the vote) | Risoluzione n. 6-00120 FOTI TOMMASO (FDI), MOLINARI RICCARDO (LEGA), BARELLI PAOLO (FI-PPE) e LUPI MAURIZIO (NM-M) - Votazione Risoluzione… · bill's areas | marriage and family, tier 1 |
+| 7 May 2024 | no | FI-PPE (at the vote) | [Ordine del giorno n. 9/1018/7 CIANI PAOLO (PD-IDP) - Votazione Ordine del giorno 9/1018/7 PDL n. 1018; on: Modifica all'articolo 71 del cod…](https://www.camera.it/leg19/126?leg=19&idDocumento=1018) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 18 Apr 2024 | no | FI-PPE (at the vote) | [Ordine del giorno n. 9/1752/102 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/1752/102 DDL n. 1752; on: Conversione in legge, con m…](https://www.camera.it/leg19/126?leg=19&idDocumento=1752) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 4 Apr 2024 | no | FI-PPE (at the vote) | [Emendamento 2.9 ZANELLA LUANA (AVS) - Votazione Emendamento 2.9 DDL n. 1532; on: Disposizioni in materia di lavoro](https://www.camera.it/leg19/126?leg=19&idDocumento=1532) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 27 Feb 2024 | aye | FI-PPE (at the vote) | Mozione n. 1-00246, sul capoverso quarto degli impegni FARAONE DAVIDE (IVICRE) ed altri - Votazione Mozione 1\_00246 · bill's areas | free speech and civil liberties, tier 1 |
+| 27 Feb 2024 | aye | FI-PPE (at the vote) | Mozione n. 1-00246, sul capoverso terzo degli impegni FARAONE DAVIDE (IVICRE) ed altri - Votazione Mozione 1\_00246 · bill's areas | free speech and civil liberties, tier 1 |
+| 27 Feb 2024 | no | FI-PPE (at the vote) | Mozione n. 1-00244, sul capoverso sesto degli impegni ORRICO ANNA LAURA (M5S) ed altri - Votazione Mozione 1\_00244 · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
+| 31 Jan 2024 | aye | FI-PPE (at the vote) | Risoluzione n. 6-00071, limitatamente alla parte dispositiva, ad eccezione degli impegni nn. 14, 20 e 27, GIORDANO ANTONIO (FDI), CANDIANI… · bill's areas | marriage and family, prostitution and trafficking, tier 1 |
+| 17 Jan 2024 | no | FI-PPE (at the vote) | Risoluzione n. 6-00086, ad eccezione dei capoversi sesto, nono, undicesimo, dodicesimo, quattordicesimo, ventitreesimo, ventiquattresimo e… · bill's areas | assisted dying, parental rights and education, free speech and civil liberties, tier 1 |
+| 28 Dec 2023 | absent | FI-PPE (at the vote) | [Emendamento 1.61 SCARPA RACHELE (PD-IDP) - Votazione Emendamento 1.61 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanz…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas | assisted dying, tier 1 |
+| 28 Dec 2023 | no | FI-PPE (at the vote) | [Emendamento 1.17 ASCARI STEFANIA (M5S) - Votazione Emendamento 1.17 DDL n. 1627; on: Bilancio di previsione dello Stato per l'anno finanzia…](https://www.camera.it/leg19/126?leg=19&idDocumento=1627) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 7 Nov 2023 | no | FI-PPE (at the vote) | [Ordine del giorno n. 9/1517/11 FURFARO MARCO (PD-IDP) - Votazione Ordine del giorno 9/1517/11 DDL n. 1517; on: Conversione in legge, con mo…](https://www.camera.it/leg19/126?leg=19&idDocumento=1517) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Norme per il contrasto della violenza di genere; on: Disposizioni per il contrasto della violenza sulle donne e della violenza domestica](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) | sex-based rights, tier 2 |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/27, come riformulato, DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/27, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/18, nel testo riformulato, GIRELLI GIAN ANTONIO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/18, D…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/17 ROGGIANI SILVIA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/17 DDL n. 1294; on: Disposizioni p…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/129 E ABB/15, nel testo riformulato, GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/129 E ABB/15, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/14 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/14 DDL n. 1294; on: Disposi…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/13 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/13 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights, tier 1 |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/12 SERRACCHIANI DEBORA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/12 DDL n. 1294; on: Disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/10 BONETTI ELENA (AIV-RE) - Votazione Ordine del giorno 9/1294 E ABB/10 DDL n. 1294; on: Disposizioni per…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/6 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/6 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/129 E ABB/5, come riformulato, GIULIANO CARLA (M5S) - Votazione Ordine del giorno 9/129 E ABB/5, DDL n. 1294; on: Di…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/4 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/4 DDL n. 1294; on: Disposizioni per il…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights, parental rights and education, tier 1 |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/2 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Ordine del giorno 9/1294 E ABB/2 DDL n. 1294; on: Disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Ordine del giorno n. 9/1294 E ABB/1 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/1 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Articolo 18 (Mantenimento) - Votazione Articolo 18 DDL n. 1294; on: Disposizioni per il contrasto della violenza sulle donne e della violen…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Articolo 17 - Votazione Articolo 17 DDL n. 1294; on: Disposizioni per il contrasto della violenza sulle donne e della violenza domestica](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Articolo aggiuntivo 16.042 DORI DEVIS (AVS) - Votazione Emendamento 16.042 DDL n. 1294; on: Disposizioni per il contrasto della violenza su…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Articolo aggiuntivo 16.040 ZANELLA LUANA (AVS) - Votazione Emendamento 16.040 DDL n. 1294; on: Disposizioni per il contrasto della violenza…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Articolo aggiuntivo 16.039 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.039 DDL n. 1294; on: Disposizioni per il contrasto della violen…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | FI-PPE (at the vote) | [Articolo aggiuntivo 16.019 GHIRRA FRANCESCA (AVS) - Votazione Emendamento 16.019 DDL n. 1294; on: Disposizioni per il contrasto della viole…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 
-103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

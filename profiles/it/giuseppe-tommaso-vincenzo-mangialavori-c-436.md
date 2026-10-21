@@ -1,6 +1,6 @@
 # Giuseppe Tommaso Vincenzo Mangialavori
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** FI-PPE; latest seen in the member list
 - **Source id:** `C:436`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE - P
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: FI-PPE (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “mission” 232, “no” 32, “absent” 16, “aye” 14.
-By area (every vote): abortion: “absent” 2, “mission” 2; assisted dying: “absent” 2; sex-based rights: “mission” 81, “no” 29, “aye” 14, “absent” 3; parental rights and education: “mission” 44, “absent” 7; free speech and civil liberties: “absent” 5, “no” 1; religious freedom: “mission” 25; marriage and family: “mission” 42, “no” 1; surrogacy and embryology: “mission” 41, “absent” 1, “no” 1; prostitution and trafficking: “mission” 5, “absent” 2.
+Recorded positions (369): “mission” 297, “no” 36, “absent” 21, “aye” 15.
+By area (every vote): abortion: “mission” 13, “absent” 2; assisted dying: “mission” 6, “absent” 3, “no” 1; sex-based rights: “mission” 84, “no” 29, “aye” 14, “absent” 3; parental rights and education: “mission” 59, “absent” 8, “no” 2; free speech and civil liberties: “mission” 8, “absent” 7, “no” 1; religious freedom: “mission” 26; marriage and family: “mission” 59, “no” 2, “absent” 1, “aye” 1; surrogacy and embryology: “mission” 43, “absent” 1, “no” 1; prostitution and trafficking: “mission” 14, “absent” 2, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 51, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 The latest 20:
 
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | absent | FI-PPE (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | absent | FI-PPE (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -57,9 +59,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 897 of 5170 recorded vote(s) (2547 absent, 1726 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 888 of 5200 recorded vote(s) (2544 absent, 1768 excused or on leave), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # Anthony Emanuele Barbagallo
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** PD-IDP; latest seen in the member list
 - **Source id:** `C:230`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO - ITALIA DEMOCRATICA
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: PD-IDP (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “aye” 158, “mission” 91, “absent” 28, “abstain” 10, “no” 7.
-By area (every vote): abortion: “absent” 2, “aye” 2; assisted dying: “aye” 2; sex-based rights: “mission” 70, “aye” 51, “absent” 6; parental rights and education: “aye” 32, “absent” 11, “mission” 6, “no” 2; free speech and civil liberties: “absent” 5, “aye” 1; religious freedom: “mission” 15, “aye” 9, “absent” 1; marriage and family: “aye” 28, “abstain” 10, “mission” 2, “no” 2, “absent” 1; surrogacy and embryology: “aye” 37, “absent” 3, “no” 3; prostitution and trafficking: “aye” 4, “absent” 2, “mission” 1.
+Recorded positions (369): “aye” 211, “mission” 101, “absent” 34, “abstain” 13, “no” 10.
+By area (every vote): abortion: “aye” 13, “absent” 2; assisted dying: “aye” 9, “mission” 1; sex-based rights: “mission” 71, “aye” 53, “absent” 6; parental rights and education: “aye” 46, “absent” 13, “mission” 8, “no” 2; free speech and civil liberties: “absent” 7, “aye” 6, “mission” 3; religious freedom: “mission” 15, “aye” 10, “absent” 1; marriage and family: “aye” 39, “abstain” 13, “no” 5, “mission” 4, “absent” 2; surrogacy and embryology: “aye” 37, “absent” 5, “no” 3; prostitution and trafficking: “aye” 9, “absent” 4, “mission” 3, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 221 vote(s): with their party's majority 221, against it 0.
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 6, against us 61 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | absent | PD-IDP (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | absent | PD-IDP (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -57,9 +59,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 3732 of 5170 recorded vote(s) (1090 absent, 348 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 3774 of 5200 recorded vote(s) (1078 absent, 348 excused or on leave), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

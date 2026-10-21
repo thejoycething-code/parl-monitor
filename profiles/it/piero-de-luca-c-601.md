@@ -1,6 +1,6 @@
 # Piero De Luca
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** PD-IDP; latest seen in the member list
 - **Source id:** `C:601`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: PD-IDP (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “aye” 192, “absent” 89, “no” 9, “abstain” 2, “secret” 2.
-By area (every vote): abortion: “aye” 3, “absent” 1; assisted dying: “aye” 2; sex-based rights: “aye” 89, “absent” 36, “abstain” 2; parental rights and education: “aye” 43, “absent” 3, “no” 3, “secret” 2; free speech and civil liberties: “absent” 3, “aye” 3; religious freedom: “aye” 15, “absent” 10; marriage and family: “absent” 36, “aye” 4, “no” 3; surrogacy and embryology: “aye” 39, “no” 3, “absent” 1; prostitution and trafficking: “aye” 6, “absent” 1.
+Recorded positions (369): “aye” 251, “absent” 94, “no” 14, “abstain” 6, “mission” 2, “secret” 2.
+By area (every vote): abortion: “aye” 14, “absent” 1; assisted dying: “aye” 10; sex-based rights: “aye” 91, “absent” 36, “abstain” 2, “mission” 1; parental rights and education: “aye” 57, “absent” 4, “no” 4, “secret” 2, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 11, “absent” 4, “no” 1; religious freedom: “aye” 16, “absent” 10; marriage and family: “absent” 37, “aye” 16, “no” 6, “abstain” 4; surrogacy and embryology: “aye” 41, “no” 3, “absent” 1; prostitution and trafficking: “aye” 11, “absent” 3, “abstain” 1, “mission” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 265 vote(s): with their party's majority 265, against it 0.
+With us or against us, on the 85 recorded vote(s) with a verdict: with us 11, against us 74 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | aye | PD-IDP (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | aye | PD-IDP (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -56,9 +58,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4399 of 5170 recorded vote(s) (653 absent, 118 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 4426 of 5200 recorded vote(s) (656 absent, 118 excused or on leave), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

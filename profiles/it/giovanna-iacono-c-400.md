@@ -1,6 +1,6 @@
 # Giovanna Iacono
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** PD-IDP; latest seen in the member list
 - **Source id:** `C:400`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO - ITALIA DEMOCRATICA
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: PD-IDP (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “aye” 159, “absent” 116, “abstain” 11, “no” 8.
-By area (every vote): abortion: “absent” 3, “aye” 1; assisted dying: “aye” 2; sex-based rights: “absent” 81, “aye” 46; parental rights and education: “aye” 43, “absent” 5, “no” 3; free speech and civil liberties: “absent” 3, “aye” 3; religious freedom: “aye” 16, “absent” 9; marriage and family: “aye” 25, “abstain” 11, “absent” 4, “no” 3; surrogacy and embryology: “aye” 23, “absent” 18, “no” 2; prostitution and trafficking: “aye” 6, “absent” 1.
+Recorded positions (369): “aye” 208, “absent” 134, “abstain” 14, “no” 13.
+By area (every vote): abortion: “absent” 9, “aye” 6; assisted dying: “aye” 9, “absent” 1; sex-based rights: “absent” 81, “aye” 49; parental rights and education: “aye” 56, “absent” 9, “no” 4; free speech and civil liberties: “aye” 11, “absent” 4, “no” 1; religious freedom: “aye” 16, “absent” 10; marriage and family: “aye” 36, “abstain” 14, “absent” 7, “no” 6; surrogacy and embryology: “aye” 24, “absent” 19, “no” 2; prostitution and trafficking: “aye” 11, “absent” 5, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 221 vote(s): with their party's majority 221, against it 0.
+With us or against us, on the 66 recorded vote(s) with a verdict: with us 11, against us 55 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | aye | PD-IDP (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | aye | PD-IDP (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -57,9 +59,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 3435 of 5170 recorded vote(s) (1730 absent, 5 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 3462 of 5200 recorded vote(s) (1733 absent, 5 excused or on leave), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

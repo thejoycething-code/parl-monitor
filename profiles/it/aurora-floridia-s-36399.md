@@ -1,6 +1,6 @@
 # Aurora Floridia
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** Aut (SVP-PATT, Cb); latest seen in the member list
 - **Source id:** `S:36399`
@@ -13,12 +13,14 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - Misto: 18 October 2022 to 18 February 2025 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 19 February 2025 to now (the Senate's group spells)
-- Recorded at votes in the store: Misto (first 24 November 2022, last 12 February 2025); Aut (SVP-PATT, Cb) (first 23 April 2025, last 15 October 2026).
+- Recorded at votes in the store: Misto (first 24 November 2022, last 12 February 2025); Aut (SVP-PATT, Cb) (first 18 March 2025, last 15 October 2026).
 
 ## Votes on our ground (74)
 
 Recorded positions (74): “aye” 50, “mission” 18, “abstain” 4, “no” 2.
 By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 31, “abstain” 1; parental rights and education: “mission” 15; surrogacy and embryology: “aye” 19, “abstain” 3, “no” 2; prostitution and trafficking: “mission” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 0, against us 21.
 
 The latest 20:
 
@@ -43,15 +45,15 @@ The latest 20:
 | 23 Jul 2025 | aye | Aut (SVP-PATT, Cb) (at the vote) | [Votazione finale; on: Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti de…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54411.htm) · bill's areas | sex-based rights |
 | 12 Feb 2025 | mission | Misto (at the vote) | Mozione n. 109 (testo 2) (disp.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 12 Feb 2025 | mission | Misto (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
-| 16 Oct 2024 | aye | Misto (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
+| 16 Oct 2024 | aye | Misto (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
 54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 189 of 502 recorded vote(s) (249 excused or on leave, 64 present, not voting), 2025-10-15 to 2026-10-15.
+- **Plenary votes** (derived): cast a vote in 188 of 501 recorded vote(s) (249 excused or on leave, 64 present, not voting), 2025-10-22 to 2026-10-15.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

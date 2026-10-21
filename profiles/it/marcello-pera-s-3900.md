@@ -1,6 +1,6 @@
 # Marcello Pera
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** FdI; latest seen in the member list
 - **Source id:** `S:3900`
@@ -18,6 +18,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 Recorded positions (43): “mission” 40, “aye” 3.
 By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 The latest 20:
 
@@ -48,9 +49,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 200 of 512 recorded vote(s) (307 excused or on leave, 5 present, not voting), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 199 of 511 recorded vote(s) (307 excused or on leave, 5 present, not voting), 2025-10-22 to 2026-10-14.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # Lorenzo Fontana
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LEGA; latest seen in the member list
 - **Source id:** `C:357`
@@ -14,12 +14,12 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: LEGA (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (282)
+## Votes on our ground (357)
 
-Recorded positions (282): “absent” 281, “present” 1.
-By area (every vote): abortion: “absent” 2; sex-based rights: “absent” 126; parental rights and education: “absent” 47; religious freedom: “absent” 25; marriage and family: “absent” 42, “present” 1; surrogacy and embryology: “absent” 42; prostitution and trafficking: “absent” 5.
+Recorded positions (357): “absent” 354, “present” 3.
+By area (every vote): abortion: “absent” 13; assisted dying: “absent” 8; sex-based rights: “absent” 129; parental rights and education: “absent” 64, “present” 1; free speech and civil liberties: “absent” 9, “present” 1; religious freedom: “absent” 26; marriage and family: “absent” 61, “present” 2; surrogacy and embryology: “absent” 44; prostitution and trafficking: “absent” 13, “present” 2.
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 12 Feb 2026 | absent | LEGA (at the vote) | [ARTICOLO 5 - Votazione Articolo 5; on: Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d'Italia, in attuaz…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
 | 12 Feb 2026 | absent | LEGA (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Norme per la regolazione dei rapporti tra lo Stato e la Diocesi ortodossa romena d'Italia, in attuaz…](https://www.camera.it/leg19/126?leg=19&idDocumento=2396) · bill's areas | religious freedom |
 
-262 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+337 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -57,9 +57,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 2398 recorded vote(s) (2373 absent, 25 present, not voting), 2025-10-21 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 0 of 2440 recorded vote(s) (2415 absent, 25 present, not voting), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

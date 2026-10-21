@@ -1,6 +1,6 @@
 # Gianluca Vinci
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** FDI; latest seen in the member list
 - **Source id:** `C:589`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: FDI (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “no” 172, “aye” 75, “absent” 24, “mission” 21, “secret” 2.
-By area (every vote): abortion: “aye” 2, “no” 2; assisted dying: “no” 2; sex-based rights: “no” 65, “aye” 40, “mission” 21, “absent” 1; parental rights and education: “no” 42, “absent” 5, “aye” 2, “secret” 2; free speech and civil liberties: “no” 4, “aye” 2; religious freedom: “aye” 18, “absent” 7; marriage and family: “no” 26, “absent” 11, “aye” 6; surrogacy and embryology: “no” 38, “aye” 5; prostitution and trafficking: “aye” 3, “no” 3, “absent” 1.
+Recorded positions (369): “no” 222, “aye” 93, “absent” 26, “mission” 25, “secret” 2, “abstain” 1.
+By area (every vote): abortion: “aye” 7, “no” 7, “absent” 1; assisted dying: “no” 9, “absent” 1; sex-based rights: “no” 67, “aye” 40, “mission” 22, “absent” 1; parental rights and education: “no” 58, “absent” 5, “aye” 3, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 9, “aye” 6, “mission” 1; religious freedom: “aye” 18, “absent” 7, “no” 1; marriage and family: “no” 38, “aye” 12, “absent” 11, “abstain” 1, “mission” 1; surrogacy and embryology: “no” 39, “aye” 6; prostitution and trafficking: “no” 8, “aye” 6, “absent” 1, “abstain” 1, “mission” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 315 vote(s): with their party's majority 315, against it 0.
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 79, against us 8 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,8 +29,8 @@ The latest 20:
 |---|---|---|---|---|
 | 14 Oct 2026 | no | FDI (at the vote) | RIS 6-300 - Votazione Risoluzione 6\_00300 · bill's areas | marriage and family, tier 1 |
 | 30 Jun 2026 | no | FDI (at the vote) | MOZ 1-586 - Votazione · bill's areas | marriage and family, tier 1 |
-| 29 Apr 2026 | aye | FDI (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
-| 29 Apr 2026 | aye | FDI (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [Modifica dell'intesa l'Unione italiana delle chiese cristiane avventiste del 7° giorno; on: Modifica dell'intesa tra il Governo della Repub…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Apr 2026 | aye | FDI (at the vote) | [DDL 2775 - ARTICOLO 1 - Votazione Articolo 1; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle C…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 29 Apr 2026 | absent | FDI (at the vote) | [ARTICOLO 8 - Votazione Articolo 8; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | FDI (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | FDI (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | no | FDI (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | aye | FDI (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -58,9 +60,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4574 of 5170 recorded vote(s) (535 absent, 61 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 4584 of 5200 recorded vote(s) (541 absent, 75 excused or on leave), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

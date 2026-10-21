@@ -1,6 +1,6 @@
 # Ylenja Lucaselli
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** FDI; latest seen in the member list
 - **Source id:** `C:423`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: FRATELLI D'ITALIA (27 March 2018 to 12 O
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: FDI (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “mission” 103, “absent” 93, “no” 79, “aye” 17, “secret” 2.
-By area (every vote): abortion: “absent” 2, “aye” 2; assisted dying: “absent” 2; sex-based rights: “absent” 80, “mission” 45, “aye” 2; parental rights and education: “no” 39, “absent” 6, “aye” 4, “secret” 2; free speech and civil liberties: “no” 3, “absent” 2, “aye” 1; religious freedom: “mission” 21, “aye” 4; marriage and family: “mission” 37, “no” 3, “absent” 2, “aye” 1; surrogacy and embryology: “no” 32, “absent” 7, “aye” 4; prostitution and trafficking: “absent” 3, “no” 3, “aye” 1.
+Recorded positions (369): “mission” 116, “no” 114, “absent” 107, “aye” 29, “secret” 2, “abstain” 1.
+By area (every vote): abortion: “aye” 7, “no” 5, “absent” 2, “mission” 1; assisted dying: “no” 4, “absent” 3, “mission” 3; sex-based rights: “absent” 80, “mission” 45, “no” 3, “aye” 2; parental rights and education: “no” 48, “absent” 9, “aye” 5, “mission” 4, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 7, “aye” 4, “mission” 3, “absent” 2; religious freedom: “mission” 21, “aye” 4, “absent” 1; marriage and family: “mission” 39, “absent” 10, “no” 10, “aye” 3, “abstain” 1; surrogacy and embryology: “no” 32, “absent” 8, “aye” 4, “mission” 1; prostitution and trafficking: “no” 8, “absent” 3, “aye” 3, “mission” 2, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 143, against it 0.
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 69, against us 7 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +48,7 @@ The latest 20:
 | 18 Feb 2026 | absent | FDI (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | absent | FDI (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 
@@ -58,9 +60,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1969 of 5170 recorded vote(s) (2009 absent, 1192 excused or on leave), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 1969 of 5200 recorded vote(s) (1997 absent, 1234 excused or on leave), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

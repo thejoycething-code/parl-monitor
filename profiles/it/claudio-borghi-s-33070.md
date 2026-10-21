@@ -1,6 +1,6 @@
 # Claudio Borghi
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LSP-PSd'Az; latest seen in the member list
 - **Source id:** `S:33070`
@@ -18,6 +18,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 Recorded positions (68): “mission” 53, “present” 10, “no” 4, “aye” 1.
 By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 27; parental rights and education: “present” 10, “no” 4; surrogacy and embryology: “mission” 23, “aye” 1; prostitution and trafficking: “mission” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
 The latest 20:
 
@@ -26,9 +28,9 @@ The latest 20:
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [ODG G2.102, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [ODG G1.1, De Cristofaro e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [Em. 1.75, De Cristofaro e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
-| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Em. 1.106, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: rejected that amendment, leaving article 1 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Em. 1.55, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: rejected that amendment, leaving article 1 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Em. 1.53, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: rejected that amendment, leaving article 1 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Em. 1.106, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: rejected that amendment, leaving article 1 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Em. 1.55, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: rejected that amendment, leaving article 1 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Em. 1.53, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: rejected that amendment, leaving article 1 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [Em. 3.0.1, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [Articolo 3; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
@@ -36,7 +38,7 @@ The latest 20:
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [Emm. 3.1 e 3.2; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [Em. 2.0.104, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
 | 4 Jun 2026 | present | LSP-PSd'Az (at the vote) | [Em. 2.0.2 (1a parte) , D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
-| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Votazione questione pregiudiziale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: refused to throw the bill out, so it went on to be debated article by article (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | no | LSP-PSd'Az (at the vote) | [Votazione questione pregiudiziale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: refused to throw the bill out, so it went on to be debated article by article (read by the free session judge) | parental rights and education |
 | 3 Jun 2026 | mission | LSP-PSd'Az (at the vote) | [Votazione questione sospensiva; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50966.htm) · **watched** · bill's areas | assisted dying |
 | 23 Jul 2025 | mission | LSP-PSd'Az (at the vote) | [Votazione finale; on: Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti de…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54411.htm) · bill's areas | sex-based rights |
 | 12 Feb 2025 | mission | LSP-PSd'Az (at the vote) | Mozione n. 109 (testo 2) (disp.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
@@ -48,9 +50,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 326 of 539 recorded vote(s) (173 excused or on leave, 40 present, not voting), 2025-10-15 to 2026-10-15.
+- **Plenary votes** (derived): cast a vote in 326 of 538 recorded vote(s) (172 excused or on leave, 40 present, not voting), 2025-10-22 to 2026-10-15.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

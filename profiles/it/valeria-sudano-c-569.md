@@ -1,6 +1,6 @@
 # Valeria Sudano
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** LEGA; latest seen in the member list
 - **Source id:** `C:569`
@@ -14,12 +14,14 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (18 October 2022 
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 24 January 2023, last 14 October 2026).
+- Recorded at votes in the store: LEGA (first 23 November 2022, last 20 October 2026).
 
-## Votes on our ground (294)
+## Votes on our ground (369)
 
-Recorded positions (294): “absent” 272, “aye” 12, “no” 8, “secret” 2.
-By area (every vote): abortion: “absent” 3, “aye” 1; assisted dying: “absent” 2; sex-based rights: “absent” 116, “aye” 10, “no” 1; parental rights and education: “absent” 41, “no” 6, “aye” 2, “secret” 2; free speech and civil liberties: “absent” 5, “no” 1; religious freedom: “absent” 25; marriage and family: “absent” 43; surrogacy and embryology: “absent” 43; prostitution and trafficking: “absent” 7.
+Recorded positions (369): “absent” 326, “aye” 17, “no” 16, “mission” 7, “secret” 2, “abstain” 1.
+By area (every vote): abortion: “absent” 10, “aye” 4, “mission” 1; assisted dying: “absent” 9, “no” 1; sex-based rights: “absent” 118, “aye” 10, “no” 2; parental rights and education: “absent” 57, “no” 7, “aye” 2, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 10, “mission” 3, “aye” 2, “no” 1; religious freedom: “absent” 25, “mission” 1; marriage and family: “absent” 59, “mission” 2, “abstain” 1, “no” 1; surrogacy and embryology: “absent” 44, “no” 1; prostitution and trafficking: “absent” 11, “no” 3, “abstain” 1, “aye” 1, “mission” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 33, against it 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,13 +48,13 @@ The latest 20:
 | 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-518 NF RIF CPV 2,3,8,13 DISP - Votazione · bill's areas | parental rights and education, free speech and civil liberties, tier 1 |
 | 18 Feb 2026 | absent | LEGA (at the vote) | MOZ 1-518 NF RIF NO C 2,3,6,8,13 DI - Votazione · bill's areas | prostitution and trafficking, tier 1 |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 273 of 5170 recorded vote(s) (4897 absent), 2025-10-15 to 2026-10-14.
+- **Plenary votes** (derived): cast a vote in 273 of 5200 recorded vote(s) (4927 absent), 2025-10-21 to 2026-10-20.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-10-20. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

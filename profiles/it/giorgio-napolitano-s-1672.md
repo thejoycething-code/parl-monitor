@@ -1,6 +1,6 @@
 # Giorgio Napolitano
 
-Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Senato della Repubblica. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** Aut (SVP-PATT, Cb); latest seen in the member list
 - **Source id:** `S:1672`

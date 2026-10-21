@@ -1,6 +1,6 @@
 # Elisa Scutellà
 
-Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Italy members](index.md).
+Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
 - **Party:** M5S; latest seen in the member list
 - **Source id:** `C:552`
@@ -15,39 +15,41 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 24 January 2023, last 26 October 2023).
+- Recorded at votes in the store: M5S (first 23 November 2022, last 12 March 2025).
 
-## Votes on our ground (123)
+## Votes on our ground (196)
 
-Recorded positions (123): “absent” 72, “aye” 48, “no” 2, “abstain” 1.
-By area (every vote): abortion: “abstain” 1, “aye” 1; sex-based rights: “absent” 70, “aye” 11; parental rights and education: “absent” 1; marriage and family: “aye” 3, “absent” 1; surrogacy and embryology: “aye” 37, “absent” 2, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 1.
+Recorded positions (196): “absent” 95, “aye” 89, “no” 7, “abstain” 3, “mission” 2.
+By area (every vote): abortion: “aye” 11, “absent” 1, “abstain” 1; assisted dying: “aye” 5, “absent” 3; sex-based rights: “absent” 71, “aye” 12, “mission” 1; parental rights and education: “aye” 11, “absent” 6, “mission” 1, “no” 1; free speech and civil liberties: “aye” 6, “absent” 3, “no” 1; religious freedom: “aye” 1; marriage and family: “absent” 10, “aye” 9, “no” 3, “abstain” 1; surrogacy and embryology: “aye” 39, “absent” 2, “no” 2, “abstain” 1; prostitution and trafficking: “aye” 5, “absent” 2, “abstain” 1, “mission” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 96, against it 0.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 5, against us 39 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 26 Oct 2023 | absent | M5S (at the vote) | [Norme per il contrasto della violenza di genere; on: Disposizioni per il contrasto della violenza sulle donne e della violenza domestica](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) | sex-based rights, tier 2 |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/27, come riformulato, DI BIASE MICHELA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/27, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/18, nel testo riformulato, GIRELLI GIAN ANTONIO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/18, D…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/17 ROGGIANI SILVIA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/17 DDL n. 1294; on: Disposizioni p…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/129 E ABB/15, nel testo riformulato, GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/129 E ABB/15, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/14 BORRELLI FRANCESCO EMILIO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/14 DDL n. 1294; on: Disposi…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/13 BONELLI ANGELO (AVS) - Votazione Ordine del giorno 9/1294 E ABB/13 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights, tier 1 |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/12 SERRACCHIANI DEBORA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/12 DDL n. 1294; on: Disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/10 BONETTI ELENA (AIV-RE) - Votazione Ordine del giorno 9/1294 E ABB/10 DDL n. 1294; on: Disposizioni per…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/6 BERRUTO MAURO (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/6 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/129 E ABB/5, come riformulato, GIULIANO CARLA (M5S) - Votazione Ordine del giorno 9/129 E ABB/5, DDL n. 1294; on: Di…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/4 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/4 DDL n. 1294; on: Disposizioni per il…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights, parental rights and education, tier 1 |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/2 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Ordine del giorno 9/1294 E ABB/2 DDL n. 1294; on: Disposizio…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1294 E ABB/1 D'ORSO VALENTINA (M5S) - Votazione Ordine del giorno 9/1294 E ABB/1 DDL n. 1294; on: Disposizioni per i…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Articolo 18 (Mantenimento) - Votazione Articolo 18 DDL n. 1294; on: Disposizioni per il contrasto della violenza sulle donne e della violen…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Articolo 17 - Votazione Articolo 17 DDL n. 1294; on: Disposizioni per il contrasto della violenza sulle donne e della violenza domestica](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Articolo aggiuntivo 16.042 DORI DEVIS (AVS) - Votazione Emendamento 16.042 DDL n. 1294; on: Disposizioni per il contrasto della violenza su…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Articolo aggiuntivo 16.040 ZANELLA LUANA (AVS) - Votazione Emendamento 16.040 DDL n. 1294; on: Disposizioni per il contrasto della violenza…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Articolo aggiuntivo 16.039 ASCARI STEFANIA (M5S) - Votazione Emendamento 16.039 DDL n. 1294; on: Disposizioni per il contrasto della violen…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
-| 26 Oct 2023 | absent | M5S (at the vote) | [Articolo aggiuntivo 16.019 GHIRRA FRANCESCA (AVS) - Votazione Emendamento 16.019 DDL n. 1294; on: Disposizioni per il contrasto della viole…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
+| 11 Feb 2025 | aye | M5S (at the vote) | Mozione n. 1-00391, ad eccezione dei capoversi terzo, sesto e decimo della parte dispositiva, BENZONI FABRIZIO (APERRE) ed altri - Votazion… · bill's areas | assisted dying, tier 1 |
+| 5 Feb 2025 | absent | M5S (at the vote) | [Ordine del giorno n. 9/2183/76 CARAMIELLO ALESSANDRO (M5S) - Votazione Ordine del giorno 9/2183/76 DDL n. 2183; on: Conversione in legge, c…](https://www.camera.it/leg19/126?leg=19&idDocumento=2183) · bill's areas | marriage and family, tier 1 |
+| 22 Jan 2025 | absent | M5S (at the vote) | Risoluzione n. 6-00158, limitatamente al capoverso trentesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Risoluzi… · bill's areas | assisted dying, tier 1 |
+| 22 Jan 2025 | absent | M5S (at the vote) | Risoluzione n. 6-00158, limitatamente al capoverso ventisettesimo della parte dispositiva, D'ORSO VALENTINA (M5S) ed altri - Votazione Riso… · bill's areas | parental rights and education, tier 1 |
+| 22 Jan 2025 | absent | M5S (at the vote) | Risoluzione n. 6-00158, limitatamente ai capoversi dodicesimo, tredicesimo, quattordicesimo, quindicesimo, diciannovesimo, ventunesimo, ven… · bill's areas | free speech and civil liberties, tier 1 |
+| 21 Jan 2025 | aye | M5S (at the vote) | [Emendamento 7.6 ASCARI STEFANIA (M5S) - Votazione Emendamento 7.6 DDL n. 2196; on: Conversione in legge, con modificazioni, del decreto-leg…](https://www.camera.it/leg19/126?leg=19&idDocumento=2196) · bill's areas · their vote meant: to adopt amendment 7.6 to the text “Conversione in legge, con modificazioni, del decreto-legge 29 novembre 2024, n. 178…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 20 Dec 2024 | absent | M5S (at the vote) | [Ordine del giorno n. 9/2112-bis/203 FERRARI SARA (PD-IDP) - Votazione Ordine del giorno 9/2112-bis/203 DDL n. 2112-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=2112) · bill's areas | parental rights and education, tier 1 |
+| 20 Dec 2024 | aye | M5S (at the vote) | [Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno 9/2112-bis/97 DDL n. 2112-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=2112) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/97 QUARTINI ANDREA (M5S) - Votazione Ordine del giorno…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 20 Dec 2024 | aye | M5S (at the vote) | [Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno 9/2112-bis/84 DDL n. 2112-bis](https://www.camera.it/leg19/126?leg=19&idDocumento=2112) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Ordine del giorno n. 9/2112-bis/84 ASCARI STEFANIA (M5S) - Votazione Ordine del giorno…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 27 Nov 2024 | mission | M5S (at the vote) | Mozione n. 1-00355, limitatamente al capoverso quarto della parte dispositiva, ASCARI STEFANIA (M5S) ed altri - Votazione Mozione 1\_00355 · bill's areas | parental rights and education, tier 1 |
+| 27 Nov 2024 | mission | M5S (at the vote) | Mozione n. 1-00355, ad eccezione della premessa e dei capoversi quarto, diciottesimo, ventesimo e ventiseiesimo della parte dispositiva, AS… · bill's areas | sex-based rights, prostitution and trafficking, tier 1 |
+| 19 Nov 2024 | aye | M5S (at the vote) | MOZ 1-250 UNF RIF - Votazione · bill's areas | free speech and civil liberties, tier 1 |
+| 17 Oct 2024 | absent | M5S (at the vote) | MOZ 1-326 NF CPV 13 DISP - Votazione · bill's areas | marriage and family, tier 1 |
+| 17 Oct 2024 | absent | M5S (at the vote) | MOZ 1-326 NF CPV 4 DISP - Votazione · bill's areas | sex-based rights, tier 1 |
+| 25 Sep 2024 | no | M5S (at the vote) | Mozione n. 1-00321 SASSO ROSSANO (LEGA), AMORESE ALESSANDRO (FDI), TASSINARI ROSARIA (FI-PPE), PISANO CALOGERO (NM-M) ed altri · bill's areas | parental rights and education, tier 1 |
+| 18 Sep 2024 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1660/77 PASTORELLA GIULIA (APERRE); on: Disposizioni in materia di sicurezza pubblica, di tutela del personale in se…](https://www.camera.it/leg19/126?leg=19&idDocumento=1660) · bill's areas | free speech and civil liberties, tier 1 |
+| 18 Sep 2024 | absent | M5S (at the vote) | [Ordine del giorno n. 9/1660/57 MARI FRANCESCO (AVS) - Votazione Ordine del giorno 9/1660/57 DDL n. 1660; on: Disposizioni in materia di sic…](https://www.camera.it/leg19/126?leg=19&idDocumento=1660) · bill's areas | free speech and civil liberties, tier 1 |
+| 18 Sep 2024 | absent | M5S (at the vote) | [Emendamento 34.4 CAFIERO DE RAHO FEDERICO (M5S) - Votazione Emendamento 34.4 DDL n. 1660; on: Disposizioni in materia di sicurezza pubblica…](https://www.camera.it/leg19/126?leg=19&idDocumento=1660) · bill's areas | marriage and family, tier 1 |
+| 31 Jul 2024 | aye | M5S (at the vote) | [Ordine del giorno n. 9/1691/39 ASCARI STEFANIA (M5S); on: Istituzione della filiera formativa tecnologico-professionale](https://www.camera.it/leg19/126?leg=19&idDocumento=1691) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Istituzione della filiera formativa tecnologico-professionale” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 30 Jul 2024 | aye | M5S (at the vote) | [Ordine del giorno n. 9/1930/13 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/1930/13 DDL n. 1930; on: Conversione in legge, con modi…](https://www.camera.it/leg19/126?leg=19&idDocumento=1930) · bill's areas · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-103 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
