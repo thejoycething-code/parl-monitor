@@ -89,13 +89,29 @@ from src.prov_fetch import (Unreadable, rebuild_cut_xref, html_text, join_fragme
                             split_columns, year_span)
 
 PROV = "nb"
-CURRENT_SESSION = "61-2"
+# 61-3 opened in October 2026 (the legislature's index listed it on the
+# weekly of 21 October 2026, with no Journal or Hansard posted yet).
+CURRENT_SESSION = "61-3"
+# 61-2's last sitting, 20 October 2026, has its Hansard but its Journal was
+# not yet listed on 21 October: 61-2 is still read (tools/prov_collect.py,
+# STILL_READ) so that Journal is read when it appears. Remove once it is.
+STILL_READ = ("61-2",)
 BASE = "https://www.legnb.ca"
 JOURNALS = BASE + "/en/house-business/journals/{0}/{1}"
 BILLS = BASE + "/en/legislation/bills/{0}/{1}"
 MEMBERS = BASE + "/en/members/current"
 
 STAGE_CODE = {"First Reading": "1r", "Second Reading": "2r", "Third Reading": "3r"}
+
+
+_EMPTY_SESSION = re.compile(r"There are no (?:journals|hansard transcripts) for the selected "
+                            r"legislative session", re.I)
+
+
+def session_empty(html):
+    """True when legnb.ca's journals or Hansard page says the session has
+    nothing posted yet (a session that has just opened)."""
+    return bool(_EMPTY_SESSION.search(re.sub(r"\s+", " ", html_text(html or ""))))
 
 
 def parse_session(code):
@@ -2190,7 +2206,14 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True, party=True):
     html = ctx.text(JOURNALS.format(legislature, sess), "journals-{0}-{1}".format(legislature, sess))
     listing = list_records(html or "")
     if html and not listing["daily"]:
-        ctx.gap("nb journals {0}: no daily Journals parsed from the listing".format(session))
+        if session_empty(html):
+            # A session just opened: the page says so in as many words
+            # ("There are no journals for the selected legislative session",
+            # 61-3 on 21 October 2026). Nothing to read yet is not a gap;
+            # a listing we cannot parse still is.
+            ctx.log("  nb journals {0}: none posted yet (the listing says so)".format(session))
+        else:
+            ctx.gap("nb journals {0}: no daily Journals parsed from the listing".format(session))
     records = [r for r in listing["daily"] if ctx.in_window(r["date"])]
     for f in listing.get("not_journal") or []:
         if ctx.in_window(f["date"]):

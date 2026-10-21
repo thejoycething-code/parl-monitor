@@ -29,7 +29,10 @@ CURRENT_SESSION AND every session the legislature's own index lists as newer:
 each newer one is read, and is also a GAP ("set CURRENT_SESSION"), so a new
 session -- Quebec's 44th legislature after the election of 5 October 2026 --
 is collected the week it opens and fails the step loudly until a person
-moves the constant. --all-sessions (the backfill) reads every session the
+moves the constant. A module may also name STILL_READ, sessions just closed
+that are read before the current one until their last records are posted
+(New Brunswick's 61-2, prorogued on 20 October 2026, whose Journal of that
+day was not yet listed when 61-3 opened). --all-sessions (the backfill) reads every session the
 index lists whose dates touch the window, oldest first, on ONE clock. The
 list always comes from the legislature's index, never from a list typed into
 the repo (src/prov_fetch.py, "sessions"). Saskatchewan's archive is listed by
@@ -158,7 +161,8 @@ def plan_sessions(ctx, mod, session=None, all_sessions=False, log=print):
         ctx.gap("{0}: the legislature lists session {1}, newer than CURRENT_SESSION {2}. It is "
                 "read this run, but set CURRENT_SESSION in {3}.py so the roster and the "
                 "closed-session rules know it".format(ctx.prov, code, current, mod.__name__.replace(".", "/")))
-    return [current] + newer
+    still = [c for c in getattr(mod, "STILL_READ", ()) if c != current and c not in newer]
+    return still + [current] + newer
 
 
 def report(conn, ctx, stats, log=print):

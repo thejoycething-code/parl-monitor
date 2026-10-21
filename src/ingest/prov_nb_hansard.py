@@ -271,6 +271,10 @@ def list_days(ctx, session):
             # through the Legislative Library". Not published is not a gap.
             ctx.log("  nb Hansard {0}: not published online (the Hansard page lists sessions from 58-3; "
                     "earlier ones are on request from the Legislative Library)".format(session))
+        elif base.session_empty(html):
+            # A session just opened (61-3, 21 October 2026): "There are no
+            # hansard transcripts for the selected legislative session".
+            ctx.log("  nb Hansard {0}: none posted yet (the listing says so)".format(session))
         else:
             ctx.gap("nb Hansard {0}: no sittings parsed from the listing".format(session))
     days = [{"key": "nb-{0}-{1}-{2}".format(leg, sess, date), "date": date, "legislature": leg,
