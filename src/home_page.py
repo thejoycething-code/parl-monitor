@@ -401,8 +401,8 @@ def global_bar(page, path, marker='<div class="cgo-main">'):
     bar = ('<!--gbar--><style>{0}</style><div class="gbar" role="search"><div class="gs">'
            '<input id="gq" type="search" autocomplete="off" data-index="{1}search.json" '
            'placeholder="Search questions, Bills, MPs, peers, petitions, issues …" aria-label="Search the monitor">'
-           '<div class="gres" id="gres" hidden></div></div>'
-           '<a class="home" href="{1}"><b aria-hidden="true">&#8962;</b><span>This week</span></a></div>'
+           '<div class="gres" id="gres" hidden></div></div></div>'
+           # No home link in the bar (Christopher, 21 October 2026): the sidebar's logo and This week do that.
            '<script>{2}</script><!--/gbar-->').format(GBAR_CSS, base, GBAR_JS)
     page = _GBAR.sub("", page)
     return page.replace(marker, marker + bar, 1)
@@ -557,8 +557,15 @@ def _this_week(sec):
 
 
 def _rows(sec):
+    """A dated When/Where/What table's rows; [] for a window whose only
+    content is the editions' "*Nothing on our issues ...*" line (so an empty
+    window still folds, 21 October 2026); None for anything else."""
     t = sec["tables"][0] if sec and sec["tables"] else None
-    if not t or [h.lower() for h in t["head"][:3]] != ["when", "where", "what"]:
+    if not t:
+        if sec and not sec["items"] and all(p.strip().startswith("*Nothing") for p in sec["paras"]):
+            return []                # no rows, or only the "*Nothing ...*" line (which parse may drop)
+        return None
+    if [h.lower() for h in t["head"][:3]] != ["when", "where", "what"]:
         return None
     return t["rows"]
 
@@ -637,6 +644,8 @@ def week_card(this_sec, further_sec, start, big_days=(), big_titles=()):
     if later:        # (a Further afield that is not a dated table keeps its own card: see render)
         body += ('<details class="fa"><summary><b>Further afield</b><span>{0}</span><i>Show</i></summary>{1}</details>').format(
             further_line(later, start, big_days, big_titles), _day_blocks(later, start, big_days))
+    elif later == [] and further_sec:
+        body += '<div class="fa fa-none"><b>Further afield</b> <span>Nothing on our issues in the published agendas yet.</span></div>'
     return _card(this_sec["name"], body)
 
 
@@ -1369,13 +1378,19 @@ def render(doc, counts=None, built=None, extra=None):
             continue
         if folded and low.startswith("key questions"):
             continue
+        if extra.get("uk_layout") and low.startswith(("top lines", "what's on")):
+            continue          # the UK home has neither; a country's stay on its edition page
         for prefix, fn, colname in LAYOUT:
             if low.startswith(prefix):
                 html_ = fn(sec, named.get("key questions"), extra.get("pq_areas")) if fn is _ministers else fn(sec)
                 (main if colname == "main" else side).append((prefix, html_))
                 break
         else:
-            main.append((low, _generic(sec)))
+            # A country home shows only the UK home's cards (Christopher, 21
+            # October 2026: "each country loads like the UK homepage but with
+            # its own data"); its other edition sections stay on edition.html.
+            if not extra.get("uk_layout"):
+                main.append((low, _generic(sec)))
     # The right column, top to bottom: the calendar, what changed, statements and
     # publications, decisions (Christopher, 19 October 2026: "move statements
     # above decisions"); key questions only when there is no written-answers

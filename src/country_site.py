@@ -876,7 +876,7 @@ def home(code, doc, counts, built, extra=None):
     """The dashboard home of a country edition: home_page.render's page, the
     country's sidebar and paths. `extra` is src/country_home.enrich's."""
     from src import home_page
-    page = home_page.render(doc, counts, built, extra or {})
+    page = home_page.render(doc, counts, built, dict(extra or {}, uk_layout=True))     # the UK home's cards only
     page = _paths(page, code)
     return _with_sidebar(page, home_page.sidebar("home", counts, built, edition(code)))
 
