@@ -1,6 +1,6 @@
 # Christian Reynaldo Guevara Guadrón
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** NI; latest seen in the member list
 - **Constituency or region:** San Salvador
@@ -11,10 +11,11 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 14 October 2026).
 
-## Votes on our ground (22)
+## Votes on our ground (30)
 
-Recorded positions (22): “SI” 21, “No Votado” 1.
-By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 15, “No Votado” 1; marriage and family: “SI” 2.
+Recorded positions (30): “SI” 28, “No Votado” 2.
+By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 21, “No Votado” 1; religious freedom: “SI” 1; marriage and family: “SI” 2, “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
 
 The latest 20:
 
@@ -41,7 +42,7 @@ The latest 20:
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) | free speech and civil liberties, tier 2 |
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

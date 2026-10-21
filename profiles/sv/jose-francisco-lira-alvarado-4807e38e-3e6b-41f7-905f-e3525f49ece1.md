@@ -1,6 +1,6 @@
 # José Francisco Lira Alvarado
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** ARENA; latest seen in the member list
 - **Constituency or region:** La Libertad
@@ -11,10 +11,10 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 31 July 2025, last 14 October 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (14)
 
-Recorded positions (8): “No Votado” 7, “SI” 1.
-By area (every vote): abortion: “No Votado” 1; sex-based rights: “No Votado” 3; free speech and civil liberties: “No Votado” 2; marriage and family: “No Votado” 1, “SI” 1.
+Recorded positions (14): “No Votado” 10, “SI” 4.
+By area (every vote): abortion: “No Votado” 1; assisted dying: “SI” 2; sex-based rights: “No Votado” 3; free speech and civil liberties: “No Votado” 4; marriage and family: “No Votado” 2, “SI” 2.
 
 Every vote:
 
@@ -28,6 +28,12 @@ Every vote:
 | 25 Nov 2025 | No Votado | ARENA (at the vote) | [PIEZA 4A DT: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5B1CCF7B-E9CA-42D3-9924-138890DB3067.pdf) | sex-based rights, tier 2 |
 | 25 Nov 2025 | No Votado | ARENA (at the vote) | [PIEZA 4A FS: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0F208F3A-5A70-4554-B1AE-E8EDFC2D6E4E.pdf) | sex-based rights, tier 2 |
 | 18 Nov 2025 | SI | ARENA (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
+| 29 Oct 2025 | SI | ARENA (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República, por medio del ministro de Trabajo, en el sentido se apruebe “Disposiciones especial…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/C47274B4-614B-4244-A773-E190FE6AAFD0.pdf) | marriage and family, tier 2 |
+| 29 Oct 2025 | No Votado | ARENA (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República, por medio del ministro de Trabajo, en el sentido se apruebe “Disposiciones especial…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4836076A-792F-410D-8091-A92DD5B529D7.pdf) | marriage and family, tier 2 |
+| 10 Sep 2025 | SI | ARENA (at the vote) | [PIEZA 2A FS: Solicitud de la diputada Marcela Villatoro, en el sentido se emita pronunciamiento público, por conmemorarse el 10 de septiemb…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/A00CEFB6-952E-4F43-87EE-7B8DF3DF9DA1.pdf) | assisted dying, tier 2 |
+| 10 Sep 2025 | SI | ARENA (at the vote) | [PIEZA 2A DT: Solicitud de la diputada Marcela Villatoro, en el sentido se emita pronunciamiento público, por conmemorarse el 10 de septiemb…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5DB318B3-FE47-470A-A6F9-75ECE44C9787.pdf) | assisted dying, tier 2 |
+| 31 Jul 2025 | No Votado | ARENA (at the vote) | [PIEZA 3A DT REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/F2DCBAF1-B8B8-45D1-81E8-66BF6BFB59B0.pdf) | free speech and civil liberties, tier 2 |
+| 31 Jul 2025 | No Votado | ARENA (at the vote) | [PIEZA 3A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/02BB21CE-AFF1-452D-9E5A-D9C7D4527D7D.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

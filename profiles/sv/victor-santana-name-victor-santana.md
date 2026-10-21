@@ -1,20 +1,25 @@
 # VICTOR SANTANA
 
-El Salvador. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (1)
+## Votes on our ground (5)
 
-Recorded positions (1): “SI” 1.
-By area (every vote): free speech and civil liberties: “SI” 1.
+Recorded positions (5): “SI” 5.
+By area (every vote): free speech and civil liberties: “SI” 3; marriage and family: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) | free speech and civil liberties, tier 2 |
+| 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/C5084DFD-B12B-4C09-8ED5-57ACDE2647AA.pdf) | free speech and civil liberties, tier 2 |
+| 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República, por medio del ministro de Trabajo, en el sentido se apruebe “Disposiciones especial…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/C47274B4-614B-4244-A773-E190FE6AAFD0.pdf) | marriage and family, tier 2 |
+| 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/588A8590-690E-4F11-B127-94A1B077A54A.pdf) | free speech and civil liberties, tier 2 |
+| 29 Oct 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República, por medio del ministro de Trabajo, en el sentido se apruebe “Disposiciones especial…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4836076A-792F-410D-8091-A92DD5B529D7.pdf) | marriage and family, tier 2 |
 
 ## Notes
 

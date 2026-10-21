@@ -1,6 +1,6 @@
 # Herberth Antonio Sierra Rivera
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** NI; latest seen in the member list
 - **Constituency or region:** Ahuachapán
@@ -11,10 +11,11 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: NUEVAS IDEAS (first 9 May 2024, last 22 January 2025); NUEVAS IDEAS (first 23 July 2025, last 14 October 2026).
 
-## Votes on our ground (25)
+## Votes on our ground (32)
 
-Recorded positions (25): “SI” 25.
-By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 19; marriage and family: “SI” 2.
+Recorded positions (32): “SI” 31, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 23; marriage and family: “SI” 2, “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 31, against it 0.
 
 The latest 20:
 
@@ -41,7 +42,7 @@ The latest 20:
 | 23 Dec 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6C87D735-74B2-4E4B-B05E-37A6175DD8DE.pdf) | free speech and civil liberties, tier 2 |
 | 23 Dec 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/137FD4A8-5475-497F-B000-BC7907F2EB83.pdf) | free speech and civil liberties, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

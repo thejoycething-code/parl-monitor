@@ -1,6 +1,6 @@
 # José Serafín Orantes Rodríguez
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** PCN; latest seen in the member list
 - **Constituency or region:** Ahuachapán
@@ -11,10 +11,10 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 14 October 2026).
 
-## Votes on our ground (24)
+## Votes on our ground (35)
 
-Recorded positions (24): “SI” 24.
-By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 20; marriage and family: “SI” 2.
+Recorded positions (35): “SI” 34, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 26; religious freedom: “SI” 1; marriage and family: “SI” 3, “No Votado” 1.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 29 Jan 2026 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2075D82B-64B8-4078-914E-5A3C9EFA71E7.pdf) | free speech and civil liberties, tier 2 |
 | 23 Dec 2025 | SI | PCN (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6C87D735-74B2-4E4B-B05E-37A6175DD8DE.pdf) | free speech and civil liberties, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

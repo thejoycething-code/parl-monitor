@@ -1,6 +1,6 @@
 # Reinaldo Alcides Carballo Carballo
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** PDC; latest seen in the member list
 - **Constituency or region:** San Miguel
@@ -11,10 +11,10 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: PDC (first 9 May 2024, last 14 January 2025); PDC (first 23 July 2025, last 14 October 2026).
 
-## Votes on our ground (22)
+## Votes on our ground (31)
 
-Recorded positions (22): “SI” 20, “No Votado” 2.
-By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 2, “No Votado” 1; free speech and civil liberties: “SI” 17; marriage and family: “No Votado” 1.
+Recorded positions (31): “SI” 27, “No Votado” 4.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 2, “No Votado” 1; free speech and civil liberties: “SI” 21; religious freedom: “SI” 1; marriage and family: “No Votado” 3.
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 25 Nov 2025 | SI | PDC (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) | free speech and civil liberties, tier 2 |
 | 25 Nov 2025 | SI | PDC (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

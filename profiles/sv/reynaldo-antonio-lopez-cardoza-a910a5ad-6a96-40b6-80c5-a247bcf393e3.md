@@ -1,6 +1,6 @@
 # Reynaldo Antonio López Cardoza
 
-El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [El Salvador members](index.md).
+El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** PCN; latest seen in the member list
 - **Constituency or region:** Chalatenango
@@ -11,12 +11,12 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 - Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 7 October 2026).
 
-## Votes on our ground (18)
+## Votes on our ground (22)
 
-Recorded positions (18): “SI” 16, “No Votado” 2.
-By area (every vote): abortion: “SI” 1; sex-based rights: “No Votado” 2; free speech and civil liberties: “SI” 14; marriage and family: “SI” 1.
+Recorded positions (22): “SI” 19, “No Votado” 3.
+By area (every vote): abortion: “SI” 1; sex-based rights: “No Votado” 2; free speech and civil liberties: “SI” 17, “No Votado” 1; marriage and family: “SI” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,6 +38,10 @@ Every vote:
 | 25 Nov 2025 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) | free speech and civil liberties, tier 2 |
 | 25 Nov 2025 | No Votado | PCN (at the vote) | [PIEZA 4A FS: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0F208F3A-5A70-4554-B1AE-E8EDFC2D6E4E.pdf) | sex-based rights, tier 2 |
 | 18 Nov 2025 | SI | PCN (at the vote) | [COMISION DE HACIENDA Y ESPECIAL DEL PRESUPUESTO DICTAMEN #166 FAVORABLE: a la iniciativa del presidente de la República, por medio del mini…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/295278A9-2441-4428-BFCA-A4487BF6DDAE.pdf) | marriage and family, tier 2 |
+| 29 Oct 2025 | No Votado | PCN (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/C5084DFD-B12B-4C09-8ED5-57ACDE2647AA.pdf) | free speech and civil liberties, tier 2 |
+| 29 Oct 2025 | SI | PCN (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/588A8590-690E-4F11-B127-94A1B077A54A.pdf) | free speech and civil liberties, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
