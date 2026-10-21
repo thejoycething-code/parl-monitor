@@ -1,13 +1,13 @@
 # Ecuador: member profiles
 
-Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 179 with a record on our ground (a profile each); 4 vote(s) on our ground in the store.
-39 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
+Store read 21 October 2026. 845 member(s) listed (sitting, or with a record), 201 with a record on our ground (a profile each); 5 vote(s) on our ground in the store.
+53 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
 |---|---|---|---|---|---|---|
 | ABAD MOROCHO MERCEDES LUZMILA |  | Asamblea Nacional |  |  |  |  |
 | ABAD VELEZ RAUL |  | Asamblea Nacional |  |  |  |  |
-| ABADD VERDUGO JOEL EDUARDO |  | Asamblea Nacional |  |  |  |  |
+| ABAD VERDUGO JOEL EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | ABEDRABBO GARCÍA JORGE FARAH |  | Asamblea Nacional |  |  |  |  |
 | ABRIL ABRIL JAIME HERIBERTO |  | Asamblea Nacional |  |  |  |  |
 | ACACHO GONZALEZ PEPE LUIS |  | Asamblea Nacional |  |  |  |  |
@@ -16,7 +16,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | ACHI SIBRI AUDY MARCELO |  | Asamblea Nacional |  |  |  |  |
 | ACOSTA ESPINOZA ALBERTO JOSE |  | Asamblea Nacional |  |  |  |  |
 | ACOSTA JARAMILLO DIANA |  | Asamblea Nacional |  |  |  |  |
-| [Adrián Ernesto Castro Piedra](adrian-ernesto-castro-piedra-adrian-castro-ernesto-piedra.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Azuay | 4 |  |  |
+| [Adrián Ernesto Castro Piedra](adrian-ernesto-castro-piedra-adrian-castro-ernesto-piedra.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Azuay | 5 |  |  |
 | AGUALSACA GUAMAN JOSE CLEMENTE |  | Asamblea Nacional |  |  |  |  |
 | AGUILAR JIMÉNEZ SANTIAGO DAVID |  | Asamblea Nacional |  |  |  |  |
 | AGUILAR PLACIDO ARMANDO |  | Asamblea Nacional |  |  |  |  |
@@ -32,8 +32,8 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | ALCIVAR JAIME EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | ALCIVAR MERA FELIX ANDRES |  | Asamblea Nacional |  |  |  |  |
 | ALEAGA SANTOS RONNY XAVIER |  | Asamblea Nacional |  |  |  |  |
-| [Alejandro Lorenzo Vanegas Cortazar](alejandro-lorenzo-vanegas-cortazar-alejandro-cortazar-lorenzo-vanegas.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
-| [Alex Fabricio Toapanta Jami](alex-fabricio-toapanta-jami-alex-fabricio-jami-toapanta.md) | Pachakutik | Asamblea Nacional | Cotopaxi | 4 |  |  |
+| [Alejandro Lorenzo Vanegas Cortazar](alejandro-lorenzo-vanegas-cortazar-alejandro-cortazar-lorenzo-vanegas.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 5 |  |  |
+| [Alex Fabricio Toapanta Jami](alex-fabricio-toapanta-jami-alex-fabricio-jami-toapanta.md) | Pachakutik | Asamblea Nacional | Cotopaxi | 5 |  |  |
 | [Alex Steven Morán Galarza](alex-steven-moran-galarza-alex-galarza-moran-steven.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
 | ALMEIDA MORAN LUIS FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | ALTAFUYA LOOR LINDER MAXIMILIANO |  | Asamblea Nacional |  |  |  |  |
@@ -41,23 +41,23 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | ALVARADO CARRION ROSANA |  | Asamblea Nacional |  |  |  |  |
 | ALVARADO HUMBERTO |  | Asamblea Nacional |  |  |  |  |
 | ÁLVAREZ GRANDA JORGE HERMEL |  | Asamblea Nacional |  |  |  |  |
-| Amable Antonio Chica Valencia | Revolución Ciudadana | Asamblea Nacional | Esmeraldas |  |  |  |
+| [Amable Antonio Chica Valencia](amable-antonio-chica-valencia.md) | Revolución Ciudadana | Asamblea Nacional | Esmeraldas | 1 |  |  |
 | AMORES FLORES BETTY MERCEDES |  | Asamblea Nacional |  |  |  |  |
-| Ana Belén Terán Lamán | Partido Social Cristiano | Asamblea Nacional | Los Ríos |  |  |  |
-| [Ana Belén Yela Duarte](ana-belen-yela-duarte-ana-belen-duarte-yela.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
-| [Ana Cecilia Herrera Gómez](ana-cecilia-herrera-gomez-ana-cecilia-gomez-herrera.md) | Revolución Ciudadana | Asamblea Nacional | Cotopaxi | 4 |  |  |
-| Ana Cristina Guim Alfago | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas |  |  |  |
-| [Ana María Raffo Guevara](ana-maria-raffo-guevara-ana-guevara-maria-raffo.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 3 |  |  |
+| [Ana Belén Terán Lamán](ana-belen-teran-laman-ana-belen-laman-teran.md) | Partido Social Cristiano | Asamblea Nacional | Los Ríos | 1 |  |  |
+| [Ana Belén Yela Duarte](ana-belen-yela-duarte-ana-belen-duarte-yela.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 5 |  |  |
+| [Ana Cecilia Herrera Gómez](ana-cecilia-herrera-gomez-ana-cecilia-gomez-herrera.md) | Revolución Ciudadana | Asamblea Nacional | Cotopaxi | 5 |  |  |
+| [Ana Cristina Guim Alfago](ana-cristina-guim-alfago-alfago-ana-cristina-guim.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 1 |  |  |
+| [Ana María Raffo Guevara](ana-maria-raffo-guevara-ana-guevara-maria-raffo.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
 | ANDINO REINOSO MAURO EDMUNDO |  | Asamblea Nacional |  |  |  |  |
 | ANDINO ROBALINO ANGELICA MARIA |  | Asamblea Nacional |  |  |  |  |
 | ANDRADE MUÑOZ WILMA PIEDAD |  | Asamblea Nacional |  |  |  |  |
 | ANDRADE VARELA JUPITER GOZOSO DE LA CRUZ |  | Asamblea Nacional |  |  |  |  |
 | ANDRADE VITERI TRAJANO |  | Asamblea Nacional |  |  |  |  |
-| [Andres Felipe Castillo Maldonado](andres-felipe-castillo-maldonado-andres-castillo-felipe-maldonado.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 1 |  |  |
-| [Anelisse Josebeth Jaramillo Rodríguez](anelisse-josebeth-jaramillo-rodriguez-anelisse-jaramillo-josebeth-rodriguez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Loja | 4 |  |  |
-| [Annabella Emma Azín Arce](annabella-emma-azin-arce-annabella-arce-azin-emma.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 4 |  |  |
-| [Annie Christina Muñoz Aroca](annie-christina-munoz-aroca-annie-aroca-christina-munoz.md) |  | Asamblea Nacional | Nacional | 4 |  |  |
-| [Anthony Sebastian Becerra Contreras](anthony-sebastian-becerra-contreras-anthony-becerra-contreras-sebastian.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Azuay | 4 |  |  |
+| [Andres Felipe Castillo Maldonado](andres-felipe-castillo-maldonado-andres-castillo-felipe-maldonado.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 2 |  |  |
+| [Anelisse Josebeth Jaramillo Rodríguez](anelisse-josebeth-jaramillo-rodriguez-anelisse-jaramillo-josebeth-rodriguez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Loja | 5 |  |  |
+| [Annabella Emma Azín Arce](annabella-emma-azin-arce-annabella-arce-azin-emma.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 5 |  |  |
+| [Annie Christina Muñoz Aroca](annie-christina-munoz-aroca-annie-aroca-christina-munoz.md) |  | Asamblea Nacional | Nacional | 5 |  |  |
+| [Anthony Sebastian Becerra Contreras](anthony-sebastian-becerra-contreras-anthony-becerra-contreras-sebastian.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Azuay | 5 |  |  |
 | APARICIO ARCE RODRIGO CESAR |  | Asamblea Nacional |  |  |  |  |
 | AQUINO MERCHÁN MARÍA DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
 | ARAUJO NOBOA MARÍA FERNANDA |  | Asamblea Nacional |  |  |  |  |
@@ -89,8 +89,8 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | BERGMANN REYNA CARLOS ALBERTO |  | Asamblea Nacional |  |  |  |  |
 | BERNAL BERNAL ESTEBAN REMIGIO |  | Asamblea Nacional |  |  |  |  |
 | BERREZUETA CARRIÓN LEONARDO RENATO |  | Asamblea Nacional |  |  |  |  |
-| [Bertha Betsabé Vélez Vélez](bertha-betsabe-velez-velez.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 3 |  |  |
-| [Blasco Remigio Luna Arévalo](blasco-remigio-luna-arevalo-arevalo-blasco-luna-remigio.md) | Revolución Ciudadana | Asamblea Nacional | Cañar | 4 |  |  |
+| [Bertha Betsabé Vélez Vélez](bertha-betsabe-velez-velez.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 4 |  |  |
+| [Blasco Remigio Luna Arévalo](blasco-remigio-luna-arevalo-arevalo-blasco-luna-remigio.md) | Revolución Ciudadana | Asamblea Nacional | Cañar | 5 |  |  |
 | BOHORQUEZ BORBUA ELSA XIMENA |  | Asamblea Nacional |  |  |  |  |
 | BOHÓRQUEZ TAPIA MANUEL OSWAL |  | Asamblea Nacional |  |  |  |  |
 | BONILLA SALCEDO VIVIANA |  | Asamblea Nacional |  |  |  |  |
@@ -132,7 +132,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | CALVAS JORGE EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | CAMACHO DÁVILA JUAN CARLOS |  | Asamblea Nacional |  |  |  |  |
 | CAMBALA MONTECE CARLOS ALBERTO |  | Asamblea Nacional |  |  |  |  |
-| [Camila Anahi Cueva Toro](camila-anahi-cueva-toro-anahi-camila-cueva-toro.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Cotopaxi | 4 |  |  |
+| [Camila Anahi Cueva Toro](camila-anahi-cueva-toro-anahi-camila-cueva-toro.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Cotopaxi | 5 |  |  |
 | Camila León | Acción Democrática Nacional (ADN) | Asamblea Nacional | Azuay |  |  |  |
 | CAMPAIN BRAMBILLA RINA ASUNCIÓN |  | Asamblea Nacional |  |  |  |  |
 | CAMPOVERDE GONZÁLEZ RAÚL FREDDY BOLÍVAR |  | Asamblea Nacional |  |  |  |  |
@@ -141,11 +141,11 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | CANDELL SOTO JAIME ENRIQUE JIMMY |  | Asamblea Nacional |  |  |  |  |
 | CANDO DIONICIO |  | Asamblea Nacional |  |  |  |  |
 | CÁRDENAS ESPINOZA JUAN JORGE |  | Asamblea Nacional |  |  |  |  |
-| [Carlos Alberto Gavilánez Muñoz](carlos-alberto-gavilanez-munoz-alberto-carlos-gavilanez-munoz.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Los Ríos | 1 |  |  |
-| Carlos Alfredo Pulley Iturralde | Partido Social Cristiano | Asamblea Nacional | Santa Elena |  |  |  |
-| [Carlos Enrique Vargas Quijano](carlos-enrique-vargas-quijano-carlos-enrique-quijano-vargas.md) |  | Asamblea Nacional | Guayas | 2 |  |  |
-| [Carlos Miguel Cuesta Alvarez](carlos-miguel-cuesta-alvarez-alvarez-carlos-cuesta-miguel.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Santo Domingo de los Tsáchilas | 1 |  |  |
-| [Carlos Steve Villacrés Salazar](carlos-steve-villacres-salazar-carlos-salazar-steve-villacres.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Sucumbíos | 4 |  |  |
+| [Carlos Alberto Gavilánez Muñoz](carlos-alberto-gavilanez-munoz-alberto-carlos-gavilanez-munoz.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Los Ríos | 2 |  |  |
+| [Carlos Alfredo Pulley Iturralde](carlos-alfredo-pulley-iturralde-alfredo-carlos-iturralde-pulley.md) | Partido Social Cristiano | Asamblea Nacional | Santa Elena | 1 |  |  |
+| [Carlos Enrique Vargas Quijano](carlos-enrique-vargas-quijano-carlos-enrique-quijano-vargas.md) |  | Asamblea Nacional | Guayas | 3 |  |  |
+| [Carlos Miguel Cuesta Alvarez](carlos-miguel-cuesta-alvarez-alvarez-carlos-cuesta-miguel.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Santo Domingo de los Tsáchilas | 2 |  |  |
+| [Carlos Steve Villacrés Salazar](carlos-steve-villacres-salazar-carlos-salazar-steve-villacres.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Sucumbíos | 5 |  |  |
 | Carmen Tiupul Urquizo | Pachakutik | Asamblea Nacional | Chimborazo |  |  |  |
 | CARRASCO YEPEZ MARIA DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
 | CARRILLO BETTY |  | Asamblea Nacional |  |  |  |  |
@@ -154,7 +154,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | CARRIÓN MORENO CÉSAR ATAULFO |  | Asamblea Nacional |  |  |  |  |
 | CARVAJAL AGUIRRE MIGUEL ÁNGEL |  | Asamblea Nacional |  |  |  |  |
 | CASANOVA CEPEDA XAVIER IVAN |  | Asamblea Nacional |  |  |  |  |
-| [CASANOVA MONTESINO LIZARDO MANUEL](casanova-montesino-lizardo-manuel-casanova-lizardo-manuel-montesino.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [CASANOVA MONTESINO LIZARDO MANUEL](casanova-montesino-lizardo-manuel-casanova-lizardo-manuel-montesino.md) |  | Asamblea Nacional |  | 5 |  |  |
 | CASSINELLI CALI JUAN CARLOS |  | Asamblea Nacional |  |  |  |  |
 | CASTANIER JARAMILLO XAVIER HOMERO |  | Asamblea Nacional |  |  |  |  |
 | CASTILLO CAMPOVERDE ALEXANDRA ANDREA |  | Asamblea Nacional |  |  |  |  |
@@ -164,12 +164,12 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | CEDEÑO BARBERAN RAMON VICENTE |  | Asamblea Nacional |  |  |  |  |
 | CEDEÑO ZAMBRANO JOHANNA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
 | CELI SANTOS GUILLERMO ALEJANDRO |  | Asamblea Nacional |  |  |  |  |
-| [CELLERI GÓMEZ SAMUEL ELIAS](celleri-gomez-samuel-elias-celleri-elias-gomez-samuel.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [CELLERI GÓMEZ SAMUEL ELIAS](celleri-gomez-samuel-elias-celleri-elias-gomez-samuel.md) |  | Asamblea Nacional |  | 3 |  |  |
 | CERDA CERDA ROSA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
 | CERDA MIRANDA GABRIELA PAMELA |  | Asamblea Nacional |  |  |  |  |
 | CERDA TAPUY ROBERTO CARLOS |  | Asamblea Nacional |  |  |  |  |
 | CERVANTES VILLALBA LUIS PATRICIO |  | Asamblea Nacional |  |  |  |  |
-| [César Gustavo Palacios Alejandro](cesar-gustavo-palacios-alejandro-alejandro-cesar-gustavo-palacios.md) | Revolución Ciudadana | Asamblea Nacional | Santa Elena | 4 |  |  |
+| [César Gustavo Palacios Alejandro](cesar-gustavo-palacios-alejandro-alejandro-cesar-gustavo-palacios.md) | Revolución Ciudadana | Asamblea Nacional | Santa Elena | 5 |  |  |
 | [CEVALLOS MACÍAS FRANCISCO ANDRÉS](cevallos-macias-francisco-andres-andres-cevallos-francisco-macias.md) |  | Asamblea Nacional |  | 4 |  |  |
 | CEVALLOS PEÑA OMAR VICENTE |  | Asamblea Nacional |  |  |  |  |
 | CHACON PADILLA SERGIO ENRIQUE |  | Asamblea Nacional |  |  |  |  |
@@ -185,7 +185,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | CHICAIZA TOAPANTA WILSON ALFONSO |  | Asamblea Nacional |  |  |  |  |
 | CHIMBO CHIMBO SEGUNDO JOSÉ |  | Asamblea Nacional |  |  |  |  |
 | CHIRIBOGA HIGH GUIDO ALBERTO |  | Asamblea Nacional |  |  |  |  |
-| [Christian Alberto Hernández Yunda](christian-alberto-hernandez-yunda-alberto-christian-hernandez-yunda.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
+| [Christian Alberto Hernández Yunda](christian-alberto-hernandez-yunda-alberto-christian-hernandez-yunda.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
 | [Christopher Manuel Jaramillo Gómez](christopher-manuel-jaramillo-gomez-christopher-gomez-jaramillo-manuel.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Santo Domingo de los Tsáchilas | 4 |  |  |
 | CHUJI GUALINGA MONICA PATRICIA |  | Asamblea Nacional |  |  |  |  |
 | CHUMPI JUA JOSÉ CELESTINO |  | Asamblea Nacional |  |  |  |  |
@@ -196,7 +196,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | COKA BASTIDAS DENISE MARIA |  | Asamblea Nacional |  |  |  |  |
 | COLAMARCO VERA PINUCCIA MAGALY |  | Asamblea Nacional |  |  |  |  |
 | COLLAGUAZO PILCO RODRIGO |  | Asamblea Nacional |  |  |  |  |
-| [Comps Pascacio Córdova Díaz](comps-pascacio-cordova-diaz-comps-cordova-diaz-pascacio.md) | Revolución Ciudadana | Asamblea Nacional | Sucumbíos | 3 |  |  |
+| [Comps Pascacio Córdova Díaz](comps-pascacio-cordova-diaz-comps-cordova-diaz-pascacio.md) | Revolución Ciudadana | Asamblea Nacional | Sucumbíos | 4 |  |  |
 | CONSTANTE NIETO MARIANA DE LAS MERCEDES |  | Asamblea Nacional |  |  |  |  |
 | CORDERO CUESTA ANA BELÉN |  | Asamblea Nacional |  |  |  |  |
 | CORDERO CUEVA JUAN FERNANDO |  | Asamblea Nacional |  |  |  |  |
@@ -205,7 +205,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | CORRAL ALAVA RAISA IRINA |  | Asamblea Nacional |  |  |  |  |
 | CORREA DELGADO PIERINA SARA MERCEDES |  | Asamblea Nacional |  |  |  |  |
 | CORREA PADRON ROMMEL SANTIAGO |  | Asamblea Nacional |  |  |  |  |
-| [Cristian Andrés Benavides Fuentes](cristian-andres-benavides-fuentes-andres-benavides-cristian-fuentes.md) |  | Asamblea Nacional | Carchi | 4 |  |  |
+| [Cristian Andrés Benavides Fuentes](cristian-andres-benavides-fuentes-andres-benavides-cristian-fuentes.md) |  | Asamblea Nacional | Carchi | 5 |  |  |
 | CRUZ ANDRADE HUGO BENJAMÍN |  | Asamblea Nacional |  |  |  |  |
 | CRUZ PLAZA YEYO WASHINGTON |  | Asamblea Nacional |  |  |  |  |
 | CRUZ PROAÑO LUDOVICO ISRAEL |  | Asamblea Nacional |  |  |  |  |
@@ -230,24 +230,24 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | DE LUCA URTA MARIA JOSE |  | Asamblea Nacional |  |  |  |  |
 | DELGADO CHALA AGUSTIN JAVIER |  | Asamblea Nacional |  |  |  |  |
 | DIAB AGUILAR MARÍA SOLEDAD |  | Asamblea Nacional |  |  |  |  |
-| [Diana Angélica Jácome Silva](diana-angelica-jacome-silva-angelica-diana-jacome-silva.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 4 |  |  |
-| [Diana Patricia Blacio Carrión](diana-patricia-blacio-carrion-blacio-carrion-diana-patricia.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 4 |  |  |
+| [Diana Angélica Jácome Silva](diana-angelica-jacome-silva-angelica-diana-jacome-silva.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 5 |  |  |
+| [Diana Patricia Blacio Carrión](diana-patricia-blacio-carrion-blacio-carrion-diana-patricia.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 5 |  |  |
 | DIAZ ASQUE JOSEPH SANTIAGO |  | Asamblea Nacional |  |  |  |  |
 | DIAZ COKA MARIA GABRIELA |  | Asamblea Nacional |  |  |  |  |
-| [Diego Enrique Salas Barriga](diego-enrique-salas-barriga-barriga-diego-enrique-salas.md) | Revolución Ciudadana | Asamblea Nacional | El Oro | 4 |  |  |
+| [Diego Enrique Salas Barriga](diego-enrique-salas-barriga-barriga-diego-enrique-salas.md) | Revolución Ciudadana | Asamblea Nacional | El Oro | 5 |  |  |
 | [Diego Martín Franco Hanze](diego-martin-franco-hanze-diego-franco-hanze-martin.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 4 |  |  |
 | DIMINICH SOUSA ELENA MERCEDES |  | Asamblea Nacional |  |  |  |  |
-| [Dina Maribel Farinango Quilumbaquin](dina-maribel-farinango-quilumbaquin-dina-farinango-maribel-quilumbaquin.md) | Pachakutik | Asamblea Nacional | Pichincha | 4 |  |  |
-| [Doménica Carolina Escobar Galarza](domenica-carolina-escobar-galarza-carolina-domenica-escobar-galarza.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua | 4 |  |  |
-| [Dominique Elian Serrano Molina](dominique-elian-serrano-molina-dominique-elian-molina-serrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
+| [Dina Maribel Farinango Quilumbaquin](dina-maribel-farinango-quilumbaquin-dina-farinango-maribel-quilumbaquin.md) | Pachakutik | Asamblea Nacional | Pichincha | 5 |  |  |
+| [Doménica Carolina Escobar Galarza](domenica-carolina-escobar-galarza-carolina-domenica-escobar-galarza.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua | 5 |  |  |
+| [Dominique Elian Serrano Molina](dominique-elian-serrano-molina-dominique-elian-molina-serrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
 | DONOSO CHIRIBOGA PATRICIO |  | Asamblea Nacional |  |  |  |  |
 | DOUMET CHEDRAUI MICHEL ANDRÉS |  | Asamblea Nacional |  |  |  |  |
 | DUCHI GUAMÁN MARÍA ENCARNACIÓN |  | Asamblea Nacional |  |  |  |  |
-| [Eckenner Reader Recalde Álava](eckenner-reader-recalde-alava-alava-eckenner-reader-recalde.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
-| [Edmundo Jorge Cerda Tapuy](edmundo-jorge-cerda-tapuy-cerda-edmundo-jorge-tapuy.md) | Pachakutik | Asamblea Nacional | Napo | 4 |  |  |
-| [Edwin Estuardo Jarrín Rivadeneira](edwin-estuardo-jarrin-rivadeneira.md) |  | Asamblea Nacional | Morona Santiago | 1 |  |  |
-| [Eliana Katherine Correa González](eliana-katherine-correa-gonzalez-correa-eliana-gonzalez-katherine.md) | Revolución Ciudadana | Asamblea Nacional | América Latina El Caribe y África | 4 |  |  |
-| [Elizabeth Juliette Vega Segura](elizabeth-juliette-vega-segura-elizabeth-juliette-segura-vega.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
+| [Eckenner Reader Recalde Álava](eckenner-reader-recalde-alava-alava-eckenner-reader-recalde.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
+| [Edmundo Jorge Cerda Tapuy](edmundo-jorge-cerda-tapuy-cerda-edmundo-jorge-tapuy.md) | Pachakutik | Asamblea Nacional | Napo | 5 |  |  |
+| [Edwin Estuardo Jarrín Rivadeneira](edwin-estuardo-jarrin-rivadeneira.md) |  | Asamblea Nacional | Morona Santiago | 2 |  |  |
+| [Eliana Katherine Correa González](eliana-katherine-correa-gonzalez-correa-eliana-gonzalez-katherine.md) | Revolución Ciudadana | Asamblea Nacional | América Latina El Caribe y África | 5 |  |  |
+| [Elizabeth Juliette Vega Segura](elizabeth-juliette-vega-segura-elizabeth-juliette-segura-vega.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
 | ENCALADA ZAMORA MAX EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | ENRRÍQUEZ JAYA ISABEL MARÍA |  | Asamblea Nacional |  |  |  |  |
 | ERBS ESTUPIÑÁN MARÍA MERCEDES |  | Asamblea Nacional |  |  |  |  |
@@ -258,7 +258,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | ESPINOSA ANDRADE AUGUSTO XAVIER |  | Asamblea Nacional |  |  |  |  |
 | ESTACIO VALENCIA SINDULFO BALERIO |  | Asamblea Nacional |  |  |  |  |
 | Esteban Torres Cobo | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
-| Estefanía Elizabeth López Pico | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua |  |  |  |
+| [Estefanía Elizabeth López Pico](estefania-elizabeth-lopez-pico-elizabeth-estefania-lopez-pico.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua | 1 |  |  |
 | ESTEVEZ MONCAYO RAFAEL ESTEVEZ |  | Asamblea Nacional |  |  |  |  |
 | [ESTRADA MEDRANDA JAIME DAVID](estrada-medranda-jaime-david-david-estrada-jaime-medranda.md) |  | Asamblea Nacional |  | 3 |  |  |
 | ESTRADA VIZUETE KATHERINE VANESSA |  | Asamblea Nacional |  |  |  |  |
@@ -270,12 +270,12 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | FALQUEZ BATALLAS PEDRO CARLOS |  | Asamblea Nacional |  |  |  |  |
 | FARFAN APONTE RICHARD WILSON |  | Asamblea Nacional |  |  |  |  |
 | [Ferdinan Arturo Álvarez Zambrano](ferdinan-arturo-alvarez-zambrano-alvarez-arturo-ferdinan-zambrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
-| [Fernanda Mabel Méndez Rojas](fernanda-mabel-mendez-rojas.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 4 |  |  |
+| [Fernanda Mabel Méndez Rojas](fernanda-mabel-mendez-rojas.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 5 |  |  |
 | FERNANDEZ DOUMET SCHEZNARDA SEIRINA |  | Asamblea Nacional |  |  |  |  |
 | FERNANDEZ ESCOBAR JUAN ERNESTO |  | Asamblea Nacional |  |  |  |  |
 | FERNÁNDEZ ROSALES FAUSTO ARMANDO |  | Asamblea Nacional |  |  |  |  |
-| [Fernando de la Torre de la Torre](fernando-de-la-torre-de-la-torre-de-de-fernando-la-la-torre-torre.md) | Revolución Ciudadana | Asamblea Nacional | Imbabura | 4 |  |  |
-| [Fernando Enrique Cedeño Rivadeneira](fernando-enrique-cedeno-rivadeneira-cedeno-enrique-fernando-rivadeneira.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 4 |  |  |
+| [Fernando de la Torre de la Torre](fernando-de-la-torre-de-la-torre-de-de-fernando-la-la-torre-torre.md) | Revolución Ciudadana | Asamblea Nacional | Imbabura | 5 |  |  |
+| [Fernando Enrique Cedeño Rivadeneira](fernando-enrique-cedeno-rivadeneira-cedeno-enrique-fernando-rivadeneira.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 5 |  |  |
 | FIERRO OVIEDO PACO |  | Asamblea Nacional |  |  |  |  |
 | FLOR GIL BRENDA AZUCENA |  | Asamblea Nacional |  |  |  |  |
 | FLORES ARROYO JUAN FERNANDO |  | Asamblea Nacional |  |  |  |  |
@@ -283,10 +283,10 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | FLORES VÁSQUEZ FERNANDO PATRICIO |  | Asamblea Nacional |  |  |  |  |
 | FRANCO CORREA IGNACIO FULTON ALBERTO |  | Asamblea Nacional |  |  |  |  |
 | FRANCO MALDONADO NECKER |  | Asamblea Nacional |  |  |  |  |
-| [Franklin Omar Samaniego Maigua](franklin-omar-samaniego-maigua-franklin-maigua-omar-samaniego.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 3 |  |  |
+| [Franklin Omar Samaniego Maigua](franklin-omar-samaniego-maigua-franklin-maigua-omar-samaniego.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
 | FREIRE VERGARA VANESSA LORENA |  | Asamblea Nacional |  |  |  |  |
 | FRIAS BORJA EDWIN RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| [FRITSCHI NARANJO SADE RASHEL](fritschi-naranjo-sade-rashel-fritschi-naranjo-rashel-sade.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [FRITSCHI NARANJO SADE RASHEL](fritschi-naranjo-sade-rashel-fritschi-naranjo-rashel-sade.md) |  | Asamblea Nacional |  | 3 |  |  |
 | GAGLIARDO LOOR GASTON |  | Asamblea Nacional |  |  |  |  |
 | GALARZA AÑAZCO ANA MERCEDES |  | Asamblea Nacional |  |  |  |  |
 | GALVAN GRACIA MARIA ESPERANZA |  | Asamblea Nacional |  |  |  |  |
@@ -294,16 +294,16 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | GARCIA GALLEGOS KLEVER HERNAN |  | Asamblea Nacional |  |  |  |  |
 | GARCÍA MEJÍA ADRIANA DENISSE |  | Asamblea Nacional |  |  |  |  |
 | GARCÍA POZO DIEGO OSWALDO |  | Asamblea Nacional |  |  |  |  |
-| [GARCÍA VELÁSQUEZ LUIGI EDU](garcia-velasquez-luigi-edu-edu-garcia-luigi-velasquez.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [GARCÍA VELÁSQUEZ LUIGI EDU](garcia-velasquez-luigi-edu-edu-garcia-luigi-velasquez.md) |  | Asamblea Nacional |  | 3 |  |  |
 | GARZÓN MONTEROS GISSELA SIOMARA |  | Asamblea Nacional |  |  |  |  |
 | GARZÓN RICAURTE WILLIAM ANTONIO |  | Asamblea Nacional |  |  |  |  |
 | GAVILÁNEZ CAMACHO FAFO HOLGUÍN |  | Asamblea Nacional |  |  |  |  |
-| [Gema Karolina Dueñas Palma](gema-karolina-duenas-palma-duenas-gema-karolina-palma.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Esmeraldas | 4 |  |  |
+| [Gema Karolina Dueñas Palma](gema-karolina-duenas-palma-duenas-gema-karolina-palma.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Esmeraldas | 5 |  |  |
 | GENDE CALAZACÓN ANGEL MESÍAS |  | Asamblea Nacional |  |  |  |  |
 | GENDE CÓRDOVA AMY YAJANUA |  | Asamblea Nacional |  |  |  |  |
 | [GEORGE TENORIO FRICSON VINICIO](george-tenorio-fricson-vinicio-fricson-george-tenorio-vinicio.md) |  | Asamblea Nacional |  | 4 |  |  |
-| [Gerardo Eugenio Machado Clavijo](gerardo-eugenio-machado-clavijo-clavijo-eugenio-gerardo-machado.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 3 |  |  |
-| [Glenda Vanessa Imaicela Camacho](glenda-vanessa-imaicela-camacho-camacho-glenda-imaicela-vanessa.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro | 1 |  |  |
+| [Gerardo Eugenio Machado Clavijo](gerardo-eugenio-machado-clavijo-clavijo-eugenio-gerardo-machado.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 4 |  |  |
+| [Glenda Vanessa Imaicela Camacho](glenda-vanessa-imaicela-camacho-camacho-glenda-imaicela-vanessa.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro | 2 |  |  |
 | GODOY ANDRADE GINA JAKELINE |  | Asamblea Nacional |  |  |  |  |
 | GÓMEZ ALCÍVAR ROBERTO ANDRÉS |  | Asamblea Nacional |  |  |  |  |
 | GOMEZ GOMEZ HECTOR HONORATO |  | Asamblea Nacional |  |  |  |  |
@@ -314,9 +314,9 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | GONZALEZ MAYORGA FERNANDO AURELIO |  | Asamblea Nacional |  |  |  |  |
 | GONZALEZ ROSADO DALIA SUSANA |  | Asamblea Nacional |  |  |  |  |
 | GONZALEZ SERRANO MIRYAM CATARINA |  | Asamblea Nacional |  |  |  |  |
-| Grace Alexandra Suarez Morales | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
+| [Grace Alexandra Suarez Morales](grace-alexandra-suarez-morales-alexandra-grace-morales-suarez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional | 1 |  |  |
 | GRACIA GAMEZ CESAR WASHINGTON |  | Asamblea Nacional |  |  |  |  |
-| [Graciela Janeth Ramírez Chalán](graciela-janeth-ramirez-chalan-chalan-graciela-janeth-ramirez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Europa - Asia y Oceanía | 4 |  |  |
+| [Graciela Janeth Ramírez Chalán](graciela-janeth-ramirez-chalan-chalan-graciela-janeth-ramirez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Europa - Asia y Oceanía | 5 |  |  |
 | GREFA AVILES CESAR NEPTALI |  | Asamblea Nacional |  |  |  |  |
 | GUALAN JAPA MILTON RODRIGO |  | Asamblea Nacional |  |  |  |  |
 | GUAMAN CASTRO ALEX FRANCISCO |  | Asamblea Nacional |  |  |  |  |
@@ -334,17 +334,17 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | GUILLEN ZAMBRANO RICHARD TIRONE |  | Asamblea Nacional |  |  |  |  |
 | [Guillermo Vicente Baez Mera](guillermo-vicente-baez-mera-baez-guillermo-mera-vicente.md) | Revolución Ciudadana | Asamblea Nacional | Orellana | 4 |  |  |
 | [GUSCHMER TAMARIZ MARCELO ANDRÉS](guschmer-tamariz-marcelo-andres-andres-guschmer-marcelo-tamariz.md) |  | Asamblea Nacional |  | 3 |  |  |
-| [Gustavo Enrique Mateus Acosta](gustavo-enrique-mateus-acosta-acosta-enrique-gustavo-mateus.md) | Revolución Ciudadana | Asamblea Nacional | Europa - Asia y Oceanía | 4 |  |  |
+| [Gustavo Enrique Mateus Acosta](gustavo-enrique-mateus-acosta-acosta-enrique-gustavo-mateus.md) | Revolución Ciudadana | Asamblea Nacional | Europa - Asia y Oceanía | 5 |  |  |
 | GUTIERREZ BORBUA FAUSTO GILMAR |  | Asamblea Nacional |  |  |  |  |
 | GUTIÉRREZ BORBÚA LUCIO EDWIN |  | Asamblea Nacional |  |  |  |  |
-| [GUZMÁN CRUZ JUAN KLEINER](guzman-cruz-juan-kleiner-cruz-guzman-juan-kleiner.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [GUZMÁN CRUZ JUAN KLEINER](guzman-cruz-juan-kleiner-cruz-guzman-juan-kleiner.md) |  | Asamblea Nacional |  | 5 |  |  |
 | GUZMAN OCHOA LILIANA MAURA |  | Asamblea Nacional |  |  |  |  |
 | GUZMAN SEGOVIA JOSE FRANCISCO |  | Asamblea Nacional |  |  |  |  |
 | HAGO CELI FRANCISCO WAIKING |  | Asamblea Nacional |  |  |  |  |
-| [Héctor Eduardo Rodríguez Chávez](hector-eduardo-rodriguez-chavez-chavez-eduardo-hector-rodriguez.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
-| [Héctor Guillermo Valladarez González](hector-guillermo-valladarez-gonzalez-gonzalez-guillermo-hector-valladarez.md) | Revolución Ciudadana | Asamblea Nacional | Zamora Chinchipe | 4 |  |  |
+| [Héctor Eduardo Rodríguez Chávez](hector-eduardo-rodriguez-chavez-chavez-eduardo-hector-rodriguez.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
+| [Héctor Guillermo Valladarez González](hector-guillermo-valladarez-gonzalez-gonzalez-guillermo-hector-valladarez.md) | Revolución Ciudadana | Asamblea Nacional | Zamora Chinchipe | 5 |  |  |
 | HENRÍQUEZ JAIME PATRICIA IVONNE |  | Asamblea Nacional |  |  |  |  |
-| [Henry Saúl Bósquez Villena](henry-saul-bosquez-villena-bosquez-henry-saul-villena.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Bolívar | 4 |  |  |
+| [Henry Saúl Bósquez Villena](henry-saul-bosquez-villena-bosquez-henry-saul-villena.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Bolívar | 5 |  |  |
 | [Hermel Andres Campos Tobar](hermel-andres-campos-tobar-andres-campos-hermel-tobar.md) | Revolución Ciudadana | Asamblea Nacional | Santo Domingo de los Tsáchilas | 3 |  |  |
 | HERMIDA TANIA |  | Asamblea Nacional |  |  |  |  |
 | [Hernán Patricio Zapata Rojas](hernan-patricio-zapata-rojas-hernan-patricio-rojas-zapata.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 2 |  |  |
@@ -355,48 +355,48 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | HOLGUÍN NARANJO MARCELA PRISCILA |  | Asamblea Nacional |  |  |  |  |
 | HURTADO AGUIRRE JAIME LENIN |  | Asamblea Nacional |  |  |  |  |
 | HURTADO ANGULO IVAN JACINTO |  | Asamblea Nacional |  |  |  |  |
-| [Inés Margarita Alarcón Bueno](ines-margarita-alarcon-bueno-alarcon-bueno-ines-margarita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 3 |  |  |
+| [Inés Margarita Alarcón Bueno](ines-margarita-alarcon-bueno-alarcon-bueno-ines-margarita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
 | INTRIAGO ALCÍVAR JAMINTON ENRIQUE |  | Asamblea Nacional |  |  |  |  |
-| [Isaac Vladimir Solano Calle](isaac-vladimir-solano-calle-calle-isaac-solano-vladimir.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
+| [Isaac Vladimir Solano Calle](isaac-vladimir-solano-calle-calle-isaac-solano-vladimir.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
 | ISSA WAGNER NICOLAS JOSE |  | Asamblea Nacional |  |  |  |  |
 | JACHERO ROBALINO WASHINGTON ELÍAS |  | Asamblea Nacional |  |  |  |  |
-| [Jahiren Elizabeth Noriega Donoso](jahiren-elizabeth-noriega-donoso-donoso-elizabeth-jahiren-noriega.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 3 |  |  |
-| [Janeth Paola Cabezas Castillo](janeth-paola-cabezas-castillo-cabezas-castillo-janeth-paola.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 4 |  |  |
-| [Janina Jadira Rizzo Alvear](janina-jadira-rizzo-alvear-alvear-jadira-janina-rizzo.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
+| [Jahiren Elizabeth Noriega Donoso](jahiren-elizabeth-noriega-donoso-donoso-elizabeth-jahiren-noriega.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
+| [Janeth Paola Cabezas Castillo](janeth-paola-cabezas-castillo-cabezas-castillo-janeth-paola.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 5 |  |  |
+| [Janina Jadira Rizzo Alvear](janina-jadira-rizzo-alvear-alvear-jadira-janina-rizzo.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
 | JARAMILLO ESCOBAR EMILIA MARUJA |  | Asamblea Nacional |  |  |  |  |
 | JARAMILLO GÓMEZ CESAR ALEJANDRO |  | Asamblea Nacional |  |  |  |  |
 | JARAMILLO RODRIGUEZ VICTOR HUGO |  | Asamblea Nacional |  |  |  |  |
 | JARRÍN TERÁN FAUSTO ALEJANDRO |  | Asamblea Nacional |  |  |  |  |
 | JATIVA REYES MARIO FRANCISCO |  | Asamblea Nacional |  |  |  |  |
-| Jennifer Noelia Guillen Rodriguez | Acción Democrática Nacional (ADN) | Asamblea Nacional | Carchi |  |  |  |
+| [Jennifer Noelia Guillen Rodriguez](jennifer-noelia-guillen-rodriguez-guillen-jennifer-noelia-rodriguez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Carchi | 1 |  |  |
 | JEREZ PILLA BETTY MARICELA |  | Asamblea Nacional |  |  |  |  |
-| [Jesús David Arias Montalvo](jesus-david-arias-montalvo-arias-david-jesus-montalvo.md) |  | Asamblea Nacional | Galápagos | 4 |  |  |
-| [Jhajaira Estefania Urresta Guzman](jhajaira-estefania-urresta-guzman-estefania-guzman-jhajaira-urresta.md) |  | Asamblea Nacional | Pichincha | 4 |  |  |
+| [Jesús David Arias Montalvo](jesus-david-arias-montalvo-arias-david-jesus-montalvo.md) |  | Asamblea Nacional | Galápagos | 5 |  |  |
+| [Jhajaira Estefania Urresta Guzman](jhajaira-estefania-urresta-guzman-estefania-guzman-jhajaira-urresta.md) |  | Asamblea Nacional | Pichincha | 5 |  |  |
 | JIJON BUENDIA ITALIA LUISA |  | Asamblea Nacional |  |  |  |  |
 | JIMENEZ CABRERA JOSE CLEVER |  | Asamblea Nacional |  |  |  |  |
 | JIMÉNEZ SÁNCHEZ FRANCISCO EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | JIMÉNEZ TORRES BELLA DANIELA |  | Asamblea Nacional |  |  |  |  |
 | JIMÉNEZ VÁSQUEZ MARÍA FERNANDA |  | Asamblea Nacional |  |  |  |  |
-| Jimmy Carlos Erazo Andi | Acción Democrática Nacional (ADN) | Asamblea Nacional | Napo |  |  |  |
+| [Jimmy Carlos Erazo Andi](jimmy-carlos-erazo-andi-andi-carlos-erazo-jimmy.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Napo | 1 |  |  |
 | Jimmy Roberto Blacio Ochoa | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
-| [John Edison Polanco Lara](john-edison-polanco-lara-edison-john-lara-polanco.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Esmeraldas | 4 |  |  |
-| [Johnny Alfredo Lavayen Tamayo](johnny-alfredo-lavayen-tamayo-alfredo-johnny-lavayen-tamayo.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | EEUU - Canadá | 4 |  |  |
-| [Jorge Enrique Chamba Cabanilla](jorge-enrique-chamba-cabanilla-cabanilla-chamba-enrique-jorge.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
-| [Jorge Fabricio Tamayo Triviño](jorge-fabricio-tamayo-trivino-fabricio-jorge-tamayo-trivino.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Santa Elena | 2 |  |  |
-| [Jorge Luis Guevara Benavidez](jorge-luis-guevara-benavidez-benavidez-guevara-jorge-luis.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Loja | 4 |  |  |
+| [John Edison Polanco Lara](john-edison-polanco-lara-edison-john-lara-polanco.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Esmeraldas | 5 |  |  |
+| [Johnny Alfredo Lavayen Tamayo](johnny-alfredo-lavayen-tamayo-alfredo-johnny-lavayen-tamayo.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | EEUU - Canadá | 5 |  |  |
+| [Jorge Enrique Chamba Cabanilla](jorge-enrique-chamba-cabanilla-cabanilla-chamba-enrique-jorge.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
+| [Jorge Fabricio Tamayo Triviño](jorge-fabricio-tamayo-trivino-fabricio-jorge-tamayo-trivino.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Santa Elena | 3 |  |  |
+| [Jorge Luis Guevara Benavidez](jorge-luis-guevara-benavidez-benavidez-guevara-jorge-luis.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Loja | 5 |  |  |
 | [José Fernando Nantipia Chumpi](jose-fernando-nantipia-chumpi-chumpi-fernando-jose-nantipia.md) | Pachakutik | Asamblea Nacional | Morona Santiago | 3 |  |  |
-| [José Luis Nango Cuji](jose-luis-nango-cuji-cuji-jose-luis-nango.md) | Pachakutik | Asamblea Nacional | Pastaza | 3 |  |  |
+| [José Luis Nango Cuji](jose-luis-nango-cuji-cuji-jose-luis-nango.md) | Pachakutik | Asamblea Nacional | Pastaza | 4 |  |  |
 | José Vallejo | Revolución Ciudadana | Asamblea Nacional | Carchi |  |  |  |
-| [Josefina Germania Romero Ponguillo](josefina-germania-romero-ponguillo-germania-josefina-ponguillo-romero.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
+| [Josefina Germania Romero Ponguillo](josefina-germania-romero-ponguillo-germania-josefina-ponguillo-romero.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 5 |  |  |
 | [Juan Andrés González Alvear](juan-andres-gonzalez-alvear-alvear-andres-gonzalez-juan.md) | Revolución Ciudadana | Asamblea Nacional | Loja | 4 |  |  |
 | Juan Guzmán Cruz | Revolución Ciudadana | Asamblea Nacional | Orellana |  |  |  |
-| [Juan Marco Gonzaga Salazar](juan-marco-gonzaga-salazar-gonzaga-juan-marco-salazar.md) |  | Asamblea Nacional | Sucumbíos | 4 |  |  |
-| [Juan Pablo Molina Saldaña](juan-pablo-molina-saldana-juan-molina-pablo-saldana.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 3 |  |  |
+| [Juan Marco Gonzaga Salazar](juan-marco-gonzaga-salazar-gonzaga-juan-marco-salazar.md) |  | Asamblea Nacional | Sucumbíos | 5 |  |  |
+| [Juan Pablo Molina Saldaña](juan-pablo-molina-saldana-juan-molina-pablo-saldana.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
 | JUEZ JUEZ OMAR JUSEPH |  | Asamblea Nacional |  |  |  |  |
-| [Julio Vicente Patricio Xavier Lasso Mendoza](julio-vicente-patricio-xavier-lasso-mendoza-julio-lasso-mendoza-patricio-vicente-xav.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 4 |  |  |
+| [Julio Vicente Patricio Xavier Lasso Mendoza](julio-vicente-patricio-xavier-lasso-mendoza-julio-lasso-mendoza-patricio-vicente-xav.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 5 |  |  |
 | JURADO BEDRAN XAVIER ANDRÉS |  | Asamblea Nacional |  |  |  |  |
-| [Katherine Alexandra Pacheco Machuca](katherine-alexandra-pacheco-machuca-alexandra-katherine-machuca-pacheco.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro | 3 |  |  |
-| [Keevin Fernando Gallardo Ruiz](keevin-fernando-gallardo-ruiz-fernando-gallardo-keevin-ruiz.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Chimborazo | 4 |  |  |
+| [Katherine Alexandra Pacheco Machuca](katherine-alexandra-pacheco-machuca-alexandra-katherine-machuca-pacheco.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro | 4 |  |  |
+| [Keevin Fernando Gallardo Ruiz](keevin-fernando-gallardo-ruiz-fernando-gallardo-keevin-ruiz.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Chimborazo | 5 |  |  |
 | KON CEDEÑO SYLVIA SOPHIA |  | Asamblea Nacional |  |  |  |  |
 | KRONFLE GOMEZ MARIA CRISTINA |  | Asamblea Nacional |  |  |  |  |
 | KRONFLE KOZHAYA HENRY FABIÁN |  | Asamblea Nacional |  |  |  |  |
@@ -410,11 +410,11 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | LARRIVA ALVARADO OSCAR OSWALDO |  | Asamblea Nacional |  |  |  |  |
 | LEDESMA ZAMORA DARWIN GERMAN |  | Asamblea Nacional |  |  |  |  |
 | LEDESMA ZAMORA OSCAR ALFONSO |  | Asamblea Nacional |  |  |  |  |
-| [Ledy Andrea Zuñiga Rocha](ledy-andrea-zuniga-rocha-andrea-ledy-rocha-zuniga.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
-| [Lenin Daniel Barreto Zambrano](lenin-daniel-barreto-zambrano-barreto-daniel-lenin-zambrano.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 2 |  |  |
-| [LEÓN CUEVA CAMILA](leon-cueva-camila-camila-cueva-leon.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [Ledy Andrea Zuñiga Rocha](ledy-andrea-zuniga-rocha-andrea-ledy-rocha-zuniga.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
+| [Lenin Daniel Barreto Zambrano](lenin-daniel-barreto-zambrano-barreto-daniel-lenin-zambrano.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 3 |  |  |
+| [LEÓN CUEVA CAMILA](leon-cueva-camila-camila-cueva-leon.md) |  | Asamblea Nacional |  | 5 |  |  |
 | LEÓN FLORES FRANCISCO JAVIER |  | Asamblea Nacional |  |  |  |  |
-| [Liliana Elizabeth Durán Aguilar](liliana-elizabeth-duran-aguilar-aguilar-duran-elizabeth-liliana.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 4 |  |  |
+| [Liliana Elizabeth Durán Aguilar](liliana-elizabeth-duran-aguilar-aguilar-duran-elizabeth-liliana.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 5 |  |  |
 | LITARDO CAICEDO CÉSAR ERNESTO |  | Asamblea Nacional |  |  |  |  |
 | LLORET VALDIVIESO JUAN CRISTÓBAL |  | Asamblea Nacional |  |  |  |  |
 | LLORI ABARCA ESPERANZA GUADALUPE |  | Asamblea Nacional |  |  |  |  |
@@ -426,40 +426,40 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | LOPEZ JACOME NELSON FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | LOPEZ VELASCO JUAN CARLOS |  | Asamblea Nacional |  |  |  |  |
 | LUCERO SISA RAFAEL |  | Asamblea Nacional |  |  |  |  |
-| [Lucía Lizbeth Jaramillo Zurita](lucia-lizbeth-jaramillo-zurita-jaramillo-lizbeth-lucia-zurita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
+| [Lucía Lizbeth Jaramillo Zurita](lucia-lizbeth-jaramillo-zurita-jaramillo-lizbeth-lucia-zurita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
 | Luigi García Velásquez | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
-| [Luis Fernando Jácome Mejía](luis-fernando-jacome-mejia-fernando-jacome-luis-mejia.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
-| [Luis Fernando Molina Onofa](luis-fernando-molina-onofa-fernando-luis-molina-onofa.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
+| [Luis Fernando Jácome Mejía](luis-fernando-jacome-mejia-fernando-jacome-luis-mejia.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
+| [Luis Fernando Molina Onofa](luis-fernando-molina-onofa-fernando-luis-molina-onofa.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 5 |  |  |
 | LUPERA MARTINEZ FAUSTO RODRIGO |  | Asamblea Nacional |  |  |  |  |
 | MACHUCA MOSCOSO LINDA MARICELA |  | Asamblea Nacional |  |  |  |  |
 | MAITA ZAPATA ANGEL SALVADOR |  | Asamblea Nacional |  |  |  |  |
-| Maite del Carmen Levi Cabello | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas |  |  |  |
+| [Maite del Carmen Levi Cabello](maite-del-carmen-levi-cabello-cabello-carmen-del-levi-maite.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 1 |  |  |
 | MALDONADO ARBOLEDA CELSO PABLO |  | Asamblea Nacional |  |  |  |  |
 | MALDONADO CÓRDOVA JOSÉ ERNESTO |  | Asamblea Nacional |  |  |  |  |
 | MALDONADO ONTANEDA BYRON VINICIO |  | Asamblea Nacional |  |  |  |  |
-| [MANCHENO DÁVILA MISHEL ANDREA](mancheno-davila-mishel-andrea-andrea-davila-mancheno-mishel.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [MANCHENO DÁVILA MISHEL ANDREA](mancheno-davila-mishel-andrea-andrea-davila-mancheno-mishel.md) |  | Asamblea Nacional |  | 3 |  |  |
 | Manuel Casanova Montesino | Revolución Ciudadana | Asamblea Nacional | Esmeraldas |  |  |  |
-| Manuel De Jesus Blacio Castillo | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro |  |  |  |
-| Marcia Verónica Ortiz Chipre | Revolución Ciudadana | Asamblea Nacional | Guayas |  |  |  |
+| [Manuel De Jesus Blacio Castillo](manuel-de-jesus-blacio-castillo-blacio-castillo-de-jesus-manuel.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | El Oro | 1 |  |  |
+| [Marcia Verónica Ortiz Chipre](marcia-veronica-ortiz-chipre-chipre-marcia-ortiz-veronica.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 1 |  |  |
 | MARCILLO RUIZ LUIS ANÍBAL |  | Asamblea Nacional |  |  |  |  |
-| [Marco Patricio Olmedo Arias](marco-patricio-olmedo-arias-arias-marco-olmedo-patricio.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Cotopaxi | 4 |  |  |
-| [Marcos Humberto Alvarado Espinel](marcos-humberto-alvarado-espinel-alvarado-espinel-humberto-marcos.md) | Revolución Ciudadana | Asamblea Nacional | Los Ríos | 4 |  |  |
-| [María Besibell Mendoza Ibarra](maria-besibell-mendoza-ibarra-besibell-ibarra-maria-mendoza.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 4 |  |  |
+| [Marco Patricio Olmedo Arias](marco-patricio-olmedo-arias-arias-marco-olmedo-patricio.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Cotopaxi | 5 |  |  |
+| [Marcos Humberto Alvarado Espinel](marcos-humberto-alvarado-espinel-alvarado-espinel-humberto-marcos.md) | Revolución Ciudadana | Asamblea Nacional | Los Ríos | 5 |  |  |
+| [María Besibell Mendoza Ibarra](maria-besibell-mendoza-ibarra-besibell-ibarra-maria-mendoza.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 5 |  |  |
 | [Maria Cristina Acuña Vaca](maria-cristina-acuna-vaca-acuna-cristina-maria-vaca.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pastaza | 4 |  |  |
-| [María del Cisne Molina Coro](maria-del-cisne-molina-coro-cisne-coro-del-maria-molina.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
-| [María Gabriela Molina Menéndez](maria-gabriela-molina-menendez-gabriela-maria-menendez-molina.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 3 |  |  |
+| [María del Cisne Molina Coro](maria-del-cisne-molina-coro-cisne-coro-del-maria-molina.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
+| [María Gabriela Molina Menéndez](maria-gabriela-molina-menendez-gabriela-maria-menendez-molina.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 4 |  |  |
 | [María Paula Villacreses Herrera](maria-paula-villacreses-herrera-herrera-maria-paula-villacreses.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Tungurahua | 4 |  |  |
 | [María Verónica Iñiguez Gallardo](maria-veronica-iniguez-gallardo-gallardo-iniguez-maria-veronica.md) | Revolución Ciudadana | Asamblea Nacional | Loja | 3 |  |  |
-| [Mariana Yumbay Yallico](mariana-yumbay-yallico-mariana-yallico-yumbay.md) | Pachakutik | Asamblea Nacional | Bolívar | 3 |  |  |
+| [Mariana Yumbay Yallico](mariana-yumbay-yallico-mariana-yallico-yumbay.md) | Pachakutik | Asamblea Nacional | Bolívar | 4 |  |  |
 | MARÍN AGUIRRE ANA BELÉN |  | Asamblea Nacional |  |  |  |  |
 | MARÍN LAVAYEN DENNIS GUSTAVO |  | Asamblea Nacional |  |  |  |  |
-| [Mario Amado Zambrano Vera](mario-amado-zambrano-vera-amado-mario-vera-zambrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 4 |  |  |
-| [Marjorie Lorena Rosado Sánchez](marjorie-lorena-rosado-sanchez-lorena-marjorie-rosado-sanchez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
+| [Mario Amado Zambrano Vera](mario-amado-zambrano-vera-amado-mario-vera-zambrano.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 5 |  |  |
+| [Marjorie Lorena Rosado Sánchez](marjorie-lorena-rosado-sanchez-lorena-marjorie-rosado-sanchez.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
 | MARTINEZ FLORES MARCOS |  | Asamblea Nacional |  |  |  |  |
 | MARURI MIRANDA EDUARDO AQUILES |  | Asamblea Nacional |  |  |  |  |
 | MASAQUIZA CHICAIZA VICENT4 |  | Asamblea Nacional |  |  |  |  |
 | MATIAS APOLINARIO RITA AZUCENA |  | Asamblea Nacional |  |  |  |  |
-| [Mauricio Xavier Ordoñez Fuentes](mauricio-xavier-ordonez-fuentes-fuentes-mauricio-ordonez-xavier.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | América Latina El Caribe y África | 4 |  |  |
+| [Mauricio Xavier Ordoñez Fuentes](mauricio-xavier-ordonez-fuentes-fuentes-mauricio-ordonez-xavier.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | América Latina El Caribe y África | 5 |  |  |
 | MAYORGA TAPIA ROSA BELÉN |  | Asamblea Nacional |  |  |  |  |
 | MEDINA QUIZHPE MANUEL ASUNCIÓN |  | Asamblea Nacional |  |  |  |  |
 | MELO GARZÓN ESTEBAN ANDRÉS |  | Asamblea Nacional |  |  |  |  |
@@ -472,11 +472,11 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | MENDOZA PALMA JOFFRE PATRICIO |  | Asamblea Nacional |  |  |  |  |
 | MERIZALDE JORGE |  | Asamblea Nacional |  |  |  |  |
 | MIELES PINARGOTE SIMÓN BOLÍVAR |  | Asamblea Nacional |  |  |  |  |
-| [Milena Cristina Jácome Benites](milena-cristina-jacome-benites-benites-cristina-jacome-milena.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 2 |  |  |
+| [Milena Cristina Jácome Benites](milena-cristina-jacome-benites-benites-cristina-jacome-milena.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 3 |  |  |
 | [Milton Javier Aguas Flores](milton-javier-aguas-flores-aguas-flores-javier-milton.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Galápagos | 2 |  |  |
 | MINCHALA MURILLO RÓMULO MARCELO |  | Asamblea Nacional |  |  |  |  |
 | MIRANDA GILER LYNE KATIUSKA |  | Asamblea Nacional |  |  |  |  |
-| [Mireya Katerine Pazmiño Arregui](mireya-katerine-pazmino-arregui-arregui-katerine-mireya-pazmino.md) | Revolución Ciudadana | Asamblea Nacional | Bolívar | 4 |  |  |
+| [Mireya Katerine Pazmiño Arregui](mireya-katerine-pazmino-arregui-arregui-katerine-mireya-pazmino.md) | Revolución Ciudadana | Asamblea Nacional | Bolívar | 5 |  |  |
 | Mishel Mancheno Dávila | Acción Democrática Nacional (ADN) | Asamblea Nacional | Chimborazo |  |  |  |
 | MOLINA ÁLVAREZ GISSELLA CECIBEL |  | Asamblea Nacional |  |  |  |  |
 | MOLINA CRESPO MARIA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
@@ -485,7 +485,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | MONCAYO PACO ROSENDO |  | Asamblea Nacional |  |  |  |  |
 | MONGE ORTEGA CESAR SANTIAGO |  | Asamblea Nacional |  |  |  |  |
 | [Mónica Estefania Palacios Zambrano](monica-estefania-palacios-zambrano-estefania-monica-palacios-zambrano.md) | Revolución Ciudadana | Asamblea Nacional | EEUU - Canadá | 1 |  |  |
-| [Mónica Rocío Alemán Mármol](monica-rocio-aleman-marmol-aleman-marmol-monica-rocio.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 3 |  |  |
+| [Mónica Rocío Alemán Mármol](monica-rocio-aleman-marmol-aleman-marmol-monica-rocio.md) | Revolución Ciudadana | Asamblea Nacional | Pichincha | 4 |  |  |
 | Mónica Salazar Hidalgo |  | Asamblea Nacional | Los Ríos |  |  |  |
 | MONTAÑO GUISAMANO MAYRA MIGDONIA |  | Asamblea Nacional |  |  |  |  |
 | MONTAÑO VALENCIA MAE |  | Asamblea Nacional |  |  |  |  |
@@ -514,19 +514,19 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | MUÑOZ LÓPEZ CHRISTIAN PABEL |  | Asamblea Nacional |  |  |  |  |
 | MUÑOZ VICUÑA MARIANGEL |  | Asamblea Nacional |  |  |  |  |
 | MURILLO MARCO RAMIRO |  | Asamblea Nacional |  |  |  |  |
-| [Naila Victoria Quintana Tapia](naila-victoria-quintana-tapia-naila-quintana-tapia-victoria.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 4 |  |  |
-| [Nanki Lauro Saant Juank](nanki-lauro-saant-juank-juank-lauro-nanki-saant.md) | Revolución Ciudadana | Asamblea Nacional | Morona Santiago | 4 |  |  |
+| [Naila Victoria Quintana Tapia](naila-victoria-quintana-tapia-naila-quintana-tapia-victoria.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 5 |  |  |
+| [Nanki Lauro Saant Juank](nanki-lauro-saant-juank-juank-lauro-nanki-saant.md) | Revolución Ciudadana | Asamblea Nacional | Morona Santiago | 5 |  |  |
 | NARVÁEZ GARZÓN RAMIRO VLADIMIR |  | Asamblea Nacional |  |  |  |  |
 | NARVAEZ GUERRA EDISON RAUL |  | Asamblea Nacional |  |  |  |  |
 | NARVÁEZ MENDIETA ELINA ALEXANDRA |  | Asamblea Nacional |  |  |  |  |
-| [Nathaly Estefania Farinango Delgado](nathaly-estefania-farinango-delgado-delgado-estefania-farinango-nathaly.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 4 |  |  |
+| [Nathaly Estefania Farinango Delgado](nathaly-estefania-farinango-delgado-delgado-estefania-farinango-nathaly.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Pichincha | 5 |  |  |
 | NICOLA GERMANICO |  | Asamblea Nacional |  |  |  |  |
 | NOBLECILLA QUINTANA KAREN GARDENIA |  | Asamblea Nacional |  |  |  |  |
 | NOBOA AZIN DANIEL ROY-GILCHRIST |  | Asamblea Nacional |  |  |  |  |
 | NOBOA ICAZA LUIS ADOLFO |  | Asamblea Nacional |  |  |  |  |
 | NUÑEZ CAÑIZARES PILAR |  | Asamblea Nacional |  |  |  |  |
-| [Nuria Susana Butiña Martinez](nuria-susana-butina-martinez-butina-martinez-nuria-susana.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
-| [Nuvia Rocío Vega Morillo](nuvia-rocio-vega-morillo-morillo-nuvia-rocio-vega.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Orellana | 2 |  |  |
+| [Nuria Susana Butiña Martinez](nuria-susana-butina-martinez-butina-martinez-nuria-susana.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 5 |  |  |
+| [Nuvia Rocío Vega Morillo](nuvia-rocio-vega-morillo-morillo-nuvia-rocio-vega.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Orellana | 3 |  |  |
 | OCHOA MORANTE MANUEL ALFREDO |  | Asamblea Nacional |  |  |  |  |
 | OCLES PADILLA ALEXANDRA |  | Asamblea Nacional |  |  |  |  |
 | OLIVO PALLO JAIME FERNANDO |  | Asamblea Nacional |  |  |  |  |
@@ -544,7 +544,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | ORTIZ OLAYA AMADA MARÍA |  | Asamblea Nacional |  |  |  |  |
 | ORTIZ ORTIZ BLANCA NUBE |  | Asamblea Nacional |  |  |  |  |
 | ORTIZ VILLAVICENCIO JOHANNA CECIBEL |  | Asamblea Nacional |  |  |  |  |
-| [Pablo Aníbal Jurado Moreno](pablo-anibal-jurado-moreno-anibal-jurado-moreno-pablo.md) |  | Asamblea Nacional | Imbabura | 4 |  |  |
+| [Pablo Aníbal Jurado Moreno](pablo-anibal-jurado-moreno-anibal-jurado-moreno-pablo.md) |  | Asamblea Nacional | Imbabura | 5 |  |  |
 | PABON CARANQUI PAOLA VERENICE |  | Asamblea Nacional |  |  |  |  |
 | PACHALA POMA LUIS ALBERTO |  | Asamblea Nacional |  |  |  |  |
 | PACHECO ORDOÑEZ BAYRON EDUARDO |  | Asamblea Nacional |  |  |  |  |
@@ -553,10 +553,10 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | PALACIOS MARIA DEL ROSARIO |  | Asamblea Nacional |  |  |  |  |
 | PALACIOS MUÑOZ JUAN SEBASTIÁN |  | Asamblea Nacional |  |  |  |  |
 | PALACIOS VELÁSQUEZ SONIA LUCRECIA |  | Asamblea Nacional |  |  |  |  |
-| [Pamela Alejandra Aguirre Zambonino](pamela-alejandra-aguirre-zambonino-aguirre-alejandra-pamela-zambonino.md) | Revolución Ciudadana | Asamblea Nacional | Imbabura | 3 |  |  |
+| [Pamela Alejandra Aguirre Zambonino](pamela-alejandra-aguirre-zambonino-aguirre-alejandra-pamela-zambonino.md) | Revolución Ciudadana | Asamblea Nacional | Imbabura | 4 |  |  |
 | PANCHANA FARRA ROLANDO JOSE |  | Asamblea Nacional |  |  |  |  |
 | PANTA MERCEDES |  | Asamblea Nacional |  |  |  |  |
-| [Paola Michael Jaramillo Zurita](paola-michael-jaramillo-zurita-jaramillo-michael-paola-zurita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 1 |  |  |
+| [Paola Michael Jaramillo Zurita](paola-michael-jaramillo-zurita-jaramillo-michael-paola-zurita.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Guayas | 2 |  |  |
 | PAREDES FERNANDEZ PABLO LUCIO |  | Asamblea Nacional |  |  |  |  |
 | PAREDES GARCES SARA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
 | PAREDES TORRES WASHINGTON ARTURO |  | Asamblea Nacional |  |  |  |  |
@@ -613,7 +613,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | REYES HIDALGO CRISTINA EUGENIA |  | Asamblea Nacional |  |  |  |  |
 | REYES MERINO CRISTINA |  | Asamblea Nacional |  |  |  |  |
 | RHON CESAR EDUARDO |  | Asamblea Nacional |  |  |  |  |
-| [Ricardo Armando Patiño Aroca](ricardo-armando-patino-aroca-armando-aroca-patino-ricardo.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 3 |  |  |
+| [Ricardo Armando Patiño Aroca](ricardo-armando-patino-aroca-armando-aroca-patino-ricardo.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
 | RIVADENEIRA BURBANO GABRIELA ALEJANDRA |  | Asamblea Nacional |  |  |  |  |
 | RIVADENEIRA BUSTOS CARMEN MERCEDES |  | Asamblea Nacional |  |  |  |  |
 | RIVADENEIRA CALDERÓN ANDREA YALU |  | Asamblea Nacional |  |  |  |  |
@@ -621,8 +621,8 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | RIVERA CARVAJAL ROMEL EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | RIVERA LOPEZ JOSE GABRIEL |  | Asamblea Nacional |  |  |  |  |
 | RIVERO DOGUER ANGEL ARMANDO |  | Asamblea Nacional |  |  |  |  |
-| [Roberto Emilio Cuero Medina](roberto-emilio-cuero-medina-cuero-emilio-medina-roberto.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 1 |  |  |
-| [Roberto Fernando Jaramillo Martínez](roberto-fernando-jaramillo-martinez-fernando-jaramillo-martinez-roberto.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Imbabura | 2 |  |  |
+| [Roberto Emilio Cuero Medina](roberto-emilio-cuero-medina-cuero-emilio-medina-roberto.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 2 |  |  |
+| [Roberto Fernando Jaramillo Martínez](roberto-fernando-jaramillo-martinez-fernando-jaramillo-martinez-roberto.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Imbabura | 3 |  |  |
 | ROBLES ANDRADE DENISSE PRISCILA |  | Asamblea Nacional |  |  |  |  |
 | ROCA BOSQUEZ HILDA DOLORES |  | Asamblea Nacional |  |  |  |  |
 | ROCHE PESANTEZ ANDRES FERNANDO |  | Asamblea Nacional |  |  |  |  |
@@ -642,17 +642,17 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | ROMO ROMULO |  | Asamblea Nacional |  |  |  |  |
 | ROMO SACOTO ROMULO ROSENDO |  | Asamblea Nacional |  |  |  |  |
 | RON VITERI MARIO ANDRES |  | Asamblea Nacional |  |  |  |  |
-| [Ronal Eduardo González Valero](ronal-eduardo-gonzalez-valero-eduardo-gonzalez-ronal-valero.md) | Revolución Ciudadana | Asamblea Nacional | Los Ríos | 2 |  |  |
-| [Roque Martín Ordoñez Quezada](roque-martin-ordonez-quezada-martin-ordonez-quezada-roque.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 3 |  |  |
-| [Rosa Alegría Torres Cadena](rosa-alegria-torres-cadena-alegria-cadena-rosa-torres.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Los Ríos | 3 |  |  |
-| [Rosa Cecilia Baltazar Yucailla](rosa-cecilia-baltazar-yucailla-baltazar-cecilia-rosa-yucailla.md) | Pachakutik | Asamblea Nacional | Tungurahua | 1 |  |  |
+| [Ronal Eduardo González Valero](ronal-eduardo-gonzalez-valero-eduardo-gonzalez-ronal-valero.md) | Revolución Ciudadana | Asamblea Nacional | Los Ríos | 3 |  |  |
+| [Roque Martín Ordoñez Quezada](roque-martin-ordonez-quezada-martin-ordonez-quezada-roque.md) | Revolución Ciudadana | Asamblea Nacional | Azuay | 4 |  |  |
+| [Rosa Alegría Torres Cadena](rosa-alegria-torres-cadena-alegria-cadena-rosa-torres.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Los Ríos | 4 |  |  |
+| [Rosa Cecilia Baltazar Yucailla](rosa-cecilia-baltazar-yucailla-baltazar-cecilia-rosa-yucailla.md) | Pachakutik | Asamblea Nacional | Tungurahua | 2 |  |  |
 | ROSADO LEON GISSEL ILIANA |  | Asamblea Nacional |  |  |  |  |
 | ROSERO PAZ JUAN CARLOS |  | Asamblea Nacional |  |  |  |  |
 | RUEDA CAMACHO SANDRA ELIZABETH |  | Asamblea Nacional |  |  |  |  |
 | RUIZ JÁCOME MARIO FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | RUIZ NICOLAIDE JAIME RODRIGO |  | Asamblea Nacional |  |  |  |  |
 | RUIZ WILFRIDO |  | Asamblea Nacional |  |  |  |  |
-| [Saadin Alfredo Serrano Valladares](saadin-alfredo-serrano-valladares-alfredo-saadin-serrano-valladares.md) | Partido Social Cristiano | Asamblea Nacional | Nacional | 2 |  |  |
+| [Saadin Alfredo Serrano Valladares](saadin-alfredo-serrano-valladares-alfredo-saadin-serrano-valladares.md) | Partido Social Cristiano | Asamblea Nacional | Nacional | 3 |  |  |
 | SACA BALDEÓN NICOLE ANAHIS |  | Asamblea Nacional |  |  |  |  |
 | SACANCELA QUISHPE BLANCA LUCRECIA |  | Asamblea Nacional |  |  |  |  |
 | Sade Fritschi Naranjo | Acción Democrática Nacional (ADN) | Asamblea Nacional | Nacional |  |  |  |
@@ -660,7 +660,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | SALAZAR CEDEÑO GUADALUPE DOLORES |  | Asamblea Nacional |  |  |  |  |
 | SALAZAR CEDEÑO INGRID CATALINA |  | Asamblea Nacional |  |  |  |  |
 | SALAZAR GRANDA LUIS FERNANDO |  | Asamblea Nacional |  |  |  |  |
-| [SALAZAR HIDALGO MÓNICA DE JESÚS](salazar-hidalgo-monica-de-jesus-de-hidalgo-jesus-monica-salazar.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [SALAZAR HIDALGO MÓNICA DE JESÚS](salazar-hidalgo-monica-de-jesus-de-hidalgo-jesus-monica-salazar.md) |  | Asamblea Nacional |  | 3 |  |  |
 | SALGADO ANDRADE SILVIA BETZABETH |  | Asamblea Nacional |  |  |  |  |
 | SALINAS OCHOA CAMILO AURELIO |  | Asamblea Nacional |  |  |  |  |
 | SALTOS ESPINOZA GIOCONDA MARIA |  | Asamblea Nacional |  |  |  |  |
@@ -676,23 +676,23 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | SÁNCHEZ REYES MONTGOMERY |  | Asamblea Nacional |  |  |  |  |
 | SÁNCHEZ SARANGO MARIUXI CLEOPATRA |  | Asamblea Nacional |  |  |  |  |
 | SANCHEZ URGILES SANDRA SOFÍA |  | Asamblea Nacional |  |  |  |  |
-| [Sandra Elizabeth Figueroa Aguilar](sandra-elizabeth-figueroa-aguilar-aguilar-elizabeth-figueroa-sandra.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 3 |  |  |
+| [Sandra Elizabeth Figueroa Aguilar](sandra-elizabeth-figueroa-aguilar-aguilar-elizabeth-figueroa-sandra.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 4 |  |  |
 | SANMIGUEL PALACIOS GINA ZITA |  | Asamblea Nacional |  |  |  |  |
 | SANTOS SABANDO XAVIER ADOLFO |  | Asamblea Nacional |  |  |  |  |
 | SAQUICELA ESPINOZA JAVIER VIRGILIO |  | Asamblea Nacional |  |  |  |  |
-| [Sara Noemí Cabrera Chacón](sara-noemi-cabrera-chacon-cabrera-chacon-noemi-sara.md) | Revolución Ciudadana | Asamblea Nacional | El Oro | 3 |  |  |
+| [Sara Noemí Cabrera Chacón](sara-noemi-cabrera-chacon-cabrera-chacon-noemi-sara.md) | Revolución Ciudadana | Asamblea Nacional | El Oro | 4 |  |  |
 | SARANGO LOZANO JORGE RODRIGO |  | Asamblea Nacional |  |  |  |  |
 | SCHETTINI CASTILLO NELLY PRISCILA |  | Asamblea Nacional |  |  |  |  |
 | SEGOVIA ESTRELLA MARIA ISABEL |  | Asamblea Nacional |  |  |  |  |
 | SEGOVIA MEJÍA LUIS BRUNO |  | Asamblea Nacional |  |  |  |  |
-| [Segundo Eustaquio Tuala Muntza](segundo-eustaquio-tuala-muntza-eustaquio-muntza-segundo-tuala.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 4 |  |  |
-| [Segundo Manuel Choro Duchi](segundo-manuel-choro-duchi-choro-duchi-manuel-segundo.md) | Pachakutik | Asamblea Nacional | Cañar | 4 |  |  |
-| [Sergio Jesús Peña Veloz](sergio-jesus-pena-veloz-jesus-pena-sergio-veloz.md) |  | Asamblea Nacional | Nacional | 4 |  |  |
+| [Segundo Eustaquio Tuala Muntza](segundo-eustaquio-tuala-muntza-eustaquio-muntza-segundo-tuala.md) | Revolución Ciudadana | Asamblea Nacional | Nacional | 5 |  |  |
+| [Segundo Manuel Choro Duchi](segundo-manuel-choro-duchi-choro-duchi-manuel-segundo.md) | Pachakutik | Asamblea Nacional | Cañar | 5 |  |  |
+| [Sergio Jesús Peña Veloz](sergio-jesus-pena-veloz-jesus-pena-sergio-veloz.md) |  | Asamblea Nacional | Nacional | 5 |  |  |
 | SERRANO REYES NELSON ALCIDES |  | Asamblea Nacional |  |  |  |  |
 | SERRANO SALGADO JOSÉ RICARDO |  | Asamblea Nacional |  |  |  |  |
 | SERRANO VITERI MERCEDES MARITZA |  | Asamblea Nacional |  |  |  |  |
 | SILVA MALDONADO SOFIA IRENE |  | Asamblea Nacional |  |  |  |  |
-| [Silvia Patricia Nuñez Ramos](silvia-patricia-nunez-ramos-nunez-patricia-ramos-silvia.md) | Revolución Ciudadana | Asamblea Nacional | Chimborazo | 4 |  |  |
+| [Silvia Patricia Nuñez Ramos](silvia-patricia-nunez-ramos-nunez-patricia-ramos-silvia.md) | Revolución Ciudadana | Asamblea Nacional | Chimborazo | 5 |  |  |
 | SIMBAÑA VILLARREAL ABDÓN MARCELO |  | Asamblea Nacional |  |  |  |  |
 | SINMALEZA SÁNCHEZ ÁNGEL RUPERTO |  | Asamblea Nacional |  |  |  |  |
 | SOLANO MORENO ALEX FABIAN |  | Asamblea Nacional |  |  |  |  |
@@ -718,12 +718,12 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | TERÁN SALCEDO RAMÓN FORTUNATO |  | Asamblea Nacional |  |  |  |  |
 | TERÁN SARZOSA SEGUNDO FAUSTO |  | Asamblea Nacional |  |  |  |  |
 | TIBAN GUALA LOURDES LICENIA |  | Asamblea Nacional |  |  |  |  |
-| [TIUPUL URQUIZO CARMEN YOLANDA](tiupul-urquizo-carmen-yolanda-carmen-tiupul-urquizo-yolanda.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [TIUPUL URQUIZO CARMEN YOLANDA](tiupul-urquizo-carmen-yolanda-carmen-tiupul-urquizo-yolanda.md) |  | Asamblea Nacional |  | 4 |  |  |
 | TOBAR NUÑEZ RAUL IGNACIO |  | Asamblea Nacional |  |  |  |  |
 | TOLA ANA |  | Asamblea Nacional |  |  |  |  |
 | TOMALA MONTENEGRO XAVIER |  | Asamblea Nacional |  |  |  |  |
 | TORRES CEDEÑO KERLLY ANABEL |  | Asamblea Nacional |  |  |  |  |
-| [TORRES COBO LUIS ESTEBAN](torres-cobo-luis-esteban-cobo-esteban-luis-torres.md) |  | Asamblea Nacional |  | 4 |  |  |
+| [TORRES COBO LUIS ESTEBAN](torres-cobo-luis-esteban-cobo-esteban-luis-torres.md) |  | Asamblea Nacional |  | 5 |  |  |
 | TORRES LARA JOSE EDUARDO |  | Asamblea Nacional |  |  |  |  |
 | TORRES TORRES LUIS FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | TROYA FUERTES MARCO STALIN |  | Asamblea Nacional |  |  |  |  |
@@ -737,9 +737,9 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | VACA JACOME GALO FERNANDO |  | Asamblea Nacional |  |  |  |  |
 | VACA ORTEGA EDWIN GERMAN |  | Asamblea Nacional |  |  |  |  |
 | VALAREZO ORDOÑEZ ROCIO DEL CARMEN |  | Asamblea Nacional |  |  |  |  |
-| [Valentina Centeno Arteaga](valentina-centeno-arteaga-arteaga-centeno-valentina.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 1 |  |  |
+| [Valentina Centeno Arteaga](valentina-centeno-arteaga-arteaga-centeno-valentina.md) | Acción Democrática Nacional (ADN) | Asamblea Nacional | Manabí | 2 |  |  |
 | VALLE PINARGOTE BAIRON LEONARDO |  | Asamblea Nacional |  |  |  |  |
-| [VALLEJO AYALA JOSÉ LUIS](vallejo-ayala-jose-luis-ayala-jose-luis-vallejo.md) |  | Asamblea Nacional |  | 2 |  |  |
+| [VALLEJO AYALA JOSÉ LUIS](vallejo-ayala-jose-luis-ayala-jose-luis-vallejo.md) |  | Asamblea Nacional |  | 3 |  |  |
 | VALLEJO JARAMILLO NORMA MARLENE |  | Asamblea Nacional |  |  |  |  |
 | VANEGAS CORTAZAR RICARDO XAVIER |  | Asamblea Nacional |  |  |  |  |
 | VARELA SALAZAR WASHINGTON JULIO DARWIN |  | Asamblea Nacional |  |  |  |  |
@@ -759,7 +759,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | VELEZ PALACIO NIVEA LUZ MARIA |  | Asamblea Nacional |  |  |  |  |
 | VELIN CORTÉS JUAN PABLO |  | Asamblea Nacional |  |  |  |  |
 | VELIZ BRIONES JOSE FELIX |  | Asamblea Nacional |  |  |  |  |
-| [VELOZ RAMÍREZ REBECA VIVIANA](veloz-ramirez-rebeca-viviana-ramirez-rebeca-veloz-viviana.md) |  | Asamblea Nacional |  | 3 |  |  |
+| [VELOZ RAMÍREZ REBECA VIVIANA](veloz-ramirez-rebeca-viviana-ramirez-rebeca-veloz-viviana.md) |  | Asamblea Nacional |  | 4 |  |  |
 | VERA CALDERÓN SILVIA LORENA |  | Asamblea Nacional |  |  |  |  |
 | VERA FLORES WENDY VANESSA |  | Asamblea Nacional |  |  |  |  |
 | VERA MENDOZA TANLLY JANELA |  | Asamblea Nacional |  |  |  |  |
@@ -769,7 +769,7 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | VERA SOCRATES |  | Asamblea Nacional |  |  |  |  |
 | VERDEZOTO REINOSO ROSA ISABEL |  | Asamblea Nacional |  |  |  |  |
 | VERDUGA CEDEÑO MARY |  | Asamblea Nacional |  |  |  |  |
-| [Victoria Tatiana Desintonio Malave](victoria-tatiana-desintonio-malave-desintonio-malave-tatiana-victoria.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 1 |  |  |
+| [Victoria Tatiana Desintonio Malave](victoria-tatiana-desintonio-malave-desintonio-malave-tatiana-victoria.md) | Revolución Ciudadana | Asamblea Nacional | Guayas | 2 |  |  |
 | VICUÑA MUÑOZ MARIA ALEJANDRA |  | Asamblea Nacional |  |  |  |  |
 | VILEMA FREIRE ANGEL RAMIRO |  | Asamblea Nacional |  |  |  |  |
 | VILLACRES BARAHONA MERCEDES DEL SOCORRO |  | Asamblea Nacional |  |  |  |  |
@@ -814,11 +814,14 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | ZAPATA MANTILLA JOSE LEONIDAS |  | Asamblea Nacional |  |  |  |  |
 | ZAPATA RUMIPAMBA PEDRO ANÍBAL |  | Asamblea Nacional |  |  |  |  |
 | ZEVALLOS VERA TOMAS TUPACYUPANQUI |  | Asamblea Nacional |  |  |  |  |
-| Zoila Isabel Zambrano Rodríguez | Revolución Ciudadana | Asamblea Nacional | Manabí |  |  |  |
+| [Zoila Isabel Zambrano Rodríguez](zoila-isabel-zambrano-rodriguez-isabel-rodriguez-zambrano-zoila.md) | Revolución Ciudadana | Asamblea Nacional | Manabí | 1 |  |  |
 | [ALARCON CAMPUZANO MARIA DE LOURDES](alarcon-campuzano-maria-de-lourdes-name-alarcon-campuzano-maria-de-lourdes.md) |  |  |  | 1 |  |  |
 | [ALVAREZ UYAGUARI LOURDES VERONICA](alvarez-uyaguari-lourdes-veronica-name-alvarez-uyaguari-lourdes-veronica.md) |  |  |  | 2 |  |  |
+| [ANDINO CAJAS CÉSAR AUGUSTO](andino-cajas-cesar-augusto-name-andino-cajas-cesar-augusto.md) |  |  |  | 1 |  |  |
 | [ANRANGO FARINANGO SAIRI DAVID](anrango-farinango-sairi-david-name-anrango-farinango-sairi-david.md) |  |  |  | 1 |  |  |
-| [CAMINO SANCHEZ CLARA GRACIELA](camino-sanchez-clara-graciela-name-camino-sanchez-clara-graciela.md) |  |  |  | 1 |  |  |
+| [AZIN ARCE ELEANA RAFFAELLA](azin-arce-eleana-raffaella-name-azin-arce-eleana-raffaella.md) |  |  |  | 1 |  |  |
+| [CAMINO SANCHEZ CLARA GRACIELA](camino-sanchez-clara-graciela-name-camino-sanchez-clara-graciela.md) |  |  |  | 2 |  |  |
+| [CÁRDENAS GONZÁLEZ ORFA VIVIANA](cardenas-gonzalez-orfa-viviana-name-cardenas-gonzalez-orfa-viviana.md) |  |  |  | 1 |  |  |
 | [CEDEÑO RODRIGUEZ RONALD RENATO](cedeno-rodriguez-ronald-renato-name-cedeno-rodriguez-ronald-renato.md) |  |  |  | 1 |  |  |
 | [CHIMARRO QUISHPE SEGUNDO GONZALO](chimarro-quishpe-segundo-gonzalo-name-chimarro-quishpe-segundo-gonzalo.md) |  |  |  | 1 |  |  |
 | [CÓRDOVA GRANDA JAHILYN MADELINE](cordova-granda-jahilyn-madeline-name-cordova-granda-jahilyn-madeline.md) |  |  |  | 4 |  |  |
@@ -826,19 +829,26 @@ Store read 17 October 2026. 835 member(s) listed (sitting, or with a record), 17
 | [DEL CIOPPO RANGEL VITTORIA ISABELLA](del-cioppo-rangel-vittoria-isabella-name-del-cioppo-rangel-vittoria-isabella.md) |  |  |  | 2 |  |  |
 | [DONOSO TOVAR NEYDA TATIANA](donoso-tovar-neyda-tatiana-name-donoso-tovar-neyda-tatiana.md) |  |  |  | 1 |  |  |
 | [FALCONÍ LINDAO CARLOS FAUSTINO](falconi-lindao-carlos-faustino-name-falconi-lindao-carlos-faustino.md) |  |  |  | 2 |  |  |
+| [GILER CEDEÑO FRANCISCO ZAHID](giler-cedeno-francisco-zahid-name-giler-cedeno-francisco-zahid.md) |  |  |  | 1 |  |  |
 | [HIDALGO NEIRA ROCIO MARIELA](hidalgo-neira-rocio-mariela-name-hidalgo-neira-rocio-mariela.md) |  |  |  | 1 |  |  |
-| [MALDONADO GRIJALVA SANTIAGO XAVIER](maldonado-grijalva-santiago-xavier-name-maldonado-grijalva-santiago-xavier.md) |  |  |  | 2 |  |  |
+| [LOPEZ ALVARADO LEONARDO RONNIE](lopez-alvarado-leonardo-ronnie-name-lopez-alvarado-leonardo-ronnie.md) |  |  |  | 1 |  |  |
+| [MALDONADO GRIJALVA SANTIAGO XAVIER](maldonado-grijalva-santiago-xavier-name-maldonado-grijalva-santiago-xavier.md) |  |  |  | 3 |  |  |
+| [MORENO LASCANO JOSE ALBERTO](moreno-lascano-jose-alberto-name-moreno-lascano-jose-alberto.md) |  |  |  | 1 |  |  |
+| [MUÑOZ CADENA JAMES SMITH](munoz-cadena-james-smith-name-munoz-cadena-james-smith.md) |  |  |  | 1 |  |  |
 | [OYARVIDE SORIANO ANDREA NICOLE](oyarvide-soriano-andrea-nicole-name-oyarvide-soriano-andrea-nicole.md) |  |  |  | 2 |  |  |
+| [PINO FLORENCIA BRUNO](pino-florencia-bruno-name-pino-florencia-bruno.md) |  |  |  | 1 |  |  |
 | [REINA CHAMORRO LUIS EUCEVIO](reina-chamorro-luis-eucevio-name-reina-chamorro-luis-eucevio.md) |  |  |  | 1 |  |  |
 | [ROMERO ORDOÑEZ FELIX DARIO](romero-ordonez-felix-dario-name-romero-ordonez-felix-dario.md) |  |  |  | 1 |  |  |
+| [SALAZAR ALVARADO ROSA LASTENIA](salazar-alvarado-rosa-lastenia-name-salazar-alvarado-rosa-lastenia.md) |  |  |  | 1 |  |  |
 | [SEVILLA CHING MARÍA JOSÉ](sevilla-ching-maria-jose-name-sevilla-ching-maria-jose.md) |  |  |  | 2 |  |  |
 | [SUAREZ ARELLANO ERIKA NICOLE](suarez-arellano-erika-nicole-name-suarez-arellano-erika-nicole.md) |  |  |  | 1 |  |  |
 | [TORRES BENALCAZAR SILVIA ALEXANDRA](torres-benalcazar-silvia-alexandra-name-torres-benalcazar-silvia-alexandra.md) |  |  |  | 1 |  |  |
 | [TORRES CABRERA ANA GABRIELA](torres-cabrera-ana-gabriela-name-torres-cabrera-ana-gabriela.md) |  |  |  | 1 |  |  |
-| [VERDESOTO PALADINES ARIEL STEVEN](verdesoto-paladines-ariel-steven-name-verdesoto-paladines-ariel-steven.md) |  |  |  | 2 |  |  |
+| [VELEZ ROMERO YOSSELIN GUADALUPE](velez-romero-yosselin-guadalupe-name-velez-romero-yosselin-guadalupe.md) |  |  |  | 1 |  |  |
+| [VERDESOTO PALADINES ARIEL STEVEN](verdesoto-paladines-ariel-steven-name-verdesoto-paladines-ariel-steven.md) |  |  |  | 3 |  |  |
 | [VERDEZOTO RAZA ISABEL ANTONELLA](verdezoto-raza-isabel-antonella-name-verdezoto-raza-isabel-antonella.md) |  |  |  | 1 |  |  |
 | [YAGUACHE TORRES FRANKLIN ENRIQUE](yaguache-torres-franklin-enrique-name-yaguache-torres-franklin-enrique.md) |  |  |  | 1 |  |  |
-| [ZAMBRANO CHÁVEZ EVELYN MELISSA](zambrano-chavez-evelyn-melissa-name-zambrano-chavez-evelyn-melissa.md) |  |  |  | 1 |  |  |
+| [ZAMBRANO CHÁVEZ EVELYN MELISSA](zambrano-chavez-evelyn-melissa-name-zambrano-chavez-evelyn-melissa.md) |  |  |  | 2 |  |  |
 | [ZAPATA ALBAN LUCIANA SALOME](zapata-alban-luciana-salome-name-zapata-alban-luciana-salome.md) |  |  |  | 3 |  |  |
 
 ## Notes

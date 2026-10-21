@@ -1,6 +1,6 @@
 # José Fernando Nantipia Chumpi
 
-Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Ecuador members](index.md).
+Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Ecuador members](index.md).
 
 - **Party:** Pachakutik; as listed on the member roster, not party at the vote, X6
 - **Constituency or region:** Morona Santiago
