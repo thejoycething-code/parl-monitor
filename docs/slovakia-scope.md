@@ -574,6 +574,21 @@ Since 20 October 2026 www.nrsr.sk, open data included, answers with a BunkerWeb 
 
 The path says "internal" and is undocumented, so it may change without notice. A change shows up as a gap line, not as silence.
 
+## Slov-Lex stages in the edition and on the staff pages (21 October 2026, branch `sk-slovlex-edition`)
+
+`sk_slovlex` (above) had no reader. Now three do, and each names the source, because the stage is the Ministry of Justice's record and not the Národná rada's:
+
+- **The edition** (`src/editions/sk.py`):
+  - a **stage move** for each bill on our ground whose Slov-Lex stage began in the window, and a **law** once it is promulgated, with the Collection of Laws number and the Národná rada's result as Slov-Lex records it;
+  - a **standing notice** under the subtitle while nrsr.sk is closed to us: that it is, and the bills on our ground Slov-Lex follows with their stage and its date (government bills at the Národná rada; MP bills whose government opinion moved in the last 120 days; at most 8; the DM's second line gives the count);
+  - a coverage note in place of "the legislative stage is not collected yet".
+- **Bill timelines and the tracker** (`src/country_votes.py`, `sk_slovlex()`): Slov-Lex's stage and date are laid over the print's row ("…, per Slov-Lex"), a promulgation or an ended process is the bill's end, and every Slov-Lex bill on our ground joins the timelines (the tracker sidecar reads them), keyed by its print where the title names one, else by Slov-Lex's number (`LP/2026/326`) and linked to Slov-Lex.
+- **On our ground** means the Slov-Lex row's own areas (its title with taxonomy-sk), or the areas of its print in `sk_bills` (title, documents and watchlist), or a watched print. A government bill has no print number on Slov-Lex, so it stands on its own title.
+
+- **An MP's bill is not a government bill.** Its Slov-Lex process is the government's opinion on it (§ 70(2)). Its "Proces ukončený" means the opinion round is over, not that the bill has ended. On the live rows of 21 October, Puškárová's Family Act prints 1252 and 1254 are "Proces ukončený" while the bills stay before the House. So an MP's bill is always worded "The government's opinion (§ 70(2)): …" and is never ended or promulgated by its Slov-Lex row.
+
+The reader is `sk_store.slovlex_rows()`. It returns nothing on a store without the table. Tests: `tests/test_sk_slovlex_edition.py`.
+
 ## Petitions: the public's collective comments on Slov-Lex (21 October 2026, branch `petitions-more`)
 
 Reader: `src/petition_sources/sk.py` (`tools/country_petitions.py sk`, a step of `jobs/sk-weekly.sh` before the edition, run whatever the nrsr.sk collector's exit code; `SK_RECLASSIFY=true` re-derives the rows offline). Tests in `tests/test_country_petitions.py` (SlovakiaParsers), fixtures `tests/fixtures/petitions/sk_slovlex_*.json` (live replies of 21 October with the public representatives' names replaced).
