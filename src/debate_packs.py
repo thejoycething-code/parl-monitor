@@ -1356,7 +1356,11 @@ TODAY_JS = r"""
       if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
       var box = document.createElement('div');
       box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
-      where.parentNode.insertBefore(box, where.nextSibling);
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
     }
     if (data) run(data); else fetch('/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
   };
@@ -1364,7 +1368,7 @@ TODAY_JS = r"""
 """
 
 TODAY_CSS = """
-.pk-today { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; }
+.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }
 .pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }
 .pk-today .k::before { content:""; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }
 .pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }
@@ -1458,7 +1462,7 @@ def sidebar_script():
     8C box on This week: carried inside the sidebar, which every deploy
     refreshes in place (src/home_page.py)."""
     return ("<script>window.PK_TODAY_CSS = " + json.dumps(TODAY_CSS) + ";" + TODAY_JS +
-            "(function(){ function go(){ pkToday(/^\\/(index\\.html|home\\.html)?$/.test(location.pathname) ? document.querySelector('.hero') : null); }"
+            "(function(){ function go(){ pkToday(/^\\/(index\\.html|home\\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); }"
             " if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>")
 
 
