@@ -92,8 +92,8 @@ and a refusal is one gap. The request goes to the first of, in order:
      reading older than ROSTER_MAX_AGE_DAYS, or a new chamber since it was
      read (the Cámara renews half its seats on 10 December of odd years);
   2. the watched expedientes, while one is missing from ar_bills;
-  3. the register, one calendar month (the newest window of
-     register_windows).
+  3. the register, one calendar month: this run's turn of the rotation
+     (register_turn, below).
 
 Until 21 October the roster came last and was skipped whenever the register
 was refused, which on the Mini was every run: the store held 72 senators and
@@ -101,9 +101,21 @@ no diputado, and tools/ar_hcdn_actas.py can store an HCDN acta only once 100
 of its names resolve against that roster. The roster is one resource
 ("Legisladores" / "Diputados", one row per bloc spell, about 2,200 rows, the
 sitting chamber filtered by the mandate's end date), so it fits the ration.
-The cost is the register: one month a run, so its 45-day re-read and the
-backfill to FIRST_PROYECTOS_DATE now move a month a week, and in a week the
-roster or a watched key takes the request the register gets nothing.
+The cost is the register: one month a run, and in a week the roster or a
+watched key takes the request the register gets nothing.
+
+THE REGISTER'S TURN ROTATES (21 October 2026, approved by Chris). Read
+newest-window-first, the one register month a run was always the current
+month: the last days of each month were never read again once it closed,
+and the backfill never moved. Now each register turn takes, in order: the
+month just ended, once, one to two weeks after it closed (late filings; the
+window runs to LATE_UNTIL_DAYS so a turn lost to the roster is made up);
+every BACKFILL_EVERY-th turn, one older month, a cursor walking back to
+FIRST_PROYECTOS_DATE (March 2024, about thirty months, so the backfill takes
+the better part of two years at one month in three); otherwise the current
+month. The rotation is kept in ar_reads ('register/rotation' and
+'register/month/YYYY-MM'); a refused turn moves nothing. `--since` still
+forces the old windowed re-read (register_windows), one month of it a run.
 
 CLASSIFICATION. The English taxonomy is blind to Spanish (docs/germany-scope.md
 made the same finding for German). Until Christopher approves a Spanish term
@@ -840,19 +852,104 @@ def proyecto_record(r):
             "exp_other": sen_key(*hit.groups()) if hit else None}
 
 
+# --- the register's turn: which month (21 October 2026) ---------------------------
+#
+# Why. With one datos.hcdn.gob.ar request a run (above), the register's turn
+# went to the newest window of register_windows, which is always the current
+# month: a filing that lands in the last days of a month (HCDN publishes a
+# Trámite Parlamentario a few days after entry and back-dates corrections)
+# was never read once the month turned, and the backfill to
+# FIRST_PROYECTOS_DATE never moved. Chris approved a rotation on 21 October.
+#
+# What. Each register turn reads one calendar month, the first that applies:
+#
+#   1. LATE: the month just ended, once, LATE_FROM_DAYS to LATE_UNTIL_DAYS
+#      after it closed (one to two weeks; the extra week lets a turn taken by
+#      the roster or the watched keys be made up), for the late filings;
+#   2. BACKFILL: after BACKFILL_EVERY - 1 other register turns, one older
+#      month, walking back from the month before last to FIRST_PROYECTOS_DATE
+#      (the cursor, ar_reads 'register/rotation'); none once the floor is read;
+#   3. CURRENT: otherwise, the month containing today.
+#
+# State lives in ar_reads: 'register/rotation' ({"since_backfill": n,
+# "cursor": "YYYY-MM-01"}, the oldest month the backfill has read) and
+# 'register/month/YYYY-MM' (what each read stored, and on which day). A
+# refused turn changes nothing, so the same month is asked next time; still
+# one request a run, no retry. `--since` keeps the old windowed re-read.
+
+LATE_FROM_DAYS = 7      # after the month closes (its last day + 1 = day 0)
+LATE_UNTIL_DAYS = 20
+BACKFILL_EVERY = 3      # every third register turn goes to the backfill
+ROTATION_KEY = "register/rotation"
+
+
+def _read_payload(conn, key):
+    row = conn.execute("SELECT payload, read_on FROM ar_reads WHERE read_key=?", (key,)).fetchone()
+    if not row:
+        return None, None
+    try:
+        return json.loads(row[0] or "{}"), row[1]
+    except ValueError:
+        return {}, row[1]
+
+
+def _month_key(start):
+    return "register/month/" + start[:7]
+
+
+def register_turn(conn, today, first=FIRST_PROYECTOS_DATE):
+    """This run's register month: (kind, start, end), kind 'late', 'backfill'
+    or 'current' (see above). Reads ar_reads, writes nothing."""
+    t = datetime.date.fromisoformat(today)
+    this = _month_start(t)
+    last = _month_start(this - datetime.timedelta(days=1))
+    floor = _month_start(datetime.date.fromisoformat(first))
+    since_close = (t - this).days
+    if LATE_FROM_DAYS <= since_close <= LATE_UNTIL_DAYS and last >= floor:
+        _, read_on = _read_payload(conn, _month_key(last.isoformat()))
+        late_from = (this + datetime.timedelta(days=LATE_FROM_DAYS)).isoformat()
+        if not read_on or read_on[:10] < late_from:
+            return "late", last.isoformat(), this.isoformat()
+    state, _ = _read_payload(conn, ROTATION_KEY)
+    state = state or {}
+    cursor = datetime.date.fromisoformat(state.get("cursor") or last.isoformat())
+    nxt = _month_start(min(cursor, last) - datetime.timedelta(days=1))
+    if state.get("since_backfill", 0) >= BACKFILL_EVERY - 1 and nxt >= floor:
+        return "backfill", nxt.isoformat(), _next_month(nxt).isoformat()
+    return "current", this.isoformat(), _next_month(this).isoformat()
+
+
+def record_turn(conn, today, kind, start, rows):
+    """After a register month was read: remember it and move the rotation."""
+    conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) "
+                 "VALUES (?, 'register-month', ?, ?)",
+                 (_month_key(start), json.dumps({"rows": rows, "turn": kind}), today))
+    state, _ = _read_payload(conn, ROTATION_KEY)
+    state = state or {}
+    if kind == "backfill":
+        state["since_backfill"] = 0
+        state["cursor"] = start
+    else:
+        state["since_backfill"] = state.get("since_backfill", 0) + 1
+    conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) "
+                 "VALUES (?, 'register', ?, ?)", (ROTATION_KEY, json.dumps(state), today))
+
+
 def pull_proyectos(conn, client, today, tax, wl, since=None, log=print, wl_path=None,
                    budget=None, max_requests=DATOS_MAX_REQUESTS):
-    """The register, a calendar month per request (register_windows). Stops
+    """The register, a calendar month per request. Without `since` the month
+    is this run's turn (register_turn: late, backfill or current); `since`
+    forces the old windowed re-read from that date (register_windows). Stops
     at the first refusal (one gap) or quietly at `max_requests`, saying so.
-    `since` forces a re-read from that date instead. Returns (rows, on our
-    ground, gaps)."""
+    Returns (rows, on our ground, gaps)."""
+    turn = None
     if since:
         windows = register_windows(today, newest=today, oldest=FIRST_PROYECTOS_DATE, lookback=(
             datetime.date.fromisoformat(today) - datetime.date.fromisoformat(since)).days)
     else:
-        newest, oldest = conn.execute("SELECT MAX(published), MIN(published) FROM ar_bills "
-                                      "WHERE chamber='diputados'").fetchone()
-        windows = register_windows(today, newest=newest, oldest=oldest)
+        turn = register_turn(conn, today)
+        windows = [turn[1:]]
+        log("  register: this run's month {0} ({1})".format(turn[1][:7], turn[0]))
     rows, ours = 0, 0
     for asked, (start, end) in enumerate(windows):
         if asked >= max_requests or (budget is not None and budget.exhausted()):
@@ -880,6 +977,8 @@ def pull_proyectos(conn, client, today, tax, wl, since=None, log=print, wl_path=
             res = store_bill(conn, tax, wl, rec, today, wl_path)
             rows += 1
             ours += on_our_ground(res.issue_areas)
+        if turn:
+            record_turn(conn, today, turn[0], start, len(recs))
         conn.commit()
     return rows, ours, 0
 

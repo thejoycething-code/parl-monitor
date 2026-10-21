@@ -311,17 +311,23 @@ class PullTests(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT has_detail, source_url FROM ar_divisions").fetchone(),
                          (0, arr.ACTA_PDF.format(2603)))
 
-    def test_register_first_run_walks_back_newest_first_within_the_ration(self):
+    def test_register_first_run_reads_this_month_once(self):
         client = FakeClient({"datastore_search_sql": fixture("hcdn_proyectos.json")})
         rows, ours, gaps = arr.pull_proyectos(self.conn, client, TODAY, self.tax, self.wl,
                                               log=self.log.append, max_requests=3)
         self.assertEqual((ours, gaps), (0, 0))
-        self.assertEqual(len(client.calls), 3)
-        self.assertIn("2026-10-01", client.calls[0])      # this month first
+        self.assertEqual(len(client.calls), 1)            # the rotation's one month
+        self.assertIn("2026-10-01", client.calls[0])      # this month
         self.assertNotIn("ORDER", client.calls[0])        # no sort, no offset: see the docstring
         self.assertNotIn("OFFSET", client.calls[0])
-        self.assertIn("the host's ration", self.log[-1])
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM ar_bills").fetchone()[0], 4)
+
+    def test_since_keeps_the_windowed_reread_within_the_ration(self):
+        client = FakeClient({"datastore_search_sql": fixture("hcdn_proyectos.json")})
+        arr.pull_proyectos(self.conn, client, TODAY, self.tax, self.wl, since="2026-07-01",
+                           log=self.log.append, max_requests=3)
+        self.assertEqual(len(client.calls), 3)
+        self.assertIn("the host's ration", self.log[-1])
 
     def test_register_windows(self):
         # Nothing stored: every month back to the floor, newest first.
@@ -515,6 +521,76 @@ class RosterFirstTests(unittest.TestCase):
     def test_the_datos_client_never_retries(self):
         self.assertEqual(arr.DATOS_MAX_REQUESTS, 1)
         self.assertEqual(arr.make_client(self.tmp, retries=0).max_retries, 0)
+
+
+class RegisterRotationTests(unittest.TestCase):
+    """The register's one month a turn rotates (21 October 2026, approved by
+    Chris): the month just ended once more 1-2 weeks after it closes, every
+    third turn one older month back to March 2024, otherwise this month."""
+
+    def setUp(self):
+        self.conn = store()
+        self.tax = arr.load_terms(os.path.join(ROOT, "config", "no-such-taxonomy.yaml"))
+        self.wl = arr.empty_watchlist()
+        self.log = []
+
+    def run_on(self, today, fail=False):
+        client = FakeClient(fail=("datos.hcdn",)) if fail else \
+            FakeClient({"datastore_search_sql": fixture("hcdn_proyectos.json")})
+        rows, ours, gaps = arr.pull_proyectos(self.conn, client, today, self.tax, self.wl,
+                                              log=self.log.append)
+        self.assertEqual(len(client.calls), 1)            # always exactly one request
+        return client.calls[0], gaps
+
+    def test_weekly_runs_rotate_current_late_and_backfill(self):
+        seen = []
+        for today in ("2026-10-24", "2026-10-31", "2026-11-07", "2026-11-14", "2026-11-21",
+                      "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-19"):
+            seen.append(arr.register_turn(self.conn, today)[:2])
+            self.run_on(today)
+        self.assertEqual(seen, [
+            ("current", "2026-10-01"), ("current", "2026-10-01"),
+            ("backfill", "2026-09-01"),                    # the month before last first
+            ("late", "2026-10-01"),                        # 13 days after October closed
+            ("current", "2026-11-01"), ("backfill", "2026-08-01"),
+            ("current", "2026-12-01"), ("late", "2026-11-01"), ("backfill", "2026-07-01")])
+        state = json.loads(self.conn.execute(
+            "SELECT payload FROM ar_reads WHERE read_key='register/rotation'").fetchone()[0])
+        self.assertEqual(state, {"since_backfill": 0, "cursor": "2026-07-01"})
+
+    def test_the_late_reread_is_once_and_only_one_to_three_weeks_after(self):
+        self.assertEqual(arr.register_turn(self.conn, "2026-11-06")[0], "current")   # day 5
+        self.assertEqual(arr.register_turn(self.conn, "2026-11-08")[:2], ("late", "2026-10-01"))
+        self.assertEqual(arr.register_turn(self.conn, "2026-11-21")[0], "late")      # day 20
+        self.assertEqual(arr.register_turn(self.conn, "2026-11-22")[0], "current")   # day 21
+        self.run_on("2026-11-08")
+        self.assertEqual(arr.register_turn(self.conn, "2026-11-15")[0], "current")
+        # A read of October during October does not count as the late one.
+        conn2 = store()
+        arr.record_turn(conn2, "2026-10-31", "current", "2026-10-01", 5)
+        self.assertEqual(arr.register_turn(conn2, "2026-11-10")[0], "late")
+
+    def test_a_refused_turn_moves_nothing(self):
+        for today in ("2026-10-24", "2026-10-31"):
+            self.run_on(today)
+        url, gaps = self.run_on("2026-11-04", fail=True)
+        self.assertEqual(gaps, 1)
+        self.assertIn("2026-09-01", url)
+        self.assertEqual(arr.register_turn(self.conn, "2026-11-05")[:2], ("backfill", "2026-09-01"))
+
+    def test_the_backfill_stops_at_the_floor(self):
+        arr.record_turn(self.conn, "2026-10-01", "backfill", "2024-03-01", 600)
+        for today in ("2026-10-02", "2026-10-03"):
+            arr.record_turn(self.conn, today, "current", "2026-10-01", 1)
+        self.assertEqual(arr.register_turn(self.conn, "2026-10-04")[:2], ("current", "2026-10-01"))
+        arr.record_turn(self.conn, "2026-10-01", "backfill", "2024-04-01", 600)
+        for today in ("2026-10-02", "2026-10-03"):
+            arr.record_turn(self.conn, today, "current", "2026-10-01", 1)
+        self.assertEqual(arr.register_turn(self.conn, "2026-10-04")[:2], ("backfill", "2024-03-01"))
+
+    def test_the_weekly_still_asks_datos_once(self):
+        self.assertEqual(arr.DATOS_MAX_REQUESTS, 1)
+        self.assertEqual(arr.BACKFILL_EVERY, 3)
 
 
 class OrdenAndBackfillTests(unittest.TestCase):
