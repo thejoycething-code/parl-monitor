@@ -86,8 +86,10 @@ jobs:
     # words; reclassify re-derives the divisions too. Since 21 October 2026
     # the script also reads both chambers' committee seats (about 50
     # requests, two minutes) and their sittings ahead (about 15, under a
-    # minute) after the collector, within five minutes it keeps back.
-    timeout-minutes: 30
+    # minute) after the collector, within five minutes it keeps back on the
+    # Mini; here collector_budget.sh prints the 30-minute cap unchanged, so
+    # the job's limit is five minutes longer for those two steps.
+    timeout-minutes: 35
     env:
       PYTHONUNBUFFERED: "1"
     steps:
