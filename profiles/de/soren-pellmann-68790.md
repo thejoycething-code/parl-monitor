@@ -1,6 +1,6 @@
 # Sören Pellmann
 
-Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Germany members](index.md).
+Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Germany members](index.md).
 
 - **Party:** Die Linke; the Fraktion at the member's latest recorded vote, X6
 - **Constituency or region:** 152 - Leipzig II
@@ -54,7 +54,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einkommen im Jahr 2025 | Mitglied des Stadtrates, Stadt Leipzig |  |  |  |
 | Einkommen im Jahr 2026 | Mitglied des Stadtrates, Stadt Leipzig |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 20 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

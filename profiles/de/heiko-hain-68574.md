@@ -1,6 +1,6 @@
 # Heiko Hain
 
-Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Germany members](index.md).
+Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Germany members](index.md).
 
 - **Party:** CDU/CSU; the Fraktion at the member's latest recorded vote, X6
 - **Constituency or region:** 238 - Hof

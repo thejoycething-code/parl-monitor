@@ -1,6 +1,6 @@
 # Ophelia Nick
 
-Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Germany members](index.md).
+Germany, Bundestag. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Germany members](index.md).
 
 - **Party:** BÜNDNIS 90/DIE GRÜNEN; the Fraktion at the member's latest recorded vote, X6
 - **Constituency or region:** 104 - Mettmann II
@@ -29,7 +29,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (14)
+## Declared interests (15)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -45,10 +45,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Politischen Beirates, Wirtschaftsvereinigung der Grünen e.V. |  |  |  |
 |  | Mitglied des Stiftungsrates, Stiftung Columban |  |  |  |
 | Einkommen im Jahr 2025 | Beteiligung, HaVo AG |  | income level 10 |  |
+| Einkommen im Jahr 2026 | Beteiligung, HaVo AG |  | income level 10 |  |
 | Einkommen im Jahr 2026 | Beteiligung, JMV SE & Co. KG |  | income level 10 |  |
 | Einkommen im Jahr 2026 | Beteiligung, Sahara Vermögensverwaltung GmbH, Karlsruhe, |  | income level 10 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 20 October 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 
