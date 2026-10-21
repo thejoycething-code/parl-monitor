@@ -1,6 +1,6 @@
 # Carlos Ignacio Kuschel Silva
 
-Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** R.N.; latest seen in the member list
 - **Constituency or region:** 13 (Región de Los Lagos)
@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 11 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 21 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 

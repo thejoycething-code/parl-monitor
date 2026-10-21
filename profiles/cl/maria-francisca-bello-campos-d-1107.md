@@ -1,6 +1,6 @@
 # María Francisca Bello Campos
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** FA; latest seen in the member list
 - **Source id:** `D-1107`
@@ -16,15 +16,18 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - FA (Frente Amplio): 3 July 2024 to 10 March 2026 (the Cámara's militancias)
 - FA (Frente Amplio): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (90)
+## Votes on our ground (93)
 
-Recorded positions (90): “No Vota” 61, “Afirmativo” 23, “En Contra” 6.
-By area (every vote): gender medicine and children: “En Contra” 4, “Afirmativo” 2; sex-based rights: “No Vota” 5, “Afirmativo” 2, “En Contra” 2; parental rights and education: “No Vota” 42, “Afirmativo” 17, “En Contra” 1; free speech and civil liberties: “En Contra” 1, “No Vota” 1; marriage and family: “No Vota” 4, “Afirmativo” 1, “En Contra” 1; surrogacy and embryology: “No Vota” 2; prostitution and trafficking: “No Vota” 10, “Afirmativo” 1.
+Recorded positions (93): “No Vota” 63, “Afirmativo” 24, “En Contra” 6.
+By area (every vote): gender medicine and children: “En Contra” 4, “Afirmativo” 2; sex-based rights: “No Vota” 5, “Afirmativo” 2, “En Contra” 2; parental rights and education: “No Vota” 42, “Afirmativo” 17, “En Contra” 1; free speech and civil liberties: “En Contra” 1, “No Vota” 1; religious freedom: “Afirmativo” 1, “No Vota” 1; marriage and family: “No Vota” 5, “Afirmativo” 1, “En Contra” 1; surrogacy and embryology: “No Vota” 2; prostitution and trafficking: “No Vota” 10, “Afirmativo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 29, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | No Vota | FA (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | No Vota | FA (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | No Vota | FA (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | No Vota | FA (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
@@ -44,13 +47,12 @@ The latest 20:
 | 21 Apr 2026 | No Vota | FA (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… | parental rights and education, tier 2 |
 | 21 Apr 2026 | No Vota | FA (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 | 26 Jan 2026 | No Vota | FA (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
-| 20 Jan 2026 | No Vota | FA (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+73 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 2 of 98 sitting(s) (96 excused or with a reason given), 2026-01-05 to 2026-10-07.
+- **Plenary**: present at 2 of 100 sitting(s) (98 excused or with a reason given), 2026-01-05 to 2026-10-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

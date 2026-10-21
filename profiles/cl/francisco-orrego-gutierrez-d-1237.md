@@ -1,6 +1,6 @@
 # Francisco Orrego Gutiérrez
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** RN; latest seen in the member list
 - **Source id:** `D-1237`
@@ -14,15 +14,18 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - RN (Renovación Nacional): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (18)
+## Votes on our ground (19)
 
-Recorded positions (18): “En Contra” 9, “Abstención” 4, “Afirmativo” 4, “No Vota” 1.
-By area (every vote): parental rights and education: “En Contra” 3, “Afirmativo” 1; free speech and civil liberties: “En Contra” 1; marriage and family: “En Contra” 2; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Abstención” 4, “Afirmativo” 3, “En Contra” 3.
+Recorded positions (19): “En Contra” 10, “Abstención” 4, “Afirmativo” 4, “No Vota” 1.
+By area (every vote): parental rights and education: “En Contra” 3, “Afirmativo” 1; free speech and civil liberties: “En Contra” 1; marriage and family: “En Contra” 3; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Abstención” 4, “Afirmativo” 3, “En Contra” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | En Contra | RN (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | En Contra | RN (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | RN (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
@@ -39,18 +42,20 @@ Every vote:
 | 16 Jun 2026 | Afirmativo | RN (on the day, militancias) | Boletín N° 16857-07 | prostitution and trafficking |
 | 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Artículo transitorio nuevo propuesto por la indicación renovada, del siguiente tenor: “Artículo transitorio.- Dentro de… | parental rights and education, tier 2 |
 | 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
-| 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… | parental rights and education, tier 2 |
+| 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | En Contra | RN (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 22 Sep 2026 | Fortalece el ejercicio del derecho preferente de los padres a educar a sus hijos en el sistema educacional | 18733-04 | author | parental rights and education |
 | 21 Sep 2026 | Modifica la ley N° 20.393 para incluir el tráfico de migrantes entre los delitos por los cuales las personas jurídicas responden penalmente | 18725-07 | author | prostitution and trafficking |
+| 4 Aug 2026 | Sanciona la celebración de matrimonios y acuerdos de unión civil destinados a obtener beneficios estatales o residencia en el país | 18544-06 | author | marriage and family |
 
 ## Attendance
 
-- **Plenary**: present at 80 of 80 sitting(s), 2026-03-11 to 2026-10-07.
+- **Plenary**: present at 82 of 82 sitting(s), 2026-03-11 to 2026-10-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

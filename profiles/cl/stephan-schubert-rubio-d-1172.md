@@ -1,6 +1,6 @@
 # Stephan Schubert Rubio
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** PREP; latest seen in the member list
 - **Source id:** `D-1172`
@@ -16,15 +16,18 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PREP (Partido Republicano): 4 August 2025 to 10 March 2026 (the Cámara's militancias)
 - PREP (Partido Republicano): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (98)
+## Votes on our ground (102)
 
-Recorded positions (98): “En Contra” 67, “Afirmativo” 18, “No Vota” 9, “Abstención” 4.
-By area (every vote): gender medicine and children: “Afirmativo” 3, “En Contra” 2, “No Vota” 2; sex-based rights: “Afirmativo” 6, “No Vota” 3, “Abstención” 2, “En Contra” 2; parental rights and education: “En Contra” 54, “No Vota” 4, “Afirmativo” 2; free speech and civil liberties: “Afirmativo” 1, “En Contra” 1, “No Vota” 1; marriage and family: “En Contra” 3, “Afirmativo” 2, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 5, “En Contra” 5, “Abstención” 2, “No Vota” 1.
+Recorded positions (102): “En Contra” 69, “Afirmativo” 18, “No Vota” 9, “Abstención” 6.
+By area (every vote): gender medicine and children: “Afirmativo” 3, “En Contra” 2, “No Vota” 2; sex-based rights: “Afirmativo” 6, “No Vota” 3, “Abstención” 2, “En Contra” 2; parental rights and education: “En Contra” 54, “No Vota” 4, “Afirmativo” 2; free speech and civil liberties: “Abstención” 1, “Afirmativo” 1, “En Contra” 1, “No Vota” 1; religious freedom: “Abstención” 1, “En Contra” 1; marriage and family: “En Contra” 4, “Afirmativo” 2, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 5, “En Contra” 5, “Abstención” 2, “No Vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 54, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | En Contra | PREP (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | En Contra | PREP (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | No Vota | PREP (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | PREP (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
@@ -44,9 +47,8 @@ The latest 20:
 | 21 Apr 2026 | No Vota | PREP (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… | parental rights and education, tier 2 |
 | 21 Apr 2026 | No Vota | PREP (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 | 26 Jan 2026 | Afirmativo | PREP (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
-| 20 Jan 2026 | En Contra | PREP (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
 
-78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -57,7 +59,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 88 of 98 sitting(s) (10 excused or with a reason given), 2026-01-05 to 2026-10-07.
+- **Plenary**: present at 90 of 100 sitting(s) (10 excused or with a reason given), 2026-01-05 to 2026-10-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

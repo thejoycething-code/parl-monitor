@@ -1,6 +1,6 @@
 # Héctor Ulloa Aguilera
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** IND; latest seen in the member list
 - **Source id:** `D-1178`
@@ -15,15 +15,17 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - IND (Independientes): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - IND (Independientes): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (98)
+## Votes on our ground (102)
 
-Recorded positions (98): “Afirmativo” 81, “Abstención” 8, “En Contra” 7, “No Vota” 2.
-By area (every vote): gender medicine and children: “Afirmativo” 3, “En Contra” 2, “No Vota” 1; sex-based rights: “Afirmativo” 10, “En Contra” 4; parental rights and education: “Afirmativo” 58, “En Contra” 2; free speech and civil liberties: “Afirmativo” 2, “Abstención” 1; marriage and family: “Afirmativo” 3, “En Contra” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Abstención” 6, “Afirmativo” 6, “En Contra” 1.
+Recorded positions (102): “Afirmativo” 84, “Abstención” 9, “En Contra” 7, “No Vota” 2.
+By area (every vote): gender medicine and children: “Afirmativo” 3, “En Contra” 2, “No Vota” 1; sex-based rights: “Afirmativo” 10, “En Contra” 4; parental rights and education: “Afirmativo” 58, “En Contra” 2; free speech and civil liberties: “Afirmativo” 3, “Abstención” 1; religious freedom: “Abstención” 1, “Afirmativo” 1; marriage and family: “Afirmativo” 4, “En Contra” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Abstención” 6, “Afirmativo” 6, “En Contra” 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
@@ -40,12 +42,11 @@ The latest 20:
 | 16 Jun 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16857-07 | prostitution and trafficking |
 | 21 Apr 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 18156-04 Artículo transitorio nuevo propuesto por la indicación renovada, del siguiente tenor: “Artículo transitorio.- Dentro de… | parental rights and education, tier 2 |
 | 21 Apr 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que reemplaza el numeral 2) del artículo 5 del proyecto, por uno del siguiente tenor: “2) Incorpóre… | parental rights and education, tier 2 |
-| 21 Apr 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… | parental rights and education, tier 2 |
+| 21 Apr 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 | 26 Jan 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
 
-78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -55,7 +56,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 94 of 98 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-07.
+- **Plenary**: present at 96 of 100 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -1,6 +1,6 @@
 # Marcos Ilabaca Cerda
 
-Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Chile members](index.md).
+Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
 - **Party:** PS; latest seen in the member list
 - **Source id:** `D-1038`
@@ -16,15 +16,18 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PS (Partido Socialista): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - PS (Partido Socialista): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (75)
+## Votes on our ground (79)
 
-Recorded positions (75): “Afirmativo” 64, “En Contra” 4, “No Vota” 4, “Abstención” 3.
-By area (every vote): gender medicine and children: “En Contra” 3, “Afirmativo” 1; sex-based rights: “Afirmativo” 6, “En Contra” 3, “Abstención” 2; parental rights and education: “Afirmativo” 39, “No Vota” 3, “En Contra” 1; free speech and civil liberties: “Afirmativo” 3; marriage and family: “Abstención” 3, “Afirmativo” 2, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 12.
+Recorded positions (79): “Afirmativo” 67, “Abstención” 4, “En Contra” 4, “No Vota” 4.
+By area (every vote): gender medicine and children: “En Contra” 3, “Afirmativo” 1; sex-based rights: “Afirmativo” 6, “En Contra” 3, “Abstención” 2; parental rights and education: “Afirmativo” 39, “No Vota” 3, “En Contra” 1; free speech and civil liberties: “Afirmativo” 4; religious freedom: “Abstención” 1, “Afirmativo” 1; marriage and family: “Abstención” 3, “Afirmativo” 3, “No Vota” 1; surrogacy and embryology: “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 12.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 69, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Oct 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 | 6 Oct 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16948-07 Indicación renovada del diputado Marcos Barraza para agregar un inciso final nuevo al artículo 411 bis A del Código Pen… | prostitution and trafficking, tier 2 |
 | 23 Sep 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 18584-25 Indicación renovada de la diputada Schneider y los diputados Salinas, Pinilla y Araya, Jaime, para agregar un inciso fi… · their vote meant: to adopt the amendment or part put to the vote (“Boletín N° 18584-25 Indicación renovada de la diputada Schneider y…”) on the text “Modifica el Código Penal para ampliar el ámbito de aplicación del delito de interrupción…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Sep 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16709-11 | parental rights and education, surrogacy and embryology |
@@ -44,13 +47,12 @@ The latest 20:
 | 21 Apr 2026 | No Vota | PS (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… | parental rights and education, tier 2 |
 | 21 Apr 2026 | No Vota | PS (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 | 26 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 98 sitting(s) (6 excused or with a reason given), 2026-01-05 to 2026-10-07.
+- **Plenary**: present at 94 of 100 sitting(s) (6 excused or with a reason given), 2026-01-05 to 2026-10-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
