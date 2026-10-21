@@ -302,7 +302,10 @@ OPENERS = re.compile(
     r"namens der bundesregierung|im namen der bundesregierung|"
     r"vorbemerkung der bundesregierung\s*$|"
     r"i propose to take|i am taking questions?|zu(?:r)? (?:den )?fragen? \d|"
-    r"cumprimentando-o|apresento-lhe|na sequ[eê]ncia d|em resposta [àa]|encarrega-me|em aten[çc][ãa]o ao)",
+    r"cumprimentando-o|apresento-lhe|na sequ[eê]ncia d|em resposta [àa]|encarrega-me|em aten[çc][ãa]o ao|"
+    # The Polish reply's own opener, "Odpowiadając na interpelację nr 19650 Poseł
+    # ... w sprawie ...", restates the question (22 October 2026).
+    r"odpowiadaj[ąa]c na (?:interpelacj|zapytani))",
     re.I)
 MIN_SENTENCE = 35
 

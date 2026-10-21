@@ -286,6 +286,16 @@ class BrazilTests(unittest.TestCase):
             "Requer informações ao Ministério das Relações Exteriores acerca das providências"),
             "Ministério das Relações Exteriores")
 
+    def test_ric_list_asked_in_slices_of_ninety_days(self):
+        """22 October 2026: the API answers 400 for 1 March to 22 October."""
+        import br_chamber
+        self.assertEqual(br_chamber.windows("2026-10-01", "2026-10-22"),
+                         [("2026-10-01", "2026-10-22")])
+        w = br_chamber.windows("2026-03-01", "2026-10-22")
+        self.assertEqual(w[0], ("2026-07-25", "2026-10-22"))
+        self.assertEqual(w[1], ("2026-04-26", "2026-07-24"))
+        self.assertEqual(w[-1], ("2026-03-01", "2026-04-25"))
+
     def test_untracked_answers_are_not_called_unanswered(self):
         conn = store()
         cs.store_question(conn, "br", {
@@ -469,6 +479,36 @@ class EditionTests(unittest.TestCase):
         self.assertEqual(cs.edition_items(self.conn, "eu", "2026-10-03", "2026-10-09", {}), [])
         self.assertTrue(ce.gather(self.conn, ce.adapter("eu"), "2026-10-03", "2026-10-09") is not None)
 
+    def test_an_older_question_answered_in_the_window_is_an_item(self):
+        """21 October 2026 (QUESTIONS_FROM): answers take months, so the
+        edition lists a question asked before its window when the answer came
+        in it, with the answer's line."""
+        from src import pq_answers
+        cs.store_question(self.conn, "nl", {
+            "question_id": "2026Z0", "kind": "written", "date": "2026-06-10",
+            "title": "Vragen over euthanasie", "asker": "B. Lid", "party": "CU",
+            "addressee": "minister van VWS", "answered": None, "url": "https://example.org/q0"},
+            cs.Match([1], ["euthanas*"], 1), TODAY)
+        cs.store_question(self.conn, "nl", {
+            "question_id": "2026Z00", "kind": "written", "date": "2026-06-11",
+            "title": "Vragen over abortus", "asker": "C. Lid", "party": "CU",
+            "addressee": "minister van VWS", "answered": None, "url": "https://example.org/q00"},
+            cs.Match([1], ["abortus*"], 1), TODAY)
+        pq_answers.store(self.conn, "nl", "2026Z0", pq_answers.Answer(
+            "answered", answer_text="Nee.", answered="2026-10-06", ministry="minister van VWS"),
+            TODAY, "1")
+        pq_answers.store(self.conn, "nl", "2026Z00", pq_answers.Answer(
+            "answered", answer_text="Ja.", answered="2026-09-01"), TODAY, "1")
+        self.conn.commit()
+        got = cs.edition_items(self.conn, "nl", "2026-10-03", "2026-10-09", {})
+        keys = sorted(i["key"] for i in got if i["kind"] == "question")
+        self.assertEqual(keys, ["2026Z0", "2026Z1"])            # not 2026Z00: answered before
+        pq_answers.annotate(self.conn, "nl", got)
+        old = [i for i in got if i["key"] == "2026Z0"][0]
+        self.assertEqual(old["date"], "2026-06-10")
+        self.assertIn("Answered on", old["lines"][-1])
+        self.assertNotIn("no answer recorded yet", old["takeaway"])
+
     def test_reclassify_a_country_without_questions(self):
         cs.reclassify(self.conn, "ch", log=lambda *_: None)    # no ch_questions table
 
@@ -482,3 +522,79 @@ class EditionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class QuestionsBackfillTests(unittest.TestCase):
+    """21 October 2026: once per country with an answer reader, the
+    questions step reads back to QUESTIONS_FROM, first, and is marked done
+    only when it finished inside its budget."""
+
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        self.db = os.path.join(self.dir.name, "s.db")
+        conn = db.init_db(db.connect(self.db))
+        # Not a first run: a speech report was read before.
+        cs.mark_read(conn, "nl", "vg", "speeches", "2026-10-01", None, 1, 0, 1, "2026-10-01")
+        conn.commit()
+        conn.close()
+        self.calls = []
+
+    def tearDown(self):
+        self.dir.cleanup()
+
+    def steps(self, stop=False):
+        def speeches(run):
+            self.calls.append(("speeches", run.since))
+
+        def questions(run):
+            self.calls.append(("questions", run.since))
+            run.stopped = stop
+        return {"speeches": speeches, "questions": questions}
+
+    def main(self, *extra, stop=False):
+        out = []
+        import contextlib
+        import io
+        with contextlib.redirect_stdout(io.StringIO()) as buf:
+            rc = cs.main("nl", self.steps(stop), ["--db", self.db, "--raw-dir", self.dir.name] +
+                         list(extra))
+        out.append(buf.getvalue())
+        return rc, out[0]
+
+    def test_once_first_and_back_to_questions_from(self):
+        _, log = self.main()
+        self.assertEqual(self.calls[0], ("questions", cs.QUESTIONS_FROM))
+        self.assertEqual(self.calls[1][0], "speeches")
+        self.assertGreater(self.calls[1][1], cs.QUESTIONS_FROM)   # speeches keep their window
+        self.assertIn("read back to", log)
+        self.calls.clear()
+        self.main()
+        self.assertEqual([c[0] for c in self.calls], ["speeches", "questions"])
+        self.assertGreater(self.calls[1][1], cs.QUESTIONS_FROM)
+
+    def test_a_backfill_the_budget_stopped_is_tried_again(self):
+        self.main(stop=True)
+        self.calls.clear()
+        self.main()
+        self.assertEqual(self.calls[0], ("questions", cs.QUESTIONS_FROM))
+
+    def test_a_backfill_with_a_gap_is_tried_again(self):
+        steps = self.steps()
+
+        def failing(run):
+            self.calls.append(("questions", run.since))
+            run.gap("requests for information page 1: HTTP Error 400")
+        steps["questions"] = failing
+        import contextlib
+        import io
+        with contextlib.redirect_stdout(io.StringIO()):
+            cs.main("nl", steps, ["--db", self.db, "--raw-dir", self.dir.name])
+        self.assertTrue(cs.questions_backfill_due(db.connect(self.db), "nl"))
+
+    def test_never_with_an_explicit_since_or_outside_the_list(self):
+        self.main("--since", "2026-10-01")
+        self.assertEqual([c for c in self.calls if c[0] == "questions"],
+                         [("questions", "2026-10-01")])
+        self.assertTrue(cs.questions_backfill_due(db.connect(self.db), "nl"))
+        self.assertFalse(cs.questions_backfill_due(db.connect(self.db), "ca"))   # token-gated answers
+        self.assertFalse(cs.questions_backfill_due(db.connect(self.db), "ch"))   # no questions feed

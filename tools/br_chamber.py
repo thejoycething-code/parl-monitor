@@ -106,23 +106,44 @@ def author(run, pid):
     return name, party
 
 
+# The API refuses a presentation-date range much longer than three months
+# (HTTP 400 for 1 March or 1 June to 22 October 2026, an answer for 1 July:
+# measured 22 October 2026, branch pq-answers-fix), so a longer window (the
+# questions' one-off backfill, src/chamber_store.QUESTIONS_FROM) is asked in
+# slices of at most WINDOW_DAYS, newest first.
+WINDOW_DAYS = 90
+
+
+def windows(since, until, days=WINDOW_DAYS):
+    """[(start, end)] ISO slices covering since..until, newest first."""
+    import datetime
+    lo, hi = datetime.date.fromisoformat(since), datetime.date.fromisoformat(until)
+    out = []
+    while hi >= lo:
+        start = max(lo, hi - datetime.timedelta(days=days - 1))
+        out.append((start.isoformat(), hi.isoformat()))
+        hi = start - datetime.timedelta(days=1)
+    return out
+
+
 def questions(run):
-    until = run.today
-    url = ("{0}/proposicoes?siglaTipo=RIC&dataApresentacaoInicio={1}&dataApresentacaoFim={2}"
-           "&itens={3}&ordem=DESC&ordenarPor=id".format(API, run.since, until, PAGE))
-    listed, page = [], 1
-    while page <= MAX_PAGES:
-        try:
-            got = run.client.get_json(url + "&pagina={0}".format(page), FEED,
-                                      "ric-{0}-p{1}".format(run.since, page)).get("dados") or []
-        except FetchError as exc:
-            run.gap("requests for information since {0}, page {1}: {2}".format(
-                run.since, page, str(exc)[:100]))
-            return
-        listed += got
-        if len(got) < PAGE:
-            break
-        page += 1
+    listed = []
+    for start, end in windows(run.since, run.today):
+        url = ("{0}/proposicoes?siglaTipo=RIC&dataApresentacaoInicio={1}&dataApresentacaoFim={2}"
+               "&itens={3}&ordem=DESC&ordenarPor=id".format(API, start, end, PAGE))
+        page = 1
+        while page <= MAX_PAGES:
+            try:
+                got = run.client.get_json(url + "&pagina={0}".format(page), FEED,
+                                          "ric-{0}-{1}-p{2}".format(start, end, page)).get("dados") or []
+            except FetchError as exc:
+                run.gap("requests for information {0} to {1}, page {2}: {3}".format(
+                    start, end, page, str(exc)[:100]))
+                return
+            listed += got
+            if len(got) < PAGE:
+                break
+            page += 1
     matched = 0
     for p in listed:
         ementa = p.get("ementa") or ""
