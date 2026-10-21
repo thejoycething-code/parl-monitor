@@ -1532,8 +1532,9 @@ def from_ar_store(conn, client, today, log=print, **_):
                          "FROM ar_members WHERE term_start IS NOT NULL")]
     log("  ar: {0} current term(s) from the roster".format(len(periods)))
     return {"ar-roster": (periods, [], {
-        "covers": "the current mandate term on the Senate roster only (the term's dates, not "
-                  "the member's own seat dates); earlier terms are not read",
+        "covers": "the current mandate term on the Senate and (from 24 October 2026) "
+                  "Diputados rosters (the term's dates, not the member's own seat dates); "
+                  "earlier terms are not read",
         "covers_from": None})}
 
 

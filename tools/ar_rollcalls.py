@@ -79,7 +79,31 @@ the backfill one month further back per spare request, newest first, until
 FIRST_PROYECTOS_DATE. The watched expedientes (config/watchlist-ar.yaml) are
 asked for by key in one request of their own (21 October 2026, pull_watched),
 so they reach the store and the bill timelines without waiting for the
-backfill: first while one is missing, else as a spare request.
+backfill, while one is missing (after the roster: see below).
+
+ONE datos.hcdn.gob.ar REQUEST A RUN (21 October 2026). From the Mac Mini the
+portal has answered exactly one request a run (the 10 and 17 October
+weeklies each read October and were refused September), so the run now
+makes one, never more, with no retry (its own HttpClient, max_retries=0),
+and a refusal is one gap. The request goes to the first of, in order:
+
+  1. the Diputados roster (pull_diputados), whenever it is due (roster_due):
+     fewer than ROSTER_MIN_SITTING sitting diputados stored, the newest
+     reading older than ROSTER_MAX_AGE_DAYS, or a new chamber since it was
+     read (the Cámara renews half its seats on 10 December of odd years);
+  2. the watched expedientes, while one is missing from ar_bills;
+  3. the register, one calendar month (the newest window of
+     register_windows).
+
+Until 21 October the roster came last and was skipped whenever the register
+was refused, which on the Mini was every run: the store held 72 senators and
+no diputado, and tools/ar_hcdn_actas.py can store an HCDN acta only once 100
+of its names resolve against that roster. The roster is one resource
+("Legisladores" / "Diputados", one row per bloc spell, about 2,200 rows, the
+sitting chamber filtered by the mandate's end date), so it fits the ration.
+The cost is the register: one month a run, so its 45-day re-read and the
+backfill to FIRST_PROYECTOS_DATE now move a month a week, and in a week the
+roster or a watched key takes the request the register gets nothing.
 
 CLASSIFICATION. The English taxonomy is blind to Spanish (docs/germany-scope.md
 made the same finding for German). Until Christopher approves a Spanish term
@@ -147,7 +171,9 @@ PROYECTOS_RES = "22b2d52c-7a0e-426b-ac0a-a3326c388ba6"   # Proyectos Parlamentar
 DIPUTADOS_RES = "169de2eb-465f-4007-a4c2-39a5ba4c0df3"   # Diputados, one row per bloc spell
 DATOS_WINDOW_CAP = 5000     # rows; a month is about 650, so hitting this is a gap
 DATOS_THROTTLE_S = 20.0
-DATOS_MAX_REQUESTS = 8      # per run, members included; see the docstring
+DATOS_MAX_REQUESTS = 1      # per run, everything included; see the docstring (21 October 2026)
+ROSTER_MAX_AGE_DAYS = 30    # the Diputados roster is asked again once it is this old
+ROSTER_MIN_SITTING = 200    # fewer sitting diputados stored than this reads as no roster
 SENADO_THROTTLE_S = 1.0
 VOTACIONES_HCDN = "https://votaciones.hcdn.gob.ar/"
 
@@ -872,11 +898,10 @@ def pull_proyectos(conn, client, today, tax, wl, since=None, log=print, wl_path=
 # What. One small datastore SQL request for exactly the watched keys
 # ('"EXP_DIPUTADOS" IN (...)', no ORDER BY, no OFFSET: the shape the host
 # answers), each row stored through store_bill as the register would store it.
-# It is asked FIRST only while a watched key is missing from ar_bills (the
-# register's re-read of the last 45 days is then a week late, which its
-# lookback covers); otherwise it is the register's spare request, after it,
-# and skipped when the register was refused. Measured from the laptop on
-# 20 October 2026: three keys in 1.3 seconds.
+# It is asked only while a watched key is missing from ar_bills, and since
+# 21 October 2026 only when the Diputados roster is not due (pull_datos: one
+# datos.hcdn.gob.ar request a run, the roster first). Measured from the
+# laptop on 20 October 2026: three keys in 1.3 seconds.
 
 def watched_dip_numbers(wl_path=None):
     """{'4139-D-2026': 'dip/4139-D-2026'} for every watched Diputados key."""
@@ -952,6 +977,70 @@ def pull_diputados(conn, client, today):
     return len(current)
 
 
+def term_changes_between(after, upto):
+    """The 10 Decembers of odd years in (after, upto]: the days a new Cámara
+    (half the seats renewed) takes office. ISO dates in, ISO dates out."""
+    a, b = datetime.date.fromisoformat(after), datetime.date.fromisoformat(upto)
+    return [datetime.date(y, 12, 10).isoformat() for y in range(a.year, b.year + 1)
+            if y % 2 == 1 and a < datetime.date(y, 12, 10) <= b]
+
+
+def roster_due(conn, today, max_age=ROSTER_MAX_AGE_DAYS):
+    """Why the Diputados roster should take this run's datos.hcdn.gob.ar
+    request, or None when the stored one is fresh. Its age is the newest
+    last_seen of a sitting diputado (store_member sets it on every read)."""
+    n, last = conn.execute("SELECT COUNT(*), MAX(last_seen) FROM ar_members "
+                           "WHERE chamber='diputados' AND current=1").fetchone()
+    if n < ROSTER_MIN_SITTING:
+        return "empty ({0} sitting diputados stored)".format(n) if not n else \
+            "short ({0} sitting diputados stored)".format(n)
+    last = (last or "")[:10]
+    if not last:
+        return "undated"
+    age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(last)).days
+    if age > max_age:
+        return "stale (read {0}, {1} days ago)".format(last, age)
+    changes = term_changes_between(last, today)
+    if changes:
+        return "a new chamber took office on {0} (read {1})".format(changes[-1], last)
+    return None
+
+
+def pull_datos(conn, client, today, tax, wl, members=True, proyectos=True, since=None,
+               log=print, wl_path=None, budget=None):
+    """This run's one datos.hcdn.gob.ar request (see the docstring): the
+    roster when due, else the watched expedientes while one is missing, else
+    one month of the register. Returns (what was asked, gaps)."""
+    due = roster_due(conn, today) if members else None
+    if due:
+        log("ar-rollcalls: datos.hcdn.gob.ar request: the Diputados roster ({0}); the "
+            "register and the watched expedientes wait for a later run".format(due))
+        try:
+            n = pull_diputados(conn, client, today)
+        except (FetchError, ValueError, KeyError, TypeError) as exc:
+            _gap(conn, today, "members diputados: {0}".format(exc))
+            conn.commit()
+            log("  [gap] members diputados: {0}".format(str(exc)[:80]))
+            return "roster", 1
+        log("ar-rollcalls: {0} sitting diputados".format(n))
+        return "roster", 0
+    if members:
+        log("ar-rollcalls: Diputados roster fresh, not asked")
+    if not proyectos:
+        return None, 0
+    if not since and watched_missing(conn, wl_path):
+        n, missing, g = pull_watched(conn, client, today, tax, wl, log=log, wl_path=wl_path)
+        log("ar-rollcalls: datos.hcdn.gob.ar request: the watched expedientes: {0} stored, {1} "
+            "still missing; {2} gap(s); the register waits for a later run".format(
+                n, len(missing), g))
+        return "watched", g
+    rows, ours, g = pull_proyectos(conn, client, today, tax, wl, since=since, log=log,
+                                   wl_path=wl_path, budget=budget, max_requests=DATOS_MAX_REQUESTS)
+    log("ar-rollcalls: datos.hcdn.gob.ar request: the register: {0} Diputados expediente(s) "
+        "read, {1} on our ground; {2} gap(s)".format(rows, ours, g))
+    return "register", g
+
+
 def knock_votaciones(client, log=print):
     """One short request to the Diputados roll-call site. Never a gap."""
     if hasattr(client, "allowed") and not client.allowed(VOTACIONES_HCDN):
@@ -1018,8 +1107,10 @@ def summary(conn, log=print):
             n("SELECT COUNT(*) FROM ar_votes")))
 
 
-def make_client(raw_dir=None):
-    client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=1), FEED)
+def make_client(raw_dir=None, retries=1):
+    """retries=0 for datos.hcdn.gob.ar: a retry would be a second request."""
+    client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"),
+                              max_retries=retries), FEED)
     client.set_host_throttle("datos.hcdn.gob.ar", DATOS_THROTTLE_S)
     client.set_host_throttle("www.senado.gob.ar", SENADO_THROTTLE_S)
     return client
@@ -1086,40 +1177,13 @@ def main():
 
     if not args.no_members:
         gaps += members("senadores", pull_senators)
-    # The register before the Diputados roster: both ask datos.hcdn.gob.ar,
-    # which turns a client away after very few requests on a bad day, and the
-    # register is the one that matters. A refused register skips the roster
-    # rather than knock on a door already closed.
-    register_refused = False
-    if not args.no_proyectos:
-        # The watched expedientes first while one is missing from the store,
-        # else as the register's spare request (pull_watched's note).
-        watched_first = bool(watched_missing(conn))
-        if watched_first:
-            n, missing, g = pull_watched(conn, client, today, tax, wl)
-            gaps += g
-            register_refused = bool(g)
-            print("ar-rollcalls: watched expedientes (asked first): {0} stored, {1} still "
-                  "missing; {2} gap(s)".format(n, len(missing), g))
-        if not register_refused:
-            rows, ours, g = pull_proyectos(
-                conn, client, today, tax, wl, since=args.since, budget=budget,
-                max_requests=DATOS_MAX_REQUESTS - (0 if args.no_members else 1) - watched_first)
-            gaps += g
-            register_refused = bool(g)
-            print("ar-rollcalls: {0} Diputados expediente(s) read, {1} on our ground; {2} gap(s)".format(
-                rows, ours, g))
-        if not watched_first and not register_refused:
-            n, missing, g = pull_watched(conn, client, today, tax, wl)
-            gaps += g
-            register_refused = bool(g)
-            print("ar-rollcalls: watched expedientes refreshed: {0} stored, {1} missing; "
-                  "{2} gap(s)".format(n, len(missing), g))
-    if not args.no_members:
-        if register_refused:
-            print("ar-rollcalls: Diputados roster not asked (datos.hcdn.gob.ar refused the register)")
-        else:
-            gaps += members("diputados", pull_diputados)
+    # ONE datos.hcdn.gob.ar request a run, no retry: the roster when due,
+    # else the watched expedientes while one is missing, else a month of the
+    # register (the docstring, 21 October 2026).
+    _, g = pull_datos(conn, make_client(args.raw_dir, retries=0), today, tax, wl,
+                      members=not args.no_members, proyectos=not args.no_proyectos,
+                      since=args.since, budget=budget)
+    gaps += g
     if not args.no_senate:
         s = pull_senate(conn, client, today, args.years or senate_years(conn, today), tax, wl,
                         budget=budget, limit=args.limit)

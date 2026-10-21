@@ -416,6 +416,107 @@ class WatchedTests(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
 
 
+class RosterFirstTests(unittest.TestCase):
+    """One datos.hcdn.gob.ar request a run, the Diputados roster first when
+    due (21 October 2026). The fixture is the whole roster query as the Mac
+    Mini read it that day (382 bloc spells)."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.wl_path = os.path.join(self.tmp, "watchlist-ar.yaml")
+        with open(self.wl_path, "w", encoding="utf-8") as fh:
+            fh.write('expedientes:\n  "dip/2721-D-2026": {areas: [3], why: "t"}\n')
+        self.conn = store()
+        self.tax = arr.load_terms(os.path.join(ROOT, "config", "no-such-taxonomy.yaml"))
+        self.log = []
+
+    def datos(self, client, today="2026-10-24", **kw):
+        return arr.pull_datos(self.conn, client, today, self.tax, arr.empty_watchlist(),
+                              log=self.log.append, wl_path=self.wl_path, **kw)
+
+    def roster_client(self):
+        return FakeClient({arr.DIPUTADOS_RES: fixture("hcdn_diputados.json")})
+
+    def test_the_real_roster_is_stored_like_the_senate(self):
+        n = arr.pull_diputados(self.conn, self.roster_client(), "2026-10-21")
+        self.assertEqual(n, 257)
+        row = self.conn.execute(
+            "SELECT chamber, name, bloc, province, term_start, term_end, current FROM ar_members "
+            "WHERE member_key='dip/HCDN3166'").fetchone()
+        self.assertEqual(tuple(row), ("diputados", "AGUERO, GUILLERMO CESAR",
+                                      "UCR - UNIN CVICA RADICAL", "CHACO", "2025-12-10",
+                                      "2029-12-09", 1))
+        self.assertEqual(self.conn.execute(
+            "SELECT COUNT(DISTINCT province) FROM ar_members WHERE chamber='diputados'")
+            .fetchone()[0], 24)
+        self.assertEqual(self.conn.execute(
+            "SELECT COUNT(*) FROM ar_members WHERE chamber='senado'").fetchone()[0], 0)
+
+    def test_when_the_roster_is_due(self):
+        self.assertIn("empty", arr.roster_due(self.conn, "2026-10-24"))
+        arr.pull_diputados(self.conn, self.roster_client(), "2026-10-21")
+        self.assertIsNone(arr.roster_due(self.conn, "2026-10-24"))
+        self.assertIsNone(arr.roster_due(self.conn, "2026-11-20"))
+        self.assertIn("stale", arr.roster_due(self.conn, "2026-11-21"))
+        self.conn.execute("UPDATE ar_members SET last_seen='2027-11-28'")
+        self.assertIsNone(arr.roster_due(self.conn, "2027-12-09"))
+        self.assertIn("2027-12-10", arr.roster_due(self.conn, "2027-12-11"))
+        self.conn.execute("UPDATE ar_members SET current=0 WHERE member_key > 'dip/HCDN2'")
+        self.assertIn("short", arr.roster_due(self.conn, "2027-11-29"))
+
+    def test_term_changes_are_the_10_decembers_of_odd_years(self):
+        self.assertEqual(arr.term_changes_between("2025-12-10", "2027-12-10"), ["2027-12-10"])
+        self.assertEqual(arr.term_changes_between("2025-12-09", "2026-12-31"), ["2025-12-10"])
+        self.assertEqual(arr.term_changes_between("2026-01-01", "2027-12-09"), [])
+
+    def test_one_request_a_run_roster_then_watched_then_register(self):
+        rec = {"PROYECTO_ID": "HCDN1", "TITULO": "REGULACION DE LA EUTANASIA",
+               "PUBLICACION_FECHA": "2026-06-08T00:00:00", "PUBLICACION_ID": "x",
+               "EXP_DIPUTADOS": "2721-D-2026", "EXP_SENADO": "", "TIPO": "LEY", "AUTOR": "A"}
+        pages = {arr.DIPUTADOS_RES: fixture("hcdn_diputados.json"),
+                 "EXP_DIPUTADOS": json.dumps({"result": {"records": [rec]}}),
+                 arr.PROYECTOS_RES: fixture("hcdn_proyectos.json")}
+        # Run 1: the roster is empty, so it takes the request, though a
+        # watched key is missing too.
+        c = FakeClient(pages)
+        self.assertEqual(self.datos(c), ("roster", 0))
+        self.assertEqual(len(c.calls), 1)
+        self.assertIn(arr.DIPUTADOS_RES, c.calls[0])
+        # Run 2: roster fresh; the missing watched key takes it.
+        c = FakeClient(pages)
+        self.assertEqual(self.datos(c, today="2026-10-31"), ("watched", 0))
+        self.assertEqual(len(c.calls), 1)
+        self.assertIn("EXP_DIPUTADOS", c.calls[0])
+        # Run 3: one month of the register, the newest.
+        c = FakeClient(pages)
+        self.assertEqual(self.datos(c, today="2026-11-07"), ("register", 0))
+        self.assertEqual(len(c.calls), 1)
+        self.assertIn("2026-11-01", c.calls[0])
+        # Run 4, five weeks on: the roster is stale and comes first again.
+        c = FakeClient(pages)
+        self.assertEqual(self.datos(c, today="2026-11-28")[0], "roster")
+        self.assertEqual(len(c.calls), 1)
+
+    def test_a_refused_roster_is_one_gap_and_nothing_else_is_asked(self):
+        c = FakeClient(fail=("datos.hcdn",))
+        self.assertEqual(self.datos(c), ("roster", 1))
+        self.assertEqual(len(c.calls), 1)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
+        # A short answer is refused, not stored as the chamber.
+        c = FakeClient({arr.DIPUTADOS_RES: json.dumps({"result": {"records": []}})})
+        self.assertEqual(self.datos(c), ("roster", 1))
+
+    def test_no_members_leaves_the_request_to_the_register(self):
+        c = FakeClient({arr.PROYECTOS_RES: fixture("hcdn_proyectos.json"),
+                        "EXP_DIPUTADOS": json.dumps({"result": {"records": []}})})
+        self.assertEqual(self.datos(c, members=False, since="2026-10-01"), ("register", 0))
+        self.assertEqual(len(c.calls), 1)
+
+    def test_the_datos_client_never_retries(self):
+        self.assertEqual(arr.DATOS_MAX_REQUESTS, 1)
+        self.assertEqual(arr.make_client(self.tmp, retries=0).max_retries, 0)
+
+
 class OrdenAndBackfillTests(unittest.TestCase):
     """21 October 2026: actas linked to their bills through the Orden del Día,
     the Senate backfill to 2023, and the foreign ministry's name."""
