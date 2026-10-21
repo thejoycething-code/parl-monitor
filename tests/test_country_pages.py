@@ -211,6 +211,85 @@ class Build(unittest.TestCase):
         self.assertTrue(all(r["u"].startswith("/pl/") for r in self.res["search"]))
 
 
+class EuFiveCA(unittest.TestCase):
+    """The EU's one cross-issue 5CA grid (briefs/eu-5ca.csv, tools/make_eu_5ca.py)
+    drawn as the other countries' 5CA pages (21 October 2026)."""
+
+    SHEET = ('Decision-Maker,Country,Group,Column,Comments,"Evidence: A (2026-07-07); B (2026-07-08)"\n'
+             "Christine ANDERSON,Germany,Europe of Sovereign Nations Group,++,,\n"
+             'Marcin SYPNIEWSKI,Poland,Europe of Sovereign Nations Group,+,"CAPPED at +: x",\n'
+             "Ana ABSENT,Spain,Renew Europe Group,0,,\n"
+             "Jan VOTER,Czechia,Renew Europe Group,-,,\n"
+             "Ola ONE [AUTOMATIC],Sweden,Renew Europe Group,+,\"AUTOMATIC (1 with, 0 against)\",\n"
+             "Eva AGAINST,Ireland,The Left group in the European Parliament,--,,\n")
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.path = os.path.join(self.tmp, "eu-5ca.csv")
+        with open(self.path, "w", encoding="utf-8") as h:
+            h.write(self.SHEET)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_the_grid_is_one_chamber_with_column_0_left_out(self):
+        chambers = country_pages.fiveca_sheets("eu", _labels(), self.tmp, eu_path=self.path)
+        self.assertEqual(len(chambers), 1)
+        ch = chambers[0]
+        self.assertEqual((ch["key"], ch["name"], ch["areas"]), ("ep", "European Parliament", [("all", "All signed EP readings")]))
+        rows = {r["name"]: r for r in ch["rows"]["all"]}
+        self.assertNotIn("Ana ABSENT", rows)                      # attended no signed reading: not placed
+        self.assertEqual(rows["Christine ANDERSON"]["col"], 0)
+        self.assertEqual((rows["Christine ANDERSON"]["party"], rows["Christine ANDERSON"]["seat"]),
+                         ("Europe of Sovereign Nations Group", "Germany"))
+        self.assertEqual(rows["Eva AGAINST"]["col"], 4)
+        self.assertIn("Ola ONE [AUTOMATIC]", rows)
+        # Without the store, the least evidence the column needs.
+        self.assertEqual([rows[n]["evidence"] for n in ("Christine ANDERSON", "Marcin SYPNIEWSKI", "Jan VOTER",
+                                                       "Eva AGAINST")], [2, 1, 2, 1])
+
+    def test_evidence_counts_come_from_the_store_when_it_is_there(self):
+        conn = sqlite3.connect(":memory:")
+        conn.executescript("""
+        CREATE TABLE eu_meps (person_id TEXT, name TEXT, country TEXT, group_label TEXT);
+        CREATE TABLE eu_divisions (vote_id TEXT, date TEXT, label TEXT);
+        CREATE TABLE eu_votes (person_id TEXT, vote_id TEXT, position TEXT);
+        INSERT INTO eu_meps VALUES ('1', 'Christine ANDERSON', 'Germany', 'ESN');
+        """)
+        signed = [{"vote_id": v} for v in ("a", "b", "c")]
+        conn.executemany("INSERT INTO eu_votes VALUES ('1', ?, ?)",
+                         [("a", "favor"), ("b", "favor"), ("c", "favor"), ("z", "favor"), ("b", "abstention")])
+        tools = country_pages._tools()  # noqa: F841 -- puts tools/ on the path
+        import make_eu_5ca
+        with mock.patch.object(make_eu_5ca, "signed_divisions", return_value=signed), \
+                mock.patch.object(make_eu_5ca, "automatic_divisions", return_value=[]):
+            ch = country_pages.eu_sheet(self.path, conn)
+        rows = {r["name"]: r["evidence"] for r in ch["rows"]["all"]}
+        self.assertEqual(rows["Christine ANDERSON"], 3)
+
+    def test_the_pages_are_drawn_from_the_uk_templates(self):
+        ch = country_pages.eu_sheet(self.path)
+        ch["key"] = "ep"
+        pages = country_pages.fiveca_pages("eu", ch, TODAY)
+        self.assertEqual(sorted(pages), ["5ca-chamber-ep.html", "5ca-matrix-ep.html", "5ca-sheets-ep.html"])
+        page = pages["5ca-sheets-ep.html"]
+        self.assertIn("European Parliament &middot;", page)
+        self.assertIn('<option value="all">All signed EP readings</option>', page)
+        self.assertIn("marked AUTOMATIC", page)
+        self.assertNotIn(country_pages.SHEETS_NOTE_UK, page)
+        self.assertIn("Christine ANDERSON", page)
+        self.assertNotIn("Ana ABSENT", page)
+
+    def test_the_published_sheet_places_members(self):
+        ch = country_pages.eu_sheet()
+        self.assertIsNotNone(ch)
+        self.assertGreater(len(ch["rows"]["all"]), 600)
+
+    def test_no_sheet_no_chamber(self):
+        self.assertIsNone(country_pages.eu_sheet(os.path.join(self.tmp, "none.csv")))
+        self.assertEqual(country_pages.fiveca_sheets("pl", _labels(), self.tmp, eu_path=self.path), [])
+
+
 class Verdicts(unittest.TestCase):
     def test_no_table_no_verdict(self):
         conn = sqlite3.connect(":memory:")
