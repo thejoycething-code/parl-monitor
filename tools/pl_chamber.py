@@ -118,7 +118,10 @@ FEED = "pl-chamber"
 API = "https://api.sejm.gov.pl/sejm"
 TERM = 10
 PAGE = 200
-MAX_PAGES = 10
+# 10 pages (2,000 records) until 22 October 2026: the questions' one-off
+# backfill (src/chamber_store.QUESTIONS_FROM) met that cap at 18 March with
+# 2,000 interpellations since 1 March; 30 pages leave room for it.
+MAX_PAGES = 30
 TIMEOUT = 150
 LISTS = (("interpellation", "interpellations"), ("written", "writtenQuestions"))
 

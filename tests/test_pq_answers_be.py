@@ -134,6 +134,18 @@ class ListTests(unittest.TestCase):
         u = be_chamber.search_url("nl", "2026-09-28")
         self.assertIn("language=nl", u)
         self.assertIn("DEPOTDAT%3E%3D20260928", u)
+        self.assertNotIn("DEPOTDAT%3C", u)
+        u = be_chamber.search_url("fr", "2026-03-01", until="2026-04-14")
+        self.assertIn("DEPOTDAT%3C%3D20260414", u)
+
+    def test_windows_newest_first_under_the_cap(self):
+        """22 October 2026: since 1 March the search stopped at 2,000 (13 May)."""
+        self.assertEqual(be_chamber.windows("2026-10-01", "2026-10-22"), [("2026-10-01", None)])
+        w = be_chamber.windows("2026-03-01", "2026-10-22")
+        self.assertEqual(w[0], ("2026-09-08", None))
+        self.assertEqual(w[1], ("2026-07-25", "2026-09-07"))
+        self.assertEqual(w[-1][0], "2026-03-01")
+        self.assertEqual(len(w), 6)
 
 
 class PageTests(unittest.TestCase):

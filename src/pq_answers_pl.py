@@ -55,6 +55,15 @@ question's "Zgłaszający" line, the id its first `from`.
 
 tools/pl_chamber.py (19 October 2026) no longer records a delay notice as
 the date answered.
+
+A QUESTION LISTED BEFORE ITS BODY (21 October 2026, branch pq-answers-fix):
+the API lists an interpellation a day or two before /body is published
+(I 10/20480 and I 10/20456 that day: the record, no reply, /body a 404), and
+each was a gap. With no reply it is now 'unanswered', its text read on the
+next look (refs: "question text not published yet"); a 404 body on a
+question that HAS a reply is still a gap. The API's answerDelayedDays is
+how late the answer already is (19780: sent 17 September, due 8 October,
+13 on 21 October), not an extension, so it moves no due date.
 """
 
 from __future__ import annotations
@@ -209,20 +218,32 @@ class PolandReader(pq_answers.Reader):
         rec = self._get("{0}/term10/{1}/{2}".format(API, path, num), "{0}-{1}".format(path, num))
         if not isinstance(rec, dict) or rec.get("num") is None:
             return pq_answers.unreadable("the API returned no question {0}".format(row["key"]))
-        qpage = self._get("{0}/term10/{1}/{2}/body".format(API, path, num),
-                          "{0}-{1}-body".format(path, num), "text")
+        replies = sorted(rec.get("replies") or [], key=lambda r: r.get("receiptDate") or "")
+        try:
+            qpage = self._get("{0}/term10/{1}/{2}/body".format(API, path, num),
+                              "{0}-{1}-body".format(path, num), "text")
+        except Exception as exc:                        # noqa: BLE001 - FetchError, or a stub's
+            # A question is listed a day or two before its body is published
+            # (I 10/20480 and 20456 on 21 October 2026: the record, no reply,
+            # /body a 404). With no reply it is unanswered and its text is
+            # read on the next look; with a reply, a missing body is a gap.
+            from src.chamber_store import not_found
+            if not not_found(exc) or replies:
+                raise
+            qpage = ""
         qhead, qwords = body_parts(qpage)
         asker = re.sub(r"^Zgłaszając[ya]:\s*", "", qhead.get("intAuthor") or "") or None
         signers = [str(x) for x in rec.get("from") or []]
         to = [t for t in rec.get("to") or [] if t]
         question = "\n".join(x for x in (qhead.get("int-recipient"), qhead.get("int-title"), qwords)
-                             if x)
+                             if x) or None
         web = next((l.get("href") for l in rec.get("links") or []
                     if l.get("rel") == "web-description"), row.get("url"))
-        replies = sorted(rec.get("replies") or [], key=lambda r: r.get("receiptDate") or "")
         delays = [r for r in replies if r.get("prolongation")]
         real = [r for r in replies if not r.get("prolongation") and r.get("key")]
         refs = [row["key"]] + ["reply:" + r["key"] for r in real]
+        if not qpage:
+            refs.append("question text not published yet")
         a = pq_answers.Answer("unanswered", question_text=question, asker=asker,
                               asker_id=signers[0] if signers else None, url=web, refs=refs,
                               language="pl")

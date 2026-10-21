@@ -50,6 +50,13 @@ ASSUNTO block (the letterhead, the addressee and the references above it
 are not the answer; a reply without one is kept whole); annexes are listed in refs, not read (they
 are data tables and scans). A reply listed with no document is answered
 with no text. A PDF that gives no text is unreadable, never 'unanswered'.
+
+SCANNED REPLIES (21 October 2026, branch pq-answers-fix). Of six replies
+sampled from June to August 2026, two (P/2490, P/2462) were scans with no
+text layer, and so a gap every week. A PDF whose own layer holds next to
+nothing now goes to OCR in Portuguese (src/pq_scan.py, Tesseract 'por', as
+Poland's and Croatia's do), the refs saying "ocr:tesseract"; where OCR is
+not installed the gap says so, still never 'unanswered'.
 ministry is each reply's entidade as printed; answered_by is not printed
 in a form a rule can read reliably (the letters are signed by a chief of
 staff on the minister's behalf), so it is left empty.
@@ -65,7 +72,7 @@ import os
 import re
 import sys
 
-from src import pq_answers
+from src import pq_answers, pq_scan
 from src.pq_answers_br import SALUTATION, pdf_text
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -75,6 +82,7 @@ DETAIL = ("https://www.parlamento.pt/ActividadeParlamentar/Paginas/"
           "DetalhePerguntaRequerimento.aspx?BID={0}")
 CODES = {"Pergunta": "P", "Requerimento": "R"}
 DUE_DAYS = 30
+OCR_LANG = "por"
 
 _BID = re.compile(r"BID=(\d+)")
 _ASSUNTO = re.compile(r"^\s*ASSUNTO\s*:", re.M | re.I)
@@ -176,6 +184,8 @@ class PortugalReader(pq_answers.Reader):
 
     def __init__(self, client):
         self.client = client
+        self.ocr_mod = None          # src/ocr.py unless a test passes its stub
+        self._ocr = False
         self._files = {}             # legislature -> ({Id: rec}, {key: rec}) or an error string
 
     def candidates(self, conn):
@@ -200,10 +210,19 @@ class PortugalReader(pq_answers.Reader):
         return self._files[leg]
 
     def _pdf(self, url, slug):
+        """The PDF's text: its own layer, else OCR ('por', src/pq_scan.py).
+        Raises pq_scan.Unreadable with the reason (a scan where OCR is not
+        installed says so)."""
         data = self.client.get_bytes(url, FEED, slug)
         if not data or not data[:5].startswith(b"%PDF"):
             raise ValueError("not a PDF")
-        return pdf_text(data)
+        text = pdf_text(data)
+        if pq_scan.substantive(text):
+            return text
+        text, method = pq_scan.pdf_text(data, OCR_LANG, self.ocr_mod)
+        if method == "ocr":
+            self._ocr = True
+        return text
 
     def fetch(self, row):
         key = str(row["key"])
@@ -225,9 +244,14 @@ class PortugalReader(pq_answers.Reader):
         refs = [key, "ar:{0}".format(rid)]
         page = DETAIL.format(rid)
 
+        self._ocr = False
         q_url = https(rec.get("Ficheiro"))
         if q_url:
-            q_text = self._pdf(q_url, "pergunta-{0}".format(rid)).strip()
+            try:
+                q_text = self._pdf(q_url, "pergunta-{0}".format(rid)).strip()
+            except pq_scan.Unreadable as exc:
+                return pq_answers.unreadable("the question's PDF ({0}): {1}".format(q_url, exc),
+                                             refs)
             if not q_text:
                 return pq_answers.unreadable("the question's PDF gave no text ({0})".format(q_url),
                                              refs)
@@ -251,12 +275,17 @@ class PortugalReader(pq_answers.Reader):
             refs += ["annex:" + a.rsplit("fich=", 1)[-1].split("&", 1)[0] for a in annex]
             for j, url in enumerate(docs):
                 refs.append("doc:" + url.rsplit("fich=", 1)[-1].split("&", 1)[0])
-                text = letter_body(self._pdf(url, "resposta-{0}-{1}-{2}".format(rid, i, j)))
+                try:
+                    text = letter_body(self._pdf(url, "resposta-{0}-{1}-{2}".format(rid, i, j)))
+                except pq_scan.Unreadable as exc:
+                    return pq_answers.unreadable("the reply's PDF ({0}): {1}".format(url, exc), refs)
                 if not text:
                     return pq_answers.unreadable("the reply's PDF gave no text ({0})".format(url),
                                                  refs)
                 texts.append(text)
                 urls.append(url)
+        if self._ocr:
+            refs.append("ocr:tesseract")
         return pq_answers.Answer(
             st["status"], answer_text="\n\n".join(texts) or None,
             answered=max(dates) if dates else None, due=st["due"],

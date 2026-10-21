@@ -175,6 +175,60 @@ class Fetch(unittest.TestCase):
         self.assertEqual(r.fetch(dict(ROW)).status, "unreadable")
 
 
+class ScannedPdf(unittest.TestCase):
+    """XVII/1/P/2490 and P/2462 (21 October 2026): replies that are scans.
+    The text layer first, then OCR in Portuguese; no OCR is a gap."""
+
+    class Client:
+        def get_bytes(self, url, feed, slug):
+            return b"%PDF-1.4 scan"
+
+    class Ocr:
+        def __init__(self, ok):
+            self.ok = ok
+
+        def available(self, lang):
+            return self.ok and lang == "por"
+
+        def why_not(self, lang):
+            return "tesseract is not installed"
+
+        def page_images(self, raw):
+            return [(1, [("p1.png", b"img")])]
+
+        def image_text(self, data, name, lang, psm=None):
+            return "Exma. Senhora Chefe do Gabinete. A avaliação efetuada pelo agrupamento de escolas não sustenta a continuidade da cedência do terreno."
+
+    def reader(self, ok):
+        r = pt.make_reader(self.Client())
+        r.ocr_mod = self.Ocr(ok)
+        r._files["XVII"] = ({"220463": record([dest("M", replies=[reply("2026-09-16", "M")])],
+                                              ficheiro=None)}, {})
+        return r
+
+    def fetch(self, ok):
+        """No text layer anywhere: pypdf's and src/prov_fetch's both empty."""
+        from src import prov_fetch
+        orig, orig_pf = pt.pdf_text, prov_fetch.pdf_text
+        pt.pdf_text = lambda data: ""
+        prov_fetch.pdf_text = lambda raw, joiner="\n": ""
+        try:
+            return self.reader(ok).fetch(dict(ROW))
+        finally:
+            pt.pdf_text, prov_fetch.pdf_text = orig, orig_pf
+
+    def test_ocr_reads_a_scanned_reply(self):
+        a = self.fetch(True)
+        self.assertEqual(a.status, "answered")
+        self.assertIn("não sustenta a continuidade", a.answer_text)
+        self.assertIn("ocr:tesseract", a.refs)
+
+    def test_no_ocr_is_a_gap_that_says_so(self):
+        a = self.fetch(False)
+        self.assertEqual(a.status, "unreadable")
+        self.assertIn("OCR not available", a.gap)
+
+
 class Candidates(unittest.TestCase):
     def test_on_ground_only(self):
         conn = db.init_db(db.connect(":memory:"))
