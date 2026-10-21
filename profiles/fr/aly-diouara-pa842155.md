@@ -1,6 +1,6 @@
 # Aly Diouara
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** LFI-NFP; latest seen in the member list
 - **Constituency or region:** Seine-Saint-Denis, circonscription 5
@@ -18,22 +18,25 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 - Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (42)
+## Votes on our ground (45)
 
-Recorded positions (42): “pour” 34, “contre” 7, “abstention” 1.
-By area (every vote): assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 30, “contre” 4.
+Recorded positions (45): “pour” 36, “contre” 8, “abstention” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 30, “contre” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 1 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 1 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: to adopt amendment 184 to the text “Protéger les enfants et lutter contre les violences en milieu scolaire” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 25 Feb 2026 | abstention | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** | assisted dying, tier 2 |
 | 22 Jan 2026 | contre | LFI-NFP (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 18 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5105) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 7 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5104) | religious freedom, tier 2 |
+| 9 Nov 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · their vote meant: to adopt amendment 1624 to the text “Projet de loi de financement de la sécurité sociale pour 2026” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | LFI-NFP (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2741) | marriage and family, tier 2 |
@@ -46,13 +49,12 @@ The latest 20:
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [le sous-amendement n° 184 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2726) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [le sous-amendement n° 183 de M. Piquemal à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2725) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 15 de Mme Balage El Mariky et les amendements identiques suivants à l'article 1er A de la proposition de loi visant à renfo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2724) | marriage and family, tier 2 |
-| 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 16 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2723) | marriage and family, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 8 October 2026).
+- **Committees:** Commission de la défense nationale et des forces armées (Membre, since 21 October 2026).
 - **Cross-party groups:** Autisme (Membre, since 17 February 2025); Autisme (Vice-Président, since 18 February 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -76,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 42 of 196 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-14.
+- **Commission des affaires culturelles et de l'éducation**: attended 42 of 197 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-03-12 to 2025-06-25.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2024-12-04 to 2026-06-10.
 - **Commission des affaires sociales**: attended 0 of 2 sitting(s) (1 excused or with a reason given), 2026-10-07 to 2026-10-07.

@@ -1,6 +1,6 @@
 # Jiovanny William
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** SOC; latest seen in the member list
 - **Constituency or region:** Martinique, circonscription 1
@@ -19,10 +19,12 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 - Recorded at votes in the store: SOC (first 8 October 2024, last 13 October 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (10)
 
-Recorded positions (8): “pour” 4, “abstention” 2, “contre” 2.
-By area (every vote): assisted dying: “pour” 3, “contre” 2, “abstention” 1; free speech and civil liberties: “abstention” 1; organ donation: “pour” 1.
+Recorded positions (10): “contre” 4, “pour” 4, “abstention” 2.
+By area (every vote): assisted dying: “pour” 3, “contre” 2, “abstention” 1; free speech and civil liberties: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -30,16 +32,18 @@ Every vote:
 |---|---|---|---|---|
 | 21 Jul 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** | assisted dying, tier 1 |
-| 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 962 de M. Sitzenstuhl à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7530) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 623 de M. Sitzenstuhl à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7441) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 25 Feb 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 24 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 962 de M. Sitzenstuhl à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7530) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 22 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 623 de M. Sitzenstuhl à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7441) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 25 Feb 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 28 Jan 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexago…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5244) · their vote meant: passing at first reading the whole bill to make amends for the harm done by moving children from Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
-| 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 27 May 2025 | pour | SOC (at the vote) | [l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2106) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
+| 6 May 2025 | contre | SOC (at the vote) | [l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inco…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1563) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 24 Mar 2025 | contre | SOC (at the vote) | [l'amendement n° 163 de M. Gouffier Valente après l'article 13 de la proposition de loi visant à sortir la France du piège du narcotrafic (p…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1156) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 1 September 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des affaires sociales (Membre, since 21 October 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Gestion des déchets, économie circulaire et économie verte (Membre, since 19 December 2024); Gestion des déchets, économie circulaire et économie verte (Vice-Président, since 19 February 2025); Simplification administrative (Membre, since 19 December 2024).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -62,7 +66,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 32 of 144 sitting(s) (95 excused or with a reason given), 2024-07-20 to 2026-10-07.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 32 of 146 sitting(s) (97 excused or with a reason given), 2024-07-20 to 2026-10-20.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 5 of 54 sitting(s) (7 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 1 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Délégation aux outre-mer**: attended 8 of 22 sitting(s), 2024-10-02 to 2026-10-01.

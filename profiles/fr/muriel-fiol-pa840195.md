@@ -1,6 +1,6 @@
 # Muriel Fiol
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** RN; latest seen in the member list
 - **Constituency or region:** Var, circonscription 6
@@ -16,7 +16,7 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 19 October 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 20 October 2026).
 
 ## Committees and groups (1)
 
@@ -26,7 +26,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 10 of 11 sitting(s), 2026-10-12 to 2026-10-16.
+- **Commission des affaires sociales**: attended 12 of 13 sitting(s), 2026-10-12 to 2026-10-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

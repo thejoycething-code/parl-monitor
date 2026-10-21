@@ -1,6 +1,6 @@
 # Freddy Sertin
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -22,6 +22,7 @@ Group spells, as the source dates them: RE (23 July 2022 to 9 February 2024); NI
 
 Recorded positions (7): “pour” 5, “contre” 2.
 By area (every vote): sex-based rights: “pour” 2, “contre” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 
 Every vote:
 

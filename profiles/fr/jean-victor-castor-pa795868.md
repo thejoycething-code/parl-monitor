@@ -1,6 +1,6 @@
 # Jean-Victor Castor
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** GDR; latest seen in the member list
 - **Constituency or region:** Guyane, circonscription 1
@@ -19,15 +19,18 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 - Recorded at votes in the store: GDR (first 8 October 2024, last 15 October 2026).
 
-## Votes on our ground (17)
+## Votes on our ground (18)
 
-Recorded positions (17): “pour” 10, “contre” 6, “abstention” 1.
-By area (every vote): assisted dying: “contre” 5, “abstention” 1, “pour” 1; religious freedom: “pour” 8, “contre” 1; organ donation: “pour” 1.
+Recorded positions (18): “pour” 11, “contre” 6, “abstention” 1.
+By area (every vote): assisted dying: “contre” 5, “abstention” 1, “pour” 1; religious freedom: “pour” 8, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 13 Oct 2026 | pour | GDR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: to adopt amendment 2 to the text “Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 25 Feb 2026 | abstention | GDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
 | 28 Jan 2026 | pour | GDR (at the vote) | [l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexago…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5244) · their vote meant: passing at first reading the whole bill to make amends for the harm done by moving children from Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
 | 22 Jan 2026 | contre | GDR (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
@@ -39,12 +42,12 @@ Every vote:
 | 22 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 5 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5098) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 20 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5097) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | GDR (at the vote) | [l'amendement n° 1 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5090) | religious freedom, tier 2 |
-| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 2650 du Gouvernement et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1800) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 17 May 2025 | pour | GDR (at the vote) | [l'amendement n° 382 de Mme Godard à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1799) · **watched** · their vote meant: to adopt amendment 382 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 13 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1798) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 2496 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1797) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 1252 de M.Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1790) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 16 May 2025 | contre | GDR (at the vote) | [l'amendement n° 4 de M. Sitzenstuhl et les amendements identiques suivants de suppression de l'article 2 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1775) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 2650 du Gouvernement et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'ai…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1800) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 May 2025 | pour | GDR (at the vote) | [l'amendement n° 382 de Mme Godard à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1799) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 382 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 13 de M. Hetzel et les amendements identiques suivants à l'article 2 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1798) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 2496 de M. Juvin à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1797) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 May 2025 | contre | GDR (at the vote) | [l'amendement n° 1252 de M.Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1790) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 16 May 2025 | contre | GDR (at the vote) | [l'amendement n° 4 de M. Sitzenstuhl et les amendements identiques suivants de suppression de l'article 2 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1775) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
 ## Committees and groups (7)
 

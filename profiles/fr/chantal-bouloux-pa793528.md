@@ -1,6 +1,6 @@
 # Chantal Bouloux
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** EPR; latest seen in the member list
 - **Constituency or region:** Côtes-d'Armor, circonscription 2
@@ -17,7 +17,7 @@ Group spells, as the source dates them: RE (5 August 2022 to 9 June 2024); EPR (
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 1 October 2026, last 13 October 2026).
+- Recorded at votes in the store: EPR (first 1 October 2026, last 20 October 2026).
 
 ## Committees and groups (1)
 
@@ -27,7 +27,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 3 of 18 sitting(s) (3 excused or with a reason given), 2026-09-08 to 2026-10-16.
+- **Commission des affaires sociales**: attended 3 of 20 sitting(s) (3 excused or with a reason given), 2026-09-08 to 2026-10-20.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 1 sitting(s), 2026-10-13 to 2026-10-13.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

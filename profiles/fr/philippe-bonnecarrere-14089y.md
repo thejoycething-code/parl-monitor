@@ -1,6 +1,6 @@
 # Philippe Bonnecarrère
 
-France, senat. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, senat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** UCI; latest seen in the member list
 - **Constituency or region:** Tarn
@@ -19,6 +19,8 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 Recorded positions (9): “contre” 4, “pour” 4, “nonVotant” 1.
 By area (every vote): abortion: “pour” 2, “contre” 1, “nonVotant” 1; gender medicine and children: “contre” 3, “pour” 1; parental rights and education: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 6, against it 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -29,9 +31,9 @@ Every vote:
 | 28 May 2024 | contre | UCI (at the vote) | [sur la motion préjudicielle n° 42, présentée par Mme Anne Souyris et les membres du groupe Écologiste - Solidarité et Territoires, tendant…](https://www.senat.fr/scrutin-public/2023/scr2023-202.html) | gender medicine and children, tier 1 |
 | 28 May 2024 | contre | UCI (at the vote) | [sur la motion n° 1, présentée par Mme Mélanie Vogel et les membres du groupe Écologiste - Solidarité et Territoires, tendant à opposer la q…](https://www.senat.fr/scrutin-public/2023/scr2023-201.html) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | gender medicine and children, tier 1 |
 | 28 Feb 2024 | nonVotant | UCI (at the vote) | [sur l'article unique constituant l'ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l'interruption volontaire…](https://www.senat.fr/scrutin-public/2023/scr2023-136.html) | abortion, tier 1 |
-| 28 Feb 2024 | pour | UCI (at the vote) | [sur l'amendement n° 1 rectifié sexies, présenté par M. Alain Milon et plusieurs de ses collègues, à l'article unique constituant l'ensemble…](https://www.senat.fr/scrutin-public/2023/scr2023-135.html) · their vote meant: to adopt amendment 1 to the text “sur l'amendement n° 1 rectifié sexies, présenté par M. Alain Milon et plusieurs de ses…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 28 Feb 2024 | pour | UCI (at the vote) | [sur l'amendement n° 2 rectifié, présenté par M. Philippe Bas et plusieurs de ses collègues, à l'article unique constituant l'ensemble du pr…](https://www.senat.fr/scrutin-public/2023/scr2023-134.html) · their vote meant: to adopt amendment 2 to the text “sur l'amendement n° 2 rectifié, présenté par M. Philippe Bas et plusieurs de ses…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 28 Feb 2024 | contre | UCI (at the vote) | [sur la motion n° 4, présentée par M. Stéphane Ravier, tendant à opposer la question préalable au projet de loi constitutionnelle relatif à…](https://www.senat.fr/scrutin-public/2023/scr2023-133.html) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Feb 2024 | pour | UCI (at the vote) | [sur l'amendement n° 1 rectifié sexies, présenté par M. Alain Milon et plusieurs de ses collègues, à l'article unique constituant l'ensemble…](https://www.senat.fr/scrutin-public/2023/scr2023-135.html) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 1 to the text “sur l'amendement n° 1 rectifié sexies, présenté par M. Alain Milon et plusieurs de ses…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Feb 2024 | pour | UCI (at the vote) | [sur l'amendement n° 2 rectifié, présenté par M. Philippe Bas et plusieurs de ses collègues, à l'article unique constituant l'ensemble du pr…](https://www.senat.fr/scrutin-public/2023/scr2023-134.html) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 2 to the text “sur l'amendement n° 2 rectifié, présenté par M. Philippe Bas et plusieurs de ses…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 Feb 2024 | contre | UCI (at the vote) | [sur la motion n° 4, présentée par M. Stéphane Ravier, tendant à opposer la question préalable au projet de loi constitutionnelle relatif à…](https://www.senat.fr/scrutin-public/2023/scr2023-133.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 14 Dec 2023 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi relative à l'entretien régulier de relations personnelles entre l'enfant et ses parents en cas de s…](https://www.senat.fr/scrutin-public/2023/scr2023-103.html) · bill's areas | parental rights and education |
 
 ## Notes

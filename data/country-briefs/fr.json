@@ -23,6 +23,17 @@
   "sha": "18c4326ca99fd47995ac0e3e904e28e682924225e170cdd9cd249bc4c9710df3",
   "title": "Examen du texte"
  },
+ "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "65902ab94112a4e924a3d85744391ccb8533e5b399b5c6e16fd59c3a3ad88bcc",
+  "generated": "2026-10-21",
+  "key": "DLR5L17N55124",
+  "ready": false,
+  "sha": "f1485c4744103748bd3456d4cd714a7c505cba73725fd29531592d819d745fcc",
+  "title": "La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans"
+ },
  "fr-nomination-de-rapporteur-ruanr5l17s2027idc461260pt37876": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell"

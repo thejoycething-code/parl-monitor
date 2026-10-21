@@ -1,6 +1,6 @@
 # Stéphanie Rist
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -18,10 +18,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - Recorded at votes in the store: EPR (first 9 October 2024, last 26 February 2026); PO0 (first 2 December 2024, last 2 December 2024); NI (first 27 January 2026, last 29 January 2026).
 
-## Votes on our ground (386)
+## Votes on our ground (391)
 
-Recorded positions (386): “nonVotant” 295, “contre” 66, “pour” 24, “abstention” 1.
-By area (every vote): assisted dying: “nonVotant” 294, “contre” 61, “pour” 20, “abstention” 1; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 3; organ donation: “nonVotant” 1.
+Recorded positions (391): “nonVotant” 297, “contre” 69, “pour” 24, “abstention” 1.
+By area (every vote): abortion: “nonVotant” 1; assisted dying: “nonVotant” 294, “contre” 61, “pour” 20, “abstention” 1; free speech and civil liberties: “contre” 2; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 3, “nonVotant” 1; prostitution and trafficking: “contre” 1; organ donation: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 89, against it 4.
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 11, against us 27 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +50,7 @@ The latest 20:
 | 24 Feb 2026 | nonVotant | EPR (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5711) · **watched** | assisted dying, tier 1 |
 | 24 Feb 2026 | nonVotant | EPR (at the vote) | [l'amendement n° 506 de Mme Mansouri et les amendements identiques suivants de suppression de l'article 16 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5710) · **watched** | assisted dying, tier 1 |
 
-366 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+371 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

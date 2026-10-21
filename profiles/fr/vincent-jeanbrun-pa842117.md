@@ -1,6 +1,6 @@
 # Vincent Jeanbrun
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -18,15 +18,19 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); DR (19
 
 - Recorded at votes in the store: DR (first 28 October 2024, last 12 November 2025).
 
-## Votes on our ground (26)
+## Votes on our ground (28)
 
-Recorded positions (26): “contre” 19, “pour” 6, “abstention” 1.
-By area (every vote): assisted dying: “pour” 2; marriage and family: “contre” 19, “pour” 4, “abstention” 1.
+Recorded positions (28): “contre” 19, “pour” 6, “nonVotant” 2, “abstention” 1.
+By area (every vote): abortion: “nonVotant” 1; assisted dying: “pour” 2; marriage and family: “contre” 19, “pour” 4, “abstention” 1; surrogacy and embryology: “nonVotant” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 23, against it 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Nov 2025 | nonVotant | DR (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas | abortion, tier 1 |
+| 9 Nov 2025 | nonVotant | DR (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas | surrogacy and embryology, tier 1 |
 | 26 Jun 2025 | contre | DR (at the vote) | [l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2728) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 184 de M. Taché à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renf…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2726) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 183 de M. Piquemal à l'amendement n° 17 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à r…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2725) | marriage and family, tier 2 |
@@ -45,10 +49,8 @@ The latest 20:
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 176 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2712) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 175 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2711) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | DR (at the vote) | [le sous-amendement n° 174 de M. Piquemal à l'amendement n° 57 de M. Taché à l'article 1er A de la proposition de loi visant à renforcer les…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2710) | marriage and family, tier 2 |
-| 5 Jun 2025 | pour | DR (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) | marriage and family, tier 2 |
-| 5 Jun 2025 | pour | DR (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

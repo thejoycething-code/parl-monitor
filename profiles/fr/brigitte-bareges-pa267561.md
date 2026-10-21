@@ -1,6 +1,6 @@
 # Brigitte Barèges
 
-France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [France members](index.md).
+France, Assemblée nationale. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -22,6 +22,8 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 
 Recorded positions (89): “contre” 50, “pour” 38, “abstention” 1.
 By area (every vote): assisted dying: “pour” 36, “contre” 14, “abstention” 1; sex-based rights: “contre” 3; marriage and family: “contre” 33, “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 84, against it 1.
+With us or against us, on the 28 recorded vote(s) with a verdict: with us 27, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
