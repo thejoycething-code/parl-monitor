@@ -699,3 +699,26 @@ Chris, 20 October 2026: "Build the kepviselo earlier-terms mandate fill". The W-
 - **Collector:** step 4b of `tools/hu_rollcalls.py` (so `jobs/hu-weekly.sh` and its workflow run it with no job change): about 38 requests every run. `hu_committees` (one row a body) and `hu_committee_meetings` (every invitation seen, kept after the API moves on to the next one); the seats into the shared `mi_groups` (source `hu-bizottsagok`; kind `inquiry` for a vizsgálóbizottság, else `committee`; role elnök / alelnök / tag), replaced whole only when every listed body was read, so the profiles show committee lines as for the other countries. The member key is set only for a member `hu_members` holds; the nationality advocates (nemzetiségi szószólók) who sit on the Nationalities Committee are not members and keep their `p_azon` as the source's id and their printed name.
 - **Agenda:** `src/agendas/hu.py` adds one committee point per invitation dated ahead ("Bizottsági ülés", the committee's name as the body, the invitation's link). The invitation's agenda is on parlament.hu behind the CAPTCHA and is not read, so a point has no refs; it is on our ground only through the committee's own name.
 - **Measured live** (21 October 2026: the replies read on the Mini with the token, no store touched there, then loaded into a laptop scratch copy of store sha 4432bac27535): 27 committees and 10 sub-committees listed; the 27 committees and one sub-committee read gave 255 seats (242 joined to members we hold; 12 nationality advocates; 1 member, Szekeres Pál, not yet in the store until the run's own kepviselok step), 176 distinct people; 3 invitations out (the Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság on 21 October, the Spontán Privatizációt ... Feltáró Vizsgálóbizottság on 22 October, the Európai Ügyek Bizottsága on 27 October), which become 3 committee points ahead. The first Mini run (the weekly of Wednesday 22 October) reads all 37 bodies.
+
+## Petitions, citizens' and referendum initiatives (21 October 2026, branch `petitions-more`)
+
+**Not built: the one official source disallows us.**
+
+- **National referendum initiatives** (országos népszavazási kezdeményezés): every question submitted, the Nemzeti Választási Bizottság's decision to certify or refuse it, and the signature sheets' approval and deadline are published by the National Election Office on **www.valasztas.hu**, whose robots.txt reads `# No robots allowed.` / `User-agent: *` / `Disallow: /`. Nothing there was requested. `vtr.valasztas.hu` and `static.valasztas.hu` allow all, but carry each election's and referendum's results (`/ep2024`, `/nemz2024`, `/onk2024`), not the initiatives. A written permission from the Nemzeti Választási Iroda (as the OGYH gave for the W-API) is the legitimate route; draft below, not sent.
+- **Petitions** (panasz, közérdekű bejelentés, javaslat) go to the authorities or the Commissioner for Fundamental Rights (www.ajbh.hu), case by case: no public list.
+- **The Országgyűlés** has no e-petition system; a referendum it orders is a resolution (H/ number) that reaches the store through the W-API like any other bill.
+- **Nemzeti konzultáció** is a government questionnaire, not a petition.
+
+Draft email (for Christopher to send, if he wants the route):
+
+> To: the Nemzeti Választási Iroda (the contact address on its website; not read here, as robots.txt disallows the site)
+> Subject: Automated reading of the published referendum initiatives on valasztas.hu
+>
+> Dear Sir or Madam,
+>
+> CitizenGO runs a parliamentary monitor that reads public parliamentary and government sources once a week and summarises them for our staff. We would like to follow national referendum initiatives (the questions submitted, the NVB's certification decisions and the signature-collection deadlines) as published on www.valasztas.hu.
+>
+> Your robots.txt disallows all automated access, which we respect. Would you allow our reader to fetch those pages, at most once a week and one request at a time, identifying itself as "CitizenGO-ParlMonitor/1.0 (contact: cjoyce@citizengo.net)"? If you publish the same information as open data or a feed, we would gladly use that instead.
+>
+> Kind regards,
+> Christopher Joyce, CitizenGO

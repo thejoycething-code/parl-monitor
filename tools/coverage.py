@@ -1512,6 +1512,9 @@ ONCE_EVER = {
                     "holds, so last_seen never moves; a court is quiet for "
                     "months at a time and that is not a failure",
     "eu_dossiers": "hand-curated watchlist",
+    # 21 October 2026: the watched dossiers' dated activities, written in the
+    # same tools/eu_dossiers.py step from the same reply as eu_dossiers.
+    "eu_dossier_events": "the hand-curated watchlist's dated activities, read with eu_dossiers",
     # GERMANY (promoted out of EXEMPT on 22 September 2026, when
     # de-weekly.yml started pushing the store). Each placement was checked
     # against its writer rather than guessed:
