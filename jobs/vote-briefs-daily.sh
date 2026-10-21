@@ -54,9 +54,13 @@
 # schedule), Australia (OpenAustralia's Hansard and HouseLive, once a day)
 # and Hungary (the W-API's papers). Each reader caps its own requests
 # (FR_POSITIONS, HR_VOTES, BE_SITTINGS, AT_DETAILS, HU_POSITIONS, HU_DETAILS);
-# measured from the laptop the new readers add about 2 to 3 minutes on a
-# quiet day and at most about 8 on a heavy one (France's 30 s spacing is
-# most of it), inside JOB_TIMEOUT 1200 (the plist's).
+# measured from the laptop on 21 October 2026 (a quiet day) the new readers
+# added about 3.5 minutes (sweep: Canada 38 s, the US 43 s, Ireland 23 s,
+# Australia 35 s; votes about a minute, France's 30 s spacing most of it);
+# the whole dry run took 13 minutes there, 4.3 of them Italy's and Germany's
+# readers timing out from the laptop, inside JOB_TIMEOUT 1200 (the plist's).
+# A heavy French day can add up to 2.5 minutes more (FR_MAX_PAGES,
+# FR_POSITIONS). Watch the Mini's first runs' durations.
 #
 # PORTUGAL'S DIÁRIO DA REPÚBLICA (16 October 2026, Chris: read it daily): its
 # official RSS feeds carry only the latest issue, so the weekly gov_docs step
