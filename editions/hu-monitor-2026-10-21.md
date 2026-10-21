@@ -2,7 +2,9 @@
 
 _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 3, covering 15 October 2026 to 21 October 2026. Weekly, to Chris by DM._
 
-> Bills and recorded votes from the parliament's own feed await its API token (HU1): parlament.hu answers this project with a CAPTCHA, which is never solved or worked around. The term's papers and recorded votes from 9 May 2026 to 28 August 2026 are loaded once from karzat's open data (karzat, https://github.com/abognar-git/karzat, CC BY 4.0), derived from the Országgyűlés's record; a week after that has the official gazette alone: what became law, a week or more after the vote, without positions.
+> Bills, recorded votes and every member's position come from the Országgyűlés's own record through its W-API, read weekly since 21 October 2026 (the term from 9 May 2026); what became law, from the official gazette.
+
+*Sitting this week:* Országgyűlés: committees meeting Thu 22 and Tue 27 Oct
 
 ## This week · Wed 21 October to Sun 1 November
 
@@ -11,6 +13,14 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 3, covering 15 Oc
 ## Further afield · Mon 2 November to 27 December
 
 *Nothing on our issues in the published agendas yet.*
+
+## Key questions
+
+*The most important questions on our issues from the last three weeks, several from one member on one day as one row. Titles are the source's own.*
+
+| Date | Where | Question | Asked / why it matters |
+|---|---|---|---|
+| Fri 16 Oct | ORSZÁGGYŰLÉS | [K/853](https://www.parlament.hu/irom43/00853/00853.pdf): *Maradnak-e a családtámogatások?* | - |
 
 ## Reference
 
@@ -36,7 +46,42 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 3, covering 15 Oc
 
 ### In brief
 
-**1 item(s) on our ground**: 1 gazette notice; none watched.
+**5 item(s) on our ground**: 1 recorded vote, 1 new item, 2 questions, 1 gazette notice; none watched.
+
+Leading:
+- Question: *Maradnak-e a családtámogatások?* (marriage and family)
+
+### Recorded votes
+
+- **Recorded vote** · S/874 2026.10.19.17:48:06 · 19 Oct · free speech and civil liberties · tier 2
+  *önálló indítvány elfogadva*
+  On: *A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról*
+  The final vote on S/874. S/874 is an appointment.
+  Matched (its paper's title): Médiatanács*.
+  Tally: 182 for, 0 against (needing two-thirds of those present); result as recorded: “Elfogadva”
+  By group at the vote (for-against, then abstaining where any): TISZA 133-0, Fidesz 36-0, KDNP 7-0, Mi Hazánk 6-0
+  199 member positions stored.
+  [Source](https://www.parlament.hu/irom43/00874/00874.pdf)
+
+### New on our ground
+
+- **New item** · S/874 · 19 Oct · free speech and civil liberties · tier 2
+  *A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról*
+  Appointment S/874, submitted 19 October 2026 by Művelődési Bizottság. Status on 21 October 2026, as recorded: “kihirdetve”. Promulgated in Magyar Közlöny No. 154 of 19 October 2026 as 76.
+  Matched: Médiatanács*.
+  [Source](https://www.parlament.hu/irom43/00874/00874.pdf)
+
+### Questions
+
+- **Question** · K/853 · 16 Oct · marriage and family · tier 1
+  *Maradnak-e a családtámogatások?*
+  Written question K/853, submitted 16 October 2026 by Dr. Koncz Zsófia (Fidesz). Put to the Szociális és Családügyi Minisztérium államtitkára. Status on 21 October 2026, as recorded: “tárgyalása lezárva”.
+  Matched: családtámogatás*.
+  [Source](https://www.parlament.hu/irom43/00853/00853.pdf)
+- **Question** · A/882 · 19 Oct · free speech and civil liberties · tier 2
+  *Méltó közmédia?*
+  Urgent question A/882, submitted 19 October 2026 by Szentkirályi Alexandra (Fidesz). Put to the Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium államtitkára. Status on 21 October 2026, as recorded: “visszavonva”.
+  Matched: közmédia*.
 
 ### Gazette notices
 
@@ -53,18 +98,17 @@ None of the 13 watched item(s) moved in this edition's period.
 ### Coverage
 
 - Countdown: the tables read the latest agenda run (country_agenda), 0 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
-- Sitting days: no published calendar read for the national agenda, so the line leaves it out.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-10-21, 19 in the window, 19 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-10-21, 235 in the window, 13 on our ground.
 - Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 21 October 2026.
 - The Magyar Közlöny is read in full, every issue; each contents entry is classified by its Hungarian title.
 - Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, and the Kúria's local-government rulings are stored but not shown unless watched.
 - The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) are not read.
 - Members, sitting days, recorded votes with every member's position, and the term's papers with their events come from the Országgyűlés's W-API (tools/hu_rollcalls.py, weekly, the term from 9 May 2026); the amendment a vote names is read from its PDF (tools/amendment_text.py --cc hu).
 - karzat's open data (a one-off backfill of 9 May to 28 August 2026) stands only where the W-API has not replaced it; such rows are marked.
-- Week ahead (the Országgyűlés's W-API (sitting days and papers' events), read by tools/hu_rollcalls.py): the agenda has not been read yet.
+- Said in the chamber: 1 report(s) read in the window, 98 speeches in them, 26 on our ground (each speech matched in its own words, never the whole sitting).
+- Week ahead (the Országgyűlés's W-API (sitting days, papers' events and committees' meeting invitations), read by tools/hu_rollcalls.py): read 21 October 2026, 2 point(s), 0 on our ground or watched; the agenda reaches 27 October 2026. the W-API lists sitting days as they are held, not ahead; the last was 2026-10-19.
 - **Left out by the noise filters** (config/edition-noise-hu.yaml, config/edition-mute-hu.yaml; never a watched item): nothing.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 
