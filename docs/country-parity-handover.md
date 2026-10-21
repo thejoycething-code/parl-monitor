@@ -634,6 +634,17 @@ NOT BUILT, and why:
   * Cross-party groups: Bundestag Parlamentariergruppen are bilateral
     friendship groups (none on our ground, as France's GA were left out);
     European Parliament intergroups are not in the EP's open data. Not built.
+    (Superseded 21 October 2026, UK-parity package 8, branch
+    `groups-registers-more`: the EP's intergroups ARE in the EP Open Data API,
+    as WORKING_GROUP bodies 'IG10-..' with each Member's record carrying the
+    memberships; built, with Switzerland's registers of parliamentary and
+    friendship groups (Art. 63 ParlG), Poland's bilateral groups (Sejm API),
+    Austria's bilateral groups, Croatia's friendship groups, the Dutch
+    contactgroepen (now cross_party) and Ecuador's friendship groups.
+    Registers: Hungary's Part C declarations, Croatia's connected companies
+    (own stakes), Chile's InfoProbidad (own activities and companies). Gaps
+    with reasons: src/member_intel.py and src/member_registers.py, "NOT
+    BUILT in UK-parity package 8".)
   * Whip lines: still only Brazil publishes one. Everywhere else the party
     line is derived, and labelled DERIVED on every line.
 

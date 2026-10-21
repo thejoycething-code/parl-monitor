@@ -141,6 +141,16 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
     python3 tools/hu_monitor.py --edition --dm || echo "  [gap] the edition or its DM failed"
   fi
 fi
+# Declared economic interests (tools/member_intel.py hu, src/member_registers.py
+# fetch_hu, 21 October 2026, UK-parity package 8): Part C of the members' own
+# declarations, the searchable PDFs on www.parlament.hu (the family members'
+# declarations are never published), into mi_interests before the profiles
+# read them. A PDF is read once (about four minutes for 22 MB), then a week
+# costs one request. A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py hu \
+    || echo "  [gap] member-intel: hu not fully read; last week's rows kept"
+fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
 # member has sat, from the store, no fetch: since 20 October 2026 every term
 # since 1990 from each member's kepviselo record (hu_mandates, read by

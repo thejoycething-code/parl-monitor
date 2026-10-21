@@ -68,6 +68,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/latam_alerts.py --country ec --send \
     || echo "  [gap] latam-alerts failed for ec; the next run retries"
 fi
+# Cross-party groups (tools/member_intel.py ec, src/member_intel.fetch_ec, 21
+# October 2026, UK-parity package 8): the Asamblea's interparliamentary
+# friendship groups, one page, into mi_groups before the profiles read them.
+# A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py ec \
+    || echo "  [gap] member-intel: ec not fully read; last week's rows kept"
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ec/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.
