@@ -1,0 +1,90 @@
+{
+ "us-h-con-res-121-expressing-the-sense-of-the-congre-119-hconres-121": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1c3a3e4df575852f9fc6a01c6578c841e3c9fc274b6b29e1daabd80db9e5c57c",
+  "generated": "2026-10-21",
+  "key": "119/hconres/121",
+  "ready": false,
+  "sha": "e58653bfed1ac99237c0641a8468fc59aff86e5b7db64c9064748af70a26df57",
+  "title": "H.Con.Res. 121: Expressing the sense of the Congress that assisted suicide (sometimes referred to using other terms) puts everyone, including those most vulnerable, at risk of deadly harm."
+ },
+ "us-h-r-10600-abortion-is-health-care-everywhere-act-119-hr-10600": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "1417292da6f840a863363f6d036223f7e36b9573c52e63ebe023bfaf22493337",
+  "generated": "2026-10-21",
+  "key": "119/hr/10600",
+  "ready": false,
+  "sha": "9ebe9cb7b186ab082801c2cd24dcf72f014aabecc588b11e5a3a7a7d3a47c124",
+  "title": "H.R. 10600: Abortion is Health Care Everywhere Act of 2026"
+ },
+ "us-h-r-10734-title-ix-take-responsibility-act-of-20-119-hr-10734": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "5c7ab4cb8ef0a5c5412d592966ba1607672497198863199fcb43c8312c082777",
+  "generated": "2026-10-21",
+  "key": "119/hr/10734",
+  "ready": false,
+  "sha": "488144b87e90e2230358097f7db9b18af2defab55ec8632dc47471395bf853b5",
+  "title": "H.R. 10734: Title IX Take Responsibility Act of 2026"
+ },
+ "us-h-res-1584-recognizing-the-50th-anniversary-of-t-119-hres-1584": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d82bdfde9c146e324c24b7dcd90c00d6642ca1b8de67bfcc4f9cc2e49a427962",
+  "generated": "2026-10-21",
+  "key": "119/hres/1584",
+  "ready": false,
+  "sha": "9792414a021d4a7094c927f07f37e0fad2dee113c657056b93653b79e48d5fdb",
+  "title": "H.Res. 1584: Recognizing the 50th anniversary of the Hyde Amendment and its enduring legacy of saving the lives of more than 2,600,000 unborn children and respecting the conscience rights of the American people."
+ },
+ "us-s-4009-falun-gong-and-victims-of-forced-organ-ha-119-s-4009": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "627c24863b3dfdbe08c174df4e764fd492cea488dca0826fa1926c93f61b7dd4",
+  "generated": "2026-10-21",
+  "key": "119/s/4009",
+  "ready": false,
+  "sha": "791e137cd52b08ac11db35bdfbf4badc7c0754db0a771702ae120a757db44510",
+  "title": "S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act"
+ },
+ "us-s-5565-abortion-is-health-care-everywhere-act-of-119-s-5565": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "911941c532c6a4ad93a5f5961da8ff843cf8c56f741ad7a3ce20aee505c061e2",
+  "generated": "2026-10-21",
+  "key": "119/s/5565",
+  "ready": false,
+  "sha": "7d57a65241782430164713b1eaae6e492511e4c3b5ecf21e499451001cf67282",
+  "title": "S. 5565: Abortion is Health Care Everywhere Act of 2026"
+ },
+ "us-s-5573-religious-education-fairness-act-119-s-5573": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "614c38bdf1d7599aa0cda77caee66ef9b46398273750de95923729b75538dbae",
+  "generated": "2026-10-21",
+  "key": "119/s/5573",
+  "ready": false,
+  "sha": "42d203bc009c12a9c51f102aac4ae4b9bf5d4178fd80bb7a1b630cb2941aff2b",
+  "title": "S. 5573: Religious Education Fairness Act"
+ },
+ "us-s-res-912-a-resolution-recognizing-the-50th-anni-119-sres-912": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "57cb758a8a040b335b49ebbe42b30cf2a4af1f9e375009d020eb69b721107bef",
+  "generated": "2026-10-21",
+  "key": "119/sres/912",
+  "ready": false,
+  "sha": "861b0bf7870b5377cd7b1358b4ca358cb0997f0ca718337c4d183fbaae07e4ef",
+  "title": "S.Res. 912: A resolution recognizing the 50th anniversary of the Hyde Amendment and its enduring legacy of saving the lives of more than 2,600,000 unborn children and respecting the conscience rights of the American people."
+ }
+}
