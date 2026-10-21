@@ -50,6 +50,16 @@ rc=0
 # the later steps, at most 35 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 python3 tools/sk_rollcalls.py --doc-budget-seconds 600 --budget-seconds "$(bash tools/collector_budget.sh 2100 "$SECONDS" "$(( 900 + ${SK_CHAMBER_SECONDS:-300} ))")" || rc=$?
+# The bills' stage at the Národná rada from Slov-Lex (tools/sk_slovlex.py, 21 October
+# 2026, parity package 17): www.nrsr.sk answers a bot check since 20 October, so the
+# Ministry of Justice's legislative portal gives each government bill's stage and
+# result and each MP bill's print number. A few dozen requests, five minutes at most;
+# a failure is a [gap] line, never the run's.
+r=0
+python3 tools/sk_slovlex.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+  echo "  [gap] the Slov-Lex step failed (exit $r); last week's rows stand"
+fi
 # What was said in the Národná rada (tools/sk_chamber.py, remaining speech
 # coverage, 11 October 2026): the debate record of the last three weeks,
 # speech by speech, before the edition so it carries "Said in the chamber".
