@@ -1,0 +1,1612 @@
+{
+"dossiers": [
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi relative à l’entretien régulier de relations personnelles entre l’enfant et ses parents en cas de séparation de ces derniers"
+],
+"legislature": 15,
+"matched_terms": "[\"droits de l'enfant\"]",
+"tier": 2,
+"title": "Proposition de loi relative à l’entretien régulier de relations personnelles entre l’enfant et ses parents en cas de séparation de ces derniers",
+"uid": "DLR5L15N44555"
+},
+{
+"areas": "[2]",
+"doc_titles": [
+"proposition de loi relative à l’accompagnement des malades et de la fin de vie"
+],
+"legislature": 17,
+"matched_terms": "[\"fin de vie\"]",
+"tier": 2,
+"title": "Accompagnement des malades et de la fin de vie",
+"uid": "DLR5L17N50366"
+},
+{
+"areas": "[7]",
+"doc_titles": [
+"proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
+"proposition de loi visant à protéger les mineurs des risques auxquels les expose l’utilisation des réseaux sociaux"
+],
+"legislature": 17,
+"matched_terms": "[\"réseaux sociaux\", \"watch:DLR5L17N53187\"]",
+"tier": 1,
+"title": "Protéger les mineurs des risques auxquels les expose l’utilisation des réseaux sociaux",
+"uid": "DLR5L17N53187"
+},
+{
+"areas": "[10]",
+"doc_titles": [],
+"legislature": 17,
+"matched_terms": "[\"bioéthique\"]",
+"tier": 1,
+"title": "L'évaluation de l’application de la loi n° 2021-1017 du 2 août 2021 relative à la bioéthique",
+"uid": "DLR5L17N54571"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à favoriser la reprise de la natalité afin de conforter notre système de solidarité"
+],
+"legislature": 17,
+"matched_terms": "[\"natalité\"]",
+"tier": 2,
+"title": "Favoriser la reprise de la natalité afin de conforter notre système de solidarité",
+"uid": "DLR5L17N50711"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi relative à la création de délégations parlementaires aux droits de l'enfant"
+],
+"legislature": 17,
+"matched_terms": "[\"droits de l'enfant\"]",
+"tier": 2,
+"title": "Proposition de loi relative à la création de délégations parlementaires aux droits de l'enfant",
+"uid": "DLR5L17N50955"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi visant à lutter contre la pédocriminalité"
+],
+"legislature": 17,
+"matched_terms": "[\"pédocriminalité\"]",
+"tier": 1,
+"title": "Lutter contre la pédocriminalité",
+"uid": "DLR5L17N50627"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à lutter contre les mariages de complaisance"
+],
+"legislature": 17,
+"matched_terms": "[\"mariages\"]",
+"tier": 2,
+"title": "Lutter contre les mariages de complaisance",
+"uid": "DLR5L17N51943"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse à l'étranger"
+],
+"legislature": 17,
+"matched_terms": "[\"interruption* volontaire* de grossesse\"]",
+"tier": 1,
+"title": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse à l'étranger",
+"uid": "DLR5L17N52876"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de loi visant à étendre la qualification d’homicide aux violences ou négligences ayant causé le décès in utero d’un fœtus viable"
+],
+"legislature": 17,
+"matched_terms": "[\"fœtus\", \"foetus\"]",
+"tier": 2,
+"title": "Étendre la qualification d’homicide aux violences ou négligences ayant causé le décès in utero d’un fœtus viable",
+"uid": "DLR5L17N51016"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à lutter contre l’entrisme islamiste en France"
+],
+"legislature": 17,
+"matched_terms": "[\"entrisme\", \"islamiste*\"]",
+"tier": 1,
+"title": "Proposition de loi visant à lutter contre l’entrisme islamiste en France",
+"uid": "DLR5L17N53936"
+},
+{
+"areas": "[2]",
+"doc_titles": [
+"proposition de loi visant à garantir le droit à une fin de vie sans souffrance"
+],
+"legislature": 17,
+"matched_terms": "[\"fin de vie\"]",
+"tier": 2,
+"title": "Garantir le droit à une fin de vie sans souffrance",
+"uid": "DLR5L17N52751"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à interdire les réductions de peine dans les cas de condamnations pour violences conjugales"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Interdire les réductions de peine dans les cas de condamnations pour violences conjugales",
+"uid": "DLR5L17N51500"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à instaurer une cérémonie de la laïcité dans les établissements scolaires"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Instaurer une cérémonie de la laïcité dans les établissements scolaires",
+"uid": "DLR5L17N50760"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de résolution visant à garantir une véritable éducation à la sexualité effective et obligatoire"
+],
+"legislature": 17,
+"matched_terms": "[\"éducation à la sexualité\"]",
+"tier": 1,
+"title": "Garantir une véritable éducation à la sexualité effective et obligatoire",
+"uid": "DLR5L17N51097"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à interdire les signes religieux ostentatoires aux mineurs membres d’une association subventionnée"
+],
+"legislature": 17,
+"matched_terms": "[\"signe* religieux\"]",
+"tier": 1,
+"title": "Interdire les signes religieux ostentatoires aux mineurs membres d’une association subventionnée",
+"uid": "DLR5L17N52069"
+},
+{
+"areas": "[7]",
+"doc_titles": [
+"proposition de résolution visant à demander l'organisation d'une votation lycéenne sur le sujet de l'interdiction des réseaux sociaux aux moins de 15 ans et l'interdiction des portables"
+],
+"legislature": 17,
+"matched_terms": "[\"réseaux sociaux\"]",
+"tier": 1,
+"title": "Demander l'organisation d'une votation lycéenne sur le sujet de l'interdiction des réseaux sociaux aux moins de 15 ans et l'interdiction des portables",
+"uid": "DLR5L17N53747"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à lutter contre les violences conjugales, intrafamiliales, sexistes et sexuelles à l'étranger"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Proposition de loi visant à lutter contre les violences conjugales, intrafamiliales, sexistes et sexuelles à l'étranger",
+"uid": "DLR5L17N53750"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de résolution organisant la réquisition des contraceptifs menacés de destruction"
+],
+"legislature": 17,
+"matched_terms": "[\"contracepti*\"]",
+"tier": 2,
+"title": "Réquisition des contraceptifs menacés de destruction",
+"uid": "DLR5L17N52615"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi visant à faciliter le retrait de contenus en ligne à caractère pédopornographique"
+],
+"legislature": 17,
+"matched_terms": "[\"pédopornograph*\"]",
+"tier": 1,
+"title": "Faciliter le retrait de contenus en ligne à caractère pédopornographique",
+"uid": "DLR5L17N50437"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à renforcer les prérogatives des officiers de l’état civil et du ministère public pour lutter contre les mariages simulés ou arrangés"
+],
+"legislature": 16,
+"matched_terms": "[\"mariage\", \"mariages\"]",
+"tier": 2,
+"title": "Proposition de loi visant à renforcer les prérogatives des officiers de l’état civil et du ministère public pour lutter contre les mariages simulés ou arrangés",
+"uid": "DLR5L16N49075"
+},
+{
+"areas": "[13]",
+"doc_titles": [
+"proposition de loi visant à garantir la neutralité financière du don d'organes par les vivants",
+"proposition de loi visant à garantir la neutralité financière du don d’organes et d’autres éléments et produits du corps humain par les vivants"
+],
+"legislature": 17,
+"matched_terms": "[\"don* d'organes\"]",
+"tier": 1,
+"title": "Proposition de loi visant à garantir la neutralité financière du don d'organes par les vivants",
+"uid": "DLR5L17N53976"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de résolution visant à lutter contre l’entrisme islamiste dans les communes"
+],
+"legislature": 17,
+"matched_terms": "[\"entrisme\", \"islamiste*\"]",
+"tier": 1,
+"title": "Lutter contre l’entrisme islamiste dans les communes",
+"uid": "DLR5L17N53296"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de résolution européenne visant à étendre la compétence du parquet européen à la lutte contre la traite des êtres humains"
+],
+"legislature": 17,
+"matched_terms": "[\"traite des êtres humains\"]",
+"tier": 1,
+"title": "Proposition de résolution européenne visant à étendre la compétence du parquet européen à la lutte contre la traite des êtres humains",
+"uid": "DLR5L17N51575"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête analysant les causes des féminicides et homicides résultant de violence intra familiales en vue de favoriser leur prévention et de réduire leur nombre"
+],
+"legislature": 17,
+"matched_terms": "[\"féminicide*\"]",
+"tier": 2,
+"title": "Analyser les causes des féminicides et homicides résultant de violence intra familiales en vue de favoriser leur prévention et de réduire leur nombre",
+"uid": "DLR5L17N52097"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à reconnaître et sanctionner les violences obstétricales et gynécologiques et à lutter contre ces violences faites aux femmes"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* faite* aux femmes\"]",
+"tier": 2,
+"title": "Reconnaître et sanctionner les violences obstétricales et gynécologiques et lutter contre ces violences faites aux femmes",
+"uid": "DLR5L17N51130"
+},
+{
+"areas": "[2]",
+"doc_titles": [
+"proposition de loi visant à faire du développement des soins palliatifs une priorité de la Nation et à en garantir l’accès pour tous sur l’ensemble du territoire français"
+],
+"legislature": 17,
+"matched_terms": "[\"soins palliatifs\"]",
+"tier": 2,
+"title": "Faire du développement des soins palliatifs une priorité de la Nation et en garantir l’accès pour tous sur l’ensemble du territoire français",
+"uid": "DLR5L17N51844"
+},
+{
+"areas": "[7]",
+"doc_titles": [
+"proposition de loi constitutionnelle visant à garantir la liberté académique"
+],
+"legislature": 17,
+"matched_terms": "[\"liberté académique\"]",
+"tier": 1,
+"title": "Proposition de loi constitutionnelle visant à garantir la liberté académique",
+"uid": "DLR5L17N51923"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à renforcer le pouvoir des maires dans la lutte contre les mariages de  personnes en situation irrégulière"
+],
+"legislature": 17,
+"matched_terms": "[\"mariages\"]",
+"tier": 2,
+"title": "Renforcer le pouvoir des maires dans la lutte contre les mariages de personnes en situation irrégulière",
+"uid": "DLR5L17N51945"
+},
+{
+"areas": "[2]",
+"doc_titles": [
+"proposition de loi relative au droit à l'aide à mourir",
+"proposition de loi relative au droit à l’aide à mourir",
+"proposition de loi relative à la fin de vie"
+],
+"legislature": 17,
+"matched_terms": "[\"aide à mourir\", \"fin de vie\", \"watch:DLR5L17N51670\"]",
+"tier": 1,
+"title": "Fin de vie",
+"uid": "DLR5L17N51670"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi constitutionnelle visant à ajouter le principe de laïcité à notre devise nationale"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Proposition de loi constitutionnelle visant à ajouter le principe de laïcité à notre devise nationale",
+"uid": "DLR5L17N53748"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à réformer le versement aux services de l’aide sociale à l’enfance des allocations familiales afférentes aux enfants placés"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Réformer le versement aux services de l’aide sociale à l’enfance des allocations familiales afférentes aux enfants placés",
+"uid": "DLR5L17N51008"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à renforcer les motifs de dissolution des associations et groupements de fait portant une atteinte grave aux principes de la République"
+],
+"legislature": 17,
+"matched_terms": "[\"principes de la République\"]",
+"tier": 1,
+"title": "Renforcer les motifs de dissolution des associations et groupements de fait portant une atteinte grave aux principes de la République",
+"uid": "DLR5L17N53665"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à renforcer la lutte contre les violences conjugales dans les territoires ruraux"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Renforcer la lutte contre les violences conjugales dans les territoires ruraux",
+"uid": "DLR5L17N53162"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à recentrer la politique familiale en faveur des familles actives"
+],
+"legislature": 17,
+"matched_terms": "[\"politique familiale\"]",
+"tier": 2,
+"title": "Proposition de loi visant à recentrer la politique familiale en faveur des familles actives",
+"uid": "DLR5L17N53016"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à rétablir le régime de déclaration de l’instruction en famille"
+],
+"legislature": 17,
+"matched_terms": "[\"instruction en famille\"]",
+"tier": 1,
+"title": "Rétablir le régime de déclaration de l’instruction en famille",
+"uid": "DLR5L17N51005"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à garantir l'accès effectif à la formation professionnelle des bénéficiaires du congé parental d'éducation et à sécuriser leur retour à l'emploi"
+],
+"legislature": 17,
+"matched_terms": "[\"congé parental\"]",
+"tier": 2,
+"title": "Garantir l'accès effectif à la formation professionnelle des bénéficiaires du congé parental d'éducation et à sécuriser leur retour à l'emploi",
+"uid": "DLR5L17N54983"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Accorder le versement des allocations familiales dès le premier enfant",
+"uid": "DLR5L17N51979"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à appréhender la diversité des violences faites aux femmes"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* faite* aux femmes\"]",
+"tier": 2,
+"title": "Appréhender la diversité des violences faites aux femmes",
+"uid": "DLR5L17N50691"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur la lutte contre les féminicides, les délits et crimes sexuels et la prévention de la récidive"
+],
+"legislature": 17,
+"matched_terms": "[\"féminicide*\"]",
+"tier": 2,
+"title": "La lutte contre les féminicides, les délits et crimes sexuels et la prévention de la récidive",
+"uid": "DLR5L17N50556"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à ne pas autoriser le mariage d'un étranger soumis à l'obligation de quitter le territoire français"
+],
+"legislature": 17,
+"matched_terms": "[\"mariage\"]",
+"tier": 2,
+"title": "Ne pas autoriser le mariage d'un étranger soumis à l'obligation de quitter le territoire français",
+"uid": "DLR5L17N51543"
+},
+{
+"areas": "[2]",
+"doc_titles": [
+"proposition de loi relative aux soins palliatifs et d’accompagnement",
+"proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs",
+"proposition de loi visant à garantir l’égal accès de tous à l’accompagnement et aux soins palliatifs"
+],
+"legislature": 17,
+"matched_terms": "[\"soins palliatifs\", \"watch:DLR5L17N51672\"]",
+"tier": 2,
+"title": "Soins palliatifs et d’accompagnement",
+"uid": "DLR5L17N51672"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à prolonger la déductibilité de la pension alimentaire versée par un parent séparé ou divorcé pour l'entretien de son enfant lorsque celui-ci devient majeur tout en restant rattaché au foyer fiscal de son autre parent"
+],
+"legislature": 12,
+"matched_terms": "[\"divorce\"]",
+"tier": 2,
+"title": "Déductibilité de la pension alimentaire",
+"uid": "DLR5L12N22585"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à faciliter la reconnaissance du genre à l’état civil"
+],
+"legislature": 17,
+"matched_terms": "[\"reconnaissance du genre\", \"watch:DLR5L17N51004\"]",
+"tier": 1,
+"title": "Faciliter la reconnaissance du genre à l’état civil",
+"uid": "DLR5L17N51004"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à renforcer la lutte contre les violences faites aux femmes et aux enfants",
+"proposition de loi visant à renforcer la lutte contre les violences sexuelles et sexistes"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* faite* aux femmes\"]",
+"tier": 2,
+"title": "Renforcer la lutte contre les violences faites aux femmes et aux enfants",
+"uid": "DLR5L17N51017"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à étendre aux établissements privés sous contrat avec l'État les dispositions de la loi de 2004 encadrant le port de signes religieux"
+],
+"legislature": 17,
+"matched_terms": "[\"signe* religieux\"]",
+"tier": 1,
+"title": "Proposition de loi visant à étendre aux établissements privés sous contrat avec l'État les dispositions de la loi de 2004 encadrant le port de signes religieux",
+"uid": "DLR5L17N52156"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête analysant les défaillances de l’Etat dans la lutte contre les féminicides et les liens entre les féminicides et la domination patriarcale en vue d’en finir avec ces crimes"
+],
+"legislature": 17,
+"matched_terms": "[\"féminicide*\"]",
+"tier": 2,
+"title": "Les défaillances de l’Etat dans la lutte contre les féminicides et les liens entre les féminicides et la domination patriarcale en vue d’en finir avec ces crimes",
+"uid": "DLR5L17N52349"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à protéger les personnes victimes de violences conjugales dans le monde du travail"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Protéger les personnes victimes de violences conjugales dans le monde du travail",
+"uid": "DLR5L17N50904"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à élargir le prêt à taux zéro (PTZ) aux familles nombreuses propriétaires de leur résidence principale afin de dynamiser le marché du logement et d'encourager la natalité en France"
+],
+"legislature": 17,
+"matched_terms": "[\"natalité\"]",
+"tier": 2,
+"title": "Proposition de loi visant à élargir le prêt à taux zéro (PTZ) aux familles nombreuses propriétaires de leur résidence principale afin de dynamiser le marché du logement et d'encourager la natalité en France",
+"uid": "DLR5L17N51483"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à faciliter l’accession au logement social pour les personnes en cours de divorce"
+],
+"legislature": 17,
+"matched_terms": "[\"divorce\"]",
+"tier": 2,
+"title": "Faciliter l’accession au logement social pour les personnes en cours de divorce",
+"uid": "DLR5L17N50602"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi supprimant la mention du sexe sur les cartes nationales d'identité"
+],
+"legislature": 17,
+"matched_terms": "[\"mention du sexe\"]",
+"tier": 1,
+"title": "Supprimer la mention du sexe sur les cartes nationales d'identité",
+"uid": "DLR5L17N53065"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de loi visant à autoriser la procréation médicalement assistée de volonté survivante"
+],
+"legislature": 17,
+"matched_terms": "[\"procréation médicalement assistée\"]",
+"tier": 1,
+"title": "Autoriser la procréation médicalement assistée de volonté survivante",
+"uid": "DLR5L17N52957"
+},
+{
+"areas": "[9]",
+"doc_titles": [],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Les indus et erreurs de la caisse nationale des allocations familiales et les moyens de les résorber",
+"uid": "DLR5L17N54601"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à supprimer toute interprétation du mariage comme impliquant un \"devoir conjugal\" et à garantir le consentement explicite aux relations sexuelles entre époux"
+],
+"legislature": 17,
+"matched_terms": "[\"mariage\"]",
+"tier": 2,
+"title": "Supprimer toute interprétation du mariage comme impliquant un \"devoir conjugal\" et garantir le consentement explicite aux relations sexuelles entre époux",
+"uid": "DLR5L17N51706"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi constitutionnelle visant à introduire la Convention internationale des droits de l’enfant du 20 novembre 1989 dans la Constitution"
+],
+"legislature": 17,
+"matched_terms": "[\"droits de l'enfant\"]",
+"tier": 2,
+"title": "Introduire la Convention internationale des droits de l’enfant du 20 novembre 1989 dans la Constitution",
+"uid": "DLR5L17N54958"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi tendant à assurer la neutralité religieuse des personnes participant au service public de l'éducation"
+],
+"legislature": 15,
+"matched_terms": "[\"neutralité religieuse\", \"neutralité\"]",
+"tier": 1,
+"title": "Service public de l'éducation et neutralité religieuse",
+"uid": "DLR5L15N37850"
+},
+{
+"areas": "[7]",
+"doc_titles": [
+"proposition de loi visant à protéger les mineurs contre les dangers des réseaux sociaux"
+],
+"legislature": 17,
+"matched_terms": "[\"réseaux sociaux\"]",
+"tier": 1,
+"title": "Protéger les mineurs contre les dangers des réseaux sociaux",
+"uid": "DLR5L17N54708"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi constitutionnelle visant à instituer une Charte de la laïcité"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Proposition de loi constitutionnelle visant à instituer une Charte de la laïcité",
+"uid": "DLR5L17N53036"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à instituer une journée nationale de la laïcité"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Proposition de loi visant à instituer une journée nationale de la laïcité",
+"uid": "DLR5L17N53752"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à renforcer le contrôle de l’État sur les projets de construction de lieux de culte afin de garantir le respect des principes et valeurs de la République"
+],
+"legislature": 17,
+"matched_terms": "[\"lieu* de culte\"]",
+"tier": 2,
+"title": "Renforcer le contrôle de l’État sur les projets de construction de lieux de culte afin de garantir le respect des principes et valeurs de la République",
+"uid": "DLR5L17N53664"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à instaurer un délai minimum entre deux congés paternité pour prévenir les abus et respecter la législation sur la polygamie"
+],
+"legislature": 17,
+"matched_terms": "[\"polygamie\"]",
+"tier": 2,
+"title": "Instaurer un délai minimum entre deux congés paternité pour prévenir les abus et respecter la législation sur la polygamie",
+"uid": "DLR5L17N50905"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi visant à renforcer la lutte contre l'exploitation sexuelle à l'ère de la cyberprostitution"
+],
+"legislature": 17,
+"matched_terms": "[\"exploitation sexuelle\"]",
+"tier": 1,
+"title": "Proposition de loi visant à renforcer la lutte contre l'exploitation sexuelle à l'ère de la cyberprostitution",
+"uid": "DLR5L17N53197"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à rendre effectifs les droits des personnes LGBTQIA+, à lutter contre les violences faites aux enfants intersexes et à faciliter la reconnaissance du genre à l’état civil"
+],
+"legislature": 17,
+"matched_terms": "[\"reconnaissance du genre\", \"LGBT*\", \"watch:DLR5L17N53403\"]",
+"tier": 1,
+"title": "Rendre effectifs les droits des personnes LGBTQIA, lutter contre les violences faites aux enfants intersexes et faciliter la reconnaissance du genre à l’état civil",
+"uid": "DLR5L17N53403"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à protéger les traditions de Noël dans la loi de 1905"
+],
+"legislature": 17,
+"matched_terms": "[\"loi de 1905\"]",
+"tier": 1,
+"title": "Proposition de loi visant à protéger les traditions de Noël dans la loi de 1905",
+"uid": "DLR5L17N53351"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de loi visant à universaliser l’assistance médicale à la procréation"
+],
+"legislature": 17,
+"matched_terms": "[\"assistance médicale à la procréation\", \"watch:DLR5L17N53037\"]",
+"tier": 1,
+"title": "Universaliser l’assistance médicale à la procréation",
+"uid": "DLR5L17N53037"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur l'exploitation sexuelle des mineurs"
+],
+"legislature": 17,
+"matched_terms": "[\"exploitation sexuelle\"]",
+"tier": 1,
+"title": "Exploitation sexuelle des mineurs",
+"uid": "DLR5L17N54338"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste"
+],
+"legislature": 17,
+"matched_terms": "[\"islamiste*\"]",
+"tier": 2,
+"title": "Liens existants entre les représentants de mouvements politiques et les organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste",
+"uid": "DLR5L17N52055"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi tendant à renforcer l’universalité des allocations familiales"
+],
+"legislature": 15,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Proposition de loi tendant à redonner un caractère universel aux allocations familiales",
+"uid": "DLR5L15N44311"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortement et par toutes les femmes avant la loi n° 75-17 du 17 janvier 1975 relative à l'interruption volontaire de la grossesse",
+"proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l’avortement, et par toutes les femmes, avant la loi n° 75 17 du 17 janvier 1975 relative à l’interruption volontaire de la grossesse",
+"proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l’avortement, et par toutes les femmes, avant la loi n° 75-17 du 17 janvier 1975 relative à l’interruption volontaire de la grossesse"
+],
+"legislature": 17,
+"matched_terms": "[\"avortement*\"]",
+"tier": 1,
+"title": "Proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l’avortement, et par toutes les femmes, avant la loi n° 75-17 du 17 janvier 1975 relative à l’interruption volontaire de la grossesse",
+"uid": "DLR5L17N51351"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi visant à lutter contre l’exploitation sexuelle en ligne",
+"proposition de loi visant à prohiber l'achat de services sexuels virtuels personnalisés et à lutter contre le proxénétisme en ligne"
+],
+"legislature": 17,
+"matched_terms": "[\"exploitation sexuelle\", \"proxénétisme\", \"achat de services sexuels\"]",
+"tier": 1,
+"title": "Proposition de loi visant à prohiber l'achat de services sexuels virtuels personnalisés et à lutter contre le proxénétisme en ligne",
+"uid": "DLR5L17N53198"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à interdire le mariage d’une personne faisant l’objet d’une mesure d’expulsion, d’éloignement ou d’interdiction du territoire national"
+],
+"legislature": 17,
+"matched_terms": "[\"mariage\"]",
+"tier": 2,
+"title": "Interdire le mariage d’une personne faisant l’objet d’une mesure d’expulsion, d’éloignement ou d’interdiction du territoire national",
+"uid": "DLR5L17N51636"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail"
+],
+"legislature": 17,
+"matched_terms": "[\"projet parental\"]",
+"tier": 2,
+"title": "Protéger les personnes engagées dans un projet parental des discriminations au travail",
+"uid": "DLR5L17N50689"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de résolution appelant le Gouvernement à généraliser l’identification et l’intégration des revenus perçus illégalement dans le calcul des allocations familiales"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Généraliser l’identification et l’intégration des revenus perçus illégalement dans le calcul des allocations familiales",
+"uid": "DLR5L17N50357"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à renforcer les moyens d'action des associations de lutte contre les discriminations dans l'accompagnement des victimes de violences anti-LGBTQI+"
+],
+"legislature": 17,
+"matched_terms": "[\"LGBT*\"]",
+"tier": 2,
+"title": "Proposition de loi visant à renforcer les moyens d'action des associations de lutte contre les discriminations dans l'accompagnement des victimes de violences anti-LGBTQI+",
+"uid": "DLR5L17N52316"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi relative au versement des allocations familiales et de l’allocation de rentrée scolaire au service d'aide sociale à l'enfance pour les enfants placés par décision du juge"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Versement des allocations familiales et de l’allocation de rentrée scolaire au service d'aide sociale à l'enfance pour les enfants placés par décision du juge",
+"uid": "DLR5L17N50678"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à rétablir le régime de déclaration de l’instruction en famille"
+],
+"legislature": 17,
+"matched_terms": "[\"instruction en famille\"]",
+"tier": 1,
+"title": "Rétablir le régime de déclaration de l’instruction en famille",
+"uid": "DLR5L17N50388"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à renforcer le principe de laïcité dans les compétitions sportives en interdisant le port de tenues ou de signes ostensiblement religieux"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "renforcer le principe de laïcité dans les compétitions sportives en interdisant le port de tenues ou de signes ostensiblement religieux",
+"uid": "DLR5L17N50771"
+},
+{
+"areas": "[13]",
+"doc_titles": [
+"proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 1984"
+],
+"legislature": 17,
+"matched_terms": "[\"transplantation*\"]",
+"tier": 1,
+"title": "Réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 1984",
+"uid": "DLR5L17N51845"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à réformer le congé parental"
+],
+"legislature": 17,
+"matched_terms": "[\"congé parental\"]",
+"tier": 2,
+"title": "Réformer le congé parental",
+"uid": "DLR5L17N52292"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à rétablir le droit à l’instruction en famille"
+],
+"legislature": 17,
+"matched_terms": "[\"instruction en famille\"]",
+"tier": 1,
+"title": "Rétablir le droit à l’instruction en famille",
+"uid": "DLR5L17N50371"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à rétablir l’universalité des allocations familiales"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Rétablir l’universalité des allocations familiales",
+"uid": "DLR5L17N50669"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à suspendre les allocations familiales aux parents de mineurs criminels ou délinquants"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Suspendre les allocations familiales aux parents de mineurs criminels ou délinquants",
+"uid": "DLR5L17N51028"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à protéger les jeunes de l'exposition excessive et précoce aux écrans et des méfaits des réseaux sociaux",
+"proposition de loi visant à protéger les jeunes des risques liés à l’exposition aux écrans et des méfaits des réseaux sociaux, et à les accompagner vers un usage raisonné du numérique"
+],
+"legislature": 17,
+"matched_terms": "[\"réseaux sociaux\"]",
+"tier": 2,
+"title": "Proposition de loi visant à protéger les jeunes de l'exposition excessive et précoce aux écrans et des méfaits des réseaux sociaux",
+"uid": "DLR5L17N52460"
+},
+{
+"areas": "[6]",
+"doc_titles": [],
+"legislature": 17,
+"matched_terms": "[\"instruction en famille\"]",
+"tier": 1,
+"title": "Rapport d'information déposé en application de l'article 145 du règlement, par la commission des affaires culturelles et de l'éducation, en conclusion des travaux d'une mission d'information sur l’instruction en famille",
+"uid": "DLR5L17N55019"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi relative aux conditions d'exercice de la liberté de culte dans un cadre républicain",
+"proposition de loi tendant à imposer aux ministres des cultes de justifier d'une formation les qualifiant à l'exercice de ce culte"
+],
+"legislature": 15,
+"matched_terms": "[\"liberté de culte\", \"cultes\"]",
+"tier": 1,
+"title": "Formation qualifiante pour l'exercice d'un culte",
+"uid": "DLR5L15N36697"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à réformer les ordonnances de protection pour renforcer la protection des femmes victimes de violences conjugales et leurs enfants"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Réformer les ordonnances de protection pour renforcer la protection des femmes victimes de violences conjugales et leurs enfants",
+"uid": "DLR5L17N53277"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi constitutionnelle portant création d'un Défenseur de la laïcité et définition de ce principe"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Création d'un Défenseur de la laïcité et définition de ce principe",
+"uid": "DLR5L17N53012"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à rétablir la liberté d'instruction en famille"
+],
+"legislature": 17,
+"matched_terms": "[\"instruction en famille\"]",
+"tier": 1,
+"title": "Rétablir la liberté d'instruction en famille",
+"uid": "DLR5L17N54300"
+},
+{
+"areas": "[7]",
+"doc_titles": [
+"proposition de loi visant à mieux reconnaître et protéger la liberté académique des enseignants-chercheurs, des enseignants et des chercheurs"
+],
+"legislature": 17,
+"matched_terms": "[\"liberté académique\"]",
+"tier": 1,
+"title": "Proposition de loi visant à mieux reconnaître et protéger la liberté académique des enseignants-chercheurs, des enseignants et des chercheurs",
+"uid": "DLR5L17N51983"
+},
+{
+"areas": "[3]",
+"doc_titles": [
+"proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en questionnement de genre"
+],
+"legislature": 16,
+"matched_terms": "[\"questionnement de genre\", \"watch:DLR5L16N49654\"]",
+"tier": 1,
+"title": "Proposition de loi visant à encadrer les pratiques médicales mises en œuvre dans la prise en charge des mineurs en questionnement de genre",
+"uid": "DLR5L16N49654"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi créant un dispositif d’accompagnateur vigilant au bénéfice des victimes de violences conjugales"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Dispositif d’accompagnateur vigilant au bénéfice des victimes de violences conjugales",
+"uid": "DLR5L17N52761"
+},
+{
+"areas": "[9]",
+"doc_titles": [],
+"legislature": 17,
+"matched_terms": "[\"natalité\"]",
+"tier": 2,
+"title": "Mission d’information sur les causes et conséquences de la baisse de la natalité en France",
+"uid": "DLR5L17N52119"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi pour une école de la liberté, de l’égalité des chances et de la laïcité"
+],
+"legislature": 16,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité",
+"uid": "DLR5L16N47165"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi instaurant un versement automatique des allocations de rentrée scolaire aux enfants placés à leur majorité et instituant un versement de la part des allocations familiales et du revenu de solidarité active concernée aux enfants placés à leur majorité"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Instaurer un versement automatique des allocations de rentrée scolaire aux enfants placés à leur majorité et instituer un versement de la part des allocations familiales et du revenu de solidarité active concernée aux enfants placés à leur majorité",
+"uid": "DLR5L17N52525"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à interdire le port de signes religieux et politiques ostensibles dans les compétitions et les événements sportifs"
+],
+"legislature": 17,
+"matched_terms": "[\"signe* religieux\"]",
+"tier": 1,
+"title": "Interdire le port de signes religieux et politiques ostensibles dans les compétitions et les événements sportifs",
+"uid": "DLR5L17N51654"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi relative à la mise à disposition gratuite de salles municipales adaptables et à la présence d’un agent de l’Etat dans le cadre de funérailles laïques et républicaines"
+],
+"legislature": 17,
+"matched_terms": "[\"laïque*\"]",
+"tier": 2,
+"title": "Mise à disposition gratuite de salles municipales adaptables et présence d’un agent de l’Etat dans le cadre de funérailles laïques et républicaines",
+"uid": "DLR5L17N52968"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi visant à lutter contre la pédocriminalité en ligne et les violences sexuelles sur mineurs"
+],
+"legislature": 17,
+"matched_terms": "[\"pédocriminalité\"]",
+"tier": 1,
+"title": "Lutter contre la pédocriminalité en ligne et les violences sexuelles sur mineurs",
+"uid": "DLR5L17N54364"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à renforcer le droit des parents dans les procédures relatives à une mesure d’assistance éducative"
+],
+"legislature": 17,
+"matched_terms": "[\"droit* des parents\"]",
+"tier": 1,
+"title": "Renforcer le droit des parents dans les procédures relatives à une mesure d’assistance éducative",
+"uid": "DLR5L17N53708"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi visant à renforcer la lutte contre la traite des êtres humains"
+],
+"legislature": 17,
+"matched_terms": "[\"traite des êtres humains\"]",
+"tier": 1,
+"title": "Renforcer la lutte contre la traite des êtres humains",
+"uid": "DLR5L17N52059"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi relative au versement des allocations familiales au service d'aide à l'enfance lorsque l'enfant a été confié à ce service par décision du juge"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Versement des allocations familiales au service d'aide à l'enfance lorsque l'enfant a été confié à ce service par décision du juge",
+"uid": "DLR5L17N50683"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à rétablir un régime déclaratif pour l’instruction en famille"
+],
+"legislature": 17,
+"matched_terms": "[\"instruction en famille\"]",
+"tier": 1,
+"title": "Rétablir un régime déclaratif pour l’instruction en famille",
+"uid": "DLR5L17N53390"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur la prostitution et l'exploitation sexuelle des mineurs"
+],
+"legislature": 17,
+"matched_terms": "[\"exploitation sexuelle\", \"prostitution\"]",
+"tier": 1,
+"title": "La prostitution et l'exploitation sexuelle des mineurs",
+"uid": "DLR5L17N54319"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de loi visant à garantir l’accès aux origines pour les enfants nés de procréation médicalement assistée"
+],
+"legislature": 17,
+"matched_terms": "[\"procréation médicalement assistée\"]",
+"tier": 1,
+"title": "Garantir l’accès aux origines pour les enfants nés de procréation médicalement assistée",
+"uid": "DLR5L17N51331"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de loi visant à rendre efficient l'accès à la procréation médicalement assistée pour les Françaises de l'étranger"
+],
+"legislature": 17,
+"matched_terms": "[\"procréation médicalement assistée\"]",
+"tier": 1,
+"title": "Proposition de loi visant à rendre efficient l'accès à la procréation médicalement assistée pour les Françaises de l'étranger",
+"uid": "DLR5L17N52805"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur les leviers structurels de prévention des féminicides"
+],
+"legislature": 17,
+"matched_terms": "[\"féminicide*\"]",
+"tier": 2,
+"title": "Les leviers structurels de prévention des féminicides",
+"uid": "DLR5L17N52396"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à garantir la neutralité politique des lieux de culte en interdisant la diffusion de consignes électorales par les ministres du culte"
+],
+"legislature": 17,
+"matched_terms": "[\"lieu* de culte\"]",
+"tier": 2,
+"title": "Garantir la neutralité politique des lieux de culte en interdisant la diffusion de consignes électorales par les ministres du culte",
+"uid": "DLR5L17N53667"
+},
+{
+"areas": "[8]",
+"doc_titles": [],
+"legislature": 17,
+"matched_terms": "[\"islamiste*\"]",
+"tier": 2,
+"title": "Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste",
+"uid": "DLR5L17N52420"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi portant mesures d’urgence réformant la politique familiale afin de mieux soutenir les familles qui travaillent et les familles nombreuses"
+],
+"legislature": 17,
+"matched_terms": "[\"politique familiale\"]",
+"tier": 2,
+"title": "Mesures d’urgence réformant la politique familiale afin de mieux soutenir les familles qui travaillent et les familles nombreuses",
+"uid": "DLR5L17N50913"
+},
+{
+"areas": "[6]",
+"doc_titles": [
+"proposition de loi visant à étendre le versement de l’allocation de rentrée scolaire aux familles ayant à charge un enfant en situation de handicap qui reçoit une instruction en famille"
+],
+"legislature": 17,
+"matched_terms": "[\"instruction en famille\"]",
+"tier": 1,
+"title": "Étendre le versement de l’allocation de rentrée scolaire aux familles ayant à charge un enfant en situation de handicap qui reçoit une instruction en famille",
+"uid": "DLR5L17N51710"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi pour une reconnaissance effective des droits fondamentaux des travailleurs et travailleuses du sexe"
+],
+"legislature": 17,
+"matched_terms": "[\"travailleu* du sexe\"]",
+"tier": 2,
+"title": "Proposition de loi pour une reconnaissance effective des droits fondamentaux des travailleurs et travailleuses du sexe",
+"uid": "DLR5L17N54174"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de loi visant reconnaître le droit à l’objection de conscience à l’expérimentation animale pour les étudiants et à encourager la réduction du nombre d’animaux utilisés dans la recherche et l’enseignement"
+],
+"legislature": 17,
+"matched_terms": "[\"objection de conscience\"]",
+"tier": 2,
+"title": "Droit à l’objection de conscience à l’expérimentation animale pour les étudiants et encouragement à la réduction du nombre d’animaux utilisés dans la recherche et l’enseignement",
+"uid": "DLR5L17N51930"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à empêcher la reconstitution d’associations dissoutes portant atteinte aux principes de la République et à renforcer le gel administratif des avoirs"
+],
+"legislature": 17,
+"matched_terms": "[\"principes de la République\"]",
+"tier": 1,
+"title": "Empêcher la reconstitution d’associations dissoutes portant atteinte aux principes de la République et renforcer le gel administratif des avoirs",
+"uid": "DLR5L17N53661"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à rendre facultative la lecture de certaines dispositions relatives à la parentalité lors de la célébration du mariage"
+],
+"legislature": 17,
+"matched_terms": "[\"mariage\"]",
+"tier": 2,
+"title": "Proposition de loi visant à rendre facultative la lecture de certaines dispositions relatives à la parentalité lors de la célébration du mariage",
+"uid": "DLR5L17N54765"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à renforcer le principe de laïcité dans les compétitions sportives en interdisant le port de tenues ou de signes ostensiblement religieux"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Renforcer le principe de laïcité dans les compétitions sportives en interdisant le port de tenues ou de signes ostensiblement religieux",
+"uid": "DLR5L17N52874"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à interdire le port de signes religieux par les élus locaux dans le cadre de leurs mandats"
+],
+"legislature": 17,
+"matched_terms": "[\"signe* religieux\"]",
+"tier": 1,
+"title": "Proposition de loi visant à interdire le port de signes religieux par les élus locaux dans le cadre de leurs mandats",
+"uid": "DLR5L17N54165"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à renforcer la transparence et le contrôle des subventions publiques versées aux associations afin de garantir le respect des principes de la République"
+],
+"legislature": 17,
+"matched_terms": "[\"principes de la République\"]",
+"tier": 1,
+"title": "Renforcer la transparence et le contrôle des subventions publiques versées aux associations afin de garantir le respect des principes de la République",
+"uid": "DLR5L17N53662"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à simplifier et réorienter la politique familiale vers le premier enfant"
+],
+"legislature": 17,
+"matched_terms": "[\"politique familiale\"]",
+"tier": 2,
+"title": "Simplifier et réorienter la politique familiale vers le premier enfant",
+"uid": "DLR5L17N51344"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de loi visant à supprimer le délai de carence applicable aux arrêts maladie consécutifs à une interruption volontaire de grossesse"
+],
+"legislature": 17,
+"matched_terms": "[\"interruption* volontaire* de grossesse\"]",
+"tier": 1,
+"title": "Supprimer le délai de carence applicable aux arrêts maladie consécutifs à une interruption volontaire de grossesse",
+"uid": "DLR5L17N52772"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à réaffirmer le principe de neutralité dans l’enseignement supérieur public et à lutter contre les dérives communautaristes et l’entrisme islamiste"
+],
+"legislature": 17,
+"matched_terms": "[\"entrisme\", \"islamiste*\"]",
+"tier": 1,
+"title": "Réaffirmer le principe de neutralité dans l’enseignement supérieur public et lutter contre les dérives communautaristes et l’entrisme islamiste",
+"uid": "DLR5L17N53394"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à réaffirmer le principe de neutralité religieuse et à lutter contre le prosélytisme islamiste dans les organes délibérants des collectivités territoriales"
+],
+"legislature": 17,
+"matched_terms": "[\"neutralité religieuse\", \"islamiste*\", \"prosélytisme\", \"neutralité\"]",
+"tier": 1,
+"title": "Réaffirmer le principe de neutralité religieuse et lutter contre le prosélytisme islamiste dans les organes délibérants des collectivités territoriales",
+"uid": "DLR5L17N54128"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de loi visant à supprimer la clause de conscience spécifique en matière d’interruption volontaire de grossesse"
+],
+"legislature": 17,
+"matched_terms": "[\"interruption* volontaire* de grossesse\", \"clause de conscience\"]",
+"tier": 1,
+"title": "Supprimer la clause de conscience spécifique en matière d’interruption volontaire de grossesse",
+"uid": "DLR5L17N54992"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de résolution invitant le Gouvernement à agir pour garantir l’accès à l’autoconservation d’ovocytes"
+],
+"legislature": 17,
+"matched_terms": "[\"ovocyte*\"]",
+"tier": 2,
+"title": "Agir pour garantir l’accès à l’autoconservation d’ovocytes",
+"uid": "DLR5L17N53379"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de résolution tendant à modifier le Règlement de l'Assemblée nationale afin de garantir la neutralité religieuse dans l’hémicycle et ses tribunes"
+],
+"legislature": 17,
+"matched_terms": "[\"neutralité religieuse\", \"neutralité\"]",
+"tier": 1,
+"title": "Garantir la neutralité religieuse dans l’hémicycle et ses tribunes",
+"uid": "DLR5L17N53215"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi visant à relancer la natalité"
+],
+"legislature": 17,
+"matched_terms": "[\"natalité\"]",
+"tier": 2,
+"title": "Relancer la natalité",
+"uid": "DLR5L17N52074"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à renforcer les obligations de l’employeur en matière de prévention et de traitement des violences sexistes et sexuelles au travail et à adapter le monde professionnel à la réalité des violences conjugales et sexuelles"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Renforcer les obligations de l’employeur en matière de prévention et de traitement des violences sexistes et sexuelles au travail et adapter le monde professionnel à la réalité des violences conjugales et sexuelles",
+"uid": "DLR5L17N53876"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste"
+],
+"legislature": 17,
+"matched_terms": "[\"islamiste*\"]",
+"tier": 2,
+"title": "Liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste",
+"uid": "DLR5L17N52231"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à assurer le respect du principe de laïcité dans le sport"
+],
+"legislature": 16,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Proposition de loi visant à assurer le respect du principe de laïcité dans le sport",
+"uid": "DLR5L16N49619"
+},
+{
+"areas": "[10, 12]",
+"doc_titles": [
+"proposition de résolution visant à transposer dans le droit français la criminalisation de la gestation pour autrui votée le 23 avril 2024 par le Parlement européen dans le cadre de la révision de la directive sur la lutte contre la traite des êtres humains"
+],
+"legislature": 17,
+"matched_terms": "[\"gestation pour autrui\", \"traite des êtres humains\"]",
+"tier": 1,
+"title": "Transposer dans le droit français la criminalisation de la gestation pour autrui votée le 23 avril 2024 par le Parlement européen dans le cadre de la révision de la directive sur la lutte contre la traite des êtres humains",
+"uid": "DLR5L17N50847"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de résolution visant à lutter contre l’entrisme islamiste dans les communes"
+],
+"legislature": 17,
+"matched_terms": "[\"entrisme\", \"islamiste*\"]",
+"tier": 1,
+"title": "Lutter contre l’entrisme islamiste dans les communes",
+"uid": "DLR5L17N53293"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des organisations terroristes"
+],
+"legislature": 17,
+"matched_terms": "[\"Frères musulmans\"]",
+"tier": 2,
+"title": "Inscrire la mouvance des frères musulmans sur la liste européenne des organisations terroristes",
+"uid": "DLR5L17N52132"
+},
+{
+"areas": "[7]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête portant sur l’islamophobie"
+],
+"legislature": 17,
+"matched_terms": "[\"islamophobie\"]",
+"tier": 1,
+"title": "L'islamophobie",
+"uid": "DLR5L17N51903"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de loi relative au versement des allocations familiales à l'aide sociale à l'enfance en cas de placement de l'enfant"
+],
+"legislature": 17,
+"matched_terms": "[\"allocations familiales\"]",
+"tier": 2,
+"title": "Proposition de loi relative au versement des allocations familiales à l'aide sociale à l'enfance en cas de placement de l'enfant",
+"uid": "DLR5L17N50815"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de résolution invitant le Gouvernement à agir pour garantir l’accès à la procréation médicalement assistée"
+],
+"legislature": 17,
+"matched_terms": "[\"procréation médicalement assistée\"]",
+"tier": 1,
+"title": "Agir pour garantir l’accès à la procréation médicalement assistée",
+"uid": "DLR5L17N53384"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi visant à renforcer la protection des mineurs en ligne et la lutte contre la pédocriminalité"
+],
+"legislature": 17,
+"matched_terms": "[\"pédocriminalité\"]",
+"tier": 1,
+"title": "Renforcer la protection des mineurs en ligne et la lutte contre la pédocriminalité",
+"uid": "DLR5L17N51658"
+},
+{
+"areas": "[9]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur les pratiques illégales et illicites dans l’adoption internationale en France, l’opacité des circuits financiers, la responsabilité des organismes agréés et les conséquences systémiques sur les droits fondamentaux des personnes adoptées"
+],
+"legislature": 17,
+"matched_terms": "[\"adoption internationale\"]",
+"tier": 2,
+"title": "Les pratiques illégales et illicites dans l’adoption internationale en France, l’opacité des circuits financiers, la responsabilité des organismes agréés et les conséquences systémiques sur les droits fondamentaux des personnes adoptées",
+"uid": "DLR5L17N54345"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi portant création d'un Office parlementaire de la laïcité"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Proposition de loi portant création d'un Office parlementaire de la laïcité",
+"uid": "DLR5L17N51582"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi visant à supprimer la mention du sexe sur les cartes nationales d’identité"
+],
+"legislature": 17,
+"matched_terms": "[\"mention du sexe\"]",
+"tier": 1,
+"title": "Supprimer la mention du sexe sur les cartes nationales d’identité",
+"uid": "DLR5L17N52967"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de loi visant à inclure les sorties scolaires dans la loi du 15 mars 2004 encadrant, en application du principe de laïcité, le port de signes ou de tenues manifestant une appartenance religieuse dans les écoles, collèges et lycées publics"
+],
+"legislature": 17,
+"matched_terms": "[\"laïcité\"]",
+"tier": 1,
+"title": "Inclure les sorties scolaires dans la loi du 15 mars 2004 encadrant, en application du principe de laïcité, le port de signes ou de tenues manifestant une appartenance religieuse dans les écoles, collèges et lycées publics",
+"uid": "DLR5L17N51546"
+},
+{
+"areas": "[12]",
+"doc_titles": [
+"proposition de loi tendant à rendre imprescriptibles les crimes sexuels, les crimes d’atteinte volontaire à la vie ou à l’intégrité physique et les crimes de traite des êtres humains commis sur des mineurs"
+],
+"legislature": 17,
+"matched_terms": "[\"traite des êtres humains\"]",
+"tier": 1,
+"title": "Rendre imprescriptibles les crimes sexuels, les crimes d’atteinte volontaire à la vie ou à l’intégrité physique et les crimes de traite des êtres humains commis sur des mineurs",
+"uid": "DLR5L17N54540"
+},
+{
+"areas": "[7]",
+"doc_titles": [
+"proposition de résolution européenne visant à garantir l'intégrité de l'information sur le changement climatique face à la désinformation climatique et aux ingérences étrangères"
+],
+"legislature": 17,
+"matched_terms": "[\"désinformation\"]",
+"tier": 2,
+"title": "Garantir l'intégrité de l'information sur le changement climatique face à la désinformation climatique et aux ingérences étrangères",
+"uid": "DLR5L17N52803"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de résolution tendant à la création d'une commission d'enquête sur les défaillances de l’État dans la lutte contre les féminicides et les liens entre les féminicides et la domination patriarcale en vue d’en finir avec ces crimes"
+],
+"legislature": 17,
+"matched_terms": "[\"féminicide*\"]",
+"tier": 2,
+"title": "Les défaillances de l’État dans la lutte contre les féminicides et les liens entre les féminicides et la domination patriarcale en vue d’en finir avec ces crimes",
+"uid": "DLR5L17N53200"
+},
+{
+"areas": "[6, 7]",
+"doc_titles": [
+"proposition de résolution européenne visant à faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs"
+],
+"legislature": 17,
+"matched_terms": "[\"réseaux sociaux\"]",
+"tier": 1,
+"title": "Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs",
+"uid": "DLR5L17N55023"
+},
+{
+"areas": "[5]",
+"doc_titles": [
+"proposition de loi créant un dispositif d'accompagnateur vigilant au bénéfice des victimes de violences conjugales"
+],
+"legislature": 17,
+"matched_terms": "[\"violence* conjugale*\"]",
+"tier": 2,
+"title": "Proposition de loi créant un dispositif d'accompagnateur vigilant au bénéfice des victimes de violences conjugales",
+"uid": "DLR5L17N55060"
+},
+{
+"areas": "[1]",
+"doc_titles": [
+"proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse"
+],
+"legislature": 17,
+"matched_terms": "[\"interruption* volontaire* de grossesse\"]",
+"tier": 1,
+"title": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse",
+"uid": "DLR5L17N55063"
+},
+{
+"areas": "[10]",
+"doc_titles": [
+"proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+],
+"legislature": 17,
+"matched_terms": "[\"assistance médicale à la procréation\"]",
+"tier": 1,
+"title": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
+"uid": "DLR5L17N55079"
+},
+{
+"areas": "[8]",
+"doc_titles": [
+"proposition de résolution européenne sur la nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans"
+],
+"legislature": 17,
+"matched_terms": "[\"entrisme\", \"islamiste*\", \"Frères musulmans\"]",
+"tier": 1,
+"title": "La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans",
+"uid": "DLR5L17N55124"
+}
+]
+}

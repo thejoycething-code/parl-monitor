@@ -9,8 +9,10 @@ Brazil, Italy, Austria, France (its agenda and new dossiers) and Spain
 (from 23 December 2026); since branch gaps-day-sweep (11 October 2026) also
 Belgium, Portugal, Croatia, Slovakia and Argentina, and through the Latam
 path below Chile, Peru, Ecuador, Bolivia, the Dominican Republic, Panama,
-Honduras and Uruguay. See src/day_sweep_sources.py for what each reads and
-what it costs.
+Honduras and Uruguay; since branch day-sweep-more (21 October 2026) also
+Canada, the United States, Ireland, Australia and Hungary, whose editions
+are not rendered here (their readers give the sweep its own items). See
+src/day_sweep_sources.py for what each reads and what it costs.
 
 LATAM COUNTRIES (LATAM) are read by the Latam alerts' own reader and rule
 (src/latam.country_items, tools/latam_alerts.qualifies), not an edition
@@ -100,7 +102,19 @@ HEAD = re.compile(r"^\s*- \*\*[^*]+\*\* · (.+?) · ", re.M)
 # Editions not rendered by src/country_edition.py name their items another
 # way (additive, 16 October 2026): Germany's (tools/de_monitor.py) links each
 # Vorgang to DIP by its id, the key src/editions/de.py gives it.
-EDITION_LINKS = {"de": re.compile(r"dip\.bundestag\.de/vorgang/[^/\s)]+/(\d+)")}
+EDITION_LINKS = {"de": re.compile(r"dip\.bundestag\.de/vorgang/[^/\s)]+/(\d+)"),
+                 # The older editions (tools/<cc>_monitor.py) link each bill to its
+                 # parliament's page (21 October 2026, branch day-sweep-more).
+                 "ca": re.compile(r"parl\.ca/legisinfo/en/bill/(\d+-\d)/([a-z]+-\d+)"),
+                 "ie": re.compile(r"oireachtas\.ie/en/bills/bill/(\d{4}/\d+)"),
+                 "us": re.compile(r"congress\.gov/bill/(\d+)\w\w-congress/([a-z-]+)/(\d+)")}
+US_SLUGS = {"house-bill": "hr", "senate-bill": "s", "house-resolution": "hres",
+            "senate-resolution": "sres", "house-joint-resolution": "hjres",
+            "senate-joint-resolution": "sjres", "house-concurrent-resolution": "hconres",
+            "senate-concurrent-resolution": "sconres"}
+# A link's groups -> the key the sweep gives the item.
+EDITION_KEY = {"ca": lambda g: "{0}/{1}".format(g[0], g[1].upper()),
+               "us": lambda g: "{0}/{1}/{2}".format(g[0], US_SLUGS.get(g[1], g[1]), int(g[2]))}
 
 
 # --- what qualifies ----------------------------------------------------------------
@@ -234,7 +248,8 @@ def edition_keys(cc, today, days=EDITION_DAYS, directory=None):
             continue
         keys.update(m.strip() for m in HEAD.findall(text))
         if cc in EDITION_LINKS:
-            keys.update(EDITION_LINKS[cc].findall(text))
+            shape = EDITION_KEY.get(cc, lambda g: g)
+            keys.update(shape(g) for g in EDITION_LINKS[cc].findall(text))
     return keys
 
 
