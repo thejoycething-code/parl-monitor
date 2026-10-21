@@ -2,7 +2,6 @@ Decision-Maker,++,+,0,-,--,Target (Y/N),Based on,Confidence,Evidence items,Profi
 Catherine Gentilcore (PQ) - Terrebonne,,,1,,,,no confirmed reading,n/a (evidence only),1,,"2026-05-14 SPEECH Souligner la Journée internationale contre l'homophobie, la : ""En 2002, le Québec a instauré l'union civile parce que le Canada ne reconnaissait pas le mariage ent"" [activity, not direction]",PQ,Terrebonne
 Alain Therrien (PQ) - Sanguinet,,,1,,,,no evidence,,0,,No recorded activity on this area,PQ,Sanguinet
 Alejandra Zaga Mendez (QS) - Verdun,,,1,,,,no evidence,,0,,No recorded activity on this area,QS,Verdun
-Alex Boissonneault (PQ) - Arthabaska,,,1,,,,no evidence,,0,,No recorded activity on this area,PQ,Arthabaska
 Alexandre Boulerice (QS) - Gouin,,,1,,,,no evidence,,0,,No recorded activity on this area,QS,Gouin
 Alexandre Daneau (PQ) - Beauharnois,,,1,,,,no evidence,,0,,No recorded activity on this area,PQ,Beauharnois
 Alexandre Girard-Duchaine (PQ) - Bertrand,,,1,,,,no evidence,,0,,No recorded activity on this area,PQ,Bertrand
@@ -25,6 +24,8 @@ Cédric Gagnon-Ducharme (PQ) - Borduas,,,1,,,,no evidence,,0,,No recorded activi
 David Bowles (PLQ) - Pierre-Laporte,,,1,,,,no evidence,,0,,No recorded activity on this area,PLQ,Pierre-Laporte
 David Logue (PLQ) - Gatineau,,,1,,,,no evidence,,0,,No recorded activity on this area,PLQ,Gatineau
 Diane Dallaire (PQ) - Rouyn-Noranda–Témiscamingue,,,1,,,,no evidence,,0,,No recorded activity on this area,PQ,Rouyn-Noranda–Témiscamingue
+Dieudonné Ella Oyono (PQ) - Les Plaines,,,1,,,,no evidence,,0,,No recorded activity on this area,PQ,Les Plaines
+Dominique Dumas (PCQ) - Chutes-de-la-Chaudière,,,1,,,,no evidence,,0,,No recorded activity on this area,PCQ,Chutes-de-la-Chaudière
 Désirée McGraw (PLQ) - Notre-Dame-de-Grâce,,,1,,,,no evidence,,0,,No recorded activity on this area,PLQ,Notre-Dame-de-Grâce
 Elisabeth Prass (PLQ) - D'Arcy-McGee,,,1,,,,no evidence,,0,,No recorded activity on this area,PLQ,D'Arcy-McGee
 Elsie Lefebvre (PQ) - Berthier,,,1,,,,no evidence,,0,,No recorded activity on this area,PQ,Berthier
@@ -952,5 +953,5 @@ Youri Chassin (CAQ) - Saint-Jérôme [FORMER] [AUTOMATIC],,,,1,,,"AUTOMATIC verd
 ] | VOTE YEA as CAQ: 2020-10-22 qc-42-1/70 Motion (La motion est adoptée 120-0) [never places: Unanimous (120-0): introduction of Bill 70 (conversion therapy). Tells no member apart: evidence only.
 ] | VOTE YEA as CAQ: 2020-09-22 qc-42-1/599 Motion (La motion est adoptée 120-0) [never places: Unanimous (120-0): introduction of private member's Bill 599 (Maccarone), Loi visant le respect de l'orientation sexuelle et de l'identité de genre. Tells no member apart: evidence only.
 ] | VOTE NAY as CAQ: 2020-12-08 qc-42-1/70 Motion (L’amendement est rejeté 47-73) [this side carries no value -- its lobby tells no member apart]",CAQ,Arthabaska
-"Totals - 127 sitting decision-makers (106 former listed, not counted)",0,0,112,15,0,,,,,,,,
+"Totals - 128 sitting decision-makers (106 former listed, not counted)",0,0,113,15,0,,,,,,,,
 "1 division(s) here carry an AUTOMATIC verdict. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.",,,,,,,,,,,,,
