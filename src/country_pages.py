@@ -86,7 +86,7 @@ the edition and the tracker that country_site writes):
                  with every member, then one page per member with a record on
                  our ground, links between them made the site's. Since 21
                  October 2026, for the countries in PROFILE_PAGES: the
-                 European Parliament (its 720 sitting MEPs; the EU was the
+                 European Parliament (719 sitting MEPs on 21 October 2026; the EU was the
                  one edition without profiles). The sidebar links them as
                  "Member profiles"; the search index gains a row per profile.
   archive/index.html, archive/<date>.html

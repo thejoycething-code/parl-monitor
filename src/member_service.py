@@ -1655,19 +1655,27 @@ def parse_ep_body(reply):
     label alone when there is no other; None when the reply names nothing."""
     data = ((reply or {}).get("data") or [{}])[0]
     short = clean(data.get("label")) or None
-    alt = data.get("altLabel") or {}
+
+    def pick(labels):
+        if isinstance(labels, str):
+            return clean(labels) or None
+        if not isinstance(labels, dict) or not labels:
+            return None
+        if clean(labels.get("en")) and fold_key(labels["en"]) != fold_key(short or ""):
+            return clean(labels["en"])
+        counts = {}
+        for v in labels.values():
+            if clean(v):
+                counts[clean(v)] = counts.get(clean(v), 0) + 1
+        return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0] if counts else None
+    # prefLabel carries the party's full name ('Partit Nazzjonalista'); the
+    # altLabel is often the acronym again in every language.
     full = None
-    if isinstance(alt, dict) and alt:
-        full = alt.get("en")
-        if not full:
-            counts = {}
-            for v in alt.values():
-                if clean(v):
-                    counts[clean(v)] = counts.get(clean(v), 0) + 1
-            full = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0] if counts else None
-    elif isinstance(alt, str):
-        full = alt
-    full = clean(full) or None
+    for labels in (data.get("prefLabel"), data.get("altLabel")):
+        got = pick(labels)
+        if got and fold_key(got) != fold_key(short or ""):
+            full = got
+            break
     if full and short and fold_key(full) != fold_key(short):
         return "{0} ({1})".format(full, short)
     return full or short

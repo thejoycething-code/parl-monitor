@@ -508,6 +508,10 @@ class SeatDates(unittest.TestCase):
         self.assertEqual(ms.parse_ep_body({"data": [{"label": "PD", "altLabel": {
             "en": "Democratic Party", "it": "Partito Democratico"}}]}), "Democratic Party (PD)")
         self.assertEqual(ms.parse_ep_body({"data": [{"label": "Fidesz"}]}), "Fidesz")
+        self.assertEqual(ms.parse_ep_body({"data": [{"label": "PN", "altLabel": {"en": "PN", "mt": "PN"},
+                                                     "prefLabel": {"fr": "Partit Nazzjonalista",
+                                                                   "hu": "Partit Nazzjonalista"}}]}),
+                         "Partit Nazzjonalista (PN)")
         groups = ms.parse_ep_groups(fixture("eu-ep-groups.json"))
         # org/5268 is not named: its spell is left out, never shown as 'org/5268'.
         periods, spells = ms.parse_ep_mep("124831", reply, groups,
