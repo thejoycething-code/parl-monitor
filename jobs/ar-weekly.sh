@@ -28,6 +28,9 @@
 # client we have tried, re-tried from the laptop and the Mini on 21 October
 # 2026; the open-data set stops in 2019; docs/argentina-scope.md). The
 # collector says so in one line each run and does not count it as a gap.
+# Since 21 October 2026 the Mini also probes HCDN's own actas on
+# www.hcdn.gob.ar (tools/ar_hcdn_actas.py, below), which stores Diputados
+# roll calls only if they turn out to carry member-by-member votes.
 #
 # THE EDITION (10 October 2026): after the collector, the Argentine weekly
 # edition (tools/ar_monitor.py, src/editions/ar.py on
@@ -62,8 +65,27 @@ fi
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-# The third argument keeps the provincial step's 300 s (below) out of it.
-python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 600)" "${years[@]}" || rc=$?
+# The third argument keeps the provincial step's 300 s and the Diputados
+# actas probe's 300 s (both below) out of it.
+python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" "${years[@]}" || rc=$?
+# DIPUTADOS ACTAS PROBE (21 October 2026, tools/ar_hcdn_actas.py): Chris agreed
+# that this scheduled script may probe the Cámara de Diputados' own "actas de
+# votación" on www.hcdn.gob.ar (AR4: the monitor on the Mac Mini reads that
+# host, never a Claude session, so it is skipped on GitHub's backup run).
+# robots.txt first (src/robots_guard, every redirect hop), the honest UA, no
+# retries, a 10 s floor or robots.txt's Crawl-delay: the listing (the first
+# run finds it on the home page) and at most three acta documents. It logs
+# what it found ("ar-hcdn-actas: ... VERDICT ...") and writes
+# data/ar-hcdn-actas-probe.json; only if the actas carry member-by-member
+# votes are they stored, as Senate actas are (ar_divisions/ar_votes, chamber
+# 'diputados'). Any refusal, timeout or bot page is a [gap] line and stops the
+# step for the run; it never costs the store or the edition.
+if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+  python3 tools/ar_hcdn_actas.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
+    || echo "  [gap] ar-hcdn-actas recorded gaps or failed; the next weekly probes once more"
+else
+  echo "ar-hcdn-actas: not run on GitHub (AR4: www.hcdn.gob.ar is read by the Mac Mini's scheduled monitor only)"
+fi
 # PROVINCIAL LEGISLATURES (13 October 2026, docs/argentina-regions-scope.md):
 # the 24 jurisdictions' laws through SAIJ (four JSON pages) and Buenos Aires
 # province's normative system, and the bills of eight legislatures (Diputados

@@ -224,7 +224,10 @@ def items(conn, since, until, wl):
             if k in bills:
                 terms += ce.terms_of(bills[k]["matched_terms"])
                 refs.append(bills[k]["title"] or "")
-        take = "Senate, {0}".format(VOTE_TYPES.get((d["vote_type"] or "").upper(), "roll call"))
+        # A Diputados acta (chamber 'diputados', tools/ar_hcdn_actas.py, 21 October
+        # 2026) is stored only if HCDN's own actas turn out to carry each vote.
+        house = "Chamber of Deputies" if d["chamber"] == "diputados" else "Senate"
+        take = "{0}, {1}".format(house, VOTE_TYPES.get((d["vote_type"] or "").upper(), "roll call"))
         if d["majority"]:
             take += "; majority required: {0}".format(d["majority"].lower())
         if keys:

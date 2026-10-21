@@ -719,3 +719,57 @@ Verdicts (`src/vote_verdicts.plan`, read-only): 2 by the rules (the two
 Penal Code votes, from the drafted readings in `config/ar_stance.yaml`), 2
 procedural, 4 offered to the session judge. Nothing in 2026 is on our
 ground, which matches the scope's 9 October reading.
+
+## Diputados: HCDN's own actas, probed by the scheduled weekly (21 October 2026, branch `ar-hcdn-actas`)
+
+Chris agreed on 21 October 2026 that the **scheduled** Argentina weekly may
+probe the Cámara de Diputados' own "actas de votación" on www.hcdn.gob.ar.
+AR4 still holds: that host is read by the monitor script on the Mac Mini
+and never by a Claude session, so **nothing on www.hcdn.gob.ar was fetched
+to build this** (not a page, not robots.txt). The step is built blind and
+its reader is **unmeasured**.
+
+What it rests on: this doc (www.hcdn.gob.ar answers at once; its robots.txt,
+as read on 9 October, names AI crawlers including Claude-Code and ClaudeBot
+and allows `*`, and our UA is not on its list), and public search-engine
+listings of HCDN's acta PDFs. Every acta those listings show is on
+votaciones.hcdn.gob.ar (`/pdf/acta/<n>`, `/assets/actas-historicas/<year>/
+<período><type><session>_<meeting>_R<n>.pdf`), each a "Votación Nominal"
+with the expediente, date, majority, totals and every diputado's name,
+bloc, district and vote. So the likeliest first finding is that the www
+section only links to votaciones.hcdn.gob.ar, the known block.
+
+`tools/ar_hcdn_actas.py`, a step of `jobs/ar-weekly.sh` after the collector,
+skipped on GitHub's backup run (one log line):
+
+- robots.txt through `src/robots_guard` (every redirect hop asked; an
+  unreadable robots.txt is a refusal), the honest UA, no retries, a 30 s
+  timeout, 10 s between requests or robots.txt's Crawl-delay if longer, at
+  most five minutes;
+- the listing: remembered from the last run, or (first run) found once on
+  the home page by its link text ("actas de votación", "votaciones"); a link
+  to votaciones.hcdn.gob.ar is recorded and not followed (the collector's
+  weekly knock covers that host);
+- what the listing holds: actas linked, the newest date, formats (PDF, HTML,
+  CSV, spreadsheet) and the hosts serving them;
+- only if the listing is allowed, answered and links actas on an hcdn host
+  other than votaciones: at most three of the newest documents. An acta
+  whose member-by-member positions resolve to at least 100 diputados of the
+  HCDN roster in `ar_members` is stored as the Senate's are
+  (`ar_divisions`/`ar_votes`, key `dip-acta-<id>`, chamber `diputados`, bloc
+  per vote); a name that matches no single roster entry is dropped and
+  named in a gap, never guessed. The edition labels such a vote "Chamber of
+  Deputies".
+- Any refusal, timeout or bot page: a `[gap]` line and a gaps row (feed
+  `ar-hcdn-actas`), and the step stops for the run.
+
+It writes `data/ar-hcdn-actas-probe.json` (the latest probe in full, twelve
+runs of history) and a `ar-hcdn-actas: VERDICT ...` line: `reader-live`,
+`reader-possible`, `no-member-votes`, `actas-on-votaciones`,
+`listing-unparsed`, `blocked` or `not-found`.
+
+Prerequisite for storing anything: the HCDN roster. The published store
+(sha 6b80007812c7, pulled 21 October 2026) holds **no diputados in
+`ar_members`** (72 senators only): the roster comes from datos.hcdn.gob.ar
+and is skipped whenever that portal refuses the register. Until it lands,
+a good acta reads as `reader-possible` and nothing is stored.

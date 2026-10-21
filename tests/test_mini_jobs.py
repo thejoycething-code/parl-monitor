@@ -147,6 +147,28 @@ class SameStepsAsTheWorkflowTests(unittest.TestCase):
             self.assertRegex(flow, r"cover-hours: [1-9]\d*", wf)
 
 
+class ArgentinaHcdnActasStepTests(unittest.TestCase):
+    """The Diputados actas probe (tools/ar_hcdn_actas.py, 21 October 2026) is
+    a step of jobs/ar-weekly.sh, which GitHub's backup runs as it is (one
+    script, two callers), so the two cannot drift apart. AR4: www.hcdn.gob.ar
+    is read by the Mac Mini's scheduled monitor only, so the step skips
+    itself under GITHUB_ACTIONS, and its failure never costs the run."""
+
+    def test_one_script_two_callers_mini_only(self):
+        job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
+        flow = open(os.path.join(ROOT, ".github", "workflows", "ar-weekly.yml"),
+                    encoding="utf-8").read()
+        self.assertIn("run: bash jobs/ar-weekly.sh", flow)
+        self.assertNotIn("ar_hcdn_actas", flow)
+        m = re.search(r'if \[ "\$\{GITHUB_ACTIONS:-\}" != "true" \]; then\n'
+                      r'\s+python3 tools/ar_hcdn_actas\.py --budget-seconds [^\n]+\\\n'
+                      r'\s+\|\| echo "  \[gap\] ar-hcdn-actas', job)
+        self.assertIsNotNone(m, "the probe must be Mini-only and never fatal")
+        # After the collector, before the publish.
+        self.assertLess(job.index("tools/ar_rollcalls.py --budget"), m.start())
+        self.assertLess(m.start(), job.index("python3 tools/db_state.py --push"))
+
+
 class HardenedPushLoopTests(unittest.TestCase):
     """docs/mac-mini-runner.md, step 4 (9 October 2026). The old loop was
     `pull --rebase || true` then three pushes 5-15 s apart: a rebase conflict

@@ -1,0 +1,953 @@
+#!/usr/bin/env python3
+"""Argentina: a gentle probe of the Cámara de Diputados' own "actas de
+votación" on www.hcdn.gob.ar, and a Diputados roll-call reader that switches
+itself on only if the probe finds member-by-member votes there.
+
+    python3 tools/ar_hcdn_actas.py                      # the weekly step (Mac Mini only)
+    python3 tools/ar_hcdn_actas.py --probe-only         # never parse or store an acta
+    python3 tools/ar_hcdn_actas.py --listing-url URL    # ask this listing, not the remembered one
+    python3 tools/ar_hcdn_actas.py --db /tmp/ar.db --raw-dir /tmp/ar-raw --state /tmp/probe.json
+
+WHY (21 October 2026, branch ar-hcdn-actas). Diputados roll calls are the
+Argentine edition's known gap: votaciones.hcdn.gob.ar, where HCDN publishes
+nominal votes, never completes a TLS handshake from London, the Mac Mini or
+GitHub, and the open-data set "Votaciones Nominales" stops at período 137
+(2019) (docs/argentina-scope.md, "Diputados roll calls re-tried"). The one
+route not tried was the chamber's own "actas de votación" as linked from
+www.hcdn.gob.ar, because rule AR4 (Chris, 10 October 2026) lets the
+SCHEDULED MONITOR SCRIPT read www.hcdn.gob.ar and no Claude session. On 21
+October 2026 Chris agreed that the scheduled Argentina weekly may probe it.
+
+BUILT BLIND. Nothing on www.hcdn.gob.ar was fetched to build this: not a
+page, not robots.txt (AR4). What is known comes from the repo's own notes
+(docs/argentina-scope.md: www.hcdn.gob.ar answers at once; its robots.txt,
+as read once on 9 October 2026, names AI crawlers including Claude-Code and
+ClaudeBot and allows '*', and our UA is not on its list) and from public
+search-engine listings of HCDN's acta PDFs, every one of them on
+votaciones.hcdn.gob.ar (/pdf/acta/<n>, /assets/actas-historicas/<year>/
+<período><type><session>_<meeting>_R<n>.pdf), each a "Votación Nominal" with
+the expediente, date, majority, totals and every diputado's name, bloc,
+district and vote. So the likeliest finding is that the www section only
+links to votaciones.hcdn.gob.ar, which this step does not ask again (the
+collector, tools/ar_rollcalls.py, knocks on it every run). The reader is
+UNMEASURED: its parsers are written against hand-made fixtures
+(tests/fixtures/ar/hcdn_*), shaped from those notes, not from a real page.
+
+WHAT ONE RUN DOES (at most five page requests on hcdn hosts, plus robots.txt):
+
+  1. robots.txt of www.hcdn.gob.ar, through src/robots_guard (read once a
+     run, every redirect hop asked too, a 5xx or no answer read as Disallow
+     for the host). The honest UA (CitizenGO-ParlMonitor/1.0). Its
+     Crawl-delay, if any, raises the host's interval above our own 10 s.
+  2. THE LISTING: the URL remembered from an earlier run (or --listing-url).
+     With none remembered, the home page is read ONCE to find the link whose
+     text names "actas de votación" or "votaciones", and that link is then
+     the listing (so a first run makes two page requests, every later run
+     one). A link that points to votaciones.hcdn.gob.ar is recorded and NOT
+     followed.
+  3. What the listing holds: how many acta documents it links, the newest
+     date beside them, their formats (PDF / HTML / CSV / spreadsheet) and the
+     hosts that serve them.
+  4. Only if the listing was allowed, answered and listed actas on an hcdn
+     host other than votaciones: up to MAX_DOCS (3) of the newest acta
+     documents, one at a time at the host's interval. Each is read for
+     member-by-member votes (a name, a bloc, a district and AFIRMATIVO /
+     NEGATIVO / ABSTENCION / AUSENTE / PRESIDENTE on one line). An acta whose
+     positions resolve to at least MIN_POSITIONS sitting or former diputados
+     in ar_members (the HCDN open-data roster, the same IDs) is stored in
+     ar_divisions and ar_votes exactly as the Senate's are, keyed
+     'dip-acta-<id>', chamber 'diputados', bloc stored per vote. A name that
+     matches no single roster entry is dropped and counted in a gap, never
+     stored under a guess (the Senate's rule for former senators).
+
+NEVER AGGRESSIVE. No retries (max_retries=0), a 30 s timeout, a 10 s floor
+between requests to one host. Any refusal (robots.txt, 4xx, 5xx), timeout,
+dropped connection or bot-check page is a [gap] line and a gaps row (feed
+'ar-hcdn-actas') and THE STEP STOPS FOR THE RUN; the next weekly asks again
+once. Nothing is worked around: no other user agent, no other network, no
+mirror, no cache.
+
+WHAT IT LEAVES. A line per finding in the run log ('ar-hcdn-actas: ...'),
+and data/ar-hcdn-actas-probe.json (committed with data/ by mini_run): the
+latest probe in full and a short history, so the next run's log and the
+file both say whether a Diputados roll-call reader is possible: 'verdict' is
+one of
+
+    reader-live          actas with member-by-member votes were parsed and stored
+    reader-possible      documents carry member-by-member votes, but none stored this run
+    no-member-votes      the documents read carry no member-by-member positions
+    actas-on-votaciones  the listing (or its documents) is on votaciones.hcdn.gob.ar: the known block
+    listing-unparsed     the listing answered but no acta documents could be found in it
+    blocked              robots.txt refused, or the host refused, timed out or served a bot page
+    not-found            no listing link on the home page, or the listing URL answered 404
+
+MAC MINI ONLY. jobs/ar-weekly.sh runs this step only off GitHub
+(GITHUB_ACTIONS unset): AR4 is read as "the scheduled monitor script on the
+Mac Mini". The GitHub backup logs one line saying it skipped.
+
+Separation guarantee: writes ar_divisions and ar_votes rows with chamber
+'diputados' only, the shared gaps table, and its own probe file.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import html as htmllib
+import importlib.util
+import io
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import ar_store, db, drain  # noqa: E402
+from src.http import FetchError, HttpClient, RobotsRefused  # noqa: E402
+from src.robots_guard import guard  # noqa: E402
+
+FEED = "ar-hcdn-actas"
+WWW = "https://www.hcdn.gob.ar/"
+WWW_HOST = "www.hcdn.gob.ar"
+# HCDN's nominal-vote site: unreachable from everywhere we run (TLS handshake
+# timeout), knocked once a run by tools/ar_rollcalls.py. Never asked here.
+VOTACIONES_HOSTS = ("votaciones.hcdn.gob.ar", "votaciones.hcdn.gov.ar")
+STATE = os.path.join(ROOT, "data", "ar-hcdn-actas-probe.json")
+HISTORY_KEEP = 12
+
+MAX_DOCS = 3            # acta documents read per run, newest first
+THROTTLE_S = 10.0       # our own floor between requests to one hcdn host
+TIMEOUT_S = 30
+BUDGET_S = 300.0
+MIN_POSITIONS = 100     # resolved positions before an acta is stored (the chamber has 257)
+CANDIDATES_KEEP = 6
+
+GAPS_EXIT = 3
+
+# A bot check served in place of the page (Cloudflare, Incapsula, Akamai,
+# F5 and the CAPTCHA pages behind them). Never answered; a gap.
+BOT_MARKERS = (
+    "just a moment", "cf-chl", "challenge-platform", "attention required",
+    "captcha", "_incapsula_resource", "incapsula incident", "request unsuccessful",
+    "access denied", "are you a robot", "bot verification", "verifique que no es un robot",
+    "the requested url was rejected",
+)
+
+DOC_EXT = {".pdf": "pdf", ".csv": "csv", ".xls": "xls", ".xlsx": "xlsx", ".json": "json",
+           ".htm": "html", ".html": "html", ".txt": "txt"}
+
+VOTE_WORDS = ("AFIRMATIVO", "NEGATIVO", "ABSTENCION", "AUSENTE", "PRESIDENTE")
+_VOTE_AT_END = re.compile(r"^(.*?)[\s|;,\t]*\b(AFIRMATIVO|NEGATIVO|ABSTENCION|AUSENTE|PRESIDENTE)"
+                          r"[\s|;,\t]*$")
+COUNT_WORDS = {"AFIRMATIVOS": "ayes", "NEGATIVOS": "noes", "ABSTENCIONES": "abstentions",
+               "AUSENTES": "absent"}
+
+# The 24 electoral districts, folded and upper-case, as HCDN prints them.
+DISTRICTS = (
+    "CIUDAD AUTONOMA DE BUENOS AIRES", "CIUDAD DE BUENOS AIRES", "CABA", "BUENOS AIRES",
+    "CATAMARCA", "CHACO", "CHUBUT", "CORDOBA", "CORRIENTES", "ENTRE RIOS", "FORMOSA", "JUJUY",
+    "LA PAMPA", "LA RIOJA", "MENDOZA", "MISIONES", "NEUQUEN", "RIO NEGRO", "SALTA", "SAN JUAN",
+    "SAN LUIS", "SANTA CRUZ", "SANTA FE", "SANTIAGO DEL ESTERO",
+    "TIERRA DEL FUEGO, ANTARTIDA E ISLAS DEL ATLANTICO SUR", "TIERRA DEL FUEGO", "TUCUMAN",
+)
+
+MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7,
+          "agosto": 8, "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11,
+          "diciembre": 12}
+
+
+def _rollcalls():
+    """tools/ar_rollcalls.py, for its classification and keys (one module
+    owns how an Argentine division is classified)."""
+    name = "ar_rollcalls"
+    if name in sys.modules:
+        return sys.modules[name]
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, "tools", "ar_rollcalls.py"))
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+# --- text helpers --------------------------------------------------------------
+
+def _squash(text):
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
+def _text(fragment):
+    return _squash(htmllib.unescape(re.sub(r"<[^>]+>", " ", fragment or "")))
+
+
+def _fold(text):
+    return ar_store.fold(text or "").lower()
+
+
+def _upper(text):
+    return _squash(ar_store.fold(text or "").upper())
+
+
+def is_bot_page(text):
+    head = _fold((text or "")[:6000])
+    return any(m in head for m in BOT_MARKERS)
+
+
+def _host(url):
+    return urllib.parse.urlsplit(url).netloc.lower()
+
+
+def on_hcdn(url):
+    host = _host(url)
+    return host == "hcdn.gob.ar" or host.endswith(".hcdn.gob.ar") or host.endswith(".hcdn.gov.ar")
+
+
+def on_votaciones(url):
+    return _host(url) in VOTACIONES_HOSTS
+
+
+def iso_date(text):
+    """The first date in `text` as YYYY-MM-DD: 21/10/2026, 21-10-2026,
+    2026-10-21 or '21 de octubre de 2026'. None if none."""
+    t = _fold(text)
+    for pat, order in ((r"\b(\d{4})-(\d{1,2})-(\d{1,2})\b", "ymd"),
+                       (r"\b(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})\b", "dmy")):
+        for m in re.finditer(pat, t):
+            a, b, c = (int(x) for x in m.groups())
+            y, mo, d = (a, b, c) if order == "ymd" else (c, b, a)
+            try:
+                return datetime.date(y, mo, d).isoformat()
+            except ValueError:
+                continue
+    m = re.search(r"\b(\d{1,2})\s+de\s+([a-z]+)\s+(?:de|del)\s+(\d{4})\b", t)
+    if m and m.group(2) in MONTHS:
+        try:
+            return datetime.date(int(m.group(3)), MONTHS[m.group(2)], int(m.group(1))).isoformat()
+        except ValueError:
+            return None
+    return None
+
+
+def _links(page, base):
+    """[(absolute url, link text)] for every <a href>, in page order."""
+    out = []
+    for attrs, inner in re.findall(r"<a\b([^>]*)>(.*?)</a>", page or "", re.S | re.I):
+        m = re.search(r"href\s*=\s*[\"']([^\"']+)[\"']", attrs, re.I)
+        if not m:
+            continue
+        href = htmllib.unescape(m.group(1)).strip()
+        if not href or href.startswith(("#", "mailto:", "javascript:", "tel:")):
+            continue
+        title = re.search(r"title\s*=\s*[\"']([^\"']+)[\"']", attrs, re.I)
+        label = _text(inner) or (htmllib.unescape(title.group(1)) if title else "")
+        out.append((urllib.parse.urljoin(base, href), label))
+    return out
+
+
+# --- step 2: finding the listing on the home page ------------------------------
+
+def find_listing_links(page, base=WWW):
+    """Links on the home page that name the chamber's votes, best first:
+    text naming "actas de votación" or "votaciones nominales" (3), text
+    naming "votación"/"votaciones" (2), a path naming them (1). hcdn hosts
+    only; never a document."""
+    scored = {}
+    for url, label in _links(page, base):
+        if not on_hcdn(url):
+            continue
+        path = urllib.parse.urlsplit(url).path.lower()
+        if os.path.splitext(path)[1] in (".pdf", ".csv", ".xls", ".xlsx"):
+            continue
+        text = _fold(label)
+        score = 0
+        if "actas de votacion" in text or "votaciones nominales" in text:
+            score = 3
+        elif "votacion" in text:
+            score = 2
+        elif "votacion" in _fold(path) or "actas" in path:
+            score = 1
+        if score and score > scored.get(url, (0, ""))[0]:
+            scored[url] = (score, label)
+    ranked = sorted(scored.items(), key=lambda kv: -kv[1][0])
+    return [{"url": u, "label": lab, "score": s} for u, (s, lab) in ranked]
+
+
+def choose_listing(candidates):
+    """(url to ask, None) or (None, the votaciones URL the section points to)
+    or (None, None) when there is no candidate at all."""
+    for c in candidates:
+        if not on_votaciones(c["url"]):
+            return c["url"], None
+    return None, (candidates[0]["url"] if candidates else None)
+
+
+# --- step 3: what the listing holds ---------------------------------------------
+
+def _doc_format(url):
+    path = urllib.parse.urlsplit(url).path.lower()
+    ext = os.path.splitext(path)[1]
+    if ext in DOC_EXT:
+        return DOC_EXT[ext]
+    if "/pdf/" in path or path.endswith("/pdf"):
+        return "pdf"
+    if "/csv/" in path:
+        return "csv"
+    return "html"
+
+
+def _is_doc_link(url, label):
+    if not on_hcdn(url):
+        return False
+    path = urllib.parse.urlsplit(url).path.lower()
+    ext = os.path.splitext(path)[1]
+    if ext in (".pdf", ".csv", ".xls", ".xlsx", ".json"):
+        return True
+    lab = _fold(label)
+    if ("acta" in path or "votacion" in _fold(path)) and re.search(r"\d", path) is not None:
+        return True
+    return (
+        "acta" in lab and re.search(r"\d", lab or "") is not None and ext not in (".css", ".js"))
+
+
+def _context_blocks(page):
+    """(start, end, text) of each table row or list item, for dating links."""
+    out = []
+    for m in re.finditer(r"<(tr|li)\b.*?</\1>", page or "", re.S | re.I):
+        out.append((m.start(), m.end(), _text(m.group(0))))
+    return out
+
+
+def looks_like_script_shell(page):
+    """A page that is only a JavaScript application (the content arrives by
+    API calls we would have to discover): unparseable, recorded as such."""
+    body = re.sub(r"<script.*?</script>|<style.*?</style>", " ", page or "", flags=re.S | re.I)
+    return len(_text(body)) < 200 and "<script" in (page or "").lower()
+
+
+def parse_listing(page, base):
+    """The actas listing -> list of {'url', 'label', 'date', 'format', 'host'},
+    newest first (undated last). Raises ValueError on a bot page."""
+    if is_bot_page(page):
+        raise ValueError("bot-check page served in place of the listing")
+    blocks = _context_blocks(page)
+    out, seen = [], set()
+    for m in re.finditer(r"<a\b[^>]*>.*?</a>", page or "", re.S | re.I):
+        links = _links(m.group(0), base)
+        if not links:
+            continue
+        url, label = links[0]
+        if url in seen or not _is_doc_link(url, label):
+            continue
+        seen.add(url)
+        ctx = next((t for s, e, t in blocks if s <= m.start() < e), None)
+        if ctx is None:
+            ctx = _text((page or "")[max(0, m.start() - 400):m.end()])
+        date = iso_date(label) or iso_date(ctx) or iso_date(urllib.parse.unquote(url))
+        out.append({"url": url, "label": label[:160], "date": date,
+                    "format": _doc_format(url), "host": _host(url)})
+    out.sort(key=lambda d: (d["date"] is not None, d["date"] or ""), reverse=True)
+    return out
+
+
+def listing_summary(docs):
+    formats, hosts = {}, {}
+    for d in docs:
+        formats[d["format"]] = formats.get(d["format"], 0) + 1
+        hosts[d["host"]] = hosts.get(d["host"], 0) + 1
+    return {"actas_listed": len(docs),
+            "newest_date": max((d["date"] for d in docs if d["date"]), default=None),
+            "formats": formats, "doc_hosts": hosts}
+
+
+# --- step 4: one acta document ----------------------------------------------------
+
+def sniff(data):
+    head = (data or b"")[:1024].lstrip()
+    if head.startswith(b"%PDF"):
+        return "pdf"
+    if head[:1] == b"<":
+        return "html"
+    if head[:1] in (b"{", b"["):
+        return "json"
+    if head.startswith(b"PK") or head.startswith(b"\xd0\xcf\x11\xe0"):
+        return "xls"
+    return "csv"
+
+
+def _pdf_text(data):
+    import logging
+    import pypdf  # the Mac Mini has it (src/amendtext_*.py); GitHub never runs this step
+    logging.getLogger("pypdf").setLevel(logging.CRITICAL)
+    reader = pypdf.PdfReader(io.BytesIO(data))
+    return "\n".join((p.extract_text() or "") for p in reader.pages)
+
+
+def document_lines(data, fmt):
+    """One string per row of the acta, cells separated by ' | '."""
+    if fmt == "pdf":
+        return [ln for ln in _pdf_text(data).splitlines() if ln.strip()]
+    text = data.decode("utf-8", errors="replace")
+    if fmt == "html":
+        if is_bot_page(text):
+            raise ValueError("bot-check page served in place of the acta")
+        rows = []
+        for row in re.findall(r"<tr\b.*?</tr>", text, re.S | re.I):
+            cells = [_text(c) for c in re.findall(r"<t[dh]\b[^>]*>(.*?)</t[dh]>", row, re.S | re.I)]
+            if any(cells):
+                rows.append(" | ".join(cells))
+        body = re.sub(r"<head\b.*?</head>|<script.*?</script>|<style.*?</style>|<tr\b.*?</tr>",
+                      "\n", text, flags=re.S | re.I)
+        head = [ln for ln in (_text(x) for x in re.split(r"<br\s*/?>|</p>|</div>|</h\d>|\n", body,
+                                                         flags=re.I)) if ln]
+        return head + rows
+    if fmt in ("csv", "txt"):
+        out = []
+        for ln in text.splitlines():
+            sep = ";" if ln.count(";") > ln.count(",") else ","
+            cells = [c.strip().strip('"') for c in ln.split(sep)] if sep in ln else [ln.strip()]
+            if any(cells):
+                out.append(" | ".join(cells))
+        return out
+    return []
+
+
+def roster_index(conn):
+    """{folded name: [member_key, ...]} of every diputado ar_members holds
+    (sitting and former: an acta from last year names members who have since
+    left). The HCDN open-data roster prints 'APELLIDO, NOMBRE'."""
+    idx = {}
+    for key, name in conn.execute(
+            "SELECT member_key, name FROM ar_members WHERE chamber='diputados' AND name IS NOT NULL"):
+        idx.setdefault(_name_key(name), []).append(key)
+    return idx
+
+
+def _name_key(name):
+    t = _upper(name).replace(" ,", ",")
+    t = re.sub(r"[^A-Z, ]", " ", t)
+    t = re.sub(r"\s*,\s*", ", ", t)
+    return _squash(t)
+
+
+def _split_rest(rest):
+    """'UNION POR LA PATRIA | BUENOS AIRES' or 'UNION POR LA PATRIA BUENOS AIRES'
+    -> (bloc, district). The district is matched at the end, longest first."""
+    cells = [c.strip() for c in rest.split("|") if c.strip()]
+    if len(cells) >= 2:
+        return cells[0], cells[-1]
+    flat = _squash(rest.replace("|", " "))
+    for d in sorted(DISTRICTS, key=len, reverse=True):
+        if flat.endswith(d):
+            return flat[: -len(d)].strip(" ,-") or None, d
+    return flat or None, None
+
+
+def parse_positions(lines, roster):
+    """-> (positions, dropped names). A position is {'member_key', 'name',
+    'bloc', 'province', 'position'}; a line counts only when it ends in a
+    vote word. Its name is the longest roster name the line starts with;
+    a line that starts with none, or with a name two members share, is
+    dropped (named in the gap), never stored under a guess."""
+    names = sorted(roster, key=len, reverse=True)
+    positions, dropped, seen = [], [], set()
+    for raw in lines:
+        line = _upper(raw)
+        m = _VOTE_AT_END.match(line)
+        if not m:
+            continue
+        before = m.group(1).strip(" |;,\t")
+        # A leading row number ('12 | ABAD, ...' or '12 ABAD, ...') is not a name.
+        before = re.sub(r"^\d+\s*\|?\s*", "", before)
+        if "," not in before:
+            continue                      # a totals or header line, not a member
+        flat = _name_key(before.replace("|", " "))
+        hit = next((n for n in names if flat == n or flat.startswith(n + " ")
+                    or flat.startswith(n + ",")), None)
+        if hit is None or len(roster[hit]) != 1:
+            dropped.append(before.split("|")[0].strip()[:60])
+            continue
+        key = roster[hit][0]
+        if key in seen:
+            continue
+        seen.add(key)
+        rest = before
+        # Strip the name's words off the front of the line, cell-aware.
+        cells = [c.strip() for c in before.split("|")]
+        if len(cells) > 1 and _name_key(cells[0]) == hit:
+            rest = " | ".join(cells[1:])
+        else:
+            words = len(hit.replace(",", " ").split())
+            toks = before.replace("|", " | ").replace(",", " , ").split()
+            n = 0
+            while toks and n < words:
+                tok = toks.pop(0)
+                if tok not in (",", "|"):
+                    n += 1
+            rest = " ".join(t for t in toks if t != ",").strip(" |")
+        bloc, district = _split_rest(rest)
+        positions.append({"member_key": key, "name": hit, "bloc": bloc or None,
+                          "province": district, "position": m.group(2)})
+    return positions, dropped
+
+
+def parse_header(lines, label=""):
+    """The acta's own facts: date, time, acta number, title, expedientes,
+    result, majority and totals, from whatever the document prints."""
+    flat = " | ".join(_upper(ln) for ln in lines[:80])
+    out = {"date": iso_date(flat) or iso_date(label), "time": None, "number": None,
+           "title": None, "exp_keys": [], "result": None, "majority": None, "counts": {}}
+    t = re.search(r"\b(\d{1,2}:\d{2})\b", flat)
+    out["time"] = t.group(1) if t else None
+    n = (re.search(r"\bACTA\s*(?:NRO\.?|NUMERO|N\s*[O°º.]+)\s*:?\s*(\d{1,5})\b", flat)
+         or re.search(r"\bACTA\s*:?\s*(\d{1,5})\b", flat))
+    out["number"] = int(n.group(1)) if n else None
+    arr = _rollcalls()
+    for num, origin, year in re.findall(r"\b0*(\d{1,5})-([A-Z]{1,3})-(\d{2,4})\b", flat):
+        key = arr.dip_key("{0}-{1}-{2}".format(num, origin, year))
+        if key and key not in out["exp_keys"]:
+            out["exp_keys"].append(key)
+    r = re.search(r"\bRESULTADO\s*:?\s*\|?\s*([A-Z]+)", flat)
+    out["result"] = r.group(1) if r else None
+    mj = re.search(r"\b(?:TIPO DE )?MAYORIA\s*:?\s*\|?\s*([A-Z0-9/ ]{3,40}?)(?:\s*\||\s{2,}|\n|$)", flat)
+    out["majority"] = _squash(mj.group(1)) if mj else None
+    for a, word, b in re.findall(r"(?:(\d+)\s*\|?\s*)?\b(AFIRMATIVOS|NEGATIVOS|ABSTENCIONES|AUSENTES)"
+                                 r"\b\s*:?\s*\|?\s*(\d+)?", flat):
+        val = b or a
+        if val:
+            out["counts"].setdefault(COUNT_WORDS[word], int(val))
+    for raw in lines[:40]:
+        up = _upper(raw)
+        if any(w in up for w in ("EXPEDIENTE", "ORDEN DEL DIA", "PROYECTO", "DICTAMEN")):
+            out["title"] = _squash(raw.replace("|", " "))[:400]
+            break
+    out["title"] = out["title"] or (_squash(label)[:400] or None)
+    return out
+
+
+def acta_id(url):
+    """HCDN's own number for the acta when the URL carries one
+    ('/pdf/acta/5786' -> '5786'), else the file name's stem."""
+    path = urllib.parse.urlsplit(url).path.rstrip("/")
+    m = re.search(r"/acta[s]?/(?:[^/]*/)?(\d+)(?:\.\w+)?$", path, re.I)
+    if m:
+        return m.group(1)
+    stem = os.path.splitext(os.path.basename(path))[0]
+    q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+    for k in ("id", "acta", "idacta", "votacion"):
+        if q.get(k):
+            return re.sub(r"[^\w-]", "", q[k][0])
+    return re.sub(r"[^\w-]", "", stem) or None
+
+
+def store_division(conn, doc, header, positions, today, tax, wl):
+    """ar_divisions + ar_votes, the Senate's shape, chamber 'diputados'.
+    Returns the division key."""
+    arr = _rollcalls()
+    ident = acta_id(doc["url"])
+    key = "dip-acta-{0}".format(ident)
+    own, areas = arr.classify_division(tax, wl, header["title"] or "",
+                                       arr._bill_areas(conn, header["exp_keys"]))  # noqa: SLF001
+    counts = header["counts"]
+    if not counts:
+        counts = {}
+        for p in positions:
+            word = {"AFIRMATIVO": "ayes", "NEGATIVO": "noes", "ABSTENCION": "abstentions",
+                    "AUSENTE": "absent"}.get(p["position"])
+            if word:
+                counts[word] = counts.get(word, 0) + 1
+    numeric = int(ident) if ident and ident.isdigit() else None
+    conn.execute(
+        "INSERT INTO ar_divisions (division_key, chamber, acta_id, date, time, acta_number, title, "
+        "vote_type, result, majority, exp_keys, orders, ayes, noes, abstentions, absent, has_detail, "
+        "own_areas, areas, matched_terms, tier, source_url, first_seen, last_seen) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
+        "ON CONFLICT(division_key) DO UPDATE SET date=COALESCE(excluded.date, ar_divisions.date), "
+        "time=COALESCE(excluded.time, ar_divisions.time), title=excluded.title, "
+        "result=excluded.result, majority=excluded.majority, exp_keys=excluded.exp_keys, "
+        "ayes=excluded.ayes, noes=excluded.noes, abstentions=excluded.abstentions, "
+        "absent=excluded.absent, own_areas=excluded.own_areas, areas=excluded.areas, "
+        "matched_terms=excluded.matched_terms, tier=excluded.tier, source_url=excluded.source_url, "
+        "last_seen=excluded.last_seen",
+        (key, "diputados", numeric, header["date"] or doc.get("date"), header["time"],
+         header["number"], header["title"], None, header["result"], header["majority"],
+         ar_store.dumps(header["exp_keys"]), ar_store.dumps([]), counts.get("ayes"),
+         counts.get("noes"), counts.get("abstentions"), counts.get("absent"), 1,
+         ar_store.dumps(own.issue_areas), ar_store.dumps(areas), ar_store.dumps(own.matched_terms),
+         own.tier, doc["url"], today, today))
+    for p in positions:
+        conn.execute("INSERT OR REPLACE INTO ar_votes (division_key, member_key, position, bloc, "
+                     "province) VALUES (?,?,?,?,?)",
+                     (key, p["member_key"], p["position"], p["bloc"], p["province"]))
+    return key
+
+
+# --- the run ----------------------------------------------------------------------
+
+def _why(exc):
+    """A FetchError in one short phrase: 'robots.txt refuses', 'HTTP 403',
+    'timeout', 'connection refused' ..."""
+    if isinstance(exc, RobotsRefused):
+        return "robots.txt refuses: " + str(getattr(exc, "reason", "") or exc)[:160]
+    cause = getattr(exc, "cause", None)
+    code = getattr(cause, "code", None)
+    if code:
+        return "HTTP {0}".format(code)
+    name = type(cause).__name__ if cause is not None else type(exc).__name__
+    text = str(cause or exc)
+    if "timed out" in text.lower() or "timeout" in name.lower():
+        return "timeout"
+    return "{0}: {1}".format(name, text[:120])
+
+
+def _status_code(exc):
+    return getattr(getattr(exc, "cause", None), "code", None)
+
+
+class Probe:
+    """One run. `client` is the guarded HttpClient (src/robots_guard)."""
+
+    def __init__(self, conn, client, today, state=None, log=print, budget=None,
+                 max_docs=MAX_DOCS, parse=True, tax=None, wl=None, clock=time.time):
+        self.conn, self.client, self.today = conn, client, today
+        self.state = state or {}
+        self.log = log
+        self.budget = budget
+        self.max_docs = max_docs
+        self.parse = parse
+        self.tax, self.wl = tax, wl
+        self.gaps = []
+        self.requests = 0
+        self.r = {"date": today,
+                  "run_at": datetime.datetime.fromtimestamp(clock(), datetime.timezone.utc)
+                  .strftime("%Y-%m-%dT%H:%MZ"),
+                  "host": WWW_HOST, "robots": {},
+                  "reader": "built blind on 21 October 2026 from hand-written fixtures; unmeasured until a run stores an acta", "listing_url": None,
+                  "listing_source": None, "home_status": None, "listing_status": None,
+                  "candidates": [], "actas_listed": 0, "newest_date": None, "formats": {},
+                  "doc_hosts": {}, "documents": [], "member_by_member": None,
+                  "divisions_stored": 0, "positions_stored": 0, "requests": 0,
+                  "verdict": None, "gaps": []}
+
+    # -- gaps and logging --
+
+    def gap(self, detail):
+        self.gaps.append(detail)
+        self.r["gaps"].append(detail)
+        self.log("  [gap] {0}: {1}".format(FEED, detail))
+        if self.conn is not None:
+            self.conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                              (self.today, FEED, detail))
+            self.conn.commit()
+
+    def say(self, text):
+        self.log("{0}: {1}".format(FEED, text))
+
+    def _out_of_time(self):
+        return self.budget is not None and self.budget.exhausted()
+
+    # -- robots --
+
+    def ask_robots(self, url):
+        """Allowed by robots.txt? Logged with the rules that apply to us and
+        the Crawl-delay; an unreadable robots.txt counts as a refusal."""
+        allowed = self.client.allowed(url)
+        rules = self.client.disallows_for_us(url) if hasattr(self.client, "disallows_for_us") else []
+        delay = None
+        try:
+            delay = self.client.crawl_delay(_host(url)) if hasattr(self.client, "crawl_delay") else None
+        except Exception:  # noqa: BLE001 -- a delay we cannot read is no delay
+            delay = None
+        host = _host(url)
+        rec = self.r["robots"].setdefault(host, {"disallows_for_us": rules[:20], "crawl_delay": delay,
+                                                  "asked": []})
+        rec["asked"].append({"url": url, "allowed": bool(allowed)})
+        if delay:
+            # RobotsGuard already raised the host's interval; say so once.
+            self.client.set_host_throttle(host, float(delay))
+        self.say("robots.txt of {0}: {1} {2}{3}{4}".format(
+            host, "allows" if allowed else "REFUSES", url,
+            "; Crawl-delay {0} s".format(delay) if delay else "",
+            "; rules for us: " + ", ".join(rules[:6]) if rules else "; no rule names us"))
+        return allowed
+
+    # -- fetching --
+
+    def fetch(self, url, slug, what):
+        """Text or bytes of `url`, or None after recording why (and the step
+        stops: the caller checks the return)."""
+        if self._out_of_time():
+            self.gap("{0} not asked: the step's time budget ran out".format(what))
+            return None
+        self.requests += 1
+        self.r["requests"] = self.requests
+        try:
+            data = self.client.get_bytes(url, FEED, slug, timeout=TIMEOUT_S)
+        except RobotsRefused as exc:
+            self.gap("{0} refused by robots.txt ({1}); the step stops for this run".format(
+                what, str(getattr(exc, "reason", exc))[:160]))
+            return None
+        except FetchError as exc:
+            code = _status_code(exc)
+            if code == 404:
+                self.r["_last_status"] = 404
+                self.gap("{0} answered 404 ({1}); the step stops for this run".format(what, url))
+            else:
+                self.gap("{0} not read ({1}); the step stops for this run, never retried".format(
+                    what, _why(exc)))
+            return None
+        if sniff(data) == "html" and is_bot_page(data[:8000].decode("utf-8", errors="replace")):
+            self.gap("{0}: a bot-check page was served ({1}); not answered, the step stops for "
+                     "this run".format(what, url))
+            self.r["_last_status"] = "bot page"
+            return None
+        return data
+
+    # -- the steps --
+
+    def find_listing(self, given=None):
+        remembered = (self.state.get("latest") or {}).get("listing_url")
+        if given:
+            self.r["listing_source"] = "given (--listing-url)"
+            return given
+        if remembered and not on_votaciones(remembered):
+            self.r["listing_source"] = "remembered from {0}".format(
+                (self.state.get("latest") or {}).get("date") or "an earlier run")
+            return remembered
+        if not self.ask_robots(WWW):
+            self.r["home_status"] = "robots.txt refuses"
+            self.gap("www.hcdn.gob.ar home page: robots.txt refuses us; nothing on the host asked")
+            return None
+        page = self.fetch(WWW, "home", "www.hcdn.gob.ar home page")
+        if page is None:
+            self.r["home_status"] = self.r.pop("_last_status", None) or "not read"
+            return None
+        self.r["home_status"] = "ok"
+        cands = find_listing_links(page.decode("utf-8", errors="replace"), WWW)
+        self.r["candidates"] = cands[:CANDIDATES_KEEP]
+        url, votaciones = choose_listing(cands)
+        if url is None and votaciones:
+            self.r["listing_url"] = votaciones
+            self.r["listing_status"] = "on votaciones (not asked)"
+            self.say("the home page's votes link goes to {0}: votaciones.hcdn.gob.ar, the known "
+                     "block (the collector knocks on it each run); not asked here".format(votaciones))
+            return None
+        if url is None:
+            self.r["listing_status"] = "no listing link"
+            self.say("no link naming 'actas de votación' or 'votaciones' on the home page "
+                     "({0} link(s) read)".format(len(_links(page.decode("utf-8", errors="replace"),
+                                                         WWW))))
+            return None
+        self.r["listing_source"] = "found on the home page ({0!r})".format(cands[0]["label"][:60])
+        self.say("listing found on the home page: {0}".format(url))
+        return url
+
+    def read_listing(self, url):
+        self.r["listing_url"] = url
+        if on_votaciones(url):
+            self.r["listing_status"] = "on votaciones (not asked)"
+            return None
+        if not on_hcdn(url):
+            self.r["listing_status"] = "not an hcdn host (not asked)"
+            self.gap("listing URL {0} is not on an hcdn host; not asked".format(url))
+            return None
+        if not self.ask_robots(url):
+            self.r["listing_status"] = "robots.txt refuses"
+            self.gap("actas listing {0}: robots.txt refuses us; not asked".format(url))
+            return None
+        data = self.fetch(url, "listing", "actas listing")
+        if data is None:
+            st = self.r.pop("_last_status", None)
+            self.r["listing_status"] = {404: "not found", "bot page": "bot page"}.get(st, "refused or timed out")
+            return None
+        page = data.decode("utf-8", errors="replace")
+        if looks_like_script_shell(page):
+            self.r["listing_status"] = "script page"
+            self.say("the listing is a JavaScript application with no links in its HTML; "
+                     "unparsed (its data API would need finding and permission first)")
+            return []
+        try:
+            docs = parse_listing(page, url)
+        except ValueError as exc:
+            self.r["listing_status"] = "bot page"
+            self.gap("actas listing: {0}; the step stops for this run".format(exc))
+            return None
+        self.r.update(listing_summary(docs))
+        self.r["listing_status"] = "ok" if docs else "no actas found"
+        self.say("listing {0}: {1} acta document(s) linked, newest {2}; formats {3}; hosts {4}".format(
+            url, len(docs), self.r["newest_date"] or "undated",
+            ", ".join("{0} {1}".format(k, v) for k, v in sorted(self.r["formats"].items())) or "-",
+            ", ".join("{0} {1}".format(k, v) for k, v in sorted(self.r["doc_hosts"].items())) or "-"))
+        return docs
+
+    def read_documents(self, docs):
+        readable = [d for d in docs if not on_votaciones(d["url"])]
+        if docs and not readable:
+            self.say("every acta it lists is on votaciones.hcdn.gob.ar (the known block); "
+                     "no document asked")
+            return
+        roster = roster_index(self.conn) if (self.conn is not None and self.parse) else {}
+        if self.parse and not roster:
+            self.say("no diputados in ar_members (the HCDN roster comes from datos.hcdn.gob.ar); "
+                     "documents are read for their shape only, nothing is stored")
+        for doc in readable[: self.max_docs]:
+            if not self.ask_robots(doc["url"]):
+                self.gap("acta {0}: robots.txt refuses us; the step stops for this run".format(doc["url"]))
+                return
+            data = self.fetch(doc["url"], "acta-" + (acta_id(doc["url"]) or "x"), "acta document")
+            if data is None:
+                return
+            rec = {"url": doc["url"], "listed_date": doc["date"], "format": sniff(data),
+                   "bytes": len(data), "positions": 0, "resolved": 0, "dropped": 0, "stored": None}
+            self.r["documents"].append(rec)
+            try:
+                lines = document_lines(data, rec["format"])
+            except ValueError as exc:
+                rec["error"] = str(exc)
+                self.gap("acta {0}: {1}; the step stops for this run".format(doc["url"], exc))
+                return
+            except Exception as exc:  # noqa: BLE001 -- an unreadable file is a finding, not a crash
+                rec["error"] = "{0}: {1}".format(type(exc).__name__, str(exc)[:120])
+                self.say("acta {0} ({1}) could not be read: {2}".format(doc["url"], rec["format"],
+                                                                         rec["error"]))
+                continue
+            vote_lines = sum(1 for ln in lines if _VOTE_AT_END.match(_upper(ln)))
+            rec["positions"] = vote_lines
+            rec["lines"] = len(lines)
+            positions, dropped = parse_positions(lines, roster) if roster else ([], [])
+            rec["resolved"], rec["dropped"] = len(positions), len(dropped)
+            header = parse_header(lines, doc.get("label") or "")
+            rec["acta_date"] = header["date"]
+            member_votes = vote_lines >= MIN_POSITIONS
+            if member_votes:
+                self.r["member_by_member"] = True
+            elif self.r["member_by_member"] is None:
+                self.r["member_by_member"] = False
+            self.say("acta {0}: {1}, {2} byte(s), {3} line(s), {4} member-vote line(s), {5} "
+                     "matched to the roster, {6} dropped".format(
+                         doc["url"], rec["format"].upper(), len(data), len(lines), vote_lines,
+                         len(positions), len(dropped)))
+            if self.parse and member_votes and len(positions) >= MIN_POSITIONS:
+                key = store_division(self.conn, doc, header, positions, self.today, self.tax, self.wl)
+                self.conn.commit()
+                rec["stored"] = key
+                self.r["divisions_stored"] += 1
+                self.r["positions_stored"] += len(positions)
+                if dropped:
+                    self.gap("{0}: {1} diputado(s) matched no single roster entry, dropped: {2}".format(
+                        key, len(dropped), "; ".join(dropped[:5])))
+            elif self.parse and member_votes:
+                self.say("acta {0}: only {1} position(s) matched the roster (need {2}); not "
+                         "stored".format(doc["url"], len(positions), MIN_POSITIONS))
+
+    def verdict(self):
+        r = self.r
+        if r["divisions_stored"]:
+            return "reader-live"
+        if r["member_by_member"]:
+            return "reader-possible"
+        if r["member_by_member"] is False:
+            return "no-member-votes"
+        status = r["listing_status"] or ""
+        if "votaciones" in status or (r["doc_hosts"] and all(
+                h in VOTACIONES_HOSTS for h in r["doc_hosts"])):
+            return "actas-on-votaciones"
+        if status in ("not found", "no listing link") or r["home_status"] == "not found":
+            return "not-found"
+        if status in ("script page", "no actas found"):
+            return "listing-unparsed"
+        if self.gaps:
+            return "blocked"
+        return "listing-unparsed"
+
+    def run(self, listing_url=None):
+        url = self.find_listing(listing_url)
+        docs = self.read_listing(url) if url else None
+        if docs:
+            self.read_documents(docs)
+        self.r["verdict"] = self.verdict()
+        self.r.pop("_last_status", None)
+        self.say("VERDICT {0}: listing {1} ({2}); {3} acta(s) listed, newest {4}; member-by-member "
+                 "votes: {5}; {6} division(s) and {7} position(s) stored; {8} request(s) to hcdn "
+                 "hosts, {9} gap(s)".format(
+                     self.r["verdict"], self.r["listing_url"] or "-",
+                     self.r["listing_status"] or self.r["home_status"] or "-",
+                     self.r["actas_listed"], self.r["newest_date"] or "-",
+                     {True: "yes", False: "no", None: "not known"}[self.r["member_by_member"]],
+                     self.r["divisions_stored"], self.r["positions_stored"], self.requests,
+                     len(self.gaps)))
+        return self.r
+
+
+def load_state(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def save_state(path, state, result):
+    latest = dict(result)
+    if not latest.get("listing_url") and (state.get("latest") or {}).get("listing_url"):
+        latest["listing_url"] = state["latest"]["listing_url"]
+    history = [{k: result.get(k) for k in ("date", "run_at", "verdict", "listing_status",
+                                           "actas_listed", "newest_date", "formats",
+                                           "member_by_member", "divisions_stored", "requests")}]
+    history += list(state.get("history") or [])
+    out = {
+        "about": "Probe of the Camara de Diputados' own actas de votacion on www.hcdn.gob.ar by "
+                 "the scheduled Argentina weekly on the Mac Mini (tools/ar_hcdn_actas.py; AR4: "
+                 "never a Claude session). Built blind on 21 October 2026; the first run is the "
+                 "first measurement.",
+        "latest": latest,
+        "history": history[:HISTORY_KEEP],
+    }
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(out, fh, ensure_ascii=False, indent=1, sort_keys=True)
+        fh.write("\n")
+    return out
+
+
+def make_client(raw_dir=None):
+    client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=0,
+                              default_timeout=TIMEOUT_S, throttle=THROTTLE_S), FEED)
+    client.set_host_throttle(WWW_HOST, THROTTLE_S)
+    return client
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir", help="archive raw payloads here instead of data/raw")
+    ap.add_argument("--state", default=STATE, help="the probe-results file (default %(default)s)")
+    ap.add_argument("--listing-url", help="ask this listing instead of the remembered one")
+    ap.add_argument("--probe-only", action="store_true",
+                    help="probe and read the documents' shape, never store an acta")
+    ap.add_argument("--max-docs", type=int, default=MAX_DOCS)
+    ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    args = ap.parse_args(argv)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        print("{0}: not run on GitHub (AR4: www.hcdn.gob.ar is read by the scheduled monitor on "
+              "the Mac Mini only)".format(FEED))
+        return 0
+    today = datetime.date.today().isoformat()
+    conn = db.init_db(db.connect(args.db))
+    arr = _rollcalls()
+    state = load_state(args.state)
+    probe = Probe(conn, make_client(args.raw_dir), today, state=state,
+                  budget=drain.Budget(args.budget_seconds), max_docs=min(args.max_docs, MAX_DOCS),
+                  parse=not args.probe_only, tax=arr.load_terms(), wl=arr.empty_watchlist())
+    result = probe.run(args.listing_url)
+    save_state(args.state, state, result)
+    print("{0}: probe results written to {1}".format(FEED, os.path.relpath(args.state, ROOT)))
+    conn.close()
+    return GAPS_EXIT if probe.gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
