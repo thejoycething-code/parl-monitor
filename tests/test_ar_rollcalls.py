@@ -517,6 +517,121 @@ class RosterFirstTests(unittest.TestCase):
         self.assertEqual(arr.make_client(self.tmp, retries=0).max_retries, 0)
 
 
+class RosterFallbackTests(unittest.TestCase):
+    """The Diputados roster from Spanish Wikipedia when datos.hcdn.gob.ar
+    refuses it (21 October 2026, branch ar-roster-alt). The fixture is the
+    page's members table as read that day (257 sitting); the HCDN fixture is
+    the Mini's roster read of the same day, so the two are compared."""
+
+    WP = "Anexo:Diputados_nacionales_de_Argentina_(2025-2027)"
+
+    def setUp(self):
+        self.conn = store()
+        self.tax = arr.load_terms(os.path.join(ROOT, "config", "no-such-taxonomy.yaml"))
+        self.log = []
+        self.page = fixture("wp_diputados_2025_2027.html")
+
+    def wp_client(self, page=None):
+        return FakeClient({self.WP: page if page is not None else self.page})
+
+    def datos(self, client, fallback, today="2026-10-24"):
+        return arr.pull_datos(self.conn, client, today, self.tax, arr.empty_watchlist(),
+                              log=self.log.append, fallback_client=fallback)
+
+    def sitting(self, like):
+        return self.conn.execute("SELECT COUNT(*) FROM ar_members WHERE chamber='diputados' "
+                                 "AND current=1 AND member_key LIKE ?", (like,)).fetchone()[0]
+
+    def test_the_page_lists_the_whole_chamber(self):
+        members, as_of = arr.parse_wikipedia_roster(self.page, "2026-10-21")
+        self.assertEqual(len(members), 257)
+        self.assertEqual(as_of, "2026-05-14")
+        self.assertEqual(members[0], {"name": "ANSALONI, PABLO", "district": "BUENOS AIRES",
+                                      "bloc": "LA LIBERTAD AVANZA", "term_start": "2023-12-10",
+                                      "term_end": "2027-12-09"})
+        self.assertEqual(len({m["district"] for m in members}), 24)
+        names = {m["name"] for m in members}
+        self.assertIn("IBAÑEZ, MARIA CECILIA", names)      # Ñ kept, vowels folded
+        # A substitute's seat dates from when they took it, not the list's term.
+        self.assertIn("2026-08-26", {m["term_start"] for m in members})
+        # Before the Cámara sat, nobody on it was sitting.
+        self.assertEqual(arr.parse_wikipedia_roster(self.page, "2023-01-01")[0], [])
+
+    def test_the_page_is_the_current_chamber(self):
+        self.assertEqual(arr.chamber_period("2026-10-21"), (2025, 2027))
+        self.assertEqual(arr.chamber_period("2027-12-09"), (2025, 2027))
+        self.assertEqual(arr.chamber_period("2027-12-10"), (2027, 2029))
+        self.assertEqual(arr.chamber_period("2025-12-09"), (2023, 2025))
+
+    def test_names_match_hcdn_printings_but_never_guess(self):
+        same = arr.same_diputado
+        self.assertTrue(same("IBAÑEZ, MARIA CECILIA", "CORDOBA", "IBAEZ, MARIA CECILIA", "CORDOBA"))
+        self.assertTrue(same("BOLUKALO LEMOINE, LILIA ADELA", "BUENOS AIRES",
+                             "LEMOINE, LILIA", "BUENOS AIRES"))
+        self.assertTrue(same("VELAZQUEZ, MARIA ELENA", "BUENOS AIRES",
+                             "VELAZQUEZ, M. ELENA", "BUENOS AIRES"))
+        self.assertTrue(same("ALI, ERNESTO NADER", "SAN LUIS", 'ALI, ERNESTO "PIPI"', "SAN LUIS"))
+        self.assertFalse(same("VELAZQUEZ, MARIA ELENA", "SALTA",       # another district
+                              "VELAZQUEZ, M. ELENA", "BUENOS AIRES"))
+        self.assertFalse(same("BENEGAS LYNCH, ALBERTO", "BUENOS AIRES",
+                              "BENEGAS LYNCH, BERTIE", "BUENOS AIRES"))
+        rows = [("dip/A", "MONTENEGRO, GUILLERMO", "BUENOS AIRES"),
+                ("dip/B", "MONTENEGRO, GUILLERMO JOSE", "BUENOS AIRES")]
+        self.assertIsNone(arr._match_one("MONTENEGRO, GUILLERMO MAXIMILIANO", "BUENOS AIRES", rows))
+        self.assertEqual(arr._match_one("MONTENEGRO, GUILLERMO", "BUENOS AIRES", rows), "dip/A")
+
+    def test_a_refused_roster_is_read_from_wikipedia(self):
+        c, w = FakeClient(fail=("datos.hcdn",)), self.wp_client()
+        self.assertEqual(self.datos(c, w), ("roster", 1))      # HCDN's refusal stays a gap
+        self.assertEqual((len(c.calls), len(w.calls)), (1, 1))
+        self.assertEqual(self.sitting("dip/wp-%"), 257)
+        row = self.conn.execute("SELECT chamber, name, bloc, province, term_start, term_end "
+                                "FROM ar_members WHERE member_key='dip/wp-ansaloni-pablo'").fetchone()
+        self.assertEqual(tuple(row), ("diputados", "ANSALONI, PABLO", "LA LIBERTAD AVANZA",
+                                      "BUENOS AIRES", "2023-12-10", "2027-12-09"))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
+        self.assertTrue(any("es.wikipedia.org" in line for line in self.log))
+        # The roster is now fresh: next week the request goes to the register.
+        self.assertIsNone(arr.roster_due(self.conn, "2026-10-31"))
+
+    def test_both_refused_is_two_gaps_and_nothing_stored(self):
+        c = FakeClient(fail=("datos.hcdn",))
+        self.assertEqual(self.datos(c, FakeClient(fail=("wikipedia",))), ("roster", 2))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 2)
+        # A page that no longer lists the chamber is refused, not stored.
+        self.assertEqual(self.datos(c, self.wp_client("<html></html>")), ("roster", 2))
+        self.assertEqual(self.sitting("dip/%"), 0)
+
+    def test_hcdn_keys_are_kept_when_the_store_has_them(self):
+        arr.pull_diputados(self.conn, FakeClient({arr.DIPUTADOS_RES: fixture("hcdn_diputados.json")}),
+                           "2026-10-21")
+        n, matched = arr.pull_diputados_fallback(self.conn, self.wp_client(), "2026-10-21",
+                                                 log=self.log.append)
+        self.assertEqual((n, matched), (257, 256))
+        self.assertEqual(self.sitting("dip/HCDN%"), 256)
+        # HCDN's spelling and bloc stand under its key.
+        self.assertEqual(tuple(self.conn.execute(
+            "SELECT name, bloc FROM ar_members WHERE member_key='dip/HCDN3166'").fetchone()),
+            ("AGUERO, GUILLERMO CESAR", "UCR - UNIN CVICA RADICAL"))
+        # The one HCDN prints by another given name stands in under a Wikipedia key.
+        self.assertEqual(self.sitting("dip/wp-%"), 1)
+
+    def test_the_hcdn_roster_retires_the_stand_ins(self):
+        arr.pull_diputados_fallback(self.conn, self.wp_client(), "2026-10-21", log=self.log.append)
+        self.conn.execute("INSERT INTO ar_votes (division_key, member_key, position, bloc, province) "
+                          "VALUES ('dip-acta-1', 'dip/wp-ibanez-maria-cecilia', 'AFIRMATIVO', "
+                          "'X', 'CORDOBA')")
+        arr.pull_diputados(self.conn, FakeClient({arr.DIPUTADOS_RES: fixture("hcdn_diputados.json")}),
+                           "2026-11-21")
+        self.assertEqual(self.sitting("dip/HCDN%"), 257)
+        left = self.conn.execute("SELECT member_key, current FROM ar_members "
+                                 "WHERE member_key LIKE 'dip/wp-%'").fetchall()
+        self.assertEqual([tuple(r) for r in left], [("dip/wp-benegas-lynch-alberto", 0)])
+        moved = self.conn.execute("SELECT m.name FROM ar_votes v JOIN ar_members m "
+                                  "USING (member_key) WHERE v.division_key='dip-acta-1'").fetchone()
+        self.assertEqual(moved[0], "IBAEZ, MARIA CECILIA")
+
+
 class OrdenAndBackfillTests(unittest.TestCase):
     """21 October 2026: actas linked to their bills through the Orden del Día,
     the Senate backfill to 2023, and the foreign ministry's name."""
