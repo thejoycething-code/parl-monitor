@@ -43,7 +43,9 @@ from urllib.parse import urlsplit
 # own published file and verifies against a root already trusted, so a
 # chain still has to reach a root: nothing here is a trust anchor of its
 # own. El Salvador's Asamblea serves its leaf alone (11 October 2026), so
-# every request failed CERTIFICATE_VERIFY_FAILED.
+# every request failed CERTIFICATE_VERIFY_FAILED. The Azores assembly's agenda.alra.pt does the
+# same with DigiCert's Global G2 TLS RSA SHA256 2020 CA1 (21 October 2026;
+# the file is DigiCert's own, cacerts.digicert.com, valid to 2031).
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 
