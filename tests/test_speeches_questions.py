@@ -74,9 +74,13 @@ class SchemaTests(unittest.TestCase):
             self.assertIn(cc, dr.SOURCES)
             self.assertIn(cc, dr.LANGUAGES)
             self.assertIn(cc, dr.CHAMBERS)
+            self.assertIn(cc, sv.COUNTRIES)
+        # Italy measured as a same-day source on 21 October 2026 (UK-parity
+        # package 10); the others are collected but lag the sitting.
+        self.assertIn("it", cl.COUNTRIES)
+        for cc in ("pt", "ar", "hu"):
             self.assertNotIn(cc, cl.COUNTRIES)
             self.assertIn("collected", cl.NOT_QUALIFYING[cc])
-            self.assertIn(cc, sv.COUNTRIES)
         self.assertTrue(sv.is_government("Sottosegretario di Stato per l'interno"))
         self.assertTrue(sv.is_government("Ministro de Estado e das Finanças"))
 

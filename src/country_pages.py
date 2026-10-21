@@ -101,8 +101,9 @@ the edition and the tracker that country_site writes):
                  the UK's "key debate today" feed (src/debate_packs.today_data:
                  built, events, packs), for the countries whose chamber
                  publishes the day's speeches the same day (src/country_live.
-                 QUALIFYING: the Netherlands, Switzerland, France, Belgium;
-                 21 October 2026, UK-parity package 15). `events` are the
+                 QUALIFYING: the Netherlands, Switzerland, France, Belgium,
+                 21 October 2026, UK-parity package 15; Ireland and Italy
+                 the same day, package 10). `events` are the
                  country's agenda points on our ground or watched in the next
                  eight days (country_agenda), in the UK's shape; `packs` its
                  packs of the last two days; and `live` the 16:45 read of
