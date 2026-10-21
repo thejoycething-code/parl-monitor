@@ -154,9 +154,10 @@ reach the floor), and the Senate's are complete and free.
   The month-window code is tested offline; live it has read one month. The
   first Saturday's run, from the Mini's address, is the real test: it asks
   for up to seven months and then the roster, and a normal week afterwards
-  needs four requests (three months and the roster). The register is
-  asked before the Diputados roster, and a refused register skips the
-  roster.
+  needs four requests (three months and the roster). Superseded on 21
+  October 2026: the Mini is answered ONE request a run, so the run makes
+  one (the roster when due, else a missing watched expediente, else a
+  month of the register); see "The Diputados roster first" at the end.
 - Members: dataset "Legisladores", resource "Diputados": 2,168 rows, one per
   bloc spell, with HCDN's ID (`HCDN3166`), district, mandate and bloc dates.
   **257 sitting diputados** (one open bloc spell each), in one request.
@@ -772,4 +773,42 @@ Prerequisite for storing anything: the HCDN roster. The published store
 (sha 6b80007812c7, pulled 21 October 2026) holds **no diputados in
 `ar_members`** (72 senators only): the roster comes from datos.hcdn.gob.ar
 and is skipped whenever that portal refuses the register. Until it lands,
-a good acta reads as `reader-possible` and nothing is stored.
+a good acta reads as `reader-possible` and nothing is stored. (Fixed the
+same day: next section.)
+
+## The Diputados roster first (21 October 2026, branch `ar-roster`)
+
+Chris, 21 October: fix the roster. From the Mac Mini, datos.hcdn.gob.ar has
+answered one request a run (the 10 and 17 October weeklies each read
+October's register and were refused September), and the roster was asked
+last, after a refused register, so it was never asked. Now
+`tools/ar_rollcalls.py` makes **one datos.hcdn.gob.ar request a run, never
+more, with no retry** (its own client, `max_retries=0`; a refusal is one
+gap), to the first of:
+
+1. **the Diputados roster**, when it is due: fewer than 200 sitting
+   diputados stored, the last reading older than 30 days, or a new chamber
+   since it was read (half the seats renew on 10 December of odd years;
+   mandates end on the 9th);
+2. **the watched expedientes**, while one is missing from `ar_bills`;
+3. **the register**, one calendar month, the newest.
+
+So the roster costs the register one week in five, and the register now
+moves one month a week (it was getting no further on the Mini anyway).
+
+**Measured** with one read-only request from the Mac Mini on 21 October 2026
+(the weekly's own roster query, into a scratch database in /tmp, removed
+afterwards; the store untouched): 382 bloc spells answered, **257 sitting
+diputados** stored, 21 blocs, all 24 districts, mandates ending 9 December
+2027 or 2029. The rows are the Senate's shape (`dip/HCDN3166`,
+`diputados`, `AGUERO, GUILLERMO CESAR`, bloc, district, term dates,
+`current=1`). The whole answer is the test fixture
+(`tests/fixtures/ar/hcdn_diputados.json`).
+
+Name spelling, for `tools/ar_hcdn_actas.py`'s matching: the datastore
+serves names in capitals without vowel accents, but **drops Ñ and Ü**
+(`IBAEZ`, `MUOZ`, `NUEZ`, `BRGGE`), as it drops accented capitals in bloc
+names, and prints a nickname in quotes (`ALI, ERNESTO "PIPI"`). Names are
+stored as served; the actas reader also tries an acta's line with Ñ and Ü
+removed and indexes a nicknamed member with and without the nickname.
+

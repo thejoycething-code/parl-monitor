@@ -414,14 +414,29 @@ def document_lines(data, fmt):
     return []
 
 
+# The roster as datos.hcdn.gob.ar serves it (measured from the Mac Mini, 21
+# October 2026: 382 spells, 257 sitting): names in capitals with no accents
+# on vowels, but the datastore DROPS the letters it cannot encode, as it does
+# in bloc names ("UNIN POR LA PATRIA"): IBAÑEZ is served "IBAEZ", MUÑOZ
+# "MUOZ", NUÑEZ "NUEZ", BRÜGGE "BRGGE". An acta prints the name whole, so a
+# line is also read with those letters removed (_LOSSY). A nickname is
+# served in quotes ('ALI, ERNESTO "PIPI"'), and the roster is also indexed
+# without it.
+_LOSSY = re.compile("[\u00d1\u00f1\u00dc\u00fc]")      # Ñ ñ Ü ü
+_NICKNAME = re.compile(r'"[^"]*"|\u201c[^\u201d]*\u201d')
+
+
 def roster_index(conn):
     """{folded name: [member_key, ...]} of every diputado ar_members holds
     (sitting and former: an acta from last year names members who have since
-    left). The HCDN open-data roster prints 'APELLIDO, NOMBRE'."""
+    left). The HCDN open-data roster prints 'APELLIDO, NOMBRE'; a quoted
+    nickname is indexed with and without it."""
     idx = {}
     for key, name in conn.execute(
             "SELECT member_key, name FROM ar_members WHERE chamber='diputados' AND name IS NOT NULL"):
-        idx.setdefault(_name_key(name), []).append(key)
+        for alias in {_name_key(name), _name_key(_NICKNAME.sub(" ", name))}:
+            if alias and key not in idx.setdefault(alias, []):
+                idx[alias].append(key)
     return idx
 
 
@@ -445,6 +460,12 @@ def _split_rest(rest):
     return flat or None, None
 
 
+def _name_part(m):
+    before = m.group(1).strip(" |;,\t")
+    # A leading row number ('12 | ABAD, ...' or '12 ABAD, ...') is not a name.
+    return re.sub(r"^\d+\s*\|?\s*", "", before)
+
+
 def parse_positions(lines, roster):
     """-> (positions, dropped names). A position is {'member_key', 'name',
     'bloc', 'province', 'position'}; a line counts only when it ends in a
@@ -453,19 +474,24 @@ def parse_positions(lines, roster):
     dropped (named in the gap), never stored under a guess."""
     names = sorted(roster, key=len, reverse=True)
     positions, dropped, seen = [], [], set()
+
+    def _hit(flat):
+        return next((n for n in names if flat == n or flat.startswith(n + " ")
+                     or flat.startswith(n + ",")), None)
+
     for raw in lines:
         line = _upper(raw)
         m = _VOTE_AT_END.match(line)
         if not m:
             continue
-        before = m.group(1).strip(" |;,\t")
-        # A leading row number ('12 | ABAD, ...' or '12 ABAD, ...') is not a name.
-        before = re.sub(r"^\d+\s*\|?\s*", "", before)
+        before = _name_part(m)
         if "," not in before:
             continue                      # a totals or header line, not a member
-        flat = _name_key(before.replace("|", " "))
-        hit = next((n for n in names if flat == n or flat.startswith(n + " ")
-                    or flat.startswith(n + ",")), None)
+        hit = _hit(_name_key(before.replace("|", " ")))
+        if hit is None and _LOSSY.search(raw or ""):
+            # The roster as served lacks Ñ and Ü (see _LOSSY).
+            m2 = _VOTE_AT_END.match(_upper(_LOSSY.sub("", raw)))
+            hit = _hit(_name_key(_name_part(m2).replace("|", " "))) if m2 else None
         if hit is None or len(roster[hit]) != 1:
             dropped.append(before.split("|")[0].strip()[:60])
             continue

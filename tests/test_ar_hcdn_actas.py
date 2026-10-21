@@ -198,6 +198,25 @@ class ActaParseTests(PdfStandIn):
         self.assertEqual([p["member_key"] for p in pos], ["dip/1"])
         self.assertEqual(len(dropped), 2)
 
+    def test_the_real_roster_spelling_still_matches(self):
+        # As datos.hcdn.gob.ar serves the roster (measured 21 October 2026):
+        # Ñ and Ü dropped ('IBAEZ', 'BRGGE'), a nickname in quotes.
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        for key, name in (("HCDN1", "IBAEZ, MARIA CECILIA"), ("HCDN2", "BRGGE, JUAN FERNANDO"),
+                          ("HCDN3", 'ALI, ERNESTO "PIPI"'), ("HCDN4", "MARTINEZ, ALVARO")):
+            conn.execute("INSERT INTO ar_members (member_key, chamber, name, current) "
+                         "VALUES (?,?,?,1)", ("dip/" + key, "diputados", name))
+        lines = ["IBAÑEZ, María Cecilia | UxP | ENTRE RIOS | AFIRMATIVO",
+                 "BRÜGGE, Juan Fernando | PU | CORDOBA | NEGATIVO",
+                 "ALI, Ernesto | PSL | SAN LUIS | ABSTENCIÓN",
+                 "MARTÍNEZ, Álvaro | LLA | MENDOZA | AFIRMATIVO",
+                 "MUÑOZ, Nadie | PRO | SALTA | NEGATIVO"]
+        pos, dropped = hca.parse_positions(lines, hca.roster_index(conn))
+        self.assertEqual([p["member_key"] for p in pos],
+                         ["dip/HCDN1", "dip/HCDN2", "dip/HCDN3", "dip/HCDN4"])
+        self.assertEqual([p["province"] for p in pos[:2]], ["ENTRE RIOS", "CORDOBA"])
+        self.assertEqual(len(dropped), 1)
+
     def test_acta_ids(self):
         self.assertEqual(hca.acta_id(ACTA_HTML), "5801")
         self.assertEqual(hca.acta_id("https://votaciones.hcdn.gob.ar/pdf/acta/5786"), "5786")
