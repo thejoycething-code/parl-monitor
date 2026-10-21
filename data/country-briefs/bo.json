@@ -34,35 +34,38 @@
  },
  "bo-proyecto-de-ley-integral-de-prevencion-atencion-pl-797-2025-2026-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ef837fdfe3b7d1f283e552a3df6ae185d0e606a818b15b324f7febe8c7f4e94a",
+  "content": "74bf2add9135e842dc362832e7f39a932a12b13a757a609d003f0959d28d5fca",
   "generated": "2026-10-11",
   "key": "PL 797/2025-2026 CD",
   "ready": false,
-  "sha": "b6a4c62dddd971f175a0f5aaeecbb4c848cebaa3abc17e5007d6e5e2f0126074",
+  "sha": "f7c94923eef5de4a30be703f8ab50b816a136651661ebb37ce859ae3fe1370d2",
   "title": "PROYECTO DE \"LEY INTEGRAL DE PREVENCION, ATENCION Y PROTECCION SANITARIA DE LAS PERSONAS CON ENFEREMEDAD RENAL CRONICA, AGILIZACION DE DONACION Y TRASPLANTE DE ORGANOS, Y GARANTIA DE INMUNOSUPRESORES\""
  },
  "bo-proyecto-de-ley-modificacion-de-los-articulos-21-pl-788-2025-2026-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "254543aafe19ab1f2bef9c69d16c5dff4f24c04814f24555b129ab265d5f40ac",
+  "content": "ec125e9316e341b1e3a9e9130a5e32b82c48a03917177f45b3cd4d78402940e4",
   "generated": "2026-10-11",
   "key": "PL 788/2025-2026 CD",
   "ready": false,
-  "sha": "a3a8071d856f51b4ecdc259b0ecd0edf929cfbdc4c6a1ddfa82a4f20e1efde6d",
+  "sha": "44482fb031613052afae724cc8fc67f0f2e68ba39d20d9e64b8abfad3a6402f7",
   "title": "PROYECTO DE LEY \"MODIFICACION DE LOS ARTICULOS 210 (PROCEDIMIENTO) Y 440 (ACTOS DE LA AUDIENCIA inciso e.) DE LA LEY 603 CODIGO DE LAS FAMILIAS Y EL PROCESO FAMILIAR\""
  },
  "bo-proyecto-de-ley-para-el-fomento-regulacion-y-con-pl-790-2025-2026-cd": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "faf0bdeff30ac8a7312255c65010605f1bf9054e86c49b2c1cb7565d8935f057",
+  "content": "b87995659a94220c2ba4d9a9a9c5f990eebeeaf6a4698155363771636a7658da",
   "generated": "2026-10-11",
   "key": "PL 790/2025-2026 CD",
   "ready": false,
-  "sha": "29da2f9de0320e0da14317c72d745b06eab0efd4926e6f0987da7530282a50ee",
+  "sha": "15107f8a8563396be89895749def27436333e2470431c03d425b72d027683662",
   "title": "PROYECTO DE LEY \"PARA EL FOMENTO, REGULACIÓN Y CONTROL DE LA DONACIÓN Y TRASPLANTE DE ÓRGANOS, TEJIDOS Y CÉLULAS EN BOLIVIA”"
  }
 }

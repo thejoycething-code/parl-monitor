@@ -161,6 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the BO store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: WATCHED `PL 790/2025-2026 CD`, https://diputados.gob.bo/leyes/pl-no-790-2025-2026/, areas 13 (organ donation).
 - Watchlist note: Donation and transplant of organs, tissues and cells
+- Session judge: A full donation and transplant framework is under consideration in Bolivia. Check whether it adopts presumed consent or sets brain death criteria, as that decides whether we act.
 - Key dates: introduced 2026-09-18; last recorded event 2026-09-18; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `PL 790/2025-2026 CD` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 790/2025-2026 CD --by NAME`.
@@ -172,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

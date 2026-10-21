@@ -160,6 +160,7 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the BO store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `PL 797/2025-2026 CD`, https://diputados.gob.bo/leyes/pl-no-797-2025-2026/, areas 13 (organ donation).
+- Session judge: Bolivia's kidney disease bill promises to speed up organ donation and transplant. Check whether "agilizar" reaches consent rules, since that is where opt-out and deemed consent would enter.
 - Key dates: introduced 2026-09-18; last recorded event 2026-09-18; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `PL 797/2025-2026 CD` (no stance file yet). Add a `bill_directions` line (direction with/against, why) to config/bo_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc bo --confirm-direction PL 797/2025-2026 CD --by NAME`.
@@ -171,3 +172,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-11 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
