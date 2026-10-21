@@ -13,37 +13,40 @@
  },
  "pl-rozpatrzenie-i-zaopiniowanie-dla-komisji-finanso-kom-str-143": {
   "changelog": [
-   "2026-10-18 tools/country_briefs.py drafted every cell"
+   "2026-10-18 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "063e4c055377e7a09407c6dde30d418914f4fe779992abc1e4741a2254916cf0",
+  "content": "a48db1875cd5fe92f8cddc73fe6a976d2b8bfff83b3fb26b7eefc576fa733382",
   "generated": "2026-10-18",
   "key": "kom-STR-143",
   "ready": false,
-  "sha": "6e1ad22c63c7c34c0982cebdc2a3a25c6f216c4289f5f0cebf9e5d660868dd6a",
+  "sha": "00c46d01c664866fdf64cacdb9950fad76add0e08ebc9ac64b67bf0ad3178a60",
   "title": "Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:"
  },
  "pl-rzadowy-projekt-ustawy-o-statusie-osoby-najblizs-10-2110": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-18 tools/country_briefs.py refreshed by the builder"
+   "2026-10-18 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "580f8f50363355fd9414177773d8c08cd982f9bd450b04f892c94c8d2466e4d1",
+  "content": "1b58df7d06e23b7c7011994671a5fa23e5f25e79299c638e82e68f73f4aa1a7b",
   "generated": "2026-10-11",
   "key": "10/2110",
   "ready": false,
-  "sha": "c1eae4694001d1aa706d9ec7b12320211e7c07e62308deab2af7540079a1db09",
+  "sha": "348456e362dc4ca0719c9c8261b2471b23585d85353df738c092009b96fe18ea",
   "title": "Rządowy projekt ustawy o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-rzadowy-projekt-ustawy-przepisy-wprowadzajace-us-10-2111": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
-   "2026-10-18 tools/country_briefs.py refreshed by the builder"
+   "2026-10-18 tools/country_briefs.py refreshed by the builder",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8ede2c9e22b7ee58038812cb83e9a4461edff1a0f75372c27ad4d771551d9502",
+  "content": "62872f5b6efb7b589bce890126d4d64f99f6341204aef20d0b5218d77d91aa05",
   "generated": "2026-10-11",
   "key": "10/2111",
   "ready": false,
-  "sha": "6352268e957f822fabf52a9d22ac53f2d12d787f844026710e15b39124123589",
+  "sha": "2f2c2b75f63fe9972ae5a404b48cfaf126349943149b0665245751353da55e1c",
   "title": "Rządowy projekt ustawy - Przepisy wprowadzające ustawę o statusie osoby najbliższej w związku i umowie o wspólnym pożyciu"
  },
  "pl-sprawozdanie-komisji-nadzwyczajnej-o-poselskim-p-67-13": {
@@ -70,13 +73,14 @@
  },
  "pl-sprawozdanie-z-realizacji-programu-polityki-zdro-10-2880": {
   "changelog": [
-   "2026-10-11 tools/country_briefs.py drafted every cell"
+   "2026-10-11 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "077d773a4850ef8d7b53a619df4567a88a1398e22dd64be49ffa4c3678e5ff53",
+  "content": "f919e36586ebf5df40fdb95cc91cff6f893bdeaa05dcc235e63e934da4860abe",
   "generated": "2026-10-11",
   "key": "10/2880",
   "ready": false,
-  "sha": "9feca28b8f3cf8327d26baf6d35267ef12a916d3716724e29a136b6e619b2111",
+  "sha": "f87f76bf88f1d4ff3ca365075a79d6a2190f7cf509f963054c0e575981d156bd",
   "title": "Sprawozdanie z realizacji programu polityki zdrowotnej \"Leczenie niepłodności obejmujące procedury medycznie wspomaganej prokreacji, w tym zapłodnienie pozaustrojowe prowadzone w ośrodku medycznie wspomaganej prokreacji, na lata 2024-2028\" za 2025 r."
  }
 }

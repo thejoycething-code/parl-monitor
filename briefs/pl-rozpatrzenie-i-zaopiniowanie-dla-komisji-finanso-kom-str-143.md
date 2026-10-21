@@ -11,7 +11,7 @@
 | Campaign Name | [CAMPAIGNER: campaign name, English, max 60 characters, CitizenGO framing] |
 | Campaigner | cjoyce@citizengo.net |
 | Date of Submission | (set by Zapier when the form is submitted) |
-| Urgency | Urgent |
+| Urgency | Non-Urgent |
 | List | PL |
 | Sub-List |  |
 | Notes | Drafted with brief builder, see Builder tab · NOT READY: awaiting sign-off |
@@ -29,19 +29,19 @@ Life
 
 ### ✏️ Main Purposes
 
-Political Impact: a named deciding body and a key date in the record.
+[CAMPAIGNER: no decision date in the record: confirm the purpose]
 
 ### 🔒 Background / Context
 
-What: Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sejm. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-21). What's next: on the agenda of the Sejm on 2026-10-21. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie:. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sejm. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 182 with us, 230 against, 48 undecided or with no record (Sejm). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Rozpatrzenie i zaopiniowanie dla Komisji Finansów Publicznych rządowego projektu ustawy budżetowej na rok 2027 (druk nr 31 50) w zakresie: (kom-STR-143)
 - Who: [CAMPAIGNER: who brought it]; Sejm
 - Stage: ? (2026-10-21)
-- Next date: 2026-10-21
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sejm: KO 156, PiS 147, RozwojPlus 40, PSL-TD 32, Lewica 21, Konfederacja 16, Centrum 15, Polska2050 15, niez. 7, Demokracja 4, Razem 4, Konfederacja_KP 3.
+- Next date: none published
+- 5CA summary: 182 with us, 230 against, 48 undecided or with no record (Sejm).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -50,7 +50,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 
 ### ✏️ Estimated date for Delivering Signatures
 
-2026-10-19 (two working days before 2026-10-21)
+2026-11-11 (estimate: launch plus 21 days; the record publishes no key date)
 Method:
 1. emails to the posłowie during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
@@ -58,11 +58,11 @@ Method:
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Sejm on 2026-10-19. Cost: €. Owner: Media Campaigner.
-2. **Constituency letters.** Supporters write to their own posłowie in the week before 2026-10-19. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Sejm on 2026-11-11. Cost: €. Owner: Media Campaigner.
+2. **Constituency letters.** Supporters write to their own posłowie in the week before 2026-11-11. Cost: €. Owner: Media Campaigner.
 3. **Press conference.** With allied experts on the day of the handover, in front of the Sejm. Cost: €€. Owner: Media Campaigner.
-4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-10-19. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Sejm on the eve of 2026-10-19, where it fits the list. Cost: €. Owner: Media Campaigner.
+4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-11. Cost: €€. Owner: Media Campaigner.
+5. **Vigil.** Near the Sejm on the eve of 2026-11-11, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Sejm (posłowie).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 104; allies (++): 126; firm opponents (--): 230, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Sejm (posłowie).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Sejm: KO 156, PiS 147, RozwojPlus 40, PSL-TD 32, Lewica 21, Konfederacja 16, Centrum 15, Polska2050 15, niez. 7, Demokracja 4, Razem 4, Konfederacja_KP 3.
+1. **Vote arithmetic:** 182 with us, 230 against, 48 undecided or with no record (Sejm).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -111,10 +112,7 @@ All members of the Sejm (posłowie).
 
 ### ✏️ Why is it urgent that we take action now?
 
-1. **Launch (?).** The Sejm takes it up in 0 days.
-2. **Mid-campaign.** 0 days left before the Sejm decides.
-3. **Final week.** One week before the Sejm decides.
-4. **Final 48 hours.** Two days before the vote.
+[CAMPAIGNER: why act now: the record publishes no date, and no deadline may be invented]
 
 ### ✏️ Describe a bad outcome if we do not win this campaign:
 
@@ -154,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Sejm): ++ x126  + x56  0 x48  - x0  -- x230. Targets (Y): 104. The sheet is beside this file: pl-rozpatrzenie-i-zaopiniowanie-dla-komisji-finanso-kom-str-143-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -165,14 +163,16 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the PL store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: WATCHED `kom-STR-143`, https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=STR, areas 10 (surrogacy and embryology).
 - Store takeaway: Komisja Samorządu Terytorialnego i Polityki Regionalnej, Wed 21 Oct at 18:00; 10/31, 10/50
-- Key dates: introduced 2026-10-21; last recorded event 2026-10-21; next 2026-10-21 (official agenda, 3 days away).
-- Launch window: earliest 2026-10-21, latest 2026-10-05; delivery 2026-10-19. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
+- Key dates: introduced 2026-10-21; last recorded event 2026-10-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `kom-STR-143`. Add a `bill_directions` line (direction with/against, why) to config/pl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pl --confirm-direction kom-STR-143 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: sejm surrogacy and embryology, from CONFIRMED readings only. Readings for area 10: 4 signed, 2 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Polish.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
-- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
+- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 
 Changelog:
 
 - 2026-10-18 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
