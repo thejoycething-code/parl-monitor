@@ -1,12 +1,47 @@
 {
-  "empty:be_questions": {
-    "first": "2026-10-20",
-    "reported": "2026-10-20",
+  "empty:ar_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "empty:es_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "empty:fr_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
     "reported_age": null
   },
   "empty:hr_questions": {
     "first": "2026-10-20",
     "reported": "2026-10-20",
+    "reported_age": null
+  },
+  "empty:hr_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "empty:ie_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "empty:it_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "empty:mx_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "empty:nl_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
     "reported_age": null
   },
   "empty:pa_tallies": {
@@ -18,5 +53,35 @@
     "first": "2026-10-20",
     "reported": "2026-10-20",
     "reported_age": null
+  },
+  "empty:pl_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "empty:sk_rulings": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": null
+  },
+  "feed:hu_members": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": 12
+  },
+  "feed:hu_papers": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": 12
+  },
+  "lost:Hungary weekly:hu_members": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": 12
+  },
+  "lost:Hungary weekly:hu_papers": {
+    "first": "2026-10-21",
+    "reported": "2026-10-21",
+    "reported_age": 12
   }
 }
