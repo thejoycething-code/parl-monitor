@@ -722,7 +722,15 @@ refusal, most likely a rate rule tripped by the burst (runs at 22 to 31 a minute
   refuses, new Senate votes and owed positions come from there (`positions_source` 'openpolis';
   'senato' when the Senate answered). Senators are matched to the Senate's keys by name (registry
   names such as 'Sebastiano Musumeci' by family name); one that matches no single senator is
-  'SO:<Openpolis ID>'. On 19-232-24 all 190 rows equalled the Senate's own.
+  'SO:<Openpolis ID>'. On 19-232-24 all 190 rows equalled the Senate's own, and on 16 more
+  stored votes drawn at random all 3,045 rows did. Openpolis does not carry every Senate vote
+  (8,089 against the store's 8,400): it leaves out annulled votes and counter-checks (404), and
+  some others (sitting 453, 14 September 2026); those stay owed for the Senate's own endpoint,
+  logged but not a gap.
+- **Live, 21 October 2026, scratch store 952481f70a3a, 900 s, Senate only:** the endpoint was
+  asked 3 times (all 403) and never again; 836 Senate votes' positions (11 December 2024 to
+  12 March 2025, all off our ground: the 77 Senate votes on our ground already had theirs) read
+  from Openpolis, 156,679 rows; 6,088 older votes still owed, about 800 per quarter hour.
 - **Still a gap while the Senate refuses:** the bill readings of both chambers and their TESEO
   subjects (only the Senate's endpoint has them), the senators list (the stored one is used),
   the Senate's 'laid' step of an atto del Governo (one request a run, one short gap line).

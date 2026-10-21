@@ -191,6 +191,26 @@ class TestRefusal(unittest.TestCase):
         self.assertEqual(len([x for x in lines if "[gap] positions senato-19-232-2" in x]), 1)
 
 
+    def test_a_vote_openpolis_does_not_carry_is_not_a_gap(self):
+        """Openpolis answers 404 for the Senate's annulled votes and
+        counter-checks (19-257-5 'ANNULLATA', 21 October 2026)."""
+        conn = store()
+        conn.execute("INSERT INTO it_divisions (division_key, chamber, legislature, sitting, "
+                     "number, date, title, positions_fetched) VALUES "
+                     "('senato-19-257-5', 'senato', 19, 257, 5, '2024-12-27', 'ANNULLATA', 0)")
+
+        class NotThere(RefusingClient):
+            def get_json(self, url, feed, slug, **kw):
+                self.asked.append(("openpolis", slug))
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        lines = []
+        fetched, gaps = itr.pull_positions(conn, NotThere(), "2026-10-21", senators(),
+                                           log=lines.append)
+        self.assertEqual((fetched, gaps), (0, 0))
+        self.assertFalse(any("[gap]" in x for x in lines))
+        self.assertEqual(conn.execute("SELECT positions_fetched FROM it_divisions").fetchone()[0], 0)
+
+
 class TestSecLeg(unittest.TestCase):
     def test_one_short_gap_line(self):
         url = "https://dati.senato.it/sparql?query=" + "SELECT+x" * 40

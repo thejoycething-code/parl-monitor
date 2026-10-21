@@ -1166,9 +1166,18 @@ def senate_detail_openpolis(client, ident, leg=LEGISLATURE):
 def senate_positions_openpolis(conn, client, today, key, date, members, names, leg=LEGISLATURE,
                                rec=None):
     """[(member_key, position, group)] from Openpolis, or None while it has
-    no member's vote yet. Raises FetchError."""
+    no member's vote yet, or has not the vote at all: Openpolis leaves out
+    the Senate's annulled votes ('ANNULLATA') and counter-checks
+    ('Controprova'), answering 404 (19-257-5, 19-267-2, 21 October 2026);
+    those wait for the Senate's own endpoint, not a gap. Raises FetchError."""
     ident = key[len("senato-"):]
-    rec = rec if rec is not None else senate_detail_openpolis(client, ident, leg)
+    if rec is None:
+        try:
+            rec = senate_detail_openpolis(client, ident, leg)
+        except FetchError as exc:
+            if _status(exc) == 404:
+                return None
+            raise
     _d, plist, published = parse_openpolis_senate_detail(rec, leg)
     if not published:
         return None
@@ -1217,7 +1226,8 @@ def openpolis_senate_votes(conn, client, today, tax, wl, start, members, leg=LEG
         batch = [r for r in data.get("results") or []
                  if (r.get("sitting") or {}).get("branch") in (None, "S")]
         listed.extend(r for r in batch if (_int((r.get("sitting") or {}).get("number")) or 0) >= start)
-        if not batch or max(_int((r.get("sitting") or {}).get("number")) or 0 for r in batch) < start:
+        # newest first: a page reaching below `start` is the last one needed
+        if not batch or min(_int((r.get("sitting") or {}).get("number")) or 0 for r in batch) < start:
             break
         url = data.get("next")
     names = SenatorNames(members)
@@ -1360,7 +1370,8 @@ def pull_positions(conn, client, today, members, leg=LEGISLATURE, log=print, bud
                 positions, used = senate_positions(conn, client, today, key, date,
                                                    members or {}, senators, leg)
                 if positions is None:
-                    log("  {0}: positions not yet published; next run".format(key))
+                    log("  {0}: positions not on Openpolis (yet); left for the Senate's "
+                        "endpoint or the next run".format(key))
                     continue
                 conn.execute("UPDATE it_divisions SET positions_source=? WHERE division_key=?",
                              (used, key))
