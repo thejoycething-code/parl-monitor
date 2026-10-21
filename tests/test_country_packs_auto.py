@@ -173,6 +173,67 @@ class RunTests(unittest.TestCase):
         self.assertFalse(os.path.exists(self.packs))
 
 
+class WindowTests(unittest.TestCase):
+    """The per-edition look-ahead (21 October 2026, branch packs-window)."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def conf(self, text):
+        with open(os.path.join(self.tmp, auto.WINDOW_CONFIG), "w", encoding="utf-8") as h:
+            h.write(text)
+        return self.tmp
+
+    def test_the_repository_config(self):
+        for cc in ("fr", "es", "pt", "at", "ch", "hr", "br", "mx", "ar"):
+            self.assertEqual(auto.window_days(cc), 56, cc)
+        # Germany and the editions that already had triggers keep the UK's fortnight.
+        for cc in ("de", "pl", "it", "nl", "be", "sk", "hu", "ca", "us", "ie", "au", "eu"):
+            self.assertEqual(auto.window_days(cc), auto.FORTNIGHT, cc)
+
+    def test_a_missing_or_bad_config_is_the_fortnight(self):
+        self.assertEqual(auto.window_days("fr", self.tmp), auto.FORTNIGHT)     # no file
+        d = self.conf("default_days: 21\nwindow_days: {fr: 0, es: forty, pt: true, at: 35}\n")
+        self.assertEqual(auto.window_days("fr", d), 21)
+        self.assertEqual(auto.window_days("es", d), 21)
+        self.assertEqual(auto.window_days("pt", d), 21)
+        self.assertEqual(auto.window_days("at", d), 35)
+        self.assertEqual(auto.window_days("fr", self.conf("- not a mapping\n")), auto.FORTNIGHT)
+        self.assertEqual(auto.window_days("fr", self.conf("window_days: [\n")), auto.FORTNIGHT)
+
+    def test_a_debate_five_weeks_out_is_a_pack_for_france_not_germany(self):
+        far = row(date="2026-11-24", where="ASSEMBLÉE", score=3, key="an-1", keys=("an-1",))
+        subject = {"subject": "an-1", "title": "Proposition de loi", "cands": [], "ids": ["an-1"],
+                   "areas": [1], "watched": False, "url": None}
+        got = {}
+        for cc, where in (("fr", "ASSEMBLÉE"), ("de", "BUNDESTAG")):
+            far.where = where
+            with mock.patch.object(auto.ccd, "timeline", return_value=[far]), \
+                    mock.patch.object(auto, "national_tags", return_value={where}), \
+                    mock.patch.object(auto.dp, "find_subjects", return_value=[subject]), \
+                    mock.patch.object(auto.dp, "assemble",
+                                      side_effect=lambda conn, c, date, subj, **kw: fake_pack(
+                                          c, date, subj, kw.get("today"))):
+                got[cc] = auto.run(sqlite3.connect(":memory:"), cc, TODAY,
+                                   root=os.path.join(self.tmp, "packs"),
+                                   ledger_dir=os.path.join(self.tmp, "ledger"), dry_run=True,
+                                   log=QUIET)
+        self.assertEqual((got["fr"]["days"], got["fr"]["triggers"], len(got["fr"]["made"])),
+                         (56, 1, 1))
+        self.assertEqual((got["de"]["days"], got["de"]["triggers"]), (14, 0))
+        # --days still overrides the config for a run.
+        with mock.patch.object(auto.ccd, "timeline", return_value=[far]), \
+                mock.patch.object(auto, "national_tags", return_value={"BUNDESTAG"}):
+            one = auto.run(sqlite3.connect(":memory:"), "de", TODAY, days=40, dry_run=True,
+                           root=os.path.join(self.tmp, "packs"),
+                           ledger_dir=os.path.join(self.tmp, "ledger"), log=QUIET,
+                           max_new=0)
+        self.assertEqual((one["days"], one["triggers"]), (40, 1))
+
+
 class AgendaTitleTests(unittest.TestCase):
     def test_a_heading_takes_its_detail(self):
         c = {"title": "Regeling van de werkzaamheden:", "kind": "agenda",

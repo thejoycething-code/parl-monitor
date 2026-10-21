@@ -24,12 +24,27 @@ tells staff is coming, and nothing else:
     country_agenda collector stored it) that the judge scored 2 or more, or
     has not read yet while the taxonomy puts it in tier 1;
 
-and in both cases dated today to FORTNIGHT days on, in a national chamber
+and in both cases dated today to the edition's WINDOW (below) on, in a national chamber
 or its committees (never a government consultation, a deadline, a
 regulator or a regional parliament: those are not debates), never a
 private or closed sitting (countdown.is_private). At most MAX_PER_RUN per
 country per run, big dates first, then watched bills, then plenary debates,
 the nearest first within each; the rest wait for the next run.
+
+THE WINDOW (21 October 2026, branch packs-window). The UK's window is a
+fortnight (FORTNIGHT), and so is every edition's by default. Some editions
+had nothing meeting a trigger in it week after week (France, Spain,
+Portugal, Austria, Switzerland, Croatia, Brazil, Mexico, Argentina): their
+agendas are set weeks ahead, or their chambers sit rarely. Their window is
+longer, eight weeks, the countdown's own horizon, so their packs are made
+when the date is announced and refreshed each week until the debate. The
+window is per edition in config/country-packs.yaml (window_days, else
+default_days), read by window_days(); Germany keeps the fortnight, and the
+UK's packs are made elsewhere. tools/country_debate_packs.py --days
+overrides it for a run. Within a run the order is unchanged (big dates
+first, then watched bills, then plenary debates, the nearest first within
+each), so with MAX_PER_RUN a near watched bill can wait a week behind a
+far big date; refreshing a pack counts against MAX_PER_RUN as before.
 
 Measured on the store of 20 October 2026 (sha 6bb784d5e0f4), the fortnight's
 countdown rows are few (0 to 12 a country) and the judge had not yet read
@@ -76,6 +91,7 @@ from src import country_edition as ce
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER_DIR = os.path.join(ROOT, "data", "country-packs")
+WINDOW_CONFIG = "country-packs.yaml"
 FORTNIGHT = 14
 MAX_PER_RUN = 4
 WATCHED_MIN_SCORE = 2
@@ -92,6 +108,27 @@ REASONS = {
     "plenary_unread": "a plenary debate on a tier-1 issue, not yet read by the session judge",
 }
 RANK = ("big", "watched", "watched_unread", "plenary", "plenary_unread")
+
+
+def window_days(cc, config_dir=None):
+    """How many days ahead the country's packs look: its window_days entry in
+    config/country-packs.yaml, else that file's default_days, else FORTNIGHT.
+    A missing or unreadable file, or a value that is not a positive whole
+    number, is the fortnight: the UK's rule, never a wider one by accident."""
+    import yaml
+    path = os.path.join(config_dir or os.path.join(ROOT, "config"), WINDOW_CONFIG)
+    try:
+        with open(path, encoding="utf-8") as h:
+            conf = yaml.safe_load(h) or {}
+    except (OSError, yaml.YAMLError):
+        return FORTNIGHT
+    if not isinstance(conf, dict):
+        return FORTNIGHT
+
+    def days(v):
+        return v if isinstance(v, int) and not isinstance(v, bool) and v > 0 else None
+    per = conf.get("window_days") if isinstance(conf.get("window_days"), dict) else {}
+    return days(per.get(cc)) or days(conf.get("default_days")) or FORTNIGHT
 
 
 def national_tags(cc):
@@ -285,16 +322,19 @@ def render_summary(pack, row, reason, wl, page=None):
 # --- the run ----------------------------------------------------------------------
 
 def run(conn, cc, today, config_dir=None, root=None, ledger_dir=None, max_new=MAX_PER_RUN,
-        days=FORTNIGHT, dry_run=False, log=print):
+        days=None, dry_run=False, log=print):
     """Make or refresh the country's packs. -> {"made": [...], "refreshed":
-    [...], "kept": [...], "missed": [...], "triggers": n}: folders made or
-    refreshed, earlier packs of a bill whose debate has passed, and the
-    titles of rows whose subject was not found."""
+    [...], "kept": [...], "missed": [...], "triggers": n, "days": window}:
+    folders made or refreshed, earlier packs of a bill whose debate has
+    passed, and the titles of rows whose subject was not found. `days` is
+    the look-ahead; None takes the edition's (window_days)."""
+    if days is None:
+        days = window_days(cc, config_dir)
     country = ce.adapter(cc)
     wl = ce.watchlist_of(country, config_dir)
     rows = ccd.timeline(conn, country, today, wl, config_dir)
     ledger = load_ledger(cc, ledger_dir)
-    got = {"made": [], "refreshed": [], "kept": [], "missed": [], "triggers": 0}
+    got = {"made": [], "refreshed": [], "kept": [], "missed": [], "triggers": 0, "days": days}
     found = triggers(rows, cc, today, days, agenda_kinds(conn, cc))
     got["triggers"] = len(found)
     done = set()
