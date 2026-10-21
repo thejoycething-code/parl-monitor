@@ -674,6 +674,8 @@ PERMISSIONS.
 | Reader | Host (paths) | Class | robots.txt | Note |
 |---|---|---|---|---|
 | tools/eu_committees.py (src/eu_cmte_agenda.py) | emeeting.europarl.europa.eu (/emeeting/plmrep/meeting/events/, /OJ/oj, /organs/) | web backend (undocumented) | 404, no rules; asked every run | the agenda route was found in the service's own JavaScript (AGENDA="OJ/oj"); www.europarl.europa.eu answers an AWS WAF challenge to programs (robots.txt included): never fetched. The tool's client is now guarded (it was a plain HttpClient) |
+| src/amendtext_eu.py (21 Oct 2026) | data.europarl.europa.eu/api/v2/plenary-documents/ (API, exempt) and data.europarl.europa.eu/distribution/... -> redmapl3.europarl.europa.eu/RedmapFront/media/ | API + files | robots.txt Allow / (Crawl-delay 2); redmapl3: 404, no rules; every hop asked | the English DOCX of the amendment range the vote names; www.europarl.europa.eu never asked |
+| src/amendtext_ar.py (21 Oct 2026) | www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/, /<id>/downloadOrdenDia | web page + PDF | robots.txt shuts out only the Internet Archive's crawlers | the Senate's Orden del Día and its annexes; nothing from HCDN (AR4) |
 | tools/eu_committees.py | consilium.europa.eu, register.consilium.europa.eu | refused | 403 Cloudflare challenge | Council agendas: a gap, no route |
 | src/secondary_leg_sources/eu.py | data.europarl.europa.eu/api/ | API (exempt, as before) | - | DEA and RPS procedures |
 | src/secondary_leg_sources/eu.py | oeil.secure.europarl.europa.eu (/oeil/en/procedure-file) | web page | 404, no rules; asked | read only for procedures on our ground |

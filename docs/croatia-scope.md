@@ -597,6 +597,12 @@ Example: "Savjetovanje o Prijedlogu pravilnika o jednostavnoj nabavi Ministarstv
 
 Taxonomy note for whoever owns `config/taxonomy-hr.yaml`: the tier-2 term `udžbenic*` does not match "udžbenika" (stem udžbenik-), so the open consultations on funding school textbooks ("Odluka o financiranju obveznih udžbenika") are not caught; `udžbeni*` would.
 
+## Amendment text: none to read (21 October 2026, parity package 13)
+
+The parity audit asked for an amendment-text reader for the Sabor, like those for the other parliaments (src/amendtext_<cc>.py). There are no votes for one to read. The Sabor does not vote amendments by roll call. The vote service (`rezultati-glasovanja-servis`) records one vote per agenda item, and none of the 790 stored `hr_divisions` (store sha 4432bac27535) is on an amendment: no title names an "amandman". Amendments appear only as PDFs on the item page (`AMANDMAN_Klub_SDP_PZE_328.pdf`), and the transcript records whether each was adopted.
+
+A reader could store those PDFs for review. Their areas could not be applied to the item's final vote, though, because a rejected amendment is not what the final vote is about. That would need the transcript's record of which amendments were accepted. It is left as a gap, not built.
+
 ## Petitions, citizens' and referendum initiatives (21 October 2026, branch `petitions-more`)
 
 **Not built: no official listing exists.** Checked through the guarded client (robots.txt asked):

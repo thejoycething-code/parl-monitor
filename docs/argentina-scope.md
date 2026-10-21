@@ -791,7 +791,8 @@ gap), to the first of:
    since it was read (half the seats renew on 10 December of odd years;
    mandates end on the 9th);
 2. **the watched expedientes**, while one is missing from `ar_bills`;
-3. **the register**, one calendar month, the newest.
+3. **the register**, one calendar month, the newest (since the same day,
+   the month of the rotation: next section).
 
 So the roster costs the register one week in five, and the register now
 moves one month a week (it was getting no further on the Mini anyway).
@@ -811,6 +812,42 @@ serves names in capitals without vowel accents, but **drops Ñ and Ü**
 names, and prints a nickname in quotes (`ALI, ERNESTO "PIPI"`). Names are
 stored as served; the actas reader also tries an acta's line with Ñ and Ü
 removed and indexes a nicknamed member with and without the nickname.
+
+## The register's month rotates (21 October 2026, branch `ar-register-rotate`)
+
+Chris approved, 21 October. With one request a run, the register's turn
+always went to the current month, so the filings HCDN publishes in a
+month's last days (a Trámite Parlamentario appears a few days after entry,
+and corrections are back-dated) were never read once the month turned, and
+the backfill to March 2024 never moved. Now `register_turn` picks the one
+month of each register turn, the first that applies:
+
+1. **the month just ended, once more**, 7 to 20 days after it closed (one
+   to two weeks for the late filings; the third week only makes up a turn
+   the roster or a watched key took);
+2. **one older month**, every third register turn (`BACKFILL_EVERY`), a
+   cursor walking back from the month before last to March 2024
+   (`FIRST_PROYECTOS_DATE`); nothing once the floor is read;
+3. **the current month**, otherwise.
+
+Still exactly one datos.hcdn.gob.ar request a run, no retry, and a refusal
+is one gap that moves nothing (the same month is asked next time). The
+state is two kinds of `ar_reads` row: `register/rotation`
+(`{"since_backfill": n, "cursor": "YYYY-MM-01"}`) and one
+`register/month/YYYY-MM` per month read (rows, which turn, the day). The
+first backfill month is the month before last; at one month in three the
+thirty months back to March 2024 take about ninety register turns, so the
+backfill is a slow background walk, as agreed: the current month and the
+late re-read come first. `--since` still forces the old windowed re-read.
+
+Simulated over weekly runs from nothing recorded (roster fresh, watched
+keys stored): 24 October reads October, 31 October October, 7 November
+the backfill's first month (September 2026, which the Mini was refused on
+the 10th and 17th), 14 November October once more (late), 21 November
+November, 28 November August (backfill), 5 December December, 12 December
+November (late), 19 December July (backfill), and so on.
+Tested offline (`tests/test_ar_rollcalls.py`, `RegisterRotationTests`);
+nothing was fetched from datos.hcdn.gob.ar for this change.
 
 ## The Diputados roster: a second route (21 October 2026, branch `ar-roster-alt`)
 
