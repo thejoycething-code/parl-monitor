@@ -92,6 +92,16 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_agenda.py pt || echo "  [gap] the week-ahead agenda step failed"
 fi
+# Forward regional agendas (tools/regional_agenda_step.sh, 21 October 2026,
+# src/regional_agendas/pt.py): the autonomous regions' assemblies, the Azores'
+# plenary period agenda (agenda.alra.pt, one request) into regional_agenda,
+# for the countdown; Madeira is recorded as blocked every run (www.alram.pt's
+# agenda is behind robots.txt-disallowed scripts). At most five minutes of
+# what the hour leaves; a region not read is a [gap] line and keeps its
+# stored rows, never the run's. Not on a backfill run (PT_LEGISLATURE set).
+if [ -z "${PT_LEGISLATURE:-}" ]; then
+  bash tools/regional_agenda_step.sh pt "$SECONDS"
+fi
 # Petitions and consultations (tools/country_petitions.py, src/petitions.py):
 # this country's open petitions, initiatives and consultations read into the
 # store before the edition, which shows the new ones on our ground, the
