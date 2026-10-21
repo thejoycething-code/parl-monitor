@@ -1,6 +1,6 @@
 # Manon Perreault
 
-Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Independent; latest seen in the member list
 - **Constituency or region:** Montcalm (Quebec)
@@ -16,22 +16,23 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (11): “Yea” 7, “Nay” 4.
 By area (every vote): abortion: “Nay” 1; sex-based rights: “Yea” 5; free speech and civil liberties: “Nay” 2; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 0, against us 8.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 6 Oct 2014 | Nay | Independent (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** | prostitution and trafficking, tier 2 |
+| 6 Oct 2014 | Nay | Independent (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) | prostitution and trafficking, tier 2 |
 | 24 Apr 2013 | Yea | NDP (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/members/en/votes/41/1/668) | religious freedom, tier 1 |
-| 20 Mar 2013 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/41/1/645) · **watched** | sex-based rights, tier 2 |
-| 20 Mar 2013 | Yea | NDP (at the vote) | [Concurrence at report stage of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/41/1/644) · **watched** | sex-based rights, tier 2 |
-| 20 Mar 2013 | Yea | NDP (at the vote) | [Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression) (report stage amend…](https://www.ourcommons.ca/members/en/votes/41/1/643) · **watched** | sex-based rights, tier 2 |
-| 20 Mar 2013 | Yea | NDP (at the vote) | [Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression) (report stage amend…](https://www.ourcommons.ca/members/en/votes/41/1/642) · **watched** | sex-based rights, tier 2 |
-| 26 Sep 2012 | Nay | NDP (at the vote) | [Private Members' Business M-312 (Special committee on subsection 223(1) of the Criminal Code)](https://www.ourcommons.ca/members/en/votes/41/1/466) | abortion, tier 2 |
-| 6 Jun 2012 | Yea | NDP (at the vote) | [2nd reading of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression); on:…](https://www.ourcommons.ca/members/en/votes/41/1/271) · **watched** | sex-based rights, tier 2 |
-| 6 Jun 2012 | Nay | NDP (at the vote) | [3rd reading and adoption of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadia…](https://www.ourcommons.ca/members/en/votes/41/1/269) · **watched** | free speech and civil liberties, tier 2 |
+| 20 Mar 2013 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/41/1/645) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 1 |
+| 20 Mar 2013 | Yea | NDP (at the vote) | [Concurrence at report stage of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/41/1/644) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 1 |
+| 20 Mar 2013 | Yea | NDP (at the vote) | [Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression) (report stage amend…](https://www.ourcommons.ca/members/en/votes/41/1/643) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 1 |
+| 20 Mar 2013 | Yea | NDP (at the vote) | [Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression) (report stage amend…](https://www.ourcommons.ca/members/en/votes/41/1/642) · **watched** | sex-based rights, tier 1 |
+| 26 Sep 2012 | Nay | NDP (at the vote) | [Private Members' Business M-312 (Special committee on subsection 223(1) of the Criminal Code)](https://www.ourcommons.ca/members/en/votes/41/1/466) · **against us** (confirmed reading) | abortion, tier 2 |
+| 6 Jun 2012 | Yea | NDP (at the vote) | [2nd reading of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression); on:…](https://www.ourcommons.ca/members/en/votes/41/1/271) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 1 |
+| 6 Jun 2012 | Nay | NDP (at the vote) | [3rd reading and adoption of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadia…](https://www.ourcommons.ca/members/en/votes/41/1/269) · **watched** · **against us** (confirmed reading) | free speech and civil liberties, tier 2 |
 | 4 Apr 2012 | Yea | NDP (at the vote) | [Concurrence at report stage of Bill C-310, An Act to amend the Criminal Code (trafficking in persons); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/41/1/181) · **watched** | prostitution and trafficking, tier 2 |
-| 15 Feb 2012 | Nay | NDP (at the vote) | [2nd reading of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/41/1/133) · **watched** | free speech and civil liberties, tier 2 |
+| 15 Feb 2012 | Nay | NDP (at the vote) | [2nd reading of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/41/1/133) · **watched** · **against us** (confirmed reading) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

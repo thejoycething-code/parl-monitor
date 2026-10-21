@@ -1,6 +1,6 @@
 # Jim Prentice
 
-Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Conservative; latest seen in the member list
 - **Constituency or region:** Calgary Centre-North (Alberta)
@@ -16,12 +16,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (1): “Nay” 1.
 By area (every vote): assisted dying: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Apr 2010 | Nay | Conservative (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) | assisted dying, tier 2 |
+| 21 Apr 2010 | Nay | Conservative (at the vote) | [2nd reading of Bill C-384, An Act to amend the Criminal Code (right to die with dignity); on: An Act to amend the Criminal Code (right to d…](https://www.ourcommons.ca/members/en/votes/40/3/34) · **with us** (confirmed reading) | assisted dying, tier 2 |
 
 ## Notes
 

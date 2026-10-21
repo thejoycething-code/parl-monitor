@@ -1,6 +1,6 @@
 # Gordie Hogg
 
-Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Liberal; latest seen in the member list
 - **Constituency or region:** South Surrey - White Rock (British Columbia)

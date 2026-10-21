@@ -1,6 +1,6 @@
 # Shugart, Ian
 
-Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Non-affiliated; latest seen in the member list
 - **Constituency or region:** Ontario
@@ -15,6 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (12): “Did not vote” 8, “Nay” 2, “Yea” 2.
 By area (every vote): free speech and civil liberties: “Did not vote” 8, “Nay” 2, “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1.
 
 Every vote:
 
@@ -22,7 +23,7 @@ Every vote:
 |---|---|---|---|---|
 | 27 Apr 2023 | Yea | Non-affiliated (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11; on: An Act to amend the Broadcasting Act an…](https://sencanada.ca/en/in-the-chamber/votes/details/605960/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 26 Apr 2023 | Did not vote | Non-affiliated (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett); on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/605586/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
-| 26 Apr 2023 | Nay | Non-affiliated (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/605567/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 26 Apr 2023 | Nay | Non-affiliated (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/605567/44-1) · **watched** · bill's areas · **against us** (confirmed reading) | free speech and civil liberties, tier 1 |
 | 25 Apr 2023 | Did not vote | Non-affiliated (at the vote) | [Government Motion no. 96 - Time Allocation Without Agreement on Motion to Concur in Message from House of Commons on Senate Amendments to B…](https://sencanada.ca/en/in-the-chamber/votes/details/605386/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 20 Apr 2023 | Nay | Non-affiliated (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/604953/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 2 Feb 2023 | Did not vote | Non-affiliated (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading; on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/598861/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |

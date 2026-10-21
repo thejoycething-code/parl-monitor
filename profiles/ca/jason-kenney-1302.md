@@ -1,6 +1,6 @@
 # Jason Kenney
 
-Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Conservative; latest seen in the member list
 - **Constituency or region:** Calgary Midnapore (Alberta)
@@ -16,31 +16,32 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (42): “Yea” 22, “Nay” 20.
 By area (every vote): abortion: “Yea” 2; assisted dying: “Nay” 12, “Yea” 9; sex-based rights: “Nay” 7; free speech and civil liberties: “Yea” 4; religious freedom: “Yea” 3; prostitution and trafficking: “Yea” 4, “Nay” 1; organ donation: “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 42, against it 0.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 22, against us 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Jun 2016 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/103) | assisted dying, tier 1 |
-| 16 Jun 2016 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/102) | assisted dying, tier 2 |
+| 16 Jun 2016 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/102) | assisted dying, tier 1 |
 | 15 Jun 2016 | Yea | Conservative (at the vote) | [2nd reading of Bill C-223, An Act to establish the Canadian Organ Donor Registry and to coordinate and promote organ donation throughout Ca…](https://www.ourcommons.ca/members/en/votes/42/1/101) | organ donation, tier 1 |
-| 31 May 2016 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance i…](https://www.ourcommons.ca/members/en/votes/42/1/76) | assisted dying, tier 2 |
-| 31 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (recommittal to a c…](https://www.ourcommons.ca/members/en/votes/42/1/75) | assisted dying, tier 2 |
-| 30 May 2016 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistanc…](https://www.ourcommons.ca/members/en/votes/42/1/74) | assisted dying, tier 2 |
-| 30 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/73) | assisted dying, tier 2 |
-| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/72) | assisted dying, tier 1 |
-| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/71) | assisted dying, tier 2 |
+| 31 May 2016 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance i…](https://www.ourcommons.ca/members/en/votes/42/1/76) | assisted dying, tier 1 |
+| 31 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (recommittal to a c…](https://www.ourcommons.ca/members/en/votes/42/1/75) | assisted dying, tier 1 |
+| 30 May 2016 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistanc…](https://www.ourcommons.ca/members/en/votes/42/1/74) | assisted dying, tier 1 |
+| 30 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/73) | assisted dying, tier 1 |
+| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/72) · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/71) | assisted dying, tier 1 |
 | 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/70) | assisted dying, tier 1 |
-| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/69) | assisted dying, tier 2 |
-| 30 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/68) | assisted dying, tier 2 |
-| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/67) | assisted dying, tier 1 |
-| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/66) | assisted dying, tier 2 |
-| 30 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/65) | assisted dying, tier 2 |
-| 17 May 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Freedom of Conscience)](https://www.ourcommons.ca/members/en/votes/42/1/61) | assisted dying, religious freedom, tier 1 |
-| 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying); on:…](https://www.ourcommons.ca/members/en/votes/42/1/49) | assisted dying, tier 2 |
-| 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (pre…](https://www.ourcommons.ca/members/en/votes/42/1/48) | assisted dying, tier 2 |
-| 4 May 2016 | Nay | Conservative (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/47) | assisted dying, tier 2 |
-| 21 Mar 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Office of Religious Freedom)](https://www.ourcommons.ca/members/en/votes/42/1/22) | religious freedom, tier 2 |
+| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/69) · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 30 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/68) | assisted dying, tier 1 |
+| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/67) · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 30 May 2016 | Yea | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/66) · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 30 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/65) | assisted dying, tier 1 |
+| 17 May 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Freedom of Conscience)](https://www.ourcommons.ca/members/en/votes/42/1/61) · **with us** (confirmed reading) | assisted dying, religious freedom, tier 1 |
+| 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying); on:…](https://www.ourcommons.ca/members/en/votes/42/1/49) · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (pre…](https://www.ourcommons.ca/members/en/votes/42/1/48) | assisted dying, tier 1 |
+| 4 May 2016 | Nay | Conservative (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/47) | assisted dying, tier 1 |
+| 21 Mar 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Office of Religious Freedom)](https://www.ourcommons.ca/members/en/votes/42/1/22) · **with us** (confirmed reading) | religious freedom, tier 2 |
 
 22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

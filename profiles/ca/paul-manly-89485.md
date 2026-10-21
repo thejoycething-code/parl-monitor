@@ -1,6 +1,6 @@
 # Paul Manly
 
-Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Green Party; latest seen in the member list
 - **Constituency or region:** Nanaimo - Ladysmith (British Columbia)
@@ -16,22 +16,23 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (12): “Yea” 8, “Nay” 4.
 By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 4, “Nay” 3; conversion practices: “Yea” 2; religious freedom: “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Jun 2021 | Yea | Green Party (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) | conversion practices, tier 1 |
-| 2 Jun 2021 | Nay | Green Party (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) | abortion, tier 1 |
-| 11 Mar 2021 | Nay | Green Party (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** | assisted dying, tier 1 |
-| 11 Mar 2021 | Yea | Green Party (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (amendment); on: An Act to…](https://www.ourcommons.ca/members/en/votes/43/2/71) · **watched** | assisted dying, tier 2 |
+| 22 Jun 2021 | Yea | Green Party (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **against us** (confirmed reading) | conversion practices, tier 1 |
+| 2 Jun 2021 | Nay | Green Party (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) · **against us** (confirmed reading) | abortion, tier 1 |
+| 11 Mar 2021 | Nay | Green Party (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 11 Mar 2021 | Yea | Green Party (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (amendment); on: An Act to…](https://www.ourcommons.ca/members/en/votes/43/2/71) · **watched** · **with us** (confirmed reading) | assisted dying, tier 1 |
 | 11 Mar 2021 | Nay | Green Party (at the vote) | [Motion for closure; on: An Act to amend the Criminal Code (medical assistance in dying)](https://www.ourcommons.ca/members/en/votes/43/2/70) · **watched** · bill's areas | assisted dying, tier 1 |
 | 22 Feb 2021 | Yea | Green Party (at the vote) | [Opposition Motion (Religious minorities in China)](https://www.ourcommons.ca/members/en/votes/43/2/56) | religious freedom, tier 2 |
 | 22 Feb 2021 | Yea | Green Party (at the vote) | [Opposition Motion (Religious minorities in China) (amendment)](https://www.ourcommons.ca/members/en/votes/43/2/55) | religious freedom, tier 2 |
-| 10 Dec 2020 | Yea | Green Party (at the vote) | [3rd reading and adoption of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/43/2/39) · **watched** | assisted dying, tier 2 |
-| 3 Dec 2020 | Yea | Green Party (at the vote) | [Concurrence at report stage of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/43/2/27) · **watched** | assisted dying, tier 2 |
-| 3 Dec 2020 | Nay | Green Party (at the vote) | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (report stage amendment); on: An Act to amend the Criminal Code (…](https://www.ourcommons.ca/members/en/votes/43/2/26) · **watched** | assisted dying, tier 2 |
-| 29 Oct 2020 | Yea | Green Party (at the vote) | [2nd reading of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical as…](https://www.ourcommons.ca/members/en/votes/43/2/15) · **watched** | assisted dying, tier 2 |
+| 10 Dec 2020 | Yea | Green Party (at the vote) | [3rd reading and adoption of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/43/2/39) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 3 Dec 2020 | Yea | Green Party (at the vote) | [Concurrence at report stage of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/43/2/27) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 3 Dec 2020 | Nay | Green Party (at the vote) | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (report stage amendment); on: An Act to amend the Criminal Code (…](https://www.ourcommons.ca/members/en/votes/43/2/26) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 29 Oct 2020 | Yea | Green Party (at the vote) | [2nd reading of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical as…](https://www.ourcommons.ca/members/en/votes/43/2/15) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
 | 28 Oct 2020 | Yea | Green Party (at the vote) | [2nd reading of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conversion therapy)](https://www.ourcommons.ca/members/en/votes/43/2/14) | conversion practices, tier 1 |
 
 ## Notes

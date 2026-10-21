@@ -1,0 +1,35 @@
+{
+ "ca-an-act-to-amend-the-criminal-code-declaration-of-45-1-s-240": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "100ea68248c14dbbd2561135afdbba0767be379dabb696eeb479cfe41c403650",
+  "generated": "2026-10-21",
+  "key": "45-1/S-240",
+  "ready": false,
+  "sha": "07cb228f7ff67a9eff0426005fa111b7d99a0812acaa773248e9c0fbe3cfa985",
+  "title": "An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material offences)"
+ },
+ "ca-an-act-to-amend-the-criminal-code-medical-assist-45-1-c-218": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "323b7f70665c1467b25c4c2b7c5c0a9c2341009933f6fcf84cb0bf5f93836c44",
+  "generated": "2026-10-21",
+  "key": "45-1/C-218",
+  "ready": false,
+  "sha": "b4c5a56c05c1c1333690a8f9e578c0a14409f51b2ef56b712b31e5246b0fe4d7",
+  "title": "An Act to amend the Criminal Code (medical assistance in dying)"
+ },
+ "ca-an-act-to-amend-the-criminal-code-medical-assist-45-1-s-231": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "4dff17b32ab6535e889528dd2f4d847b30d50a2deb4ac338fbee9fc2a8ec652d",
+  "generated": "2026-10-21",
+  "key": "45-1/S-231",
+  "ready": false,
+  "sha": "daa4caa28e5e1d7e49f94f8a7433e4a190f3aa3692e5141009fe8db2cd5e8eda",
+  "title": "An Act to amend the Criminal Code (medical assistance in dying)"
+ }
+}

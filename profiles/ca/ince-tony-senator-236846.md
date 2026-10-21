@@ -1,6 +1,6 @@
 # Ince, Tony
 
-Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** CSG; latest seen in the member list
 - **Constituency or region:** Nova Scotia

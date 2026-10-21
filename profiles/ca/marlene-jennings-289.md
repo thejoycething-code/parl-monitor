@@ -1,6 +1,6 @@
 # Marlene Jennings
 
-Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Liberal; latest seen in the member list
 - **Constituency or region:** Notre-Dame-de-Grâce - Lachine (Quebec)
@@ -16,13 +16,14 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (3): “Yea” 2, “Nay” 1.
 By area (every vote): sex-based rights: “Yea” 2; free speech and civil liberties: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Feb 2011 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/40/3/165) · **watched** | sex-based rights, tier 2 |
-| 8 Dec 2010 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/40/3/141) · **watched** | sex-based rights, tier 2 |
+| 9 Feb 2011 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/40/3/165) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 1 |
+| 8 Dec 2010 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/40/3/141) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 1 |
 | 16 Nov 2010 | Nay | Liberal (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
 
 ## Notes

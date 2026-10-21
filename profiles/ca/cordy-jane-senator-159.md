@@ -1,6 +1,6 @@
 # Cordy, Jane
 
-Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** PSG; latest seen in the member list
 - **Constituency or region:** Nova Scotia
@@ -15,6 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (40): “Nay” 19, “Yea” 14, “Did not vote” 6, “Abstention” 1.
 By area (every vote): assisted dying: “Nay” 15, “Yea” 8; sex-based rights: “Yea” 2, “Abstention” 1, “Nay” 1; free speech and civil liberties: “Did not vote” 6, “Yea” 4, “Nay” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 29, against it 4.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 4, against us 18.
 
 The latest 20:
 
@@ -22,7 +23,7 @@ The latest 20:
 |---|---|---|---|---|
 | 27 Apr 2023 | Yea | PSG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11; on: An Act to amend the Broadcasting Act an…](https://sencanada.ca/en/in-the-chamber/votes/details/605960/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 26 Apr 2023 | Nay | PSG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett); on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/605586/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
-| 26 Apr 2023 | Nay | PSG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/605567/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 26 Apr 2023 | Nay | PSG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/605567/44-1) · **watched** · bill's areas · **against us** (confirmed reading) | free speech and civil liberties, tier 1 |
 | 25 Apr 2023 | Yea | PSG (at the vote) | [Government Motion no. 96 - Time Allocation Without Agreement on Motion to Concur in Message from House of Commons on Senate Amendments to B…](https://sencanada.ca/en/in-the-chamber/votes/details/605386/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 20 Apr 2023 | Nay | PSG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/604953/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 2 Feb 2023 | Did not vote | PSG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading; on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/598861/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
@@ -33,13 +34,13 @@ The latest 20:
 | 14 Dec 2022 | Yea | PSG (at the vote) | [Online Streaming Act - C-11 - TRCM No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to am…](https://sencanada.ca/en/in-the-chamber/votes/details/597012/44-1) · **watched** | free speech and civil liberties, tier 2 |
 | 25 Oct 2022 | Yea | PSG (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Did not vote | PSG (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** | free speech and civil liberties, tier 2 |
-| 17 Mar 2021 | Yea | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Government Motion 37 - Motion for Non-Insistence Upon Senate Amendm…](https://sencanada.ca/en/in-the-chamber/votes/details/555864/43-2) · **watched** | assisted dying, tier 2 |
-| 17 Feb 2021 | Yea | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** | assisted dying, tier 2 |
-| 11 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
-| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Martin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554468/43-2) · **watched** | assisted dying, tier 2 |
-| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Batters); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554450/43-2) · **watched** | assisted dying, tier 2 |
-| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** | assisted dying, tier 2 |
-| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** | assisted dying, tier 1 |
+| 17 Mar 2021 | Yea | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Government Motion 37 - Motion for Non-Insistence Upon Senate Amendm…](https://sencanada.ca/en/in-the-chamber/votes/details/555864/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 17 Feb 2021 | Yea | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 11 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Martin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554468/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Batters); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554450/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 10 Feb 2021 | Nay | PSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

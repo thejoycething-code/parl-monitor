@@ -1,6 +1,6 @@
 # Brazeau, Patrick
 
-Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Non-affiliated; latest seen in the member list
 - **Constituency or region:** Quebec
@@ -15,6 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (44): “Did not vote” 26, “Yea” 10, “Abstention” 4, “Nay” 4.
 By area (every vote): assisted dying: “Did not vote” 14, “Yea” 6, “Nay” 3; sex-based rights: “Yea” 4, “Abstention” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Did not vote” 12, “Abstention” 3, “Nay” 1; religious freedom: “Abstention” 2, “Did not vote” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 9, against it 3.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 1, against us 8.
 
 The latest 20:
 
@@ -37,9 +38,9 @@ The latest 20:
 | 14 Dec 2022 | Did not vote | Non-affiliated (at the vote) | [Online Streaming Act - C-11 - TRCM No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to am…](https://sencanada.ca/en/in-the-chamber/votes/details/597012/44-1) · **watched** | free speech and civil liberties, tier 2 |
 | 25 Oct 2022 | Did not vote | Non-affiliated (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Did not vote | Non-affiliated (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** | free speech and civil liberties, tier 2 |
-| 17 Mar 2021 | Yea | Non-affiliated (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Government Motion 37 - Motion for Non-Insistence Upon Senate Amendm…](https://sencanada.ca/en/in-the-chamber/votes/details/555864/43-2) · **watched** | assisted dying, tier 2 |
-| 17 Feb 2021 | Yea | Non-affiliated (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** | assisted dying, tier 2 |
-| 11 Feb 2021 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
+| 17 Mar 2021 | Yea | Non-affiliated (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Government Motion 37 - Motion for Non-Insistence Upon Senate Amendm…](https://sencanada.ca/en/in-the-chamber/votes/details/555864/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 17 Feb 2021 | Yea | Non-affiliated (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 11 Feb 2021 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

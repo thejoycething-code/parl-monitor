@@ -1,6 +1,6 @@
 # Tatiana Auguste
 
-Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Liberal; latest seen in the member list
 - **Constituency or region:** Terrebonne (Quebec)
@@ -16,14 +16,15 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 Recorded positions (9): “Yea” 5, “Nay” 4.
 By area (every vote): assisted dying: “Nay” 1; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 3, “Nay” 2; free speech and civil liberties: “Yea” 2, “Nay” 1; religious freedom: “Yea” 2, “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Oct 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/members/en/votes/45/1/177) · **watched** | assisted dying, tier 1 |
+| 7 Oct 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/members/en/votes/45/1/177) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
 | 17 Jun 2026 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/members/en/votes/45/1/168) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
-| 17 Jun 2026 | Nay | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/members/en/votes/45/1/167) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
+| 17 Jun 2026 | Nay | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/members/en/votes/45/1/167) · **watched** · **against us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
 | 15 Jun 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places); o…](https://www.ourcommons.ca/members/en/votes/45/1/161) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 | 11 Jun 2026 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gen…](https://www.ourcommons.ca/members/en/votes/45/1/153) | sex-based rights, parental rights and education, tier 2 |
 | 8 Jun 2026 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection,…](https://www.ourcommons.ca/members/en/votes/45/1/137) | sex-based rights, parental rights and education, tier 2 |

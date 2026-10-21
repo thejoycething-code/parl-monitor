@@ -1,6 +1,6 @@
 # Griffin, Diane F.
 
-Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** ISG; latest seen in the member list
 - **Constituency or region:** Prince Edward Island
@@ -15,23 +15,24 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (13): “Yea” 8, “Nay” 3, “Abstention” 1, “Did not vote” 1.
 By area (every vote): assisted dying: “Yea” 6, “Nay” 2, “Abstention” 1; sex-based rights: “Yea” 2, “Did not vote” 1, “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 10, against it 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 1, against us 8.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Mar 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Government Motion 37 - Motion for Non-Insistence Upon Senate Amendm…](https://sencanada.ca/en/in-the-chamber/votes/details/555864/43-2) · **watched** | assisted dying, tier 2 |
-| 17 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** | assisted dying, tier 2 |
+| 17 Mar 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Government Motion 37 - Motion for Non-Insistence Upon Senate Amendm…](https://sencanada.ca/en/in-the-chamber/votes/details/555864/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 17 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
 | 11 Feb 2021 | Abstention | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
-| 10 Feb 2021 | Nay | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Martin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554468/43-2) · **watched** | assisted dying, tier 2 |
-| 10 Feb 2021 | Nay | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Batters); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554450/43-2) · **watched** | assisted dying, tier 2 |
-| 10 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** | assisted dying, tier 2 |
-| 10 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against their party's majority** (derived from the roll call) | assisted dying, tier 1 |
+| 10 Feb 2021 | Nay | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Martin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554468/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 10 Feb 2021 | Nay | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Batters); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554450/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 10 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 10 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) | assisted dying, tier 1 |
 | 9 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Boisvenu); on: An Act t…](https://sencanada.ca/en/in-the-chamber/votes/details/554295/43-2) · **watched** | assisted dying, tier 1 |
-| 9 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading - Amendment (Sen. Kutcher); on: An Act to amend the C…](https://sencanada.ca/en/in-the-chamber/votes/details/554255/43-2) · **watched** | assisted dying, tier 2 |
-| 15 Jun 2017 | Yea | ISG (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading; on: An Act to amend the Canadian Human Rights A…](https://sencanada.ca/en/in-the-chamber/votes/details/458503/42-1) · **watched** | sex-based rights, tier 2 |
+| 9 Feb 2021 | Yea | CSG (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading - Amendment (Sen. Kutcher); on: An Act to amend the C…](https://sencanada.ca/en/in-the-chamber/votes/details/554255/43-2) · **watched** · **against us** (confirmed reading) | assisted dying, tier 1 |
+| 15 Jun 2017 | Yea | ISG (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading; on: An Act to amend the Canadian Human Rights A…](https://sencanada.ca/en/in-the-chamber/votes/details/458503/42-1) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 2 |
 | 13 Jun 2017 | Did not vote | ISG (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Adjournment of Debate; on: An Act to amend the…](https://sencanada.ca/en/in-the-chamber/votes/details/457917/42-1) · **watched** | sex-based rights, tier 2 |
-| 13 Jun 2017 | Nay | ISG (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate…](https://sencanada.ca/en/in-the-chamber/votes/details/457865/42-1) · **watched** | sex-based rights, tier 2 |
+| 13 Jun 2017 | Nay | ISG (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate…](https://sencanada.ca/en/in-the-chamber/votes/details/457865/42-1) · **watched** · **against us** (confirmed reading) | sex-based rights, tier 2 |
 | 8 Jun 2017 | Yea | ISG (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate…](https://sencanada.ca/en/in-the-chamber/votes/details/457511/42-1) · **watched** | sex-based rights, tier 2 |
 
 ## Notes

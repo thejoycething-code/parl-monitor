@@ -1,6 +1,6 @@
 # Arnot, David M.
 
-Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** ISG; latest seen in the member list
 - **Constituency or region:** Saskatchewan
@@ -15,6 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (17): “Yea” 7, “Did not vote” 5, “Nay” 5.
 By area (every vote): sex-based rights: “Yea” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 6, “Did not vote” 5, “Nay” 5; religious freedom: “Did not vote” 2, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3.
 
 Every vote:
 
@@ -26,12 +27,12 @@ Every vote:
 | 3 Jun 2026 | Yea | ISG (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
 | 27 Apr 2023 | Yea | ISG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11; on: An Act to amend the Broadcasting Act an…](https://sencanada.ca/en/in-the-chamber/votes/details/605960/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 26 Apr 2023 | Nay | ISG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett); on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/605586/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
-| 26 Apr 2023 | Nay | ISG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/605567/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 26 Apr 2023 | Nay | ISG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/605567/44-1) · **watched** · bill's areas · **against us** (confirmed reading) | free speech and civil liberties, tier 1 |
 | 25 Apr 2023 | Yea | ISG (at the vote) | [Government Motion no. 96 - Time Allocation Without Agreement on Motion to Concur in Message from House of Commons on Senate Amendments to B…](https://sencanada.ca/en/in-the-chamber/votes/details/605386/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 20 Apr 2023 | Did not vote | ISG (at the vote) | [Government Motion to Concur in Message from House of Commons on Senate Amendments to Bill C-11 - Amendment (Sen. Plett) - Subamendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/604953/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 2 Feb 2023 | Yea | ISG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading; on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/598861/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
-| 2 Feb 2023 | Nay | ISG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading - Amendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/598860/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
-| 2 Feb 2023 | Nay | ISG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading - Amendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/598845/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
+| 2 Feb 2023 | Nay | ISG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading - Amendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/598860/44-1) · **watched** · bill's areas · **against us** (confirmed reading) | free speech and civil liberties, tier 1 |
+| 2 Feb 2023 | Nay | ISG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading - Amendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/598845/44-1) · **watched** · bill's areas · **against us** (confirmed reading) | free speech and civil liberties, tier 1 |
 | 1 Feb 2023 | Nay | ISG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading - Amendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/598556/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 31 Jan 2023 | Did not vote | ISG (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading - Amendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/598337/44-1) · **watched** · bill's areas | free speech and civil liberties, tier 1 |
 | 14 Dec 2022 | Did not vote | ISG (at the vote) | [Online Streaming Act - C-11 - TRCM No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to am…](https://sencanada.ca/en/in-the-chamber/votes/details/597012/44-1) · **watched** | free speech and civil liberties, tier 2 |

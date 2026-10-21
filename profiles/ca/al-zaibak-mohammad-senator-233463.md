@@ -1,6 +1,6 @@
 # Al Zaibak, Mohammad
 
-Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Canada members](index.md).
+Canada, Senate. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** CSG; latest seen in the member list
 - **Constituency or region:** Ontario
@@ -15,6 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (4): “Yea” 3, “Abstention” 1.
 By area (every vote): sex-based rights: “Yea” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 2, “Abstention” 1; religious freedom: “Yea” 2, “Abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 2, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 Every vote:
 
@@ -22,7 +23,7 @@ Every vote:
 |---|---|---|---|---|
 | 18 Jun 2026 | Yea | CSG (at the vote) | [Protecting Victims Act - C-16 - Third Reading; on: An Act to amend certain Acts in relation to criminal and correctional matters (child pro…](https://sencanada.ca/en/in-the-chamber/votes/details/702758/45-1) · bill's areas | sex-based rights, parental rights and education, tier 2 |
 | 4 Jun 2026 | Abstention | CSG (at the vote) | [Combatting Hate Act - C-9 - Third Reading; on: An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cu…](https://sencanada.ca/en/in-the-chamber/votes/details/700362/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
-| 4 Jun 2026 | Yea | CSG (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** | free speech and civil liberties, religious freedom, tier 2 |
+| 4 Jun 2026 | Yea | CSG (at the vote) | [Combatting Hate Act - C-9 - Third Reading - Amendment (Sen. Martin); on: An Act to amend the Criminal Code (hate propaganda, hate crime and…](https://sencanada.ca/en/in-the-chamber/votes/details/700344/45-1) · **watched** · **with us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
 | 3 Jun 2026 | Yea | CSG (at the vote) | [Combatting Hate Act - C-9 - RIDR No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to amen…](https://sencanada.ca/en/in-the-chamber/votes/details/699935/45-1) · **watched** · **against their party's majority** (derived from the roll call) | free speech and civil liberties, religious freedom, tier 2 |
 
 ## Notes
