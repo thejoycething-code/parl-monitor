@@ -1,6 +1,6 @@
 # Debate pack: Government Business: Media Regulation Bill 2026 - Committee Stage (Department of Culture, Communications and Sport)
 
-*Built on 2026-10-20 from the store; nothing was fetched.*
+*Built on 2026-10-21 from the store; nothing was fetched.*
 
 **Debate date:** 2026-10-21  
 **Ireland**

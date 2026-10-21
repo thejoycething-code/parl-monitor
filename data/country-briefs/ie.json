@@ -1,0 +1,46 @@
+{
+ "ie-artificial-intelligence-companion-services-prote-2026-93": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "89160f35272f713ef52f0727b962073c405ed0301ff612a4c548c69381f69877",
+  "generated": "2026-10-21",
+  "key": "2026/93",
+  "ready": false,
+  "sha": "0ea77064d61fafba51e4b75353542d598b57cad677167a9e43fa61133eda1067",
+  "title": "Artificial Intelligence Companion Services (Protection of Children) Bill 2026"
+ },
+ "ie-media-regulation-bill-2026-2026-19": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ec412a1ddac40b9482050305118ccb0e80a853583dcc7ec31357fcd4672cc0d4",
+  "generated": "2026-10-21",
+  "key": "2026/19",
+  "ready": false,
+  "sha": "eaae3c2eedbec1e387b7bfedd7e16def0c9267314332516848505582ea705fe8",
+  "title": "Media Regulation Bill 2026"
+ },
+ "ie-non-binary-and-intersex-recognition-bill-2026-2026-92": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ea17914a8e5aa48fe1341a59248ce49f9d8e89c2eee418bb471c56e74bc0dc68",
+  "generated": "2026-10-21",
+  "key": "2026/92",
+  "ready": false,
+  "sha": "0b5546a4f4a52234e7a47c9f71dc6b493d26dc143f673514f3a6199b4bf1a88b",
+  "title": "Non-Binary and Intersex Recognition Bill 2026"
+ },
+ "ie-strategic-lawsuits-against-public-participation-2026-76": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ab655528a11de20db25f1fc4aa7243f9bcb55347a7ef87b97dae64f5dfa42bca",
+  "generated": "2026-10-21",
+  "key": "2026/76",
+  "ready": false,
+  "sha": "03020a01e6343060f8fda8f4209aaf1b4aae1cf0b05a9413e78dfa6f9edc6d8c",
+  "title": "Strategic Lawsuits against Public Participation Bill 2026"
+ }
+}
