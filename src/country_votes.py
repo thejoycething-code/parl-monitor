@@ -758,6 +758,48 @@ def es_history(conn, key):
 HISTORY = {"es": es_history}
 
 
+# Slovakia (21 October 2026, parity package 17). sk_bills keeps no stage, and
+# since 20 October 2026 www.nrsr.sk refuses automated reading (a bot check,
+# never worked around). tools/sk_slovlex.py reads the bills' stage at the
+# Národná rada from Slov-Lex, the Ministry of Justice's legislative portal,
+# into sk_slovlex. Its rows lay their stage over the print's row (keyed
+# '9/<tlač>' when the Slov-Lex title names the print, else by Slov-Lex's own
+# number, 'LP/2026/326'), and every row on our ground joins the timelines as
+# the older editions' ground bills do (OLDER below). Each stage says it is
+# Slov-Lex's record; a promulgation is the bill's end, with its Collection of
+# Laws number. An MP's bill's row is the government's opinion on it (§ 70(2)),
+# so its stage says so and it never ends the bill (src/sk_store.py's note).
+def sk_slovlex(conn, bills, wl):
+    """Lay Slov-Lex's stages over Slovakia's bill rows, in place; returns
+    {key: areas} for the rows on our ground (or watched)."""
+    from src import sk_store
+    ground = {}
+    for r in reversed(sk_store.slovlex_rows(conn)):          # oldest first: the newest wins
+        key = r["bill_key"] or r["lp"]
+        old = bills.get(key) or (None, None, None, None, None, None)
+        stage, since = "{0}, per {1}".format(sk_store.slovlex_stage_text(r),
+                                            sk_store.SLOVLEX_SHORT), r["stage_since"]
+        end_date, end_label = old[4], old[5]
+        end = sk_store.slovlex_end(r)             # never for an MP's bill: its row is the opinion
+        if end == "law":
+            end_date, end_label = since, "Promulgated{0}, per {1}".format(
+                ": " + ", ".join(r["promulgated"]) if r["promulgated"] else "",
+                sk_store.SLOVLEX_SHORT)
+        elif end == "ended":
+            end_date, end_label = since, "Process ended{0}, per {1}".format(
+                " (" + ce.clean(r["nrsr_result"]) + ")" if r["nrsr_result"] else "",
+                sk_store.SLOVLEX_SHORT)
+        if end_date and end_date == since:
+            stage = old[2]                       # the end says it; no second event that day
+            since = old[3]
+        bills[key] = (old[0] or r["print_title"] or r["title"], old[1], stage, since,
+                      end_date, end_label)
+        areas = [a for a in r["areas"] if a not in ce.HIDDEN_AREAS]
+        if areas or (r["bill_key"] and r["bill_key"] in wl):
+            ground[key] = areas
+    return ground
+
+
 # --- the older editions (21 October 2026) ----------------------------------------------
 #
 # Germany, the US, Ireland, Australia and the EU have had vote pages of their
@@ -1017,6 +1059,8 @@ def timelines(conn, cc, today, config_dir=None):
     ground = ground_bills(conn, cc) if older else {}
     own_agenda = older_agenda(conn, cc) if older else {}
     extra = eu_texts(conn) if cc == "eu" else {}
+    if cc == "sk":
+        ground = sk_slovlex(conn, bills, wl)
     for key, evs in (eu_events(conn) if cc == "eu" else {}).items():
         extra.setdefault(key, []).extend(evs)
     conn.row_factory = sqlite3.Row
@@ -1043,6 +1087,9 @@ def timelines(conn, cc, today, config_dir=None):
                         if it["kind"] == "vote" and it.get("watch_key")})
         keys += [k for k in list(ground) + voted if k not in set(keys)]
         keys = list(dict.fromkeys(keys))
+    elif ground:
+        # Slovakia: the bills on our ground Slov-Lex follows (sk_slovlex above).
+        keys = list(dict.fromkeys(keys + list(ground)))
     out = []
     for key in keys:
         row = bills.get(key)
@@ -1057,6 +1104,8 @@ def timelines(conn, cc, today, config_dir=None):
                 events.append((ce.day(row[3]), "stage", ce.clean(stage), None))
             if row[4]:
                 events.append((ce.day(row[4]), "end", ce.clean(row[5]) or "Ended", None))
+            if cc == "sk" and not url and key.startswith("LP/"):
+                url = "https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/" + key
         for e in (HISTORY[cc](conn, key) if cc in HISTORY else []):
             events.append(e + (None,))
         events += extra.get(key, [])
@@ -1145,7 +1194,11 @@ def render_timelines(per_country, today, sample=False):
         "stages are the source's own words. Dates after today are upcoming slots on the "
         "published agenda, not predictions. For Germany, the US, Ireland, Australia and the "
         "EU, whose watchlists are short, the bills are also those on our ground in the "
-        "current parliament's own bill table and those a vote on our ground was on; a "
+        "current parliament's own bill table and those a vote on our ground was on. "
+        "Slovakia's stages are Slov-Lex's record (the Ministry of Justice's legislative "
+        "portal; for an MP's bill, the government's opinion on it), www.nrsr.sk having "
+        "closed to automated reading on 20 October 2026, and its bills on our ground that "
+        "Slov-Lex follows are listed too. A "
         "country with more than {3} lists its {3} most recently active here, and every one "
         "is on its tracker.</p>".format(
             n, plural(sum(1 for _c, _n, t in per_country if t), "country", "countries"),
