@@ -1,6 +1,6 @@
 # Flores Cervantes Hugo Eric
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `66/304`
@@ -18,6 +18,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 Recorded positions (15): “A favor” 8, “Ausente” 7.
 By area (every vote): sex-based rights: “A favor” 6, “Ausente” 4; parental rights and education: “A favor” 1; free speech and civil liberties: “A favor” 1; marriage and family: “A favor” 1, “Ausente” 1; prostitution and trafficking: “A favor” 2, “Ausente” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 Every vote:
 

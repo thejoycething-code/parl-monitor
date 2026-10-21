@@ -1,6 +1,6 @@
 # Morales Flores Luis
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** MORENA; latest seen in the member list
 - **Constituency or region:** Ciudad de México, Circ. 4
@@ -13,18 +13,20 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 24 February 2026, last 6 October 2026).
+- Recorded at votes in the store: MORENA (first 24 February 2026, last 7 October 2026).
 
 ## Votes on our ground (1)
 
 Recorded positions (1): “A favor” 1.
 By area (every vote): prostitution and trafficking: “A favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 3 Mar 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TURISMO, EN MATERIA DE TRATA DE PERSONAS (EN LO GENERAL Y EN LO…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=234) · their vote meant: to approve 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in…) in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 3 Mar 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TURISMO, EN MATERIA DE TRATA DE PERSONAS (EN LO GENERAL Y EN LO…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=234) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to approve 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in…) in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

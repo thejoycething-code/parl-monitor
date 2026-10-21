@@ -1,6 +1,6 @@
 # Zamora Ramírez Elisa Paola
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** PAN; latest seen in the member list
 - **Constituency or region:** Nuevo León, Dtto. 4
@@ -13,12 +13,13 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PAN (first 25 March 2026, last 6 October 2026).
+- Recorded at votes in the store: PAN (first 25 March 2026, last 7 October 2026).
 
 ## Votes on our ground (4)
 
 Recorded positions (4): “A favor” 3, “Ausente” 1.
 By area (every vote): sex-based rights: “A favor” 2; parental rights and education: “A favor” 1; free speech and civil liberties: “A favor” 1; marriage and family: “A favor” 1, “Ausente” 1; prostitution and trafficking: “A favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 

@@ -1,6 +1,6 @@
 # Gómez Urrutia Napoleón
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** not given by the source
 - **Source id:** `66/345`
@@ -18,6 +18,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 Recorded positions (4): “A favor” 3, “Ausente” 1.
 By area (every vote): sex-based rights: “A favor” 3, “Ausente” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 

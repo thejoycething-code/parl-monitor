@@ -1,13 +1,13 @@
 # Mexico: member profiles
 
-Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 525 with a record on our ground (a profile each); 15 vote(s) on our ground in the store.
+Store read 21 October 2026. 563 member(s) listed (sitting, or with a record), 525 with a record on our ground (a profile each); 15 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
 |---|---|---|---|---|---|---|---|
 | [Abramo Masso Yerico](abramo-masso-yerico-66-64.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 4 | in the source: legislature 66 | 15 |  |  |
 | [Abreu Artiñano Rocío Adriana](abreu-artinano-rocio-adriana-66-391.md) | MORENA | Cámara de Diputados | Campeche, Circ. 3 | in the source: legislature 66 | 15 |  |  |
 | [Acosta Islas Anabel](acosta-islas-anabel-66-253.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 6 | in the source: legislature 66 | 15 |  |  |
-| Acosta Ruiz José Carlos |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |
+| Acosta Ruiz José Carlos | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 21 | in the source: legislature 66 |  |  |  |
 | [Acosta Trujillo Juana](acosta-trujillo-juana-66-88.md) | MORENA | Cámara de Diputados | Guanajuato, Dtto. 14 | in the source: legislature 66 | 15 |  |  |
 | [Aguas Atlahua Benito](aguas-atlahua-benito-66-289.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 1 |  |  |
 | [Aguilar Gil Lilia](aguilar-gil-lilia-66-32.md) | PT | Cámara de Diputados | Chihuahua, Dtto. 3 | in the source: legislature 66 | 15 |  |  |
@@ -106,7 +106,7 @@ Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 52
 | [Castillo López Eduardo](castillo-lopez-eduardo-66-221.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 14 | in the source: legislature 66 | 15 |  |  |
 | [Castillo Lozano Katia Alejandra](castillo-lozano-katia-alejandra-66-124.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 20 | in the source: legislature 66 | 15 |  |  |
 | [Castillo Medina Nubia Iris](castillo-medina-nubia-iris-66-361.md) | PAN | Cámara de Diputados | San Luis Potosí, Circ. 2 | in the source: legislature 66 | 15 |  |  |
-| [Castillo Morales Francisco Adrián](castillo-morales-francisco-adrian-66-237.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 | in the source: legislature 66 | 15 |  |  |
+| [Castillo Morales Francisco Adrián (LICENCIA)](castillo-morales-francisco-adrian-licencia-66-237.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 | in the source: legislature 66 | 15 |  |  |
 | [Castillo Pérez Carlos Alonso](castillo-perez-carlos-alonso-66-434.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 15 |  |  |
 | [Castillo Quintana Elda Esther del Carmen](castillo-quintana-elda-esther-del-carmen-66-15.md) | MORENA | Cámara de Diputados | Campeche, Dtto. 1 | in the source: legislature 66 | 15 |  |  |
 | [Castro Bello Christian Mishel](castro-bello-christian-mishel-66-406.md) | PRI | Cámara de Diputados | Campeche, Circ. 3 | in the source: legislature 66 | 15 |  |  |
@@ -327,7 +327,7 @@ Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 52
 | [Martínez Terrazas Víctor Adrián](martinez-terrazas-victor-adrian-66-444.md) | PAN | Cámara de Diputados | Morelos, Circ. 4 | in the source: legislature 66 | 15 |  |  |
 | [Martínez Ventura Luis Enrique](martinez-ventura-luis-enrique-66-156.md) | PT | Cámara de Diputados | México, Dtto. 32 | in the source: legislature 66 | 15 |  |  |
 | Martínez y Hernández Ifigenia Martha |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |
-| [Mayer Bretón Sergio (LICENCIA)](mayer-breton-sergio-licencia-66-432.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 12 |  |  |
+| [Mayer Bretón Sergio](mayer-breton-sergio-66-432.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 12 |  |  |
 | Medellín Amaya José Miguel |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |
 | [Mejía Berdeja Ricardo Sóstenes](mejia-berdeja-ricardo-sostenes-66-375.md) | PT | Cámara de Diputados | Coahuila, Circ. 2 | in the source: legislature 66 | 15 |  |  |
 | Mejía Haro Antonio | MORENA | Cámara de Diputados | Zacatecas, Dtto. 3 | in the source: legislature 66 |  |  |  |
@@ -362,7 +362,7 @@ Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 52
 | [Moreira Valdez Rubén Ignacio](moreira-valdez-ruben-ignacio-66-364.md) | PRI | Cámara de Diputados | Coahuila, Circ. 2 | in the source: legislature 66 | 15 |  |  |
 | [Morelos Rodríguez Carlos](morelos-rodriguez-carlos-66-17.md) | PT | Cámara de Diputados | Chiapas, Dtto. 1 | in the source: legislature 66 | 10 |  |  |
 | [Moreno de Haro Juan](moreno-de-haro-juan-66-828.md) | PRI | Cámara de Diputados | Durango, Circ. 1 | in the source: legislature 66 | 15 |  |  |
-| [Moreno Guerra Evangelina](moreno-guerra-evangelina-66-8.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 12 |  |  |
+| [Moreno Guerra Evangelina](moreno-guerra-evangelina-66-8.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 5 | in the source: legislature 66 | 12 |  |  |
 | [Moreno Hernández Brígido Ramiro](moreno-hernandez-brigido-ramiro-66-61.md) | PT | Cámara de Diputados | Coahuila, Dtto. 1 | in the source: legislature 66 | 15 |  |  |
 | [Moreno Méndez Dora Alicia](moreno-mendez-dora-alicia-66-307.md) | MORENA | Cámara de Diputados | Sonora, Circ. 1 | in the source: legislature 66 | 15 |  |  |
 | [Moreno Ramírez Claudia Lisbeth](moreno-ramirez-claudia-lisbeth-66-6.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 3 | in the source: legislature 66 | 15 |  |  |
@@ -529,7 +529,7 @@ Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 52
 | [Vázquez Alatorre Antares Guadalupe](vazquez-alatorre-antares-guadalupe-66-342.md) | MORENA | Cámara de Diputados | Guanajuato, Circ. 2 | in the source: legislature 66 | 15 |  |  |
 | [Vazquez Arellano Manuel](vazquez-arellano-manuel-66-438.md) | MORENA | Cámara de Diputados | Guerrero, Circ. 4 | in the source: legislature 66 | 15 |  |  |
 | [Vázquez Calixto Javier](vazquez-calixto-javier-66-495.md) | PT | Cámara de Diputados | Hidalgo, Circ. 5 | in the source: legislature 66 | 15 |  |  |
-| [Vázquez Conchas Raymundo](vazquez-conchas-raymundo-66-270.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 15 |  |  |
+| [Vázquez Conchas Raymundo](vazquez-conchas-raymundo-66-270.md) | MORENA | Cámara de Diputados | Tlaxcala, Dtto. 2 | in the source: legislature 66 | 15 |  |  |
 | [Vázquez García Dionicia](vazquez-garcia-dionicia-66-126.md) | MORENA | Cámara de Diputados | México, Dtto. 2 | in the source: legislature 66 | 15 |  |  |
 | [Vázquez González Pedro](vazquez-gonzalez-pedro-66-416.md) | PT | Cámara de Diputados | Ciudad de México, Circ. 3 | in the source: legislature 66 | 15 |  |  |
 | [Vázquez Jiménez Alonso de Jesús](vazquez-jimenez-alonso-de-jesus-66-119.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 15 | in the source: legislature 66 | 15 |  |  |
@@ -557,7 +557,7 @@ Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 52
 | [Villegas Sánchez Merary](villegas-sanchez-merary-66-247.md) | MORENA | Cámara de Diputados | Sinaloa, Dtto. 7 | in the source: legislature 66 | 11 |  |  |
 | [Vitela Rodríguez Alma Marina](vitela-rodriguez-alma-marina-66-303.md) | MORENA | Cámara de Diputados | Durango, Circ. 1 | in the source: legislature 66 | 15 |  |  |
 | [Winkler Trujillo Cindy](winkler-trujillo-cindy-66-178.md) | PVEM | Cámara de Diputados | Morelos, Dtto. 3 | in the source: legislature 66 | 15 |  |  |
-| Xix Euan Elda María |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |
+| Xix Euan Elda María | MORENA | Cámara de Diputados | Quintana Roo, Dtto. 2 | in the source: legislature 66 |  |  |  |
 | [Yañez Cuellar Arturo](yanez-cuellar-arturo-66-324.md) | PRI | Cámara de Diputados | Durango, Circ. 1 | in the source: legislature 66 | 15 |  |  |
 | [Zagal Ramírez Xóchitl Nashielly](zagal-ramirez-xochitl-nashielly-66-131.md) | MORENA | Cámara de Diputados | México, Dtto. 7 | in the source: legislature 66 | 15 |  |  |
 | [Zamora Gastélum Mario](zamora-gastelum-mario-66-326.md) | PRI | Cámara de Diputados | Sinaloa, Circ. 1 | in the source: legislature 66 | 15 |  |  |
@@ -568,6 +568,14 @@ Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 52
 | [Zenteno Santaella Pedro Mario](zenteno-santaella-pedro-mario-66-161.md) | MORENA | Cámara de Diputados | México, Dtto. 37 | in the source: legislature 66 | 15 |  |  |
 | [Zúñiga Cerón Marisela](zuniga-ceron-marisela-66-60.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 22 | in the source: legislature 66 | 15 |  |  |
 
+## Votes against their party's majority on our ground
+
+DERIVED from each roll call, as the UK's whip lists are read: a party's line is the side most of its members who voted Yes or No took (parties of three or more, ties left out, members with no group line never counted). A free vote or an allowed split looks the same, so this is a record to read, never a verdict.
+
+| Member | Party | Against | Of votes with a line | Latest |
+|---|---|---|---|---|
+| [Guerra Castillo Marcela](guerra-castillo-marcela-66-365.md) | PRI | 1 | 14 | 2 Dec 2025: DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE L… |
+
 ## Notes
 
 - On our ground means what the Mexico edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
@@ -575,5 +583,6 @@ Store read 12 October 2026. 563 member(s) listed (sitting, or with a record), 52
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
 - No verdicts: which way a vote cut for our side is a signed judgement (5CA) that this country does not have yet.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-mx.yaml (which wins); it is what the vote did, never whose side it was on.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; mx-sitl read 12 October 2026: the legislatures the store has read from SITL only; no seat dates). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; mx-sitl read 21 October 2026: the legislatures the store has read from SITL only; no seat dates). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

@@ -1,6 +1,6 @@
 # Martínez García Verónica
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** PRI; latest seen in the member list
 - **Constituency or region:** Coahuila, Circ. 2
@@ -13,12 +13,13 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PRI (first 3 September 2024, last 6 October 2026).
+- Recorded at votes in the store: PRI (first 3 September 2024, last 7 October 2026).
 
 ## Votes on our ground (10)
 
 Recorded positions (10): “A favor” 8, “Abstención” 1, “Ausente” 1.
 By area (every vote): sex-based rights: “A favor” 6, “Abstención” 1, “Ausente” 1; prostitution and trafficking: “A favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 Every vote:
 

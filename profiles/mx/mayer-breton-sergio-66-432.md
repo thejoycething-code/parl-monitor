@@ -1,13 +1,14 @@
-# Mayer Bretón Sergio (LICENCIA)
+# Mayer Bretón Sergio
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
-- **Party:** not given by the source
+- **Party:** MORENA; latest seen in the member list
+- **Constituency or region:** Ciudad de México, Circ. 4
 - **Source id:** `66/432`
 
 ## Length of service
 
-- **Terms in the source:** legislature 66 (the source says which terms the member sat in, not when they took or left the seat)
+- **Terms in the source:** legislature 66, MORENA (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the legislatures the store has read from SITL only; no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## Party history
@@ -18,6 +19,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 Recorded positions (12): “A favor” 12.
 By area (every vote): sex-based rights: “A favor” 10; parental rights and education: “A favor” 1; free speech and civil liberties: “A favor” 1; marriage and family: “A favor” 2; prostitution and trafficking: “A favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 
 Every vote:
 

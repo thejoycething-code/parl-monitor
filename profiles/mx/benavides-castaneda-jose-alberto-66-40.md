@@ -1,6 +1,6 @@
 # Benavides Castañeda José Alberto
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** PT; latest seen in the member list
 - **Constituency or region:** Ciudad de México, Dtto. 2
@@ -13,12 +13,13 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 3 September 2024, last 6 October 2026).
+- Recorded at votes in the store: PT (first 3 September 2024, last 7 October 2026).
 
 ## Votes on our ground (15)
 
 Recorded positions (15): “A favor” 12, “Ausente” 3.
 By area (every vote): sex-based rights: “A favor” 9, “Ausente” 1; parental rights and education: “A favor” 1; free speech and civil liberties: “A favor” 1; marriage and family: “A favor” 1, “Ausente” 1; prostitution and trafficking: “A favor” 3, “Ausente” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 
 Every vote:
 

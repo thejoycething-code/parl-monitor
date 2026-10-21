@@ -1,6 +1,6 @@
 # Saiden Quiroz Jessica
 
-Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Mexico members](index.md).
+Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Mexico members](index.md).
 
 - **Party:** MORENA; latest seen in the member list
 - **Constituency or region:** Yucatán, Dtto. 6
@@ -13,12 +13,13 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 6 October 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 7 October 2026).
 
 ## Votes on our ground (15)
 
 Recorded positions (15): “Ausente” 8, “A favor” 7.
 By area (every vote): sex-based rights: “A favor” 5, “Ausente” 5; parental rights and education: “Ausente” 1; free speech and civil liberties: “Ausente” 1; marriage and family: “Ausente” 2; prostitution and trafficking: “A favor” 2, “Ausente” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 
 Every vote:
 
