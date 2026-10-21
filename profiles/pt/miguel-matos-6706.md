@@ -1,6 +1,6 @@
 # Miguel Matos
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Lisboa
@@ -15,15 +15,18 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: PS (25 October 2019 to 16 October 2026).
 
-## Votes on our ground (68)
+## Votes on our ground (71)
 
-DERIVED positions (68, from the group's vote, X5; not recorded per member): “A Favor” 31, “Abstenção” 21, “Contra” 16.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 4, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 6, “Contra” 5, “A Favor” 3; prostitution and trafficking: “A Favor” 7.
+DERIVED positions (71, from the group's vote, X5; not recorded per member): “A Favor” 33, “Abstenção” 22, “Contra” 16.
+By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 8, “A Favor” 5; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 6, “Abstenção” 4; free speech and civil liberties: “Contra” 4, “A Favor” 3, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “Abstenção” 6, “Contra” 5, “A Favor” 3; surrogacy and embryology: “A Favor” 2, “Abstenção” 1; prostitution and trafficking: “A Favor” 7.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Oct 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em ca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) · **watched** · bill's areas | surrogacy and embryology |
 | 30 Sep 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pel…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Reforço dos direitos dos docentes do Ensino Particular e Cooperativo (2.º alteração ao Decreto-Lei n.º 152/201…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377229) · bill's areas | parental rights and education |
@@ -41,15 +44,29 @@ The latest 20:
 | 19 Jun 2026 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
 | 19 Jun 2026 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Caminho para a Flexissegurança alterando o Código do Trabalho e o Regime jurídico de proteção social na parent…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356913) · bill's areas | marriage and family |
 | 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Reforça os direitos laborais em matéria de parentalidade, saúde, bem-estar e conciliação da vida profissional,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356911) · bill's areas | marriage and family |
-| 19 Jun 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Alarga a licença parental inicial, reforça os períodos exclusivos da mãe e do pai e protege as famílias monopa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356901) · bill's areas | marriage and family |
-| 12 Jun 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto final, apresentado pela Comissão de Educação e Ciência, relativo aos Projetos de Resolução n.os 26/XVII/1.ª (CD…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315666) · bill's areas | parental rights and education |
-| 12 Jun 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto final, apresentado pela Comissão de Educação e Ciência, relativo aos Projetos de Resolução n.os 26/XVII/1.ª (CD…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315358) · bill's areas | parental rights and education |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (5)
+
+- **Committees:** Comissão de Ambiente e Energia (Suplente, since 30 September 2026); Comissão de Orçamento, Finanças e Administração Pública (CGP, since 30 September 2026).
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Coreia do Sul (Membro, since 19 December 2025); Grupo Parlamentar de Amizade Portugal - Índia (Membro, since 19 December 2025).
+- **Other bodies:** Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado (Efetivo, since 30 September 2026).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Hospitalidades | Programa "Personnalités d'avenir"; Local: Paris; Ofertante: República Francesa; Duração: 5 dias ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=6706&lg=XVII), made public 29 March 2026) |  |  |  |
+| Hospitalidades | Relógio Movado; Local: Toronto; Ofertante: LIUNA 183; Duração: 1 ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=6706&lg=XVII), made public 7 May 2026) |  |  |  |
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 28 of 33 sitting(s) (5 excused or with a reason given), 2026-05-06 to 2026-10-15.
+- **Plenary**: present at 60 of 73 sitting(s) (13 excused or with a reason given), 2026-01-21 to 2026-10-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

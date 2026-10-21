@@ -1,6 +1,6 @@
 # Lia Ferreira
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PS; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Aveiro
@@ -52,6 +52,18 @@ The latest 20:
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 4 Dec 2025 | [Esclarece a criminalização da esterilização forçada, nomeadamente das pessoas com deficiência, e implementa medidas de garantia dos direito…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315823) | XVII/J/313 | author | abortion |
+
+## Committees and groups (2)
+
+- **Cross-party groups:** Grupo Parlamentar de Amizade Portugal - Alemanha (Membro, since 17 July 2025); Grupo Parlamentar de Amizade Portugal - Finlândia (Membro, since 1 July 2025).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary**: present at 32 of 33 sitting(s) (1 excused or with a reason given), 2026-01-21 to 2026-04-17.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

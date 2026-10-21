@@ -1,6 +1,6 @@
 # José Pedro Aguiar-Branco
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PSD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Viana do Castelo
@@ -15,15 +15,17 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 
 Group spells, as the source dates them: PSD (10 March 2005 to 24 October 2019); PSD (26 March 2024 to 16 October 2026).
 
-## Votes on our ground (71)
+## Votes on our ground (73)
 
-DERIVED positions (71, from the group's vote, X5; not recorded per member): “Contra” 33, “Abstenção” 20, “A Favor” 18.
-By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 10, “Contra” 2, “A Favor” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “Abstenção” 6, “Contra” 4; free speech and civil liberties: “Contra” 6, “A Favor” 4; religious freedom: “A Favor” 4, “Contra” 3, “Abstenção” 1; marriage and family: “Contra” 12, “A Favor” 3, “Abstenção” 1; prostitution and trafficking: “A Favor” 3, “Abstenção” 2, “Contra” 2.
+DERIVED positions (73, from the group's vote, X5; not recorded per member): “Contra” 34, “Abstenção” 20, “A Favor” 19.
+By area (every vote): abortion: “Contra” 2; assisted dying: “Abstenção” 10, “Contra” 2, “A Favor” 1; gender medicine and children: “A Favor” 1; sex-based rights: “Contra” 3, “A Favor” 2; parental rights and education: “Abstenção” 6, “Contra” 4; free speech and civil liberties: “Contra” 6, “A Favor” 4; religious freedom: “A Favor” 4, “Contra” 3, “Abstenção” 1; marriage and family: “Contra” 12, “A Favor” 3, “Abstenção” 1; surrogacy and embryology: “A Favor” 1, “Contra” 1; prostitution and trafficking: “A Favor” 3, “Abstenção” 2, “Contra” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Oct 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em ca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) · bill's areas | surrogacy and embryology |
+| 16 Oct 2026 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) · **watched** · bill's areas · their vote meant: to approve XVII/J/623 (Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006) on the general principle (first stage) (by rule, from the vote's wording and the bill) | surrogacy and embryology |
 | 30 Sep 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que reforce a indução profissional e o trabalho em equipas pedagógicas, no ensino público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377256) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Garante pessoal não docente suficiente nos estabelecimentos de ensino particular e cooperativo financiados pel…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377249) · bill's areas | parental rights and education |
 | 30 Sep 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Reforço dos direitos dos docentes do Ensino Particular e Cooperativo (2.º alteração ao Decreto-Lei n.º 152/201…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377229) · bill's areas | parental rights and education |
@@ -42,14 +44,61 @@ The latest 20:
 | 25 Jun 2026 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
 | 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
-| 19 Jun 2026 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Caminho para a Flexissegurança alterando o Código do Trabalho e o Regime jurídico de proteção social na parent…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356913) · bill's areas | marriage and family |
-| 19 Jun 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Reforça os direitos laborais em matéria de parentalidade, saúde, bem-estar e conciliação da vida profissional,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356911) · bill's areas | marriage and family |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Declared interests (50)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ofertas | 1 Quadro + 2 azulejos; Ofertante: CN Escutismo; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 5 February 2026) |  | - |  |
+| Ofertas | 2 Carrinhos; Ofertante: Ucrania; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 15 September 2026) |  | - |  |
+| Ofertas | 2 peças de madeira; Ofertante: Terras de Bouro; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 16 July 2026) |  | - |  |
+| Ofertas | 3 Taças vidradas; Ofertante: PAR Suécia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 28 January 2026) |  | - |  |
+| Ofertas | 4 peças; Ofertante: Aposce 2025; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 2 September 2025) |  | - |  |
+| Ofertas | Cadeira; Ofertante: AMI; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 11 May 2026) |  | - |  |
+| Ofertas | Caixa de música; Ofertante: PAR da Suíça; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 1 July 2026) |  | - |  |
+| Ofertas | Caixa Lacada; Ofertante: PAR Coreia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 17 October 2025) |  | - |  |
+| Ofertas | Caixa VA; Ofertante: Ordem Advogados; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 30 September 2026) |  | - |  |
+| Ofertas | Cálice; Ofertante: Confraria Saberes e sabores Portugal em Zurique; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 16 July 2025) |  | - |  |
+| Ofertas | Chávenas + prato; Ofertante: Ass. Nac. Turquia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 29 June 2026) |  | - |  |
+| Ofertas | Estatueta madeira; Ofertante: CPLP; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 23 July 2026) |  | - |  |
+| Ofertas | Estatueta; Ofertante: Gab. PAR; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 24 October 2025) |  | - |  |
+| Ofertas | estatueta; Ofertante: PC Crestuma; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 24 September 2026) |  | - |  |
+| Ofertas | Jarra+Estatueta; Ofertante: Municioo Guimaraes; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 17 November 2025) |  | - |  |
+| Ofertas | Jarrão; Ofertante: Turquia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 29 September 2026) |  | - |  |
+| Ofertas | Manta de lã; Ofertante: PAR Letónia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 23 September 2025) |  | - |  |
+| Ofertas | Máscara Tutankamun; Ofertante: Emb. Turquia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 13 November 2025) |  | - |  |
+| Ofertas | Medalha - 30 Anos Processo de Barcelona; Ofertante: Dep. Eduardo Teixeira; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 19 December 2025) |  | - |  |
+| Ofertas | Pano tradicional; Ofertante: PAR Timor Leste; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 14 April 2026) |  | - |  |
+| Ofertas | Peça de cerâmica; Ofertante: PAR Ucrania; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 6 May 2026) |  | - |  |
+| Ofertas | Peça de cerâmica; Ofertante: Parlamento Próximo - Setúbal; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 23 February 2026) |  | - |  |
+| Ofertas | Peça de porcelana; Ofertante: AL Madeira; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 6 October 2026) |  | - |  |
+| Ofertas | Peça em Cristal Vista Alegre; Ofertante: KAICIID; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 19 March 2026) |  | - |  |
+| Ofertas | Peça em louça; Ofertante: Assemb. Nac. Turquia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 12 November 2025) |  | - |  |
+| Ofertas | Peca em madeira e metal; Ofertante: Gab. PAR; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 24 October 2025) |  | - |  |
+| Ofertas | Peça em Madeira; Ofertante: Governo Angola; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 25 July 2025) |  | - |  |
+| Ofertas | Peça em Madeira; Ofertante: Parlamento Próximo - Setúbal; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 23 February 2026) |  | - |  |
+| Ofertas | Peça em moldura; Ofertante: Esc. Ferreira de Castro; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 24 October 2025) |  | - |  |
+| Ofertas | Peça em pedra+quadro; Ofertante: Parlamento Luxemburgo; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 13 May 2026) |  | - |  |
+| Ofertas | Peça em porcelana; Ofertante: Presidente da Grande Assembleia Nacional da Turquia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 21 January 2026) |  | - |  |
+| Ofertas | Peça em talha dourada; Ofertante: Turquia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 20 January 2026) |  | - |  |
+| Ofertas | Peça ornamental; Ofertante: Emb. Senegal; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 7 May 2026) |  | - |  |
+| Ofertas | Peça Vista Alegre; Ofertante: C. E. Macau; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 10 April 2026) |  | - |  |
+| Ofertas | Peças de cristal; Ofertante: PR Eslováquia; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 26 November 2025) |  | - |  |
+| Ofertas | Pintura em seda; Ofertante: Emb China; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 13 January 2026) |  | - |  |
+| Ofertas | Placas de vidro; Ofertante: CM Beja; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 12 January 2026) |  | - |  |
+| Ofertas | Prato + peça de porcelana; Ofertante: CM Beja; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 12 January 2026) |  | - |  |
+| Ofertas | Prato em casquinha; Ofertante: Parlamento próximo - Setúbal; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 23 February 2026) |  | - |  |
+| Ofertas | Prato em Porcelana; Ofertante: Embaixador China; Destino final: Integração no património da A.R. ([statement](https://www.parlamento.pt/RegistoDeslocacoesHospitalidades/Paginas/RDH.aspx?BID=2061&lg=XVII), made public 14 October 2025) |  | - |  |
+
+10 more in the register.
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 34 of 40 sitting(s) (6 excused or with a reason given), 2026-05-06 to 2026-10-15.
+- **Plenary**: present at 62 of 80 sitting(s) (17 excused or with a reason given), 2026-01-21 to 2026-10-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

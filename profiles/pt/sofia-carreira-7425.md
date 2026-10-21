@@ -1,6 +1,6 @@
 # Sofia Carreira
 
-Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Portugal members](index.md).
+Portugal, Assembleia da República. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Portugal members](index.md).
 
 - **Party:** PSD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Constituency or region:** Leiria
@@ -46,6 +46,12 @@ The latest 20:
 | 17 Oct 2025 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe a ocultação do rosto em espaços públicos salvo determinadas exceções](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315166) · **watched** · bill's areas · their vote meant: to approve XVII/J/47 (Chega bill banning face coverings in public places (the burqa ban); approved and published as law, final vote…) on the general principle (first stage) (by rule, from the vote's wording and the bill) | religious freedom |
 
 8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Attendance
+
+- **Plenary**: present at 13 of 14 sitting(s) (1 excused or with a reason given), 2026-01-21 to 2026-02-27.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
