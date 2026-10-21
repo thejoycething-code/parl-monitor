@@ -87,6 +87,19 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
 else
   echo "ar-hcdn-actas: not run on GitHub (AR4: www.hcdn.gob.ar is read by the Mac Mini's scheduled monitor only)"
 fi
+# What a Senate vote "en particular" is ON (21 October 2026, tools/amendment_text.py,
+# src/amendtext_ar.py): the article or title of the dictamen in the acta's Orden
+# del Día (the Senate's own PDF, never HCDN), matched with the Spanish terms; a
+# tier-1 term in the part adds its areas to the vote. Cached and re-applied after
+# the collector; five minutes at most; exit 3 is gaps (a scanned Orden, a part
+# quoted twice), never the run's failure.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/amendment_text.py --cc ar --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
 # PROVINCIAL LEGISLATURES (13 October 2026, docs/argentina-regions-scope.md):
 # the 24 jurisdictions' laws through SAIJ (four JSON pages) and Buenos Aires
 # province's normative system, and the bills of eight legislatures (Diputados

@@ -28,6 +28,11 @@ rc=0
   python3 tools/eu_agenda.py
   python3 tools/eu_texts.py
   python3 tools/eu_rollcalls.py
+  # What an amendment vote is ON (21 October 2026, tools/amendment_text.py,
+  # src/amendtext_eu.py): the English text of the amendment a roll call
+  # numbers, from the EP's open data; cached, re-applied every week after the
+  # roll calls; exit 3 is gaps recorded (amendments with no English version yet).
+  python3 tools/amendment_text.py --cc eu --budget-seconds 600 || [ $? -eq 3 ]
   python3 tools/eu_courts.py
   python3 tools/eu_pqs.py
   # The Commission's answers to the questions on our ground (19 October 2026,

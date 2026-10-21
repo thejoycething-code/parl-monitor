@@ -132,6 +132,10 @@ jobs:
         run: python3 tools/eu_texts.py | tee /tmp/eu-texts.log
       - name: Collect MEP roll calls on our ground
         run: python3 tools/eu_rollcalls.py | tee /tmp/eu-rollcalls.log
+      - name: Amendment text (what an EP amendment vote is on)
+        # tools/amendment_text.py --cc eu, as jobs/eu-weekly.sh runs it (21
+        # October 2026): exit 3 is gaps recorded, not a failure.
+        run: python3 tools/amendment_text.py --cc eu --budget-seconds 600 || [ $? -eq 3 ]
       - name: Strasbourg watch (ECtHR judgments)
         run: python3 tools/eu_courts.py | tee /tmp/eu-courts.log
       - name: Drain EP written questions (capped)
