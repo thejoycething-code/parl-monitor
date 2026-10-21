@@ -270,7 +270,11 @@ def active_for(path):
 
 def wrap(page, path):
     """Put a page built elsewhere into the shared sidebar. A page that already
-    has it gets the current sidebar in place, so wrapping twice is harmless."""
+    has it gets the current sidebar in place, so wrapping twice is harmless.
+    A lean member profile page (src/country_pages.py, LEAN_MARK) is left
+    alone: its edition's shell script draws the sidebar."""
+    if "data-cgo-lean" in page[:2000]:
+        return page
     if 'id="side"' in page and ("data-cgo" in page or 'class="cgo-app"' in page):
         return global_bar(fca_bar(_refresh(page, path), path), path)      # ours: bring the sidebar up to date
     if path in ("home.html", "index.html") and _NAV.search(page):

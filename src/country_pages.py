@@ -87,8 +87,13 @@ the edition and the tracker that country_site writes):
                  our ground, links between them made the site's. Since 21
                  October 2026, for the countries in PROFILE_PAGES: the
                  European Parliament (719 sitting MEPs on 21 October 2026; the EU was the
-                 one edition without profiles). The sidebar links them as
-                 "Member profiles"; the search index gains a row per profile.
+                 one edition without profiles), and the same day every
+                 country with profiles (PROFILE_PAGES = "all"; some 9,300
+                 pages, each LEAN: its content, one shared stylesheet and
+                 the edition's members/shell.js for the sidebar). Latin
+                 America's countries each have members/<cc>/. The sidebar
+                 links them as "Member profiles"; the search index gains a
+                 small row per profile.
   archive/index.html, archive/<date>.html
                  every past edition (editions/<code>-monitor-<date>.md,
                  samples left out), as the UK's archive/; the edition page
@@ -1430,24 +1435,66 @@ def pack_page(code, folder, row):
 # UK-parity package 12): profiles/<cc>/ (src/member_profiles.py, written by
 # each weekly) drawn as pages under /<code>/members/, the index first, and
 # linked from the country's sidebar ("Member profiles") only when they are
-# there. Switched on for the European Parliament, the edition built with
-# them; every other country's profiles are Markdown in the repository as
-# before (some 9,000 files: adding them to the deployed site is one entry in
-# PROFILE_PAGES each, once the deploy's size is agreed).
+# there. Switched on for the European Parliament first, the edition built
+# with them.
+#
+# Every country with profiles (21 October 2026, branch profile-pages-all;
+# Christopher: "Build for all pages"). Some 9,300 profiles in 25 folders, so
+# the cost was measured before switching on (the PR has the figures). What
+# keeps it inside the deploy's limits (Vercel: 15,000 files a CLI
+# deployment, 100 MB of source on Hobby, 1 GB on Pro; uploads a day 5,000
+# free, 40,000 Pro, counting only files whose bytes changed):
+#
+# - A profile page is LEAN: its own content only. A wrapped page carries the
+#   sidebar's HTML, its styles and the search bar's script inline, some 20 kB
+#   a page, which over 9,300 pages is ~185 MB of copies. A lean page links
+#   one stylesheet for the whole site (/profile-pages.css: the partner page's
+#   styles, the sidebar's and the wrap's) and one script per edition
+#   (/<code>/members/shell.js), which writes the edition's sidebar and search
+#   bar in place as the page parses (document.write from a same-origin,
+#   parser-blocking script: no flash, the same sidebar as every other page).
+#   home_page.wrap leaves a lean page alone (LEAN_MARK); the shell script is
+#   rebuilt with every build, so a sidebar change reaches the profiles at the
+#   next deploy as it reaches every other page.
+# - A lean page holds no build stamp, so a deploy uploads only the profiles
+#   whose Markdown changed that week, not all 9,300.
+# - The pages are not committed (.gitignore: partner_site/*/members/): they
+#   are derived from the committed profiles/ Markdown and both deploys
+#   rebuild them (the Monday publish's country_site.build_all, the Deploy
+#   tracker's tools/make_country_tracker.py).
+# - The Latin America edition covers several countries: each gets its own
+#   folder, /latam/members/<cc>/, under one index listing them.
+# - Family entries are never shown: the profiles never store them
+#   (src/member_profiles.py), and a section whose heading names a spouse,
+#   partner, dependant or family member is dropped here as well
+#   (FAMILY_HEADING), so a source that one day adds one cannot reach a page.
+#
+# PROFILE_PAGES says which countries are on: "all", or a tuple of country
+# codes to switch on in batches should the deploy ever need it.
 PROFILES_DIR = os.path.join(ROOT, "profiles")
-PROFILE_PAGES = ("eu",)
-_MD_LINK = re.compile(r"\]\(([^)\s]+?)\.md(#[\w-]+)?\)")
+PROFILE_PAGES = "all"
+PROFILE_CSS = "profile-pages.css"            # at the site's root, shared by every edition
+LEAN_MARK = "data-cgo-lean"                  # home_page.wrap leaves a page with it alone
+_MD_LINK = re.compile(r"\]\(([^)\s/:]+?)\.md(#[\w-]+)?\)")
+FAMILY_HEADING = re.compile(
+    r"famil|spouse|\bpartners?\b|dependant|dependent|\brelatives?\b|c[oô]njuge|c[oó]nyuge|"
+    r"conjoint|ehegatt|ehepartner|lebenspartner|echtgeno|coniuge|ma[lł]żon", re.I)
+
+
+def profiles_on(cc):
+    """True when the country's profiles are drawn as pages."""
+    return PROFILE_PAGES == "all" or cc in PROFILE_PAGES
 
 
 def profile_files(code, directory=None):
     """[(cc, index path, [profile paths])] of the edition's real profiles: a
-    directory whose index says SAMPLE is left out, as is a country not in
-    PROFILE_PAGES."""
+    directory whose index says SAMPLE is left out, as is a country not
+    switched on (PROFILE_PAGES)."""
     from src import country_site
     directory = directory or PROFILES_DIR
     out = []
     for cc in country_site.members(code):
-        if cc not in PROFILE_PAGES:
+        if not profiles_on(cc):
             continue
         index = os.path.join(directory, cc, "index.md")
         if not os.path.exists(index):
@@ -1461,13 +1508,43 @@ def profile_files(code, directory=None):
     return out
 
 
-def profile_markdown(code, text, fca_page=None):
+def members_base(code, cc=None):
+    """Where an edition's profiles are served: /<code>/members/, or for an
+    edition of several countries (Latin America) /<code>/members/<cc>/."""
+    from src import country_site
+    if cc and len(country_site.members(code)) > 1:
+        return "/{0}/members/{1}/".format(code, cc)
+    return "/{0}/members/".format(code)
+
+
+def no_family(text):
+    """The Markdown without any section whose heading names a family member
+    (FAMILY_HEADING): the heading and everything to the next heading of the
+    same or a higher level."""
+    out, skip = [], None
+    for line in text.splitlines(keepends=True):
+        m = re.match(r"(#{2,6}) ", line)
+        if m:
+            level = len(m.group(1))
+            if skip is not None and level <= skip:
+                skip = None
+            if skip is None and FAMILY_HEADING.search(line):
+                skip = level
+                continue
+        if skip is None:
+            out.append(line)
+    return "".join(out)
+
+
+def profile_markdown(code, text, fca_page=None, base=None):
     """A profile's Markdown with its links made the site's: another profile
-    ('x.md', 'index.md#notes') -> /<code>/members/x.html; the 5CA grid's CSV
-    -> the edition's 5CA sheets page, where it has one. The escapes the
-    Markdown keeps for GitHub (\\_, `code`) are dropped: the site's renderer
-    reads neither."""
-    base = "/{0}/members/".format(code)
+    ('x.md', 'index.md#notes') -> <base>x.html (base: /<code>/members/ by
+    default); the 5CA grid's CSV -> the edition's 5CA sheets page, where it
+    has one. The escapes the Markdown keeps for GitHub (\\_, `code`) are
+    dropped: the site's renderer reads neither. A family section never
+    passes (no_family)."""
+    base = base or "/{0}/members/".format(code)
+    text = no_family(text)
     text = _MD_LINK.sub(lambda m: "]({0}{1}.html{2})".format(
         base, os.path.basename(m.group(1)), m.group(2) or ""), text)
     grid = re.compile(r"\[([^\]]+)\]\((?:\.\./)+briefs/[\w.-]+\.csv\)")
@@ -1476,32 +1553,88 @@ def profile_markdown(code, text, fca_page=None):
     return text.replace("\\_", "_").replace("`", "")
 
 
+_LEAN_PAGE = ("<!doctype html>\n<html lang=\"en-GB\"><head><meta charset=\"utf-8\">\n"
+              "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
+              "<meta name=\"robots\" content=\"noindex, nofollow\">\n<title>{title}</title>\n"
+              "<link rel=\"stylesheet\" href=\"/{css}\">\n</head><body data-cgo " + LEAN_MARK + ">"
+              "<script src=\"{shell}\"></script><div class=\"cgo-page\">\n{body}\n</div></div></div>"
+              "</body></html>\n")
+
+
+def lean_page(code, markdown, title):
+    """A profile page that carries its own content only (see above): the
+    partner renderer's body, the shared stylesheet and the edition's shell
+    script."""
+    from src import partner
+    full = partner.to_html(markdown, title)
+    body = full[full.index("<body>") + len("<body>"):full.rindex("</body>")]
+    body = re.sub(r'\s*<div class="masthead">.*?</div>\n?', "", body, count=1, flags=re.S).strip()
+    return _LEAN_PAGE.format(title=html.escape(title), css=PROFILE_CSS,
+                             shell="/{0}/members/shell.js".format(code), body=body)
+
+
+def lean_assets(site_dir, code):
+    """{path: text} of what a lean page loads: the shared stylesheet and the
+    edition's shell script, cut from a page wrapped exactly as any other
+    page of the edition's members/ is (home_page.wrap), so the two cannot
+    drift."""
+    from src import home_page, partner
+    marker = "@@CONTENT@@"
+    page = home_page.wrap(partner.to_html("# " + marker, "x"), "{0}/members/x.html".format(code))
+    head = page[:page.index("</head>")]
+    css = "\n".join(re.findall(r"<style>(.*?)</style>", head, re.S))
+    start = page.index(">", page.index("<body")) + 1
+    top = page[start:page.index('<div class="cgo-page">')]
+    tail = page[page.rindex("</div>", 0, page.index("</body>")) + len("</div>"):page.index("</body>")]
+    scripts = "".join(re.findall(r"<script>.*?</script>", tail, re.S))
+    js = ("/* The edition's sidebar and search bar for its lean member profile pages "
+          "(src/country_pages.py). Rebuilt with every build. */\n"
+          "document.write({0});\n").format(json.dumps(top + scripts, ensure_ascii=False))
+    return {os.path.join(site_dir, PROFILE_CSS): css,
+            os.path.join(site_dir, code, "members", "shell.js"): js}
+
+
 def profile_pages(code, directory=None, fca=None):
     """{relative path: page} and search rows for the edition's member
-    profiles: /<code>/members/index.html and one page per profile. `fca` is
-    the 5CA sheets page the grid link goes to (this build's, else what is on
-    disk)."""
+    profiles: /<code>/members/index.html and one LEAN page per profile (an
+    edition of several countries: an index of them, then each country's
+    index and profiles under members/<cc>/). `fca` is the 5CA sheets page
+    the grid link goes to (this build's, else what is on disk). The search
+    rows are kept small: name, "Profile" and the party, the page."""
     from src import country_site, partner
     pages, search = {}, []
     country = country_site.name_of(code)
     fca = fca or country_site.fiveca_sheets_page(code)
-    for cc, index, files in profile_files(code, directory):
+    found = profile_files(code, directory)
+    several = len(country_site.members(code)) > 1
+    listing = []
+    for cc, index, files in found:
+        base = members_base(code, cc)
+        rel_base = base.lstrip("/")
+        cname = country_site._cc_name(cc) if several else country
         with open(index, encoding="utf-8") as handle:
-            md = profile_markdown(code, handle.read(), fca)
-        pages["{0}/members/index.html".format(code)] = partner.to_html(
-            md, "Member profiles - {0}".format(country))
+            md = profile_markdown(code, handle.read(), fca, base)
+        pages[rel_base + "index.html"] = partner.to_html(md, "Member profiles - {0}".format(cname))
+        listing.append((cc, cname, base, len(files)))
         for path in files:
             with open(path, encoding="utf-8") as handle:
                 raw = handle.read()
             name = next((ln[2:].strip() for ln in raw.splitlines() if ln.startswith("# ")),
-                        os.path.basename(path)[:-3])
-            rel = "{0}/members/{1}.html".format(code, os.path.basename(path)[:-3])
-            pages[rel] = partner.to_html(profile_markdown(code, raw, fca),
-                                         "{0} - {1} member profile".format(name, country))
+                        os.path.basename(path)[:-3]).replace("\\_", "_")
+            rel = rel_base + os.path.basename(path)[:-3] + ".html"
+            pages[rel] = lean_page(code, profile_markdown(code, raw, fca, base),
+                                   "{0} - {1} member profile".format(name, cname))
             party = re.search(r"^- \*\*Party:\*\* ([^;\n]+)", raw, re.M)
-            search.append({"k": "Member", "t": name.replace("\\_", "_"), "s": " · ".join(
-                x for x in ("Member profile", party.group(1).strip() if party else None) if x),
-                "u": "/" + rel})
+            search.append({"k": "Member", "t": name, "s": " · ".join(
+                x for x in ("Profile", party.group(1).strip() if party else None,
+                            cname if several else None) if x), "u": "/" + rel})
+    if several and listing:
+        md = ["# {0}: member profiles".format(country), "",
+              "One profile per member with a record on our ground, country by country.", "",
+              "| Country | Profiles |", "|---|---|"]
+        md += ["| [{0}]({1}index.html) | {2} |".format(n, b, k) for _cc, n, b, k in listing]
+        pages["{0}/members/index.html".format(code)] = partner.to_html(
+            "\n".join(md), "Member profiles - {0}".format(country))
     return pages, search
 
 
@@ -1720,9 +1853,13 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     pages["debate today"] = 1 if feed is not None else 0
 
     # Member profiles (21 October 2026): profiles/<cc>/ as pages, where on.
+    # The lean profile pages are written as they are (never wrapped), after
+    # the wrapped pages, with the shell script cut from the edition's sidebar
+    # as it then stands (the index page on disk: the "Member profiles" link).
     prof, prof_search = profile_pages(code, profiles_dir, first_sheets)
+    lean = {}
     for rel, page in prof.items():
-        files[os.path.join(site_dir, rel)] = page
+        (lean if LEAN_MARK in page else files)[os.path.join(site_dir, rel)] = page
     search += prof_search
     pages["member profiles"] = len(prof)
 
@@ -1738,6 +1875,11 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     for path, text in files.items():
         if path.endswith(".html"):
             _write(path, home_page.wrap(text, os.path.relpath(path, site_dir).replace(os.sep, "/")))
+    if lean:
+        lean.update(lean_assets(site_dir, code))
+        for path, text in lean.items():
+            _write(path, text)
+        files.update(lean)
     return {"files": sorted(files), "pages": pages, "gaps": gaps, "search": search,
             "archive": [d for d, _p in eds]}
 
