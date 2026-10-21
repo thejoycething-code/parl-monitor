@@ -1,0 +1,35 @@
+{
+ "eu-implementation-and-delivery-of-the-sustainable-d-2025-2248": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "661b01d2af858453cad8d8278cbc1e735d91af4d5bd8a8ef616a19dc674eb63b",
+  "generated": "2026-10-21",
+  "key": "2025-2248",
+  "ready": false,
+  "sha": "256dec24e4e04107ffa0b0dfdb83bd4288862652fd1d3fea419d2dd83b674241",
+  "title": "Implementation and delivery of the Sustainable Development Goals in view of the 2026 High-Level Political Forum"
+ },
+ "eu-jurisdiction-applicable-law-recognition-of-decis-2022-0402": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6a15875b7fc8ab04b9e83c4d0ae6fbf6b0fdf5f640ee8b771a995daf5cf81658",
+  "generated": "2026-10-21",
+  "key": "2022-0402",
+  "ready": false,
+  "sha": "66744c06f05ed5a68a5b5da1594499ccbdd70b673ee9285ebffab5ff29a047c1",
+  "title": "Jurisdiction, applicable law, recognition of decisions and acceptance of authentic instruments in matters of parenthood and on the creation of a European Certificate of Parenthood"
+ },
+ "eu-laying-down-rules-to-prevent-and-combat-child-se-2022-0155": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0629fbee93fddc0a66ecc82c9b185c4c8f4624d318ca50310dc937061125c20e",
+  "generated": "2026-10-21",
+  "key": "2022-0155",
+  "ready": false,
+  "sha": "ae25e520c88a443bc5a38b4b5b570a66084c1906b8a86595a23cc51a506f7fe1",
+  "title": "Laying down rules to prevent and combat child sexual abuse"
+ }
+}
