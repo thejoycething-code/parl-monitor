@@ -176,6 +176,11 @@ ADDED_COLUMNS = (
     ("sk_bills", "doc_areas", "TEXT"),     # JSON: areas the documents' passages support
     ("sk_bills", "doc_terms", "TEXT"),     # JSON: the terms those passages matched
     ("sk_bills", "doc_excerpt", "TEXT"),   # the strongest matching passage, clipped
+    # 22 October 2026 (branch sk-votes-alt): where a vote's positions came
+    # from. NULL = the Národná rada's own vote page (www.nrsr.sk, read up to
+    # 20 October 2026); otherwise the mirror and its commit,
+    # 'github:zltastopa/nrsr-dochadzka@<sha12>' (tools/sk_positions_mirror.py).
+    ("sk_divisions", "positions_src", "TEXT"),
 )
 
 # The source's position codes, for display. Stored as the code itself.

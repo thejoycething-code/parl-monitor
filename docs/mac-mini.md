@@ -882,6 +882,13 @@ with the end of its output. Nothing caps the clock here, but give
     # the raw archive (after a taxonomy-sk change; about a minute, no fetching).
     cd ~ && JOB_TIMEOUT=7200 nohup ~/runner/parl-monitor/tools/mini_run.sh \
       sk-positions-backfill >> ~/runner/logs/sk-positions-backfill.log 2>&1 &
+    # Since 20 October 2026 the vote pages are closed to programs. To fill the
+    # votes still owed from the public mirror (github.com/zltastopa/nrsr-dochadzka,
+    # to 20 October; Chris's call, it declares no licence; about a minute):
+    #   cd ~ && SK_POSITIONS_MIRROR=true JOB_TIMEOUT=3600 nohup \
+    #     ~/runner/parl-monitor/tools/mini_run.sh sk-positions-backfill \
+    #     >> ~/runner/logs/sk-positions-backfill.log 2>&1 &
+    # docs/slovakia-scope.md, "Positions after the vote pages closed".
     # www.nrsr.sk is ~2.7 s a vote in the small hours and ~19 s in the evening
     # (353 votes in 6,818 s from 22:56 London, 13 October). So on 14 October
     # two ONE-OFF launchd jobs were installed on the Mini (not in ops/launchd):
