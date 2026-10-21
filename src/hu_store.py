@@ -274,9 +274,16 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS hu_papers_submitted ON hu_papers (submitted_on)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py hu.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("hu")
+
 TABLES = ("hu_gazette_issues", "hu_gazette_entries", "hu_members", "hu_papers",
           "hu_divisions", "hu_votes", "hu_sources", "hu_paper_events", "hu_sittings",
-          "hu_mandates", "hu_group_spells")
+          "hu_mandates", "hu_group_spells",
+          "hu_rulings")
 
 # Columns added after a table was first created (the W-API, 20 October 2026):
 # ensure_schema adds the ones a store lacks.

@@ -703,6 +703,11 @@ def render_classic(conn, today):
     out += question_lines(questions, names) or ["*None on our ground this week.*"]
     out.append("")
 
+    # Courts (parity package 6, 21 October 2026): Supreme Court and Court of
+    # Appeal judgments on our ground (tools/country_courts.py ie).
+    from src import courts
+    out += courts.section_lines(conn, "ie", since, today)
+
     # Bills
     out += ["## Bills that moved this week ({0})".format(len(moved)), ""]
     out += ([BILL_HEAD] + [bill_row(conn, r, names) for r in rank_bills(moved)[:25]]) if moved \

@@ -48,6 +48,7 @@ import datetime
 import json
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 AN = "https://www.assemblee-nationale.fr/dyn/{0}"
@@ -301,7 +302,7 @@ def timeline_extra(conn, today, until, wl):
 COUNTRY = ce.Country(
     cc="fr", name="France", chamber="Assemblée nationale and Sénat", language="French",
     taxonomies=(("taxonomy-fr.yaml", "fr"),),
-    items=items, week_ahead=week_ahead, ahead_note=agenda.ahead_note_fn("fr"),
+    items=courts.with_rulings("fr", items), week_ahead=week_ahead, ahead_note=agenda.ahead_note_fn("fr"),
     timeline_extra=timeline_extra, flag=":flag-fr:",
     members_note=("Every scrutin public names every deputy's or senator's position with the "
                   "group at the vote; nothing is derived, and a mise au point is counted, never "

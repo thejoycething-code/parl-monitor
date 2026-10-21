@@ -37,6 +37,7 @@ import json
 import re
 
 from src import agenda, brs_edition
+from src import courts
 from src import country_edition as ce
 from src.filter import _fold
 
@@ -281,7 +282,7 @@ def items(conn, since, until, wl):
 
 COUNTRY = ce.Country(
     cc=CC, name="Brazil", chamber="Câmara dos Deputados and Senado Federal",
-    language="Portuguese", taxonomies=(("taxonomy-pt.yaml", "br"),), items=items,
+    language="Portuguese", taxonomies=(("taxonomy-pt.yaml", "br"),), items=courts.with_rulings("br", items),
     flag=":flag-br:", week_ahead=agenda.week_ahead_fn(CC), ahead_note=agenda.ahead_note_fn(CC),
     post_render=brs_edition.post_render, notice=brs_edition.notice,
     members_note=("Positions are stored for every nominal vote, with each member's party at "

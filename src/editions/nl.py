@@ -35,6 +35,7 @@ from __future__ import annotations
 import json
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 from src import nl_store
 
@@ -201,7 +202,7 @@ def tweede_kamer(conn, since, until, wl):
 COUNTRY = ce.Country(
     cc="nl", name="Netherlands", chamber="Tweede Kamer and Eerste Kamer", language="Dutch",
     taxonomies=(("taxonomy-nl.yaml", "nl"),),
-    items=items, kinds=("vote", "speech", "question", "petition"), dm_kinds=("vote",), flag=":flag-nl:",
+    items=courts.with_rulings("nl", items), kinds=("vote", "speech", "question", "petition"), dm_kinds=("vote",), flag=":flag-nl:",
     dm_ahead=True,     # Chris, 11 October 2026: the votes-only DM (NL3) shows the week ahead
     week_ahead=agenda.week_ahead_fn("nl"), ahead_note=agenda.ahead_note_fn("nl"),
     members_note=("Most votes are by show of hands, one position per fractie; member "

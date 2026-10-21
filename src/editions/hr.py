@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import re
 
+from src import courts
 from src import country_edition as ce
 
 CC = "hr"
@@ -256,7 +257,7 @@ def timeline_extra(conn, today, until, wl):
 COUNTRY = ce.Country(
     cc=CC, name="Croatia", chamber="Hrvatski sabor", language="Croatian",
     taxonomies=(("taxonomy-hr.yaml", "hr"),),
-    items=items, week_ahead=week_ahead, watchlist=watchlist, timeline_extra=timeline_extra,
+    items=courts.with_rulings("hr", items), week_ahead=week_ahead, watchlist=watchlist, timeline_extra=timeline_extra,
     members_note=("Every recorded vote states the question put: on a conclusion not to "
                   "accept a bill, “Za” is a vote to reject it. Party splits use the party "
                   "in the member list when the vote was collected, not party at the vote "

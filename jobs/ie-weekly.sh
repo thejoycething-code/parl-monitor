@@ -171,6 +171,14 @@ python3 tools/make_ie_votes.py | tee "$LOG_DIR/ie-votes.log" \
   || echo "  [gap] the Irish vote tracker failed to build; last week's page stands"
 
 TODAY=$(date +%Y-%m-%d)
+# Court rulings (tools/country_courts.py, src/court_sources/ie.py; parity
+# package 6, 21 October 2026): the constitutional or supreme court's new
+# decisions into ie_rulings, before the edition, which shows those on our
+# ground. At most five minutes of what the hour leaves
+# (tools/collector_budget.sh); robots.txt asked for every request; exit 3
+# is gaps recorded. Never fatal: a failure is a [gap] line.
+python3 tools/country_courts.py ie --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] ie-courts recorded gaps or failed; the next run retries"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into

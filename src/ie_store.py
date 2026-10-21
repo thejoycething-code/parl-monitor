@@ -253,9 +253,16 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS ie_bill_debates_bill ON ie_bill_debates (bill_key)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py ie.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("ie")
+
 TABLES = ("ie_members", "ie_member_parties", "ie_bills", "ie_sponsors",
           "ie_bill_debates", "ie_divisions", "ie_votes",
-          "ie_questions", "ie_speeches", "ie_windows", "ie_schedule", "ie_schedule_days")
+          "ie_questions", "ie_speeches", "ie_windows", "ie_schedule", "ie_schedule_days",
+          "ie_rulings")
 
 
 # Added with the edition (9 October 2026). The judge's score and why-line

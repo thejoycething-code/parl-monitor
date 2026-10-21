@@ -32,6 +32,7 @@ from __future__ import annotations
 import re
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 CC = "sk"
@@ -273,7 +274,7 @@ def items(conn, since, until, wl):
 COUNTRY = ce.Country(
     cc=CC, name="Slovakia", chamber="Národná rada Slovenskej republiky", language="Slovak",
     taxonomies=(("taxonomy-sk.yaml", "sk"),),
-    items=items,
+    items=courts.with_rulings("sk", items),
     week_ahead=agenda.week_ahead_fn(CC), ahead_note=agenda.ahead_note_fn(CC),
     members_note=("Tallies are counted from the member positions where they have been read "
                   "(the open data's absent count is wrong on about 12% of votes and is never "

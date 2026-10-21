@@ -41,6 +41,7 @@ import datetime
 import json
 import re
 
+from src import courts
 from src import country_edition as ce
 from src import mxs_edition
 from src.filter import _fold
@@ -220,7 +221,7 @@ def items(conn, since, until, wl):
 
 COUNTRY = ce.Country(
     cc=CC, name="Mexico", chamber="Cámara de Diputados", language="Spanish",
-    taxonomies=(("taxonomy-es.yaml", "mx"),), items=items, flag=":flag-mx:",
+    taxonomies=(("taxonomy-es.yaml", "mx"),), items=courts.with_rulings("mx", items), flag=":flag-mx:",
     cadence_days=CADENCE_DAYS, frequency="Fortnightly (X9)",
     # The 32 state congresses (12 October 2026, src/mxs_edition.py): their own
     # section before the Watchlist, from tools/mxs_collect.py's mxs_items.

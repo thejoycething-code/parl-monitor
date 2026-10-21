@@ -507,6 +507,33 @@ stored this week.
 | pt | www.tribunalconstitucional.pt | scraper | yes | allowed |
 | us | www.supremecourt.gov | scraper | yes | allowed (its static ROBOTS_DISALLOW stays) |
 
+### src/court_sources (via tools/country_courts.py, 21 October 2026)
+
+Constitutional and supreme courts for sixteen more editions (parity package
+6). One guarded client per country (`guard()`); none of these hosts is in
+DOCUMENTED_APIS, so robots.txt is asked for every request, including the
+documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
+2026 from the laptop.
+
+| Reader | Host | Kind | Note |
+|---|---|---|---|
+| fr | echanges.dila.gouv.fr/OPENDATA/CONSTIT/ | open-data bulk (tar.gz increments) | allowed |
+| es | www.boe.es/datosabiertos/api/boe/sumario/ | documented API | allowed; www.tribunalconstitucional.es answers a "Voight-Kampff Browser Test" JavaScript challenge: not read |
+| nl | data.rechtspraak.nl/uitspraken/zoeken | documented API | allowed |
+| at | data.bka.gv.at/ris/api/v2.6/Judikatur | documented API | **robots.txt changed**: read 20 October 2026 (Last-Modified that day) it is only "User-agent: DG_JUSTICE_CRAWLER" and Sitemap lines, no '*' group and no Disallow, so allowed; it was "User-agent: * Disallow: /" (see the AT row of the government documents table). Asked every run; a refusal falls back to www.vfgh.gv.at/rss/rss_Feed.de.xml ("Disallow:" empty) |
+| it | www.gazzettaufficiale.it | scraper (issue index, issue, decision pages) | no robots.txt (404); www.cortecostituzionale.it answers a Radware CAPTCHA page after its home page: not read; dati.cortecostituzionale.it (allowed) has only whole-archive ZIPs |
+| be | fr.const-court.be/judgments | scraper (Nuxt payload) | allowed; the Court's /api/ is disallowed on its language hosts and its /apis page forbids mass download: not used, nor reached through www. |
+| ch | search.bger.ch/ext/eurospider/ | scraper (daily lists) | Crawl-delay 2 honoured; /php/azabvger, /php/taf, /php/jurivoc disallowed and never asked |
+| pl | trybunal.gov.pl | scraper | allowed; its wyroki RSS is an empty channel; ipo.trybunal.gov.pl robots.txt unreachable (read as Disallow: /); saos.org.pl disallows /api/ |
+| sk | static.slov-lex.sk | scraper (Zbierka zákonov register and texts) | no robots.txt (404); www.ustavnysud.sk's decisions search is behind Google reCAPTCHA: not read |
+| hr | narodne-novine.nn.hr | scraper (official part, per issue) | allowed (its Disallow list names other articles and kategorija=3); sljeme.usud.hr, where usud.hr links its decisions, is "Disallow: /" |
+| hu | alkotmanybirosag.hu | scraper (Next.js payload) | no robots.txt (404); the payload's PDF links on an IP host and public.mkab.hu are never followed |
+| ie | www.courts.ie/judgments, /view/judgments, /acc/alfresco | scraper (+ PDF) | Crawl-delay 10 honoured; any query string answers a "Proceed with caution!" page pointing at www2.courts.ie, so only the first page is read |
+| br | www.stf.jus.br, portal.stf.jus.br | scraper (weekly Informativo) | allowed (portal disallows /processos, never asked); transparencia.stf.jus.br 403 even for robots.txt; jurisprudencia.stf.jus.br a POST-only search |
+| ar | sjconsulta.csjn.gov.ar | JSON behind a web page | no robots.txt (404); www.cij.gov.ar redirects into a path www.csjn.gov.ar disallows; datos.csjn.gov.ar disallows /api/ |
+| mx | www.scjn.gob.mx | scraper (comunicados list) | allowed; sjf2/www2.scjn.gob.mx answer an Incapsula challenge, bj.scjn.gob.mx 403 for robots.txt, www.internet2.scjn.gob.mx a JavaScript redirect loop: none read |
+| au | www.hcourt.gov.au | none | robots.txt unreachable (stream reset after TLS): Disallow: /; AustLII lists 403; JADE outlines disallowed. **Not collected** |
+
 ### Other tools
 
 | Collector | Host | Kind | Wrapped | Note |

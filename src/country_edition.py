@@ -294,8 +294,11 @@ SECTIONS = (
     ("report", "Committee reports", "committee report", "committee reports"),
     ("law", "Laws", "law", "laws"),
     # 10 October 2026 (X8): a constitutional court's rulings on our ground
-    # (src/courts.py); Portugal's adapter adds them.
-    ("ruling", "Constitutional court", "court ruling", "court rulings"),
+    # (src/courts.py); Portugal's adapter adds them. 21 October 2026 (parity
+    # package 6): every edition's top court, constitutional or supreme, so
+    # the heading names neither; each line names its court. "court" stays a
+    # word of it: src/country_home.courts finds the section by it.
+    ("ruling", "Court rulings", "court ruling", "court rulings"),
     # 11 October 2026: petitions and consultations (src/petitions.py), new on
     # our ground, crossing a signature threshold, or closing.
     ("petition", "Petitions and consultations", "petition or consultation",

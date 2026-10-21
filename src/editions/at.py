@@ -35,6 +35,7 @@ from __future__ import annotations
 from src import agenda
 from src import at_store
 from src import atl_store
+from src import courts
 from src import country_edition as ce
 
 SITE = "https://www.parlament.gv.at"
@@ -269,7 +270,7 @@ def landtage(conn, since, until, wl):
 COUNTRY = ce.Country(
     cc="at", name="Austria", chamber="Nationalrat and Bundesrat", language="German",
     taxonomies=(("taxonomy-atch.yaml", "at"),),
-    items=items, flag=":flag-at:",
+    items=courts.with_rulings("at", items), flag=":flag-at:",
     week_ahead=agenda.week_ahead_fn("at"), ahead_note=agenda.ahead_note_fn("at"),
     members_note=("Votes are recorded by Klub only; member positions shown are DERIVED from "
                   "the Klub vote (X5), with the Klub at the member's latest sighting"),

@@ -223,8 +223,15 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS it_votes_member ON it_votes (member_key)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py it.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("it")
+
 TABLES = ("it_members", "it_bills", "it_divisions", "it_votes", "it_reg_acts",
-          "it_senate_amendments", "it_senate_amendment_votes", "it_senate_amend_acts")
+          "it_senate_amendments", "it_senate_amendment_votes", "it_senate_amend_acts",
+          "it_rulings")
 
 # Columns added after a table was first shipped: (table, column, type).
 # IT2 (10 October 2026): the dati.camera.it backup for the Camera.

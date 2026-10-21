@@ -156,8 +156,15 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS fr_votes_member ON fr_votes (acteur_ref)",
 )
 
+# Parity package 6 (21 October 2026): the top court's rulings on our ground,
+# the shared shape (src/courts.py); written only by tools/country_courts.py fr.
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("fr")
+
 TABLES = ("fr_members", "fr_groups", "fr_dossiers", "fr_divisions", "fr_votes",
-          "fr_senat_dossiers", "fr_senat_dump")
+          "fr_senat_dossiers", "fr_senat_dump",
+          "fr_rulings")
 
 MEMBER_UPSERT = (
     "INSERT INTO fr_members (acteur_ref, chamber, name, civility, group_ref, department, "
