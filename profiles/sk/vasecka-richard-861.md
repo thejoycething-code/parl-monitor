@@ -1,6 +1,6 @@
 # Vašečka, Richard
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Žilinský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (778): “Z (za)” 511, “0 (neprítomný)” 111, “? (zdržal sa)” 108, “P (proti)” 39, “N (nehlasoval)” 9.
 By area (every vote): abortion: “? (zdržal sa)” 18, “Z (za)” 16, “0 (neprítomný)” 9; sex-based rights: “? (zdržal sa)” 14, “Z (za)” 13, “0 (neprítomný)” 11, “P (proti)” 5; parental rights and education: “Z (za)” 75, “? (zdržal sa)” 51, “P (proti)” 24, “0 (neprítomný)” 11; free speech and civil liberties: “0 (neprítomný)” 48, “? (zdržal sa)” 15, “Z (za)” 10, “P (proti)” 5; religious freedom: “Z (za)” 28, “? (zdržal sa)” 11, “0 (neprítomný)” 9, “P (proti)” 3, “N (nehlasoval)” 1; marriage and family: “Z (za)” 456, “? (zdržal sa)” 64, “0 (neprítomný)” 42, “P (proti)” 25, “N (nehlasoval)” 6; surrogacy and embryology: “Z (za)” 10, “? (zdržal sa)” 4, “P (proti)” 4, “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “Z (za)” 1; organ donation: “0 (neprítomný)” 8, “? (zdržal sa)” 8, “Z (za)” 6, “N (nehlasoval)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 512 vote(s): with their party's majority 502, against it 10.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0.
 
 The latest 20:
 

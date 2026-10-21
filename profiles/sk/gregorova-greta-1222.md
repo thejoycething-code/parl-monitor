@@ -1,6 +1,6 @@
 # Gregorová, Gréta
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** PS; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (113): “? (zdržal sa)” 36, “Z (za)” 35, “0 (neprítomný)” 34, “P (proti)” 8.
 By area (every vote): abortion: “? (zdržal sa)” 11, “0 (neprítomný)” 6, “P (proti)” 1, “Z (za)” 1; sex-based rights: “? (zdržal sa)” 11, “Z (za)” 4, “0 (neprítomný)” 2, “P (proti)” 1; parental rights and education: “0 (neprítomný)” 17, “Z (za)” 16, “? (zdržal sa)” 10, “P (proti)” 4; free speech and civil liberties: “Z (za)” 7, “0 (neprítomný)” 4, “? (zdržal sa)” 4, “P (proti)” 2; religious freedom: “Z (za)” 1; marriage and family: “? (zdržal sa)” 29, “0 (neprítomný)” 27, “Z (za)” 26, “P (proti)” 7; surrogacy and embryology: “0 (neprítomný)” 1; prostitution and trafficking: “0 (neprítomný)” 2, “? (zdržal sa)” 1, “Z (za)” 1; organ donation: “? (zdržal sa)” 4, “0 (neprítomný)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 43, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1.
 
 The latest 20:
 

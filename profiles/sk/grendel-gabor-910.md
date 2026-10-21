@@ -1,6 +1,6 @@
 # Grendel, Gábor
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** SLOVENSKO; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (778): “Z (za)” 470, “? (zdržal sa)” 125, “0 (neprítomný)” 87, “P (proti)” 84, “N (nehlasoval)” 12.
 By area (every vote): abortion: “? (zdržal sa)” 25, “Z (za)” 15, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 24, “0 (neprítomný)” 7, “N (nehlasoval)” 7, “Z (za)” 4, “P (proti)” 1; parental rights and education: “Z (za)” 68, “? (zdržal sa)” 55, “P (proti)” 21, “0 (neprítomný)” 9, “N (nehlasoval)” 8; free speech and civil liberties: “P (proti)” 50, “? (zdržal sa)” 16, “Z (za)” 12; religious freedom: “Z (za)” 24, “? (zdržal sa)” 17, “0 (neprítomný)” 7, “P (proti)” 3, “N (nehlasoval)” 1; marriage and family: “Z (za)” 416, “0 (neprítomný)” 72, “? (zdržal sa)” 72, “P (proti)” 24, “N (nehlasoval)” 9; surrogacy and embryology: “N (nehlasoval)” 7, “? (zdržal sa)” 5, “Z (za)” 4, “0 (neprítomný)” 2, “P (proti)” 1; prostitution and trafficking: “? (zdržal sa)” 3, “0 (neprítomný)” 1; organ donation: “? (zdržal sa)” 13, “Z (za)” 5, “0 (neprítomný)” 3, “N (nehlasoval)” 2, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 566 vote(s): with their party's majority 564, against it 2.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2.
 
 The latest 20:
 

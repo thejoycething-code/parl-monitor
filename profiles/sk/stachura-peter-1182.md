@@ -1,6 +1,6 @@
 # Stachura, Peter
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** KDH; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (778): “? (zdržal sa)” 267, “Z (za)” 267, “0 (neprítomný)” 166, “P (proti)” 76, “N (nehlasoval)” 2.
 By area (every vote): abortion: “? (zdržal sa)” 23, “Z (za)” 17, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 21, “Z (za)” 10, “0 (neprítomný)” 8, “P (proti)” 4; parental rights and education: “Z (za)” 76, “? (zdržal sa)” 54, “P (proti)” 17, “0 (neprítomný)” 13, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 47, “? (zdržal sa)” 11, “0 (neprítomný)” 10, “Z (za)” 10; religious freedom: “Z (za)” 28, “? (zdržal sa)” 17, “0 (neprítomný)” 4, “P (proti)” 3; marriage and family: “? (zdržal sa)” 216, “Z (za)” 207, “0 (neprítomný)” 146, “P (proti)” 23, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 2, “0 (neprítomný)” 1, “Z (za)” 1; organ donation: “? (zdržal sa)” 15, “Z (za)” 5, “0 (neprítomný)” 3, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 343 vote(s): with their party's majority 340, against it 3.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1.
 
 The latest 20:
 

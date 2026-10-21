@@ -1,6 +1,6 @@
 # Vaľová, Jana
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Prešovský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (695): “P (proti)” 345, “0 (neprítomný)” 168, “Z (za)” 146, “? (zdržal sa)” 34, “N (nehlasoval)” 2.
 By area (every vote): abortion: “Z (za)” 11, “? (zdržal sa)” 6, “P (proti)” 5, “0 (neprítomný)” 3; sex-based rights: “Z (za)” 16, “? (zdržal sa)” 7, “P (proti)” 5, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 64, “P (proti)” 42, “? (zdržal sa)” 18, “0 (neprítomný)” 8; free speech and civil liberties: “P (proti)” 31, “Z (za)” 28, “0 (neprítomný)” 1, “? (zdržal sa)” 1; religious freedom: “Z (za)” 24, “P (proti)” 21, “0 (neprítomný)” 3, “? (zdržal sa)” 3; marriage and family: “P (proti)” 278, “0 (neprítomný)” 162, “Z (za)” 68, “? (zdržal sa)” 22, “N (nehlasoval)” 2; surrogacy and embryology: “Z (za)” 13, “P (proti)” 3, “? (zdržal sa)” 2, “0 (neprítomný)” 1; organ donation: “Z (za)” 11, “P (proti)” 5, “? (zdržal sa)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 492 vote(s): with their party's majority 491, against it 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1.
 
 The latest 20:
 
