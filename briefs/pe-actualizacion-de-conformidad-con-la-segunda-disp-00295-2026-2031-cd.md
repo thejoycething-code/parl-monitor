@@ -161,6 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the PE store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `00295-2026-2031-CD`, no link, areas 1 (abortion), 9 (marriage and family), 10 (surrogacy and embryology).
 - Topic runner-up: Family & Education, Life.
+- Session judge: An omnibus Peruvian labour bill on parental leave and pregnant workers' protections. The matched terms are incidental, so it is background on family-friendly employment rather than an abortion or embryology issue.
 - Key dates: introduced 2026-09-17; last recorded event 2026-09-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `00295-2026-2031-CD`. Add a `bill_directions` line (direction with/against, why) to config/pe_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pe --confirm-direction 00295-2026-2031-CD --by NAME`.
@@ -172,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

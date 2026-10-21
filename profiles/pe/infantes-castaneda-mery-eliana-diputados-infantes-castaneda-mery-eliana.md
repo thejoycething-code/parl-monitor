@@ -1,0 +1,35 @@
+# Infantes Castañeda, Mery Eliana
+
+Peru, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
+
+- **Party:** fuerza-popular; latest seen in the member list
+- **Constituency or region:** amazonas
+- **Party:** fuerza-popular
+- **Status:** sitting, on the source's current list
+- **Source id:** `diputados/infantes-castaneda-mery-eliana`
+
+## Length of service
+
+- **Terms in the source:** 2026-2031, fuerza-popular (the source says which terms the member sat in, not when they took or left the seat)
+- **What the source covers:** the current period on the member roster only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## Party history
+
+- Recorded at votes in the store: FP (first 5 August 2026, last 6 October 2026).
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Oct 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL ARTÍCULO 108-B DEL CÓDIGO PENAL PARA FORTALECER LA PROTECCIÓN DE LAS NIÑAS, NIÑOS Y ADOLESCENTES EX… | 00606-2026-2031-CD | author | sex-based rights |
+
+## Attendance
+
+- **Plenary votes** (derived): cast a vote in 16 of 17 recorded vote(s) (1 absent), 2026-08-05 to 2026-10-06.
+
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
+## Notes
+
+- Party: The bancada the vote PDF names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -161,6 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the PE store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: WATCHED `00522-2026-2031-CD`, no link, areas 6 (parental rights and education).
 - Watchlist note: Pact between the State, the school and the family for the integral formation of children: the parents' place in schooling. The title carries no term.
+- Session judge: A new Peruvian bill sets a formal pact between State, school and family. It could entrench the parental role in schooling, so it belongs in the Latam monitor.
 - Key dates: introduced 2026-10-06; last recorded event 2026-10-06; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `00522-2026-2031-CD`. Add a `bill_directions` line (direction with/against, why) to config/pe_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pe --confirm-direction 00522-2026-2031-CD --by NAME`.
@@ -172,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-10 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder
