@@ -1,33 +1,35 @@
 {
- "fetched_on": "2026-10-20",
+ "fetched_on": "2026-10-21",
  "reply": {
+  "message": null,
   "resultcount": 2,
   "results": [
    {
     "columns": {
      "appno": "40888/17;54006/20;12918/19",
-     "conclusion": null,
+     "conclusion": "Respondent State urged to take individual measures",
      "docname": "CASE OF RANA AGAINST HUNGARY AND 2 OTHER CASES",
-     "doctype": "Resolution - Execution",
+     "doctype": "HERES54",
      "itemid": "001-252880",
-     "kpdate": "2026-09-16",
-     "respondent": null
+     "kpdate": "2026-09-16T00:00:00",
+     "rank": "19.178423",
+     "respondent": "HUN"
     }
    },
    {
     "columns": {
      "appno": "33037/22",
-     "conclusion": null,
+     "conclusion": "Information given by the government concerning measures taken to prevent new violations. Payment of the sums provided for in the judgment",
      "docname": "CASE OF T.H. AGAINST THE CZECH REPUBLIC",
-     "doctype": "Resolution - Execution",
+     "doctype": "HERES54",
      "itemid": "001-252833",
-     "kpdate": "2026-09-16",
-     "respondent": null
+     "kpdate": "2026-09-16T00:00:00",
+     "rank": "19.90986",
+     "respondent": "CZE"
     }
    }
-  ],
-  "via": "rss"
+  ]
  },
- "start": "2026-07-22",
+ "start": "2026-07-23",
  "term": "gender reassignment"
 }

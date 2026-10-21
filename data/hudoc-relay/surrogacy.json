@@ -1,23 +1,33 @@
 {
- "fetched_on": "2026-10-20",
+ "fetched_on": "2026-10-21",
  "reply": {
-  "message": null,
-  "resultcount": 1,
+  "resultcount": 2,
   "results": [
    {
     "columns": {
-     "appno": null,
+     "appno": "-",
+     "conclusion": null,
+     "docname": "Advisory opinion on the obligation for lawyers to appear in person before disciplinary bodies and related consequences",
+     "doctype": null,
+     "itemid": "003-8667592-12360928",
+     "kpdate": "2026-10-20",
+     "respondent": null
+    }
+   },
+   {
+    "columns": {
+     "appno": "-",
      "conclusion": null,
      "docname": "Advisory opinion on the proportionality of a tax fine calculated at a statutorily fixed rate",
-     "doctype": "ADVPRO16OPENG",
+     "doctype": null,
      "itemid": "003-8648077-12325389",
-     "kpdate": "2026-09-29T00:00:00",
-     "rank": "5.8245654",
-     "respondent": "UKR"
+     "kpdate": "2026-09-29",
+     "respondent": null
     }
    }
-  ]
+  ],
+  "via": "rss"
  },
- "start": "2026-07-22",
+ "start": "2026-07-23",
  "term": "surrogacy"
 }
