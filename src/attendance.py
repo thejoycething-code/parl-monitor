@@ -30,8 +30,8 @@ WHAT EACH COUNTRY READS (probed 11 October 2026; every source is the
 parliament's own open data, no key, no login, nothing behind a bot check):
 
   br  Câmara dos Deputados, dadosabertos.camara.leg.br: the year's bulk
-      files eventosPresencaDeputados (who registered presence at each event,
-      9 MB of CSV), eventosOrgaos (which organ held the event) and eventos
+      files eventosPresencaDeputados (who registered presence at each event;
+      read as gzipped JSON since 21 October 2026, see BR_HOST), eventosOrgaos (which organ held the event) and eventos
       (type and date). Committee meetings, and the plenary's deliberative
       sessions (solemn and non-deliberative sessions left out). The file
       lists only who was PRESENT: a member's sittings are those their
@@ -313,6 +313,18 @@ def parse_br_presence(text):
     rows = csv.DictReader(io.StringIO(text.lstrip("﻿")), delimiter=";")
     for r in rows:
         ev, dep = (r.get("idEvento") or "").strip(), (r.get("idDeputado") or "").strip()
+        if ev and dep:
+            out.setdefault(ev, set()).add(dep)
+    return out
+
+
+def parse_br_presence_json(reply):
+    """{event id: set(deputy id)} from eventosPresencaDeputados-<year>.json, the
+    same rows as the CSV (21 October 2026: the JSON is served gzipped, a
+    twentieth of the CSV's bytes on the wire; see fetch_br)."""
+    out = {}
+    for r in (reply or {}).get("dados") or []:
+        ev, dep = str(r.get("idEvento") or "").strip(), str(r.get("idDeputado") or "").strip()
         if ev and dep:
             out.setdefault(ev, set()).add(dep)
     return out
@@ -779,21 +791,53 @@ NL_TERM_START = "2025-11-12"      # the Tweede Kamer elected 29 October 2025 was
 MAX_REFERRAL_FETCHES = 60         # BR bills on our ground read per run (one request each)
 
 
+# THE BULK FILES ARE ASKED GZIPPED (21 October 2026, UK-parity package 7).
+# Brazil's attendance never reached the store from the Mac Mini: on 17
+# October the presence CSV (9.5 MB) and member_intel's organs file (7.8 MB)
+# both broke off mid-download four times (IncompleteRead after about 7 MB),
+# so neither att_runs nor mi_runs had a row for br. The Câmara's file server
+# compresses JSON when asked (Accept-Encoding: gzip; measured: the organs
+# file 7.8 MB -> 305 KB, the year's presence JSON 16.5 MB -> 432 KB) but not
+# CSV, so presence is read from the JSON form of the same file, with the CSV
+# as the fallback.
+BR_HOST = "dadosabertos.camara.leg.br"
+
+
+def gzip_br(client):
+    if hasattr(client, "enable_gzip"):
+        client.enable_gzip(BR_HOST)
+
+
+def br_presence(client, year):
+    """{event id: set(deputy id)} for one year: the JSON (gzipped), else the CSV."""
+    from src.http import FetchError
+    try:
+        return parse_br_presence_json(client.get_json(
+            BR_FILES.format("eventosPresencaDeputados", "json", year), FEED,
+            "br-presenca-json-{0}".format(year), archive=False))
+    except (FetchError, ValueError) as exc:
+        print("  br: the presence JSON for {0} failed ({1}); reading the CSV".format(
+            year, str(exc)[:120]))
+    return parse_br_presence(client.get_bytes(
+        BR_FILES.format("eventosPresencaDeputados", "csv", year), FEED,
+        "br-presenca-{0}".format(year), archive=False).decode("utf-8-sig"))
+
+
 def fetch_br(conn, client, today, log=print, years=None, **_):
     years = years or [today[:4]]
+    gzip_br(client)
     names = body_names(conn, "br")
     names.update(parse_br_organ_names(client.get_json(BR_ORGANS, FEED, "br-orgaos")))
     sittings, marks = [], []
     for y in years:
-        # The presence file is 9 MB of CSV, re-published whole each night: not
-        # archived (its URL, by year, is the provenance, as for Holyrood's dumps).
-        text = client.get_bytes(BR_FILES.format("eventosPresencaDeputados", "csv", y), FEED,
-                                "br-presenca-{0}".format(y), archive=False).decode("utf-8-sig")
+        # The presence file is re-published whole each night: not archived
+        # (its URL, by year, is the provenance, as for Holyrood's dumps).
+        presence = br_presence(client, y)
         organs = parse_br_event_organs(client.get_json(
             BR_FILES.format("eventosOrgaos", "json", y), FEED, "br-eventos-orgaos-{0}".format(y)))
         events = parse_br_events(client.get_json(
             BR_FILES.format("eventos", "json", y), FEED, "br-eventos-{0}".format(y)))
-        s, m = build_br(parse_br_presence(text), organs, events, names)
+        s, m = build_br(presence, organs, events, names)
         sittings += s
         marks += m
     log("  br: {0} sitting(s) with presence registered ({1} plenary), {2} mark(s)".format(

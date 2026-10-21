@@ -1,6 +1,6 @@
 # Moties ingediend bij het tweeminutendebat Maximumaantal kinderen per spermadonor volgens het CBO-advies
 
-Debate pack for Netherlands, debate date 2026-10-27, built 2026-10-20 by
+Debate pack for Netherlands, debate date 2026-10-27, built 2026-10-21 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in Dutch: the item and its bill, the

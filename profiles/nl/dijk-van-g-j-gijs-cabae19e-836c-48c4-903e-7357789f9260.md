@@ -1,6 +1,6 @@
 # Dijk van, G.J. (Gijs)
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** PvdA; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `cabae19e-836c-48c4-903e-7357789f9260`
@@ -13,11 +13,12 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: PvdA (23 March 2017 to 14 February 2022).
 
-## Votes on our ground (134)
+## Votes on our ground (140)
 
 Recorded positions (4): “Niet deelgenomen” 3, “Tegen” 1.
-DERIVED positions (130, from the group's vote, X5; not recorded per member): “Voor” 108, “Tegen” 22.
-By area (every vote): abortion: “Voor” 19, “Tegen” 7, “Niet deelgenomen” 3; assisted dying: “Voor” 4, “Tegen” 1; gender medicine and children: “Voor” 9; conversion practices: “Voor” 1; sex-based rights: “Voor” 14; parental rights and education: “Voor” 3; free speech and civil liberties: “Voor” 8, “Tegen” 2; religious freedom: “Voor” 15, “Tegen” 7; marriage and family: “Voor” 30, “Tegen” 5; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 11, “Tegen” 2; organ donation: “Voor” 2.
+DERIVED positions (136, from the group's vote, X5; not recorded per member): “Voor” 113, “Tegen” 23.
+By area (every vote): abortion: “Voor” 20, “Tegen” 7, “Niet deelgenomen” 3; assisted dying: “Voor” 4, “Tegen” 1; gender medicine and children: “Voor” 10; conversion practices: “Voor” 1; sex-based rights: “Voor” 16; parental rights and education: “Voor” 7; free speech and civil liberties: “Voor” 8, “Tegen” 2; religious freedom: “Voor” 15, “Tegen” 8; marriage and family: “Voor” 30, “Tegen” 5; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 11, “Tegen” 2; organ donation: “Voor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 The latest 20:
 
@@ -44,7 +45,7 @@ The latest 20:
 | 7 Dec 2021 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Westerveld en De Hoop over een openlijk statement van lhbti-solidariteit tijdens het WK voetbal in Qatar](https://www.tweedekamer.nl/zoeken?qry=2021Z22703) | sex-based rights, tier 2 |
 | 7 Dec 2021 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Beertema over universiteitsbestuurders verzoeken om de vrijheid van meningsuiting en wetenschapsbeoefening te waarborgen](https://www.tweedekamer.nl/zoeken?qry=2021Z22693) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+120 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

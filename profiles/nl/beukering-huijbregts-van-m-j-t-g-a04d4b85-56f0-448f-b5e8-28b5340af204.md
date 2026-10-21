@@ -1,6 +1,6 @@
 # Beukering-Huijbregts van, M.J.T.G.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** D66; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `a04d4b85-56f0-448f-b5e8-28b5340af204`
@@ -13,18 +13,20 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: D66 (22 January 2020 to 12 May 2020); D66 (20 May 2020 to 30 March 2021); D66 (21 April 2021 to 1 June 2023).
 
-## Votes on our ground (207)
+## Votes on our ground (220)
 
 Recorded positions (6): “Tegen” 3, “Voor” 3.
-DERIVED positions (201, from the group's vote, X5; not recorded per member): “Voor” 123, “Tegen” 78.
-By area (every vote): abortion: “Voor” 23, “Tegen” 18; assisted dying: “Voor” 4, “Tegen” 2; gender medicine and children: “Voor” 7, “Tegen” 2; conversion practices: “Voor” 1; sex-based rights: “Voor” 18, “Tegen” 3; parental rights and education: “Voor” 10, “Tegen” 5; free speech and civil liberties: “Tegen” 14, “Voor” 13; religious freedom: “Voor” 15, “Tegen” 10; marriage and family: “Voor” 24, “Tegen” 17; surrogacy and embryology: “Voor” 10, “Tegen” 4; prostitution and trafficking: “Tegen” 9, “Voor” 8; organ donation: “Tegen” 1, “Voor” 1.
+DERIVED positions (214, from the group's vote, X5; not recorded per member): “Voor” 135, “Tegen” 79.
+By area (every vote): abortion: “Voor” 24, “Tegen” 18; assisted dying: “Voor” 4, “Tegen” 2; gender medicine and children: “Voor” 8, “Tegen” 2; conversion practices: “Voor” 1; sex-based rights: “Voor” 19, “Tegen” 4; parental rights and education: “Voor” 13, “Tegen” 6; free speech and civil liberties: “Voor” 16, “Tegen” 14; religious freedom: “Voor” 17, “Tegen” 10; marriage and family: “Voor” 24, “Tegen” 17; surrogacy and embryology: “Voor” 10, “Tegen” 4; prostitution and trafficking: “Voor” 11, “Tegen” 9; organ donation: “Tegen” 1, “Voor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 30 May 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Dijk over in kaart brengen wat de mogelijke gevolgen zijn als artikel 296 uit het Wetboek van Strafrecht wordt…](https://www.tweedekamer.nl/zoeken?qry=2023Z09498) · bill's areas · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Dijk over in kaart brengen wat de mogelijke gevolgen…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 30 May 2023 | Tegen | D66 (at the vote) | [Motie van het lid Van Houwelingen over uitspreken dat elke abortus een tragedie is](https://www.tweedekamer.nl/zoeken?qry=2023Z09194) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 May 2023 | Tegen | D66 (at the vote) | [Motie van het lid Van Houwelingen over uitspreken dat elke abortus een tragedie is](https://www.tweedekamer.nl/zoeken?qry=2023Z09194) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 30 May 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Ellemeet c.s. over uitspreken dat abortus geen misdaad is](https://www.tweedekamer.nl/zoeken?qry=2023Z09191) · their vote meant: to adopt the motion “Motie: Motie van het lid Ellemeet c.s. over uitspreken dat abortus geen misdaad is” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 9 May 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Bushoff en Ellemeet over zeker stellen dat donorkinderen geïnformeerd worden over een genetische aandoening als het…](https://www.tweedekamer.nl/zoeken?qry=2023Z06996) · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van de leden Bushoff en Ellemeet over zeker…”) on the text “["Wijziging van de Wet donorgegevens kunstmatige bevruchting in verband met de tweede…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 May 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Ellemeet en Bikker over in Europees verband richtlijnen afspreken over toezicht op het maximumaantal donorkinderen en de…](https://www.tweedekamer.nl/zoeken?qry=2023Z06572) · their vote meant: to adopt the motion “Motie: Motie van de leden Ellemeet en Bikker over in Europees verband richtlijnen…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
@@ -44,7 +46,7 @@ The latest 20:
 | 21 Mar 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Mutluer over het individuele tuchtrecht in de jeugdbescherming toespitsen op persoonlijk verwijtbare fouten](https://www.tweedekamer.nl/zoeken?qry=2023Z04385) | parental rights and education, tier 2 |
 | 21 Mar 2023 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Mutluer over oplossingen uitwerken voor de hoge werkdruk en grote tekorten in de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2023Z04384) | parental rights and education, tier 2 |
 
-187 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (4)
 

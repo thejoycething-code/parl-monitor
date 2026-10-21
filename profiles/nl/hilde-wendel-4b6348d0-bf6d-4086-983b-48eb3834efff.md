@@ -1,6 +1,6 @@
 # Hilde Wendel
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** VVD; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `4b6348d0-bf6d-4086-983b-48eb3834efff`
@@ -17,6 +17,8 @@ Group spells, as the source dates them: VVD (12 November 2025 to now).
 Recorded positions (9): “Tegen” 6, “Voor” 2, “Niet deelgenomen” 1.
 DERIVED positions (171, from the group's vote, X5; not recorded per member): “Voor” 100, “Tegen” 71.
 By area (every vote): abortion: “Tegen” 3, “Voor” 2; assisted dying: “Voor” 3; gender medicine and children: “Tegen” 1, “Voor” 1; sex-based rights: “Voor” 12, “Tegen” 5, “Niet deelgenomen” 1; parental rights and education: “Tegen” 14, “Voor” 14; free speech and civil liberties: “Voor” 22, “Tegen” 7; religious freedom: “Tegen” 19, “Voor” 14; marriage and family: “Voor” 10, “Tegen” 6; surrogacy and embryology: “Tegen” 15, “Voor” 12; prostitution and trafficking: “Voor” 18, “Tegen” 13.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

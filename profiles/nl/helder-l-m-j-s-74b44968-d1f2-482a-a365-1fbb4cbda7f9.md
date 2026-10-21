@@ -1,6 +1,6 @@
 # Helder, L.M.J.S.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** BBB; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `74b44968-d1f2-482a-a365-1fbb4cbda7f9`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: PVV (17 June 2010 to 31 August 2023); BBB (1 September 2023 to 4 March 2025).
 
-## Votes on our ground (423)
+## Votes on our ground (448)
 
 Recorded positions (11): “Tegen” 6, “Niet deelgenomen” 4, “Voor” 1.
-DERIVED positions (412, from the group's vote, X5; not recorded per member): “Voor” 235, “Tegen” 177.
-By area (every vote): abortion: “Voor” 30, “Tegen” 27, “Niet deelgenomen” 3; assisted dying: “Voor” 16, “Tegen” 8; gender medicine and children: “Voor” 9, “Tegen” 8; conversion practices: “Voor” 1; sex-based rights: “Tegen” 23, “Voor” 21; parental rights and education: “Tegen” 26, “Voor” 20; free speech and civil liberties: “Voor” 38, “Tegen” 26, “Niet deelgenomen” 1; religious freedom: “Tegen” 24, “Voor” 19; marriage and family: “Voor” 44, “Tegen” 16; surrogacy and embryology: “Voor” 13, “Tegen” 5; prostitution and trafficking: “Voor” 35, “Tegen” 27; organ donation: “Tegen” 1, “Voor” 1.
+DERIVED positions (437, from the group's vote, X5; not recorded per member): “Voor” 251, “Tegen” 186.
+By area (every vote): abortion: “Voor” 30, “Tegen” 28, “Niet deelgenomen” 3; assisted dying: “Voor” 16, “Tegen” 8; gender medicine and children: “Voor” 10, “Tegen” 8; conversion practices: “Voor” 1; sex-based rights: “Tegen” 24, “Voor” 23; parental rights and education: “Tegen” 27, “Voor” 24; free speech and civil liberties: “Voor” 43, “Tegen” 30, “Niet deelgenomen” 1; religious freedom: “Tegen” 25, “Voor” 20; marriage and family: “Voor” 44, “Tegen” 17; surrogacy and embryology: “Voor” 13, “Tegen” 5; prostitution and trafficking: “Voor” 40, “Tegen” 29; organ donation: “Tegen” 1, “Voor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 5, against it 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -33,18 +35,18 @@ The latest 20:
 | 4 Mar 2025 | Niet deelgenomen | BBB (at the vote) | [Motie van het lid Diederik van Dijk c.s. over factoren en motieven voor een abortusverzoek voortaan registreren](https://www.tweedekamer.nl/zoeken?qry=2025Z03219) | abortion, tier 1 |
 | 4 Mar 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over extra maatregelen om onbedoelde zwangerschappen te voorkomen](https://www.tweedekamer.nl/zoeken?qry=2025Z03217) | abortion, tier 2 |
 | 4 Mar 2025 | Tegen (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Dral c.s. over op Europees niveau de mogelijkheid verkennen tot het implementeren van gelegitimeerde leeftijdsverificatie](https://www.tweedekamer.nl/zoeken?qry=2025Z03209) | parental rights and education, tier 2 |
+| 4 Mar 2025 | Tegen (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Boswijk over een Team Ondermijning Luchthaven instellen op Nederlandse burgerluchthavens](https://www.tweedekamer.nl/zoeken?qry=2025Z03183) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Feb 2025 | Tegen (DERIVED) | BBB (group's vote on the day, X5) | [Motie van de leden Van Haasen en Deen over onderzoeken welke uitvoeringsmogelijkheden en kosten reëel zijn](https://www.tweedekamer.nl/zoeken?qry=2025Z02551) · bill's areas | sex-based rights, tier 2 |
 | 18 Feb 2025 | Tegen (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Van Haasen over de wet WTU-BES zo aanpassen dat Europees-Nederlanders zonder tijdsbeperking kunnen verblijven op Bonaire,…](https://www.tweedekamer.nl/zoeken?qry=2025Z02550) · bill's areas | sex-based rights, tier 2 |
 | 18 Feb 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Amendement van het lid White c.s. ter vervanging van nr. 10 over een evaluatie na 3 jaar; on: Regels over onafhankelijke bijstand en indivi…](https://www.tweedekamer.nl/zoeken?qry=2025Z02549) · bill's areas | sex-based rights, tier 2 |
 | 18 Feb 2025 | Tegen (DERIVED) | BBB (group's vote on the day, X5) | [Amendement van het lid Van Haasen over het schrappen van de voorziening voor onafhankelijke bijstand bij discriminatie op de BES; on: Regel…](https://www.tweedekamer.nl/zoeken?qry=2025Z02483) · bill's areas | sex-based rights, tier 2 |
-| 18 Feb 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Amendement van het lid Flach over een uitzondering voor kerkgenootschappen; on: Wijziging van de Handelsregisterwet 2007 en de Implementati…](https://www.tweedekamer.nl/zoeken?qry=2025Z01991) | religious freedom, tier 2 |
+| 18 Feb 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Amendement van het lid Flach over een uitzondering voor kerkgenootschappen; on: Wijziging van de Handelsregisterwet 2007 en de Implementati…](https://www.tweedekamer.nl/zoeken?qry=2025Z01991) · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid Flach over een uitzondering voor…”) on the text “["Wijziging van de Handelsregisterwet 2007 en de Implementatiewet registratie…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 18 Feb 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Regels over onafhankelijke bijstand en individuele oordeelsvorming bij discriminatie en tot wijziging van de Algemene wet gelijke behandeli…](https://www.tweedekamer.nl/zoeken?qry=2024Z07833) | sex-based rights, tier 2 |
 | 11 Feb 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Motie van de leden Lahlah en Ceder over schuldeisers, incassobureaus en gerechtsdeurwaarders scholen in suïcidepreventie](https://www.tweedekamer.nl/zoeken?qry=2025Z02271) | assisted dying, tier 2 |
 | 28 Jan 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Gewijzigde motie van het lid Van der Werf c.s. over boa's nationaal handelingsbevoegd maken onder de Wet seksuele misdrijven (t.v.v. 36395-…](https://www.tweedekamer.nl/zoeken?qry=2025Z01191) | prostitution and trafficking, tier 2 |
 | 28 Jan 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Eerdmans over met de hogeronderwijsinstellingen een plan maken met daarin concrete maatregelen die elke instelling afzond…](https://www.tweedekamer.nl/zoeken?qry=2025Z01167) · their vote meant: to adopt the motion “Motie: Motie van het lid Eerdmans over met de hogeronderwijsinstellingen een plan maken…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 28 Jan 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Emiel van Dijk over het OM ten minste boetes te laten uitschrijven voor wetsovertredingen bij demonstraties](https://www.tweedekamer.nl/zoeken?qry=2025Z01013) · bill's areas | free speech and civil liberties, tier 2 |
 
-403 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+428 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -607,8 +607,9 @@ def items_rulings(conn, cc, since, until):
 
 COURTS = ("co", "ec", "pe")
 # Countries with petitions or consultations collected (src/petitions.py,
-# tools/country_petitions.py), 11 October 2026: Colombia's SUCOP.
-PETITIONS = ("co",)
+# tools/country_petitions.py), 11 October 2026: Colombia's SUCOP; 21 October
+# 2026: Peru's citizens' legislative initiatives (src/petition_sources/pe.py).
+PETITIONS = ("co", "pe")
 
 
 def items_bo_questions(conn, since, until, wl):

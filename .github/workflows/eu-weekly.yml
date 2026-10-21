@@ -159,6 +159,13 @@ jobs:
         # Incremental: only MEPs with no stored group are fetched, so
         # after the first full pass this costs new arrivals only.
         run: python3 tools/eu_meps_enrich.py | tee /tmp/eu-enrich.log
+      - name: Members' declared conflicts of interest
+        # tools/member_intel.py eu, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): the EP Open Data API's declarations of awareness of a
+        # conflict, into mi_interests. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/member_intel.py eu | tee /tmp/eu-member-intel.log \
+            || echo "  [gap] member-intel: eu not fully read; last week's rows kept" | tee -a /tmp/eu-member-intel.log
       - name: Write secrets file
         # No API key (paid AI off, 16 October 2026). slack: the weekly DM to
         # Christopher ONLY -- the channel is deliberately not posted
@@ -188,6 +195,13 @@ jobs:
         run: python3 tools/make_eu_tracker.py | tee /tmp/eu-tracker.log
       - name: Refresh the EU 5CA (signed divisions only)
         run: python3 tools/make_eu_5ca.py | tee /tmp/eu-5ca.log
+      - name: Length of service (EP terms and groups)
+        # tools/member_service.py eu, as jobs/eu-weekly.sh runs it (21 October
+        # 2026): the EP's open data, one request an MEP, every four weeks,
+        # within a 20-minute budget. A [gap] on failure, never a red run.
+        run: |
+          python3 tools/member_service.py eu | tee /tmp/eu-member-service.log \
+            || echo "  [gap] member-service: eu not fully read; last run's rows kept" | tee -a /tmp/eu-member-service.log
       - name: Campaign brief drafts (watched and tier-1 bills)
         # tools/country_briefs.py, as jobs/eu-weekly.sh runs it (21 October
         # 2026): offline, writes briefs/ and data/country-briefs/, sends

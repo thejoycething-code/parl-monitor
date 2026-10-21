@@ -407,6 +407,15 @@ jobs:
         run: |
           python3 tools/member_intel.py ca | tee /tmp/ca-member-intel.log \
             || echo "  [gap] member-intel: ca not fully read; last week's rows kept" | tee -a /tmp/ca-member-intel.log
+      - name: Length of service (House of Commons roles)
+        # tools/member_service.py ca, as jobs/ca-weekly.sh runs it (21 October
+        # 2026): the House's own member roles, one request an MP, every four
+        # weeks, within a 10-minute budget; before the profiles. A failure is
+        # a [gap] line.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/member_service.py ca | tee /tmp/ca-member-service.log \
+            || echo "  [gap] member-service: ca not fully read; last run's rows kept" | tee -a /tmp/ca-member-service.log
       - name: Member profiles (profiles/ca/)
         # tools/member_profiles.py ca through the reader adapter src/editions/ca.py;
         # committed with the state below. Never posted.

@@ -1,6 +1,6 @@
 # Debatdossier: Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren
 
-*Opgesteld op 2026-10-20 uit het bestand; er is niets opgehaald.*
+*Opgesteld op 2026-10-21 uit het bestand; er is niets opgehaald.*
 
 **Datum van het debat:** 2026-10-28  
 **Netherlands**
@@ -197,7 +197,7 @@ Stemmen met * zijn AFGELEID van de stem van de fractie (X5), niet de eigen stem 
 | Sandra Beckerman | SP | - | Voor 5, Tegen 1 | 3: -- [DERIVED]; 5: -- | [profiel](../../../profiles/nl/sandra-beckerman-0ea8e29d-3bfe-4982-8594-9350b527d553.md) |
 | Sarah Dobbe | SP | - | Voor 5, Tegen 1 | 3: -- [DERIVED]; 5: -- | [profiel](../../../profiles/nl/sarah-dobbe-21cc8db0-5084-4e4d-a083-99df36fa6170.md) |
 | Laurens Dassen | Volt | - | Voor 4, Tegen 2 | 3: -- [DERIVED]; 5: -- | [profiel](../../../profiles/nl/laurens-dassen-a68468b6-51ea-440c-9387-b44ba10ad8b6.md) |
-| Aartsen, A.A. (Thierry) | VVD | - | Voor 1 | 3: - | [profiel](../../../profiles/nl/aartsen-a-a-thierry-397c857a-fda0-414d-8fdc-8288cd3284aa.md) |
+| Aartsen, A.A. (Thierry) | VVD | - | Voor 1 | 3: -; 5: - | [profiel](../../../profiles/nl/aartsen-a-a-thierry-397c857a-fda0-414d-8fdc-8288cd3284aa.md) |
 | Alisha Müller | VVD | - | Voor 4, Tegen 1 | 3: -- [DERIVED]; 5: -- | [profiel](../../../profiles/nl/alisha-muller-3b3c7923-b604-4902-97c1-210aa85182c1.md) |
 | Arend Kisteman | VVD | - | Voor 5, Tegen 1 | 3: -- [DERIVED]; 5: -- | [profiel](../../../profiles/nl/arend-kisteman-e0ccfbe3-9f51-4eaa-8ed6-c1ba3f6236b5.md) |
 | Bart Bikkers | VVD | - | Voor 4, Tegen 1 | 3: -- [DERIVED]; 5: -- | [profiel](../../../profiles/nl/bart-bikkers-d081e81a-72b1-4c57-9d25-2f34292da0cf.md) |

@@ -1,6 +1,6 @@
 # Bouchallikh, K.
 
-Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Netherlands members](index.md).
+Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Netherlands members](index.md).
 
 - **Party:** GroenLinks; latest seen in the member list (derived positions use the group on the vote's day, from the parliament's dated record)
 - **Source id:** `dab4cf29-4843-4261-b09b-973fe98dbf65`
@@ -13,11 +13,13 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Group spells, as the source dates them: GL (31 March 2021 to 26 October 2023); GroenLinks-PvdA (27 October 2023 to 5 December 2023).
 
-## Votes on our ground (235)
+## Votes on our ground (250)
 
 Recorded positions (7): “Tegen” 4, “Niet deelgenomen” 2, “Voor” 1.
-DERIVED positions (228, from the group's vote, X5; not recorded per member): “Voor” 180, “Tegen” 48.
-By area (every vote): abortion: “Voor” 17, “Tegen” 15, “Niet deelgenomen” 1; assisted dying: “Voor” 6, “Tegen” 3; gender medicine and children: “Voor” 6, “Tegen” 1; sex-based rights: “Voor” 20; parental rights and education: “Voor” 24, “Tegen” 6; free speech and civil liberties: “Voor” 22, “Tegen” 15; religious freedom: “Voor” 16, “Tegen” 2; marriage and family: “Voor” 38, “Tegen” 6, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 11, “Tegen” 3; prostitution and trafficking: “Voor” 27, “Tegen” 3; organ donation: “Voor” 1.
+DERIVED positions (243, from the group's vote, X5; not recorded per member): “Voor” 192, “Tegen” 51.
+By area (every vote): abortion: “Voor” 18, “Tegen” 15, “Niet deelgenomen” 1; assisted dying: “Voor” 6, “Tegen” 3; gender medicine and children: “Voor” 6, “Tegen” 1; sex-based rights: “Voor” 21; parental rights and education: “Voor” 26, “Tegen” 7; free speech and civil liberties: “Voor” 28, “Tegen” 16; religious freedom: “Voor” 17, “Tegen” 3; marriage and family: “Voor” 38, “Tegen” 6, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 11, “Tegen” 3; prostitution and trafficking: “Voor” 30, “Tegen” 3; organ donation: “Voor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -31,6 +33,7 @@ The latest 20:
 | 26 Oct 2023 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over ook gedetailleerde informatie verschaffen over de uitvoering van een abortus](https://www.tweedekamer.nl/zoeken?qry=2023Z18417) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Oct 2023 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van Houwelingen over ook voorlichting geven over de mogelijke psychologische en emotionele gevolgen van een abortus](https://www.tweedekamer.nl/zoeken?qry=2023Z18416) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 26 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Kwint en Westerveld over vrijstelling van de leerplicht alleen toestaan voor leerlingen die om lichamelijke of psychisch…](https://www.tweedekamer.nl/zoeken?qry=2023Z18408) | parental rights and education, tier 2 |
+| 26 Oct 2023 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Slootweg en Bisschop over een pilot waarin gewerkt wordt conform de beoogde wettelijke kaders](https://www.tweedekamer.nl/zoeken?qry=2023Z18406) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 26 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Hagen over kwalitatief onderzoek naar de beweegredenen bij het vrijstellen van de leerplicht wegens richtingbezwaren](https://www.tweedekamer.nl/zoeken?qry=2023Z18405) | parental rights and education, tier 2 |
 | 26 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Bisschop en Drost over onderzoek doen naar de inhoud en het functioneren van bestaande kwaliteitswaarborgen in het parti…](https://www.tweedekamer.nl/zoeken?qry=2023Z18403) · their vote meant: to adopt the motion “Motie: Motie van de leden Bisschop en Drost over onderzoek doen naar de inhoud en het…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 26 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Amendement van het lid Tony van Dijck over het in 2024 handhaven van de IOAOW op 25 euro per maand; on: Wijziging van de Wet op het kindgeb…](https://www.tweedekamer.nl/zoeken?qry=2023Z17828) · bill's areas | marriage and family, tier 2 |
@@ -39,12 +42,11 @@ The latest 20:
 | 24 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Mutluer c.s. over prioriteit geven aan een integrale aanpak femicide](https://www.tweedekamer.nl/zoeken?qry=2023Z17796) | sex-based rights, tier 2 |
 | 24 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Amendement van de leden Van der Graaf en Bisschop ter vervanging van nr. 21 over een prejudiciële procedure in de Wiv 2017; on: Tijdelijke…](https://www.tweedekamer.nl/zoeken?qry=2023Z17551) | free speech and civil liberties, tier 2 |
 | 24 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Westerveld over gespecialiseerde vertrouwenspersonen regelmatig langs laten komen bij mensen met een beperking die verbli…](https://www.tweedekamer.nl/zoeken?qry=2023Z11742) · bill's areas | prostitution and trafficking, tier 2 |
-| 18 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van Weerdenburg over opheldering vragen aan de Eurocommissaris voor de interne markt over de desinformatiecampagne op X/T…](https://www.tweedekamer.nl/zoeken?qry=2023Z17675) | free speech and civil liberties, tier 2 |
+| 18 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van Weerdenburg over opheldering vragen aan de Eurocommissaris voor de interne markt over de desinformatiecampagne op X/T…](https://www.tweedekamer.nl/zoeken?qry=2023Z17675) · their vote meant: to adopt the motion “Motie: Motie van het lid Van Weerdenburg over opheldering vragen aan de Eurocommissaris…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 18 Oct 2023 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Slootweg en Kuik over tenminste vasthouden aan het deel van de verordening dat ziet op de verplichting aan communicatied…](https://www.tweedekamer.nl/zoeken?qry=2023Z17673) | prostitution and trafficking, tier 2 |
-| 3 Oct 2023 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Gewijzigde motie van de leden Bikker en Kuik over uitwerken welke varianten denkbaar zijn om het kopen van seks enkel toe te staan voor ing…](https://www.tweedekamer.nl/zoeken?qry=2023Z16483) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 3 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Verkuijlen en Bikker over bevorderen dat officieren van justitie bij daders van seksuele uitbuiting vaker adviesrapporta…](https://www.tweedekamer.nl/zoeken?qry=2023Z16031) · their vote meant: to adopt the motion “Motie: Motie van de leden Verkuijlen en Bikker over bevorderen dat officieren van…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 17 Oct 2023 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Stoffer over in EU- en VN-verband steun uitspreken voor het Israëlische recht op zelfverdediging](https://www.tweedekamer.nl/zoeken?qry=2023Z17214) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Stoffer over in EU- en VN-verband steun uitspreken voor het…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-215 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

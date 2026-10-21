@@ -449,6 +449,9 @@ FEEDS = [
     ("hu_members", "last_seen", 7, 4, "Országgyűlés members from the W-API (Hungary weekly)"),
     ("hu_papers", "last_seen", 7, 4, "Országgyűlés papers (irományok) from the W-API (Hungary weekly)"),
     ("hu_sittings", "last_seen", 7, 4, "Országgyűlés sitting days from the W-API (Hungary weekly)"),
+    # The committees (21 October 2026, UK-parity package 7): bizottsagok and
+    # every bizottsag re-read whole every run, so they move every week.
+    ("hu_committees", "last_seen", 7, 4, "Országgyűlés committees and seats from the W-API (Hungary weekly)"),
     # Italy (9 October 2026). MEASURED which re-stamp: every bill reading of
     # the legislature is re-read whole from dati.senato.it every run, and so
     # are the 212 senators, so bills and members move every week, recess
@@ -1166,6 +1169,11 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 21 October 2026 (UK-parity package 7): read in the same W-API step as
+    # hu_committees (watched); a row exists only while a committee has an
+    # invitation out (3 of 28 bodies on 21 October), so a quiet week is not a stale feed.
+    "hu_committee_meetings": "read in the same step as hu_committees (watched); the W-API shows a "
+                             "committee's next invitation only, so a week with none is the source's horizon",
     # 20 October 2026 (branch gaps-europe): the committee agenda points come
     # with the meetings in the same eu_committees step (eu_cmte_meetings is
     # watched), and the source lists a meeting only 1-3 weeks ahead, so a
@@ -1504,6 +1512,9 @@ ONCE_EVER = {
                     "holds, so last_seen never moves; a court is quiet for "
                     "months at a time and that is not a failure",
     "eu_dossiers": "hand-curated watchlist",
+    # 21 October 2026: the watched dossiers' dated activities, written in the
+    # same tools/eu_dossiers.py step from the same reply as eu_dossiers.
+    "eu_dossier_events": "the hand-curated watchlist's dated activities, read with eu_dossiers",
     # GERMANY (promoted out of EXEMPT on 22 September 2026, when
     # de-weekly.yml started pushing the store). Each placement was checked
     # against its writer rather than guessed:
@@ -1605,6 +1616,8 @@ AWAITING_STEP_UNTIL = {
     # weekly's first run after merge (Wednesdays 03:00 London).
     "hu_sittings": ("2026-10-29", "the W-API step (tools/hu_rollcalls.py) joins the Hungary "
                     "weekly on merge; it fills on its next Wednesday run"),
+    "hu_committees": ("2026-10-29", "the W-API committees step (tools/hu_rollcalls.py step 4b) "
+                      "joins the Hungary weekly on merge; it fills on its next Wednesday run"),
     "uy_decrees": ("2026-11-01", "the Uruguay weekly's secondary legislation step (IMPO's decrees, "
                    "20 October 2026) joins it on merge; it fills on the first Saturday run"),
     "sec_leg": ("2026-11-02", "the secondary legislation step (tools/secondary_leg_step.sh) "
