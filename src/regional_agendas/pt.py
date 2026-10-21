@@ -58,7 +58,7 @@ CC = "pt"
 TAXONOMIES = (("taxonomy-pt.yaml", "pt"),)
 THROTTLES = {"agenda.alra.pt": 2.0}
 
-AZORES_AGENDA = "http://agenda.alra.pt/"
+AZORES_AGENDA = "https://agenda.alra.pt/"
 
 _PERIOD = re.compile(r"Per[íi]odo Legislativo[^<]*?(?:-|–)\s*([^<]+?)\s*</strong>", re.I)
 _RANGE_SAME_MONTH = re.compile(r"\b(\d{1,2})\s*(?:a|e)\s*(\d{1,2})/(\d{1,2})/(\d{4})\b")

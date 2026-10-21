@@ -382,7 +382,9 @@ def feed_record(cc, date, read, key=KEY_SPEAKERS, read_at=None):
         "agenda": None if points is None else [
             {"time": p.get("time"), "title": p.get("title"), "body": p.get("body"),
              "areas": [a for a in p.get("areas") or [] if a not in dp.HIDDEN_AREAS],
-             "watched": bool(p.get("watch_keys")), "url": p.get("url")} for p in points],
+             "watched": bool(p.get("watch_keys")), "url": p.get("url")} for p in points
+            # A point on migration alone (area 11) is hidden, as everywhere.
+            if p.get("watch_keys") or [a for a in p.get("areas") or [] if a not in dp.HIDDEN_AREAS]],
         "debates": [debate(d) for d in shown],
         "key": debate(top) if top else None,
         "key_speakers": key,
