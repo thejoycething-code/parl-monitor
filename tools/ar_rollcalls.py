@@ -47,6 +47,11 @@ If it ever answers, the log says so loudly.
   follow-up is drafted in docs/argentina-scope.md. Diputados votes stay a
   known gap, reported, never routed around.
 
+  Since 21 October 2026 the scheduled weekly on the Mac Mini also probes
+  HCDN's own actas on www.hcdn.gob.ar (tools/ar_hcdn_actas.py, Chris's
+  agreement under AR4), and stores Diputados roll calls only if they carry
+  member-by-member votes. This collector's knock is unchanged.
+
 SENATE BACKFILL AND BILL LINKAGE (21 October 2026). The weekly reads the
 current year's listing, and then each earlier year back to
 SENATE_FIRST_YEAR (2023: the period that began on 10 December 2023) until
