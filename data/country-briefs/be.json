@@ -1,4 +1,15 @@
 {
+ "be-regeling-van-de-werkzaamheden-112439754-1": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "6f3cc9ece22c2542b50d5414b83633f2c939450a16104280a9b00cc56bff9254",
+  "generated": "2026-10-21",
+  "key": "112439754-1",
+  "ready": false,
+  "sha": "77f6aa8fcf3585e1ebd14973b11e8ff1fa41af68961f5e8b61ad91911babd771",
+  "title": "Regeling van de werkzaamheden:"
+ },
  "be-regeling-van-de-werkzaamheden-53410571-1": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell"
@@ -10,16 +21,50 @@
   "sha": "2cfd7df2335fb846640890c970d918c34c5504730cf70e27cf8a8b61ca46554b",
   "title": "Regeling van de werkzaamheden:"
  },
+ "be-samengevoegde-vragen-112440084-5": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "7ca32a15166354c1203d39bc073d201f5b32340bab95de0c229fa157ab3d51a5",
+  "generated": "2026-10-21",
+  "key": "112440084-5",
+  "ready": false,
+  "sha": "88c3d3f8a016da582230fb837970f6a8718e2cc9dab99c8ef1c4e507ae23ad81",
+  "title": "Samengevoegde vragen:"
+ },
  "be-voorstel-van-resolutie-betreffende-de-bestrijdin-56-1713": {
   "changelog": [
-   "2026-10-10 tools/country_briefs.py drafted every cell"
+   "2026-10-10 tools/country_briefs.py drafted every cell",
+   "2026-10-21 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3039fe23d88021df11806600cbd3072248f8c4c15dd62684340ba5b96db33ea9",
+  "content": "7dbfe8aba25aa7bf2de5a06c5a282325cb4b84b58083dfc228c0ab9f6717381b",
   "generated": "2026-10-10",
   "key": "56/1713",
   "ready": false,
-  "sha": "5b41bb750f92885c2cec6bb9c8ac501072f3c091ba7ba604ce1a048990bd37ef",
+  "sha": "46a53c7641187c5043b5a14521dab3254da04d923eb0b6d8bb66956e42f67709",
   "title": "Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat."
+ },
+ "be-vraag-van-aurore-tourneur-les-engages-over-seksu-112440084-40": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0670e380e78091e418611c61dec3adcbd7966bc0720a8b633357250d4a926c0a",
+  "generated": "2026-10-21",
+  "key": "112440084-40",
+  "ready": false,
+  "sha": "cb118c3ad908113683bad803904fa96efea67f6075800e4d0a8a5e4775fcd753",
+  "title": "Vraag van Aurore Tourneur (Les Engagés) over \"Seksuele uitbuiting van minderjarigen en mensenhandel\" (56020248C)"
+ },
+ "be-vraag-van-christophe-lacroix-ps-over-de-verdere-112438594-40": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "251a0c33f244931613195560a1dfdafd232fc321eaa7a905d3d5dc275ed24004",
+  "generated": "2026-10-21",
+  "key": "112438594-40",
+  "ready": false,
+  "sha": "5efca04481d95bba5e64cdcf0b6b1fe68fa4bdb4d029eec7b0c69ea4f3660e02",
+  "title": "Vraag van Christophe Lacroix (PS) over \"De verdere achteruitgang van de persvrijheid in Turkije\" (56020006C)"
  },
  "be-vraag-van-christophe-lacroix-ps-over-de-verdere-53409541-40": {
   "changelog": [
@@ -42,6 +87,17 @@
   "ready": false,
   "sha": "a7b572b59ae7b4b32a160c97e6a755a13d9e444a8873465f9a228b05483653fe",
   "title": "Vraag van Dieter Keuten (VB) over \"De DSA en de privacy\" (56013341C)"
+ },
+ "be-vraag-van-dieter-keuten-vb-over-de-onthouding-va-112438594-10": {
+  "changelog": [
+   "2026-10-21 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "0650383b50b5de5e2834a1bacd571e59f886b1bf35ba8f615f47525f1f8b9f0a",
+  "generated": "2026-10-21",
+  "key": "112438594-10",
+  "ready": false,
+  "sha": "0b4d0b345d8e3934774caef2334d600b586b4351139a79db7cc741f16b0c5416",
+  "title": "Vraag van Dieter Keuten (VB) over \"De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad\" (56018760C)"
  },
  "be-vraag-van-dieter-keuten-vb-over-de-onthouding-va-53409541-9": {
   "changelog": [

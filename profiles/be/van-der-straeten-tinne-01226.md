@@ -1,6 +1,6 @@
 # Van der Straeten Tinne
 
-Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Belgium members](index.md).
+Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Belgium members](index.md).
 
 - **Party:** not given by the source
 - **Status:** not on the source's current list
@@ -15,6 +15,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (3): “yes” 2, “no” 1.
 By area (every vote): sex-based rights: “no” 1; marriage and family: “yes” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -22,7 +23,7 @@ Every vote:
 |---|---|---|---|---|
 | 18 Dec 2025 | no | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
-| 4 Dec 2025 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
+| 4 Dec 2025 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 ## Notes
 

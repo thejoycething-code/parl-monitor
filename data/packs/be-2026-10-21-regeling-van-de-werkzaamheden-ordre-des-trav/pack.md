@@ -1,6 +1,6 @@
 # Debatdossier: Regeling van de werkzaamheden: Ordre des travaux: Pétitions (art. 24, alinéa 7, 2°, Rgt.). Proposition de loi (Irina De...
 
-*Opgesteld op 2026-10-20 uit het bestand; er is niets opgehaald.*
+*Opgesteld op 2026-10-21 uit het bestand; er is niets opgehaald.*
 
 **Datum van het debat:** 2026-10-21  
 **Belgium**
@@ -16,6 +16,7 @@
 
 ## Op de agenda
 
+- 2026-10-21 10:30, Commissie voor Gezondheid en Gelijke Kansen (wijziging 1, 2026-10-16): *Regeling van de werkzaamheden:* https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-10-21
 - 2026-10-21 10:30, Commissie voor Gezondheid en Gelijke Kansen (wijziging 1, 2026-10-16): *Regeling van de werkzaamheden:* https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-10-21
 
 ## Geregistreerde stemmingen over dit voorstel

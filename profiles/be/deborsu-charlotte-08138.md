@@ -1,6 +1,6 @@
 # Deborsu Charlotte
 
-Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Belgium members](index.md).
+Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Belgium members](index.md).
 
 - **Party:** MR; the member's group when the vote was stored, not party at the vote, X6
 - **Status:** sitting, on the source's current list
@@ -21,6 +21,12 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 18 Dec 2025 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
+
+## Committees and groups (10)
+
+- **Committees:** BUITENLANDSE BETREKKINGEN (Ondervoorzitters); BUITENLANDSE BETREKKINGEN (Vaste Leden); GEZONDHEID EN GELIJKE KANSEN (Plaatsvervangers); LANDSVERDEDIGING (Vaste Leden); MAATSCHAPPELIJKE EMANCIPATIE (Plaatsvervangers); MOBILITEIT, OVERHEIDSBEDRIJVEN EN FEDERALE INSTELLINGEN (Plaatsvervangers); NATURALISATIES (Vaste Leden); OPVOLGING VAN DE MILITAIRE MISSIES (Vaste Leden); PARLEMENTAIRE OVERLEGCOMMISSIE (Vaste Leden); VERZOEKSCHRIFTEN (Vaste Leden).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

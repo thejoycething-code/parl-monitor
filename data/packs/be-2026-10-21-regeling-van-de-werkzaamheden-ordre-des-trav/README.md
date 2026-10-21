@@ -1,6 +1,6 @@
 # Regeling van de werkzaamheden: Ordre des travaux: Pétitions (art. 24, alinéa 7, 2°, Rgt.). Proposition de loi (Irina De...
 
-Debate pack for Belgium, debate date 2026-10-21, built 2026-10-20 by
+Debate pack for Belgium, debate date 2026-10-21, built 2026-10-21 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in Dutch: the item and its bill, the

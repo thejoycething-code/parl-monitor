@@ -1,12 +1,13 @@
 {
  "cc": "be",
  "date": "2026-10-21",
- "built": "2026-10-20",
+ "built": "2026-10-21",
  "sample": false,
  "subject": "56/183",
  "title": "Regeling van de werkzaamheden: Ordre des travaux: Pétitions (art. 24, alinéa 7, 2°, Rgt.). Proposition de loi (Irina De Knop, Katja Gabriëls, Pierre-Yves Dermagne, Ludivine Dedonder) modifiant la loi du 28 mai 2002 relative à l'eu...",
  "ids": [
   "56/183",
+  "agenda:112439754-1",
   "agenda:53410571-1"
  ],
  "areas": [
@@ -21,6 +22,7 @@
  ],
  "own_votes": [],
  "agenda": [
+  "112439754-1",
   "53410571-1"
  ],
  "agenda_state": "collected",
@@ -34,8 +36,8 @@
  "speakers": [],
  "attendance": [],
  "auto": {
-  "reason": "watched",
-  "score": 2,
+  "reason": "watched_unread",
+  "score": null,
   "where": "CHAMBER",
   "matched_by": "56/183"
  }
