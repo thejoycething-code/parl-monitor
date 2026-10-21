@@ -42,6 +42,13 @@ rc=0
   bash tools/secondary_leg_step.sh eu
   python3 tools/eu_speeches.py
   python3 tools/eu_meps_enrich.py
+  # Members' declared conflicts of interest (tools/member_intel.py eu,
+  # src/member_registers.py, 21 October 2026): the EP Open Data API's
+  # declarations of awareness of a conflict, into mi_interests. The
+  # Declarations of private interests are behind www.europarl.europa.eu's bot
+  # check: a [gap]. A failure is a [gap] line, never the run's.
+  python3 tools/member_intel.py eu \
+    || echo "  [gap] member-intel: eu not fully read; last week's rows kept"
   python3 tools/eu_triage.py
   # The shared agenda (tools/country_agenda.py eu, src/agendas/eu.py, 19 October
   # 2026): maps eu_agenda and eu_committees into country_agenda for the

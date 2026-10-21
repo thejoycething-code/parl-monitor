@@ -163,6 +163,16 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_service.py ar \
     || echo "  [gap] member-service: ar not fully read; last run's rows kept"
 fi
+# Declarations of assets (tools/member_intel.py ar, src/member_registers.py, 21
+# October 2026): the Oficina Anticorrupción's consolidated Declaraciones Juradas
+# Patrimoniales Integrales (datos.jus.gob.ar, Crawl-delay 10), national legislators
+# only, into mi_interests before the profiles read them. The family group's file
+# is never downloaded; a year already read costs one request. Never hcdn.gob.ar.
+# A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py ar \
+    || echo "  [gap] member-intel: ar not fully read; last week's rows kept"
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ar/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.

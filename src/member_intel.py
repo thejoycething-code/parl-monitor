@@ -248,7 +248,27 @@ SOURCE_LINES["us-fd"] = ("From the annual financial disclosure report filed with
                          "child's and joint entries never stored). Financial disclosure data: by "
                          "law (5 U.S.C. 13107(c)) not for any commercial use or for soliciting "
                          "money for any political, charitable or other purpose")
-ROW_LINKED = {"ca-travel", "ca-gifts"}
+# UK-parity package 6 (21 October 2026, src/member_registers.py).
+SOURCE_NAMES.update({"eu-dci": "European Parliament (declarations of awareness of a conflict of "
+                               "interest)",
+                     "pt-ofertas": "Assembleia da República (Registo de Ofertas, Deslocações e "
+                                   "Hospitalidades)",
+                     "be-mandaten": "Court of Audit (lists of mandates, offices and professions)",
+                     "br-tse-bens": "Tribunal Superior Eleitoral (candidates' declared assets)",
+                     "ar-ddjj": "Oficina Anticorrupción (declaraciones juradas patrimoniales)"})
+SOURCE_LINES.update({
+    "be-mandaten": "From the list of mandates, offices and professions the Court of Audit "
+                   "published on {date} (laws of 2 May 1995 and 26 June 2004): the member's own "
+                   "list as filed, remuneration as the Court publishes it (an amount or a band); "
+                   "the asset declaration is sealed and never published",
+    "br-tse-bens": "Assets the member declared to the Tribunal Superior Eleitoral as a candidate "
+                   "in the {date} general election (Lei 9.504/97), the TSE's open data; an asset "
+                   "described as held with a spouse is never stored",
+    "ar-ddjj": "From the public part of the member's {date} Declaración Jurada Patrimonial "
+               "Integral (Ley 25.188), published by the Oficina Anticorrupción as open data; "
+               "the family group's file is never read",
+})
+ROW_LINKED = {"ca-travel", "ca-gifts", "eu-dci", "pt-ofertas"}
 
 TABLES = ("mi_groups", "mi_interests", "mi_runs", "mi_downloads")
 
@@ -920,7 +940,8 @@ def fetch_de(conn, client, today, log=print, **_):
             "dropped".format(len(kept), len(ints) - len(kept)))
         ints = kept
         out["de-nebentaetigkeiten"] = ([], ints, True, "abgeordnetenwatch sidejobs (CC0)")
-    return out
+    # The Parlamentariergruppen's boards (21 October 2026).
+    return _with(out, "de-parlamentariergruppen", fetch_de_groups, log, conn, client, today)
 
 
 # --- the fetchers ---------------------------------------------------------------------------
@@ -989,7 +1010,9 @@ def fetch_br(conn, client, today, log=print, full=False, flags=None):
         len(chosen), len(fronts)))
     log("  br: {0} of {1} front(s) read ({2} on our ground{3})".format(
         len(chosen), len(fronts), len(ours), ", every front" if full else ", rest in rotation"))
-    return out
+    # The TSE's declared assets of members in office (21 October 2026).
+    from src import member_registers as mr
+    return _with_sources(out, "br-tse-bens", mr.fetch_br, log, conn, client, today)
 
 
 def _nl_all(client, entity, query, slug):
@@ -1199,7 +1222,12 @@ def fetch_pt(conn, client, today, log=print, **_):
     data = json.loads(g.get_bytes(link, FEED, "pt-orgaocomposicao", timeout=300).decode("utf-8-sig"))
     rows = parse_pt_organs(data, member_keys(conn, "SELECT cad_id FROM pt_members"))
     log("  pt: {0} current committee seat(s)".format(len(rows)))
-    return {"pt-orgaos": (rows, [], True, "OrgaoComposicao{0}".format(PT_LEG))}
+    out = {"pt-orgaos": (rows, [], True, "OrgaoComposicao{0}".format(PT_LEG))}
+    # The friendship groups and the register of gifts, travel and
+    # hospitality (21 October 2026).
+    out = _with(out, "pt-amizade", fetch_pt_groups, log, conn, client, today)
+    from src import member_registers as mr
+    return _with_sources(out, "pt-ofertas", mr.fetch_pt, log, conn, client, today)
 
 
 # Belgium (20 October 2026) ----------------------------------------------------------------
@@ -1273,7 +1301,10 @@ def fetch_be(conn, client, today, log=print, **_):
         rows += got
     log("  be: {0} committee seat(s) on {1} bod(ies); no member listed on {2}".format(
         len(rows), len(coms) - len(empty), len(empty)))
-    return {"be-commissies": (rows, [], True, "{0} bodies read".format(len(coms) - len(empty)))}
+    out = {"be-commissies": (rows, [], True, "{0} bodies read".format(len(coms) - len(empty)))}
+    # The Court of Audit's lists of mandates (21 October 2026).
+    from src import member_registers as mr
+    return _with_sources(out, "be-mandaten", mr.fetch_be, log, conn, client, today)
 
 
 # Ireland's committees (20 October 2026) ---------------------------------------------------
@@ -1359,13 +1390,411 @@ def fetch_us_committees(conn, client, today, log=print):
     return rows
 
 
+# Cross-party groups (UK-parity package 6, 21 October 2026, branch registers-groups) ----
+#
+# The UK's APPGs have counterparts in four more parliaments that publish their
+# membership themselves (each source the parliament's own page or file, asked
+# through src/robots_guard):
+#
+#   de  the Bundestag's Parlamentariergruppen (bilateral friendship groups, 46
+#       in the 21st term): one page, /europa_internationales/parlamentariergruppen,
+#       carries every group's Vorstand (chair and deputy chairs) as biography
+#       cards, keyed by the Bundestag's biography id (231 seats, 21 October).
+#       The full memberships are not published.
+#   us  the Committee on House Administration's list of Congressional Member
+#       Organizations (the caucuses registered under the House rules), a PDF
+#       linked from cha.house.gov/congressional-member-and-staff-organizations
+#       ("119th Congress CMO List"): each caucus with its officers (Chair /
+#       Co-Chairs), Representatives and Senators. Each caucus keeps its own
+#       membership list, so only officers are known. Staff designees printed
+#       under each officer (name, e-mail, telephone) are skipped line by line
+#       and never stored. Matched to us_members by name, unique matches only.
+#   ca  the Parliament of Canada's 13 parliamentary associations, each with
+#       its executive and every member (www.parl.ca/diplomacy/en/associations/
+#       <code>/members, links to the member's ourcommons or sencanada page,
+#       the store's keys; the four interparliamentary groups publish no
+#       members page); and the friendship groups page, the groups that advise
+#       the Parliament of their chairs (two All-Party Parliamentary Groups
+#       among them), chairs only. robots.txt disallows only the diplomacy
+#       search and the error page: 15 requests.
+#   pt  the Assembleia's Grupos Parlamentares de Amizade, open data
+#       (DAGPA.aspx, GrupoDeAmizadeXVII_json.txt, the same folder pattern as
+#       the committees): every group with its current members and offices
+#       (Presidente, Vice-Presidente, Membro), matched to pt_members by name
+#       (the file gives no deputy id).
+#
+# NOT BUILT, and why (21 October 2026): the EP's intergroups (published only on
+# www.europarl.europa.eu, behind the WAF challenge); Italy's intergruppi (not
+# bodies of either House: no official list); Poland's zespoły parlamentarne
+# (www.sejm.gov.pl, robots.txt disallows everything but Googlebot; not in the
+# Sejm API); Ireland, Australia (aph.gov.au 403), Spain, the Netherlands,
+# Belgium, Austria, Switzerland, Croatia, Hungary, Argentina, Mexico and the
+# Latam members: no official list of cross-party groups located that we may
+# read (Mexico's grupos de amistad are on diputados.gob.mx, which refuses UK
+# connections).
+
+DE_PG = DE_SITE + "/europa_internationales/parlamentariergruppen"
+DE_PG_BLOCK = re.compile(r'<div class="bt-parlamentarierguppe"[^>]*data-id="(group_\d+)"[^>]*>')
+DE_PG_NAME = re.compile(r"(?s)<h3>\s*(.*?)\s*</h3>")
+
+
+def parse_de_groups(markup, keys=None):
+    """The Vorstand of every Parlamentariergruppe on the Bundestag's page."""
+    parts = DE_PG_BLOCK.split(markup or "")
+    out = []
+    for gid, block in zip(parts[1::2], parts[2::2]):
+        name = DE_PG_NAME.search(block)
+        if not name:
+            continue
+        name = html_text(name.group(1))
+        for r in parse_de_committee(block, name, gid, keys):
+            r.update(kind="cross_party", group_type="Parlamentariergruppe",
+                     role=r["role"] or "Vorstand")
+            out.append(r)
+    return out
+
+
+def fetch_de_groups(conn, client, today, log=print):
+    from src.robots_guard import guard
+    rows = parse_de_groups(guard(client, FEED).get_text(DE_PG, FEED, "de-parlamentariergruppen"),
+                           de_keys(conn))
+    if not rows:
+        raise ValueError("the Bundestag's Parlamentariergruppen page listed no board")
+    log("  de: {0} Parlamentariergruppen board seat(s) in {1} group(s), {2} matched".format(
+        len(rows), len({r["group_key"] for r in rows}), sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+US_CHA = "https://cha.house.gov/congressional-member-and-staff-organizations"
+US_CMO_LINK = re.compile(r'(?s)href="([^"]+\.pdf)"[^>]*>\s*(\d{3})(?:st|nd|rd|th) Congress CMO List')
+US_OFFICER = re.compile(r"^(Rep\.|Sen\.|Del\.|Res\. Comm\.|Resident Commissioner)\s+(.+?)\s*$")
+US_CHAIRS = re.compile(r"^(Chairs?|Co-?Chairs?|Chair/Co-Chair\(s\)|Chair\(s\)/Co-Chair\(s\))\s*:?\s*$", re.I)
+US_STAFF = re.compile(r"^[•●▪\-]|@|\(\d{3}\)|\d{3}[-.\s]\d{3}[-.\s]?\d{0,4}|^[\d\s\-().]+$")
+US_FURNITURE = re.compile(r"^(\d{3}(?:st|nd|rd|th) Congress|Organizations \(CMOs\)|Updated \d|All Members "
+                          r"listed|own membership list|Congressional Member\s*$)", re.I)
+
+
+def us_cmo_link(markup):
+    """(pdf url, congress) of the newest CMO list linked from the CHA page."""
+    got = sorted(((int(c), u) for u, c in US_CMO_LINK.findall(markup or "")), reverse=True)
+    if not got:
+        return None
+    c, u = got[0]
+    return ("https:" + u if u.startswith("//") else
+            "https://cha.house.gov" + u if u.startswith("/") else u), c
+
+
+def parse_us_cmo(text):
+    """[(caucus, 'Rep.'/'Sen.', printed name)] from the CMO list's text: each
+    caucus's name is the line (or two) before its 'Chair/Co-Chair(s):' line;
+    officers follow; the staff lines under them are skipped, never kept."""
+    out, caucus, buf = [], None, []
+    for raw in (text or "").splitlines():
+        ln = clean(raw)
+        if not ln or US_FURNITURE.match(ln):
+            continue
+        if US_CHAIRS.match(ln):
+            # Every line since the last officer or staff line is the name
+            # (long names wrap over two or three lines).
+            if buf:
+                caucus = clean(" ".join(buf))
+            buf = []
+            continue
+        m = US_OFFICER.match(ln)
+        if m:
+            if caucus:
+                out.append((caucus, m.group(1), m.group(2)))
+            buf = []
+            continue
+        if US_STAFF.search(ln):
+            buf = []
+            continue
+        buf.append(ln)
+    return out
+
+
+def _us_variants(name):
+    """'Charles J. "Chuck" Fleischmann' -> {'charles fleischmann', 'chuck
+    fleischmann', 'charles j chuck fleischmann'}: the printed form, and first
+    (or nickname) plus surname, middle initials and suffixes left out."""
+    nick = re.findall(r'["“”]([^"“”]+)["“”]', name or "")
+    plain = re.sub(r'["“”][^"“”]+["“”]', " ", name or "")
+    words = [w for w in fold(re.sub(r"[.,\-]", " ", plain)).split()
+             if w not in ("jr", "sr", "ii", "iii", "iv")]
+    out = {" ".join(fold(re.sub(r"[.,\-\"“”]", " ", name or "")).split())}
+    if len(words) >= 2:
+        firsts = [words[0]] + [fold(x) for x in nick]
+        for f in firsts:
+            out.add("{0} {1}".format(f, words[-1]))
+            if len(words) > 2 and len(words[-2]) > 1:     # a two-word surname
+                out.add("{0} {1} {2}".format(f, words[-2], words[-1]))
+    return out
+
+
+def us_name_keys(conn):
+    """{(chamber, variant): bioguide} for unique name variants in us_members,
+    and {(chamber, 'surname:<s>'): [(first, bioguide)]} for the fallback."""
+    got = {}
+    try:
+        rows = conn.execute("SELECT bioguide, name, chamber FROM us_members").fetchall()
+    except sqlite3.Error:
+        return {}
+    for key, name, chamber in rows:
+        for v in _us_variants(name):
+            got.setdefault((chamber, v), set()).add(key)
+        words = fold(re.sub(r'["“”][^"“”]+["“”]|[.,\-]', " ", name or "")).split()
+        words = [w for w in words if w not in ("jr", "sr", "ii", "iii", "iv")]
+        if words:
+            got.setdefault((chamber, "surname:" + words[-1]), set()).add((words[0][:1], key))
+    out = {}
+    for k, v in got.items():
+        if k[1].startswith("surname:"):
+            out[k] = sorted(v)
+        elif len(v) == 1:
+            out[k] = next(iter(v))
+    return out
+
+
+def us_match(keys, chamber, name):
+    """The bioguide of one officer: a unique name variant, else the only
+    member of that chamber with the surname and the same first initial."""
+    for v in sorted(_us_variants(name)):
+        if (chamber, v) in keys:
+            return keys[(chamber, v)]
+    words = fold(re.sub(r"[.,\-]", " ", name or "")).split()
+    if not words:
+        return None
+    cands = keys.get((chamber, "surname:" + words[-1])) or []
+    hit = {k for initial, k in cands if initial == words[0][:1]}
+    return next(iter(hit)) if len(hit) == 1 else None
+
+
+def us_cmo_rows(officers, keys, congress=None):
+    out = []
+    for caucus, title, name in officers:
+        chamber = "senate" if title.startswith("Sen") else "house"
+        key = us_match(keys, chamber, name)
+        out.append(group(member_key=key, member_ref=key, name=name, kind="cross_party",
+                         group_type="Congressional Member Organization{0}".format(
+                             " ({0}th Congress)".format(congress) if congress else ""),
+                         group_key=fold(caucus), group_name=caucus, role="Chair/Co-Chair"))
+    return out
+
+
+def fetch_us_cmo(conn, client, today, log=print):
+    from src import member_registers as mr
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    link = us_cmo_link(g.get_text(US_CHA, FEED, "us-cha-cmo-page"))
+    if not link:
+        raise ValueError("the CHA page links no CMO list")
+    url, congress = link
+    # archive=False: the list prints each officer's staff (names, e-mails, telephones).
+    officers = parse_us_cmo(mr.pdf_text(g.get_bytes(url, FEED, "us-cmo-list", archive=False,
+                                                    timeout=120)))
+    rows = us_cmo_rows(officers, us_name_keys(conn), congress)
+    if not rows:
+        raise ValueError("the CMO list gave no officer")
+    log("  us: {0} caucus officer seat(s) in {1} Congressional Member Organization(s) "
+        "({2}th Congress), {3} matched".format(len(rows), len({r["group_key"] for r in rows}),
+                                               congress, sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+CA_DIPLO = "https://www.parl.ca/diplomacy/en/"
+CA_ORG_LINK = re.compile(r'href="/diplomacy/en/(associations|groups)/([a-z]{4})"[^>]*>(.*?)</a>', re.S)
+CA_MEMBER_LINK = re.compile(r"""<a href\s*=\s*['"]([^'"]+)['"][^>]*>\s*([^<]+?)\s*</a>""")
+CA_ROLE_HEAD = re.compile(r'<h3 class="h5">([^<]+)</h3>')
+CA_TITLES = re.compile(r"^(?:the\s+)?(?:hon\.|right hon\.|rt\. hon\.)\s+|,\s*(?:p\.c\.|m\.p\.|senator|"
+                       r"c\.p\.|député|sénateur|sénatrice)", re.I)
+
+
+def ca_org_links(markup):
+    """[(kind, code, name)] of the associations or groups an index page lists."""
+    out = []
+    for kind, code, text in CA_ORG_LINK.findall(markup or ""):
+        name = html_text(text)
+        name = re.sub(r"^[A-Z]{4}\s+", "", name)
+        if name and (kind, code) not in [(k, c) for k, c, _ in out]:
+            out.append((kind, code, name))
+    return out
+
+
+def ca_member_key(href, name, senators=None):
+    """The store key from a member's link: ourcommons '.../88369' or
+    '...(105121)' -> '88369'; sencanada '.../senator/2801' -> 'senator-2801';
+    a senator's page by slug resolves by name through `senators`."""
+    m = re.search(r"ourcommons\.ca/.*?(?:/|\()(\d{4,})\)?/?$", href or "")
+    if m:
+        return m.group(1)
+    m = re.search(r"sencanada\.ca/\w+/senator/(\d+)", href or "")
+    if m:
+        return "senator-" + m.group(1)
+    # A senator's page by slug, or a personal site: by name, unique only.
+    return (senators or {}).get(fold(ca_plain_name(name)))
+
+
+def ca_plain_name(printed):
+    out = printed or ""
+    for _ in range(3):
+        out = CA_TITLES.sub("", out.strip())
+    return clean(out)
+
+
+def parse_ca_members(markup, code, name, kind, senators=None):
+    """Every member of one association or group, with the executive office
+    where the member holds one ('Co-Chairs', 'Vice-Chairs', ...)."""
+    page = markup or ""
+    roles = {}
+    i = page.find("All Members")
+    executive, everyone = (page[:i], page[i:]) if i >= 0 else (page, "")
+    for block in re.split(r'(?=<h3 class="h5">)', executive):
+        head = CA_ROLE_HEAD.search(block)
+        if not head:
+            continue
+        for href, printed in CA_MEMBER_LINK.findall(block):
+            roles.setdefault(href, html_text(head.group(1)))
+    seen, out = set(), []
+    for href, printed in CA_MEMBER_LINK.findall(everyone) + CA_MEMBER_LINK.findall(executive):
+        if not re.search(r"ourcommons|sencanada", href) or href in seen:
+            continue
+        seen.add(href)
+        key = ca_member_key(href, printed, senators)
+        out.append(group(member_key=key, member_ref=key, name=ca_plain_name(html_text(printed)),
+                         kind="cross_party", group_type="Parliamentary association" if
+                         kind == "associations" else "Interparliamentary group", group_key=code,
+                         group_name=name, role=roles.get(href, "Member")))
+    return out
+
+
+def parse_ca_friendship(markup, senators=None):
+    """The friendship groups table: each group with its chair(s) or contact."""
+    out = []
+    for row in re.findall(r"(?s)<tr>(.*?)</tr>", markup or ""):
+        cells = re.findall(r"(?s)<td>(.*?)</td>", row)
+        if len(cells) < 2:
+            continue
+        gname = html_text(cells[0])
+        for href, printed in CA_MEMBER_LINK.findall(cells[1]):
+            key = ca_member_key(href, printed, senators)
+            out.append(group(member_key=key, member_ref=key, name=ca_plain_name(html_text(printed)),
+                             kind="cross_party", group_type="Friendship group",
+                             group_key=fold(gname), group_name=gname, role="Chair or contact"))
+    return out
+
+
+def ca_senator_keys(conn):
+    """{folded 'Given Surname': person_id} from ca_senators' 'Surname, Given'
+    and the sitting House members' names, for links that carry no id."""
+    got = {}
+    try:
+        rows = conn.execute("SELECT person_id, name FROM ca_senators").fetchall()
+        rows += conn.execute("SELECT person_id, name FROM ca_members WHERE sitting = 1").fetchall()
+    except sqlite3.Error:
+        return {}
+    for pid, name in rows:
+        last, _, first = (name or "").partition(",")
+        n = clean("{0} {1}".format(first, last)) if first else clean(last)
+        got.setdefault(fold(n), set()).add(str(pid))
+    return {k: next(iter(v)) for k, v in got.items() if len(v) == 1}
+
+
+def fetch_ca_groups(conn, client, today, log=print):
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    senators = ca_senator_keys(conn)
+    from src.http import FetchError
+    # The associations only: the four interparliamentary groups publish no
+    # members page (/groups/<code>/members answers 404, 21 October 2026).
+    orgs = [o for o in ca_org_links(g.get_text(CA_DIPLO + "associations", FEED,
+                                               "ca-diplomacy-associations"))
+            if o[0] == "associations"]
+    if not orgs:
+        raise ValueError("the diplomacy pages list no parliamentary association")
+    rows, missing = [], []
+    for kind, code, name in orgs:
+        try:
+            page = g.get_text("{0}{1}/{2}/members".format(CA_DIPLO, kind, code), FEED,
+                              "ca-diplomacy-{0}".format(code))
+        except FetchError as exc:
+            missing.append(code)
+            log("  [gap] ca: {0}'s members page: {1}".format(code, str(exc)[:120]))
+            continue
+        rows += parse_ca_members(page, code, name, kind, senators)
+    rows += parse_ca_friendship(g.get_text(CA_DIPLO + "friendship-groups", FEED,
+                                           "ca-diplomacy-friendship"), senators)
+    log("  ca: {0} membership(s) of {1} parliamentary association(s) and the friendship groups' "
+        "chairs; {2} matched".format(len(rows), len(orgs) - len(missing),
+                                     sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+def parse_pt_friendship(data, keys=None):
+    """Current members of each Grupo Parlamentar de Amizade (DataFim empty),
+    office as role; `keys` maps a folded name to pt_members.cad_id."""
+    out = []
+    for grp in data or []:
+        gname = clean(grp.get("Nome"))
+        if not gname:
+            continue
+        for m in grp.get("Composicao") or []:
+            if clean(m.get("DataFim")):
+                continue
+            key = str(m["Id"]) if m.get("Id") else (keys or {}).get(fold(m.get("Nome")))
+            out.append(group(member_key=key, member_ref=key, name=m.get("Nome"), kind="cross_party",
+                             group_type="Grupo Parlamentar de Amizade",
+                             group_key=str(grp.get("Id") or gname),
+                             group_name="Grupo Parlamentar de Amizade {0}".format(gname),
+                             role=m.get("Cargo"), start=(m.get("DataInicio") or "")[:10]))
+    return out
+
+
+def fetch_pt_groups(conn, client, today, log=print):
+    from src.robots_guard import guard
+    from tools import pt_rollcalls as pt
+    g = guard(client, FEED)
+    folder = pt.folder_link(g.get_text(pt.SITE + "/Cidadania/Paginas/DAGPA.aspx", FEED, "pt-gpa"),
+                            PT_LEG)
+    if not folder:
+        raise ValueError("DAGPA lists no {0} Legislatura".format(PT_LEG))
+    link = pt.json_link(g.get_text(folder, FEED, "pt-gpa-folder"), "GrupoDeAmizade", PT_LEG)
+    if not link:
+        raise ValueError("no GrupoDeAmizade{0}_json.txt".format(PT_LEG))
+    data = json.loads(g.get_bytes(link, FEED, "pt-grupodeamizade", timeout=300).decode("utf-8-sig"))
+    keys = {}
+    try:
+        names = {}
+        for cad, name in conn.execute("SELECT cad_id, name FROM pt_members WHERE legislature=?",
+                                      (PT_LEG,)):
+            names.setdefault(fold(name), set()).add(str(cad))
+        keys = {k: next(iter(v)) for k, v in names.items() if len(v) == 1}
+    except sqlite3.Error:
+        pass
+    rows = parse_pt_friendship(data, keys)
+    log("  pt: {0} seat(s) in {1} friendship group(s), {2} matched".format(
+        len(rows), len({r["group_key"] for r in rows}), sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+def _with_sources(out, label, fetch, log, *args, **kw):
+    """Add another module's sources ({source: (groups, interests, full,
+    note)}) to a country's reply; a failure is a [gap] line and leaves those
+    sources' last rows standing, never the country's other sources."""
+    try:
+        got = fetch(*args, log=log, **kw)
+    except Exception as exc:                  # noqa: BLE001 - one source is a gap, never the country's run
+        log("  [gap] member-intel {0}: {1}; last run's rows kept".format(label, str(exc)[:160]))
+        return out
+    out.update(got)
+    return out
+
+
 def _with(out, source, fetch, log, *args):
     """Add a second source's seats to a country's reply; its failure is a
     [gap] line and leaves its last rows standing, never the first source's."""
-    from src.http import FetchError
     try:
         rows = fetch(*args, log=log)
-    except (FetchError, ValueError, KeyError) as exc:
+    except Exception as exc:                  # noqa: BLE001 - one source is a gap, never the country's run
         log("  [gap] member-intel {0}: {1}; last run's rows kept".format(source, str(exc)[:160]))
         return out
     out[source] = (rows, [], True, None)
@@ -1381,9 +1810,12 @@ def fetch_ie(conn, client, today, log=print, **kw):
 
 
 def fetch_ca(conn, client, today, log=print, **kw):
-    """Canada's Ethics Commissioner's public registry (src/member_registers.py)."""
+    """Canada's Ethics Commissioner's public registry (src/member_registers.py)
+    and, since 21 October 2026, the parliamentary associations, groups and
+    friendship groups (parl.ca/diplomacy)."""
     from src import member_registers as mr
-    return mr.fetch_ca(conn, client, today, log=log, **kw)
+    out = mr.fetch_ca(conn, client, today, log=log, **kw)
+    return _with(out, "ca-associations", fetch_ca_groups, log, conn, client, today)
 
 
 def fetch_us(conn, client, today, log=print, **kw):
@@ -1391,12 +1823,29 @@ def fetch_us(conn, client, today, log=print, **kw):
     from src import us_disclosures as fd
     out = fd.fetch_us(conn, client, today, log=log, **kw)
     # Committee seats (congress-legislators), 20 October 2026.
-    return _with(out, "us-committees", fetch_us_committees, log, conn, client, today)
+    out = _with(out, "us-committees", fetch_us_committees, log, conn, client, today)
+    # Caucus officers (the CHA's CMO list), 21 October 2026.
+    return _with(out, "us-cmo", fetch_us_cmo, log, conn, client, today)
+
+
+def fetch_eu(conn, client, today, log=print, **kw):
+    """The European Parliament's declared conflicts of interest (EP Open
+    Data, src/member_registers.py), 21 October 2026."""
+    from src import member_registers as mr
+    return mr.fetch_eu(conn, client, today, log=log, **kw)
+
+
+def fetch_ar(conn, client, today, log=print, **kw):
+    """Argentina's national legislators' declarations (the Oficina
+    Anticorrupción's open data, src/member_registers.py), 21 October 2026."""
+    from src import member_registers as mr
+    return mr.fetch_ar(conn, client, today, log=log, **kw)
 
 
 FETCHERS = {"br": fetch_br, "nl": fetch_nl, "ch": fetch_ch, "pl": fetch_pl, "fr": fetch_fr,
             "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca,
-            "us": fetch_us, "hr": fetch_hr, "pt": fetch_pt, "be": fetch_be}
+            "us": fetch_us, "hr": fetch_hr, "pt": fetch_pt, "be": fetch_be, "eu": fetch_eu,
+            "ar": fetch_ar}
 COUNTRIES = tuple(FETCHERS)
 
 
