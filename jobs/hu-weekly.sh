@@ -39,6 +39,18 @@ cd "$(dirname "$0")/.."
 # workflow's name; on the Mini there is no GITHUB_WORKFLOW, so name it here or
 # the coverage watch would never see the Mini's runs.
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Hungary weekly}"
+# THE W-API TOKEN (21 October 2026). ~/runner/env holds HU_WAPI_TOKEN as a
+# plain assignment, and tools/mini_run.sh sources that file without exporting
+# it, so the 21 October run's collectors saw no token ("HU_WAPI_TOKEN is not
+# set") although the Mini has one. Exported here for this job's steps only,
+# read from the file with set -a and never echoed; on GitHub the secret is
+# already in the environment.
+if [ -z "${HU_WAPI_TOKEN:-}" ] && [ -z "${GITHUB_ACTIONS:-}" ] && [ -r "$HOME/runner/env" ]; then
+  set -a
+  # shellcheck disable=SC1091
+  . "$HOME/runner/env"
+  set +a
+fi
 if [ "${HU_RECLASSIFY:-}" = "true" ]; then
   python3 tools/hu_gazette.py --reclassify
   # karzat's papers and votes (HU7), when loaded: the same terms, offline.
@@ -49,7 +61,7 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 30 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-python3 tools/hu_gazette.py --budget-seconds "$(bash tools/collector_budget.sh 1800 "$SECONDS" 1500)" || rc=$?
+python3 tools/hu_gazette.py --budget-seconds "$(bash tools/collector_budget.sh 1800 "$SECONDS" 2100)" || rc=$?
 # The Országgyűlés's own record through its W-API (20 October 2026,
 # tools/hu_rollcalls.py, src/hu_wapi.py; HU1): members, sitting days, the
 # recorded votes day by day with every member's position, and the term's
@@ -87,6 +99,14 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_agenda.py hu || echo "  [gap] hu-agenda: the sitting days were not mapped"
 fi
+# What was said in the Országgyűlés (tools/hu_chamber.py, parity package 11,
+# 21 October 2026): the W-API's speech lists and texts (felszolalasok,
+# felszolalas) of the sitting days in the window, each speech matched on its
+# own words, before the edition. Time-boxed to what is left of the hour (at
+# most ten minutes; the gazette's budget above keeps 600 s back for it),
+# drained a day at a time; never fatal, skipped on GitHub
+# (tools/chamber_step.sh).
+bash tools/chamber_step.sh hu "$SECONDS"
 # Court rulings (tools/country_courts.py, src/court_sources/hu.py; parity
 # package 6, 21 October 2026): the constitutional or supreme court's new
 # decisions into hu_rulings, before the edition, which shows those on our

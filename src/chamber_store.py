@@ -86,7 +86,17 @@ COUNTRIES = {
     # Canada: House of Commons written questions only (19 October 2026,
     # tools/ca_chamber.py); Canada's speeches are ca_speeches (tools/ca_hansard.py).
     "ca": ("questions",),
+    # Parity packages 10 and 11 (21 October 2026, branch speeches-questions):
+    # Italy (the Camera's stenografici and its sindacato ispettivo through
+    # dati.camera.it), Portugal's speeches (the Diário da Assembleia, I Série,
+    # beside its questions), Argentina (the Senate's versiones taquigráficas
+    # and its pedidos de informes) and Hungary (the W-API's felszólalások).
+    "it": ("speeches", "questions"),
+    "ar": ("speeches", "questions"),
+    "hu": ("speeches",),
 }
+# Portugal's speeches joined its questions on 21 October 2026 (additive).
+COUNTRIES["pt"] = ("questions", "speeches")
 
 
 def heartbeat(cc):

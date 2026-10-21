@@ -1160,6 +1160,7 @@ AWAITING_FIRST_RUN.update({
                              "chamber step (speeches and questions) added to the {0} weekly "
                              "{1}; its tables fill on the step's first run"
                              .format(cc.upper(), "11 October 2026" if cc in ("hr", "sk")
+                                     else "21 October 2026" if cc in ("it", "ar", "hu")
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 

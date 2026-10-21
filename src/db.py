@@ -2334,6 +2334,17 @@ TABLES = (
     "hr_questions",
     "ca_questions",
     "ca_record_reads",
+    # Parity packages 10 and 11 (21 October 2026, branch speeches-questions):
+    # Italy, Argentina and Hungary join; Portugal gains speeches.
+    "it_speeches",
+    "it_questions",
+    "it_record_reads",
+    "ar_speeches",
+    "ar_questions",
+    "ar_record_reads",
+    "hu_speeches",
+    "hu_record_reads",
+    "pt_speeches",
     # The new countries' week ahead (tools/country_agenda.py), one table for
     # every country keyed (cc, item_id), created by src/agenda.ensure_schema
     # -- declared from day one.

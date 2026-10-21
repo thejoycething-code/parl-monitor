@@ -71,7 +71,8 @@ STORE = os.path.join(ROOT, "data", "parl-monitor.db")
 BRIEFS = os.path.join(ROOT, "data", "briefs")
 
 # The countries with a speech collector AND votes in their store.
-COUNTRIES = tuple(cc for cc in ("nl", "ch", "at", "fr", "be", "hr", "sk", "pl", "br")
+COUNTRIES = tuple(cc for cc in ("nl", "ch", "at", "fr", "be", "hr", "sk", "pl", "br",
+                               "it", "pt", "ar", "hu")
                   if "speeches" in cs.COUNTRIES.get(cc, ()) and cc in c5.SPECS)
 
 AWAITING = cl.AWAITING
@@ -93,7 +94,12 @@ TOP = 40                # members shown per area
 # Slovak "predseda vlády" and the roles the HR, PL and BR collectors set).
 GOVERNMENT = re.compile(r"minist|federal councillor|bundesrät|government|regering|gouvernement"
                         r"|staatssecretaris|secr[ée]taire d|staatssekret|bundeskanzler|"
-                        r"vizekanzler|kanzler|vlád", re.I)
+                        r"vizekanzler|kanzler|vlád|"
+                        # 21 October 2026: the Italian, Portuguese and Hungarian
+                        # collectors' roles (tools/it_chamber.py, pt_chamber.py,
+                        # hu_chamber.py)
+                        r"sottosegretari|presidente del consiglio|secretári[oa] de estado|"
+                        r"miniszter|államtitkár", re.I)
 
 
 def area_label(area):

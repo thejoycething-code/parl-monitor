@@ -99,14 +99,23 @@ NOT_QUALIFYING = {
           "to confirm at the 20 October sitting",
     "br": "speeches collected (tools/br_chamber.py) from the Câmara's summaries, which follow "
           "the sitting by days",
-    "pt": "no speech source: no open transcript source; questions only",
-    "it": "no speech source: the Senate refuses us (403); no Camera speech collector",
+    # Speeches collected since 21 October 2026 (branch speeches-questions):
+    "pt": "speeches collected (tools/pt_chamber.py) from the Diário da Assembleia, which "
+          "follows the sitting by about three weeks (the newest on 21 October 2026 was of "
+          "30 September)",
+    "it": "speeches collected (tools/it_chamber.py) from the Camera's stenografico, up the "
+          "evening of the sitting (20 October's on the 21st), but not measured through a "
+          "sitting day; the Senate refuses us (403)",
+    "ar": "speeches collected (tools/ar_chamber.py) from the Senate's versiones "
+          "taquigráficas, which follow the sitting by weeks (the newest on 21 October 2026 "
+          "was of 24 September); the Diputados' hosts are Mini-only (AR4)",
     "es": "no speech source: the Cortes are dissolved until 23 December",
     "hr": "speeches collected (tools/hr_chamber.py) but the transcripts follow the sitting "
           "by days (the newest on 11 October 2026 was of 29 September)",
     "sk": "speeches collected (tools/sk_chamber.py) but the text lags the sitting: on 11 "
           "October 2026 Friday 9 October's morning speeches had text, its afternoon's not yet",
-    "hu": "no speech source (parlament.hu CAPTCHA)",
+    "hu": "speeches collected (tools/hu_chamber.py) through the W-API on the Mini only; "
+          "the delay from sitting to text not yet measured",
 }
 COUNTRIES = tuple(QUALIFYING)
 
