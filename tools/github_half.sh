@@ -51,14 +51,27 @@ github_half() {
              --jq "[.[] | select(.createdAt >= \"$since\")][0].databaseId // empty")
     [ -n "$run_id" ] && break
   done
-  if [ -n "$run_id" ] && gh run watch "$run_id" -R "$repo" --exit-status >/dev/null \
-     && [ "$(gh run view "$run_id" -R "$repo" --json jobs \
-             --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"')" = "success" ]; then
-    echo "  github-half: run $run_id of $workflow published; fetching the store again"
+  # Judge the run by its pull job, not the whole run (21 October 2026): run
+  # 39613757664 published the store from its pull job, then failed in a later
+  # job; the Mini read "failed", never fetched the store again, and its own
+  # week was refused at db_state.py --push ("the store moved under you"). So
+  # wait for the run to end whatever its result, and whenever a run started,
+  # fetch the branch and the store again before going on: a store the run
+  # did not publish is already current and costs one check.
+  if [ -n "$run_id" ]; then
+    gh run watch "$run_id" -R "$repo" >/dev/null 2>&1 || true
+    local pulled
+    pulled=$(gh run view "$run_id" -R "$repo" --json jobs \
+             --jq '[.jobs[] | select(.name == "pull")][0].conclusion // "missing"')
     git pull -q --rebase --autostash origin "$branch"
     python3 tools/db_state.py --pull
-    return 0
+    if [ "$pulled" = "success" ]; then
+      echo "  github-half: run $run_id of $workflow published; store fetched again"
+      return 0
+    fi
+    echo "  github-half: run $run_id of $workflow: its pull job ended '$pulled'; store fetched again anyway"
+    return 1
   fi
-  echo "  github-half: run ${run_id:-none} of $workflow failed or never started"
+  echo "  github-half: run none of $workflow never started"
   return 1
 }
