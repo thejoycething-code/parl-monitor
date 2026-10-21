@@ -1,6 +1,6 @@
 # Dizdar, Dražan
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** Pravo i pravda; as listed, not party at the vote, X6
 - **Constituency or region:** I. izborna jedinica
@@ -11,6 +11,10 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 - **Terms in the source:** saziv 11, Pravo i pravda (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the 10th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## Party history
+
+- Pravo i pravda: 16 May 2024 to 16 May 2024 (the Sabor's transcripts, seen in debate 1 time(s))
 
 ## Votes on our ground (1)
 

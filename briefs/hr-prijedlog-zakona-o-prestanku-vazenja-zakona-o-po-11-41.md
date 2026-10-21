@@ -33,13 +33,13 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček. Who: [CAMPAIGNER: who brought it]. The decision lies with the Hrvatski sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček. Who: [CAMPAIGNER: who brought it]. The decision lies with the Hrvatski sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASILJA NAD ŽENAMA I NASILJA U OBITELJI, prvo čitanje, P.Z. br. 41 - predlagatelj: zastupnik Marijan Pavliček (11/41)
 - Who: [CAMPAIGNER: who brought it]; Hrvatski sabor
-- Stage: ? (2026-10-17)
+- Stage: ? (2026-10-21)
 - Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -96,7 +96,7 @@ All members of the Hrvatski sabor (zastupnici).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-17: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASI..., stage '?'.
+2026-10-21: PRIJEDLOG ZAKONA O PRESTANKU VAŽENJA ZAKONA O POTVRĐIVANJU KONVENCIJE VIJEĆA EUROPE O SPREČAVANJU I BORBI PROTIV NASI..., stage '?'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -163,7 +163,7 @@ Left blank at build time (rulebook cell 35).
 - Subject: WATCHED `11/41`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-prestanku-vazenja-zakona-o-potvrdivanju-konvencije-vijeca-europe?t=161439&tid=214661, areas 5 (sex-based rights), 9 (marriage and family).
 - Watchlist note: Withdrawal from the Istanbul Convention (repeal of the ratification act). Private member's bill, Marijan Pavlicek; on the agenda of every session since the 2nd, never debated.
 - Store takeaway: On the agenda of session 12, not yet debated; on 10 sessions' agendas of this Sabor so far.
-- Key dates: introduced 2026-10-17; last recorded event 2026-10-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-10-21; last recorded event 2026-10-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `11/41` = with is a DRAFT (Withdrawal from the Istanbul Convention (repeal of the ratification act). Private member's bill, Marijan Pavlicek; on the agenda of every session since the 2...). Confirm with `python3 tools/country_5ca.py --cc hr --confirm-direction 11/41 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -174,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

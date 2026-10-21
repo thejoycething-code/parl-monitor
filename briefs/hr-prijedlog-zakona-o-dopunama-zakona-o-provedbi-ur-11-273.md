@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić. Who: [CAMPAIGNER: who brought it]. The decision lies with the Hrvatski sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić. Who: [CAMPAIGNER: who brought it]. The decision lies with the Hrvatski sabor. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-10-21). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH USLUGA I IZMJENI DIREKTIVE 2000/31/EZ (AKT O DIGITALNIM USLUGAMA), prvo čitanje, P.Z. br. 273 - predlagateljica: zastupnica Marija Selak Raspudić (11/273)
 - Who: [CAMPAIGNER: who brought it]; Hrvatski sabor
-- Stage: ? (2026-10-17)
+- Stage: ? (2026-10-21)
 - Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Sabor: HDZ 55, SDP 34, NZ 12, Možemo! 10, Most 7, DP 7, DOMINO 3, SDSS 3, NPS 2, Centar 2, HSLS 2, IDS 2, Drito 2, HSU 1, Hrvatski suverenisti 1, stranka Nezavisni 1, GLAS 1, DO i SIP 1, HNS 1, HSS 1, HDS 1, Dario Zurovec - NL 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -96,7 +96,7 @@ All members of the Hrvatski sabor (zastupnici).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-17: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 20..., stage '?'.
+2026-10-21: PRIJEDLOG ZAKONA O DOPUNAMA ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 20..., stage '?'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -162,7 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the HR store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `11/273`, https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopunama-zakona-o-provedbi-uredbe-eu-2022/2065-europskog?t=161441&tid=214662, areas 7 (free speech and civil liberties).
 - Store takeaway: On the agenda of session 12, not yet debated; on 3 sessions' agendas of this Sabor so far.
-- Key dates: introduced 2026-10-17; last recorded event 2026-10-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-10-21; last recorded event 2026-10-21; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `11/273`. Add a `bill_directions` line (direction with/against, why) to config/hr_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc hr --confirm-direction 11/273 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
@@ -174,3 +174,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
+- 2026-10-21 tools/country_briefs.py refreshed by the builder

@@ -1,6 +1,6 @@
 # Vrhovski, Marija
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** HDZ; as listed, not party at the vote, X6
 - **Constituency or region:** VI. izborna jedinica
@@ -25,6 +25,12 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Sep 2026 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
+
+## Committees and groups (3)
+
+- **Committees:** Odbor za pravosuđe (Članovi); Odbor za zakonodavstvo (Članovi); Odbor za zaštitu okoliša i prirode (Članovi).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Notes
 

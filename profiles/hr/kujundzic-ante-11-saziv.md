@@ -1,6 +1,6 @@
 # Kujundžić, Ante
 
-Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Croatia members](index.md).
+Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Croatia members](index.md).
 
 - **Party:** Most; as listed, not party at the vote, X6
 - **Constituency or region:** X. izborna jedinica
@@ -14,7 +14,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- MOST: 26 September 2024 to 1 October 2026 (the Sabor's transcripts, seen in debate 116 time(s))
+- MOST: 16 May 2024 to 15 October 2026 (the Sabor's transcripts, seen in debate 129 time(s))
 
 ## Votes on our ground (4)
 
@@ -28,7 +28,7 @@ Every vote:
 | 27 Mar 2026 | for | MOST (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) | marriage and family, tier 2 |
 | 21 Nov 2025 | for | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O PREDŠKOLSKOM ODGOJU I OBRAZOVANJU, prvo čitanje, P.Z. br. 211 - predlagateljica: Vlada Repub…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-predskolskom-odgoju-i-obrazovanju?t=156973&tid=213943) | parental rights and education, tier 2 |
 | 21 Nov 2025 | against | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 10 - predlagateljica: zastupnic…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-25?t=157061&tid=213987) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
-| 24 May 2024 | abstained | Most (as listed, not at the vote) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
+| 24 May 2024 | abstained | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
 ## Notes
 
