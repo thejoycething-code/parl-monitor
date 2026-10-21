@@ -60,6 +60,9 @@ the edition and the tracker that country_site writes):
                  (data/5ca/<cc>-5ca-<chamber>-<area>.csv: src/country5ca.py's
                  publishable gate for the new countries, the per-country 5CA
                  tools for Canada, Germany, Ireland, the US and Australia).
+                 The EU's is one cross-issue set, 5ca-*-ep.html, from
+                 briefs/eu-5ca.csv (tools/make_eu_5ca.py; eu_sheet, 21
+                 October 2026).
                  The partner dataset only (no confidence, flags or moves), as
                  the UK's partner pages. The UK words that do not travel are
                  swapped (FCA_SWAPS, checked against the UK templates by the
@@ -151,11 +154,11 @@ CHAMBER_NAMES = {
     "dail": "Dáil", "seanad": "Seanad", "sejm": "Sejm", "nr": "Nationalrat", "sr": "Ständerat",
     "kamer": "Kamer", "camara": "Câmara dos Deputados", "camera": "Camera dei Deputati",
     "senato": "Senato", "tk": "Tweede Kamer", "ar": "Assembleia da República",
-    "ogy": "Országgyűlés", "nrsr": "Národná rada", "br": "Bundesrat",
+    "ogy": "Országgyűlés", "nrsr": "Národná rada", "br": "Bundesrat", "ep": "European Parliament",
 }
 # The order a country's chambers are listed in: the lower house first.
 CHAMBER_ORDER = ("commons", "house", "bundestag", "congreso", "an", "dail", "sejm", "nr", "kamer",
-                 "camara", "camera", "tk", "ar", "ogy", "nrsr", "senate", "senat", "seanad", "sr",
+                 "camara", "camera", "tk", "ar", "ogy", "nrsr", "ep", "senate", "senat", "seanad", "sr",
                  "senato", "br")
 
 
@@ -1067,11 +1070,90 @@ def german_extra(conn, area, name, today):
 FCA_COLS = ("++", "+", "0", "-", "--")
 
 
-def fiveca_sheets(code, labels, directory=None):
+# The EU's 5CA (21 October 2026, branch eu-5ca-page). The European Parliament
+# has one cross-issue grid, not a sheet per area: tools/make_eu_5ca.py places
+# every MEP over the signed EP readings (and, for an MEP with none attended,
+# the automatic verdicts, at + or - only) in briefs/eu-5ca.csv, the sheet
+# already published, in the Brief template's shape (Decision-Maker | Country
+# | Group | Column | Comments). Until then the staff site's EU edition had no
+# 5CA page (country_pages globbed data/5ca/eu-5ca-*.csv, which nothing
+# writes). It is drawn here as one chamber with one "area", all the signed
+# readings together, the Group as the party and the member state as the
+# seat. Column 0 is "no signed reading attended", not a placement, so those
+# MEPs are left out, as make_eu_5ca's own count ("places 716") leaves them.
+# The CSV carries no evidence count: with the store at hand it is the
+# number of readings (signed, or automatic for an [AUTOMATIC] row) the MEP
+# voted on either way; without it, the least the column needs (++ and -
+# two, + and -- one), so a page never claims more than the grid shows.
+EU_SHEET = os.path.join(ROOT, "briefs", "eu-5ca.csv")
+EU_AREA = ("all", "All signed EP readings")
+EU_MIN_EVIDENCE = {"++": 2, "+": 1, "-": 2, "--": 1}
+
+
+def _eu_evidence(conn):
+    """{(name, country): (signed readings voted on, automatic ones)} from
+    the store, or {} without the EP tables."""
+    if conn is None or not (_table(conn, "eu_votes") and _table(conn, "eu_meps")
+                            and _table(conn, "eu_divisions")):
+        return {}
+    _tools()
+    import make_eu_5ca
+    signed = {d["vote_id"] for d in make_eu_5ca.signed_divisions(conn)}
+    auto = {d["vote_id"] for d in make_eu_5ca.automatic_divisions(conn)}
+    if not (signed or auto):
+        return {}
+    names = {r[0]: (r[1], r[2]) for r in conn.execute("SELECT person_id, name, country FROM eu_meps")}
+    out = {}
+    for pid, vote_id in conn.execute("SELECT person_id, vote_id FROM eu_votes "
+                                     "WHERE position IN ('favor', 'against')"):
+        key = names.get(pid)
+        if key is None or (vote_id not in signed and vote_id not in auto):
+            continue
+        s_n, a_n = out.get(key, (0, 0))
+        out[key] = (s_n + (vote_id in signed), a_n + (vote_id in auto))
+    return out
+
+
+def eu_sheet(path=None, conn=None):
+    """The EP's chamber, in fiveca_sheets' shape, from briefs/eu-5ca.csv,
+    or None when the sheet is missing or places nobody."""
+    path = path or EU_SHEET
+    if not os.path.exists(path):
+        return None
+    csv.field_size_limit(1 << 24)
+    counts = _eu_evidence(conn)
+    rows = []
+    with open(path, encoding="utf-8", newline="") as handle:
+        for r in csv.DictReader(handle):
+            who = " ".join((r.get("Decision-Maker") or "").split())
+            col = (r.get("Column") or "").strip()
+            if not who or col not in EU_MIN_EVIDENCE:
+                continue
+            automatic = "[AUTOMATIC]" in who
+            name = re.sub(r"\s*\[[A-Z]+\]$", "", who).strip()
+            country = (r.get("Country") or "").strip()
+            signed_n, auto_n = counts.get((name, country), (0, 0))
+            evidence = (auto_n if automatic else signed_n) or EU_MIN_EVIDENCE[col]
+            rows.append({"who": who, "name": name + (" [AUTOMATIC]" if automatic else ""),
+                         "party": (r.get("Group") or "").strip() or "Unknown",
+                         "seat": country or "-", "col": FCA_COLS.index(col), "evidence": evidence,
+                         "derived": False})
+    if not rows:
+        return None
+    return {"cc": "eu", "part": "ep", "name": CHAMBER_NAMES["ep"], "areas": [EU_AREA],
+            "rows": {EU_AREA[0]: rows}, "note": (
+                "Placements come from the European Parliament's 5CA grid (briefs/eu-5ca.csv): a member is "
+                "placed\nby the EP roll calls on our ground that a named person has signed off; an MEP who "
+                "attended none is\nplaced at + or - only by automatic verdicts from our settled positions "
+                "and marked AUTOMATIC.")}
+
+
+def fiveca_sheets(code, labels, directory=None, eu_path=None, conn=None):
     """{chamber part: {"name", "areas": [(area, label)], "rows": {area: [row]}}}
     from the country's published 5CA sheets. A row: {who, name, party, seat,
     col (index into FCA_COLS), evidence}. Totals, footers and former members
-    are left out, as the UK sheets count sitting members only."""
+    are left out, as the UK sheets count sitting members only. The EU's one
+    cross-issue grid comes from briefs/eu-5ca.csv (eu_sheet)."""
     from src import country_site
     directory = directory or FIVECA_DIR
     by_slug = area_by_slug(labels)
@@ -1112,6 +1194,10 @@ def fiveca_sheets(code, labels, directory=None):
                 ch["areas"].append((area, labels.get(area, str(area))))
                 ch["rows"][area] = rows
     chambers = [c for c in out.values() if c["rows"]]
+    if "eu" in country_site.members(code):
+        ep = eu_sheet(eu_path, conn)
+        if ep:
+            chambers.append(ep)
     chambers.sort(key=lambda c: (c["cc"], CHAMBER_ORDER.index(c["part"]) if c["part"] in CHAMBER_ORDER else 99))
     for c in chambers:
         c["areas"].sort(key=lambda a: a[1])
@@ -1207,8 +1293,9 @@ def fiveca_pages(code, chamber, today):
     stamp = today.isoformat()
     data = json.dumps(sheets, separators=(",", ":"), ensure_ascii=False)
     page = _swap(web.PAGE, FCA_SWAPS_SHEETS, "sheets")
-    page = page.replace(SHEETS_NOTE_UK, "Placements come from {0}'s 5CA sheets: a member is placed\nonly by readings a "
-                        "named person has signed off, and DERIVED marks a party group's vote.".format(html.escape(country)))
+    page = page.replace(SHEETS_NOTE_UK, chamber.get("note") or (
+        "Placements come from {0}'s 5CA sheets: a member is placed\nonly by readings a "
+        "named person has signed off, and DERIVED marks a party group's vote.".format(html.escape(country))))
     page = (brand.inject(parties.inject(page)).replace("__BANNER__", banner)
             .replace("__HOUSE_NAME__", html.escape(cname)).replace("__CHAMBER__", html.escape(cname))
             .replace("__WHO__", "members").replace("__PROFILE_PREFIX__", "")
@@ -1447,7 +1534,7 @@ def collected(conn, code, gathered, petitions_read, docs, secleg, questions):
 
 
 def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions_dir=None,
-          fiveca_dir=None, packs_dir=None, feed_dir=None):
+          fiveca_dir=None, packs_dir=None, feed_dir=None, eu_5ca=None):
     """Write the edition's reference pages under site_dir/<code>/. Returns
     {"files": [paths], "pages": {kind: count}, "gaps": [lines], "search": [rows]}."""
     from src import country_site, home_page, partner
@@ -1513,7 +1600,7 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
 
     # The 5CA.
     n_fca = 0
-    for ch in fiveca_sheets(code, labels, fiveca_dir):
+    for ch in fiveca_sheets(code, labels, fiveca_dir, eu_path=eu_5ca, conn=conn):
         for name, page in fiveca_pages(code, ch, today).items():
             files[os.path.join(base, name)] = page
             n_fca += 1

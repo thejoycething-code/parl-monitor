@@ -51,6 +51,7 @@ if [ "${AR_RECLASSIFY:-}" = "true" ]; then
   python3 tools/country_gov_docs.py ar --reclassify
   python3 tools/ar_rollcalls.py --reclassify
   python3 tools/ar_regions.py --reclassify
+  python3 tools/ar_chamber.py --reclassify
 fi
 rc=0
 # AR6 (10 October 2026): AR_SENATE_BACKFILL=true also reads the 2024 and 2025
@@ -65,9 +66,9 @@ fi
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-# The third argument keeps the provincial step's 300 s and the Diputados
-# actas probe's 300 s (both below) out of it.
-python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" "${years[@]}" || rc=$?
+# The third argument keeps the provincial step's 300 s, the Diputados
+# actas probe's 300 s and the Senate chamber step's 600 s (all below) out of it.
+python3 tools/ar_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" "${years[@]}" || rc=$?
 # DIPUTADOS ACTAS PROBE (21 October 2026, tools/ar_hcdn_actas.py): Chris agreed
 # that this scheduled script may probe the Cámara de Diputados' own "actas de
 # votación" on www.hcdn.gob.ar (AR4: the monitor on the Mac Mini reads that
@@ -121,6 +122,13 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_petitions.py ar || echo "  [gap] the petitions step failed"
 fi
+# What was said and asked in the Senate (tools/ar_chamber.py, parity packages
+# 10 and 11, 21 October 2026): the versiones taquigráficas and the pedidos de
+# informes in the Asuntos Entrados, both listed by the Senate's open data. The
+# Senate only: the Cámara's hosts are never asked from this step (AR4).
+# Time-boxed to what is left of the hour (at most ten minutes), never fatal,
+# skipped on GitHub (tools/chamber_step.sh).
+bash tools/chamber_step.sh ar "$SECONDS"
 # Court rulings (tools/country_courts.py, src/court_sources/ar.py; parity
 # package 6, 21 October 2026): the constitutional or supreme court's new
 # decisions into ar_rulings, before the edition, which shows those on our

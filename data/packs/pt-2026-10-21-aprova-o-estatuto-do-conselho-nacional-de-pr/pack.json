@@ -1,0 +1,50 @@
+{
+ "cc": "pt",
+ "date": "2026-10-21",
+ "built": "2026-10-21",
+ "sample": false,
+ "subject": "XVII/J/623",
+ "title": "Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho",
+ "ids": [
+  "XVII/193131",
+  "XVII/J/623",
+  "XVII/J/638",
+  "XVII/J/786",
+  "agenda:48488-5",
+  "bid:356786",
+  "bid:356820",
+  "bid:377296"
+ ],
+ "areas": [
+  10
+ ],
+ "chamber": "ar",
+ "bill_votes": [
+  "XVII/193131",
+  "XVII/193136",
+  "XVII/193137",
+  "XVII/193139"
+ ],
+ "decisive": [
+  "XVII/193131",
+  "XVII/193136",
+  "XVII/193137"
+ ],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "48488-5"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 230,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "ASSEMBLEIA DA REPÚBLICA",
+  "matched_by": "XVII/J/623"
+ }
+}

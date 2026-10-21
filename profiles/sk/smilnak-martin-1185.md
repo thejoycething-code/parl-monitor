@@ -1,6 +1,6 @@
 # Šmilňák, Martin
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Prešovský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (703): “Z (za)” 239, “? (zdržal sa)” 207, “0 (neprítomný)” 190, “P (proti)” 65, “N (nehlasoval)” 2.
 By area (every vote): abortion: “Z (za)” 14, “? (zdržal sa)” 10, “0 (neprítomný)” 9; sex-based rights: “? (zdržal sa)” 12, “Z (za)” 12, “0 (neprítomný)” 9, “P (proti)” 5; parental rights and education: “Z (za)” 50, “0 (neprítomný)” 45, “? (zdržal sa)” 29, “P (proti)” 8; free speech and civil liberties: “P (proti)” 45, “Z (za)” 9, “? (zdržal sa)” 4, “0 (neprítomný)” 3; religious freedom: “Z (za)” 29, “? (zdržal sa)” 16, “P (proti)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 1; marriage and family: “Z (za)” 183, “? (zdržal sa)” 174, “0 (neprítomný)” 166, “P (proti)” 16, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 9, “? (zdržal sa)” 7, “P (proti)” 3; organ donation: “? (zdržal sa)” 11, “Z (za)” 6, “0 (neprítomný)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 297 vote(s): with their party's majority 294, against it 3.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1.
 
 The latest 20:
 

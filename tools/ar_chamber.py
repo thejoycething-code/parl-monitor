@@ -1,0 +1,394 @@
+#!/usr/bin/env python3
+"""Argentina: what was said and asked in the Senado de la Nación.
+
+    python3 tools/ar_chamber.py                      # the last three weeks
+    python3 tools/ar_chamber.py --since 2026-09-01
+    python3 tools/ar_chamber.py --dry-run
+    python3 tools/ar_chamber.py --reclassify
+
+Parity packages 10 and 11 (21 October 2026, branch speeches-questions), on the
+shared chamber layer (src/chamber_store.py). THE SENATE ONLY. The Cámara de
+Diputados (www.hcdn.gob.ar, datos.hcdn.gob.ar) is never asked from here: under
+AR4 its hosts are read by the Mac Mini alone, one request a run, by
+tools/ar_rollcalls.py and tools/ar_hcdn_actas.py. Diputados' speeches and
+pedidos de informes are a recorded gap of this collector, not a route to find.
+
+Both sources are listed by the Senate's own open data
+(www.senado.gob.ar/micrositios/DatosAbiertos/, keyless; robots.txt on
+www.senado.gob.ar shuts out only the archive crawlers, and the guard asks
+for every URL):
+
+SPEECHES: the versiones taquigráficas.
+
+  * ExportarListadoVersionesTac/json lists every sitting with its date, kind,
+    session and meeting number and the URL of its versión taquigráfica
+    (/parlamentario/sesiones/<dd-mm-yyyy>/<meeting>/downloadTac, a PDF).
+    The "JSON" carries trailing commas after each record's last field, which
+    strict JSON refuses: they are removed before parsing (load_export).
+  * The PDF (4.5 MB, 116 pages for the sitting of 24 September 2026, with a
+    text layer; read with pypdf through src/pq_scan.pdf_text, no OCR): a
+    cover, the authorities, who was present, an ÍNDICE of the agenda items
+    ("5. Cuestión de privilegio planteada por el señor senador Abad. (S.
+    1.693/26.)", "7. Carta Orgánica del Banco Central de la República
+    Argentina."), then the record, each item headed again by its number and
+    title, each contribution opening on its own line with the speaker and
+    ".-": "Sr. Abad.-", "Sra. López, María Florencia.-", "Sr. Presidente
+    (Abdala).-", "Sr. Secretario (Giustinian).-". Every page repeats a
+    running head ("24 de septiembre de 2026 Sesión ordinaria Pág. 6",
+    "Dirección General de Taquígrafos"), dropped. The Apéndice (inserted
+    texts, the votes' annexes) is not read as speech.
+  * The chair (Presidente, whoever presides) and the Secretaries are never
+    stored. A senator named by surname is joined to ar_members (the sitting
+    Senate, tools/ar_rollcalls.py) when exactly one sitting senator carries
+    that surname (and given name, where the record prints it), and takes
+    their bloc as party; otherwise the record's own label is kept and no
+    member is guessed.
+  * The record is published days after the sitting (the newest on 21 October
+    2026 was of 24 September): a sitting is read once its PDF is up, and
+    re-read while it is under REREAD_DAYS old (the PDF says "PENDIENTE DE
+    APROBACIÓN" until the Senate approves it).
+
+QUESTIONS: pedidos de informes, from the Asuntos Entrados.
+
+  * ExportarListadoAsuntosEntrados/json lists each sitting's Asuntos
+    Entrados PDF (the list of everything that entered the Senate for it).
+  * Its SENADORES section has one entry per project: "De Comunicación del
+    Senador LINARES, que solicita informe sobre diversos puntos
+    relacionados con ... S. 1618/26 <committee>". A project of COMUNICACIÓN
+    or RESOLUCIÓN whose words ask the Executive for information (informe,
+    informes, informar) is a pedido de informes, the Argentine written
+    question: stored with its S. number ('S-1618/26'), the senator(s), the
+    committee it went to, the sitting's date, and the entry's own words as
+    its title (classified on them).
+  * ANSWERED: the Senate does not publish the Executive's replies against
+    the expediente in any list we read, so `answered` is 'untracked': the
+    edition says nothing of an answer, rather than "no answer yet".
+
+Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
+"""
+
+from __future__ import annotations
+
+import datetime
+import json
+import os
+import re
+import sys
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import chamber_store as cs  # noqa: E402
+from src.http import FetchError  # noqa: E402
+
+CC = "ar"
+FEED = "ar-chamber"
+SENADO = "https://www.senado.gob.ar"
+OPEN = SENADO + "/micrositios/DatosAbiertos/{0}/json"
+VER_EXP = SENADO + "/parlamentario/comisiones/verExp/{0}.{1}/S/{2}"
+TIMEOUT = 180
+REREAD_DAYS = 10
+MAX_PDFS = 6              # versiones taquigráficas read in one run, at most
+THROTTLE_S = 2.0
+
+
+def configure(client):
+    if hasattr(client, "set_host_throttle"):
+        client.set_host_throttle("www.senado.gob.ar", THROTTLE_S)
+
+
+def fold(text):
+    return "".join(c for c in unicodedata.normalize("NFKD", text or "")
+                   if not unicodedata.combining(c)).lower().strip()
+
+
+def load_export(raw):
+    """The open-data export's rows: its 'JSON' with the trailing commas cut."""
+    text = raw.decode("utf-8-sig", "replace") if isinstance(raw, bytes) else (raw or "")
+    text = re.sub(r",\s*([}\]])", r"\1", text)
+    data = json.loads(text, strict=False)
+    rows = (data.get("table") or {}).get("rows") if isinstance(data, dict) else data
+    return rows or []
+
+
+def local_url(url):
+    """The export prints www.senado.gov.ar; the Senate's own host is .gob.ar."""
+    return re.sub(r"^https?://www\.senado\.gov\.ar", SENADO, (url or "").strip())
+
+
+def dmy(value):
+    m = re.match(r"^(\d{1,2})-(\d{1,2})-(\d{4})$", (value or "").strip())
+    return "{0}-{1:0>2}-{2:0>2}".format(m.group(3), m.group(2), m.group(1)) if m else None
+
+
+def pdf_text(raw):
+    from src import pq_scan
+    text, _method = pq_scan.pdf_text(raw, "spa")
+    return text or ""
+
+
+# --- speeches --------------------------------------------------------------------------
+
+_RUNNING = re.compile(r"(?i)^\s*(?:\d{1,2} de \w+ de \d{4} .*P[áa]g\.\s*\d+|Direcci[óo]n General de "
+                      r"Taqu[íi]grafos)\s*$")
+_LABEL = re.compile(r"^\s*(Sra?\.\s+[A-ZÁÉÍÓÚÑ][^\n]{0,80}?)\s*\.\s*-\s*")
+_ITEM = re.compile(r"^\s*(\d{1,3})\.\s+(\S.*?)\s*$")
+_CHAIR = re.compile(r"(?i)^sra?\.(?:president|vicepresident|secretari|prosecretari)")
+
+
+def is_chair(label):
+    """The presiding officer or a Secretary; the PDF's text layer can split a
+    word ('Sr. Preside nte (Abdala)'), so spaces are ignored."""
+    return bool(_CHAIR.match(re.sub(r"\s+", "", label or "")))
+
+
+def index_items(lines):
+    """[(n, title)] from the ÍNDICE, and the line where the record begins."""
+    start = next((i for i, ln in enumerate(lines) if fold(ln) == "indice"), None)
+    if start is None:
+        return [], 0
+    items, i = [], start + 1
+    while i < len(lines):
+        m = _ITEM.match(lines[i])
+        if m and int(m.group(1)) == len(items) + 1:
+            items.append((int(m.group(1)), m.group(2).strip().rstrip(".")))
+            if fold(m.group(2)).startswith("apendice"):
+                return items, i + 1
+        elif items and lines[i].strip() and not _RUNNING.match(lines[i]):
+            if not m:
+                # a title running onto a second line
+                n, t = items[-1]
+                items[-1] = (n, (t + " " + lines[i].strip()).rstrip("."))
+        i += 1
+    return items, i
+
+
+def vt_turns(text):
+    """[{'label', 'debate', 'text'}] from a versión taquigráfica's text."""
+    lines = [ln for ln in (text or "").split("\n") if not _RUNNING.match(ln)]
+    items, i = index_items(lines)
+    titles = dict(items)
+    want, debate, cur, out = 1, None, None, []
+    for ln in lines[i:]:
+        m = _ITEM.match(ln)
+        if m and int(m.group(1)) == want and want in titles and \
+                fold(m.group(2))[:12] == fold(titles[want])[:12]:
+            if fold(titles[want]).startswith("apendice"):
+                break
+            debate, want, cur = titles[want], want + 1, None
+            continue
+        lab = _LABEL.match(ln)
+        if lab:
+            cur = {"label": " ".join(lab.group(1).split()), "debate": debate,
+                   "words": [ln[lab.end():].strip()]}
+            out.append(cur)
+            continue
+        if cur is not None and ln.strip():
+            cur["words"].append(ln.strip())
+    for t in out:
+        t["text"] = " ".join(" ".join(t.pop("words")).split())
+    return out
+
+
+def senators(conn):
+    try:
+        return [(r[0], r[1], r[2]) for r in conn.execute(
+            "SELECT member_key, name, bloc FROM ar_members WHERE chamber='senado' AND current=1")]
+    except Exception:                               # noqa: BLE001
+        return []
+
+
+def resolve(label, roster):
+    """(member_key, name, bloc) of the one sitting senator the label names, or None.
+    'Sr. Abad' -> ABAD, MAXIMILIANO; 'Sra. López, María Florencia' -> the
+    López whose given names begin so."""
+    who = re.sub(r"^Sra?\.\s+", "", label or "").strip()
+    sur, _, given = who.partition(",")
+    sur, given = fold(sur), fold(given)
+    hits = []
+    for key, name, bloc in roster:
+        s, _, g = (name or "").partition(",")
+        if fold(s) == sur and (not given or fold(g).startswith(given)):
+            hits.append((key, name, bloc))
+    return hits[0] if len(hits) == 1 else None
+
+
+def sittings(run):
+    rows = load_export(run.client.get_bytes(OPEN.format("ExportarListadoVersionesTac"), FEED,
+                                            "versiones-tac", timeout=TIMEOUT))
+    out = []
+    for r in rows:
+        date = dmy(r.get("FECHA DE SESION"))
+        url = local_url(r.get("URL VESION TAQUIGRAFICA") or r.get("URL VERSION TAQUIGRAFICA"))
+        if date and url and date >= run.since:
+            out.append((date, url, (r.get("TIPO DE SESION") or "").strip(),
+                        (r.get("NRO DE REUNION") or "").strip()))
+    return sorted(set(out))
+
+
+def due(conn, doc_id, date, today):
+    status = cs.read_state(conn, CC, doc_id)[1]
+    if status != "read":
+        return True
+    return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(date)).days \
+        < REREAD_DAYS
+
+
+def speeches(run):
+    try:
+        listed = sittings(run)
+    except (FetchError, ValueError) as exc:
+        run.gap("Senate versiones taquigráficas list unreadable: {0}".format(str(exc)[:100]))
+        return
+    roster = senators(run.conn)
+    run.log("  [taquigráficas] {0} Senate sitting(s) since {1}".format(len(listed), run.since))
+    fetched = 0
+    for date, url, kind, meeting in listed:
+        doc_id = "senado/{0}/{1}".format(date, meeting or "0")
+        if not due(run.conn, doc_id, date, run.today):
+            if not run.dry_run:
+                cs.seen(run.conn, CC, doc_id, run.today)
+            continue
+        if fetched >= MAX_PDFS or run.out_of_time("versiones taquigráficas", fetched):
+            return
+        try:
+            raw = run.client.get_bytes(url, FEED, "vt-{0}-{1}".format(date, meeting),
+                                       timeout=TIMEOUT)
+        except FetchError as exc:
+            if not cs.not_found(exc):
+                run.gap("versión taquigráfica {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
+            continue
+        fetched += 1
+        if not raw[:5].startswith(b"%PDF"):
+            run.gap("versión taquigráfica {0}: not a PDF".format(doc_id))
+            continue
+        try:
+            text = pdf_text(raw)
+        except Exception as exc:                    # noqa: BLE001 - a broken PDF is a gap
+            run.gap("versión taquigráfica {0}: no text ({1})".format(doc_id, str(exc)[:80]))
+            continue
+        process(run, doc_id, date, url, kind, vt_turns(text), roster)
+
+
+def process(run, doc_id, date, url, kind, turns, roster):
+    titles, matched, chars, members, keep = {}, 0, 0, 0, []
+    for n, t in enumerate(turns, 1):
+        if is_chair(t["label"]) or not t["text"]:
+            continue
+        members += 1
+        chars += len(t["text"])
+        debate = t["debate"] or "Sesión {0} del {1}".format(kind.lower() or "", date)
+        if debate not in titles:
+            titles[debate] = cs.classify_title(run.taxes, debate)
+        m = cs.classify_speech(run.taxes, t["text"], titles[debate])
+        if not m:
+            continue
+        matched += 1
+        who = resolve(t["label"], roster)
+        sid = "{0}#{1}".format(doc_id, n)
+        keep.append(sid)
+        run.speech({"speech_id": sid, "doc_id": doc_id, "date": date, "chamber": "Senado",
+                    "debate_id": cs.short_id(doc_id, debate), "debate": debate,
+                    "speaker": who[1] if who else re.sub(r"^Sra?\.\s+", "", t["label"]),
+                    "party": who[2] if who else None, "role": "member",
+                    "person_id": who[0] if who else None, "text": t["text"], "url": url,
+                    "title_areas": titles[debate].areas}, m)
+    if not run.dry_run:
+        cs.forget_speeches(run.conn, CC, doc_id, keep)
+    run.read(doc_id, "speeches", date, None, members, matched, chars,
+             "read" if turns else "partial")
+    run.log("  [taquigráfica] {0}: {1} contribution(s), {2} on our ground".format(
+        doc_id, members, matched))
+
+
+# --- questions: pedidos de informes in the Asuntos Entrados ---------------------------
+
+_ENTRY = re.compile(r"(?s)De\s+(Comunicaci[óo]n|Resoluci[óo]n)\s+de(?:l| la)\s+Senador(?:a|es|as)?\s+"
+                    r"(.+?),\s+(que\s.+?)\s+S\.\s*(\d[\d.]*)\s*/\s*(\d{2})\b\s*(.*?)(?=\n\s*\n|\nDe\s|$)")
+_ASKS = re.compile(r"(?i)\binform(?:e|es|ar|ación)\b")
+TYPES = {"comunicacion": ("PC", "Proyecto de comunicación"),
+         "resolucion": ("PR", "Proyecto de resolución")}
+
+
+def senadores_section(text):
+    """The SENADORES section of an Asuntos Entrados (projects of senators)."""
+    m = re.search(r"\n\s*SENADORES\s+DESTINO", text or "")
+    if not m:
+        return ""
+    rest = text[m.end():]
+    end = re.search(r"\n\s*[A-ZÁÉÍÓÚ ]{8,60}\s{3,}DESTINO", rest)
+    return rest[:end.start()] if end else rest
+
+
+def requests_in(text):
+    """[{'number', 'year', 'type', 'kind', 'senators', 'words', 'committee'}]."""
+    lines = [ln for ln in (senadores_section(text) or "").split("\n")
+             if not re.search(r"Fecha de Cierre|Año del 120|^\s*\d{1,3}\s*$", ln)]
+    flat = "\n".join(lines)
+    out = []
+    for m in _ENTRY.finditer(flat):
+        kind = fold(m.group(1))
+        words = " ".join(m.group(3).split())
+        if not _ASKS.search(words):
+            continue
+        code, label = TYPES.get(kind, ("PC", "Proyecto"))
+        out.append({"number": m.group(4).replace(".", ""), "year": m.group(5), "type": code,
+                    "kind": label, "senators": " ".join(m.group(2).split()),
+                    "words": words, "committee": " ".join(m.group(6).split()) or None})
+    return out
+
+
+def questions(run):
+    try:
+        rows = load_export(run.client.get_bytes(OPEN.format("ExportarListadoAsuntosEntrados"),
+                                                FEED, "asuntos-entrados", timeout=TIMEOUT))
+    except (FetchError, ValueError) as exc:
+        run.gap("Senate Asuntos Entrados list unreadable: {0}".format(str(exc)[:100]))
+        return
+    todo = sorted({(dmy(r.get("FECHA REUNION")) or (r.get("FECHA REUNION") or "")[:10],
+                    local_url(r.get("URL"))) for r in rows if r.get("URL")})
+    todo = [(d, u) for d, u in todo if d and re.match(r"\d{4}-\d{2}-\d{2}$", d) and d >= run.since]
+    run.log("  [asuntos entrados] {0} Senate sitting(s) since {1}".format(len(todo), run.since))
+    for date, url in todo:
+        doc_id = "ae/{0}".format(date)
+        if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+            if not run.dry_run:
+                cs.seen(run.conn, CC, doc_id, run.today)
+            continue
+        if run.out_of_time("asuntos entrados", run.docs):
+            return
+        try:
+            raw = run.client.get_bytes(url, FEED, "ae-{0}".format(date), timeout=TIMEOUT)
+            text = pdf_text(raw) if raw[:5].startswith(b"%PDF") else ""
+        except (FetchError, ValueError) as exc:
+            if not cs.not_found(exc):
+                run.gap("Asuntos Entrados {0} unreadable: {1}".format(date, str(exc)[:100]))
+            continue
+        if not text:
+            run.gap("Asuntos Entrados {0}: no text".format(date))
+            continue
+        got = requests_in(text)
+        matched = 0
+        for q in got:
+            title = "{0} S-{1}/{2}: {3}".format(q["kind"], q["number"], q["year"],
+                                                q["words"][0].upper() + q["words"][1:])
+            m = cs.classify_question(run.taxes, q["words"])
+            if not m:
+                continue
+            matched += 1
+            run.question({"question_id": "S-{0}/{1}".format(q["number"], q["year"]),
+                          "kind": "request", "date": date, "title": title[:600], "text": None,
+                          "asker": q["senators"].title(), "party": None,
+                          "addressee": "Poder Ejecutivo" if re.search(
+                              r"(?i)poder ejecutivo|ministerio|jefatura", q["words"]) else None,
+                          "answered": "untracked",
+                          "url": VER_EXP.format(q["number"], q["year"], q["type"])}, m)
+        run.read(doc_id, "questions", date, None, len(got), matched, len(text))
+        run.log("  [asuntos entrados] {0}: {1} pedido(s) de informes, {2} on our ground".format(
+            date, len(got), matched))
+
+
+if __name__ == "__main__":
+    sys.exit(cs.main(CC, {"speeches": speeches, "questions": questions}, doc=__doc__,
+                     configure=configure))

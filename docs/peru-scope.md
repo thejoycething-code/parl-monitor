@@ -530,3 +530,7 @@ Reader: `src/petition_sources/pe.py` (`tools/country_petitions.py pe`, a step of
 - **Source**: the Congress's bills JSON (api.congreso.gob.pe `spley-portal-service/proyecto-ley/lista-con-filtro`, the call `tools/pe_rollcalls.py` makes; robots.txt 404, no rules). The service returns no proponent id to filter on, so the current period (2026) is listed for the three chamber codes and the citizens' bills kept: a number ending `-IC`, or proponent "Iniciativas Ciudadanas" (backed by signatures of 0.3 per cent of the electorate, verified by RENIEC). Kept two years after filing.
 - **Rare**: 1 in 13,000 bills of the 2021-2026 Congress (11821/2024-IC, a constitutional reform barring a constituent assembly).
 - **Not covered**: ONPE signature drives still collecting (they name private promoters; no official list found); the Foro Legislativo Virtual (opinions, not petitions).
+
+## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
+
+The Diario de los Debates sits on www2.congreso.gob.pe, whose robots.txt is `User-Agent: * / Disallow: /` (only Google is let in), and its view stops at the 2011-2016 period; the bicameral Congress's own transcripts were not found on www.congreso.gob.pe. A gap; a written request to diariodebates@congreso.gob.pe would be the route.

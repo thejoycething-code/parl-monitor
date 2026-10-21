@@ -1,6 +1,6 @@
 # Kmec, Peter
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Bratislavský
@@ -21,6 +21,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (71): “Z (za)” 43, “P (proti)” 18, “? (zdržal sa)” 10.
 By area (every vote): abortion: “Z (za)” 11, “P (proti)” 6, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 7, “P (proti)” 4, “? (zdržal sa)” 2; parental rights and education: “Z (za)” 15, “? (zdržal sa)” 5, “P (proti)” 5; free speech and civil liberties: “Z (za)” 9, “P (proti)” 6, “? (zdržal sa)” 1; religious freedom: “? (zdržal sa)” 1; marriage and family: “Z (za)” 31, “P (proti)” 15, “? (zdržal sa)” 5; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 5, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 61 vote(s): with their party's majority 61, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 The latest 20:
 

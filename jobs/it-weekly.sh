@@ -42,6 +42,7 @@ if [ "${IT_RECLASSIFY:-}" = "true" ]; then
   python3 tools/country_gov_docs.py it --reclassify
   python3 tools/it_rollcalls.py --reclassify
   python3 tools/it_regions.py --reclassify || echo "  [gap] the regional reclassify failed"
+  python3 tools/it_chamber.py --reclassify
 fi
 rc=0
 # The collector's budget is what the job's limit leaves after the publish and
@@ -49,7 +50,7 @@ rc=0
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 # The third argument keeps the regional councils' 5 minutes and the Senate
 # amendment texts' 5 minutes (below) out of it.
-python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 900)" || rc=$?
+python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" || rc=$?
 # The regional councils (IT3, tools/it_regions.py, docs/italy-regions-scope.md):
 # Lombardia, Campania, Marche and the Provincia autonoma di Trento into
 # it_reg_acts, before the edition, which shows them in a section of their own.
@@ -113,6 +114,14 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_petitions.py it || echo "  [gap] the petitions step failed"
 fi
+# What was said and asked in the Camera (tools/it_chamber.py, parity packages
+# 10 and 11, 21 October 2026): the stenografici of the sittings in the window
+# and the sindacato ispettivo from dati.camera.it, then the Government's
+# answers to the questions on our ground (src/pq_answers_it.py), before the
+# edition. Time-boxed to what is left of the hour (at most ten and five
+# minutes; the collector's budget above keeps 600 s back for it), never
+# fatal, skipped on GitHub (tools/chamber_step.sh).
+bash tools/chamber_step.sh it "$SECONDS"
 # Court rulings (tools/country_courts.py, src/court_sources/it.py; parity
 # package 6, 21 October 2026): the constitutional or supreme court's new
 # decisions into it_rulings, before the edition, which shows those on our

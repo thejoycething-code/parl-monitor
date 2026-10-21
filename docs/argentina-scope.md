@@ -849,6 +849,76 @@ November (late), 19 December July (backfill), and so on.
 Tested offline (`tests/test_ar_rollcalls.py`, `RegisterRotationTests`);
 nothing was fetched from datos.hcdn.gob.ar for this change.
 
+## The Diputados roster: a second route (21 October 2026, branch `ar-roster-alt`)
+
+Chris, 21 October: find another route for the roster. That morning's
+weekly on the Mini (01:08 UTC) gave the roster its one datos.hcdn.gob.ar
+request, and the portal accepted the connection and never answered: the
+gap row reads `members diputados: fetch failed after 1 attempt(s) ...
+(The read operation timed out)`. (The one-request measurement from the
+Mini the same day had been answered; the portal's rationing of an address
+is undocumented, see above.) AR4 stands: no Claude session fetched
+datos.hcdn.gob.ar or www.hcdn.gob.ar for this, from anywhere.
+
+Routes checked, every request through `src/robots_guard`:
+
+| Route | Finding |
+|---|---|
+| datos.gob.ar (national CKAN) | robots.txt disallows `/api/` (and asks Crawl-delay 10), so the CKAN API was not used. Its public search pages (allowed) for "diputados", "legisladores", "congreso" and "cámara de diputados" find no HCDN dataset: the only Congress dataset is the Jefatura de Gabinete's questions. HCDN's datasets are not federated there. `/data.json` answers 404. |
+| Cámara Nacional Electoral (electoral.gob.ar) | publishes candidacy and parity statistics per election (`/nuevo/paginas/datos/`), not who sits; the bloc is a chamber construct no electoral source has. |
+| Dirección Nacional Electoral, Boletín Oficial | results by list and decrees; no roster by name. |
+| Wikidata (P39 = Q18229570, "diputado de Argentina") | 760 statements without an end before today, but 579 carry no dates at all and only 2 start on 10 December 2025, 36 carry a parliamentary group: it cannot say who sits today. |
+| GitHub copies of HCDN data | third-party projects (some scrape www.hcdn.gob.ar); not used. |
+| **es.wikipedia.org, "Anexo:Diputados nacionales de Argentina (2025-2027)"** | robots.txt allows `/wiki/`. One page names **all 257 sitting diputados** with district, bloc, legal mandate and the date each took the seat. Used. |
+
+Built (`tools/ar_rollcalls.py`, `pull_diputados_fallback`): when the HCDN
+roster is due and refused, the refusal is still a gap (the weekly exits 3)
+and then the run reads that page once with the collector's guarded client.
+datos.hcdn.gob.ar stays the preferred route: it is asked first whenever the
+roster is due (the same rule as #314: fewer than 200 sitting, older than 30
+days, or a new Cámara). Rows keep #314's shape (`diputados`, `APELLIDO,
+NOMBRES` in capitals with vowel accents folded, district in HCDN's form,
+term dates, `current=1`); **Ñ and Ü are kept** (`IBAÑEZ, MARIA CECILIA`),
+which `tools/ar_hcdn_actas.py` folds to N/U and also matches against an
+acta printed without them. Keys: a member the store already holds under an
+HCDN ID keeps that key and HCDN's spelling and bloc; anyone else is
+`dip/wp-<folded name>`, and the next HCDN roster read hands each such row's
+votes to its HCDN key and removes it (`retire_fallback_keys`). Matching
+never guesses: the same folded name, else the same district with one
+surname inside the other and a given name in common, and only when exactly
+one HCDN member fits.
+
+**Measured live** on 21 October 2026 against a scratch copy of store sha
+952481f70a3a (which held 72 senators, 0 diputados): one request to
+es.wikipedia.org, **257 sitting diputados stored**, 24 districts, 19 blocs,
+130 mandates ending 9 December 2027 and 127 on 9 December 2029. Compared
+with the HCDN roster the Mini read the same day
+(`tests/fixtures/ar/hcdn_diputados.json`): **256 of 257 are the same
+member** (236 by identical name, the rest by the looser rule: HCDN prints
+`LEMOINE, LILIA` for Bolukalo Lemoine, `VELAZQUEZ, M. ELENA`, `CHICA,
+JORGE` for Chica Muñoz), with district and mandate end agreeing for all
+256. The one left over is HCDN's `BENEGAS LYNCH, BERTIE` (the page:
+Alberto), stored under his own Wikipedia key.
+
+Caveats:
+
+- **Not official.** Wikipedia is maintained by volunteers. The seats
+  matched HCDN's on the day; the **blocs are the page's own, dated by its
+  note ("actualizada al 14/05/2026")**: it still prints Innovación Federal
+  for the nine HCDN lists as Argentina Federal, and one Frente de Izquierda
+  for HCDN's three. The edition's per-vote bloc comes from each acta, not
+  from this roster.
+- **Licence.** CC BY-SA 4.0. The roster is used to identify members, not
+  republished; if a page ever shows the roster's blocs, credit "Wikipedia
+  contributors, CC BY-SA 4.0".
+- **Names.** 21 of 257 are printed longer than HCDN prints them; an HCDN
+  acta naming one of those (`VELAZQUEZ, M. ELENA`) will not resolve until
+  the HCDN roster lands. The actas reader's threshold of 100 resolved names
+  is unaffected.
+- The page is found by the Cámara's dates (`chamber_period`): from 10
+  December 2027 it asks for "(2027-2029)"; a page not yet created, or one
+  listing fewer than 200 sitting, is a second gap and nothing is stored.
+
 ## Petitions and initiatives: second look (21 October 2026, branch `petitions-more`)
 
 Nothing new built. The national consultations reader (`src/petition_sources/ar.py`) stands.
@@ -856,3 +926,12 @@ Nothing new built. The national consultations reader (`src/petition_sources/ar.p
 - **Iniciativa popular** (Law 24.747) is filed in the Chamber of Deputies, whose hosts we never read (AR4: never www.hcdn.gob.ar or datos.hcdn.gob.ar).
 - **The Senate** (www.senado.gob.ar, robots.txt allows all) files citizens' communications as "asuntos particulares" inside the Asuntos Entrados of each session; its open data (`/micrositios/DatosAbiertos/ExportarListadoAsuntosEntrados/json`, 457 rows) only links each session's PDF. Those entries name private petitioners and carry no signatures or deadlines: not collected.
 - No national e-petition platform.
+
+
+## Senate speeches and pedidos de informes (21 October 2026, parity packages 10 and 11, branch `speeches-questions`)
+
+Built: `tools/ar_chamber.py` (tables `ar_speeches`, `ar_questions`, `ar_record_reads`), a step of `jobs/ar-weekly.sh`. **The Senate only**: under AR4 the Cámara's hosts (www.hcdn.gob.ar, datos.hcdn.gob.ar) are read only by the Mini's own steps, once a run, and never by this collector, so Diputados' speeches and pedidos de informes are a recorded gap.
+
+- **Speeches**: the Senate's open data lists every versión taquigráfica (`ExportarListadoVersionesTac/json`, whose "JSON" has trailing commas, stripped before parsing); each is a PDF with a text layer, its ÍNDICE giving the agenda items and each contribution opening "Sr. Apellido.-". The chair and the Secretaries are left out; a senator is joined to `ar_members` only when one sitting senator carries the surname (and given names where printed). The newest on 21 October 2026 was of 24 September.
+- **Pedidos de informes**: the Asuntos Entrados of each sitting (`ExportarListadoAsuntosEntrados/json`, a PDF each): every "De Comunicación / De Resolución del Senador X, que solicita informe ..." entry, keyed by its S. number. The Executive's replies are not published against the expediente in any list read, so `answered` is 'untracked'.
+- **Measured live** on a scratch copy of store sha 4432bac27535, from 1 September: 2 versiones taquigráficas (17 and 24 September), 298 contributions, **2 speeches on our ground**; 32 pedidos de informes in 2 Asuntos Entrados, **0 on our ground**.

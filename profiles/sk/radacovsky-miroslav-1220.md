@@ -1,6 +1,6 @@
 # Radačovský, Miroslav
 
-Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Slovakia members](index.md).
+Slovakia, Národná rada. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Slovakia members](index.md).
 
 - **Party:** -; latest seen in the member list
 - **Constituency or region:** Košický
@@ -16,6 +16,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 Recorded positions (210): “Z (za)” 124, “P (proti)” 62, “? (zdržal sa)” 15, “0 (neprítomný)” 7, “N (nehlasoval)” 2.
 By area (every vote): abortion: “Z (za)” 12, “0 (neprítomný)” 5, “P (proti)” 3, “? (zdržal sa)” 2, “N (nehlasoval)” 1; sex-based rights: “Z (za)” 19, “P (proti)” 6, “? (zdržal sa)” 4; parental rights and education: “Z (za)” 50, “P (proti)” 15, “? (zdržal sa)” 13, “0 (neprítomný)” 5; free speech and civil liberties: “P (proti)” 34, “Z (za)” 31, “0 (neprítomný)” 1; religious freedom: “Z (za)” 3, “N (nehlasoval)” 2, “P (proti)” 2; marriage and family: “Z (za)” 65, “P (proti)” 23, “? (zdržal sa)” 13, “0 (neprítomný)” 6, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 7, “? (zdržal sa)” 3, “P (proti)” 3; prostitution and trafficking: “Z (za)” 3, “? (zdržal sa)” 1; organ donation: “Z (za)” 5, “P (proti)” 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1.
 
 The latest 20:
 

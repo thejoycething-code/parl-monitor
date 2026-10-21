@@ -1,6 +1,6 @@
 # Slovakia: member profiles
 
-Store read 20 October 2026. 194 member(s) listed (sitting, or with a record), 168 with a record on our ground (a profile each); 778 vote(s) on our ground in the store.
+Store read 21 October 2026. 194 member(s) listed (sitting, or with a record), 168 with a record on our ground (a profile each); 778 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
 |---|---|---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Marcin Przydacz
 
-Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, never a verdict. Index: [Poland members](index.md).
+Poland, Sejm. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Poland members](index.md).
 
 - **Party:** PiS; latest seen in the member list
 - **Constituency or region:** Sieradz (11)
@@ -15,12 +15,14 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## Party history
 
-- Recorded at votes in the store: PiS (first 15 May 2024, last 5 August 2025).
+- Recorded at votes in the store: PiS (first 13 November 2023, last 5 August 2025).
 
-## Votes on our ground (96)
+## Votes on our ground (128)
 
-Recorded positions (96): “NO” 43, “YES” 31, “ABSTAIN” 12, “ABSENT” 10.
-By area (every vote): abortion: “NO” 3, “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 4, “YES” 2; parental rights and education: “NO” 15, “ABSTAIN” 12, “YES” 5, “ABSENT” 4; free speech and civil liberties: “NO” 18, “YES” 9, “ABSENT” 4; religious freedom: “YES” 1; marriage and family: “YES” 9, “NO” 7, “ABSENT” 1; watched only: “YES” 5, “ABSENT” 1.
+Recorded positions (128): “NO” 55, “YES” 46, “ABSTAIN” 15, “ABSENT” 12.
+By area (every vote): abortion: “NO” 5, “YES” 5, “ABSTAIN” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 4, “ABSENT” 2, “YES” 2; parental rights and education: “NO” 20, “ABSTAIN” 12, “YES” 8, “ABSENT” 4; free speech and civil liberties: “NO” 19, “YES” 14, “ABSENT” 4; religious freedom: “YES” 7, “ABSTAIN” 1, “NO” 1; marriage and family: “YES” 12, “NO” 9, “ABSENT” 2, “ABSTAIN” 1; surrogacy and embryology: “ABSTAIN” 2, “NO” 2, “YES” 2; watched only: “YES” 5, “ABSENT” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 99, against it 2.
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +49,7 @@ The latest 20:
 | 9 Jul 2025 | YES | PiS (at the vote) | [wniosek mniejszości 4; on: Pkt. 12 Sprawozdanie Komisji o poselskich projektach uchwał:- w sprawie niewprowadzania w życie przepisów aktów…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=38&NrGlosowania=39) · **watched** · bill's areas · their vote meant: to adopt the committee minority's motion to 10/1043 (Resolution against implementing the EU Pact on Migration and Asylum (passed, M.P. 2025 poz. 683)) (by rule, from the vote's wording and the bill) | watched, tier 1 |
 | 9 Jul 2025 | YES | PiS (at the vote) | [wniosek mniejszości 3; on: Pkt. 12 Sprawozdanie Komisji o poselskich projektach uchwał:- w sprawie niewprowadzania w życie przepisów aktów…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=38&NrGlosowania=38) · **watched** · bill's areas · their vote meant: to adopt the committee minority's motion to 10/1043 (Resolution against implementing the EU Pact on Migration and Asylum (passed, M.P. 2025 poz. 683)) (by rule, from the vote's wording and the bill) | watched, tier 1 |
 
-76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

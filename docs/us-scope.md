@@ -935,3 +935,7 @@ weekly schedule (majorityleader.gov), reads the Clerk's next sitting
 program from govinfo's Congressional Record Daily Digest, which answers the
 Mini where senate.gov does not. Details: docs/country-parity-handover.md,
 last section.
+
+## The Congressional Record without a key (21 October 2026, branch `speeches-questions`)
+
+`us_record_speeches` was empty because the Mac Mini has no congress_api_key (it is a GitHub secret and a laptop secret only): every Mini run logged "no congress_api_key: the Congressional Record step skipped". Without a key the days are now listed from GovInfo's keyless CREC sitemap (`www.govinfo.gov/sitemap/CREC_<year>_sitemap.xml`, named in its robots.txt; one <url> per day with its lastmod); the metadata and pages were always keyless. **Measured live** on a scratch copy of store sha 4432bac27535: 25 days from 1 September to 19 October, 1,547 speech granules, 2,043 member speeches, **62 on our ground** by 49 members, 0 gaps.

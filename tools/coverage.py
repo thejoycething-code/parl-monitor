@@ -542,6 +542,9 @@ FEEDS = [
     ("sk_bills", "last_seen", 7, 4, "Národná rada prints (Slovakia weekly)"),
     ("sk_divisions", "last_seen", 7, 4, "Národná rada votes (Slovakia weekly)"),
     ("sk_interpellations", "last_seen", 7, 4, "Národná rada interpellations (Slovakia weekly)"),
+    # Slov-Lex (21 October 2026, tools/sk_slovlex.py): every listed material is
+    # re-stamped each run, and the Národná rada's stage list is never empty.
+    ("sk_slovlex", "last_seen", 7, 4, "Slov-Lex bills at the Národná rada (Slovakia weekly)"),
     # Croatia (9 October 2026). MEASURED which re-stamp: the member list is
     # re-read whole every run, and the two latest sessions' agendas are
     # re-read every run, so hr_members and hr_items move every week, recess
@@ -1160,6 +1163,7 @@ AWAITING_FIRST_RUN.update({
                              "chamber step (speeches and questions) added to the {0} weekly "
                              "{1}; its tables fill on the step's first run"
                              .format(cc.upper(), "11 October 2026" if cc in ("hr", "sk")
+                                     else "21 October 2026" if cc in ("it", "ar", "hu")
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 

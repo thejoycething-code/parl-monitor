@@ -128,13 +128,45 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS sk_votes_member ON sk_votes (mp_id)",
 )
 
+# Slov-Lex (21 October 2026, branch sk-alt-routes, parity package 17): since
+# 20 October www.nrsr.sk answers a bot check and disallows everything in
+# robots.txt, so the bills' parliamentary stage comes from the Ministry of
+# Justice's legislative portal instead (tools/sk_slovlex.py): each government
+# bill at or past the Národná rada, with the stage, the Národná rada's result
+# and the Collection of Laws number, and each MP's bill the government gave an
+# opinion on (§ 70(2) of the Rules of Procedure), whose title carries the
+# print number (bill_key). Written only by tools/sk_slovlex.py.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS sk_slovlex (
+        lp           TEXT PRIMARY KEY,    -- Slov-Lex's own number, 'LP/2026/326'
+        type_name    TEXT,                -- 'Zákon', 'Poslanecký návrh zákona', ...
+        title        TEXT,
+        stage        TEXT,                -- Slov-Lex's stage code, 'ROKOVANIE_NRSR'
+        stage_name   TEXT,                -- its words, 'Rokovanie Národnej rady SR'
+        stage_since  TEXT,                -- ISO date the stage began
+        tlac         TEXT,                -- the print number its title names, when it does
+        bill_key     TEXT,                -- '9/1262' when the title names the print
+        nrsr_result  TEXT,                -- the Národná rada's result as Slov-Lex records it
+        promulgated  TEXT,                -- JSON list: the Collection of Laws numbers
+        ministry     TEXT,                -- the responsible institution, short name
+        url          TEXT,
+        areas        TEXT,
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS sk_slovlex_bill ON sk_slovlex (bill_key)",
+)
+
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
 # the shared shape (src/courts.py); written only by tools/country_courts.py sk.
 from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("sk")
 
-TABLES = ("sk_members", "sk_bills", "sk_divisions", "sk_votes", "sk_interpellations", "sk_rulings")
+TABLES = ("sk_members", "sk_bills", "sk_divisions", "sk_votes", "sk_interpellations", "sk_rulings",
+          "sk_slovlex")
 
 # Columns added after a table was first shipped: (table, column, type).
 # SK6 (10 October 2026): the bill documents.
