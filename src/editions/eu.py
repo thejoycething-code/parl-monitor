@@ -180,6 +180,14 @@ def items(conn, since, until, wl):
                            positions=pos or None,
                            rebels=ce.rebels(pos, POS_YES, POS_NO, skip=NON_ATTACHED) if pos else None,
                            rebels_note=GROUP_NOTE if pos else NO_NAMES))
+        # The EU judge's own score (tools/eu_triage.py, eu_divisions.triage_score,
+        # an inherited roll call carrying its text's), for the post-review brief
+        # (src/country_vote_brief.run_judged). Not `judge`: that key is the
+        # edition session judge's (src/edition_judge.annotate overwrites it).
+        keys = r.keys()
+        out[-1].update(eu_judge=r["triage_score"] if "triage_score" in keys else None,
+                       eu_judge_why=ce.clean(r["why_it_matters"]) if "why_it_matters" in keys
+                       else None)
     return out
 
 

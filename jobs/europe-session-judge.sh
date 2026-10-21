@@ -32,8 +32,10 @@
 # of that size would take some 140 weeks at 60 a week, so raise DE_STANCE_MAX
 # or run it in extra hand-started sessions (docs/mac-mini.md).
 #
-# Then this week's German and EU editions are rewritten in place with the
-# scores (no DM: the weeklies spoke), then the raw archive and the store.
+# Then the EU votes the judge scored 3 that nothing has briefed get their
+# vote brief (one DM to Chris), this week's German and EU editions are
+# rewritten in place with the scores (no DM: the weeklies spoke), then the
+# raw archive and the store.
 #
 # MINI ONLY, NO GITHUB WORKFLOW: the CLI and the subscription live here. Its
 # heartbeat is its own ("Europe session judge", tools/coverage.py ON_DEMAND),
@@ -79,6 +81,19 @@ if [ "$left" -gt 0 ]; then
 else
   echo "German stances: the scores used the week's $MAX session items; the stances wait a week"
 fi
+
+# EU votes briefed after the review (22 October 2026, branch eu-briefs-judged;
+# Chris: "Yes, brief them after the weekly judge"): the roll calls the EU
+# judge scored 3 that the same-day rule (tier 1 or watched) left out, from the
+# store as the passes above left it, read-only: this job stays its only
+# writer. The last 28 days, at most 6 briefs a run (newest first; the rest
+# next Monday), never a vote already briefed (data/vote-briefs/eu.json, the
+# daily job's and the EU weekly's ledger), each marked "Briefed after the
+# weekly review; vote held <date>". One DM to Chris alone
+# (src/country_vote_brief.run_judged). Offline, seconds. A failure is a [gap].
+export SLACK_DM_USER_ID="${SLACK_DM_USER_ID:-U05LJP0BT61}"
+python3 tools/country_vote_briefs.py --country eu --after-review --send \
+  || echo "  [gap] post-review vote briefs failed for eu; next Monday retries"
 
 # This week's editions, rewritten with the scores. Each edition's date fixes
 # its window, so it is the same edition, ordered and annotated by the judge.
