@@ -163,6 +163,12 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_service.py ar \
     || echo "  [gap] member-service: ar not fully read; last run's rows kept"
 fi
+# Committee seats (tools/member_intel.py ar, src/member_intel.fetch_ar, 21
+# October 2026, UK-parity package 7): every body on the Senate's committee
+# list (its permanent and bicameral committees) with its members and offices
+# from its own page on www.senado.gob.ar (about 50 requests, robots.txt
+# asked), into mi_groups before the profiles read them. The Cámara de
+# Diputados' site is never asked. A failure is a [gap] line; last week's rows stand.
 # Declarations of assets (tools/member_intel.py ar, src/member_registers.py, 21
 # October 2026): the Oficina Anticorrupción's consolidated Declaraciones Juradas
 # Patrimoniales Integrales (datos.jus.gob.ar, Crawl-delay 10), national legislators

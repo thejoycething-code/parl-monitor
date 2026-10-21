@@ -83,6 +83,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/country_attendance.py cl \
     || echo "  [gap] attendance: cl not fully read; last week's rows kept"
 fi
+# Committee seats (tools/member_intel.py cl, src/member_intel.fetch_cl, 21
+# October 2026, UK-parity package 7): every Senate committee with its members
+# from the Senate's public web service (one request), into mi_groups before
+# the profiles read them. A failure is a [gap] line; last week's rows stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/member_intel.py cl \
+    || echo "  [gap] member-intel: cl not fully read; last week's rows kept"
+fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
 # member has sat, from the Cámara's militancias already in the store, no fetch;
 # (the tool skips a read that is not due), before the profiles and vote pages read it.

@@ -352,6 +352,18 @@ names the client that is wrapped when it is not the collector's own.
 | nl | gegevensmagazijn.tweedekamer.nl/OData/ | API | API | |
 | pl | api.sejm.gov.pl | API | API | |
 | pt | www.parlamento.pt | scraper | yes | allowed |
+| pe | api.congreso.gob.pe/spley-portal-service/ | scraper | yes | robots.txt 404 (no rules); the bills JSON tools/pe_rollcalls.py reads (21 October 2026) |
+| sk | api-gateway.slov-lex.sk/internal/elegislativa/, /internal/sprava-pripomienok/ | scraper | yes | 404, no rules; the JSON Slov-Lex's public comment pages load (21 October 2026) |
+
+Petition routes refused or unreachable (21 October 2026, branch petitions-more; nothing
+read, nothing worked around): www.valasztas.hu (Hungary's National Election Office:
+robots.txt `User-agent: *` / `Disallow: /`, so its referendum-initiative pages are not
+read; vtr.valasztas.hu and static.valasztas.hu allow all but carry per-election results,
+not initiatives); www.vlada.gov.sk and vlada.gov.sk (connection reset on robots.txt from
+the UK laptop); www.prezident.sk (an F5 "Request Rejected" page for robots.txt and pages);
+www.nrsr.sk (BunkerWeb bot check, `Disallow: /`, not asked); www.ine.mx (its pages answer an
+AWS WAF `x-amzn-waf-action: challenge` with an empty body); www.registraduria.gov.co (403);
+sistemas.asamblea.gob.pa (robots.txt answers 500, so the host is skipped).
 
 ### src/gov_doc_sources (via tools/country_gov_docs.py, 16 October 2026)
 

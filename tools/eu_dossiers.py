@@ -15,7 +15,19 @@ curated -- verified ids with a why: line -- and matched adopted texts will
 auto-PROPOSE additions later (phase 2c); a human confirms, as with the
 Westminster watchlist.
 
-Separation guarantee: writes eu_dossiers only.
+DATES (21 October 2026, UK-parity package 14). The same procedure record
+lists every activity of the dossier with its date (consists_of: referral,
+draft report and opinions tabled, committee votes, trilogues, plenary
+debate, vote and decision) and the plenary slots it was booked into
+(was_scheduled_in). The board used to keep the stage alone, so the bill
+timelines had one dated event for one of the three watched dossiers; each
+activity is now kept in eu_dossier_events (no extra request: the reply was
+already fetched). An activity no longer listed is left alone, never deleted:
+the record only grows. The fetch goes through src/robots_guard.guard like
+every other (data.europarl.europa.eu/api/ is a documented API, so it passes
+unasked).
+
+Separation guarantee: writes eu_dossiers and eu_dossier_events only.
 ONE WRITER AT A TIME on data/parl-monitor.db.
 """
 
@@ -30,6 +42,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, eulabel
 from src.http import FetchError, HttpClient
+from src.robots_guard import guard
 
 PROC = ("https://data.europarl.europa.eu/api/v2/procedures/{0}"
         "?format=application%2Fld%2Bjson")
@@ -49,6 +62,41 @@ STAGE_LABEL = {
 def stage_code(uri):
     """'.../procedure-phase/RDG1' -> 'RDG1'; None stays None."""
     return uri.rstrip("/").rsplit("/", 1)[-1] if uri else None
+
+
+def activities(data):
+    """[(activity_id, date, type code, stage code, foreseen)] of one
+    procedure record: its activities, then its booked plenary slots."""
+    out = []
+    for key, foreseen in (("consists_of", 0), ("was_scheduled_in", 1)):
+        for a in data.get(key) or []:
+            if not isinstance(a, dict):
+                continue
+            aid = a.get("activity_id") or stage_code(a.get("id"))
+            date = (a.get("activity_date") or "")[:10] or None
+            if not aid or not date:
+                continue
+            out.append((aid, date, stage_code(a.get("had_activity_type")),
+                        stage_code(a.get("occured_at_stage")), foreseen))
+    return out
+
+
+def store_events(conn, pid, data, today):
+    """Upsert one dossier's activities into eu_dossier_events; returns how
+    many are new."""
+    new = 0
+    for aid, date, kind, stage, foreseen in activities(data):
+        held = conn.execute("SELECT 1 FROM eu_dossier_events WHERE process_id = ? AND "
+                            "activity_id = ?", (pid, aid)).fetchone()
+        conn.execute(
+            "INSERT INTO eu_dossier_events (process_id, activity_id, date, activity_type, "
+            "stage, foreseen, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?) "
+            "ON CONFLICT(process_id, activity_id) DO UPDATE SET date=excluded.date, "
+            "activity_type=excluded.activity_type, stage=excluded.stage, "
+            "foreseen=excluded.foreseen, last_seen=excluded.last_seen",
+            (pid, aid, date, kind, stage, foreseen, today, today))
+        new += 0 if held else 1
+    return new
 
 
 def load_watchlist():
@@ -74,6 +122,10 @@ def track(conn, client, watchlist, today, log=print):
             gaps += 1
             continue
         data = (reply.get("data") or [{}])[0]
+        events = store_events(conn, pid, data, today)
+        if events:
+            log("  {0}: {1} dated activit{2} new".format(
+                d.get("label") or pid, events, "y" if events == 1 else "ies"))
         stage = stage_code(data.get("current_stage"))
         title = eulabel.english(data.get("process_title")) or d.get("title")
         prev = conn.execute("SELECT stage FROM eu_dossiers WHERE "
@@ -125,14 +177,16 @@ def board_rows(conn, today):
 
 
 def main():
-    client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
+    client = guard(HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")), "eu-dossiers")
     conn = db.init_db(db.connect(os.path.join(ROOT, "data",
                                               "parl-monitor.db")))
     today = datetime.date.today().isoformat()
     wl = load_watchlist()
     moved, gaps = track(conn, client, wl, today)
-    print("eu-dossiers: {0} tracked, {1} moved, {2} gap(s).".format(
-        len(wl), moved, gaps))
+    dated = conn.execute("SELECT COUNT(DISTINCT process_id), COUNT(*) FROM eu_dossier_events "
+                         "WHERE foreseen = 0").fetchone()
+    print("eu-dossiers: {0} tracked, {1} moved, {2} gap(s); {3} dossier(s) dated, "
+          "{4} dated activities held.".format(len(wl), moved, gaps, dated[0], dated[1]))
     for r in board_rows(conn, today):
         print("  {0} | {1} | {2} | {3}".format(
             r["label"], (r["title"] or "?")[:60], r["stage"], r["movement"]))

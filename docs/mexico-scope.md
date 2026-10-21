@@ -520,3 +520,12 @@ live**. Tested on the Wayback Machine's copy of the issue of 25 June 2025
 (fetched through the guard): the Guardia Nacional law of 24 June 2025, 45
 reservas (30 desechadas, 12 retiradas, 3 aceptadas), tied to dip-66-119
 (351-124). The Senate's Gaceta stays closed (robots.txt and Imperva).
+
+## Petitions, citizens' and referendum initiatives (21 October 2026, branch `petitions-more`)
+
+**Not built: no reachable official listing.** Checked through the guarded client from the UK laptop:
+
+- **Consulta popular and iniciativa ciudadana at the INE** (www.ine.mx; robots.txt allows the site): the page `/consulta-popular/` answers with an empty body and `x-amzn-waf-action: challenge` (AWS WAF bot check), so nothing there was read; a challenge is recorded, never solved. `centralelectoral.ine.mx` is the INE's newsroom (WordPress), not a list of initiatives.
+- **The Senate** (www.senado.gob.mx) stays out: Imperva challenge and the `Disallow: /#test` question still Waiting on Chris (above).
+- **The Chamber's Gaceta** lists the rare iniciativas ciudadanas among its iniciativas, which the GitHub-run collector already stores as bills; its hosts refuse UK connections, so no petitions reader could be verified from here.
+- Government consultations (CONAMER, DOF draft NOMs) are consultations, already in `src/gov_doc_sources/mx.py`.

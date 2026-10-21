@@ -269,6 +269,35 @@ SCHEMA = (
         as_of        TEXT,
         PRIMARY KEY (member_id, ciklus, start, grp)
     ) WITHOUT ROWID""",
+    # The committees and sub-committees of the term (21 October 2026, UK-parity
+    # package 7, tools/hu_rollcalls.py step 4b: the W-API's bizottsagok and
+    # bizottsag). The seats themselves go to the shared mi_groups table
+    # (src/member_intel.py, source 'hu-bizottsagok'), which the profiles read.
+    """CREATE TABLE IF NOT EXISTS hu_committees (
+        committee_id TEXT PRIMARY KEY,   -- the W-API's id: '002J'
+        name         TEXT NOT NULL,      -- verbatim
+        kind         TEXT,               -- tipus, verbatim: 'állandó', 'vizsgáló', 'Albizottság'
+        parent_id    TEXT,               -- a sub-committee's committee
+        created      TEXT,               -- letrehozas, ISO
+        seats        INTEGER,            -- chair, vice-chairs and members listed
+        next_meeting TEXT,               -- the invitation's date as last read, ISO
+        source       TEXT NOT NULL,
+        first_seen   TEXT,
+        last_seen    TEXT                -- the run that last listed it
+    )""",
+    # Every meeting invitation the API has shown (it shows only the next one):
+    # the agenda's committee points (src/agendas/hu.py).
+    """CREATE TABLE IF NOT EXISTS hu_committee_meetings (
+        committee_id TEXT NOT NULL,
+        date         TEXT NOT NULL,      -- ISO
+        time         TEXT NOT NULL,      -- '14:00'; '' when the record gives none
+        name         TEXT,               -- the committee's name when seen
+        url          TEXT,               -- the invitation's page on parlament.hu
+        source       TEXT NOT NULL,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (committee_id, date, time)
+    ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS hu_divisions_date ON hu_divisions (date)",
     "CREATE INDEX IF NOT EXISTS hu_divisions_paper ON hu_divisions (paper_key)",
     "CREATE INDEX IF NOT EXISTS hu_papers_submitted ON hu_papers (submitted_on)",
@@ -282,7 +311,7 @@ SCHEMA = SCHEMA + _courts.schema("hu")
 
 TABLES = ("hu_gazette_issues", "hu_gazette_entries", "hu_members", "hu_papers",
           "hu_divisions", "hu_votes", "hu_sources", "hu_paper_events", "hu_sittings",
-          "hu_mandates", "hu_group_spells",
+          "hu_mandates", "hu_group_spells", "hu_committees", "hu_committee_meetings",
           "hu_rulings")
 
 # Columns added after a table was first created (the W-API, 20 October 2026):

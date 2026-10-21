@@ -95,6 +95,14 @@ own publication; the HTML ones are asked through src/robots_guard:
       committee-membership-current.json and committees-current.json, every
       committee and subcommittee seat by bioguide with its title (Chairman,
       Ranking Member). Added beside the financial disclosures (us-fd).
+  ar  (21 October 2026, package 7) Senado de la Nación, www.senado.gob.ar's
+      committee pages: every body on its list (the Senate's permanent
+      committees and the bicameral ones) with its Integrantes table, senators
+      keyed 'sen/<id>' = ar_members; deputies on bicameral bodies by printed
+      name. About 50 requests. The Cámara de Diputados is not read.
+  cl  (21 October 2026, package 7) Senado, tramitacion.senado.cl/wspublico/
+      comisiones.php: every Senate committee with its members, one request;
+      senators keyed 'S-<PARLID>' = cl_members.
   sk  NOT BUILT: the Národná rada's committee pages (sid=vybory) are not in
       its open data, and since 20 October 2026 www.nrsr.sk answers with a
       BunkerWeb bot check and a robots.txt that disallows everything. Never
@@ -104,10 +112,13 @@ NOT BUILT, and why (docs/country-parity-handover.md has the table):
   * Austria's interests: the Unvereinbarkeits register is HTML per member;
     meineabgeordneten.at needs a licence (AT5).
   * Spain: the Cortes were dissolved on 5 October (RD 806/2026); declarations
-    are scanned PDFs.
-  * Argentina: the Senate's open data lists committees without members;
-    Diputados is unreachable.
-  * Chile: the Cámara's committee service still lists the 2022-26 members.
+    are scanned PDFs. Committee seats wait for the new Cortes: not before
+    23 December 2026 (Chris, 21 October 2026, UK-parity package 7: revisit
+    then; the weekly page already carries the dissolved Congreso's rows).
+  * Argentina's Cámara de Diputados (its committees are read only through the
+    bicameral bodies on the Senate's pages, above).
+  * Chile's Cámara: its committee service still lists the 2022-26 members
+    (the Senate's own service is read since 21 October 2026, above).
   * Whip lines: only Brazil publishes one (the Câmara's orientação de
     bancada per vote, already in br_orientations); the profiles show it
     beside each Brazilian position. No other country publishes a whip.
@@ -976,6 +987,10 @@ def fetch_br(conn, client, today, log=print, full=False, flags=None):
     front now."""
     flags = load_flags() if flags is None else flags
     out = {}
+    # Asked gzipped (21 October 2026): 7.8 MB broke off mid-download on the
+    # Mini four times on 17 October; 305 KB compressed (src/attendance.BR_HOST).
+    from src import attendance
+    attendance.gzip_br(client)
     organs = parse_br_organs(client.get_json(BR_ORGANS.format(BR_LEGISLATURE), FEED,
                                              "br-orgaos-L{0}".format(BR_LEGISLATURE)), today)
     out["br-orgaos"] = (organs, [], True, None)
@@ -1162,6 +1177,154 @@ def fetch_hr(conn, client, today, log=print, **_):
     log("  hr: {0} committee seat(s) on {1} committee(s); none listed on {2}".format(
         len(rows), len(links) - len(empty), ", ".join(empty) or "none"))
     return {"hr-odbori": (rows, [], True, "{0} committees read".format(len(links) - len(empty)))}
+
+
+# Argentina (21 October 2026, UK-parity package 7) --------------------------------------------
+#
+# The Senate's own committee pages (www.senado.gob.ar, robots.txt allows
+# /parlamentario/): the list (/parlamentario/comisiones/, 49 bodies on 21
+# October 2026: the Senate's permanent committees, the bicameral committees
+# and the Banca de la Mujer), and each body's page (/comisiones/info/<id>),
+# whose "Integrantes" table gives every member with Cargo (PRESIDENTE,
+# VICEPRESIDENTE, SECRETARIO, VOCAL), Cámara, Bloque and Distrito. A
+# senator's name links /senadores/senador/<id>, which is ar_members' key
+# 'sen/<id>'; a deputy on a bicameral committee has no link and is kept by
+# printed name only (resolved at render: exactly one listed member or
+# nothing). The Cámara de Diputados' own committee pages (www.hcdn.gob.ar)
+# are not asked: that host is not read at all (Chris, 21 October 2026).
+AR_SITE = "https://www.senado.gob.ar"
+AR_LIST = AR_SITE + "/parlamentario/comisiones/"
+_AR_LINK = re.compile(r"<a[^>]+href=['\"]/parlamentario/comisiones/info/(\d+)['\"][^>]*>(.*?)</a>", re.S)
+_AR_ROW = re.compile(r"<tr>(.*?)</tr>", re.S)
+_AR_CELL = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
+_AR_SENATOR = re.compile(r"/senadores/senador/(\d+)")
+
+
+def ar_committee_links(page):
+    """[(id, name)] of every body the Senate's committee list links, once each."""
+    import html as _html
+    out = {}
+    for cid, label in _AR_LINK.findall(page or ""):
+        name = clean(_html.unescape(re.sub(r"<[^>]+>", " ", label)))
+        if name and cid not in out:
+            out[cid] = name
+    return list(out.items())
+
+
+def parse_ar_committee(page, cid, name, keep=None):
+    """Seats on one body: the Integrantes table's rows (photo, name, Cargo,
+    Cámara, Bloque, Distrito). `keep`, when given, is the set of ar_members
+    keys: a senator not in it keeps only the printed name."""
+    import html as _html
+    start = (page or "").find('id="Integrantes"')
+    if start < 0:
+        return []
+    end = page.find("</table>", start)
+    block = page[start:end if end > 0 else None]
+    heads = [clean(_html.unescape(re.sub(r"<[^>]+>", " ", h))).lower()
+             for h in re.findall(r"<th[^>]*>(.*?)</th>", block, re.S)]
+    col = {h: i for i, h in enumerate(heads)}
+    if "nombre y apellido" not in col or "cargo" not in col:
+        return []
+    bicameral = "cámara" in col           # only the bicameral bodies' tables have a Cámara column
+    out = []
+    for row in _AR_ROW.findall(block):
+        cells = [clean(_html.unescape(re.sub(r"<[^>]+>", " ", c))) for c in _AR_CELL.findall(row)]
+        raw_cells = _AR_CELL.findall(row)
+        if len(cells) < len(heads):
+            continue
+        sen = _AR_SENATOR.search(raw_cells[col["nombre y apellido"]])
+        printed, role = cells[col["nombre y apellido"]], cells[col["cargo"]]
+        chamber = cells[col["cámara"]] if bicameral else "Senado"
+        if not printed:
+            continue
+        key = "sen/{0}".format(sen.group(1)) if sen else None
+        if key and keep is not None and key not in keep:
+            key = None
+        out.append(group(member_key=key, member_ref=key or None, name=printed, kind="committee",
+                         group_type="Comisión bicameral ({0})".format(chamber.capitalize()) if bicameral
+                         else "Comisión del Senado", group_key=cid, group_name=name,
+                         role=role.capitalize() or None))
+    return out
+
+
+def fetch_ar_committees(conn, client, today, log=print, **_):
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    keep = member_keys(conn, "SELECT member_key FROM ar_members") if conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE name = 'ar_members'").fetchone() else None
+    links = ar_committee_links(g.get_text(AR_LIST, FEED, "ar-senado-comisiones"))
+    if not links:
+        raise ValueError("the Senate's committee list links no committee")
+    rows, empty = [], []
+    for cid, name in links:
+        got = parse_ar_committee(g.get_text("{0}/parlamentario/comisiones/info/{1}".format(AR_SITE, cid),
+                                            FEED, "ar-senado-comision-{0}".format(cid)), cid, name, keep)
+        if not got:
+            empty.append(cid)
+        rows += got
+    log("  ar: {0} committee seat(s) on {1} body(ies) of the Senate's list; none listed on {2}".format(
+        len(rows), len(links) - len(empty), ", ".join(empty) or "none"))
+    return {"ar-senado-comisiones": (rows, [], True, "{0} of {1} bodies list members".format(
+        len(links) - len(empty), len(links)))}
+
+
+# Chile's Senate (21 October 2026, UK-parity package 7) ---------------------------------------
+#
+# The Senate's documented public web service (tramitacion.senado.cl/wspublico/,
+# robots.txt asked): comisiones.php gives every committee (Permanente,
+# Especial, the budget sub-committees) with its members in one XML reply:
+# PARLID (cl_members' key 'S-<PARLID>' for a senator), the names, CARGO
+# (Senador/a, Diputado/a: a mixed committee lists deputies too, kept by
+# printed name) and FUNCION ('presidente' or empty). The e-mail addresses in
+# the reply are not read. The Cámara's committee service still lists the
+# 2022-26 members (see NOT BUILT) and is not used for seats.
+CL_SENATE_COMMITTEES = "https://tramitacion.senado.cl/wspublico/comisiones.php"
+
+
+def parse_cl_senate_committees(raw, keep=None):
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(raw)
+    out = []
+    for c in root.iter("comision"):
+        cid, name = clean(c.findtext("id")), clean(c.findtext("nombre"))
+        if not (cid and name):
+            continue
+        kind_word = clean(c.findtext("tipo")) or None
+        for i in c.iter("integrante"):
+            pid = clean(i.findtext("PARLID"))
+            cargo = clean(i.findtext("CARGO"))
+            printed = clean(" ".join(clean(i.findtext(t)) for t in
+                                     ("NOMBRE", "APELLIDO_PATERNO", "APELLIDO_MATERNO")))
+            if not printed:
+                continue
+            senator = cargo.lower().startswith("senador")
+            key = "S-{0}".format(pid) if senator and pid else None
+            if key and keep is not None and key not in keep:
+                key = None
+            func = clean(i.findtext("FUNCION"))
+            out.append(group(member_key=key, member_ref=key, name=printed,
+                             kind="inquiry" if "investigadora" in name.lower() else "committee",
+                             group_type="Comisión {0} del Senado".format(kind_word.lower())
+                             if kind_word else "Comisión del Senado",
+                             group_key=cid, group_name="Comisión " + name if not name.lower().startswith(
+                                 ("comisión", "comision")) else name,
+                             role=func.capitalize() if func else ("Integrante" if senator else cargo)))
+    return out
+
+
+def fetch_cl(conn, client, today, log=print, **_):
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    keep = member_keys(conn, "SELECT member_key FROM cl_members WHERE chamber = 'senado'") \
+        if conn.execute("SELECT 1 FROM sqlite_master WHERE name = 'cl_members'").fetchone() else None
+    rows = parse_cl_senate_committees(g.get_bytes(CL_SENATE_COMMITTEES, FEED, "cl-senado-comisiones"),
+                                      keep)
+    if not rows:
+        raise ValueError("the Senate's committee service listed no member")
+    bodies = len({r["group_key"] for r in rows})
+    log("  cl: {0} Senate committee seat(s) on {1} committee(s)".format(len(rows), bodies))
+    return {"cl-senado-comisiones": (rows, [], True, "{0} committees read".format(bodies))}
 
 
 # Portugal (20 October 2026) ---------------------------------------------------------------
@@ -1836,16 +1999,20 @@ def fetch_eu(conn, client, today, log=print, **kw):
 
 
 def fetch_ar(conn, client, today, log=print, **kw):
-    """Argentina's national legislators' declarations (the Oficina
-    Anticorrupción's open data, src/member_registers.py), 21 October 2026."""
+    """Argentina: the Senate's committee seats (fetch_ar_committees, UK-parity
+    package 7) and, as a second source, the national legislators'
+    declarations (the Oficina Anticorrupción's open data,
+    src/member_registers.py), both 21 October 2026. A failure of the
+    declarations is a [gap] line and never costs the committee seats."""
     from src import member_registers as mr
-    return mr.fetch_ar(conn, client, today, log=log, **kw)
+    out = fetch_ar_committees(conn, client, today, log=log, **kw)
+    return _with_sources(out, "ar-declaraciones", mr.fetch_ar, log, conn, client, today, **kw)
 
 
 FETCHERS = {"br": fetch_br, "nl": fetch_nl, "ch": fetch_ch, "pl": fetch_pl, "fr": fetch_fr,
             "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca,
             "us": fetch_us, "hr": fetch_hr, "pt": fetch_pt, "be": fetch_be, "eu": fetch_eu,
-            "ar": fetch_ar}
+            "ar": fetch_ar, "cl": fetch_cl}
 COUNTRIES = tuple(FETCHERS)
 
 
