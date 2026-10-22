@@ -18,22 +18,19 @@ drafted by Claude on 26 September 2026, so until Christopher confirms
 readings, every column is blank and the sheet is an evidence list. That is
 the design, not a bug.
 
-Two kinds of act can place a member once confirmed:
+Two kinds of act can place a member once confirmed (SIGNED acts):
   * a recorded VOTE (weight 5): the only act with a recorded direction;
   * SPONSORING a private member's bill (weight 3): a chosen act of
     advancing a text. A minister sponsoring a government bill is office,
     not choice, and the stance file gives those no value.
+Two more place below them, unsigned:
+  * a SPEECH or WRITTEN QUESTION READING (since 22 October 2026; see
+    SPEECH READINGS below): the free session judge's stance pass on the
+    member's own words. It places only where no signed reading does.
 Everything else is evidence and never places anyone:
-  * SPEECHES from Hansard, and on a Senate sheet from the Senate floor
-    (tools/ca_senate_debates.py): activity, not direction. A speech's
-    direction is exactly what a person must read. Since 22 October 2026
-    the free session judge's stance pass (tools/ca_stance.py) reads
-    speeches and written questions onto the -2..+2 gradient, and its
-    reading is shown on the line ("stance pass +2: why; evidence, not
-    placed"); it still places nobody here. Whether it may, as Germany's
-    does, is Christopher's call.
-  * WRITTEN QUESTIONS a member asked (ca_questions, asker from
-    pq_answers), with the stance pass's reading where read; never placed.
+  * SPEECHES and WRITTEN QUESTIONS the stance pass has not read yet
+    (Hansard, the Senate floor, committees; ca_questions with the asker
+    from pq_answers): activity, not direction, until read.
   * PETITIONS an MP presented or authorised. The House's own disclaimer: an
     MP presenting a petition does not endorse it.
   * A PAIRED vote or a Senate ABSTENTION: no direction recorded.
@@ -63,6 +60,36 @@ check needed.") scores its Yea and Nay at +1 / -1, never +/-2, weighs under
 every confirmed act (KIND_WEIGHT), is never decisive for the absence rule,
 and is labelled AUTOMATIC on its lines and on any row it decides; the sheet
 then ends with a row saying so.
+
+SPEECH READINGS PLACE MEMBERS (22 October 2026; Christopher: "Yes, let speech
+readings place members like Germany"). tools/ca_stance.py reads speeches
+and written questions onto -2..+2 (the free session judge, at most 40 a
+week). Germany's rule (tools/de_5ca.py place()) is applied to them as it
+stands there, with one difference Christopher set: a SIGNED reading in
+config/ca_stance.yaml always wins. So the order of precedence is
+    1. signed acts (a confirmed vote or sponsorship reading), as before,
+       by the rule above: nothing a speech reading says moves them;
+    2. speech readings (Germany's tier 2), then written-question readings
+       (Germany's tier 0, under speeches), only where no signed act points
+       either way;
+    3. automatic verdicts (Germany's lowest tier), only where neither does.
+Within the readings, Germany's rule unchanged:
+  * SIDE: the side with at least two more EVENTS (same kind, same day = one
+    event), else the side of the most recent reading (a same-day tie goes
+    to the stronger one). One reading must not outvote several the other way.
+  * COLUMN: the strongest reading on that side, so ++ / -- need a +2 / -2.
+  * No minimum: one reading places, as one speech does in Germany, and the
+    row says "thin (only 1 evidence item on record)".
+  * NEUTRAL: a member with no directional act anywhere and a speech read 0
+    sits in 0 "neutral (spoke, no stance)" (a question read 0 says nothing).
+  * Anything pointing the other way, at any tier, is FLAGGED (MIXED RECORD),
+    never averaged.
+A row a reading decides is labelled [SPEECH READING] (Germany labels it "a
+speech": its readings are model scores too, never signed off); Based on
+says "a speech reading (stance pass, not signed off), N weeks ago", and the
+sheet's last row counts them. The absence rule caps a reading's ++ as any
+other. Provincial sheets (tools/prov_5ca.py) are unchanged: their speeches
+(prov_speeches) have no stance pass.
 
 Output: data/5ca/ca-5ca-<chamber>-<area-slug>.csv, a STABLE filename per
 sheet, so reruns overwrite rather than accumulate (data/5ca is in git; see
@@ -95,6 +122,17 @@ HEADER = ["Decision-Maker", "++", "+", "0", "-", "--", "Target (Y/N)",
           "Party", "Province"]
 KIND_WEIGHT = {"vote": 5, "bill": 3, r5.AUTO_KIND: r5.AUTO_WEIGHT}
 DIRECTIONAL = ("Yea", "Nay")
+SIGNED = ("vote", "bill")
+# Speech and written-question readings (22 October 2026): Germany's tiers
+# (tools/de_5ca.TIER: a speech 2, a question 0), below every signed act and
+# above an automatic verdict.
+READ_TIER = {"speech": 2, "question": 0}
+READ_LABEL = {"speech": "a speech reading (stance pass, not signed off)",
+              "question": "a written question reading (stance pass, not signed off)"}
+READ_TAG = " [SPEECH READING]"
+READ_NOTE = ("Rows marked [SPEECH READING] are placed by the stance pass's readings of the "
+             "member's own speeches or written questions (tools/ca_stance.py, the free session "
+             "judge), not signed off: only where no signed reading places them.")
 
 
 def load_stance(path=STANCE_PATH, section="divisions"):
@@ -149,15 +187,60 @@ def not_placed(entry):
     return NOT_PLACED[st].format(reason=(entry or {}).get("reason") or "")
 
 
-def place(scored):
+def place(scored, read=()):
     """(column, conflict, decided) -- the ni_5ca rule: most directional,
-    then evidence weight, then recency. Never averaged."""
+    then evidence weight, then recency. Never averaged.
+
+    `read` (22 October 2026): speech and written-question readings, as
+    (stance, date, label, 'speech' | 'question'). They decide only where no
+    SIGNED act points either way, by Germany's rule (read_place); an
+    automatic verdict decides only where they do not either. Every
+    directional item counts for the conflict flag."""
     real = [s for s in scored if s[0] is not None]
+    read_dir = [s for s in read if s[0]]
+    signs = {(1 if s[0] > 0 else -1) for s in real + read_dir if s[0]}
+    # A signed reading always wins (Christopher, 22 October 2026), even one
+    # valuing this lobby at 0 (none does yet): nothing below it is consulted.
+    signed = [s for s in real if s[3] in SIGNED]
+    if read_dir and not signed:
+        column, decided = read_place(read_dir)
+        return column, len(signs) > 1, decided
+    if not signed and not any(s[0] for s in real):
+        # Nothing directional: a speech read neutral is a stance (Germany's
+        # "neutral (spoke, no stance)"); a question read 0 is not.
+        neutral = sorted((s for s in read if s[0] == 0 and s[3] == "speech"),
+                         key=lambda s: s[1] or "", reverse=True)
+        if neutral:
+            return "0", False, neutral[0]
     if not real:
         return "0", False, None
     best = max(real, key=lambda s: (abs(s[0] or 0), KIND_WEIGHT.get(s[3], 0), s[1] or ""))
-    signs = {(1 if s[0] > 0 else -1) for s in real if s[0]}
     return stance.stance_to_column(best[0]), len(signs) > 1, best
+
+
+def read_place(items):
+    """(column, deciding reading) over directional readings: Germany's rule
+    (tools/de_5ca.place) within the strongest tier present. SIDE: the side
+    with at least two more events (same kind, same day = one event), else
+    the most recent reading's (a same-day tie to the stronger); COLUMN: the
+    strongest reading on that side."""
+    top = max(READ_TIER[s[3]] for s in items)
+    pool = [s for s in items if READ_TIER[s[3]] == top]
+    ours = [s for s in pool if s[0] > 0]
+    theirs = [s for s in pool if s[0] < 0]
+    n_ours = len({(s[3], (s[1] or "")[:10]) for s in ours})
+    n_theirs = len({(s[3], (s[1] or "")[:10]) for s in theirs})
+    if n_ours - n_theirs >= 2:
+        side = ours
+    elif n_theirs - n_ours >= 2:
+        side = theirs
+    else:
+        lead = max(pool, key=lambda s: ((s[1] or "")[:10], abs(s[0])))
+        side = ours if lead[0] > 0 else theirs
+    strong = any(abs(s[0]) >= 2 for s in side)
+    positive = side is ours
+    column = ("++" if strong else "+") if positive else ("--" if strong else "-")
+    return column, max(side, key=lambda s: s[1] or "")
 
 
 def _in_area(areas, area):
@@ -272,10 +355,10 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
                           "JOIN ca_divisions d USING (division_key) WHERE d.chamber=?", (chamber,)):
         served.setdefault(r[0], set()).add((r[1], r[2]))
 
-    per = {pid: {"scored": [], "lines": [], "voted_on_area": False} for pid in members}
+    per = {pid: {"scored": [], "read": [], "lines": [], "voted_on_area": False} for pid in members}
 
     def rec(pid):
-        return per.setdefault(pid, {"scored": [], "lines": [], "voted_on_area": False})
+        return per.setdefault(pid, {"scored": [], "read": [], "lines": [], "voted_on_area": False})
 
     for d in divisions:
         entry = entries.get(d["division_key"])
@@ -336,22 +419,28 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
     # (a minister answering in the Senate) on a Senate sheet, since only
     # ca_senators make its rows.
     # 22 October 2026: the stance pass's reading of the speech, where the free
-    # session judge has read it (tools/ca_stance.py), is shown on the line;
-    # it is evidence and still places nobody.
+    # session judge has read it (tools/ca_stance.py), is shown on the line,
+    # and (same day, Christopher: "let speech readings place members like
+    # Germany") places the member where no signed reading does (place()).
     read = ca_stance.readings(conn)
     for s in conn.execute("SELECT * FROM ca_speeches WHERE person_id IS NOT NULL "
                           "AND COALESCE(chamber, 'commons') = ?", (chamber,)):
         if _in_area(s["areas"], area):
             where = ("COMMITTEE {0}".format(s["committee"] or "?")
                      if (s["forum"] or "floor") == "committee" else "SPEECH")
-            got = ca_stance.tag(read.get(ca_stance.SPEECH.format(s["speech_id"])))
-            rec(s["person_id"])["lines"].append(
-                "{0} {1} {2}: \"{3}\" [{4}]".format(
-                    s["date"] or "?", where, (s["subject"] or s["rubric"] or "")[:50],
-                    " ".join((s["excerpt"] or "").split())[:100],
-                    "{0}; evidence, not placed".format(got) if got else "activity, not direction"))
+            reading = read.get(ca_stance.SPEECH.format(s["speech_id"]))
+            got = ca_stance.tag(reading)
+            label = "{0} {1} {2}: \"{3}\"".format(
+                s["date"] or "?", where, (s["subject"] or s["rubric"] or "")[:50],
+                " ".join((s["excerpt"] or "").split())[:100])
+            r = rec(s["person_id"])
+            if got:
+                r["read"].append((int(reading[0]), s["date"] or "", label, "speech"))
+            r["lines"].append("{0} [{1}]".format(
+                label, "{0}; a reading, not signed off".format(got) if got
+                else "activity, not direction"))
     # Written questions (22 October 2026), a member's own words: evidence
-    # with the stance pass's reading where read; never placed.
+    # with the stance pass's reading where read, placing under speeches.
     if chamber == "commons":
         try:
             qs = conn.execute("SELECT q.*, a.asker_id FROM ca_questions q LEFT JOIN pq_answers a "
@@ -360,12 +449,16 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             qs = []
         for q in qs:
             if q["asker_id"] and _in_area(q["areas"], area):
-                got = ca_stance.tag(read.get(ca_stance.QUESTION.format(q["question_id"])))
-                rec(q["asker_id"])["lines"].append(
-                    "{0} WRITTEN QUESTION {1}: \"{2}\" [{3}]".format(
-                        q["date"] or "?", str(q["question_id"]).split("/")[-1].upper(),
-                        " ".join((q["title"] or "").split())[:100],
-                        "{0}; evidence, not placed".format(got) if got else "not yet read"))
+                reading = read.get(ca_stance.QUESTION.format(q["question_id"]))
+                got = ca_stance.tag(reading)
+                label = "{0} WRITTEN QUESTION {1}: \"{2}\"".format(
+                    q["date"] or "?", str(q["question_id"]).split("/")[-1].upper(),
+                    " ".join((q["title"] or "").split())[:100])
+                r = rec(q["asker_id"])
+                if got:
+                    r["read"].append((int(reading[0]), q["date"] or "", label, "question"))
+                r["lines"].append("{0} [{1}]".format(
+                    label, "{0}; a reading, not signed off".format(got) if got else "not yet read"))
 
     # The absence rule: the latest DECISIVE signed division -- confirmed, and
     # OUR side scoring +2 (C-62's Nay scores -2, but its Yea only +1, so it is
@@ -387,7 +480,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
         sitting = bool(m["sitting"])
         if not sitting and not r["voted_on_area"] and not r["scored"]:
             continue                  # a former member with nothing to show stays off
-        column, conflict, decided = place(r["scored"])
+        column, conflict, decided = place(r["scored"], r["read"])
         comments = sorted(r["lines"], key=_line_date, reverse=True)   # newest first
         capped = False
         if column == "++" and latest is not None:
@@ -402,7 +495,21 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             comments.insert(0, "MIXED RECORD: directional evidence on both sides -- read the "
                                "acts, not the column")
         auto = bool(decided) and decided[3] == r5.AUTO_KIND
-        if auto:
+        by_reading = bool(decided) and decided[3] in READ_TIER
+        if by_reading:
+            based = stance.based_on(READ_LABEL[decided[3]], decided[1][:10] or today)
+            directional = [s for s in r["scored"] + r["read"] if s[0]]
+            against = [s for s in directional if decided[0] and (s[0] > 0) != (decided[0] > 0)]
+            if column == "0":
+                confidence = "neutral (spoke, no stance)"
+            elif against:
+                confidence = "conflicting ({0} item{1} point the other way)".format(
+                    len(against), "s" if len(against) > 1 else "")
+            elif len(directional) == 1:
+                confidence = "thin (only 1 evidence item on record)"
+            else:
+                confidence = "consistent ({0} items)".format(len(directional))
+        elif auto:
             based = "AUTOMATIC verdict from our settled positions, {0}".format(decided[1][:10] or today)
             confidence = "weak (automatic verdict, not signed off)"
         elif decided:
@@ -420,7 +527,9 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             "person_id": pid, "column": column, "conflict": conflict, "capped": capped,
             "decision_maker": "{0} ({1}){2}{3}{4}".format(
                 who, m["party"] or "?", " - " + where if where else "",
-                "" if sitting else " [FORMER]", " [AUTOMATIC]" if auto else ""),
+                "" if sitting else " [FORMER]",
+                " [AUTOMATIC]" if auto else READ_TAG if by_reading else ""),
+            "speech_reading": by_reading,
             "n_events": len(r["lines"]), "based_on": based, "confidence": confidence,
             "comments": comments, "party": m["party"] or "", "province": m["province"] or "",
             "sitting": sitting})
@@ -481,8 +590,13 @@ def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print, a
     slug = names.get(area, "area-{0}".format(area)).lower().replace(" ", "-").replace(",", "")
     path = os.path.join(out_dir, "ca-5ca-{0}-{1}.csv".format(chamber, slug))
     auto = r5.automatic_count([d["division_key"] for d in divisions], entries, automatic, status)
-    tally = write_sheet(path, rows, "{0} division(s) here carry an AUTOMATIC verdict. {1}".format(
-        auto, r5.AUTO_NOTE) if auto else None)
+    by_reading = sum(1 for r in rows if r.get("speech_reading") and r["sitting"])
+    footer = " ".join(x for x in (
+        "{0} division(s) here carry an AUTOMATIC verdict. {1}".format(auto, r5.AUTO_NOTE)
+        if auto else "",
+        "{0} sitting row(s) rest on speech readings. {1}".format(by_reading, READ_NOTE)
+        if by_reading else "") if x)
+    tally = write_sheet(path, rows, footer or None)
     placed = sum(1 for r in rows if r["column"] != "0" and r["sitting"])
     sitting = sum(1 for r in rows if r["sitting"])
     log("{0} {1}: {2} sitting (+{3} former), {4} with evidence, {5} sitting placed, "
@@ -503,6 +617,9 @@ def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print, a
         else:
             log("    check: not applicable -- our side of {0} scores {1:+d}, so ++ rests "
                 "on older votes".format(latest["division_key"], value))
+    if by_reading:
+        log("    {0} sitting row(s) placed by speech or question readings, no signed reading "
+            "(tools/ca_stance.py)".format(by_reading))
     capped = sum(1 for r in rows if r["capped"])
     if capped:
         log("    {0} capped from ++ to + for missing the latest signed division".format(capped))

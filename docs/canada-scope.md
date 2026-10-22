@@ -744,9 +744,18 @@ treats it as unread.
   LEGISinfo's detail record: the bill *list* leaves every sponsor field
   blank, which I measured for all 187 bills of 45-1.
 
+**What places a member below them, unsigned (22 October 2026):**
+
+- a **speech or written-question reading** by the free session judge's stance
+  pass (tools/ca_stance.py), by Germany's rule (tools/de_5ca.py), only where
+  no confirmed vote or sponsorship reading places the member: a signed reading
+  always wins. Such rows say [SPEECH READING] on the sheet and the profile.
+  An automatic verdict places only where neither does. tools/ca_5ca.py's
+  docstring has the rule.
+
 **What never places anyone:**
 
-- **speeches**: activity, not direction;
+- **speeches and questions not yet read**: activity, not direction;
 - **petitions**: the House says presenting one doesn't imply endorsement;
 - **paired votes and Senate abstentions**: no direction is recorded.
 

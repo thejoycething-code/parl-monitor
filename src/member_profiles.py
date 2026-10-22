@@ -138,6 +138,16 @@ on the profile and a 5CA column on the index. A Spec's `members` and
 `extra` may now be a function of the store as well as SQL (the EU's
 sitting test reads the service rows when they are there).
 
+CANADA'S 5CA PLACEMENTS (22 October 2026, branch ca-stance-place): the
+`placement` hook reads every federal sheet (data/5ca/ca-5ca-<chamber>-
+<area>.csv, tools/ca_5ca.py, written earlier in the same weekly job) and
+gives each member placed on one a "## 5CA placement" line per area, saying
+which rest on SPEECH READINGS (the stance pass on their own words,
+tools/ca_stance.py, not signed off) and which on AUTOMATIC verdicts; the
+index's 5CA column counts them. Matched by name within the sheet's chamber
+(ca_members for the Commons, ca_senators for the Senate), one row to one
+member or nothing.
+
 SPECS. One `Spec` per country below, each a few SQL statements over that
 country's own tables; adding a country is adding a Spec. Read-only on the
 store.
@@ -766,6 +776,67 @@ def _eu_placement(conn, ros, path=None):
                  "automatic": int(auto.group(1)) if auto else 0}
 
 
+CA_5CA = os.path.join(ce.ROOT, "data", "5ca")
+CA_CHAMBERS = {"commons": ("House of Commons", "SELECT person_id, name FROM ca_members"),
+               "senate": ("Senate", "SELECT person_id, name FROM ca_senators")}
+CA_TAGS = re.compile(r"(\s*\[(?:FORMER|AUTOMATIC|SPEECH READING)\])+\s*$")
+
+
+def _ca_placement(conn, ros, sheet_dir=None):
+    """({member key: {areas: [...]}}, meta) from Canada's federal 5CA sheets
+    (data/5ca/ca-5ca-<chamber>-<slug>.csv, tools/ca_5ca.py). An area is
+    listed when the member is placed there (any column but 0) or a speech
+    reading put them at 0. ({}, None) without a sheet."""
+    import csv
+    from src import intel
+    sheet_dir = sheet_dir or CA_5CA
+    paths = sorted(glob.glob(os.path.join(sheet_dir, "ca-5ca-*.csv")))
+    if not paths:
+        return {}, None
+    try:
+        names = intel.area_names(os.path.join(ce.ROOT, "config", "taxonomy.yaml"))
+    except Exception:                                   # noqa: BLE001 - the slug stands in
+        names = {}
+    by_slug = {n.lower().replace(" ", "-").replace(",", ""): n for n in names.values()}
+    keys = {}
+    for chamber, (_, sql) in CA_CHAMBERS.items():
+        by = {}
+        for key, name in _rows(conn, sql):
+            k = " ".join((name or "").split())
+            by[k] = None if k in by else str(key)
+        keys[chamber] = by
+    csv.field_size_limit(1 << 24)
+    out, meta = {}, {"path": os.path.relpath(sheet_dir, ce.ROOT) + "/ca-5ca-*.csv",
+                     "sheets": len(paths), "speech": 0, "automatic": 0, "multi": True}
+    for path in paths:
+        m = re.match(r"ca-5ca-(commons|senate)-(.+)\.csv$", os.path.basename(path))
+        if not m:
+            continue
+        chamber, slug = m.groups()
+        with open(path, encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                who = " ".join((r.get("Decision-Maker") or "").split())
+                column = next((c for c in ("++", "+", "0", "-", "--") if (r.get(c) or "").strip() == "1"), None)
+                if not column:
+                    continue                    # the Totals row and the notes under it
+                speech = "[SPEECH READING]" in who
+                automatic = "[AUTOMATIC]" in who
+                if column == "0" and not speech:
+                    continue
+                key = keys[chamber].get(CA_TAGS.sub("", who).split(" (")[0].strip())
+                if not key or key not in ros.by_key:
+                    continue
+                out.setdefault(key, {"areas": []})["areas"].append({
+                    "area": by_slug.get(slug, slug.replace("-", " ")),
+                    "chamber": CA_CHAMBERS[chamber][0], "column": column,
+                    "based_on": (r.get("Based on") or "").strip(),
+                    "confidence": (r.get("Confidence") or "").strip(),
+                    "speech": speech, "automatic": automatic})
+                meta["speech"] += speech
+                meta["automatic"] += automatic
+    return out, meta
+
+
 AS_LISTED_ROSTER = "as listed on the member roster, not party at the vote, X6"
 
 SPECS = {
@@ -1045,7 +1116,14 @@ SPECS = {
                       "WHERE v.division_key = ?"),
         vote_parties="SELECT v.person_id, NULL, v.party, MIN(d.date), MAX(d.date) FROM ca_votes "
                      "v JOIN ca_divisions d USING (division_key) GROUP BY 1, 3",
-        authored=_ca_authored,
+        authored=_ca_authored, placement=_ca_placement,
+        notes=("5CA placement: the federal 5CA sheets (data/5ca/ca-5ca-*.csv, tools/ca_5ca.py), "
+               "matched by name within the chamber. A column comes first from votes and bill "
+               "sponsorships a named person signed off (config/ca_stance.yaml); where none "
+               "places the member, from SPEECH READINGS, the free session judge's reading of "
+               "their own speeches and written questions (tools/ca_stance.py), not signed off, "
+               "marked so; and only then from AUTOMATIC verdicts from our settled positions, "
+               "at + or - only, marked so.",),
         party_note="The caucus the House of Commons prints for each member on the division "
                    "itself, and for senators the affiliation the Senate's vote page names: "
                    "party at the vote. Paired members place nobody."),
@@ -1704,6 +1782,8 @@ def render_placement(data, m):
         return []
     p = m.placement
     out = ["## 5CA placement", ""]
+    if meta.get("multi"):
+        return out + render_placements(meta, p)
     if not p or not p.get("column"):
         out += ["Not in the 5CA grid ({0}).".format(meta["path"]), ""]
         return out
@@ -1721,6 +1801,33 @@ def render_placement(data, m):
         "../../" + meta["path"], meta["signed"],
         " and {0} AUTOMATIC verdict(s)".format(meta["automatic"]) if meta.get("automatic") else ""),
         ""]
+    return out
+
+
+def render_placements(meta, p):
+    """One line per area for a country with a sheet per chamber and area
+    (Canada): the column, what it rests on, and whether a SPEECH READING or
+    an AUTOMATIC verdict decided it."""
+    areas = (p or {}).get("areas") or []
+    if not areas:
+        return ["Not placed on any 5CA sheet ({0}).".format(meta["path"]), ""]
+    out = []
+    for a in sorted(areas, key=lambda a: (a["chamber"], a["area"])):
+        line = "- {0} ({1}): **{2}** ({3})".format(
+            md(a["area"]), a["chamber"], md(a["column"]), FCA_WORDS.get(a["column"], "as the sheet gives it"))
+        if a.get("speech"):
+            line += ": SPEECH READING, placed by the stance pass's reading of their own words, " \
+                    "not signed off"
+        elif a.get("automatic"):
+            line += ": AUTOMATIC, placed by automatic verdicts from our settled positions only, " \
+                    "not signed off"
+        else:
+            line += ": from votes or bills a named person signed off"
+        detail = "; ".join(x for x in (a.get("based_on"), a.get("confidence")) if x)
+        out.append(line + (" ({0}).".format(md(detail)) if detail else "."))
+    n = sum(1 for a in areas if a.get("speech"))
+    out += ["- From the sheets ({0}){1}.".format(
+        meta["path"], ": {0} of these {1} rest on speech readings".format(n, len(areas)) if n else ""), ""]
     return out
 
 
@@ -2073,8 +2180,17 @@ def render_index(data, written, sample=False):
         tail = ""
         if fca:
             p = m.placement or {}
-            tail = " {0}{1} |".format(md(p.get("column") or ""),
-                                      " (auto)" if p.get("automatic") else "")
+            if "areas" in p:
+                n_sp = sum(1 for a in p["areas"] if a.get("speech"))
+                n_au = sum(1 for a in p["areas"] if a.get("automatic"))
+                tail = " {0}{1} |".format(
+                    "{0} area(s)".format(len(p["areas"])),
+                    " ({0})".format(", ".join(x for x in (
+                        "{0} speech".format(n_sp) if n_sp else "",
+                        "{0} auto".format(n_au) if n_au else "") if x)) if n_sp or n_au else "")
+            else:
+                tail = " {0}{1} |".format(md(p.get("column") or ""),
+                                          " (auto)" if p.get("automatic") else "")
         out.append("| {0} | {1} | {2} | {3} | {7}{4} | {5} | {6} |{8}".format(
             name, md(m.party) or "", md(m.chamber) or "", md(m.region) or "",
             len(m.votes) or "", len(m.authored) or "", len(m.questions) or "", cell, tail))
