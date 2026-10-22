@@ -162,6 +162,15 @@ DOCUMENTED_APIS = (
     # github.com's robots.txt sends programs to the API, and both hosts
     # answer 404 for robots.txt), our own partner site
     "https://query.wikidata.org/sparql",
+    # Wikimedia Commons' MediaWiki Action API, for the licence, author and
+    # thumbnail of a member's photo (22 October 2026: Chris, 'Build all 4':
+    # "read the licence from Commons API extmetadata"; src/member_photos.py,
+    # Canada's House of Commons). The API is documented for programs
+    # (mediawiki.org API:Main_page, API:Etiquette: maxlag, a User-Agent with a
+    # contact, requests in series); commons.wikimedia.org/robots.txt disallows
+    # /w/ to crawlers of rendered pages. Only api.php: the file pages and the
+    # images (upload/thumb.wikimedia.org) still ask robots.txt.
+    "https://commons.wikimedia.org/w/api.php",
     "https://api.github.com/",
     "https://raw.githubusercontent.com/",
     "https://parliamentary-monitor.vercel.app/",

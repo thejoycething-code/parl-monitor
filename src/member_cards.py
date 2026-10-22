@@ -35,6 +35,9 @@ FIELDS, per member key (all optional):
         parliament's own server: a host that refuses our IP (the Canadian
         Commons since 21 October 2026) would break the card for everyone on
         it, Christopher's browser included.
+  phc   the photo's own credit line, for a photo under its own free licence
+        (Canada's House of Commons from Wikimedia Commons, 22 October 2026:
+        "Jane Roe, CC BY-SA 4.0, via Wikimedia Commons"), shown under it.
   int   [count, url]: declared interests in the store's registers
         (mi_interests: the member's own entries only, src/member_registers.py
         never stores a family member's), with the register entry to open.
@@ -275,6 +278,16 @@ def spoke(conn, cc, today):
     return out
 
 
+def photo_credit(cc, key):
+    """The photo's own credit (src/member_photos.own_credit: a Wikimedia
+    Commons photo's author and licence, 22 October 2026), else None."""
+    try:
+        from src import member_photos
+        return member_photos.own_credit(cc, key)
+    except Exception:                                       # noqa: BLE001
+        return None
+
+
 # --- the card's facts -------------------------------------------------------------------
 
 def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
@@ -298,6 +311,9 @@ def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
         card = {}
         if key in ph:
             card["ph"] = ph[key]
+            own = photo_credit(cc, key) if photo_fn is None else None
+            if own:
+                card["phc"] = own
         if key in regs:
             card["int"] = regs[key]
         for slot in ("com", "grp"):

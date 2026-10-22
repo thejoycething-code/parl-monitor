@@ -68,6 +68,13 @@ not_allowed never is). A route that cannot be fetched says why in `hold`
 (a host that refuses us, a bot check, no route from the stored key) and is
 never requested; each run prints it as a [gap] line with its member count.
 
+CANADA'S HOUSE OF COMMONS (22 October 2026: Chris, 'Build all 4') is the one
+route whose photos are not the parliament's own: Wikimedia Commons files
+named by each MP's Wikidata item, free licences only, each with its own
+credit (the manifest row's credit/licence/licence_url/author, the card's
+'phc', the pack's photo_credits, the credits page's own table). See the
+Commons route's comment below.
+
 HOSTS NEVER ASKED (HELD_HOSTS), whatever a route says: www.ourcommons.ca,
 www.noscommunes.ca and www.parl.ca (refusing our IP since 21 October
 2026), www.senato.it and dati.senato.it (403), aph.gov.au (403),
@@ -241,6 +248,15 @@ class Route:
     # (Spain's Congreso); `members` stays the fallback.
     source_members: Optional[Callable] = None
     hold: str = ""                     # why this route is never fetched ('' = fetched)
+    # True: each photo carries its own credit and licence (the index value's
+    # 'credit', 'short', 'url', 'author'), and a member the index no longer
+    # lists loses the photo this route gave (22 October 2026, Wikimedia
+    # Commons for Canada's House of Commons: a file can lose its free licence).
+    per_photo: bool = False
+
+    @property
+    def drop_unlisted(self):
+        return self.per_photo
 
     @property
     def rid(self):
@@ -255,7 +271,8 @@ class Route:
         return {"route": self.rid, "chamber": self.chamber, "legislature": self.legislature,
                 "licence_class": self.licence_class, "licence": self.licence,
                 "terms_url": self.terms_url, "credit": self.credit,
-                "fetched": self.usable, "hold": self.hold or None}
+                "fetched": self.usable, "hold": self.hold or None,
+                **({"per_photo": True} if self.per_photo else {})}
 
 
 def _id_photo(fmt_img, fmt_page, pattern=r"\d+", strip=""):
@@ -338,6 +355,128 @@ def _ca_senate(client, key, name, hint, index):
         return None, None
     page = "https://sencanada.ca/en/in-the-chamber/votes/senator/{0}/".format(k[8:])
     return CA_SENATE_PHOTO(client, key, name, page, index)
+
+
+# Canada, House of Commons: Wikimedia Commons photos through Wikidata (22
+# October 2026: Chris, 'Build all 4'). The House's own portraits sit on
+# www.ourcommons.ca, which refuses our IP since 21 October 2026, and are never
+# taken from openparliament.ca or any other copy. Instead each sitting MP's
+# Wikidata item (src/ca_wikidata.py: P39 member of the House of Commons of
+# Canada in the 45th Parliament, matched by riding and name, never guessed)
+# names its P18 image on Wikimedia Commons; the Commons API's imageinfo
+# (extmetadata) gives each file's licence, author and a 240 px thumbnail, read
+# in batches of 50 with maxlag=5 (Wikimedia's API etiquette). ONLY a freely
+# licensed file is used (COMMONS_FREE: CC0, public domain, CC BY, CC BY-SA, any
+# version or port, read from extmetadata's machine-readable License code, never
+# from the description's words), and none with a restriction other than
+# personality rights (which bar endorsement, not reuse). Each photo carries its
+# OWN credit (author, licence, link to the licence and to the file's Commons
+# page): the manifest row keeps it, the card shows it and photo-credits.html
+# lists every one. A member whose file is no longer free, or whose item no
+# longer names one, loses the photo at the next run (Route.drop_unlisted).
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+COMMONS_BATCH = 50
+COMMONS_FREE = re.compile(r"^(?:cc0|pd(?:-[a-z0-9.-]+)?|cc-by(?:-sa)?-\d(?:\.\d)?(?:-[a-z0-9.-]+)?)$")
+COMMONS_OK_RESTRICTIONS = ("", "personality")
+COMMONS_TERMS = "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia"
+WIKIMEDIA_HOSTS = ("query.wikidata.org", "commons.wikimedia.org", "upload.wikimedia.org",
+                   "thumb.wikimedia.org")
+
+
+def _strip_tags(markup):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", markup or "")).split())
+
+
+def commons_licence(meta):
+    """{code, short, url, author, credit} from one file's extmetadata, or None
+    when the file is not freely licensed, carries another restriction or
+    names no author where attribution is required."""
+    def v(k):
+        return ((meta or {}).get(k) or {}).get("value")
+    code = (v("License") or "").strip().lower()
+    if not COMMONS_FREE.match(code):
+        return None
+    restrictions = [r.strip() for r in (v("Restrictions") or "").split("|")]
+    if any(r not in COMMONS_OK_RESTRICTIONS for r in restrictions):
+        return None
+    short = _strip_tags(v("LicenseShortName")) or code.upper()
+    author = _strip_tags(v("Artist"))
+    needs = str(v("AttributionRequired") or "").lower() == "true"
+    if needs and not author:
+        return None
+    url = (v("LicenseUrl") or "").strip() or None
+    credit = "{0}, {1}, via Wikimedia Commons".format(author, short) if author \
+        else "{0}, via Wikimedia Commons".format(short)
+    return {"code": code, "short": short, "url": url, "author": author or None, "credit": credit}
+
+
+def _no_utm(url):
+    return re.sub(r"\?utm_[^#]*$", "", url or "") or None
+
+
+def parse_commons(reply):
+    """{file name (spaces): {thumb, page, licence...}} from one imageinfo
+    reply (formatversion 2); files not freely licensed are left out."""
+    q = (reply or {}).get("query") or {}
+    back = {}
+    for n in q.get("normalized") or []:
+        back[n.get("to")] = n.get("from")
+    out = {}
+    for p in q.get("pages") or []:
+        title = p.get("title") or ""
+        ii = (p.get("imageinfo") or [{}])[0]
+        lic = commons_licence(ii.get("extmetadata"))
+        thumb = _no_utm(ii.get("thumburl") or ii.get("url"))
+        if not lic or not thumb or not str(ii.get("mime") or "").startswith("image/"):
+            continue
+        for t in {title, back.get(title)} - {None}:
+            name = t.split(":", 1)[1] if t.startswith("File:") else t
+            out[name.replace("_", " ")] = dict(lic, thumb=thumb,
+                                               page=ii.get("descriptionurl"), file=name)
+    return out
+
+
+def commons_url(files):
+    from urllib.parse import urlencode
+    return COMMONS_API + "?" + urlencode([
+        ("action", "query"), ("format", "json"), ("formatversion", "2"), ("maxlag", "5"),
+        ("prop", "imageinfo"), ("iiprop", "url|extmetadata|mime"), ("iiurlwidth", "240"),
+        ("iiextmetadatafilter", "License|LicenseShortName|LicenseUrl|Artist|"
+                                "AttributionRequired|Restrictions"),
+        ("titles", "|".join("File:" + f for f in files))])
+
+
+def _ca_commons_index(client, members, log):
+    """{person_id: {thumb, page, credit, short, url, author, file}} for the
+    sitting MPs whose Wikidata item names a freely licensed Commons file. One
+    SPARQL request and one Commons request per 50 files, a second apart."""
+    from src import ca_wikidata as cw
+    for host in WIKIMEDIA_HOSTS:
+        client.set_host_throttle(host, 1.0)
+    rows = cw.house_members(client)
+    fits = cw.match([(k, n, h or "") for k, (n, h) in members.items()], rows)
+    files = sorted({r["image"] for r in fits.values() if r.get("image")})
+    info = {}
+    for i in range(0, len(files), COMMONS_BATCH):
+        reply = client.get_json(commons_url(files[i:i + COMMONS_BATCH]), FEED,
+                                "ca-commons-{0}".format(i // COMMONS_BATCH), archive=False)
+        if (reply or {}).get("error"):
+            # maxlag (the servers are lagging) or any other refusal: this run
+            # reads no Commons licence, and nothing is fetched without one.
+            raise ValueError("Commons API: {0}".format(reply["error"].get("code")))
+        info.update(parse_commons(reply))
+    out = {pid: dict(info[r["image"]], qid=r["qid"]) for pid, r in fits.items()
+           if r.get("image") in info}
+    log("  member-photos ca House of Commons: {0} Wikidata item(s) for the 45th Parliament, "
+        "{1} matched to a sitting MP, {2} with an image, {3} freely licensed".format(
+            len(rows), len(fits), sum(1 for r in fits.values() if r.get("image")), len(out)))
+    return out
+
+
+def _ca_commons_photo(key, name, hint, index):
+    if not isinstance(index, dict) or not index.get("thumb"):
+        return None, None
+    return index["thumb"], index.get("page")
 
 
 # Germany: the Bundestag's sitemap lists every member's biography page
@@ -492,12 +631,20 @@ UNCLEAR = pt.UNCLEAR_CREDIT
 
 ROUTES = {
     "ca": [
-        _r("ca", "House of Commons", "45th Parliament", "unclear_used",
-           "non-commercial use; licence unclear (12 Oct 2026 decision)",
-           "https://www.ourcommons.ca/en/important-notices", UNCLEAR.format("House of Commons"),
-           "SELECT person_id, name, NULL FROM ca_members WHERE sitting = 1",
-           hold="www.ourcommons.ca refuses our IP (since 21 October 2026); no other official "
-                "source files the portraits by the Commons PersonId"),
+        # Since 22 October 2026 (Chris, 'Build all 4') from Wikimedia Commons,
+        # each photo under its own free licence (the Commons route above). The
+        # House's official portraits stay unread: www.ourcommons.ca refuses
+        # our IP (since 21 October 2026), and no copy of them is taken from
+        # openparliament.ca or anywhere else.
+        _r("ca", "House of Commons", "45th Parliament", "attribution",
+           "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, "
+           "from Wikimedia Commons via Wikidata",
+           COMMONS_TERMS,
+           "Wikimedia Commons (each photo's author and licence on its card and the photo "
+           "credits page)",
+           "SELECT person_id, name, constituency FROM ca_members WHERE sitting = 1 "
+           "AND person_id NOT LIKE 'openparliament:%'",
+           photo=_ca_commons_photo, index=_ca_commons_index, per_photo=True),
         _r("ca", "Senate", "45th Parliament", "internal",
            "educational, research, review or news reporting use (Senate IP notice)",
            "https://sencanada.ca/en/intellectual-property/",
@@ -843,6 +990,11 @@ class _Guarded:
         self.allowed(url)
         return self._client.get_bytes(url, *a, **kw)
 
+    def set_host_throttle(self, host, seconds):
+        setter = getattr(self._client, "set_host_throttle", None)
+        if setter:
+            setter(host, seconds)
+
 
 def route_members(conn, route, client=None, log=print):
     """[(key, name, hint)] sitting on a route; [] when the store lacks the table."""
@@ -967,6 +1119,13 @@ class Run:
             "name": name, "route": route.rid, "file": name_, "image_url": image_url,
             "page_url": page_url or image_url, "fetched": self.today, "bytes": len(thumb),
             "sitting": True}
+        if route.per_photo and isinstance(index_value, dict):
+            # The photo's own credit and licence (Wikimedia Commons), shown on
+            # its card and listed on photo-credits.html.
+            manifest["members"][key].update({
+                "credit": index_value.get("credit"), "licence": index_value.get("short"),
+                "licence_url": index_value.get("url"), "author": index_value.get("author"),
+                "source_file": index_value.get("file"), "wikidata": index_value.get("qid")})
         return "fetched"
 
     def country(self, conn, cc):
@@ -1003,6 +1162,16 @@ class Run:
                     out["gaps"].append("{0}: index failed ({1})".format(route.chamber,
                                                                       str(exc)[:120]))
                     continue
+            if route.drop_unlisted and route.index:
+                # A photo this route gave whose member the index no longer
+                # lists (the file lost its free licence, or the item names
+                # another or none) is dropped now, never kept for 180 days.
+                for key, _n, _h in members:
+                    row = manifest["members"].get(key)
+                    if row and row.get("route") == route.rid and key not in index:
+                        manifest["members"].pop(key)
+                        manifest["missing"][key] = {"checked": self.today,
+                                                    "why": "no freely licensed photo listed now"}
             for key, name, hint in members:
                 ix = index.get(key)
                 ix_url = None
@@ -1069,7 +1238,7 @@ def pack_country(cc, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):
     """{country, credits, photos {key: data URI}, pages {key: page URL},
     routes {key: route id}} for the sitting members whose thumbnail is here."""
     m = load_manifest(cc, manifest_dir)
-    photos, pages, routes = {}, {}, {}
+    photos, pages, routes, own = {}, {}, {}, {}
     for key, row in sorted(m["members"].items()):
         if not row.get("sitting", True) or not row.get("file"):
             continue
@@ -1082,8 +1251,13 @@ def pack_country(cc, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):
         photos[key] = data_uri(raw)
         pages[key] = row.get("page_url")
         routes[key] = row.get("route")
-    return {"country": cc, "credits": credits_for(m), "photos": photos, "pages": pages,
-            "routes": routes}
+        if row.get("credit"):
+            own[key] = row["credit"]
+    out = {"country": cc, "credits": credits_for(m), "photos": photos, "pages": pages,
+           "routes": routes}
+    if own:
+        out["photo_credits"] = own          # each photo's own credit (Wikimedia Commons)
+    return out
 
 
 def pack(site_dir, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR, log=print):
@@ -1134,6 +1308,7 @@ def credits_page(manifest_dir=MANIFEST_DIR, packed=None):
             'site-information/copyright-parliament/use-of-parliamentary-photographic-images/'
             'official-portraits-copyright-information/">terms</a></td><td>loaded from '
             'Parliament</td></tr>']
+    own_rows = []
     for cc in countries():
         for r in ROUTES[cc]:
             if not r.usable:
@@ -1144,6 +1319,8 @@ def credits_page(manifest_dir=MANIFEST_DIR, packed=None):
                             e(r.credit), e(r.terms_url, quote=True),
                             "{0:,} on the site".format(packed[cc]) if cc in packed
                             else "none yet"))
+            if r.per_photo:
+                own_rows += _own_credit_rows(cc, r, manifest_dir)
     return """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Photo credits</title>
@@ -1161,8 +1338,43 @@ initials instead. Details: docs/portraits-logos-licences.md.</p>
 <table><tr><th>Edition</th><th>Chamber</th><th>Credit</th><th>Terms</th><th>Photos</th></tr>
 {0}
 </table>
+{1}
 </body></html>
-""".format("\n".join(rows))
+""".format("\n".join(rows), _own_credits_block(own_rows))
+
+
+def _own_credit_rows(cc, route, manifest_dir=MANIFEST_DIR):
+    """One row per sitting member's photo with its own credit on a per-photo
+    route: [(edition, member, credit, licence, licence url, file page)]."""
+    m = load_manifest(cc, manifest_dir)
+    out = []
+    for key, row in sorted(m["members"].items(), key=lambda kv: (kv[1].get("name") or "")):
+        if row.get("route") != route.rid or not row.get("credit") or not row.get("sitting", True):
+            continue
+        out.append((COUNTRY_NAMES.get(cc, cc.upper()), row.get("name") or key, row["credit"],
+                    row.get("licence"), row.get("licence_url"), row.get("page_url")))
+    return out
+
+
+def _own_credits_block(rows):
+    """Every photo with its own credit (Wikimedia Commons: Canada's House of
+    Commons since 22 October 2026): the author, the licence with its link,
+    and the file's own page, as the free licences ask."""
+    if not rows:
+        return ""
+    e = html.escape
+    body = "\n".join(
+        '<tr><td>{0}</td><td>{1}</td><td>{2}</td><td>{3}</td><td>{4}</td></tr>'.format(
+            e(cc), e(member), e(credit),
+            '<a href="{0}">{1}</a>'.format(e(url, quote=True), e(lic or "licence")) if url
+            else e(lic or ""),
+            '<a href="{0}">file</a>'.format(e(page, quote=True)) if page else "")
+        for cc, member, credit, lic, url, page in rows)
+    return ("<h2>Photos under free licences</h2>\n<p>These photos are not the parliament's own: "
+            "each is a file on Wikimedia Commons, used under its own free licence and credited "
+            "to its author, shrunk to a thumbnail (no other change).</p>\n"
+            "<table><tr><th>Edition</th><th>Member</th><th>Credit</th><th>Licence</th>"
+            "<th>Source</th></tr>\n" + body + "\n</table>")
 
 
 # --- lookups for the card ------------------------------------------------------------------
@@ -1200,9 +1412,24 @@ def photo(cc, member_key, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):
         return None
     meta = next((r for r in m.get("routes") or [] if r.get("route") == row.get("route")), None) \
         or next((r.meta() for r in ROUTES.get(cc, []) if r.rid == row.get("route")), {})
+    if row.get("credit"):
+        # A photo with its own credit and licence (Wikimedia Commons, 22 October 2026).
+        return {"src": data_uri(raw), "page_url": row.get("page_url"), "credit": row["credit"],
+                "terms_url": row.get("licence_url") or row.get("page_url"),
+                "licence": row.get("licence"), "chamber": meta.get("chamber")}
     return {"src": data_uri(raw), "page_url": row.get("page_url"), "credit": meta.get("credit"),
             "terms_url": meta.get("terms_url"), "licence": meta.get("licence"),
             "chamber": meta.get("chamber")}
+
+
+def own_credit(cc, member_key, manifest_dir=MANIFEST_DIR):
+    """The photo's OWN credit line ('Jane Roe, CC BY-SA 4.0, via Wikimedia
+    Commons') for a photo that carries one, else None (the route's credit
+    stands). The card shows it beside the photo (src/member_cards.py 'phc')."""
+    if member_key is None:
+        return None
+    row = _manifest_cached(cc, manifest_dir)["members"].get(str(member_key)) or {}
+    return row.get("credit") if row.get("sitting", True) else None
 
 
 def photo_url(cc, member_key, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):

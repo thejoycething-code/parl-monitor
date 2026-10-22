@@ -298,7 +298,7 @@ function memberView(i) {
     interests: c.int, committees: c.com, groups: c.grp, contact: c.ct,
     took: [took, own.length], good: wu.length, bad: wa.length, auto: autoN > 0, rebels: against,
     fca: c.fca, fcaUrl: c.fcau, profile: c.pf, back: "#", spoke: c.sp,
-    credit: pic ? `Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.` : ""});
+    credit: pic ? `Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.` : (c.ph && c.phc ? `Photo: ${esc(c.phc)} (<a href="/photo-credits.html">credits</a>).` : "")});
   return `${card}${autoN ? `<p class="meta">* ${autoN} of the good and bad votes rest on AUTOMATIC verdicts from our settled positions, not signed off.</p>` : ""}
     <table class="mrec"><tr><th>Date</th><th>Position</th><th>Party at the vote</th><th>Vote</th></tr>
     ${rows.map(([d,p]) => `<tr><td>${esc(fmtD(d.d))}</td><td><b>${esc(W[p[1]])}</b>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}${d.rb.includes(i) ? ' <small>(against group majority)</small>' : ""}${markOf(d, i)}</td>
