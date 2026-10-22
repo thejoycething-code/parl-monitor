@@ -403,6 +403,43 @@ class SenatorSummaryTests(unittest.TestCase):
         self.assertEqual(got["Doe, Jane"][0], "2024-2025")
         self.assertIn("%C3%A9", got["Doe, Jane"][1])
 
+    def test_a_summary_already_held_is_kept_on_a_plain_connection(self):
+        # 22 October 2026: the second run's "dictionary update sequence element
+        # #0 has length 23; 2 is required". tools/member_intel.py opens the
+        # store with plain sqlite3.connect, so a held summary's row is a tuple.
+        from src import member_intel as mi
+        page = '<a href="/reports/2024-2025/Doe, Jane_1_Public Disclosure Summary - R&#xE9;sum&#xE9; public.pdf">'
+        url = mr.parse_seo_list(page)["Doe, Jane"][1]
+        conn = mi.ensure(sqlite3.connect(":memory:"))
+        self.assertIsNot(conn.row_factory, sqlite3.Row)
+        cols = ("cc", "source", "name", "member_ref", "category", "text", "last_seen", "declared", "url")
+        conn.execute("INSERT INTO mi_interests ({0}) VALUES ({1})".format(
+            ", ".join(cols), ", ".join("?" * len(cols))),
+            ("ca", mr.CA_SEO_SOURCE, "Doe, Jane", "Doe, Jane", "Pension", "Pension, Public Service.",
+             "2026-10-20", "2024-10-03", url))
+
+        class Client:
+            user_agent, throttle, raw_dir = "t", 0.0, "/nonexistent"
+
+            def __init__(self):
+                self.fetched = []
+
+            def get_text(self, u, *a, **k):
+                if u.endswith("/robots.txt"):
+                    return ""
+                self.fetched.append(u)
+                return page
+
+            def get_bytes(self, u, *a, **k):
+                raise AssertionError("a held summary is not read again")
+
+        client = Client()
+        got = mr.fetch_ca_senators(conn, client, "2026-10-22", log=lambda *a: None)
+        _groups, rows, complete, _note = got[mr.CA_SEO_SOURCE]
+        self.assertTrue(complete)
+        self.assertEqual([(r["name"], r["text"]) for r in rows], [("Doe, Jane", "Pension, Public Service.")])
+        self.assertEqual(client.fetched, [mr.CA_SEO_LIST])
+
 
 class IrishScheduledMotionTests(unittest.TestCase):
     def test_each_affirmative_motion_on_a_line_is_a_motion_step_and_eu_ones_are_not(self):

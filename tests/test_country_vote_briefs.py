@@ -644,8 +644,9 @@ class WiringTests(unittest.TestCase):
             job = _read("jobs", "mx-collect.sh" if cc == "mx" else "{0}-weekly.sh".format(cc))
             self.assertIn("python3 tools/country_vote_briefs.py --country {0} --send".format(cc), job)
             step = job.index("country_vote_briefs.py")
-            # after the collector ('|| rc=1' in the older weeklies: Germany's)
-            mark = "|| rc=$?" if "|| rc=$?" in job else "|| rc=1"
+            # after the collector ('|| rc=1' in the older weeklies: Germany's;
+            # Canada's runs each collector through `collect` since 22 October 2026)
+            mark = next(m for m in ("|| rc=$?", "\ncollect python3 tools/", "|| rc=1") if m in job)
             self.assertLess(job.index(mark), step, cc)
             if "latam_alerts.py --country" in job:
                 self.assertLess(step, job.index("python3 tools/latam_alerts.py --country"), cc)

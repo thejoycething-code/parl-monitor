@@ -194,6 +194,14 @@ else
   python3 tools/db_state.py --pull || fail "db_state --pull"
 fi
 
+# The hosts that refused us in this job (src/http.py, "a host that refuses us
+# is closed for the run", 22 October 2026): each collector step adds a host it
+# closes, and the steps after it do not ask that host again. Emptied here, so
+# a host closed today is asked afresh by the next job.
+mkdir -p "$RUNNER/breaker"
+export PM_HOST_BREAKER="$RUNNER/breaker/$JOB.json"
+rm -f "$PM_HOST_BREAKER"
+
 # 3. The job, under a time limit (perl alarm: macOS ships no timeout(1)).
 # Its output also goes to logs/<job>.last, whose tail the failure DM quotes.
 STAGE="jobs/$JOB.sh"

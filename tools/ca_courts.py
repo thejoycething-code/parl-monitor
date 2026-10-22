@@ -797,7 +797,7 @@ def main():
     print("  {0} judgment(s) on our ground await the judge (tools/ca_triage.py). Context only: "
           "a judgment never places anyone.".format(pending))
     conn.close()
-    return 1 if r.gaps else 0
+    return 3 if r.gaps else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":

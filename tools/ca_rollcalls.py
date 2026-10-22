@@ -245,6 +245,8 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
             _gap(conn, today, "{0}: {1}".format(key, exc))
             log("  [gap] {0}: {1}".format(key, str(exc)[:70]))
             gaps += 1
+            if getattr(exc, "host_closed", False):
+                break           # the House closed for the run: the rest wait a week
             continue
         if not participants:
             # An empty participant list is not a division nobody voted in.
@@ -373,6 +375,8 @@ def fill_sponsors(conn, client, today, session=CURRENT_SESSION, log=print, budge
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "{0}: {1}".format(key, exc))
             gaps += 1
+            if getattr(exc, "host_closed", False):
+                break           # LEGISinfo's host closed for the run
             continue
         d = (d[0] if isinstance(d, list) and d else d) or {}
         pid = d.get("SponsorPersonId")
@@ -459,23 +463,43 @@ def main():
         return 0
     tax = filt.load_taxonomy(TAXONOMY)
     wl = filt.load_watchlist(WATCHLIST)
-    listed, ours, fetched, gaps = pull_divisions(
-        conn, client, today, session=args.session, tax=tax, wl=wl,
-        limit=args.limit, budget=drain.Budget(args.budget_seconds),
-        all_positions=args.all_positions)
+    # A list the House will not give is ONE gap and the run goes on (22
+    # October 2026: www.ourcommons.ca answered 403 and this step died with a
+    # traceback before the bills were asked for). What is stored stands.
+    try:
+        listed, ours, fetched, gaps = pull_divisions(
+            conn, client, today, session=args.session, tax=tax, wl=wl,
+            limit=args.limit, budget=drain.Budget(args.budget_seconds),
+            all_positions=args.all_positions)
+    except (FetchError, ET.ParseError) as exc:
+        _gap(conn, today, "division list {0}: {1}".format(args.session, exc))
+        conn.commit()
+        print("  [gap] ca-rollcalls: the House's division list for {0} unreadable: {1}; the "
+              "divisions stored stand".format(args.session, str(exc)[:120]))
+        listed = ours = fetched = 0
+        gaps = 1
     print("ca-rollcalls: {0}: {1} division(s) listed, {2} on our ground, "
           "{3} position fetch(es), {4} gap(s).".format(args.session, listed, ours,
                                                         fetched, gaps))
     if not args.no_bills:
-        blisted, bours = pull_bills(conn, client, today, session=args.session,
-                                    tax=tax, wl=wl)
-        filled, sgaps = fill_sponsors(conn, client, today, session=args.session)
+        try:
+            blisted, bours = pull_bills(conn, client, today, session=args.session,
+                                        tax=tax, wl=wl)
+            filled, sgaps = fill_sponsors(conn, client, today, session=args.session)
+        except (FetchError, ValueError) as exc:
+            _gap(conn, today, "bills {0}: {1}".format(args.session, exc))
+            conn.commit()
+            print("  [gap] ca-rollcalls: LEGISinfo's bills for {0} unreadable: {1}; the bills "
+                  "stored stand".format(args.session, str(exc)[:120]))
+            blisted = bours = filled = 0
+            sgaps = 1
         gaps += sgaps
         print("  {0} bill(s) listed, {1} on our ground, {2} sponsor(s) filled.".format(
             blisted, bours, filled))
     summary(conn)
     conn.close()
-    return 1 if gaps else 0
+    # 3 = stored what it could, with gaps (the house pattern, 22 October 2026).
+    return 3 if gaps else 0
 
 
 if __name__ == "__main__":

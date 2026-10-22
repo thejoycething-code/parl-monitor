@@ -12,7 +12,10 @@ run, with the provinces' reader and rules (src/prov_fetch.Context):
     star_rules (every '*' group, literal paths);
   * a robots.txt answering 4xx means no rules; a 5xx or no answer at all
     means "unreachable", read as Disallow: / for the whole host (RFC 9309
-    2.3.1; #142). The read is patient (src/prov_fetch.read_robots, 12
+    2.3.1; #142). Since 22 October 2026 a 429 is "back off": Disallow: /
+    for this run, no retry, no cached copy. A 401 or 403 stays "no rules"
+    (RFC 9309); a host that then refuses three real requests in a row (the
+    House of Commons' hosts, 21 October) is closed by src/http's breaker. The read is patient (src/prov_fetch.read_robots, 12
     October 2026): 45 s per attempt, timeouts and dropped connections
     retried (3 attempts), a 5xx retried once, at most 150 s per host and
     never past a budget passed in, and a copy read in the last 24 hours
@@ -448,6 +451,9 @@ class GuardedClient:
         refused = self.robots.refusal(url)
         if refused:
             reason, host_skipped = refused
+            note = getattr(self._client, "note_skipped", None)
+            if host_skipped and callable(note):
+                note(url)       # counted in src/http's one line for a closed host
             raise RobotsRefused(url, feed or self.robots.feed, slug, reason, host_skipped)
 
     def allowed(self, url):

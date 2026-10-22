@@ -200,8 +200,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/raw_state.py --pull
       #
-      # EVERY COLLECTOR RUNS WHATEVER THE ONE BEFORE DID. They exit 1 on a
-      # gap, which fails the job (and so the alert fires), but a Gazette 503
+      # EVERY COLLECTOR RUNS WHATEVER THE ONE BEFORE DID. They exit 3 on a
+      # gap (1 before 22 October 2026; jobs/ca-weekly.sh on the Mini reads 3
+      # as "stored with gaps"), which fails the step here (and so the alert
+      # fires on this backup), but a Gazette 503
       # must not cost the week's Hansard. SEQUENTIAL throughout: one SQLite
       # file. Order matters once: bills before Hansard and the Senate,
       # because both look bill numbers and long titles up in ca_bills.

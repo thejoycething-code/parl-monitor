@@ -657,9 +657,9 @@ def fetch_ca_senators(conn, client, today, log=print, budget_s=600):
     rows, read, kept, scans, waiting = [], 0, 0, [], 0
     started = time.monotonic()
     for name, (fy, url) in sorted(latest.items()):
-        old = [dict(r) for r in conn.execute(
+        old = _dict_rows(conn.execute(
             "SELECT name, member_ref, category, text, role, paid, start, end, declared, url "
-            "FROM mi_interests WHERE cc='ca' AND source=? AND url=?", (CA_SEO_SOURCE, url))] \
+            "FROM mi_interests WHERE cc='ca' AND source=? AND url=?", (CA_SEO_SOURCE, url))) \
             if _has_table(conn, "mi_interests") else []
         seen = mi.download_row(conn, url) if _has_table(conn, "mi_downloads") else None
         if old:
@@ -694,6 +694,18 @@ def fetch_ca_senators(conn, client, today, log=print, budget_s=600):
     note = "{0} summaries listed, {1} scanned and not read{2}".format(
         len(latest), len(scans), ", {0} waiting".format(waiting) if waiting else "")
     return {CA_SEO_SOURCE: ([], rows, not waiting, note)}
+
+
+def _dict_rows(cursor):
+    """A cursor's rows as {column: value} dicts, whatever the connection's
+    row_factory. 22 October 2026: tools/member_intel.py opens the store with
+    plain sqlite3.connect (rows are tuples), so dict(row) on a senator
+    summary already held read the tuple's first value, the senator's name,
+    as a sequence of pairs ("dictionary update sequence element #0 has
+    length 23; 2 is required") and the whole Senate registry was a gap on
+    every run after the first. The column names come from the cursor."""
+    cols = [d[0] for d in cursor.description or ()]
+    return [dict(zip(cols, r)) for r in cursor.fetchall()]
 
 
 def _has_table(conn, name):
