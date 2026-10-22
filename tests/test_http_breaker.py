@@ -153,6 +153,33 @@ class BreakerTests(unittest.TestCase):
         self.assertIn("closed earlier in this job", str(cm.exception))
         self.assertEqual(len(second.breaker_lines()), 1)
 
+    def test_refusals_are_counted_across_the_jobs_steps(self):
+        # 22 October replay: www.parl.ca refused one request in each of four
+        # steps and was never closed; the job's count closes it at three.
+        os.environ[http.BREAKER_ENV] = os.path.join(self.tmp, "job.json")
+        sent = []
+        with redirect_stdout(io.StringIO()):
+            for step in range(4):
+                opener = HostOpener({"www.parl.ca": [403]})
+                client = client_for(self.tmp, opener)
+                with self.assertRaises(http.FetchError):
+                    client.get_text("https://www.parl.ca/s{0}".format(step), "f", "s", archive=False)
+                sent += opener.sent
+        self.assertEqual(len(sent), 3)
+        self.assertIn("refused 3 request(s) in a row", client.host_closed("www.parl.ca"))
+
+    def test_an_answer_in_a_later_step_resets_the_jobs_count(self):
+        os.environ[http.BREAKER_ENV] = os.path.join(self.tmp, "job.json")
+        with redirect_stdout(io.StringIO()):
+            for answers in ([403, 403], [b"ok"], [403, 403]):
+                client = client_for(self.tmp, HostOpener({"h.example": answers}))
+                for n in range(len(answers)):
+                    try:
+                        client.get_text("https://h.example/{0}".format(n), "f", "s", archive=False)
+                    except http.FetchError:
+                        pass
+        self.assertIsNone(client.host_closed("h.example"))
+
     def test_post_requests_are_counted_and_refused_too(self):
         opener = HostOpener({"www.example.qc.ca": [403]})
         client = client_for(self.tmp, opener)
@@ -173,38 +200,63 @@ class BreakerTests(unittest.TestCase):
 
 
 class RobotsRefusalTests(unittest.TestCase):
-    """A robots.txt that answers 401/403 is the host refusing us: unreachable."""
+    """robots.txt: 401/403 are 'unavailable' (no rules, RFC 9309), 429 backs
+    off for the run; the breaker closes a host that refuses real requests."""
 
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
         os.environ.pop(http.BREAKER_ENV, None)
 
-    def test_robots_403_is_unreachable_at_once_and_closes_the_host(self):
-        opener = HostOpener({"www.ourcommons.ca": [403], "sencanada.ca": [b"User-agent: *\nAllow: /\n"]})
+    def test_a_403_robots_txt_and_two_refused_pages_close_the_house(self):
+        opener = HostOpener({"www.ourcommons.ca": [403]})
         raw = client_for(os.path.join(self.tmp, "raw"), opener)
         logs = []
         g = GuardedClient(raw, "ca-committees", log=logs.append)
         with redirect_stdout(io.StringIO()):
             for acr in ("JUST", "HESA", "FEWO", "ETHI", "SECU", "HUMA", "CHPC", "SDIR", "AMAD"):
-                with self.assertRaises(http.RobotsRefused) as cm:
+                with self.assertRaises(http.FetchError):
                     g.get_text(HOUSE + "/Committees/en/{0}/Work".format(acr), "ca-committees", acr)
-                self.assertTrue(cm.exception.host_skipped)
-        # ONE request to the House in all: its robots.txt, never retried
-        self.assertEqual(opener.sent, [HOUSE + "/robots.txt"])
-        self.assertIn("answered HTTP 403", str(cm.exception))
-        self.assertIn("robots.txt answered HTTP 403", raw.host_closed("www.ourcommons.ca"))
+        # robots.txt once (never retried) and two pages: three refusals, closed
+        self.assertEqual(opener.sent, [HOUSE + "/robots.txt",
+                                       HOUSE + "/Committees/en/JUST/Work",
+                                       HOUSE + "/Committees/en/HESA/Work"])
+        self.assertIn("refused 3 request(s) in a row (HTTP 403)", raw.host_closed("www.ourcommons.ca"))
         self.assertFalse(any("retrying" in str(m) for m in logs))
         self.assertEqual(raw.breaker_lines(), [
-            "  [gap] host www.ourcommons.ca closed for this run: robots.txt answered HTTP 403; "
-            "9 request(s) not sent"])
+            "  [gap] host www.ourcommons.ca closed for this run: refused 3 request(s) in a row "
+            "(HTTP 403); 7 request(s) not sent"])
 
-    def test_robots_401_too_but_404_still_means_no_rules(self):
-        for code, unreachable in ((401, True), (403, True), (404, False), (410, False)):
-            client = client_for(self.tmp, HostOpener({"h.example": [code]}))
-            with redirect_stdout(io.StringIO()):
-                _text, why = prov_fetch.read_robots(client, "https", "h.example", "f",
-                                                    log=lambda *a: None, cache_dir=None)
+    def test_a_403_robots_txt_with_an_answering_api_is_read_as_no_rules(self):
+        # business.senedd.wales, 15 October 2026: the WAF's 403 for robots.txt,
+        # 200 and XML from the ModernGov web service
+        opener = HostOpener({"business.senedd.wales": [403, b"<xml/>"]})
+        raw = client_for(os.path.join(self.tmp, "raw"), opener)
+        g = GuardedClient(raw, "sd-agenda", log=lambda *a: None)
+        for n in range(5):
+            self.assertEqual(g.get_text("https://business.senedd.wales/mgWebService.asmx/GetMeeting?id={0}"
+                                        .format(n), "sd-agenda", "m{0}".format(n)), "<xml/>")
+        self.assertEqual(len(opener.sent), 6)
+        self.assertIsNone(raw.host_closed("business.senedd.wales"))
+        self.assertEqual(raw.breaker_lines(), [])
+
+    def test_401_and_403_mean_no_rules_and_429_backs_off(self):
+        for code, unreachable in ((401, False), (403, False), (404, False), (410, False), (429, True)):
+            opener = HostOpener({"h.example": [code]})
+            client = client_for(self.tmp, opener)
+            _text, why = prov_fetch.read_robots(client, "https", "h.example", "f",
+                                                log=lambda *a: None, cache_dir=None)
             self.assertEqual(bool(why), unreachable, code)
+            self.assertEqual(len(opener.sent), 1, code)       # read once, never retried
+            self.assertIsNone(client.host_closed("h.example"), code)
+
+    def test_a_429_robots_txt_does_not_use_a_cached_copy(self):
+        cache = os.path.join(self.tmp, "robots-cache")
+        prov_fetch._save_cache(cache, "https", "h.example", "User-agent: *\nAllow: /\n", 200,
+                               __import__("time").time())
+        client = client_for(self.tmp, HostOpener({"h.example": [429]}))
+        _text, why = prov_fetch.read_robots(client, "https", "h.example", "f",
+                                            log=lambda *a: None, cache_dir=cache)
+        self.assertIn("429", why)
 
     def test_a_host_closed_earlier_is_not_asked_for_robots_txt(self):
         opener = HostOpener({"www.parl.ca": [b"User-agent: *\nAllow: /\n"]})

@@ -40,9 +40,12 @@ request passes:
     sent. Any answer from the host (a 2xx, a 404, a 5xx, a timeout) resets
     the count: only refusals in a row close a host, so a single forbidden
     document among good ones never does.
-  * A robots.txt that answers 401 or 403 closes its host at once
-    (close_host, called by src/prov_fetch.read_robots): the host is refusing
-    us, robots.txt included, and is read as unreachable.
+  * A robots.txt read is a request like any other: its 403 counts as one
+    refusal (src/prov_fetch.read_robots still reads a 401/403 robots.txt as
+    "no rules", RFC 9309, and a 429 as "back off this run"), so a host that
+    refuses its robots.txt and two pages is closed. A host whose robots.txt
+    answers 403 while its pages or API answer (business.senedd.wales's
+    ModernGov service) is never closed: each answer resets the count.
   * When the process ends, ONE line per closed host:
     "[gap] host www.ourcommons.ca closed for this run: refused 3 request(s)
     in a row (HTTP 403); 181 request(s) not sent". The collectors' own
@@ -50,10 +53,10 @@ request passes:
     a loop over one host's pages can stop asking).
   * ACROSS A JOB'S STEPS. A run is one process; a Mini job is a dozen
     collectors in a row. tools/mini_run.sh points PM_HOST_BREAKER at a file
-    of its own for each job, emptied when the job starts: a host closed by
-    one step is closed for the steps after it, so it is not re-asked three
-    times by each. Unset (GitHub, the laptop, the tests), the breaker is
-    per process.
+    of its own for each job, emptied when the job starts: the refusals in a
+    row are counted across the job's steps, and a host closed by one step is
+    closed for the steps after it, so it is not re-asked three times by
+    each. Unset (GitHub, the laptop, the tests), the breaker is per process.
 A refused redirect hop (RobotsRefused) is our own refusal, not the host's,
 and neither counts nor resets.
 """
@@ -308,35 +311,52 @@ def refusal_status(exc):
     return code if code in REFUSAL_STATUS else None
 
 
-def _shared_closed(path):
-    """{host: reason} from a job's shared breaker file ({} when unreadable)."""
+def _read_shared(path):
+    """A job's shared breaker file: {host: {"reason": ..., "at": ...}} for a
+    closed host, {host: {"in_a_row": n}} for refusals counted so far. {}
+    when missing or unreadable."""
     try:
         with open(path, encoding="utf-8") as fh:
             got = json.load(fh)
     except (OSError, ValueError):
         return {}
-    return {h: str((v or {}).get("reason") or "closed earlier in this job")
-            for h, v in got.items()} if isinstance(got, dict) else {}
+    return got if isinstance(got, dict) else {}
 
 
-def _share_closed(path, host, reason):
-    """Add `host` to a job's shared breaker file. Never fails a request."""
+def _shared_closed(path):
+    """{host: reason} for the hosts closed earlier in the job."""
+    return {h: str(v.get("reason")) for h, v in _read_shared(path).items()
+            if isinstance(v, dict) and v.get("reason")}
+
+
+def _shared_count(path, host):
+    """Refusals in a row of `host` counted by earlier steps of the job."""
+    v = _read_shared(path).get(host)
     try:
-        got = {}
-        try:
-            with open(path, encoding="utf-8") as fh:
-                got = json.load(fh)
-        except (OSError, ValueError):
-            pass
-        if not isinstance(got, dict):
-            got = {}
-        got[host] = {"reason": reason, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+        return int(v.get("in_a_row") or 0) if isinstance(v, dict) and not v.get("reason") else 0
+    except (TypeError, ValueError):
+        return 0
+
+
+def _write_shared(path, host, entry):
+    """Set `host`'s entry in a job's shared breaker file (a closed host is
+    never reopened). Never fails a request."""
+    try:
+        got = _read_shared(path)
+        if isinstance(got.get(host), dict) and got[host].get("reason"):
+            return
+        got[host] = entry
         tmp = "{0}.{1}.tmp".format(path, os.getpid())
         with open(tmp, "w", encoding="utf-8") as fh:
             json.dump(got, fh, indent=1, sort_keys=True)
         os.replace(tmp, path)
     except OSError:
         pass
+
+
+def _share_closed(path, host, reason):
+    _write_shared(path, host, {"reason": reason,
+                               "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
 
 
 class ClosedHosts:
@@ -804,6 +824,9 @@ class HttpClient:
             b = self._breakers.get(host)
             if b is None:
                 b = self._breakers[host] = _Breaker()
+                if self.__dict__.get("_breaker_file"):
+                    # refusals counted by the job's earlier steps carry on
+                    b.in_a_row = _shared_count(self._breaker_file, host)
             return b
 
     def host_closed(self, host):
@@ -850,10 +873,17 @@ class HttpClient:
         host = urlsplit(url).netloc
         b = self._breaker(host)
         status = refusal_status(exc) if exc is not None else None
+        shared = self.__dict__.get("_breaker_file")
         if status is None:
+            if b.in_a_row and shared:
+                _write_shared(shared, host, {"in_a_row": 0})
             b.in_a_row = 0
             return
-        b.in_a_row += 1
+        # In a Mini job the count is the job's, not the step's: three
+        # refusals across three steps close the host as three in one would.
+        b.in_a_row = max(b.in_a_row, _shared_count(shared, host) if shared else 0) + 1
+        if shared:
+            _write_shared(shared, host, {"in_a_row": b.in_a_row})
         limit = self.__dict__.get("refusals_to_close", REFUSALS_TO_CLOSE)
         if limit and b.in_a_row >= limit and not b.closed:
             self.close_host(host, "refused {0} request(s) in a row (HTTP {1})".format(

@@ -12,8 +12,8 @@ lists the feeds whose robots.txt, read live from the laptop on 12 October
 - `src/robots_guard.guard(client, feed)` wraps a collector's `HttpClient` in one
   line. Every request asks robots.txt first, read once per host per run, with
   the provinces' rules (`src/prov_fetch.Context`): Robots and star_rules must
-  both allow the URL; a 4xx robots.txt means no rules (but 401, 403 and 429
-  are refusals: the host is skipped, since 22 October 2026); a 5xx or no answer at all
+  both allow the URL; a 4xx robots.txt means no rules (a 429: back off,
+  Disallow: / for the run, since 22 October 2026); a 5xx or no answer at all
   means Disallow: / for the whole host (RFC 9309 2.3.1); a Crawl-delay larger
   than the client's throttle raises that host's interval and never lowers one.
   The read itself is patient and bounded: see "Patient robots.txt reads" below.
@@ -279,7 +279,7 @@ calls, member service and day sweep. robots.txt is now read in ONE place,
 |---|---|
 | 2xx | rules read; the text is saved to `data/robots-cache/` with its fetch time |
 | 4xx | no rules (RFC 9309 2.3.1.2), at once, no retry; saved as "no rules" |
-| 401, 403, 429 (since 22 October 2026) | the host refusing us: unreachable at once, no retry, no saved copy stands in, Disallow: / for the run, and the host is closed in `src/http` for the rest of the run (and of the Mini job): see "Hosts that refuse us" below |
+| 429 (since 22 October 2026) | back off: Disallow: / for this run, at once, no retry, no saved copy stands in. 401 and 403 stay "no rules" (the 4xx row); a host that refuses real requests is closed by `src/http`'s breaker: see "Hosts that refuse us" below |
 | 3xx | followed, to any host and unasked, at most 5 hops (`src/http.ROBOTS_MAX_REDIRECTS`, urllib and the curl fallback alike); the file at the end is read as if served at the first URL. A sixth hop: unavailable, so no rules (RFC 9309 2.3.1.2) |
 | 2xx web page | a body that is an HTML document (opens with `<!DOCTYPE html>`/`<html>`/`<head>`/`<body>` and has no line-initial `User-agent`/`Allow`/`Disallow`) has no robots groups: no rules, logged "robots.txt answered a web page, not a robots file; no rules" |
 | timeout or connection error | retried: 3 attempts in all, 45 s each, 5 s then 15 s between them |
@@ -314,7 +314,7 @@ robots.txt URLs only (`-L --max-redirs 5`, http/https only) and raises the
 final status as an HTTP error (so a 404 is no rules and a 503 is still a
 skipped host); any other URL is still not followed by curl, whose hops would
 bypass the redirect guards. Unchanged: 5xx and unreachable = Disallow: /;
-4xx = no rules (401/403/429: refused, since 22 October 2026); every hop of a fetched document's redirect chain is asked of
+4xx = no rules (429: back off for the run, since 22 October 2026); every hop of a fetched document's redirect chain is asked of
 its own host's robots.txt. A genuine robots file reached by redirect is
 honoured. Tests: `tests/test_robots_redirects.py`
 (RobotsTxtRedirectToPageTests, LooksLikeHtmlTests, CurlFallbackRedirectTests).
@@ -323,31 +323,26 @@ honoured. Tests: `tests/test_robots_redirects.py`
 
 The House of Commons' hosts (www.ourcommons.ca, www.noscommunes.ca,
 www.parl.ca) answered 403 to everything from the Mac Mini from 21 October,
-robots.txt included, and the next ca-weekly still asked them for some 220
-pages: a 403 robots.txt read as "no rules", and every page was then asked
-and refused, one gap each. Two changes, for every country:
+robots.txt included, and the next ca-weekly still asked them for some 214
+pages, one gap each. What changed, for every country:
 
-- **A robots.txt answering 401, 403 or 429 is a refusal**, read as
-  unreachable: Disallow: / for the run, at once, never retried, and no saved
-  copy stands in (a copy saved with such a status is ignored). RFC 9309 lets
-  a crawler read any 4xx as "no rules"; we choose not to when the host is
-  refusing us.
+- **robots.txt, read once.** A 4xx (401 and 403 included) is "unavailable",
+  no rules, as RFC 9309 2.3.1.2 says: business.senedd.wales's ModernGov API,
+  the Italian popular-initiative portal, pallast2.stmk.gv.at and the Senado's
+  non-API paths answer behind a 403 robots.txt and are still read. A 429 is
+  "back off": Disallow: / for this run. Neither is retried, and no saved copy
+  stands in for them (a copy saved with a 401/403/429 is never a stand-in).
 - **A host that refuses three requests in a row is closed for the run**
   (`src/http.HttpClient`, `REFUSALS_TO_CLOSE`): a request ending, after its
-  retries, in 401, 403 or 429. Every later request to it raises `HostClosed`
-  (a `FetchError` with `host_skipped`) without being sent, and the run says so
-  in ONE line: `[gap] host <host> closed for this run: <why>; <n> request(s)
-  not sent`. Any other answer resets the count. On the Mini the closure lasts
-  the whole job (`tools/mini_run.sh` sets `PM_HOST_BREAKER`), so later steps
-  do not ask again. Collectors that loop over one host's pages fold the
-  refusals into one gap (`src/http.ClosedHosts`).
-
-Hosts whose robots.txt answered 401/403 in the Mini's `data/robots-cache/` on
-22 October 2026, now skipped while they do: www.ourcommons.ca, www.parl.ca
-(Canada, refusing us since 21 October), business.senedd.wales (sd_agenda: its
-web service answered while robots.txt gave the WAF's 403), www.legifrance.gouv.fr,
-pallast2.stmk.gv.at, firmereferendum.giustizia.it, legis.senado.leg.br (only
-its non-API paths are asked), bip.lubuskie.pl, sapl.al.rr.leg.br.
+  retries, in 401, 403 or 429, the robots.txt read included. Every later
+  request to it raises `HostClosed` (a `FetchError` with `host_skipped`)
+  without being sent, and the run says so in ONE line: `[gap] host <host>
+  closed for this run: <why>; <n> request(s) not sent`. Any answer (2xx, 404,
+  5xx, timeout) resets the count, so a host whose robots.txt says 403 but
+  whose pages answer is never closed. On the Mini the closure lasts the whole
+  job (`tools/mini_run.sh` sets `PM_HOST_BREAKER`), so later steps do not ask
+  again. Collectors that loop over one host's pages fold the refusals into
+  one gap (`src/http.ClosedHosts`).
 
 ## Counts
 
@@ -672,7 +667,7 @@ documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
 | ve_news | www.asambleanacional.gob.ve | scraper | yes | allowed |
 | sp_agenda (15 October 2026) | www.parliament.scot (`/chamber-and-committees/whats-on-and-watch-live/whats-on?dateFrom=`) | scraper | yes | allowed: robots.txt disallows only `/sitecore`, `/temp/`, `/upload/`, `/xsl/` and app folders. The old Business Bulletin paths 301 to webarchive.nrscotland.gov.uk (the new site's catch-all for unknown paths); not followed, not used |
 | sp_agenda | data.parliament.scot (`/api/MotionsQuestionsAnswersMotionsBusiness?motionfilter=programme`) | open data | yes | robots.txt 404 (no rules); the Parliament's open-data API, asked anyway like the rest of the client |
-| sd_agenda (15 October 2026) | business.senedd.wales (`/mgWebService.asmx/`) | API (ModernGov web service) | yes | robots.txt answers the Azure WAF's 403 page (a 4xx: no rules, RFC 9309, until 22 October 2026; since then a 403 robots.txt is a refusal and the host is skipped: see "Hosts that refuse us"). The web service answers the identified UA with 200 and XML; the host's web pages (calendar, agenda pages) answer that UA and every non-browser client 403, and are not read. The browser UA src/http.py keeps for this host is removed on this client |
+| sd_agenda (15 October 2026) | business.senedd.wales (`/mgWebService.asmx/`) | API (ModernGov web service) | yes | robots.txt answers the Azure WAF's 403 page (a 4xx: no rules, RFC 9309). The web service's 200s keep `src/http`'s breaker from closing the host (see "Hosts that refuse us"). The web service answers the identified UA with 200 and XML; the host's web pages (calendar, agenda pages) answer that UA and every non-browser client 403, and are not read. The browser UA src/http.py keeps for this host is removed on this client |
 | ve_news_crawl, ve_probe | www.asambleanacional.gob.ve (and any probed URL) | scraper | yes (probe_refusal) | allowed |
 | uk_petitions (16 October 2026) | petition.parliament.uk (`/petitions.json?state=open` or `closed`, `&page=N`, `/petitions/<id>.json`) | public JSON behind the website (treated as a scraper) | yes | allowed: robots.txt disallows only admin, check, signing, sponsor and thank-you paths |
 | govuk_docs (16 October 2026) | www.gov.uk (`/api/search.json`, `/api/content/<path>`) | documented API (not on DOCUMENTED_APIS, so asked) | yes | allowed: robots.txt disallows only `/*/print$` and `/search/all*` |
