@@ -155,8 +155,8 @@ ch:
     areas: [3, 4]
     why: an LGBT or sexual-health organisation
   # Switzerland's parlamentarische Gruppen (the register under Article 63 ParlG,
-  # src/member_intel.fetch_ch_groups, UK-parity package 8): PROPOSED 21 October
-  # 2026 (branch groups-registers-more), for Chris's approval. Read from the
+  # src/member_intel.fetch_ch_groups, UK-parity package 8): proposed 21 October
+  # 2026 (branch groups-registers-more), APPROVED by Chris on 22 October 2026. Read from the
   # group's German NAME only, as the register prints it. The rules above (the
   # Interessenbindungen) already flag the groups "LGBTI" and "Sexuelle
   # Gesundheit und Rechte" (lgbt, sexuelle gesundheit: areas 3 and 4).
@@ -283,8 +283,8 @@ ca:
 
 
 # The European Parliament's intergroups (src/member_intel.fetch_eu_intergroups,
-# UK-parity package 8): PROPOSED 21 October 2026 (branch groups-registers-more),
-# for Chris's approval. Read from the intergroup's English NAME only, as the
+# UK-parity package 8): proposed 21 October 2026 (branch groups-registers-more),
+# APPROVED by Chris on 22 October 2026. Read from the intergroup's English NAME only, as the
 # EP Open Data API gives it. Both sides on purpose, as for Brazil. The
 # bilateral groups collected the same day (Austria, Poland, Croatia, Ecuador,
 # Switzerland's Freundschaftsgruppen, the Dutch contactgroepen) are country
