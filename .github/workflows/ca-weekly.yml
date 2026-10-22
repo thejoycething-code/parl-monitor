@@ -207,6 +207,11 @@ jobs:
         # session's seed (tools/ca_hansard.py SEED_SITTING), never at 1.
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/ca_hansard.py --session 45-1 | tee /tmp/ca-hansard.log
+      - name: The House from openparliament.ca, only if the House refused us today
+        # 22 October 2026 (tools/ca_openparliament.py): the fallback while
+        # the House's hosts answer 403. Skips itself when the House answered.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/ca_openparliament.py --session 45-1 --if-refused | tee /tmp/ca-openparliament.log
       - name: Senate debates since the last sitting read
         # 3 October 2026 (tools/ca_senate_debates.py): floor speeches on our
         # ground, chamber='senate'. After ca_senate, which stores the

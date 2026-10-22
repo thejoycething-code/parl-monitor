@@ -70,6 +70,15 @@ collect() {
 collect python3 tools/ca_rollcalls.py --session 45-1
 collect python3 tools/ca_senate.py --session 45-1
 collect python3 tools/ca_hansard.py --session 45-1
+# The House from openparliament.ca (tools/ca_openparliament.py; 22 October
+# 2026: Chris, openparliament.ca fallback while the House refuses us). Reads
+# ONLY when the House refused the steps above today (a House host closed in
+# this job's breaker file, or a 401/403/429 gap from ca_rollcalls or
+# ca_hansard): the roster, new divisions with ballots on our ground, and the
+# sittings after the last read, into the same tables, source='openparliament'.
+# Never asks the House. api.openparliament.ca's robots.txt disallows us today,
+# so until Chris records a permission this is one [gap] line (exit 3).
+collect python3 tools/ca_openparliament.py --session 45-1 --if-refused
 collect python3 tools/ca_senate_debates.py --session 45-1 --budget-seconds 900
 # Written questions and the government's answers (19 October 2026,
 # tools/ca_chamber.py, tools/pq_answers.py, src/pq_answers_ca.py): the House's

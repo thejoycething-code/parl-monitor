@@ -363,7 +363,42 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS ca_petitions_presented ON ca_petitions (presented_number)",
     "CREATE INDEX IF NOT EXISTS ca_divisions_date ON ca_divisions (date)",
     "CREATE INDEX IF NOT EXISTS ca_votes_person ON ca_votes (person_id)",
+    # openparliament.ca's politicians, keyed by its slug (22 October 2026:
+    # Chris, openparliament.ca fallback while the House refuses us;
+    # tools/ca_openparliament.py). person_id is the House's PersonId (matched
+    # to ca_members by name and riding, or from the record's parl_mp_id),
+    # else 'openparliament:<slug>'; memberships maps each of the politician's
+    # membership URLs to its party, so a ballot is filed under the caucus it
+    # was cast in.
+    """CREATE TABLE IF NOT EXISTS ca_openparl_politicians (
+        slug         TEXT PRIMARY KEY,
+        person_id    TEXT,
+        parl_mp_id   TEXT,
+        name         TEXT,
+        riding       TEXT,
+        province     TEXT,
+        party        TEXT,               -- the current party openparliament.ca lists
+        memberships  TEXT,               -- JSON {membership url: party}
+        how          TEXT,               -- 'name+riding', 'name', 'parl_mp_id' or 'slug'
+        read_at      TEXT
+    )""",
 )
+
+# Provenance (22 October 2026: Chris, openparliament.ca fallback while the
+# House refuses us). ca_divisions, ca_members, ca_sittings and ca_speeches
+# carry `source`: NULL is the House's (or the Senate's) own record,
+# OPENPARLIAMENT a row tools/ca_openparliament.py wrote from openparliament.ca's
+# republication. Pages that show a source credit OPENPARLIAMENT_CREDIT.
+OPENPARLIAMENT = "openparliament"
+OPENPARLIAMENT_CREDIT = "openparliament.ca (republishing House of Commons data)"
+
+
+def from_openparliament(row):
+    """True when a store row (sqlite3.Row or dict) came from openparliament.ca."""
+    try:
+        return row["source"] == OPENPARLIAMENT
+    except (KeyError, IndexError):
+        return False
 
 
 # Columns added after a table first shipped. CREATE TABLE IF NOT EXISTS
@@ -423,6 +458,11 @@ ADDED_COLUMNS = (
     ("ca_bills", "introduced_at", "TEXT"),
     ("ca_bills", "last_stage", "TEXT"),
     ("ca_bills", "last_stage_at", "TEXT"),
+    # 22 October 2026: provenance, see OPENPARLIAMENT (after SCHEMA).
+    ("ca_divisions", "source", "TEXT"),
+    ("ca_members", "source", "TEXT"),
+    ("ca_sittings", "source", "TEXT"),
+    ("ca_speeches", "source", "TEXT"),
 )
 
 

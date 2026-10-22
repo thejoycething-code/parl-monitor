@@ -1,0 +1,9 @@
+{"objects": [
+  {"name": "Ana Ames", "url": "/politicians/ana-ames/",
+   "current_party": {"short_name": {"en": "Conservative"}},
+   "current_riding": {"province": "AB", "name": {"en": "Edmonton—North"}}, "image": null},
+  {"name": "Cy Cole", "url": "/politicians/cy-cole/",
+   "current_party": {"short_name": {"en": "Bloc"}},
+   "current_riding": {"province": "QC", "name": {"en": "Montmorency—Charlevoix"}}, "image": null}
+ ],
+ "pagination": {"offset": 0, "limit": 500, "next_url": null, "previous_url": null}}

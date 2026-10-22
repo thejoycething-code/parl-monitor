@@ -1,0 +1,5 @@
+{"objects": [
+  {"bill_url": "/bills/45-1/C-266/", "session": "45-1", "number": 180, "date": "2026-10-21",
+   "description": {"en": "2nd reading of Bill C-266, An Act to establish a national framework respecting skilled trades and labour mobility", "fr": "2e lecture du projet de loi C-266"},
+   "result": "Failed", "yea_total": 140, "nay_total": 170, "paired_total": 0}],
+ "pagination": {"offset": 0, "limit": 1, "next_url": "/votes/?limit=1&number__gt=178&offset=1&session=45-1", "previous_url": null}}

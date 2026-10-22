@@ -338,6 +338,12 @@ def attribute(conn, roster, roles, iv, today):
     """(person_id, party) for one intervention. Learns the DbId when a label
     carrying a riding resolves it."""
     name, riding, party = parse_label(iv["label"])
+    if iv.get("person_id"):
+        # Already resolved by its source (tools/ca_openparliament.py: the
+        # politician openparliament.ca names, keyed to the House's PersonId;
+        # 22 October 2026: Chris, openparliament.ca fallback while the House
+        # refuses us). The House's own XML never sets it.
+        return iv["person_id"], party
     db_id = iv["db_id"]
     if db_id and db_id in roles:
         return roles[db_id], party
