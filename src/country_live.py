@@ -262,7 +262,11 @@ class Capture(cs.Run):
 def scratch_conn(cc, store=STORE):
     """An in-memory store holding only the country's chamber tables (so every
     document reads as never read), with the real store attached read-only."""
-    conn = sqlite3.connect(":memory:")
+    # uri=True on the in-memory connection too (22 October 2026): the ATTACH
+    # below is a file: URI, which SQLite reads as a plain file name unless
+    # URIs are on -- off by default in the Mac Mini's Python 3.14 build, so
+    # the attach failed there with "unable to open database".
+    conn = sqlite3.connect("file::memory:", uri=True)
     conn.row_factory = sqlite3.Row
     if cc in cs.COUNTRIES:
         cs.ensure_schema(conn, [cc])
