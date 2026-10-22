@@ -25,7 +25,15 @@ So this module answers the same questions from Canada's own files, read-only:
     speeches(conn, since, until)  the speeches with areas (words since the last vote)
     qualifying(conn, entries)     the divisions on our ground with stored votes,
                                   `placeable: false` left out, each with its
-                                  `kind` read from the subject (vote_kind)
+                                  `kind` read from the subject (subject_kind)
+    session_refs(row)             a division's bill as '<parl>-<session>/<bill>'
+                                  ('45-1/C-218'): bill numbers restart every
+                                  session, so a bare 'C-218' is two bills
+    vote_kind(question)           'final', 'reject', 'amendment', 'procedural'
+                                  or 'other', from the House's own wording
+    speech_rows(conn, date=...)   ca_speeches in the shared speech-row shape
+                                  (src/country_clips.store_rows) for the
+                                  debate report
 
 Nothing here writes the stance file or the store.
 """
@@ -83,6 +91,58 @@ def refs(row):
     return [bill] if bill else []
 
 
+def session_of(key):
+    """'45-1' from a division key ('commons-45-1-177'), a House sitting key
+    ('45-1-142'), a committee meeting key ('45-1-JUST-10') or a Senate
+    sitting key ('451/086db_2026-06-18'); '' when it cannot be told."""
+    k = str(key or "")
+    if k.startswith(("commons-", "senate-")):
+        k = k.split("-", 1)[1]
+    if "/" in k and k.split("/", 1)[0].isdigit():
+        ps = k.split("/", 1)[0]
+        return "{0}-{1}".format(ps[:-1], ps[-1]) if len(ps) >= 2 else ""
+    bits = k.split("-")
+    if len(bits) >= 2 and bits[0].isdigit() and bits[1].isdigit():
+        return "{0}-{1}".format(bits[0], bits[1])
+    return ""
+
+
+def bill_ref(session, bill):
+    """'45-1/C-218', the form a Canadian debate pack's ids take."""
+    return "{0}/{1}".format(session, bill) if session and bill else None
+
+
+def session_refs(row):
+    """A division's bill, session-qualified: [] for a motion."""
+    ref = bill_ref(row.get("session") or session_of(row.get("key")), row.get("bill_number"))
+    return [ref] if ref else []
+
+
+# The House's and the Senate's own wording of a question (English). Second
+# reading is the vote on the principle, read as the whole text, as Germany's
+# zweite Lesung is in src/country5ca.FINAL.
+_KINDS = (
+    ("reject", (r"not now read", r"hoist", r"be not concurred in")),
+    ("amendment", (r"amendment", r"motion no\.? ?\d", r"motions? nos?\.", r"report stage motion",
+                   r"subamendment")),
+    ("procedural", (r"time allocation", r"closure", r"\badjourn", r"previous question",
+                    r"proceed to orders of the day", r"extension of sitting", r"instruction to",
+                    r"be now put")),
+    ("final", (r"\b(2nd|3rd|second|third) reading", r"\bconcurrence in senate amendments",
+               r"\bconcurrence at report stage")),
+)
+
+
+def vote_kind(question):
+    import re
+    q = " ".join(str(question or "").lower().split())
+    for kind, pats in _KINDS:
+        for p in pats:
+            if re.search(p, q):
+                return kind
+    return "other"
+
+
 def _stance_path(config_dir=None):
     return os.path.join(config_dir or os.path.join(ROOT, "config"), "ca_stance.yaml")
 
@@ -118,10 +178,13 @@ def divisions(conn):
     """The store's divisions, oldest first, in the shape the country tools read."""
     out = []
     for r in conn.execute(
-            "SELECT division_key, date, subject, result, chamber, areas, bill_number "
+            "SELECT division_key, date, subject, result, chamber, areas, bill_number, "
+            "parliament, session, tier, yeas, nays, abstentions "
             "FROM ca_divisions ORDER BY date, division_key"):
         out.append({"key": r[0], "date": (r[1] or "")[:10], "question": r[2], "subject": r[2],
-                    "result": r[3], "chamber": r[4], "areas": r[5], "bill_number": r[6]})
+                    "result": r[3], "chamber": r[4], "areas": r[5], "bill_number": r[6],
+                    "session": "{0}-{1}".format(r[7], r[8]), "tier": r[9],
+                    "yes": r[10], "no": r[11], "abstain": r[12]})
     return out
 
 
@@ -172,7 +235,7 @@ _HONORIFIC = re.compile(r"^(?:(?:the\s+)?hon\.?|right\s+hon\.?|senator|sen\.|mr\
                         r"madam|dr\.?)\s+", re.I)
 
 
-def speaker_name(label):
+def plain_name(label):
     """'Hon. Sean Fraser (Minister of Justice ..., Lib.)' -> 'Sean Fraser';
     'Senator Batters' -> 'Batters'. The label as printed stays in `printed`."""
     name = re.sub(r"\s*\(.*$", "", str(label or "")).strip()
@@ -222,7 +285,7 @@ def speeches(conn, since=None, until=None):
             debate = "{0} committee: {1}".format(r["committee"], debate)
         out.append({"speech_id": r["speech_id"], "date": (r["date"] or "")[:10],
                     "chamber": r["chamber"] or "commons", "debate_id": r["sitting_key"],
-                    "debate": debate, "speaker": speaker_name(r["speaker"]),
+                    "debate": debate, "speaker": plain_name(r["speaker"]),
                     "printed": r["speaker"], "party": r["party"], "role": None,
                     "person_id": r["person_id"], "excerpt": r["excerpt"],
                     "url": speech_url(r), "areas": r["areas"]})
@@ -250,7 +313,7 @@ KINDS = (
 )
 
 
-def vote_kind(subject):
+def subject_kind(subject):
     """('final' | 'reject' | 'amendment' | 'procedural' | 'other', the pattern)."""
     s = " ".join(str(subject or "").lower().split())
     for kind, pats in KINDS:
@@ -276,5 +339,124 @@ def qualifying(conn, entries):
             continue
         out.append({"key": r[0], "date": (r[1] or "")[:10], "question": r[2], "subject": r[2],
                     "result": r[3], "chamber": r[4], "areas": r[5], "bill_number": r[6],
-                    "tier": r[7], "kind": vote_kind(r[2])[0]})
+                    "tier": r[7], "kind": subject_kind(r[2])[0]})
+    return out
+
+
+def roster(conn):
+    """{member_id: {member_id, name, party, chamber, sitting}}, a senator's
+    'Martin, Yonah' shown 'Yonah Martin' (as src/editions/ca.roster_names)."""
+    out = {}
+    for r in roster_rows(conn):
+        last, sep, first = r["name"].partition(",")
+        if r["chamber"] == "senate" and sep and first.strip():
+            r = dict(r, name="{0} {1}".format(first.strip(), last.strip()))
+        out[r["member_id"]] = r
+    return out
+
+
+# --- the speeches, for the debate report (22 October 2026) -------------------------------
+
+_CHAIR = ("speaker", "chair", "président", "presidente")
+
+
+def _hansard_url(sitting_key):
+    bits = str(sitting_key or "").split("-")
+    return HANSARD.format(*bits) if len(bits) == 3 else None
+
+
+def speech_role(label, kind=None):
+    """'chair' for the Speaker or a committee chair as printed, 'interjection'
+    for the collective labels ('Some hon. members'), else 'member'. A
+    question-and-comment turn is the member's own words, never skipped."""
+    import re
+    lab = " ".join(str(label or "").split())
+    low = lab.lower()
+    if low.startswith(("some hon.", "an hon. member", "hon. senators")):
+        return "interjection"
+    if re.search(r"\(the (hon\. the |acting |deputy |assistant deputy )*speaker", low) or \
+            re.match(r"^the (hon\. the |acting |deputy |assistant deputy )*speaker\b", low) or \
+            re.match(r"^the (acting )?chair\b", low) or "(the chair)" in low:
+        return "chair"
+    return "member"
+
+
+def speaker_name(label, person_id=None, names=None):
+    """The roster's name when the collector resolved the speaker, else the
+    label as printed without its riding or title ('Luc Thériault (Montcalm,
+    BQ)' -> 'Luc Thériault', 'Hon. Pat Duncan' -> 'Pat Duncan')."""
+    if person_id and names and str(person_id) in names:
+        return names[str(person_id)]["name"]
+    import re
+    name = " ".join(str(label or "").split(" (")[0].split())
+    return re.sub(r"^(the )?(right )?(hon\.|honourable)\s+", "", name, flags=re.I) or name
+
+
+def debate_id(r):
+    """'<chamber>/<date>/<bill or subject>' for the floor, as the edition's
+    debate key (src/editions/ca.debate_key); 'committee/<meeting>' for a
+    committee meeting."""
+    if (r.get("forum") or "floor") == "committee":
+        return "committee/{0}".format(r.get("sitting_key"))
+    subject = " ".join((r.get("subject") or "").split())[:80]
+    return "{0}/{1}/{2}".format(r.get("chamber") or "commons", r.get("date"), r.get("bill_number") or subject)
+
+
+def speech_rows(conn, date=None, since=None, until=None):
+    """ca_speeches on our ground, in the shape src/country_clips.store_rows
+    gives for `<cc>_speeches`: speech_id, doc_id, date, chamber, debate_id,
+    debate, speaker, party, role, person_id, excerpt, text, url, areas,
+    matched_terms, tier, plus bill_number and session. The text is Hansard's
+    English edition (a member who spoke French is in its official
+    translation)."""
+    sql = ("SELECT speech_id, sitting_key, date, time, chamber, forum, committee, subject, "
+           "bill_number, kind, speaker, party, person_id, text, excerpt, areas, matched_terms "
+           "FROM ca_speeches WHERE 1=1")
+    args = []
+    for col, op, v in (("date", "=", date), ("date", ">=", since), ("date", "<=", until)):
+        if v:
+            sql += " AND {0} {1} ?".format(col, op)
+            args.append(v)
+    cols = ("speech_id", "sitting_key", "date", "time", "chamber", "forum", "committee", "subject",
+            "bill_number", "kind", "speaker", "party", "person_id", "text", "excerpt", "areas",
+            "matched_terms")
+    rows = [dict(zip(cols, r)) for r in conn.execute(sql + " ORDER BY date, time, speech_id", args)]
+    if not rows:
+        return []
+    names = roster(conn)
+    senate_urls, meetings = {}, {}
+    try:
+        senate_urls = {r[0]: r[1] for r in conn.execute("SELECT sitting_key, url FROM ca_senate_sittings")}
+        meetings = {r[0]: r[1] for r in conn.execute(
+            "SELECT meeting_key, evidence_url FROM ca_committee_meetings")}
+    except Exception:                                       # noqa: BLE001
+        pass
+    out = []
+    for r in rows:
+        chamber = r["chamber"] or "commons"
+        committee = (r["forum"] or "floor") == "committee"
+        label = CHAMBERS.get(chamber, chamber)
+        if committee:
+            label = "{0} committee {1}".format(label, r["committee"] or "").strip()
+            url = meetings.get(r["sitting_key"])
+        elif chamber == "senate":
+            url = senate_urls.get(r["sitting_key"])
+        else:
+            url = _hansard_url(r["sitting_key"])
+        title = " ".join((r["subject"] or "").split()) or "(untitled debate)"
+        if r["bill_number"] and r["bill_number"] not in title:
+            title = "{0} (Bill {1})".format(title, r["bill_number"])
+        out.append({
+            "speech_id": r["speech_id"], "doc_id": r["sitting_key"], "date": r["date"],
+            "chamber": label, "debate_id": debate_id(dict(r, chamber=chamber)), "debate": title,
+            "speaker": speaker_name(r["speaker"], r["person_id"], names),
+            # The party as printed with the speech, else the roster's (a
+            # senator's label prints none).
+            "party": r["party"] or (names.get(str(r["person_id"])) or {}).get("party") or "",
+            "role": speech_role(r["speaker"], r["kind"]),
+            "person_id": str(r["person_id"]) if r["person_id"] else None,
+            "excerpt": r["excerpt"], "text": r["text"], "url": url, "areas": r["areas"],
+            "matched_terms": r["matched_terms"], "tier": None, "bill_number": r["bill_number"],
+            "session": session_of(r["sitting_key"]),
+        })
     return out

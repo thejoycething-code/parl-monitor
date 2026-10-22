@@ -152,7 +152,7 @@ class SinceVoteTests(unittest.TestCase):
             "3rd reading and adoption of Bill, (previous question)": "procedural",
         }
         for subject, kind in cases.items():
-            self.assertEqual(cas.vote_kind(subject)[0], kind, subject)
+            self.assertEqual(cas.subject_kind(subject)[0], kind, subject)
 
     def test_qualifying_leaves_out_unplaceable_unfetched_and_off_ground(self):
         divs = list(DIVISIONS) + [

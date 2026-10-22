@@ -60,7 +60,7 @@ config/ca_stance.yaml); the small dispatch helpers below (spec_of,
 load_entries, store_positions, roster_of, ...) follow src/country_campaign.py.
 Its votes on our ground are the divisions the collector tagged with areas
 whose members' votes are stored, less the stance file's `placeable: false`
-entries, the kind read from the subject (src/ca_country_source.vote_kind:
+entries, the kind read from the subject (src/ca_country_source.subject_kind:
 2nd and 3rd readings, concurrence at report stage, opposition motions and
 motions on Senate amendments are votes on the text; report stage and Senate
 amendments are amendments; a hoist or reasoned amendment rejects; time
