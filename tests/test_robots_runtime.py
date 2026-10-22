@@ -81,8 +81,12 @@ class WrittenPermissionTests(unittest.TestCase):
     TG = "https://data.tg.ch/api/explore/v2.1/catalog/datasets/"
     BL = "https://data.bl.ch/api/explore/v2.1/catalog/datasets/"
     AW = "https://www.abgeordnetenwatch.de/api/v2/"
-    # Permissions granted for a whole (keyless, dataset-less) API prefix.
-    API_WIDE = {AW}
+    # Permissions granted for a whole (keyless, dataset-less) API prefix, or
+    # for one named endpoint (Logius/KOOP, 22 October 2026: the SRU search
+    # and the internetconsultatie RSS feed).
+    SRU = "https://repository.overheid.nl/sru?"
+    IC_RSS = "https://www.internetconsultatie.nl/rss/feed"
+    API_WIDE = {AW, SRU, IC_RSS}
 
     def client(self, permissions=None):
         from tests.robots_fakes import RobotsServing
@@ -144,7 +148,8 @@ class WrittenPermissionTests(unittest.TestCase):
                 self.assertRegex(prefix, r"^https://[^/]+/api/explore/v2\.1/catalog/datasets/[^/]+/$")
                 self.assertIn(prefix.split("/datasets/")[1].rstrip("/"), doc)
         self.assertEqual(hosts, {"data.bs.ch", "data.tg.ch", "data.bl.ch", "dadosabertos.almg.gov.br",
-                                 "www.abgeordnetenwatch.de"})
+                                 "www.abgeordnetenwatch.de", "repository.overheid.nl",
+                                 "www.internetconsultatie.nl"})
         self.assertIn("Sie können sehr gerne die API benutzen", rg.PERMISSIONS[0].condition)
         self.assertIsNone(rg.probe_refusal(self.BS + "100311/records"))
         self.assertIsNotNone(rg.permission_for(self.TG + "sk-stat-140/exports/json"))
@@ -153,6 +158,30 @@ class WrittenPermissionTests(unittest.TestCase):
         self.assertIn("Johannes Hool", bl.granted_by)
         self.assertEqual(bl.date, "2026-10-13")
         self.assertIsNone(rg.permission_for(self.BL + "13100/records"))   # interests: not listed
+
+
+class LogiusKoopPermissionTests(unittest.TestCase):
+    """22 October 2026 (Chris, 'Action 2'): Logius (KOOP) wrote that the SRU
+    API may be queried in bulk and that open consultations are in the RSS
+    feed. Only those two endpoints skip robots.txt; the rest of both hosts
+    (Disallow: /) is still asked."""
+
+    def test_only_the_sru_endpoint_and_the_feed(self):
+        sru = ("https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0"
+               "&query=w.publicatienaam%3D%3DStaatsblad")
+        p = rg.permission_for(sru)
+        self.assertIn("Logius (KOOP)", p.granted_by)
+        self.assertEqual(p.date, "2026-10-22")
+        self.assertIn("429", p.condition)
+        self.assertIn("User-Agent meegeven wordt gewaardeerd", p.condition)
+        self.assertIs(rg.permission_for("https://www.internetconsultatie.nl/rss/feed"), p)
+        for other in ("https://repository.overheid.nl/frbr/officielepublicaties/stb/2026/x.xml",
+                      "https://repository.overheid.nl/sru",          # no query: not the search
+                      "https://www.internetconsultatie.nl/kindeerst",
+                      "https://www.internetconsultatie.nl/"):
+            self.assertIsNone(rg.permission_for(other), other)
+        doc = open(os.path.join(ROOT, "docs", "robots-runtime.md"), encoding="utf-8").read()
+        self.assertIn("KOOP26101236", doc)
 
 
 class AbgeordnetenwatchPermissionTests(unittest.TestCase):

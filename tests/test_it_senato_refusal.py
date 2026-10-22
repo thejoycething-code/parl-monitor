@@ -1,5 +1,6 @@
 """The Senate's endpoint refusing us (tools/it_rollcalls.py, 21 October 2026):
-the gate that stops asking after three refusals, Openpolis as the source of
+the gate that stops asking after a refusal (three until 22 October 2026, when
+the Senate became the primary source again), Openpolis as the source of
 Senate votes and positions, the one-gap stop in the positions loop, and the
 atti del Governo reader's one short gap line. No network: the Openpolis
 answer for 19-232-24 is a real one saved on 21 October 2026 (images,
@@ -97,7 +98,7 @@ class TestRefusal(unittest.TestCase):
         self.assertIsNone(itr._status(FetchError("u", "f", "s", 1, "timed out")))
 
     def test_gate_closes_after_three_refusals_in_a_row(self):
-        gate = itr.SenatoGate()
+        gate = itr.SenatoGate(limit=3)                # the 21 October setting
         self.assertFalse(gate.failed(refused("u", "f", "s")))
         gate.ok()                                    # a success resets the count
         self.assertFalse(gate.failed(refused("u", "f", "s")))
@@ -107,7 +108,63 @@ class TestRefusal(unittest.TestCase):
             gate.check("u", "s")
         self.assertIn("refused 3 request(s) in a row (HTTP 403)", gate.summary())
 
-    def test_a_refusing_senate_costs_three_requests_and_openpolis_fills_in(self):
+    def test_the_first_refusal_closes_the_senate(self):
+        """22 October 2026 (Chris, 'Action 1'): the Senate is primary again
+        and the first refusal stops it for the run."""
+        self.assertEqual(itr.SENATO_REFUSALS_TO_STOP, 1)
+        gate = itr.SenatoGate()
+        self.assertTrue(gate.failed(refused("u", "f", "s")))
+        with self.assertRaises(itr.SenatoClosed):
+            gate.check("u", "s")
+
+    def test_a_refusal_closes_the_host_in_the_clients_breaker_too(self):
+        """So the job's other Senate readers (and its later steps, through
+        PM_HOST_BREAKER) are not sent a request either."""
+        from src.http import HostClosed, HttpClient
+        import tempfile
+        client = HttpClient(raw_dir=tempfile.mkdtemp())
+        client._breaker_file = None                  # this test's own breaker
+        client._breaker_told = True                  # no exit-time line in a test
+        gate = itr.senato_gate(client)
+        self.assertTrue(gate.failed(refused("u", "f", "s")))
+        gate.close_client_host(client)
+        self.assertTrue(client.host_closed(itr.SENATO_HOST))
+        with self.assertRaises(HostClosed):
+            client._breaker_check("https://dati.senato.it/sparql?query=x", "f", "s")
+
+    def test_sparql_paces_the_senate_whoever_asks(self):
+        paced = []
+
+        class Answering(RefusingClient):
+            def set_host_throttle(self, host, seconds):
+                paced.append((host, seconds))
+
+            def get_bytes(self, url, feed, slug, **kw):
+                self.asked.append(("senato", slug))
+                return json.dumps({"results": {"bindings": []}}).encode("utf-8")
+        self.assertEqual(itr.sparql(Answering(), "SELECT x", "s"), [])
+        self.assertEqual(paced, [(itr.SENATO_HOST, itr.SENATO_INTERVAL)])
+        self.assertGreaterEqual(itr.SENATO_INTERVAL, 2.5)
+
+    def test_an_answering_senate_is_read_first_and_openpolis_is_not_asked(self):
+        """The Senate's own positions when it answers (positions_source
+        'senato'); Openpolis only after a refusal."""
+        class Answering(RefusingClient):
+            def get_bytes(self, url, feed, slug, **kw):
+                self.asked.append(("senato", slug))
+                path = os.path.join(ROOT, "tests", "fixtures", "it",
+                                    "senato_positions_19-232-24.json")
+                with open(path, "rb") as fh:
+                    return fh.read()
+        client = Answering()
+        members = senators()
+        positions, used = itr.senate_positions(None, client, "2026-10-22", "senato-19-232-24",
+                                               "2024-10-16", members, itr.SenatorNames(members))
+        self.assertEqual(used, "senato")
+        self.assertEqual(len(positions), 190)
+        self.assertEqual([h for h, _s in client.asked], ["senato"])
+
+    def test_a_refusing_senate_costs_one_request_and_openpolis_fills_in(self):
         conn = store()
         for b in bills().values():
             itr.store_bill(conn, b, itr.classify_bill(TAX, WL, b), "2026-10-09")
@@ -142,15 +199,16 @@ class TestRefusal(unittest.TestCase):
         self.assertIn("19/S.824", json.loads(row[2]))
         # the vote before the window (sitting 100) was not read
         self.assertNotIn(("openpolis", "senate-voting-19-100-1"), client.asked)
-        # three refusals closed the gate: the rest of the run never asks again
-        self.assertEqual(client.senato_requests(), 2)     # senators, max sitting
+        # the first refusal closed the gate (22 October 2026): the rest of the
+        # run never asks again
+        self.assertEqual(client.senato_requests(), 1)     # the senators
         conn.execute("INSERT INTO it_divisions (division_key, chamber, legislature, sitting, "
                      "number, date, title, positions_fetched) VALUES "
                      "('senato-19-231-2', 'senato', 19, 231, 2, '2024-10-15', 'y', 0)")
         client.json["senate-voting-19-231-2"] = fixture("openpolis_senate_voting_19-232-24")
         fetched, g = itr.pull_positions(conn, client, "2026-10-21", members, **QUIET)
         self.assertEqual((fetched, g), (1, 0))
-        self.assertEqual(client.senato_requests(), 3)
+        self.assertEqual(client.senato_requests(), 1)
         self.assertTrue(itr.senato_gate(client).closed)
         self.assertEqual(conn.execute("SELECT positions_source FROM it_divisions WHERE "
                                       "division_key='senato-19-231-2'").fetchone()[0], "openpolis")

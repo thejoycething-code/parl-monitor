@@ -163,6 +163,15 @@ class Source:
     url: str = ""
     mirror: Optional[Callable] = None     # fn(conn, cc, today) -> fetched(...)
     catch_up: bool = False                # the reader honours catch_up_days() (CATCH-UP above)
+    # 22 October 2026: False for a reader whose listing IS the document's
+    # record (the Netherlands' SRU readers): its pages are not text-read, so a
+    # run asks the source only for the listing.
+    read_text: bool = True
+    # fn(conn, cc, entries) -> entries: a reader that sees the same document
+    # as another source drops it, or keeps its first-seen date, against the
+    # store (the internetconsultatie RSS feed, which carries no dates, against
+    # the Wetgevingskalender's consultations; 22 October 2026).
+    settle: Optional[Callable] = None
 
 
 def fetched(entries, note=None, gaps=(), answered=False):
@@ -514,6 +523,8 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
         if catching:
             result = result._replace(note="{0}{1} run: read back {2} days".format(
                 (result.note + "; ") if result.note else "", CATCH_UP_MARK, window_days))
+        if src.settle is not None and result.entries:
+            result = result._replace(entries=src.settle(conn, cc, result.entries), answered=True)
         gaps = list(result.gaps)
         if not result.entries and not gaps and src.mirror is None and not result.answered:
             gaps.append("answered but nothing parsed (layout changed?)")
@@ -530,7 +541,8 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
         # and credited both with a third one's abortion passage.
         counts = collections.Counter(e.get("url") for e in got if e.get("url"))
         shared = frozenset(u for u, n in counts.items() if n > 1)
-        unread = [e for e in got if read_text and src.mirror is None and wants_text(conn, cc, e, client, shared)]
+        unread = [e for e in got if read_text and src.read_text and src.mirror is None
+                  and wants_text(conn, cc, e, client, shared)]
         unread.sort(key=lambda e: e.get("published") or "", reverse=True)
         unread = unread[:TEXT_READS_PER_SOURCE] if time.monotonic() - started < SOURCE_SECONDS else []
         # A reader that already read an entry's own page to list it (Ireland's

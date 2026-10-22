@@ -62,13 +62,47 @@ letter's Zaak is a 'regulation_draft' with closing_date the Termijn;
 src/secondary_leg_sources/nl.py turns it into a 'laid' step and a dated
 'scrutiny_deadline' (Tweede Kamer). Treaties laid for approval are left out.
 
-NOT READ (robots.txt): internetconsultatie.nl (`User-agent: * Disallow: /`,
-the government's consultation portal: its pages and its closing dates of
-open consultations), open.overheid.nl, repository.overheid.nl,
-zoekservice.overheid.nl, linkeddata.overheid.nl, and data.overheid.nl's
-CKAN API (/data/ disallowed). The Staatscourant (ministerial regulations)
-has no allowed listing beyond the day's issue; rijksoverheid.nl's news
-listing is rendered by JavaScript and its news sitemap holds two days.
+KOOP'S SRU SEARCH AND THE CONSULTATIONS FEED (22 October 2026: Chris,
+'Action 2'). repository.overheid.nl and www.internetconsultatie.nl both
+answer `User-agent: * Disallow: /`. We asked Logius (KOOP) in writing (weekly,
+a few dozen requests at least 5 s apart, only the Staatsblad, the
+Staatscourant, the Kamerstukken and the list of open consultations, with
+attribution, no crawl) and they answered on 22 October 2026 (melding
+KOOP26101236): the SRU API is public and may be queried in bulk, no
+registration, a User-Agent is appreciated, about 100 requests a minute is
+usual but may change, so back off on a 429; consultations are not in SRU but
+in the RSS feed. src/robots_guard.PERMISSIONS records it for the SRU
+endpoint (with its query) and the one feed only; docs/robots-runtime.md,
+"Written permissions". What we keep to, below what they allow:
+  * at most one request every SRU_INTERVAL (5) seconds to each host (the
+    pace we promised), the shared client's identified User-Agent;
+  * a refusal (429 included, after src/http's own retries, which wait for
+    any Retry-After) closes the host for the run: the next SRU readers send
+    nothing (src/http's breaker, close_host);
+  * SRU_PAGE records a request (1,000, the service's page) and at most
+    SRU_MAX_PAGES pages a publication a run: a weekly run is one page each
+    (measured 22 October 2026, the week from 15 October: 14 Staatsblad,
+    103 ministerial Staatscourant, 442 Kamerstukken records with their
+    annexes), a catch-up of the 92-day window about a dozen in all;
+  * the listing is the record: the documents themselves (/frbr/, still
+    disallowed) are never fetched, and Staatscourant and Kamerstuk entries are
+    not text-read (gov_docs Source.read_text=False).
+Readers: the Staatsblad ('stb', SRU first; the page walk above is the
+fallback when SRU fails, same doc ids); the Staatscourant ('stcrt', what
+ministries publish: ministerial regulations, policy rules, other decisions
+of general scope; permits, appointments and honours left out); the
+Kamerstukken ('kst', both chambers; the government's letters to the Tweede
+Kamer are left to 'kb', which names the signing minister; an unformatted
+copy and its formatted one share the dossier-ondernummer id); and the open
+consultations from the RSS feed ('icrss': title and link only, no dates, so
+'published' is the day first seen; one the Wetgevingskalender already gave
+under the same link is left to 'ic').
+
+NOT READ (robots.txt): internetconsultatie.nl's own pages (the feed above
+is the one exception), open.overheid.nl, repository.overheid.nl outside
+/sru?, zoekservice.overheid.nl, linkeddata.overheid.nl, and data.overheid.nl's
+CKAN API (/data/ disallowed). rijksoverheid.nl's news listing is rendered by
+JavaScript and its news sitemap holds two days.
 """
 
 from __future__ import annotations
@@ -76,6 +110,9 @@ from __future__ import annotations
 import datetime
 import html
 import re
+
+import urllib.parse
+import xml.etree.ElementTree as ET
 
 from src import gov_docs as G
 
@@ -368,6 +405,17 @@ def _stb_page(client, year, number):
 
 
 def fetch_staatsblad(client, today, log=print):
+    """The Staatsblad from KOOP's SRU search (22 October 2026); the page walk
+    when SRU fails, with the reason in the note."""
+    got = fetch_staatsblad_sru(client, today, log)
+    if not got.gaps:
+        return got
+    log("  nl-govdocs-stb: SRU failed ({0}); the page walk instead".format(got.gaps[0][:120]))
+    walked = fetch_staatsblad_pages(client, today, log)
+    return walked._replace(note="SRU failed ({0}); {1}".format(got.gaps[0][:120], walked.note or ""))
+
+
+def fetch_staatsblad_pages(client, today, log=print):
     day = datetime.date.fromisoformat(today)
     year = day.year
     lookback = G.catch_up_days(STB_LOOKBACK_DAYS)
@@ -432,14 +480,278 @@ def fetch_staatsblad(client, today, log=print):
     return G.fetched(out, note=note)
 
 
+# --- KOOP's SRU search and the consultations feed (22 October 2026) -------------------
+
+SRU = "https://repository.overheid.nl/sru"
+SRU_HOST = "repository.overheid.nl"
+SRU_INTERVAL = 5.0        # seconds between requests to one host: what we promised Logius
+SRU_PAGE = 1000
+SRU_MAX_PAGES = 8         # a publication a run (a 92-day catch-up of Kamerstukken: about 6)
+STCRT_LOOKBACK_DAYS = 10  # the week since the last weekly run, and a few days' overlap
+KST_LOOKBACK_DAYS = 10
+IC_RSS = "https://www.internetconsultatie.nl/rss/feed"
+IC_HOST = "www.internetconsultatie.nl"
+REFUSALS = (401, 403, 429)
+
+# Staatscourant rubrieken left out: individual decisions, not rules or policy.
+STCRT_SKIP = ("vergunning", "benoeming", "onderscheiding", "erfgoed", "cao-bepalingen",
+              "ruimtelijk plan", "accountantsregister")
+# ...and those filed as rules ('regulation'); the rest of a ministry's
+# Staatscourant is 'publication' (precision gate: tier 1).
+STCRT_RULES = ("voorschrift", "besluit van algemene strekking", "beleidsregel", "regeling",
+               "mandaatbesluit")
+
+
+def _local(tag):
+    return tag.rsplit("}", 1)[-1]
+
+
+def sru_url(cql, start=1, maximum=SRU_PAGE):
+    return SRU + "?" + urllib.parse.urlencode(
+        {"operation": "searchRetrieve", "version": "2.0", "query": cql,
+         "startRecord": start, "maximumRecords": maximum}, quote_via=urllib.parse.quote)
+
+
+def sru_query(publication, since, extra=""):
+    return ("c.product-area==officielepublicaties and w.publicatienaam=={0}{1} and "
+            "dt.available>={2}".format(publication, extra, since))
+
+
+def parse_sru(xml_text):
+    """(records, total, next_position) of one searchRetrieve answer. A record
+    is a dict of its metadata by local name (lists where a name repeats:
+    'indiener', 'dossiernummer'), plus 'url' (the preferred, human page) and
+    the type's scheme as 'type_scheme'. A diagnostic raises ValueError."""
+    root = ET.fromstring(xml_text)
+    total, nxt, recs = 0, None, []
+    for el in root:
+        name = _local(el.tag)
+        if name == "numberOfRecords":
+            total = int((el.text or "0").strip() or 0)
+        elif name == "nextRecordPosition":
+            nxt = int((el.text or "").strip() or 0) or None
+        elif name == "diagnostics":
+            msg = " ".join((x.text or "").strip() for x in el.iter() if _local(x.tag) == "message")
+            raise ValueError("SRU diagnostic: {0}".format(msg or "unknown"))
+    for rec in root.iter():
+        if _local(rec.tag) != "gzd":
+            continue
+        r = {"indiener": [], "dossiernummer": []}
+        for x in rec.iter():
+            name, value = _local(x.tag), (x.text or "").strip()
+            if name in ("indiener", "dossiernummer"):
+                if value:
+                    r[name].append(value)
+            elif name == "preferredUrl":
+                r["url"] = value
+            elif name == "type" and "type" not in r:
+                r["type"], r["type_scheme"] = value, x.get("scheme")
+            elif value and name not in r and name != "url" and len(x) == 0:
+                r[name] = value
+        if r.get("identifier"):
+            recs.append(r)
+    return recs, total, nxt
+
+
+def _refused(client, exc):
+    """Close KOOP's host for the run on a refusal (a 429 after src/http's own
+    retries, a 401 or a 403): Logius asked us to back off."""
+    from src.http import refusal_status
+    status = refusal_status(exc)
+    close = getattr(client, "close_host", None)
+    if status in REFUSALS and callable(close):
+        close(SRU_HOST, "answered HTTP {0}; Logius asks us to back off".format(status))
+    return status
+
+
+def sru_records(client, publication, since, slug, extra=""):
+    """(records, total, gaps) of one publication since `since`, paged."""
+    pace = getattr(client, "set_host_throttle", None)
+    if callable(pace):
+        pace(SRU_HOST, SRU_INTERVAL)
+    out, total, start, gaps = [], 0, 1, []
+    for page in range(SRU_MAX_PAGES):
+        url = sru_url(sru_query(publication, since, extra), start)
+        try:
+            # XML asked for by name: the shared client's default Accept puts
+            # JSON first, and the service then answers JSON.
+            recs, total, nxt = parse_sru(client.get_text(url, "nl-govdocs", "{0}-{1}-{2}".format(
+                slug, since, page + 1), headers={"Accept": "application/xml"}))
+        except Exception as exc:                        # noqa: BLE001
+            status = _refused(client, exc)
+            gaps.append("SRU {0} page {1}{2}: {3}".format(
+                publication, page + 1, " (HTTP {0})".format(status) if status else "",
+                str(exc)[:160]))
+            break
+        out += recs
+        if not nxt or not recs:
+            break
+        start = nxt
+    else:
+        if start and len(out) < total:
+            gaps.append("SRU {0}: stopped after {1} pages, {2} of {3} records read".format(
+                publication, SRU_MAX_PAGES, len(out), total))
+    return out, total, gaps
+
+
+def _since(today, days):
+    return (datetime.date.fromisoformat(today) - datetime.timedelta(days=days)).isoformat()
+
+
+def _num(identifier, prefix):
+    """'stb-2026-319' -> '2026-319'."""
+    return identifier[len(prefix) + 1:] if identifier.startswith(prefix + "-") else identifier
+
+
+def stb_entry(r):
+    if not r.get("identifier", "").startswith("stb-") or not r.get("title"):
+        return None
+    num = _num(r["identifier"], "stb")
+    kind = r.get("type")
+    doc_type = "law" if (kind or "").lower() in ("wet", "rijkswet") else "regulation"
+    year, _, n = num.partition("-")
+    refs = [x for x in (r.get("behandeldDossier"), r.get("ketenid")) if x]
+    return G.entry("stb", num, r["title"], doc_type, body=r.get("creator") or r.get("publisher"),
+                   published=r.get("issued") or r.get("available"),
+                   url=r.get("url") or STB_ITEM.format(year, n), summary=r.get("subject"),
+                   status="Staatsblad {0}, {1} ({2})".format(year, n, kind or "?"), refs=refs)
+
+
+def fetch_staatsblad_sru(client, today, log=print):
+    since = _since(today, G.catch_up_days(STB_LOOKBACK_DAYS))
+    recs, total, gaps = sru_records(client, "Staatsblad", since, "sru-stb")
+    out = [e for e in (stb_entry(r) for r in recs) if e]
+    return G.fetched(out, note="Staatsblad from KOOP's SRU since {0}: {1} record(s), {2} entr(ies)".format(
+        since, total, len(out)), gaps=gaps, answered=not gaps)
+
+
+def stcrt_entry(r):
+    ident = r.get("identifier", "")
+    if not ident.startswith("stcrt-") or not r.get("title"):
+        return None
+    rubriek = (r.get("type") or "").strip()
+    low = rubriek.lower()
+    if any(k in low for k in STCRT_SKIP):
+        return None
+    doc_type = "regulation" if any(k in low for k in STCRT_RULES) and "interne" not in low \
+        else "publication"
+    num = _num(ident, "stcrt")
+    return G.entry("stcrt", num, r["title"], doc_type, body=r.get("creator"),
+                   published=r.get("issued") or r.get("available"),
+                   url=r.get("url") or "https://zoek.officielebekendmakingen.nl/{0}.html".format(ident),
+                   summary=r.get("subject"), status="Staatscourant {0} ({1})".format(
+                       num.replace("-", ", ", 1), rubriek or "?"))
+
+
+def fetch_staatscourant(client, today, log=print):
+    since = _since(today, G.catch_up_days(STCRT_LOOKBACK_DAYS))
+    recs, total, gaps = sru_records(client, "Staatscourant", since, "sru-stcrt",
+                                    extra=" and w.organisatietype==ministerie")
+    out = [e for e in (stcrt_entry(r) for r in recs) if e]
+    return G.fetched(out, note="Staatscourant (ministries) from KOOP's SRU since {0}: {1} record(s), "
+                               "{2} kept as rules or publications".format(since, total, len(out)),
+                     gaps=gaps, answered=not gaps)
+
+
+def kst_entry(r):
+    ident = r.get("identifier", "")
+    if not ident.startswith("kst-") or not r.get("title"):
+        return None                                   # annexes ('blg-') are not Kamerstukken
+    sub = r.get("subrubriek") or ""
+    house = r.get("creator") or ""
+    if sub == "Brief regering" and house.startswith("Tweede Kamer"):
+        return None                                   # 'kb' has them, with the signing minister
+    dossiers = r.get("dossiernummer") or []
+    onder = r.get("ondernummer")
+    num = "{0}-{1}".format(dossiers[0], onder) if dossiers and onder else _num(ident, "kst")
+    return G.entry("kst", num, r["title"], "publication", body=house or None,
+                   published=r.get("issued") or r.get("date") or r.get("available"),
+                   url=r.get("url") or "https://zoek.officielebekendmakingen.nl/{0}.html".format(ident),
+                   summary="; ".join(x for x in (r.get("dossiertitel"),
+                                                 ", ".join(r.get("indiener") or [])) if x) or None,
+                   status="Kamerstuk {0}{1}".format(num, " ({0})".format(sub) if sub else ""),
+                   refs=dossiers)
+
+
+def fetch_kamerstukken(client, today, log=print):
+    since = _since(today, G.catch_up_days(KST_LOOKBACK_DAYS))
+    recs, total, gaps = sru_records(client, "Kamerstuk", since, "sru-kst")
+    seen, out = set(), []
+    for e in (kst_entry(r) for r in recs):
+        if e and e["doc_id"] not in seen:
+            seen.add(e["doc_id"])
+            out.append(e)
+    return G.fetched(out, note="Kamerstukken from KOOP's SRU since {0}: {1} record(s) with annexes, "
+                               "{2} Kamerstuk(ken)".format(since, total, len(out)),
+                     gaps=gaps, answered=not gaps)
+
+
+def parse_ic_rss(xml_text):
+    """[(slug, title, link)] of the feed's items."""
+    root = ET.fromstring(xml_text)
+    out = []
+    for item in root.iter("item"):
+        link = (item.findtext("link") or "").strip()
+        title = (item.findtext("title") or item.findtext("guid") or "").strip()
+        m = re.match(r"https://www\.internetconsultatie\.nl/([^/?#]+)/?$", link)
+        if m and title:
+            out.append((m.group(1), title, link))
+    return out
+
+
+def fetch_ic_rss(client, today, log=print):
+    pace = getattr(client, "set_host_throttle", None)
+    if callable(pace):
+        pace(IC_HOST, SRU_INTERVAL)
+    try:
+        items = parse_ic_rss(client.get_text(IC_RSS, "nl-govdocs", "icrss-" + today))
+    except Exception as exc:                            # noqa: BLE001
+        return G.fetched([], gaps=["internetconsultatie RSS feed: {0}".format(str(exc)[:160])])
+    out = [G.entry("icrss", slug, title, "consultation", published=today, url=link,
+                   status="Open on internetconsultatie.nl (its RSS feed; no dates given)",
+                   refs=["internetconsultatie:" + slug]) for slug, title, link in items]
+    return G.fetched(out, note="{0} open consultation(s) in internetconsultatie.nl's RSS feed".format(
+        len(out)), answered=True)
+
+
+def _ic_url(url):
+    return (url or "").strip().rstrip("/").lower()
+
+
+def settle_ic_rss(conn, cc, entries):
+    """Drop a feed entry whose consultation the Wetgevingskalender already gave
+    ('ic', same internetconsultatie.nl link); keep each one's first-seen day as
+    its date (the feed has none)."""
+    known = {_ic_url(r[0]) for r in conn.execute(
+        "SELECT url FROM gov_docs WHERE cc=? AND source='ic' AND url IS NOT NULL", (cc,))}
+    out = []
+    for e in entries:
+        if _ic_url(e["url"]) in known:
+            continue
+        row = conn.execute("SELECT first_seen FROM gov_docs WHERE cc=? AND doc_id=?",
+                           (cc, e["doc_id"])).fetchone()
+        out.append(dict(e, published=row[0]) if row and row[0] else e)
+    return out
+
+
 SOURCES = (
     G.Source(code="kb", name="Kamerbrieven (letters from the government to the Tweede Kamer)",
              url=ODATA, fetch=fetch_kamerbrieven),
-    G.Source(code="stb", name="Staatsblad (acts and orders in council)", url=STB_TODAY,
+    G.Source(code="stb", name="Staatsblad (acts and orders in council; KOOP's SRU, the day's page as fallback)",
+             url=STB_TODAY,
              fetch=fetch_staatsblad, catch_up=True),
     G.Source(code="ic", name="Internet consultations and draft orders in council (the Wetgevingskalender, "
                              "KOOP's repository)", url=WGK_EVENTS.format("YYYY-MM-DD"),
              fetch=fetch_wetgevingskalender),
     G.Source(code="vh", name="Draft orders in council laid for voorhang, with the Kamer's term (Tweede Kamer OData)",
              url="https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Zaak", fetch=fetch_voorhang),
+    # 22 October 2026 (Chris, 'Action 2'): KOOP's SRU and the consultations
+    # feed under Logius's written permission (module docstring). 'icrss'
+    # after 'ic', so a consultation the Wetgevingskalender gave is not twice.
+    G.Source(code="stcrt", name="Staatscourant: ministries' regulations and decisions (KOOP's SRU)",
+             url=SRU, fetch=fetch_staatscourant, catch_up=True, read_text=False),
+    G.Source(code="kst", name="Kamerstukken of both chambers (KOOP's SRU)", url=SRU,
+             fetch=fetch_kamerstukken, catch_up=True, read_text=False),
+    G.Source(code="icrss", name="Open consultations (internetconsultatie.nl's RSS feed)", url=IC_RSS,
+             fetch=fetch_ic_rss, settle=settle_ic_rss),
 )

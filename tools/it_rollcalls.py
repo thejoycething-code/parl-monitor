@@ -71,12 +71,24 @@ THE SENATE REFUSING US (21 October 2026). From 09:50 UTC that day CloudFront
 answered 403 to every request from our address, on dati.senato.it and
 www.senato.it alike (the block comment above SENATO_HOST says how it was
 measured). The Senate's endpoint is now paced (SENATO_INTERVAL), the run
-stops asking it after three refusals in a row (SenatoGate, one gap), and
-Senate votes and positions come from Openpolis's open API meanwhile, under
+stops asking it after a refusal (SenatoGate, one gap; three in a row until
+22 October), and Senate votes and positions come from Openpolis's open API meanwhile, under
 the Senate's own vote identifiers (openpolis_senate_votes,
 senate_positions; positions_source 'senato' or 'openpolis'). Bills (both
 chambers' readings, with TESEO) have no second source: while the Senate
 refuses they are not refreshed, and that is a gap.
+
+THE SENATE AS PRIMARY AGAIN (22 October 2026: Chris, 'Action 1'). The
+Senate's webmaster replied on 22 October: our address was never blocked;
+their bot control had for a while refused many connections from Google's
+subnets, and their advice is to keep a low request rate and call from our
+own public address, which we do. dati.senato.it/robots.txt answered 303,
+not 403, that day. So the Senate's own open data is the first source of
+everything above again, at the same pace (SENATO_INTERVAL, now applied by
+sparql() itself, whichever collector calls it), and the FIRST refusal now
+closes it for the run and, in a Mini job, for the job's later steps
+(SENATO_REFUSALS_TO_STOP; SenatoGate closes the host in src/http's
+breaker too). Openpolis is read for the Senate only once it has refused.
 
 OMNIBUS. TESEO classifies a bill as a whole ('Generale') and article by
 article ('Articoli'). Only the general terms are used: the article terms of
@@ -163,6 +175,10 @@ OPENPOLIS_SENATE_POSITIONS = {"AYE": "aye", "NO": "no", "ABST": "abstain", "PNV"
 # October) were never refused. The laptop met the same refusal on the
 # afternoon of 20 October (src/secondary_leg_sources/it.py). Nothing here
 # tries to get past it.
+# 22 October 2026, the Senate's webmaster: our address was never blocked;
+# their bot control had refused many connections from Google's subnets in
+# that window. Keep the rate low (we do) and call from our own public
+# address (we do). The Senate is the primary source again (module docstring).
 #
 # WHAT THIS COLLECTOR DOES ABOUT IT.
 #   * PACE: dati.senato.it is asked at most once every SENATO_INTERVAL
@@ -170,13 +186,14 @@ OPENPOLIS_SENATE_POSITIONS = {"AYE": "aye", "NO": "no", "ABST": "abstain", "PNV"
 #   * STOP: SenatoGate counts refusals (401, 403, 429) in a row; at
 #     SENATO_REFUSALS_TO_STOP the host is not asked again this run, and
 #     ONE [gap] line says so. A run against a refusing host now costs it
-#     three requests, not five hundred.
+#     one request, not five hundred (three until 22 October).
 #   * THE LEGITIMATE ALTERNATIVE: Openpolis, whose open API
 #     (src/robots_guard.DOCUMENTED_APIS) already carries the Camera's
 #     votes, carries the Senate's too, under the SAME identifiers
 #     ('19-284-89' is <dati.senato.it/votazione/19-284-89>): every vote
-#     with every senator's vote, and the bills it was on ('S.824'). With
-#     the Senate's endpoint closed, positions and the list of new votes
+#     with every senator's vote, and the bills it was on ('S.824'). ONLY
+#     with the Senate's endpoint closed (it is the primary source again
+#     since 22 October 2026), positions and the list of new votes
 #     come from there (positions_source 'openpolis'; 'senato' when the
 #     Senate answered). Openpolis names senators by their registry names
 #     ('Sebastiano Musumeci', where the Senate says 'Nello Musumeci'):
@@ -189,7 +206,10 @@ OPENPOLIS_SENATE_POSITIONS = {"AYE": "aye", "NO": "no", "ABST": "abstain", "PNV"
 #     what is left is read next run.
 SENATO_HOST = "dati.senato.it"
 SENATO_INTERVAL = 2.5
-SENATO_REFUSALS_TO_STOP = 3
+# 22 October 2026 (Chris, 'Action 1'): the Senate is the primary source again
+# (the webmaster's reply, docs/italy-scope.md) and is not asked twice after a
+# refusal: stop at the FIRST one (was three, 21 October).
+SENATO_REFUSALS_TO_STOP = 1
 POSITIONS_FAILURES_TO_STOP = 5
 REFUSAL_STATUS = (401, 403, 429)
 
@@ -246,6 +266,15 @@ class SenatoGate:
             return True
         return False
 
+    def close_client_host(self, client):
+        """Close dati.senato.it in the client's own breaker as well (22 October
+        2026), so the other Senate readers of the run (the atti del Governo,
+        the amendment idFase) and, through PM_HOST_BREAKER, the job's later
+        steps do not ask it again either."""
+        close = getattr(client, "close_host", None)
+        if self.closed and callable(close):
+            close(SENATO_HOST, self.closed)
+
     def summary(self):
         return "{0}; {1} Senate quer(ies) not sent".format(self.closed, self.skipped)
 
@@ -275,10 +304,16 @@ def sparql(client, query, slug, endpoint=SENATO_SPARQL):
     else:
         gate = senato_gate(client)
         gate.check(url, slug)
+        # 22 October 2026: the pace is the Senate's whoever asks (the weekly,
+        # the daily briefs, the day sweep), never faster than SENATO_INTERVAL.
+        pace = getattr(client, "set_host_throttle", None)
+        if callable(pace):
+            pace(SENATO_HOST, SENATO_INTERVAL)
         try:
             raw = client.get_bytes(url, FEED, slug)
         except FetchError as exc:
-            gate.failed(exc)
+            if gate.failed(exc):
+                gate.close_client_host(client)
             raise
         gate.ok()
     data = json.loads(raw.decode("utf-8"), strict=False)
