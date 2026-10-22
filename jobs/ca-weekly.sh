@@ -76,8 +76,14 @@ collect python3 tools/ca_hansard.py --session 45-1
 # this job's breaker file, or a 401/403/429 gap from ca_rollcalls or
 # ca_hansard): the roster, new divisions with ballots on our ground, and the
 # sittings after the last read, into the same tables, source='openparliament'.
-# Never asks the House. api.openparliament.ca's robots.txt disallows us today,
-# so until Chris records a permission this is one [gap] line (exit 3).
+# Since 22 October 2026 (Chris, more of the House from openparliament.ca while
+# the House refuses us) also, each only when its own House source refused us
+# today: the bills (when www.parl.ca, LEGISinfo, refused ca_rollcalls), the
+# written questions printed in those sittings (no extra request), sitting
+# MPs' contact details (each at most weekly) and the House committees'
+# meetings, recent and ahead (the week ahead below reads those ahead when the
+# House's notices refuse it). Never asks the House. api.openparliament.ca is
+# a documented API by Chris's decision (src/robots_guard.DOCUMENTED_APIS).
 collect python3 tools/ca_openparliament.py --session 45-1 --if-refused
 collect python3 tools/ca_senate_debates.py --session 45-1 --budget-seconds 900
 # Written questions and the government's answers (19 October 2026,

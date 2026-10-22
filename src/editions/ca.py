@@ -209,7 +209,9 @@ def _bills(conn, since, until, wl):
                            r["tier"], watched,
                            status="Royal Assent" if kind == "law" else r["status"],
                            url=bill_url(r["parliament"], r["session"], r["number"]),
-                           terms=r["matched_terms"], takeaway=_bill_takeaway(r, kind)))
+                           terms=r["matched_terms"], takeaway=_bill_takeaway(r, kind),
+                           lines=["Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT)]
+                           if ca_store.from_openparliament(r) else None))
     return out
 
 
@@ -458,7 +460,9 @@ def _questions(conn, since, until, wl):
                            ce.areas_of(r["areas"]), r["tier"], False, url=r["url"],
                            terms=r["matched_terms"], body=ce.clip(ce.clean(r["text"]), 600),
                            takeaway="Written question asked by {0}".format(
-                               ce.clean(r["asker"]) or "a member")))
+                               ce.clean(r["asker"]) or "a member"),
+                           lines=["Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT)]
+                           if ca_store.from_openparliament(r) else None))
     return out
 
 

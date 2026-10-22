@@ -1915,6 +1915,8 @@ TABLES = (
     "ca_speeches",
     "ca_speaker_roles",
     "ca_openparl_politicians",
+    "ca_openparl_committees",
+    "ca_openparl_meetings",
     "ca_petitions",
     "ca_senators",
     "ca_gazette_issues",
@@ -2749,6 +2751,9 @@ def init_db(conn):
     latam_store.ensure_schema(conn)
     from src import chamber_store
     chamber_store.ensure_schema(conn)
+    # ca_questions (chamber_store's) carries ca_store's provenance column
+    # (22 October 2026): added now that the table exists.
+    ca_store.add_columns(conn)
     from src import agenda
     agenda.ensure_schema(conn)
     from src import petitions

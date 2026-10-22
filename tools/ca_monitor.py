@@ -590,9 +590,13 @@ BILL_HEAD = ("| Bill | Areas | Kind | Stage | Sponsor |\n"
 
 def bill_row(r, names):
     title = r["short_title"] or r["long_title"]
+    # A bill read from openparliament.ca while LEGISinfo refuses us (22 October
+    # 2026) says so in its stage cell.
+    stage = stage_of(r) + (" (source: {0})".format(ca_store.OPENPARLIAMENT_CREDIT)
+                           if ca_store.from_openparliament(r) else "")
     return "| [{0}]({1}) {2} | {3} | {4} | {5} | {6} |".format(
         r["number"], bill_url(r["parliament"], r["session"], r["number"]), clip(title, 90),
-        names_of(visible(r["areas"]), names), kind_of(r), stage_of(r), clip(r["sponsor"] or "?", 40))
+        names_of(visible(r["areas"]), names), kind_of(r), stage, clip(r["sponsor"] or "?", 40))
 
 
 def bill_judge_lines(conn, found):
@@ -900,10 +904,12 @@ def question_section(conn, since, today, names):
                            (r["question_id"],)).fetchone() if answers else None
         line = pq_answers.edition_line(dict(ans)) if ans else (
             "Answered on {0}.".format(long_date(r["answered"])) if r["answered"] else "No answer yet.")
-        out.append("- [{0}]({1}) **{2}**{3}, {4}: {5} *{6}* *Areas: {7}.*".format(
+        out.append("- [{0}]({1}) **{2}**{3}, {4}: {5} *{6}* *Areas: {7}.*{8}".format(
             r["question_id"].split("/")[-1].upper(), r["url"], oneline(r["asker"]) or "?",
             " ({0})".format(ans["party"]) if ans and ans["party"] else "", r["date"],
-            clip(r["title"], 170), line, names_of(visible(r["areas"]), names)))
+            clip(r["title"], 170), line, names_of(visible(r["areas"]), names),
+            " *Source: {0}.*".format(ca_store.OPENPARLIAMENT_CREDIT)
+            if ca_store.from_openparliament(r) else ""))
         verdict = judge_line(judged(conn, "question", r["question_id"]))
         if verdict:
             out.append(verdict)

@@ -1,0 +1,6 @@
+{"name": {"en": "Justice and Human Rights", "fr": "Justice et droits de la personne"},
+ "short_name": {"en": "Justice", "fr": "Justice"}, "slug": "justice", "parent_url": null,
+ "sessions": [
+  {"session": "45-1", "acronym": "JUST", "source_url": "https://www.ourcommons.ca/Committees/en/JUST?parl=45&session=1"}],
+ "subcommittees": [], "url": "/committees/justice/",
+ "related": {"meetings_url": "/committees/meetings/?committee=justice", "committees_url": "/committees/"}}

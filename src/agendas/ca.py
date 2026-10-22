@@ -38,6 +38,18 @@ tools/ca_committees.py and tools/ca_senate_committees.py already read them.
      One point per BILL item of the Orders of the Day, as printed. These are
      items that MAY be called that day, not a schedule: each says so.
 
+WHILE THE HOUSE REFUSES US (22 October 2026: Chris, more of the House from
+openparliament.ca while the House refuses us). When the House's committee
+notices (1) refuse us (401/403/429, or the host closed for the run),
+fill_from_store adds the House committee meetings ahead that
+tools/ca_openparliament.py stored from openparliament.ca's API this week
+(ca_openparl_meetings): one point per meeting, the committee and its number,
+in camera as listed, linked to the House's own notice. openparliament.ca
+gives no study titles, so such a point is never on our ground by its own
+words (its title is "Meeting <n>", never the committee's name); it fills the
+week's committee calendar and the Coverage line, which credits
+openparliament.ca. The refusal stays a gap.
+
 Classification is the edition adapter's (src/editions/ca.py): the English
 taxonomy unchanged, on each point's own words (studies, the bill line, the
 Order Paper item; never the committee's name), plus the stored areas of the
@@ -56,7 +68,7 @@ import html as htmlmod
 import re
 
 from src import agenda
-from src.http import FetchError
+from src.http import FetchError, refusal_status
 
 CC = "ca"
 SOURCE = ("the House's committee notices, Projected Order of Business and sitting calendar; "
@@ -359,6 +371,47 @@ def parse_order_paper(page, date, session=SESSION, url=None, issue=None):
     return out
 
 
+# --- openparliament.ca's meetings while the House refuses us ------------------------------
+
+HOUSE_MEETINGS_GAP = "House committee meetings unreadable"
+REFUSAL = re.compile(r"HTTP(?: Error)? (?:401|403|429)\b|not asked|closed for this run|refused", re.I)
+NOTICE_URL = HOC + "/DocumentViewer/en/{0}/{1}/meeting-{2}/notice"
+OPENPARL_FRESH_DAYS = 7     # meetings read from openparliament.ca within the week
+
+
+def fill_from_store(conn, today, days, fetched, log=print):
+    """`fetched` plus the House committee meetings ahead from openparliament.ca
+    (ca_openparl_meetings), when the House's own notices refused us."""
+    from src import ca_store
+    refused = any(g.startswith(HOUSE_MEETINGS_GAP) and REFUSAL.search(g) for g in fetched.gaps)
+    if not refused:
+        return fetched
+    end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=days)).isoformat()
+    fresh = (datetime.date.fromisoformat(today) - datetime.timedelta(days=OPENPARL_FRESH_DAYS)).isoformat()
+    try:
+        rows = conn.execute(
+            "SELECT m.url, m.acronym, m.session, m.number, m.date, m.in_camera, m.meeting_key, c.name "
+            "FROM ca_openparl_meetings m LEFT JOIN ca_openparl_committees c ON c.slug=m.committee "
+            "WHERE m.date >= ? AND m.date <= ? AND m.read_at >= ? ORDER BY m.date, m.url",
+            (today, end, fresh)).fetchall()
+    except Exception:                                   # noqa: BLE001 - a store without the tables
+        return fetched
+    points = []
+    for url, acr, session, number, date, camera, key, name in rows:
+        committee = name or (acr or "committee")
+        points.append(agenda.point(
+            "oparl-mtg-" + (key or url.strip("/").replace("/", "-")), date,
+            "Meeting {0}".format(number), body="House committee: {0}".format(committee),
+            kind="committee", url=NOTICE_URL.format(session, acr, number) if acr else None,
+            status="In camera" if camera else None))
+    note = "House committees: {0} meeting(s) ahead from {1}, no study titles".format(
+        len(points), ca_store.OPENPARLIAMENT_CREDIT)
+    log("ca-agenda: " + note)
+    joined = "; ".join(x for x in (fetched.note, note) if x)
+    return agenda.fetched(fetched.points + points, next_sitting=fetched.next_sitting,
+                          note=joined[:1].upper() + joined[1:], gaps=fetched.gaps)
+
+
 # --- the fetch ---------------------------------------------------------------------------
 
 def fetch(client, today, days, log=print):
@@ -370,7 +423,11 @@ def fetch(client, today, days, log=print):
         try:
             return client.get_text(url, FEED, slug)
         except FetchError as exc:
-            gaps.append("{0} unreadable: {1}".format(what, str(exc)[:100]))
+            # A refusal says so up front: the message's own status can fall
+            # past the clip, and fill_from_store reads it (22 October 2026).
+            refused = refusal_status(exc) or getattr(exc, "host_skipped", False)
+            gaps.append("{0} unreadable: {1}{2}".format(what, "refused; " if refused else "",
+                                                        str(exc)[:100]))
             return None
 
     page = read(HOUSE_MEETINGS.format(today), "house-meetings-" + today, "House committee meetings")
