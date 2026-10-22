@@ -47,7 +47,7 @@ from src import country5ca as c5  # noqa: E402
 from src import country_campaign as cc_  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
 
-__doc__ = __doc__.format(countries=", ".join(c5.COUNTRIES))
+__doc__ = __doc__.format(countries=", ".join(cc_.COUNTRIES))
 
 
 def _store(args):
@@ -89,7 +89,7 @@ def show_targets(args, conn, camp, out=print):
             "record says how they voted, not which side is ours:".format(
                 len(cands), pending, cc_.AWAITING, cc_.NOT_A_TARGET.upper()))
         for c in cands[:args.limit]:
-            spec = c5.SPECS[args.cc]
+            spec = cc_.spec_of(args.cc)
             out("  {0:40} {1:12} {2} {3}, {4} {5}, abstain {6}{7}  [{8}] -- {9}".format(
                 r5.clip(c["name"], 40), r5.clip(c["party"] or "?", 12), spec.labels[0], c["yea"],
                 spec.labels[1], c["nay"], c["abstain"],
@@ -247,14 +247,14 @@ def parser():
 
     def add(name, fn, slug=True, cc_required=True):
         p = sub.add_parser(name, parents=[common])
-        p.add_argument("--cc", required=cc_required, choices=c5.COUNTRIES)
+        p.add_argument("--cc", required=cc_required, choices=cc_.COUNTRIES)
         if slug:
             p.add_argument("slug")
         p.set_defaults(fn=fn)
         return p
 
     p = sub.add_parser("open", parents=[common])
-    p.add_argument("--cc", required=True, choices=c5.COUNTRIES)
+    p.add_argument("--cc", required=True, choices=cc_.COUNTRIES)
     p.add_argument("area", type=int)
     p.add_argument("slug")
     p.add_argument("--label")
@@ -281,7 +281,7 @@ def parser():
     p = add("score", cmd_score)
     p.add_argument("--csv", action="store_true")
     p = sub.add_parser("performance", parents=[common])
-    p.add_argument("--cc", required=True, choices=c5.COUNTRIES)
+    p.add_argument("--cc", required=True, choices=cc_.COUNTRIES)
     p.add_argument("slug", nargs="?")
     p.set_defaults(fn=cmd_performance)
     add("list", cmd_list, slug=False, cc_required=False)
