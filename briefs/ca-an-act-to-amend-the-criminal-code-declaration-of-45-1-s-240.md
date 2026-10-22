@@ -161,7 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the CA store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: WATCHED `45-1/S-240`, https://www.parl.ca/legisinfo/en/bill/45-1/s-240, areas 6 (parental rights and education).
 - Watchlist note: Uses the notwithstanding clause to restore mandatory minimums for child sexual abuse material offences. Matched area 6 already; listed because a notwithstanding-clause bill will draw divisions whose subject lines are procedural.
-- Store takeaway: Senate Public Bill S-240; sponsor Leo Housakos
+- Store takeaway: Senate Public Bill S-240
 - Key dates: introduced 2025-11-04; last recorded event 2025-11-04; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `45-1/S-240`. Add a `bill_directions` line (direction with/against, why) to config/ca_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ca --confirm-direction 45-1/S-240 --by NAME`.
@@ -173,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-10-22 tools/country_briefs.py refreshed by the builder

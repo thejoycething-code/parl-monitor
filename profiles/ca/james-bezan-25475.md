@@ -3,9 +3,26 @@
 Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
 - **Party:** Conservative; latest seen in the member list
-- **Constituency or region:** Selkirk - Interlake - Eastman (Manitoba)
+- **Constituency (province):** Selkirk - Interlake - Eastman (Manitoba)
 - **Status:** sitting, on the source's current list
 - **Source id:** `25475`
+
+## Length of service
+
+- **In our records since:** 21 April 2010 (House of Commons; DERIVED: the first division or speech the store records for this member, last 8 October 2026. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## 5CA placement
+
+- Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 weeks ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 12 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
@@ -15,35 +32,64 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 Recorded positions (100): “Yea” 55, “Nay” 44, “Paired” 1.
 By area (every vote): abortion: “Yea” 5; assisted dying: “Nay” 21, “Yea” 18; conversion practices: “Nay” 1; sex-based rights: “Nay” 12, “Yea” 1; parental rights and education: “Yea” 5, “Nay” 4; free speech and civil liberties: “Yea” 14, “Nay” 9; religious freedom: “Yea” 10, “Nay” 4; prostitution and trafficking: “Yea” 7, “Nay” 1, “Paired” 1; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 99 vote(s): with their party's majority 99, against it 0.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 99 vote(s): with their party's majority 99, against it 0.
 With us or against us, on the 45 recorded vote(s) with a verdict: with us 45, against us 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) | assisted dying, tier 1 |
+| 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Jun 2026 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gen…](https://www.ourcommons.ca/members/en/votes/45/1/153) | sex-based rights, parental rights and education, tier 2 |
 | 8 Jun 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection,…](https://www.ourcommons.ca/members/en/votes/45/1/137) | sex-based rights, parental rights and education, tier 2 |
 | 8 Jun 2026 | Yea | Conservative (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/members/en/votes/45/1/136) | sex-based rights, parental rights and education, tier 2 |
 | 8 Jun 2026 | Nay | Conservative (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/members/en/votes/45/1/135) | sex-based rights, parental rights and education, tier 2 |
 | 4 Jun 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-base…](https://www.ourcommons.ca/members/en/votes/45/1/134) | sex-based rights, parental rights and education, tier 2 |
-| 25 Mar 2026 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural pl…](https://www.ourcommons.ca/members/en/votes/45/1/93) · **watched** · **with us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
-| 25 Mar 2026 | Yea | Conservative (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **with us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
-| 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
+| 25 Mar 2026 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural pl…](https://www.ourcommons.ca/members/en/votes/45/1/93) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
+| 25 Mar 2026 | Yea | Conservative (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **with us** (confirmed reading) · their vote meant: to send Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) back to a committee instead of moving on (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
+| 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
-| 31 Oct 2024 | Nay | Conservative (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **with us** (confirmed reading) | assisted dying, tier 1 |
-| 19 Jun 2024 | Yea | Conservative (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **with us** (confirmed reading) | prostitution and trafficking, tier 2 |
-| 8 May 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** | parental rights and education, free speech and civil liberties, tier 2 |
-| 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act t…](https://www.ourcommons.ca/members/en/votes/44/1/646) · **watched** | assisted dying, tier 1 |
-| 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill, (previous question); on: An Act to amend An Act to amend the Criminal Code (medical assistance in dying),…](https://www.ourcommons.ca/members/en/votes/44/1/645) · **watched** · bill's areas | assisted dying, tier 1 |
-| 14 Feb 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/641) · **watched** | assisted dying, tier 1 |
-| 14 Feb 2024 | Nay | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** | assisted dying, tier 1 |
-| 13 Feb 2024 | Yea | Conservative (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/639) | assisted dying, tier 1 |
-| 13 Feb 2024 | Nay | Conservative (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/638) | assisted dying, tier 1 |
-| 13 Dec 2023 | Yea | Conservative (at the vote) | [2nd reading of Bill S-210, An Act to restrict young persons’ online access to sexually explicit material; on: An Act to restrict young pers…](https://www.ourcommons.ca/members/en/votes/44/1/609) · **watched** · **with us** (confirmed reading) | parental rights and education, free speech and civil liberties, tier 2 |
+| 31 Oct 2024 | Nay | Conservative (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **with us** (confirmed reading) · their vote meant: against concurring in it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 19 Jun 2024 | Yea | Conservative (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill S-224 (trafficking in persons) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
+| 8 May 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
+| 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act t…](https://www.ourcommons.ca/members/en/votes/44/1/646) · **watched** · their vote meant: to pass Bill C-62 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill, (previous question); on: An Act to amend An Act to amend the Criminal Code (medical assistance in dying),…](https://www.ourcommons.ca/members/en/votes/44/1/645) · **watched** · bill's areas · their vote meant: to put the question now on the third reading of Bill C-62 (medical assistance in dying) (the previous question), with no further amendment (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 14 Feb 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/641) · **watched** · their vote meant: to give Bill C-62 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 14 Feb 2024 | Nay | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** · their vote meant: against the reasoned amendment; the second reading motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 13 Feb 2024 | Yea | Conservative (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/639) · their vote meant: to adopt Government Business No. 34, setting how the House deals with Bill C-62 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 13 Feb 2024 | Nay | Conservative (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/638) · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 13 Dec 2023 | Yea | Conservative (at the vote) | [2nd reading of Bill S-210, An Act to restrict young persons’ online access to sexually explicit material; on: An Act to restrict young pers…](https://www.ourcommons.ca/members/en/votes/44/1/609) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill S-210 (Protecting Young Persons from Exposure to Pornography Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
 
 80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Debates on our ground they spoke in (40)
+
+The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Where | Their speeches | Areas |
+|---|---|---|---|---|
+| 8 Oct 2026 | [Sergei Magnitsky International Anti-Corruption and Human Rights Act (Bill C-219)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-148/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 23 Mar 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-97/hansard) | House of Commons | 5 | free speech and civil liberties, religious freedom |
+| 10 Mar 2026 | [Government Business No. 6 - Proceedings on Bill C-9 - Motion That Debate Be Not Further Adjourned (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-93/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
+| 31 Oct 2024 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-363/hansard) | House of Commons | 1 | organ donation |
+| 30 Oct 2024 | [Committees of the House - Access to Information, Privacy and Ethics](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-362/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 28 May 2024 | [Privilege - Resuming debate on the privilege motion](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-319/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 1 May 2024 | [Privilege - Alleged Unjustified Naming of a Member](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-306/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 27 Mar 2023 | [Online Streaming Act (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-173/hansard) | House of Commons | 2 | free speech and civil liberties |
+| 9 Mar 2023 | [Online Streaming Act (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-167/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 6 Mar 2023 | [Telecommunications Act (Bill C-26)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-164/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 7 Dec 2022 | [Criminal Code (Bill S-223)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-143/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom, prostitution and trafficking, organ donation |
+| 5 Dec 2022 | [Criminal Code (Bill S-223)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-141/hansard) | House of Commons | 1 | religious freedom, organ donation |
+| 28 Nov 2022 | [Digital Charter Implementation Act, 2022 (Bill C-27)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-136/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 18 Oct 2022 | [Committees of the House - Citizenship and Immigration](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-112/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 20 Jun 2022 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-92/hansard) | House of Commons | 1 | organ donation |
+| 12 May 2022 | [Business of Supply - Opposition Motion - Special Committee on Canada-People’s Republic of China Relationship](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-70/hansard) | House of Commons | 1 | religious freedom, organ donation |
+| 17 Feb 2021 | [Petitions - Human Rights](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-60/hansard) | House of Commons | 1 | organ donation |
+| 6 Oct 2020 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/43-2/house/sitting-10/hansard) | House of Commons | 1 | organ donation |
+| 7 May 2019 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-411/hansard) | House of Commons | 1 | organ donation |
+| 20 Mar 2017 | [Operation UNIFIER](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |
+
+20 earlier debate(s) are in the store.
 
 ## Declared interests (17)
 
@@ -69,9 +115,9 @@ The latest 20:
 
 From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 22 January 2026 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=988614c6-c9f7-f011-81a1-001dd8b72449).
 
-The register's own words; nothing here is a judgement of the interest.
+The register's own words; nothing here is a judgment of the interest.
 
 ## Notes
 
-- Party: The caucus the House of Commons prints for each member on the division itself, and for senators the affiliation the Senate's vote page names: party at the vote. Paired members place nobody.
+- Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.
 - How these profiles are built, and what they never say: [the index's notes](index.md#notes).
