@@ -392,7 +392,9 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
     member_list = []
     for i in range(len(members.items)):
         m = ros.by_key[by_key[i]]
-        member_list.append([m.name, m.party or "", m.chamber or "", m.region or "",
+        # The name as SHOWN (a senator's 'Paula Simons', member_profiles.
+        # senator_display); the card below is matched on the stored name.
+        member_list.append([m.shown, m.party or "", m.chamber or "", m.region or "",
                             None if m.current is None else bool(m.current), bool(m.stub),
                             _service_text(cc, m, service, today)])
     yes_label, no_label = labels_of(cc)
@@ -419,24 +421,33 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
         "attribution": mp.attribution(conn, cc),
         # The member card's facts (src/member_cards.py, 22 October 2026), by
         # member index: interests, committees, 5CA chips, profile, photo.
-        "cards": _cards(conn, cc, [by_key[i] for i in range(len(members.items))], member_list, today),
+        "cards": _cards(conn, cc, [by_key[i] for i in range(len(members.items))],
+                        [ros.by_key[by_key[i]] for i in range(len(members.items))], today),
         # The member keys, aligned with "members", for src/portraits.attach;
         # never rendered (render_page drops every "_" key).
         "_keys": [by_key[i] for i in range(len(members.items))],
     }
 
 
-def _cards(conn, cc, keys, member_list, today):
+def _cards(conn, cc, keys, members, today):
     """{member index: card facts} (src/member_cards.fields); {} on any failure,
-    so a card never stops a page."""
+    so a card never stops a page. Matched on each member's STORED name (the
+    profile file is named from it); a member with a courtesy style (a
+    Canadian senator's "The Honourable", member_profiles.CA_SENATOR_STYLE)
+    gets it as "st", which the card prints before the name as the UK card
+    prints a member's title."""
     from src import member_cards as mc
     try:
-        got = mc.fields(conn, cc, [(k, m[0]) for k, m in zip(keys, member_list)], today)
+        got = mc.fields(conn, cc, [(k, m.name) for k, m in zip(keys, members)], today)
     except Exception:                                       # noqa: BLE001
-        return {}
+        got = {}
     finally:
         conn.row_factory = sqlite3.Row
-    return {str(i): got[str(k)] for i, k in enumerate(keys) if str(k) in got}
+    out = {str(i): got[str(k)] for i, k in enumerate(keys) if str(k) in got}
+    for i, m in enumerate(members):
+        if getattr(m, "style", None):
+            out.setdefault(str(i), {})["st"] = m.style
+    return out
 
 
 def labels_of(cc):

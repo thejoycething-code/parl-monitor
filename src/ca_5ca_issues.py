@@ -138,6 +138,11 @@ PARTY_NAMES = {
     "ab": {
         "UC": ("United Conservative Party", "UCP", "#1A3E7D"),
         "NDP": ("Alberta New Democratic Party", "NDP", "#F37021"),
+        # The Assembly lists Pete Guthrie's caucus as "PTP". Elections Alberta's
+        # register (political-participants/parties, read 22 October 2026): the
+        # Alberta Party renamed itself "Progressive Tory Party of Alberta",
+        # effective 18 December 2025, abbreviation TORY, leader Peter Guthrie.
+        "PTP": ("Progressive Tory Party of Alberta", "TORY", "#2B5BA8"),
         "Ind": ("Independent", "Ind", "#DCDCDC"),
     },
     "bc": {

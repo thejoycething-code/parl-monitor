@@ -118,8 +118,12 @@ POSITIONS_SQL = ("SELECT v.person_id, COALESCE(m.name, s.name, v.person_id) AS n
 
 
 def positions(conn, key):
-    """[(name, caucus at the vote, position)] for one division, as stored."""
-    return [(r[1], r[2], r[3]) for r in ce.rows(conn, POSITIONS_SQL, (key,))]
+    """[(name, caucus at the vote, position)] for one division, as stored; a
+    senator's name as the Senate shows it ('Paula Simons', not the stored
+    'Simons, Paula': src/member_profiles.senator_display, display only)."""
+    from src.member_profiles import senator_display
+    return [(senator_display(r[1]) if str(r[0]).startswith("senator-") else r[1], r[2], r[3])
+            for r in ce.rows(conn, POSITIONS_SQL, (key,))]
 
 
 def _votes(conn, since, until, wl):
