@@ -281,3 +281,27 @@ ca:
     areas: [8]
     why: the Canada-Holy See Parliamentary Friendship Group
 
+
+# The European Parliament's intergroups (src/member_intel.fetch_eu_intergroups,
+# UK-parity package 8): PROPOSED 21 October 2026 (branch groups-registers-more),
+# for Chris's approval. Read from the intergroup's English NAME only, as the
+# EP Open Data API gives it. Both sides on purpose, as for Brazil. The
+# bilateral groups collected the same day (Austria, Poland, Croatia, Ecuador,
+# Switzerland's Freundschaftsgruppen, the Dutch contactgroepen) are country
+# friendships: none on our ground.
+eu:
+  - match: "children.s rights"
+    areas: [3, 6]
+    why: the Intergroup on Children's Rights
+  - match: "christians in the middle east"
+    areas: [8]
+    why: the Intergroup on Christians in the Middle East
+  - match: "freedom of religion"
+    areas: [8]
+    why: the Intergroup on Freedom of Religion, Belief and Conscience
+  - match: "^intergroup on demography$"
+    areas: [9]
+    why: the Intergroup on Demography (family and birth-rate policy)
+  - match: "lgbti"
+    areas: [3, 4, 9]
+    why: the Intergroup on LGBTIQ+

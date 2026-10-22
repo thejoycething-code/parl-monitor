@@ -322,6 +322,12 @@ class Flags(unittest.TestCase):
             self.assertIn(area, got[0], name)
         self.assertIsNone(mi.flag(flags, "ch", "Bienen"))
 
+    def test_proposed_eu_intergroups_on_our_ground(self):
+        flags = mi.load_flags()
+        self.assertEqual(mi.flag(flags, "eu", "Intergroup on LGBTIQ+")[0], (3, 4, 9))
+        self.assertEqual(mi.flag(flags, "eu", "Intergroup on Children\u2019s Rights")[0], (3, 6))
+        self.assertIsNone(mi.flag(flags, "eu", "Intergroup on Sky and Space"))
+
 
 if __name__ == "__main__":
     unittest.main()
