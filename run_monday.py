@@ -323,6 +323,13 @@ def main():
     except Exception as exc:                                # noqa: BLE001
         print("tracker: skipped ({0})".format(exc))
         t_n = None
+    # The UK's Vote briefs page (Christopher, 2026-10-22): the division briefs in
+    # data/briefs/ as pages, before the home page so its search finds them.
+    from src import vote_brief_pages as _vote_briefs
+    try:
+        print("vote briefs: {0} UK brief(s)".format(_vote_briefs.write_uk(os.path.join(ROOT, "partner_site"))))
+    except Exception as exc:                                # noqa: BLE001
+        print("vote briefs: skipped ({0})".format(exc))
     # The staff site's home page (Christopher, 2026-10-19): this edition as a
     # dashboard; partner.build_site makes it index.html.
     from src import home_page as _home
