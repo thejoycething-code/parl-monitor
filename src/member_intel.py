@@ -142,6 +142,22 @@ NOT BUILT, and why (docs/country-parity-handover.md has the table):
     bancada per vote, already in br_orientations); the profiles show it
     beside each Brazilian position. No other country publishes a whip.
 
+CANADA WHILE THE HOUSE REFUSES US (22 October 2026, src/ca_member_derived.py):
+  ca  the Senate's own committee pages (sencanada.ca, 'ca-senate-committees':
+      Chair, Deputy Chair and members of every Senate committee; the joint
+      committees' pages redirect to www.parl.ca and are not asked) and its
+      contact list ('ca-senate-contacts': each senator's office telephone,
+      fax and e-mail, into mi_contacts, a table of its own; the staff column
+      never read); and the House and joint committee seats DERIVED from the
+      evidence and minutes already in the raw archive
+      ('ca-committees-derived', DERIVED_SOURCES: the members marked Chair,
+      Vice-Chair or member who spoke at each committee's latest meeting read,
+      and the REGS minutes' list of the members present, with the meeting's
+      number and date in the role). The parliamentary associations
+      (parl.ca/diplomacy) stay a gap: nothing of them was stored before the
+      refusal. MPs' contact details are published only on www.ourcommons.ca:
+      a gap.
+
 FRANCE'S HATVP DECLARATIONS (additive, 11 October 2026, src/fr_hatvp.py,
 tools/fr_hatvp.py): the declarations of interests and activities of sitting
 députés and sénateurs, the declarant's OWN items only, into mi_interests
@@ -230,6 +246,23 @@ SCHEMA = (
         note        TEXT,
         PRIMARY KEY (cc, source)
     )""",
+    # A member's contact details as the parliament publishes them for the
+    # member's public role (22 October 2026: Canada's senators, from the
+    # Senate's own contact list; src/ca_member_derived.py). Office details
+    # only: never a staff member's, never a home address.
+    """CREATE TABLE IF NOT EXISTS mi_contacts (
+        cc          TEXT NOT NULL,
+        source      TEXT NOT NULL,
+        member_key  TEXT,
+        member_ref  TEXT,
+        name        TEXT,
+        email       TEXT,
+        phone       TEXT,
+        fax         TEXT,
+        web         TEXT,               -- the member's page on the parliament's site
+        last_seen   TEXT NOT NULL
+    )""",
+    "CREATE INDEX IF NOT EXISTS mi_contacts_cc ON mi_contacts (cc, member_key)",
     # A big file read only when it changed (France's HATVP declarations,
     # src/fr_hatvp.py): its validators and when it was last checked and read.
     """CREATE TABLE IF NOT EXISTS mi_downloads (
@@ -255,6 +288,10 @@ SOURCE_NAMES = {"fr-hatvp": "HATVP", "ie-register": "Register of Members' Intere
                 "ca-senate-disclosure": "Senate Ethics Officer",
                 "de-nebentaetigkeiten": "abgeordnetenwatch.de (Nebentätigkeiten)",
                 "us-fd": "Clerk of the House (financial disclosure reports)"}
+
+# Sources whose rows are DERIVED from the store, not a parliament's own list
+# (22 October 2026, src/ca_member_derived.py): the member card marks them.
+DERIVED_SOURCES = {"ca-committees-derived"}
 
 # A profile's line under the interests table, per source ({date}: the latest
 # declaration date of the member's rows), 19 October 2026. A source in
@@ -321,7 +358,7 @@ SOURCE_LINES.update({
 })
 ROW_LINKED = {"ca-travel", "ca-gifts", "eu-dci", "pt-ofertas"}
 
-TABLES = ("mi_groups", "mi_interests", "mi_runs", "mi_downloads")
+TABLES = ("mi_groups", "mi_interests", "mi_runs", "mi_downloads", "mi_contacts")
 
 
 def ensure(conn):
@@ -396,11 +433,21 @@ def interest(member_key=None, member_ref=None, name=None, category=None, text=No
 
 # --- the store -------------------------------------------------------------------------
 
-def replace(conn, cc, source, today, groups=(), interests=(), full=None, note=None):
-    """Swap one source's rows for this run's, in one transaction."""
+def replace(conn, cc, source, today, groups=(), interests=(), full=None, note=None,
+            contacts=None):
+    """Swap one source's rows for this run's, in one transaction. `contacts`
+    (mi_contacts rows) replaces that source's contact rows when given."""
     groups = [g for g in groups if g["group_name"]]
     interests = [i for i in interests if i["text"]]
     with conn:
+        if contacts is not None:
+            conn.execute("DELETE FROM mi_contacts WHERE cc=? AND source=?", (cc, source))
+            conn.executemany(
+                "INSERT INTO mi_contacts (cc, source, member_key, member_ref, name, email, phone, "
+                "fax, web, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                [(cc, source, c.get("member_key"), c.get("member_ref"), c.get("name"),
+                  c.get("email"), c.get("phone"), c.get("fax"), c.get("web"), today)
+                 for c in contacts if c.get("email") or c.get("phone") or c.get("web")])
         conn.execute("DELETE FROM mi_groups WHERE cc=? AND source=?", (cc, source))
         conn.execute("DELETE FROM mi_interests WHERE cc=? AND source=?", (cc, source))
         conn.executemany(
@@ -2984,10 +3031,25 @@ def fetch_ie(conn, client, today, log=print, **kw):
 def fetch_ca(conn, client, today, log=print, **kw):
     """Canada's Ethics Commissioner's public registry (src/member_registers.py)
     and, since 21 October 2026, the parliamentary associations, groups and
-    friendship groups (parl.ca/diplomacy)."""
+    friendship groups (parl.ca/diplomacy, refused since that day: a [gap]
+    line, last rows kept). Since 22 October 2026 (src/ca_member_derived.py)
+    also the Senate's own committee pages and contact list (sencanada.ca),
+    and the House and joint committee seats DERIVED from the evidence and
+    minutes already in the raw archive (no fetch)."""
+    from src import ca_member_derived as cd
     from src import member_registers as mr
     out = mr.fetch_ca(conn, client, today, log=log, **kw)
-    return _with(out, "ca-associations", fetch_ca_groups, log, conn, client, today)
+    out = _with(out, "ca-associations", fetch_ca_groups, log, conn, client, today)
+    out = _with_sources(out, "ca-senate", cd.senate_intel, log, conn, client, today)
+    return _with(out, cd.DERIVED_GROUPS, ca_derived_committees, log, conn, client, today)
+
+
+def ca_derived_committees(conn, client, today, log=print):
+    """src/ca_member_derived.committees_from_records over the client's raw archive."""
+    from src import ca_member_derived as cd
+    raw = getattr(client, "raw_dir", None) or getattr(getattr(client, "_client", None), "raw_dir",
+                                                      None) or os.path.join(ROOT, "data", "raw")
+    return cd.committees_from_records(conn, raw, log=log)
 
 
 def fetch_us(conn, client, today, log=print, **kw):
@@ -3043,6 +3105,9 @@ def collect(conn, client, cc, today, log=print, full=False):
     ensure(conn)
     got = FETCHERS[cc](conn, client, today, log=log, full=full)
     done = {}
-    for source, (groups, interests, full_, note) in got.items():
-        done[source] = replace(conn, cc, source, today, groups, interests, full=full_, note=note)
+    for source, row in got.items():
+        groups, interests, full_, note = row[:4]
+        contacts = row[4] if len(row) > 4 else None
+        done[source] = replace(conn, cc, source, today, groups, interests, full=full_, note=note,
+                               contacts=contacts)
     return done
