@@ -89,7 +89,11 @@ parliament's own open data, no key, no login, robots.txt respected):
       TERM precision, no fetch.
   ca, us, eu  (21 October 2026) the House of Commons' member roles, the
       congress-legislators terms, the EP's open data: DAY precision (below,
-      "Canada, the US, the EU and Croatia's seat dates").
+      "Canada, the US, the EU and Croatia's seat dates"). Since 22 October
+      2026 Canada also has the Senate's own list (each sitting senator's
+      date of nomination, DAY precision) and, while the House refuses us,
+      a DERIVED row per member from the store (src/ca_member_derived.py):
+      see "DERIVED PRECISION" below.
   ec, sv, gt, co, uy  no source gives a member's service: nothing is said.
 
 WHAT A PROFILE OR PAGE MAY SAY, AND NOTHING MORE:
@@ -113,6 +117,14 @@ they have served and how many years of service the mandates add up to (to
 today), and the member card says it in a few words. Every other source
 still says nothing about a first term.
 
+DERIVED PRECISION (22 October 2026, Canada; src/ca_member_derived.py). A
+'derived' row is not a seat the parliament dates: it is the first and last
+day the store itself RECORDS the member (a division or a speech on our
+ground, from March 2010). It never makes a "serving since", never counts
+as sitting on a day (sat_on and runs read day precision only) and is shown
+only when the member has no day-precision row: "in our records since D
+(derived)" on the card, and on the profile with what it is and is not.
+
 DERIVED POSITIONS (X5) AND PARTY AT THE VOTE (X6). adjust_derived() takes the
 store's derived rows for a division and, where the source dates the member's
 seats: drops a member who did not sit on the vote's day (in that chamber),
@@ -132,6 +144,7 @@ import datetime
 import hashlib
 import io
 import json
+import os
 import re
 import sqlite3
 import time
@@ -151,7 +164,7 @@ SCHEMA = (
         term        TEXT,               -- the source's term label: '17', 'XVII', 'XXVI.-XXVIII. GP'
         start       TEXT,               -- ISO date; NULL when the source gives none
         end         TEXT,               -- ISO date; NULL while sitting (day) or not given (term)
-        precision   TEXT NOT NULL,      -- 'day' (the member's own seat dates) | 'term'
+        precision   TEXT NOT NULL,      -- 'day' (the member's own seat dates) | 'term' | 'derived' (Canada, below)
         party       TEXT,               -- party or electoral list for the period, verbatim
         grp         TEXT,               -- parliamentary group or club for the period, verbatim
         seat        TEXT,               -- constituency, canton, circle
@@ -463,6 +476,12 @@ def chamber_words(cc, code):
 HU_RECORD = "hu-wapi"        # every term, from each member's kepviselo record
 HU_CURRENT = "hu-karzat"     # the current term only, for members not yet read
 FULL_HISTORY = {HU_RECORD: "1990"}
+# Sources whose rows are DERIVED from the store (precision 'derived'), never a
+# parliament's own record (22 October 2026, src/ca_member_derived.py).
+DERIVED_SERVICE = {"ca-store-records"}
+# A derived row's term when the parliament's own list says the member no
+# longer sits (Canada's senators not on the Senate's list).
+NOT_SITTING = "not sitting"
 
 
 def service_days(rs, today):
@@ -485,7 +504,7 @@ def summary(cc, s, covers, today, current=None):
            "since_terms": [], "since_grp": [],
            "terms": [], "ended": None, "covers": [], "sources": sorted(s.sources),
            "first": None, "full": bool(s.sources) and all(x in FULL_HISTORY for x in s.sources),
-           "first_term": None, "terms_served": [], "years": None}
+           "first_term": None, "terms_served": [], "years": None, "recorded": None}
     for src in sorted(s.sources):
         c = covers.get(src) or {}
         if c.get("covers"):
@@ -521,6 +540,12 @@ def summary(cc, s, covers, today, current=None):
                 "terms": _uniq(p["term"] for p in ps),
                 "grp": _uniq(p["grp"] or p["party"] for p in ps)})
         out["earlier"].reverse()
+    der = [p for p in s.periods if p["precision"] == "derived" and p["start"]]
+    if der and not rs:
+        first = min(der, key=lambda p: p["start"])
+        out["recorded"] = {"first": first["start"], "chamber": first["chamber"],
+                           "last": max((p["end"] or p["start"]) for p in der),
+                           "left": any(p["term"] == NOT_SITTING for p in der)}
     term_ps = [p for p in s.periods if p["precision"] == "term"]
     for p in sorted(term_ps, key=lambda p: (_term_order(p["term"]), p["start"] or "")):
         out["terms"].append({"term": p["term"], "chamber": p["chamber"], "start": p["start"],
@@ -1506,6 +1531,16 @@ def fetch_be(conn, client, today, log=print, **_):
 #       budget. Each page also prints the member's date and place of birth:
 #       never read into the store.
 #
+#   ca  SINCE 22 OCTOBER 2026 the House refuses us (src/http.py): its roles are
+#       a gap, asked at most every four weeks (CA_COMMONS_DAYS; CA_COMMONS_ROLES=0
+#       leaves them unasked), and Canada is read weekly from two more sources
+#       (src/ca_member_derived.py): the Senate's own list of sitting senators
+#       (sencanada.ca, each senator's date of nomination, DAY precision,
+#       'ca-senate-list') and the store's own first and last record of each
+#       member ('ca-store-records', precision 'derived': "in our records
+#       since", never "serving since"). One source failing is a gap after the
+#       others are stored (fetch_ca's '_gaps', collect).
+#
 # NOT READ, and why: Belgium's Chamber prints only the legislature's own dates
 # on a member's page ("Législature 56 (09.06.2024 - ....)"), never the day a
 # member took or left the seat, so Belgium stays at term precision. Mexico's
@@ -1780,6 +1815,62 @@ def parse_hr_member(slug, page, saziv, party=None, seat=None):
 
 
 def fetch_ca(conn, client, today, log=print, budget=None, **_):
+    """Canada's three sources (22 October 2026): the store's own records
+    (DERIVED, no fetch), the Senate's list of senators (sencanada.ca) and the
+    House of Commons' member roles. Each is read on its own: one that fails
+    is a gap (its last rows stand) and never costs the others; collect()
+    raises it once the others are stored. CA_COMMONS_ROLES=0 leaves the
+    House's roles unasked (it refuses us since 21 October 2026)."""
+    from src import ca_member_derived as cd
+    from src.http import FetchError
+    out, gaps = {}, []
+    out[cd.RECORDS] = cd.service_from_store(conn, today, log)
+    try:
+        out[cd.SENATE_SERVICE] = cd.senate_service(conn, client, today, log)
+    except (FetchError, ValueError) as exc:
+        gaps.append("{0}: {1}".format(cd.SENATE_SERVICE, str(exc)[:160]))
+    else:
+        # A senator the Senate's own list no longer lists has left: the
+        # derived row says so (term NOT_SITTING), so no card says "since".
+        on_list = {p["member_key"] for p in out[cd.SENATE_SERVICE][0]}
+        for p in out[cd.RECORDS][0]:
+            if p["chamber"] == "Senate" and p["member_key"] not in on_list:
+                p["term"] = NOT_SITTING
+    if os.environ.get("CA_COMMONS_ROLES", "1") != "0" and \
+            _source_due(conn, "ca", "ca-commons-roles", today, CA_COMMONS_DAYS):
+        try:
+            out["ca-commons-roles"] = _ca_commons_roles(conn, client, today, log, budget)
+        except FetchError as exc:
+            gaps.append("ca-commons-roles: {0}".format(str(exc)[:160]))
+    if gaps:
+        out["_gaps"] = gaps
+    return out
+
+
+# Canada is read weekly since 22 October 2026 (its store-derived rows change
+# with every week's divisions and speeches; the Senate's list is one
+# request); the House's roles, a request a member, stay four-weekly.
+CA_COMMONS_DAYS = 28
+
+
+def _source_due(conn, cc, source, today, days):
+    """True when one source of a country was last read `days` or more ago, or
+    stopped short ('240 of 594 read'), or never."""
+    try:
+        row = conn.execute("SELECT last_seen, note FROM ms_runs WHERE cc=? AND source=?",
+                           (cc, source)).fetchone()
+    except sqlite3.Error:
+        return True
+    if not row or not row[0]:
+        return True
+    m = re.match(r"(\d+) of (\d+) read", row[1] or "")
+    if m and int(m.group(1)) < int(m.group(2)):
+        return True
+    return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(row[0][:10])).days \
+        >= days
+
+
+def _ca_commons_roles(conn, client, today, log, budget):
     members = sorted(keys(conn, "SELECT person_id FROM ca_members WHERE COALESCE(sitting, 1)=1")
                      or ())
     client.set_host_throttle("www.ourcommons.ca", 1.0)
@@ -1798,10 +1889,10 @@ def fetch_ca(conn, client, today, log=print, budget=None, **_):
     spells += kept[1]
     log("  ca: {0} of {1} member(s) read; {2} period(s), {3} caucus spell(s)".format(
         len(read), len(members), len(periods), len(spells)))
-    return {"ca-commons-roles": (periods, spells, {
+    return (periods, spells, {
         "covers": "every House of Commons seat the House's own member profiles list for each "
                   "sitting MP (roles), with the caucus; the Senate and Parlinfo are not read",
-        "covers_from": None, "note": "{0} of {1} read this run".format(len(read), len(members))})}
+        "covers_from": None, "note": "{0} of {1} read this run".format(len(read), len(members))})
 
 
 def fetch_us(conn, client, today, log=print, **_):
@@ -2155,7 +2246,7 @@ COUNTRIES = tuple(FETCHERS)
 # requests, monthly where it is a request a member or a dozen large files.
 STALE_DAYS = {"ch": 7, "nl": 7, "cl": 7, "hu": 7, "ar": 7, "pe": 7, "do": 7, "mx": 7,
               "fr": 28, "at": 28, "pt": 28, "it": 28, "es": 28, "pl": 28, "br": 28,
-              "sk": 28, "hr": 28, "be": 28, "ca": 28, "us": 7, "eu": 28}
+              "sk": 28, "hr": 28, "be": 28, "ca": 7, "us": 7, "eu": 28}
 # Per-member sources take a time budget (seconds); members not reached keep
 # last run's rows.
 BUDGET = {"at": 900, "br": 1500, "ca": 600, "eu": 1200, "hr": 400}
@@ -2190,10 +2281,16 @@ def collect(conn, client, cc, today, log=print, budget=None):
     ensure(conn)
     got = FETCHERS[cc](conn, client, today, log=log,
                        budget=BUDGET.get(cc) if budget is None else budget)
+    gaps = got.pop("_gaps", None)
     done = {}
     for source, (periods, spells, meta) in got.items():
         done[source] = replace(conn, cc, source, today, periods, spells, meta.get("covers"),
                                meta.get("covers_from"), meta.get("note"))
+    if gaps:
+        # A country with several sources (Canada) stores those it read, then
+        # says which it did not: the caller's [gap] line and exit 3.
+        raise ValueError("{0} stored; not read: {1}".format(
+            ", ".join(sorted(done)) or "nothing", "; ".join(gaps)))
     return done
 
 
@@ -2304,6 +2401,13 @@ def lines(cc, s, covers, today, current=None):
         out.append("**Terms in the source:** {0} (the source says which terms the member sat "
                    "in, not when they took or left the seat)".format(
                        "; ".join(term_words(cc, t) for t in got["terms"])))
+    rec = got["recorded"]
+    if rec and not out:
+        out.append("**In our records since:** {0} ({1}; DERIVED: the first division or speech "
+                   "the store records for this member, last {2}. Not the parliament's record of "
+                   "their service, and not when they were first elected or appointed)".format(
+                       long_date(rec["first"]), chamber_words(cc, rec["chamber"]) or "this chamber",
+                       long_date(rec["last"])))
     if not out:
         return []
     if got["full"]:
@@ -2348,4 +2452,14 @@ def short(cc, s, covers, today, current=None):
         return "last period ended {0}".format(long_date(got["ended"])) + ("; " + full if full else "")
     if got["terms"]:
         return "in the source: " + (term_label(cc, [t["term"] for t in got["terms"]]) or "terms")
+    rec = got["recorded"]
+    if rec:
+        # A member not known to sit (current False), or one whose last record
+        # is over a year old where the roster cannot say (a senator who has
+        # retired), gets the range, never a "since".
+        stale = (datetime.date.fromisoformat(today) - datetime.timedelta(days=365)).isoformat()
+        if current is False or rec["left"] or (current is None and rec["last"] < stale):
+            return "in our records {0} to {1} (derived)".format(long_date(rec["first"]),
+                                                               long_date(rec["last"]))
+        return "in our records since {0} (derived)".format(long_date(rec["first"]))
     return None

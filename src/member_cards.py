@@ -40,7 +40,12 @@ FIELDS, per member key (all optional):
         never stores a family member's), with the register entry to open.
   com   current committee seats (mi_groups kind committee, not ended).
   grp   current cross-party groups and friendship groups (kind cross_party),
-        the UK card's APPG chips.
+        the UK card's APPG chips. A seat from a source member_intel lists in
+        DERIVED_SOURCES (Canada's House committees seen at their latest
+        meeting, 22 October 2026) is marked "(derived)" on its chip.
+  ct    {email, phone, web}: the member's office contact details as the
+        parliament publishes them (mi_contacts; Canada's senators from the
+        Senate's own contact list, 22 October 2026), the UK card's contact box.
   fca   [[area label, column]] from the country's published 5CA sheets
         (data/5ca/<cc>-5ca-<chamber>-<area>.csv through
         src/country_pages.fiveca_sheets), matched by the member's name as
@@ -144,16 +149,41 @@ def groups(conn, cc, today):
     if not _table(conn, "mi_groups"):
         return {}
     out = {}
-    for key, kind, name, end in conn.execute(
-            "SELECT member_key, kind, group_name, end FROM mi_groups "
+    derived = _derived_sources()
+    for key, kind, name, end, source in conn.execute(
+            "SELECT member_key, kind, group_name, end, source FROM mi_groups "
             "WHERE cc=? AND member_key IS NOT NULL AND member_key<>'' AND kind IN ('committee', 'cross_party') "
             "ORDER BY group_name", (cc,)):
         if end and str(end)[:10] < today:
             continue
         slot = out.setdefault(str(key), {"com": [], "grp": []})["com" if kind == "committee" else "grp"]
         name = " ".join(str(name or "").split())
+        if name and source in derived:
+            name += " (derived)"
         if name and name not in slot:
             slot.append(name)
+    return out
+
+
+def _derived_sources():
+    try:
+        from src import member_intel
+    except ImportError:
+        return set()
+    return set(getattr(member_intel, "DERIVED_SOURCES", ()))
+
+
+def contacts(conn, cc):
+    """{member key: {email, phone, web}} from mi_contacts (first row wins)."""
+    if not _table(conn, "mi_contacts"):
+        return {}
+    out = {}
+    for key, email, phone, web in conn.execute(
+            "SELECT member_key, email, phone, web FROM mi_contacts WHERE cc=? AND member_key IS NOT "
+            "NULL AND member_key<>'' ORDER BY source", (cc,)):
+        got = {k: v for k, v in (("email", email), ("phone", phone), ("web", web)) if v}
+        if got:
+            out.setdefault(str(key), got)
     return out
 
 
@@ -230,6 +260,7 @@ def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
     ph = photos(cc, keys, photo_dir, photo_fn)
     regs = interests(conn, cc)
     seats = groups(conn, cc, today)
+    reach = contacts(conn, cc)
     fca = fiveca(cc, fca_dir)
     profiles = profile_urls(cc, profiles_dir)
     out = {}
@@ -244,6 +275,8 @@ def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
             got = (seats.get(key) or {}).get(slot)
             if got:
                 card[slot] = got
+        if key in reach:
+            card["ct"] = reach[key]
         chips = fca.get(fold(name))
         if chips and chips[0]:
             card["fca"], card["fcau"] = sorted(chips[0]), chips[1]
@@ -258,7 +291,7 @@ def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
 def coverage(cards, total):
     """{field: members with it} for the build log and the PR's table."""
     out = {"members": total}
-    for f in ("ph", "int", "com", "grp", "fca", "pf"):
+    for f in ("ph", "int", "com", "grp", "ct", "fca", "pf"):
         out[f] = sum(1 for c in cards.values() if f in c)
     return out
 

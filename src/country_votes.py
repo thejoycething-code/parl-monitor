@@ -459,11 +459,18 @@ def _service_note(service, spec):
     """The page's line on where the service lines come from, or None."""
     if not service.get("runs"):
         return None
+    from src import member_service as ms
+    own = [r for r in service["runs"] if r["source"] not in ms.DERIVED_SERVICE]
+    der = [r for r in service["runs"] if r["source"] in ms.DERIVED_SERVICE]
     text = ("Service: the parliament's own record of each member's periods ({0}); 'serving "
             "since' is the start of the current unbroken run, and a source that names terms "
             "only gives no date.".format("; ".join(r["covers"] or r["source"]
-                                                   for r in service["runs"])))
-    from src import member_service as ms
+                                                   for r in own))) if own else "Service:"
+    if der:
+        # Canada while the House refuses us (22 October 2026): what the
+        # store itself records, said to be derived (src/ca_member_derived.py).
+        text += (" 'In our records since' (derived) where the parliament's record is not read: "
+                 "{0}.".format("; ".join(r["covers"] or r["source"] for r in der)))
     full = sorted({ms.FULL_HISTORY[r["source"]] for r in service["runs"]
                    if r["source"] in ms.FULL_HISTORY})
     if full:
