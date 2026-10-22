@@ -53,7 +53,8 @@
 /* memberCard(o): the UK card. o = {name, photo, photoTitle, credit, party, colour,
    seat, chamber, since, post, status, interests: [n, url], committees: [],
    groups: [], contact: {email, phone, web}, took: [x, y], good, bad, auto,
-   rebels, fca: [[area, "++"|"+"|"0"|"-"|"--"]], fcaUrl, profile, back, lines: [html]} */
+   rebels, spoke: [debates, latest date], fca: [[area, "++"|"+"|"0"|"-"|"--"]], fcaUrl,
+   profile, back, lines: [html]} */
 function memberCard(o){
   const e = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const ini = String(o.name || "").split(/[\s,]+/).filter(w => /^[A-Za-zÀ-ÿ]/.test(w)).slice(0, 2).map(w => w[0].toUpperCase()).join("");
@@ -83,7 +84,10 @@ function memberCard(o){
   const sum = [t && t[1] ? `Took part in <b>${t[0]} of ${t[1]}</b> tracked votes` : "",
     o.good ? `<span class="mc-good">${o.good} good vote${o.good > 1 ? "s" : ""}${o.auto ? "*" : ""}</span>` : "",
     o.bad ? `<span class="mc-bad">${o.bad} bad vote${o.bad > 1 ? "s" : ""}${o.auto ? "*" : ""}</span>` : "",
-    o.rebels ? `<span class="mc-reb">against their group's majority ${o.rebels} time${o.rebels > 1 ? "s" : ""}</span>` : ""].filter(Boolean).join(" &middot; ");
+    o.rebels ? `<span class="mc-reb">against their group's majority ${o.rebels} time${o.rebels > 1 ? "s" : ""}</span>` : "",
+    // The UK card's "spoke in N debates" (src/member_cards.py `sp`), to the profile's list.
+    o.spoke && o.spoke[0] ? `Spoke in <b>${o.spoke[0]} debate${o.spoke[0] > 1 ? "s" : ""}</b> on our ground${
+      o.spoke[1] ? `, latest ${e(o.spoke[1])}` : ""}${o.profile ? ` (<a href="${e(o.profile)}">listed on the profile</a>)` : ""}` : ""].filter(Boolean).join(" &middot; ");
   const cls = {"++": "p", "+": "p", "0": "z", "-": "m", "--": "m"};
   const sign = v => v.replace("--", "−−").replace(/^-$/, "−");
   const fca = (o.fca || []).filter(r => cls[r[1]]);

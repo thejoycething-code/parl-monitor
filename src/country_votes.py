@@ -527,7 +527,23 @@ def render_page(data, sample=False, template=TEMPLATE):
     title = "{0}: votes on our ground".format(data["name"])
     from src import member_cards as mc
     return (mc.inject(page).replace("/*__DATA__*/{}", blob)
-            .replace("__TITLE__", html.escape(title)))
+            .replace("__TITLE__", html.escape(title)).replace(TOPNAV_UK, topnav(data.get("cc"))))
+
+
+# The page's top links pointed at the UK's tracker and "Partner edition"
+# (/edition.html) on every country's page (22 October 2026, found on the
+# Canada page): they now open the country's own edition on the staff site,
+# its home and this week's edition (src/country_site.py; Latin America's
+# countries share /latam/).
+TOPNAV_UK = '<a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a>'
+
+
+def topnav(cc):
+    from src import country_site
+    if not cc:
+        return TOPNAV_UK
+    base = "/latam/" if cc in country_site.LATAM else "/{0}/".format(cc)
+    return '<a href="{0}">Tracker</a> | <a href="{0}edition.html">This week\'s edition</a>'.format(base)
 
 
 # --- the tracker ----------------------------------------------------------------------

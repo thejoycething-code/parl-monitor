@@ -125,7 +125,7 @@ class EditionTests(unittest.TestCase):
 
     def test_divisions_carry_result_split_and_what_matched(self):
         text = self.render()
-        self.assertIn("## Divisions this week (2)", text)
+        self.assertIn("## Recorded divisions this week (2)", text)
         self.assertIn("**Negatived** 1-2, 1 paired; Lib 0-2, CPC 1-0", text)
         self.assertIn("matched on own text", text)
         # The Senate motion matches only through C-9's areas: marked as inherited.
@@ -150,7 +150,7 @@ class EditionTests(unittest.TestCase):
         self.assertIn("Royal Assent 2026-06-18", text.split("## Royal Assent this session (1)")[1])
         fallen = text.split("## Fallen (1)")[1].split("##")[0]
         self.assertIn("C-218", fallen)
-        self.assertIn("defeated at a division on 2026-10-07", fallen)
+        self.assertIn("defeated on a recorded division on 2026-10-07", fallen)
 
     def test_an_earlier_sessions_bill_falls_whatever_its_status(self):
         # A new session that began this week: the last session's live bill fell.
@@ -189,7 +189,7 @@ class EditionTests(unittest.TestCase):
         section = text.split("## 5CA status")[1].split("## Coverage")[0]
         self.assertIn("0 signed, 1 drafted and awaiting sign-off", section)
         self.assertIn("`senate-45-1-700500` Martin-style amendment: drafted, awaiting sign-off", section)
-        self.assertIn("House division 177", section)                   # no reading at all
+        self.assertIn("House recorded division No. 177", section)                   # no reading at all
         self.assertIn("[C-300]", section)                               # a PMB with no reading
         self.assertNotIn("SECRET-DIRECTION", text)
         self.assertNotIn("+2", text)
@@ -207,14 +207,14 @@ class EditionTests(unittest.TestCase):
 
     def test_quiet_week_says_so(self):
         text = cam.render_edition(self.conn, "2026-12-30")
-        self.assertIn("Parliament recorded no division on our ground this week", text)
-        self.assertIn("## Divisions (none this week; last 30 days: 0)", text)
+        self.assertIn("Parliament held no recorded division on our ground this week", text)
+        self.assertIn("## Recorded divisions (none this week; last 30 days: 0)", text)
         self.assertIn("The latest on our ground", text)
 
     def test_dm_is_a_summary_with_the_link(self):
         msg = cam.dm_summary(self.conn, TODAY, os.path.join(ROOT, "editions", "ca-monitor-2026-10-09.md"))
         self.assertIn("Canada Federal Monitor - week ending 2026-10-09", msg)
-        self.assertIn("2 division(s) on our ground", msg)
+        self.assertIn("2 recorded division(s) on our ground", msg)
         self.assertIn("editions/ca-monitor-2026-10-09.md", msg)
         self.assertNotIn("—", msg)
 

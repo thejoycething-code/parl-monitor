@@ -66,3 +66,10 @@ data/robots-cache/
 # Monday commit of partner_site/ does not carry a second copy of them.
 partner_site/*/members/
 partner_site/profile-pages.css
+
+# Member photos for the cards (src/member_photos.py, 22 October 2026): the
+# thumbnails live in the raw archive (data/raw/member-photos/, ignored with
+# data/raw/) and the deploy packs them into one file per country, plus the
+# credits page; the manifests data/member-photos/<cc>.json are committed.
+partner_site/member-photos/
+partner_site/photo-credits.html

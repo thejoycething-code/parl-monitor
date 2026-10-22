@@ -22,7 +22,9 @@ the edition and the tracker that country_site writes):
                  edition carried in the last six months, every recorded vote
                  with its tally, what a Yes meant (src/vote_meanings.py) and
                  its VERDICT where the store holds one (see VERDICTS), the
-                 debates, the questions with the government's answer
+                 debates (with who spoke, each linked to their profile,
+                 where the edition's items name them: Canada since 22
+                 October 2026, see DEBATES), the questions with the government's answer
                  (pq_answers' key line), the petitions, the government's
                  publications (gov_docs) and secondary legislation (sec_leg).
                  A bill with more than GROUP_OVER votes on a page is drawn
@@ -862,6 +864,73 @@ def issue_html(data, name, country, today, not_collected=(), extra=""):
 SECTION_KEYS = ("bills", "items", "votes", "debates", "questions", "petitions", "docs", "secleg")
 
 
+# ---------------------------------------------------------------- debates, with who spoke (DEBATES)
+
+# Christopher, 22 October 2026, "build the Canadian debates link": an
+# edition whose debate items say who spoke (the item's `speakers`: name,
+# party as the record printed it, store key; Canada's, src/editions/ca.py
+# DEBATES) gets the UK issue page's fuller Debates table: one row per debate
+# and day (a committee: per meeting), the chamber, who spoke, each member
+# linked to their profile on this site where they have one, the witnesses
+# for a committee, and the debate linked to the official record. An edition
+# whose items carry no speakers keeps the three-column table.
+SPEAKERS_SHOWN = 8              # members named in a row; the rest are counted
+WITNESSES_SHOWN = 4
+
+
+def link_speakers(gathered, profiles_dir=None):
+    """Give each named speaker of a debate item the address of their profile
+    page (src/member_cards.profile_url: the profile files the weekly wrote),
+    where they have one. In place; returns how many were linked."""
+    from src import member_cards
+    index, linked = {}, 0
+    for it in gathered:
+        if it.get("kind") != "speech" or not it.get("speakers"):
+            continue
+        cc = it.get("cc")
+        if cc not in index:
+            try:
+                index[cc] = member_cards.profile_urls(cc, profiles_dir or member_cards.PROFILES_DIR)
+            except Exception:                               # noqa: BLE001
+                index[cc] = {}
+        for sp in it["speakers"]:
+            if sp.get("key") and not sp.get("url"):
+                sp["url"] = member_cards.profile_url(index[cc], sp["key"], sp.get("roster") or sp.get("name"))
+            linked += bool(sp.get("url"))
+    return linked
+
+
+def _speaker_md(sp):
+    name = _x(sp.get("name")).replace("[", "(").replace("]", ")") or "an unnamed speaker"
+    name = "[{0}]({1})".format(name, sp["url"]) if sp.get("url") else name
+    return name + (" ({0})".format(_x(sp["party"])) if sp.get("party") else "")
+
+
+def debates_table(debates):
+    """The Debates section for items that say who spoke (DEBATES)."""
+    out = ["## Debates ({0})".format(len(debates)), "",
+           "*One row per debate and day, or per committee meeting, on our ground by the edition's own "
+           "classification. The debate links to the official record; a member's name links their "
+           "profile here. A speech is activity, not a stance. Why it is here: the session judge's line where "
+           "it has read the debate, else the terms it was matched on.*", "",
+           "| Date | Debate | Chamber | Who spoke | Why it is here |", "|---|---|---|---|---|"]
+    for it in debates:
+        sps = it.get("speakers") or []
+        who = ", ".join(_speaker_md(sp) for sp in sps[:SPEAKERS_SHOWN])
+        if len(sps) > SPEAKERS_SHOWN:
+            who += " and {0} more".format(len(sps) - SPEAKERS_SHOWN)
+        wit = it.get("witnesses") or []
+        if wit:
+            who += ("; " if who else "") + "witnesses: " + "; ".join(_x(w) for w in wit[:WITNESSES_SHOWN]) + (
+                " and {0} more".format(len(wit) - WITNESSES_SHOWN) if len(wit) > WITNESSES_SHOWN else "")
+        said = it.get("judge_why") or (
+            "matched on: " + ", ".join(it["terms"][:4]) if it.get("terms") else it.get("takeaway") or "")
+        out.append("| {0} | {1} | {2} | {3} | {4} |".format(
+            it.get("date") or "", _link(_clip(it.get("title") or "", 200), it.get("url")),
+            _x(it.get("chamber")) or "-", who or "-", _x(_clip(said, 300)) or "-"))
+    return out + [""]
+
+
 def issue_page(data, name, country, today, not_collected=(), extra=""):
     """One area's page, in the UK issue page's Markdown."""
     out = ["# {0} - {1}".format(name, country), "",
@@ -915,7 +984,9 @@ def issue_page(data, name, country, today, not_collected=(), extra=""):
         out += ["", "*A verdict, which way a vote cut for us, is shown only where one has been settled; "
                 "\"not decided\" means none has. What a Yes meant is the vote's own wording in English "
                 "(src/vote_meanings.py), never a verdict.*", ""]
-    if data["debates"]:
+    if data["debates"] and any(it.get("speakers") is not None for it in data["debates"]):
+        out += debates_table(data["debates"])
+    elif data["debates"]:
         out += ["## Debates ({0})".format(len(data["debates"])), "", "| Date | Debate | What was said |", "|---|---|---|"]
         for it in data["debates"]:
             said = it.get("judge_why") or it.get("takeaway") or next(iter(it.get("lines") or []), "")
@@ -1816,6 +1887,7 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     vmap = verdicts(conn, country_site.members(code)) if conn is not None else {}
     arts = vote_articles(conn, gathered) if conn is not None else {}
     missing = collected(conn, code, gathered, pet_read, docs, secleg, qs)
+    link_speakers(gathered, profiles_dir)
     index = ["# Issues: {0}".format(country), "",
              "One page per campaign area: the bills we track, the edition's items, the recorded votes, debates, "
              "questions and answers, petitions, government publications and secondary legislation the {0} monitor "
@@ -1855,6 +1927,11 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
         _sheets, _matrix, members = fiveca_dataset(ch)
         search += [{"k": "Member", "t": m["n"], "s": " · ".join(x for x in (m["p"], ch["name"]) if x and x != "Unknown"),
                     "u": "/{0}/5ca-sheets-{1}.html".format(code, ch["key"])} for m in members.values()]
+    if code == "ca":                       # the UK's By issue page, every chamber (src/ca_5ca_issues.py)
+        from src import ca_5ca_issues
+        for name, page in ca_5ca_issues.page(labels, conn, site_dir, today, fiveca_dir).items():
+            files[os.path.join(base, name)] = page
+            n_fca += 1
     if not n_fca:
         gaps.append("{0} 5CA: no published 5CA sheet places anyone".format(code))
     pages["5ca"] = n_fca
@@ -1920,7 +1997,7 @@ def clear(site_dir, code):
     """Remove the reference pages an earlier build wrote (a pack or a 5CA
     chamber that has gone must not linger)."""
     base = os.path.join(site_dir, code)
-    for pattern in ("issue-*.html", "issues.html", "petitions.html", "questions.html", "5ca-*.html",
+    for pattern in ("issue-*.html", "issues.html", "petitions.html", "questions.html", "5ca-*.html", "5ca.html",
                     "debate-packs.html", "debate-today.json", "vote-briefs.html"):
         for p in glob.glob(os.path.join(base, pattern)):
             os.remove(p)

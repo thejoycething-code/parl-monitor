@@ -263,7 +263,7 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
             got = votes[latest["division_key"]].get(key, (None,))[0]
             if got not in DIRECTIONAL and resolver.term_for(key, latest["date"], latest["legislature"]):
                 column, capped = "+", True
-                comments.insert(0, "CAPPED at +: no Yea/Nay on the latest signed division ({0}). ++ "
+                comments.insert(0, "CAPPED at +: no Yea/Nay on the latest signed recorded division ({0}). ++ "
                                    "means 'will vote with us'; a member who missed it is the contact "
                                    "list.".format(latest["division_key"]))
         if conflict:
@@ -292,7 +292,7 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
                 amended["column"], amended["by"], amended["dated"], column,
                 " ".join(str(amended.get("why") or "").split())))
             column, capped, auto = amended["column"], False, False
-            based, confidence = "reviewer amendment", "human judgement ({0})".format(amended["by"])
+            based, confidence = "reviewer amendment", "human judgment ({0})".format(amended["by"])
         rows.append({"key": key, "column": column, "capped": capped, "sitting": sitting,
                      "decision_maker": "{0} ({1}){2}{3}{4}".format(
                          m["name"] or key, m["party"] or "?", " - " + m["riding"] if m["riding"] else "",
@@ -360,7 +360,7 @@ def run(conn, prov, area, entries, bill_entries, names, out_dir, log=print, auto
     slug = names.get(area, "area-{0}".format(area)).lower().replace(" ", "-").replace(",", "")
     path = os.path.join(out_dir, "prov-5ca-{0}-{1}.csv".format(prov, slug))
     auto = r5.automatic_count([d["division_key"] for d in trusted], entries, automatic, status)
-    tally = write_sheet(path, rows, voice, untrusted, "{0} division(s) here carry an AUTOMATIC "
+    tally = write_sheet(path, rows, voice, untrusted, "{0} recorded division(s) here carry an AUTOMATIC "
                         "verdict. {1}".format(auto, r5.AUTO_NOTE) if auto else None)
     log("{0} {1}: {2} trusted division(s){7}, {3} voice, {4} untrusted; {5} sitting placed -> {6}".format(
         prov, names.get(area, area), len(trusted), len(voice), len(untrusted),
