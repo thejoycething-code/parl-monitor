@@ -75,9 +75,29 @@ credit (the manifest row's credit/licence/licence_url/author, the card's
 'phc', the pack's photo_credits, the credits page's own table). See the
 Commons route's comment below.
 
+WIKIMEDIA COMMONS FOR EVERY CHAMBER (22 October 2026: Chris, Commons for
+every chamber). The same route, data-driven (COMMONS_CHAMBERS: per chamber
+the store's members, the Wikidata position and term items and the matching
+key; src/wikidata_members.py does the query and the matching), as a
+FALLBACK route after each country's official routes: for the chambers whose
+official photos are refused, reserved or unreachable (Australia, France,
+Hungary, Slovakia, Mexico and the Latin American chambers held below) it is
+the only route; behind a fetched official route (the European Parliament,
+the US, the Bundestag, the Camera, the Senato, the Sejm) it serves only the
+members the official route left without a photo, the official route being
+tried again for them every RECHECK_MISSING_DAYS. `tools/member_photos.py
+commons-dry-run` counts what it would add without fetching an image.
+
+THE ITALIAN SENATE (22 October 2026) is asked again: its webmaster wrote
+that our IP was never blocked and dati.senato.it answers again (PR #373).
+The photo is built from the store's key (dati.senato.it names it
+www.senato.it/leg/19/Immagini/Senatori/<8-digit id>.jpg), paced 2.5 s
+(HOST_PACE), and the host is left for the run at its first refusal
+(HOST_STRIKE_LIMIT), Commons then covering the senators.
+
 HOSTS NEVER ASKED (HELD_HOSTS), whatever a route says: www.ourcommons.ca,
 www.noscommunes.ca and www.parl.ca (refusing our IP since 21 October
-2026), www.senato.it and dati.senato.it (403), aph.gov.au (403),
+2026), aph.gov.au (403),
 www.nrsr.sk outside /opendata/ (the owner's scope, src/robots_guard), and
 the hcdn.gob.ar hosts except on the Mini (AR4: the Mini's scheduled
 monitor only; GITHUB_ACTIONS and a laptop run never ask them).
@@ -143,14 +163,20 @@ HELD_HOSTS = {
     "ourcommons.ca": "www.ourcommons.ca refuses our IP (since 21 October 2026)",
     "www.noscommunes.ca": "www.noscommunes.ca refuses our IP (since 21 October 2026)",
     "www.parl.ca": "www.parl.ca refuses our IP (since 21 October 2026)",
-    "www.senato.it": "senato.it answers 403",
-    "senato.it": "senato.it answers 403",
-    "dati.senato.it": "dati.senato.it answers 403",
     "www.aph.gov.au": "aph.gov.au answers 403",
     "aph.gov.au": "aph.gov.au answers 403",
     "parlinfo.aph.gov.au": "aph.gov.au answers 403",
     "handbookapi.aph.gov.au": "aph.gov.au answers 403",
 }
+# The Italian Senate is asked again (22 October 2026: Chris, Commons for every
+# chamber). Its webmaster wrote that our IP was never blocked (their bot
+# control briefly blocked Google subnets) and dati.senato.it answers again
+# (PR #373), so www.senato.it and dati.senato.it left HELD_HOSTS. The photos
+# host is paced at 2.5 s or slower (HOST_PACE) and left for the run at its
+# FIRST refusal or non-image answer (HOST_STRIKE_LIMIT), its senators then
+# taking the Wikimedia Commons fallback.
+HOST_PACE = {"www.senato.it": 2.5}
+HOST_STRIKE_LIMIT = {"www.senato.it": 1}
 # Asked from the Mac Mini's scheduled run only (AR4), never from GitHub or a laptop.
 MINI_ONLY_HOSTS = ("www.hcdn.gob.ar", "datos.hcdn.gob.ar", "parlamentaria.hcdn.gob.ar",
                    "hcdn.gob.ar")
@@ -253,6 +279,12 @@ class Route:
     # lists loses the photo this route gave (22 October 2026, Wikimedia
     # Commons for Canada's House of Commons: a file can lose its free licence).
     per_photo: bool = False
+    # True: a Wikimedia Commons route asked only for the members the
+    # country's other routes left without a photo (22 October 2026: Chris,
+    # Commons for every chamber): after them in the same run, and the
+    # official route is tried again for those members every
+    # RECHECK_MISSING_DAYS (the official photo replaces the Commons one).
+    fallback: bool = False
 
     @property
     def drop_unlisted(self):
@@ -272,7 +304,8 @@ class Route:
                 "licence_class": self.licence_class, "licence": self.licence,
                 "terms_url": self.terms_url, "credit": self.credit,
                 "fetched": self.usable, "hold": self.hold or None,
-                **({"per_photo": True} if self.per_photo else {})}
+                **({"per_photo": True} if self.per_photo else {}),
+                **({"fallback": True} if self.fallback else {})}
 
 
 def _id_photo(fmt_img, fmt_page, pattern=r"\d+", strip=""):
@@ -446,25 +479,37 @@ def commons_url(files):
         ("titles", "|".join("File:" + f for f in files))])
 
 
-def _ca_commons_index(client, members, log):
-    """{person_id: {thumb, page, credit, short, url, author, file}} for the
-    sitting MPs whose Wikidata item names a freely licensed Commons file. One
-    SPARQL request and one Commons request per 50 files, a second apart."""
-    from src import ca_wikidata as cw
-    for host in WIKIMEDIA_HOSTS:
-        client.set_host_throttle(host, 1.0)
-    rows = cw.house_members(client)
-    fits = cw.match([(k, n, h or "") for k, (n, h) in members.items()], rows)
-    files = sorted({r["image"] for r in fits.values() if r.get("image")})
+def commons_files(client, files, slug):
+    """{file name: parse_commons info} for Commons file names, one API request
+    per COMMONS_BATCH (50) titles with maxlag=5, in series on the client's
+    per-host throttle (1 s for the Wikimedia hosts)."""
     info = {}
     for i in range(0, len(files), COMMONS_BATCH):
         reply = client.get_json(commons_url(files[i:i + COMMONS_BATCH]), FEED,
-                                "ca-commons-{0}".format(i // COMMONS_BATCH), archive=False)
+                                "{0}-{1}".format(slug, i // COMMONS_BATCH), archive=False)
         if (reply or {}).get("error"):
             # maxlag (the servers are lagging) or any other refusal: this run
             # reads no Commons licence, and nothing is fetched without one.
             raise ValueError("Commons API: {0}".format(reply["error"].get("code")))
         info.update(parse_commons(reply))
+    return info
+
+
+def _wikimedia_pace(client):
+    for host in WIKIMEDIA_HOSTS:
+        client.set_host_throttle(host, 1.0)
+
+
+def _ca_commons_index(client, members, log):
+    """{person_id: {thumb, page, credit, short, url, author, file}} for the
+    sitting MPs whose Wikidata item names a freely licensed Commons file. One
+    SPARQL request and one Commons request per 50 files, a second apart."""
+    from src import ca_wikidata as cw
+    _wikimedia_pace(client)
+    rows = cw.house_members(client)
+    fits = cw.match([(k, n, h or "") for k, (n, h) in members.items()], rows)
+    files = sorted({r["image"] for r in fits.values() if r.get("image")})
+    info = commons_files(client, files, "ca-commons")
     out = {pid: dict(info[r["image"]], qid=r["qid"]) for pid, r in fits.items()
            if r.get("image") in info}
     log("  member-photos ca House of Commons: {0} Wikidata item(s) for the 45th Parliament, "
@@ -477,6 +522,63 @@ def _ca_commons_photo(key, name, hint, index):
     if not isinstance(index, dict) or not index.get("thumb"):
         return None, None
     return index["thumb"], index.get("page")
+
+
+_commons_photo = _ca_commons_photo
+
+# The last index read per Commons route in this process ({(cc, route id):
+# counts}), for the dry run's table and the run's log.
+COMMONS_STATS = {}
+
+
+def _commons_index(cc, chamber, cfg):
+    """The index of one COMMONS_CHAMBERS row: {member key: {thumb, page,
+    credit, short, url, author, file, qid, how}} for the members given (the
+    ones the official route left without a photo) whose Wikidata item
+    (src/wikidata_members: one SPARQL request) names a freely licensed
+    Commons file (one Commons request per 50 files)."""
+    from src import wikidata_members as wm
+
+    def index(client, members, log):
+        _wikimedia_pace(client)
+        slug = "{0}-{1}".format(cc, re.sub(r"[^a-z0-9]+", "-", _plain(chamber.lower())).strip("-"))
+        rows = wm.items(client, cfg, slug="wikidata-" + slug)
+        given = []
+        for k, (n, h) in members.items():
+            ext, area = (tuple(h) + (None, None))[:2] if isinstance(h, (tuple, list)) else (None, None)
+            given.append((k, n, ext, area))
+        fits = wm.match(given, rows, cfg)
+        files = sorted({r["image"] for r, _how in fits.values() if r.get("image")})
+        info = commons_files(client, files, "commons-" + slug)
+        out = {k: dict(info[r["image"]], qid=r["qid"], how=how) for k, (r, how) in fits.items()
+               if r.get("image") in info}
+        hows = {}
+        for _k, (_r, how) in fits.items():
+            hows[how] = hows.get(how, 0) + 1
+        stats = {"members": len(members), "items": len(rows), "matched": len(fits),
+                 "with_image": sum(1 for r, _h in fits.values() if r.get("image")),
+                 "free": len(out), "how": hows, "commons_requests":
+                 (len(files) + COMMONS_BATCH - 1) // COMMONS_BATCH}
+        COMMONS_STATS[(cc, chamber)] = stats
+        log("  member-photos {0} {1} (Wikimedia Commons): {2} member(s) without an official "
+            "photo, {3} Wikidata item(s), {4} matched ({5}), {6} with an image, {7} freely "
+            "licensed".format(cc, chamber, len(members), len(rows), len(fits),
+                              ", ".join("{0} by {1}".format(v, k) for k, v in sorted(hows.items()))
+                              or "none", stats["with_image"], len(out)))
+        return out
+    return index
+
+
+# Italy, Senate: dati.senato.it names each senator's portrait (foaf:depiction,
+# read 22 October 2026: senatore/28543 -> www.senato.it/leg/19/Immagini/
+# Senatori/00028543.jpg), so the URL is built from the store's key 'S:<id>'.
+def _it_senate_photo(key, name, hint, index):
+    m = re.fullmatch(r"S:(\d{1,8})", str(key))
+    if not m:
+        return None, None
+    return ("https://www.senato.it/leg/{0}/Immagini/Senatori/{1:08d}.jpg".format(IT_LEG,
+                                                                              int(m.group(1))),
+            "https://dati.senato.it/senatore/{0}".format(m.group(1)))
 
 
 # Germany: the Bundestag's sitemap lists every member's biography page
@@ -722,7 +824,12 @@ ROUTES = {
            "https://www.senato.it/guida-al-sito/avviso-legale", "Fonte: Senato della Repubblica",
            "SELECT member_key, name, NULL FROM it_members WHERE chamber = 'senato' AND "
            "last_seen = (SELECT MAX(last_seen) FROM it_members WHERE chamber = 'senato')",
-           hold="senato.it and dati.senato.it answer 403"),
+           # Asked again since 22 October 2026 (Chris, Commons for every
+           # chamber): internal use, as decided on 12 October 2026 for the
+           # Camera and the Senato (docs/portraits-logos-licences.md); paced
+           # 2.5 s, left for the run at the first refusal (HOST_PACE,
+           # HOST_STRIKE_LIMIT), Wikimedia Commons the fallback.
+           photo=_it_senate_photo),
     ],
     "pt": [
         _r("pt", "Assembleia da República", "XVII Legislatura", "unclear_used", _P["pt"].licence,
@@ -895,6 +1002,174 @@ def _eu_sitting(conn):
         "SELECT person_id, name FROM eu_meps WHERE last_seen = ?", (last,))]
 
 
+# --- Wikimedia Commons for every chamber ---------------------------------------------------
+#
+# 22 October 2026 (Chris, Commons for every chamber): the Canadian House's
+# Commons route (above) extended to every chamber whose official photos are
+# refused, reserved or unreachable, and as a FALLBACK behind the official
+# routes that leave members without a photo (the European Parliament's bot
+# check, a few US, German and Camera members, the Italian Senate when it
+# refuses). Official photos stay first wherever a route is fetched. France's
+# official photos need prior agreement; Commons files are independent free
+# works, each under its own licence, so they are fine.
+#
+# One row per chamber: (country, chamber, legislature, members, Wikidata).
+# MEMBERS is an SQL over the store giving (key, name, own id, area) for the
+# sitting members, the key as the country's official route keys them (or a
+# function of the connection giving the same). WIKIDATA is a
+# src/wikidata_members.Chamber: the position item(s) (P39), the current term
+# item(s) (P2937) and the current and previous terms' first days, and the
+# matching key, best first: the parliament's own member ID when Wikidata has
+# a property for it AND the store holds it (id_prop), else the area (P768
+# against the store's constituency, department or state) and name, else the
+# name alone when no other current item or sitting member fits. Position
+# items, term items and ID properties read on Wikidata on 22 October 2026.
+# Batched: one SPARQL request per chamber, one Commons API request per 50
+# files (maxlag=5), a second apart; nothing at all when no member is
+# without a photo.
+from src import wikidata_members as _wm  # noqa: E402
+
+_C = _wm.Chamber
+_LATEST = "last_seen = (SELECT MAX(last_seen) FROM {t} WHERE chamber = '{c}')"
+
+COMMONS_CHAMBERS = [
+    # Australia: the APH Parliamentary Handbook ID (au_members.phid, P10020).
+    ("au", "House of Representatives and Senate", "48th Parliament",
+     "SELECT person_id, name, phid, electorate FROM au_members WHERE current = 1",
+     _C(("Q18912794", "Q6814428"), since="2025-07-22", recent="2022-07-26", id_prop="P10020")),
+    ("ar", "Cámara de Diputados", "2025-2027",
+     "SELECT member_key, name, NULL, province FROM ar_members WHERE chamber = 'diputados' AND "
+     "current = 1",
+     _C(("Q18229570",), since="2025-12-10", recent="2023-12-10", langs="es,en")),
+    ("bo", "Cámara de Diputados", "2025-2030",
+     "SELECT member_key, name, NULL, NULL FROM bo_members WHERE chamber = 'diputados'",
+     _C(("Q20081432",), since="2025-11-08", recent="2020-11-08", langs="es,en")),
+    ("cl", "Cámara de Diputadas y Diputados", "2026-2030",
+     "SELECT member_key, name, NULL, NULL FROM cl_members WHERE chamber = 'camara' AND "
+     + _LATEST.format(t="cl_members", c="camara"),
+     _C(("Q18067639",), terms=("Q137384458",), since="2026-03-11", recent="2022-03-11",
+        langs="es,en")),
+    ("cl", "Senado", "2026-2030",
+     "SELECT member_key, name, NULL, NULL FROM cl_members WHERE chamber = 'senado' AND "
+     + _LATEST.format(t="cl_members", c="senado"),
+     # half the Senate was elected in 2021 and sits until 2030
+     _C(("Q18882653",), terms=("Q137384458",), since="2022-03-11", recent="2018-03-11",
+        langs="es,en")),
+    ("co", "Cámara de Representantes", "2026-2030",
+     "SELECT member_key, name, NULL, department FROM co_members WHERE chamber = 'camara'",
+     _C(("Q18960607",), since="2026-07-20", recent="2022-07-20", langs="es,en")),
+    ("co", "Senado", "2026-2030",
+     "SELECT member_key, name, NULL, NULL FROM co_members WHERE chamber = 'senado'",
+     _C(("Q19254253",), since="2026-07-20", recent="2022-07-20", langs="es,en")),
+    ("do", "Cámara de Diputados and Senado", "2024-2028",
+     "SELECT member_key, name, NULL, province FROM do_members",
+     _C(("Q21328590", "Q21295132"), since="2024-08-16", recent="2020-08-16", langs="es,en")),
+    ("ec", "Asamblea Nacional", "2025-2029",
+     "SELECT name_key, name, NULL, constituency FROM ec_roster",
+     _C(("Q21295982",), since="2025-05-14", recent="2021-05-14", langs="es,en")),
+    # France: each chamber's own ID. The Assemblée's (fr_members.acteur_ref
+    # 'PA1008', P4123 '1008'); the Sénat's matricule (acteur_ref '21071F'),
+    # which ends the senat.fr ID (P1808 'senateur/aeschlimann_marie_do21071f').
+    # Read on 22 October 2026, 327 sitting senators had an item with that ID
+    # but only 176 a senator (P39) statement, so for the Sénat every item with
+    # a matricule-form P1808 is read (id_any, some 620 items) and the ID alone
+    # matches it (with a word of the name in common).
+    ("fr", "Assemblée nationale", "17e législature",
+     "SELECT acteur_ref, name, acteur_ref, department FROM fr_members WHERE current = 1 AND "
+     "chamber = 'an'",
+     _C(("Q3044918",), terms=("Q126471296",), since="2024-07-18", recent="2022-06-28",
+        id_prop="P4123", id_strip="PA", langs="fr,en")),
+    ("fr", "Sénat", "2023-2029",
+     "SELECT acteur_ref, name, acteur_ref, department FROM fr_members WHERE current = 1 AND "
+     "chamber = 'senat'",
+     _C(("Q14828018",), since="2023-10-02", recent="2020-10-01", id_prop="P1808",
+        id_regex=r"(\d{5}[a-z])$", id_any=r"[0-9]{5}[a-z]$", langs="fr,en")),
+    ("gt", "Congreso de la República", "2024-2028",
+     "SELECT member_id, name, NULL, distrito FROM gt_members",
+     _C(("Q18277108",), since="2024-01-14", recent="2020-01-14", langs="es,en")),
+    ("hn", "Congreso Nacional", "2026-2030",
+     "SELECT user_id, display_name, NULL, departamento FROM hn_members WHERE is_active = 1",
+     _C(("Q19300340",), since="2026-01-25", recent="2022-01-25", langs="es,en")),
+    # Hungary: the Országgyűlés's own ID (hu_members.member_id 'a011', P4966).
+    ("hu", "Országgyűlés", "2026-2030",
+     "SELECT member_id, name, member_id, county FROM hu_members WHERE current = 1",
+     _C(("Q17590876",), terms=("Q138412026",), since="2026-05-09", recent="2022-05-02",
+        id_prop="P4966", langs="hu,en")),
+    ("mx", "Cámara de Diputados", "LXVI Legislatura",
+     "SELECT member_key, name, NULL, entidad FROM mx_members WHERE legislature = "
+     "(SELECT MAX(legislature) FROM mx_members)",
+     _C(("Q18534310",), terms=("Q126283695",), since="2024-08-29", recent="2021-08-29",
+        langs="es,en")),
+    ("sk", "Národná rada SR", "9. volebné obdobie",
+     "SELECT mp_id, name, NULL, NULL FROM sk_members",
+     _C(("Q19967563",), since="2023-10-25", recent="2020-03-20", langs="sk,en")),
+    ("sv", "Asamblea Legislativa", "2024-2027",
+     "SELECT member_id, name, NULL, department FROM sv_members",
+     _C(("Q21328618",), since="2024-05-01", recent="2021-05-01", langs="es,en")),
+    ("uy", "Cámara de Representantes", "XLX Legislatura",
+     "SELECT name, name, NULL, departamento FROM uy_members WHERE chamber = 'representantes'",
+     _C(("Q19930720",), terms=("Q131393934",), since="2025-02-15", recent="2020-02-15",
+        langs="es,en")),
+    # Fallbacks behind official routes that are fetched: the official photo
+    # stays first, Commons only for the members it leaves.
+    ("eu", "European Parliament", "10th term",
+     lambda conn: [(k, n, k, None) for k, n, _h in _eu_sitting(conn)],
+     _C(("Q27169",), terms=("Q114425478",), since="2024-07-16", recent="2019-07-02",
+        id_prop="P1186")),
+    ("us", "Congress", "119th Congress",
+     "SELECT bioguide, name, bioguide, NULL FROM us_members WHERE last_seen = "
+     "(SELECT MAX(last_seen) FROM us_members)",
+     _C(("Q13218630", "Q4416090"), terms=("Q113893555",), since="2025-01-03",
+        id_prop="P1157")),
+    # Germany: abgeordnetenwatch's politician ID (de_members.politician_id, P5355).
+    ("de", "Bundestag", "21. Wahlperiode",
+     "SELECT person_id, name, politician_id, NULL FROM de_members WHERE parliament = '5' AND "
+     "sitting = 1 AND legislature = (SELECT MAX(CAST(legislature AS INTEGER)) FROM de_members "
+     "WHERE parliament = '5')",
+     _C(("Q1939555",), terms=("Q124661964",), since="2025-03-25", id_prop="P5355",
+        langs="de,en")),
+    ("it", "Camera dei deputati", "XIX Legislatura",
+     "SELECT member_key, name, camera_id, NULL FROM it_members WHERE chamber = 'camera' AND "
+     + _LATEST.format(t="it_members", c="camera"),
+     _C(("Q18558478",), terms=("Q114381503",), since="2022-10-13", id_prop="P1341",
+        langs="it,en")),
+    # Italy, Senate: the Senate's own ID (it_members 'S:32600', P2549).
+    ("it", "Senato della Repubblica", "XIX Legislatura",
+     "SELECT member_key, name, member_key, NULL FROM it_members WHERE chamber = 'senato' AND "
+     + _LATEST.format(t="it_members", c="senato"),
+     _C(("Q13653224",), terms=("Q114381503",), since="2022-10-13", id_prop="P2549",
+        id_strip="S:", langs="it,en")),
+    # Poland's Sejm (full on 22 October 2026; Wikidata keeps no Sejm ID
+    # property, and few 10th-term qualifiers, so the name decides).
+    ("pl", "Sejm", "X kadencja",
+     "SELECT mp_key, name, NULL, NULL FROM pl_members WHERE active = 1",
+     _C(("Q19269361",), terms=("Q123110896",), since="2023-11-13", recent="2019-11-12",
+        langs="pl,en")),
+]
+
+
+def _commons_members(sql):
+    def members(conn):
+        rows = sql(conn) if callable(sql) else conn.execute(sql).fetchall()
+        return [(r[0], r[1], (r[2], r[3])) for r in rows]
+    return members
+
+
+def commons_route(cc, chamber, legislature, sql, cfg):
+    """The Route for one COMMONS_CHAMBERS row: a fallback behind the
+    country's other routes, each photo under its own free licence."""
+    return Route(cc, chamber + " (Wikimedia Commons)", legislature, "attribution",
+                 "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, "
+                 "from Wikimedia Commons via Wikidata", COMMONS_TERMS,
+                 "Wikimedia Commons (each photo's author and licence on its card and the photo "
+                 "credits page)", _commons_members(sql), photo=_commons_photo,
+                 index=_commons_index(cc, chamber, cfg), per_photo=True, fallback=True)
+
+
+for _row in COMMONS_CHAMBERS:
+    ROUTES[_row[0]].append(commons_route(*_row))
+
+
 def countries():
     return sorted(ROUTES)
 
@@ -1042,6 +1317,9 @@ class Run:
         self.max_per_country = max_per_country
         self.strikes = {}
         self.stopped_hosts = {}
+        self.tried_hosts = {}
+        for host, seconds in HOST_PACE.items():
+            self.guarded.set_host_throttle(host, seconds)
 
     def out_of_time(self):
         return self.deadline is not None and time.monotonic() >= self.deadline
@@ -1053,13 +1331,42 @@ class Run:
                 self.strikes[host] = 0
                 return
             self.strikes[host] = self.strikes.get(host, 0) + 1
-            if self.strikes[host] >= HOST_STRIKES and host not in self.stopped_hosts:
-                self.stopped_hosts[host] = ("{0} answers in a row were not images (a bot check "
-                                            "or an error page; never bypassed)".format(HOST_STRIKES))
+            limit = HOST_STRIKE_LIMIT.get(host, HOST_STRIKES)
+            if self.strikes[host] >= limit and host not in self.stopped_hosts:
+                self.stopped_hosts[host] = (
+                    "{0} answers in a row were not images (a bot check or an error page; never "
+                    "bypassed)".format(limit) if limit > 1 else
+                    "its first answer was a refusal or not an image (left at the first refusal; "
+                    "never bypassed)")
 
     def fetch_one(self, cc, route, key, name, hint, index_value, manifest):
         """Fetch one member's photo into the manifest. Returns 'fetched',
-        'missing', 'refused' or 'held'."""
+        'missing', 'refused', 'held' or 'skipped'. A member left without a
+        photo keeps the official route's last try in missing[key]['checked']
+        (as before) and each Commons fallback's in ['checked_by'], so the two
+        recheck on their own clocks."""
+        prev = manifest["missing"].get(key)
+        got = self._fetch_one(cc, route, key, name, hint, index_value, manifest)
+        if got not in ("fetched", "skipped") and key in manifest["missing"]:
+            if route.fallback:
+                note = manifest["missing"].pop(key)
+                self._fallback_checked(manifest, key, route, note.get("why"), prev)
+            elif prev and prev.get("checked_by"):
+                manifest["missing"][key]["checked_by"] = prev["checked_by"]
+        return got
+
+    def _fallback_checked(self, manifest, key, route, why, prev=None):
+        """Record a Commons fallback's try without touching the official
+        route's own 'checked' and 'why'."""
+        miss = dict(prev) if prev is not None else dict(manifest["missing"].get(key) or {})
+        if not miss:
+            miss = {"why": why or "no freely licensed Wikimedia Commons photo"}
+        by = dict(miss.get("checked_by") or {})
+        by[route.rid] = self.today
+        miss["checked_by"] = dict(sorted(by.items()))
+        manifest["missing"][key] = miss
+
+    def _fetch_one(self, cc, route, key, name, hint, index_value, manifest):
         try:
             if route.photo_from_page:
                 image_url, page_url = route.photo_from_page(self.guarded, key, name, hint,
@@ -1082,6 +1389,8 @@ class Run:
                                         "page_url": page_url}
             return "missing"
         host = urlsplit(image_url).netloc
+        with self.lock:
+            self.tried_hosts.setdefault(cc, set()).add(host)
         if host in self.stopped_hosts:
             return "skipped"
         try:
@@ -1128,88 +1437,188 @@ class Run:
                 "source_file": index_value.get("file"), "wikidata": index_value.get("qid")})
         return "fetched"
 
+    def route_due(self, manifest, key, route, fallback_rids, index_url=None):
+        """True when `route` should (re)fetch this member's photo."""
+        row = manifest["members"].get(key)
+        miss = manifest["missing"].get(key) or {}
+        # The day this route last tried and found none: the official route's
+        # in 'checked', a Commons fallback's in 'checked_by'.
+        tried = (miss.get("checked_by") or {}).get(route.rid) if route.fallback \
+            else miss.get("checked")
+        if row and row.get("route") in fallback_rids and row.get("route") != route.rid:
+            # An official route over a Commons photo: tried again monthly.
+            last = max(d for d in (tried, row.get("fetched"), "0000-00-00") if d)
+            return _days_since(last, self.today) >= RECHECK_MISSING_DAYS
+        if row:
+            return due(manifest, key, self.today, self.photos_dir, route.cc, index_url)
+        if tried:
+            return _days_since(tried, self.today) >= RECHECK_MISSING_DAYS
+        return True
+
+    @staticmethod
+    def eligible(manifest, key, route):
+        """A fallback route's member: no photo from another route."""
+        row = manifest["members"].get(key)
+        return not row or row.get("route") == route.rid
+
     def country(self, conn, cc):
-        """Fetch what is due for one country. Returns its counts."""
+        """Fetch what is due for one country: its official routes first, then
+        its Commons fallbacks for the members still without a photo.
+        Returns its counts."""
         manifest = load_manifest(cc, self.manifest_dir)
         out = {"cc": cc, "sitting": 0, "held": 0, "fetched": 0, "missing": 0, "refused": 0,
                "not_due": 0, "left": 0, "have": 0, "gaps": []}
+        routes = ROUTES.get(cc, [])
+        fallback_rids = {r.rid for r in routes if r.fallback}
         sitting = set()
-        work = []
-        for route in ROUTES.get(cc, []):
-            members = route_members(conn, route, self.guarded if route.usable else None, self.log)
-            out["sitting"] += len(members)
-            for key, _n, _h in members:
-                sitting.add(key)
-            if not route.usable:
-                out["held"] += len(members)
-                why = route.hold or "licence class {0}".format(route.licence_class)
-                out["gaps"].append("{0} ({1} member(s)): {2}".format(route.chamber, len(members),
-                                                                       why))
-                continue
-            index = {}
-            if route.index and members:
-                if self.out_of_time():
-                    out["left"] += len(members)
-                    continue
-                try:
-                    index = route.index(self.guarded, {k: (n, h) for k, n, h in members},
-                                        self.log) or {}
-                except (Held, pt.PageRefused) as exc:
-                    out["gaps"].append("{0}: index not read ({1})".format(route.chamber, exc))
+        left = set()
+        state = {"done": 0}
+        for pass_routes in ([r for r in routes if not r.fallback],
+                            [r for r in routes if r.fallback]):
+            work = []
+            for route in pass_routes:
+                members = route_members(conn, route, self.guarded if route.usable else None,
+                                        self.log)
+                if route.fallback:
+                    # Only the members still without a photo from another
+                    # route, and of those the ones that hold this route's
+                    # photo (its licence is read again every run) or are due:
+                    # no Wikidata or Commons request when there are none.
+                    members = [m for m in members if (not sitting or m[0] in sitting)
+                               and self.eligible(manifest, m[0], route)
+                               and (m[0] in manifest["members"]
+                                    or self.route_due(manifest, m[0], route, fallback_rids))]
+                else:
+                    out["sitting"] += len(members)
+                    for key, _n, _h in members:
+                        sitting.add(key)
+                if not route.usable:
                     out["held"] += len(members)
+                    why = route.hold or "licence class {0}".format(route.licence_class)
+                    if any(r.fallback and r.usable for r in routes):
+                        why += " (Wikimedia Commons fallback)"
+                    out["gaps"].append("{0} ({1} member(s)): {2}".format(route.chamber,
+                                                                       len(members), why))
                     continue
-                except Exception as exc:
-                    out["gaps"].append("{0}: index failed ({1})".format(route.chamber,
-                                                                      str(exc)[:120]))
-                    continue
-            if route.drop_unlisted and route.index:
-                # A photo this route gave whose member the index no longer
-                # lists (the file lost its free licence, or the item names
-                # another or none) is dropped now, never kept for 180 days.
-                for key, _n, _h in members:
-                    row = manifest["members"].get(key)
-                    if row and row.get("route") == route.rid and key not in index:
-                        manifest["members"].pop(key)
-                        manifest["missing"][key] = {"checked": self.today,
-                                                    "why": "no freely licensed photo listed now"}
-            for key, name, hint in members:
-                ix = index.get(key)
-                ix_url = None
-                if route.photo and not route.photo_from_page and ix:
+                index = {}
+                if route.index and members:
+                    if self.out_of_time():
+                        out["left"] += len(members)
+                        continue
                     try:
-                        ix_url = route.photo(key, name, hint, ix)[0]
-                    except Exception:
-                        ix_url = None
-                if not due(manifest, key, self.today, self.photos_dir, cc, ix_url):
-                    out["not_due"] += 1
-                    continue
-                work.append((route, key, name, hint, ix))
-        # Sitting flags: a member who left keeps the row, unpacked.
-        for key, row in manifest["members"].items():
-            row["sitting"] = key in sitting
-        yield_every = CHUNK
-        done = 0
-        for route, key, name, hint, ix in work:
-            if done >= self.max_per_country or self.out_of_time():
-                out["left"] += 1
-                continue
-            got = self.fetch_one(cc, route, key, name, hint, ix, manifest)
-            if got == "skipped":
-                out["left"] += 1
-                continue
-            done += 1
-            out["held" if got == "held" else got] += 1
-            if done % yield_every == 0:
-                save_manifest(cc, manifest, self.manifest_dir)    # progress survives a kill
+                        index = route.index(self.guarded, {k: (n, h) for k, n, h in members},
+                                            self.log) or {}
+                    except (Held, pt.PageRefused) as exc:
+                        out["gaps"].append("{0}: index not read ({1})".format(route.chamber, exc))
+                        if not route.fallback:
+                            out["held"] += len(members)
+                        continue
+                    except Exception as exc:
+                        out["gaps"].append("{0}: index failed ({1})".format(route.chamber,
+                                                                          str(exc)[:120]))
+                        continue
+                if route.drop_unlisted and route.index:
+                    # A photo this route gave whose member the index no longer
+                    # lists (the file lost its free licence, or the item names
+                    # another or none) is dropped now, never kept for 180 days.
+                    for key, _n, _h in members:
+                        row = manifest["members"].get(key)
+                        if row and row.get("route") == route.rid and key not in index:
+                            manifest["members"].pop(key)
+                            if route.fallback:
+                                self._fallback_checked(manifest, key, route,
+                                                       "no freely licensed photo listed now")
+                            else:
+                                manifest["missing"][key] = {"checked": self.today,
+                                                            "why": "no freely licensed photo "
+                                                                   "listed now"}
+                for key, name, hint in members:
+                    ix = index.get(key)
+                    if route.fallback and route.index and not ix:
+                        # No freely licensed Commons photo: asked again in
+                        # RECHECK_MISSING_DAYS, the official route's own
+                        # check date and reason kept.
+                        if key not in manifest["members"]:
+                            self._fallback_checked(manifest, key, route,
+                                                   "no freely licensed Wikimedia Commons photo")
+                        continue
+                    ix_url = None
+                    if route.photo and not route.photo_from_page and ix:
+                        try:
+                            ix_url = route.photo(key, name, hint, ix)[0]
+                        except Exception:
+                            ix_url = None
+                    if not self.route_due(manifest, key, route, fallback_rids, ix_url):
+                        if not route.fallback:
+                            out["not_due"] += 1
+                        continue
+                    work.append((route, key, name, hint, ix))
+            if not pass_routes or not pass_routes[0].fallback:
+                # Sitting flags: a member who left keeps the row, unpacked.
+                for key, row in manifest["members"].items():
+                    row["sitting"] = key in sitting
+            self._fetch_work(cc, work, manifest, out, left, state)
         save_manifest(cc, manifest, self.manifest_dir)
+        # A member the official route left this run but Commons covered is not left.
+        out["left"] += sum(1 for k in left if not (
+            (manifest["members"].get(k) or {}).get("route") in fallback_rids
+            and (manifest["members"].get(k) or {}).get("fetched") == self.today))
         out["have"] = sum(1 for k, r in manifest["members"].items()
                           if r.get("sitting") and os.path.exists(
                               os.path.join(self.photos_dir, cc, r.get("file") or "")))
+        tried = self.tried_hosts.get(cc, set())
         for host, why in sorted(self.stopped_hosts.items()):
-            if any(urlsplit(m.get("image_url") or "").netloc == host
-                   for m in manifest["missing"].values()):
+            if host in tried:
                 out["gaps"].append("{0}: left for this run, {1}".format(host, why))
         return out
+
+    def _fetch_work(self, cc, work, manifest, out, left, state):
+        for route, key, name, hint, ix in work:
+            if state["done"] >= self.max_per_country or self.out_of_time():
+                left.add(key)
+                continue
+            got = self.fetch_one(cc, route, key, name, hint, ix, manifest)
+            if got == "skipped":
+                left.add(key)
+                continue
+            state["done"] += 1
+            if got == "fetched":
+                left.discard(key)
+            out["held" if got == "held" else got] += 1
+            if state["done"] % CHUNK == 0:
+                save_manifest(cc, manifest, self.manifest_dir)    # progress survives a kill
+
+
+def commons_dry_run(conn, client, ccs=None, manifest_dir=MANIFEST_DIR, log=print):
+    """What the Commons fallbacks would add, reading Wikidata and the Commons
+    API but no image, writing nothing: per fallback route {cc, chamber,
+    members, without (no photo from another route in the committed
+    manifest), items, matched, how, with_image, free}. The members an
+    official route that is fetched (the Senate, Europarl) would still cover
+    are counted as without: the dry run asks no official host."""
+    robots = pt.Robots(client, log=lambda *a, **k: None)
+    guarded = _Guarded(client, robots, threading.Lock())
+    out = []
+    for cc in ccs or countries():
+        manifest = load_manifest(cc, manifest_dir)
+        for route in ROUTES.get(cc, []):
+            if not route.fallback:
+                continue
+            members = route_members(conn, route, None, log)
+            without = [m for m in members if Run.eligible(manifest, m[0], route)]
+            row = {"cc": cc, "chamber": route.chamber.replace(" (Wikimedia Commons)", ""),
+                   "members": len(members), "without": len(without), "items": 0, "matched": 0,
+                   "how": {}, "with_image": 0, "free": 0, "error": None}
+            if without:
+                try:
+                    route.index(guarded, {k: (n, h) for k, n, h in without}, log)
+                    row.update(COMMONS_STATS.get((cc, row["chamber"])) or {})
+                    row["members"] = len(members)
+                except Exception as exc:
+                    row["error"] = str(exc)[:160]
+                    log("  [gap] member-photos {0} {1}: {2}".format(cc, route.chamber, row["error"]))
+            out.append(row)
+    return out
 
 
 def summary_line(c):
@@ -1266,9 +1675,11 @@ def pack(site_dir, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR, log=print):
     Returns {cc: photos packed}."""
     out_dir = os.path.join(site_dir, PACK_SUBDIR)
     os.makedirs(out_dir, exist_ok=True)
-    got, size = {}, 0
+    got, size, by_route = {}, 0, {}
     for cc in countries():
         data = pack_country(cc, manifest_dir, photos_dir)
+        for rid in data["routes"].values():
+            by_route[(cc, rid)] = by_route.get((cc, rid), 0) + 1
         path = os.path.join(out_dir, cc + ".json")
         if not data["photos"]:
             if os.path.exists(path):
@@ -1280,7 +1691,7 @@ def pack(site_dir, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR, log=print):
         got[cc] = len(data["photos"])
         size += len(text.encode("utf-8"))
     with open(os.path.join(site_dir, CREDITS_PAGE), "w", encoding="utf-8") as fh:
-        fh.write(credits_page(manifest_dir, got))
+        fh.write(credits_page(manifest_dir, got, by_route))
     log("member-photos pack: {0} file(s), {1:,} photo(s), {2:.1f} MB, plus {3}".format(
         len(got), sum(got.values()), size / 1e6, CREDITS_PAGE))
     return got
@@ -1296,11 +1707,13 @@ COUNTRY_NAMES = {
     "do": "Dominican Republic", "hn": "Honduras", "bo": "Bolivia", "pa": "Panama"}
 
 
-def credits_page(manifest_dir=MANIFEST_DIR, packed=None):
+def credits_page(manifest_dir=MANIFEST_DIR, packed=None, by_route=None):
     """The staff site's photo credits: every chamber whose official portraits
     the cards show, with its credit line and terms; the UK's line as the
     tracker footer gives it. Plain, self-contained HTML (tools/wrap_site.py
-    puts it in the sidebar)."""
+    puts it in the sidebar). by_route {(cc, route id): photos packed} counts
+    each route on its own line (a Commons fallback's line shows only once it
+    has a photo)."""
     packed = packed or {}
     e = html.escape
     rows = ['<tr><td>United Kingdom</td><td>House of Commons and House of Lords</td>'
@@ -1313,12 +1726,14 @@ def credits_page(manifest_dir=MANIFEST_DIR, packed=None):
         for r in ROUTES[cc]:
             if not r.usable:
                 continue
+            n = by_route.get((cc, r.rid), 0) if by_route is not None else packed.get(cc, 0)
+            if r.fallback and not n:
+                continue
             rows.append('<tr><td>{0}</td><td>{1}</td><td>{2}</td><td><a href="{3}">terms</a>'
                         '</td><td>{4}</td></tr>'.format(
                             e(COUNTRY_NAMES.get(cc, cc.upper())), e(r.chamber),
                             e(r.credit), e(r.terms_url, quote=True),
-                            "{0:,} on the site".format(packed[cc]) if cc in packed
-                            else "none yet"))
+                            "{0:,} on the site".format(n) if n else "none yet"))
             if r.per_photo:
                 own_rows += _own_credit_rows(cc, r, manifest_dir)
     return """<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -1334,7 +1749,8 @@ shrunk to a small thumbnail and served from this site, so no view is sent to a t
 Each is shown under the terms below, for CitizenGO staff's non-commercial, informational use;
 where a parliament publishes no terms the line says "official portrait" (Chris's decision of
 12 October 2026). Parliaments whose terms forbid reuse, or whose sites refuse us, show
-initials instead. Details: docs/portraits-logos-licences.md.</p>
+initials instead, or a free photo from Wikimedia Commons under its own licence where one is
+found (listed below). Details: docs/portraits-logos-licences.md.</p>
 <table><tr><th>Edition</th><th>Chamber</th><th>Credit</th><th>Terms</th><th>Photos</th></tr>
 {0}
 </table>
@@ -1358,7 +1774,8 @@ def _own_credit_rows(cc, route, manifest_dir=MANIFEST_DIR):
 
 def _own_credits_block(rows):
     """Every photo with its own credit (Wikimedia Commons: Canada's House of
-    Commons since 22 October 2026): the author, the licence with its link,
+    Commons since 22 October 2026, and every chamber's fallback since the same
+    day): the author, the licence with its link,
     and the file's own page, as the free licences ask."""
     if not rows:
         return ""
@@ -1441,7 +1858,7 @@ def photo_url(cc, member_key, manifest_dir=MANIFEST_DIR, photos_dir=PHOTOS_DIR):
 def credit(cc):
     """The country's credit line(s) for the routes that are fetched, joined
     with '; ' ('' when none is)."""
-    return "; ".join(r.credit for r in ROUTES.get(cc, []) if r.usable and r.credit)
+    return "; ".join(dict.fromkeys(r.credit for r in ROUTES.get(cc, []) if r.usable and r.credit))
 
 
 def pack_path(cc):

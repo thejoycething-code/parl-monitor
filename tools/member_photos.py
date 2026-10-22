@@ -6,6 +6,7 @@
     python3 tools/member_photos.py fetch --budget-seconds 2100 --workers 4
     python3 tools/member_photos.py pack partner_site          # the deploy step
     python3 tools/member_photos.py list                       # routes, licences, holds
+    python3 tools/member_photos.py commons-dry-run [--country fr]   # what Commons would add
 
 FETCH (jobs/member-photos.sh, weekly on the Mini; its workflow is the backup)
 reads each country's sitting members from the store (read-only), asks only
@@ -114,6 +115,63 @@ def cmd_pack(args, log=print):
     return 0
 
 
+class _Counting:
+    """The HTTP client, counting requests per host (the dry run's report)."""
+
+    def __init__(self, client):
+        self._client, self.hosts = client, {}
+
+    def _count(self, url):
+        from urllib.parse import urlsplit
+        host = urlsplit(url).hostname or ""
+        self.hosts[host] = self.hosts.get(host, 0) + 1
+
+    def get_json(self, url, *a, **kw):
+        self._count(url)
+        return self._client.get_json(url, *a, **kw)
+
+    def get_text(self, url, *a, **kw):
+        self._count(url)
+        return self._client.get_text(url, *a, **kw)
+
+    def get_bytes(self, url, *a, **kw):
+        self._count(url)
+        return self._client.get_bytes(url, *a, **kw)
+
+    def __getattr__(self, name):
+        return getattr(self._client, name)
+
+
+def cmd_commons_dry_run(args, client=None, log=print):
+    """Per Commons route: members, members without a photo, matched, with an
+    image, freely licensed (the photos a run would add). Reads Wikidata and
+    the Commons API (one SPARQL request per chamber, one Commons request per
+    50 files); no image, no manifest, nothing written (22 October 2026:
+    Chris, Commons for every chamber)."""
+    if not os.path.exists(args.db):
+        log("member-photos: no store at {0}".format(args.db))
+        return 1
+    conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
+    if client is None:
+        from src.http import HttpClient
+        client = HttpClient(os.path.join(ROOT, "data", "raw"))
+    counting = _Counting(client)
+    rows = mph.commons_dry_run(conn, counting, args.country, args.manifests, log=log)
+    conn.close()
+    log("")
+    log("{0:<3} {1:<36} {2:>7} {3:>7} {4:>7} {5:>6} {6:>6}  {7}".format(
+        "cc", "chamber", "members", "without", "matched", "image", "GAIN", "matched by"))
+    for r in rows:
+        log("{0:<3} {1:<36} {2:>7} {3:>7} {4:>7} {5:>6} {6:>6}  {7}".format(
+            r["cc"], r["chamber"][:36], r["members"], r["without"], r["matched"],
+            r["with_image"], r["free"],
+            r["error"] or ", ".join("{0} {1}".format(v, k) for k, v in sorted(r["how"].items()))))
+    log("total gaining a photo: {0:,}; requests: {1}".format(
+        sum(r["free"] for r in rows),
+        ", ".join("{0} {1}".format(h, n) for h, n in sorted(counting.hosts.items())) or "none"))
+    return 0
+
+
 def main(argv=None, client=None, log=print):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -131,9 +189,15 @@ def main(argv=None, client=None, log=print):
     p.add_argument("--photos", default=mph.PHOTOS_DIR)
     p.add_argument("--manifests", default=mph.MANIFEST_DIR)
     sub.add_parser("list")
+    d = sub.add_parser("commons-dry-run")
+    d.add_argument("--country", action="append")
+    d.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    d.add_argument("--manifests", default=mph.MANIFEST_DIR)
     args = ap.parse_args(argv)
     if args.cmd == "list":
         return cmd_list(args)
+    if args.cmd == "commons-dry-run":
+        return cmd_commons_dry_run(args, client=client, log=log)
     if args.cmd == "pack":
         return cmd_pack(args, log=log)
     return cmd_fetch(args, client=client, log=log)
