@@ -146,6 +146,16 @@ python3 tools/member_intel.py ca \
 # [gap] line; last run's rows stand.
 python3 tools/member_service.py ca \
   || echo "  [gap] member-service: ca not fully read; last run's rows kept"
+# Senate attendance (tools/country_attendance.py ca, src/attendance.py, 22 October
+# 2026): sencanada.ca only, robots.txt asked at run time. The minutes of SOCI,
+# LCJC, RIDR and SECD meetings (who was present) and the Senators' Attendance
+# register (each sitting day's mark per senator), at most 300 pages and 10
+# minutes a run, one a second; the first runs backfill the session. The House
+# of Commons is not read (its hosts refuse us, #354; it publishes no
+# attendance elsewhere). Before the profiles, which show it. A failure is a
+# [gap] line; last week's rows stand.
+python3 tools/country_attendance.py ca --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+  || echo "  [gap] attendance: ca not fully read; last week's rows kept"
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/ca/
 # rewritten from the store just collected; never posted or DMed. A failure
 # is a [gap] line and never costs the store.

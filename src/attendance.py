@@ -70,6 +70,20 @@ parliament's own open data, no key, no login, nothing behind a bot check):
       service on the day). At most PT_MAX_SITTINGS rolls a run: the first
       runs backfill the legislature, then the new sittings and those of the
       last three weeks (re-read: a Falta is justified later).
+  ca  Senate of Canada, sencanada.ca (added 22 October 2026; robots.txt is
+      empty, asked on every run): the Senators' Attendance register, each
+      senator's day-by-day month tables ("Present and Attending to Senate
+      Business", "Other Public Business", "Absent Due to Illness", "Leave"),
+      a roll of every sitting day the senator held their seat, a month or two
+      behind; and the minutes of the SOCI, LCJC, RIDR and SECD meetings
+      ("Members of the committee present", "Other senators present", by
+      surname: a register of who was present, no absence printed, no
+      membership dates stored, so only the meetings attended are counted).
+      Referrals: the committee's studies titled "Bill X-N". THE HOUSE OF
+      COMMONS IS A GAP: its hosts (ourcommons.ca, parl.ca) refuse us since 21
+      October 2026 (#354) and are never worked around, and it publishes no
+      member attendance elsewhere; a Commons division is a vote, never read
+      as attendance. Details above fetch_ca.
   co  Colombia: nothing fetched here; the Cámara's plenary attendance is
       already in the store (co_attendance, tools/co_rollcalls.py, datos.gov.co
       48i3-vuny) and is copied across so that every country renders alike.
@@ -86,6 +100,9 @@ EC, BR's Câmara) get no participation figure: an absence there is not
 recorded, and is never inferred.
 
 NOT BUILT, and why (docs/country-parity-handover.md has the table):
+  * Canada's House of Commons: the hosts refuse us (403, #354); no other
+    official route publishes MPs' attendance. Its divisions (ca_votes) are
+    not attendance and give no participation figure here.
   * Poland: the Sejm API's committee sittings carry no attendance (the lists
     are scanned PDFs); plenary participation is derived from the votes.
   * Switzerland, Austria, Italy: committee meetings are closed (CH, AT) or
@@ -768,6 +785,286 @@ def pt_verify(conn, sittings, marks):
     return out
 
 
+# Canada (22 October 2026) ------------------------------------------------------------------
+#
+# THE SENATE ONLY. The House of Commons' hosts (www.ourcommons.ca, www.parl.ca)
+# refuse us with a 403 since 21 October 2026 (#354), and are never worked
+# around; the House publishes no member attendance anywhere else (its Journals
+# record no roll, its committee minutes are on the refused host). A Commons
+# division is a vote, not attendance, and is never read as one. House
+# attendance is a gap, said in the docstring above and in the handover doc.
+#
+# The Senate (sencanada.ca, robots.txt empty on 22 October 2026, asked on
+# every run through src/robots_guard) publishes two attendance records:
+#
+#   * the Senators' Attendance register (/en/attendance/<session>), kept
+#     under the Senators Attendance Policy: one row per senator with their
+#     sitting days to the month named "Information as of <Month YYYY>", and
+#     per senator per month a day-by-day table
+#     (/en/attendance/month/<id>/<y>/<m>/<session>) marking each sitting day
+#     "Present and Attending to Senate Business", "Other Public Business",
+#     "Absent Due to Illness" or "Leave". A ROLL: every sitting day the
+#     senator held their seat carries exactly one of the four (the session
+#     row's four totals add up to its sitting days). It runs a month or two
+#     behind (June's tables were last updated 27 July). Senators by their
+#     sencanada id, which is ca_senators.person_id 'senator-<id>';
+#   * each committee meeting's minutes (/en/content/sen/committee/<PS>/<acr>/
+#     <NN>mn-<id>-e, linked from the committee's Studies table): "Members of
+#     the committee present: The Honourable Senators A, B and C (12)." and
+#     "Other senators present: ...". A REGISTER OF WHO WAS PRESENT, by
+#     surname: no absence is printed, and the store holds no Senate committee
+#     membership over time, so a senator's committee line is the meetings
+#     they attended, never a share of the committee's meetings.
+
+CA_PROVINCES = ("Alberta", "British Columbia", "Manitoba", "New Brunswick",
+                "Newfoundland and Labrador", "Nova Scotia", "Ontario", "Prince Edward Island",
+                "Quebec", "Saskatchewan", "Northwest Territories", "Nunavut", "Yukon")
+
+_CA_AS_OF = re.compile(r"Information as of\s+([A-Z][a-z]+)\s+(\d{4})")
+_CA_SENATOR_ROW = re.compile(
+    r'<tr class="sc-attendance-table-row-senator">\s*<td class="attendance-senator">\s*'
+    r'<a href="/en/attendance/senator/(\d+)/([\d-]+)">([^<]*)</a>\s*</td>(.*?)</tr>', re.S)
+_CA_CELL = re.compile(r'<td class="attendance-([a-z-]+)">([^<]*)</td>')
+_CA_MONTH_LINK = re.compile(r'href="/en/attendance/month/(\d+)/(\d{4})/(\d{1,2})/([\d-]+)"')
+_CA_DAY_ROW = re.compile(r'<tr class="sc-attendance-table-row-month sc-attendance-table-row-month-default">'
+                         r'(.*?)</tr>', re.S)
+_CA_TD = re.compile(r"<td([^>]*)>(.*?)</td>", re.S)
+# The register's four marks on a sitting day, in the table's column order:
+# (status as printed in the column heading, present, excused).
+CA_REGISTER_COLUMNS = (("Present and Attending to Senate Business", 1, 0),
+                       ("Other Public Business", 0, 1),
+                       ("Absent Due to Illness", 0, 1),
+                       ("Leave", 0, 0))
+CA_MONTHS = {m: i for i, m in enumerate(("january", "february", "march", "april", "may", "june",
+                                         "july", "august", "september", "october", "november",
+                                         "december"), 1)}
+
+
+def parse_ca_register(text):
+    """(as_of 'YYYY-MM' or None, [senator]) from the session's register page:
+    {ref, name, affiliation, sitting_days, present, public, illness, leave}."""
+    import html as _html
+    hit = _CA_AS_OF.search(text or "")
+    as_of = None
+    if hit and hit.group(1).lower() in CA_MONTHS:
+        as_of = "{0}-{1:02d}".format(hit.group(2), CA_MONTHS[hit.group(1).lower()])
+    out = []
+    for ref, _sess, name, cells in _CA_SENATOR_ROW.findall(text or ""):
+        got = {k: clean(_html.unescape(v)) for k, v in _CA_CELL.findall(cells)}
+
+        def num(k):
+            v = got.get(k) or ""
+            return int(v) if v.isdigit() else None
+        out.append({"ref": ref, "name": clean(_html.unescape(name)),
+                    "affiliation": got.get("affiliation") or None,
+                    "sitting_days": num("sitting-days"), "present": num("present"),
+                    "public": num("public"), "illness": num("absent"), "leave": num("leave")})
+    return as_of, out
+
+
+def parse_ca_senator_months(text, ref):
+    """[(year, month)] the senator's register page lists for them, oldest first."""
+    return sorted({(int(y), int(m)) for r, y, m, _s in _CA_MONTH_LINK.findall(text or "")
+                   if r == str(ref)})
+
+
+def ca_plenary_key(date):
+    return "ca-senate-" + date
+
+
+def parse_ca_month(text, ref, year, month, name=None):
+    """(sittings, marks) from one senator's month of the register: a sitting
+    for every day marked a sitting day, the senator's mark with the column's
+    heading as the status. A sitting day with no mark at all (never seen: the
+    totals add up) is stored with present unknown, never as an absence."""
+    sittings, marks = [], []
+    for row in _CA_DAY_ROW.findall(text or ""):
+        tds = _CA_TD.findall(row)
+        if len(tds) < 2 or not clean(re.sub(r"<[^>]+>", "", tds[0][1])).isdigit():
+            continue
+        day = int(clean(re.sub(r"<[^>]+>", "", tds[0][1])))
+        ticked = ["attendance-true" in attrs for attrs, _v in tds[1:]]
+        if not ticked or not ticked[0]:
+            continue                       # not a sitting day
+        try:
+            date = datetime.date(int(year), int(month), day).isoformat()
+        except ValueError:
+            continue
+        key = ca_plenary_key(date)
+        sittings.append(sitting(key, "plenary", "senate", "Senate of Canada", date,
+                                "Sitting day", roll="roll"))
+        status, present, excused = "Sitting day, no attendance mark", None, 0
+        for (word, p, e), on in zip(CA_REGISTER_COLUMNS, ticked[1:]):
+            if on:
+                status, present, excused = word, p, e
+                break
+        marks.append(mark(key, ref, "senator-{0}".format(ref), name, status, present, excused))
+    return sittings, marks
+
+
+# Committees: the Studies table (one HTML partial per committee and session)
+# and each meeting's minutes.
+_CA_STUDY_ITEM = re.compile(r'<div class="cmt-site_v2-studybills-table-study-item[\s"]')
+_CA_STUDY_NAME = re.compile(r'study-item-name[^>]*>(.*?)</h3>', re.S)
+_CA_ROW = re.compile(r"<tr>(.*?)</tr>", re.S)
+_CA_NOTICE = re.compile(r'href="/en/committees/[A-Za-z]{4}/noticeofmeeting/(\d+)/[^"]*">\s*'
+                        r'([A-Z][a-z]{2,4})\.?\s+(\d{1,2}),\s+(\d{4})', re.S)
+_CA_MINUTES = re.compile(r'href="(/en/content/sen/committee/(\d{2,3})/([a-z]{4})/(\d+)mn-(\d+)-e)"',
+                         re.I)
+_CA_BILL = re.compile(r"^Bill ([CS]-\d+[A-Z]?)\b")
+_CA_PRESENT = re.compile(r"<p>\s*<em>\s*([^<]*?present)\s*:?\s*</em>\s*:?\s*(.*?)</p>", re.S | re.I)
+_CA_MET = re.compile(r"<p>\s*(The [^<]*?)\s+met this day", re.S)
+
+
+def ca_meeting_key(session, acr, number):
+    """'45-1-SOCI-3': ca_committee_meetings.meeting_key, so the two join."""
+    return "{0}-{1}-{2}".format(session, acr.upper(), int(number))
+
+
+def _ca_date(mon, day, year):
+    m = next((i for k, i in CA_MONTHS.items() if k.startswith(mon[:3].lower())), None)
+    try:
+        return datetime.date(int(year), m, int(day)).isoformat() if m else None
+    except ValueError:
+        return None
+
+
+def parse_ca_studies(text, acr, session):
+    """{number: {date, studies, bills, minutes}} from one page of a Senate
+    committee's Studies table, plus the number of study items on the page
+    (0 = past the last page). A meeting held for two studies is listed under
+    both and merged. `bills` are store keys ('45-1/S-201') of studies titled
+    'Bill X-N, ...' (an order of reference on the bill itself; a study of a
+    bill's subject matter is not a referral of the bill)."""
+    import html as _html
+    ps = session.replace("-", "")
+    out = {}
+    starts = [m.start() for m in _CA_STUDY_ITEM.finditer(text or "")]
+    for i, s in enumerate(starts):
+        chunk = text[s: starts[i + 1] if i + 1 < len(starts) else len(text)]
+        nm = _CA_STUDY_NAME.search(chunk)
+        study = clean(_html.unescape(re.sub(r"<[^>]+>", " ", nm.group(1)))) if nm else None
+        study = re.sub(r"\s+,", ",", study) if study else None
+        bill = _CA_BILL.match(study or "")
+        for row in _CA_ROW.findall(chunk):
+            notice = _CA_NOTICE.search(row)
+            if not notice:
+                continue
+            mins = [(path, int(nn)) for path, p, a, nn, _id in _CA_MINUTES.findall(row)
+                    if p == ps and a.lower() == acr.lower()]
+            if not mins:
+                continue                   # no minutes linked yet: read on a later run
+            path, number = mins[0]
+            m = out.setdefault(number, {"date": _ca_date(*notice.group(2, 3, 4)), "studies": [],
+                                        "bills": [], "minutes": path})
+            if study and study not in m["studies"]:
+                m["studies"].append(study)
+            if bill:
+                key = "{0}/{1}".format(session, bill.group(1))
+                if key not in m["bills"]:
+                    m["bills"].append(key)
+    return out, len(starts)
+
+
+def _ca_names(listing):
+    """['Arnold', 'Deacon (Nova Scotia)', ...] from 'The Honourable Senators
+    Arnold, Bernard and Surette (3).' The printed count is returned too."""
+    import html as _html
+    t = clean(_html.unescape(re.sub(r"<[^>]+>", " ", listing or "")))
+    count = None
+    hit = re.search(r"\((\d+)\)\s*\.?\s*$", t)
+    if hit:
+        count = int(hit.group(1))
+        t = t[:hit.start()]
+    t = re.sub(r"^\s*The Honourable Senators?\s+", "", t).strip(" .")
+    t = t.replace("\u2011", "-").replace("\u2010", "-")
+    # Brackets hold a province ('Wells (Newfoundland and Labrador)'): never
+    # split inside them; ', P.C.' is an honorific, not a senator.
+    held = []
+
+    def hold(m):
+        held.append("(" + clean(m.group(1)) + ")")
+        return "\x00{0}\x00".format(len(held) - 1)
+    t = re.sub(r"\s*\(([^)]*)\)", lambda m: " " + hold(m), t)
+    t = re.sub(r",\s*P\.\s*C\.(?=,|\s|$)", "", t)
+    parts = re.split(r",\s*|\s+and\s+", t)
+    out = []
+    for p in parts:
+        p = re.sub(r"\x00(\d+)\x00", lambda m: held[int(m.group(1))], p).strip()
+        if p:
+            out.append(p)
+    return out, count
+
+
+def parse_ca_minutes(text):
+    """(committee name as printed, [(label, [name], printed count)]) from a
+    meeting's minutes: every '<em>... present:</em>' paragraph."""
+    import html as _html
+    met = _CA_MET.search(text or "")
+    body = clean(_html.unescape(met.group(1))) if met else None
+    lists = []
+    for label, listing in _CA_PRESENT.findall(text or ""):
+        names, count = _ca_names(listing)
+        lists.append((clean(_html.unescape(label)), names, count))
+    return body, lists
+
+
+CA_MEMBER_LABELS = ("members of the committee present", "ex officio members present")
+
+
+class CaSenators:
+    """ca_senators by folded surname. Minutes print the surname, with the
+    province in brackets ('Deacon (Nova Scotia)') or an initial ('M. Deacon')
+    where two senators share it: only a UNIQUE match resolves; anything else
+    stays a printed name, never guessed."""
+
+    def __init__(self, conn):
+        self.by = {}
+        try:
+            rows = conn.execute("SELECT person_id, name, province FROM ca_senators").fetchall()
+        except sqlite3.Error:
+            rows = []
+        for pid, name, prov in rows:
+            last, _, first = (name or "").partition(",")
+            if last.strip():
+                self.by.setdefault(fold_status(last), []).append(
+                    (fold_status(first), pid, fold_status(prov)))
+
+    def resolve(self, printed):
+        t = clean(printed)
+        prov = None
+        hit = re.match(r"^(.*?)\s*\(([^)]+)\)$", t)
+        if hit:
+            t, prov = hit.group(1), fold_status(hit.group(2))
+        initial = None
+        hit = re.match(r"^([A-Z])\.\s+(.*)$", t)
+        if hit:
+            initial, t = hit.group(1).lower(), hit.group(2)
+        cands = self.by.get(fold_status(t), [])
+        if prov:
+            cands = [c for c in cands if c[2] == prov]
+        if initial:
+            cands = [c for c in cands if c[0].startswith(initial)]
+        return cands[0][1] if len(cands) == 1 else None
+
+
+def build_ca_meeting(key, acr, meeting, body, lists, senators):
+    """(sitting, [mark]) for one committee meeting's minutes."""
+    s = sitting(key, "committee", acr.upper(), body or acr.upper(), meeting.get("date"),
+                "Committee meeting", roll="present",
+                bill_keys=meeting.get("bills") or ())
+    marks, seen = [], set()
+    for label, names, _count in lists:
+        for printed in names:
+            pid = senators.resolve(printed) if senators else None
+            ref = pid or "name:" + printed
+            if ref in seen:
+                continue
+            seen.add(ref)
+            marks.append(mark(key, ref, pid, printed, label, 1, 0))
+    return s, marks
+
+
 def fold_status(text):
     import unicodedata
     t = unicodedata.normalize("NFD", text or "")
@@ -1060,8 +1357,155 @@ def fetch_pt(conn, client, today, log=print, budget=None, max_sittings=None, **_
     return {"pt-plenario": (sittings, marks, None, note)}
 
 
+CA_SITE = "https://sencanada.ca"
+CA_SESSION = "45-1"                 # the 45th Parliament's first session
+CA_SESSION_START = "2025-05-26"
+CA_REGISTER = CA_SITE + "/en/attendance/{0}"
+CA_SENATOR = CA_SITE + "/en/attendance/senator/{0}/{1}"
+CA_MONTH = CA_SITE + "/en/attendance/month/{0}/{1}/{2}/{3}"
+CA_STUDIES = (CA_SITE + "/umbraco/surface/CommitteesAjax/GetTablePartialView?tableName=Studies"
+              "&committeeId={0}&selectedSession={1}&isCommitteeSpecific=true&Lang=en&p={2}"
+              "&PageSize=250")
+# The Senate committees on our ground, as tools/ca_senate_committees.py reads
+# them (Social Affairs, Legal and Constitutional Affairs, Human Rights, and
+# National Security), with the Senate's own committee ids (SECD's read off
+# its page on 22 October 2026).
+CA_COMMITTEES = {"SOCI": 1047, "LCJC": 1011, "RIDR": 1077, "SECD": 1076}
+CA_MAX_STUDY_PAGES = 5
+CA_MAX_PAGES = 300        # register and minutes pages read per run (one a second)
+CA_THROTTLE = 1.0         # seconds between requests to sencanada.ca, as its collectors keep
+
+
+def _ca_month_marks(conn, ref):
+    """{'YYYY-MM': marks} stored for one senator from the register."""
+    out = {}
+    for d, n in conn.execute(
+            "SELECT substr(s.date, 1, 7), COUNT(*) FROM att_marks m JOIN att_sittings s "
+            "ON s.cc = m.cc AND s.sitting_key = m.sitting_key WHERE m.cc='ca' AND "
+            "s.source='ca-senate-register' AND m.member_ref=? AND s.date >= ? GROUP BY 1",
+            (str(ref), CA_SESSION_START)):
+        out[d] = n
+    return out
+
+
+def fetch_ca(conn, client, today, log=print, budget=None, max_sittings=None, **_):
+    """The Senate of Canada: committee minutes on our ground, then the
+    Senators' Attendance register. Each source is bounded by `max_sittings`
+    pages (CA_MAX_PAGES, shared) and `budget` seconds; what is not reached is
+    read next run.
+
+    Committees: every Studies page of each committee in CA_COMMITTEES (a few
+    requests), then the minutes of each meeting not stored yet (one request
+    each). Register: the session page (one request), and for each senator
+    whose stored sitting days fall short of the page's count, their page
+    (the months they sat) and each month to the "as of" month not stored yet.
+    A senator whose count is complete is not asked again until the next
+    month's tables appear. The register is per senator, so a sitting already
+    stored is never passed to store() again (that would replace the other
+    senators' marks on it): only new sittings are, with every new mark."""
+    import time
+    deadline = time.monotonic() + budget if budget else None
+    cap = CA_MAX_PAGES if max_sittings is None else int(max_sittings)
+    if hasattr(client, "set_host_throttle"):
+        client.set_host_throttle("sencanada.ca", CA_THROTTLE)
+    pages = [0]
+
+    def room():
+        return pages[0] < cap and not (deadline and time.monotonic() > deadline)
+
+    def get(url, slug):
+        pages[0] += 1
+        return client.get_text(url, FEED, slug, archive=False)
+
+    # Committees ---------------------------------------------------------------------
+    senators = CaSenators(conn)
+    have = stored_keys(conn, "ca", "ca-senate-committees")
+    com_s, com_m, refs, listed, unresolved, miscounts = [], [], {}, 0, set(), []
+    for acr, cid in CA_COMMITTEES.items():
+        meetings = {}
+        for p in range(1, CA_MAX_STUDY_PAGES + 1):
+            got, items = parse_ca_studies(client.get_text(
+                CA_STUDIES.format(cid, CA_SESSION, p), FEED,
+                "ca-studies-{0}-{1}-p{2}".format(acr, CA_SESSION, p), archive=False), acr,
+                CA_SESSION)
+            for n, m in got.items():
+                old = meetings.setdefault(n, m)
+                if old is not m:
+                    old["studies"] += [x for x in m["studies"] if x not in old["studies"]]
+                    old["bills"] += [x for x in m["bills"] if x not in old["bills"]]
+            if not items:
+                break
+        listed += len(meetings)
+        for n, m in meetings.items():
+            for b in m["bills"]:
+                r = refs.setdefault((b, acr), referral(b, acr, None, m["date"], m["date"], 0))
+                r["sittings"] += 1
+                if m["date"]:
+                    r["first_date"] = min(x for x in (r["first_date"], m["date"]) if x)
+                    r["last_date"] = max(x for x in (r["last_date"], m["date"]) if x)
+        for n in sorted(meetings, reverse=True):
+            m = meetings[n]
+            key = ca_meeting_key(CA_SESSION, acr, n)
+            if key in have or not m["date"] or m["date"] > today or not room():
+                continue
+            body, lists = parse_ca_minutes(get(CA_SITE + m["minutes"], "ca-minutes-" + key))
+            if not lists:
+                continue                   # no attendance paragraph: read again next run
+            s, marks = build_ca_meeting(key, acr, m, body, lists, senators)
+            for label, names, count in lists:
+                if count is not None and count != len(names):
+                    miscounts.append("{0} {1}: {2} names, printed ({3})".format(
+                        key, label, len(names), count))
+            unresolved.update(x["name"] for x in marks if not x["member_key"])
+            com_s.append(s)
+            com_m += marks
+    log("  ca: {0} Senate committee meeting(s) listed with minutes, {1} new read, {2} "
+        "mark(s), {3} referral(s){4}".format(
+            listed, len(com_s), len(com_m), len(refs),
+            "; not resolved to a senator: " + ", ".join(sorted(unresolved)) if unresolved else ""))
+    for x in miscounts[:5]:
+        log("  ca: count differs: " + x)
+
+    # The register -------------------------------------------------------------------
+    as_of, rows = parse_ca_register(get(CA_REGISTER.format(CA_SESSION),
+                                        "ca-register-" + CA_SESSION))
+    if not rows:
+        raise ValueError("the Senators' Attendance page lists no senator (markup changed?)")
+    known = stored_keys(conn, "ca", "ca-senate-register")
+    reg_s, reg_m, done, short = {}, [], 0, 0
+    for r in rows:
+        stored = _ca_month_marks(conn, r["ref"])
+        if r["sitting_days"] is not None and sum(stored.values()) >= r["sitting_days"]:
+            done += 1
+            continue
+        short += 1
+        if not room():
+            continue
+        months = parse_ca_senator_months(get(CA_SENATOR.format(r["ref"], CA_SESSION),
+                                             "ca-senator-" + r["ref"]), r["ref"])
+        for y, mo in months:
+            ym = "{0}-{1:02d}".format(y, mo)
+            if (as_of and ym > as_of) or ym in stored or not room():
+                continue
+            s, marks = parse_ca_month(get(CA_MONTH.format(r["ref"], y, mo, CA_SESSION),
+                                          "ca-month-{0}-{1}".format(r["ref"], ym)),
+                                      r["ref"], y, mo, r["name"])
+            for x in s:
+                if x["sitting_key"] not in known:
+                    reg_s[x["sitting_key"]] = x
+            reg_m += marks
+    log("  ca: Senators' Attendance {0} (as of {1}): {2} senator(s), {3} complete, {4} to "
+        "read; {5} new sitting day(s), {6} mark(s); {7} page(s) read this run".format(
+            CA_SESSION, as_of, len(rows), done, short, len(reg_s), len(reg_m), pages[0]))
+    note_reg = "{0}, as of {1}; {2} of {3} senators complete".format(
+        CA_SESSION, as_of, done, len(rows))
+    return {"ca-senate-committees": (com_s, com_m, list(refs.values()),
+                                     "{0}: {1}".format(CA_SESSION, ", ".join(CA_COMMITTEES))),
+            "ca-senate-register": (list(reg_s.values()), reg_m, None, note_reg)}
+
+
 FETCHERS = {"br": fetch_br, "fr": fetch_fr, "cl": fetch_cl, "nl": fetch_nl, "co": fetch_co,
-            "pt": fetch_pt}
+            "pt": fetch_pt, "ca": fetch_ca}
 COUNTRIES = tuple(FETCHERS)
 
 
@@ -1127,15 +1571,17 @@ def summaries(conn, cc, since=None):
     names = {}
     for bkey in by_body:
         by_body[bkey].sort()
-    marks = {}
-    for key, mk, ref, name, present, excused in conn.execute(
-            "SELECT sitting_key, member_key, member_ref, name, present, excused FROM att_marks "
-            "WHERE cc=?", (cc,)):
+    marks, listed = {}, set()
+    for key, mk, ref, name, present, excused, status in conn.execute(
+            "SELECT sitting_key, member_key, member_ref, name, present, excused, status "
+            "FROM att_marks WHERE cc=?", (cc,)):
         if key not in sit:
             continue
         who = str(mk or ref)
         names.setdefault(who, name)
         marks.setdefault(who, {})[key] = (present, excused)
+        if fold_status(status) in CA_MEMBER_LABELS:
+            listed.add((who, sit[key][1]))
     member_of = _memberships(conn, cc)
     first_seen = {who: min((sit[k][3] or "9999") for k in ks) for who, ks in marks.items()}
     out = {}
@@ -1168,11 +1614,16 @@ def summaries(conn, cc, since=None):
             elif (who, bkey) in member_of:
                 start, end, role, sub = member_of[(who, bkey)]
                 basis_since = "joined"
+            elif (who, bkey) in listed:
+                # Printed among the committee's members present (Canada's
+                # Senate minutes), with no membership dates stored: a
+                # member, but only the meetings attended are known.
+                basis_since = "listed_member"
             else:
                 basis_since = "not_member"
             counted = [k for d, k in by_body[bkey]
                        if (not start or d >= start) and (not end or d <= end)]
-            if basis_since == "not_member":
+            if basis_since in ("not_member", "listed_member"):
                 counted = [k for _d, k in by_body[bkey] if k in mine]
         if not counted:
             continue
@@ -1259,6 +1710,9 @@ def basis(row):
         words += "; counted from their first recorded presence"
     elif row.get("since_basis") == "not_member":
         words += "; not listed as a member, so only the sittings attended are known"
+    elif row.get("since_basis") == "listed_member":
+        words += ("; listed among the committee's members present, with no membership dates "
+                  "on record, so only the sittings attended are known")
     return words
 
 
@@ -1271,6 +1725,9 @@ def row_text(row):
     what = "debate(s)" if row["roll"] == "participants" else "sitting(s)"
     if row.get("since_basis") == "not_member":
         text = "{0} {1} {2} (not a member)".format(verb, row["attended"], what)
+    elif row.get("since_basis") == "listed_member":
+        text = "{0} {1} {2} as a member (absences not recorded)".format(verb, row["attended"],
+                                                                         what)
     else:
         text = "{0} {1} of {2} {3}".format(verb, row["attended"], row["of"], what)
         if row.get("excused"):

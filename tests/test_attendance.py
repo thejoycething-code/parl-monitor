@@ -496,5 +496,169 @@ class Tool(unittest.TestCase):
             shutil.rmtree(tmp)
 
 
+CA_TODAY = "2026-10-22"
+CA_SENATORS = (("senator-206019", "Harder, Peter", "Ontario"),
+               ("senator-212389", "Deacon, Marty", "Ontario"),
+               ("senator-214082", "Deacon, Colin", "Nova Scotia"),
+               ("senator-207818", "Arnold, Dawn", "New Brunswick"),
+               ("senator-235202", "Wells, Kristopher", "Alberta"),
+               ("senator-3568", "Wells, David M.", "Newfoundland and Labrador"),
+               ("senator-209999", "Gerba, Amina", "Quebec"))
+
+
+def ca_store():
+    conn = fresh()
+    conn.execute("CREATE TABLE ca_senators (person_id TEXT PRIMARY KEY, name TEXT, "
+                 "affiliation TEXT, province TEXT, first_seen TEXT, last_seen TEXT)")
+    conn.executemany("INSERT INTO ca_senators (person_id, name, province) VALUES (?,?,?)",
+                     CA_SENATORS)
+    return conn
+
+
+def ca_answers(senator_page=None, extra=()):
+    """The Senate's pages, most specific first (FakeClient takes the first
+    fragment found in the URL). SOCI's Studies table is the fixture; the other
+    committees' tables and the later pages list no study."""
+    return list(extra) + [
+        ("committeeId=1047&selectedSession=45-1&isCommitteeSpecific=true&Lang=en&p=1",
+         text("ca_sen_studies_soci.html")),
+        ("GetTablePartialView", ""),
+        ("03mn-57220-e", text("ca_sen_minutes_soci_03.html")),
+        ("mn-", text("ca_sen_minutes_soci_51.html")),
+        ("/en/attendance/45-1", text("ca_sen_attendance_45-1.html")),
+        ("/en/attendance/senator/206019/", senator_page or
+         text("ca_sen_attendance_senator_206019.html")),
+        ("/en/attendance/senator/", ""),
+        ("/en/attendance/month/206019/2026/6/", text("ca_sen_attendance_month_206019_2026_6.html")),
+        ("/en/attendance/month/", ""),
+    ]
+
+
+class Canada(unittest.TestCase):
+    def test_register_page_senators_and_as_of(self):
+        as_of, rows = att.parse_ca_register(text("ca_sen_attendance_45-1.html"))
+        self.assertEqual(as_of, "2026-08")
+        by = {r["ref"]: r for r in rows}
+        self.assertEqual(by["206019"]["name"], "Harder, Peter")
+        self.assertEqual((by["206019"]["sitting_days"], by["206019"]["present"],
+                          by["206019"]["public"], by["206019"]["illness"],
+                          by["206019"]["leave"]), (86, 78, 2, 0, 6))
+        self.assertEqual(by["208003"]["sitting_days"], 16)      # Gold: left during the session
+        self.assertEqual(att.parse_ca_senator_months(
+            text("ca_sen_attendance_senator_206019.html"), "206019")[:2], [(2025, 5), (2025, 6)])
+
+    def test_month_is_a_roll_with_the_reason_verbatim(self):
+        s, m = att.parse_ca_month(text("ca_sen_attendance_month_212389_2026_4.html"), "212389",
+                                  2026, 4, "Deacon, Marty")
+        self.assertEqual(len(s), 9)
+        self.assertTrue(all(x["body_kind"] == "plenary" and x["roll"] == "roll" for x in s))
+        self.assertEqual({x["member_key"] for x in m}, {"senator-212389"})
+        got = {}
+        for x in m:
+            got.setdefault((x["status"], x["present"], x["excused"]), 0)
+            got[(x["status"], x["present"], x["excused"])] += 1
+        self.assertEqual(got, {("Present and Attending to Senate Business", 1, 0): 6,
+                               ("Other Public Business", 0, 1): 2,
+                               ("Absent Due to Illness", 0, 1): 1})
+
+    def test_studies_meetings_minutes_and_bills(self):
+        got, items = att.parse_ca_studies(text("ca_sen_studies_soci.html"), "SOCI", "45-1")
+        self.assertEqual(items, 2)
+        self.assertEqual(got[3]["date"], "2025-10-01")
+        self.assertEqual(got[3]["minutes"], "/en/content/sen/committee/451/soci/03mn-57220-e")
+        self.assertEqual(got[3]["bills"], ["45-1/S-201"])
+        # A study of a bill's subject matter is not a referral of the bill.
+        self.assertEqual(got[47]["bills"], [])
+        self.assertEqual(att.ca_meeting_key("45-1", "soci", 3), "45-1-SOCI-3")
+
+    def test_minutes_lists_and_names(self):
+        body, lists = att.parse_ca_minutes(text("ca_sen_minutes_soci_03.html"))
+        self.assertEqual(body, "The Standing Senate Committee on Social Affairs, Science and "
+                               "Technology")
+        self.assertEqual([(lab, len(n), c) for lab, n, c in lists],
+                         [("Members of the committee present", 12, 12),
+                          ("Other senators present", 2, 2)])
+        self.assertEqual(att._ca_names("The Honourable Senator Moncion (1)."), (["Moncion"], 1))
+        # As printed on LCJC 30 and RIDR 26 (45-1): a province in brackets is
+        # never split, ', P.C.' is not a senator, a non-breaking hyphen folds.
+        self.assertEqual(att._ca_names(
+            "The Honourable Senators Karetak\u2011Lindell, Wells ( Newfoundland and Labrador ), "
+            "Carignan, P.C., Wells ( Alberta ) and Arnold (5)."),
+            (["Karetak-Lindell", "Wells (Newfoundland and Labrador)", "Carignan",
+              "Wells (Alberta)", "Arnold"], 5))
+        sen = att.CaSenators(ca_store())
+        self.assertEqual(sen.resolve("Wells (Newfoundland and Labrador)"), "senator-3568")
+
+    def test_a_shared_surname_resolves_only_by_province_or_initial(self):
+        sen = att.CaSenators(ca_store())
+        self.assertEqual(sen.resolve("Deacon (Nova Scotia)"), "senator-214082")
+        self.assertEqual(sen.resolve("M. Deacon"), "senator-212389")
+        self.assertIsNone(sen.resolve("Deacon"))
+        self.assertEqual(sen.resolve("Wells (Alberta)"), "senator-235202")
+        self.assertEqual(sen.resolve("Arnold"), "senator-207818")
+        self.assertIsNone(sen.resolve("Nobody"))
+
+    def test_collect_committees_register_and_summaries(self):
+        conn = ca_store()
+        client = FakeClient(ca_answers())
+        done = att.collect(conn, client, "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        self.assertEqual(done["ca-senate-committees"], (6, 14 + 5 * 11))   # 03: 14 names; the rest, 51: 11
+        self.assertEqual(done["ca-senate-register"][0], 10)
+        self.assertFalse([u for u in client.asked if "ourcommons" in u or "parl.ca" in u])
+        refs = att.referrals_for(conn, "ca", ["45-1/S-201"])
+        self.assertEqual([(r["body_key"], r["sittings"]) for r in refs], [("SOCI", 4)])
+        s = att.summaries(conn, "ca")
+        plen = [r for r in s["senator-206019"] if r["body_kind"] == "plenary"][0]
+        self.assertEqual((plen["attended"], plen["of"], plen["roll"]), (10, 10, "roll"))
+        arnold = [r for r in s["senator-207818"] if r["body_key"] == "SOCI"][0]
+        self.assertEqual((arnold["attended"], arnold["since_basis"], arnold["member"]),
+                         (6, "listed_member", True))
+        self.assertIn("as a member (absences not recorded)", att.row_text(arnold))
+        gerba = [r for r in s["senator-209999"] if r["body_key"] == "SOCI"][0]
+        self.assertEqual(gerba["since_basis"], "not_member")
+        # Unresolved surnames are kept as printed, never guessed.
+        self.assertIn("name:Youance", s)
+
+    def test_rerun_reads_only_what_is_missing(self):
+        conn = ca_store()
+        att.collect(conn, FakeClient(ca_answers()), "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        client = FakeClient(ca_answers())
+        att.collect(conn, client, "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        self.assertFalse([u for u in client.asked if "mn-" in u])
+        self.assertFalse([u for u in client.asked if "/month/206019/2026/6/" in u])
+
+    def test_a_second_senator_never_wipes_the_first_on_a_shared_day(self):
+        conn = ca_store()
+        att.collect(conn, FakeClient(ca_answers()), "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        june = text("ca_sen_attendance_month_206019_2026_6.html")
+        client = FakeClient(ca_answers(extra=[
+            ("/en/attendance/senator/212389/",
+             text("ca_sen_attendance_senator_206019.html").replace("206019", "212389")),
+            ("/en/attendance/month/212389/2026/6/", june)]))
+        att.collect(conn, client, "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        n = dict(conn.execute("SELECT member_ref, COUNT(*) FROM att_marks WHERE cc='ca' AND "
+                              "sitting_key LIKE 'ca-senate-%' GROUP BY 1").fetchall())
+        self.assertEqual(n, {"206019": 10, "212389": 10})
+
+    def test_a_complete_senator_is_not_asked_again(self):
+        conn = ca_store()
+        page = text("ca_sen_attendance_45-1.html").replace(
+            '<td class="attendance-sitting-days">86</td>\n                                    '
+            '<td class="attendance-present">78</td>',
+            '<td class="attendance-sitting-days">10</td>\n                                    '
+            '<td class="attendance-present">78</td>')
+        att.collect(conn, FakeClient(ca_answers()), "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        client = FakeClient(ca_answers(extra=[("/en/attendance/45-1", page)]))
+        att.collect(conn, client, "ca", CA_TODAY, log=QUIET, max_sittings=500)
+        self.assertFalse([u for u in client.asked if "/senator/206019/" in u])
+
+    def test_the_page_cap_leaves_the_rest_for_the_next_run(self):
+        conn = ca_store()
+        client = FakeClient(ca_answers())
+        att.collect(conn, client, "ca", CA_TODAY, log=QUIET, max_sittings=3)
+        self.assertEqual(len([u for u in client.asked if "mn-" in u]), 3)
+        self.assertEqual(len([u for u in client.asked if "/attendance/month/" in u]), 0)
+
+
 if __name__ == "__main__":
     unittest.main()

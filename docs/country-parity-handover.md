@@ -736,6 +736,40 @@ and CO packs unchanged). Sample: `docs/samples/attendance/pt-plenary.md`.
 Not built: committee attendance (not published); earlier legislatures (the
 index filters by legislature by postback; a later backfill if wanted).
 
+### 3c (Canada). Senate attendance -- BUILT 22 October 2026 (branch `ca-attendance`)
+
+`fetch_ca` in `src/attendance.py`, `tools/country_attendance.py ca`, a step of
+`jobs/ca-weekly.sh` (and the backup workflow) before the profiles. Source:
+sencanada.ca only (robots.txt empty on 22 October 2026, asked on every run
+through `src/robots_guard`; one request a second; at most 300 pages and 10
+minutes a run, so the session's backfill spreads over a few weeks).
+
+- **Plenary, a roll** (`ca-senate-register`): the Senators' Attendance
+  register kept under the Senators Attendance Policy
+  (`/en/attendance/45-1`, then per senator `/en/attendance/month/<id>/<y>/<m>/45-1`).
+  Every sitting day the senator held their seat carries one of "Present and
+  Attending to Senate Business" (present), "Other Public Business" or
+  "Absent Due to Illness" (excused, the record's own reason) or "Leave"
+  (absent). Senators by their sencanada id = `ca_senators.person_id`. The
+  register runs a month or two behind ("Information as of August 2026" on 22
+  October). A senator is read again only when the page's sitting-day count
+  exceeds what is stored.
+- **Committees, who was present** (`ca-senate-committees`): the minutes of
+  each SOCI, LCJC, RIDR and SECD meeting ("Members of the committee present",
+  "Other senators present"), surnames resolved to `ca_senators` only when
+  unique (province or initial where printed); otherwise kept as printed.
+  No absence is printed and no Senate committee membership over time is
+  stored, so a senator's line is "attended N sitting(s) as a member
+  (absences not recorded)", never a share. Sitting keys are
+  `ca_committee_meetings.meeting_key` ('45-1-SOCI-3'). Referrals: studies
+  titled "Bill X-N" (a subject-matter pre-study is not a referral).
+
+GAP: the House of Commons. Its hosts (www.ourcommons.ca, www.parl.ca) answer
+403 since 21 October 2026 (#354) and are never worked around; the House's
+committee minutes are on those hosts and the House publishes no member
+attendance on any other official route. A Commons division (`ca_votes`) is a
+vote, not attendance, and gives no participation figure.
+
 ### 3c. Length of service -- BUILT 11 October 2026 (branch `ukp2-service`)
 
 The UK's `tools/pull_service.py` was built after a member's page said "MP

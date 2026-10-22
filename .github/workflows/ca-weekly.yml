@@ -418,6 +418,15 @@ jobs:
         run: |
           python3 tools/member_service.py ca | tee /tmp/ca-member-service.log \
             || echo "  [gap] member-service: ca not fully read; last run's rows kept" | tee -a /tmp/ca-member-service.log
+      - name: Senate attendance (committee minutes and the attendance register)
+        # tools/country_attendance.py ca, as jobs/ca-weekly.sh runs it (22
+        # October 2026): sencanada.ca only, robots.txt asked at run time; the
+        # House of Commons is not read (#354). Before the profiles. A failure
+        # is a [gap] line.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/country_attendance.py ca --budget-seconds 600 | tee /tmp/ca-attendance.log \
+            || echo "  [gap] attendance: ca not fully read; last week's rows kept" | tee -a /tmp/ca-attendance.log
       - name: Member profiles (profiles/ca/)
         # tools/member_profiles.py ca through the reader adapter src/editions/ca.py;
         # committed with the state below. Never posted.
