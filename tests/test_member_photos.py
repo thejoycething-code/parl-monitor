@@ -101,13 +101,26 @@ class Base(unittest.TestCase):
 US = "https://unitedstates.github.io/images/congress/225x275/{0}.jpg"
 
 
+def wd_url(cc, chamber=None):
+    """The Wikidata query URL of a country's Commons fallback."""
+    from src import wikidata_members as wm
+    row = next(r for r in mph.COMMONS_CHAMBERS if r[0] == cc and (chamber is None or
+                                                                   r[1] == chamber))
+    return wm.query_url(row[4])
+
+
 class HeldHostsTests(unittest.TestCase):
     def test_the_hosts_we_must_never_ask(self):
         for url in ("https://www.ourcommons.ca/Content/x.jpg", "https://www.noscommunes.ca/x",
-                    "https://www.parl.ca/x", "https://www.senato.it/x", "https://dati.senato.it/x",
-                    "https://www.aph.gov.au/x", "https://parlinfo.aph.gov.au/x",
-                    "https://www.nrsr.sk/web/x"):
+                    "https://www.parl.ca/x", "https://www.aph.gov.au/x",
+                    "https://parlinfo.aph.gov.au/x", "https://www.nrsr.sk/web/x"):
             self.assertTrue(mph.held(url), url)
+        # The Italian Senate is asked again (22 October 2026: Chris, Commons for
+        # every chamber), paced and left at its first refusal.
+        for url in ("https://www.senato.it/x", "https://dati.senato.it/x"):
+            self.assertIsNone(mph.held(url), url)
+        self.assertGreaterEqual(mph.HOST_PACE["www.senato.it"], 2.5)
+        self.assertEqual(mph.HOST_STRIKE_LIMIT["www.senato.it"], 1)
         self.assertIsNone(mph.held("https://www.nrsr.sk/opendata/x"))
         self.assertIsNone(mph.held("https://sencanada.ca/media/x.jpg"))
 
@@ -131,8 +144,10 @@ class HeldHostsTests(unittest.TestCase):
         hints = {"es": "317", "it": "200291", "ch": None, "bo": None}
         for cc, key in samples.items():
             for r in mph.ROUTES[cc]:
-                if not r.usable or not r.photo:
-                    continue
+                if not r.usable or not r.photo or r.per_photo:
+                    continue                 # Commons thumbnails: upload.wikimedia.org
+                if r.rid == "senato-della-repubblica":
+                    key = "S:32600"
                 ix = {"ch": "2513", "bo": "images/x.jpeg"}.get(cc)
                 img, page = r.photo(key, "Name", hints.get(cc), ix)
                 self.assertTrue(img, (cc, key))
@@ -166,7 +181,7 @@ class RouteTableTests(unittest.TestCase):
     def test_the_blocked_chambers_are_held(self):
         held = {(cc, r.rid) for cc, rs in mph.ROUTES.items() for r in rs if r.hold}
         for want in (("au", "parliament-of-australia"),
-                     ("it", "senato-della-repubblica"), ("fr", "assemblee-nationale-and-senat"),
+                     ("fr", "assemblee-nationale-and-senat"),
                      ("sk", "narodna-rada-sr"), ("mx", "camara-de-diputados")):
             self.assertIn(want, held)
 
@@ -182,7 +197,10 @@ class RouteTableTests(unittest.TestCase):
         self.assertEqual(mph.credit("ca"), "Wikimedia Commons (each photo's author and licence on "
                          "its card and the photo credits page); Senate of Canada (official "
                          "portrait; non-commercial use)")
-        self.assertEqual(mph.credit("fr"), "")
+        # France's official photos stay unread; since 22 October 2026 its cards
+        # can show free Wikimedia Commons photos, each with its own credit.
+        self.assertEqual(mph.credit("fr"), mph.ROUTES["ca"][0].credit)
+        self.assertEqual(mph.credit("sk"), mph.ROUTES["ca"][0].credit)
 
 
 class MatchTests(unittest.TestCase):
@@ -219,6 +237,10 @@ class FetchTests(Base):
         self.assertEqual(m["routes"][0]["credit"], mph.ROUTES["us"][0].credit)
 
     def test_second_run_asks_only_what_is_due(self):
+        # Wikidata knows nobody: the Commons fallback for B000002 finds none
+        # and asks again only after RECHECK_MISSING_DAYS.
+        empty = {wd_url("us"): json.dumps({"results": {"bindings": []}})}
+        self.files = lambda f=self.files: dict(f(), **empty)
         self.run_country(FakeClient(self.files()), "us")
         client = FakeClient(self.files())
         got = self.run_country(client, "us", today="2026-10-29")
@@ -274,7 +296,8 @@ class FetchTests(Base):
                               "(?,?,?,'2026-10-21')", (k, n, ch))
         client = FakeClient({US.format(k): b"" for k, _n, _c in rows})   # a WAF's empty 202
         got = self.run_country(client, "us")
-        self.assertEqual(len(client.calls), mph.HOST_STRIKES)
+        images = [u for u in client.calls if "unitedstates.github.io" in u]
+        self.assertEqual(len(images), mph.HOST_STRIKES)
         self.assertEqual(got["left"], 10 - mph.HOST_STRIKES)
         self.assertTrue(any("not images" in g for g in got["gaps"]))
 
@@ -385,6 +408,7 @@ class PackTests(Base):
         self.assertNotIn("—", page)
         for r in mph.ROUTES["fr"] + mph.ROUTES["sk"]:
             self.assertNotIn(r.chamber, page)                    # not allowed: not credited
+        self.assertNotIn("Congress (Wikimedia Commons)", page)   # a fallback with no photo yet
 
     def test_photo_url_and_photo(self):
         self.run_country(FakeClient({US.format("A000001"): JPEG + b"ann"}), "us")

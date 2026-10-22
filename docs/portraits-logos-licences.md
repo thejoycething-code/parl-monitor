@@ -123,7 +123,7 @@ round only, not on a partner page.
 | Spain Congreso | `congreso.es/docu/imgweb/diputados/{id}_{leg}.jpg` | https://www.congreso.es/es/cem/aviso-legal | "Que se cite la fuente." | allowed | OK with attribution (unaltered, dated) | "Fuente: Congreso de los Diputados" |
 | Spain Senado | `senado.es/legis15/senadores/fotos/S{n}.jpg` (extract) | https://www.senado.es/web/avisojuridico/index.html (403) | reuse "en los términos fijados en las condiciones de reutilización" (extract) | 403 | Used, licence unclear (12 Oct 2026) | |
 | Italy Camera | `documenti.camera.it/_dati/leg{N}/schededeputatinuovosito/fotoDefinitivo/big/d{id}.jpg` | https://comunicazione.camera.it/policy/avvisolegale | "per finalità non commerciali, garantendo l'integrità degli elementi riprodotti" | allowed | OK internal-only | "Fonte: Camera dei deputati" |
-| Italy Senato | senato.it (403) | https://www.senato.it/guida-al-sito/avviso-legale | CC-BY "nei limiti dell'interesse pubblico all'informazione" (extract) | 403 | OK internal-only (conservative) | source cited, image intact |
+| Italy Senato | senato.it (403 until October 2026; asked again from 22 October 2026, see the end) | https://www.senato.it/guida-al-sito/avviso-legale | CC-BY "nei limiti dell'interesse pubblico all'informazione" (extract) | 403 | OK internal-only (conservative) | source cited, image intact |
 | France Assemblée nationale | `assemblee-nationale.fr/dyn/static/tribun/17/photos/carre/{id}.jpg` | https://www.assemblee-nationale.fr/dyn/info-site | "ne peuvent être reproduits sans accord préalable" | allowed, crawl-delay 30 | **Not allowed** (Licence Ouverte covers data, not photos) | |
 | France Sénat | `senat.fr/senimg/{slug}_carre.jpg` | https://www.senat.fr/mentions-legales.html | "Les autres contenus sont couverts par le droit d'auteur." | allowed | **Not allowed** | |
 | Netherlands Tweede Kamer | gegevensmagazijn OData `Persoon({Id})/resource` (some persons only); the store keys members by that Id | https://www.tweedekamer.nl/applicaties/disclaimer | "mogen worden gebruikt door derden onder de CC-BY-NC 4.0 licentie" | gegevensmagazijn robots.txt answers 500; the OData API is a documented API (`src/robots_guard.DOCUMENTED_APIS`, docs/robots-runtime.md), fetched as the collectors fetch it | OK internal-only (CC BY-NC 4.0); **enabled 12 Oct 2026** | "Tweede Kamer (CC BY-NC 4.0; non-commercial use)" |
@@ -170,7 +170,9 @@ round only, not on a partner page.
 Wikimedia Commons holds portraits for many of these parliaments under
 per-file licences (mostly CC BY or CC BY-SA). It is the realistic fallback
 for the unclear and not-allowed countries, but each file must carry its own
-author and licence; that is not built (coverage unmeasured).
+author and licence. Built for Canada's House on 22 October 2026 and for
+every other chamber the same day (see "Wikimedia Commons for every chamber"
+at the end).
 
 ## Chris's decisions, 12 October 2026
 
@@ -347,7 +349,6 @@ October 2026.
 |---|---|---|
 | Canada | House of Commons | www.ourcommons.ca, www.noscommunes.ca and www.parl.ca refuse our IP (since 21 October 2026); no other official source files portraits by the Commons PersonId |
 | Australia | both Houses | aph.gov.au answers 403 |
-| Italy | Senato | senato.it and dati.senato.it answer 403 |
 | France | both | Not allowed (photographs need prior agreement) |
 | Slovakia | NR SR | Not allowed; www.nrsr.sk admits programs to /opendata/ only |
 | Hungary | Országgyűlés | parlament.hu answers programs with a CAPTCHA; the W-API's member services carry no photo we have seen |
@@ -364,3 +365,91 @@ The old vote-page portraits (`src/portraits.py`, `partner_site/portraits/<cc>/`,
 918 committed files) are untouched: the new shared card reads
 `src/member_photos.py`, and once it replaces the vote pages' own portrait
 markup the per-member files can go, saving those 918 files.
+
+## Wikimedia Commons for every chamber (22 October 2026)
+
+Chris, 22 October 2026: extend the Canadian House's Commons route to every
+chamber with no photo route where the official route is refused or
+reserved, and use it as a fallback behind the official routes that leave
+members out. France's official photos need prior agreement; Commons files
+are independent free works under their own licences, so they are fine.
+
+How (`src/member_photos.py` COMMONS_CHAMBERS, `src/wikidata_members.py`):
+one row per chamber names the store's sitting members, the Wikidata
+position item(s) (P39), the current term item (P2937) or the current and
+previous terms' first days, and the matching key. Matching, best first: the
+parliament's own member ID where Wikidata has a property for it and the
+store holds it (Assemblée nationale P4123, senat.fr P1808 by the matricule,
+APH P10020, Országgyűlés P4966, MEP P1186, bioguide P1157, abgeordnetenwatch
+P5355, Senato P2549, Camera P1341), with a word of the name in common; else
+the store's area (constituency, department, state) inside the statement's
+P768 district label and the name; else the name alone, only for
+current-term statements, at least two words, and only when one item fits
+one member both ways. Never an area alone, never an ambiguous name. Only
+CC0, public domain, CC BY and CC BY-SA files (read from extmetadata's
+License code), no restriction but personality rights; each photo credited
+to its author with its licence on the card and on photo-credits.html; a
+file that loses its licence loses its photo at the next run. One SPARQL
+request per chamber, one Commons API request per 50 files (maxlag=5), a
+second apart, and none when no member is due.
+
+Fallback order: the official route first; Commons only for the members it
+left without a photo, the official route tried again for them every 30
+days (its photo then replaces the Commons one). `python3
+tools/member_photos.py commons-dry-run` reports what Commons would add,
+asking Wikidata and the Commons API but no image.
+
+**Italian Senate.** Asked again: on 22 October 2026 the Senate's webmaster
+wrote that our IP was never blocked (their bot control briefly blocked
+Google subnets), and dati.senato.it answers again (PR #373). The terms
+were settled on 12 October 2026 (OK internal-only, above), so the route is
+"internal" as before. dati.senato.it's foaf:depiction gives the photo's
+address from the senator's id (`www.senato.it/leg/19/Immagini/Senatori/
+<8-digit id>.jpg`). On 22 October 2026 from the laptop www.senato.it still
+answered robots.txt and that photo with an empty HTTP 202 (a bot-control
+page, not a photo; 3 requests in all), so the route is paced at 2.5 s and
+left for the run at its first refusal; Commons covers the senators
+meanwhile, and the Senate is tried again monthly.
+
+Dry run on 22 October 2026 (store e322f1a06547, committed manifests):
+members on the route, members without a photo, matched to a Wikidata item,
+with an image, and freely licensed (the photos the next runs add).
+
+| Edition | Chamber | Members | Without | Matched (key) | Image | Gaining |
+|---|---|---|---|---|---|---|
+| Australia | House and Senate | 226 | 226 | 222 (218 APH ID, 4 area and name) | 165 | 163 |
+| France | Assemblée nationale | 574 | 574 | 569 (P4123) | 536 | 531 |
+| France | Sénat | 348 | 348 | 345 (P1808) | 197 | 191 |
+| European Parliament | MEPs (fallback) | 746 | 746 | 736 (P1186) | 727 | 311 |
+| Italy | Senato (fallback) | 212 | 212 | 206 (203 P2549, 3 name) | 205 | 197 |
+| Hungary | Országgyűlés | 199 | 199 | 198 (195 P4966, 3 name) | 50 | 44 |
+| United States | Congress (fallback) | 554 | 16 | 16 (bioguide) | 16 | 16 |
+| Guatemala | Congreso | 160 | 160 | 9 (2 area and name, 7 name) | 8 | 8 |
+| Chile | Senado | 50 | 50 | 4 (name) | 4 | 4 |
+| Italy | Camera (fallback) | 415 | 8 | 8 (name) | 8 | 4 |
+| Uruguay | Representantes | 350 | 350 | 24 (22 area and name, 2 name) | 4 | 4 |
+| Germany | Bundestag (fallback) | 630 | 9 | 9 (P5355) | 4 | 3 |
+| Mexico | Diputados | 563 | 563 | 17 (3 area and name, 14 name) | 3 | 3 |
+| Dominican Republic | both | 223 | 223 | 2 (1 area and name, 1 name) | 2 | 2 |
+| Slovakia | NR SR | 194 | 194 | 3 (name) | 2 | 2 |
+| Chile | Cámara | 155 | 155 | 1 (name) | 1 | 1 |
+| Colombia | Cámara | 181 | 181 | 5 (name) | 1 | 1 |
+| Colombia | Senado | 201 | 201 | 0 | 0 | 0 |
+| Bolivia | Diputados | 255 | 255 | 0 | 0 | 0 |
+| Ecuador | Asamblea | 151 | 151 | 0 | 0 | 0 |
+| Honduras | Congreso | 257 | 257 | 0 | 0 | 0 |
+| El Salvador | Asamblea | 60 | 60 | 0 | 0 | 0 |
+| Poland | Sejm (fallback) | 460 | 0 | | | 0 |
+| Argentina | Diputados | 0 | 0 | | | 0 (no sitting deputies stored; wired for when they are) |
+
+About 1,485 photos in all (at most 400 a country a run, so France's 722
+take two weekly runs). Wikidata barely records the current Latin American
+chambers (Bolivia's, Honduras's, El Salvador's and the Dominican deputies'
+newest position statements are from 2015-2022), so those stay mostly
+initials. Of the MEPs' 727 Commons files 311 are freely licensed; in a
+sample of 50, 44 carried the European Parliament's own licence template
+("European Parliament", no CC licence code): not accepted under the free-licence rule; whether the
+EP's terms, which the official route already follows, should admit them
+is for Chris. Brazil (full from its official API) and Mexico's Senado and
+Uruguay's Senate (no members stored) have no Commons row.
+
