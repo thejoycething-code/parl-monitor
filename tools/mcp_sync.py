@@ -242,7 +242,9 @@ def fiveca_rows(directory=FIVECA_DIR):
     for key, (path, cc, chamber, issue, date) in sorted(latest_sheets(directory).items()):
         sheet = os.path.basename(path)[:-4]
         with open(path, newline="", encoding="utf-8") as f:
-            for i, row in enumerate(csv.DictReader(f), 1):
+            # A NUL byte is dropped before the csv module sees it: Python
+            # before 3.11 refuses a line that holds one ("line contains NUL").
+            for i, row in enumerate(csv.DictReader(line.replace("\0", "") for line in f), 1):
                 name = (row.get("Decision-Maker") or "").strip()
                 if not name:
                     continue
