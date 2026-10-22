@@ -1927,6 +1927,11 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
         _sheets, _matrix, members = fiveca_dataset(ch)
         search += [{"k": "Member", "t": m["n"], "s": " · ".join(x for x in (m["p"], ch["name"]) if x and x != "Unknown"),
                     "u": "/{0}/5ca-sheets-{1}.html".format(code, ch["key"])} for m in members.values()]
+    if code == "ca":                       # the UK's By issue page, every chamber (src/ca_5ca_issues.py)
+        from src import ca_5ca_issues
+        for name, page in ca_5ca_issues.page(labels, conn, site_dir, today, fiveca_dir).items():
+            files[os.path.join(base, name)] = page
+            n_fca += 1
     if not n_fca:
         gaps.append("{0} 5CA: no published 5CA sheet places anyone".format(code))
     pages["5ca"] = n_fca
@@ -1992,7 +1997,7 @@ def clear(site_dir, code):
     """Remove the reference pages an earlier build wrote (a pack or a 5CA
     chamber that has gone must not linger)."""
     base = os.path.join(site_dir, code)
-    for pattern in ("issue-*.html", "issues.html", "petitions.html", "questions.html", "5ca-*.html",
+    for pattern in ("issue-*.html", "issues.html", "petitions.html", "questions.html", "5ca-*.html", "5ca.html",
                     "debate-packs.html", "debate-today.json", "vote-briefs.html"):
         for p in glob.glob(os.path.join(base, pattern)):
             os.remove(p)

@@ -316,10 +316,26 @@ function filtered() {
     && (!gr || d.p.some(p => p[2] === +gr)) && (!q || norm(d.t + " " + (d.g || "")).includes(q)));
 }
 
+// A member by index ("#m=12") or by name ("#m=Paula Simons", the links the
+// 5CA pages make: src/ca_5ca_issues.py, 22 October 2026). A name matches
+// whatever its order ("Simons, Paula") and accents; a name two members
+// share opens neither.
+// Canada's own words and Canadian spelling in the notes (22 October 2026).
+const CA = DATA.cc === "ca";
+const nameKey = (s) => norm(s).split(/[^a-z0-9]+/).filter(Boolean).sort().join(" ");
+function memberAt(v) {
+  if (/^\d+$/.test(v)) return M[+v] ? +v : -1;
+  const k = nameKey(v), hits = [];
+  M.forEach((m, i) => { if (nameKey(m[0]) === k) hits.push(i); });
+  const now = hits.filter(i => M[i][4] !== false);
+  return now.length === 1 ? now[0] : hits.length === 1 ? hits[0] : -1;
+}
+
 function render() {
   const main = document.getElementById("main");
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h.startsWith("m=") && M[+h.slice(2)]) { main.innerHTML = memberView(+h.slice(2)); window.scrollTo(0, 0); return; }
+  const mi = h.startsWith("m=") ? memberAt(h.slice(2)) : -1;
+  if (mi >= 0) { main.innerHTML = memberView(mi); window.scrollTo(0, 0); return; }
   let hl = h.startsWith("v=") ? h.slice(2) : null;
   const list = filtered();
   let n = shown;
@@ -342,6 +358,18 @@ document.getElementById("fm").addEventListener("change", (e) => {
   const at = M.findIndex(m => mlabel(m) === e.target.value);
   if (at >= 0) location.hash = "m=" + at;
 });
+// Enter picks the first member the text matches, as the UK's MP search does
+// (22 October 2026: Enter did nothing until a suggestion was clicked).
+document.getElementById("fm").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter") return;
+  e.preventDefault();
+  const v = norm(e.target.value).trim();
+  if (!v) return;
+  let at = M.findIndex(m => norm(mlabel(m)) === v);
+  if (at < 0) at = M.findIndex(m => m[4] !== false && norm(mlabel(m)).includes(v));
+  if (at < 0) at = M.findIndex(m => norm(mlabel(m)).includes(v));
+  if (at >= 0) location.hash = "m=" + at;
+});
 window.addEventListener("hashchange", render);
 
 // --- notes ---------------------------------------------------------------------------------
@@ -350,14 +378,14 @@ document.getElementById("notes").innerHTML = [
   `<p><b>Party:</b> ${esc(DATA.party_note)}</p>`,
   DATA.store_note ? `<p><b>The record:</b> ${esc(DATA.store_note)}</p>` : "",
   DATA.service_note ? `<p><b>Service:</b> ${esc(DATA.service_note.replace(/^Service: /, ""))}</p>` : "",
-  `<p><b>Against their group's majority</b> counts recorded Yes and No votes only, where the party is the party at the vote, in groups of three or more. Members with no group line to break (no group, non-attached, independents, mixed groups) are never counted; nor are positions DERIVED from a group's vote (X5) or parties shown as listed (X6).</p>`,
-  `<p><b>Verdicts.</b> Which way a vote cut for CitizenGO is a judgement a named person signs (the 5CA stance file). Where none is signed, a vote may carry an <b>automatic verdict</b>: read from CitizenGO's settled positions (one per issue area, quoted from our own documents) by fixed rules or by the session judge, and never signed off. It is labelled wherever it shows, with its reason; a vote neither signed nor automatically read shows the record only. With-us and against-us marks count recorded Yes and No votes only.</p>`,
+  `<p><b>Against their group's majority</b> counts recorded ${CA ? "Yea and Nay" : "Yes and No"} votes only, where the party is the party at the vote, in groups of three or more. Members with no group line to break (no group, non-attached, independents, mixed groups) are never counted; nor are positions DERIVED from a group's vote (X5) or parties shown as listed (X6).</p>`,
+  `<p><b>Verdicts.</b> Which way a vote cut for CitizenGO is a ${CA ? "judgment" : "judgement"} a named person signs (the 5CA stance file). Where none is signed, a vote may carry an <b>automatic verdict</b>: read from CitizenGO's settled positions (one per issue area, quoted from our own documents) by fixed rules or by the session judge, and never signed off. It is labelled wherever it shows, with its reason; a vote neither signed nor automatically read shows the record only. With-us and against-us marks count recorded ${CA ? "Yea and Nay" : "Yes and No"} votes only.</p>`,
   DATA.attribution ? `<p><b>Source attribution:</b> ${esc(DATA.attribution)}.</p>` : "",
   DATA.portrait_credit ? `<p><b>Portraits:</b> ${esc(DATA.portrait_credit)}${DATA.portrait_terms ? ` (<a href="${esc(DATA.portrait_terms)}">terms</a>)` : ""}. Thumbnails of the parliament's official photos, kept on this site, never linked from the parliament's own servers.</p>` : "",
   Object.keys(COLOURS).length ? `<p><b>Party colours</b> are the colour chips Wikidata records for each party or group; party logos are not shown (they are trademarks).</p>` : "",
 ].join("");
 document.getElementById("footer").textContent =
-  `Built from ${DATA.name}'s parliamentary records in the CitizenGO parliamentary monitor's store, read ${fmtD(DATA.today)}. Prepared for coalition partners: please do not circulate beyond your organisation.`;
+  `Built from ${DATA.name}'s parliamentary records in the CitizenGO parliamentary monitor's store, read ${fmtD(DATA.today)}. Prepared for coalition partners: please do not circulate beyond your ${CA ? "organization" : "organisation"}.`;
 
 render();
 </script>

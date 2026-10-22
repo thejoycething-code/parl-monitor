@@ -140,7 +140,18 @@ def chamber_tag(cc, body):
     return WHERE.get(cc + "_default") or cc.upper()
 
 
+# Canada's provincial legislatures by their own short names (22 October 2026:
+# "LEGISLATURE ON" read as a word; each is named as the legislature names itself).
+CA_LEGISLATURE_TAG = {"ab": "ALBERTA LEGISLATURE", "bc": "B.C. LEGISLATURE", "mb": "MANITOBA LEGISLATURE",
+                      "nb": "N.B. LEGISLATURE", "nl": "N.L. HOUSE OF ASSEMBLY", "ns": "N.S. HOUSE OF ASSEMBLY",
+                      "on": "ONTARIO LEGISLATURE", "pe": "P.E.I. LEGISLATURE", "qc": "ASSEMBLÉE NATIONALE",
+                      "sk": "SASKATCHEWAN LEGISLATURE", "yt": "YUKON LEGISLATURE",
+                      "nt": "N.W.T. LEGISLATURE", "nu": "NUNAVUT LEGISLATURE"}
+
+
 def region_tag(cc, region, body):
+    if cc == "ca" and (ce.clean(region) or "").lower() in CA_LEGISLATURE_TAG:
+        return CA_LEGISLATURE_TAG[ce.clean(region).lower()]
     tmpl = REGION_TAG.get(cc, "{region}")
     text = tmpl.format(region=ce.clean(region) or ce.clean(body), body=ce.clean(body) or ce.clean(region))
     return text.upper().strip() or "REGION"

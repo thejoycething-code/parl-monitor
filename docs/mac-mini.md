@@ -1112,3 +1112,18 @@ After the GOV.UK collector began reading every department and each publication's
   - The daily health summary lists stalled runs first under "Stalled Mini runs".
 - **Replay:** `python3 tools/stall_check.py --logs <copy of ~/runner/logs> --now 2026-10-18T21:00:00Z` reads the logs as they stood at that time. Over 11 to 20 October it finds no stalls. Every run in that window ended with `done` or `FAILED`, including de-weekly on 18 October, which failed at "update clone" behind the stranded fr-weekly files and DMed.
 - **Install on the Mini** (after the merge, once the runner clone has pulled main): `cp ops/launchd/net.citizengo.parlmonitor.stall-watch.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.stall-watch.plist`. Its output goes to `~/runner/logs/stall-watch.log`, one line per look.
+
+## Member photos for the member cards (22 October 2026, branch `member-photos`)
+
+Chris: "Build the same member cards for every country." The card shows each member's official portrait, as the UK card does, but nothing is hotlinked: `src/member_photos.py` downloads each sitting member's photo once, shrinks it to a 120 px JPEG and keeps it in the raw archive; the deploy packs one file per country.
+
+| Job | Mini (launchd, London time) | GitHub backup (UTC) | Gate |
+|---|---|---|---|
+| `member-photos` | Tuesdays 14:10 (`ops/launchd/net.citizengo.parlmonitor.member-photos.plist`, `JOB_TIMEOUT` 3600) | Tuesdays 13:10 (`.github/workflows/member-photos.yml`) | `MINI_LAST_MEMBER_PHOTOS` |
+
+- **What it runs:** `jobs/member-photos.sh` (one script, two callers): `tools/raw_state.py --pull`, `tools/member_photos.py fetch --budget-seconds` (what `tools/collector_budget.sh` leaves, at most 35 minutes; every country side by side, each on its own hosts' throttle and Crawl-delay), then `tools/raw_state.py --push`. Exit 3 from the fetch (members left for next week, a refusal) is a `[gap]` line and the run is still published.
+- **What it writes:** thumbnails under `data/raw/member-photos/<cc>/` (published as one `raw-member-photos.tar` asset), and the manifests `data/member-photos/<cc>.json`, committed with `data/` by `mini_run.sh`. It reads the store and never writes it (no `db_state.py --push`).
+- **Only what is due:** new sitting members, a source index naming a different portrait, photos older than 180 days, members without a photo last checked over 30 days ago, and any manifest row whose thumbnail is missing locally. A first read of every country took 30 minutes from the laptop on 22 October 2026 (4,634 photos), so the archive fills in one or two Tuesdays (at most 400 a country a run); after that a run takes minutes.
+- **The deploy** (`.github/workflows/deploy-tracker.yml`, "Pack the member photos") writes `partner_site/member-photos/<cc>.json` and `partner_site/photo-credits.html` after pulling the raw archive (both gitignored), and prints the deploy's size line.
+- **Held, never asked:** the routes with a `hold` in `src/member_photos.ROUTES`, and the hosts in `HELD_HOSTS` (ourcommons.ca, noscommunes.ca, parl.ca, senato.it, aph.gov.au) on any machine; the hcdn.gob.ar hosts except from the Mini's scheduled run.
+- **Install on the Mini** (after the merge, once the runner clone has pulled main): `cp ops/launchd/net.citizengo.parlmonitor.member-photos.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.member-photos.plist`.

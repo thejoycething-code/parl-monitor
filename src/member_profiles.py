@@ -843,6 +843,20 @@ def _ca_placement(conn, ros, sheet_dir=None):
 
 AS_LISTED_ROSTER = "as listed on the member roster, not party at the vote, X6"
 
+
+# The Senate's recognized groups by their full names (22 October 2026: the
+# card showed "PSG"). The Senate's vote pages print the initials; the profiles
+# and the vote page say the name, as sencanada.ca does on a senator's page.
+CA_SENATE_GROUPS = (("ISG", "Independent Senators Group"), ("CSG", "Canadian Senators Group"),
+                    ("PSG", "Progressive Senate Group"), ("C", "Conservative Party of Canada"),
+                    ("GRO", "Government Representative Office"), ("Lib.", "Senate Liberal Caucus"))
+
+
+def _ca_group(column):
+    """SQL: the column with the Senate's group initials spelled out."""
+    return "CASE {0} {1} ELSE {0} END".format(column, " ".join(
+        "WHEN '{0}' THEN '{1}'".format(a, b) for a, b in CA_SENATE_GROUPS))
+
 SPECS = {
     "pl": Spec(
         "pl", "SELECT mp_key, name, club, 'Sejm', district, active FROM pl_members",
@@ -1112,14 +1126,15 @@ SPECS = {
     "ca": Spec(
         "ca", "SELECT person_id, name, party, 'House of Commons', TRIM(COALESCE(constituency, "
               "'') || CASE WHEN province IS NOT NULL THEN ' (' || province || ')' ELSE '' END), "
-              "sitting FROM ca_members UNION ALL SELECT person_id, name, affiliation, 'Senate', "
+              "sitting FROM ca_members UNION ALL SELECT person_id, name, " + _ca_group("affiliation") + ", 'Senate', "
               "province, NULL FROM ca_senators",
-        sql_positions("SELECT v.person_id, COALESCE(m.name, s.name), v.party, v.position "
+        sql_positions("SELECT v.person_id, COALESCE(m.name, s.name), "
+                      + _ca_group("v.party") + ", v.position "
                       "FROM ca_votes v LEFT JOIN ca_members m ON m.person_id = v.person_id "
                       "LEFT JOIN ca_senators s ON s.person_id = v.person_id "
                       "WHERE v.division_key = ?"),
-        vote_parties="SELECT v.person_id, NULL, v.party, MIN(d.date), MAX(d.date) FROM ca_votes "
-                     "v JOIN ca_divisions d USING (division_key) GROUP BY 1, 3",
+        vote_parties="SELECT v.person_id, NULL, " + _ca_group("v.party") + ", MIN(d.date), MAX(d.date) "
+                     "FROM ca_votes v JOIN ca_divisions d USING (division_key) GROUP BY 1, 3",
         authored=_ca_authored, placement=_ca_placement,
         notes=("5CA placement: the federal 5CA sheets (data/5ca/ca-5ca-*.csv, tools/ca_5ca.py), "
                "matched by name within the chamber. A column comes first from votes and bill "
@@ -1128,8 +1143,9 @@ SPECS = {
                "their own speeches and written questions (tools/ca_stance.py), not signed off, "
                "marked so; and only then from AUTOMATIC verdicts from our settled positions, "
                "at + or - only, marked so.",),
-        party_note="The caucus the House of Commons prints for each member on the division "
-                   "itself, and for senators the affiliation the Senate's vote page names: "
+        party_note="The caucus the House of Commons prints for each member on the recorded division "
+                   "itself, and for senators the affiliation the Senate's vote page names (its "
+                   "recognized group by its full name): "
                    "party at the vote. Paired members place nobody."),
     "eu": Spec(
         "eu", _eu_members,
@@ -1742,7 +1758,7 @@ def render_member(data, m, sample=False):
     ident = [("Party", "{0}; {1}".format(md(m.party), listed) if m.party else
               "not given by the source")]
     if m.region:
-        ident.append(("Constituency or region", md(m.region)))
+        ident.append((region_label(data["cc"], m.chamber), md(m.region)))
     for label, value in m.extra:
         ident.append((label, md(value)))
     if m.current is not None:
@@ -2234,8 +2250,9 @@ def render_index(data, written, sample=False):
     service = data.get("service") or {}
     since = bool(service.get("runs"))
     fca = bool(data.get("placement"))
-    out += ["", "| Member | Party | Chamber | Constituency or region | {0}Votes | Authored | "
-                "Questions |{1}".format("Service | " if since else "", " 5CA |" if fca else ""),
+    out += ["", "| Member | Party | Chamber | {2} | {0}Votes | Authored | "
+                "Questions |{1}".format("Service | " if since else "", " 5CA |" if fca else "",
+                                        region_label(data["cc"], None)),
             "|---|---|---|---|---|---|---|" + ("---|" if since else "") + ("---|" if fca else "")]
     for m in members:
         name = "[{0}]({1})".format(md(m.name), written[m.key]) if m.key in written else md(m.name)
@@ -2266,6 +2283,31 @@ def render_index(data, written, sample=False):
     return "\n".join(out).rstrip() + "\n"
 
 
+# Canada's own words in our own sentences (22 October 2026): the House and the
+# Senate record Yea and Nay, Canadian federal style spells "judgment", and the
+# House calls a member's seat a constituency (a senator sits for a province).
+# Only these exact phrases of ours are changed, never a quotation.
+CA_WORDS = (("recorded Yes or No", "recorded Yea or Nay"), ("voted Yes or No", "voted Yea or Nay"),
+            ("member's Yes or No", "member's Yea or Nay"), ("never a judgement", "never a judgment"),
+            ("is a judgement of the interest", "is a judgment of the interest"),
+            ("signed judgement", "signed judgment"), ("signed human judgement", "signed human judgment"))
+
+
+def region_label(cc, chamber):
+    if cc != "ca":
+        return "Constituency or region"
+    if chamber is None:
+        return "Constituency or province"
+    return "Province" if chamber == "Senate" else "Constituency (province)"
+
+
+def local_words(cc, text):
+    if cc == "ca":
+        for old, new in CA_WORDS:
+            text = text.replace(old, new)
+    return text
+
+
 def write(data, out_dir, sample=False):
     """Write <out_dir>/<cc>/: one file per member with a record, and index.md;
     files from earlier runs for members no longer profiled are removed.
@@ -2280,8 +2322,8 @@ def write(data, out_dir, sample=False):
         while fname in written.values():
             fname = fname[:-3] + "-x.md"
         written[m.key] = fname
-        _write(os.path.join(target, fname), render_member(data, m, sample))
-    _write(os.path.join(target, "index.md"), render_index(data, written, sample))
+        _write(os.path.join(target, fname), local_words(data["cc"], render_member(data, m, sample)))
+    _write(os.path.join(target, "index.md"), local_words(data["cc"], render_index(data, written, sample)))
     keep = set(written.values()) | {"index.md"}
     removed = 0
     for path in glob.glob(os.path.join(target, "*.md")):
