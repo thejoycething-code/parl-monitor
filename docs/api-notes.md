@@ -1659,3 +1659,10 @@ statements-of-support report. The collector reads it only for an ONGOING
 initiative on our ground (one on 20 October 2026: ECI(2026)000011, "Stop
 Killing The Internet", collecting 25 August 2026 to 25 August 2027) and
 stores `collection_start` and `deadline` on eu_ecis.
+
+## Official statistics release calendars (22 October 2026, tools/stats_watch.py)
+
+- GOV.UK's release calendar is the Search API with `filter_format=statistics_announcement`; `content_store_document_type` is `official_statistics_announcement` or `national_statistics_announcement`. `filter_release_timestamp=from:YYYY-MM-DD,to:YYYY-MM-DD` works (1,766 announcements dated from 23 October 2026 on). Fields `release_timestamp` (London offset, e.g. `+00:00`/`+01:00`) and `statistics_announcement_state` (provisional / confirmed / cancelled). It carries every UK department and body, the ONS, NISRA and the Northern Ireland departments; Scotland's producers (Scottish Government, NRS, PHS) no longer announce there (their newest entries are 2016).
+- Public Health Scotland's forthcoming publications page embeds its whole list in the HTML as `var data = {"records": [...]}` (fields Title, DatePublished, Synopsis, NotSet; NotSet "1" means only the month is fixed), read by /scripts/forthcoming-search.js. robots.txt disallows /media/ (the PDFs), not /publications/. Termination of pregnancy appears as "Abortions Statistics" (month only, May 2027, on 22 October 2026).
+- National Records of Scotland's upcoming publications page (/statistics-and-data/upcoming-publications/) is one HTML table, date then title, some titles linked; dates are "27&nbsp;October 2026", "November 2026" or "Winter 2026/27".
+- gov.scot answered 202 with an empty body (a bot challenge) to every request on 22 October 2026, including its feeds; not read.

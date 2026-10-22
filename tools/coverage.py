@@ -184,6 +184,12 @@ FEEDS = [
     ("uk_petition_counts", "captured_at", 7, 3, "UK e-petition signature counts per sweep"),
     ("govuk_docs", "last_seen", 7, 7, "GOV.UK consultations and publications, Ofcom, NHS England "
                                      "on our ground (Sunday pull)"),
+    # Official statistics (22 October 2026, tools/stats_watch.py): every
+    # sighting re-stamps last_seen, and the three calendars always list
+    # something on our ground months ahead (on 22 October 2026: 43 releases,
+    # DHSC's abortion statistics among them), so it is a heartbeat too.
+    ("stats_releases", "last_seen", 7, 3, "official statistics release calendars on our topics "
+                                          "(GOV.UK, PHS, NRS; Sunday pull)"),
     ("sp_items", "last_seen", 7, 4, "Holyrood questions and motions"),
     ("sp_divisions", "last_seen", 7, 4, "Holyrood divisions"),
     ("sp_members", "last_seen", 7, 4, "MSP roster"),

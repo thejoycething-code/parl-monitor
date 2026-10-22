@@ -1,0 +1,87 @@
+# Official statistics on our ground (tools/stats_watch.py, 22 October 2026).
+#
+# Statistical releases have bland titles ("Conceptions in England and Wales:
+# 2024", "Quarterly births, deaths and other vital events"), so the issue
+# taxonomy (config/taxonomy.yaml) cannot find them: "births" and "marriages"
+# are not campaign vocabulary. This list is matched against release TITLES
+# only, word-bounded and case-insensitive; a trailing * matches any ending.
+#
+# Chris, 22 October 2026: watch abortion statistics, and also "marriage and
+# conceptions etc.": the releases behind the figures we quote.
+#
+# areas are the taxonomy's area numbers (1 abortion ... 13 organ donation),
+# so the edition labels a release the way it labels everything else.
+# Hand-edited (unlike taxonomy.yaml): add a topic or a pattern here and the
+# next Sunday pull applies it.
+
+topics:
+  abortion:
+    label: Abortion
+    areas: [1]
+    patterns: [abortion*, "termination of pregnancy", "terminations of pregnancy"]
+  conceptions:
+    label: Conceptions and pregnancy
+    areas: [1, 9]
+    patterns: [conception*, "teenage pregnanc*", "teenage pregnancies", "pregnancies"]
+  births:
+    label: Births and fertility
+    areas: [9]
+    patterns: [birth, births, "birth characteristics", fertility, stillbirth*, "still births", "infant mortality",
+               "child mortality", "vital events"]
+    # Defra counts calves and lambs as births, and measures soil fertility.
+    # "country of birth" is migration vocabulary; breastfeeding counts "after
+    # birth" (OHID's quarterly profile).
+    without: [soil, cattle, calf, calves, lamb*, livestock, animal*, sheep, pig*, "country of birth",
+              breastfeeding]
+  marriage:
+    label: Marriage and family
+    areas: [9]
+    patterns: [marriage*, divorce*, "civil partnership*", cohabit*, "families and households", "family court",
+               "lone parent*", "forced marriage"]
+  children_care:
+    label: Adoption and children in care
+    areas: [9, 6]
+    patterns: [adoption*, adopted, "looked after", "children in care", "children's social work", "special guardianship",
+               fostering, "children in need"]
+    # "adoption" is also technology and business vocabulary (AI adoption,
+    # electric vehicle adoption in DSIT and DfT releases).
+    without: [technology, technologies, digital, AI, "artificial intelligence", vehicle*, electric, business*,
+              "heat pump*", broadband, cloud, workforce]
+  surrogacy:
+    label: Surrogacy and fertility treatment
+    areas: [10]
+    patterns: [surrogacy, "parental order*", "fertility treatment", IVF, embryo*, HFEA]
+  end_of_life:
+    label: End of life
+    areas: [2]
+    patterns: ["assisted dying", "assisted death*", euthanasia, suicide*, palliative, "end of life", "end-of-life"]
+  gender:
+    label: Gender identity and sexuality
+    areas: [3, 5]
+    patterns: ["gender identity", "gender dysphoria", "gender recognition", transgender, "sexual orientation"]
+  religion:
+    label: Religion and hate crime
+    areas: [8, 7]
+    patterns: [religion, religious, "hate crime*", "faith"]
+  education:
+    label: Home education and RSE
+    areas: [6]
+    patterns: ["home education", "elective home education", "relationships and sex education", "children not in school"]
+  trafficking:
+    label: Trafficking and prostitution
+    areas: [12]
+    patterns: ["modern slavery", "human trafficking", "National Referral Mechanism", prostitution]
+  organ_donation:
+    label: Organ donation
+    areas: [13]
+    patterns: ["organ donation", "organ donor*", transplant*]
+
+# A title matching any of these is not news on its own: the weekly and
+# monthly counts and the rolling dashboards (Northern Ireland's monthly
+# marriages and births, Scotland's weekly births) would otherwise fill the
+# list every week. The annual and quarterly releases they feed still match.
+# Also the Home Office's monthly count of NRM cases awaiting a decision (its
+# quarterly NRM statistics stay) and OHID's monthly real-time suicide
+# surveillance (the annual and quarterly registrations stay).
+exclude: [weekly, monthly, dashboard, immunisation, immunization, vaccination, "awaiting a conclusive grounds",
+          "real-time"]
