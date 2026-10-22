@@ -60,6 +60,16 @@
    "bytes": 4654,
    "sitting": true
   },
+  "68382": {
+   "name": "Jan van Aken",
+   "route": "bundestag",
+   "file": "29c0a2207aa9911a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055564/3x4/282/376/2d52d503f2a955e5fe08477dae804bac/F212D22C1EB82F4E5458319AAD3AE21D/aken_jan.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/A/aken_jan-1043380",
+   "fetched": "2026-10-22",
+   "bytes": 5140,
+   "sitting": true
+  },
   "68383": {
    "name": "Tarek Al-Wazir",
    "route": "bundestag",
@@ -368,6 +378,16 @@
    "page_url": "https://www.bundestag.de/abgeordnete/biografien/B/becker_desiree-1043592",
    "fetched": "2026-10-22",
    "bytes": 4813,
+   "sitting": true
+  },
+  "68415": {
+   "name": "Sascha van Beek",
+   "route": "bundestag",
+   "file": "0feecbcc1d6ee79e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1056712/3x4/282/376/44ad4316bfc5fb13972e2bd0f99a1dc0/E40D313755472B85B57BA9DE48524A26/beek_sascha.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/B/beek_sascha-1043614",
+   "fetched": "2026-10-22",
+   "bytes": 3595,
    "sitting": true
   },
   "68416": {
@@ -3790,6 +3810,16 @@
    "bytes": 4450,
    "sitting": true
   },
+  "68771": {
+   "name": "Konstantin von Notz",
+   "route": "bundestag",
+   "file": "bb896f2b05f1eaac.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052948/3x4/282/376/f3be5144338ad0a011723c9a20bfa663/D61980310068E341644A646055A96E23/notz_konstantin_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/N/notz_konstantin-1046366",
+   "fetched": "2026-10-22",
+   "bytes": 4476,
+   "sitting": true
+  },
   "68772": {
    "name": "Omid Nouripour",
    "route": "bundestag",
@@ -3840,6 +3870,686 @@
    "bytes": 4800,
    "sitting": true
   },
+  "68777": {
+   "name": "Josef Oster",
+   "route": "bundestag",
+   "file": "de83ec8e8a967ac8.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052970/3x4/282/376/4dee9dda87d416fd78fdda42a17e4ebb/01DF758F4889C92E7156E048587027F2/oster_josef_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/O/oster_josef-1046428",
+   "fetched": "2026-10-22",
+   "bytes": 4420,
+   "sitting": true
+  },
+  "68779": {
+   "name": "Karoline Otte",
+   "route": "bundestag",
+   "file": "29dc1cd1d8c14c20.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052978/3x4/282/376/aa1d8364a84b3f2ceb6adf75d9db988f/5572E1F3FCF142AE976D3FF4C43DF532/otte_karoline.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/O/otte_karoline-1046442",
+   "fetched": "2026-10-22",
+   "bytes": 4973,
+   "sitting": true
+  },
+  "68780": {
+   "name": "Gerold Otten",
+   "route": "bundestag",
+   "file": "073a756b64a55cf2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052974/3x4/282/376/7e4d465b43f68982789976f199df3015/FEBA1D796EF4FACE5F18D964169DD2D8/otten_gerold_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/O/otten_gerold-1046446",
+   "fetched": "2026-10-22",
+   "bytes": 4126,
+   "sitting": true
+  },
+  "68781": {
+   "name": "Florian Oßner",
+   "route": "bundestag",
+   "file": "c82f99a3b72c49c8.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052968/3x4/282/376/7ec90c418e0a8149f2a883b4ce324899/206CE5F9829FC0B49D8320ABB268E585/ossner_florian_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/O/ossner_florian-1049032",
+   "fetched": "2026-10-22",
+   "bytes": 4328,
+   "sitting": true
+  },
+  "68782": {
+   "name": "Christos Pantazis",
+   "route": "bundestag",
+   "file": "d820cb394ddfc3b4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050214/3x4/282/376/c20da5821a7659bedd03a09918edd4ad/6E216F00ED9DB971F5AF9720F560A984/pantazis_christos.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pantazis_christos-1046474",
+   "fetched": "2026-10-22",
+   "bytes": 4572,
+   "sitting": true
+  },
+  "68783": {
+   "name": "Luigi Pantisano",
+   "route": "bundestag",
+   "file": "f908a6ea0cace6c7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050134/3x4/282/376/9caa6fab83fd136d43d36b89e24dda53/BAADD686A1C12A3D25C686C521B63BCF/pantisano_luigi.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pantisano_luigi-1046476",
+   "fetched": "2026-10-22",
+   "bytes": 4287,
+   "sitting": true
+  },
+  "68784": {
+   "name": "Andreas Paul",
+   "route": "bundestag",
+   "file": "d4c31aec41dc9481.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1056978/3x4/282/376/9e58677754b676e8c01898460b5f8d85/7FA473ADFC338CBF83C0F5ED38EC07A2/paul_andreas.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/paul_andreas-1046490",
+   "fetched": "2026-10-22",
+   "bytes": 3951,
+   "sitting": true
+  },
+  "68785": {
+   "name": "Denis Pauli",
+   "route": "bundestag",
+   "file": "37a101e64e73f112.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059484/3x4/282/376/a66cafd3e72770552f459f739c24c853/9A6161927044BDC3DC9310F5EDC95AC0/pauli_denis.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pauli_denis-1046492",
+   "fetched": "2026-10-22",
+   "bytes": 4274,
+   "sitting": true
+  },
+  "68786": {
+   "name": "Thomas Pauls",
+   "route": "bundestag",
+   "file": "75d239209ac9cd0a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059460/3x4/282/376/d5497e72bfc30e62967d3182d94e7ec2/8C8B4C811B3EDDB6AA00612CB341D2A6/pauls_thomas.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pauls_thomas-1046496",
+   "fetched": "2026-10-22",
+   "bytes": 4084,
+   "sitting": true
+  },
+  "68787": {
+   "name": "Lisa Paus",
+   "route": "bundestag",
+   "file": "6321c2ad965c16af.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1056184/3x4/282/376/43ea38dc9ad28f482311d84d975df37a/7FAE4A54219C1BCCFEE19D625555F0A5/paus_lisa.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/paus_lisa-1046498",
+   "fetched": "2026-10-22",
+   "bytes": 4779,
+   "sitting": true
+  },
+  "68788": {
+   "name": "Natalie Pawlik",
+   "route": "bundestag",
+   "file": "bb07c4f71403c3f9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053002/3x4/282/376/60964b28650d9101fde0a6182e1be0ae/B42226D3243245C034442921699CD4E2/pawlik_natalie_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pawlik_natalie-1046500",
+   "fetched": "2026-10-22",
+   "bytes": 3996,
+   "sitting": true
+  },
+  "68789": {
+   "name": "Jens Peick",
+   "route": "bundestag",
+   "file": "6e77616c5ff3eadb.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050348/3x4/282/376/e738508f76cfbdc196814b25ea18c82/28D5A158C895C0D316E574F38F644703/peick_jens.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/peick_jens-1046504",
+   "fetched": "2026-10-22",
+   "bytes": 4593,
+   "sitting": true
+  },
+  "68790": {
+   "name": "Sören Pellmann",
+   "route": "bundestag",
+   "file": "2c5b9a5800f14dbd.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050936/3x4/282/376/b22bb36326cdfe9ba699fd327d49cc/E927B62CCC23F3864C6E47630F8EFAAA/pellmann_soeren.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pellmann_soeren-1046508",
+   "fetched": "2026-10-22",
+   "bytes": 3829,
+   "sitting": true
+  },
+  "68791": {
+   "name": "Tobias Matthias Peterka",
+   "route": "bundestag",
+   "file": "9e025ec182e26e37.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052994/2x3/316/475/2aac339ae41e9934045c016121f61948/A11FBE9D47772C418654EB104AF6538E/peterka_tobias_gross.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/peterka_tobias-1046514",
+   "fetched": "2026-10-22",
+   "bytes": 4981,
+   "sitting": true
+  },
+  "68792": {
+   "name": "Paula Piechotta",
+   "route": "bundestag",
+   "file": "c47755c9e35ef8cb.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052998/3x4/282/376/cbfacf1a00d0d76cd9144e07d9a86f68/8D982FCD56FE55C1A1AF1C7EFC0592A5/piechotta_paula.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/piechotta_paula-1046534",
+   "fetched": "2026-10-22",
+   "bytes": 4147,
+   "sitting": true
+  },
+  "68793": {
+   "name": "Stephan Pilsinger",
+   "route": "bundestag",
+   "file": "400b814782acfda4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053004/3x4/282/376/eb19efba78ca623ff166ef43abc4189c/E8159A7B33ADC3554C5947A13B36930C/pilsinger_stephan_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pilsinger_stephan-1046542",
+   "fetched": "2026-10-22",
+   "bytes": 4414,
+   "sitting": true
+  },
+  "68794": {
+   "name": "Boris Pistorius",
+   "route": "bundestag",
+   "file": "d52016d1e056bf18.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055860/3x4/282/376/68c6e7a7b5d1966b99bafc7dc077aee/470BC518D5F2690CCF0931C00619EC34/pistorius_boris.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pistorius_boris-1046550",
+   "fetched": "2026-10-22",
+   "bytes": 4715,
+   "sitting": true
+  },
+  "68795": {
+   "name": "Christoph Ploß",
+   "route": "bundestag",
+   "file": "95d5485db1e3226a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052982/3x4/282/376/2d960280c74b03d973707d06088f427/C0693480BC80204566936298F2F4F16A/ploss_christoph_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/ploss_christoph-1046560",
+   "fetched": "2026-10-22",
+   "bytes": 4392,
+   "sitting": true
+  },
+  "68796": {
+   "name": "Martin Plum",
+   "route": "bundestag",
+   "file": "eddac27ad05ee019.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052980/2x3/316/475/b0910ea222e31e8b5a52d242caee7af/28DAE3E6EFA1820F0128BF5E62540400/plum_martin_gross.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/plum_martin-1046564",
+   "fetched": "2026-10-22",
+   "bytes": 4213,
+   "sitting": true
+  },
+  "68797": {
+   "name": "Jan-Wilhelm Pohlmann",
+   "route": "bundestag",
+   "file": "e47c86a98e1bb83c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050084/3x4/282/376/bffcdb222eff54cff2b8f2bf6d73f1b2/8496033D64BADA7E0938DE5061E2D012/pohlmann_jan.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/pohlmann_jan-1046570",
+   "fetched": "2026-10-22",
+   "bytes": 4329,
+   "sitting": true
+  },
+  "68798": {
+   "name": "Filiz Polat",
+   "route": "bundestag",
+   "file": "c1247ec9b3be30b7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052984/3x4/282/376/f14001e4735e24eba12272810f77bc23/78F1D9A63272CB0504ACBDF56077BD2E/polat_filiz_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/polat_filiz-1046574",
+   "fetched": "2026-10-22",
+   "bytes": 4228,
+   "sitting": true
+  },
+  "68799": {
+   "name": "Sabine Poschmann",
+   "route": "bundestag",
+   "file": "5b8d2072a46bb6ab.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052986/3x4/282/376/ff45193a76a2327bb0181baebae39d49/414BD89EDEFAF84233B89825A665876E/poschmann_sabine_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/poschmann_sabine-1046592",
+   "fetched": "2026-10-22",
+   "bytes": 4625,
+   "sitting": true
+  },
+  "68800": {
+   "name": "David Preisendanz",
+   "route": "bundestag",
+   "file": "20bdf72eaacd1a03.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059420/3x4/282/376/91d0f44f40b953726b0ba34d5f8ae91d/D45D0B909246B1B101FB89ABC66604A7/preisendanz_david.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/preisendanz_david-1049074",
+   "fetched": "2026-10-22",
+   "bytes": 3860,
+   "sitting": true
+  },
+  "68801": {
+   "name": "Stephan Protschka",
+   "route": "bundestag",
+   "file": "7432fde79c0c8213.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053006/3x4/282/376/ea570d8554c4e7ae3ca2ad07a38d000a/444F0FBA3E8A5B2EE783812726FF4786/protschka_stephan.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/protschka_stephan-1046620",
+   "fetched": "2026-10-22",
+   "bytes": 4558,
+   "sitting": true
+  },
+  "68802": {
+   "name": "Kerstin Przygodda",
+   "route": "bundestag",
+   "file": "1e6ff1459feb6bb0.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059418/3x4/282/376/70fb5bc8eac0297eb8db45b31db2c3d7/947E22E1D0AC10536D61B668FFA1C2C6/rzygodda_kerstin.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/przygodda_kerstin-1046624",
+   "fetched": "2026-10-22",
+   "bytes": 4952,
+   "sitting": true
+  },
+  "68803": {
+   "name": "Oliver Pöpsel",
+   "route": "bundestag",
+   "file": "e488c0a77b7fb007.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1056764/3x4/282/376/2e3bfddef031171a5cfc57a933eb6776/4E036A735B334DEE4C82BD5E2E429097/poepsel_oliver.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/P/poepsel_oliver-1046586",
+   "fetched": "2026-10-22",
+   "bytes": 4711,
+   "sitting": true
+  },
+  "68804": {
+   "name": "Marcel Queckemeyer",
+   "route": "bundestag",
+   "file": "6072378c9a8cab93.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1057212/3x4/282/376/c5348a5857b8417389e22b13d24dbb62/F29E6705B09E315EFD840CD17BF2C422/queckemeyer_marcel.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Q/queckemeyer_marcel-1046642",
+   "fetched": "2026-10-22",
+   "bytes": 4359,
+   "sitting": true
+  },
+  "68805": {
+   "name": "Martin Rabanus",
+   "route": "bundestag",
+   "file": "1b20e14b5a4f3945.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053040/3x4/282/376/a74a1c9d189b28c55cfa9fe4483ff86c/757DE807AAF69650AFD8CC950CB3B36F/rabanus_martin_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rabanus_martin-1046646",
+   "fetched": "2026-10-22",
+   "bytes": 4521,
+   "sitting": true
+  },
+  "68806": {
+   "name": "Thomas Rachel",
+   "route": "bundestag",
+   "file": "b33a28ee5469704c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053008/3x4/282/376/20acdd48f90709c548af3a7ca9d62e24/5ADEF0E6E0FD01A86547C6EB534F1597/rachel_thomas_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rachel_thomas-1046652",
+   "fetched": "2026-10-22",
+   "bytes": 4375,
+   "sitting": true
+  },
+  "68807": {
+   "name": "Kerstin Radomski",
+   "route": "bundestag",
+   "file": "f0ed2d9b58d20741.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053022/3x4/282/376/dad88621c21f8ebfb9c9c3fc9f2d65da/FA65B1B2E47BCC3D59F958E20AF7AA21/radomski_kerstin_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/radomski_kerstin-1046660",
+   "fetched": "2026-10-22",
+   "bytes": 4428,
+   "sitting": true
+  },
+  "68808": {
+   "name": "Alexander Radwan",
+   "route": "bundestag",
+   "file": "02b498209bfa722e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053010/3x4/282/376/2e64998343dbce1683d1a379f97b4f0c/D863E3DADDC48A432D77FAC8BDEA0760/radwan_alexander_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/radwan_alexander-1049086",
+   "fetched": "2026-10-22",
+   "bytes": 3894,
+   "sitting": true
+  },
+  "68809": {
+   "name": "Alois Rainer",
+   "route": "bundestag",
+   "file": "404754de995aaded.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053042/3x4/282/376/11f3b070e38434678365c65c7c09da16/2EBC3FB028404096D42E091E4AD7E18E/rainer_alois_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rainer_alois-1046668",
+   "fetched": "2026-10-22",
+   "bytes": 4450,
+   "sitting": true
+  },
+  "68810": {
+   "name": "Bodo Ramelow",
+   "route": "bundestag",
+   "file": "0d794795cc54a8df.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050136/3x4/282/376/f8b2c66df621c687e92195813e227c0e/C83C0C5566A46F3AABF67B98D345853C/ramelow_bodo.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/ramelow_bodo-1046672",
+   "fetched": "2026-10-22",
+   "bytes": 4322,
+   "sitting": true
+  },
+  "68811": {
+   "name": "Arne Onni Raue",
+   "route": "bundestag",
+   "file": "9a5d2df2d6c439f4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1049886/3x4/282/376/73cebaf3a53d0f89f3d1507c5527d027/DE67385A9FD6ABCFCD2F79411A0C06ED/raue_arne.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/raue_arne-1046688",
+   "fetched": "2026-10-22",
+   "bytes": 4654,
+   "sitting": true
+  },
+  "68812": {
+   "name": "Christian Reck",
+   "route": "bundestag",
+   "file": "aba525f31efdb694.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059410/2x3/316/475/ee586e8445c76264929dc601fcb07425/67F15630B4AE2ACBD53BC3DE41374F0F/reck_christian.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reck_christian-1049096",
+   "fetched": "2026-10-22",
+   "bytes": 3706,
+   "sitting": true
+  },
+  "68813": {
+   "name": "Pascal Reddig",
+   "route": "bundestag",
+   "file": "0bc21dc5641ccb06.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1057346/3x4/282/376/733ba8f340a77396a60823ee8c298afa/51AA531DBCB492BE1A6F5186D462A342/reddig_pascal.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reddig_pascal-1046704",
+   "fetched": "2026-10-22",
+   "bytes": 3701,
+   "sitting": true
+  },
+  "68814": {
+   "name": "Henning Rehbaum",
+   "route": "bundestag",
+   "file": "0953792270802e10.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053012/3x4/282/376/95dddc06108b8ef6a07963973268b8a5/3F91577B07CDC02FE6DCD31B926D9008/rehbaum_henning.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rehbaum_henning-1049104",
+   "fetched": "2026-10-22",
+   "bytes": 4204,
+   "sitting": true
+  },
+  "68815": {
+   "name": "Lukas Rehm",
+   "route": "bundestag",
+   "file": "1fa1e95a22264afe.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053368/3x4/282/376/96ac6f1644b150f2077725afce0a692/D8B58863736192206E1A61401077631F/rehm_lukas.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rehm_lukas-1046708",
+   "fetched": "2026-10-22",
+   "bytes": 4206,
+   "sitting": true
+  },
+  "68816": {
+   "name": "Martin Reichardt",
+   "route": "bundestag",
+   "file": "e8058ecafb698402.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053046/2x3/316/475/aaba31b6c2bcb4707183a854de697c45/6867CB61F21ABA23F4D11CF620CA58C5/reichardt_martin_gross.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reichardt_martin-1046710",
+   "fetched": "2026-10-22",
+   "bytes": 4386,
+   "sitting": true
+  },
+  "68817": {
+   "name": "Truels Reichardt",
+   "route": "bundestag",
+   "file": "8cdef53c7285e1c2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055704/3x4/282/376/6a5968faccd71d39bcb51caa21ddd480/346BA7620AD1DDBF44BBA3FDB77FE51D/reichardt_truels.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reichardt_truels-1046712",
+   "fetched": "2026-10-22",
+   "bytes": 3578,
+   "sitting": true
+  },
+  "68818": {
+   "name": "Markus Reichel",
+   "route": "bundestag",
+   "file": "cf2df2a68fe08f2f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053048/3x4/282/376/52569033c58b367e5942123846336ea8/4387E07972ACE4E79B75051CCE68CC64/reichel_markus.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reichel_markus-1046714",
+   "fetched": "2026-10-22",
+   "bytes": 4379,
+   "sitting": true
+  },
+  "68819": {
+   "name": "Heidi Reichinnek",
+   "route": "bundestag",
+   "file": "45c6a77931648ab2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050138/3x4/282/376/10babf6fe4419b1bef34c1636c8e8a5c/C5BB8EE273F19BCBD401B88CAA1BEE5B/reichinnek_heidi.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reichinnek_heidi-1046720",
+   "fetched": "2026-10-22",
+   "bytes": 5054,
+   "sitting": true
+  },
+  "68820": {
+   "name": "Anja Reinalter",
+   "route": "bundestag",
+   "file": "5b41d9216f41468d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053014/3x4/282/376/2cb277c87cddc227807b1064fd69cd9f/BDED1A5641870A6B8E2DFD6FEF42E38A/reinalter_anja.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reinalter_anja-1046726",
+   "fetched": "2026-10-22",
+   "bytes": 4255,
+   "sitting": true
+  },
+  "68821": {
+   "name": "Lea Reisner",
+   "route": "bundestag",
+   "file": "575c58ce2698d643.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050122/3x4/282/376/b9f9f75ad3c94a601749fe686414bd03/6BE66AD6C0881208CB7AD097698E6C6D/reisner_lea.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/reisner_lea-1046742",
+   "fetched": "2026-10-22",
+   "bytes": 4157,
+   "sitting": true
+  },
+  "68822": {
+   "name": "Martin Erwin Renner",
+   "route": "bundestag",
+   "file": "aec6a1f721db8d45.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053036/2x3/316/475/5ef29c25ca11fe24e59f0663c0a81fc9/0804FDF5F4CB7FF98D4F8AEF0CE35848/renner_martin_bild.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/renner_martin-1046750",
+   "fetched": "2026-10-22",
+   "bytes": 4005,
+   "sitting": true
+  },
+  "68823": {
+   "name": "Matthias Rentzsch",
+   "route": "bundestag",
+   "file": "f5ead3c0955056aa.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1063602/3x4/282/376/5b8d74cab78ce082f80185ba90e497d6/38DAE2FB955ED0F482C308C92FA93E52/rentzsch_matthias.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rentzsch_matthias-1049114",
+   "fetched": "2026-10-22",
+   "bytes": 4031,
+   "sitting": true
+  },
+  "68824": {
+   "name": "Sylvia Rietenberg",
+   "route": "bundestag",
+   "file": "e52149002150efbc.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050076/3x4/282/376/e099b49e99f4fdcdc370d24f6bdae2bc/EE7A001A28D91E262CD0D32369D0E128/rietenberg_sylvia.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rietenberg_sylvia-1046792",
+   "fetched": "2026-10-22",
+   "bytes": 4124,
+   "sitting": true
+  },
+  "68825": {
+   "name": "Daniel Rinkert",
+   "route": "bundestag",
+   "file": "bf8545058cc9b62c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050982/3x4/282/376/5733786eca153ddc415941b16c1869b1/CB1D969EA9509818D16F3C32AFBE4F4A/rinkert_daniel.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rinkert_daniel-1046796",
+   "fetched": "2026-10-22",
+   "bytes": 3953,
+   "sitting": true
+  },
+  "68826": {
+   "name": "Dennis Rohde",
+   "route": "bundestag",
+   "file": "129b512b539559c1.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050506/3x4/282/376/9dffa4a329a3e307bd3edc93f6213492/F03A55FA1456E9E8DB92B8E005493B1D/rohde_dennis.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rohde_dennis-1046814",
+   "fetched": "2026-10-22",
+   "bytes": 4185,
+   "sitting": true
+  },
+  "68827": {
+   "name": "Lars Rohwer",
+   "route": "bundestag",
+   "file": "3eae35d239c34e28.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050414/3x4/282/376/86e95aff767907237028946ac8eeebe5/666F6B971357FD111CB5D77F738E4064/rohwer_lars.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rohwer_lars-1046822",
+   "fetched": "2026-10-22",
+   "bytes": 4373,
+   "sitting": true
+  },
+  "68828": {
+   "name": "Sebastian Roloff",
+   "route": "bundestag",
+   "file": "024a237796f77b3c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050188/3x4/282/376/10217947c0aa95547ba39b919b86404a/353AAE2D87EC5C8D01189B6239D6BEAC/roloff_sebastian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/roloff_sebastian-1046828",
+   "fetched": "2026-10-22",
+   "bytes": 4447,
+   "sitting": true
+  },
+  "68829": {
+   "name": "Claudia Roth",
+   "route": "bundestag",
+   "file": "a4ef696413c5965e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053024/3x4/282/376/a70fddb61513bcd1813e0eabd929cfd6/6CAEC1385F5972762378DBAD8A3AEF2D/roth_claudia_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/roth_claudia-1046858",
+   "fetched": "2026-10-22",
+   "bytes": 3609,
+   "sitting": true
+  },
+  "68830": {
+   "name": "Johannes Rothenberger",
+   "route": "bundestag",
+   "file": "efdf6fa4cbd317a9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1056702/3x4/282/376/e3c279ec4f6af168afa5ca8b2046f47f/7AA9456DD3C4F470BB5A86015EEBFB13/rothenberger_johannes.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rothenberger_johannes-1049136",
+   "fetched": "2026-10-22",
+   "bytes": 4807,
+   "sitting": true
+  },
+  "68831": {
+   "name": "Rainer Rothfuß",
+   "route": "bundestag",
+   "file": "d3771309b7f36b2d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053028/3x4/282/376/a4c4b4968797953a2645c0ce643c2b1d/FD6F250F7A084C7419C4C948D4E81C08/rothfuss_rainer.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rothfuss_rainer-1046870",
+   "fetched": "2026-10-22",
+   "bytes": 4767,
+   "sitting": true
+  },
+  "68832": {
+   "name": "Philipp Rottwilm",
+   "route": "bundestag",
+   "file": "b299f90b8e7dcc34.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059308/3x4/282/376/3237b392d0ae251b0ef8de064851b577/D5594A320E94A3865193257C1DCCDFCF/rottwilm_philipp.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rottwilm_philipp-1046874",
+   "fetched": "2026-10-22",
+   "bytes": 4176,
+   "sitting": true
+  },
+  "68833": {
+   "name": "Stefan Rouenhoff",
+   "route": "bundestag",
+   "file": "e69b2cfb2582f0ea.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053030/3x4/282/376/2c0073de6ccdda20c2b943fd0c71616c/68A5BA660BCAE35D03158F66D50AAE51/rouenhoff_stefan_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rouenhoff_stefan-1046876",
+   "fetched": "2026-10-22",
+   "bytes": 4516,
+   "sitting": true
+  },
+  "68834": {
+   "name": "Thorsten Rudolph",
+   "route": "bundestag",
+   "file": "61c8d030bf166038.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053032/3x4/282/376/4ef458f4f15499eb0219c8c22a6c8cc4/13CC2D435BE5C5CDB596FF75A3A7DE2B/rudolph_thorsten.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rudolph_thorsten-1046882",
+   "fetched": "2026-10-22",
+   "bytes": 4598,
+   "sitting": true
+  },
+  "68835": {
+   "name": "Angela Rudzka",
+   "route": "bundestag",
+   "file": "1e573b3e8a2caa69.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1062026/3x4/282/376/66b8e85b52768bde360e120bdb529ca2/710B53AAB685AF51B9A99B4F4C7009CA/rudzka_angela.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rudzka_angela-1046888",
+   "fetched": "2026-10-22",
+   "bytes": 4104,
+   "sitting": true
+  },
+  "68836": {
+   "name": "Daniela Rump",
+   "route": "bundestag",
+   "file": "9fa6af1df3f6562b.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050226/3x4/282/376/b18b72c57111484d15f3ccded6bc4448/C0F6151AAFDE2E8029C5D0677F363695/rump_daniela.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rump_daniela-1046900",
+   "fetched": "2026-10-22",
+   "bytes": 4573,
+   "sitting": true
+  },
+  "68837": {
+   "name": "Ruben Rupp",
+   "route": "bundestag",
+   "file": "5717a2313e992452.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050850/3x4/282/376/1a9fbca1dddadfdbe575f9afc7ab68f2/54EEA9EDDA08517524440C990E15FA0B/rupp_ruben.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rupp_ruben-1046904",
+   "fetched": "2026-10-22",
+   "bytes": 4568,
+   "sitting": true
+  },
+  "68838": {
+   "name": "Albert Rupprecht",
+   "route": "bundestag",
+   "file": "c183715582483b56.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053026/3x4/282/376/7e3fb0e0f26776c164744e03583916d/CA27A4C6F202CD905592CFADB7F19B30/rupprecht_albert_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rupprecht_albert-1046908",
+   "fetched": "2026-10-22",
+   "bytes": 5247,
+   "sitting": true
+  },
+  "68839": {
+   "name": "Norbert Röttgen",
+   "route": "bundestag",
+   "file": "b4afd72c14f2869a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053016/3x4/282/376/2371c30556535288f468c3efe3cac9f4/AB6EC0752A88CF42A3A8D496CB6684F2/roettgen_norbert_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/roettgen_norbert-1049138",
+   "fetched": "2026-10-22",
+   "bytes": 4310,
+   "sitting": true
+  },
+  "68840": {
+   "name": "Thomas Röwekamp",
+   "route": "bundestag",
+   "file": "da6fcf156f84bd58.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053018/3x4/282/376/4a3400591931c129c5fedc6e9b53380/6E5057E3A947B391A2C6CC92E5E49121/roewekamp_thomas.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/roewekamp_thomas-1046878",
+   "fetched": "2026-10-22",
+   "bytes": 4348,
+   "sitting": true
+  },
+  "68841": {
+   "name": "Corinna Rüffer",
+   "route": "bundestag",
+   "file": "db32f0720a368e0b.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053034/3x4/282/376/1392a7671608398a703f54e459f90fe9/513AA023B0E689F75D24D4D384573522/rueffer_corinna_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/rueffer_corinna-1046892",
+   "fetched": "2026-10-22",
+   "bytes": 4136,
+   "sitting": true
+  },
+  "68842": {
+   "name": "Bernd Rützel",
+   "route": "bundestag",
+   "file": "9a32f738961bd5b9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050194/3x4/282/376/f298b64344c86918aabcf13b1efd9746/5A276C8B36845D401590543E4DFAFD99/ruetzel_bernd.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/R/ruetzel_bernd-1046916",
+   "fetched": "2026-10-22",
+   "bytes": 4237,
+   "sitting": true
+  },
+  "68843": {
+   "name": "Johann Saathoff",
+   "route": "bundestag",
+   "file": "7434f8e337f121e6.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1049986/3x4/282/376/81a8036b249fcf987a794e58ceb805ec/9520E9EDD3630F9DB437B616A15863ED/saathoff_johann.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/saathoff_johann-1046924",
+   "fetched": "2026-10-22",
+   "bytes": 4242,
+   "sitting": true
+  },
+  "68844": {
+   "name": "Kassem Taher Saleh",
+   "route": "bundestag",
+   "file": "143d955ba947022e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055880/2x3/316/475/a045ccc14fcd093088f47e69b434fb29/2A4CB8D310E2AD90A8AACD9F1D6CA143/taher_saleh_kassem_bild.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/taher_saleh_kassem-1046942",
+   "fetched": "2026-10-22",
+   "bytes": 4432,
+   "sitting": true
+  },
+  "68845": {
+   "name": "Zada Salihović",
+   "route": "bundestag",
+   "file": "63d9bf282788a6c4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059296/3x4/282/376/477124ecf3e0eaea442bd020672e5bf/C659033B46D2AC4DAAEA656B3ED265B8/salihovic_zada.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/salihovic_zada-1046944",
+   "fetched": "2026-10-22",
+   "bytes": 6082,
+   "sitting": true
+  },
   "68846": {
    "name": "Catarina dos Santos-Wintz",
    "route": "bundestag",
@@ -3848,6 +4558,1036 @@
    "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/santos_wintz_catarina-1046964",
    "fetched": "2026-10-22",
    "bytes": 4027,
+   "sitting": true
+  },
+  "68847": {
+   "name": "Carl-Philipp Sassenrath",
+   "route": "bundestag",
+   "file": "48dba93b6166f98e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050864/3x4/282/376/3bfd21877192fefaf9ebae281f066851/84800DCBD2FA385C60D859BF268B47FC/sassenrath_carl.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/sassenrath_carl-1046970",
+   "fetched": "2026-10-22",
+   "bytes": 4066,
+   "sitting": true
+  },
+  "68848": {
+   "name": "Bernd Schattner",
+   "route": "bundestag",
+   "file": "da62ab5d64a2b96d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053060/3x4/282/376/5e6303732e4f44311468df0e12f7feaa/B32554EA208384297D1A71CF2E76077E/schattner_bernd.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schattner_bernd-1047010",
+   "fetched": "2026-10-22",
+   "bytes": 4338,
+   "sitting": true
+  },
+  "68849": {
+   "name": "Ulle Schauws",
+   "route": "bundestag",
+   "file": "5c99daad18b9b8e4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053064/3x4/282/376/cb3c80028cab3e73a95241497065704b/4C7CC9F5B468ABEF19C415C9761C694E/schauws_ulle_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schauws_ulle-1047018",
+   "fetched": "2026-10-22",
+   "bytes": 3821,
+   "sitting": true
+  },
+  "68850": {
+   "name": "Nina Scheer",
+   "route": "bundestag",
+   "file": "898f933adadd120e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050656/3x4/282/376/ea7e0f8bfc206a952877286155b4cb08/82AB8A9E21502A297C11CDC1A3C33C4D/scheer_nina.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/scheer_nina-1047022",
+   "fetched": "2026-10-22",
+   "bytes": 4906,
+   "sitting": true
+  },
+  "68851": {
+   "name": "Raimond Scheirich",
+   "route": "bundestag",
+   "file": "fbf961b0e2697349.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055844/3x4/282/376/70af32a40da9113d451ce5dbdb0646c6/57BB1549A290192310C2654DCF8465F9/scheirich_raimond.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/scheirich_raimond-1047034",
+   "fetched": "2026-10-22",
+   "bytes": 4013,
+   "sitting": true
+  },
+  "68852": {
+   "name": "Christiane Schenderlein",
+   "route": "bundestag",
+   "file": "ff52771f41e59c80.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053140/3x4/282/376/7b4839722f350ef640b9cb80881cc5b7/A4A335F32DA33256943EDB09F46397D1/schenderlein_christiane.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schenderlein_christiane-1047036",
+   "fetched": "2026-10-22",
+   "bytes": 4126,
+   "sitting": true
+  },
+  "68853": {
+   "name": "Volker Scheurell",
+   "route": "bundestag",
+   "file": "b8d36494dd86c311.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059304/3x4/282/376/e7db67bfcda7b2f5a1353a8af4ac1e93/3EBF6585B5ACFD91559639C9772DB87D/scheurell_volker.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/scheurell_volker-1049166",
+   "fetched": "2026-10-22",
+   "bytes": 4310,
+   "sitting": true
+  },
+  "68854": {
+   "name": "Ulrike Schielke-Ziesing",
+   "route": "bundestag",
+   "file": "55337ba9eccb91df.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053142/3x4/282/376/e830c75cf11dbe99e16596b29e7f2baa/2D1BC7BE61460CC3AD2BDF958EC38FD1/schielke_ziesing_ulrike_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schielke_ziesing_ulrike-1047064",
+   "fetched": "2026-10-22",
+   "bytes": 4225,
+   "sitting": true
+  },
+  "68855": {
+   "name": "Lars Schieske",
+   "route": "bundestag",
+   "file": "d40d2480281869fc.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059306/2x3/316/475/d3347574d5c757fa7bb977ffa2389333/E20CDFA0C78F17233309A5BD3B6D6B2F/schieske_lars.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schieske_lars-1047068",
+   "fetched": "2026-10-22",
+   "bytes": 4239,
+   "sitting": true
+  },
+  "68856": {
+   "name": "Carina Schießl",
+   "route": "bundestag",
+   "file": "f98b2a2dc7ad02e2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050844/3x4/282/376/dddbc9dfa9ff0268a5ee3ff3f7a954d4/6AE2E7A299E92F95F2FF69A6779E10B0/schiessl_carina.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schiessl_carina-1047072",
+   "fetched": "2026-10-22",
+   "bytes": 4406,
+   "sitting": true
+  },
+  "68857": {
+   "name": "Manfred Schiller",
+   "route": "bundestag",
+   "file": "5852c85e60379ff6.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053110/3x4/282/376/37353fa3c2c9bc61d9ecd41e3da2c88a/65AF2BFBB2D248D964AFCCDB334C2C35/schiller_manfred.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schiller_manfred-1047080",
+   "fetched": "2026-10-22",
+   "bytes": 4623,
+   "sitting": true
+  },
+  "68858": {
+   "name": "David Schliesing",
+   "route": "bundestag",
+   "file": "56c591b0ee9b03cf.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059298/3x4/282/376/c9fdbf0277ec38f7e645592696b3513f/281C0225FF0104424BC752CB5ED8F20C/schliesing_david.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schliesing_david-1047102",
+   "fetched": "2026-10-22",
+   "bytes": 3772,
+   "sitting": true
+  },
+  "68859": {
+   "name": "Christoph Schmid",
+   "route": "bundestag",
+   "file": "188c879dece01be3.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050236/3x4/282/376/83d0c79f1472897f45240e4aae4f123a/A6225A55E7ECA4472847FC41564EF13B/schmid_christoph.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmid_christoph-1047116",
+   "fetched": "2026-10-22",
+   "bytes": 4236,
+   "sitting": true
+  },
+  "68860": {
+   "name": "Nils Schmid",
+   "route": "bundestag",
+   "file": "4eb87e06ba59bdf5.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050038/3x4/282/376/5abc5afac9de062f63867e672e17b722/C56766C412DDBE5CD6060C34315F1896/schmid_nils.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmid_nils-1047120",
+   "fetched": "2026-10-22",
+   "bytes": 4164,
+   "sitting": true
+  },
+  "68861": {
+   "name": "Dagmar Schmidt",
+   "route": "bundestag",
+   "file": "f8e82d55e53d2b89.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050950/3x4/282/376/53cd46f5cf32753185664b66f9e5d22f/5C57AD532C97F57EBE5ABC15145B3BC8/schmidt_dagmar.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_dagmar-1047134",
+   "fetched": "2026-10-22",
+   "bytes": 4269,
+   "sitting": true
+  },
+  "68862": {
+   "name": "Henri Schmidt",
+   "route": "bundestag",
+   "file": "ecaa69fd1c2b0e00.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050082/3x4/282/376/d2d2ec589086225549eee1d60b09fcb1/1F2D20AD1A967589C1B0920EFA61F63A/schmidt_henri.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_henri-1047142",
+   "fetched": "2026-10-22",
+   "bytes": 4289,
+   "sitting": true
+  },
+  "68863": {
+   "name": "Jan Wenzel Schmidt",
+   "route": "bundestag",
+   "file": "01390e72f8aa37c6.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050064/3x4/282/376/d9daa08963c9fabe19d6d25797ad016/39D0505C2CF180F542ED81BDB8B37594/schmidt_jan.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_jan-1047146",
+   "fetched": "2026-10-22",
+   "bytes": 4244,
+   "sitting": true
+  },
+  "68864": {
+   "name": "Julian Schmidt",
+   "route": "bundestag",
+   "file": "35a16b62e6d0d0e5.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055932/3x4/282/376/3d44df921198216012122e64afa6bf61/4BB2D9FA5591CA7485E7CDC85A359225/schmidt_julian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_julian-1047148",
+   "fetched": "2026-10-22",
+   "bytes": 3809,
+   "sitting": true
+  },
+  "68865": {
+   "name": "Paul Schmidt",
+   "route": "bundestag",
+   "file": "18bbd2879fafd60d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059302/3x4/282/376/610d4a90bd79b98668f9c8863c44fb59/5605DD37A4163A10D417992BAC0E7C75/schmidt_paul.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_paul-1047158",
+   "fetched": "2026-10-22",
+   "bytes": 4789,
+   "sitting": true
+  },
+  "68866": {
+   "name": "Sebastian Schmidt",
+   "route": "bundestag",
+   "file": "38689f49f24814e6.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050106/3x4/282/376/ff54459fc87dff8dc4d79c4fc555a69b/86121B8BD82458111C767656548A1B76/schmidt_sebastian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_sebastian-1047166",
+   "fetched": "2026-10-22",
+   "bytes": 4120,
+   "sitting": true
+  },
+  "68867": {
+   "name": "Stefan Schmidt",
+   "route": "bundestag",
+   "file": "343a8fe1d758b337.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053104/3x4/282/376/25a4e05b57cfbdd495df9688f667568c/07487ED168437EBA0B772B0D26AAE6EB/schmidt_stefan_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_stefan-1047168",
+   "fetched": "2026-10-22",
+   "bytes": 4125,
+   "sitting": true
+  },
+  "68868": {
+   "name": "Uwe Schmidt",
+   "route": "bundestag",
+   "file": "f36f3f21681998e3.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053144/3x4/282/376/fe672288ade151a10c20e2859096ed6c/D54375109F132880A2600FA15B9305B7/schmidt_uwe_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_uwe-1047170",
+   "fetched": "2026-10-22",
+   "bytes": 4710,
+   "sitting": true
+  },
+  "68870": {
+   "name": "Julia Schneider",
+   "route": "bundestag",
+   "file": "f36c3b96df259be1.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059376/3x4/282/376/1d00609d245774c28172ebe2d38639dd/3B20764DD0D41166CD1CE297F5423F12/schneider_julia.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schneider_julia-1047200",
+   "fetched": "2026-10-22",
+   "bytes": 4139,
+   "sitting": true
+  },
+  "68871": {
+   "name": "Patrick Schnieder",
+   "route": "bundestag",
+   "file": "5947a92082dd9477.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053116/3x4/282/376/38e15c07d646dd0a67fec671409ed2a9/819E222A4315CE6C997327B794A15164/schnieder_patrick_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schnieder_patrick-1047212",
+   "fetched": "2026-10-22",
+   "bytes": 4193,
+   "sitting": true
+  },
+  "68873": {
+   "name": "Olaf Scholz",
+   "route": "bundestag",
+   "file": "768eb16889529369.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053146/3x4/282/376/12ef72d109b7a0d30cf08024b96eb2d3/60FABC5B78DF50920AAF1CF8DFF3F533/scholz_olaf.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/scholz_olaf-1047228",
+   "fetched": "2026-10-22",
+   "bytes": 4048,
+   "sitting": true
+  },
+  "68874": {
+   "name": "Johannes Schraps",
+   "route": "bundestag",
+   "file": "ec4031bd733fbc9f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053168/3x4/282/376/ddfc7b7ba52ee284dcb1d9d357273949/875EF0F39443262A3A58E937B749534B/schraps_johannes_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schraps_johannes-1047252",
+   "fetched": "2026-10-22",
+   "bytes": 4240,
+   "sitting": true
+  },
+  "68875": {
+   "name": "Felix Schreiner",
+   "route": "bundestag",
+   "file": "c08938ad22c012a1.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053150/3x4/282/376/db92f750a2dd99762772eff8e02930f7/03514B74BF8A598CF2AA2DC5598AEA2B/schreiner_felix_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schreiner_felix-1049188",
+   "fetched": "2026-10-22",
+   "bytes": 3687,
+   "sitting": true
+  },
+  "68876": {
+   "name": "Michael Schrodi",
+   "route": "bundestag",
+   "file": "6f8949bae85aff16.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053164/3x4/282/376/5ca660b6807cfa988b40992ca8d4dfe2/1F5CBBA126277FA36F81360633C6626F/schrodi_michael_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schrodi_michael-1047266",
+   "fetched": "2026-10-22",
+   "bytes": 4305,
+   "sitting": true
+  },
+  "68877": {
+   "name": "Georg Schroeter",
+   "route": "bundestag",
+   "file": "1c4764fb37cb3b72.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1049818/2x3/316/475/e7bf3be82b5d7b16d2e80ce085a7f15/7190D8CE0125A2F3C71F127741D63876/schroeter_georg.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schroeter_georg-1047268",
+   "fetched": "2026-10-22",
+   "bytes": 4429,
+   "sitting": true
+  },
+  "68878": {
+   "name": "Stefan Schröder",
+   "route": "bundestag",
+   "file": "1a50e70932ea8518.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055636/3x4/282/376/a414feb6770e3d7ade7242f0653408a0/96CD3DFC236FE6EB5CE759D882CAEAE3/schroeder_stefan.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schroeder_stefan-1047264",
+   "fetched": "2026-10-22",
+   "bytes": 4309,
+   "sitting": true
+  },
+  "68879": {
+   "name": "Bernd Schuhmann",
+   "route": "bundestag",
+   "file": "0f7ae87945a1bf73.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1062034/3x4/282/376/6c54267f3557ecc916137810803372cb/C36B58538D57A9C82D259B99722D8B38/schuhmann_bernd.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schuhmann_bernd-1047278",
+   "fetched": "2026-10-22",
+   "bytes": 4117,
+   "sitting": true
+  },
+  "68880": {
+   "name": "Marvin Schulz",
+   "route": "bundestag",
+   "file": "440a2f507ebd6add.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1057542/3x4/282/376/42f5666f110a069df2265ece508b30a6/62A4A19E592A0EC204883816D5FD2AAB/schulz_marvin.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schulz_marvin-1047290",
+   "fetched": "2026-10-22",
+   "bytes": 4022,
+   "sitting": true
+  },
+  "68881": {
+   "name": "Uwe Schulz",
+   "route": "bundestag",
+   "file": "c9b30acf21655bb9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053052/3x4/282/376/8455f6b8e4216b7168dcb36b0bafe84c/F0129CAD5DA5A5BAA981EC0CBDB4FDE2/schulz_uwe_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schulz_uwe-1047300",
+   "fetched": "2026-10-22",
+   "bytes": 4144,
+   "sitting": true
+  },
+  "68882": {
+   "name": "Svenja Schulze",
+   "route": "bundestag",
+   "file": "32a21969e2580e1d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053120/3x4/282/376/a9db644a5f96cac2f231b5e146fb95a1/E07E424BE18580450002D6F1C0B7E2EB/schulze_svenja.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schulze_svenja-1047308",
+   "fetched": "2026-10-22",
+   "bytes": 4743,
+   "sitting": true
+  },
+  "68883": {
+   "name": "Frank Schwabe",
+   "route": "bundestag",
+   "file": "cbbd322a5b5671c3.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053072/3x4/282/376/43fd031c35120fe536a15b5eaa259f4/C581E855E5203F5A3C62CB0DB3BE9080/schwabe_frank_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schwabe_frank-1047336",
+   "fetched": "2026-10-22",
+   "bytes": 4602,
+   "sitting": true
+  },
+  "68884": {
+   "name": "Stefan Schwartze",
+   "route": "bundestag",
+   "file": "88d691f8d1fa764e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053074/3x4/282/376/e58699f007f0f3429e3530b4dd4bcd4b/3F5CE4981B5AFE9895B90BD2543DD02D/schwartze_stefan_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schwartze_stefan-1047344",
+   "fetched": "2026-10-22",
+   "bytes": 3894,
+   "sitting": true
+  },
+  "68885": {
+   "name": "Andreas Schwarz",
+   "route": "bundestag",
+   "file": "aa2294a43148de29.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053076/3x4/282/376/36a3c63d16052383e158da704d3edd5/1647F50251400107CC4828A582461A66/schwarz_andreas_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schwarz_andreas-1047346",
+   "fetched": "2026-10-22",
+   "bytes": 4773,
+   "sitting": true
+  },
+  "68886": {
+   "name": "Rita Schwarzelühr-Sutter",
+   "route": "bundestag",
+   "file": "8ca2417bd79999af.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053078/3x4/282/376/2881da1519bc8a9bd0e8aac207a6b193/00BD31F6568D9956BE276979418AF5FA/schwarzeluehr_sutter_rita_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schwarzeluehr_sutter_rita-1047350",
+   "fetched": "2026-10-22",
+   "bytes": 4621,
+   "sitting": true
+  },
+  "68887": {
+   "name": "Ines Schwerdtner",
+   "route": "bundestag",
+   "file": "894d3e8426be74a9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1062006/3x4/282/376/fc86d12494048c14063b40fcb0ba3724/E84F01056DF6CF41545277160C5714D8/schwerdtner_ines.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schwerdtner_ines-1047360",
+   "fetched": "2026-10-22",
+   "bytes": 4508,
+   "sitting": true
+  },
+  "68888": {
+   "name": "Jamila Anna Schäfer",
+   "route": "bundestag",
+   "file": "175a8eb7f32ed44b.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053056/3x4/282/376/7d4daaac94f44b588582d5995f538ea9/89AF66A7726869D02786F00C27DF5F6A/Schaefer_Jamila.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schaefer_jamila-1046992",
+   "fetched": "2026-10-22",
+   "bytes": 5161,
+   "sitting": true
+  },
+  "68889": {
+   "name": "Sebastian Schäfer",
+   "route": "bundestag",
+   "file": "72fa7def002d2225.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053156/3x4/282/376/f7a584b510e9d35608d112a9a6acc571/A8BE49DD1A1E5EA56FEAA5118C2A2D7D/schafer_sebastian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schaefer_sebastian-1046998",
+   "fetched": "2026-10-22",
+   "bytes": 4285,
+   "sitting": true
+  },
+  "68890": {
+   "name": "Johannes Schätzl",
+   "route": "bundestag",
+   "file": "01004f1e54f8aff4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053062/3x4/282/376/b82be14608610d13b0aec6f58efe4b26/88CADA7F5C9734B37992DF627B053A7C/schaetzl_johannes.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schaetzl_johannes-1047012",
+   "fetched": "2026-10-22",
+   "bytes": 4877,
+   "sitting": true
+  },
+  "68891": {
+   "name": "Marlene Schönberger",
+   "route": "bundestag",
+   "file": "120c8f041f1b1e1a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053166/3x4/282/376/100ea15f9930f5ded917428689ae35ed/E0780FAD4EEA1DD95E42225B2CE270AC/schonberger_marlene.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schoenberger_marlene-1047232",
+   "fetched": "2026-10-22",
+   "bytes": 4993,
+   "sitting": true
+  },
+  "68892": {
+   "name": "Evelyn Schötz",
+   "route": "bundestag",
+   "file": "da3fb0523d6d5b91.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059390/3x4/282/376/ef27679a1bbef7dfebf4f5bd4747e42f/5CA617543CB1DFC7833DB3E7AB6C260E/schoetz_evelyn.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schoetz_evelyn-1047244",
+   "fetched": "2026-10-22",
+   "bytes": 5407,
+   "sitting": true
+  },
+  "68893": {
+   "name": "Stefan Seidler",
+   "route": "bundestag",
+   "file": "31fded7fe6af296c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053170/3x4/282/376/2a0dda03c9ca51d73b1b66acdaa49de3/2160399C81C0805A532F1630A6A710EC/seidler_stefan.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/seidler_stefan-1047378",
+   "fetched": "2026-10-22",
+   "bytes": 3943,
+   "sitting": true
+  },
+  "68894": {
+   "name": "Detlef Seif",
+   "route": "bundestag",
+   "file": "8f1f11ebc3f4a53f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053122/3x4/282/376/9dcd3d6e1bce7c31fd09f8dfba0ba41/972CC9DA1AB0430369560DAE5A8DAF98/seif_detlef_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/seif_detlef-1047380",
+   "fetched": "2026-10-22",
+   "bytes": 4119,
+   "sitting": true
+  },
+  "68895": {
+   "name": "Dario Seifert",
+   "route": "bundestag",
+   "file": "97241535a79a3691.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1065276/3x4/282/376/4d2db8851812b03294f9325d10ea42bb/83FB22E9F245AA14A847146C6EC52A73/seifert_dario.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/seifert_dario-1047384",
+   "fetched": "2026-10-22",
+   "bytes": 3959,
+   "sitting": true
+  },
+  "68896": {
+   "name": "Nora Seitz",
+   "route": "bundestag",
+   "file": "3527d520aaa4c133.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055628/3x4/282/376/b6c3100e033a6c3e698a849b578a1619/5BAEDA1DFA924A12D790E8B7403B6C43/seitz_nora.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/seitz_nora-1047392",
+   "fetched": "2026-10-22",
+   "bytes": 3709,
+   "sitting": true
+  },
+  "68897": {
+   "name": "Lina Seitzl",
+   "route": "bundestag",
+   "file": "c9080cf711862821.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053080/3x4/282/376/7637cf04f87d6dabe47e560c79cfa677/87B415F62C60CC6D5435E0C8C3229B7E/seitzl_lina_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/seitzl_lina-1047394",
+   "fetched": "2026-10-22",
+   "bytes": 4354,
+   "sitting": true
+  },
+  "68898": {
+   "name": "Martin Sichert",
+   "route": "bundestag",
+   "file": "ff9f66dab3571a2c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1049854/2x3/316/475/873d1bf11aa85bdfae9212c287cf2f0f/EE2993DD42C5C1F9E1C2CF0721437679/sichert_martin.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/sichert_martin-1047420",
+   "fetched": "2026-10-22",
+   "bytes": 3920,
+   "sitting": true
+  },
+  "68899": {
+   "name": "Thomas Silberhorn",
+   "route": "bundestag",
+   "file": "756c4daf8a51e891.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053082/3x4/282/376/bf0a77550a14aa33632981abce608c39/64653627658C0CF5743F7398AC9ECF66/silberhorn_thomas_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/silberhorn_thomas-1049236",
+   "fetched": "2026-10-22",
+   "bytes": 4400,
+   "sitting": true
+  },
+  "68900": {
+   "name": "Björn Simon",
+   "route": "bundestag",
+   "file": "6f4a6c9f8e614b2f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053084/3x4/282/376/5506ab1ed409b9cb68f6cb37d1aadfc8/79AAB386C946A6FDE6335FB1C585906F/simon_bjoern_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/simon_bjoern-1047448",
+   "fetched": "2026-10-22",
+   "bytes": 4763,
+   "sitting": true
+  },
+  "68901": {
+   "name": "Nyke Slawik",
+   "route": "bundestag",
+   "file": "0a7aab430a58f26a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053128/3x4/282/376/961f296ebdff6250e2ea4da9fd34c83/B5751C4711B1677E2B63C99C329F298C/slawik_nyke.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/slawik_nyke-1047458",
+   "fetched": "2026-10-22",
+   "bytes": 3901,
+   "sitting": true
+  },
+  "68902": {
+   "name": "Tino Sorge",
+   "route": "bundestag",
+   "file": "b4a163142d738f20.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053086/3x4/282/376/762441528a1736c4c569fd17c673b397/348C9306F8D203942AFFE79E4845CB53/sorge_tino_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/sorge_tino-1047476",
+   "fetched": "2026-10-22",
+   "bytes": 4126,
+   "sitting": true
+  },
+  "68903": {
+   "name": "Jens Spahn",
+   "route": "bundestag",
+   "file": "fb8e5e39e33f20cf.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053088/3x4/282/376/6fc86369c3dddb83455d828d2a3846b6/31CE4CF1565F1DB7C757CDDA8B4FFB35/spahn_jens_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/spahn_jens-1049240",
+   "fetched": "2026-10-22",
+   "bytes": 4145,
+   "sitting": true
+  },
+  "68904": {
+   "name": "René Springer",
+   "route": "bundestag",
+   "file": "0ee764b275a004d7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050838/3x4/282/376/9ed2e69895d4ae357819ee2f6ef12c26/F1AD5399D43787AEE6D88B5242FFBD4E/springer_rene.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/springer_rene-1047502",
+   "fetched": "2026-10-22",
+   "bytes": 4549,
+   "sitting": true
+  },
+  "68905": {
+   "name": "Svenja Stadler",
+   "route": "bundestag",
+   "file": "57f9716262d2e8e2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053132/3x4/282/376/4eea367b0b13a288fdd15fd66b0a740a/0CABEDA75B406104AB5B0901C94DAD2E/stadler_svenja_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stadler_svenja-1047506",
+   "fetched": "2026-10-22",
+   "bytes": 4452,
+   "sitting": true
+  },
+  "68906": {
+   "name": "Katrin Staffler",
+   "route": "bundestag",
+   "file": "0411303eaaf15c80.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053090/3x4/282/376/fdea4b4b5d53de81ca36994770cf0c0d/076238900891BBDC3CB9E766BB0BA34C/staffler_katrin_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/staffler_katrin-1047508",
+   "fetched": "2026-10-22",
+   "bytes": 4528,
+   "sitting": true
+  },
+  "68907": {
+   "name": "Julia-Christina Stange",
+   "route": "bundestag",
+   "file": "e78b25d63a3134dd.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059112/3x4/282/376/b890696de2c2eb7cfa107d31eeecd322/9F7C781FE10EFAFA9D380C83A2120CEF/stange_julia_christina.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stange_julia-1047516",
+   "fetched": "2026-10-22",
+   "bytes": 4326,
+   "sitting": true
+  },
+  "68908": {
+   "name": "Till Steffen",
+   "route": "bundestag",
+   "file": "27f651ef2f75debf.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053134/3x4/282/376/42baa970e927430a8b8db9fac825614a/7D5DB598413D9FC6732B01545A61772C/steffen_till.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/steffen_till-1047534",
+   "fetched": "2026-10-22",
+   "bytes": 3986,
+   "sitting": true
+  },
+  "68909": {
+   "name": "Wolfgang Stefinger",
+   "route": "bundestag",
+   "file": "a73bbb1e85d670e0.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053092/3x4/282/376/61213c9b1774c5bb0df6818097e1fe20/42D61E04B734420C74A27425FB5D790A/stefinger_wolfgang_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stefinger_wolfgang-1049256",
+   "fetched": "2026-10-22",
+   "bytes": 4850,
+   "sitting": true
+  },
+  "68910": {
+   "name": "Albert Stegemann",
+   "route": "bundestag",
+   "file": "926726763b94abab.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1056276/3x4/282/376/be8ced1a933a39a9f96ec48fc67baf59/F78B46DD3F2CA9C427354A1BD3435957/stegemann_albert_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stegemann_albert-1047540",
+   "fetched": "2026-10-22",
+   "bytes": 3826,
+   "sitting": true
+  },
+  "68911": {
+   "name": "Ralf Stegner",
+   "route": "bundestag",
+   "file": "cca6670f4a827a2e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053136/3x4/282/376/d7a56378de05ec14f704b696a25a6bae/10685133FEB60839FCC0525A3627DA5F/stegner_ralf.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stegner_ralf-1047542",
+   "fetched": "2026-10-22",
+   "bytes": 4076,
+   "sitting": true
+  },
+  "68912": {
+   "name": "Sandra Stein",
+   "route": "bundestag",
+   "file": "788eee38064ecde1.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1056262/3x4/282/376/95f3c046b582b385d2e89f4e76087b95/D7F30E1263F1014DA7337884CED4C73D/stein_sandra.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stein_sandra-1047552",
+   "fetched": "2026-10-22",
+   "bytes": 4018,
+   "sitting": true
+  },
+  "68913": {
+   "name": "Sebastian Steineke",
+   "route": "bundestag",
+   "file": "3c06fe778f21a80e.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050078/3x4/282/376/b5f5e1a08c4f71ea3165aa9699f25175/89AF87576C6FA1700DC6BCF5E81162F7/steineke_sebastian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/steineke_sebastian-1047556",
+   "fetched": "2026-10-22",
+   "bytes": 4034,
+   "sitting": true
+  },
+  "68914": {
+   "name": "Johannes Steiniger",
+   "route": "bundestag",
+   "file": "4743d5c9b248efd2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053094/3x4/282/376/224d2b6b690aea7fe1e0894cf72fb570/A86E4EDA8580B35FA90575D26E24C772/steiniger_johannes_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/steiniger_johannes-1047560",
+   "fetched": "2026-10-22",
+   "bytes": 4345,
+   "sitting": true
+  },
+  "68915": {
+   "name": "Hanna Steinmüller",
+   "route": "bundestag",
+   "file": "c70f3ed219bbf10c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053096/3x4/282/376/7e3a2ef5be7f804d0dac9ce6efb837f1/9B1658FAFAAA8F68C3BD6CB1F5D65475/steinmuller_hanna.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/steinmueller_hanna-1047564",
+   "fetched": "2026-10-22",
+   "bytes": 4464,
+   "sitting": true
+  },
+  "68916": {
+   "name": "Thomas Stephan",
+   "route": "bundestag",
+   "file": "0e2506ac0c7f57c2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059110/3x4/282/376/16c0f677f2dc01a41218a2e82b369ede/A59143581F384EEC4515A90A0832B9FA/stephan_thomas.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stephan_thomas-1047572",
+   "fetched": "2026-10-22",
+   "bytes": 4732,
+   "sitting": true
+  },
+  "68917": {
+   "name": "Christian von Stetten",
+   "route": "bundestag",
+   "file": "febb8d1ad22fc0e4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053098/3x4/282/376/b7c6fe54a72b8f30e1a53b7059f77e91/9C14899FA4B469BA6CC546D1556BC21D/stetten_christian_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stetten_christian-1049264",
+   "fetched": "2026-10-22",
+   "bytes": 3774,
+   "sitting": true
+  },
+  "68918": {
+   "name": "Dieter Stier",
+   "route": "bundestag",
+   "file": "97e5df35915fd022.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050120/3x4/282/376/94421ed136211d7f032230a297b0845/6B6DA8F4D84888179CA786BE26D2D925/stier_dieter.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stier_dieter-1047580",
+   "fetched": "2026-10-22",
+   "bytes": 4272,
+   "sitting": true
+  },
+  "68919": {
+   "name": "Beatrix von Storch",
+   "route": "bundestag",
+   "file": "25019d5d8f83ac76.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053102/3x4/282/376/26fd78eb3899bc069ba9745052979544/2BF7E32F72F3694B11F54876A7283F0B/storch_beatrix_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/storch_beatrix-1047596",
+   "fetched": "2026-10-22",
+   "bytes": 4713,
+   "sitting": true
+  },
+  "68920": {
+   "name": "Stephan Stracke",
+   "route": "bundestag",
+   "file": "38e010dd4aa78b66.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053154/3x4/282/376/84d8ae53f169a58dd5e21f3002e2edb6/51D8E9DCDA53AA173A6F713450298AF9/stracke_stephan_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stracke_stephan-1049272",
+   "fetched": "2026-10-22",
+   "bytes": 4457,
+   "sitting": true
+  },
+  "68921": {
+   "name": "Katja Strauss-Köster",
+   "route": "bundestag",
+   "file": "8734d26a146a7395.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050858/3x4/282/376/513aca7319e667b6d9b0a86630de6fd5/66092F1A256735D3F174AF35FF041CD6/strauss_koester_katja.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/strauss_koester_katja-1047610",
+   "fetched": "2026-10-22",
+   "bytes": 4107,
+   "sitting": true
+  },
+  "68922": {
+   "name": "Otto Strauß",
+   "route": "bundestag",
+   "file": "c5cb260470504155.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1049862/3x4/282/376/9a457d4f729c2831f0890935f8fc41f/215CD4727CEAC54E1B6438F0EA8AD1CF/strauss_otto.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/strauss_otto-1047608",
+   "fetched": "2026-10-22",
+   "bytes": 4461,
+   "sitting": true
+  },
+  "68923": {
+   "name": "Hendrik Streeck",
+   "route": "bundestag",
+   "file": "4285af85bc44ee2a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1057344/3x4/282/376/e067ddad3658f8730ad25b48550b8c60/A68F4EBF020D6C40C3A71352B7C2225E/streeck_hendrik.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/streeck_hendrik-1049274",
+   "fetched": "2026-10-22",
+   "bytes": 3975,
+   "sitting": true
+  },
+  "68924": {
+   "name": "Christina Stumpp",
+   "route": "bundestag",
+   "file": "4288fd128a2b8461.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053182/3x4/282/376/513e06df8bc8ba0946a35bda2bb1d10d/5027498AD94077A9E800AF3755325D2D/stumpp_christina.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stumpp_christina-1047632",
+   "fetched": "2026-10-22",
+   "bytes": 4510,
+   "sitting": true
+  },
+  "68925": {
+   "name": "Ruppert Stüwe",
+   "route": "bundestag",
+   "file": "61670a5e11cd1563.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053152/3x4/282/376/63e70a447b19dc7e6f0426e3b6835833/7296B86098267E9FF7CC88C60125597A/stuwe_ruppert.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/stuewe_ruppert-1047638",
+   "fetched": "2026-10-22",
+   "bytes": 4601,
+   "sitting": true
+  },
+  "68926": {
+   "name": "Vivian Tauschwitz",
+   "route": "bundestag",
+   "file": "4499f92d0410d4b2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059066/3x4/282/376/e36debd6ce0dc48b98bd2a74cf788f63/93616D0A894E3966942566A6FACF6842/tauschmitz_vivian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/tauschwitz_vivian-1047674",
+   "fetched": "2026-10-22",
+   "bytes": 4825,
+   "sitting": true
+  },
+  "68927": {
+   "name": "Tobias Teich",
+   "route": "bundestag",
+   "file": "bde7ced9ee5bb907.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059064/3x4/282/376/32ac1635e75b3a9110801e8657546ad5/E6178200C190D07147603F40C2B98FF2/teich_tobias.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/teich_tobias-1047684",
+   "fetched": "2026-10-22",
+   "bytes": 4564,
+   "sitting": true
+  },
+  "68928": {
+   "name": "Awet Tesfaiesus",
+   "route": "bundestag",
+   "file": "34fd02e8261624e5.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053204/3x4/282/376/4cb1d193931c27937fdfcd961c34d86e/AEBF8543B0EB346D27F863E915489777/tesfaiesus_awet.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/tesfaiesus_awet-1047698",
+   "fetched": "2026-10-22",
+   "bytes": 4833,
+   "sitting": true
+  },
+  "68929": {
+   "name": "Robert Teske",
+   "route": "bundestag",
+   "file": "1b9ef90464980679.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1057956/3x2/475/316/4425c18aee93c75868e11f9147c80151/B3BC06C7F75685923DD256DF891F540F/teske_robert_bild.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/teske_robert-1047700",
+   "fetched": "2026-10-22",
+   "bytes": 2791,
+   "sitting": true
+  },
+  "68930": {
+   "name": "Roland Theis",
+   "route": "bundestag",
+   "file": "ecf895d932972c60.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059052/3x4/282/376/f985d644f1fcb234bc5767cbecae462e/BDE66AA4F0FB785C65193CD3CDC8CC4E/theis_roland.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/theis_roland-1047714",
+   "fetched": "2026-10-22",
+   "bytes": 4637,
+   "sitting": true
+  },
+  "68931": {
+   "name": "Hans Theiss",
+   "route": "bundestag",
+   "file": "0a2910086232dc04.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050944/3x4/282/376/acff2d090aec2bf7fdb61c1627e6670a/F9E90D4E572A0E75AAF48C6F7BB5D919/theiss_hans.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/theiss_hans-1047718",
+   "fetched": "2026-10-22",
+   "bytes": 4408,
+   "sitting": true
+  },
+  "68932": {
+   "name": "Michael Thews",
+   "route": "bundestag",
+   "file": "718ff606484c9009.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050574/3x4/282/376/e941351f819e11cad850f38795f6c6a3/7776518074B39640A8C8E2C1335F96B4/thews_michael.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/thews_michael-1047722",
+   "fetched": "2026-10-22",
+   "bytes": 4069,
+   "sitting": true
+  },
+  "68933": {
+   "name": "Ulrich Thoden",
+   "route": "bundestag",
+   "file": "dc30278f5360a99a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050128/3x4/282/376/32ce2db67bfc9ebc353095b7d9e8c5b6/662611F7EA782311C87AB60B589187CC/thoden_ulrich.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/thoden_ulrich-1047738",
+   "fetched": "2026-10-22",
+   "bytes": 4706,
+   "sitting": true
+  },
+  "68934": {
+   "name": "Alexander Throm",
+   "route": "bundestag",
+   "file": "b250ddb2b69959e7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053190/3x4/282/376/23689eeb70e4a58728373e007aecfc61/8B01B74CD1D676ACA8A8AC1449F922D2/throm_alexander_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/throm_alexander-1049290",
+   "fetched": "2026-10-22",
+   "bytes": 4501,
+   "sitting": true
+  },
+  "68935": {
+   "name": "Astrid Timmermann-Fechter",
+   "route": "bundestag",
+   "file": "7f0486353b39bec3.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053192/3x4/282/376/e2536ce54af35dac3f5fa67052383b67/4FF7C0258A2FC1BB7DC2F91C70A08DAB/timmermann-fechter_astrid.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/timmermann_fechter_astrid-1047754",
+   "fetched": "2026-10-22",
+   "bytes": 3889,
+   "sitting": true
+  },
+  "68936": {
+   "name": "Gerhard Trabert",
+   "route": "bundestag",
+   "file": "af24b1371c20fadb.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1094462/3x4/282/376/327580d7c5b05defaf12b1f912949016/1D92BBB1DA42B86703FE62B3FCC6BEE9/trabert_gerhard.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/trabert_gerhard-1047780",
+   "fetched": "2026-10-22",
+   "bytes": 5445,
+   "sitting": true
+  },
+  "68937": {
+   "name": "Bastian Treuheit",
+   "route": "bundestag",
+   "file": "6108b9cab8f9665c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050058/3x4/282/376/22a02a258932612c8b269d0658f1de9b/EE6DD5A1B2443B9BF9BB4E4C5E2189C1/treuheit_bastian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/treuheit_bastian-1047790",
+   "fetched": "2026-10-22",
+   "bytes": 5081,
+   "sitting": true
+  },
+  "68938": {
+   "name": "Anja Troff-Schaffarzyk",
+   "route": "bundestag",
+   "file": "4a2b76828d836225.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053200/2x3/316/475/1dd459a6f4e27bae832ab6dbebd084d1/0A45621FA2F353CEA9DF09327498BFB0/troff-schaffarzyk_anja.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/troff_schaffarzyk_anja-1047796",
+   "fetched": "2026-10-22",
+   "bytes": 4592,
+   "sitting": true
+  },
+  "68940": {
+   "name": "Markus Töns",
+   "route": "bundestag",
+   "file": "03f82b45c6bea9cc.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053194/3x4/282/376/1d1c618d1afc1b789e31d8c8239aa719/95A2E45B70F2966DFE55A2696BF698BE/toens_markus_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/toens_markus-1047772",
+   "fetched": "2026-10-22",
+   "bytes": 4328,
+   "sitting": true
+  },
+  "68941": {
+   "name": "Derya Türk-Nachbaur",
+   "route": "bundestag",
+   "file": "556cfdf8df7ae151.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053206/3x4/282/376/cd94d04fb48868cb2d85d1c384e16676/EF157BAF3005D90972FA7C903A329402/tuerk_nachbaur_derya_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/T/tuerk_nachbaur_derya-1047808",
+   "fetched": "2026-10-22",
+   "bytes": 4919,
+   "sitting": true
+  },
+  "68942": {
+   "name": "Katrin Uhlig",
+   "route": "bundestag",
+   "file": "23cc610dc3f220d7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053216/2x3/316/475/da3e650ad7d3c1161c275d4cbb69dd51/1DD7FF86732F621459F26CDF7561BE3E/uhlig_katrin.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/U/uhlig_katrin-1047818",
+   "fetched": "2026-10-22",
+   "bytes": 4548,
+   "sitting": true
+  },
+  "68943": {
+   "name": "Martina Uhr",
+   "route": "bundestag",
+   "file": "4925cacf1e15cf6a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052234/3x4/282/376/841ba2c67d27955284bc0b28585c2f07/0E253F3EBE3D471817AA204C83E130E6/uhr_martina.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/U/uhr_martina-1047820",
+   "fetched": "2026-10-22",
+   "bytes": 4424,
+   "sitting": true
+  },
+  "68944": {
+   "name": "Aaron Valent",
+   "route": "bundestag",
+   "file": "1a2a5700410c5514.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1061766/3x4/282/376/255573c203346a61b2abb8035c5a9e7e/397D33DFAFDFC33A9EDE3CB777FA3AC1/valent_aaron.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/valent_aaron-1047844",
+   "fetched": "2026-10-22",
+   "bytes": 4712,
+   "sitting": true
+  },
+  "68945": {
+   "name": "Isabelle Vandre",
+   "route": "bundestag",
+   "file": "0eb67bd283acc7fc.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1057954/3x4/282/376/89346961a35eef0f199b37bd7f62512b/4174F0A3EC3836997D222505E8A4E98F/vandre_isabelle_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/vandre_isabelle-1047846",
+   "fetched": "2026-10-22",
+   "bytes": 4556,
+   "sitting": true
+  },
+  "68946": {
+   "name": "Julia Verlinden",
+   "route": "bundestag",
+   "file": "af5a4fb351d2d974.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053222/3x4/282/376/273d41a7db4c9bd54d23362a60c88bb0/9F3743F0B0A104B0380A04DE9D797F7C/verlinden_julia_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/verlinden_julia-1047856",
+   "fetched": "2026-10-22",
+   "bytes": 5249,
+   "sitting": true
+  },
+  "68947": {
+   "name": "Kerstin Vieregge",
+   "route": "bundestag",
+   "file": "cf25c80e596a702a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050110/3x4/282/376/3417e9c5da2371ee290701a5ca3a1114/3184BF852263C89529434C93C3F35C49/vieregge_kerstin.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/vieregge_kerstin-1047860",
+   "fetched": "2026-10-22",
+   "bytes": 4761,
+   "sitting": true
+  },
+  "68948": {
+   "name": "Ingo Vogel",
+   "route": "bundestag",
+   "file": "6174dda3f5254dbe.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058986/3x4/282/376/948894b6add064452761e21ae2115bdf/DD10C6E6BF56310A0DD8101542516F46/vogel_ingo.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/vogel_ingo-1047866",
+   "fetched": "2026-10-22",
+   "bytes": 4280,
+   "sitting": true
+  },
+  "68949": {
+   "name": "Oliver Vogt",
+   "route": "bundestag",
+   "file": "3241c88fdfcc48ea.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050652/3x4/282/376/1c818b50402fc053178e0297c7f00e0e/43D56D1B10EFB1EA048E7102EF0E49E5/vogt_oliver.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/vogt_oliver-1047874",
+   "fetched": "2026-10-22",
+   "bytes": 4292,
+   "sitting": true
+  },
+  "68950": {
+   "name": "Donata Vogtschmidt",
+   "route": "bundestag",
+   "file": "6b3c3bb0ffccf054.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058984/3x4/282/376/397ab7838f54dd1e0c76f6fc344f735a/CE36D7381B829C292FEB43459CCC59D2/vogtschmidt_donata.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/vogtschmidt_donata-1047876",
+   "fetched": "2026-10-22",
+   "bytes": 4872,
+   "sitting": true
+  },
+  "68951": {
+   "name": "Johannes Volkmann",
+   "route": "bundestag",
+   "file": "7067e6f9ecce57f4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1057844/3x4/282/376/583277e4773889e125e92fe2a345acd1/4DD73F30485689087D15D5FB0884EA1F/volkmann_johannes_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/volkmann_johannes-1047886",
+   "fetched": "2026-10-22",
+   "bytes": 3880,
+   "sitting": true
+  },
+  "68952": {
+   "name": "Sarah Vollath",
+   "route": "bundestag",
+   "file": "0ac9a0270dec4572.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058982/2x3/316/475/55bb997efa98453bf598094cca838830/37DD2869CCC8AB4F7AB065FF308B76E6/vollarth_sarah.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/vollath_sarah-1047888",
+   "fetched": "2026-10-22",
+   "bytes": 4542,
    "sitting": true
   },
   "68953": {
@@ -3860,6 +5600,526 @@
    "bytes": 4648,
    "sitting": true
   },
+  "68954": {
+   "name": "Marja-Liisa Völlers",
+   "route": "bundestag",
+   "file": "904c2f5363ab20e9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050866/3x4/282/376/16b100f4dc375be2eac76bc222a5887/9D2775E8A0882B7DA3ADC089EC65BC32/voellers_marja.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/voellers_marja-1047890",
+   "fetched": "2026-10-22",
+   "bytes": 5119,
+   "sitting": true
+  },
+  "68955": {
+   "name": "Dirk Vöpel",
+   "route": "bundestag",
+   "file": "d17046f9ee2964c9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053226/3x4/282/376/b5c587855dd83670c052e5ae03d3c130/9ED36BE93618F861CE178B34F67C9AF7/voepel_dirk_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/V/voepel_dirk-1047896",
+   "fetched": "2026-10-22",
+   "bytes": 4431,
+   "sitting": true
+  },
+  "68956": {
+   "name": "Johann Wadephul",
+   "route": "bundestag",
+   "file": "6d90718919fb823f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053232/3x4/282/376/ee321763a17e5f2b7d0e3c36bd652005/E54640B0ED971271BB9C4E3818DDBB62/wadephul_johann_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wadephul_johann-1047914",
+   "fetched": "2026-10-22",
+   "bytes": 4782,
+   "sitting": true
+  },
+  "68957": {
+   "name": "Niklas Wagener",
+   "route": "bundestag",
+   "file": "ff78f3bcb1733955.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053270/3x4/282/376/fdf314797f5dd3c6d37be1c5b21c2d1f/70E3CBAE29291FFE9E330914EE478778/wagener_niklas.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wagener_niklas-1047918",
+   "fetched": "2026-10-22",
+   "bytes": 4705,
+   "sitting": true
+  },
+  "68958": {
+   "name": "Robin Wagener",
+   "route": "bundestag",
+   "file": "e5441262b3efd93d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053266/3x4/282/376/c238ea16dbe166740649d825ca1bb6fa/C0870004A2CCA5BC26335AFC52395F7B/wagener_robin.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wagener_robin-1047920",
+   "fetched": "2026-10-22",
+   "bytes": 4458,
+   "sitting": true
+  },
+  "68959": {
+   "name": "Carolin Wagner",
+   "route": "bundestag",
+   "file": "1250596a82876d3c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053234/3x4/282/376/de09821282ac3c911eecf6b8c9d041a7/2ACE358B8D56351D6E3E6C9D2C69A05D/wagner_carolin.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wagner_carolin-1047924",
+   "fetched": "2026-10-22",
+   "bytes": 5614,
+   "sitting": true
+  },
+  "68960": {
+   "name": "Johannes Wagner",
+   "route": "bundestag",
+   "file": "7da9c24f7ab0e05b.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053236/3x4/282/376/2bceea9dad9d1894a0c7fcb62026ec42/47863EA5CCCF3DC0772CE3CE491333A2/wagner_johannes_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wagner_johannes-1047936",
+   "fetched": "2026-10-22",
+   "bytes": 4808,
+   "sitting": true
+  },
+  "68961": {
+   "name": "Sascha Wagner",
+   "route": "bundestag",
+   "file": "957062c2cec8caad.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050126/3x4/282/376/c86393461e01bd03e83cd1add0b300e0/CF3F6773A1A53094AD1C66C9892F6FB4/wagner_sascha.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wagner_sascha-1047948",
+   "fetched": "2026-10-22",
+   "bytes": 4292,
+   "sitting": true
+  },
+  "68962": {
+   "name": "Siegfried Walch",
+   "route": "bundestag",
+   "file": "7cda7198ab080780.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050980/3x4/282/376/809d17cc43800b53dcd5df1916003bc6/15933C3E87925480488FFED2A33B24EF/walch_siegfried.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/walch_siegfried-1049328",
+   "fetched": "2026-10-22",
+   "bytes": 4709,
+   "sitting": true
+  },
+  "68963": {
+   "name": "Maja Wallstein",
+   "route": "bundestag",
+   "file": "e678690905839dc0.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050388/3x4/282/376/c92ccebd724187f1cec56123e33debad/589488D6FA2116806249E6747CAF73ED/wallstein_maja.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wallstein_maja-1047966",
+   "fetched": "2026-10-22",
+   "bytes": 3947,
+   "sitting": true
+  },
+  "68964": {
+   "name": "Daniel Walter",
+   "route": "bundestag",
+   "file": "f64f6b528d8757d2.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058946/3x4/282/376/62f9298f7ef1c7ddd3212e35e2975dce/B6EF23A3B6165ED85DC1A04D99B1835C/walter_daniel.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/walter_daniel-1047970",
+   "fetched": "2026-10-22",
+   "bytes": 4438,
+   "sitting": true
+  },
+  "68965": {
+   "name": "Nina Warken",
+   "route": "bundestag",
+   "file": "4e5c0ab3f66c5a55.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050108/3x4/282/376/df2ce73cd0d97337bbf809d96bf0532d/69A50E89414B4D6656E3145BE3B5163A/warken_nina.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/warken_nina-1047986",
+   "fetched": "2026-10-22",
+   "bytes": 4307,
+   "sitting": true
+  },
+  "68966": {
+   "name": "Carmen Wegge",
+   "route": "bundestag",
+   "file": "25a03cb255b36a16.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050248/3x4/282/376/737eba5d1c2f928205ded36c987f4dea/A0FAF7EE185EDD7970ECE762ECCF7212/wegge_carmen_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wegge_carmen-1048014",
+   "fetched": "2026-10-22",
+   "bytes": 4605,
+   "sitting": true
+  },
+  "68967": {
+   "name": "Alice Weidel",
+   "route": "bundestag",
+   "file": "0da6092ba242925a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053272/3x4/282/376/2e77920b436624d66478f412929c2c30/02C90EC8C9B1AA355954AAB006FBE9FA/weidel_alice_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/weidel_alice-1048026",
+   "fetched": "2026-10-22",
+   "bytes": 4407,
+   "sitting": true
+  },
+  "68968": {
+   "name": "Mathias Weiser",
+   "route": "bundestag",
+   "file": "bbeee55679335bea.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058944/3x4/282/376/afaba0a1322556bba8f5573b48dbdf55/F3F97FDEDD6E3B67563FF3C93C2FB8D7/weiser_mathias.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/weiser_mathias-1048054",
+   "fetched": "2026-10-22",
+   "bytes": 4271,
+   "sitting": true
+  },
+  "68969": {
+   "name": "Anja Weisgerber",
+   "route": "bundestag",
+   "file": "27984f1a6b0c6952.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053276/3x4/282/376/1b654574b379fda8fb7afb4204a6bdfb/B5819B7CE1B960602035ACC39ACCDAA9/weisgerber_anja.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/weisgerber_anja-1048056",
+   "fetched": "2026-10-22",
+   "bytes": 4991,
+   "sitting": true
+  },
+  "68970": {
+   "name": "Claudia Weiss",
+   "route": "bundestag",
+   "file": "a49acf3a7de2a716.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058940/3x4/282/376/b8553dac0c316d274161c8b5bade4ba5/CADD61D55851C03755553D6FD67D6F99/weiss_claudia.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/weiss_claudia-1048060",
+   "fetched": "2026-10-22",
+   "bytes": 4437,
+   "sitting": true
+  },
+  "68971": {
+   "name": "Maria-Lena Weiss",
+   "route": "bundestag",
+   "file": "be6522dfc742950f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053254/3x4/282/376/33dd37d77297296ed01167f242be9010/8DFBD52002A76D7D55D9F856F2DF9E9D/weiss_maria-lena.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/weiss_maria-1049354",
+   "fetched": "2026-10-22",
+   "bytes": 4447,
+   "sitting": true
+  },
+  "68972": {
+   "name": "Sven Wendorf",
+   "route": "bundestag",
+   "file": "cd860dac033329a7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055566/3x4/282/376/b5797b5ce7110a68e4e7e2112cbf5e80/36A520A5FFBF88D2281B2855BDD0C4F3/wendorf_sven.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wendorf_sven-1048082",
+   "fetched": "2026-10-22",
+   "bytes": 4473,
+   "sitting": true
+  },
+  "68973": {
+   "name": "Kai Whittaker",
+   "route": "bundestag",
+   "file": "922e733a0b81888d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050572/3x4/282/376/3698d348c3b8e83af1e80def83acf44f/216685BE69C0A0316874EE9F49864321/whittaker_kai.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/whittaker_kai-1049362",
+   "fetched": "2026-10-22",
+   "bytes": 4143,
+   "sitting": true
+  },
+  "68974": {
+   "name": "Johannes Wiegelmann",
+   "route": "bundestag",
+   "file": "cf015e1f55d650f8.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055742/3x4/282/376/e66ebb8b1b8132bf2aed8c068c267a15/5B49961A9A63C8D0460B30F23C24AFC9/wiegelmann_johannes.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wiegelmann_johannes-1048118",
+   "fetched": "2026-10-22",
+   "bytes": 4016,
+   "sitting": true
+  },
+  "68975": {
+   "name": "Wolfgang Wiehle",
+   "route": "bundestag",
+   "file": "72b701779b3bb8d5.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053230/3x4/282/376/b961db627c3f24720c06120e593bdedc/1867C86BF18E2949ED55E7EF79CD6E87/wiehle_wolfgang_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wiehle_wolfgang-1048120",
+   "fetched": "2026-10-22",
+   "bytes": 4536,
+   "sitting": true
+  },
+  "68976": {
+   "name": "Klaus Wiener",
+   "route": "bundestag",
+   "file": "698cc0b33247dec7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053246/3x4/282/376/ef39376d0a6fa218a96197d9fefcf214/5971DF371ED44BFDE0FAE32CD884A617/wiener_klaus_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wiener_klaus-1048126",
+   "fetched": "2026-10-22",
+   "bytes": 4475,
+   "sitting": true
+  },
+  "68977": {
+   "name": "Dirk Wiese",
+   "route": "bundestag",
+   "file": "097d2e11879703c7.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050210/3x4/282/376/d3ad48bd6c1a233f27668fb4fc650714/1024ABFE71F0C1E5D6E387E7D3478C21/wiese_dirk.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wiese_dirk-1048128",
+   "fetched": "2026-10-22",
+   "bytes": 4401,
+   "sitting": true
+  },
+  "68978": {
+   "name": "Christin Willnat",
+   "route": "bundestag",
+   "file": "de1bd77d74cfe949.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058928/3x4/282/376/1cba7b5cb0c00d8b3dc4586e1c19ce67/8F1C1C16A2AADF29A05239FF1459A1E6/willnat_christin.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/willnat_christin-1048144",
+   "fetched": "2026-10-22",
+   "bytes": 4632,
+   "sitting": true
+  },
+  "68979": {
+   "name": "Klaus-Peter Willsch",
+   "route": "bundestag",
+   "file": "cbc5835c233b51bd.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1052086/3x4/282/376/9341842d59ce311c1f4ada69b5290958/21565103BE3081C43A7098948FEEADDE/willsch_klaus_peter.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/willsch_klaus-1048150",
+   "fetched": "2026-10-22",
+   "bytes": 4463,
+   "sitting": true
+  },
+  "68980": {
+   "name": "Johannes Winkel",
+   "route": "bundestag",
+   "file": "f460cc7002a44840.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058922/3x4/282/376/708f4d41411dc59887646b67d7512d71/1EB54A6BF7AC6203DF0862365CF46011/winkel_johannes.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/winkel_johannes-1048158",
+   "fetched": "2026-10-22",
+   "bytes": 4074,
+   "sitting": true
+  },
+  "68981": {
+   "name": "Elisabeth Winkelmeier-Becker",
+   "route": "bundestag",
+   "file": "519809559ad42f03.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050978/3x4/282/376/df18257a8e77af4d2a09a11eb1610e0f/31A08E07BE8FC0762B3052059166395E/winkelmeier_becker_elisabeth.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/winkelmeier_becker_elisabeth-1048162",
+   "fetched": "2026-10-22",
+   "bytes": 4919,
+   "sitting": true
+  },
+  "68982": {
+   "name": "Tobias Winkler",
+   "route": "bundestag",
+   "file": "f744166378098105.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053248/3x4/282/376/60945d52d2328047c46f2933eaa9fdba/67ACB92A07DFCFC92126B9212097AB0D/winkler_tobias.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/winkler_tobias-1049378",
+   "fetched": "2026-10-22",
+   "bytes": 4269,
+   "sitting": true
+  },
+  "68983": {
+   "name": "Tina Winklmann",
+   "route": "bundestag",
+   "file": "77ffef3cfe6ae72a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053260/3x4/282/376/ae02de13b4eb345e979d1a239f9b548a/EC744C9CBF1E2C8EF02C5D0D7A3625D0/winklmann_tina.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/winklmann_tina-1048164",
+   "fetched": "2026-10-22",
+   "bytes": 4177,
+   "sitting": true
+  },
+  "68984": {
+   "name": "Christian Wirth",
+   "route": "bundestag",
+   "file": "ac57b72f32fd743f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053282/3x4/282/376/9ca0566a7a5b876d5bf44a6cf0038294/8C076B68261DC88068EED623556192EA/wirth_christian_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wirth_christian-1048184",
+   "fetched": "2026-10-22",
+   "bytes": 4617,
+   "sitting": true
+  },
+  "68985": {
+   "name": "Mechthilde Wittmann",
+   "route": "bundestag",
+   "file": "d97961c6a503b181.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053264/3x4/282/376/5e9c0b759aaea0d12e222a79100c003b/168153E479B0B662E9DE9BAEA1C4AF8E/wittmann_mechthilde.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wittmann_mechthilde-1048210",
+   "fetched": "2026-10-22",
+   "bytes": 4598,
+   "sitting": true
+  },
+  "68986": {
+   "name": "Janine Wissler",
+   "route": "bundestag",
+   "file": "6e7bd2026cdcbd10.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053250/3x4/282/376/1ddd19c3d838aff0fda626ede0fffef7/4CFEE27E558E0EF6BE5345EC821AD0A3/wissler_janine.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wissler_janine-1048194",
+   "fetched": "2026-10-22",
+   "bytes": 4436,
+   "sitting": true
+  },
+  "68987": {
+   "name": "Alexander Wolf",
+   "route": "bundestag",
+   "file": "1afa83aa0f18270c.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055626/3x4/282/376/58146edc470acee621fac6b96e6d16e/15D4E7D36A3CC90D96B2506A6E273B1C/wolf_alexander.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wolf_alexander-1048220",
+   "fetched": "2026-10-22",
+   "bytes": 5076,
+   "sitting": true
+  },
+  "68988": {
+   "name": "Mareike Lotte Wulf",
+   "route": "bundestag",
+   "file": "81ae10f0091242b1.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053252/3x4/282/376/b85fa1645a820411d1f5642bb153eb20/92B1059956088F3CCB51F2713CB329E2/wulf_mareike.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/W/wulf_mareike-1048238",
+   "fetched": "2026-10-22",
+   "bytes": 4396,
+   "sitting": true
+  },
+  "68989": {
+   "name": "Serdar Yüksel",
+   "route": "bundestag",
+   "file": "68b5b9a0773c6a75.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053284/3x4/282/376/728b75a8f2f1820abae3de7bc04e56d5/467C867ECB67F1D17920258E350DB82D/yueksel_serdar.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Y/yueksel_serdar-1048252",
+   "fetched": "2026-10-22",
+   "bytes": 4021,
+   "sitting": true
+  },
+  "68990": {
+   "name": "Christian Zaum",
+   "route": "bundestag",
+   "file": "03c454e7c1de1571.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050824/3x4/282/376/37d78facbcd929122e2c27e6b4efcd48/C3DAFE97582E998AE65379E69FB70678/zaum_christian.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zaum_christian-1048266",
+   "fetched": "2026-10-22",
+   "bytes": 3964,
+   "sitting": true
+  },
+  "68991": {
+   "name": "Daniel Zerbin",
+   "route": "bundestag",
+   "file": "99bd62bac2392049.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059008/3x4/282/376/91089a443ea367f8a61db9756bd6130c/6B3ABC881BC74AC10B09601F1F29961F/zerbin_daniel.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zerbin_daniel-1048280",
+   "fetched": "2026-10-22",
+   "bytes": 4644,
+   "sitting": true
+  },
+  "68992": {
+   "name": "Anne Zerr",
+   "route": "bundestag",
+   "file": "37bfd2c61169f09a.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1059108/3x4/282/376/98907b6e5af725b1c0445326ba8248db/6FF2710014810C466C5E4DCA599644C6/zerr_anne.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zerr_anne-1048282",
+   "fetched": "2026-10-22",
+   "bytes": 4754,
+   "sitting": true
+  },
+  "68993": {
+   "name": "Emmi Zeulner",
+   "route": "bundestag",
+   "file": "efa3fa6dc014316f.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053300/3x4/282/376/5a5da87ca6a580d4e16fabe5b9831b8e/81292BA84C9260886D3C31FC29ED7FC5/zeulner_emmi.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zeulner_emmi-1048288",
+   "fetched": "2026-10-22",
+   "bytes": 4339,
+   "sitting": true
+  },
+  "68994": {
+   "name": "Kay-Uwe Ziegler",
+   "route": "bundestag",
+   "file": "1a708a03ab3928de.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053290/3x4/282/376/edc1bb047ea0ee85c65acce55b8c23a7/C36BA9AF4E8D29430B9382CE9A3C3032/ziegler_kay-uwe_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/ziegler_kay-1049402",
+   "fetched": "2026-10-22",
+   "bytes": 4168,
+   "sitting": true
+  },
+  "68995": {
+   "name": "Paul Ziemiak",
+   "route": "bundestag",
+   "file": "f7b6c83cc8c136b5.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053292/3x4/282/376/fa023fc2211f0e38000e18b4ef7354aa/E1126C0A672974E631D3A4D8C62F513D/ziemiak_paul_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/ziemiak_paul-1048298",
+   "fetched": "2026-10-22",
+   "bytes": 4816,
+   "sitting": true
+  },
+  "68996": {
+   "name": "Stefan Zierke",
+   "route": "bundestag",
+   "file": "711645ba1afb7f38.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053294/3x4/282/376/2f655f312ac4c7350b0b9f4915fc3e43/83C5CB2054D172386E5B65CEF53E1066/zierke_stefan_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zierke_stefan-1048300",
+   "fetched": "2026-10-22",
+   "bytes": 4181,
+   "sitting": true
+  },
+  "68997": {
+   "name": "Diana Zimmer",
+   "route": "bundestag",
+   "file": "da7709bd1734ab91.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058914/3x4/282/376/c439a37c3542402cd228421b5e866992/7338ED4AE6939E394B3B925FCA999558/zimmer_diana.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zimmer_diana-1048306",
+   "fetched": "2026-10-22",
+   "bytes": 4543,
+   "sitting": true
+  },
+  "68998": {
+   "name": "Nicolas Zippelius",
+   "route": "bundestag",
+   "file": "0d3f846278c89441.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053296/3x4/282/376/b4c01ae1ee6fbf49bae1944a20466fb8/736B6E0D2803D10200E42D941C0B1D24/zippelius_nicolas.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zippelius_nicolas-1049406",
+   "fetched": "2026-10-22",
+   "bytes": 4380,
+   "sitting": true
+  },
+  "68999": {
+   "name": "Jörg Zirwes",
+   "route": "bundestag",
+   "file": "a5381c6c6ca462dc.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053384/3x4/282/376/1d596ec4fbe3df90e4a56869544ba3b4/52100DA15E40C03AF29EA998EA8D30AD/zirwes_joerg.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zirwes_joerg-1048316",
+   "fetched": "2026-10-22",
+   "bytes": 4565,
+   "sitting": true
+  },
+  "69000": {
+   "name": "Vanessa-Kim Zobel",
+   "route": "bundestag",
+   "file": "51fe2a63cf4ab5cc.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058994/3x4/282/376/c31e513567e5b69cb2ea06b5b85cd74d/0BDF91311B9CFC606C75CFE1A970200E/zobel_vanessa.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zobel_vanessa-1048318",
+   "fetched": "2026-10-22",
+   "bytes": 4841,
+   "sitting": true
+  },
+  "69001": {
+   "name": "Ulrich von Zons",
+   "route": "bundestag",
+   "file": "209e11d956889238.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1058912/3x4/282/376/e3575984b888842917fde9955a028321/00CCE039A099899D5E29F9784D4D0065/zons_ulrich.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zons_ulrich-1048320",
+   "fetched": "2026-10-22",
+   "bytes": 4850,
+   "sitting": true
+  },
+  "69002": {
+   "name": "Armand Zorn",
+   "route": "bundestag",
+   "file": "b6b250123188d1a9.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053298/3x4/282/376/39f56931745fee6c2e453ee74945a0f7/F1B262C4DD98861D90F9AB796A51E52A/zorn_armand.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zorn_armand-1048326",
+   "fetched": "2026-10-22",
+   "bytes": 4593,
+   "sitting": true
+  },
+  "69003": {
+   "name": "Cansu Özdemir",
+   "route": "bundestag",
+   "file": "c504c79be5a3003d.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1062024/3x4/282/376/b9058f85506d0b59de94cf41130b41b1/7EA7F10936CC7EBF4F50398F2FF6253D/oezdemir_cansu.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/O/oezdemir_cansu-1046452",
+   "fetched": "2026-10-22",
+   "bytes": 3783,
+   "sitting": true
+  },
+  "69004": {
+   "name": "Mahmut Özdemir",
+   "route": "bundestag",
+   "file": "9fd4954cbdf80511.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1050344/3x4/282/376/195308bfb7de66e73c4ec114b32f74d0/F5EDE3C9C7B20D91C148356202138B4F/oezdemir_mahmut.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/O/oezdemir_mahmut-1046456",
+   "fetched": "2026-10-22",
+   "bytes": 4407,
+   "sitting": true
+  },
+  "69005": {
+   "name": "Aydan Özoğuz",
+   "route": "bundestag",
+   "file": "331d49ed782258d4.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1055528/3x4/282/376/53f07e6bb91cfa5f4d3315d31a329604/F83ED2AE415954EF6423FD3FF83C7F2C/oezoguz_aydan_gross.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/O/oezoguz_aydan-1046460",
+   "fetched": "2026-10-22",
+   "bytes": 4683,
+   "sitting": true
+  },
   "69006": {
    "name": "Alexis Giersch",
    "route": "bundestag",
@@ -3868,6 +6128,16 @@
    "page_url": "https://www.bundestag.de/abgeordnete/biografien/G/giersch_alexis-1044490",
    "fetched": "2026-10-22",
    "bytes": 4485,
+   "sitting": true
+  },
+  "69014": {
+   "name": "Carsten Schneider",
+   "route": "bundestag",
+   "file": "c8ebdad4bd5002b6.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053112/3x4/282/376/3bd884db8b8d2deb89978455fc172ca6/9E75DD4FA006CD44D6DC6E1A10B443FF/schneider_carsten_bild.jpg",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/S/schneider_carsten-1047194",
+   "fetched": "2026-10-22",
+   "bytes": 4425,
    "sitting": true
   },
   "69042": {
@@ -3929,6 +6199,16 @@
    "fetched": "2026-10-22",
    "bytes": 4015,
    "sitting": true
+  },
+  "70826": {
+   "name": "Katrin Zschau",
+   "route": "bundestag",
+   "file": "a1b1be9087855bdd.jpg",
+   "image_url": "https://www.bundestag.de/resource/image/1053286/2x3/316/475/89721a0ef708441a238a5420517c24fd/A9758D75D2A12C1E3C81B15E2295E179/zschau_katrin.png",
+   "page_url": "https://www.bundestag.de/abgeordnete/biografien/Z/zschau_katrin-1048328",
+   "fetched": "2026-10-22",
+   "bytes": 4353,
+   "sitting": true
   }
  },
  "missing": {
@@ -3963,6 +6243,16 @@
    "page_url": null
   },
   "68736": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "69045": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "69047": {
    "checked": "2026-10-22",
    "why": "no photo for this member",
    "page_url": null

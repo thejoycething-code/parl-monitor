@@ -1,6 +1,26 @@
 {
  "members": {},
  "missing": {
+  "197464": {
+   "checked": "2026-10-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/197464.jpg",
+   "why": "not an image"
+  },
+  "197545": {
+   "checked": "2026-10-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/197545.jpg",
+   "why": "not an image"
+  },
+  "197802": {
+   "checked": "2026-10-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/197802.jpg",
+   "why": "not an image"
+  },
+  "233862": {
+   "checked": "2026-10-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/233862.jpg",
+   "why": "not an image"
+  },
   "257083": {
    "checked": "2026-10-22",
    "image_url": "https://www.europarl.europa.eu/mepphoto/257083.jpg",
@@ -19,6 +39,11 @@
   "28150": {
    "checked": "2026-10-22",
    "image_url": "https://www.europarl.europa.eu/mepphoto/28150.jpg",
+   "why": "not an image"
+  },
+  "30482": {
+   "checked": "2026-10-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/30482.jpg",
    "why": "not an image"
   },
   "4746": {

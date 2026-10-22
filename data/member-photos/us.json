@@ -70,6 +70,46 @@
    "bytes": 4492,
    "sitting": true
   },
+  "A000379": {
+   "name": "Mark Alford",
+   "route": "congress",
+   "file": "9750a9db753a903a.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/A000379.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/A000379",
+   "fetched": "2026-10-22",
+   "bytes": 9263,
+   "sitting": true
+  },
+  "A000380": {
+   "name": "Gabe Amo",
+   "route": "congress",
+   "file": "4af47e72c734c68e.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/A000380.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/A000380",
+   "fetched": "2026-10-22",
+   "bytes": 4766,
+   "sitting": true
+  },
+  "A000381": {
+   "name": "Yassamin Ansari",
+   "route": "congress",
+   "file": "8b81cd731eb16172.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/A000381.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/A000381",
+   "fetched": "2026-10-22",
+   "bytes": 4833,
+   "sitting": true
+  },
+  "A000382": {
+   "name": "Angela D. Alsobrooks",
+   "route": "congress",
+   "file": "cd74400dc253a5f8.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/A000382.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/A000382",
+   "fetched": "2026-10-22",
+   "bytes": 4903,
+   "sitting": true
+  },
   "B000490": {
    "name": "Sanford D. Bishop, Jr.",
    "route": "congress",
@@ -410,6 +450,46 @@
    "bytes": 9407,
    "sitting": true
   },
+  "B001315": {
+   "name": "Nikki Budzinski",
+   "route": "congress",
+   "file": "9aaa6c7170d6cd26.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001315.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001315",
+   "fetched": "2026-10-22",
+   "bytes": 9376,
+   "sitting": true
+  },
+  "B001316": {
+   "name": "Eric Burlison",
+   "route": "congress",
+   "file": "24a6034494132ce4.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001316.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001316",
+   "fetched": "2026-10-22",
+   "bytes": 9597,
+   "sitting": true
+  },
+  "B001317": {
+   "name": "Josh Brecheen",
+   "route": "congress",
+   "file": "5ec7a21d2960fe00.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001317.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001317",
+   "fetched": "2026-10-22",
+   "bytes": 4878,
+   "sitting": true
+  },
+  "B001318": {
+   "name": "Becca Balint",
+   "route": "congress",
+   "file": "4595864ef50a7542.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001318.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001318",
+   "fetched": "2026-10-22",
+   "bytes": 4568,
+   "sitting": true
+  },
   "B001319": {
    "name": "Katie Boyd Britt",
    "route": "congress",
@@ -418,6 +498,46 @@
    "page_url": "https://bioguide.congress.gov/search/bio/B001319",
    "fetched": "2026-10-22",
    "bytes": 4521,
+   "sitting": true
+  },
+  "B001322": {
+   "name": "Michael Baumgartner",
+   "route": "congress",
+   "file": "a8fe29ade82b6ac7.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001322.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001322",
+   "fetched": "2026-10-22",
+   "bytes": 9247,
+   "sitting": true
+  },
+  "B001325": {
+   "name": "Sheri Biggs",
+   "route": "congress",
+   "file": "6385d1b6b91b55cd.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001325.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001325",
+   "fetched": "2026-10-22",
+   "bytes": 10015,
+   "sitting": true
+  },
+  "B001326": {
+   "name": "Janelle S. Bynum",
+   "route": "congress",
+   "file": "fba3a199dd18ae48.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001326.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001326",
+   "fetched": "2026-10-22",
+   "bytes": 5073,
+   "sitting": true
+  },
+  "B001327": {
+   "name": "Robert P. Bresnahan, Jr.",
+   "route": "congress",
+   "file": "8df6729ee897daaf.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001327.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/B001327",
+   "fetched": "2026-10-22",
+   "bytes": 9780,
    "sitting": true
   },
   "C000059": {
@@ -618,6 +738,16 @@
    "page_url": "https://bioguide.congress.gov/search/bio/C001075",
    "fetched": "2026-10-22",
    "bytes": 3931,
+   "sitting": true
+  },
+  "C001078": {
+   "name": "Gerald E. Connolly",
+   "route": "congress",
+   "file": "47d9a65c996d4f69.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/C001078.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/C001078",
+   "fetched": "2026-10-22",
+   "bytes": 4284,
    "sitting": true
   },
   "C001080": {
@@ -830,6 +960,16 @@
    "bytes": 9376,
    "sitting": true
   },
+  "C001123": {
+   "name": "Gilbert Ray Cisneros, Jr.",
+   "route": "congress",
+   "file": "c1b1bb001ded595e.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/C001123.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/C001123",
+   "fetched": "2026-10-22",
+   "bytes": 5985,
+   "sitting": true
+  },
   "C001125": {
    "name": "Troy A. Carter",
    "route": "congress",
@@ -850,6 +990,16 @@
    "bytes": 8583,
    "sitting": true
   },
+  "C001127": {
+   "name": "Sheila Cherfilus-McCormick",
+   "route": "congress",
+   "file": "1d2abfec05c06d3f.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/C001127.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/C001127",
+   "fetched": "2026-10-22",
+   "bytes": 10658,
+   "sitting": true
+  },
   "C001129": {
    "name": "Mike Collins",
    "route": "congress",
@@ -858,6 +1008,26 @@
    "page_url": "https://bioguide.congress.gov/search/bio/C001129",
    "fetched": "2026-10-22",
    "bytes": 9267,
+   "sitting": true
+  },
+  "C001130": {
+   "name": "Jasmine Crockett",
+   "route": "congress",
+   "file": "63c6113a2c427c5d.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/C001130.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/C001130",
+   "fetched": "2026-10-22",
+   "bytes": 4977,
+   "sitting": true
+  },
+  "C001131": {
+   "name": "Greg Casar",
+   "route": "congress",
+   "file": "a9407c6476ade793.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/C001131.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/C001131",
+   "fetched": "2026-10-22",
+   "bytes": 5044,
    "sitting": true
   },
   "C001132": {
@@ -878,6 +1048,26 @@
    "page_url": "https://bioguide.congress.gov/search/bio/C001133",
    "fetched": "2026-10-22",
    "bytes": 9439,
+   "sitting": true
+  },
+  "C001136": {
+   "name": "Herbert C. Conaway, Jr.",
+   "route": "congress",
+   "file": "f7f329fed396b6fa.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/C001136.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/C001136",
+   "fetched": "2026-10-22",
+   "bytes": 9810,
+   "sitting": true
+  },
+  "C001137": {
+   "name": "Jeff Crank",
+   "route": "congress",
+   "file": "071cc3c7535a5336.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/C001137.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/C001137",
+   "fetched": "2026-10-22",
+   "bytes": 9173,
    "sitting": true
   },
   "D000032": {
@@ -920,6 +1110,16 @@
    "bytes": 4647,
    "sitting": true
   },
+  "D000230": {
+   "name": "Donald G. Davis",
+   "route": "congress",
+   "file": "69f45c88ef3c468f.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/D000230.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/D000230",
+   "fetched": "2026-10-22",
+   "bytes": 9463,
+   "sitting": true
+  },
   "D000399": {
    "name": "Lloyd Doggett",
    "route": "congress",
@@ -930,6 +1130,16 @@
    "bytes": 4169,
    "sitting": true
   },
+  "D000530": {
+   "name": "Christopher R. Deluzio",
+   "route": "congress",
+   "file": "e6a7f76af8a27f4a.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/D000530.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/D000530",
+   "fetched": "2026-10-22",
+   "bytes": 9410,
+   "sitting": true
+  },
   "D000563": {
    "name": "Richard J. Durbin",
    "route": "congress",
@@ -938,6 +1148,16 @@
    "page_url": "https://bioguide.congress.gov/search/bio/D000563",
    "fetched": "2026-10-22",
    "bytes": 4008,
+   "sitting": true
+  },
+  "D000594": {
+   "name": "Monica De La Cruz",
+   "route": "congress",
+   "file": "6a174f57c2dd6fde.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/D000594.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/D000594",
+   "fetched": "2026-10-22",
+   "bytes": 5690,
    "sitting": true
   },
   "D000600": {
@@ -1050,6 +1270,26 @@
    "bytes": 9592,
    "sitting": true
   },
+  "D000634": {
+   "name": "Troy Downing",
+   "route": "congress",
+   "file": "86ba8390ece37504.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/D000634.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/D000634",
+   "fetched": "2026-10-22",
+   "bytes": 9788,
+   "sitting": true
+  },
+  "D000635": {
+   "name": "Maxine Dexter",
+   "route": "congress",
+   "file": "8a51a9ae32388f3d.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/D000635.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/D000635",
+   "fetched": "2026-10-22",
+   "bytes": 9776,
+   "sitting": true
+  },
   "E000071": {
    "name": "Jake Ellzey",
    "route": "congress",
@@ -1058,6 +1298,26 @@
    "page_url": "https://bioguide.congress.gov/search/bio/E000071",
    "fetched": "2026-10-22",
    "bytes": 11578,
+   "sitting": true
+  },
+  "E000235": {
+   "name": "Mike Ezell",
+   "route": "congress",
+   "file": "4b69e9b194070756.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/E000235.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/E000235",
+   "fetched": "2026-10-22",
+   "bytes": 8417,
+   "sitting": true
+  },
+  "E000246": {
+   "name": "Chuck Edwards",
+   "route": "congress",
+   "file": "1c616f8bdc471e16.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/E000246.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/E000246",
+   "fetched": "2026-10-22",
+   "bytes": 4897,
    "sitting": true
   },
   "E000294": {
@@ -1118,6 +1378,36 @@
    "page_url": "https://bioguide.congress.gov/search/bio/E000299",
    "fetched": "2026-10-22",
    "bytes": 9302,
+   "sitting": true
+  },
+  "E000300": {
+   "name": "Gabe Evans",
+   "route": "congress",
+   "file": "12d694b390528415.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/E000300.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/E000300",
+   "fetched": "2026-10-22",
+   "bytes": 9575,
+   "sitting": true
+  },
+  "E000301": {
+   "name": "Sarah Elfreth",
+   "route": "congress",
+   "file": "6f0cb38ae89d1ad1.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/E000301.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/E000301",
+   "fetched": "2026-10-22",
+   "bytes": 9584,
+   "sitting": true
+  },
+  "F000110": {
+   "name": "Cleo Fields",
+   "route": "congress",
+   "file": "c7104baae6b03b0f.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000110.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000110",
+   "fetched": "2026-10-22",
+   "bytes": 9263,
    "sitting": true
   },
   "F000246": {
@@ -1280,6 +1570,26 @@
    "bytes": 9447,
    "sitting": true
   },
+  "F000477": {
+   "name": "Valerie P. Foushee",
+   "route": "congress",
+   "file": "3214a809d8c86bdf.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000477.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000477",
+   "fetched": "2026-10-22",
+   "bytes": 5376,
+   "sitting": true
+  },
+  "F000478": {
+   "name": "Russell Fry",
+   "route": "congress",
+   "file": "3fa771370067037f.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000478.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000478",
+   "fetched": "2026-10-22",
+   "bytes": 4548,
+   "sitting": true
+  },
   "F000479": {
    "name": "John Fetterman",
    "route": "congress",
@@ -1288,6 +1598,66 @@
    "page_url": "https://bioguide.congress.gov/search/bio/F000479",
    "fetched": "2026-10-22",
    "bytes": 4754,
+   "sitting": true
+  },
+  "F000480": {
+   "name": "Vince Fong",
+   "route": "congress",
+   "file": "20d60d37b9bb42dd.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000480.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000480",
+   "fetched": "2026-10-22",
+   "bytes": 9570,
+   "sitting": true
+  },
+  "F000481": {
+   "name": "Shomari Figures",
+   "route": "congress",
+   "file": "5adf6fe3d0146192.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000481.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000481",
+   "fetched": "2026-10-22",
+   "bytes": 9536,
+   "sitting": true
+  },
+  "F000482": {
+   "name": "Julie Fedorchak",
+   "route": "congress",
+   "file": "a2f8548c3fdb9ea4.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000482.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000482",
+   "fetched": "2026-10-22",
+   "bytes": 10162,
+   "sitting": true
+  },
+  "F000483": {
+   "name": "Laura Friedman",
+   "route": "congress",
+   "file": "ae25e6d58cc62064.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000483.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000483",
+   "fetched": "2026-10-22",
+   "bytes": 9686,
+   "sitting": true
+  },
+  "F000484": {
+   "name": "Randy Fine",
+   "route": "congress",
+   "file": "8dd543cd238103ee.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000484.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/F000484",
+   "fetched": "2026-10-22",
+   "bytes": 9169,
+   "sitting": true
+  },
+  "G000359": {
+   "name": "Lindsey Graham",
+   "route": "congress",
+   "file": "a4e7bb008bc0bde4.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000359.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000359",
+   "fetched": "2026-10-22",
+   "bytes": 4505,
    "sitting": true
   },
   "G000386": {
@@ -1308,6 +1678,16 @@
    "page_url": "https://bioguide.congress.gov/search/bio/G000546",
    "fetched": "2026-10-22",
    "bytes": 4240,
+   "sitting": true
+  },
+  "G000551": {
+   "name": "Raúl M. Grijalva",
+   "route": "congress",
+   "file": "099756e34ae82686.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000551.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000551",
+   "fetched": "2026-10-22",
+   "bytes": 4645,
    "sitting": true
   },
   "G000553": {
@@ -1450,6 +1830,16 @@
    "bytes": 4989,
    "sitting": true
   },
+  "G000590": {
+   "name": "Mark E. Green",
+   "route": "congress",
+   "file": "026e73772f378b32.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000590.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000590",
+   "fetched": "2026-10-22",
+   "bytes": 10517,
+   "sitting": true
+  },
   "G000591": {
    "name": "Michael Guest",
    "route": "congress",
@@ -1480,6 +1870,26 @@
    "bytes": 9527,
    "sitting": true
   },
+  "G000594": {
+   "name": "Tony Gonzales",
+   "route": "congress",
+   "file": "630de690e14b6d4f.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000594.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000594",
+   "fetched": "2026-10-22",
+   "bytes": 5785,
+   "sitting": true
+  },
+  "G000596": {
+   "name": "Marjorie Taylor Greene",
+   "route": "congress",
+   "file": "9917f14c579388c9.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000596.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000596",
+   "fetched": "2026-10-22",
+   "bytes": 9231,
+   "sitting": true
+  },
   "G000597": {
    "name": "Andrew R. Garbarino",
    "route": "congress",
@@ -1498,6 +1908,76 @@
    "page_url": "https://bioguide.congress.gov/search/bio/G000598",
    "fetched": "2026-10-22",
    "bytes": 9657,
+   "sitting": true
+  },
+  "G000599": {
+   "name": "Daniel S. Goldman",
+   "route": "congress",
+   "file": "f96e68b9b8aee2bf.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000599.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000599",
+   "fetched": "2026-10-22",
+   "bytes": 4602,
+   "sitting": true
+  },
+  "G000600": {
+   "name": "Marie Gluesenkamp Perez",
+   "route": "congress",
+   "file": "163ab76b11425cda.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000600.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000600",
+   "fetched": "2026-10-22",
+   "bytes": 9501,
+   "sitting": true
+  },
+  "G000601": {
+   "name": "Craig A. Goldman",
+   "route": "congress",
+   "file": "f9f30edde93ca4e6.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000601.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000601",
+   "fetched": "2026-10-22",
+   "bytes": 9592,
+   "sitting": true
+  },
+  "G000602": {
+   "name": "Laura Gillen",
+   "route": "congress",
+   "file": "95a03f05a3e5d1da.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000602.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000602",
+   "fetched": "2026-10-22",
+   "bytes": 9095,
+   "sitting": true
+  },
+  "G000603": {
+   "name": "Brandon Gill",
+   "route": "congress",
+   "file": "82f6863d84dacd0b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000603.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000603",
+   "fetched": "2026-10-22",
+   "bytes": 4889,
+   "sitting": true
+  },
+  "G000604": {
+   "name": "Maggie Goodlander",
+   "route": "congress",
+   "file": "8f0ab052626f01b6.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000604.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000604",
+   "fetched": "2026-10-22",
+   "bytes": 4898,
+   "sitting": true
+  },
+  "G000605": {
+   "name": "Adam Gray",
+   "route": "congress",
+   "file": "a1609badac4f84fe.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000605.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/G000605",
+   "fetched": "2026-10-22",
+   "bytes": 4731,
    "sitting": true
   },
   "H000273": {
@@ -1730,6 +2210,106 @@
    "bytes": 9115,
    "sitting": true
   },
+  "H001093": {
+   "name": "Erin Houchin",
+   "route": "congress",
+   "file": "aec447f9380bf917.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001093.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001093",
+   "fetched": "2026-10-22",
+   "bytes": 8839,
+   "sitting": true
+  },
+  "H001094": {
+   "name": "Val T. Hoyle",
+   "route": "congress",
+   "file": "9ca0d1c1e1ef1529.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001094.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001094",
+   "fetched": "2026-10-22",
+   "bytes": 10235,
+   "sitting": true
+  },
+  "H001095": {
+   "name": "Wesley Hunt",
+   "route": "congress",
+   "file": "517cb828de202324.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001095.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001095",
+   "fetched": "2026-10-22",
+   "bytes": 9716,
+   "sitting": true
+  },
+  "H001096": {
+   "name": "Harriet M. Hageman",
+   "route": "congress",
+   "file": "13d95e570d39c2d3.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001096.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001096",
+   "fetched": "2026-10-22",
+   "bytes": 4648,
+   "sitting": true
+  },
+  "H001098": {
+   "name": "Abraham J. Hamadeh",
+   "route": "congress",
+   "file": "5e06257fdd13b928.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001098.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001098",
+   "fetched": "2026-10-22",
+   "bytes": 9603,
+   "sitting": true
+  },
+  "H001099": {
+   "name": "Mike Haridopolos",
+   "route": "congress",
+   "file": "2ebe37d7215198d4.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001099.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001099",
+   "fetched": "2026-10-22",
+   "bytes": 9603,
+   "sitting": true
+  },
+  "H001100": {
+   "name": "Jeff Hurd",
+   "route": "congress",
+   "file": "64ac50f019abc620.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001100.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001100",
+   "fetched": "2026-10-22",
+   "bytes": 9540,
+   "sitting": true
+  },
+  "H001101": {
+   "name": "Pat Harrigan",
+   "route": "congress",
+   "file": "7f93e6eedd3eebad.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001101.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001101",
+   "fetched": "2026-10-22",
+   "bytes": 9457,
+   "sitting": true
+  },
+  "H001102": {
+   "name": "Mark Harris",
+   "route": "congress",
+   "file": "51144496258b5f51.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001102.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001102",
+   "fetched": "2026-10-22",
+   "bytes": 9419,
+   "sitting": true
+  },
+  "H001103": {
+   "name": "Pablo José Hernández",
+   "route": "congress",
+   "file": "28ca6b159f09c333.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001103.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/H001103",
+   "fetched": "2026-10-22",
+   "bytes": 9756,
+   "sitting": true
+  },
   "I000056": {
    "name": "Darrell Issa",
    "route": "congress",
@@ -1738,6 +2318,16 @@
    "page_url": "https://bioguide.congress.gov/search/bio/I000056",
    "fetched": "2026-10-22",
    "bytes": 4255,
+   "sitting": true
+  },
+  "I000058": {
+   "name": "Glenn Ivey",
+   "route": "congress",
+   "file": "736b30ed0fa72aec.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/I000058.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/I000058",
+   "fetched": "2026-10-22",
+   "bytes": 9491,
    "sitting": true
   },
   "J000288": {
@@ -1850,6 +2440,16 @@
    "bytes": 5670,
    "sitting": true
   },
+  "J000307": {
+   "name": "John James",
+   "route": "congress",
+   "file": "a84fe357b26d84ae.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/J000307.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/J000307",
+   "fetched": "2026-10-22",
+   "bytes": 9229,
+   "sitting": true
+  },
   "J000309": {
    "name": "Jonathan L. Jackson",
    "route": "congress",
@@ -1858,6 +2458,36 @@
    "page_url": "https://bioguide.congress.gov/search/bio/J000309",
    "fetched": "2026-10-22",
    "bytes": 9491,
+   "sitting": true
+  },
+  "J000310": {
+   "name": "Julie Johnson",
+   "route": "congress",
+   "file": "46987f1c16fc0fcb.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/J000310.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/J000310",
+   "fetched": "2026-10-22",
+   "bytes": 9904,
+   "sitting": true
+  },
+  "J000311": {
+   "name": "Brian Jack",
+   "route": "congress",
+   "file": "9b2eaeb1cd45db9c.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/J000311.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/J000311",
+   "fetched": "2026-10-22",
+   "bytes": 4656,
+   "sitting": true
+  },
+  "J000312": {
+   "name": "James C. Justice",
+   "route": "congress",
+   "file": "f7591bf0cd36c784.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/J000312.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/J000312",
+   "fetched": "2026-10-22",
+   "bytes": 8382,
    "sitting": true
   },
   "K000009": {
@@ -2010,6 +2640,26 @@
    "bytes": 9422,
    "sitting": true
   },
+  "K000398": {
+   "name": "Thomas H. Kean, Jr.",
+   "route": "congress",
+   "file": "725846ee1ee8efec.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/K000398.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/K000398",
+   "fetched": "2026-10-22",
+   "bytes": 4802,
+   "sitting": true
+  },
+  "K000399": {
+   "name": "Jennifer A. Kiggans",
+   "route": "congress",
+   "file": "8690e9c5a2d29744.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/K000399.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/K000399",
+   "fetched": "2026-10-22",
+   "bytes": 9498,
+   "sitting": true
+  },
   "K000400": {
    "name": "Sydney Kamlager-Dove",
    "route": "congress",
@@ -2028,6 +2678,46 @@
    "page_url": "https://bioguide.congress.gov/search/bio/K000401",
    "fetched": "2026-10-22",
    "bytes": 9317,
+   "sitting": true
+  },
+  "K000402": {
+   "name": "Timothy M. Kennedy",
+   "route": "congress",
+   "file": "4c36f30a6b0515c9.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/K000402.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/K000402",
+   "fetched": "2026-10-22",
+   "bytes": 8298,
+   "sitting": true
+  },
+  "K000403": {
+   "name": "Mike Kennedy",
+   "route": "congress",
+   "file": "a2de0f21c40b0efb.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/K000403.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/K000403",
+   "fetched": "2026-10-22",
+   "bytes": 8450,
+   "sitting": true
+  },
+  "K000404": {
+   "name": "Kimberlyn King-Hinds",
+   "route": "congress",
+   "file": "962bc2b1082c74bf.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/K000404.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/K000404",
+   "fetched": "2026-10-22",
+   "bytes": 5007,
+   "sitting": true
+  },
+  "K000405": {
+   "name": "Brad Knott",
+   "route": "congress",
+   "file": "dab86d99bbe42b1a.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/K000405.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/K000405",
+   "fetched": "2026-10-22",
+   "bytes": 9344,
    "sitting": true
   },
   "L000273": {
@@ -2140,6 +2830,16 @@
    "bytes": 4194,
    "sitting": true
   },
+  "L000578": {
+   "name": "Doug LaMalfa",
+   "route": "congress",
+   "file": "97068b747ce524fe.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000578.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000578",
+   "fetched": "2026-10-22",
+   "bytes": 4377,
+   "sitting": true
+  },
   "L000582": {
    "name": "Ted Lieu",
    "route": "congress",
@@ -2218,6 +2918,86 @@
    "page_url": "https://bioguide.congress.gov/search/bio/L000597",
    "fetched": "2026-10-22",
    "bytes": 10380,
+   "sitting": true
+  },
+  "L000598": {
+   "name": "Nick LaLota",
+   "route": "congress",
+   "file": "42ce3ec9e73d1376.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000598.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000598",
+   "fetched": "2026-10-22",
+   "bytes": 4686,
+   "sitting": true
+  },
+  "L000599": {
+   "name": "Michael Lawler",
+   "route": "congress",
+   "file": "80da3470bdf14ff0.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000599.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000599",
+   "fetched": "2026-10-22",
+   "bytes": 4711,
+   "sitting": true
+  },
+  "L000600": {
+   "name": "Nicholas A. Langworthy",
+   "route": "congress",
+   "file": "c7e26ba16bbef4d2.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000600.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000600",
+   "fetched": "2026-10-22",
+   "bytes": 9437,
+   "sitting": true
+  },
+  "L000601": {
+   "name": "Greg Landsman",
+   "route": "congress",
+   "file": "732f9d32f40f9d1a.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000601.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000601",
+   "fetched": "2026-10-22",
+   "bytes": 4676,
+   "sitting": true
+  },
+  "L000602": {
+   "name": "Summer L. Lee",
+   "route": "congress",
+   "file": "e7a3fa99739d2899.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000602.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000602",
+   "fetched": "2026-10-22",
+   "bytes": 5550,
+   "sitting": true
+  },
+  "L000603": {
+   "name": "Morgan Luttrell",
+   "route": "congress",
+   "file": "b29b38efd62dabdc.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000603.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000603",
+   "fetched": "2026-10-22",
+   "bytes": 9762,
+   "sitting": true
+  },
+  "L000606": {
+   "name": "George Latimer",
+   "route": "congress",
+   "file": "65d6ca2558dd1687.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000606.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000606",
+   "fetched": "2026-10-22",
+   "bytes": 9433,
+   "sitting": true
+  },
+  "L000607": {
+   "name": "Sam T. Liccardo",
+   "route": "congress",
+   "file": "76e7967c2bd2537a.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/L000607.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/L000607",
+   "fetched": "2026-10-22",
+   "bytes": 4953,
    "sitting": true
   },
   "M000133": {
@@ -2430,6 +3210,16 @@
    "bytes": 4540,
    "sitting": true
   },
+  "M001190": {
+   "name": "Markwayne Mullin",
+   "route": "congress",
+   "file": "4b87c128648bc340.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001190.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001190",
+   "fetched": "2026-10-22",
+   "bytes": 4598,
+   "sitting": true
+  },
   "M001194": {
    "name": "John R. Moolenaar",
    "route": "congress",
@@ -2610,6 +3400,46 @@
    "bytes": 9494,
    "sitting": true
   },
+  "M001220": {
+   "name": "Morgan McGarvey",
+   "route": "congress",
+   "file": "d960de883583424e.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001220.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001220",
+   "fetched": "2026-10-22",
+   "bytes": 9381,
+   "sitting": true
+  },
+  "M001222": {
+   "name": "Max L. Miller",
+   "route": "congress",
+   "file": "36c986c89831966b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001222.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001222",
+   "fetched": "2026-10-22",
+   "bytes": 4185,
+   "sitting": true
+  },
+  "M001223": {
+   "name": "Seth Magaziner",
+   "route": "congress",
+   "file": "5173c1b9872bb94d.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001223.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001223",
+   "fetched": "2026-10-22",
+   "bytes": 9187,
+   "sitting": true
+  },
+  "M001224": {
+   "name": "Nathaniel Moran",
+   "route": "congress",
+   "file": "1c3c6b729e66845e.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001224.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001224",
+   "fetched": "2026-10-22",
+   "bytes": 9323,
+   "sitting": true
+  },
   "M001225": {
    "name": "Kevin Mullin",
    "route": "congress",
@@ -2618,6 +3448,196 @@
    "page_url": "https://bioguide.congress.gov/search/bio/M001225",
    "fetched": "2026-10-22",
    "bytes": 9679,
+   "sitting": true
+  },
+  "M001226": {
+   "name": "Robert Menendez",
+   "route": "congress",
+   "file": "9deaf4f101ca56eb.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001226.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001226",
+   "fetched": "2026-10-22",
+   "bytes": 4360,
+   "sitting": true
+  },
+  "M001227": {
+   "name": "Jennifer L. McClellan",
+   "route": "congress",
+   "file": "17b0486ef6e538b9.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001227.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001227",
+   "fetched": "2026-10-22",
+   "bytes": 9704,
+   "sitting": true
+  },
+  "M001228": {
+   "name": "Celeste Maloy",
+   "route": "congress",
+   "file": "7ea5a76f07f08460.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001228.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001228",
+   "fetched": "2026-10-22",
+   "bytes": 5693,
+   "sitting": true
+  },
+  "M001229": {
+   "name": "LaMonica McIver",
+   "route": "congress",
+   "file": "e290ac08019dd79d.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001229.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001229",
+   "fetched": "2026-10-22",
+   "bytes": 10168,
+   "sitting": true
+  },
+  "M001230": {
+   "name": "Ryan Mackenzie",
+   "route": "congress",
+   "file": "600995dd02ce6bb5.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001230.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001230",
+   "fetched": "2026-10-22",
+   "bytes": 9641,
+   "sitting": true
+  },
+  "M001231": {
+   "name": "John W. Mannion",
+   "route": "congress",
+   "file": "78907441650df9bf.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001231.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001231",
+   "fetched": "2026-10-22",
+   "bytes": 4865,
+   "sitting": true
+  },
+  "M001232": {
+   "name": "April McClain Delaney",
+   "route": "congress",
+   "file": "71044505460dd193.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001232.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001232",
+   "fetched": "2026-10-22",
+   "bytes": 10170,
+   "sitting": true
+  },
+  "M001233": {
+   "name": "Mark B. Messmer",
+   "route": "congress",
+   "file": "c91f9ed248749a17.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001233.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001233",
+   "fetched": "2026-10-22",
+   "bytes": 9430,
+   "sitting": true
+  },
+  "M001234": {
+   "name": "Kelly Morrison",
+   "route": "congress",
+   "file": "9a9e8223a59842fd.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001234.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001234",
+   "fetched": "2026-10-22",
+   "bytes": 9518,
+   "sitting": true
+  },
+  "M001235": {
+   "name": "Riley M. Moore",
+   "route": "congress",
+   "file": "fc8bddd34495db9f.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001235.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001235",
+   "fetched": "2026-10-22",
+   "bytes": 9381,
+   "sitting": true
+  },
+  "M001236": {
+   "name": "Tim Moore",
+   "route": "congress",
+   "file": "57e87ade8b8f6534.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001236.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001236",
+   "fetched": "2026-10-22",
+   "bytes": 8164,
+   "sitting": true
+  },
+  "M001237": {
+   "name": "Kristen McDonald Rivet",
+   "route": "congress",
+   "file": "156d89dae5febb94.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001237.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001237",
+   "fetched": "2026-10-22",
+   "bytes": 9871,
+   "sitting": true
+  },
+  "M001238": {
+   "name": "Sarah McBride",
+   "route": "congress",
+   "file": "4202189e7ab11e08.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001238.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001238",
+   "fetched": "2026-10-22",
+   "bytes": 9784,
+   "sitting": true
+  },
+  "M001239": {
+   "name": "John J. McGuire III",
+   "route": "congress",
+   "file": "adf568f68afa02c2.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001239.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001239",
+   "fetched": "2026-10-22",
+   "bytes": 9529,
+   "sitting": true
+  },
+  "M001240": {
+   "name": "Addison P. McDowell",
+   "route": "congress",
+   "file": "1b60dbb41373c7c5.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001240.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001240",
+   "fetched": "2026-10-22",
+   "bytes": 9796,
+   "sitting": true
+  },
+  "M001241": {
+   "name": "Dave Min",
+   "route": "congress",
+   "file": "84f6c188341b9ca5.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001241.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001241",
+   "fetched": "2026-10-22",
+   "bytes": 8833,
+   "sitting": true
+  },
+  "M001242": {
+   "name": "Bernie Moreno",
+   "route": "congress",
+   "file": "094fa133892f3333.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001242.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001242",
+   "fetched": "2026-10-22",
+   "bytes": 4700,
+   "sitting": true
+  },
+  "M001243": {
+   "name": "David McCormick",
+   "route": "congress",
+   "file": "1b65139c3c8b876e.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001243.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001243",
+   "fetched": "2026-10-22",
+   "bytes": 10128,
+   "sitting": true
+  },
+  "M001244": {
+   "name": "Ashley Moody",
+   "route": "congress",
+   "file": "67f22796bbe1803b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001244.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/M001244",
+   "fetched": "2026-10-22",
+   "bytes": 4763,
    "sitting": true
   },
   "N000002": {
@@ -2758,6 +3778,36 @@
    "page_url": "https://bioguide.congress.gov/search/bio/O000174",
    "fetched": "2026-10-22",
    "bytes": 9564,
+   "sitting": true
+  },
+  "O000175": {
+   "name": "Andrew Ogles",
+   "route": "congress",
+   "file": "7d040bcea11f6c8e.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/O000175.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/O000175",
+   "fetched": "2026-10-22",
+   "bytes": 9377,
+   "sitting": true
+  },
+  "O000176": {
+   "name": "Johnny Olszewski, Jr.",
+   "route": "congress",
+   "file": "47e56837f024bbec.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/O000176.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/O000176",
+   "fetched": "2026-10-22",
+   "bytes": 9704,
+   "sitting": true
+  },
+  "O000177": {
+   "name": "Robert F. Onder, Jr.",
+   "route": "congress",
+   "file": "3cd52d0ae405a9ef.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/O000177.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/O000177",
+   "fetched": "2026-10-22",
+   "bytes": 9309,
    "sitting": true
   },
   "P000034": {
@@ -2920,6 +3970,26 @@
    "bytes": 9021,
    "sitting": true
   },
+  "P000621": {
+   "name": "Nellie Pou",
+   "route": "congress",
+   "file": "96a954798d51e5a2.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/P000621.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/P000621",
+   "fetched": "2026-10-22",
+   "bytes": 9929,
+   "sitting": true
+  },
+  "P000622": {
+   "name": "Jimmy Patronis",
+   "route": "congress",
+   "file": "500c16a9ccc607cd.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/P000622.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/P000622",
+   "fetched": "2026-10-22",
+   "bytes": 9112,
+   "sitting": true
+  },
   "Q000023": {
    "name": "Mike Quigley",
    "route": "congress",
@@ -2988,6 +4058,16 @@
    "page_url": "https://bioguide.congress.gov/search/bio/R000584",
    "fetched": "2026-10-22",
    "bytes": 4250,
+   "sitting": true
+  },
+  "R000595": {
+   "name": "Marco Rubio",
+   "route": "congress",
+   "file": "cb835654eaeb252b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/R000595.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/R000595",
+   "fetched": "2026-10-22",
+   "bytes": 4268,
    "sitting": true
   },
   "R000599": {
@@ -3088,6 +4168,66 @@
    "page_url": "https://bioguide.congress.gov/search/bio/R000614",
    "fetched": "2026-10-22",
    "bytes": 9274,
+   "sitting": true
+  },
+  "R000617": {
+   "name": "Delia C. Ramirez",
+   "route": "congress",
+   "file": "11856b9bb5be69aa.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/R000617.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/R000617",
+   "fetched": "2026-10-22",
+   "bytes": 10108,
+   "sitting": true
+  },
+  "R000618": {
+   "name": "Pete Ricketts",
+   "route": "congress",
+   "file": "8169df28f3f4e27f.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/R000618.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/R000618",
+   "fetched": "2026-10-22",
+   "bytes": 8935,
+   "sitting": true
+  },
+  "R000619": {
+   "name": "Michael A. Rulli",
+   "route": "congress",
+   "file": "50062132e6d4558b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/R000619.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/R000619",
+   "fetched": "2026-10-22",
+   "bytes": 4923,
+   "sitting": true
+  },
+  "R000620": {
+   "name": "Luz M. Rivas",
+   "route": "congress",
+   "file": "22f32d083262dbb5.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/R000620.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/R000620",
+   "fetched": "2026-10-22",
+   "bytes": 10219,
+   "sitting": true
+  },
+  "R000621": {
+   "name": "Emily Randall",
+   "route": "congress",
+   "file": "bfa86384b5b372f9.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/R000621.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/R000621",
+   "fetched": "2026-10-22",
+   "bytes": 9848,
+   "sitting": true
+  },
+  "R000622": {
+   "name": "Josh Riley",
+   "route": "congress",
+   "file": "d5b9aecf698da059.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/R000622.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/R000622",
+   "fetched": "2026-10-22",
+   "bytes": 9599,
    "sitting": true
   },
   "S000033": {
@@ -3220,6 +4360,16 @@
    "bytes": 4453,
    "sitting": true
   },
+  "S001157": {
+   "name": "David Scott",
+   "route": "congress",
+   "file": "548b3c4c7eed9cfb.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001157.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001157",
+   "fetched": "2026-10-22",
+   "bytes": 4375,
+   "sitting": true
+  },
   "S001159": {
    "name": "Marilyn Strickland",
    "route": "congress",
@@ -3290,6 +4440,16 @@
    "bytes": 4238,
    "sitting": true
   },
+  "S001188": {
+   "name": "Marlin A. Stutzman",
+   "route": "congress",
+   "file": "c27ce076e35d9405.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001188.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001188",
+   "fetched": "2026-10-22",
+   "bytes": 4253,
+   "sitting": true
+  },
   "S001189": {
    "name": "Austin Scott",
    "route": "congress",
@@ -3308,6 +4468,16 @@
    "page_url": "https://bioguide.congress.gov/search/bio/S001190",
    "fetched": "2026-10-22",
    "bytes": 4253,
+   "sitting": true
+  },
+  "S001193": {
+   "name": "Eric Swalwell",
+   "route": "congress",
+   "file": "9829f12cc03c41a2.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001193.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001193",
+   "fetched": "2026-10-22",
+   "bytes": 4411,
    "sitting": true
   },
   "S001194": {
@@ -3370,6 +4540,16 @@
    "bytes": 4305,
    "sitting": true
   },
+  "S001201": {
+   "name": "Thomas R. Suozzi",
+   "route": "congress",
+   "file": "4f2930bb9eff4c69.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001201.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001201",
+   "fetched": "2026-10-22",
+   "bytes": 4415,
+   "sitting": true
+  },
   "S001203": {
    "name": "Tina Smith",
    "route": "congress",
@@ -3388,6 +4568,16 @@
    "page_url": "https://bioguide.congress.gov/search/bio/S001205",
    "fetched": "2026-10-22",
    "bytes": 5394,
+   "sitting": true
+  },
+  "S001207": {
+   "name": "Mikie Sherrill",
+   "route": "congress",
+   "file": "1a80e3ff089d67c3.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001207.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001207",
+   "fetched": "2026-10-22",
+   "bytes": 9677,
    "sitting": true
   },
   "S001208": {
@@ -3490,6 +4680,56 @@
    "bytes": 9358,
    "sitting": true
   },
+  "S001221": {
+   "name": "Hillary J. Scholten",
+   "route": "congress",
+   "file": "f0e0faa80577d228.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001221.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001221",
+   "fetched": "2026-10-22",
+   "bytes": 10182,
+   "sitting": true
+  },
+  "S001223": {
+   "name": "Emilia Strong Sykes",
+   "route": "congress",
+   "file": "9930dec14419d32b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001223.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001223",
+   "fetched": "2026-10-22",
+   "bytes": 9784,
+   "sitting": true
+  },
+  "S001224": {
+   "name": "Keith Self",
+   "route": "congress",
+   "file": "1cb1107dd4ba7bc0.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001224.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001224",
+   "fetched": "2026-10-22",
+   "bytes": 9379,
+   "sitting": true
+  },
+  "S001225": {
+   "name": "Eric Sorensen",
+   "route": "congress",
+   "file": "154629425460d12a.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001225.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001225",
+   "fetched": "2026-10-22",
+   "bytes": 9189,
+   "sitting": true
+  },
+  "S001226": {
+   "name": "Andrea Salinas",
+   "route": "congress",
+   "file": "143046bc93b69b43.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001226.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001226",
+   "fetched": "2026-10-22",
+   "bytes": 9953,
+   "sitting": true
+  },
   "S001227": {
    "name": "Eric Schmitt",
    "route": "congress",
@@ -3498,6 +4738,56 @@
    "page_url": "https://bioguide.congress.gov/search/bio/S001227",
    "fetched": "2026-10-22",
    "bytes": 8380,
+   "sitting": true
+  },
+  "S001228": {
+   "name": "Derek Schmidt",
+   "route": "congress",
+   "file": "62c961b5cd70c986.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001228.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001228",
+   "fetched": "2026-10-22",
+   "bytes": 9606,
+   "sitting": true
+  },
+  "S001229": {
+   "name": "Jefferson Shreve",
+   "route": "congress",
+   "file": "b07709602432b79b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001229.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001229",
+   "fetched": "2026-10-22",
+   "bytes": 9486,
+   "sitting": true
+  },
+  "S001230": {
+   "name": "Suhas Subramanyam",
+   "route": "congress",
+   "file": "c3f5701f9a9e2623.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001230.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001230",
+   "fetched": "2026-10-22",
+   "bytes": 4811,
+   "sitting": true
+  },
+  "S001231": {
+   "name": "Lateefah Simon",
+   "route": "congress",
+   "file": "77a85304d86edebd.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001231.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001231",
+   "fetched": "2026-10-22",
+   "bytes": 9655,
+   "sitting": true
+  },
+  "S001232": {
+   "name": "Tim Sheehy",
+   "route": "congress",
+   "file": "c8017529849308ec.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/S001232.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/S001232",
+   "fetched": "2026-10-22",
+   "bytes": 4397,
    "sitting": true
   },
   "T000165": {
@@ -3680,6 +4970,36 @@
    "bytes": 9896,
    "sitting": true
   },
+  "T000488": {
+   "name": "Shri Thanedar",
+   "route": "congress",
+   "file": "f01059ede74d30b0.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/T000488.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/T000488",
+   "fetched": "2026-10-22",
+   "bytes": 9720,
+   "sitting": true
+  },
+  "T000490": {
+   "name": "David J. Taylor",
+   "route": "congress",
+   "file": "be1791fa11d10b6c.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/T000490.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/T000490",
+   "fetched": "2026-10-22",
+   "bytes": 9374,
+   "sitting": true
+  },
+  "T000491": {
+   "name": "Derek Tran",
+   "route": "congress",
+   "file": "5e351a0552df2613.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/T000491.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/T000491",
+   "fetched": "2026-10-22",
+   "bytes": 9419,
+   "sitting": true
+  },
   "U000040": {
    "name": "Lauren Underwood",
    "route": "congress",
@@ -3758,6 +5078,46 @@
    "page_url": "https://bioguide.congress.gov/search/bio/V000134",
    "fetched": "2026-10-22",
    "bytes": 8707,
+   "sitting": true
+  },
+  "V000135": {
+   "name": "Derrick Van Orden",
+   "route": "congress",
+   "file": "e92ec1107c3da95b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/V000135.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/V000135",
+   "fetched": "2026-10-22",
+   "bytes": 9515,
+   "sitting": true
+  },
+  "V000136": {
+   "name": "Gabe Vasquez",
+   "route": "congress",
+   "file": "036c1e93ca1a73c5.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/V000136.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/V000136",
+   "fetched": "2026-10-22",
+   "bytes": 9717,
+   "sitting": true
+  },
+  "V000137": {
+   "name": "J. D. Vance",
+   "route": "congress",
+   "file": "f59a0d0ea0fb18bb.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/V000137.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/V000137",
+   "fetched": "2026-10-22",
+   "bytes": 4418,
+   "sitting": true
+  },
+  "V000138": {
+   "name": "Eugene Simon Vindman",
+   "route": "congress",
+   "file": "e1b6d1dcdf0ba633.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/V000138.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/V000138",
+   "fetched": "2026-10-22",
+   "bytes": 9789,
    "sitting": true
   },
   "W000187": {
@@ -3970,6 +5330,26 @@
    "bytes": 4641,
    "sitting": true
   },
+  "W000829": {
+   "name": "Tony Wied",
+   "route": "congress",
+   "file": "98cd39d1c7df458b.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/W000829.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/W000829",
+   "fetched": "2026-10-22",
+   "bytes": 8638,
+   "sitting": true
+  },
+  "W000830": {
+   "name": "George Whitesides",
+   "route": "congress",
+   "file": "8ce15859fdb5bd18.jpg",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/W000830.jpg",
+   "page_url": "https://bioguide.congress.gov/search/bio/W000830",
+   "fetched": "2026-10-22",
+   "bytes": 9269,
+   "sitting": true
+  },
   "Y000064": {
    "name": "Todd Young",
    "route": "congress",
@@ -4001,7 +5381,88 @@
    "sitting": true
   }
  },
- "missing": {},
+ "missing": {
+  "A000383": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/A000383.jpg",
+   "why": "fetch failed: r-photos/us-4d5ea0b32824: https://unitedstates.github.io/images/congress/225x275/A000383.jpg (HTTP Error 404: Not Found)"
+  },
+  "B001321": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001321.jpg",
+   "why": "fetch failed: r-photos/us-8d97cee40a88: https://unitedstates.github.io/images/congress/225x275/B001321.jpg (HTTP Error 404: Not Found)"
+  },
+  "B001323": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001323.jpg",
+   "why": "fetch failed: r-photos/us-71edce07d9ad: https://unitedstates.github.io/images/congress/225x275/B001323.jpg (HTTP Error 404: Not Found)"
+  },
+  "B001324": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001324.jpg",
+   "why": "fetch failed: r-photos/us-fb20d164e20f: https://unitedstates.github.io/images/congress/225x275/B001324.jpg (HTTP Error 404: Not Found)"
+  },
+  "B001328": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001328.jpg",
+   "why": "fetch failed: r-photos/us-dfccb3bad069: https://unitedstates.github.io/images/congress/225x275/B001328.jpg (HTTP Error 404: Not Found)"
+  },
+  "F000485": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000485.jpg",
+   "why": "fetch failed: r-photos/us-c503796152d2: https://unitedstates.github.io/images/congress/225x275/F000485.jpg (HTTP Error 404: Not Found)"
+  },
+  "G000606": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000606.jpg",
+   "why": "fetch failed: r-photos/us-779e34eebb3c: https://unitedstates.github.io/images/congress/225x275/G000606.jpg (HTTP Error 404: Not Found)"
+  },
+  "G000607": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000607.jpg",
+   "why": "fetch failed: r-photos/us-43778232b1c0: https://unitedstates.github.io/images/congress/225x275/G000607.jpg (HTTP Error 404: Not Found)"
+  },
+  "G000608": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000608.jpg",
+   "why": "fetch failed: r-photos/us-f10893f71a97: https://unitedstates.github.io/images/congress/225x275/G000608.jpg (HTTP Error 404: Not Found)"
+  },
+  "H001104": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001104.jpg",
+   "why": "fetch failed: r-photos/us-c2fe767d5a85: https://unitedstates.github.io/images/congress/225x275/H001104.jpg (HTTP Error 404: Not Found)"
+  },
+  "M001245": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001245.jpg",
+   "why": "fetch failed: r-photos/us-20a62f16d425: https://unitedstates.github.io/images/congress/225x275/M001245.jpg (HTTP Error 404: Not Found)"
+  },
+  "M001246": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001246.jpg",
+   "why": "fetch failed: r-photos/us-d31abca79e96: https://unitedstates.github.io/images/congress/225x275/M001246.jpg (HTTP Error 404: Not Found)"
+  },
+  "T000489": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/T000489.jpg",
+   "why": "fetch failed: r-photos/us-f55538fe915e: https://unitedstates.github.io/images/congress/225x275/T000489.jpg (HTTP Error 404: Not Found)"
+  },
+  "V000139": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/V000139.jpg",
+   "why": "fetch failed: r-photos/us-f2b657915859: https://unitedstates.github.io/images/congress/225x275/V000139.jpg (HTTP Error 404: Not Found)"
+  },
+  "W000831": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/W000831.jpg",
+   "why": "fetch failed: r-photos/us-01150ac91c3d: https://unitedstates.github.io/images/congress/225x275/W000831.jpg (HTTP Error 404: Not Found)"
+  },
+  "W000832": {
+   "checked": "2026-10-22",
+   "image_url": "https://unitedstates.github.io/images/congress/225x275/W000832.jpg",
+   "why": "fetch failed: r-photos/us-79bd189b3b4b: https://unitedstates.github.io/images/congress/225x275/W000832.jpg (HTTP Error 404: Not Found)"
+  }
+ },
  "country": "us",
  "routes": [
   {

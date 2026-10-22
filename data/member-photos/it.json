@@ -140,6 +140,16 @@
    "bytes": 7110,
    "sitting": true
   },
+  "C:1624": {
+   "name": "Fabio Roscioli",
+   "route": "camera-dei-deputati",
+   "file": "b5d3f6d732f5c6e8.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d309360.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309360",
+   "fetched": "2026-10-22",
+   "bytes": 5405,
+   "sitting": true
+  },
   "C:207": {
    "name": "Davide Aiello",
    "route": "camera-dei-deputati",
@@ -550,6 +560,16 @@
    "bytes": 5751,
    "sitting": true
   },
+  "C:248": {
+   "name": "Massimo Bitonci",
+   "route": "camera-dei-deputati",
+   "file": "768a912032ce85f8.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d302824.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302824",
+   "fetched": "2026-10-22",
+   "bytes": 7594,
+   "sitting": true
+  },
   "C:249": {
    "name": "Gianangelo Bof",
    "route": "camera-dei-deputati",
@@ -638,6 +658,16 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306160",
    "fetched": "2026-10-22",
    "bytes": 5271,
+   "sitting": true
+  },
+  "C:258": {
+   "name": "Umberto Bossi",
+   "route": "camera-dei-deputati",
+   "file": "52fd7a5b4156d169.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d32460.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=32460",
+   "fetched": "2026-10-22",
+   "bytes": 5008,
    "sitting": true
   },
   "C:259": {
@@ -1550,6 +1580,16 @@
    "bytes": 4758,
    "sitting": true
   },
+  "C:350": {
+   "name": "Emiliano Fenu",
+   "route": "camera-dei-deputati",
+   "file": "7bcce14c56044cf3.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d307804.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307804",
+   "fetched": "2026-10-22",
+   "bytes": 7781,
+   "sitting": true
+  },
   "C:351": {
    "name": "Tullio Ferrante",
    "route": "camera-dei-deputati",
@@ -2118,6 +2158,16 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308920",
    "fetched": "2026-10-22",
    "bytes": 5150,
+   "sitting": true
+  },
+  "C:410": {
+   "name": "Chiara La Porta",
+   "route": "camera-dei-deputati",
+   "file": "63b422fe7c9ca0c7.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d308883.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308883",
+   "fetched": "2026-10-22",
+   "bytes": 5029,
    "sitting": true
   },
   "C:411": {
@@ -2830,6 +2880,16 @@
    "bytes": 4938,
    "sitting": true
   },
+  "C:484": {
+   "name": "Ubaldo Pagano",
+   "route": "camera-dei-deputati",
+   "file": "a7c46bdd775d7ac0.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d307304.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307304",
+   "fetched": "2026-10-22",
+   "bytes": 5177,
+   "sitting": true
+  },
   "C:485": {
    "name": "Alessandro Palombi",
    "route": "camera-dei-deputati",
@@ -3500,6 +3560,16 @@
    "bytes": 5042,
    "sitting": true
   },
+  "C:552": {
+   "name": "Elisa Scutellà",
+   "route": "camera-dei-deputati",
+   "file": "098e7f8b4b074ac2.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d307722.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307722",
+   "fetched": "2026-10-22",
+   "bytes": 7911,
+   "sitting": true
+  },
   "C:553": {
    "name": "Martina Semenzato",
    "route": "camera-dei-deputati",
@@ -3628,6 +3698,16 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308817",
    "fetched": "2026-10-22",
    "bytes": 4984,
+   "sitting": true
+  },
+  "C:566": {
+   "name": "Alberto Stefani",
+   "route": "camera-dei-deputati",
+   "file": "4f1d213246bea0a5.jpg",
+   "image_url": "https://documenti.camera.it/_dati/leg19/schededeputatinuovosito/fotoDefinitivo/big/d307571.jpg",
+   "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307571",
+   "fetched": "2026-10-22",
+   "bytes": 5768,
    "sitting": true
   },
   "C:567": {
@@ -3992,7 +4072,42 @@
   }
  },
  "missing": {
+  "C:355": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
   "C:357": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "C:416": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "C:478": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "C:577": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "C:579": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "C:591": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": null
+  },
+  "C:595": {
    "checked": "2026-10-22",
    "why": "no photo for this member",
    "page_url": null
