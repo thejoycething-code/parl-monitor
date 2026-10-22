@@ -403,6 +403,14 @@ jobs:
         run: |
           python3 tools/member_intel.py ca | tee /tmp/ca-member-intel.log \
             || echo "  [gap] member-intel: ca not fully read; last week's rows kept" | tee -a /tmp/ca-member-intel.log
+      - name: ParlInfo (Library of Parliament), one profile request
+        # tools/ca_parlinfo.py, as jobs/ca-weekly.sh runs it (22 October 2026:
+        # Chris, 'Build all 4'): Wikidata's ParlInfo ids, then one profile
+        # request; Cloudflare's bot check is a [gap], never worked around.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/ca_parlinfo.py | tee /tmp/ca-parlinfo.log \
+            || echo "  [gap] ca-parlinfo: ParlInfo not read" | tee -a /tmp/ca-parlinfo.log
       - name: Length of service (House of Commons roles)
         # tools/member_service.py ca, as jobs/ca-weekly.sh runs it (21 October
         # 2026): the House's own member roles, one request an MP, every four

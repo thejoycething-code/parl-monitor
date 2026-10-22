@@ -413,6 +413,60 @@ SCHEMA = (
         first_seen   TEXT,
         read_at      TEXT
     )""",
+    # The study titles of each House committee meeting ahead, from the
+    # meeting's page on openparliament.ca's main site ("On the agenda": each
+    # activity's link and name), since the API gives none (22 October 2026:
+    # Chris, 'Build all 4'; tools/ca_openparliament.py part 'studies'). One
+    # row per meeting and activity; ca_openparl_meetings.studies_read_at says
+    # when the page was last read (at most daily).
+    """CREATE TABLE IF NOT EXISTS ca_openparl_meeting_studies (
+        meeting_url  TEXT NOT NULL,      -- '/committees/health/45-1/12/'
+        activity_id  TEXT NOT NULL,      -- openparliament.ca's /committees/activities/<id>/
+        title        TEXT NOT NULL,      -- verbatim
+        seq          INTEGER,            -- order on the page
+        read_at      TEXT,
+        PRIMARY KEY (meeting_url, activity_id)
+    )""",
+    # The Thursday "Business of the House" exchange in the Hansard (22
+    # October 2026: Chris, 'Build all 4'; tools/ca_openparliament.py part
+    # 'business'): every statement under the heading, from the speeches the
+    # weekly already reads (or one /speeches/ read for a Thursday read
+    # before). answer=1 marks the Government House Leader's (or their
+    # parliamentary secretary's) reply, which src/agendas/ca.py parses into
+    # the week ahead while the Projected Order of Business refuses us. bills
+    # is JSON [[session, number]] from the statement's own bill links.
+    """CREATE TABLE IF NOT EXISTS ca_house_business (
+        speech_id    TEXT PRIMARY KEY,
+        sitting_date TEXT NOT NULL,
+        sitting_key  TEXT,
+        seq          INTEGER,
+        speaker      TEXT,               -- the Hansard's attribution, verbatim
+        person_id    TEXT,
+        answer       INTEGER,
+        text         TEXT,
+        bills        TEXT,
+        url          TEXT,               -- the sitting on openparliament.ca
+        read_at      TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS ca_house_business_read (
+        sitting_date TEXT PRIMARY KEY,
+        url          TEXT,
+        read_at      TEXT,
+        found        INTEGER             -- statements under the heading
+    )""",
+    # Each sitting MP's ParlInfo person ID (the Library of Parliament,
+    # lop.parl.ca), from Wikidata's P6616 (22 October 2026: Chris, 'Build all
+    # 4'; tools/ca_parlinfo.py), and when ParlInfo was last asked for the
+    # MP's profile and what it answered. ParlInfo answers a Cloudflare bot
+    # check since 21 October 2026: nothing of a profile is stored.
+    """CREATE TABLE IF NOT EXISTS ca_parlinfo_ids (
+        person_id    TEXT PRIMARY KEY,   -- the House's PersonId (ca_members)
+        parlinfo_id  TEXT,               -- ParlInfo's personId, from Wikidata P6616
+        qid          TEXT,               -- the Wikidata item
+        matched_at   TEXT,
+        asked_at     TEXT,               -- the last ParlInfo request for this MP
+        answer       TEXT                -- 'challenge', 'refused', 'page (not parsed)'
+    )""",
     # The written-question backfill's ledger (22 October 2026: Chris,
     # backfill written questions and answers from earlier Parliaments;
     # tools/ca_openparliament.py --backfill-questions). One row per sitting
@@ -529,6 +583,11 @@ ADDED_COLUMNS = (
     ("ca_bills", "source", "TEXT"),
     ("ca_questions", "source", "TEXT"),
     ("ca_openparl_politicians", "contacts_read_at", "TEXT"),
+    # 22 October 2026 (Chris, 'Build all 4'): when a meeting's page on
+    # openparliament.ca was last read for its study titles, and the time it
+    # gives ('11:00').
+    ("ca_openparl_meetings", "studies_read_at", "TEXT"),
+    ("ca_openparl_meetings", "time", "TEXT"),
 )
 
 

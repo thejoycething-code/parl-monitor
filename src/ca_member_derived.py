@@ -98,6 +98,9 @@ searches again):
     before the refusal (no association page reached the raw archive), and
     the Senate's senator pages list committees only. A gap.
   * Parlinfo (lop.parl.ca): a Cloudflare bot check before the refusal. A gap.
+    Still a bot check on 22 October 2026 (tools/ca_parlinfo.py asks one
+    profile a week and records the gap; each MP's ParlInfo id is kept from
+    Wikidata for the day it answers).
 
 Nothing here posts or DMs. Pure parsers, tested in
 tests/test_ca_member_derived.py.
