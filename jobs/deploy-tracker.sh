@@ -41,6 +41,8 @@
 # Each is checked before anything is built, so a missing one fails in seconds.
 #
 # mini_run: commit docs/mp-votes.html partner_site/mp-votes.html
+# mini_run: build-only
+# (a failed deploy commits none of its pages, only the sidecars: mini_run.sh step 4)
 set -o pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
