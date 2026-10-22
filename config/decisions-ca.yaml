@@ -118,33 +118,37 @@ decisions:
     #   CA_RECLASSIFY=true ~/runner/parl-monitor/tools/mini_run.sh ca-weekly
 
   - id: commons-written-answers-request
-    decision: Does the request to the House of Commons for a documented route to written-question response text go out (or has it gone)?
+    decision: Does CitizenGO ask the House of Commons for a documented route to the government response text on the Written Questions site?
     about: "written question"
     owner: Christopher
     decide_by: null
     opened: 2026-10-19
-    status: open
-    # AWAITING CHRIS. Source: src/pq_answers_ca.py: the response text is
-    # behind a page token we will not lift, so "Asking the House for a
-    # documented route (an export, or written permission for the
-    # file-content requests) is drafted in the report of 19 October 2026;
-    # nothing is sent." docs/country-parity-handover.md (20 October 2026)
-    # says "The emailed request stands". The record does not show it sent:
-    # it is not in the "Blocked, waiting on replies" table of sent emails.
+    status: decided
+    decided_on: 2026-10-20
+    outcome: >-
+      Asked: the request was sent on 20 October 2026 to info@parl.gc.ca,
+      asking for the government response text on the Written Questions
+      site. Awaiting a reply (only an automatic acknowledgement so far).
+    # Source: the outreach log (the record of sent emails), Gmail thread
+    # 1a156a11b6f5d829, as relayed 22 October 2026; src/pq_answers_ca.py
+    # (the response text is behind a page token we will not lift; the
+    # request was drafted 19 October); docs/country-parity-handover.md ("The
+    # emailed request stands"). Until a reply, the edition shows "Answered on
+    # <date> by <institution>" with the link and no key line.
 
   - id: pei-yukon-allowlist
-    decision: Does CitizenGO write to the Clerks of Prince Edward Island and Yukon asking to be allowlisted (or for a data export), since both sit behind a bot challenge we do not get past?
-    about: "Prince Edward Island"
+    decision: Does CitizenGO write to the Clerk of the Yukon Legislative Assembly asking to be allowlisted (or for a data export), since the Assembly sits behind a bot challenge we do not get past?
+    about: "Yukon"
     owner: Christopher
     decide_by: null
     opened: 2026-10-02
     status: open
-    # AWAITING CHRIS. Source: docs/canada-provinces-scope.md, "Prince Edward
-    # Island: not built, out of reach" ("Next step: ask the Clerk of the
-    # Legislative Assembly of PEI to allowlist the CitizenGO User-Agent or
-    # provide the Journals and division records since 2010") and Yukon ("it
-    # is worth asking (yla@gov.yk.ca)"). Neither is in the sent-emails table
-    # of docs/country-parity-handover.md.
+    # AWAITING CHRIS. Source: docs/canada-provinces-scope.md, Yukon ("it is
+    # worth asking (yla@gov.yk.ca)"); no request to Yukon is recorded.
+    # Prince Edward Island WAS asked on 7 October 2026
+    # (assembly@assembly.pe.ca, Gmail thread 1a1147dc08496e71, per the
+    # outreach log relayed 22 October 2026) and is awaiting a reply, so it is
+    # not part of this question.
 
   - id: charitable-status-check
     decision: Who verifies the reported Finance Committee recommendation (December 2025) to end "advancement of religion" as a charitable purpose, before anyone campaigns on it?

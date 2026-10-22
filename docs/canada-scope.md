@@ -1123,7 +1123,7 @@ texts and e-7005); 2 Gazette items; one leave granted (Alberta v. Wirring).
 **The decisions log (22 October 2026, Chris: "draft the decisions log").**
 `config/decisions-ca.yaml`, Germany's schema (`config/decisions-de.yaml`,
 `src/decisions.py`), is where these questions and Chris's answers now live:
-8 open (7 awaiting Chris, 1 unassigned) and 14 decided, each citing its
+7 open (6 awaiting Chris, 1 unassigned) and 15 decided, each citing its
 source. It is a DRAFT for Chris to confirm. The federal edition renders it as
 "Decisions needed" (under Top lines in the classic layout; just before
 Reference in the countdown layout, as Germany's), and the staff site shows it
