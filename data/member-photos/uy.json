@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "uy",
+ "routes": [
+  {
+   "route": "parlamento",
+   "chamber": "Parlamento",
+   "legislature": "XLX Legislatura",
+   "licence_class": "unclear_used",
+   "licence": "site refuses us (403)",
+   "terms_url": "https://parlamento.gub.uy/",
+   "credit": "Parlamento del Uruguay (official portrait)",
+   "fetched": false,
+   "hold": "parlamento.gub.uy answers 403, and the store keys members by name"
+  }
+ ]
+}

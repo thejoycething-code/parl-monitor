@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "do",
+ "routes": [
+  {
+   "route": "camara-de-diputados-and-senado",
+   "chamber": "Cámara de Diputados and Senado",
+   "legislature": "2024-2028",
+   "licence_class": "not_allowed",
+   "licence": "all rights reserved; the Senado's robots.txt bars us",
+   "terms_url": "https://camaradediputados.gob.do/",
+   "credit": "",
+   "fetched": false,
+   "hold": "all rights reserved; the Senado's robots.txt bars us (not allowed)"
+  }
+ ]
+}

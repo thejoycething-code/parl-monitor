@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "cl",
+ "routes": [
+  {
+   "route": "camara-de-diputadas-y-diputados-and-senado",
+   "chamber": "Cámara de Diputadas y Diputados and Senado",
+   "legislature": "2026-2030",
+   "licence_class": "unclear_used",
+   "licence": "no terms on the sites; BCN's CC BY-SA 3.0 CL is second-hand",
+   "terms_url": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/",
+   "credit": "Camara de Diputadas y Diputados; Senado de Chile (official portrait)",
+   "fetched": false,
+   "hold": "camara.cl answers 403 to its photo service; senado.cl answers with a Cloudflare challenge; the open-data services carry no photo"
+  }
+ ]
+}

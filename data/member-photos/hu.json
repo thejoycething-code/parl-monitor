@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "hu",
+ "routes": [
+  {
+   "route": "orszaggyules",
+   "chamber": "Országgyűlés",
+   "legislature": "2026-2030",
+   "licence_class": "unclear_used",
+   "licence": "terms behind a CAPTCHA",
+   "terms_url": "https://parlament.hu/documents/d/guest/jogi-nyilatkozat",
+   "credit": "Orszaggyules (official portrait)",
+   "fetched": false,
+   "hold": "parlament.hu answers programs with a CAPTCHA (the Mini's W-API token reads data, and its member services carry no photo we have seen)"
+  }
+ ]
+}

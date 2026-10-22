@@ -524,6 +524,13 @@
       "published_by": "local",
       "published_utc": "2026-09-07T11:27:47Z",
       "sha256": "d1a5d1c5d775d2cea9141516c60db2aa3dd6f76738be63a157becc66b7af012a"
+    },
+    "member-photos": {
+      "bytes": 22512827,
+      "files": 4007,
+      "published_by": "local",
+      "published_utc": "2026-10-22T02:46:35Z",
+      "sha256": "1373164c18d51cb4d3a537ade1dd8313aa31a49416ef5c20e395f1eca6b18941"
     }
   },
   "note": "Derived state; the bytes live as release assets, one tar per day folder. See tools/raw_state.py.",

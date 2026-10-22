@@ -1,0 +1,2559 @@
+{
+ "members": {
+  "10801": {
+   "name": "Christoph Riner",
+   "route": "bundesversammlung",
+   "file": "70ec38bb5d7d2c4f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10801.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10801",
+   "fetched": "2026-10-22",
+   "bytes": 6918,
+   "sitting": true
+  },
+  "10802": {
+   "name": "Benjamin Mühlemann",
+   "route": "bundesversammlung",
+   "file": "bd6289724c416fc7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10802.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10802",
+   "fetched": "2026-10-22",
+   "bytes": 8032,
+   "sitting": true
+  },
+  "10803": {
+   "name": "Cyril Aellen",
+   "route": "bundesversammlung",
+   "file": "cc1350b59ab5376c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10803.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10803",
+   "fetched": "2026-10-22",
+   "bytes": 5019,
+   "sitting": true
+  },
+  "10804": {
+   "name": "Bettina Balmer",
+   "route": "bundesversammlung",
+   "file": "d12463783f37fee5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10804.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10804",
+   "fetched": "2026-10-22",
+   "bytes": 7768,
+   "sitting": true
+  },
+  "10805": {
+   "name": "Pascal Broulis",
+   "route": "bundesversammlung",
+   "file": "91134d93798fbca9.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10805.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10805",
+   "fetched": "2026-10-22",
+   "bytes": 4425,
+   "sitting": true
+  },
+  "10806": {
+   "name": "Kris Vietze",
+   "route": "bundesversammlung",
+   "file": "d246f3e2c384d941.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10806.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10806",
+   "fetched": "2026-10-22",
+   "bytes": 7866,
+   "sitting": true
+  },
+  "10807": {
+   "name": "Simone Gianini",
+   "route": "bundesversammlung",
+   "file": "23ce270673ada46a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10807.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10807",
+   "fetched": "2026-10-22",
+   "bytes": 5186,
+   "sitting": true
+  },
+  "10808": {
+   "name": "Heinz Theiler",
+   "route": "bundesversammlung",
+   "file": "5c771feb9d9b7bd5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10808.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10808",
+   "fetched": "2026-10-22",
+   "bytes": 10868,
+   "sitting": true
+  },
+  "10809": {
+   "name": "Nadine Gobet",
+   "route": "bundesversammlung",
+   "file": "2c68ce52ee7ea311.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10809.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10809",
+   "fetched": "2026-10-22",
+   "bytes": 7323,
+   "sitting": true
+  },
+  "10810": {
+   "name": "Simon Michel",
+   "route": "bundesversammlung",
+   "file": "818a5402809dd56a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10810.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10810",
+   "fetched": "2026-10-22",
+   "bytes": 7901,
+   "sitting": true
+  },
+  "10811": {
+   "name": "Reto Nause",
+   "route": "bundesversammlung",
+   "file": "5fce1e90d51b94a5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10811.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10811",
+   "fetched": "2026-10-22",
+   "bytes": 10723,
+   "sitting": true
+  },
+  "10812": {
+   "name": "Islam Alijaj",
+   "route": "bundesversammlung",
+   "file": "6feff338ad906506.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10812.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10812",
+   "fetched": "2026-10-22",
+   "bytes": 4603,
+   "sitting": true
+  },
+  "10813": {
+   "name": "Simona Brizzi",
+   "route": "bundesversammlung",
+   "file": "b13c330e3090f980.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10813.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10813",
+   "fetched": "2026-10-22",
+   "bytes": 7534,
+   "sitting": true
+  },
+  "10814": {
+   "name": "Pius Kaufmann",
+   "route": "bundesversammlung",
+   "file": "f8e77316c0b03d34.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10814.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10814",
+   "fetched": "2026-10-22",
+   "bytes": 6209,
+   "sitting": true
+  },
+  "10815": {
+   "name": "Regina Durrer-Knobel",
+   "route": "bundesversammlung",
+   "file": "f173fbbc8fc0e102.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10815.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10815",
+   "fetched": "2026-10-22",
+   "bytes": 4557,
+   "sitting": true
+  },
+  "10816": {
+   "name": "Dominik Blunschy",
+   "route": "bundesversammlung",
+   "file": "879ba05afa807916.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10816.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10816",
+   "fetched": "2026-10-22",
+   "bytes": 5359,
+   "sitting": true
+  },
+  "10817": {
+   "name": "Isabelle Chappuis",
+   "route": "bundesversammlung",
+   "file": "87accc9287460f09.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10817.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10817",
+   "fetched": "2026-10-22",
+   "bytes": 7440,
+   "sitting": true
+  },
+  "10818": {
+   "name": "Nicole Barandun",
+   "route": "bundesversammlung",
+   "file": "84a9b06e6bee9d18.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10818.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10818",
+   "fetched": "2026-10-22",
+   "bytes": 5135,
+   "sitting": true
+  },
+  "10819": {
+   "name": "Yvonne Bürgin",
+   "route": "bundesversammlung",
+   "file": "8e09e560c8b16f3e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10819.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10819",
+   "fetched": "2026-10-22",
+   "bytes": 4705,
+   "sitting": true
+  },
+  "10820": {
+   "name": "Jessica Jaccoud",
+   "route": "bundesversammlung",
+   "file": "a7bf251df4deb97b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10820.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10820",
+   "fetched": "2026-10-22",
+   "bytes": 7504,
+   "sitting": true
+  },
+  "10821": {
+   "name": "David Roth",
+   "route": "bundesversammlung",
+   "file": "52d269fcf69d4686.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10821.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10821",
+   "fetched": "2026-10-22",
+   "bytes": 4994,
+   "sitting": true
+  },
+  "10822": {
+   "name": "Ursula Zybach",
+   "route": "bundesversammlung",
+   "file": "66850fa7c682cc2a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10822.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10822",
+   "fetched": "2026-10-22",
+   "bytes": 7860,
+   "sitting": true
+  },
+  "10823": {
+   "name": "Estelle Revaz",
+   "route": "bundesversammlung",
+   "file": "3e2b4ea34f845253.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10823.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10823",
+   "fetched": "2026-10-22",
+   "bytes": 7318,
+   "sitting": true
+  },
+  "10824": {
+   "name": "Anna Rosenwasser",
+   "route": "bundesversammlung",
+   "file": "6c05bbf86a001b4f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10824.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10824",
+   "fetched": "2026-10-22",
+   "bytes": 4981,
+   "sitting": true
+  },
+  "10825": {
+   "name": "Brenda Tuosto",
+   "route": "bundesversammlung",
+   "file": "b322eb4ebbab0a2b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10825.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10825",
+   "fetched": "2026-10-22",
+   "bytes": 6076,
+   "sitting": true
+  },
+  "10826": {
+   "name": "Nina Schläfli",
+   "route": "bundesversammlung",
+   "file": "fbc33d161053152e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10826.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10826",
+   "fetched": "2026-10-22",
+   "bytes": 7767,
+   "sitting": true
+  },
+  "10827": {
+   "name": "Jean Tschopp",
+   "route": "bundesversammlung",
+   "file": "d039f1f48a66ec21.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10827.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10827",
+   "fetched": "2026-10-22",
+   "bytes": 4566,
+   "sitting": true
+  },
+  "10828": {
+   "name": "Hasan Candan",
+   "route": "bundesversammlung",
+   "file": "f6f2d98ed69383f3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10828.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10828",
+   "fetched": "2026-10-22",
+   "bytes": 7904,
+   "sitting": true
+  },
+  "10829": {
+   "name": "Martine Docourt",
+   "route": "bundesversammlung",
+   "file": "f4104b34168e25cc.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10829.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10829",
+   "fetched": "2026-10-22",
+   "bytes": 8365,
+   "sitting": true
+  },
+  "10830": {
+   "name": "Katja Stettler-Riem",
+   "route": "bundesversammlung",
+   "file": "9d68d8e34be704d4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10830.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10830",
+   "fetched": "2026-10-22",
+   "bytes": 7843,
+   "sitting": true
+  },
+  "10831": {
+   "name": "Martin Hübscher",
+   "route": "bundesversammlung",
+   "file": "5def464479e8a9a0.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10831.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10831",
+   "fetched": "2026-10-22",
+   "bytes": 7457,
+   "sitting": true
+  },
+  "10832": {
+   "name": "Thomas Knutti",
+   "route": "bundesversammlung",
+   "file": "8bfb40477493cb09.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10832.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10832",
+   "fetched": "2026-10-22",
+   "bytes": 8700,
+   "sitting": true
+  },
+  "10833": {
+   "name": "Nina Fehr Düsel",
+   "route": "bundesversammlung",
+   "file": "405b97c3905f0c86.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10833.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10833",
+   "fetched": "2026-10-22",
+   "bytes": 4856,
+   "sitting": true
+  },
+  "10834": {
+   "name": "Ernst Wandfluh",
+   "route": "bundesversammlung",
+   "file": "b4a7a098a5f7b88e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10834.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10834",
+   "fetched": "2026-10-22",
+   "bytes": 8023,
+   "sitting": true
+  },
+  "10835": {
+   "name": "Sylvain Freymond",
+   "route": "bundesversammlung",
+   "file": "c372218a4ea755f3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10835.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10835",
+   "fetched": "2026-10-22",
+   "bytes": 7344,
+   "sitting": true
+  },
+  "10836": {
+   "name": "Nicolas Kolly",
+   "route": "bundesversammlung",
+   "file": "27c9dd80ec76408a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10836.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10836",
+   "fetched": "2026-10-22",
+   "bytes": 7976,
+   "sitting": true
+  },
+  "10838": {
+   "name": "Erich Vontobel",
+   "route": "bundesversammlung",
+   "file": "c901953cb52dc5ed.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10838.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10838",
+   "fetched": "2026-10-22",
+   "bytes": 4582,
+   "sitting": true
+  },
+  "10839": {
+   "name": "Mauro Poggia",
+   "route": "bundesversammlung",
+   "file": "6c30d0fde5ada0b7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10839.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10839",
+   "fetched": "2026-10-22",
+   "bytes": 7771,
+   "sitting": true
+  },
+  "10840": {
+   "name": "Yvan Pahud",
+   "route": "bundesversammlung",
+   "file": "268ee149b90cbf4f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10840.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10840",
+   "fetched": "2026-10-22",
+   "bytes": 7100,
+   "sitting": true
+  },
+  "10841": {
+   "name": "Markus Schnyder",
+   "route": "bundesversammlung",
+   "file": "974f7135cce6914a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10841.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10841",
+   "fetched": "2026-10-22",
+   "bytes": 11107,
+   "sitting": true
+  },
+  "10842": {
+   "name": "Paolo Pamini",
+   "route": "bundesversammlung",
+   "file": "45781cf83a4651f9.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10842.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10842",
+   "fetched": "2026-10-22",
+   "bytes": 7510,
+   "sitting": true
+  },
+  "10843": {
+   "name": "Pascal Schmid",
+   "route": "bundesversammlung",
+   "file": "50c07f1c1624550e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10843.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10843",
+   "fetched": "2026-10-22",
+   "bytes": 4667,
+   "sitting": true
+  },
+  "10844": {
+   "name": "Roman Hug",
+   "route": "bundesversammlung",
+   "file": "0f6f8045436271d7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10844.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10844",
+   "fetched": "2026-10-22",
+   "bytes": 7157,
+   "sitting": true
+  },
+  "10845": {
+   "name": "Roman Bürgi",
+   "route": "bundesversammlung",
+   "file": "e69a34d240ee55b7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10845.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10845",
+   "fetched": "2026-10-22",
+   "bytes": 8176,
+   "sitting": true
+  },
+  "10846": {
+   "name": "Rémy Wyssmann",
+   "route": "bundesversammlung",
+   "file": "945b04832cf0fb27.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10846.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10846",
+   "fetched": "2026-10-22",
+   "bytes": 7680,
+   "sitting": true
+  },
+  "10847": {
+   "name": "Thomas Stettler",
+   "route": "bundesversammlung",
+   "file": "64e186b507a7f14e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10847.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10847",
+   "fetched": "2026-10-22",
+   "bytes": 6828,
+   "sitting": true
+  },
+  "10848": {
+   "name": "Walter Gartmann",
+   "route": "bundesversammlung",
+   "file": "8fee3a427f814918.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10848.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10848",
+   "fetched": "2026-10-22",
+   "bytes": 7397,
+   "sitting": true
+  },
+  "10849": {
+   "name": "Vroni Thalmann-Bieri",
+   "route": "bundesversammlung",
+   "file": "f8a8d3cc469a83b9.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10849.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10849",
+   "fetched": "2026-10-22",
+   "bytes": 7654,
+   "sitting": true
+  },
+  "10850": {
+   "name": "Didier Calame",
+   "route": "bundesversammlung",
+   "file": "450b29f7ccbc1a38.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10850.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10850",
+   "fetched": "2026-10-22",
+   "bytes": 4902,
+   "sitting": true
+  },
+  "10851": {
+   "name": "Andrea Zryd",
+   "route": "bundesversammlung",
+   "file": "25d5d2eaffecb3c3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10851.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10851",
+   "fetched": "2026-10-22",
+   "bytes": 7411,
+   "sitting": true
+  },
+  "10852": {
+   "name": "Hans Jörg Rüegsegger",
+   "route": "bundesversammlung",
+   "file": "b0fe74d53a9ab666.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10852.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=10852",
+   "fetched": "2026-10-22",
+   "bytes": 8052,
+   "sitting": true
+  },
+  "1106": {
+   "name": "Brigitte Häberli-Koller",
+   "route": "bundesversammlung",
+   "file": "8c9056ef92f72fb5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2600.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=1106",
+   "fetched": "2026-10-22",
+   "bytes": 5545,
+   "sitting": true
+  },
+  "1108": {
+   "name": "Guy Parmelin",
+   "route": "bundesversammlung",
+   "file": "7033bbcdde8ab2f5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2621.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=1108",
+   "fetched": "2026-10-22",
+   "bytes": 5530,
+   "sitting": true
+  },
+  "1109": {
+   "name": "Gerhard Pfister",
+   "route": "bundesversammlung",
+   "file": "9928cd260480d482.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2623.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=1109",
+   "fetched": "2026-10-22",
+   "bytes": 11090,
+   "sitting": true
+  },
+  "1120": {
+   "name": "Carlo Sommaruga",
+   "route": "bundesversammlung",
+   "file": "12cf82a211e67af0.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2632.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=1120",
+   "fetched": "2026-10-22",
+   "bytes": 10830,
+   "sitting": true
+  },
+  "1138": {
+   "name": "Martin Bäumle",
+   "route": "bundesversammlung",
+   "file": "02807a46ad6f11eb.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2585.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=1138",
+   "fetched": "2026-10-22",
+   "bytes": 10033,
+   "sitting": true
+  },
+  "11404": {
+   "name": "Daniel Sormanni",
+   "route": "bundesversammlung",
+   "file": "d826f1e228059f83.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11404.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=11404",
+   "fetched": "2026-10-22",
+   "bytes": 7715,
+   "sitting": true
+  },
+  "11505": {
+   "name": "Giorgio Fonio",
+   "route": "bundesversammlung",
+   "file": "6bbac04e52acad7b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11505.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=11505",
+   "fetched": "2026-10-22",
+   "bytes": 5081,
+   "sitting": true
+  },
+  "11506": {
+   "name": "Farah Rumy",
+   "route": "bundesversammlung",
+   "file": "8efd1631667701d4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11506.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=11506",
+   "fetched": "2026-10-22",
+   "bytes": 7725,
+   "sitting": true
+  },
+  "11507": {
+   "name": "Patrick Hässig",
+   "route": "bundesversammlung",
+   "file": "60acaa2917ba7d23.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11507.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=11507",
+   "fetched": "2026-10-22",
+   "bytes": 4302,
+   "sitting": true
+  },
+  "11508": {
+   "name": "Maya Bally",
+   "route": "bundesversammlung",
+   "file": "b6bb88401fec07b6.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11508.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=11508",
+   "fetched": "2026-10-22",
+   "bytes": 7180,
+   "sitting": true
+  },
+  "1159": {
+   "name": "Pirmin Schwander",
+   "route": "bundesversammlung",
+   "file": "ca54b895d1753ff2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2631.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=1159",
+   "fetched": "2026-10-22",
+   "bytes": 5438,
+   "sitting": true
+  },
+  "14105": {
+   "name": "Linda De Ventura",
+   "route": "bundesversammlung",
+   "file": "0caf4eafa5a9dd0a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14105.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=14105",
+   "fetched": "2026-10-22",
+   "bytes": 5211,
+   "sitting": true
+  },
+  "14803": {
+   "name": "Christian Glur",
+   "route": "bundesversammlung",
+   "file": "5bb000fe109bb8a2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14803.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=14803",
+   "fetched": "2026-10-22",
+   "bytes": 4497,
+   "sitting": true
+  },
+  "14809": {
+   "name": "Ueli Schmezer",
+   "route": "bundesversammlung",
+   "file": "ef412589e50fe199.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14809.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=14809",
+   "fetched": "2026-10-22",
+   "bytes": 3944,
+   "sitting": true
+  },
+  "14810": {
+   "name": "Fabienne Stämpfli",
+   "route": "bundesversammlung",
+   "file": "60e170712eb88e6d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14810.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=14810",
+   "fetched": "2026-10-22",
+   "bytes": 4475,
+   "sitting": true
+  },
+  "14904": {
+   "name": "Martin Pfister",
+   "route": "bundesversammlung",
+   "file": "596dc3b6b904e64e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14904.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=14904",
+   "fetched": "2026-10-22",
+   "bytes": 7666,
+   "sitting": true
+  },
+  "15004": {
+   "name": "Benoît Gaillard",
+   "route": "bundesversammlung",
+   "file": "d8de160a3ae2b4c1.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15004.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=15004",
+   "fetched": "2026-10-22",
+   "bytes": 4391,
+   "sitting": true
+  },
+  "15304": {
+   "name": "Clarence Chollet",
+   "route": "bundesversammlung",
+   "file": "2697a9575a1fe87f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15304.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=15304",
+   "fetched": "2026-10-22",
+   "bytes": 5071,
+   "sitting": true
+  },
+  "15601": {
+   "name": "Severin Brüngger",
+   "route": "bundesversammlung",
+   "file": "3e14bf9fc8b5159a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15601.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=15601",
+   "fetched": "2026-10-22",
+   "bytes": 4822,
+   "sitting": true
+  },
+  "16109": {
+   "name": "Rudi Berli",
+   "route": "bundesversammlung",
+   "file": "02afd97bbd4add70.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16109.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=16109",
+   "fetched": "2026-10-22",
+   "bytes": 4525,
+   "sitting": true
+  },
+  "16706": {
+   "name": "Edgar Bischof",
+   "route": "bundesversammlung",
+   "file": "0d6ce90d2d5f1192.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16706.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=16706",
+   "fetched": "2026-10-22",
+   "bytes": 5224,
+   "sitting": true
+  },
+  "16804": {
+   "name": "Laura Gantenbein",
+   "route": "bundesversammlung",
+   "file": "8fd998fa0258946d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16804.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=16804",
+   "fetched": "2026-10-22",
+   "bytes": 5203,
+   "sitting": true
+  },
+  "16902": {
+   "name": "Arbër Bullakaj",
+   "route": "bundesversammlung",
+   "file": "64ebda75239b9672.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16902.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=16902",
+   "fetched": "2026-10-22",
+   "bytes": 4786,
+   "sitting": true
+  },
+  "16905": {
+   "name": "Loïc Dobler",
+   "route": "bundesversammlung",
+   "file": "87012f6edb5576f2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16905.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=16905",
+   "fetched": "2026-10-22",
+   "bytes": 4595,
+   "sitting": true
+  },
+  "17101": {
+   "name": "Barbara Portmann",
+   "route": "bundesversammlung",
+   "file": "83f8a9db662cda49.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17101.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=17101",
+   "fetched": "2026-10-22",
+   "bytes": 5693,
+   "sitting": true
+  },
+  "17201": {
+   "name": "Miriam Locher",
+   "route": "bundesversammlung",
+   "file": "62f4c98171107c09.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17201.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=17201",
+   "fetched": "2026-10-22",
+   "bytes": 4938,
+   "sitting": true
+  },
+  "17301": {
+   "name": "Michèle Dünki-Bättig",
+   "route": "bundesversammlung",
+   "file": "0004e81e58d0e9a5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17301.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=17301",
+   "fetched": "2026-10-22",
+   "bytes": 5276,
+   "sitting": true
+  },
+  "17401": {
+   "name": "Anna-Béatrice Schmaltz",
+   "route": "bundesversammlung",
+   "file": "c9b2c976e84381fb.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17401.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=17401",
+   "fetched": "2026-10-22",
+   "bytes": 5303,
+   "sitting": true
+  },
+  "17404": {
+   "name": "Andrea de Meuron",
+   "route": "bundesversammlung",
+   "file": "4d6505fe3590b51f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17404.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=17404",
+   "fetched": "2026-10-22",
+   "bytes": 4502,
+   "sitting": true
+  },
+  "18110": {
+   "name": "Roberta Soldati",
+   "route": "bundesversammlung",
+   "file": "d5b52bed1458f804.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18110.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=18110",
+   "fetched": "2026-10-22",
+   "bytes": 5695,
+   "sitting": true
+  },
+  "3828": {
+   "name": "Ignazio Cassis",
+   "route": "bundesversammlung",
+   "file": "4c16b9a56c6ee125.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2664.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3828",
+   "fetched": "2026-10-22",
+   "bytes": 4748,
+   "sitting": true
+  },
+  "3871": {
+   "name": "Pirmin Bischof",
+   "route": "bundesversammlung",
+   "file": "13820989b9fbdff3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2674.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3871",
+   "fetched": "2026-10-22",
+   "bytes": 10290,
+   "sitting": true
+  },
+  "3890": {
+   "name": "Thomas Hurter",
+   "route": "bundesversammlung",
+   "file": "903016f3a491c50c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2693.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3890",
+   "fetched": "2026-10-22",
+   "bytes": 9825,
+   "sitting": true
+  },
+  "3891": {
+   "name": "Daniel Jositsch",
+   "route": "bundesversammlung",
+   "file": "d0a27a3ab024cc07.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2694.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3891",
+   "fetched": "2026-10-22",
+   "bytes": 4709,
+   "sitting": true
+  },
+  "3897": {
+   "name": "Tiana Angelina Moser",
+   "route": "bundesversammlung",
+   "file": "3571b46668a4bb4f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2700.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3897",
+   "fetched": "2026-10-22",
+   "bytes": 10447,
+   "sitting": true
+  },
+  "3901": {
+   "name": "Lukas Reimann",
+   "route": "bundesversammlung",
+   "file": "c7a090072decaf51.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2704.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3901",
+   "fetched": "2026-10-22",
+   "bytes": 10072,
+   "sitting": true
+  },
+  "3912": {
+   "name": "Christian Wasserfallen",
+   "route": "bundesversammlung",
+   "file": "ef75243658a7d8b2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2715.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3912",
+   "fetched": "2026-10-22",
+   "bytes": 4733,
+   "sitting": true
+  },
+  "3999": {
+   "name": "Katharina Prelicz-Huber",
+   "route": "bundesversammlung",
+   "file": "2666abd47de649c2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2732.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=3999",
+   "fetched": "2026-10-22",
+   "bytes": 11233,
+   "sitting": true
+  },
+  "4025": {
+   "name": "Roland Rino Büchel",
+   "route": "bundesversammlung",
+   "file": "e7bbf62268764126.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2740.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4025",
+   "fetched": "2026-10-22",
+   "bytes": 5288,
+   "sitting": true
+  },
+  "4032": {
+   "name": "Beat Jans",
+   "route": "bundesversammlung",
+   "file": "d56152cb96678ac3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2745.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4032",
+   "fetched": "2026-10-22",
+   "bytes": 10860,
+   "sitting": true
+  },
+  "4040": {
+   "name": "Elisabeth Schneider-Schneiter",
+   "route": "bundesversammlung",
+   "file": "206478faa46c5410.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2748.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4040",
+   "fetched": "2026-10-22",
+   "bytes": 4957,
+   "sitting": true
+  },
+  "4046": {
+   "name": "Lorenzo Quadri",
+   "route": "bundesversammlung",
+   "file": "ed1fa0db339adb66.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2752.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4046",
+   "fetched": "2026-10-22",
+   "bytes": 9863,
+   "sitting": true
+  },
+  "4051": {
+   "name": "Thomas de Courten",
+   "route": "bundesversammlung",
+   "file": "30f8307f43212ad0.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2757.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4051",
+   "fetched": "2026-10-22",
+   "bytes": 10039,
+   "sitting": true
+  },
+  "4052": {
+   "name": "Markus Ritter",
+   "route": "bundesversammlung",
+   "file": "36f4822a3e23b5a5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2754.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4052",
+   "fetched": "2026-10-22",
+   "bytes": 9665,
+   "sitting": true
+  },
+  "4053": {
+   "name": "Thomas Aeschi",
+   "route": "bundesversammlung",
+   "file": "a151521118a61c18.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2758.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4053",
+   "fetched": "2026-10-22",
+   "bytes": 4629,
+   "sitting": true
+  },
+  "4055": {
+   "name": "Stefan Engler",
+   "route": "bundesversammlung",
+   "file": "7a7d83c6605431aa.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2768.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4055",
+   "fetched": "2026-10-22",
+   "bytes": 4033,
+   "sitting": true
+  },
+  "4056": {
+   "name": "Daniel Fässler",
+   "route": "bundesversammlung",
+   "file": "41e3ef0b42da68ce.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2767.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4056",
+   "fetched": "2026-10-22",
+   "bytes": 9966,
+   "sitting": true
+  },
+  "4057": {
+   "name": "Cédric Wermuth",
+   "route": "bundesversammlung",
+   "file": "a09a5f66ecfea807.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2759.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4057",
+   "fetched": "2026-10-22",
+   "bytes": 9970,
+   "sitting": true
+  },
+  "4058": {
+   "name": "Jacqueline Badran",
+   "route": "bundesversammlung",
+   "file": "a1abf766c6002926.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2762.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4058",
+   "fetched": "2026-10-22",
+   "bytes": 6030,
+   "sitting": true
+  },
+  "4060": {
+   "name": "Daniela Schneeberger",
+   "route": "bundesversammlung",
+   "file": "96871d338024162a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2766.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4060",
+   "fetched": "2026-10-22",
+   "bytes": 4699,
+   "sitting": true
+  },
+  "4062": {
+   "name": "Karin Keller-Sutter",
+   "route": "bundesversammlung",
+   "file": "4a524c143c0c8020.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2769.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4062",
+   "fetched": "2026-10-22",
+   "bytes": 5620,
+   "sitting": true
+  },
+  "4063": {
+   "name": "Stefan Müller-Altermatt",
+   "route": "bundesversammlung",
+   "file": "68d2daf7c544b810.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2771.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4063",
+   "fetched": "2026-10-22",
+   "bytes": 9993,
+   "sitting": true
+  },
+  "4065": {
+   "name": "Nadja Umbricht Pieren",
+   "route": "bundesversammlung",
+   "file": "d30333f0dbc2d13b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2781.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4065",
+   "fetched": "2026-10-22",
+   "bytes": 5423,
+   "sitting": true
+  },
+  "4070": {
+   "name": "Martin Candinas",
+   "route": "bundesversammlung",
+   "file": "ab7b37dfbede2fcb.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2770.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4070",
+   "fetched": "2026-10-22",
+   "bytes": 4950,
+   "sitting": true
+  },
+  "4072": {
+   "name": "Fabio Regazzi",
+   "route": "bundesversammlung",
+   "file": "79a91c11c585d62c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2776.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4072",
+   "fetched": "2026-10-22",
+   "bytes": 10183,
+   "sitting": true
+  },
+  "4075": {
+   "name": "Andrea Caroni",
+   "route": "bundesversammlung",
+   "file": "cae0242509f335ec.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2775.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4075",
+   "fetched": "2026-10-22",
+   "bytes": 5028,
+   "sitting": true
+  },
+  "4077": {
+   "name": "Olivier Feller",
+   "route": "bundesversammlung",
+   "file": "88d4cfcd321cda7b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2789.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4077",
+   "fetched": "2026-10-22",
+   "bytes": 5104,
+   "sitting": true
+  },
+  "4078": {
+   "name": "Martin Schmid",
+   "route": "bundesversammlung",
+   "file": "704ca12a26c95044.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2783.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4078",
+   "fetched": "2026-10-22",
+   "bytes": 9858,
+   "sitting": true
+  },
+  "4083": {
+   "name": "Jürg Grossen",
+   "route": "bundesversammlung",
+   "file": "6a7bf0bba7763a2a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2786.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4083",
+   "fetched": "2026-10-22",
+   "bytes": 10845,
+   "sitting": true
+  },
+  "4090": {
+   "name": "Céline Amaudruz",
+   "route": "bundesversammlung",
+   "file": "96bb0b6cbe6b6080.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2796.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4090",
+   "fetched": "2026-10-22",
+   "bytes": 10146,
+   "sitting": true
+  },
+  "4094": {
+   "name": "Lorenz Hess",
+   "route": "bundesversammlung",
+   "file": "84079e762f771796.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2799.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4094",
+   "fetched": "2026-10-22",
+   "bytes": 5233,
+   "sitting": true
+  },
+  "4097": {
+   "name": "Leo Müller",
+   "route": "bundesversammlung",
+   "file": "c6e3f9579e182bde.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3012.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4097",
+   "fetched": "2026-10-22",
+   "bytes": 11112,
+   "sitting": true
+  },
+  "4100": {
+   "name": "Albert Rösti",
+   "route": "bundesversammlung",
+   "file": "1a45363f6d702b21.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3010.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4100",
+   "fetched": "2026-10-22",
+   "bytes": 4859,
+   "sitting": true
+  },
+  "4101": {
+   "name": "Christine Bulliard-Marbach",
+   "route": "bundesversammlung",
+   "file": "5a39bb8eb133c213.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3017.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4101",
+   "fetched": "2026-10-22",
+   "bytes": 10879,
+   "sitting": true
+  },
+  "4102": {
+   "name": "Kathrin Bertschy",
+   "route": "bundesversammlung",
+   "file": "66835f2d426ad83a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3016.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4102",
+   "fetched": "2026-10-22",
+   "bytes": 10477,
+   "sitting": true
+  },
+  "4109": {
+   "name": "Valérie Piller Carrard",
+   "route": "bundesversammlung",
+   "file": "247a3beb7c6fcf1a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3009.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4109",
+   "fetched": "2026-10-22",
+   "bytes": 10370,
+   "sitting": true
+  },
+  "4116": {
+   "name": "Petra Gössi",
+   "route": "bundesversammlung",
+   "file": "c360888d0cac2ff3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3023.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4116",
+   "fetched": "2026-10-22",
+   "bytes": 5350,
+   "sitting": true
+  },
+  "4118": {
+   "name": "Christian Lohr",
+   "route": "bundesversammlung",
+   "file": "e504c4d702260c16.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3024.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4118",
+   "fetched": "2026-10-22",
+   "bytes": 9197,
+   "sitting": true
+  },
+  "4121": {
+   "name": "Barbara Gysi",
+   "route": "bundesversammlung",
+   "file": "d451e78dd91a5ce6.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3026.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4121",
+   "fetched": "2026-10-22",
+   "bytes": 9686,
+   "sitting": true
+  },
+  "4124": {
+   "name": "Peter Schilliger",
+   "route": "bundesversammlung",
+   "file": "3b070bcf12b5bc37.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3029.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4124",
+   "fetched": "2026-10-22",
+   "bytes": 9915,
+   "sitting": true
+  },
+  "4125": {
+   "name": "Gregor Rutz",
+   "route": "bundesversammlung",
+   "file": "3135a891e1e2a119.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3030.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4125",
+   "fetched": "2026-10-22",
+   "bytes": 5101,
+   "sitting": true
+  },
+  "4130": {
+   "name": "Nadine Masshardt",
+   "route": "bundesversammlung",
+   "file": "342432d0e00df17e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3034.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4130",
+   "fetched": "2026-10-22",
+   "bytes": 5159,
+   "sitting": true
+  },
+  "4137": {
+   "name": "Roger Golay",
+   "route": "bundesversammlung",
+   "file": "f632300a631eb13b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3039.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4137",
+   "fetched": "2026-10-22",
+   "bytes": 4648,
+   "sitting": true
+  },
+  "4141": {
+   "name": "Hans-Peter Portmann",
+   "route": "bundesversammlung",
+   "file": "d502e10614a3228b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3043.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4141",
+   "fetched": "2026-10-22",
+   "bytes": 10383,
+   "sitting": true
+  },
+  "4142": {
+   "name": "Beat Walti",
+   "route": "bundesversammlung",
+   "file": "f0f3ba5e48a1f4cb.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3044.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4142",
+   "fetched": "2026-10-22",
+   "bytes": 9936,
+   "sitting": true
+  },
+  "4144": {
+   "name": "Thomas Matter",
+   "route": "bundesversammlung",
+   "file": "9fadfaa3aa3bde71.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3046.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4144",
+   "fetched": "2026-10-22",
+   "bytes": 10722,
+   "sitting": true
+  },
+  "4151": {
+   "name": "Josef Dittli",
+   "route": "bundesversammlung",
+   "file": "bc6e370ccbc6922b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3052.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4151",
+   "fetched": "2026-10-22",
+   "bytes": 4530,
+   "sitting": true
+  },
+  "4152": {
+   "name": "Hans Wicki",
+   "route": "bundesversammlung",
+   "file": "30dd6a8ca0d80c2c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3054.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4152",
+   "fetched": "2026-10-22",
+   "bytes": 7995,
+   "sitting": true
+  },
+  "4153": {
+   "name": "Peter Hegglin",
+   "route": "bundesversammlung",
+   "file": "2c5cecebcf695645.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3053.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4153",
+   "fetched": "2026-10-22",
+   "bytes": 9785,
+   "sitting": true
+  },
+  "4154": {
+   "name": "Jean-Luc Addor",
+   "route": "bundesversammlung",
+   "file": "48ae8c1865007f4d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3055.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4154",
+   "fetched": "2026-10-22",
+   "bytes": 9890,
+   "sitting": true
+  },
+  "4156": {
+   "name": "Michaël Buffat",
+   "route": "bundesversammlung",
+   "file": "ddf586f58159d8a7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3062.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4156",
+   "fetched": "2026-10-22",
+   "bytes": 9990,
+   "sitting": true
+  },
+  "4157": {
+   "name": "Manfred Bühler",
+   "route": "bundesversammlung",
+   "file": "d196aaf9af96e46b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3063.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4157",
+   "fetched": "2026-10-22",
+   "bytes": 7747,
+   "sitting": true
+  },
+  "4158": {
+   "name": "Thomas Burgherr",
+   "route": "bundesversammlung",
+   "file": "a3f98640102667ae.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3064.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4158",
+   "fetched": "2026-10-22",
+   "bytes": 10053,
+   "sitting": true
+  },
+  "4159": {
+   "name": "Marco Chiesa",
+   "route": "bundesversammlung",
+   "file": "b978acd3d7c4f6cc.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3067.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4159",
+   "fetched": "2026-10-22",
+   "bytes": 4570,
+   "sitting": true
+  },
+  "4160": {
+   "name": "Marcel Dettling",
+   "route": "bundesversammlung",
+   "file": "af8e00abce9f4fb7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3069.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4160",
+   "fetched": "2026-10-22",
+   "bytes": 10005,
+   "sitting": true
+  },
+  "4161": {
+   "name": "Andreas Glarner",
+   "route": "bundesversammlung",
+   "file": "70cd51898134b43b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3074.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4161",
+   "fetched": "2026-10-22",
+   "bytes": 10288,
+   "sitting": true
+  },
+  "4162": {
+   "name": "Franz Grüter",
+   "route": "bundesversammlung",
+   "file": "9d208db241a78e3f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3076.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4162",
+   "fetched": "2026-10-22",
+   "bytes": 5255,
+   "sitting": true
+  },
+  "4163": {
+   "name": "Erich Hess",
+   "route": "bundesversammlung",
+   "file": "dcd4f6981f47ec95.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3078.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4163",
+   "fetched": "2026-10-22",
+   "bytes": 10083,
+   "sitting": true
+  },
+  "4164": {
+   "name": "Christian Imark",
+   "route": "bundesversammlung",
+   "file": "d455b062516ab214.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3080.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4164",
+   "fetched": "2026-10-22",
+   "bytes": 4666,
+   "sitting": true
+  },
+  "4167": {
+   "name": "Magdalena Martullo-Blocher",
+   "route": "bundesversammlung",
+   "file": "7751e42a90e6d9e2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3085.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4167",
+   "fetched": "2026-10-22",
+   "bytes": 10429,
+   "sitting": true
+  },
+  "4168": {
+   "name": "Jacques Nicolet",
+   "route": "bundesversammlung",
+   "file": "8ebf7a9ab4beade6.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3089.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4168",
+   "fetched": "2026-10-22",
+   "bytes": 5194,
+   "sitting": true
+  },
+  "4169": {
+   "name": "Pierre-André Page",
+   "route": "bundesversammlung",
+   "file": "0967ccb0521f6b9b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3090.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4169",
+   "fetched": "2026-10-22",
+   "bytes": 4804,
+   "sitting": true
+  },
+  "4172": {
+   "name": "Werner Salzmann",
+   "route": "bundesversammlung",
+   "file": "acff26b78c26d70e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3092.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4172",
+   "fetched": "2026-10-22",
+   "bytes": 10079,
+   "sitting": true
+  },
+  "4173": {
+   "name": "Sandra Sollberger",
+   "route": "bundesversammlung",
+   "file": "e66f79c4ec473dac.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3095.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4173",
+   "fetched": "2026-10-22",
+   "bytes": 5688,
+   "sitting": true
+  },
+  "4174": {
+   "name": "Barbara Steinemann",
+   "route": "bundesversammlung",
+   "file": "5d271b767a3d5d1b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3096.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4174",
+   "fetched": "2026-10-22",
+   "bytes": 4883,
+   "sitting": true
+  },
+  "4175": {
+   "name": "Mauro Tuena",
+   "route": "bundesversammlung",
+   "file": "63ce89c770e1c643.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3097.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4175",
+   "fetched": "2026-10-22",
+   "bytes": 10099,
+   "sitting": true
+  },
+  "4177": {
+   "name": "Bruno Walliser",
+   "route": "bundesversammlung",
+   "file": "380b04c9f3a22b16.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3099.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4177",
+   "fetched": "2026-10-22",
+   "bytes": 4855,
+   "sitting": true
+  },
+  "4181": {
+   "name": "Andrea Gmür-Schönenberger",
+   "route": "bundesversammlung",
+   "file": "18fdc640605de889.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3075.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4181",
+   "fetched": "2026-10-22",
+   "bytes": 11844,
+   "sitting": true
+  },
+  "4184": {
+   "name": "Sibel Arslan",
+   "route": "bundesversammlung",
+   "file": "6f87735199681d7c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3058.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4184",
+   "fetched": "2026-10-22",
+   "bytes": 10629,
+   "sitting": true
+  },
+  "4189": {
+   "name": "Thierry Burkart",
+   "route": "bundesversammlung",
+   "file": "aab7fbbfe751f183.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3065.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4189",
+   "fetched": "2026-10-22",
+   "bytes": 7328,
+   "sitting": true
+  },
+  "4190": {
+   "name": "Marcel Dobler",
+   "route": "bundesversammlung",
+   "file": "4098af248634c45d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3070.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4190",
+   "fetched": "2026-10-22",
+   "bytes": 9708,
+   "sitting": true
+  },
+  "4193": {
+   "name": "Philippe Nantermod",
+   "route": "bundesversammlung",
+   "file": "0123a10f140b824c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3088.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4193",
+   "fetched": "2026-10-22",
+   "bytes": 8655,
+   "sitting": true
+  },
+  "4194": {
+   "name": "Laurent Wehrli",
+   "route": "bundesversammlung",
+   "file": "5107f6f2ca24f391.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3100.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4194",
+   "fetched": "2026-10-22",
+   "bytes": 10259,
+   "sitting": true
+  },
+  "4195": {
+   "name": "Laurence Fehlmann Rielle",
+   "route": "bundesversammlung",
+   "file": "90533bf214f63bd2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3071.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4195",
+   "fetched": "2026-10-22",
+   "bytes": 4809,
+   "sitting": true
+  },
+  "4197": {
+   "name": "Min Li Marti",
+   "route": "bundesversammlung",
+   "file": "e04a4f8b2fe867fd.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3084.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4197",
+   "fetched": "2026-10-22",
+   "bytes": 10018,
+   "sitting": true
+  },
+  "4198": {
+   "name": "Mattea Meyer",
+   "route": "bundesversammlung",
+   "file": "509d7041696d0a2e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3087.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4198",
+   "fetched": "2026-10-22",
+   "bytes": 10306,
+   "sitting": true
+  },
+  "4199": {
+   "name": "Priska Seiler Graf",
+   "route": "bundesversammlung",
+   "file": "cf32a9a0b8e68453.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3094.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4199",
+   "fetched": "2026-10-22",
+   "bytes": 10065,
+   "sitting": true
+  },
+  "4202": {
+   "name": "Regine Sauter",
+   "route": "bundesversammlung",
+   "file": "604d81ab33f84ee1.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3103.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4202",
+   "fetched": "2026-10-22",
+   "bytes": 6126,
+   "sitting": true
+  },
+  "4204": {
+   "name": "Beat Rieder",
+   "route": "bundesversammlung",
+   "file": "3d412d568ed2f52d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3105.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4204",
+   "fetched": "2026-10-22",
+   "bytes": 9931,
+   "sitting": true
+  },
+  "4206": {
+   "name": "Erich Ettlin",
+   "route": "bundesversammlung",
+   "file": "39e113ada437bd5f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3107.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4206",
+   "fetched": "2026-10-22",
+   "bytes": 4986,
+   "sitting": true
+  },
+  "4207": {
+   "name": "Damian Müller",
+   "route": "bundesversammlung",
+   "file": "389b4c76a84b193c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3108.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4207",
+   "fetched": "2026-10-22",
+   "bytes": 5322,
+   "sitting": true
+  },
+  "4208": {
+   "name": "Matthias Samuel Jauslin",
+   "route": "bundesversammlung",
+   "file": "cf082e91633bfc9d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3109.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4208",
+   "fetched": "2026-10-22",
+   "bytes": 10147,
+   "sitting": true
+  },
+  "4213": {
+   "name": "Samuel Bendahan",
+   "route": "bundesversammlung",
+   "file": "59b8f1bf43d34f9f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3114.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4213",
+   "fetched": "2026-10-22",
+   "bytes": 9963,
+   "sitting": true
+  },
+  "4214": {
+   "name": "Niklaus-Samuel Gugger",
+   "route": "bundesversammlung",
+   "file": "b084ce446aabe572.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3115.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4214",
+   "fetched": "2026-10-22",
+   "bytes": 9603,
+   "sitting": true
+  },
+  "4216": {
+   "name": "Diana Gutjahr",
+   "route": "bundesversammlung",
+   "file": "99b7ce4f7a069176.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3117.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4216",
+   "fetched": "2026-10-22",
+   "bytes": 5382,
+   "sitting": true
+  },
+  "4218": {
+   "name": "Irène Kälin",
+   "route": "bundesversammlung",
+   "file": "15c461d0528dce31.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3119.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4218",
+   "fetched": "2026-10-22",
+   "bytes": 6792,
+   "sitting": true
+  },
+  "4219": {
+   "name": "Brigitte Crottaz",
+   "route": "bundesversammlung",
+   "file": "b0c0f30457dbd963.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3120.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4219",
+   "fetched": "2026-10-22",
+   "bytes": 9913,
+   "sitting": true
+  },
+  "4220": {
+   "name": "Benjamin Roduit",
+   "route": "bundesversammlung",
+   "file": "306dde203ea5e58b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3121.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4220",
+   "fetched": "2026-10-22",
+   "bytes": 5001,
+   "sitting": true
+  },
+  "4221": {
+   "name": "Michael Töngi",
+   "route": "bundesversammlung",
+   "file": "b77869b7bccb4eba.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3122.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4221",
+   "fetched": "2026-10-22",
+   "bytes": 9950,
+   "sitting": true
+  },
+  "4222": {
+   "name": "Nicolò Paganini",
+   "route": "bundesversammlung",
+   "file": "f79e238f4dd64417.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3123.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4222",
+   "fetched": "2026-10-22",
+   "bytes": 4717,
+   "sitting": true
+  },
+  "4223": {
+   "name": "Fabian Molina",
+   "route": "bundesversammlung",
+   "file": "81965be1318c95cb.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3124.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4223",
+   "fetched": "2026-10-22",
+   "bytes": 4951,
+   "sitting": true
+  },
+  "4224": {
+   "name": "Flavia Wasserfallen",
+   "route": "bundesversammlung",
+   "file": "2640726d7ef47e33.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3125.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4224",
+   "fetched": "2026-10-22",
+   "bytes": 9891,
+   "sitting": true
+  },
+  "4225": {
+   "name": "Philipp Kutter",
+   "route": "bundesversammlung",
+   "file": "eb08229bb924390a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3126.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4225",
+   "fetched": "2026-10-22",
+   "bytes": 10329,
+   "sitting": true
+  },
+  "4228": {
+   "name": "Samira Marti",
+   "route": "bundesversammlung",
+   "file": "f2c2131b9ca50002.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3129.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4228",
+   "fetched": "2026-10-22",
+   "bytes": 9530,
+   "sitting": true
+  },
+  "4229": {
+   "name": "Mike Egger",
+   "route": "bundesversammlung",
+   "file": "545e9dc6e1e5029d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3130.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4229",
+   "fetched": "2026-10-22",
+   "bytes": 5263,
+   "sitting": true
+  },
+  "4230": {
+   "name": "Philipp Matthias Bregy",
+   "route": "bundesversammlung",
+   "file": "b78642813bff7618.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3131.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4230",
+   "fetched": "2026-10-22",
+   "bytes": 9302,
+   "sitting": true
+  },
+  "4231": {
+   "name": "Viktor Rossi",
+   "route": "bundesversammlung",
+   "file": "0842b43d41a8326c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3132.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4231",
+   "fetched": "2026-10-22",
+   "bytes": 5372,
+   "sitting": true
+  },
+  "4234": {
+   "name": "Therese Schläpfer",
+   "route": "bundesversammlung",
+   "file": "47498f74070d676e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3135.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4234",
+   "fetched": "2026-10-22",
+   "bytes": 4888,
+   "sitting": true
+  },
+  "4236": {
+   "name": "Martin Haab",
+   "route": "bundesversammlung",
+   "file": "820e46ca435ce8ec.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3134.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4236",
+   "fetched": "2026-10-22",
+   "bytes": 10558,
+   "sitting": true
+  },
+  "4237": {
+   "name": "Benedikt Würth",
+   "route": "bundesversammlung",
+   "file": "628bb76787dfe84b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3136.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4237",
+   "fetched": "2026-10-22",
+   "bytes": 10436,
+   "sitting": true
+  },
+  "4238": {
+   "name": "Elisabeth Baume-Schneider",
+   "route": "bundesversammlung",
+   "file": "1fc1f2d875e846b4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3193.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4238",
+   "fetched": "2026-10-22",
+   "bytes": 6082,
+   "sitting": true
+  },
+  "4239": {
+   "name": "Eva Herzog",
+   "route": "bundesversammlung",
+   "file": "7bb8c53b963cf676.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3194.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4239",
+   "fetched": "2026-10-22",
+   "bytes": 8269,
+   "sitting": true
+  },
+  "4240": {
+   "name": "Charles Juillard",
+   "route": "bundesversammlung",
+   "file": "aaa1ab4f727d0386.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3195.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4240",
+   "fetched": "2026-10-22",
+   "bytes": 8346,
+   "sitting": true
+  },
+  "4241": {
+   "name": "Jakob Stark",
+   "route": "bundesversammlung",
+   "file": "b1576b518024d064.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3196.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4241",
+   "fetched": "2026-10-22",
+   "bytes": 10019,
+   "sitting": true
+  },
+  "4243": {
+   "name": "Heidi Z'graggen",
+   "route": "bundesversammlung",
+   "file": "a9dbd928c1f0b357.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3198.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4243",
+   "fetched": "2026-10-22",
+   "bytes": 4741,
+   "sitting": true
+  },
+  "4244": {
+   "name": "Mathias Zopfi",
+   "route": "bundesversammlung",
+   "file": "6e7cf4ae5ddad293.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3199.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4244",
+   "fetched": "2026-10-22",
+   "bytes": 9850,
+   "sitting": true
+  },
+  "4245": {
+   "name": "Gerhard Andrey",
+   "route": "bundesversammlung",
+   "file": "0c28f8c5fe5d1363.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3137.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4245",
+   "fetched": "2026-10-22",
+   "bytes": 5244,
+   "sitting": true
+  },
+  "4246": {
+   "name": "Christine Badertscher",
+   "route": "bundesversammlung",
+   "file": "223cb4709310850c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3138.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4246",
+   "fetched": "2026-10-22",
+   "bytes": 10136,
+   "sitting": true
+  },
+  "4247": {
+   "name": "Kilian Baumann",
+   "route": "bundesversammlung",
+   "file": "69fe4cdba432538a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3139.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4247",
+   "fetched": "2026-10-22",
+   "bytes": 10015,
+   "sitting": true
+  },
+  "4249": {
+   "name": "Marianne Binder-Keller",
+   "route": "bundesversammlung",
+   "file": "856c099639ddcab4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3141.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4249",
+   "fetched": "2026-10-22",
+   "bytes": 9223,
+   "sitting": true
+  },
+  "4252": {
+   "name": "Katja Christ",
+   "route": "bundesversammlung",
+   "file": "0c5bf42b74269598.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3144.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4252",
+   "fetched": "2026-10-22",
+   "bytes": 5220,
+   "sitting": true
+  },
+  "4253": {
+   "name": "Christophe Clivaz",
+   "route": "bundesversammlung",
+   "file": "9e225d877b402eba.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3145.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4253",
+   "fetched": "2026-10-22",
+   "bytes": 10524,
+   "sitting": true
+  },
+  "4254": {
+   "name": "Damien Cottier",
+   "route": "bundesversammlung",
+   "file": "d2e704515f716ef0.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3146.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4254",
+   "fetched": "2026-10-22",
+   "bytes": 10361,
+   "sitting": true
+  },
+  "4255": {
+   "name": "Christian Dandrès",
+   "route": "bundesversammlung",
+   "file": "37a3c3a7ce12ae46.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3147.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4255",
+   "fetched": "2026-10-22",
+   "bytes": 9891,
+   "sitting": true
+  },
+  "4256": {
+   "name": "Simone de Montmollin",
+   "route": "bundesversammlung",
+   "file": "5ad1566c11afd9c4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3148.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4256",
+   "fetched": "2026-10-22",
+   "bytes": 5188,
+   "sitting": true
+  },
+  "4257": {
+   "name": "Jacqueline de Quattro",
+   "route": "bundesversammlung",
+   "file": "e46baf20daab5f2c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3149.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4257",
+   "fetched": "2026-10-22",
+   "bytes": 5470,
+   "sitting": true
+  },
+  "4259": {
+   "name": "Alex Farinelli",
+   "route": "bundesversammlung",
+   "file": "ab7d312b572e747b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3151.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4259",
+   "fetched": "2026-10-22",
+   "bytes": 9920,
+   "sitting": true
+  },
+  "4260": {
+   "name": "Fabien Fivaz",
+   "route": "bundesversammlung",
+   "file": "e42e7a788678d169.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3152.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4260",
+   "fetched": "2026-10-22",
+   "bytes": 9381,
+   "sitting": true
+  },
+  "4261": {
+   "name": "Esther Friedli",
+   "route": "bundesversammlung",
+   "file": "2f28d5b39e7589be.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3153.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4261",
+   "fetched": "2026-10-22",
+   "bytes": 10345,
+   "sitting": true
+  },
+  "4262": {
+   "name": "Tamara Funiciello",
+   "route": "bundesversammlung",
+   "file": "21489e7c27c16a0d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3154.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4262",
+   "fetched": "2026-10-22",
+   "bytes": 10748,
+   "sitting": true
+  },
+  "4263": {
+   "name": "Andreas Gafner",
+   "route": "bundesversammlung",
+   "file": "859ea62a9086b82c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3155.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4263",
+   "fetched": "2026-10-22",
+   "bytes": 9850,
+   "sitting": true
+  },
+  "4265": {
+   "name": "Anna Giacometti",
+   "route": "bundesversammlung",
+   "file": "b565233340f12ada.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3157.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4265",
+   "fetched": "2026-10-22",
+   "bytes": 5909,
+   "sitting": true
+  },
+  "4266": {
+   "name": "Benjamin Giezendanner",
+   "route": "bundesversammlung",
+   "file": "c4a48cc4e21fdcc3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3158.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4266",
+   "fetched": "2026-10-22",
+   "bytes": 10266,
+   "sitting": true
+  },
+  "4267": {
+   "name": "Corina Gredig",
+   "route": "bundesversammlung",
+   "file": "862bbc3c8ac60aec.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3159.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4267",
+   "fetched": "2026-10-22",
+   "bytes": 5242,
+   "sitting": true
+  },
+  "4268": {
+   "name": "Greta Gysin",
+   "route": "bundesversammlung",
+   "file": "081f9f66e78850da.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3160.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4268",
+   "fetched": "2026-10-22",
+   "bytes": 11005,
+   "sitting": true
+  },
+  "4270": {
+   "name": "Baptiste Hurni",
+   "route": "bundesversammlung",
+   "file": "20d92531431d01c5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3162.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4270",
+   "fetched": "2026-10-22",
+   "bytes": 10234,
+   "sitting": true
+  },
+  "4271": {
+   "name": "Sidney Kamerzin",
+   "route": "bundesversammlung",
+   "file": "b7a2094628f78ab9.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3163.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4271",
+   "fetched": "2026-10-22",
+   "bytes": 10019,
+   "sitting": true
+  },
+  "4272": {
+   "name": "Delphine Klopfenstein Broggini",
+   "route": "bundesversammlung",
+   "file": "d615bd73d37c89aa.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3164.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4272",
+   "fetched": "2026-10-22",
+   "bytes": 7914,
+   "sitting": true
+  },
+  "4275": {
+   "name": "Vincent Maitre",
+   "route": "bundesversammlung",
+   "file": "25311e1524d58efe.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3167.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4275",
+   "fetched": "2026-10-22",
+   "bytes": 10220,
+   "sitting": true
+  },
+  "4278": {
+   "name": "Sophie Michaud Gigon",
+   "route": "bundesversammlung",
+   "file": "8d446bdf88afff41.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3170.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4278",
+   "fetched": "2026-10-22",
+   "bytes": 9203,
+   "sitting": true
+  },
+  "4280": {
+   "name": "Léonore Porchet",
+   "route": "bundesversammlung",
+   "file": "6053d09a5d561449.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3172.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4280",
+   "fetched": "2026-10-22",
+   "bytes": 10647,
+   "sitting": true
+  },
+  "4281": {
+   "name": "Jon Pult",
+   "route": "bundesversammlung",
+   "file": "6e3a83302fae7054.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3173.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4281",
+   "fetched": "2026-10-22",
+   "bytes": 5001,
+   "sitting": true
+  },
+  "4282": {
+   "name": "Thomas Rechsteiner",
+   "route": "bundesversammlung",
+   "file": "2a6cbad788135552.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3174.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4282",
+   "fetched": "2026-10-22",
+   "bytes": 9118,
+   "sitting": true
+  },
+  "4283": {
+   "name": "Franziska Roth",
+   "route": "bundesversammlung",
+   "file": "cd77ada43a107b1d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3175.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4283",
+   "fetched": "2026-10-22",
+   "bytes": 5589,
+   "sitting": true
+  },
+  "4284": {
+   "name": "Marie-France Roth Pasquier",
+   "route": "bundesversammlung",
+   "file": "a4e66d1eb903082b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3176.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4284",
+   "fetched": "2026-10-22",
+   "bytes": 11060,
+   "sitting": true
+  },
+  "4285": {
+   "name": "Monika Rüegger",
+   "route": "bundesversammlung",
+   "file": "87affc81d914bbe0.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3177.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4285",
+   "fetched": "2026-10-22",
+   "bytes": 8143,
+   "sitting": true
+  },
+  "4286": {
+   "name": "Franziska Ryser",
+   "route": "bundesversammlung",
+   "file": "2d44071d9db839d4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3178.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4286",
+   "fetched": "2026-10-22",
+   "bytes": 8060,
+   "sitting": true
+  },
+  "4287": {
+   "name": "Barbara Schaffner",
+   "route": "bundesversammlung",
+   "file": "031bd99b2a9009fd.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3179.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4287",
+   "fetched": "2026-10-22",
+   "bytes": 10711,
+   "sitting": true
+  },
+  "4288": {
+   "name": "Marionna Schlatter",
+   "route": "bundesversammlung",
+   "file": "65344b13937dc5eb.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3180.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4288",
+   "fetched": "2026-10-22",
+   "bytes": 10139,
+   "sitting": true
+  },
+  "4289": {
+   "name": "Meret Schneider",
+   "route": "bundesversammlung",
+   "file": "2ed6992bc61cd723.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3181.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4289",
+   "fetched": "2026-10-22",
+   "bytes": 10799,
+   "sitting": true
+  },
+  "4290": {
+   "name": "Andri Silberschmidt",
+   "route": "bundesversammlung",
+   "file": "e18082901654b857.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3182.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4290",
+   "fetched": "2026-10-22",
+   "bytes": 10032,
+   "sitting": true
+  },
+  "4292": {
+   "name": "Simon Stadler",
+   "route": "bundesversammlung",
+   "file": "5528d83379bab68e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3184.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4292",
+   "fetched": "2026-10-22",
+   "bytes": 7854,
+   "sitting": true
+  },
+  "4293": {
+   "name": "Manuel Strupler",
+   "route": "bundesversammlung",
+   "file": "a93431829059aa7c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3185.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4293",
+   "fetched": "2026-10-22",
+   "bytes": 10245,
+   "sitting": true
+  },
+  "4295": {
+   "name": "Gabriela Suter",
+   "route": "bundesversammlung",
+   "file": "a3b75b81a58a8ed7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3187.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4295",
+   "fetched": "2026-10-22",
+   "bytes": 10687,
+   "sitting": true
+  },
+  "4296": {
+   "name": "Susanne Vincenz-Stauffacher",
+   "route": "bundesversammlung",
+   "file": "b95f4908d9809263.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3188.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4296",
+   "fetched": "2026-10-22",
+   "bytes": 5448,
+   "sitting": true
+  },
+  "4298": {
+   "name": "Manuela Weichelt",
+   "route": "bundesversammlung",
+   "file": "aa5541db0aca3b08.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3190.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4298",
+   "fetched": "2026-10-22",
+   "bytes": 10969,
+   "sitting": true
+  },
+  "4303": {
+   "name": "Marianne Maret",
+   "route": "bundesversammlung",
+   "file": "a614b8064b9ace39.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3200.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4303",
+   "fetched": "2026-10-22",
+   "bytes": 9552,
+   "sitting": true
+  },
+  "4305": {
+   "name": "Priska Wismer-Felder",
+   "route": "bundesversammlung",
+   "file": "8a919ad3acc67787.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3202.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4305",
+   "fetched": "2026-10-22",
+   "bytes": 10465,
+   "sitting": true
+  },
+  "4306": {
+   "name": "Johanna Gapany",
+   "route": "bundesversammlung",
+   "file": "a6256d99df9155e4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3183.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4306",
+   "fetched": "2026-10-22",
+   "bytes": 4777,
+   "sitting": true
+  },
+  "4309": {
+   "name": "Matthias Michel",
+   "route": "bundesversammlung",
+   "file": "3da9cf240aaad0a4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3205.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4309",
+   "fetched": "2026-10-22",
+   "bytes": 9901,
+   "sitting": true
+  },
+  "4310": {
+   "name": "Lars Guggisberg",
+   "route": "bundesversammlung",
+   "file": "99783fc00533632a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3206.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4310",
+   "fetched": "2026-10-22",
+   "bytes": 5088,
+   "sitting": true
+  },
+  "4312": {
+   "name": "Bruno Storni",
+   "route": "bundesversammlung",
+   "file": "649e4c31b5adbf69.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3208.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4312",
+   "fetched": "2026-10-22",
+   "bytes": 10878,
+   "sitting": true
+  },
+  "4313": {
+   "name": "Maja Riniker",
+   "route": "bundesversammlung",
+   "file": "504ec2535220084f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3209.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4313",
+   "fetched": "2026-10-22",
+   "bytes": 10175,
+   "sitting": true
+  },
+  "4314": {
+   "name": "Stefanie Heimgartner",
+   "route": "bundesversammlung",
+   "file": "f32448663212d02f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3210.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4314",
+   "fetched": "2026-10-22",
+   "bytes": 4749,
+   "sitting": true
+  },
+  "4315": {
+   "name": "Florence Brenzikofer",
+   "route": "bundesversammlung",
+   "file": "45f03604a1ef2b30.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3211.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4315",
+   "fetched": "2026-10-22",
+   "bytes": 5526,
+   "sitting": true
+  },
+  "4317": {
+   "name": "Alois Huber",
+   "route": "bundesversammlung",
+   "file": "14bcc50ddcc4bd04.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3213.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4317",
+   "fetched": "2026-10-22",
+   "bytes": 10167,
+   "sitting": true
+  },
+  "4318": {
+   "name": "Sarah Wyss",
+   "route": "bundesversammlung",
+   "file": "9733042a049b9e4f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3214.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4318",
+   "fetched": "2026-10-22",
+   "bytes": 4770,
+   "sitting": true
+  },
+  "4319": {
+   "name": "Michael Graber",
+   "route": "bundesversammlung",
+   "file": "cb3bdb812a061b88.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3216.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4319",
+   "fetched": "2026-10-22",
+   "bytes": 9314,
+   "sitting": true
+  },
+  "4320": {
+   "name": "Emmanuel Amoos",
+   "route": "bundesversammlung",
+   "file": "26f3971c4a8400be.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3217.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4320",
+   "fetched": "2026-10-22",
+   "bytes": 10083,
+   "sitting": true
+  },
+  "4323": {
+   "name": "Céline Weber",
+   "route": "bundesversammlung",
+   "file": "8e47250499080d62.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3218.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4323",
+   "fetched": "2026-10-22",
+   "bytes": 9895,
+   "sitting": true
+  },
+  "4324": {
+   "name": "Patricia von Falkenstein",
+   "route": "bundesversammlung",
+   "file": "8ddabc318e30bbd7.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3219.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4324",
+   "fetched": "2026-10-22",
+   "bytes": 5292,
+   "sitting": true
+  },
+  "4325": {
+   "name": "Isabelle Chassot",
+   "route": "bundesversammlung",
+   "file": "cf36707ddf4e85a9.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3220.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4325",
+   "fetched": "2026-10-22",
+   "bytes": 4966,
+   "sitting": true
+  },
+  "4326": {
+   "name": "Benjamin Fischer",
+   "route": "bundesversammlung",
+   "file": "20dc615485dba183.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3221.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4326",
+   "fetched": "2026-10-22",
+   "bytes": 4577,
+   "sitting": true
+  },
+  "4327": {
+   "name": "Raphaël Mahaim",
+   "route": "bundesversammlung",
+   "file": "3a1d5c64cf107e7d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3222.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4327",
+   "fetched": "2026-10-22",
+   "bytes": 9986,
+   "sitting": true
+  },
+  "4329": {
+   "name": "Daniel Ruch",
+   "route": "bundesversammlung",
+   "file": "3ef6999c4d9daead.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3224.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4329",
+   "fetched": "2026-10-22",
+   "bytes": 5291,
+   "sitting": true
+  },
+  "4331": {
+   "name": "Marc Jost",
+   "route": "bundesversammlung",
+   "file": "363cf9bb53213d01.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3226.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4331",
+   "fetched": "2026-10-22",
+   "bytes": 10091,
+   "sitting": true
+  },
+  "4332": {
+   "name": "Mathilde Crevoisier Crelier",
+   "route": "bundesversammlung",
+   "file": "eccd805a120484df.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3227.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4332",
+   "fetched": "2026-10-22",
+   "bytes": 10903,
+   "sitting": true
+  },
+  "4333": {
+   "name": "Andreas Meier",
+   "route": "bundesversammlung",
+   "file": "ec96d750874c096d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3228.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4333",
+   "fetched": "2026-10-22",
+   "bytes": 5181,
+   "sitting": true
+  },
+  "4334": {
+   "name": "Thomas Bläsi",
+   "route": "bundesversammlung",
+   "file": "094f4fd3598bf50b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3229.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4334",
+   "fetched": "2026-10-22",
+   "bytes": 9934,
+   "sitting": true
+  },
+  "4335": {
+   "name": "Michael Götte",
+   "route": "bundesversammlung",
+   "file": "88a6b9ef8bd2ec99.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3230.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4335",
+   "fetched": "2026-10-22",
+   "bytes": 9825,
+   "sitting": true
+  },
+  "491": {
+   "name": "Pierre-Yves Maillard",
+   "route": "bundesversammlung",
+   "file": "e2523ff088f51e8f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2513.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=491",
+   "fetched": "2026-10-22",
+   "bytes": 10194,
+   "sitting": true
+  },
+  "806": {
+   "name": "Maya Graf",
+   "route": "bundesversammlung",
+   "file": "509383dc7ac1bb24.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2569.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=806",
+   "fetched": "2026-10-22",
+   "bytes": 4444,
+   "sitting": true
+  },
+  "825": {
+   "name": "Hannes Germann",
+   "route": "bundesversammlung",
+   "file": "9a89794c86096adc.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/2575.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=825",
+   "fetched": "2026-10-22",
+   "bytes": 10623,
+   "sitting": true
+  }
+ },
+ "missing": {},
+ "country": "ch",
+ "routes": [
+  {
+   "route": "bundesversammlung",
+   "chamber": "Bundesversammlung",
+   "legislature": "52. Legislatur",
+   "licence_class": "internal",
+   "licence": "media and informational use; commercial use needs written consent",
+   "terms_url": "https://www.parlament.ch/de/services/mediathek/fotos-nutzungsbedingungen",
+   "credit": "Parlamentsdienste / ParlCH (official portrait; non-commercial use)",
+   "fetched": true,
+   "hold": null
+  }
+ ]
+}

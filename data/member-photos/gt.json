@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "gt",
+ "routes": [
+  {
+   "route": "congreso-de-la-republica",
+   "chamber": "Congreso de la República",
+   "legislature": "2024-2028",
+   "licence_class": "unclear_used",
+   "licence": "site refuses us (403)",
+   "terms_url": "https://www.congreso.gob.gt/",
+   "credit": "Congreso de la Republica (official portrait)",
+   "fetched": false,
+   "hold": "congreso.gob.gt answers 403"
+  }
+ ]
+}

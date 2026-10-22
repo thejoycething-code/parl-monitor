@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "sv",
+ "routes": [
+  {
+   "route": "asamblea-legislativa",
+   "chamber": "Asamblea Legislativa",
+   "legislature": "2024-2027",
+   "licence_class": "unclear_used",
+   "licence": "site unreachable (certificate error)",
+   "terms_url": "https://www.asamblea.gob.sv/",
+   "credit": "Asamblea Legislativa (official portrait)",
+   "fetched": false,
+   "hold": "asamblea.gob.sv is unreachable (certificate error)"
+  }
+ ]
+}

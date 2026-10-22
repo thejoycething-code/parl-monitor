@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "hn",
+ "routes": [
+  {
+   "route": "congreso-nacional",
+   "chamber": "Congreso Nacional",
+   "legislature": "2026-2030",
+   "licence_class": "not_allowed",
+   "licence": "all rights reserved",
+   "terms_url": "https://www.congresonacional.hn/",
+   "credit": "",
+   "fetched": false,
+   "hold": "all rights reserved (not allowed)"
+  }
+ ]
+}

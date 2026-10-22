@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "au",
+ "routes": [
+  {
+   "route": "parliament-of-australia",
+   "chamber": "Parliament of Australia",
+   "legislature": "48th Parliament",
+   "licence_class": "unclear_used",
+   "licence": "licence unclear (12 Oct 2026 decision)",
+   "terms_url": "https://www.aph.gov.au/",
+   "credit": "Parliament of Australia (official portrait)",
+   "fetched": false,
+   "hold": "aph.gov.au answers 403 to every request; no other official source"
+  }
+ ]
+}

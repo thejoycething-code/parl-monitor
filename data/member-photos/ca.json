@@ -1,0 +1,1376 @@
+{
+ "members": {
+  "senator-101": {
+   "name": "Tkachuk, David",
+   "route": "senate",
+   "file": "151e6ece26092b42.jpg",
+   "image_url": "https://sencanada.ca/media/365211/sen_pho_tkachuk_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/101/",
+   "fetched": "2026-10-22",
+   "bytes": 4119,
+   "sitting": true
+  },
+  "senator-103": {
+   "name": "Watt, Charlie",
+   "route": "senate",
+   "file": "a54529c1c59e69c8.jpg",
+   "image_url": "https://sencanada.ca/media/368703/sen_pho_wattcharlie_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/103/",
+   "fetched": "2026-10-22",
+   "bytes": 4146,
+   "sitting": true
+  },
+  "senator-132": {
+   "name": "Joyal, Serge",
+   "route": "senate",
+   "file": "2cf02b09d3986f34.jpg",
+   "image_url": "https://sencanada.ca/media/365432/sen_pho_joyal_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/132/",
+   "fetched": "2026-10-22",
+   "bytes": 3750,
+   "sitting": true
+  },
+  "senator-142": {
+   "name": "Fraser, Joan",
+   "route": "senate",
+   "file": "b3130a78ae7bc665.jpg",
+   "image_url": "https://sencanada.ca/media/368682/sen_pho_fraserjoan_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/142/",
+   "fetched": "2026-10-22",
+   "bytes": 4689,
+   "sitting": true
+  },
+  "senator-149": {
+   "name": "Furey, George J.",
+   "route": "senate",
+   "file": "1093a2ddfe16962d.jpg",
+   "image_url": "https://sencanada.ca/media/365413/sen_pho_furey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/149/",
+   "fetched": "2026-10-22",
+   "bytes": 3782,
+   "sitting": true
+  },
+  "senator-152": {
+   "name": "Sibbeston, Nick G.",
+   "route": "senate",
+   "file": "815b84b1bb00497d.jpg",
+   "image_url": "https://sencanada.ca/media/368698/sen_pho_sibbestonnick_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/152/",
+   "fetched": "2026-10-22",
+   "bytes": 5620,
+   "sitting": true
+  },
+  "senator-159": {
+   "name": "Cordy, Jane",
+   "route": "senate",
+   "file": "6682cc45b3309c51.jpg",
+   "image_url": "https://sencanada.ca/media/kqmhicqa/sen_pho_cordy_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/159/",
+   "fetched": "2026-10-22",
+   "bytes": 4073,
+   "sitting": true
+  },
+  "senator-163": {
+   "name": "Hubley, Elizabeth",
+   "route": "senate",
+   "file": "78028a411041d14e.jpg",
+   "image_url": "https://sencanada.ca/media/368685/sen_pho_hubleyelizabeth_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/163/",
+   "fetched": "2026-10-22",
+   "bytes": 4144,
+   "sitting": true
+  },
+  "senator-168": {
+   "name": "Jaffer, Mobina S. B.",
+   "route": "senate",
+   "file": "0dd435910e4421b2.jpg",
+   "image_url": "https://sencanada.ca/media/365430/sen_pho_jaffer_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/168/",
+   "fetched": "2026-10-22",
+   "bytes": 4058,
+   "sitting": true
+  },
+  "senator-170": {
+   "name": "Day, Joseph A.",
+   "route": "senate",
+   "file": "6ae60b61c2809054.jpg",
+   "image_url": "https://sencanada.ca/media/365383/sen_pho_day_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/170/",
+   "fetched": "2026-10-22",
+   "bytes": 3908,
+   "sitting": true
+  },
+  "senator-2": {
+   "name": "Andreychuk, A. Raynell",
+   "route": "senate",
+   "file": "30b3e25952975361.jpg",
+   "image_url": "https://sencanada.ca/media/368673/sen_pho_andreychuckraynell_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2/",
+   "fetched": "2026-10-22",
+   "bytes": 4546,
+   "sitting": true
+  },
+  "senator-206019": {
+   "name": "Harder, Peter",
+   "route": "senate",
+   "file": "f7fafdc1ecccd6d4.jpg",
+   "image_url": "https://sencanada.ca/media/pm0pxoe5/sen_pho_harder_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206019/",
+   "fetched": "2026-10-22",
+   "bytes": 4049,
+   "sitting": true
+  },
+  "senator-206043": {
+   "name": "Gagné, Raymonde",
+   "route": "senate",
+   "file": "b6d2d3d5c57c27f9.jpg",
+   "image_url": "https://sencanada.ca/media/pidajfsc/sen_pho_gagne_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206043/",
+   "fetched": "2026-10-22",
+   "bytes": 3662,
+   "sitting": true
+  },
+  "senator-206050": {
+   "name": "Lankin, Frances",
+   "route": "senate",
+   "file": "81409df56352d0ce.jpg",
+   "image_url": "https://sencanada.ca/media/365440/sen_pho_lankin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206050/",
+   "fetched": "2026-10-22",
+   "bytes": 5400,
+   "sitting": true
+  },
+  "senator-206052": {
+   "name": "Omidvar, Ratna",
+   "route": "senate",
+   "file": "466fc142b3f1b3b0.jpg",
+   "image_url": "https://sencanada.ca/media/365277/sen_pho_omidvar_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206052/",
+   "fetched": "2026-10-22",
+   "bytes": 4573,
+   "sitting": true
+  },
+  "senator-206054": {
+   "name": "Petitclerc, Chantal",
+   "route": "senate",
+   "file": "e58cf90b4164b1ce.jpg",
+   "image_url": "https://sencanada.ca/media/g34f1f54/sen_pho_petitclerc_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206054/",
+   "fetched": "2026-10-22",
+   "bytes": 3713,
+   "sitting": true
+  },
+  "senator-206056": {
+   "name": "Pratte, André",
+   "route": "senate",
+   "file": "3e4d383996a53f40.jpg",
+   "image_url": "https://sencanada.ca/media/365244/sen_pho_pratte_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206056/",
+   "fetched": "2026-10-22",
+   "bytes": 4055,
+   "sitting": true
+  },
+  "senator-206060": {
+   "name": "Sinclair, Murray",
+   "route": "senate",
+   "file": "3f23c3aeaef47b19.jpg",
+   "image_url": "https://sencanada.ca/media/365229/sen_pho_sinclair_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/206060/",
+   "fetched": "2026-10-22",
+   "bytes": 4032,
+   "sitting": true
+  },
+  "senator-207794": {
+   "name": "Woo, Yuen Pau",
+   "route": "senate",
+   "file": "324292b4658284a0.jpg",
+   "image_url": "https://sencanada.ca/media/3b1gnvrh/sen_pho_woo_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207794/",
+   "fetched": "2026-10-22",
+   "bytes": 3765,
+   "sitting": true
+  },
+  "senator-207795": {
+   "name": "Bovey, Patricia",
+   "route": "senate",
+   "file": "9d3a8780b3c672a6.jpg",
+   "image_url": "https://sencanada.ca/media/365267/sen_pho_bovey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207795/",
+   "fetched": "2026-10-22",
+   "bytes": 4422,
+   "sitting": true
+  },
+  "senator-207798": {
+   "name": "Cormier, René",
+   "route": "senate",
+   "file": "c6abe8c0f1b71cad.jpg",
+   "image_url": "https://sencanada.ca/media/bsgbexch/sen_pho_cormier_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207798/",
+   "fetched": "2026-10-22",
+   "bytes": 3650,
+   "sitting": true
+  },
+  "senator-207800": {
+   "name": "Hartling, Nancy J.",
+   "route": "senate",
+   "file": "dfa82d4a780ff366.jpg",
+   "image_url": "https://sencanada.ca/media/y23hofmj/sen_pho_hartling_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207800/",
+   "fetched": "2026-10-22",
+   "bytes": 4205,
+   "sitting": true
+  },
+  "senator-207802": {
+   "name": "Pate, Kim",
+   "route": "senate",
+   "file": "0865722d211e9aa3.jpg",
+   "image_url": "https://sencanada.ca/media/njtnhamx/sen_pho_pate_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207802/",
+   "fetched": "2026-10-22",
+   "bytes": 3870,
+   "sitting": true
+  },
+  "senator-207804": {
+   "name": "Dean, Tony",
+   "route": "senate",
+   "file": "b5376b30d74d4c75.jpg",
+   "image_url": "https://sencanada.ca/media/udqfumdz/sen_pho_dean_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207804/",
+   "fetched": "2026-10-22",
+   "bytes": 3694,
+   "sitting": true
+  },
+  "senator-207806": {
+   "name": "Griffin, Diane F.",
+   "route": "senate",
+   "file": "851e9067e42733fe.jpg",
+   "image_url": "https://sencanada.ca/media/365422/sen_pho_griffin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207806/",
+   "fetched": "2026-10-22",
+   "bytes": 4850,
+   "sitting": true
+  },
+  "senator-207808": {
+   "name": "Bernard, Wanda Thomas",
+   "route": "senate",
+   "file": "ef394c69d8debd28.jpg",
+   "image_url": "https://sencanada.ca/media/mejfthej/sen_pho_bernard_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207808/",
+   "fetched": "2026-10-22",
+   "bytes": 4070,
+   "sitting": true
+  },
+  "senator-207810": {
+   "name": "Marwah, Sabi",
+   "route": "senate",
+   "file": "a99e49ae0535c1b2.jpg",
+   "image_url": "https://sencanada.ca/media/365346/sen_pho_marwah_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207810/",
+   "fetched": "2026-10-22",
+   "bytes": 4120,
+   "sitting": true
+  },
+  "senator-207812": {
+   "name": "Wetston, Howard",
+   "route": "senate",
+   "file": "48881d21c7689e93.jpg",
+   "image_url": "https://sencanada.ca/media/365210/sen_pho_wetston_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207812/",
+   "fetched": "2026-10-22",
+   "bytes": 4029,
+   "sitting": true
+  },
+  "senator-207814": {
+   "name": "Moncion, Lucie",
+   "route": "senate",
+   "file": "787b4934da4c42a0.jpg",
+   "image_url": "https://sencanada.ca/media/m1hge4bp/sen_pho_moncion_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207814/",
+   "fetched": "2026-10-22",
+   "bytes": 4059,
+   "sitting": true
+  },
+  "senator-207816": {
+   "name": "Dupuis, Renée",
+   "route": "senate",
+   "file": "03c8492fe3e94d12.jpg",
+   "image_url": "https://sencanada.ca/media/365399/sen_pho_dupuis_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207816/",
+   "fetched": "2026-10-22",
+   "bytes": 4284,
+   "sitting": true
+  },
+  "senator-207818": {
+   "name": "McPhedran, Marilou",
+   "route": "senate",
+   "file": "ca3fdc0f0b848614.jpg",
+   "image_url": "https://sencanada.ca/media/xuqgx0ay/sen_pho_mcphedran_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207818/",
+   "fetched": "2026-10-22",
+   "bytes": 3433,
+   "sitting": true
+  },
+  "senator-207820": {
+   "name": "Boniface, Gwen",
+   "route": "senate",
+   "file": "b74eef94bfdba1b1.jpg",
+   "image_url": "https://sencanada.ca/media/z0rcvach/com_pho_boniface_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207820/",
+   "fetched": "2026-10-22",
+   "bytes": 4181,
+   "sitting": true
+  },
+  "senator-207927": {
+   "name": "Forest, Éric",
+   "route": "senate",
+   "file": "4e54830d367c7e80.jpg",
+   "image_url": "https://sencanada.ca/media/v5gn1nkr/sen_pho_forest_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/207927/",
+   "fetched": "2026-10-22",
+   "bytes": 4050,
+   "sitting": true
+  },
+  "senator-208003": {
+   "name": "Gold, Marc",
+   "route": "senate",
+   "file": "05ac020ec08bf908.jpg",
+   "image_url": "https://sencanada.ca/media/365417/sen_pho_gold_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208003/",
+   "fetched": "2026-10-22",
+   "bytes": 3918,
+   "sitting": true
+  },
+  "senator-208005": {
+   "name": "Mégie, Marie-Françoise",
+   "route": "senate",
+   "file": "b346be0f3b39e7cd.jpg",
+   "image_url": "https://sencanada.ca/media/unjhgh4v/sen_pho_megie_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208005/",
+   "fetched": "2026-10-22",
+   "bytes": 4579,
+   "sitting": true
+  },
+  "senator-208007": {
+   "name": "Saint-Germain, Raymonde",
+   "route": "senate",
+   "file": "0c91d401320e67f3.jpg",
+   "image_url": "https://sencanada.ca/media/01nnhkfd/sen_pho_saint-germain_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208007/",
+   "fetched": "2026-10-22",
+   "bytes": 3332,
+   "sitting": true
+  },
+  "senator-208170": {
+   "name": "Galvez, Rosa",
+   "route": "senate",
+   "file": "427b9b14f4d796f1.jpg",
+   "image_url": "https://sencanada.ca/media/10kfuetn/sen_pho_galvez_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208170/",
+   "fetched": "2026-10-22",
+   "bytes": 3920,
+   "sitting": true
+  },
+  "senator-208172": {
+   "name": "Christmas, Dan",
+   "route": "senate",
+   "file": "40a9b0b0dde1f12d.jpg",
+   "image_url": "https://sencanada.ca/media/365281/sen_pho_christmas_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/208172/",
+   "fetched": "2026-10-22",
+   "bytes": 3751,
+   "sitting": true
+  },
+  "senator-21": {
+   "name": "Cools, Anne C.",
+   "route": "senate",
+   "file": "cf0aaf2e5e359ff7.jpg",
+   "image_url": "https://sencanada.ca/media/368676/sen_pho_coolsanne_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/21/",
+   "fetched": "2026-10-22",
+   "bytes": 3824,
+   "sitting": true
+  },
+  "senator-210483": {
+   "name": "Richards, David",
+   "route": "senate",
+   "file": "a04fb3b6a5cf6dbe.jpg",
+   "image_url": "https://sencanada.ca/media/dy4jis1j/sen_pho_richards_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/210483/",
+   "fetched": "2026-10-22",
+   "bytes": 4033,
+   "sitting": true
+  },
+  "senator-211689": {
+   "name": "McCallum, Mary Jane",
+   "route": "senate",
+   "file": "23535745c46592dd.jpg",
+   "image_url": "https://sencanada.ca/media/jksppaqb/sen_pho_mccallum_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/211689/",
+   "fetched": "2026-10-22",
+   "bytes": 3561,
+   "sitting": true
+  },
+  "senator-211695": {
+   "name": "Coyle, Mary",
+   "route": "senate",
+   "file": "3e505100373675f9.jpg",
+   "image_url": "https://sencanada.ca/media/0wqdqvir/sen_pho_coyle_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/211695/",
+   "fetched": "2026-10-22",
+   "bytes": 3483,
+   "sitting": true
+  },
+  "senator-212389": {
+   "name": "Deacon, Marty",
+   "route": "senate",
+   "file": "b9d405635f7c20a4.jpg",
+   "image_url": "https://sencanada.ca/media/03tehv0q/sen_pho_deaconm_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/212389/",
+   "fetched": "2026-10-22",
+   "bytes": 3594,
+   "sitting": true
+  },
+  "senator-212390": {
+   "name": "Black, Robert",
+   "route": "senate",
+   "file": "b4c956ecf433a9ba.jpg",
+   "image_url": "https://sencanada.ca/media/4xlb0fam/sen_pho_black_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/212390/",
+   "fetched": "2026-10-22",
+   "bytes": 3972,
+   "sitting": true
+  },
+  "senator-212685": {
+   "name": "Boyer, Yvonne",
+   "route": "senate",
+   "file": "e0cdd22deda4137d.jpg",
+   "image_url": "https://sencanada.ca/media/eafhrjpy/sen_pho_boyer_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/212685/",
+   "fetched": "2026-10-22",
+   "bytes": 4434,
+   "sitting": true
+  },
+  "senator-213909": {
+   "name": "Ravalia, Mohamed-Iqbal",
+   "route": "senate",
+   "file": "1e17549bec8a5a61.jpg",
+   "image_url": "https://sencanada.ca/media/cwen5ay0/sen_pho_ravalia_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/213909/",
+   "fetched": "2026-10-22",
+   "bytes": 3751,
+   "sitting": true
+  },
+  "senator-213956": {
+   "name": "Dalphond, Pierre J.",
+   "route": "senate",
+   "file": "90a2681815a9608e.jpg",
+   "image_url": "https://sencanada.ca/media/jzcgtom3/sen_pho_dalphond_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/213956/",
+   "fetched": "2026-10-22",
+   "bytes": 3787,
+   "sitting": true
+  },
+  "senator-213958": {
+   "name": "Dasko, Donna",
+   "route": "senate",
+   "file": "9789e6f3e7419ab6.jpg",
+   "image_url": "https://sencanada.ca/media/wcrjo2ow/sen_pho_dasko_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/213958/",
+   "fetched": "2026-10-22",
+   "bytes": 3659,
+   "sitting": true
+  },
+  "senator-214082": {
+   "name": "Deacon, Colin",
+   "route": "senate",
+   "file": "73ded0698870e36e.jpg",
+   "image_url": "https://sencanada.ca/media/xllg2j35/sen_pho_deacon-colin_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/214082/",
+   "fetched": "2026-10-22",
+   "bytes": 3946,
+   "sitting": true
+  },
+  "senator-214107": {
+   "name": "Miville-Dechêne, Julie",
+   "route": "senate",
+   "file": "20defd4e659bcbe6.jpg",
+   "image_url": "https://sencanada.ca/media/wlhl22jx/sen_pho_miville-dechene_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/214107/",
+   "fetched": "2026-10-22",
+   "bytes": 4043,
+   "sitting": true
+  },
+  "senator-217405": {
+   "name": "Busson, Bev",
+   "route": "senate",
+   "file": "170d384677560051.jpg",
+   "image_url": "https://sencanada.ca/media/u3yegw0q/sen_pho_busson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217405/",
+   "fetched": "2026-10-22",
+   "bytes": 3688,
+   "sitting": true
+  },
+  "senator-217413": {
+   "name": "Klyne, Marty",
+   "route": "senate",
+   "file": "b56de3a6818b4af8.jpg",
+   "image_url": "https://sencanada.ca/media/1nshiaty/sen_pho_klyne_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217413/",
+   "fetched": "2026-10-22",
+   "bytes": 3757,
+   "sitting": true
+  },
+  "senator-217512": {
+   "name": "Boehm, Peter M.",
+   "route": "senate",
+   "file": "26c4b91bd791c542.jpg",
+   "image_url": "https://sencanada.ca/media/ztdetwhw/sen_pho_boehm_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217512/",
+   "fetched": "2026-10-22",
+   "bytes": 3419,
+   "sitting": true
+  },
+  "senator-217514": {
+   "name": "LaBoucane-Benson, Patti",
+   "route": "senate",
+   "file": "f31d26fc350b4798.jpg",
+   "image_url": "https://sencanada.ca/media/lrflewsq/sen_pho_laboucane-benson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217514/",
+   "fetched": "2026-10-22",
+   "bytes": 3665,
+   "sitting": true
+  },
+  "senator-217516": {
+   "name": "Simons, Paula",
+   "route": "senate",
+   "file": "37a8f8674f773d64.jpg",
+   "image_url": "https://sencanada.ca/media/tffoquhj/sen_pho_simons_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217516/",
+   "fetched": "2026-10-22",
+   "bytes": 4119,
+   "sitting": true
+  },
+  "senator-217624": {
+   "name": "Francis, Brian",
+   "route": "senate",
+   "file": "526547aa188bc3bd.jpg",
+   "image_url": "https://sencanada.ca/media/mc3n2kqs/sen_pho_francis_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/217624/",
+   "fetched": "2026-10-22",
+   "bytes": 4575,
+   "sitting": true
+  },
+  "senator-218927": {
+   "name": "Anderson, Dawn",
+   "route": "senate",
+   "file": "8c58c344628a7c44.jpg",
+   "image_url": "https://sencanada.ca/media/nmemnah0/sen_pho_anderson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218927/",
+   "fetched": "2026-10-22",
+   "bytes": 3670,
+   "sitting": true
+  },
+  "senator-218929": {
+   "name": "Kutcher, Stan",
+   "route": "senate",
+   "file": "d620156813174e5e.jpg",
+   "image_url": "https://sencanada.ca/media/r1vfsa0k/sen_pho_kutcher_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218929/",
+   "fetched": "2026-10-22",
+   "bytes": 3440,
+   "sitting": true
+  },
+  "senator-218931": {
+   "name": "Moodie, Rosemary",
+   "route": "senate",
+   "file": "258140d469944ed7.jpg",
+   "image_url": "https://sencanada.ca/media/zjwmzdwg/sen_pho_moodie_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218931/",
+   "fetched": "2026-10-22",
+   "bytes": 3754,
+   "sitting": true
+  },
+  "senator-218933": {
+   "name": "Duncan, Pat",
+   "route": "senate",
+   "file": "9e2c9d3b4c2b8e1d.jpg",
+   "image_url": "https://sencanada.ca/media/tsjitw0d/sen_pho_duncan_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/218933/",
+   "fetched": "2026-10-22",
+   "bytes": 4092,
+   "sitting": true
+  },
+  "senator-221573": {
+   "name": "Loffreda, Tony",
+   "route": "senate",
+   "file": "88369e147bc271b2.jpg",
+   "image_url": "https://sencanada.ca/media/pcqnmbxq/sen_pho_loffreda_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/221573/",
+   "fetched": "2026-10-22",
+   "bytes": 3901,
+   "sitting": true
+  },
+  "senator-221886": {
+   "name": "Cotter, Brent",
+   "route": "senate",
+   "file": "78e5be6db6bfb8b0.jpg",
+   "image_url": "https://sencanada.ca/media/audflolx/sen_pho_cotter_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/221886/",
+   "fetched": "2026-10-22",
+   "bytes": 4104,
+   "sitting": true
+  },
+  "senator-225261": {
+   "name": "Quinn, Jim",
+   "route": "senate",
+   "file": "062c79915ea7e561.jpg",
+   "image_url": "https://sencanada.ca/media/2fck44iv/sen_pho_quinn_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225261/",
+   "fetched": "2026-10-22",
+   "bytes": 3832,
+   "sitting": true
+  },
+  "senator-225262": {
+   "name": "Yussuff, Hassan",
+   "route": "senate",
+   "file": "863765fecb47999a.jpg",
+   "image_url": "https://sencanada.ca/media/tytkt0gi/sen_pho_yussuff_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225262/",
+   "fetched": "2026-10-22",
+   "bytes": 3602,
+   "sitting": true
+  },
+  "senator-225263": {
+   "name": "Clement, Bernadette",
+   "route": "senate",
+   "file": "37d3941628544fd4.jpg",
+   "image_url": "https://sencanada.ca/media/ipcdgb5s/sen_pho_clement_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225263/",
+   "fetched": "2026-10-22",
+   "bytes": 4190,
+   "sitting": true
+  },
+  "senator-225323": {
+   "name": "Arnot, David M.",
+   "route": "senate",
+   "file": "992140c32fef4256.jpg",
+   "image_url": "https://sencanada.ca/media/gpnlejy1/sen_pho_arnot_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225323/",
+   "fetched": "2026-10-22",
+   "bytes": 3846,
+   "sitting": true
+  },
+  "senator-225325": {
+   "name": "Audette, Michèle",
+   "route": "senate",
+   "file": "47f7aa5208ea0f00.jpg",
+   "image_url": "https://sencanada.ca/media/i0pdebyo/sen_pho_audette_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225325/",
+   "fetched": "2026-10-22",
+   "bytes": 3470,
+   "sitting": true
+  },
+  "senator-225327": {
+   "name": "Gerba, Amina",
+   "route": "senate",
+   "file": "6ad4a9a2b322d8d8.jpg",
+   "image_url": "https://sencanada.ca/media/utonnu0t/sen_pho_gerba_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225327/",
+   "fetched": "2026-10-22",
+   "bytes": 3558,
+   "sitting": true
+  },
+  "senator-225329": {
+   "name": "Gignac, Clément",
+   "route": "senate",
+   "file": "12477428068276d9.jpg",
+   "image_url": "https://sencanada.ca/media/z2ec4my2/sen_pho_gignac_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225329/",
+   "fetched": "2026-10-22",
+   "bytes": 3808,
+   "sitting": true
+  },
+  "senator-225331": {
+   "name": "Sorensen, Karen",
+   "route": "senate",
+   "file": "7d4379a935a5735a.jpg",
+   "image_url": "https://sencanada.ca/media/dfdob5tv/sen_pho_sorensen_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/225331/",
+   "fetched": "2026-10-22",
+   "bytes": 4333,
+   "sitting": true
+  },
+  "senator-227907": {
+   "name": "Osler, Flordeliz (Gigi)",
+   "route": "senate",
+   "file": "522039af19aff525.jpg",
+   "image_url": "https://sencanada.ca/media/jhyfi0mi/sen_pho_osler_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/227907/",
+   "fetched": "2026-10-22",
+   "bytes": 3931,
+   "sitting": true
+  },
+  "senator-227909": {
+   "name": "Shugart, Ian",
+   "route": "senate",
+   "file": "8b4c8014607a73a5.jpg",
+   "image_url": "https://sencanada.ca/media/bhunf1gl/sen_pho_shugart_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/227909/",
+   "fetched": "2026-10-22",
+   "bytes": 3534,
+   "sitting": true
+  },
+  "senator-229677": {
+   "name": "Greenwood, Margo",
+   "route": "senate",
+   "file": "326ac438df21dcb0.jpg",
+   "image_url": "https://sencanada.ca/media/fj2nn02k/sen_pho_greenwood_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229677/",
+   "fetched": "2026-10-22",
+   "bytes": 3230,
+   "sitting": true
+  },
+  "senator-229861": {
+   "name": "Burey, Sharon",
+   "route": "senate",
+   "file": "915d545fba8260fe.jpg",
+   "image_url": "https://sencanada.ca/media/kkmciyn2/sen_pho_burey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229861/",
+   "fetched": "2026-10-22",
+   "bytes": 3965,
+   "sitting": true
+  },
+  "senator-229863": {
+   "name": "Cardozo, Andrew",
+   "route": "senate",
+   "file": "cedb805397ea4a68.jpg",
+   "image_url": "https://sencanada.ca/media/3yci5cjk/sen_pho_cardozo_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229863/",
+   "fetched": "2026-10-22",
+   "bytes": 4365,
+   "sitting": true
+  },
+  "senator-229864": {
+   "name": "Patterson, Rebecca",
+   "route": "senate",
+   "file": "fd7f7ced92744404.jpg",
+   "image_url": "https://sencanada.ca/media/izdcqinz/sen_pho_patterson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/229864/",
+   "fetched": "2026-10-22",
+   "bytes": 3888,
+   "sitting": true
+  },
+  "senator-2753": {
+   "name": "Ringuette, Pierrette",
+   "route": "senate",
+   "file": "e7f2a79f6973a14f.jpg",
+   "image_url": "https://sencanada.ca/media/ikultfz5/sen_pho_ringuette_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2753/",
+   "fetched": "2026-10-22",
+   "bytes": 3868,
+   "sitting": true
+  },
+  "senator-2754": {
+   "name": "Massicotte, Paul J.",
+   "route": "senate",
+   "file": "c9cfaf714c6f53c6.jpg",
+   "image_url": "https://sencanada.ca/media/cvoldnej/sen_pho_massicotte_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2754/",
+   "fetched": "2026-10-22",
+   "bytes": 3661,
+   "sitting": true
+  },
+  "senator-2755": {
+   "name": "Downe, Percy E.",
+   "route": "senate",
+   "file": "9007cadfda3e1d7d.jpg",
+   "image_url": "https://sencanada.ca/media/riuielkr/sen_pho_downe_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2755/",
+   "fetched": "2026-10-22",
+   "bytes": 3615,
+   "sitting": true
+  },
+  "senator-2759": {
+   "name": "Mercer, Terry M.",
+   "route": "senate",
+   "file": "eb65b0c66279a8ef.jpg",
+   "image_url": "https://sencanada.ca/media/365330/sen_pho_mercer_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2759/",
+   "fetched": "2026-10-22",
+   "bytes": 3950,
+   "sitting": true
+  },
+  "senator-2760": {
+   "name": "Munson, Jim",
+   "route": "senate",
+   "file": "f015a5b37d013cab.jpg",
+   "image_url": "https://sencanada.ca/media/365317/sen_pho_munson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2760/",
+   "fetched": "2026-10-22",
+   "bytes": 4042,
+   "sitting": true
+  },
+  "senator-2774": {
+   "name": "Eggleton, Art",
+   "route": "senate",
+   "file": "93d5284de7548cc0.jpg",
+   "image_url": "https://sencanada.ca/media/368680/sen_pho_eggletonart_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2774/",
+   "fetched": "2026-10-22",
+   "bytes": 3747,
+   "sitting": true
+  },
+  "senator-2776": {
+   "name": "Dyck, Lillian Eva",
+   "route": "senate",
+   "file": "2b5000024c614dca.jpg",
+   "image_url": "https://sencanada.ca/media/365401/sen_pho_dyck_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2776/",
+   "fetched": "2026-10-22",
+   "bytes": 4203,
+   "sitting": true
+  },
+  "senator-2778": {
+   "name": "Mitchell, Grant",
+   "route": "senate",
+   "file": "76c577642d87880f.jpg",
+   "image_url": "https://sencanada.ca/media/365328/sen_pho_mitchell_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2778/",
+   "fetched": "2026-10-22",
+   "bytes": 4117,
+   "sitting": true
+  },
+  "senator-2779": {
+   "name": "McCoy, Elaine",
+   "route": "senate",
+   "file": "8d4491f559c59025.jpg",
+   "image_url": "https://sencanada.ca/media/365341/sen_pho_mccoy_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2779/",
+   "fetched": "2026-10-22",
+   "bytes": 4359,
+   "sitting": true
+  },
+  "senator-2780": {
+   "name": "Tardif, Claudette",
+   "route": "senate",
+   "file": "53eb77e06e093f3d.jpg",
+   "image_url": "https://sencanada.ca/media/368700/sen_pho_tardifclaudette_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2780/",
+   "fetched": "2026-10-22",
+   "bytes": 4988,
+   "sitting": true
+  },
+  "senator-2785": {
+   "name": "Dawson, Dennis",
+   "route": "senate",
+   "file": "ef970785cd38535d.jpg",
+   "image_url": "https://sencanada.ca/media/365382/sen_pho_dawson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2785/",
+   "fetched": "2026-10-22",
+   "bytes": 4599,
+   "sitting": true
+  },
+  "senator-2787": {
+   "name": "Campbell, Larry W.",
+   "route": "senate",
+   "file": "aa3c6ba4b6a9be86.jpg",
+   "image_url": "https://sencanada.ca/media/365273/sen_pho_campbell_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2787/",
+   "fetched": "2026-10-22",
+   "bytes": 3929,
+   "sitting": true
+  },
+  "senator-2792": {
+   "name": "Lovelace Nicholas, Sandra M.",
+   "route": "senate",
+   "file": "0bba02d444241208.jpg",
+   "image_url": "https://sencanada.ca/media/365442/sen_pho_lovelace-nicholas_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2792/",
+   "fetched": "2026-10-22",
+   "bytes": 3725,
+   "sitting": true
+  },
+  "senator-2798": {
+   "name": "Manning, Fabian",
+   "route": "senate",
+   "file": "2d84546a3007e708.jpg",
+   "image_url": "https://sencanada.ca/media/psrfhiws/sen_pho_manning_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2798/",
+   "fetched": "2026-10-22",
+   "bytes": 3438,
+   "sitting": true
+  },
+  "senator-2800": {
+   "name": "Greene, Stephen",
+   "route": "senate",
+   "file": "c63bd371d253d834.jpg",
+   "image_url": "https://sencanada.ca/media/jclpuavw/sen_pho_greene_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2800/",
+   "fetched": "2026-10-22",
+   "bytes": 3817,
+   "sitting": true
+  },
+  "senator-2801": {
+   "name": "MacDonald, Michael L.",
+   "route": "senate",
+   "file": "4aa8e2100c9592e5.jpg",
+   "image_url": "https://sencanada.ca/media/gocpeh02/sen_pho_macdonald_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2801/",
+   "fetched": "2026-10-22",
+   "bytes": 3663,
+   "sitting": true
+  },
+  "senator-2802": {
+   "name": "Duffy, Michael",
+   "route": "senate",
+   "file": "9fce7bb450c39c9e.jpg",
+   "image_url": "https://sencanada.ca/media/365395/sen_pho_duffy_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2802/",
+   "fetched": "2026-10-22",
+   "bytes": 3865,
+   "sitting": true
+  },
+  "senator-2803": {
+   "name": "Mockler, Percy",
+   "route": "senate",
+   "file": "5d2632ea463f4d98.jpg",
+   "image_url": "https://sencanada.ca/media/365324/sen_pho_mockler_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2803/",
+   "fetched": "2026-10-22",
+   "bytes": 3778,
+   "sitting": true
+  },
+  "senator-2809": {
+   "name": "Eaton, Nicole",
+   "route": "senate",
+   "file": "8530137e5ce46109.jpg",
+   "image_url": "https://sencanada.ca/media/365403/sen_pho_eaton_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2809/",
+   "fetched": "2026-10-22",
+   "bytes": 4631,
+   "sitting": true
+  },
+  "senator-2811": {
+   "name": "Wallin, Pamela",
+   "route": "senate",
+   "file": "846bf3e696eb6f0d.jpg",
+   "image_url": "https://sencanada.ca/media/h5ebetkz/sen_pho_wallin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2811/",
+   "fetched": "2026-10-22",
+   "bytes": 3966,
+   "sitting": true
+  },
+  "senator-2812": {
+   "name": "Raine, Nancy Greene",
+   "route": "senate",
+   "file": "4ffc2f4a117363d5.jpg",
+   "image_url": "https://sencanada.ca/media/368695/sen_pho_rainenancy_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2812/",
+   "fetched": "2026-10-22",
+   "bytes": 4617,
+   "sitting": true
+  },
+  "senator-2813": {
+   "name": "Martin, Yonah",
+   "route": "senate",
+   "file": "408094370fb4df0d.jpg",
+   "image_url": "https://sencanada.ca/media/tn2oodro/sen_pho_martin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2813/",
+   "fetched": "2026-10-22",
+   "bytes": 4133,
+   "sitting": true
+  },
+  "senator-2814": {
+   "name": "Neufeld, Richard",
+   "route": "senate",
+   "file": "99b814c04649875a.jpg",
+   "image_url": "https://sencanada.ca/media/365315/sen_pho_neufeld_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2814/",
+   "fetched": "2026-10-22",
+   "bytes": 4065,
+   "sitting": true
+  },
+  "senator-2815": {
+   "name": "Lang, Daniel",
+   "route": "senate",
+   "file": "4925b2a6ca51aee0.jpg",
+   "image_url": "https://sencanada.ca/media/368688/sen_pho_langdavid_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2815/",
+   "fetched": "2026-10-22",
+   "bytes": 4189,
+   "sitting": true
+  },
+  "senator-2817": {
+   "name": "Brazeau, Patrick",
+   "route": "senate",
+   "file": "cba056346edacdf3.jpg",
+   "image_url": "https://sencanada.ca/media/cpgo0kxe/sen_pho_brazeau_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2817/",
+   "fetched": "2026-10-22",
+   "bytes": 3676,
+   "sitting": true
+  },
+  "senator-2818": {
+   "name": "Housakos, Leo",
+   "route": "senate",
+   "file": "e4debd60db89ae91.jpg",
+   "image_url": "https://sencanada.ca/media/phaivdmh/sen_pho_housakos_official.png?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2818/",
+   "fetched": "2026-10-22",
+   "bytes": 3837,
+   "sitting": true
+  },
+  "senator-2841": {
+   "name": "Carignan, Claude",
+   "route": "senate",
+   "file": "edb51daa5bfbbea9.jpg",
+   "image_url": "https://sencanada.ca/media/phznjx2v/sen_pho_carignan_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2841/",
+   "fetched": "2026-10-22",
+   "bytes": 3668,
+   "sitting": true
+  },
+  "senator-2851": {
+   "name": "Demers, Jacques",
+   "route": "senate",
+   "file": "44dba713521eeceb.jpg",
+   "image_url": "https://sencanada.ca/media/368678/sen_pho_demersjacques_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2851/",
+   "fetched": "2026-10-22",
+   "bytes": 4464,
+   "sitting": true
+  },
+  "senator-2853": {
+   "name": "Frum, Linda",
+   "route": "senate",
+   "file": "8c00e280754b6163.jpg",
+   "image_url": "https://sencanada.ca/media/365410/sen_pho_furey_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2853/",
+   "fetched": "2026-10-22",
+   "bytes": 4647,
+   "sitting": true
+  },
+  "senator-2855": {
+   "name": "Ogilvie, Kelvin Kenneth",
+   "route": "senate",
+   "file": "ed78da8f4bdd62ef.jpg",
+   "image_url": "https://sencanada.ca/media/368694/sen_pho_ogilviekenneth_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2855/",
+   "fetched": "2026-10-22",
+   "bytes": 3856,
+   "sitting": true
+  },
+  "senator-2857": {
+   "name": "Patterson, Dennis Glen",
+   "route": "senate",
+   "file": "01ee5f85688de28b.jpg",
+   "image_url": "https://sencanada.ca/media/365252/sen_pho_patterson_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2857/",
+   "fetched": "2026-10-22",
+   "bytes": 4175,
+   "sitting": true
+  },
+  "senator-2858": {
+   "name": "Plett, Donald Neil",
+   "route": "senate",
+   "file": "f363cb70921d7d75.jpg",
+   "image_url": "https://sencanada.ca/media/oxsbzhh5/sen_pho_plett_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2858/",
+   "fetched": "2026-10-22",
+   "bytes": 4001,
+   "sitting": true
+  },
+  "senator-2859": {
+   "name": "Seidman, Judith G.",
+   "route": "senate",
+   "file": "965da0b6e05929f3.jpg",
+   "image_url": "https://sencanada.ca/media/01ooqr2f/sen_pho_seidman_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2859/",
+   "fetched": "2026-10-22",
+   "bytes": 4340,
+   "sitting": true
+  },
+  "senator-2860": {
+   "name": "Stewart Olsen, Carolyn",
+   "route": "senate",
+   "file": "993aa02579c8c9fc.jpg",
+   "image_url": "https://sencanada.ca/media/365225/sen_pho_stewartolsen_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2860/",
+   "fetched": "2026-10-22",
+   "bytes": 3915,
+   "sitting": true
+  },
+  "senator-2863": {
+   "name": "Runciman, Bob",
+   "route": "senate",
+   "file": "201a0aa21ec0850e.jpg",
+   "image_url": "https://sencanada.ca/media/368697/sen_pho_runcimanbob_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2863/",
+   "fetched": "2026-10-22",
+   "bytes": 4471,
+   "sitting": true
+  },
+  "senator-2865": {
+   "name": "Boisvenu, Pierre-Hugues",
+   "route": "senate",
+   "file": "f612697392149270.jpg",
+   "image_url": "https://sencanada.ca/media/365263/sen_pho_boisvenu_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2865/",
+   "fetched": "2026-10-22",
+   "bytes": 4036,
+   "sitting": true
+  },
+  "senator-2866": {
+   "name": "Marshall, Elizabeth",
+   "route": "senate",
+   "file": "2ddb67a22cbf76db.jpg",
+   "image_url": "https://sencanada.ca/media/p2lbqiqx/sen_pho_marshall_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2866/",
+   "fetched": "2026-10-22",
+   "bytes": 3796,
+   "sitting": true
+  },
+  "senator-2867": {
+   "name": "Poirier, Rose-May",
+   "route": "senate",
+   "file": "45e80b2b971ed84e.jpg",
+   "image_url": "https://sencanada.ca/media/4uwlew2f/sen_pho_poirier_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2867/",
+   "fetched": "2026-10-22",
+   "bytes": 4153,
+   "sitting": true
+  },
+  "senator-2869": {
+   "name": "Ataullahjan, Salma",
+   "route": "senate",
+   "file": "7518fb901bb1b52e.jpg",
+   "image_url": "https://sencanada.ca/media/1rwbdsyz/sen_pho_ataullahja_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2869/",
+   "fetched": "2026-10-22",
+   "bytes": 4266,
+   "sitting": true
+  },
+  "senator-2870": {
+   "name": "Smith, Larry W.",
+   "route": "senate",
+   "file": "07b744a5aefbef56.jpg",
+   "image_url": "https://sencanada.ca/media/r03d0lss/sen_pho_smith_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/2870/",
+   "fetched": "2026-10-22",
+   "bytes": 3316,
+   "sitting": true
+  },
+  "senator-3336": {
+   "name": "Verner, Josée",
+   "route": "senate",
+   "file": "704a19fdacd7f4da.jpg",
+   "image_url": "https://sencanada.ca/media/psahkdbx/sen_pho_verner_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3336/",
+   "fetched": "2026-10-22",
+   "bytes": 3780,
+   "sitting": true
+  },
+  "senator-3549": {
+   "name": "Unger, Betty",
+   "route": "senate",
+   "file": "69088213f71b3273.jpg",
+   "image_url": "https://sencanada.ca/media/368701/sen_pho_ungerbetty_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3549/",
+   "fetched": "2026-10-22",
+   "bytes": 4807,
+   "sitting": true
+  },
+  "senator-3551": {
+   "name": "Maltais, Ghislain",
+   "route": "senate",
+   "file": "9c825ea275f79849.jpg",
+   "image_url": "https://sencanada.ca/media/368689/sen_pho_maltaisghislain_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3551/",
+   "fetched": "2026-10-22",
+   "bytes": 3966,
+   "sitting": true
+  },
+  "senator-3553": {
+   "name": "Doyle, Norman E.",
+   "route": "senate",
+   "file": "002fcfe7dc919b57.jpg",
+   "image_url": "https://sencanada.ca/media/365393/sen_pho_doyle_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3553/",
+   "fetched": "2026-10-22",
+   "bytes": 4073,
+   "sitting": true
+  },
+  "senator-3555": {
+   "name": "Dagenais, Jean-Guy",
+   "route": "senate",
+   "file": "3462ff986b309e7d.jpg",
+   "image_url": "https://sencanada.ca/media/llajblix/sen_pho_dagenais_official_2024.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3555/",
+   "fetched": "2026-10-22",
+   "bytes": 3818,
+   "sitting": true
+  },
+  "senator-3561": {
+   "name": "White, Vernon",
+   "route": "senate",
+   "file": "1bfe4d02f5d7de07.jpg",
+   "image_url": "https://sencanada.ca/media/365207/sen_pho_white_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3561/",
+   "fetched": "2026-10-22",
+   "bytes": 3519,
+   "sitting": true
+  },
+  "senator-3562": {
+   "name": "Bellemare, Diane",
+   "route": "senate",
+   "file": "7a138700b7810165.jpg",
+   "image_url": "https://sencanada.ca/media/365081/sen_pho_bellemare_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3562/",
+   "fetched": "2026-10-22",
+   "bytes": 4330,
+   "sitting": true
+  },
+  "senator-3563": {
+   "name": "Enverga, Tobias C. Jr.",
+   "route": "senate",
+   "file": "82a88aa2372fb646.jpg",
+   "image_url": "https://sencanada.ca/media/368681/sen_pho_envergatobias_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3563/",
+   "fetched": "2026-10-22",
+   "bytes": 4087,
+   "sitting": true
+  },
+  "senator-3564": {
+   "name": "Ngo, Thanh Hai",
+   "route": "senate",
+   "file": "518c9a6164067e37.jpg",
+   "image_url": "https://sencanada.ca/media/365313/sen_pho_ngo_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3564/",
+   "fetched": "2026-10-22",
+   "bytes": 4415,
+   "sitting": true
+  },
+  "senator-3565": {
+   "name": "McInnis, Thomas J.",
+   "route": "senate",
+   "file": "cea00451dc63e6d2.jpg",
+   "image_url": "https://sencanada.ca/media/365339/sen_pho_mcinnis_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3565/",
+   "fetched": "2026-10-22",
+   "bytes": 3932,
+   "sitting": true
+  },
+  "senator-3566": {
+   "name": "McIntyre, Paul E.",
+   "route": "senate",
+   "file": "f739bc3b59aadd3d.jpg",
+   "image_url": "https://sencanada.ca/media/365337/sen_pho_mcintyre_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3566/",
+   "fetched": "2026-10-22",
+   "bytes": 4090,
+   "sitting": true
+  },
+  "senator-3567": {
+   "name": "Black, Douglas",
+   "route": "senate",
+   "file": "e8bc088fe5942504.jpg",
+   "image_url": "https://sencanada.ca/media/365255/sen_pho_black_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3567/",
+   "fetched": "2026-10-22",
+   "bytes": 3589,
+   "sitting": true
+  },
+  "senator-3568": {
+   "name": "Wells, David M.",
+   "route": "senate",
+   "file": "7498ec488bf7ae41.jpg",
+   "image_url": "https://sencanada.ca/media/s40fucit/sen_pho_wells-d_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3568/",
+   "fetched": "2026-10-22",
+   "bytes": 3480,
+   "sitting": true
+  },
+  "senator-3569": {
+   "name": "Beyak, Lynn",
+   "route": "senate",
+   "file": "3f25fb01d8d38af5.jpg",
+   "image_url": "https://sencanada.ca/media/365253/sen_pho_beyak_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3569/",
+   "fetched": "2026-10-22",
+   "bytes": 4279,
+   "sitting": true
+  },
+  "senator-3570": {
+   "name": "Oh, Victor",
+   "route": "senate",
+   "file": "ed446fa0b8cb7090.jpg",
+   "image_url": "https://sencanada.ca/media/365311/sen_pho_oh_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3570/",
+   "fetched": "2026-10-22",
+   "bytes": 4295,
+   "sitting": true
+  },
+  "senator-3571": {
+   "name": "Batters, Denise",
+   "route": "senate",
+   "file": "097ef3ac1ae7acfb.jpg",
+   "image_url": "https://sencanada.ca/media/jqzobltq/sen_pho_batters_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3571/",
+   "fetched": "2026-10-22",
+   "bytes": 3617,
+   "sitting": true
+  },
+  "senator-3577": {
+   "name": "Tannas, Scott",
+   "route": "senate",
+   "file": "67ba60b506cccd56.jpg",
+   "image_url": "https://sencanada.ca/media/csjlraxb/sen_pho_tannas_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/3577/",
+   "fetched": "2026-10-22",
+   "bytes": 3642,
+   "sitting": true
+  },
+  "senator-50": {
+   "name": "Kenny, Colin",
+   "route": "senate",
+   "file": "7a64c7ff45800cca.jpg",
+   "image_url": "https://sencanada.ca/media/368687/sen_pho_kennycolin_official.jpg?quality=95&width=155",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/50/",
+   "fetched": "2026-10-22",
+   "bytes": 3840,
+   "sitting": true
+  }
+ },
+ "missing": {
+  "senator-174": {
+   "checked": "2026-10-22",
+   "why": "no photo for this member",
+   "page_url": "https://sencanada.ca/en/in-the-chamber/votes/senator/174/"
+  }
+ },
+ "country": "ca",
+ "routes": [
+  {
+   "route": "house-of-commons",
+   "chamber": "House of Commons",
+   "legislature": "45th Parliament",
+   "licence_class": "unclear_used",
+   "licence": "non-commercial use; licence unclear (12 Oct 2026 decision)",
+   "terms_url": "https://www.ourcommons.ca/en/important-notices",
+   "credit": "House of Commons (official portrait)",
+   "fetched": false,
+   "hold": "www.ourcommons.ca refuses our IP (since 21 October 2026); no other official source files the portraits by the Commons PersonId"
+  },
+  {
+   "route": "senate",
+   "chamber": "Senate",
+   "legislature": "45th Parliament",
+   "licence_class": "internal",
+   "licence": "educational, research, review or news reporting use (Senate IP notice)",
+   "terms_url": "https://sencanada.ca/en/intellectual-property/",
+   "credit": "Senate of Canada (official portrait; non-commercial use)",
+   "fetched": true,
+   "hold": null
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "ec",
+ "routes": [
+  {
+   "route": "asamblea-nacional",
+   "chamber": "Asamblea Nacional",
+   "legislature": "2025-2029",
+   "licence_class": "unclear_used",
+   "licence": "no terms on the site (its Flickr is CC BY-SA 2.0, per photo)",
+   "terms_url": "https://www.flickr.com/photos/asambleanacional",
+   "credit": "Asamblea Nacional (official portrait)",
+   "fetched": false,
+   "hold": "the store keys members by name; the Asamblea's photos are private files with tokens"
+  }
+ ]
+}

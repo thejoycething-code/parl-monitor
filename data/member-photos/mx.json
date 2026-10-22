@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "mx",
+ "routes": [
+  {
+   "route": "camara-de-diputados",
+   "chamber": "Cámara de Diputados",
+   "legislature": "LXVI Legislatura",
+   "licence_class": "unclear_used",
+   "licence": "no terms found",
+   "terms_url": "https://www.diputados.gob.mx/",
+   "credit": "Congreso de la Union (official portrait)",
+   "fetched": false,
+   "hold": "the Chamber's hosts refuse UK addresses (the Mini's and the laptop's); only GitHub's runners reach SITL (X9)"
+  }
+ ]
+}

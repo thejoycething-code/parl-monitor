@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "co",
+ "routes": [
+  {
+   "route": "camara-and-senado",
+   "chamber": "Cámara and Senado",
+   "legislature": "2026-2030",
+   "licence_class": "unclear_used",
+   "licence": "terms PDF unreadable; Senado none",
+   "terms_url": "https://www.camara.gov.co/",
+   "credit": "Congreso de Colombia (official portrait)",
+   "fetched": false,
+   "hold": "the store keys members by name from datos.gov.co; neither chamber's site files a photo by anything we hold (no route found)"
+  }
+ ]
+}

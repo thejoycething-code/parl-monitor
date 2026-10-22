@@ -1,0 +1,740 @@
+{
+ "members": {
+  "sen/285": {
+   "name": "CAPITANICH, JORGE MILTON",
+   "route": "senado-de-la-nacion",
+   "file": "d9bedaa5d55a17fd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/285.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/285",
+   "fetched": "2026-10-22",
+   "bytes": 4968,
+   "sitting": true
+  },
+  "sen/294": {
+   "name": "MAYANS, JOSÉ MIGUEL ÁNGEL",
+   "route": "senado-de-la-nacion",
+   "file": "64e29a4336aeb45b.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/294.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/294",
+   "fetched": "2026-10-22",
+   "bytes": 5479,
+   "sitting": true
+  },
+  "sen/366": {
+   "name": "KIRCHNER, ALICIA MARGARITA ANTONIA",
+   "route": "senado-de-la-nacion",
+   "file": "b60d44a1e00e04ff.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/366.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/366",
+   "fetched": "2026-10-22",
+   "bytes": 5806,
+   "sitting": true
+  },
+  "sen/398": {
+   "name": "CORPACCI, LUCÍA BENIGNA",
+   "route": "senado-de-la-nacion",
+   "file": "9e58ffb475b58b2b.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/398.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/398",
+   "fetched": "2026-10-22",
+   "bytes": 5489,
+   "sitting": true
+  },
+  "sen/400": {
+   "name": "JUEZ, LUIS ALFREDO",
+   "route": "senado-de-la-nacion",
+   "file": "9f0126dc539d9949.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/400.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/400",
+   "fetched": "2026-10-22",
+   "bytes": 5542,
+   "sitting": true
+  },
+  "sen/450": {
+   "name": "ZAMORA, GERARDO",
+   "route": "senado-de-la-nacion",
+   "file": "65f3c4ccc10adcbd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/450.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/450",
+   "fetched": "2026-10-22",
+   "bytes": 5276,
+   "sitting": true
+  },
+  "sen/461": {
+   "name": "ESPÍNOLA, CARLOS MAURICIO",
+   "route": "senado-de-la-nacion",
+   "file": "0bb86890ea28fd87.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/461.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/461",
+   "fetched": "2026-10-22",
+   "bytes": 5412,
+   "sitting": true
+  },
+  "sen/468": {
+   "name": "FERNÁNDEZ SAGASTI, ANABEL",
+   "route": "senado-de-la-nacion",
+   "file": "19b88b7a4ffc2d34.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/468.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/468",
+   "fetched": "2026-10-22",
+   "bytes": 5609,
+   "sitting": true
+  },
+  "sen/477": {
+   "name": "GONZÁLEZ, MARÍA TERESA MARGARITA",
+   "route": "senado-de-la-nacion",
+   "file": "108db8fa45049247.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/477.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/477",
+   "fetched": "2026-10-22",
+   "bytes": 5842,
+   "sitting": true
+  },
+  "sen/498": {
+   "name": "RECALDE, MARIANO",
+   "route": "senado-de-la-nacion",
+   "file": "845ad26e48af02c8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/498.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/498",
+   "fetched": "2026-10-22",
+   "bytes": 4982,
+   "sitting": true
+  },
+  "sen/510": {
+   "name": "NEDER, JOSÉ EMILIO",
+   "route": "senado-de-la-nacion",
+   "file": "fd716a401cdc4ecd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/510.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/510",
+   "fetched": "2026-10-22",
+   "bytes": 5131,
+   "sitting": true
+  },
+  "sen/517": {
+   "name": "DI TULLIO, JULIANA",
+   "route": "senado-de-la-nacion",
+   "file": "684db06e23c502cf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/517.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/517",
+   "fetched": "2026-10-22",
+   "bytes": 5411,
+   "sitting": true
+  },
+  "sen/519": {
+   "name": "ANDRADA, GUILLERMO EDUARDO",
+   "route": "senado-de-la-nacion",
+   "file": "8aa6f5e78612afcf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/519.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/519",
+   "fetched": "2026-10-22",
+   "bytes": 4824,
+   "sitting": true
+  },
+  "sen/520": {
+   "name": "FAMA, FLAVIO SERGIO",
+   "route": "senado-de-la-nacion",
+   "file": "3338fea9a08d00b2.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/520.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/520",
+   "fetched": "2026-10-22",
+   "bytes": 5025,
+   "sitting": true
+  },
+  "sen/522": {
+   "name": "ALVAREZ RIVERO, CARMEN",
+   "route": "senado-de-la-nacion",
+   "file": "6cc9fbfb318aebbf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/522.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/522",
+   "fetched": "2026-10-22",
+   "bytes": 5273,
+   "sitting": true
+  },
+  "sen/523": {
+   "name": "VIGO, ALEJANDRA MARÍA",
+   "route": "senado-de-la-nacion",
+   "file": "5c383cb674ea2844.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/523.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/523",
+   "fetched": "2026-10-22",
+   "bytes": 5725,
+   "sitting": true
+  },
+  "sen/524": {
+   "name": "VISCHI, EDUARDO ALEJANDRO",
+   "route": "senado-de-la-nacion",
+   "file": "23e3bbae4afac6df.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/524.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/524",
+   "fetched": "2026-10-22",
+   "bytes": 5000,
+   "sitting": true
+  },
+  "sen/525": {
+   "name": "VALENZUELA, MERCEDES GABRIELA",
+   "route": "senado-de-la-nacion",
+   "file": "b03d130b3cea01b7.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/525.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/525",
+   "fetched": "2026-10-22",
+   "bytes": 5764,
+   "sitting": true
+  },
+  "sen/528": {
+   "name": "TERENZI, EDITH ELIZABETH",
+   "route": "senado-de-la-nacion",
+   "file": "47f6b71e3e5c93bf.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/528.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/528",
+   "fetched": "2026-10-22",
+   "bytes": 5078,
+   "sitting": true
+  },
+  "sen/529": {
+   "name": "LINARES, CARLOS ALBERTO",
+   "route": "senado-de-la-nacion",
+   "file": "6dbee66152669916.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/529.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/529",
+   "fetched": "2026-10-22",
+   "bytes": 5239,
+   "sitting": true
+  },
+  "sen/530": {
+   "name": "KRONEBERGER, DANIEL RICARDO",
+   "route": "senado-de-la-nacion",
+   "file": "0184b26c249f8ef3.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/530.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/530",
+   "fetched": "2026-10-22",
+   "bytes": 5126,
+   "sitting": true
+  },
+  "sen/531": {
+   "name": "HUALA, MARÍA VICTORIA",
+   "route": "senado-de-la-nacion",
+   "file": "bb84792eb13b12b8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/531.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/531",
+   "fetched": "2026-10-22",
+   "bytes": 5471,
+   "sitting": true
+  },
+  "sen/532": {
+   "name": "BENSUSÁN, DANIEL PABLO",
+   "route": "senado-de-la-nacion",
+   "file": "745fc2c19b073b59.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/532.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/532",
+   "fetched": "2026-10-22",
+   "bytes": 5356,
+   "sitting": true
+  },
+  "sen/534": {
+   "name": "JURI, MARIANA",
+   "route": "senado-de-la-nacion",
+   "file": "8755b59ac9fc1f0d.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/534.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/534",
+   "fetched": "2026-10-22",
+   "bytes": 5740,
+   "sitting": true
+  },
+  "sen/536": {
+   "name": "LOSADA, CAROLINA",
+   "route": "senado-de-la-nacion",
+   "file": "7185fcb4f4ef0fbd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/536.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/536",
+   "fetched": "2026-10-22",
+   "bytes": 5059,
+   "sitting": true
+  },
+  "sen/538": {
+   "name": "LEWANDOWSKI, MARCELO NÉSTOR",
+   "route": "senado-de-la-nacion",
+   "file": "d48cb86501b5e1a4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/538.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/538",
+   "fetched": "2026-10-22",
+   "bytes": 5697,
+   "sitting": true
+  },
+  "sen/540": {
+   "name": "MENDOZA, SANDRA MARIELA",
+   "route": "senado-de-la-nacion",
+   "file": "340d6419581f3e12.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/540.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/540",
+   "fetched": "2026-10-22",
+   "bytes": 5978,
+   "sitting": true
+  },
+  "sen/541": {
+   "name": "AVILA, BEATRIZ LUISA",
+   "route": "senado-de-la-nacion",
+   "file": "7ee3eaf9a556fde8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/541.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/541",
+   "fetched": "2026-10-22",
+   "bytes": 5454,
+   "sitting": true
+  },
+  "sen/545": {
+   "name": "DE PEDRO, EDUARDO ENRIQUE",
+   "route": "senado-de-la-nacion",
+   "file": "fa8bd7d638b73240.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/545.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/545",
+   "fetched": "2026-10-22",
+   "bytes": 5375,
+   "sitting": true
+  },
+  "sen/546": {
+   "name": "ABAD, MAXIMILIANO",
+   "route": "senado-de-la-nacion",
+   "file": "58dc44382ac9f3fc.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/546.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/546",
+   "fetched": "2026-10-22",
+   "bytes": 5323,
+   "sitting": true
+  },
+  "sen/551": {
+   "name": "PAOLTRONI, FRANCISCO MANUEL",
+   "route": "senado-de-la-nacion",
+   "file": "9861b5dcbb06bca3.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/551.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/551",
+   "fetched": "2026-10-22",
+   "bytes": 5308,
+   "sitting": true
+  },
+  "sen/552": {
+   "name": "ATAUCHE, EZEQUIEL",
+   "route": "senado-de-la-nacion",
+   "file": "e08df353747dad38.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/552.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/552",
+   "fetched": "2026-10-22",
+   "bytes": 5193,
+   "sitting": true
+  },
+  "sen/553": {
+   "name": "BEDIA, VILMA FACUNDA",
+   "route": "senado-de-la-nacion",
+   "file": "84a89275aa84386f.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/553.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/553",
+   "fetched": "2026-10-22",
+   "bytes": 5558,
+   "sitting": true
+  },
+  "sen/554": {
+   "name": "MOISES, MARÍA CAROLINA",
+   "route": "senado-de-la-nacion",
+   "file": "978c4006f287bbd1.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/554.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/554",
+   "fetched": "2026-10-22",
+   "bytes": 5709,
+   "sitting": true
+  },
+  "sen/555": {
+   "name": "LÓPEZ, MARÍA FLORENCIA",
+   "route": "senado-de-la-nacion",
+   "file": "93ae80b3cff0ceb7.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/555.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/555",
+   "fetched": "2026-10-22",
+   "bytes": 6029,
+   "sitting": true
+  },
+  "sen/556": {
+   "name": "REJAL, JESÚS FERNANDO",
+   "route": "senado-de-la-nacion",
+   "file": "658e155edfc9f0a4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/556.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/556",
+   "fetched": "2026-10-22",
+   "bytes": 5647,
+   "sitting": true
+  },
+  "sen/558": {
+   "name": "ARCE, CARLOS OMAR",
+   "route": "senado-de-la-nacion",
+   "file": "75e4f97e9d8210c4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/558.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/558",
+   "fetched": "2026-10-22",
+   "bytes": 5051,
+   "sitting": true
+  },
+  "sen/559": {
+   "name": "ROJAS DECUT, SONIA ELIZABETH",
+   "route": "senado-de-la-nacion",
+   "file": "32207ca519bef751.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/559.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/559",
+   "fetched": "2026-10-22",
+   "bytes": 5599,
+   "sitting": true
+  },
+  "sen/560": {
+   "name": "GOERLING LARA, ENRIQUE MARTÍN",
+   "route": "senado-de-la-nacion",
+   "file": "d4a1e748799106d8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/560.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/560",
+   "fetched": "2026-10-22",
+   "bytes": 5414,
+   "sitting": true
+  },
+  "sen/561": {
+   "name": "UÑAC, SERGIO MAURICIO",
+   "route": "senado-de-la-nacion",
+   "file": "e4ea60c7c09e6d3d.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/561.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/561",
+   "fetched": "2026-10-22",
+   "bytes": 5440,
+   "sitting": true
+  },
+  "sen/562": {
+   "name": "GIMÉNEZ NAVARRO, MARÍA CELESTE",
+   "route": "senado-de-la-nacion",
+   "file": "d6c3d1ec553a64a8.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/562.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/562",
+   "fetched": "2026-10-22",
+   "bytes": 5343,
+   "sitting": true
+  },
+  "sen/563": {
+   "name": "OLIVERA LUCERO, BRUNO ANTONIO",
+   "route": "senado-de-la-nacion",
+   "file": "a9db168e187de30b.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/563.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/563",
+   "fetched": "2026-10-22",
+   "bytes": 5020,
+   "sitting": true
+  },
+  "sen/564": {
+   "name": "ABDALA, BARTOLOMÉ ESTEBAN",
+   "route": "senado-de-la-nacion",
+   "file": "0e935eeaf608224e.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/564.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/564",
+   "fetched": "2026-10-22",
+   "bytes": 5112,
+   "sitting": true
+  },
+  "sen/565": {
+   "name": "ARRASCAETA, IVANNA MARCELA",
+   "route": "senado-de-la-nacion",
+   "file": "d7200be69bf84530.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/565.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/565",
+   "fetched": "2026-10-22",
+   "bytes": 5711,
+   "sitting": true
+  },
+  "sen/566": {
+   "name": "SALINO, FERNANDO ALDO",
+   "route": "senado-de-la-nacion",
+   "file": "a477ebfac29b88ad.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/566.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/566",
+   "fetched": "2026-10-22",
+   "bytes": 5170,
+   "sitting": true
+  },
+  "sen/567": {
+   "name": "CARAMBIA, JOSÉ MARÍA",
+   "route": "senado-de-la-nacion",
+   "file": "911c04bcabc59055.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/567.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/567",
+   "fetched": "2026-10-22",
+   "bytes": 5290,
+   "sitting": true
+  },
+  "sen/568": {
+   "name": "GADANO, NATALIA ELENA",
+   "route": "senado-de-la-nacion",
+   "file": "6ad19e57ce6e662f.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/568.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/568",
+   "fetched": "2026-10-22",
+   "bytes": 6181,
+   "sitting": true
+  },
+  "sen/570": {
+   "name": "CRISTINA, ANDREA MARCELA",
+   "route": "senado-de-la-nacion",
+   "file": "4e1ad5b2fc9da078.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/570.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/570",
+   "fetched": "2026-10-22",
+   "bytes": 5557,
+   "sitting": true
+  },
+  "sen/571": {
+   "name": "SUÁREZ, RODOLFO ALEJANDRO",
+   "route": "senado-de-la-nacion",
+   "file": "13f2468ecfcb26e6.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/571.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/571",
+   "fetched": "2026-10-22",
+   "bytes": 5230,
+   "sitting": true
+  },
+  "sen/573": {
+   "name": "GALARETTO, EDUARDO HORACIO",
+   "route": "senado-de-la-nacion",
+   "file": "9150191077c74dc5.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/573.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/573",
+   "fetched": "2026-10-22",
+   "bytes": 5507,
+   "sitting": true
+  },
+  "sen/574": {
+   "name": "LÓPEZ, CÁNDIDA CRISTINA",
+   "route": "senado-de-la-nacion",
+   "file": "058e8e1d9f679ea7.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/574.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/574",
+   "fetched": "2026-10-22",
+   "bytes": 5676,
+   "sitting": true
+  },
+  "sen/576": {
+   "name": "MANZUR, JUAN LUIS",
+   "route": "senado-de-la-nacion",
+   "file": "33e944ff524de54f.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/576.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/576",
+   "fetched": "2026-10-22",
+   "bytes": 5201,
+   "sitting": true
+  },
+  "sen/578": {
+   "name": "GODOY, JUAN CRUZ",
+   "route": "senado-de-la-nacion",
+   "file": "54da9441819d06c1.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/578.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/578",
+   "fetched": "2026-10-22",
+   "bytes": 5492,
+   "sitting": true
+  },
+  "sen/579": {
+   "name": "SCHNEIDER, SILVANA LORENA",
+   "route": "senado-de-la-nacion",
+   "file": "c7815768f435ab1c.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/579.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/579",
+   "fetched": "2026-10-22",
+   "bytes": 5046,
+   "sitting": true
+  },
+  "sen/580": {
+   "name": "BULLRICH, PATRICIA",
+   "route": "senado-de-la-nacion",
+   "file": "c75d5f6a3f8328e1.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/580.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/580",
+   "fetched": "2026-10-22",
+   "bytes": 5477,
+   "sitting": true
+  },
+  "sen/581": {
+   "name": "MONTEVERDE, AGUSTÍN ANÍBAL",
+   "route": "senado-de-la-nacion",
+   "file": "8fd8a90976000fec.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/581.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/581",
+   "fetched": "2026-10-22",
+   "bytes": 5008,
+   "sitting": true
+  },
+  "sen/582": {
+   "name": "BENEGAS LYNCH, JOAQUÍN ALBERTO",
+   "route": "senado-de-la-nacion",
+   "file": "b6e6638662ab53de.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/582.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/582",
+   "fetched": "2026-10-22",
+   "bytes": 5267,
+   "sitting": true
+  },
+  "sen/583": {
+   "name": "ALMEIDA, ROMINA MARÍA",
+   "route": "senado-de-la-nacion",
+   "file": "85b59ffa57cdc61d.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/583.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/583",
+   "fetched": "2026-10-22",
+   "bytes": 5121,
+   "sitting": true
+  },
+  "sen/584": {
+   "name": "BAHL, ADÁN HUMBERTO",
+   "route": "senado-de-la-nacion",
+   "file": "24d8ac46fb33d253.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/584.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/584",
+   "fetched": "2026-10-22",
+   "bytes": 5064,
+   "sitting": true
+  },
+  "sen/585": {
+   "name": "MÁRQUEZ, NADIA JUDITH",
+   "route": "senado-de-la-nacion",
+   "file": "2800107be5663f38.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/585.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/585",
+   "fetched": "2026-10-22",
+   "bytes": 5053,
+   "sitting": true
+  },
+  "sen/586": {
+   "name": "CERVI, MARIO PABLO",
+   "route": "senado-de-la-nacion",
+   "file": "fc12c8ef96f479a4.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/586.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/586",
+   "fetched": "2026-10-22",
+   "bytes": 5366,
+   "sitting": true
+  },
+  "sen/587": {
+   "name": "CORROZA, JULIETA",
+   "route": "senado-de-la-nacion",
+   "file": "6b7bcb8bb7058714.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/587.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/587",
+   "fetched": "2026-10-22",
+   "bytes": 5457,
+   "sitting": true
+  },
+  "sen/588": {
+   "name": "SORIA, MARTIN IGNACIO",
+   "route": "senado-de-la-nacion",
+   "file": "69e4bbeb1532a7ef.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/588.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/588",
+   "fetched": "2026-10-22",
+   "bytes": 5084,
+   "sitting": true
+  },
+  "sen/589": {
+   "name": "MARKS, ANA INÉS",
+   "route": "senado-de-la-nacion",
+   "file": "dbe1d9ea940fdc54.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/589.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/589",
+   "fetched": "2026-10-22",
+   "bytes": 5250,
+   "sitting": true
+  },
+  "sen/590": {
+   "name": "FULLONE, ENZO PAOLO",
+   "route": "senado-de-la-nacion",
+   "file": "a243cc2515286655.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/590.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/590",
+   "fetched": "2026-10-22",
+   "bytes": 5187,
+   "sitting": true
+  },
+  "sen/591": {
+   "name": "OROZCO, MARÍA EMILIA",
+   "route": "senado-de-la-nacion",
+   "file": "010f70e8c851c87e.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/591.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/591",
+   "fetched": "2026-10-22",
+   "bytes": 5202,
+   "sitting": true
+  },
+  "sen/592": {
+   "name": "GUZMÁN CORAITA, GONZALO",
+   "route": "senado-de-la-nacion",
+   "file": "67a8bdc3eab558bd.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/592.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/592",
+   "fetched": "2026-10-22",
+   "bytes": 5292,
+   "sitting": true
+  },
+  "sen/593": {
+   "name": "ROYON, FLAVIA GABRIELA",
+   "route": "senado-de-la-nacion",
+   "file": "3545fd4ef7a08ea0.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/593.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/593",
+   "fetched": "2026-10-22",
+   "bytes": 5656,
+   "sitting": true
+  },
+  "sen/594": {
+   "name": "MORENO, ELIA ESTHER DEL CARMEN",
+   "route": "senado-de-la-nacion",
+   "file": "5a460849d2e02bae.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/594.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/594",
+   "fetched": "2026-10-22",
+   "bytes": 5334,
+   "sitting": true
+  },
+  "sen/595": {
+   "name": "COTO, AGUSTÍN PEDRO",
+   "route": "senado-de-la-nacion",
+   "file": "4ba9d0e02f33aeb9.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/595.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/595",
+   "fetched": "2026-10-22",
+   "bytes": 5261,
+   "sitting": true
+  },
+  "sen/596": {
+   "name": "MONTE DE OCA, MARÍA BELÉN",
+   "route": "senado-de-la-nacion",
+   "file": "55ef4ecaff53c70e.jpg",
+   "image_url": "https://www.senado.gob.ar/bundles/senadosenadores/images/fsenaG/596.gif",
+   "page_url": "https://www.senado.gob.ar/senadores/senador/596",
+   "fetched": "2026-10-22",
+   "bytes": 5421,
+   "sitting": true
+  }
+ },
+ "missing": {},
+ "country": "ar",
+ "routes": [
+  {
+   "route": "senado-de-la-nacion",
+   "chamber": "Senado de la Nación",
+   "legislature": "2025-2027",
+   "licence_class": "unclear_used",
+   "licence": "no terms found",
+   "terms_url": "https://www.senado.gob.ar/",
+   "credit": "Honorable Senado de la Nación (official portrait)",
+   "fetched": true,
+   "hold": null
+  },
+  {
+   "route": "camara-de-diputados",
+   "chamber": "Cámara de Diputados",
+   "legislature": "2025-2027",
+   "licence_class": "attribution",
+   "licence": "public domain, source to be cited (HCDN site notice)",
+   "terms_url": "https://www.hcdn.gob.ar/diputados/",
+   "credit": "Fuente: Honorable Camara de Diputados de la Nacion",
+   "fetched": false,
+   "hold": "no sitting deputies in the store yet, and the hcdn.gob.ar hosts are the Mini's scheduled monitor's only (AR4)"
+  }
+ ]
+}

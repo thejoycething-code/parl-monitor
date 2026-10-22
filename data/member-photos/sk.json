@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "sk",
+ "routes": [
+  {
+   "route": "narodna-rada-sr",
+   "chamber": "Národná rada SR",
+   "legislature": "9. volebné obdobie",
+   "licence_class": "not_allowed",
+   "licence": "all rights reserved",
+   "terms_url": "https://www.nrsr.sk/",
+   "credit": "",
+   "fetched": false,
+   "hold": "all rights reserved (not allowed); www.nrsr.sk admits programs to /opendata/ only, which has no photos"
+  }
+ ]
+}

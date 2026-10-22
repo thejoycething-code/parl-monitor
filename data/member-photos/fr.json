@@ -1,0 +1,18 @@
+{
+ "members": {},
+ "missing": {},
+ "country": "fr",
+ "routes": [
+  {
+   "route": "assemblee-nationale-and-senat",
+   "chamber": "Assemblée nationale and Sénat",
+   "legislature": "17e législature",
+   "licence_class": "not_allowed",
+   "licence": "photographs need prior agreement; all rights reserved",
+   "terms_url": "https://www.assemblee-nationale.fr/dyn/info-site",
+   "credit": "",
+   "fetched": false,
+   "hold": "photographs need prior agreement (not allowed; Chris, 12 October 2026)"
+  }
+ ]
+}
