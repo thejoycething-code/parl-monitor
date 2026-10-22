@@ -287,3 +287,66 @@ as Spain's GP or France's EPR). A person can add one with its source.
 4. **UK tracker**: the CC BY 3.0 credit line is on the page (done 12 October
    2026); still to consider: caching the thumbnail instead of loading it
    from Parliament.
+
+## Member photos for every edition's member card (22 October 2026)
+
+Chris, 22 October 2026: "Build the same member cards for every country."
+The UK card hotlinks each MP's Members API thumbnail; the other editions'
+cards get each sitting member's official portrait through
+`src/member_photos.py`, which reuses this document's classes and the routes
+above where they exist, and adds the chambers below. Nothing is hotlinked
+at view time: a photo is downloaded once, shrunk to a 120 px JPEG, kept in
+the raw archive (`data/raw/member-photos/<cc>/`, named by its content) with
+a committed manifest (`data/member-photos/<cc>.json`: image and page URL,
+date, the route's licence, terms and credit), and packed by the deploy into
+one file per country (`partner_site/member-photos/<cc>.json`) so the site
+gains about thirty files, not nine thousand. The staff site's sidebar foot
+links "Photo credits" (`partner_site/photo-credits.html`) on every page:
+each fetched chamber's credit line and terms, and the UK's CC BY 3.0 line.
+The card shows the credit beside a photo (`member_photos.photo()["credit"]`).
+
+The staff site is CitizenGO-internal (staff only), which sits inside every
+"internal-only" licence above as Chris decided for the partner pages on 12
+October 2026.
+
+### New rows (read 22 October 2026)
+
+| Edition | Chamber | Photo source | Terms | Class | Credit |
+|---|---|---|---|---|---|
+| Canada | Senate | the senator's votes page on sencanada.ca names `/media/.../sen_pho_<name>_official.jpg` (robots.txt empty) | https://sencanada.ca/en/intellectual-property/ | OK internal-only | "Senate of Canada (official portrait; non-commercial use)" |
+| United States | House and Senate | `unitedstates.github.io/images/congress/225x275/{bioguide}.jpg` (the GPO's official photos; bioguide.congress.gov bars generic bots) | https://github.com/unitedstates/images | OK with attribution (public domain) | "U.S. Government Publishing Office (public domain), via unitedstates/images" |
+| Ireland | Dáil and Seanad | `data.oireachtas.ie/ie/oireachtas/member/id/{memberCode}/image/large` (the documented open-data host) | https://www.oireachtas.ie/en/open-data/license/ | OK with attribution | "Houses of the Oireachtas (Oireachtas Open Data PSI Licence)" |
+| European Parliament | MEPs | `europarl.europa.eu/mepphoto/{id}.jpg` (the EP Open Data API's `img`) | https://www.europarl.europa.eu/legal-notice/en/ | OK with attribution | "© European Union, Source: European Parliament" |
+| Germany | Bundestag | the Bundestag's sitemap lists each biography page (`/xml/` is closed to robots); the page's JSON-LD names the 3x4 portraits | https://www.bundestag.de/bildnutz | OK with attribution (non-advertising use) | "Deutscher Bundestag (official portrait)" |
+| Spain | Congreso | the deputy search on congreso.es gives `codParlamentario` by "Surnames, Name" (the store's key); `docu/imgweb/diputados/{cod}_{leg}.jpg` | https://www.congreso.es/es/cem/aviso-legal | OK with attribution | "Fuente: Congreso de los Diputados" |
+| Italy | Camera | `it_members.camera_id` (now stored) to `documenti.camera.it/_dati/leg19/.../d{id}.jpg` | https://comunicazione.camera.it/policy/avvisolegale | OK internal-only | "Fonte: Camera dei deputati" |
+| Switzerland | both councils | `portrait-260/{PersonIdCode}.jpg`: the code equals the PersonNumber only for members elected since about 2019, so src/portraits.py found 22 of 150; the documented OData gives every code | as above | OK internal-only | as above |
+| Belgium | Chamber | `lachambre.be/site/wwwroot/images/cv/PERSON_ID_56/{key}.jpg` (the Chamber now answers us; robots.txt Crawl-delay 5 honoured) | none found | Used, licence unclear (12 Oct 2026) | "Chambre des représentants / Kamer (official portrait)" |
+| Argentina | Senado | `senado.gob.ar/bundles/senadosenadores/images/fsenaG/{id}.gif` | none found | Used, licence unclear (12 Oct 2026) | "Honorable Senado de la Nación (official portrait)" |
+| Peru | Diputados and Senado | the member's page (the store's link) `og:image` | as above | Used, licence unclear (12 Oct 2026) | as above |
+| Bolivia | Senado | `apisi.senado.gob.bo/page/senadores` gives `foto_perfil` by the API's id (the store's source_id) | none found | Used, licence unclear (12 Oct 2026) | "Cámara de Senadores de Bolivia (official portrait)" |
+| Panama | Asamblea | the deputy's page (`/diputados/{slug}`) names `/Uploads/diputado/imagenes/{id}/...jpg` | not read | Used, licence unclear (12 Oct 2026) | "Asamblea Nacional de Panamá (official portrait)" |
+
+### Held (never fetched; each run prints a `[gap]` line with the count)
+
+| Edition | Chamber | Why |
+|---|---|---|
+| Canada | House of Commons | www.ourcommons.ca, www.noscommunes.ca and www.parl.ca refuse our IP (since 21 October 2026); no other official source files portraits by the Commons PersonId |
+| Australia | both Houses | aph.gov.au answers 403 |
+| Italy | Senato | senato.it and dati.senato.it answer 403 |
+| France | both | Not allowed (photographs need prior agreement) |
+| Slovakia | NR SR | Not allowed; www.nrsr.sk admits programs to /opendata/ only |
+| Hungary | Országgyűlés | parlament.hu answers programs with a CAPTCHA; the W-API's member services carry no photo we have seen |
+| Mexico | Diputados | the Chamber's hosts refuse UK addresses (the Mini's and the laptop's); only GitHub's runners reach SITL |
+| Chile | both | camara.cl answers 403 to its photo service; senado.cl a Cloudflare challenge; the open-data services carry no photo |
+| Colombia | both | the store keys members by name from datos.gov.co; no route from it to a photo found |
+| Ecuador | Asamblea | members keyed by name; the photos are private files with tokens |
+| Guatemala, Uruguay | | 403 (Uruguay also keyed by name) |
+| El Salvador | | certificate error |
+| Dominican Republic, Honduras, Bolivia Diputados | | Not allowed |
+| Argentina | Diputados | no sitting deputies stored yet; the hcdn.gob.ar hosts are the Mini's only (AR4) |
+
+The old vote-page portraits (`src/portraits.py`, `partner_site/portraits/<cc>/`,
+918 committed files) are untouched: the new shared card reads
+`src/member_photos.py`, and once it replaces the vote pages' own portrait
+markup the per-member files can go, saving those 918 files.

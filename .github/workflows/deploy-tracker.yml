@@ -140,6 +140,14 @@ jobs:
         # One row per UK division brief in data/briefs/ (src/vote_brief_pages.py,
         # 22 October 2026); the countries' are built by make_country_tracker.
         run: python3 tools/make_vote_briefs.py partner_site
+      - name: Pack the member photos
+        # The member cards' official portraits (src/member_photos.py, 22 October
+        # 2026): the thumbnails in the raw archive pulled above, packed into ONE
+        # file per country (partner_site/member-photos/<cc>.json, data URIs) and
+        # the Photo credits page, so the deploy gains about thirty files, not
+        # one per member. Prints the deploy's size line. Never fatal: without
+        # it the cards show initials.
+        run: python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
       - name: Wrap every page in the sidebar
         # Pages rebuilt mid-week by other jobs (country votes, issue pages)
         # come back without the staff site's shared sidebar; idempotent
