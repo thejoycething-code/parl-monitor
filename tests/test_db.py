@@ -99,6 +99,8 @@ class EveryTableWrittenIsDeclaredTests(unittest.TestCase):
                 seen.add(path)
                 if os.sep + "tests" + os.sep in path:
                     continue
+                if os.path.basename(path) in DerivedStateSurvivesADeployTests.OUTSIDE_THE_STORE:
+                    continue
                 with open(path, encoding="utf-8") as fh:
                     text = fh.read()
                 for table in set(self.WRITE.findall(text)):
@@ -372,6 +374,10 @@ class DerivedStateSurvivesADeployTests(unittest.TestCase):
     # Not a self-creator: it rebuilds tables that already exist, from their
     # own stored CREATE TABLE, and leaves no new table behind (12 October 2026).
     REBUILDERS = {"store_compact.py"}
+    # Writes to another database, never the store: the MCP connector's
+    # Postgres copy in schema `pm` (#375; 23 October 2026: Chris, "Fix them
+    # here and now"). Its tables are Postgres's, not db.TABLES'.
+    OUTSIDE_THE_STORE = {"mcp_sync.py"}
 
     def test_no_new_tool_creates_its_own_table(self):
         """The schema is the single source. A tool that creates a table
@@ -382,7 +388,8 @@ class DerivedStateSurvivesADeployTests(unittest.TestCase):
         offenders = []
         for path in glob.glob(os.path.join(ROOT, "tools", "*.py")):
             name = os.path.basename(path)
-            if name in self.LEGACY_SELF_CREATORS or name in self.REBUILDERS:
+            if name in self.LEGACY_SELF_CREATORS or name in self.REBUILDERS \
+                    or name in self.OUTSIDE_THE_STORE:
                 continue
             with open(path, encoding="utf-8") as fh:
                 src = fh.read()

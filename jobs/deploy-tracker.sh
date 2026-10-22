@@ -79,6 +79,18 @@ if [ "${SKIP_SUITE:-}" != "true" ] && ! python3 -c "import pytest, xdist" >/dev/
   exit 1
 fi
 
+# A clean site to build into (Mini only; 23 October 2026: Chris, "Fix them
+# here and now"). A GitHub runner starts from a fresh checkout; the Mini's
+# clone kept the last deploy's output -- pages built after the suite (packs,
+# vote briefs, the wrap), the country folders, an unwrapped search.json --
+# and the next run's suite compared those leftovers with the committed pages
+# (UKUnchanged) and stopped the deploy. Everything under partner_site/ is
+# either committed or rebuilt by this job, so it goes back to HEAD first.
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  git checkout -q -- partner_site docs
+  git clean -q -fdx -- partner_site
+fi
+
 # The store as pulled, kept aside (Mini only; a clone costs no space on APFS).
 STORE=data/parl-monitor.db
 SNAP=
