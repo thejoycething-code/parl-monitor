@@ -22,6 +22,10 @@ So this module answers the same questions from Canada's own files, read-only:
     roster_rows(conn)             every member, both chambers
     side(position)                'yea', 'nay', 'abstain' (a Senate abstention)
                                   or None ('Paired', 'Did not vote')
+    speeches(conn, since, until)  the speeches with areas (words since the last vote)
+    qualifying(conn, entries)     the divisions on our ground with stored votes,
+                                  `placeable: false` left out, each with its
+                                  `kind` read from the subject (vote_kind)
 
 Nothing here writes the stance file or the store.
 """
@@ -31,6 +35,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -156,4 +161,120 @@ def roster_rows(conn):
         for pid, m in ca5().chamber_members(conn, chamber).items():
             out.append({"member_id": str(pid), "name": m["name"], "party": m["party"] or "",
                         "chamber": chamber, "sitting": m["sitting"]})
+    return out
+
+
+# --- words since the last vote (src/country_since_vote.py, 22 October 2026) -----------
+
+HANSARD = "https://www.ourcommons.ca/DocumentViewer/en/{0}-{1}/house/sitting-{2}/hansard"
+EVIDENCE = "https://www.ourcommons.ca/DocumentViewer/en/{0}-{1}/{2}/meeting-{3}/evidence"
+_HONORIFIC = re.compile(r"^(?:(?:the\s+)?hon\.?|right\s+hon\.?|senator|sen\.|mr\.?|mrs\.?|ms\.?|"
+                        r"madam|dr\.?)\s+", re.I)
+
+
+def speaker_name(label):
+    """'Hon. Sean Fraser (Minister of Justice ..., Lib.)' -> 'Sean Fraser';
+    'Senator Batters' -> 'Batters'. The label as printed stays in `printed`."""
+    name = re.sub(r"\s*\(.*$", "", str(label or "")).strip()
+    prev = None
+    while prev != name:
+        prev, name = name, _HONORIFIC.sub("", name).strip()
+    return name
+
+
+def speech_url(r):
+    """The Commons Hansard or committee evidence page; None for the Senate
+    (its debates pages are per sitting PDF/HTML with no stable id here)."""
+    key = str(r.get("sitting_key") or "")
+    parts = key.split("-")
+    if r.get("chamber") == "senate":
+        return None
+    if r.get("forum") == "committee" and len(parts) == 4 and parts[3].isdigit():
+        return EVIDENCE.format(parts[0], parts[1], parts[2], parts[3])
+    if not r.get("forum") and len(parts) == 3 and all(p.isdigit() for p in parts):
+        return HANSARD.format(*parts)
+    return None
+
+
+def speeches(conn, since=None, until=None):
+    """Every stored speech with areas, oldest first, in the shape
+    src/country_since_vote.speeches reads: {speech_id, date, chamber, debate,
+    speaker, printed, party, role, person_id, excerpt, url, areas}. `role` is
+    None: a Canadian minister is an MP (a government senator a senator) whose
+    own votes are recorded, so their words are set against them like anyone's.
+    `areas` is the raw JSON (the caller filters the hidden ones)."""
+    sql = ("SELECT speech_id, date, chamber, forum, committee, sitting_key, rubric, subject, "
+           "speaker, party, person_id, excerpt, areas FROM ca_speeches "
+           "WHERE areas IS NOT NULL AND areas NOT IN ('', '[]')")
+    params = []
+    if since:
+        sql += " AND date >= ?"
+        params.append(since)
+    if until:
+        sql += " AND date <= ?"
+        params.append(until)
+    out = []
+    for r in conn.execute(sql + " ORDER BY date, speech_id", params):
+        r = dict(zip(("speech_id", "date", "chamber", "forum", "committee", "sitting_key", "rubric",
+                      "subject", "speaker", "party", "person_id", "excerpt", "areas"), r))
+        debate = r["subject"] or r["rubric"] or ""
+        if r["forum"] == "committee" and r["committee"]:
+            debate = "{0} committee: {1}".format(r["committee"], debate)
+        out.append({"speech_id": r["speech_id"], "date": (r["date"] or "")[:10],
+                    "chamber": r["chamber"] or "commons", "debate_id": r["sitting_key"],
+                    "debate": debate, "speaker": speaker_name(r["speaker"]),
+                    "printed": r["speaker"], "party": r["party"], "role": None,
+                    "person_id": r["person_id"], "excerpt": r["excerpt"],
+                    "url": speech_url(r), "areas": r["areas"]})
+    return out
+
+
+# The kind of a vote, read from its subject as the House and the Senate print
+# it ("2nd reading of Bill C-218 ...", "... (report stage amendment)",
+# "C-9 – Third Reading – Amendment (Sen. Martin)", "Time allocation for ...").
+# The same words as src/country5ca.vote_kind: procedure first (an amendment to
+# a time-allocation motion is still procedure), then a hoist or reasoned
+# amendment (a Yes kills the bill: the sides are swapped), then amendments,
+# then the vote on the text or motion itself.
+KINDS = (
+    ("procedural", (r"^time allocation", r"time allocation", r"^motion for closure", r"\bclosure\b",
+                    r"^government business no\.", r"\(previous question\)",
+                    r"adjournment of debate", r"pre-study", r"recommittal to a committee")),
+    ("reject", (r"\(hoist amendment\)", r"\(reasoned amendment\)")),
+    ("amendment", (r"\((?:report stage )?(?:sub)?amendment\)", r"[–-]\s*(?:sub)?amendment\b",
+                   r"report on bill with amendments", r"\(motion no\. \d+\)")),
+    ("final", (r"\b(?:2nd|3rd|second|third) reading\b", r"^concurrence at report stage",
+               r"motion respecting senate amendments", r"^opposition motion",
+               r"^private members' business m-", r"motion to concur", r"non-insistence",
+               r"concurrence in commons amendments", r"main motion as amended")),
+)
+
+
+def vote_kind(subject):
+    """('final' | 'reject' | 'amendment' | 'procedural' | 'other', the pattern)."""
+    s = " ".join(str(subject or "").lower().split())
+    for kind, pats in KINDS:
+        for p in pats:
+            if re.search(p, s):
+                return kind, p
+    return "other", None
+
+
+def qualifying(conn, entries):
+    """The divisions on our ground whose members' votes are stored
+    (`areas` non-empty, positions_fetched = 1) and whose stance entry, if any,
+    is not `placeable: false`; oldest first, each with `kind`. Canada's
+    equivalent of src/country5ca.qualifying: every division the collector
+    tagged is on the watch already (the English taxonomy and watchlist-ca)."""
+    out = []
+    for r in conn.execute(
+            "SELECT division_key, date, subject, result, chamber, areas, bill_number, tier "
+            "FROM ca_divisions WHERE positions_fetched = 1 AND areas IS NOT NULL "
+            "AND areas NOT IN ('', '[]') ORDER BY date, division_key"):
+        e = entries.get(r[0]) or {}
+        if e.get("placeable") is False:
+            continue
+        out.append({"key": r[0], "date": (r[1] or "")[:10], "question": r[2], "subject": r[2],
+                    "result": r[3], "chamber": r[4], "areas": r[5], "bill_number": r[6],
+                    "tier": r[7], "kind": vote_kind(r[2])[0]})
     return out
