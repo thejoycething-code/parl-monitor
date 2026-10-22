@@ -52,9 +52,10 @@ print; only the page translates them.
 
 PHOTOS AND LINKS. A senator's photo is the portrait src/portraits.py
 collected from sencanada.ca (data/portraits/ca.json), and only when the
-thumbnail is on the site; MPs' portraits are a recorded gap (the House's
-site refuses our IP), so an MP shows initials, as the UK row does when its
-image fails. A federal member's name opens their card on /ca-votes.html
+thumbnail is on the site; any other member's comes from the photos src/member_photos.py packs at
+/member-photos/ca.json (fetched by the page, by member key), once the Mini has
+collected them. Until then an MP shows initials, as the UK row does when its
+image fails (MPs' portraits are a recorded gap: the House's site refuses our IP). A federal member's name opens their card on /ca-votes.html
 (by name: "#m=<name>", which templates/country-votes.html resolves); a
 provincial member's opens their page on the legislature's own site where
 the store holds it (prov_members.page_url). Nothing is hotlinked.
@@ -246,6 +247,17 @@ CH.forEach(c => c.areas.forEach(a => {
     const p = DATA.people[id]; return [id, p[0], p[1], p[2], conf, p[3], p[4], p[5], ev, k, p[6]]; }));
   a.targets = a.columns["0"].slice();
 }));
+// Photos collected by src/member_photos.py, packed at /member-photos/ca.json by
+// the deploy, fill any member with no portrait (by member key), then redraw.
+fetch("/member-photos/ca.json").then(r => r.ok ? r.json() : null).then(pack => {
+  const ph = (pack && pack.photos) || {};
+  let n = 0;
+  CH.forEach(c => c.areas.forEach(a => Object.values(a.columns).forEach(list => list.forEach(m => {
+    const key = DATA.people[m[0]][7];
+    if (!m[6] && key && ph[key]) { m[6] = ph[key]; n++; }
+  }))));
+  if (n) render();
+}).catch(() => {});
 Object.assign(PARTY, DATA.party || {});
 let chamber = (new URLSearchParams(location.search)).get("chamber");
 if (!(chamber in CHI)) chamber = CH[0].key;
@@ -423,6 +435,22 @@ def _photos(conn, site_dir, portraits_path=None):
     return out
 
 
+def _keys(conn):
+    """{(chamber, folded name): member key} for the federal members: the House's
+    PersonId, 'senator-<id>' (the keys src/member_photos.py packs photos by)."""
+    if conn is None:
+        return {}
+    out = {}
+    for chamber, sql in (("commons", "SELECT person_id, name FROM ca_members"),
+                         ("senate", "SELECT person_id, name FROM ca_senators")):
+        try:
+            for pid, name in conn.execute(sql):
+                out.setdefault((chamber, fold(name)), str(pid))
+        except sqlite3.Error:
+            pass
+    return out
+
+
 def _prov_pages(conn):
     """{(prov, folded name): the member's page on the legislature's site} for sitting members."""
     if conn is None:
@@ -452,6 +480,7 @@ def build_data(labels, conn=None, site_dir=None, directory=None, week=None, port
     site_dir = site_dir or os.path.join(ROOT, "partner_site")
     photos = _photos(conn, site_dir, portraits_path)
     prov_pages = _prov_pages(conn)
+    keys = _keys(conn)
     ids, sort, party_js, people = {}, {}, {}, {}
 
     def member(key, r):
@@ -469,7 +498,7 @@ def build_data(labels, conn=None, site_dir=None, directory=None, week=None, port
             link = prov_pages.get((key, fold(r["name"])))
         post = ""
         people[mid] = [r["name"] + (" [DERIVED]" if r["derived"] else ""), full, r["seat"], r["province"],
-                       photo, link, post]
+                       photo, link, post, keys.get((key, fold(r["name"])))]
         return [mid, r["evidence"], r["conf"]]
 
     def area_block(key, area, rows):
