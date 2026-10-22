@@ -297,7 +297,7 @@ function memberView(i) {
     since: m[6] || "", status: m[4] === false ? "not on the current list" : (m[5] ? "named in a record, not matched to a listed member" : ""),
     interests: c.int, committees: c.com, groups: c.grp,
     took: [took, own.length], good: wu.length, bad: wa.length, auto: autoN > 0, rebels: against,
-    fca: c.fca, fcaUrl: c.fcau, profile: c.pf, back: "#",
+    fca: c.fca, fcaUrl: c.fcau, profile: c.pf, back: "#", spoke: c.sp,
     credit: pic ? `Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.` : ""});
   return `${card}${autoN ? `<p class="meta">* ${autoN} of the good and bad votes rest on AUTOMATIC verdicts from our settled positions, not signed off.</p>` : ""}
     <table class="mrec"><tr><th>Date</th><th>Position</th><th>Party at the vote</th><th>Vote</th></tr>
