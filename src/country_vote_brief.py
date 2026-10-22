@@ -119,6 +119,23 @@ never seeds a ledger: the cap keeps a first run small.
 
 Briefs are written to data/briefs/<cc>-votes-<date>-<key>.md: one per bill
 (or vote group) per day, its decisive vote first.
+
+SENT MEANS A BRIEF WAS WRITTEN (additive, 22 October 2026, branch
+briefs-commit-fix). The staff site's Vote briefs page (PR #347) showed fewer
+committed briefs than the ledgers' "sent" (Belgium 2/0, Canada 1/0, Hungary
+3/0, Poland 8/2, Netherlands 21/20). None was lost: a ledger counts VOTES and
+a brief holds every vote of its bill that day (Poland's 8 are two briefs of 6
+and 2), and the rest were the silent first pass, which put the votes it
+skipped under "sent" with no brief behind them (Belgium 10 Oct, Canada 16
+Oct, Hungary 21 Oct, one Dutch vote of 8 Oct). A first pass now records them
+under "seed"; "sent" holds only votes a written brief carries, and done()
+(sent or seed) is what every reader asks. Ledgers written before keep their
+old seed entries under "sent". The Mini's commit of a run whose store upload
+lost the race now takes data/briefs/ and data/vote-briefs/ together
+(tools/mini_run.sh): on 11 October the Dutch weekly sent its DM, lost the
+store race, kept both uncommitted, the next job's reset dropped the ledger
+and swept the briefs in, and the rerun briefed the same nine bills again
+(the -2 files).
 """
 
 from __future__ import annotations
@@ -342,13 +359,24 @@ def load(cc, directory=None):
     got.setdefault("seeded", None)
     got.setdefault("sent", {})
     got.setdefault("held", {})
+    got.setdefault("seed", {})
     return got
+
+
+def done(ledger):
+    """Every vote id the ledger has dealt with: briefed ("sent") or passed
+    over silently on the country's first pass ("seed")."""
+    return {**ledger.get("seed", {}), **ledger["sent"]}
 
 
 def save(ledger, today, directory=None):
     cut = (datetime.date.fromisoformat(today) - datetime.timedelta(days=KEEP_DAYS)).isoformat()
     ledger["sent"] = {k: v for k, v in ledger["sent"].items() if v >= cut}
     ledger["held"] = {k: v for k, v in ledger["held"].items() if v >= cut}
+    if ledger.get("seed"):
+        ledger["seed"] = {k: v for k, v in ledger["seed"].items() if v >= cut}
+    else:
+        ledger.pop("seed", None)          # no empty key in the ledgers written before
     path = ledger_path(ledger["cc"], directory)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:
@@ -600,9 +628,10 @@ def plan(conn, cc, since, until, today, ledger, config_dir=None, log=print):
     """The new votes to brief now, grouped: [(group key, [items], [reasons])].
     Updates the ledger's held votes in place."""
     fresh, groups = [], {}
+    seen = done(ledger)
     for it, reason in candidates(conn, cc, since, until, config_dir):
         vid = vote_id(it)
-        if vid in ledger["sent"]:
+        if vid in seen:
             continue
         if awaiting_positions(it) and _age(it, today) < HOLD_DAYS:
             ledger["held"].setdefault(vid, today)
@@ -640,7 +669,7 @@ def run(conn, countries, since, until, today=None, out_dir=BRIEFS, dm=True, secr
         if not ledger["seeded"]:
             for _k, votes, _r in planned:
                 for it in votes:
-                    ledger["sent"][vote_id(it)] = today
+                    ledger["seed"][vote_id(it)] = today      # no brief: never "sent"
                     ledger["held"].pop(vote_id(it), None)
             ledger["seeded"] = today
             log("{0}: seeded with {1} vote(s); nothing briefed on a first pass".format(
@@ -700,14 +729,14 @@ def judged_plan(conn, cc, since, until, ledger, config_dir=None):
     score_of, why_of = JUDGED_FIELD[cc]
     country = ce.adapter(cc)
     nz = ce.noise_for(country)
-    groups = {}
+    groups, seen = {}, done(ledger)
     for it in ce.gather(conn, country, since, until, config_dir):
         if it["kind"] != "vote" or nz.muted(it, config_dir):
             continue
         groups.setdefault((group_key(it), it["date"]), []).append(drop_independents(it))
     out = []
     for k, votes in groups.items():
-        if any(vote_id(it) in ledger["sent"] for it in votes):
+        if any(vote_id(it) in seen for it in votes):
             continue                       # briefed already, whole or in part
         scored = [it for it in votes if it.get(score_of) is not None]
         if not scored:

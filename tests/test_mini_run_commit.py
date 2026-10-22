@@ -7,6 +7,9 @@ but did not publish it" BEFORE committing anything, so the raw archive's new
 sidecar never reached main and every later pull refused the folder (SHA
 MISMATCH). Christopher: "Fix it here". Now the raw sidecar alone is committed
 and pushed, and the store failure is reported after it.
+
+22 October 2026 (briefs-commit-fix): vote briefs and their ledgers record
+DMs already sent, so they ride along with the raw sidecar, together.
 """
 
 import os
@@ -50,8 +53,13 @@ class CommitStateTests(unittest.TestCase):
         git(self.clone, "commit", "-q", "-m", "init")
         git(self.clone, "push", "-q", "origin", "HEAD:main")
 
-    def run_block(self, store_changed, raw_changed, sidecar_changed=False):
+    def run_block(self, store_changed, raw_changed, sidecar_changed=False, briefs=False):
         d = os.path.join(self.clone, "data")
+        if briefs:
+            for sub, name in (("briefs", "nl-votes-2026-10-06-x.md"), ("vote-briefs", "nl.json")):
+                os.makedirs(os.path.join(d, sub), exist_ok=True)
+                with open(os.path.join(d, sub, name), "w") as h:
+                    h.write("sent\n")
         open(os.path.join(d, ".store-pulled"), "w").close()
         time.sleep(1.1)
         with open(os.path.join(d, "parl-monitor.db"), "w") as h:
@@ -79,9 +87,16 @@ class CommitStateTests(unittest.TestCase):
         p, remote = self.run_block(store_changed=True, raw_changed=True)
         self.assertEqual(p.returncode, 7, p.stdout + p.stderr)
         self.assertIn("did not publish it", p.stdout)
-        self.assertIn("raw archive only", remote)
+        self.assertIn("raw archive and sent briefs only", remote)
         self.assertIn("data/raw.json", remote)
         self.assertNotIn("note.txt", remote)      # nothing else rides along
+
+    def test_unpublished_store_still_commits_sent_briefs_with_their_ledger(self):
+        p, remote = self.run_block(store_changed=True, raw_changed=False, briefs=True)
+        self.assertEqual(p.returncode, 7, p.stdout + p.stderr)
+        self.assertIn("data/briefs/nl-votes-2026-10-06-x.md", remote)
+        self.assertIn("data/vote-briefs/nl.json", remote)  # the same commit
+        self.assertNotIn("note.txt", remote)
 
     def test_unpublished_store_with_no_raw_change_commits_nothing(self):
         p, remote = self.run_block(store_changed=True, raw_changed=False)
@@ -94,7 +109,7 @@ class CommitStateTests(unittest.TestCase):
         self.assertIn("DONE", p.stdout)
         for f in ("data/raw.json", "data/parl-monitor.db.json", "data/note.txt"):
             self.assertIn(f, remote)
-        self.assertNotIn("raw archive only", remote)
+        self.assertNotIn("store not published", remote)
 
 
 if __name__ == "__main__":
