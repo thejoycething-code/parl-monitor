@@ -117,6 +117,44 @@ class Data(Fixture):
         self.assertEqual(ci._photos(conn, self.dir, manifest), {ci.fold("Paula Simons"): "/portraits/ca/abc.jpg"})
 
 
+class SittingCount(Fixture):
+    """The chamber selector's count is the header's "of N sitting", per chamber
+    (22 October 2026: Quebec's selector said 140 while its sheets said 125,
+    because a row's [AUTOMATIC] tag made one MNA two people)."""
+
+    def setUp(self):
+        super().setUp()
+        sheet(self.dir, "prov-5ca-qc-abortion.csv", ["Party", "Riding"], [
+            ("Ruba Ghazal (QS) - Mercier", "--", 3, "strong", ["QS", "Mercier"]),
+            ("Mathieu Lévesque (CAQ) - Chapleau", "0", 0, "", ["CAQ", "Chapleau"]),
+            ("Old Member (PLQ) - Somewhere [FORMER]", "--", 1, "strong", ["PLQ", "Somewhere"])])
+        sheet(self.dir, "prov-5ca-qc-assisted-dying.csv", ["Party", "Riding"], [
+            ("Ruba Ghazal (QS) - Mercier [AUTOMATIC]", "--", 1, "weak (automatic verdict, not signed)",
+             ["QS", "Mercier"]),
+            ("Mathieu Lévesque (CAQ) - Chapleau [SPEECH READING]", "+", 1, "", ["CAQ", "Chapleau"])])
+        sheet(self.dir, "prov-5ca-on-assisted-dying.csv", ["Party", "Riding"], [
+            ("Robert Bailey (PC) - Sarnia—Lambton [AUTOMATIC]", "--", 1, "weak", ["PC", "Sarnia—Lambton"])])
+
+    def test_selector_count_equals_each_sheets_sitting_count(self):
+        d = self.data()
+        for c in d["chambers"]:
+            for a in c["areas"]:
+                self.assertEqual(c["members"], a["total"], (c["key"], a["name"]))
+        qc = next(c for c in d["chambers"] if c["key"] == "qc")
+        self.assertEqual(qc["members"], 2)
+
+    def test_a_tagged_row_is_the_same_person(self):
+        d = self.data()
+        qc = next(c for c in d["chambers"] if c["key"] == "qc")
+        ids = {m[0] for a in qc["areas"] for col in a["columns"].values() for m in col}
+        self.assertEqual(len(ids), 2)
+        self.assertEqual(sorted(d["people"][i][0] for i in ids), ["Mathieu Lévesque", "Ruba Ghazal"])
+
+    def test_rendered_selector_and_stats_use_the_sitting_count(self):
+        out = ci.render(self.data(), "2026-10-22", "2026-10-22")
+        self.assertIn("<span><b>2</b> MNAs · Assemblée nationale du Québec</span>", out)
+
+
 class Page(Fixture):
     def page(self):
         return ci.page(LABELS, None, self.dir, datetime.date(2026, 10, 22), self.dir)["5ca.html"]
