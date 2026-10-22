@@ -487,7 +487,7 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
             got = votes[latest["division_key"]].get(pid, (None,))[0]
             if got not in DIRECTIONAL and (latest["parliament"], latest["session"]) in served.get(pid, ()):
                 column, capped = "+", True
-                comments.insert(0, "CAPPED at +: no Yea/Nay on the latest signed division "
+                comments.insert(0, "CAPPED at +: no Yea/Nay on the latest signed recorded division "
                                    "({0}, {1}). ++ means 'will vote with us'; a member who "
                                    "missed it is the contact list.".format(
                                        (latest["date"] or "")[:10], (latest["subject"] or "")[:50]))
@@ -592,7 +592,7 @@ def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print, a
     auto = r5.automatic_count([d["division_key"] for d in divisions], entries, automatic, status)
     by_reading = sum(1 for r in rows if r.get("speech_reading") and r["sitting"])
     footer = " ".join(x for x in (
-        "{0} division(s) here carry an AUTOMATIC verdict. {1}".format(auto, r5.AUTO_NOTE)
+        "{0} recorded division(s) here carry an AUTOMATIC verdict. {1}".format(auto, r5.AUTO_NOTE)
         if auto else "",
         "{0} sitting row(s) rest on speech readings. {1}".format(by_reading, READ_NOTE)
         if by_reading else "") if x)

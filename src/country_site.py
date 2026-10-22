@@ -234,10 +234,16 @@ def edition(code):
     sheets = fiveca_sheets_page(code)
     tracker = fiveca_page(code)
     tools = [("✓", "How did they vote?", VOTE_PAGES.get(code, "/votes-countries.html"), None, False)]
-    if "#cc-" in tracker or not sheets:
-        tools.append(("◐", "5CA tracker", tracker, None, False))
-    if sheets:
-        tools.append(("◐", "5CA sheets and matrix", sheets, None, False))
+    if _has(code, "5ca.html"):
+        # The UK's one "5CA" entry, opening the By issue page (Canada since
+        # 22 October 2026, src/ca_5ca_issues.py); its toolbar reaches the
+        # sheets, matrix and Chamber of each chamber.
+        tools.append(("◐", "5CA", base + "5ca.html", None, False))
+    else:
+        if "#cc-" in tracker or not sheets:
+            tools.append(("◐", "5CA tracker", tracker, None, False))
+        if sheets:
+            tools.append(("◐", "5CA sheets and matrix", sheets, None, False))
     tools.append(("▤", "This week's edition", base + "edition.html", None, False))
     if _has(code, "issues.html"):
         tools.append(("◎", "Issue pages", base + "issues.html", None, False))
@@ -279,8 +285,8 @@ def country_active(ed, rest):
         return _tool(ed, "Petitions")
     if rest == "questions.html":
         return _tool(ed, "Questions and answers")
-    if rest.startswith("5ca-"):
-        return _tool(ed, "5CA sheets and matrix")
+    if rest.startswith("5ca-") or rest == "5ca.html":
+        return _tool(ed, "5CA", "5CA sheets and matrix")
     if rest.startswith("debate-packs"):
         return _tool(ed, "Debate packs")
     if rest.startswith("vote-briefs"):
@@ -336,6 +342,7 @@ def page_edition(path, active=None, value=None):
 # The country 5CA views' toolbar (By issue · Matrix · Chamber, one segment
 # per chamber): home_page.fca_bar's for the UK, drawn the same way.
 _FCA_COUNTRY = re.compile(r"^([a-z]+)/5ca-(sheets|matrix|chamber)-([a-z-]+)\.html$")
+_FCA_ISSUES = re.compile(r"^([a-z]+)/5ca\.html$")       # a country's By issue page (Canada: src/ca_5ca_issues.py)
 FCA_VIEW_NAMES = (("sheets", "By issue", "▥"), ("matrix", "Matrix", "▦"), ("chamber", "Chamber", "◠"))
 
 
@@ -343,22 +350,36 @@ def fca_bar(page, path):
     """A country 5CA page's toolbar, replacing any earlier one; every other
     page (the UK's among them) is returned as it is."""
     m = _FCA_COUNTRY.match(path or "")
-    if not m or m.group(1) not in selected() or '<div class="cgo-main">' not in page:
+    issues = _FCA_ISSUES.match(path or "")
+    if issues and issues.group(1) in selected() and '<div class="cgo-main">' in page:
+        m = issues
+    elif not m or m.group(1) not in selected() or '<div class="cgo-main">' not in page:
         return page
     from src import country_pages, home_page
-    code, view, key = m.groups()
+    code, view, key = m.groups() if m is not issues else (issues.group(1), "issues", None)
+    by_issue = os.path.exists(os.path.join(SITE_DIR, code, "5ca.html")) or view == "issues"
     keys = sorted({re.match(r"^5ca-sheets-(.+)\.html$", os.path.basename(p)).group(1)
-                   for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))} | {key},
+                   for p in glob.glob(os.path.join(SITE_DIR, code, "5ca-sheets-*.html"))} | ({key} if key else set()),
                   key=lambda k: (country_pages.CHAMBER_ORDER.index(k.split("-")[-1])
                                  if k.split("-")[-1] in country_pages.CHAMBER_ORDER else 99, k))
-    tab = lambda v, label, icon: '<a href="/{0}/5ca-{1}-{2}.html" class="{3}">{4} {5}</a>'.format(   # noqa: E731
-        code, v, key, "on" if v == view else "", icon, label)
-    seg = "".join('<a href="/{0}/5ca-{1}-{2}.html" class="{3}">{4}</a>'.format(
+    first = key or (keys[0] if keys else None)
+
+    def href(v):
+        if v == "sheets" and by_issue:          # By issue: the one page, on this chamber
+            return "/{0}/5ca.html".format(code) + ("?chamber={0}".format(key) if key else "")
+        return "/{0}/5ca-{1}-{2}.html".format(code, v, first)
+
+    current = "sheets" if view == "issues" else view
+    tab = lambda v, label, icon: '<a href="{0}" class="{1}">{2} {3}</a>'.format(   # noqa: E731
+        href(v), "on" if v == current else "", icon, label)
+    # The chamber segment: on the By issue page the page's own Chamber row does it.
+    seg = "" if view == "issues" else "".join('<a href="/{0}/5ca-{1}-{2}.html" class="{3}">{4}</a>'.format(
         code, view, k, "on" if k == key else "", html.escape(country_pages.CHAMBER_NAMES.get(k.split("-")[-1], k)))
         for k in keys)
     bar = ('<!--fca-bar--><style>{0}</style><div class="fca-bar" role="navigation" aria-label="5CA views">'
-           '<span class="t">5CA</span><div class="tabs">{1}</div><div class="seg">{2}</div></div><!--/fca-bar-->').format(
-               home_page.FCA_CSS, "".join(tab(*v) for v in FCA_VIEW_NAMES), seg)
+           '<span class="t">5CA</span><div class="tabs">{1}</div>{2}</div><!--/fca-bar-->').format(
+               home_page.FCA_CSS, "".join(tab(*v) for v in FCA_VIEW_NAMES),
+               '<div class="seg">{0}</div>'.format(seg) if seg else "")
     page = home_page._FCA_BAR.sub("", page)
     return page.replace('<div class="cgo-main">', '<div class="cgo-main">' + bar, 1)
 

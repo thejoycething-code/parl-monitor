@@ -83,12 +83,12 @@ class Fields(unittest.TestCase):
         self.assertEqual(p["com"], ["Finance"])                     # an ended seat is left out
         self.assertEqual(p["grp"], ["Pro-life caucus"])
         self.assertEqual(p["fca"], [["Abortion", "++"]])
-        self.assertEqual(p["fcau"], "/ca/5ca-sheets-commons.html")
+        self.assertEqual(p["fcau"], "/ca/5ca.html?chamber=commons")
         self.assertNotIn("ph", p)
         h = got["senator-206019"]
         self.assertEqual(h["ph"], "member-photos/ca/abc.jpg")
         self.assertEqual(h["fca"], [["Abortion", "--"]])
-        self.assertEqual(h["fcau"], "/ca/5ca-sheets-senate.html")
+        self.assertEqual(h["fcau"], "/ca/5ca.html?chamber=senate")
         self.assertNotIn("1", got)                                   # a name printed twice: never guessed
         self.assertNotIn("2", got)                                   # no facts: no card entry at all
         self.assertEqual(mc.coverage(got, 4)["fca"], 2)

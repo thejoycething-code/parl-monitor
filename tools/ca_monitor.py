@@ -319,6 +319,14 @@ def own_areas(text):
 
 # --- divisions ---------------------------------------------------------------
 
+def vote_name(r):
+    """A recorded vote as each chamber names it (22 October 2026): the House's
+    "recorded division No. 177"; the Senate's "standing vote" (it numbers none:
+    `number` is the vote page's id, not a division number)."""
+    if r["chamber"] == "senate":
+        return "standing vote"
+    return "recorded division No. {0}".format(r["number"])
+
 def divisions_on_our_ground(conn, since, until):
     found = rows(conn,
                  "SELECT d.*, b.long_title, b.short_title FROM ca_divisions d "
@@ -390,9 +398,9 @@ def division_lines(conn, groups, names, stance):
         times = " (x{0}, {1} to {2})".format(len(g), day_of(g[-1]["date"]), day_of(r["date"])) \
             if len(g) > 1 else ""
         split = party_split(conn, r["division_key"]) if r["positions_fetched"] else ""
-        out.append("- **{0}**, [division {1}]({2}) {3}{4}: {5}. **{6}** {7}; {8}. "
+        out.append("- **{0}**, [{1}]({2}) {3}{4}: {5}. **{6}** {7}; {8}. "
                    "*Areas: {9} (matched on {10}).*".format(
-                       CHAMBER.get(r["chamber"], r["chamber"]), r["number"], division_url(r),
+                       CHAMBER.get(r["chamber"], r["chamber"]), vote_name(r), division_url(r),
                        day_of(r["date"]), times, measure(r), r["result"] or "?", tally(r),
                        split or "no party split fetched", names_of(visible(r["areas"]), names),
                        matched_on(r)))
@@ -478,12 +486,12 @@ def five_ca_section(conn, today, parl, sess, stance, bill_stance, names):
     unread = [r for r in rows(conn, "SELECT * FROM ca_divisions ORDER BY date DESC, number DESC")
               if campaigned(r["areas"]) and stance_status(stance.get(r["division_key"])) == "none"]
     current = [r for r in unread if (r["parliament"], r["session"]) == (parl, sess)]
-    out.append("- **Divisions on our ground with no reading:** {0} in this session, {1} in "
+    out.append("- **Recorded divisions on our ground with no reading:** {0} in this session, {1} in "
                "all. Each places nobody until a reading is written and signed.".format(
                    len(current), len(unread)))
     for r in current[:10]:
-        out.append("  - [{0} division {1}]({2}), {3}: {4} ({5}).".format(
-            CHAMBER.get(r["chamber"], r["chamber"]), r["number"], division_url(r),
+        out.append("  - [{0} {1}]({2}), {3}: {4} ({5}).".format(
+            CHAMBER.get(r["chamber"], r["chamber"]), vote_name(r), division_url(r),
             day_of(r["date"]), clip(r["subject"], 90), names_of(campaigned(r["areas"]), names)))
     # Sponsorship places House members only (tools/ca_5ca.py): C- bills.
     bills = [b for b in rows(conn, "SELECT * FROM ca_bills WHERE parliament=? AND session=? "
@@ -1150,12 +1158,12 @@ def render_classic(conn, today):
     tops = []
     for g in fold_divisions(week)[:3]:
         r = g[0]
-        tops.append("- **{0} division{1}** on {2}: {3} {4}-{5}.".format(
+        tops.append("- **{0} recorded division{1}** on {2}: {3} {4}-{5}.".format(
             CHAMBER.get(r["chamber"], r["chamber"]), "s" if len(g) > 1 else "",
             clip(r["subject"], 90), (r["result"] or "?").lower(), r["yeas"] or 0, r["nays"] or 0))
     if not week:
-        tops.append("- **Parliament recorded no division on our ground this week.** The House "
-                    "last divided on our ground on {0}, the Senate on {1}.".format(
+        tops.append("- **Parliament held no recorded division on our ground this week.** The House "
+                    "last held one on our ground on {0}, the Senate on {1}.".format(
                         last_division(conn, "commons") or "?", last_division(conn, "senate") or "?"))
     for r in [b for b in rank_bills(moved) if (b["parliament"], b["session"], b["number"])
               not in divided][:3]:
@@ -1178,10 +1186,10 @@ def render_classic(conn, today):
     unsigned = [g for g in fold_divisions(week)
                 if any(stance_status(stance.get(x["division_key"])) != "confirmed" for x in g)]
     if unsigned:
-        tops.append("- **5CA:** {0} of this week's division line(s) have no signed reading, so "
+        tops.append("- **5CA:** {0} of this week's recorded division line(s) have no signed reading, so "
                     "they place nobody yet: {1}.".format(
-                        len(unsigned), ", ".join("{0} division {1}".format(
-                            CHAMBER.get(g[0]["chamber"]), g[0]["number"]) for g in unsigned)))
+                        len(unsigned), ", ".join("{0} {1}".format(
+                            CHAMBER.get(g[0]["chamber"]), vote_name(g[0])) for g in unsigned)))
     if judgments:
         tops.append("- **Supreme Court:** {0} judgment(s) on our ground this week.".format(len(judgments)))
     out += tops or ["*Nothing moved on our ground this week.*"]
@@ -1221,11 +1229,11 @@ def render_classic(conn, today):
 
     # Divisions
     if week:
-        out += ["## Divisions this week ({0})".format(len(week)), ""]
+        out += ["## Recorded divisions this week ({0})".format(len(week)), ""]
         out += division_lines(conn, fold_divisions(week), names, stance)
     else:
         recent = divisions_on_our_ground(conn, month, today)
-        out += ["## Divisions (none this week; last 30 days: {0})".format(len(recent)), ""]
+        out += ["## Recorded divisions (none this week; last 30 days: {0})".format(len(recent)), ""]
         if recent:
             out += division_lines(conn, fold_divisions(recent), names, stance)
         else:
@@ -1264,7 +1272,7 @@ def render_classic(conn, today):
     out += ["- [{0}]({1}) {2}: defeated{3}.".format(
         r["number"], bill_url(r["parliament"], r["session"], r["number"]),
         clip(r["short_title"] or r["long_title"], 90),
-        " at a division on {0}".format(last_bill_division(conn, r)) if last_bill_division(conn, r)
+        " on a recorded division on {0}".format(last_bill_division(conn, r)) if last_bill_division(conn, r)
         else "") for r in defeated]
     out += ["- [{0}]({1}) {2}: fell at the end of the {3} Parliament, {4} session.".format(
         r["number"], bill_url(r["parliament"], r["session"], r["number"]),
@@ -1301,7 +1309,7 @@ def render_classic(conn, today):
                 count(conn, "SELECT COUNT(*) FROM ca_judgments WHERE court='SCC'"),
                 count(conn, "SELECT COUNT(*) FROM ca_leave"), last_pull(conn) or "unknown",
                 count(conn, "SELECT COUNT(*) FROM ca_committee_reports")),
-            "- **Read with a lag:** Hansard is read when the House publishes it, so the last "
+            "- **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last "
             "sitting or two of a week can arrive next week; the Supreme Court's pages stop at "
             "Lexum's bot check and resume next run.",
             ("- **Not collected:** the full House Order Paper (only the next sitting's Projected "
@@ -1372,7 +1380,7 @@ def dm_summary(conn, today, path=None):
                              "COALESCE(status, '') != 'Bill defeated'", (parl, sess))
     lines = [":flag-ca: *Canada Federal Monitor - week ending {0}*".format(today), ""]
     if week:
-        lines.append("*{0} division(s) on our ground* (House {1}, Senate {2}):".format(
+        lines.append("*{0} recorded division(s) on our ground* (House {1}, Senate {2}):".format(
             len(week), sum(r["chamber"] == "commons" for r in week),
             sum(r["chamber"] == "senate" for r in week)))
         for g in fold_divisions(week)[:4]:
@@ -1380,7 +1388,7 @@ def dm_summary(conn, today, path=None):
             lines.append("• {0}: {1}, {2} {3}".format(
                 CHAMBER.get(r["chamber"]), clip(r["subject"], 90), r["result"] or "?", tally(r)))
     else:
-        lines.append("*No division on our ground this week.* House last {0}, Senate {1}.".format(
+        lines.append("*No recorded division on our ground this week.* House last {0}, Senate {1}.".format(
             last_division(conn, "commons") or "?", last_division(conn, "senate") or "?"))
     groups, best = fold_petitions(petitions_week(conn, since, today))
     drives = [g for g in groups if shown(best(g), min(p["tier"] or 2 for p in g))]

@@ -179,7 +179,7 @@ class Profiles(Base):
         self.assertEqual(eve.votes[0]["party"], "Liberal")
         self.assertEqual(eve.votes[0]["basis"], mp.AT_VOTE)
         self.assertEqual(m["senator-9"].chamber, "Senate")
-        self.assertEqual(m["senator-9"].votes[0]["party"], "ISG")
+        self.assertEqual(m["senator-9"].votes[0]["party"], "Independent Senators Group")
         self.assertEqual([a["key"] for a in m["2"].authored], ["45-1/C-218"])
         out = os.path.join(self.dir, "profiles")
         written, _ = mp.write(data, out)
