@@ -110,8 +110,9 @@ scraper.
 ### Third party: api.openparliament.ca, keyless JSON
 
 Votes, bills, debates and speeches, current to 25 September 2026 (sitting
-144). This is useful as a cross-check and as a fallback. **Do not build on
-it**: it is one volunteer's service, its documentation page sits behind a
+144). This is useful as a cross-check and as a fallback (built as the
+House's fallback on 22 October 2026: see "openparliament.ca as the House's
+fallback" below). **Do not build on it**: it is one volunteer's service, its documentation page sits behind a
 Cloudflare challenge, and the House's own feeds already cover everything it
 serves.
 
@@ -1117,6 +1118,53 @@ questions, petitions, committees, LEGISinfo) until it lifts; the daily vote
 reader logged it first at 21:51 London time on 21 October. Because the 16:45
 read is at 11:45 in Ottawa, before the Senate sits, Canada is read for the
 previous weekday. docs/debate-pack-social.md has the measurements.
+
+## openparliament.ca as the House's fallback, 22 October 2026 (branch `ca-openparl`)
+
+Chris approved (22 October 2026) reading openparliament.ca as a FALLBACK for
+House of Commons data while the House's hosts refuse us. `tools/ca_openparliament.py`
+reads its JSON API (https://openparliament.ca/api/) into the tables the
+House's own collectors write, so the 5CA, the judge and the vote pages work
+unchanged:
+
+| Part | Endpoint | Into | Mapping |
+|---|---|---|---|
+| Roster | `/politicians/` (current MPs, `limit=500`); `/politicians/<slug>/` only for an MP who does not match | `ca_members`, `ca_openparl_politicians` | matched to a stored member by name AND riding, else a unique name (a riding alone never: a by-election winner sits in a departed member's riding); an unmatched MP is keyed by `other_info.parl_mp_id`, the House's own PersonId, else `openparliament:<slug>`. Stored sitting members not listed are marked departed (`sitting=0`), only when the list holds at least 300 MPs |
+| Divisions | `/votes/?session=45-1&number__gt=<last stored>` | `ca_divisions` | `number`, `date`, `description.en` (subject), `yea_total`/`nay_total`/`paired_total`, bill from `bill_url`; `result` Passed/Failed/Tie relabelled back to the House's own Agreed To/Negatived/Tie (one to one, never from the tallies); no document type |
+| Ballots | `/votes/ballots/?vote=/votes/45-1/<n>/`, on our ground only (as `tools/ca_rollcalls.py`) | `ca_votes` | Yes/No/Paired to Yea/Nay/Paired ("Didn't vote" is not a participant); party = the caucus of the membership the ballot was cast in (`politician_membership_url`, from the politician's detail record when we hold it), else the current party |
+| Speeches | `/debates/?session=45-1&date__gt=<last sitting read>`, `/speeches/?document=/debates/Y/M/D/` | `ca_sittings`, `ca_speeches` via `tools/ca_hansard.store_sitting` | sitting number = `number`; `source_id` is the House's Intervention id, so the speech row is the one the House's XML would write; `h1` rubric, `h2 — h3` subject, `attribution.en` label (the House's own), `content.en` text, `time` HH:MM; the person from `politician_url` |
+
+Every row it writes carries `source='openparliament'` (new column on
+`ca_divisions`, `ca_members`, `ca_sittings`, `ca_speeches`; NULL is the
+House's own), and the edition (`tools/ca_monitor.py`) and the shared edition
+adapter (`src/editions/ca.py`) credit "openparliament.ca (republishing House
+of Commons data)" on such a division or debate.
+
+**When it runs.** `jobs/ca-weekly.sh` (and the workflow's backup) runs it after
+`tools/ca_hansard.py` with `--if-refused`: each part reads only if the House
+refused its own collector TODAY, a House host closed in the job's breaker
+file (`PM_HOST_BREAKER`) or a 401/403/429 gap from `ca-rollcalls` (divisions)
+or `ca-hansard` (speeches; either for the roster). It never asks the House.
+When the House answers again, the official collectors resume after the last
+division and sitting stored, whichever source wrote them.
+
+**Its terms.** The shared HttpClient and its User-Agent as they are (the
+project's contact address, Chris, 22 October 2026); `?version=v1` on every
+request; one request at a time, a second apart on the API host; a 429 is a
+refusal to the breaker; never `/search`.
+
+**A DOCUMENTED API, BY CHRIS'S DECISION.** `api.openparliament.ca/robots.txt`
+is `User-agent: * / Disallow: /` (read 22 October 2026; the main site's
+`openparliament.ca/robots.txt` disallows only `/search`), but the API's page
+invites programs on the terms above. Offered a written permission request or
+a documented-API listing, Chris chose the listing (22 October 2026: "Treat it
+as a documented API"): the API host is in `src/robots_guard.DOCUMENTED_APIS`
+and fetched without a robots.txt read. openparliament.ca has NOT been contacted, and the API's
+low-traffic mailing list for breaking changes has NOT been joined, pending
+Chris's OK. The site also offers a full database download for bulk use, an
+alternative route not taken here. The fixtures
+(`tests/fixtures/ca_openparliament/`) are the API's shapes built from its
+published source code, not captured responses.
 
 ## Proposed phasing
 

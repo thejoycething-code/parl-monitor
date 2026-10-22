@@ -1914,6 +1914,7 @@ TABLES = (
     "ca_sittings",
     "ca_speeches",
     "ca_speaker_roles",
+    "ca_openparl_politicians",
     "ca_petitions",
     "ca_senators",
     "ca_gazette_issues",

@@ -429,6 +429,8 @@ def division_lines(conn, groups, names, stance):
                        matched_on(r)))
         if r["bill_number"] and oneline(r["subject"]) != measure(r):
             out.append("  - {0}".format(clip(r["subject"], 200)))
+        if ca_store.from_openparliament(r):
+            out.append("  - *Source: {0}.*".format(ca_store.OPENPARLIAMENT_CREDIT))
         said = meaning_line(meanings.get(r["division_key"]), len(g) > 1)
         if said:
             out.append(said)
@@ -689,6 +691,8 @@ def debate_section(conn, since, today, names):
             names_of(areas, names)))
         if verdict:
             lines[-1] += "\n" + judge_line(verdict)
+        if any(ca_store.from_openparliament(s) for s in g):
+            lines[-1] += "\n  - *Source: {0}.*".format(ca_store.OPENPARLIAMENT_CREDIT)
         # What each member argued, in one line each, where the session judge
         # has written it (the 5CA card's line, 19 October 2026); else nothing.
         shown = 0

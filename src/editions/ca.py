@@ -60,6 +60,7 @@ import os
 import re
 
 from src import agenda
+from src import ca_store
 from src import country_edition as ce
 
 CHAMBER = {"commons": "House of Commons", "senate": "Senate"}
@@ -155,6 +156,8 @@ def _votes(conn, since, until, wl):
         else:
             lines.append("Member positions not read yet; the next Canada weekly run fetches "
                          "them.")
+        if ca_store.from_openparliament(r):
+            lines.append("Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT))
         if r["chamber"] == "senate":
             take = "Senate standing vote, {0} Parliament, {1} session".format(
                 ordinal(r["parliament"]), ordinal(r["session"]))
@@ -363,11 +366,14 @@ def _debates(conn, since, until, wl):
         excerpts = [ce.clip(ce.clean(s["excerpt"]), 240) for s in g if s["excerpt"]][:3]
         speakers = speakers_of(g, names)
         url = (senate.get(r["sitting_key"]) or SENATE_DEBATES) if in_senate else hansard_url(r["sitting_key"])
+        lines = [_speech_line(chamber, g, speakers)]
+        if any(ca_store.from_openparliament(s) for s in g):
+            lines.append("Source: {0}.".format(ca_store.OPENPARLIAMENT_CREDIT))
         it = ce.item("ca", "speech", k, r["date"], title,
                      # A speech row carries no tier: 2, so the judge reads it in the
                      # general band, after watched and tier-1 items.
                      sorted({a for s in g for a in ce.areas_of(s["areas"])}), 2, False,
-                     url=url, lines=[_speech_line(chamber, g, speakers)],
+                     url=url, lines=lines,
                      terms=terms, body=" / ".join(excerpts),
                      takeaway="Debate in the {0} on {1}".format(chamber, r["date"]))
         it.update(chamber=chamber, speakers=speakers, record="Senate Debates" if in_senate else "Hansard")
