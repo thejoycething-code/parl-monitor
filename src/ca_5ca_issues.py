@@ -30,7 +30,10 @@ WHERE THE PLACEMENTS COME FROM: the published sheets, nothing re-scored.
   House of Commons, Senate   data/5ca/ca-5ca-<commons|senate>-<area>.csv (tools/ca_5ca.py)
   provincial legislatures    data/5ca/prov-5ca-<prov>-<area>.csv (tools/prov_5ca.py)
 Sitting members only (a [FORMER] row, the totals and the voice-vote footer
-are left out), as the UK counts sitting MPs only. A sheet's Confidence
+are left out), as the UK counts sitting MPs only. A member is one person
+whatever row tags a sheet adds ([AUTOMATIC], [SPEECH READING]: _identity),
+so the chamber selector's count is the header's "of N sitting" (22 October
+2026: Quebec's selector had said 140 against 125). A sheet's Confidence
 column is read as the UK's three grades: strong (a recorded vote on a
 signed reading), moderate (a reviewer's own judgment) and thin (an
 automatic verdict from our settled positions, not signed off).
@@ -370,6 +373,20 @@ def _display(who, chamber):
     return name, (" ".join(words[-1:] + words[:-1])).lower(), party, seat
 
 
+def _identity(who):
+    """The member a Decision-Maker cell names, whatever row tags it carries.
+
+    A sheet tags a row, not a person: tools/prov_5ca.py and tools/ca_5ca.py add
+    " [AUTOMATIC]" (or " [SPEECH READING]") on the issues where the placement
+    is an automatic verdict, so the same MNA reads "Ruba Ghazal (QS) - Mercier"
+    on nine Quebec sheets and "Ruba Ghazal (QS) - Mercier [AUTOMATIC]" on two.
+    Counting the raw cell made 15 Quebec MNAs two people each: the chamber
+    selector said 140 while every Quebec sheet's header said 125 sitting
+    (22 October 2026). The trailing tags are dropped here, so one member is
+    one person on the page and in every count."""
+    return re.sub(r"(?:\s*\[[A-Z][A-Z ]*\])+$", "", who).strip()
+
+
 def read_sheet(path, chamber):
     """The sitting members a sheet places: [{name, sort, party, seat, province, col, evidence, conf}]."""
     csv.field_size_limit(1 << 24)
@@ -393,7 +410,7 @@ def read_sheet(path, chamber):
             riding = (r.get("Riding") or "").strip() or seat
             if chamber == "senate":
                 riding = ""                          # a senator sits for a province, not a riding
-            rows.append({"who": who, "name": name, "sort": sort, "party": label, "seat": riding,
+            rows.append({"who": who, "id": _identity(who), "name": name, "sort": sort, "party": label, "seat": riding,
                          "province": province, "col": col, "evidence": evidence,
                          "conf": _grade(r.get("Confidence")), "derived": "[DERIVED]" in who})
     return rows
@@ -489,7 +506,7 @@ def build_data(labels, conn=None, site_dir=None, directory=None, week=None, port
     ids, sort, party_js, people = {}, {}, {}, {}
 
     def member(key, r):
-        mid = ids.setdefault((key, r["who"]), "m{0}".format(len(ids) + 1))
+        mid = ids.setdefault((key, r["id"]), "m{0}".format(len(ids) + 1))
         sort[mid] = r["sort"]
         full, short, colour = PARTY_NAMES.get(key, {}).get(r["party"], (r["party"] or "Unknown", r["party"] or "?", None))
         if colour:
@@ -530,7 +547,10 @@ def build_data(labels, conn=None, site_dir=None, directory=None, week=None, port
         if not areas:
             continue
         blocks = [area_block(key, a, areas[a]) for a in sorted(areas, key=lambda a: labels.get(a, ""))]
-        members = len({r["who"] for rows in areas.values() for r in rows})
+        # The selector's count: the sitting members the chamber's sheets place,
+        # one per person (_identity), the same number each sheet's header gives
+        # as "of N sitting" (a.total) when the sheets agree on who sits.
+        members = len({r["id"] for rows in areas.values() for r in rows})
         party_count = {}
         for b in blocks[:1] or []:
             for col in b["columns"].values():
