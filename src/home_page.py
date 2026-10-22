@@ -488,7 +488,7 @@ def sidebar(active="home", counts=None, built=None, edition=None):
     {home}{cal}{track}
     <h6>Tools</h6>{tools}
   </div>
-  <div class="foot">{built}CitizenGO staff only</div>{today}
+  <div class="foot">{built}CitizenGO staff only · <a href="/photo-credits.html" style="color:inherit">Photo credits</a></div>{today}
 </nav>""".format(
         head=side_head(edition),
         home=nav("◉", "This week", base, None, active == "home"),
