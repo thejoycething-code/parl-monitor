@@ -36,7 +36,7 @@ Every vote:
 | 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 
-## Declared interests (14)
+## Declared interests (12)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -49,13 +49,11 @@ Every vote:
 | Assets | Units of Bitcoin. |  |  |  |
 | Liabilities | Four mortgages with Scotiabank. |  |  |  |
 | Liabilities | Mortgage with Connexus Credit Union. |  |  |  |
-| Other Sources of Income (Last 12 months) | Management fee income from 1000356092 Ontario Inc. |  |  |  |
-| Other Sources of Income (Last 12 months) | Professional income from the practice of law. |  |  |  |
 | Other Sources of Income (Last 12 months) | Rental income. |  |  |  |
 | Other Sources of Income (Next 12 months) | Professional income from Devry Smith Frank LLP. |  |  |  |
 | Other Sources of Income (Next 12 months) | Rental income. |  |  |  |
 
-From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 12 August 2026 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=22053f78-e44e-4ae2-81ba-b9225fcd760c).
+From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 15 October 2026 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=8d3bfc06-92b7-4868-85bf-8548e116193f).
 
 The register's own words; nothing here is a judgement of the interest.
 

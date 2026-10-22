@@ -50,7 +50,7 @@ Every vote:
 | Other Sources of Income (Last 12 months) | Income from the city of Montreal |  |  |  |
 | Sponsored travel | London, UK: Jamaat Ahmadiya Group ([statement](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=e144a026-9fb2-f111-81b0-001dd8b72449), made public 16 September 2026) | To attend the annual Jalsa Salana in London, United Kingdom |  | 2026-07-23 to 2026-07-26 |
 
-From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 4 December 2025 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=b2a27f6b-cda2-f011-819d-001dd8b72449).
+From the disclosure summary the Conflict of Interest and Ethics Commissioner made public on 19 October 2026 (Conflict of Interest Code for Members of the House of Commons); spouses' and dependants' sections never stored; [the source's page](https://www.ethicscanada.ca/en/public-registry/Details?declarationId=64a4cff7-2c87-4204-87c2-aecea5bf46e3).
 
 The register's own words; nothing here is a judgement of the interest.
 
