@@ -299,6 +299,26 @@ SOURCE_LINES.update({
                "Integral (Ley 25.188), published by the Oficina Anticorrupción as open data; "
                "the family group's file is never read",
 })
+# UK-parity package 8 (21 October 2026, src/member_registers.py).
+SOURCE_NAMES.update({"cl-infoprobidad": "InfoProbidad (Declaración de Intereses y Patrimonio)",
+                     "hu-vagyonnyilatkozat": "Országgyűlés (vagyonnyilatkozatok, C) rész)",
+                     "hr-povezana-drustva": "Povjerenstvo za odlučivanje o sukobu interesa "
+                                            "(povezana društva)"})
+SOURCE_LINES.update({
+    "cl-infoprobidad": "From the member's own Declaración de Intereses y Patrimonio of {date} "
+                       "(Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, "
+                       "companies and other sources of conflict only; the spouse's and "
+                       "dependants' sections and the declared family are never read",
+    "hu-vagyonnyilatkozat": "From Part C (economic interests) of the member's own declaration "
+                            "of assets, income and interests, as of {date} (Act XXXVI of 2012, "
+                            "Annex 1), published by the Országgyűlés; family members' "
+                            "declarations are never published, and an item naming a relative is "
+                            "never stored",
+    "hr-povezana-drustva": "Companies in which the member holds a stake of their own, from the "
+                           "register of connected companies of the Commission for the Resolution "
+                           "of Conflicts of Interest (open data); stakes of family members never "
+                           "stored",
+})
 ROW_LINKED = {"ca-travel", "ca-gifts", "eu-dci", "pt-ofertas"}
 
 TABLES = ("mi_groups", "mi_interests", "mi_runs", "mi_downloads")
@@ -572,7 +592,13 @@ def parse_nl_seats(rows, substitute=False, keep=None):
             continue
         if keep is not None and pid not in keep:
             continue
-        out.append(group(member_key=pid, member_ref=pid, kind="committee",
+        # The contactgroepen (bilateral, with the Bundestag, the Belgian, French,
+        # British and US parliaments) are the Kamer's cross-party groups: kind
+        # cross_party since 21 October 2026 (UK-parity package 8).
+        contact = (com.get("Soort") == "Contactgroepen" or
+                   clean(com.get("NaamNL")).lower().startswith("contactgroep"))
+        out.append(group(member_key=pid, member_ref=pid,
+                         kind="cross_party" if contact else "committee",
                          group_type=com.get("Inhoudsopgave") or com.get("Soort"),
                          group_key=com.get("Id"), group_name=com.get("NaamNL") or com.get("NaamWebNL"),
                          role=r.get("Functie") or ("Plv. lid" if substitute else "Lid"),
@@ -1098,14 +1124,19 @@ def fetch_ch(conn, client, today, log=print, **_):
             if keep is None or i["member_key"] in keep]
     log("  ch: {0} committee membership(s), {1} declared interest(s)".format(len(coms),
                                                                              len(ints)))
-    return {"ch-committees": (coms, [], True, None), "ch-interests": ([], ints, True, None)}
+    out = {"ch-committees": (coms, [], True, None), "ch-interests": ([], ints, True, None)}
+    # The registers of parliamentary and friendship groups (Art. 63 ParlG),
+    # 21 October 2026 (UK-parity package 8): a failure is a [gap] line.
+    return _with_sources(out, "ch-gruppen", fetch_ch_groups, log, conn, client, today)
 
 
 def fetch_pl(conn, client, today, log=print, **_):
     rows = parse_pl_committees(client.get_json("{0}/term{1}/committees".format(PL_API, PL_TERM),
                                                FEED, "pl-committees"), PL_TERM)
     log("  pl: {0} committee membership(s)".format(len(rows)))
-    return {"pl-committees": (rows, [], True, None)}
+    out = {"pl-committees": (rows, [], True, None)}
+    # The bilateral groups (Sejm API), 21 October 2026 (UK-parity package 8).
+    return _with(out, "pl-bilateralne", fetch_pl_groups, log, conn, client, today)
 
 
 def fetch_fr(conn, client, today, log=print, **_):
@@ -1133,7 +1164,10 @@ def fetch_at(conn, client, today, log=print, **_):
         rows += parse_at_committees(client.post_json(AT_LIST_250, json.dumps({"GP": [gp]}), FEED,
                                                      "at-ausschuesse-{0}".format(gp)), keep=keep)
     log("  at: {0} committee function(s)".format(len(rows)))
-    return {"at-ausschuesse": (rows, [], True, None)}
+    out = {"at-ausschuesse": (rows, [], True, None)}
+    # The bilateral parliamentary groups (the Parliament's list), 21 October
+    # 2026 (UK-parity package 8): a failure is a [gap] line.
+    return _with(out, "at-bilaterale-gruppen", fetch_at_groups, log, conn, client, today)
 
 
 # Croatia (20 October 2026) ----------------------------------------------------------------
@@ -1196,7 +1230,13 @@ def fetch_hr(conn, client, today, log=print, **_):
         rows += got
     log("  hr: {0} committee seat(s) on {1} committee(s); none listed on {2}".format(
         len(rows), len(links) - len(empty), ", ".join(empty) or "none"))
-    return {"hr-odbori": (rows, [], True, "{0} committees read".format(len(links) - len(empty)))}
+    out = {"hr-odbori": (rows, [], True, "{0} committees read".format(len(links) - len(empty)))}
+    # The interparliamentary friendship groups (21 October 2026, UK-parity
+    # package 8) and the members' own companies (src/member_registers.py):
+    # each a [gap] line on failure, never the committees'.
+    out = _with(out, "hr-skupine-prijateljstva", fetch_hr_groups, log, conn, client, today)
+    from src import member_registers as mr
+    return _with_sources(out, "hr-povezana-drustva", mr.fetch_hr, log, conn, client, today)
 
 
 # Argentina (21 October 2026, UK-parity package 7) --------------------------------------------
@@ -1344,7 +1384,11 @@ def fetch_cl(conn, client, today, log=print, **_):
         raise ValueError("the Senate's committee service listed no member")
     bodies = len({r["group_key"] for r in rows})
     log("  cl: {0} Senate committee seat(s) on {1} committee(s)".format(len(rows), bodies))
-    return {"cl-senado-comisiones": (rows, [], True, "{0} committees read".format(bodies))}
+    out = {"cl-senado-comisiones": (rows, [], True, "{0} committees read".format(bodies))}
+    # The legislators' own declared activities and companies (InfoProbidad,
+    # src/member_registers.py), 21 October 2026 (UK-parity package 8).
+    from src import member_registers as mr
+    return _with_sources(out, "cl-infoprobidad", mr.fetch_cl, log, conn, client, today)
 
 
 # Colombia (21 October 2026, branch co-committees) ---------------------------------------------
@@ -1984,15 +2028,25 @@ def fetch_us_committees(conn, client, today, log=print):
 #       (Presidente, Vice-Presidente, Membro), matched to pt_members by name
 #       (the file gives no deputy id).
 #
-# NOT BUILT, and why (21 October 2026): the EP's intergroups (published only on
-# www.europarl.europa.eu, behind the WAF challenge); Italy's intergruppi (not
-# bodies of either House: no official list); Poland's zespoły parlamentarne
-# (www.sejm.gov.pl, robots.txt disallows everything but Googlebot; not in the
-# Sejm API); Ireland, Australia (aph.gov.au 403), Spain, the Netherlands,
-# Belgium, Austria, Switzerland, Croatia, Hungary, Argentina, Mexico and the
-# Latam members: no official list of cross-party groups located that we may
-# read (Mexico's grupos de amistad are on diputados.gob.mx, which refuses UK
-# connections).
+# NOT BUILT, and why (21 October 2026; revised the same day by UK-parity
+# package 8, which built the EP's intergroups, Austria, Switzerland, Poland's
+# bilateral groups, Croatia and the Netherlands' contactgroepen: see that
+# section below): Italy's intergruppi (not bodies of either House: no
+# official list; dati.camera.it carries none, and the bilateral sections of
+# the Italian IPU group are on internazionale.camera.it, which answers 403,
+# robots.txt included); Poland's zespoły parlamentarne (www.sejm.gov.pl,
+# robots.txt disallows everything but Googlebot; not in the Sejm API);
+# Australia (aph.gov.au 403); Ireland (no Oireachtas list of friendship or
+# all-party groups: friendship groups are convened under the Ceann
+# Comhairle but no membership is published; www.oireachtas.ie answered 503
+# to most pages on 21 October 2026); Spain (the Cortes dissolved on 5
+# October; the Senate's grupos de amistad page answers 403, robots.txt
+# included); Belgium (the bilateral IPU sections are only on
+# ipu.senate.be, 403); Hungary (the 2026-2030 friendship groups are still
+# being formed: the House's list PDF names the groups only, and the
+# memberships are served by an undocumented POST query behind the website's
+# own widget, not the W-API, which has no such service: not used);
+# Argentina, Mexico and the Latam members (see UK-parity package 8 below).
 
 DE_PG = DE_SITE + "/europa_internationales/parlamentariergruppen"
 DE_PG_BLOCK = re.compile(r'<div class="bt-parlamentarierguppe"[^>]*data-id="(group_\d+)"[^>]*>')
@@ -2337,6 +2391,563 @@ def fetch_pt_groups(conn, client, today, log=print):
     return rows
 
 
+# --- UK-parity package 8 (21 October 2026, branch groups-registers-more) --------------
+#
+# Cross-party groups for more editions, each from the parliament's own
+# publication (registers of interests: src/member_registers.py, same day):
+#
+#   ch  the Federal Assembly's two registers under Article 63 ParlG, kept by
+#       the Parliamentary Services and republished at the start of each month
+#       as PDFs on www.parlament.ch (/centers/documents/de/
+#       gruppen-der-bundesversammlung.pdf, 290 pages, and
+#       freundschaftsgruppe-bundesversammlung.pdf, 77 pages; robots.txt
+#       allows /centers/documents/, asked at run time): the parlamentarische
+#       Gruppen (subject groups, 140 on 5 October 2026: "Christ+Politik",
+#       "Familienpolitik", "LGBTI", "Menschenhandel", "Patientenverfügung und
+#       Selbstbestimmung" among them) and the parlamentarische
+#       Freundschaftsgruppen (42 bilateral groups). Each group starts a page:
+#       its name (German, French, Italian), its presidents ("Dominik
+#       Blunschy, Co-Präsident/in"), its secretariat, constitution date,
+#       purpose and activities, then every member as "Surname Given
+#       NR/CN/CN Fraktion M-E SZ". The SECRETARIAT block (a lobbyist's or an
+#       association's staff member, with telephone and e-mail) is skipped
+#       line by line and never stored: only council members are rows.
+#       Members are matched to ch_members (sitting members) by surname,
+#       given name and canton; a president is a member whose name the
+#       presidents' list prints in the other order, with the register's
+#       own word for the office ("Co-Präsident/in", "Coprésident/e").
+#       Two requests and about a minute of pypdf a week.
+#   pl  the Sejm API's bilateral groups (/sejm/term10/bilateralGroups, a
+#       documented API: 87 polsko-... grupy parlamentarne on 21 October
+#       2026), each group with its members (chairman, vice_chairman,
+#       member; senators who joined are marked and keep their printed name
+#       only), current memberships only (no membershipEnd). 88 requests.
+#       The zespoły parlamentarne (the Sejm's subject groups, the closer
+#       match to the UK's APPGs) are only on www.sejm.gov.pl, whose
+#       robots.txt disallows every agent but Googlebot, and are not in the
+#       API: a gap.
+#   at  the Parliament's list of the 42 Bilaterale Parlamentarische Gruppen of
+#       the XXVIII legislative period (one PDF, /dokument/eu-internationales/
+#       bilaterales/Bilaterale_Parlamentarische_Gruppen.PDF, regenerated
+#       daily; robots.txt allows it): one group a page, its Obmann or Obfrau,
+#       then members of the Nationalrat and the Bundesrat side by side by
+#       party, read with pypdf's layout mode. Names only (academic titles and
+#       post-nominals dropped), matched to at_members by their words: 501
+#       seats, all matched, on 21 October 2026.
+#   hr  the Sabor's 80 interparliamentary friendship groups of the 11th
+#       saziv (/hr/medunarodna-suradnja/skupine-prijateljstva, then each
+#       group's page): the Voditelj and the Članovi, each linking the
+#       member's page, whose slug is hr_members' key. The group's contact (a
+#       Sabor official's e-mail) is outside the block read. 81 requests.
+#   nl  the Tweede Kamer's five contactgroepen (with the Bundestag and the
+#       Belgian, French, British and US parliaments) were already read with
+#       the committee seats (CommissieZetelVastPersoon); since this day they
+#       are kind cross_party, not committee (parse_nl_seats).
+#   eu  the intergroups, from the EP Open Data API (fetch_eu_intergroups,
+#       below): 28 in the 10th term.
+#   ec  the Asamblea Nacional's Grupos Interparlamentarios de Amistad
+#       (fetch_ec, below): 16 groups.
+#
+# NOT BUILT here, and why (21 October 2026):
+#   ar  the Cámara de Diputados publishes its Grupos Parlamentarios de Amistad
+#       (one PDF a period, 2026-2027: 67 groups) on www3.hcdn.gob.ar, but
+#       hcdn.gob.ar is not read at all (Chris, 21 October 2026); the Senate's
+#       own page (/micrositios/RInternacionalesOrganismos) still lists the
+#       2021-23 groups (DP 82/2022): stale, not read.
+#   mx  the grupos de amistad are in the Chamber's Gaceta and on senado.gob.mx:
+#       every Chamber host times out on robots.txt from the UK, the Senate's
+#       answer 403.
+#   cl  the Cámara's grupos interparlamentarios (camara.cl) answer a Cloudflare
+#       403; the Senate's site 403.
+#   pe  the ligas parlamentarias de amistad are on www3.congreso.gob.pe, whose
+#       robots.txt ("Disallow: /*%2F*") our guard reads as disallowing the
+#       pages: not read.
+#   co  no official list (groups are ad hoc accidental committees).
+#   uy, gt  the parliaments' sites answer 403; bo, do, hn, pa, sv: no list of
+#       cross-party groups located (El Salvador's grupos parlamentarios are
+#       the party caucuses).
+
+CH_DOCS = "https://www.parlament.ch/centers/documents/de/"
+CH_GROUP_PDFS = (("ch-gruppen", "gruppen-der-bundesversammlung.pdf", "Parlamentarische Gruppe"),
+                 ("ch-freundschaftsgruppen", "freundschaftsgruppe-bundesversammlung.pdf",
+                  "Parlamentarische Freundschaftsgruppe"))
+CH_PAGE = re.compile(r"^\s*\d+/\d+\s*$")
+CH_PRESIDENTS = re.compile(r"^Präsident/innen\s*/")
+CH_SECRETARIAT = re.compile(r"^(?:Co-)?Sekretariat\s*/")
+CH_CONSTITUTED = re.compile(r"^Konstituierung\s*/")
+CH_MEMBERS = re.compile(r"^Mitglieder\s*/\s*Membres")
+CH_MEMBER = re.compile(r"^(.+?)\s+(NR/CN/CN|SR/CE/CS)\s+(?:(?:Fraktion|Groupe|Gruppo)\s+(\S+)|"
+                       r"Fraktionslos|Hors groupe|Non iscritto)\s+([A-Z]{2})\s*$")
+CH_STAND = re.compile(r"Stand\s*/\s*état\s*/\s*stato:\s*(\d{2}\.\d{2}\.\d{4})")
+
+
+def ch_group_name(line):
+    """'Aktive Mobilität ()' -> 'Aktive Mobilität'."""
+    return clean(re.sub(r"\(\s*\)\s*$", "", line or ""))
+
+
+def parse_ch_register(text, group_type="Parlamentarische Gruppe", keys=None):
+    """mi_groups rows from the text of one of the Article 63 ParlG registers:
+    every council member of every group, presidents with their office.
+    `keys` maps (folded 'surname given', canton) to ch_members.person_number."""
+    lines = [l.strip() for l in (text or "").splitlines()]
+    starts = [i for i, l in enumerate(lines) if CH_PRESIDENTS.match(l)]
+    out = []
+    for n, at in enumerate(starts):
+        # The name: the first line of the page the group starts on.
+        name, j = None, at - 1
+        while j >= 0 and not CH_PAGE.match(lines[j]):
+            j -= 1
+        for l in lines[j + 1:at]:
+            if l and not CH_PAGE.match(l):
+                name = ch_group_name(l)
+                break
+        if not name:
+            continue
+        end = starts[n + 1] if n + 1 < len(starts) else len(lines)
+        presidents, members, mode = [], [], "presidents"
+        for l in lines[at + 1:end]:
+            if CH_SECRETARIAT.match(l) or CH_CONSTITUTED.match(l):
+                mode = "skip"            # the secretariat's staff and contacts: never stored
+            elif CH_MEMBERS.match(l):
+                mode = "members"
+            elif mode == "presidents" and "," in l:
+                who, _, office = l.rpartition(",")
+                presidents.append((clean(who), clean(office)))
+            elif mode == "members":
+                m = CH_MEMBER.match(l)
+                if m:
+                    members.append((clean(m.group(1)), m.group(2)[:2], m.group(4)))
+        offices = {frozenset(fold(w).split()): o for w, o in presidents}
+        seen = set()
+        for printed, council, canton in members:
+            tokens = frozenset(fold(printed).split())
+            role = offices.get(tokens, "Mitglied")
+            seen.add(tokens)
+            key = (keys or {}).get((fold(printed), canton)) or (keys or {}).get((fold(printed), None))
+            out.append(group(member_key=key, member_ref=key, name=printed, kind="cross_party",
+                             group_type=group_type, group_key=name, group_name=name, role=role))
+        for who, office in presidents:              # a president not on the members' list
+            if frozenset(fold(who).split()) not in seen:
+                out.append(group(name=who, kind="cross_party", group_type=group_type,
+                                 group_key=name, group_name=name, role=office))
+    return out
+
+
+def ch_keys(conn):
+    """{(folded 'surname given', canton): person_number} for sitting members;
+    (name, None) too where the name alone is unique."""
+    out, names = {}, collections.Counter()
+    try:
+        rows = conn.execute("SELECT person_number, first_name, last_name, canton FROM ch_members "
+                            "WHERE active=1").fetchall()
+    except sqlite3.Error:
+        return out
+    for pn, first, last, canton in rows:
+        n = fold("{0} {1}".format(last or "", first or ""))
+        out[(n, canton)] = str(pn)
+        names[n] += 1
+    for pn, first, last, canton in rows:
+        n = fold("{0} {1}".format(last or "", first or ""))
+        if names[n] == 1:
+            out[(n, None)] = str(pn)
+    return out
+
+
+def fetch_ch_groups(conn, client, today, log=print):
+    """Switzerland's registers of parliamentary and friendship groups."""
+    from src.robots_guard import guard
+    from src.member_registers import pdf_text
+    g = guard(client, FEED)
+    keys = ch_keys(conn)
+    out = {}
+    for source, pdf, group_type in CH_GROUP_PDFS:
+        # archive=False: each group's secretariat (a staff member's name,
+        # telephone and e-mail) is printed beside the members.
+        text = pdf_text(g.get_bytes(CH_DOCS + pdf, FEED, source, timeout=300, archive=False))
+        rows = parse_ch_register(text, group_type, keys)
+        if not rows:
+            raise ValueError("{0}: no group read".format(pdf))
+        stand = CH_STAND.search(text)
+        note = "register as of {0}".format(iso(stand.group(1))) if stand else None
+        out[source] = (rows, [], True, note)
+        log("  ch: {0} seat(s) in {1} {2}(s){3}, {4} matched".format(
+            len(rows), len({r["group_key"] for r in rows}), group_type,
+            " ({0})".format(note) if note else "", sum(1 for r in rows if r["member_key"])))
+    return out
+
+
+PL_BILATERAL_ROLES = {"chairman": "przewodniczący", "vice_chairman": "wiceprzewodniczący",
+                      "secretary": "sekretarz", "member": "członek"}
+
+
+def parse_pl_bilateral(detail, term):
+    """Current members of one Sejm bilateral group (/bilateralGroups/<id>)."""
+    out = []
+    name = clean((detail or {}).get("name"))
+    if not name:
+        return out
+    for m in detail.get("members") or []:
+        if m.get("membershipEnd") or not m.get("name"):
+            continue
+        senator = bool(m.get("senator"))
+        key = None if senator or not m.get("id") else "{0}/{1}".format(term, m["id"])
+        printed = clean(m["name"])
+        # 'Romowicz Bartosz' (surname first) -> 'Bartosz Romowicz', as pl_members prints it.
+        bits = printed.split(" ")
+        if len(bits) >= 2:
+            printed = " ".join(bits[1:] + bits[:1])
+        out.append(group(member_key=key, member_ref=key or None, name=printed + (
+            " (senator)" if senator else ""), kind="cross_party",
+            group_type="Grupa bilateralna", group_key=str(detail.get("id") or name),
+            group_name=name, role=PL_BILATERAL_ROLES.get(m.get("type"), m.get("type")),
+            start=m.get("membershipStart")))
+    return out
+
+
+def fetch_pl_groups(conn, client, today, log=print):
+    """Poland's bilateral parliamentary groups (Sejm API)."""
+    groups = client.get_json("{0}/term{1}/bilateralGroups".format(PL_API, PL_TERM), FEED,
+                             "pl-bilateral")
+    rows = []
+    for gr in groups or []:
+        if gr.get("id") is None:
+            continue
+        rows += parse_pl_bilateral(client.get_json("{0}/term{1}/bilateralGroups/{2}".format(
+            PL_API, PL_TERM, gr["id"]), FEED, "pl-bilateral-{0}".format(gr["id"])), PL_TERM)
+    if not rows:
+        raise ValueError("the Sejm API listed no bilateral group member")
+    log("  pl: {0} seat(s) in {1} bilateral group(s)".format(
+        len(rows), len({r["group_key"] for r in rows})))
+    return rows
+
+
+AT_BILATERAL = ("https://www.parlament.gv.at/dokument/eu-internationales/bilaterales/"
+                "Bilaterale_Parlamentarische_Gruppen.PDF")
+AT_GROUP_HEAD = re.compile(r"^\s*Parlamentarische Gruppe\s*$")
+AT_CHAIR = re.compile(r"^\s*(Obmann|Obfrau|Obleute)\s*:\s*(.+?)\s*$")
+AT_PARTY = re.compile(r"^([A-Za-zÖÜÄöüä]+)\s*:\s{2,}")
+
+
+def at_plain_name(printed):
+    """'Mag. Dr. Julia Deutsch' / 'Barbara Teiber, MA' / 'a Claudia Arpa' (the
+    superscript of 'Mag.a' on its own line) -> 'Julia Deutsch' ...: academic
+    titles and post-nominals dropped."""
+    s = clean(printed).split(",")[0]
+    words = [w for w in s.split() if "." not in w and len(w) > 1 and not w.startswith("(") and
+             w not in ("MA", "BA", "MSc", "MBA", "MLS", "BEd", "MEd", "PhD", "LL.M.", "MAS", "Bakk")]
+    return " ".join(words)
+
+
+def parse_at_bilateral(pages, keys=None):
+    """mi_groups rows from the layout text of the Parliament's list of the
+    bilateral parliamentary groups: one group a page (the first pages are the
+    summary of chairs, skipped); members of the Nationalrat and the
+    Bundesrat side by side, by party; the chair (Obmann / Obfrau) named
+    above them. `keys` maps a frozenset of folded name words to
+    at_members.pad."""
+    out = []
+    for page in pages or []:
+        lines = page.splitlines()
+        head = [i for i, l in enumerate(lines) if AT_GROUP_HEAD.match(l)]
+        if not head:
+            continue
+        chair_at = next((i for i in range(head[0] + 1, len(lines)) if AT_CHAIR.match(lines[i])),
+                        None)
+        if chair_at is None:
+            continue
+        name = clean(" ".join(lines[head[0] + 1:chair_at]))
+        m = AT_CHAIR.match(lines[chair_at])
+        office, chair = m.group(1), frozenset(fold(at_plain_name(m.group(2))).split())
+        cols = next((i for i in range(chair_at, len(lines)) if "Bundesrat:" in lines[i]), None)
+        if cols is None:
+            continue
+        split = lines[cols].index("Bundesrat:") - 2
+        for l in lines[cols + 1:]:
+            l = AT_PARTY.sub(lambda mm: " " * len(mm.group(0)), l)
+            for chamber, part in (("Nationalrat", l[:split]), ("Bundesrat", l[split:])):
+                who = at_plain_name(part)
+                if not who:
+                    continue
+                tokens = frozenset(fold(who).split())
+                key = (keys or {}).get(tokens)
+                out.append(group(member_key=key, member_ref=key, name=who, kind="cross_party",
+                                 group_type="Bilaterale Parlamentarische Gruppe ({0})".format(chamber),
+                                 group_key=name, group_name="Parlamentarische Gruppe " + name,
+                                 role=office if tokens == chair else "Mitglied"))
+    return out
+
+
+def at_keys(conn):
+    """{frozenset of folded name words: pad}, from at_members' 'Auer Katrin,
+    Mag.' (unique names only)."""
+    got = {}
+    try:
+        rows = conn.execute("SELECT pad, name FROM at_members").fetchall()
+    except sqlite3.Error:
+        return {}
+    for pad, name in rows:
+        k = frozenset(fold(at_plain_name(name)).split())
+        got.setdefault(k, set()).add(str(pad))
+    return {k: next(iter(v)) for k, v in got.items() if len(v) == 1}
+
+
+def fetch_at_groups(conn, client, today, log=print):
+    """Austria's bilateral parliamentary groups (the Parliament's list, PDF)."""
+    from src.robots_guard import guard
+    from src.member_registers import pdf_layout_pages
+    raw = guard(client, FEED).get_bytes(AT_BILATERAL, FEED, "at-bilaterale-gruppen", timeout=300)
+    rows = parse_at_bilateral(pdf_layout_pages(raw), at_keys(conn))
+    if not rows:
+        raise ValueError("the list of bilateral groups named no member")
+    log("  at: {0} seat(s) in {1} bilateral group(s), {2} matched".format(
+        len(rows), len({r["group_key"] for r in rows}), sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+HR_FRIENDS = HR_SITE + "/hr/medunarodna-suradnja/skupine-prijateljstva"
+HR_FRIENDS_LINK = re.compile(
+    r'href="(/hr/medunarodna-suradnja/meduparlamentarna-skupina-prijateljstva-[a-z0-9-]+-saziv)"')
+HR_SUBTITLE = re.compile(r'(?s)<div class="sub-title">\s*<h2>(.*?)</h2>')
+HR_FRIEND = re.compile(r'<a id="clanstvo-\d+" href="/hr/zastupnici/([a-z0-9-]+-\d+-saziv)">([^<]+)</a>')
+
+
+def hr_friendship_links(page):
+    return list(dict.fromkeys(HR_FRIENDS_LINK.findall(page or "")))
+
+
+def parse_hr_friendship(page, path, keep=None):
+    """Seats in one interparliamentary friendship group: the Voditelj (head)
+    and Članovi, each a member link. The group's contact (a Sabor official's
+    e-mail, printed below the members) is outside the block read."""
+    import html as _html
+    title = HR_SUBTITLE.search(page or "")
+    name = clean(_html.unescape(re.sub(r"<[^>]+>", " ", title.group(1)))) if title else None
+    start = (page or "").find("view-display-id-clanstva")
+    if not name or start < 0:
+        return []
+    end = page.find("view-display-id-contact", start)
+    block = page[start:end if end > 0 else None]
+    marks = [(m.start(), "role", clean(_html.unescape(m.group(1)))) for m in HR_ROLE.finditer(block)]
+    marks += [(m.start(), "member", (m.group(1), clean(_html.unescape(m.group(2)))))
+              for m in HR_FRIEND.finditer(block)]
+    out, role = [], None
+    for _pos, what, value in sorted(marks, key=lambda x: x[0]):
+        if what == "role":
+            role = value
+            continue
+        slug, printed = value
+        out.append(group(member_key=slug if keep is None or slug in keep else None,
+                         member_ref=slug, name=printed, kind="cross_party",
+                         group_type="Međuparlamentarna skupina prijateljstva",
+                         group_key=path.rsplit("/", 1)[-1], group_name=name, role=role))
+    return out
+
+
+def fetch_hr_groups(conn, client, today, log=print):
+    """Croatia's interparliamentary friendship groups (the Sabor's pages)."""
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    keep = member_keys(conn, "SELECT slug FROM hr_members")
+    links = hr_friendship_links(g.get_text(HR_FRIENDS, FEED, "hr-skupine-prijateljstva"))
+    if not links:
+        raise ValueError("the Sabor's page links no friendship group")
+    rows = []
+    for path in links:
+        rows += parse_hr_friendship(g.get_text(HR_SITE + path, FEED,
+                                               "hr-" + path.rsplit("/", 1)[-1][:80]), path, keep)
+    log("  hr: {0} seat(s) in {1} of {2} friendship group(s), {3} matched".format(
+        len(rows), len({r["group_key"] for r in rows}), len(links),
+        sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+# The European Parliament's intergroups (21 October 2026, UK-parity package
+# 8). The intergroups (cross-party groups of Members, Rule 35 of the Rules of
+# Procedure, declared to the Conference of Presidents each term) are
+# published on www.europarl.europa.eu behind its WAF challenge (never
+# fetched), but the EP Open Data API (a documented API, exempt in
+# robots_guard.DOCUMENTED_APIS) carries them as corporate bodies of
+# classification WORKING_GROUP labelled 'IG10-01' ... 'IG10-28' in the 10th
+# term (prefLabel 'Intergroup on Anti-Corruption' ...), and each Member's
+# record (/meps/<id>) lists their memberships of them with dates and role.
+# There is no per-group member list, so every sitting Member's record is read
+# (about 720 requests, at EU_THROTTLE_S apart: the API's 500-requests-per-5-
+# minutes limit, as tools/eu_meps_enrich.py) within a time budget of 15
+# minutes, which reached 527 on 21 October 2026; each week starts 500
+# Members further on, and a Member not reached this run keeps last run's
+# rows, so every record is read at least once a fortnight. The record's other fields
+# (birthday, place of birth, e-mail) are never read into a row. Each
+# intergroup's name is one request, asked once per run.
+
+EU_API_BASE = "https://data.europarl.europa.eu/api/v2/"
+EU_MEPS_CURRENT = EU_API_BASE + "meps/show-current?format=application%2Fld%2Bjson&offset=0&limit=1000"
+EU_MEP = EU_API_BASE + "meps/{0}?format=application%2Fld%2Bjson"
+EU_BODY = EU_API_BASE + "corporate-bodies/{0}?format=application%2Fld%2Bjson&language=en"
+EU_IG_LABEL = re.compile(r"^IG10-\d+$")
+EU_THROTTLE_S = 0.65
+EU_BUDGET_S = 900
+
+
+def eu_role(uri):
+    word = (uri or "").rsplit("/", 1)[-1].replace("_", " ").strip().lower()
+    return word[:1].upper() + word[1:] if word else None
+
+
+def parse_eu_memberships(record):
+    """[(org id, role, start, end)] of a Member's current WORKING_GROUP
+    memberships, from /meps/<id>."""
+    data = (record or {}).get("data") or [record or {}]
+    out = []
+    for m in (data[0] if data else {}).get("hasMembership") or []:
+        if not str(m.get("membershipClassification", "")).endswith("WORKING_GROUP"):
+            continue
+        during = m.get("memberDuring") or {}
+        if during.get("endDate"):
+            continue
+        org = str(m.get("organization") or "").rsplit("/", 1)[-1]
+        if org:
+            out.append((org, eu_role(m.get("role")), during.get("startDate"), None))
+    return out
+
+
+def eu_body(reply):
+    """(label, English name) of a corporate body."""
+    d = ((reply or {}).get("data") or [{}])[0]
+    pref = d.get("prefLabel") or {}
+    return d.get("label"), (pref.get("en") if isinstance(pref, dict) else pref) or d.get("label")
+
+
+def fetch_eu_intergroups(conn, client, today, log=print, budget_s=EU_BUDGET_S, throttle=None):
+    import time
+    from src.robots_guard import guard
+    client = guard(client, FEED)
+    throttle = EU_THROTTLE_S if throttle is None else throttle
+    started = time.monotonic()
+    current = client.get_json(EU_MEPS_CURRENT, FEED, "eu-meps-current")
+    meps = [(str(d.get("identifier")), d.get("label")) for d in (current or {}).get("data") or []
+            if d.get("identifier")]
+    if not meps:
+        raise ValueError("the EP API listed no sitting Member")
+    # A run reads about 500 records in the budget (measured 21 October 2026:
+    # 527 of 719 in 15 minutes), so each week starts 500 further on: every
+    # Member is read at least once a fortnight.
+    week = datetime.date.fromisoformat(today).isocalendar()[1]
+    start = (week * 500) % len(meps)
+    meps = meps[start:] + meps[:start]
+    bodies, rows, read, unread = {}, [], set(), []
+    for n, (pid, label) in enumerate(meps):
+        if time.monotonic() - started > budget_s:
+            unread = [p for p, _ in meps[n:]]
+            break
+        if n and throttle:
+            time.sleep(throttle)
+        # archive=False: the record carries the Member's birthday and e-mail.
+        rec = client.get_json(EU_MEP.format(pid), FEED, "eu-mep-{0}".format(pid), archive=False)
+        read.add(pid)
+        for org, role, start, end in parse_eu_memberships(rec):
+            if org not in bodies:
+                bodies[org] = eu_body(client.get_json(EU_BODY.format(org), FEED,
+                                                      "eu-body-{0}".format(org)))
+            code, name = bodies[org]
+            if not EU_IG_LABEL.match(code or ""):
+                continue
+            rows.append(group(member_key=pid, member_ref=pid, name=label, kind="cross_party",
+                              group_type="Intergroup", group_key=code, group_name=name,
+                              role=role, start=start, end=end))
+    # Members not reached keep last run's rows.
+    cols = ("member_key", "member_ref", "name", "kind", "group_type", "group_key",
+            "group_name", "role", "start", "end")
+    if unread:
+        keep = set(unread)
+        for r in conn.execute("SELECT {0} FROM mi_groups WHERE cc='eu' AND "
+                              "source='eu-intergroups'".format(", ".join(cols))):
+            if r[0] in keep:
+                rows.append(dict(zip(cols, tuple(r))))
+    log("  eu: {0} intergroup seat(s) in {1} intergroup(s), {2} of {3} Member record(s) read{4}"
+        .format(len(rows), len({r["group_key"] for r in rows}), len(read), len(meps),
+                "; the rest next run, last rows kept" if unread else ""))
+    return {"eu-intergroups": (rows, [], not unread,
+                               "{0} of {1} Members read".format(len(read), len(meps)))}
+
+
+# Ecuador (21 October 2026, UK-parity package 8) -----------------------------------------
+#
+# The Asamblea Nacional's Grupos Interparlamentarios de Amistad of the
+# 2025-2029 period, constituted by resolution of the Presidency
+# (PAN-NAOP-...-2025), are listed on one page of www.asambleanacional.gob.ec
+# (/es/contenido/grupos-interparlamentarios-de-amistad-0; robots.txt allows
+# it, Crawl-delay 1 honoured by the guard): a table of each group's country,
+# Presidente, Secretario/a and Miembros (17 groups on 21 October 2026). Names
+# only: matched to ec_members by the folded sorted name tokens
+# (src/ec_store.name_key), unique matches only. One request.
+
+EC_GROUPS = ("https://www.asambleanacional.gob.ec/es/contenido/"
+             "grupos-interparlamentarios-de-amistad-0")
+
+
+def _ec_text(cell):
+    import html as _html
+    return clean(_html.unescape(re.sub(r"<[^>]+>", " ", (cell or "").replace("&nbsp;", " "))))
+
+
+def parse_ec_groups(markup, keys=None):
+    """mi_groups rows from the friendship groups' table: every member, the
+    president and the secretary with their office."""
+    import html as _html
+    from src.ec_store import name_key
+    out = []
+    for row in re.findall(r"(?s)<tr>(.*?)</tr>", markup or ""):
+        cells = re.findall(r"(?s)<td[^>]*>(.*?)</td>", row)
+        if len(cells) < 4 or "<strong>" in cells[0]:
+            continue
+        country = _ec_text(cells[0])
+        if not country:
+            continue
+        officers = {}
+        for cell, office in ((cells[1], "Presidente"), (cells[2], "Secretario/a")):
+            who = _ec_text(cell)
+            if who:
+                officers[name_key(who)] = (who, office)
+        members = [clean(_html.unescape(re.sub(r"<[^>]+>", " ", m))).lstrip("- ").strip()
+                   for m in re.split(r"<br\s*/?>", cells[3].replace("&nbsp;", " "))]
+        members = [m for m in members if m]
+        gname = "Grupo Interparlamentario de Amistad Ecuador - {0}".format(country)
+        seen = set()
+        for who in members + [w for k, (w, _) in officers.items()]:
+            k = name_key(who)
+            if k in seen:
+                continue
+            seen.add(k)
+            key = (keys or {}).get(k)
+            out.append(group(member_key=key, member_ref=key, name=who, kind="cross_party",
+                             group_type="Grupo Interparlamentario de Amistad", group_key=country,
+                             group_name=gname, role=officers.get(k, (None, "Miembro"))[1]))
+    return out
+
+
+def ec_keys(conn):
+    got = {}
+    try:
+        for mid, key in conn.execute("SELECT member_id, name_key FROM ec_members"):
+            got.setdefault(key, set()).add(str(mid))
+    except sqlite3.Error:
+        return {}
+    return {k: next(iter(v)) for k, v in got.items() if len(v) == 1}
+
+
+def fetch_ec(conn, client, today, log=print, **_):
+    """Ecuador: the Asamblea's interparliamentary friendship groups."""
+    from src.robots_guard import guard
+    rows = parse_ec_groups(guard(client, FEED).get_text(EC_GROUPS, FEED, "ec-grupos-amistad"),
+                           ec_keys(conn))
+    if not rows:
+        raise ValueError("the Asamblea's page listed no friendship group")
+    log("  ec: {0} seat(s) in {1} friendship group(s), {2} matched".format(
+        len(rows), len({r["group_key"] for r in rows}), sum(1 for r in rows if r["member_key"])))
+    return {"ec-grupos-amistad": (rows, [], True, None)}
+
+
 def _with_sources(out, label, fetch, log, *args, **kw):
     """Add another module's sources ({source: (groups, interests, full,
     note)}) to a country's reply; a failure is a [gap] line and leaves those
@@ -2393,7 +3004,9 @@ def fetch_eu(conn, client, today, log=print, **kw):
     """The European Parliament's declared conflicts of interest (EP Open
     Data, src/member_registers.py), 21 October 2026."""
     from src import member_registers as mr
-    return mr.fetch_eu(conn, client, today, log=log, **kw)
+    out = mr.fetch_eu(conn, client, today, log=log, **kw)
+    # The intergroups (EP Open Data, 21 October 2026, UK-parity package 8).
+    return _with_sources(out, "eu-intergroups", fetch_eu_intergroups, log, conn, client, today)
 
 
 def fetch_ar(conn, client, today, log=print, **kw):
@@ -2407,10 +3020,19 @@ def fetch_ar(conn, client, today, log=print, **kw):
     return _with_sources(out, "ar-declaraciones", mr.fetch_ar, log, conn, client, today, **kw)
 
 
+def fetch_hu(conn, client, today, log=print, **kw):
+    """Hungary: Part C (economic interests) of the members' own declarations
+    (src/member_registers.py), 21 October 2026. The committee seats are
+    written by tools/hu_rollcalls.py (W-API, source 'hu-bizottsagok')."""
+    from src import member_registers as mr
+    return mr.fetch_hu(conn, client, today, log=log, **kw)
+
+
 FETCHERS = {"br": fetch_br, "nl": fetch_nl, "ch": fetch_ch, "pl": fetch_pl, "fr": fetch_fr,
             "it": fetch_it, "at": fetch_at, "de": fetch_de, "ie": fetch_ie, "ca": fetch_ca,
             "us": fetch_us, "hr": fetch_hr, "pt": fetch_pt, "be": fetch_be, "eu": fetch_eu,
-            "ar": fetch_ar, "cl": fetch_cl, "co": fetch_co}
+            "ar": fetch_ar, "cl": fetch_cl, "co": fetch_co, "hu": fetch_hu,
+            "ec": fetch_ec}
 COUNTRIES = tuple(FETCHERS)
 
 

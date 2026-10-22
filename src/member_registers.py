@@ -146,11 +146,21 @@ FAMILY = re.compile(
     r"irm[ãa]os?|irm[ãa]s?|herman[oa]s?|fratell[oi]|sorell[ae]|net[oa]s?|niet[oa]s?|"
     r"famil(?:ia|ía)|genitori|padres|pais)|"
     r"filh[oa]s? menor(?:es)?|hij[oa]s? menor(?:es)?|"
+    # Spanish relatives named outright (21 October 2026, Chile's declarations:
+    # "hijo mayor del diputado"). A bare word for father or mother stays out
+    # (Padre Hurtado, Madre de Dios are places); "e Hijos Ltda." is dropped
+    # with them, the cautious side.
+    r"hij[oa]s?|herman[oa]s?|sobrin[oa]s?|niet[oa]s?|suegr[oa]s?|yerno|nuera|cuñad[oa]s?|"
+    r"parientes?|parentesco|consanguinidad|"
     r"ehefrau|ehemann|ehegatt(?:e|in)|ehepartner(?:in)?|lebenspartner(?:in)?|"
     r"(?:meine[rsmn]?|seine[rsmn]?|ihre[rsmn]?)\s+(?:frau|mann|kinder|sohn|tochter|eltern|"
     r"mutter|vater|bruder|schwester|familie)|"
     r"echtgeno(?:ot|te)|"
-    r"supruga|suprug|bračn(?:i|og|om) drug\w*|izvanbračn\w*)\b", re.I)
+    r"supruga|suprug|bračn(?:i|og|om) drug\w*|izvanbračn\w*|"
+    # Hungarian (21 October 2026, the members' declarations): spouse, partner,
+    # my/his child; 'gyermek' alone is not here ('Gyermekvédelmi Alapítvány').
+    r"házastárs\w*|élettárs\w*|feleség\w*|férje\w*|gyermek(?:e|em|eim|ei|ünk|eink)|"
+    r"(?:fiam|lányom|apám|anyám|szüleim|testvérem))\b", re.I)
 
 
 def family_entry(text):
@@ -836,6 +846,9 @@ def fetch_ca(conn, client, today, log=print, **_):
 #     www.sukobinteresa.hr/hr/crm-core/contact/..., which robots.txt
 #     disallows; the reusable export (registar_duznosnika.csv, open licence)
 #     lists offices only, no declared interest.
+#     (Revised 21 October 2026, package 8: the register of connected
+#     companies, registar_povezana_drustva.csv, is read for the members' own
+#     stakes; see below.)
 #   * Mexico: the declaraciones patrimoniales are on senado.gob.mx and
 #     diputados.gob.mx, which refuse UK connections (403, timeouts).
 #   * The EP's Declarations of private interests: www.europarl.europa.eu's
@@ -1383,3 +1396,494 @@ def fetch_ar(conn, client, today, log=print, **_):
             sum(1 for v in who.values() if v[1] == "diputados"), year,
             len({r["member_key"] for r in rows if r["member_key"]})))
     return {AR_SOURCE: ([], rows, True, "OA consolidated {0}".format(year))}
+
+
+# --- UK-parity package 8 (21 October 2026, branch groups-registers-more) ------------
+#
+# CROATIA (source 'hr-povezana-drustva'). The Commission for the Resolution of
+# Conflicts of Interest (Povjerenstvo za odlučivanje o sukobu interesa)
+# publishes its registers as open data (Croatian open licence) on
+# www.sukobinteresa.hr/export/ (robots.txt allows /export/, Crawl-delay 10
+# honoured by the guard): registar_duznosnika.csv (officials and their
+# offices only, no declared interest; not read) and
+# registar_povezana_drustva.csv, the register of companies connected with an
+# official (Article 17 of the Act on the Prevention of Conflicts of Interest:
+# a company in which the official, or a family member, holds a stake, and
+# which may not then contract with the official's body), 62 rows on 21
+# October 2026. Its column Vlasništvo says whose the stake is: 'Osobno' (the
+# official's own) or 'Član obitelji' (a family member's). Only 'Osobno' rows
+# are ever stored (the family rule, applied before a row exists), and only
+# for officials whose office is in the Hrvatski sabor; the company's OIB is
+# not stored. One request. Members are matched to hr_members by "Surname,
+# Given" (unique matches only). The asset cards (imovinske kartice) stay a
+# gap: /hr/crm-core/contact/ is disallowed by robots.txt.
+
+HR_CONNECTED = "https://www.sukobinteresa.hr/export/registar_povezana_drustva.csv"
+HR_SOURCE = "hr-povezana-drustva"
+HR_CATEGORY = "Povezana društva (registar Povjerenstva za odlučivanje o sukobu interesa)"
+
+
+def parse_hr_connected(raw, keys=None):
+    """mi_interests rows from registar_povezana_drustva.csv: Sabor members'
+    OWN stakes only ('Osobno'); a family member's ('Član obitelji') never."""
+    import csv
+    text = raw.decode("utf-8-sig", errors="replace") if isinstance(raw, bytes) else raw
+    out = []
+    for row in csv.reader(io.StringIO(text), delimiter=";"):
+        if len(row) < 6 or row[0] == "Ime":
+            continue
+        given, surname, company, _oib, whose = (mi.clean(x) for x in row[:5])
+        bodies = [mi.clean(x) for x in row[5:] if mi.clean(x)]
+        if whose.lower() != "osobno" or "Hrvatski sabor" not in bodies:
+            continue
+        printed = "{0}, {1}".format(surname, given)
+        key = (keys or {}).get(_fold(printed))
+        out.append(mi.interest(member_key=key, member_ref=key, name=printed,
+                               category=HR_CATEGORY, text=company, role="Osobno",
+                               url=HR_CONNECTED))
+    return keep(out)
+
+
+def fetch_hr(conn, client, today, log=print, **_):
+    """Croatia: companies connected with Sabor members (their own stakes)."""
+    from src.robots_guard import guard
+    raw = guard(client, FEED).get_bytes(HR_CONNECTED, FEED, "hr-povezana-drustva", archive=False)
+    keys = _keys_by_name(conn, "SELECT slug, name FROM hr_members")
+    rows = parse_hr_connected(raw, keys)
+    log("  hr: {0} connected compan(y/ies) of Sabor members (own stakes), {1} matched; the "
+        "asset cards are disallowed by robots.txt: [gap]".format(
+            len(rows), sum(1 for r in rows if r["member_key"])))
+    return {HR_SOURCE: ([], rows, True, "own stakes only; asset cards not readable (robots.txt)")}
+
+
+# HUNGARY (source 'hu-vagyonnyilatkozat'). Members of the Országgyűlés file a
+# declaration of assets, income and economic interests (Act XXXVI of 2012,
+# Annex 1) on taking their seat and every year; the declarations of a
+# spouse, partner or child living with the member are lodged with the
+# immunity committee and NOT published (the form says, for the published
+# one, "Csak a saját személyére vonatkozó adatokat töltse ki!": only the
+# declarant's own data). The House publishes the members' own declarations
+# as searchable PDFs, one per period, on www.parlament.hu
+# (/keresheto-vagyonnyilatkozatok-kepv links them; robots.txt allows
+# everything; asked through the guard): on 21 October 2026 the newest is
+# /documents/d/guest/kepviselok_20260919, the declarations made for the new
+# term between 9 May and 25 August 2026 (22 MB, 3,933 pages, 371
+# declarations). Only Part C is read, the GAZDASÁGI ÉRDEKELTSÉGI NYILATKOZAT
+# (the register-of-interests part):
+#   I.  memberships, offices and activities in companies and statutory bodies
+#       (and trusteeships), with the income band (díjazás nélküli, or
+#       jövedelmi kategória 1 to 5);
+#   II. interests in companies that may bear on public policy, or a
+#       controlling ownership share (the share as printed).
+# Parts A (property, vehicles, savings, debts) and B (income) are not read.
+# One row per item: the company or body and the member's position in it as
+# `text`, the section as `category`, the income band as `paid`, the share as
+# `role`, the declaration's "Vagyoni állapot" date as `declared`, the PDF as
+# `url`. Each member keeps their latest declaration in the files read (an
+# amended one, "Módosított dokumentum", replaces the original of the same
+# date). Any item naming a relative is dropped (family_entry, with Hungarian
+# words since this day). Members are matched to hu_members by name (a
+# leading "Dr." aside; unique matches only). A PDF is read once (stamped in
+# mi_downloads): later weeks keep its rows by URL, so a week costs one
+# request until a new period's PDF is linked. Obligations arising from 26
+# August 2026 are filed in the new eVNYR system (vagyonnyilatkozat-pub.
+# parlament.hu, a daily CSV); no member had filed there on 21 October 2026,
+# so it is not read yet (a [gap] line names it).
+
+HU_SITE = "https://www.parlament.hu"
+HU_LIST = HU_SITE + "/keresheto-vagyonnyilatkozatok-kepv"
+HU_SOURCE = "hu-vagyonnyilatkozat"
+HU_TERM_START = "2026-05-09"
+HU_LINK = re.compile(r'href="(/documents/d/guest/kepviselok_[^"]+)"[^>]*>([^<]+)<')
+HU_MONTHS = {m: i for i, m in enumerate(
+    ("január", "február", "március", "április", "május", "június", "július", "augusztus",
+     "szeptember", "október", "november", "december"), 1)}
+HU_FROM = re.compile(r"(\d{4})\.\s*(" + "|".join(HU_MONTHS) + r")\s+(\d{1,2})")
+HU_NAME = re.compile(r"2\.\s*A nyilatkozatot adó neve:\s*(.+)")
+HU_STATE = re.compile(r"Vagyoni állapot:\s*\((\d{4})\.(\d{2})\.(\d{2})\.?\)\s*,?\s*(Módosított)?")
+HU_PART_C = "GAZDASÁGI ÉRDEKELTSÉGI NYILATKOZAT"
+HU_SECTION_II = re.compile(r"^II\.\s*A nyilatkozatot adónak")
+HU_END = re.compile(r"^(Kelt:|Jelen nyilatkozat)")
+HU_SKIP = re.compile(r"^(\d{2} (Gazdálkodó|Az alábbiak)|[ab]\) A gazdálkodó|[ab]\) A gazdasági|"
+                     r"[ab]\) Tagság|[ab]\) Az érdekeltség|szervezet, ideértve|- \d+ -|"
+                     r"Vagyoni állapot|<<<PAGE>>>|C\) rész|GAZDASÁGI ÉRDEKELTSÉGI|"
+                     r"I\. A nyilatkozatot adónak|jogszabály által létrehozott|tiszteletbeli tagságot|"
+                     r"fennálló vagyonrendelői|Jövedelmi kategóriák|vagyonrendelői, vagyonkezelői|"
+                     r"illetve kedvezményezetti|Díjazás$|nélküli 1 2 3 4 5|gazdasági társaságban, amely|"
+                     r"kérdésekre, illetve|biztosít\(anak\)|kapcsolatos$|kérdésekre esetleg|"
+                     r"befolyást gyakorló|érdekeltség vagy|gazdasági társaság17|Meghatározó$|"
+                     r"befolyást biztosító|tulajdoni$|érdekeltség aránya)")
+HU_ITEM = re.compile(r"^(\d{1,2})\.\s+(.*)$")
+HU_EMPTY = ("-----", "-", "")
+
+
+def hu_links(markup, since=HU_TERM_START):
+    """[(url, label)] of the members' searchable declaration PDFs whose period
+    starts on or after `since` (the current term)."""
+    out = []
+    for path, label in HU_LINK.findall(markup or ""):
+        m = HU_FROM.search(label)
+        if not m:
+            continue
+        start = "{0}-{1:02d}-{2:02d}".format(m.group(1), HU_MONTHS[m.group(2)], int(m.group(3)))
+        if start >= since:
+            out.append((HU_SITE + path, mi.clean(_html.unescape(label))))
+    return out
+
+
+def _hu_columns(text, share=False):
+    """'ERD CONDITOR SRL. TULAJDONOS 100 % X ----- ----- ----- ----- -----' ->
+    (text, share, band): the six income columns (no pay, bands 1-5) read off
+    the end, and in section II the share before them."""
+    toks = text.split()
+    if len(toks) < 6:
+        return text, None, None
+    cols, rest = toks[-6:], toks[:-6]
+    if sum(1 for c in cols if c in HU_EMPTY) < 4:
+        return text, None, None
+    band = None
+    for i, c in enumerate(cols):
+        if c not in HU_EMPTY:
+            band = "díjazás nélkül" if i == 0 else "jövedelmi kategória {0}".format(i)
+    stake = None
+    if share and rest:
+        m = re.search(r"(\d+(?:[.,]\d+)?\s*%|-----)$", " ".join(rest))
+        if m:
+            stake = None if m.group(1) == "-----" else m.group(1).replace(" ", "")
+            rest = " ".join(rest)[:m.start()].split()
+    return " ".join(rest), stake, band
+
+
+def parse_hu_part_c(lines):
+    """[(section, text, share, band)] from the lines of one Part C."""
+    out, section, item = [], "I", None
+
+    def flush():
+        if item is not None:
+            text, stake, band = _hu_columns(mi.clean(" ".join(item)), share=(section == "II"))
+            if text.strip("- ") and text not in HU_EMPTY:
+                out.append((section, text, stake, band))
+    for l in lines:
+        l = l.strip()
+        if HU_END.match(l):
+            break
+        if HU_SECTION_II.match(l):
+            flush()
+            section, item = "II", None
+            continue
+        if not l or HU_SKIP.match(l):
+            continue
+        m = HU_ITEM.match(l)
+        if m:
+            flush()
+            item = [m.group(2)]
+        elif item is not None:
+            item.append(l)
+    flush()
+    return out
+
+
+HU_CATEGORIES = {"I": "C) I. Tagság, tisztség, tevékenység (gazdálkodó szervezet, testület)",
+                 "II": "C) II. Gazdasági érdekeltség, meghatározó befolyást biztosító "
+                       "tulajdoni érdekeltség"}
+
+
+def parse_hu_declarations(text, url=None):
+    """{folded name: (printed name, declared, amended, rows)}: each declarant's
+    latest declaration in one PDF's text, Part C only."""
+    out = {}
+    lines = (text or "").splitlines()
+    starts = [(i, mi.clean(m.group(1))) for i, l in enumerate(lines)
+              for m in [HU_NAME.search(l)] if m]
+    for n, (at, name) in enumerate(starts):
+        end = starts[n + 1][0] if n + 1 < len(starts) else len(lines)
+        block = lines[at:end]
+        state = next((m for l in block for m in [HU_STATE.search(l)] if m), None)
+        declared = "{0}-{1}-{2}".format(*state.groups()[:3]) if state else None
+        amended = bool(state and state.group(4))
+        c = next((i for i, l in enumerate(block) if HU_PART_C in l), None)
+        items = parse_hu_part_c(block[c + 1:]) if c is not None else []
+        rows = keep([mi.interest(name=name, category=HU_CATEGORIES[s], text=t, role=stake,
+                                 paid=band, declared=declared, url=url)
+                     for s, t, stake, band in items])
+        key = hu_fold(name)
+        old = out.get(key)
+        if old is None or (declared or "", amended) >= (old[1] or "", old[2]):
+            out[key] = (name, declared, amended, rows)
+    return out
+
+
+def hu_fold(name):
+    return _fold(re.sub(r"^\s*dr\b\.?\s*", "", name or "", flags=re.I))
+
+
+def hu_member_keys(conn):
+    """[(member_id, frozenset of folded name words)] for sitting members."""
+    try:
+        rows = conn.execute("SELECT member_id, name FROM hu_members WHERE current=1").fetchall()
+    except sqlite3.Error:
+        return []
+    return [(str(k), frozenset(hu_fold(n).split())) for k, n in rows if n]
+
+
+def hu_match(members, printed):
+    """The sitting member a declarant is: the same words, or (a declarant's
+    full name with a second given name, 'Melléthei-Barna Márton Ádám') every
+    word of exactly one member's name; else None."""
+    words = frozenset(hu_fold(printed).split())
+    same = [k for k, w in members if w == words]
+    if len(same) == 1:
+        return same[0]
+    within = [k for k, w in members if len(w) >= 2 and w <= words]
+    return within[0] if len(within) == 1 else None
+
+
+def fetch_hu(conn, client, today, log=print, budget_s=1200, **_):
+    """Hungary: Part C of the members' own declarations (the searchable PDFs)."""
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    links = hu_links(g.get_text(HU_LIST, FEED, "hu-vagyonnyilatkozat-lista"))
+    if not links:
+        raise ValueError("the searchable declarations page links no PDF for this term")
+    members = hu_member_keys(conn)
+    best, read, kept = {}, 0, 0
+    for url, _label in links:
+        done = mi.download_row(conn, url) if _has_table(conn, "mi_downloads") else None
+        if done and done[4]:
+            got = {}
+            for r in keep(_stored(conn, "hu", HU_SOURCE, url)):
+                k = hu_fold(r["name"])
+                got.setdefault(k, (r["name"], r["declared"], False, []))[3].append(r)
+            kept += 1
+        else:
+            raw = g.get_bytes(url, FEED, "hu-" + url.rsplit("/", 1)[-1], archive=False,
+                              timeout=900)
+            got = parse_hu_declarations(pdf_text(raw), url)
+            mi.record_download(conn, url, today, fetched=True)
+            read += 1
+        for k, v in got.items():
+            if k not in best or (v[1] or "") >= (best[k][1] or ""):
+                best[k] = v
+    rows = []
+    for k, (name, _declared, _amended, items) in best.items():
+        key = hu_match(members, name)
+        if members and not key:
+            continue                          # not a sitting member (a closing declaration)
+        for r in items:
+            r = dict(r, member_key=key, member_ref=key)
+            rows.append(r)
+    log("  hu: {0} Part C item(s) of {1} member(s) ({2} matched) from {3} PDF(s) ({4} read now, "
+        "{5} kept); eVNYR filings from 26 August 2026 not read yet: [gap]".format(
+            len(rows), len({r['name'] for r in rows}), len({r['member_key'] for r in rows
+                                                             if r['member_key']}),
+            len(links), read, kept))
+    return {HU_SOURCE: ([], rows, True, "Part C (economic interests) of the members' own "
+                                        "declarations, term from 9 May 2026")}
+
+
+# CHILE (source 'cl-infoprobidad'). Members of Congress file a Declaración de
+# Intereses y Patrimonio (Ley 20.880) on taking office, every March and on
+# leaving; InfoProbidad (www.infoprobidad.cl, the Consejo para la
+# Transparencia and the Contraloría; CC BY 4.0; robots.txt a 404, no rules;
+# asked through the guard) publishes each one. Its list page
+# (/Home/Listado, about 40 MB) embeds the index of every declaration of
+# every official (`var datos = [...]`, 120,188 on 21 October 2026); the
+# legislators' are those of the CAMARA DE DIPUTADOS (cargo DIPUTADO/DA) and
+# the SENADO (SENADOR(A)). Each member's latest declaration since the new
+# Congress took office (11 March 2026) is read from its page
+# (/Declaracion/Declaracion?ID=<id>), the "Declaración completa" only, and
+# only these sections, each a table of label/value pairs per item:
+#   Actividades en que haya participado en los últimos 12 meses;
+#   Actividades que realiza o en que participa a la fecha de la declaración;
+#   Comunidades, sociedades, empresas (en Chile and en el extranjero);
+#   Otras Fuentes de conflicto de intereses.
+# NEVER read: the spouse's or civil partner's sections ("Datos del / la
+# Cónyuge o Conviviente Civil", "Actividades que realiza o participa el/la
+# cónyuge ...", every div-declaracion-dependiente), the "Red Familiar
+# Declarada", the summary's "declaraciones dependientes" panel, the
+# declarant's civil status and marital property regime, and the assets
+# (property, vehicles, savings, debts). A RUT (a tax id) is never stored, nor
+# a value the declarant marked RESERVADO; an item naming a relative is
+# dropped (family_entry). The bulk catalogues on datos.cplt.cl answer 403 to
+# us: not used. A declaration already read is not asked again (its rows are
+# kept by URL; mi_downloads stamps it): after the first run, a week costs the
+# list page and the new declarations.
+
+CL_SITE = "https://www.infoprobidad.cl"
+CL_LIST = CL_SITE + "/Home/Listado"
+CL_DECL = CL_SITE + "/Declaracion/Declaracion?ID={0}"
+CL_SOURCE = "cl-infoprobidad"
+CL_SINCE = "2026-03-11"
+CL_BODIES = {"CAMARA DE DIPUTADOS": "DIPUTADO/DA", "SENADO": "SENADOR(A)"}
+CL_SECTIONS = ("Actividades en que haya participado en los últimos 12 meses",
+               "Actividades que realiza o en que participa a la fecha de la declaración",
+               "Comunidades, sociedades, empresas",
+               "Comunidades, sociedades, empresas en el extranjero",
+               "Otras Fuentes de conflicto de intereses")
+CL_NOT = re.compile(r"(?i)c[óo]nyuge|conviviente|dependiente|familiar|pariente")
+CL_DROP_FIELD = re.compile(r"(?i)^r\.?\s*u\.?\s*t\b|estado civil|r[ée]gimen patrimonial")
+CL_PARENT = re.compile(r"(?i)\b(madre|padre|pap[áa]|mam[áa]|familia\w*|afinidad)\b")
+CL_EMPTY = re.compile(r"(?i)^(no tiene informaci[óo]n declarada.*|reservado|-+|)$")
+
+
+def cl_index(markup, since=CL_SINCE):
+    """{(nombres, paterno, materno): latest legislator declaration (dict)} from
+    the list page's embedded index, declarations since `since` only."""
+    import json
+    i = (markup or "").find("var datos")
+    i = markup.find("[", i) if i >= 0 else -1
+    if i < 0:
+        return {}
+    data, _ = json.JSONDecoder().raw_decode(markup[i:])
+    out = {}
+    for d in data:
+        if CL_BODIES.get(d.get("ServicioEntidad")) != d.get("Cargo"):
+            continue
+        if (d.get("FechaDeclaracion") or "") < since:
+            continue
+        who = tuple(mi.clean(d.get(k)) for k in ("Nombres", "ApellidoPaterno", "ApellidoMaterno"))
+        if who not in out or d["FechaDeclaracion"] > out[who]["FechaDeclaracion"]:
+            out[who] = d
+    return out
+
+
+def _cl_cells(row):
+    return [_html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c))).strip()
+            for c in re.findall(r"(?s)<td[^>]*>(.*?)</td>", row)]
+
+
+def _drop_divs(markup, opener):
+    """`markup` without each <div> `opener` matches, its nested divs included."""
+    tag = re.compile(r"<div\b|</div>")
+    while True:
+        m = opener.search(markup)
+        if not m:
+            return markup
+        depth, pos, end = 1, m.end(), len(markup)
+        for t in tag.finditer(markup, m.end()):
+            depth += 1 if t.group(0) == "<div" else -1
+            if depth == 0:
+                end = t.end()
+                break
+        markup = markup[:m.start()] + markup[end:]
+
+
+def parse_cl_declaration(markup, name=None, declared=None, url=None):
+    """mi_interests rows from one declaration page: the declarant's own
+    activities, companies and other sources of conflict."""
+    st = (markup or "").find("Declaración completa de")
+    if st < 0:
+        return []
+    en = markup.find("<script", st)
+    full = markup[st:en if en > 0 else None]
+    # Every dependant's block goes first, whatever its headings say.
+    full = _drop_divs(full, re.compile(r'<div[^>]*class="[^"]*(?:dependiente|red-familiar)[^"]*"[^>]*>'))
+    parts = re.split(r"<h3>([^<]+)</h3>", full)
+    out = []
+    for head, body in zip(parts[1::2], parts[2::2]):
+        head = mi.clean(_html.unescape(head))
+        if head not in CL_SECTIONS or CL_NOT.search(head):
+            continue
+        for table in re.findall(r"(?s)<table.*?</table>", body):
+            bits = []
+            for row in re.findall(r"(?s)<tr>(.*?)</tr>", table):
+                cells = _cl_cells(row)
+                if len(cells) != 2 or CL_DROP_FIELD.search(cells[0]) or CL_EMPTY.match(cells[1]):
+                    continue
+                bits.append("{0}: {1}".format(cells[0], cells[1]))
+            # "Otras fuentes" is where a declarant names a relative's office
+            # ("MADRE; ... presta servicios a la municipalidad"): a bare word
+            # for a parent there drops the item too.
+            if bits and head.startswith("Otras Fuentes") and CL_PARENT.search(" ".join(bits)):
+                continue
+            if bits:
+                out.append(mi.interest(name=name, category=head, text="; ".join(bits),
+                                       declared=declared, url=url))
+    return keep(out)
+
+
+def cl_members(conn):
+    try:
+        return [(str(k), frozenset(_fold(n).split())) for k, n in
+                conn.execute("SELECT member_key, name FROM cl_members WHERE name IS NOT NULL")]
+    except sqlite3.Error:
+        return []
+
+
+def cl_match(members, words):
+    """The member whose every name word is among the declarant's (unique)."""
+    hits = [k for k, w in members if len(w) >= 2 and w <= words]
+    return hits[0] if len(hits) == 1 else None
+
+
+def fetch_cl(conn, client, today, log=print, budget_s=900, **_):
+    """Chile: the legislators' own declared activities and companies (InfoProbidad)."""
+    import time
+    from src.robots_guard import guard
+    started = time.monotonic()
+    g = guard(client, FEED)
+    index = cl_index(g.get_text(CL_LIST, FEED, "cl-infoprobidad-listado", archive=False,
+                                timeout=600))
+    if not index:
+        raise ValueError("InfoProbidad's list embeds no legislator's declaration since " + CL_SINCE)
+    members = cl_members(conn)
+    rows, read, kept, late = [], 0, 0, 0
+    for (nombres, paterno, materno), d in sorted(index.items()):
+        printed = " ".join(x for x in (nombres, paterno, materno) if x).title()
+        url = CL_DECL.format(d["IdDeclaracion"])
+        key = cl_match(members, frozenset(_fold(printed).split()))
+        done = mi.download_row(conn, url) if _has_table(conn, "mi_downloads") else None
+        if done and done[4]:
+            # Kept rows pass the family rule again (it may have grown since).
+            got = [r for r in keep(_stored(conn, "cl", CL_SOURCE, url))
+                   if not (str(r.get("category")).startswith("Otras Fuentes") and
+                           CL_PARENT.search(r.get("text") or ""))]
+            kept += 1
+        elif time.monotonic() - started > budget_s:
+            late += 1
+            continue
+        else:
+            # archive=False: the page carries the spouse's and dependants' sections.
+            got = parse_cl_declaration(g.get_text(url, FEED, "cl-infoprobidad-{0}".format(
+                d["IdDeclaracion"]), archive=False), printed, (d.get("FechaDeclaracion") or "")[:10],
+                url)
+            mi.record_download(conn, url, today, fetched=True)
+            read += 1
+        rows += [dict(r, member_key=key, member_ref=key, name=printed) for r in got]
+    log("  cl: {0} declared activit(y/ies) and compan(y/ies) of {1} legislator(s) from InfoProbidad "
+        "({2} declaration(s) read now, {3} kept{4}); spouses' and dependants' sections never "
+        "read".format(len(rows), len(index), read, kept,
+                      ", {0} left for next run: [gap]".format(late) if late else ""))
+    return {CL_SOURCE: ([], rows, not late, "declarations since {0}: {1} legislators".format(
+        CL_SINCE, len(index)))}
+
+
+# NOT BUILT in UK-parity package 8, and why (21 October 2026):
+#   * Italy (Camera): each deputy's "Dichiarazioni di cariche e professioni"
+#     (documenti.camera.it, allowed) is a scanned image with no text layer
+#     (no OCR of declarations); the "Documentazione patrimoniale" is served by
+#     gdppdf01.camera.it, whose robots.txt disallows everything. The Senate
+#     refuses us (403).
+#   * Poland: the oświadczenia majątkowe are only on www.sejm.gov.pl
+#     (robots.txt: Disallow: / for every agent but Googlebot); the Sejm API
+#     has no declarations.
+#   * Croatia: the asset cards (imovinske kartice) on
+#     www.sukobinteresa.hr/hr/crm-core/contact/ are disallowed; only the
+#     connected companies are read (above).
+#   * Mexico: the declaraciones patrimoniales y de intereses are on the
+#     Chamber's and the Senate's hosts (timeouts and 403 from the UK); the
+#     Plataforma Digital Nacional's declarations system (S1) has no provider
+#     for either chamber; datos.gob.mx answers 403.
+#   * Colombia: the Ley 2013 declarations' open data (datos.gov.co 83qu-fqy5)
+#     is yes/no flags (with the declarant's cédula and a spouse flag, never
+#     to be stored), not declared items; the declarations themselves are
+#     downloads behind a reCAPTCHA (funcionpublica.gov.co): not read.
+#   * Peru: the Contraloría's declarations are behind a CAPTCHA; the DJI
+#     open dataset's page now redirects to a path robots.txt disallows.
+#   * Ecuador: the Contraloría's declarations are behind a CAPTCHA.
+#   * Uruguay (JUTEP: www.gub.uy's robots.txt answers 503), Dominican
+#     Republic (Cámara de Cuentas: a WAF, HTTP 470), Panama, El Salvador,
+#     Guatemala, Honduras, Bolivia: no public register located that we may
+#     read.
+#   * Spain: the Cortes were dissolved on 5 October 2026; revisit when the new
+#     Cortes sit (not before 23 December 2026). Australia: aph.gov.au 403.

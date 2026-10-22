@@ -80,7 +80,9 @@ class EuropeanParliament(unittest.TestCase):
                      "INSERT INTO eu_meps VALUES ('124760', 'Nicolas BAY')")
         got = mi.collect(conn, client, "eu", "2026-10-21", **QUIET)
         self.assertEqual(got, {"eu-dci": (0, 2)})
-        self.assertEqual(len(client.asked), 1)          # one short page: no second request
+        # one short page: no second request (the intergroups, 21 October 2026,
+        # ask meps/show-current next: unrouted here, a [gap] line)
+        self.assertEqual(len([u for u in client.asked if "meps-declarations" in u]), 1)
         self.assertIn("filter-output=awareness-of-conflict", client.asked[0])
         self.assertFalse([u for u in client.asked if "www.europarl.europa.eu" in u])
 

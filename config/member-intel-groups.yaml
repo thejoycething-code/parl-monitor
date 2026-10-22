@@ -154,6 +154,24 @@ ch:
   - match: "pink cross|lgbt|transgender|sexuelle gesundheit"
     areas: [3, 4]
     why: an LGBT or sexual-health organisation
+  # Switzerland's parlamentarische Gruppen (the register under Article 63 ParlG,
+  # src/member_intel.fetch_ch_groups, UK-parity package 8): proposed 21 October
+  # 2026 (branch groups-registers-more), APPROVED by Chris on 22 October 2026. Read from the
+  # group's German NAME only, as the register prints it. The rules above (the
+  # Interessenbindungen) already flag the groups "LGBTI" and "Sexuelle
+  # Gesundheit und Rechte" (lgbt, sexuelle gesundheit: areas 3 and 4).
+  - match: "^christ\\+politik$"
+    areas: [8, 9]
+    why: the parliamentary group Christ+Politik (Christian politics)
+  - match: "^familienpolitik$"
+    areas: [6, 9]
+    why: the parliamentary group on family policy
+  - match: "^menschenhandel$"
+    areas: [12]
+    why: the parliamentary group on human trafficking
+  - match: "^patientenverfugung und selbstbestimmung$"
+    areas: [2]
+    why: the parliamentary group on advance directives and self-determination
 
 pl:
   - match: "polityki spolecznej i rodziny"
@@ -262,3 +280,28 @@ ca:
   - match: "holy see"
     areas: [8]
     why: the Canada-Holy See Parliamentary Friendship Group
+
+
+# The European Parliament's intergroups (src/member_intel.fetch_eu_intergroups,
+# UK-parity package 8): proposed 21 October 2026 (branch groups-registers-more),
+# APPROVED by Chris on 22 October 2026. Read from the intergroup's English NAME only, as the
+# EP Open Data API gives it. Both sides on purpose, as for Brazil. The
+# bilateral groups collected the same day (Austria, Poland, Croatia, Ecuador,
+# Switzerland's Freundschaftsgruppen, the Dutch contactgroepen) are country
+# friendships: none on our ground.
+eu:
+  - match: "children.s rights"
+    areas: [3, 6]
+    why: the Intergroup on Children's Rights
+  - match: "christians in the middle east"
+    areas: [8]
+    why: the Intergroup on Christians in the Middle East
+  - match: "freedom of religion"
+    areas: [8]
+    why: the Intergroup on Freedom of Religion, Belief and Conscience
+  - match: "^intergroup on demography$"
+    areas: [9]
+    why: the Intergroup on Demography (family and birth-rate policy)
+  - match: "lgbti"
+    areas: [3, 4, 9]
+    why: the Intergroup on LGBTIQ+
