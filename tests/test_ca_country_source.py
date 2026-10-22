@@ -220,3 +220,39 @@ class SinceVoteTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ClipLinkTests(unittest.TestCase):
+    """Speech clips for Canada (22 October 2026): a manual source. The tool
+    writes where a person watches and downloads each speech, never fetches."""
+
+    def test_watch_links(self):
+        floor = {"speech_id": "13623997", "sitting_key": "45-1-147", "chamber": None, "forum": None}
+        self.assertEqual(cas.watch_url(floor),
+                         "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-147/hansard#Int-13623997")
+        cmte = {"speech_id": "cmte-451-JUST-36-1", "sitting_key": "45-1-JUST-36", "chamber": "commons",
+                "forum": "committee"}
+        self.assertEqual(cas.watch_url(cmte, site_meeting_id="13594685"),
+                         "https://www.ourcommons.ca/embed/en/m/13594685?ml=en&vt=watch")
+        self.assertIsNone(cas.watch_url(cmte))
+        sen = {"speech_id": "sen-451-092-93", "sitting_key": "451/092db", "chamber": "senate", "forum": "floor"}
+        self.assertEqual(cas.watch_url(sen, senate_url="https://sencanada.ca/x"), "https://sencanada.ca/x")
+
+    def test_canada_is_a_manual_clip_source_that_never_fetches(self):
+        from src import country_clips as cc
+        sources = cc.load_sources()
+        self.assertEqual(sources["ca"]["status"], "manual")
+        with self.assertRaises(cc.ClipRefused):
+            cc.gate(sources, "ca")                       # no --video: nothing is fetched
+        self.assertIsNone(cc.gate(sources, "ca", video="/tmp/speech.mp4"))
+
+    def test_the_sequence_carries_the_watch_line_and_still_parses(self):
+        from src import country_clips as cc
+        c = {"speaker": "Cheryl Gallant", "speech_id": "13623997", "party": "Conservative",
+             "passage": "The petitioners are raising the alarm.", "watch": "https://example/h#Int-1",
+             "time": "16:10"}
+        md = cc.sequence_md("ca", [c], 4, "MAID petitions", "2026-10-07")
+        self.assertIn("watch: https://example/h#Int-1  (about 16:10", md)
+        parsed = cc.parse_sequence(md)
+        self.assertEqual((parsed[0]["speech"], parsed[0]["passage"]),
+                         ("13623997", "The petitioners are raising the alarm."))

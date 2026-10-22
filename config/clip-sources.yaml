@@ -70,6 +70,47 @@ nl:
   retention_days: 30
   language: nl
 
+ca:
+  status: manual
+  source: "House of Commons video: ParlVU (parlvu.parl.gc.ca) and the House's own player (ourcommons.ca/embed); Senate: SenVU (senparlvu.parl.gc.ca)"
+  how: >-
+    ParlVU's robots.txt disallows every path (#351), and ourcommons.ca and
+    parl.ca refuse our IP since 21 October 2026 (#354), so the tool fetches no
+    video and asks for none. `pick` writes, beside each chosen speech, a
+    `watch:` link and the chamber's clock time: a floor speech opens Hansard at
+    the intervention (#Int-<id>, where the House prints its video timestamp), a
+    House committee speech opens the House's own embedded player
+    (/embed/en/m/<meeting id>), a Senate speech opens the sitting's debates.
+    A person watches there, downloads the speech, and runs
+    `cut --pack ... --video FILE`; the tool finds the passage in that file by
+    its words. A request for automated access to the Office of the Speaker was drafted on
+    22 October 2026 for Christopher to send; if granted, record it here and move to
+    `allowed`.
+  how_to_get: >-
+    Open each `watch:` link in sequence.md, go to the time shown, and save the
+    speech (the player's own clip or download, or a few minutes around the
+    time). Keep one file per speech and pass it with --video.
+  terms: >-
+    The Speaker's Permission printed on the House's publications: proceedings
+    may be reproduced in any medium, in whole or in part, if the reproduction is
+    accurate and not presented as official; not for reproduction, distribution
+    or use for commercial purposes of financial gain. The video licence grants
+    use in schools and for private study, research, criticism or review; any
+    other commercial use or rebroadcast needs the Speaker's prior written
+    approval; the House keeps its privilege and copyright. Christopher, 22
+    October 2026: CitizenGO's use is research, criticism and review, not for
+    financial gain. Committee proceedings: in 2007 the Law Clerk warned that
+    rebroadcasting them without permission could be raised as a breach of
+    privilege; prefer floor speeches, and keep committee clips to review.
+  terms_url: "https://ourcommons.ca/procedure/procedure-and-practice-3/ch_24_2-e.html"
+  credit: "Video: House of Commons of Canada"
+  post_credit: >-
+    Video: House of Commons of Canada (excerpt, captioned). Reproduced under the
+    Speaker's Permission; not an official version.
+  logo: true
+  retention_days: 30
+  language: en
+
 ch:
   status: open
   source: "Parlament video archive (par-pcache.simplex.tv), linked from the Amtliches Bulletin"
