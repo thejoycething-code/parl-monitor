@@ -35,6 +35,22 @@ Every vote:
 | 3 Apr 2024 | Modifica la ley N° 20.418, que fija normas sobre información, orientación y prestaciones en materia de regulación de la fertilidad, para pr… | 16709-11 | author | parental rights and education, surrogacy and embryology |
 | 3 Apr 2024 | Modifica el Código Sanitario, para incorporar entre los servicios de los profesionales que señala, la adopción de acciones para prevenir la… | 16708-11 | author | surrogacy and embryology |
 
+## Committees and groups (4)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Integrante); Comisión de la Mujer y Equidad de Género (Integrante); Comisión de Régimen Interior (Presidente); Comisión Grupo Bicameral de Transparencia (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: INVERSIONES DESIERTO FLORIDO SPA; Cantidad / Porcentaje: 100; Giro registrado en SII: COMERCIAL; Fecha de adquisición: 07-04-2016; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 31 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1683102).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Notes
 
 - Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.

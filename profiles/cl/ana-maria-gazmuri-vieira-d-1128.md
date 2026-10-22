@@ -55,9 +55,19 @@ The latest 20:
 |---|---|---|---|---|
 | 27 Apr 2026 | Establece un marco integral de protección de niñas, niños y adolescentes en el uso de redes sociales | 18224-18 | author | parental rights and education, free speech and civil liberties |
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Otras Fuentes de conflicto de intereses | Otras fuentes: DERECHOS DE APROVECHAMIENTO DE AGUA; Observaciones: MEDIANTE LA PRESENTE DECLARO QUE TENGO DERECHOS DE APROVECHAMIENTO DE AGUA, EL CUAL NO ME FUE POSIBLE INSCRIBIR EN LA PLATAFORMA DEBIDO A QUE LO ADQUIRÍ POR MEDIO DE UNA COMPRAVENTA INSCRITA EN EL CBR DE PUENTE ALTO A FOJAS 169 N° 231 DEL 2021 |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 27 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1712746).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 86 of 100 sitting(s) (14 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 87 of 101 sitting(s) (14 excused or with a reason given), 2026-01-05 to 2026-10-21.
 - **Salud**: attended 5 of 5 sitting(s), 2026-01-06 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

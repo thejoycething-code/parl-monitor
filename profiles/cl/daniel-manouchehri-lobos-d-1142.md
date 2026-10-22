@@ -49,9 +49,15 @@ The latest 20:
 
 81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral del artículo 66 de la LOC Congreso Nacional (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
-- **Plenary**: present at 92 of 100 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 93 of 101 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -45,9 +45,40 @@ Every vote:
 | 21 Apr 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Oct 2026 | Modifica la ley N° 21.459, que establece normas sobre delitos informáticos, con el objeto de tipificar y sancionar la organización, adminis… | 18759-07 | author | free speech and civil liberties |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral del artículo 66 de la LOC Congreso Nacional (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (10)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: ACADEMICA |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: ASOCIACIÓN |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: ACADEMICA; Fecha inicio: 15-11-2018; Clasificación: NO REMUNERADA; Nombre o Razón Social: CENTRO DE ESTUDIOS POLITICOS Y CONSTITUCIONALES DE VALPARAISO |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: ASOCIACIÓN COMMUNES; Fecha inicio: 03-01-2016; Clasificación: NO REMUNERADA; Nombre o Razón Social: ASOCIACIÓN COMMUNES |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: COMERCIAL SAN LORENZO LTDA.; Cantidad / Porcentaje: 30; Giro registrado en SII: COMERCIAL; Fecha de adquisición: 26-09-2007; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: COMERCIAL SLIP STOP (CHILE) LIMITADA; Cantidad / Porcentaje: 20; Giro registrado en SII: COMERCIAL; Fecha de adquisición: 25-01-2007; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: INMOBILIARIA WINNIPEG LTDA.; Cantidad / Porcentaje: 48; Giro registrado en SII: INMOBILIARIA; Fecha de adquisición: 07-05-2004; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: JPS TECHNOLOGY LIMITADA; Cantidad / Porcentaje: 20; Giro registrado en SII: COMERCIAL; Fecha de adquisición: 25-01-2007; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: SERVICIOS GRAFICOS WINNIPEG LIMITADA; Cantidad / Porcentaje: 5; Giro registrado en SII: COMERCIAL; Fecha de adquisición: 11-07-2005; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: SOCIEDAD DE TRANSPORTES MANACOR LTDA.; Cantidad / Porcentaje: 48; Giro registrado en SII: TRANSPORTE; Fecha de adquisición: 05-08-2002; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 2 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1820277).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 76 of 82 sitting(s) (5 excused or with a reason given), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 77 of 83 sitting(s) (5 excused or with a reason given), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

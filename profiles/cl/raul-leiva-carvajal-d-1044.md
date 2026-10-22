@@ -57,9 +57,15 @@ The latest 20:
 | 28 Jun 2026 | Modifica cuerpos legales que indica para sancionar la explotación, facilitación y promoción de servicios sexuales remunerados de terceros | 18434-07 | author | prostitution and trafficking |
 | 6 May 2026 | Protege a los menores de edad frente a la adicción a las nuevas tecnologías y prohíbe el acceso a redes sociales y otras plataformas | 18246-18 | author | parental rights and education, free speech and civil liberties |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral de Seguridad Pública (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
-- **Plenary**: present at 94 of 100 sitting(s) (5 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 95 of 101 sitting(s) (5 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

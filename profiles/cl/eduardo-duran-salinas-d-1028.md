@@ -58,9 +58,27 @@ The latest 20:
 | 28 Jun 2026 | Modifica cuerpos legales que indica para sancionar la explotación, facilitación y promoción de servicios sexuales remunerados de terceros | 18434-07 | author | prostitution and trafficking |
 | 20 Oct 2025 | Regula el derecho y deber preferente de los padres de educar a sus hijos | 17930-04 | author | parental rights and education, **watched** |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Cuarta Subcomisión Mixta de Presupuestos (Diputado); Comisión Especial Mixta de Presupuestos (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: SOCIEDAD URBECORP INGENIERIA CONSTRUCCION E INVERSIONES SPA; Cantidad / Porcentaje: 100; Giro registrado en SII: CONSTRUCCION; Fecha de adquisición: 20-10-2020; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: SOCIEDAD URBECORP INMOBILIARIA E INVERSIONES SPA; Cantidad / Porcentaje: 100; Giro registrado en SII: INMOBILIARIA; Fecha de adquisición: 20-10-2020; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: SOCIEDAD DE INVERSIONES SOUTHERN WATERS LIMITADA; Cantidad / Porcentaje: 50; Giro registrado en SII: COMERCIALIZADORA DE AGUA; Fecha de adquisición: 11-11-2012; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 2 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1823108).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 99 of 100 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 100 of 101 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

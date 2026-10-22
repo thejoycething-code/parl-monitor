@@ -51,15 +51,33 @@ The latest 20:
 
 76 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 1 Oct 2026 | Modifica la ley N° 21.459, que establece normas sobre delitos informáticos, con el objeto de tipificar y sancionar la organización, adminis… | 18759-07 | author | free speech and civil liberties |
 | 27 Apr 2026 | Establece un marco integral de protección de niñas, niños y adolescentes en el uso de redes sociales | 18224-18 | author | parental rights and education, free speech and civil liberties |
+
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral de Seguridad Pública (Diputada).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: DOCENCIA EN UNIVERSIDAD DEL ESTADO |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: ABOGADO; Fecha inicio: 05-03-2023; Clasificación: NO REMUNERADA; Nombre o Razón Social: CORPORACION HUMANAS |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 3 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1820895).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 94 of 100 sitting(s) (6 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 95 of 101 sitting(s) (6 excused or with a reason given), 2026-01-05 to 2026-10-21.
 - **Salud**: attended 1 of 1 sitting(s), 2026-03-03 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

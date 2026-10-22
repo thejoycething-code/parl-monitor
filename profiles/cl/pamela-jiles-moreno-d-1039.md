@@ -52,7 +52,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 100 of 100 sitting(s), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 101 of 101 sitting(s), 2026-01-05 to 2026-10-21.
 - **Ética y Transparencia**: attended 3 of 5 sitting(s), 2026-01-06 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

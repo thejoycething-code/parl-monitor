@@ -52,9 +52,20 @@ Every vote:
 | 28 Sep 2026 | Modifica el Código Penal para declarar imprescriptible la acción penal derivada de los delitos de parricidio, femicidio y homicidio. | 18686-07 | author | sex-based rights |
 | 27 Apr 2026 | Establece un marco integral de protección de niñas, niños y adolescentes en el uso de redes sociales | 18224-18 | author | parental rights and education, free speech and civil liberties |
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: INVERSIONES PARISI SPA; Cantidad / Porcentaje: 20; Giro registrado en SII: INVERSIONES; Fecha de adquisición: 10-09-2015; Valor Corriente en plazo o Valor Libro: 100.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: PAZ INVERSIONES SPA; Cantidad / Porcentaje: 100; Giro registrado en SII: INVERSIONES; Fecha de adquisición: 26-08-2016; Valor Corriente en plazo o Valor Libro: 100.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 1 April 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1769223).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 74 of 82 sitting(s) (8 excused or with a reason given), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 75 of 83 sitting(s) (8 excused or with a reason given), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

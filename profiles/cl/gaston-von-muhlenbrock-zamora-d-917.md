@@ -48,6 +48,16 @@ The latest 20:
 |---|---|---|---|---|
 | 16 Jun 2025 | Modifica la ley N° 21.430 para prohibir toda práctica, tratamiento o cirugía que atente contra el sano desarrollo físico y psíquico de niño… | 17636-18 | author | gender medicine and children, **watched** |
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: WIN & WINNER ASESORIAS LIMITADA; Cantidad / Porcentaje: 99; Giro registrado en SII: ACTIVIDADES DE ASESORAMIENTO EMPRESARIAL Y EN MATERIAS DE GESTIÓN; Fecha de adquisición: 28-11-2014; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 26 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1702601).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
 - **Plenary**: present at 18 of 18 sitting(s), 2026-01-05 to 2026-03-05.

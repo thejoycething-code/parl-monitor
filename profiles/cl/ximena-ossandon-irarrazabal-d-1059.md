@@ -57,9 +57,26 @@ The latest 20:
 | 4 Aug 2026 | Sanciona la celebración de matrimonios y acuerdos de unión civil destinados a obtener beneficios estatales o residencia en el país | 18544-06 | author | marriage and family |
 | 6 May 2026 | Protege a los menores de edad frente a la adicción a las nuevas tecnologías y prohíbe el acceso a redes sociales y otras plataformas | 18246-18 | author | parental rights and education, free speech and civil liberties |
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: AGRICOLA SANTA XIMENA S.A; Cantidad / Porcentaje: 1000; Giro registrado en SII: AGRICOLA; Fecha de adquisición: 13-08-1984; Valor Corriente en plazo o Valor Libro: 15.150; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): COMUNIDAD SIN RUT NI GIRO; Nombre o Razón Social: COMUNIDAD DE BIENES; Cantidad / Porcentaje: 0.815; Fecha de adquisición: 10-01-2019; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: No declarada; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): COMUNIDAD SIN RUT NI GIRO; Nombre o Razón Social: COMUNIDAD DE BIENES; Cantidad / Porcentaje: 16.6; Fecha de adquisición: 07-11-1978; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: No declarada; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): COMUNIDAD SIN RUT NI GIRO; Nombre o Razón Social: COMUNIDAD DE BIENES; Cantidad / Porcentaje: 16.6; Fecha de adquisición: 13-11-2007; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: No declarada; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): COMUNIDAD SIN RUT NI GIRO; Nombre o Razón Social: COMUNIDAD DE BIENES; Cantidad / Porcentaje: 16.6; Fecha de adquisición: 17-12-1993; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: No declarada; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): COMUNIDAD SIN RUT NI GIRO; Nombre o Razón Social: COMUNIDAD DE BIENES; Cantidad / Porcentaje: 16.6; Fecha de adquisición: 23-09-1981; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: No declarada; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: ASESORIAS PAUL Y CIA LIDA; Cantidad / Porcentaje: 50; Giro registrado en SII: ACTIVIDADES DE ASESORAMIENTO EMPRESARIAL Y EN MATERIA DE GESTION; Fecha de adquisición: 23-12-2009; Valor Corriente en plazo o Valor Libro: 16.437.062; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: PAUL Y CIA LTDA; Cantidad / Porcentaje: 49.9; Giro registrado en SII: ACTIVIDADES DE ASESORAMIENTO EMPRESARIAL Y EN MATERIA DE GESTION; Fecha de adquisición: 11-05-1989; Valor Corriente en plazo o Valor Libro: 5.163.450.360; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1820847).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 99 of 100 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 100 of 101 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

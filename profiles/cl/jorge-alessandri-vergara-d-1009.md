@@ -50,9 +50,28 @@ The latest 20:
 
 72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral de Seguridad Pública (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: ABOGADO |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: RECREO ENTRETENIMIENTOS SA; Cantidad / Porcentaje: 40; Giro registrado en SII: PRODUCTORA; Fecha de adquisición: 05-02-2008; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: J Y J LTDA; Cantidad / Porcentaje: 50; Giro registrado en SII: ASESORIAS; Fecha de adquisición: 16-08-2010; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: ZINTEX PRODUCCIONES LIMITADA; Cantidad / Porcentaje: 50; Giro registrado en SII: PRODUCCION; Fecha de adquisición: 28-04-2010; Valor Corriente en plazo o Valor Libro: 100.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 4 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1824086).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 90 of 100 sitting(s) (10 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 90 of 101 sitting(s) (11 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

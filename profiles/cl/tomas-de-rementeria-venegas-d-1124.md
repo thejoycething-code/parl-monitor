@@ -42,6 +42,12 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.

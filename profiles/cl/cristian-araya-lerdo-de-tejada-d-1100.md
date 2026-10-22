@@ -55,9 +55,25 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Nov 2025 | Crea la acción de amparo de las libertades de conciencia, religiosa y de culto | 17967-07 | author | religious freedom, **watched** |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral de Seguridad Pública (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: BOMBEROS; Fecha inicio: 26-10-2006; Clasificación: NO REMUNERADA; Nombre o Razón Social: CUERPO DE BOMBEROS DE SANTIAGO |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 1 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1820913).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 92 of 100 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 93 of 101 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -53,9 +53,19 @@ Every vote:
 | 21 Sep 2026 | Modifica la ley N° 20.393 para incluir el tráfico de migrantes entre los delitos por los cuales las personas jurídicas responden penalmente | 18725-07 | author | prostitution and trafficking |
 | 4 Aug 2026 | Sanciona la celebración de matrimonios y acuerdos de unión civil destinados a obtener beneficios estatales o residencia en el país | 18544-06 | author | marriage and family |
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: ABOGADO |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 2 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1822385).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 82 of 82 sitting(s), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 83 of 83 sitting(s), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

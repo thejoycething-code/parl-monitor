@@ -48,9 +48,20 @@ The latest 20:
 
 83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: PERIODISTA |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: PERIODISTA; Fecha inicio: 01-03-2016; Clasificación: NO REMUNERADA; Nombre o Razón Social: DIBY TALGUIA FARFAN |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 2 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1821942).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 100 of 100 sitting(s), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 101 of 101 sitting(s), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

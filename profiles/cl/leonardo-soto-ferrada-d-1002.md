@@ -41,6 +41,12 @@ The latest 20:
 
 56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Grupo Bicameral de Transparencia (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 18 of 18 sitting(s), 2026-01-05 to 2026-03-05.

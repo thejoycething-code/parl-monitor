@@ -20,6 +20,12 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 |---|---|---|---|---|
 | 4 Aug 2026 | Modifica diversos cuerpos legales, con el objeto de regular la gestación por subrogación altruista | 18546-34 | author | surrogacy and embryology |
 
+## Committees and groups (3)
+
+- **Committees:** Comisión de Derechos Humanos, Nacionalidad y Ciudadanía (Presidente); Comisión de Familia, Infancia y Adolescencia. (Integrante); Comisión del Adulto Mayor y Discapacidad (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.

@@ -48,6 +48,12 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Aug 2025 | Prohíbe y sanciona intervenciones quirúrgicas u hormonales para cambio de sexo en personas menores de 18 años de edad | 17798-11 | author | gender medicine and children, sex-based rights, **watched** |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral de Seguridad Pública (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 17 of 18 sitting(s), 2026-01-05 to 2026-03-05.

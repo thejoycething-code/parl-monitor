@@ -55,9 +55,29 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Nov 2025 | Crea la acción de amparo de las libertades de conciencia, religiosa y de culto | 17967-07 | author | religious freedom, **watched** |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: DIRECTOR; Fecha inicio: 27-07-2020; Clasificación: NO REMUNERADA; Nombre o Razón Social: FEDERACIÓN NACIONAL DE ABOGADOS |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: BANCO DE CHILE; Cantidad / Porcentaje: 19600; Giro registrado en SII: ACTIVIDADES BANCARIAS; Fecha de adquisición: 16-01-2024; Valor Corriente en plazo o Valor Libro: 3.229.492; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: COMPAÑIA SUD AMERICANA DE VAPORES SA; Cantidad / Porcentaje: 75000; Giro registrado en SII: TRANSPORTE MARÍTIMO; Fecha de adquisición: 16-06-2022; Valor Corriente en plazo o Valor Libro: 3.690.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: LATAM AIRLINES GROUP S.A.; Cantidad / Porcentaje: 932140; Giro registrado en SII: TRANSPORTE AÉREO DE PASAJEROS Y CARGA; Fecha de adquisición: 18-02-2026; Valor Corriente en plazo o Valor Libro: 20.134.224; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: SOCIEDAD QUÍMICA Y MINERA DE CHILE S.A.; Cantidad / Porcentaje: 67; Giro registrado en SII: FABRICACIÓN DE OTROS PRODUCTOS QUIMICOS N.C.P.; Fecha de adquisición: 04-09-2024; Valor Corriente en plazo o Valor Libro: 5.085.500; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 30 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1729827).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 99 of 100 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 100 of 101 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

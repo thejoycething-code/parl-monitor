@@ -49,9 +49,19 @@ The latest 20:
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: ASESORIAS Y SERVICIOS UNDERGROUND LTDA; Cantidad / Porcentaje: 99; Giro registrado en SII: COMUNICACIONES; Fecha de adquisición: 23-10-2014; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1831407).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 99 of 100 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 100 of 101 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

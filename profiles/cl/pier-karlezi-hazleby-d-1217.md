@@ -51,9 +51,28 @@ Every vote:
 |---|---|---|---|---|
 | 14 Sep 2026 | Modifica el Código Penal para sancionar la muerte del nonato con ocasión de los crímenes y simples delitos que se indican cometidos en cont… | 18708-07 | author | abortion |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Especial Mixta de Presupuestos (Diputado); Comisión Tercera Subcomisión Mixta de Presupuestos (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: AUTOMOTRIZ |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: AUTOMOTRIZ; Fecha inicio: 01-03-2023; Clasificación: REMUNERADA; Nombre o Razón Social: INVERSIONES DON PEDRO SPA |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: INVERSIONES DON PEDRO SPA; Cantidad / Porcentaje: 50; Giro registrado en SII: COMPRA Y VENTA DE VEHICULOS; Fecha de adquisición: 24-03-2023; Valor Corriente en plazo o Valor Libro: 1.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: TRANSPORTES KARLEZI LTDA.; Cantidad / Porcentaje: 97; Giro registrado en SII: TRANSPORTES; Fecha de adquisición: 05-01-2017; Valor Corriente en plazo o Valor Libro: 29.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 7 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1829235).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 78 of 82 sitting(s) (4 excused or with a reason given), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 79 of 83 sitting(s) (4 excused or with a reason given), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

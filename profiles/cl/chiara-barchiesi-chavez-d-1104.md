@@ -49,9 +49,19 @@ The latest 20:
 
 83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): OTRO; Nombre o Razón Social: FONDO DE INVERSIÓN PRIVADO FLIPPING INMOBILIARIO; Cantidad / Porcentaje: 500; Giro registrado en SII: SOCIEDAD DE INVERSIONES; Fecha de adquisición: 18-03-2025; Valor Corriente en plazo o Valor Libro: 19.920.860; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 30 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1892353).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 96 of 100 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 97 of 101 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -42,6 +42,12 @@ The latest 20:
 
 57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 13 of 18 sitting(s) (5 excused or with a reason given), 2026-01-05 to 2026-03-05.

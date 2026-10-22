@@ -49,9 +49,21 @@ The latest 20:
 
 79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: DIRECTOR |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: ASESOR |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: DISEÑADOR GRAFICO Y PUBLICIDAD; Fecha inicio: 01-04-2014; Clasificación: REMUNERADA; Nombre o Razón Social: CENTRO EDUCACIONAL NUEVA SAVIA LTDA |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 7 April 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1713323).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 99 of 100 sitting(s), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 100 of 101 sitting(s), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

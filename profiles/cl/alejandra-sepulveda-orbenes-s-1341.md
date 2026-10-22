@@ -31,6 +31,12 @@ Every vote:
 | 29 Jan 2025 | Si | Independiente (on the day, BCN) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to pass at first stage the bill amending the fertility regulation law to promote information and education about infertility (read by the free session judge) | parental rights and education, surrogacy and embryology, tier 1 |
 | 29 Jan 2025 | Si | Independiente (on the day, BCN) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… | surrogacy and embryology, tier 2 |
 
+## Committees and groups (3)
+
+- **Committees:** Comisión de Agricultura (Presidente); Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación (Integrante); Comisión de Vivienda y Urbanismo (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.

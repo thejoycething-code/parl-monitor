@@ -60,7 +60,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 99 of 100 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 100 of 101 sitting(s) (1 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

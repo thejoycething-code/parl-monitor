@@ -59,9 +59,19 @@ The latest 20:
 | 23 Jun 2026 | Modifica la ley N° 21.663, marco de ciberseguridad, para incorporar los principios de protección a la infancia y adolescencia, restricción… | 18415-18 | author | parental rights and education, free speech and civil liberties |
 | 6 May 2026 | Protege a los menores de edad frente a la adicción a las nuevas tecnologías y prohíbe el acceso a redes sociales y otras plataformas | 18246-18 | author | parental rights and education, free speech and civil liberties |
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: VALORES SECURITY S.A; Cantidad / Porcentaje: 1; Giro registrado en SII: CORREDORES DE BOLSAS; Fecha de adquisición: 07-09-2022; Valor Corriente en plazo o Valor Libro: 4.300.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 30 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1711122).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 75 of 100 sitting(s) (19 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 75 of 101 sitting(s) (20 excused or with a reason given), 2026-01-05 to 2026-10-21.
 - **Salud**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

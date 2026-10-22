@@ -51,9 +51,15 @@ Every vote:
 |---|---|---|---|---|
 | 28 Sep 2026 | Modifica el Código Penal para declarar imprescriptible la acción penal derivada de los delitos de parricidio, femicidio y homicidio. | 18686-07 | author | sex-based rights |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Especial Mixta de Presupuestos (Diputada); Comisión Segunda Subcomisión Mixta de Presupuestos (Diputada).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
-- **Plenary**: present at 82 of 82 sitting(s), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 83 of 83 sitting(s), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -59,9 +59,23 @@ The latest 20:
 |---|---|---|---|---|
 | 28 Sep 2026 | Modifica el Código Penal para declarar imprescriptible la acción penal derivada de los delitos de parricidio, femicidio y homicidio. | 18686-07 | author | sex-based rights |
 
+## Declared interests (5)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: CARIDAD; Objeto de la Entidad: BENEFICENCIA; Naturaleza del vínculo: SOCIO |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: ABOGADO; Objeto de la Entidad: ASOCIACION GREMIAL; Naturaleza del vínculo: GREMIAL |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: ASOCIACION GREMIAL; Objeto de la Entidad: ASOCIACION GREMIAL; Naturaleza del vínculo: SOCIO |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: ADMINISTRADOR DE EMPRESAS |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: ESTADIO ESPAÑOL |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 10 April 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1781559).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 92 of 100 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 93 of 101 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

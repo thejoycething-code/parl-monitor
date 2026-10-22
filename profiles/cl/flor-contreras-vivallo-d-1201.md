@@ -45,9 +45,26 @@ Every vote:
 | 21 Apr 2026 | En Contra | PDG (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | Afirmativo | PDG (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral del artículo 66 de la LOC Congreso Nacional (Diputada).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: PARTIDO POLITICO; Fecha inicio: 30-12-2021; Clasificación: NO REMUNERADA; Nombre o Razón Social: PARTIDO DE LA GENTE; Objeto de la Entidad: PARTIDO POLITICO; Naturaleza del vínculo: MILITANTE PDG |  |  |  |
+| Otras Fuentes de conflicto de intereses | Otras fuentes: ARRIENDO DE PROPIEDAD; Observaciones: VALOR MENSUAL: 320.000 |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 31 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1685437).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 82 of 82 sitting(s), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 83 of 83 sitting(s), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

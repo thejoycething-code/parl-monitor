@@ -51,9 +51,20 @@ Every vote:
 |---|---|---|---|---|
 | 21 Sep 2026 | Modifica la ley N° 20.393 para incluir el tráfico de migrantes entre los delitos por los cuales las personas jurídicas responden penalmente | 18725-07 | author | prostitution and trafficking |
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: INGENIERO AMBIENTAL |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: MEYER Y URCULLU LTDA; Cantidad / Porcentaje: 50; Giro registrado en SII: VENTA POR MENOR BEBIDAS VINOS Y LICORES; Fecha de adquisición: 09-05-2013; Valor Corriente en plazo o Valor Libro: 50; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 7 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1828792).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 77 of 82 sitting(s) (5 excused or with a reason given), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 78 of 83 sitting(s) (5 excused or with a reason given), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -49,9 +49,27 @@ The latest 20:
 
 83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: ABOGADO |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: ABOGADO; Fecha inicio: 11-03-2018; Clasificación: REMUNERADA; Nombre o Razón Social: CAMARA DE DIPUTADOS |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: REGULARIZADORA Y CONSULTORA LEGAL MBS LIMITADA; Cantidad / Porcentaje: 33.3; Giro registrado en SII: CONSULTORA; Fecha de adquisición: 28-05-2008; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1831084).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 100 of 100 sitting(s), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 101 of 101 sitting(s), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

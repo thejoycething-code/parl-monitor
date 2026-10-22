@@ -51,9 +51,21 @@ Every vote:
 | 23 Jun 2026 | Modifica la ley N° 21.663, marco de ciberseguridad, para incorporar los principios de protección a la infancia y adolescencia, restricción… | 18415-18 | author | parental rights and education, free speech and civil liberties |
 | 27 Apr 2026 | Establece un marco integral de protección de niñas, niños y adolescentes en el uso de redes sociales | 18224-18 | author | parental rights and education, free speech and civil liberties |
 
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: GAMA CONSULTORES SPA; Cantidad / Porcentaje: 50; Giro registrado en SII: GIRO TERMINADO 2022; Fecha de adquisición: 20-03-2018; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: MACROSUR CONSULTORÍA Y GESTIÓN SPA; Cantidad / Porcentaje: 33.33; Giro registrado en SII: ESTUDIOS DE MERCADO Y ENCUESTAS DE OPINIÓN PÚBLICA SERVICIOS DE PUBLICIDAD PRESTADOS POR EMPRESAS INVESTIGACIONES Y DESARROLLO EXPERIMENTAL EN EL CAMPO DE LAS CIENCIAS SOCIALES Y LAS HUMANIDADES EMPRESAS DE SERVICIOS DE INGENIERÍA Y A; Fecha de adquisición: 20-03-2018; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: MONTALVA & VEJAR SPA; Cantidad / Porcentaje: 50; Giro registrado en SII: ABOGADOS; Fecha de adquisición: 02-02-2021; Valor Corriente en plazo o Valor Libro: 0; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 2 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1785231).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 79 of 82 sitting(s) (3 excused or with a reason given), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 80 of 83 sitting(s) (3 excused or with a reason given), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

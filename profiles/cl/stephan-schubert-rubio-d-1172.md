@@ -57,9 +57,22 @@ The latest 20:
 | 4 Nov 2025 | Crea la acción de amparo de las libertades de conciencia, religiosa y de culto | 17967-07 | author | religious freedom, **watched** |
 | 20 Aug 2025 | Prohíbe y sanciona intervenciones quirúrgicas u hormonales para cambio de sexo en personas menores de 18 años de edad | 17798-11 | author | gender medicine and children, sex-based rights, **watched** |
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: FUNDACIONES |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ECONOMICA; Rubro o Área o Tipo de actividad: INVERSIONES; Fecha inicio: 27-03-2015; Clasificación: NO REMUNERADA; Nombre o Razón Social: INMOBILIARIA E INVERSIONES EL REFUGIO SPA |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: ENTIDAD RELIGIOSA; Fecha inicio: 13-06-2022; Clasificación: NO REMUNERADA; Nombre o Razón Social: IGLESIA CASA DE ORACION CHILE |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: ORGANIZACIÓN SIN FINÉS DE LUCRO; Rubro o Área o Tipo de actividad: FUNDACIONES; Fecha inicio: 02-01-2017; Clasificación: NO REMUNERADA; Nombre o Razón Social: FUNDACION DESTACA |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 3 June 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1797341).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 90 of 100 sitting(s) (10 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 91 of 101 sitting(s) (10 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

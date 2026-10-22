@@ -1,6 +1,6 @@
 # Chile: member profiles
 
-Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 265 with a record on our ground (a profile each); 105 vote(s) on our ground in the store.
+Store read 22 October 2026. 331 member(s) listed (sitting, or with a record), 265 with a record on our ground (a profile each); 105 vote(s) on our ground in the store.
 23 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
@@ -33,34 +33,42 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | Aravena A., Carmen Gloria |  | Senado |  |  |  |  |  |
 | [Arturo Barrios Oteíza](arturo-barrios-oteiza-d-1185.md) |  | Cámara de Diputadas y Diputados |  |  | 51 |  |  |
 | Arturo Squella Ovalle | Republicano | Senado | 6 (Región de Valparaíso) |  |  |  |  |
+| Astudillo P., Danisa |  | Senado |  |  |  |  |  |
+| Balladares L., Andrea |  | Senado |  |  |  |  |  |
 | [Beatriz Sánchez Muñoz](beatriz-sanchez-munoz-s-1514.md) | Frente Amplio | Senado | 9 (Región del Maule) |  |  | 1 |  |
+| Becker A., Miguel Ángel |  | Senado |  |  |  |  |  |
 | [Benjamín Lorca Inzunza](benjamin-lorca-inzunza-d-1221.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Benjamín Moreno Bascur](benjamin-moreno-bascur-d-1150.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 100 | 1 |  |
 | [Bernardo Berger Fett](bernardo-berger-fett-d-971.md) |  | Cámara de Diputadas y Diputados |  |  | 82 |  |  |
 | [Bernardo Salinas Maya](bernardo-salinas-maya-d-1250.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Boris Barrera Moreno](boris-barrera-moreno-d-1012.md) | PC | Cámara de Diputadas y Diputados |  | serving since 11 March 2018 | 102 |  |  |
+| Calisto Á., Miguel Ángel |  | Senado |  |  |  |  |  |
 | [Camila Flores Oporto](camila-flores-oporto-d-1030.md) |  | Cámara de Diputadas y Diputados |  |  | 73 |  |  |
 | Camila Flores Oporto | R.N. | Senado | 6 (Región de Valparaíso) |  |  |  |  |
 | [Camila Musante Müller](camila-musante-muller-d-1151.md) |  | Cámara de Diputadas y Diputados |  |  | 82 |  |  |
 | [Camila Rojas Valderrama](camila-rojas-valderrama-d-1068.md) |  | Cámara de Diputadas y Diputados |  |  | 84 |  |  |
+| Cariola O., Karol |  | Senado |  |  |  |  |  |
 | [Carla Morales Maldonado](carla-morales-maldonado-d-1149.md) |  | Cámara de Diputadas y Diputados |  |  | 78 |  |  |
 | [Carlo Arqueros Pizarro](carlo-arqueros-pizarro-d-1187.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
 | [Carlos Bianchi Chelech](carlos-bianchi-chelech-d-1110.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 101 |  |  |
-| [Carlos Carvajal Gallardo](carlos-carvajal-gallardo-d-1195.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
+| [Carlos Carvajal Gallardo](carlos-carvajal-gallardo-d-1195.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
 | [Carlos Chandía Alarcón](carlos-chandia-alarcon-d-1197.md) | RN | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Carlos Cuadrado Prats](carlos-cuadrado-prats-d-1205.md) | PPD | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Carlos Ignacio Kuschel Silva](carlos-ignacio-kuschel-silva-s-911.md) | R.N. | Senado | 13 (Región de Los Lagos) |  | 1 |  |  |
 | [Carmen Hertz Cádiz](carmen-hertz-cadiz-d-1035.md) |  | Cámara de Diputadas y Diputados |  |  | 75 |  |  |
 | [Carolina Cucumides Calderón](carolina-cucumides-calderon-d-1206.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Carolina Marzán Pinto](carolina-marzan-pinto-d-1048.md) |  | Cámara de Diputadas y Diputados |  |  | 80 |  |  |
-| [Carolina Tello Rojas](carolina-tello-rojas-d-1177.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 97 |  |  |
+| [Carolina Tello Rojas](carolina-tello-rojas-d-1177.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 97 | 1 |  |
+| Carter F., Rodolfo |  | Senado |  |  |  |  |  |
 | [Castro P., Juan](castro-p-juan-s-castro-p-juan.md) |  | Senado |  |  | 2 |  |  |
 | [Catalina Del Real Mihovilovic](catalina-del-real-mihovilovic-d-1025.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2018 | 83 |  |  |
 | [Catalina Pérez Salinas](catalina-perez-salinas-d-1063.md) |  | Cámara de Diputadas y Diputados |  |  | 83 |  |  |
-| [César Valenzuela Maass](cesar-valenzuela-maass-d-1260.md) | PS | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
+| Celis A., Ricardo |  | Senado |  |  |  |  |  |
+| [César Valenzuela Maass](cesar-valenzuela-maass-d-1260.md) | PS | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
 | [Chahuán C., Francisco](chahuan-c-francisco-s-chahuan-c-francisco.md) |  | Senado |  |  | 2 |  |  |
 | [Chiara Barchiesi Chávez](chiara-barchiesi-chavez-d-1104.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 103 |  |  |
 | [Christian Matheson Villán](christian-matheson-villan-d-1144.md) |  | Cámara de Diputadas y Diputados |  |  | 84 | 1 |  |
+| Cicardini M., Daniella |  | Senado |  |  |  |  |  |
 | [Clara Sagardía Cabezas](clara-sagardia-cabezas-d-1169.md) |  | Cámara de Diputadas y Diputados |  |  | 84 |  |  |
 | [Claudia Mix Jiménez](claudia-mix-jimenez-d-1051.md) |  | Cámara de Diputadas y Diputados |  |  | 67 |  |  |
 | [Claudia Mora Vega](claudia-mora-vega-d-1227.md) | RN | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
@@ -70,7 +78,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | Coloma C., Juan Antonio |  | Senado |  |  |  |  |  |
 | [Constanza Hube Portus](constanza-hube-portus-d-1214.md) | UDI | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Constanza Schonhaut Soto](constanza-schonhaut-soto-d-1252.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
-| [Consuelo Veloso Ávila](consuelo-veloso-avila-d-1180.md) | IND | Cámara de Diputadas y Diputados |  | last period ended 10 March 2026 | 84 |  |  |
+| [Consuelo Veloso Ávila](consuelo-veloso-avila-d-1180.md) | IND | Cámara de Diputadas y Diputados |  | last period ended 10 March 2026 | 84 | 1 |  |
 | [Cosme Mellado Pino](cosme-mellado-pino-d-1049.md) |  | Cámara de Diputadas y Diputados |  |  | 84 |  |  |
 | [Cristhian Moreira Barros](cristhian-moreira-barros-d-1053.md) |  | Cámara de Diputadas y Diputados |  |  | 79 |  |  |
 | [Cristián Araya Lerdo de Tejada](cristian-araya-lerdo-de-tejada-d-1100.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 101 | 1 |  |
@@ -129,6 +137,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | Fidel Espinoza Sandoval | P.S. | Senado | 13 (Región de Los Lagos) |  |  |  |  |
 | [Flor Contreras Vivallo](flor-contreras-vivallo-d-1201.md) | PDG | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Flor Weisse Novoa](flor-weisse-novoa-d-1183.md) | UDI | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 103 | 1 |  |
+| Flores O., Camila |  | Senado |  |  |  |  |  |
 | [Francesca Muñoz González](francesca-munoz-gonzalez-d-1054.md) | PCCH | Cámara de Diputadas y Diputados |  | serving since 11 March 2018 | 99 | 4 |  |
 | [Francisco Crisóstomo Llanos](francisco-crisostomo-llanos-d-1204.md) | PS | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | Francisco Huenchumilla Jaramillo | P.D.C. | Senado | 11 (Región de La Araucanía) |  |  |  |  |
@@ -160,6 +169,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Hernán Palma Pérez](hernan-palma-perez-d-1156.md) |  | Cámara de Diputadas y Diputados |  |  | 58 |  |  |
 | [Hotuiti Teao Drago](hotuiti-teao-drago-d-1176.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 102 |  |  |
 | [Hugo Rey Martínez](hugo-rey-martinez-d-1067.md) |  | Cámara de Diputadas y Diputados |  |  | 83 |  |  |
+| Ibáñez C., Diego |  | Senado |  |  |  |  |  |
 | [Ignacio Achurra Díaz](ignacio-achurra-diaz-d-1186.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Ignacio Urcullú Clèment-Lund](ignacio-urcullu-clement-lund-d-1254.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
 | Ignacio Urrutia Bonilla | Republicano | Senado | 9 (Región del Maule) |  |  |  |  |
@@ -168,7 +178,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Iván Flores García](ivan-flores-garcia-s-1330.md) | P.D.C. | Senado | 12 (Región de Los Ríos) |  | 2 |  |  |
 | [Iván Moreira Barros](ivan-moreira-barros-s-1117.md) | U.D.I. | Senado | 13 (Región de Los Lagos) |  | 2 |  |  |
 | [Jaime Araya Guerrero](jaime-araya-guerrero-d-1099.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 97 | 2 |  |
-| [Jaime Bassa Mercado](jaime-bassa-mercado-d-1189.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
+| [Jaime Bassa Mercado](jaime-bassa-mercado-d-1189.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
 | [Jaime Coloma Álamos](jaime-coloma-alamos-d-1199.md) | UDI | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Jaime Mulet Martínez](jaime-mulet-martinez-d-872.md) | FRVS | Cámara de Diputadas y Diputados |  | serving since 11 March 2018; 1 earlier period(s) from 11 March 1998 | 90 | 1 |  |
 | [Jaime Naranjo Ortiz](jaime-naranjo-ortiz-d-74.md) |  | Cámara de Diputadas y Diputados |  |  | 83 |  |  |
@@ -200,6 +210,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Juan Luis Castro González](juan-luis-castro-gonzalez-s-1326.md) | P.S. | Senado | 8 (Región del Libertador General Bernardo O'Higgins) |  |  | 3 |  |
 | [Juan Marcelo Valenzuela Henríquez](juan-marcelo-valenzuela-henriquez-d-1259.md) | PDG | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Juan Santana Castillo](juan-santana-castillo-d-1073.md) | PS | Cámara de Diputadas y Diputados |  | serving since 11 March 2018 | 102 |  |  |
+| Kaiser B., Vanessa |  | Senado |  |  |  |  |  |
 | [Karen Medina Vásquez](karen-medina-vasquez-d-1145.md) |  | Cámara de Diputadas y Diputados |  |  | 78 | 3 |  |
 | Karim Bianchi Retamales | Independiente | Senado | 15 (Región de Magallanes y la Antártica Chilena) |  |  |  |  |
 | [Karol Cariola Oliva](karol-cariola-oliva-d-973.md) |  | Cámara de Diputadas y Diputados |  |  | 82 |  |  |
@@ -208,10 +219,12 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | Lagos W., Ricardo |  | Senado |  |  |  |  |  |
 | [Latorre R., Juan Ignacio](latorre-r-juan-ignacio-s-latorre-r-juan-ignacio.md) |  | Senado |  |  | 2 |  |  |
 | [Leandro Kunstmann Collado](leandro-kunstmann-collado-d-1220.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
+| Lee F., Enrique |  | Senado |  |  |  |  |  |
 | [Leonardo Soto Ferrada](leonardo-soto-ferrada-d-1002.md) |  | Cámara de Diputadas y Diputados |  |  | 76 |  |  |
 | [Leonidas Romero Sáez](leonidas-romero-saez-d-1069.md) |  | Cámara de Diputadas y Diputados |  |  | 81 | 5 |  |
 | [Lilian Betancurt Delgado](lilian-betancurt-delgado-d-1192.md) | PDG | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
-| [Lorena Fries Monleón](lorena-fries-monleon-d-1127.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 96 | 1 |  |
+| Longton H., Andrés |  | Senado |  |  |  |  |  |
+| [Lorena Fries Monleón](lorena-fries-monleon-d-1127.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 96 | 2 |  |
 | [Lorena Pizarro Sierra](lorena-pizarro-sierra-d-1159.md) | PC | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 102 |  |  |
 | [Loreto Carvajal Ambiado](loreto-carvajal-ambiado-s-1320.md) | P.P.D. | Senado | 16 (Región de Ñuble) |  |  | 3 |  |
 | Luciano Cruz-Coke Carvallo | Evópoli | Senado | 7 (Región Metropolitana de Santiago) |  |  |  |  |
@@ -222,7 +235,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Macarena Santelices Cañas](macarena-santelices-canas-d-1251.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
 | [Maite Orsini Pascal](maite-orsini-pascal-d-1058.md) |  | Cámara de Diputadas y Diputados |  |  | 73 |  |  |
 | Manuel José Ossandón Irarrázabal | R.N. | Senado | 7 (Región Metropolitana de Santiago) |  |  |  |  |
-| [Marcela Hernando Pérez](marcela-hernando-perez-d-986.md) | PR | Cámara de Diputadas y Diputados |  | serving since 11 March 2026; 1 earlier period(s) from 11 March 2014 | 19 | 1 |  |
+| [Marcela Hernando Pérez](marcela-hernando-perez-d-986.md) | PR | Cámara de Diputadas y Diputados |  | serving since 11 March 2026; 1 earlier period(s) from 11 March 2014 | 19 | 2 |  |
 | [Marcela Riquelme Aliaga](marcela-riquelme-aliaga-d-1164.md) |  | Cámara de Diputadas y Diputados |  |  | 75 |  |  |
 | [Marcia Raphael Mora](marcia-raphael-mora-d-1163.md) |  | Cámara de Diputadas y Diputados |  |  | 78 |  |  |
 | [Marco Antonio Sulantay Olivares](marco-antonio-sulantay-olivares-d-1174.md) | UDI | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 102 |  |  |
@@ -237,7 +250,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Marlene Pérez Cartes](marlene-perez-cartes-d-1157.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 98 |  |  |
 | [Marta Bravo Salinas](marta-bravo-salinas-d-1113.md) |  | Cámara de Diputadas y Diputados |  |  | 83 |  |  |
 | [Marta González Olea](marta-gonzalez-olea-d-1130.md) |  | Cámara de Diputadas y Diputados |  |  | 62 |  |  |
-| [Matías Fernández Hartwig](matias-fernandez-hartwig-d-1209.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
+| [Matías Fernández Hartwig](matias-fernandez-hartwig-d-1209.md) | FA | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 2 |  |
 | [Matías Ramírez Pascal](matias-ramirez-pascal-d-1162.md) |  | Cámara de Diputadas y Diputados |  |  | 77 |  |  |
 | [Matías Walker Prieto](matias-walker-prieto-s-1344.md) | Demócratas | Senado | 5 (Región de Coquimbo) |  | 1 |  |  |
 | [Mauricio Ojeda Rebolledo](mauricio-ojeda-rebolledo-d-1154.md) |  | Cámara de Diputadas y Diputados |  |  | 55 |  |  |
@@ -248,6 +261,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Miguel Ángel Calisto Águila](miguel-angel-calisto-aguila-d-1016.md) |  | Cámara de Diputadas y Diputados |  |  | 76 |  |  |
 | Miguel Ángel Calisto Águila | Independiente | Senado | 14 (Región de Aysén del General Carlos Ibáñez del Campo) |  |  |  |  |
 | [Miguel Mellado Suazo](miguel-mellado-suazo-d-1050.md) |  | Cámara de Diputadas y Diputados |  |  | 83 | 1 |  |
+| Mirosevic V., Vlado |  | Senado |  |  |  |  |  |
 | [Mónica Arce Castro](monica-arce-castro-d-1101.md) |  | Cámara de Diputadas y Diputados |  |  | 83 |  |  |
 | [Natalia Romero Talguia](natalia-romero-talguia-d-1166.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 103 |  |  |
 | [Nathalie Castillo Rojas](nathalie-castillo-rojas-d-1117.md) | PC | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 102 |  |  |
@@ -285,6 +299,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Rodrigo Ramírez Parra](rodrigo-ramirez-parra-d-1242.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | Rojo Edwards | Independiente | Senado | 7 (Región Metropolitana de Santiago) |  |  |  |  |
 | [Rubén Darío Oyarzo Figueroa](ruben-dario-oyarzo-figueroa-d-1155.md) |  | Cámara de Diputadas y Diputados |  |  | 84 |  |  |
+| Sánchez M., Beatriz |  | Senado |  |  |  |  |  |
 | Sandoval P., David |  | Senado |  |  |  |  |  |
 | [Sara Concha Smith](sara-concha-smith-d-1119.md) | PCCH | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 103 | 3 |  |
 | [Sebastián Cristoffanini Jaraquemada](sebastian-cristoffanini-jaraquemada-d-1203.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
@@ -296,6 +311,7 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Sofía Cid Versalovic](sofia-cid-versalovic-d-1022.md) |  | Cámara de Diputadas y Diputados |  |  | 64 |  |  |
 | [Sofía González Cortés](sofia-gonzalez-cortes-d-1211.md) | PC | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | Soria Q., Jorge |  | Senado |  |  |  |  |  |
+| Squella O., Arturo |  | Senado |  |  |  |  |  |
 | [Stephan Schubert Rubio](stephan-schubert-rubio-d-1172.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2022 | 102 | 2 |  |
 | [Stephanie Jéldrez Ortiz](stephanie-jeldrez-ortiz-d-1216.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 2 |  |
 | [Tamara Ramírez Ramírez](tamara-ramirez-ramirez-d-1243.md) | PDG | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 1 |  |
@@ -304,9 +320,12 @@ Store read 21 October 2026. 312 member(s) listed (sitting, or with a record), 26
 | [Tomás Hirsch Goldschmidt](tomas-hirsch-goldschmidt-d-1036.md) |  | Cámara de Diputadas y Diputados |  |  | 83 |  |  |
 | [Tomás Kast Sommerhoff](tomas-kast-sommerhoff-d-1219.md) | EVOP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 | 3 |  |
 | [Tomás Lagomarsino Guzmán](tomas-lagomarsino-guzman-d-1137.md) |  | Cámara de Diputadas y Diputados |  |  | 82 |  |  |
+| Trisotti M., Renzo |  | Senado |  |  |  |  |  |
+| Urrutia B., Ignacio |  | Senado |  |  |  |  |  |
 | [Valentina Becerra Peña](valentina-becerra-pena-d-1191.md) | PREP | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Valentina Cáceres Monsálvez](valentina-caceres-monsalvez-d-1207.md) | IND | Cámara de Diputadas y Diputados |  | serving since 11 March 2026 | 19 |  |  |
 | [Vanessa Kaiser Barents-Von Hohenhagen](vanessa-kaiser-barents-von-hohenhagen-s-1510.md) | Nacional Libertario | Senado | 11 (Región de La Araucanía) |  |  | 1 |  |
+| Vial M., Cristian |  | Senado |  |  |  |  |  |
 | [Víctor Alejandro Pino Fuentes](victor-alejandro-pino-fuentes-d-1158.md) |  | Cámara de Diputadas y Diputados |  |  | 72 | 1 |  |
 | [Viviana Delgado Riquelme](viviana-delgado-riquelme-d-1125.md) |  | Cámara de Diputadas y Diputados |  |  | 84 |  |  |
 | [Vlado Mirosevic Verdugo](vlado-mirosevic-verdugo-d-991.md) |  | Cámara de Diputadas y Diputados |  |  | 82 |  |  |
@@ -350,9 +369,10 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - On our ground means what the Chile edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
 - Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
-- No verdicts: which way a vote cut for our side is a signed judgement (5CA) that this country does not have yet.
+- Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-cl.yaml (which wins); it is what the vote did, never whose side it was on.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; cl-militancias read 21 October 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Attendance: sittings from the parliament's own open data (src/attendance.py; cl-comisiones read 2026-10-21 (2 committee(s)); cl-sala read 2026-10-21). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; cl-infoprobidad read 2026-10-22 (306 row(s)); cl-senado-comisiones read 2026-10-22 (244 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 38 row(s) named no listed member and are not shown.
+- Attendance: sittings from the parliament's own open data (src/attendance.py; cl-comisiones read 2026-10-22 (2 committee(s)); cl-sala read 2026-10-22). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

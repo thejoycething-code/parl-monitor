@@ -59,9 +59,20 @@ The latest 20:
 |---|---|---|---|---|
 | 14 Sep 2026 | Modifica el Código Penal para sancionar la muerte del nonato con ocasión de los crímenes y simples delitos que se indican cometidos en cont… | 18708-07 | author | abortion |
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: PROFESIONAL; Rubro o Área o Tipo de actividad: RELACIONADOR PUBLICO |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: AGRICOLA MARIA CECILIA RIOS LIMITADA; Cantidad / Porcentaje: 7; Giro registrado en SII: AGRICOLA; Fecha de adquisición: 24-07-2014; Valor Corriente en plazo o Valor Libro: 85.936.778; Gravámenes: BIEN FAMILIAR; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1830030).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 96 of 100 sitting(s) (3 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 97 of 101 sitting(s) (3 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

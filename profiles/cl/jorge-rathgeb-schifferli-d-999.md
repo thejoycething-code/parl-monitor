@@ -48,6 +48,19 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Oct 2025 | Regula el derecho y deber preferente de los padres de educar a sus hijos | 17930-04 | author | parental rights and education, **watched** |
 
+## Declared interests (4)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: CLUB SOCIAL; Objeto de la Entidad: BENEFICENCIA; Naturaleza del vínculo: SOCIO |  |  |  |
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: CUERPO DE BOMBEROS DE TRAIGUEN; Objeto de la Entidad: VOLUNTARIADO; Naturaleza del vínculo: VOLUNTARIO |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: CLUB SOCIAL; Fecha inicio: 20-05-2000; Clasificación: NO REMUNERADA; Nombre o Razón Social: CLUB DE LEONES TRAIGUÉN; Objeto de la Entidad: BENEFICENCIA; Naturaleza del vínculo: SOCIO |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: BENEFICENCIA; Rubro o Área o Tipo de actividad: CUERPO DE BOMBEROS DE TRAIGUEN; Fecha inicio: 17-11-1997; Clasificación: NO REMUNERADA; Nombre o Razón Social: CUERPO DE BOMBEROS GUILLERMO MORALES BERTRAMI; Objeto de la Entidad: VOLUNTARIADO; Naturaleza del vínculo: VOLUNTARIO |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 27 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1706139).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
 - **Plenary**: present at 18 of 18 sitting(s), 2026-01-05 to 2026-03-05.

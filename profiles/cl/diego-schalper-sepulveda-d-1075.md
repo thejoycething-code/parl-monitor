@@ -59,9 +59,26 @@ The latest 20:
 | 6 May 2026 | Protege a los menores de edad frente a la adicción a las nuevas tecnologías y prohíbe el acceso a redes sociales y otras plataformas | 18246-18 | author | parental rights and education, free speech and civil liberties |
 | 20 Aug 2025 | Prohíbe y sanciona intervenciones quirúrgicas u hormonales para cambio de sexo en personas menores de 18 años de edad | 17798-11 | author | gender medicine and children, sex-based rights, **watched** |
 
+## Committees and groups (3)
+
+- **Committees:** Comisión Bicameral a que se refiere el artículo 153 de la Constitución Política de la República (Diputado); Comisión Especial Mixta de Presupuestos (Diputado); Comisión Primera Subcomisión Mixta de Presupuestos (Diputado).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: ACADEMICA |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: ASESORIAS GADOFA COMPAÑÍA LIMITADA; Cantidad / Porcentaje: 90; Giro registrado en SII: ASESORIAS GENERALES; Fecha de adquisición: 05-04-2022; Valor Corriente en plazo o Valor Libro: 100.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 15 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1639281).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 91 of 100 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 92 of 101 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

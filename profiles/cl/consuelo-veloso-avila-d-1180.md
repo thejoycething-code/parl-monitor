@@ -50,9 +50,15 @@ The latest 20:
 
 64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Oct 2026 | Modifica la ley N° 21.459, que establece normas sobre delitos informáticos, con el objeto de tipificar y sancionar la organización, adminis… | 18759-07 | author | free speech and civil liberties |
+
 ## Attendance
 
-- **Plenary**: present at 94 of 100 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 95 of 101 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

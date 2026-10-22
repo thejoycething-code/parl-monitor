@@ -3,115 +3,124 @@
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "27d08003faefa86d739debfc65d6b5334ec2d84567ed669f6d512cb85b98173c",
+  "content": "d3728e2aa735d7d1ad9e8b7fd525a38ce4707ccf3754dd38d7ff88f1bb6be865",
   "generated": "2026-10-11",
   "key": "18508-04",
   "ready": false,
-  "sha": "6d8c3192d7355363bf5995f140942eae8a8fcc7b710e890332a825cbdc18de12",
+  "sha": "5f8db70e6bb99a15df3adea606e0c69cb3d84bdf0c224471a1a748be6d1dced3",
   "title": "Crea una acción de tutela del derecho preferente de los padres a educar a sus hijos"
  },
  "cl-extiende-el-recurso-de-proteccion-al-derecho-pre-18698-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8b896ba417ee5490839eb5df1c289d350197f772b823b3f0d9c47db15508b41d",
+  "content": "0d9841c4783ff6a015e0584692559c990b8dbfbe66eaaa9951fed43e1a29a699",
   "generated": "2026-10-11",
   "key": "18698-07",
   "ready": false,
-  "sha": "a0e68325717c82334a1a538d731bc7a9bb576c8c9a0de07ea156ad9c261f4251",
+  "sha": "9ca152c2e6d68682418b126b52f59ea263de102026eaef5a0baf68af93618102",
   "title": "Extiende el recurso de protección al derecho preferente y el deber de los padres de educar a sus hijos"
  },
  "cl-fortalece-el-ejercicio-del-derecho-preferente-de-18733-04": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "70a739c3330a57525979f0e005166f68231b6f6979dbad65bca6e6e9fbc8a7b4",
+  "content": "e130007e5892bafe7268b29adc3f6fdda05a2581d1b9d42af28af3a01ccd4056",
   "generated": "2026-10-21",
   "key": "18733-04",
   "ready": false,
-  "sha": "2779f9a6f1744118d674e415625d6917d957dafba2e25bbad5949ee9831bf8a7",
+  "sha": "8f59668e11eab4dec77243e3dc05d59f71408c08a8eb852c447385a58d316814",
   "title": "Fortalece el ejercicio del derecho preferente de los padres a educar a sus hijos en el sistema educacional"
  },
  "cl-iniciado-en-mocion-de-los-honorables-senadores-s-18505-06": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "49a476016fd4c896204caa542fdfc4f3f7ac7f1cf8eb88fd936f995e7aea973a",
+  "content": "150130303cabc334bad8944e61ec12ac9e95de91f263661275c2c74034b85030",
   "generated": "2026-10-11",
   "key": "18505-06",
   "ready": false,
-  "sha": "f93633d0d93a0141e5ccbab9727579bfeac83d155a2d01d34d788083aa3a2fa0",
+  "sha": "77719dbfa53026eb7f2c0b51e62baa940b835821b541977c7f07ef140334d675",
   "title": "Iniciado en moción de los Honorables Senadores señor Flores y señoras Astudillo, Núñez y Vodanovic, con la que inician un proyecto de ley, que modifica la ley N° 21.325, de Migración y Extranjería, con el objeto de sancionar penalmente la celebración de matrimonios o acuerdos de unión civil con fines migratorios"
  },
  "cl-modifica-diversos-cuerpos-legales-con-el-objeto-18546-34": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "9d3784f09b30346d6866f80f3624d8c96eb8104a89439a395730da5f67876b79",
+  "content": "2741d79fcc74e5326f8273650a6227dd3a7201eafc4147d28ce561dd324ebc69",
   "generated": "2026-10-11",
   "key": "18546-34",
   "ready": false,
-  "sha": "87c3357a067a4b0acbe12c038546502c2deeb08a24beef4501a90903d919a0c4",
+  "sha": "4f4e2c752f7bf08f121139847e495a900b85929817118f070e7ebbce4c468a2d",
   "title": "Modifica diversos cuerpos legales, con el objeto de regular la gestación por subrogación altruista"
  },
  "cl-modifica-el-codigo-penal-con-el-objeto-de-tipifi-18572-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "3610d92345a459ce5dd6b206edf2c38ad936af0083d31a5e756db5e69f200fb9",
+  "content": "87fac56ce810edba27494bfca2e9bf40cdef14d7f91600e4a01ebaf6a86b7ee5",
   "generated": "2026-10-11",
   "key": "18572-07",
   "ready": false,
-  "sha": "b9b4d5207f0d2e0907f38672fd2605f729d4c1b1d02192aab05f1286daf271f1",
+  "sha": "10436565ceb41f06eccdb4b9f809124a27c2fbb90a53e0d20f951fde23de1adc",
   "title": "Modifica el Código Penal, con el objeto de tipificar la incitación pública o apología a la explotación, abuso sexual o pornografía infantil, y consagrar una circunstancia agravante en el caso de que la víctima posea una condición de discapacidad o neurodivergencia"
  },
  "cl-modifica-el-codigo-penal-para-incorporar-los-del-18579-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "6f5f5ac8523ed7ba7a6764774c743b3f46b6b31f52e3e08924596b710488a019",
+  "content": "1512c21cda6ebb3d3f668282f52709fb1f21b5792ddf54db3b5afe3dac649de2",
   "generated": "2026-10-11",
   "key": "18579-07",
   "ready": false,
-  "sha": "6b2f15896f5b3fd657adac58f833302eeae88e200e690c89c9e86dabc8f6bfa9",
+  "sha": "8c1640d0bb84efd9008f65a03346f92f0ba12e89a46c1afd7794cae95a181851",
   "title": "Modifica el Código Penal, para incorporar los delitos de atentados graves contra la dignidad y la igualdad e incitación pública al odio"
  },
  "cl-modifica-el-codigo-penal-para-sancionar-supuesto-18568-07": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "9da6f0e7c6dc00c0ea278a4ae0c7cd04e5f58e8323fd2e74a91cd83b2f989455",
+  "content": "77ee8167dd3a6944ef16b56f5c35b03131e753661b3244797ca486b89cd23f61",
   "generated": "2026-10-11",
   "key": "18568-07",
   "ready": false,
-  "sha": "e4bc5708e61ea27a90cf121d39a131d91a9b8196d0f9a4ad28e32a43562eeb1d",
+  "sha": "e4079278171d6024892c6a17f68e40bb7ff18ce782576ec6f4b098095c32f026",
   "title": "Modifica el Código Penal para sancionar supuestos de acceso a sustancias o medicamentos abortivos"
  },
  "cl-modifica-la-ley-n-19-638-sobre-constitucion-juri-18540-06": {
   "changelog": [
    "2026-10-11 tools/country_briefs.py drafted every cell",
    "2026-10-15 tools/country_briefs.py refreshed by the builder",
-   "2026-10-21 tools/country_briefs.py refreshed by the builder"
+   "2026-10-21 tools/country_briefs.py refreshed by the builder",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "32385ede8c0f71073d81cecbf48f07e2cb4197644652eef49f3a6794e69b36d1",
+  "content": "12c3701895f452e5a57a8debcdb3c73a5e980cfcd8380abdd5934d9faa4fcfbe",
   "generated": "2026-10-11",
   "key": "18540-06",
   "ready": false,
-  "sha": "a254db677fc1e3c30cd381b682d6e287d37e8e8793de566d3bcb3a1ca87931b0",
+  "sha": "671b19899e37fa95f9c5a100bfc23434685cf289b5acc66329180fb952db8445",
   "title": "Modifica la ley N°19.638, sobre constitución jurídica de las iglesias y organizaciones religiosas, para simplificar la obtención de la personalidad jurídica de las entidades religiosas y garantizar su igualdad de trato ante los órganos del Estado."
  }
 }

@@ -56,9 +56,19 @@ The latest 20:
 | 28 Sep 2026 | Modifica el Código Penal para declarar imprescriptible la acción penal derivada de los delitos de parricidio, femicidio y homicidio. | 18686-07 | author | sex-based rights |
 | 6 May 2026 | Protege a los menores de edad frente a la adicción a las nuevas tecnologías y prohíbe el acceso a redes sociales y otras plataformas | 18246-18 | author | parental rights and education, free speech and civil liberties |
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: HECTOR BARRIA ANGULO CONSULTORIA Y CAPACITACION EIRL; Cantidad / Porcentaje: 100; Giro registrado en SII: CONSULTORIA Y CAPACITACION; Fecha de adquisición: 03-12-2012; Valor Corriente en plazo o Valor Libro: 1.100.590; Gravámenes: USUFRUCTO; Tiene Calidad de Controlador: true |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 15 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1839841).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 92 of 100 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 93 of 101 sitting(s) (7 excused or with a reason given), 2026-01-05 to 2026-10-21.
 - **Salud**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-03-03.
 - **Ética y Transparencia**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-03-03.
 

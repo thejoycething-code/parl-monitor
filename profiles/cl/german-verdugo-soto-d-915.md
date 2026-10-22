@@ -55,9 +55,20 @@ Every vote:
 |---|---|---|---|---|
 | 22 Sep 2026 | Fortalece el ejercicio del derecho preferente de los padres a educar a sus hijos en el sistema educacional | 18733-04 | author | parental rights and education |
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Comunidades, sociedades, empresas | Título (derecho o acción): ACCION; Nombre o Razón Social: INMOBILIARIA LAS TEJAS S.A.; Cantidad / Porcentaje: 1.852; Giro registrado en SII: INMOBILIARIA; Fecha de adquisición: 31-07-1992; Valor Corriente en plazo o Valor Libro: 100.000.000; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: SOCIEDAD AGRÍCOLA GANADERA FORESTAL Y MINERA LA ESCUADRA LIMITADA; Cantidad / Porcentaje: 16.67; Giro registrado en SII: AGRICOLA; Fecha de adquisición: 22-08-2016; Valor Corriente en plazo o Valor Libro: 522.035.746; Gravámenes: OTRO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 31 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1722214).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 80 of 82 sitting(s) (1 excused or with a reason given), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 81 of 83 sitting(s) (1 excused or with a reason given), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

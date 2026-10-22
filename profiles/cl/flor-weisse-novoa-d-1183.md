@@ -55,9 +55,15 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Aug 2025 | Prohíbe y sanciona intervenciones quirúrgicas u hormonales para cambio de sexo en personas menores de 18 años de edad | 17798-11 | author | gender medicine and children, sex-based rights, **watched** |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Especial Mixta de Presupuestos (Diputada); Comisión Quinta Subcomisión Mixta de Presupuestos (Diputada).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
-- **Plenary**: present at 92 of 100 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 93 of 101 sitting(s) (8 excused or with a reason given), 2026-01-05 to 2026-10-21.
 - **Salud**: attended 1 of 1 sitting(s), 2026-01-20 to 2026-01-20.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

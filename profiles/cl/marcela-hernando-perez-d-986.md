@@ -47,15 +47,28 @@ Every vote:
 | 21 Apr 2026 | Afirmativo | PR (on the day, militancias) | Boletín N° 18156-04 Artículo 87 ter, incorporado por el artículo 2 del proyecto, con la indicación renovada, que agrega un nuevo inciso seg… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 21 Apr 2026 | Afirmativo | PR (on the day, militancias) | Boletín N° 18156-04 Indicación renovada que sustituye el inciso final del artículo 16 J incorporado por el artículo 1 del proyecto, por uno… | marriage and family, tier 2 |
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 1 Oct 2026 | Modifica la ley N° 21.459, que establece normas sobre delitos informáticos, con el objeto de tipificar y sancionar la organización, adminis… | 18759-07 | author | free speech and civil liberties |
 | 9 Oct 2014 | Modifica diversos cuerpos legales con el objeto de permitir la eutanasia, haciendo efectiva la autonomía de las personas en caso de enferme… | 9644-11 | author | assisted dying, **watched** |
+
+## Declared interests (3)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades en que haya participado en los últimos 12 meses | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: MEDICO; Objeto de la Entidad: COLEGIO MÉDICO; Naturaleza del vínculo: AFILIADA |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: MEDICO; Fecha inicio: 01-04-1986; Clasificación: NO REMUNERADA; Nombre o Razón Social: MARCELA HERNANDO; Objeto de la Entidad: COLEGIO MEDICO; Naturaleza del vínculo: AFILIADA |  |  |  |
+| Comunidades, sociedades, empresas | Título (derecho o acción): DERECHO; Nombre o Razón Social: SOCIEDAD DE INVERSIONES COGOTÍ LTDA; Cantidad / Porcentaje: 32; Giro registrado en SII: SOCIEDAD DE INVERSIONES; Fecha de adquisición: 29-12-1995; Valor Corriente en plazo o Valor Libro: 318.665.204; Gravámenes: NINGUNO; Tiene Calidad de Controlador: false |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 1 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1820783).
+
+The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 82 sitting(s) (7 excused or with a reason given), 2026-03-11 to 2026-10-20.
+- **Plenary**: present at 76 of 83 sitting(s) (7 excused or with a reason given), 2026-03-11 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

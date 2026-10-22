@@ -21,6 +21,12 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 | 3 Apr 2024 | Modifica la ley N° 20.418, que fija normas sobre información, orientación y prestaciones en materia de regulación de la fertilidad, para pr… | 16709-11 | author | parental rights and education, surrogacy and embryology |
 | 3 Apr 2024 | Modifica el Código Sanitario, para incorporar entre los servicios de los profesionales que señala, la adopción de acciones para prevenir la… | 16708-11 | author | surrogacy and embryology |
 
+## Committees and groups (4)
+
+- **Committees:** Comisión Bicameral del artículo 66 de la LOC Congreso Nacional (Integrante); Comisión de Medio Ambiente, Cambio Climático y Bienes Nacionales (Presidente); Comisión de Régimen Interior (Integrante); Comisión de Salud (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Deputies: the party on the day, from the Cámara's militancias. Senators: the party on the day from the BCN's party history where it covers the vote (X6), otherwise the party when the vote was collected, as listed.

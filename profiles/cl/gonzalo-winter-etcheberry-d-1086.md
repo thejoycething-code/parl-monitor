@@ -59,9 +59,20 @@ The latest 20:
 |---|---|---|---|---|
 | 27 Apr 2026 | Establece un marco integral de protección de niñas, niños y adolescentes en el uso de redes sociales | 18224-18 | author | parental rights and education, free speech and civil liberties |
 
+## Declared interests (2)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: GREMIAL; Rubro o Área o Tipo de actividad: PARTIDO POLITICO; Fecha inicio: 22-07-2024; Clasificación: NO REMUNERADA; Nombre o Razón Social: FRENTE AMPLIO; Objeto de la Entidad: POLITICA; Naturaleza del vínculo: MIEMBRO COMITE CENTRAL |  |  |  |
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: DIPUTADO; Fecha inicio: 11-03-2024; Clasificación: REMUNERADA; Nombre o Razón Social: CAMARA DE DIPUTADOS |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 24 March 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1681376).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 94 of 100 sitting(s) (5 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 95 of 101 sitting(s) (5 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

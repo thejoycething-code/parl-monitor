@@ -62,9 +62,19 @@ The latest 20:
 | 20 Aug 2025 | Prohíbe y sanciona intervenciones quirúrgicas u hormonales para cambio de sexo en personas menores de 18 años de edad | 17798-11 | author | gender medicine and children, sex-based rights, **watched** |
 | 16 Jun 2025 | Modifica la ley N° 21.430 para prohibir toda práctica, tratamiento o cirugía que atente contra el sano desarrollo físico y psíquico de niño… | 17636-18 | author | gender medicine and children, **watched** |
 
+## Declared interests (1)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Actividades que realiza o en que participa a la fecha de la declaración | Tipo de actividad: LABORAL; Rubro o Área o Tipo de actividad: DIPUTADA DE LA REPUBLICA; Fecha inicio: 11-03-2018; Clasificación: REMUNERADA; Nombre o Razón Social: CAMARA DE DIPUTADOS |  |  |  |
+
+From the member's own Declaración de Intereses y Patrimonio of 8 September 2026 (Ley 20.880), published by InfoProbidad (CC BY 4.0): activities, companies and other sources of conflict only; the spouse's and dependants' sections and the declared family are never read; [the source's page](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1831778).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 96 of 100 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-20.
+- **Plenary**: present at 97 of 101 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-10-21.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
