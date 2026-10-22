@@ -89,6 +89,20 @@ class StatusTests(unittest.TestCase):
 
 
 class PlacementTests(unittest.TestCase):
+    def test_a_taxonomy_false_positive_is_left_off_the_sheet(self):
+        conn = store()
+        entries = dict(ENTRIES)
+        entries["commons-44-1-900"] = {"key": "commons-44-1-900", "placeable": False,
+                                       "reason": "TAXONOMY FALSE POSITIVE (title words). Not our ground."}
+        rows, divisions, _ = c5.build_rows(conn, 2, "commons", entries, {}, today="2026-09-26")
+        self.assertNotIn("commons-44-1-900", [d["division_key"] for d in divisions])
+        lines = " ".join(c for r in rows for c in r["comments"])
+        self.assertNotIn("A later decisive MAID vote", lines)
+        # A procedural entry that is NOT a false positive still shows as evidence.
+        entries["commons-44-1-900"] = {"key": "commons-44-1-900", "placeable": False, "reason": "Procedure."}
+        rows, divisions, _ = c5.build_rows(conn, 2, "commons", entries, {}, today="2026-09-26")
+        self.assertIn("commons-44-1-900", [d["division_key"] for d in divisions])
+
     def test_a_draft_file_places_nobody(self):
         drafts = {k: dict(v, draft=True) for k, v in ENTRIES.items()}
         rows, _ = rows_by_id(store(), entries=drafts)

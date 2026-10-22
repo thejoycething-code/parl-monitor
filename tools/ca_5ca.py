@@ -182,6 +182,16 @@ NOT_PLACED = {"draft": "reading DRAFT -- not placed",
               "none": "no reading -- not placed"}
 
 
+
+def false_positive(entry):
+    """A reading that found the division is not on our ground at all: the
+    taxonomy matched its title, the text says otherwise (`placeable: false`,
+    reason "TAXONOMY FALSE POSITIVE ..."). Such a division is left off the
+    sheet entirely, not listed as evidence (23 October 2026: C-16's divisions
+    showed in members' evidence trails)."""
+    return bool(entry) and entry.get("placeable") is False and \
+        "TAXONOMY FALSE POSITIVE" in str(entry.get("reason") or "").upper()
+
 def not_placed(entry):
     st = status(entry)
     return NOT_PLACED[st].format(reason=(entry or {}).get("reason") or "")
@@ -343,7 +353,8 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
     members = chamber_members(conn, chamber)
     divisions = [dict(r) for r in conn.execute(
         "SELECT * FROM ca_divisions WHERE chamber=? AND positions_fetched=1 "
-        "ORDER BY date", (chamber,)) if _in_area(r["areas"], area)]
+        "ORDER BY date", (chamber,)) if _in_area(r["areas"], area)
+        and not false_positive(entries.get(r["division_key"]))]
     votes = {}
     for d in divisions:
         votes[d["division_key"]] = {r["person_id"]: (r["position"], r["party"]) for r in conn.execute(

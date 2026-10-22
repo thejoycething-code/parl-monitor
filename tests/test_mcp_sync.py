@@ -73,6 +73,16 @@ class LatestSheetTests(unittest.TestCase):
         touch(self.dir, "5ca-evaluate-tia-2026-10-20.csv")
         self.assertEqual(mcp_sync.latest_sheets(self.dir), {})
 
+    def test_footer_lines_are_not_members(self):
+        touch(self.dir, "ca-5ca-senate-assisted-dying.csv",
+              "Decision-Maker,++,+,0,-,--,Target (Y/N),Based on,Confidence,Evidence items,Comments\n"
+              "Batters (C),1,,,,,,votes,high,4,x\n"
+              "Totals - 95 sitting decision-makers (81 former listed, not counted),40,10,20,5,20,,,,,\n"
+              "Passed on voice, no member record: 2026-06-04 C-9,,,,,,,,,,\n"
+              "Not trusted (tally check failed), not shown: x,,,,,,,,,,\n")
+        names = [r[6] for r in mcp_sync.fiveca_rows(self.dir)]
+        self.assertEqual(names, ["Batters (C)"])
+
     def test_rows_carry_placement_and_every_column(self):
         touch(self.dir, "5ca-abortion-2026-10-20.csv",
               "Decision-Maker,++,+,0,-,--,Target (Y/N),Based on,Confidence,Evidence items,Comments\n"

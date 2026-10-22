@@ -144,6 +144,16 @@ NOT_PLACED = {"draft": "reading DRAFT -- not placed",
               "none": "no reading -- not placed"}
 
 
+
+def false_positive(entry):
+    """A reading that found the division is not on our ground at all: the
+    taxonomy matched its title, the text says otherwise (`placeable: false`,
+    reason "TAXONOMY FALSE POSITIVE ..."). Such a division is left off the
+    sheet entirely, not listed as evidence (23 October 2026: C-16's divisions
+    showed in members' evidence trails)."""
+    return bool(entry) and entry.get("placeable") is False and \
+        "TAXONOMY FALSE POSITIVE" in str(entry.get("reason") or "").upper()
+
 def not_placed(entry):
     return NOT_PLACED[status(entry)].format(reason=(entry or {}).get("reason") or "")
 
@@ -183,7 +193,7 @@ def build_rows(conn, prov, area, entries, bill_entries, amendments=None, party_c
         return json.dumps(stated) if stated else r["areas"]
     all_divs = [dict(r) for r in conn.execute(
         "SELECT * FROM prov_divisions WHERE prov=? ORDER BY date, division_key", (prov,))
-        if _in_area(division_areas(r), area)]
+        if _in_area(division_areas(r), area) and not false_positive(entries.get(r["division_key"]))]
     trusted = [d for d in all_divs if d["kind"] == "recorded" and d["positions_ok"] == 1]
     untrusted = [d for d in all_divs if d["kind"] == "recorded" and d["positions_ok"] != 1]
     voice = [d for d in all_divs if d["kind"] == "voice"]

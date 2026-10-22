@@ -223,6 +223,22 @@ def latest_sheets(directory=FIVECA_DIR):
     return {k: v for k, v in out.items() if v[1] != "uk" or v[4] == newest[v[2]]}
 
 
+# The footer lines every sheet writer adds under its members (tools/*_5ca.py,
+# src/readings5ca.py): the column totals, the voice votes, the untrusted
+# divisions. Read as members they were 263 "Totals" rows placed at ++ on
+# 22 October 2026, one per sheet in every country.
+FOOTER = ("totals", "passed on voice", "not trusted", "readings for", "automatic")
+
+
+def is_footer(name, row):
+    """A sheet's footer line, not a member: a known footer heading, or a row
+    with more than one placement column filled (the totals hold a count in
+    every column; a member has one mark)."""
+    if name.lower().startswith(FOOTER):
+        return True
+    return sum(1 for p in PLACEMENTS if str(row.get(p) or "").strip()) > 1
+
+
 def placement_of(row):
     for p in PLACEMENTS:
         if str(row.get(p) or "").strip():
@@ -246,7 +262,7 @@ def fiveca_rows(directory=FIVECA_DIR):
             # before 3.11 refuses a line that holds one ("line contains NUL").
             for i, row in enumerate(csv.DictReader(line.replace("\0", "") for line in f), 1):
                 name = (row.get("Decision-Maker") or "").strip()
-                if not name:
+                if not name or is_footer(name, row):
                     continue
                 yield (sheet, cc, chamber, issue, date, i, clean(name), placement_of(row),
                        clean(row.get("Target (Y/N)")), clean(row.get("Based on")),
