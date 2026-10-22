@@ -260,6 +260,27 @@ PERMISSIONS = (
         "Our question whether paging is acceptable is unanswered, so we do not page.",
         "docs/robots-runtime.md#written-permissions",
         asks_robots=True),
+    # Logius (KOOP), 22 October 2026 (Chris, 'Action 2'), melding KOOP26101236:
+    # repository.overheid.nl and www.internetconsultatie.nl answer
+    # `User-agent: * Disallow: /`; KOOP wrote that the SRU API is public and
+    # may be queried in bulk, and that open consultations are in the RSS
+    # feed. Only the SRU endpoint (with its query string) and the one feed
+    # are listed: the repository's /frbr/ files and every internetconsultatie
+    # page are still asked, and refused.
+    Permission(
+        ("https://repository.overheid.nl/sru?", "https://www.internetconsultatie.nl/rss/feed"),
+        "Logius (KOOP), Ministry of the Interior and Kingdom Relations "
+        "(meldingen.publicatie@logius.nl, melding KOOP26101236)",
+        "2026-10-22",
+        "\"De SRU API is openbaar beschikbaar en bevragen in bulk is toegestaan. Er is geen "
+        "registratie, een User-Agent meegeven wordt gewaardeerd. Een gangbare frequentie is "
+        "100 verzoeken/minuut, maar deze limieten kunnen veranderen; daarom de vraag om af te "
+        "houden bij het ontvangen van een 429-respons.\" \"Consultaties die via Internet "
+        "Consultatie worden gepubliceerd zijn niet via SRU opvraagbaar. Via "
+        "https://www.internetconsultatie.nl/rss/feed zijn deze wel in een RSS feed "
+        "opvraagbaar.\" (User-Agent appreciated; about 100 requests a minute is typical; "
+        "back off on a 429.)",
+        "docs/robots-runtime.md#written-permissions"),
 )
 
 
