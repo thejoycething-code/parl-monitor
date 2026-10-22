@@ -218,5 +218,115 @@ class Sections(unittest.TestCase):
         self.assertNotIn("Proyecto cerrado", page)
 
 
+class ThinHomes(unittest.TestCase):
+    """Parity package 13 (21 October 2026): the EU, Croatia, Argentina, Mexico
+    and Latin America homes filled from what the store already holds."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.conn = sqlite3.connect(":memory:")
+        self.conn.executescript("""
+        CREATE TABLE mx_divisions (division_key TEXT, chamber TEXT, date TEXT);
+        CREATE TABLE gt_divisions (division_key TEXT, date TEXT);
+        CREATE TABLE co_divisions (division_key TEXT, chamber TEXT, date TEXT);
+        CREATE TABLE mx_rulings (ruling_key TEXT, court TEXT, kind TEXT, case_no TEXT, formation TEXT, date TEXT,
+            title TEXT, summary TEXT, decision TEXT, url TEXT, areas TEXT, matched_terms TEXT, tier INTEGER,
+            first_seen TEXT, last_seen TEXT);
+        CREATE TABLE uy_questions (question_key TEXT, chamber TEXT, legislature TEXT, date TEXT, organismo TEXT,
+            autores TEXT, tema TEXT, estado TEXT, url_oficio TEXT, url_respuesta TEXT, areas TEXT);
+        """)
+        self.conn.executemany("INSERT INTO mx_divisions VALUES (?,?,?)", [
+            ("a", "diputados", "2026-10-07"), ("b", "diputados", "2026-09-30"), ("c", "senado", "2025-01-01")])
+        self.conn.executemany("INSERT INTO gt_divisions VALUES (?,?)", [("a", "2026-10-15")])
+        self.conn.executemany("INSERT INTO co_divisions VALUES (?,?,?)", [("a", "senado", "2024-09-25")])
+        self.conn.executemany("INSERT INTO mx_rulings VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", [
+            ("c129", "Suprema Corte", "ruling", "", "", None, "Comunicado 129: gestación subrogada", "", "",
+             "https://scjn/129", "[10]", "", 1, "2026-10-19", "2026-10-19"),
+            ("c1", "Suprema Corte", "ruling", "", "", "2026-10-01", "Migración", "", "", "https://scjn/1", "[11]",
+             "", 1, "2026-10-19", "2026-10-19"),
+            ("c2", "Suprema Corte", "press", "", "", "2026-10-01", "Press only", "", "", "https://scjn/2", "[1]",
+             "", 1, "2026-10-19", "2026-10-19")])
+        self.conn.executemany("INSERT INTO uy_questions VALUES (?,?,?,?,?,?,?,?,?,?,?)", [
+            ("L50/1", "diputados", "50", "2026-10-06", "PRESIDENCIA DE LA REPÚBLICA", "Dolores González",
+             "FECUNDIDAD Y MATERNIDAD", "SIN CONTESTAR", "https://uy/1", "", "[1, 11]"),
+            ("L50/2", "diputados", "50", "2026-10-06", "MINISTERIO DEL INTERIOR", "A", "Migration", "", "", "", "[11]")])
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def test_eu_dossier_board_is_the_bills_board(self):
+        doc = _doc("# EU\n\n## Reference\n\n### Dossier board (1 watched)\n\n| Dossier | Why we track it | Stage | Movement |\n"
+                   "|---|---|---|---|\n| [2022/0155(COD)](https://oeil.europarl.europa.eu/x?reference=2022/0155(COD)) "
+                   "CSA Regulation | why | First reading | no change |\n")
+        board, n = ch.bills_section(doc, self.conn, "eu", TODAY, LABELS)
+        self.assertEqual(n, 0)
+        self.assertEqual(board["name"], "Bills we track, all legislatures")
+        self.assertEqual(board["tables"][0]["head"][:2], ["Bill or dossier", "Where"])
+        page = home_page._bills(board)
+        self.assertIn("reference=2022/0155%28COD%29", page)
+        self.assertIn("CSA Regulation", page)
+
+    def test_board_from_the_tracker_when_the_edition_has_none(self):
+        items = [{"type": "bill", "title": "Ley A", "url": "https://co/a", "where": "Colombia", "stage": "Comisión",
+                  "next": None, "date": "2026-10-01", "areas": ["Abortion"]},
+                 {"type": "bill", "title": "Ley B", "url": None, "where": "Peru", "stage": "Pleno",
+                  "next": "2026-10-23", "next_label": "Plenary", "date": "2026-09-01", "areas": []},
+                 {"type": "vote", "title": "Not a bill"}]
+        doc = _doc("# Latam\n\n## This month\n\n- x\n")
+        board, _n = ch.bills_section(doc, self.conn, "latam", TODAY, LABELS, items)
+        rows = board["tables"][0]["rows"]
+        self.assertEqual([r[0] for r in rows], ["Ley B", "[Ley A](https://co/a)"])     # dated first
+        self.assertEqual(rows[0][3], "23 Oct: Plenary")
+        self.assertIsNone(ch.bills_section(_doc("# X\n"), self.conn, "latam", TODAY, LABELS, [])[0])
+
+    def test_last_votes_header(self):
+        self.assertEqual(ch.last_votes(self.conn, "mx", TODAY), ["Chamber of Deputies: last recorded vote 7 Oct"])
+        parts, note = ch.sitting(self.conn, "latam", TODAY)
+        self.assertEqual(parts, ["Guatemala Congress: last recorded vote 15 Oct"])     # Colombia's 2024 vote: too old
+        self.assertIn("last recorded votes instead", note)
+
+    def test_courts_from_the_store(self):
+        sec, note = ch.court_section(self.conn, "mx", TODAY)
+        self.assertIsNone(note)
+        self.assertEqual(len(sec["items"]), 1)                   # migration hidden, a press note not shown
+        self.assertIn("Undated (first read 19 Oct)", sec["items"][0])
+        self.assertIn("[Comunicado 129: gestación subrogada](https://scjn/129)", sec["items"][0])
+        self.assertEqual(ch.court_section(self.conn, "hr", TODAY), (None, "no court collector for this edition"))
+        doc = _doc("# MX\n\n## This week\n\n- x\n")
+        _doc_, _extra, report = ch.enrich(doc, self.conn, "mx", TODAY, LABELS, [], fiveca_dir=self.tmp,
+                                          config_dir=self.tmp)
+        self.assertEqual(report["courts"], (1, None))
+
+    def test_latam_questions(self):
+        rows = ch.question_rows(self.conn, "latam", TODAY, days=45)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["who"], "Dolores González")
+        self.assertEqual(rows[0]["dept"], "Presidencia De La República")
+        self.assertFalse(rows[0]["answered"])
+        sec, _note = ch.ministers_section(self.conn, "latam", TODAY, LABELS)
+        self.assertIn("from the last 45 days", sec["intro"][0])
+
+    def test_eu_grid_placements(self):
+        with open(os.path.join(self.tmp, "eu-5ca.csv"), "w", encoding="utf-8") as h:
+            h.write("Decision-Maker,Country,Group,Column,Comments,Evidence: x\n"
+                    "Anna ALLY,Poland,ECR,++,,\n"
+                    "Ben FOE,France,Renew,--,\"against us, defying their group, on X\",\n"
+                    "Cara ZERO,Italy,EPP,0,,\n"
+                    "Dan MILD,Spain,EPP,-,,\n")
+        sec, n = ch.people_section("eu", self.tmp)
+        self.assertEqual(n, 3)
+        rows = sec["tables"][0]["rows"]
+        self.assertEqual(rows[0][0], "Anna ALLY (ECR, Poland)")
+        self.assertEqual(rows[1][2], "Against us, defying their group, on X. From the EU 5CA grid.")
+
+    def test_latam_reads_member_sheets_with_their_country(self):
+        head = "Decision-Maker,++,+,0,-,--,Target (Y/N),Based on,Confidence,Evidence items,Profile,Comments,Party,Where\n"
+        with open(os.path.join(self.tmp, "gt-5ca-congreso-religious-freedom.csv"), "w", encoding="utf-8") as h:
+            h.write(head + "Ana Ruiz (CABAL),1,,,,,,\"a vote, 14 months ago\",strong,6,,,CABAL,\n")
+        sec, n = ch.people_section("latam", self.tmp)
+        self.assertEqual(n, 1)
+        self.assertIn("Religious freedom (Congreso, Guatemala)", sec["tables"][0]["rows"][0][2])
+
+
 if __name__ == "__main__":
     unittest.main()
