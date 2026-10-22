@@ -202,6 +202,12 @@ class SecondRound(unittest.TestCase):
         self.assertIn("https://drive.google.com/uc?export=download&amp;id=S1", page)       # its captions
         self.assertIn("drive.google.com/file/d/' + d.dataset.drive + '/preview", page)
 
+    def test_no_link_into_the_private_repo(self):
+        """The repo is private since 22 October 2026: a staff reader without
+        access would land on a 404, so the Files tab links Drive, not GitHub."""
+        page = debate_packs.page(self.folder)
+        self.assertNotIn("github.com/thejoycething-code", page)
+
     def test_11_report_opens_as_a_google_doc(self):
         page = debate_packs.page(self.folder)
         self.assertIn('href="https://docs.google.com/document/d/D1/edit"', page)
