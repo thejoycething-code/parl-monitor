@@ -39,10 +39,15 @@ CA_STANCE_MAX (40) a week, newest first. Stored as the UK pass stores
 (stance table, model 'claude-code-session').
 
 WHAT IT CHANGES. tools/ca_5ca.py shows the reading on each speech and
-question line of a sheet ("stance pass +2: why"); it still places nobody:
-a Canadian column moves only on a confirmed vote or sponsorship reading
-(config/ca_stance.yaml). Whether a speech reading may place a member, as
-Germany's does, is Christopher's decision.
+question line of a sheet ("stance pass +2: why"). Since 22 October 2026
+(Christopher: "Yes, let speech readings place members like Germany") the
+readings PLACE a member on the federal sheets by Germany's rule
+(tools/de_5ca.py), under one condition: a signed reading in
+config/ca_stance.yaml always wins, so a reading decides only a member no
+confirmed vote or sponsorship reading places. Such rows are labelled
+[SPEECH READING] on the sheet and on the member's profile
+(src/member_profiles.py, "## 5CA placement"). tools/ca_5ca.py's docstring
+has the rule in full.
 
 ONE WRITER AT A TIME on data/parl-monitor.db.
 """
