@@ -102,6 +102,26 @@ SCHEMA = (
         detail     TEXT,
         PRIMARY KEY (source, run_date)
     )""",
+    # Official statistics on our ground (tools/stats_watch.py, 22 October
+    # 2026): the UK, PHS and NRS release calendars, one row per release.
+    """CREATE TABLE IF NOT EXISTS stats_releases (
+        key              TEXT PRIMARY KEY,   -- GOV.UK path, or 'phs:<slug>' / 'nrs:<slug>'
+        source           TEXT NOT NULL,      -- govuk-calendar / phs / nrs
+        title            TEXT NOT NULL,
+        producer         TEXT,               -- 'DHSC', 'NISRA, DoH (NI)', 'Public Health Scotland'
+        release_date     TEXT,               -- YYYY-MM-DD; NULL when only a month or season is given
+        date_text        TEXT,               -- 'Winter 2026/27', 'November 2026'
+        state            TEXT,               -- provisional / confirmed / cancelled / month only
+        url              TEXT,
+        topics           TEXT,               -- json list of config/stats_watch.yaml keys
+        areas            TEXT,               -- json list of area numbers
+        first_seen       TEXT NOT NULL,
+        last_seen        TEXT NOT NULL,
+        previous_date    TEXT,               -- the date before the last move
+        date_changed_on  TEXT,               -- the run that saw the move
+        description      TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS stats_releases_date ON stats_releases (release_date)",
     "CREATE INDEX IF NOT EXISTS uk_petitions_state ON uk_petitions (state, last_seen)",
     "CREATE INDEX IF NOT EXISTS govuk_docs_type ON govuk_docs (doc_type, public_updated_at)",
 )

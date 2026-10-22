@@ -2026,6 +2026,7 @@ TABLES = (
     "govuk_docs",
     "govuk_text_reads",     # texts read for a match (18 October 2026)
     "uk_civic_runs",
+    "stats_releases",       # official statistics calendar (tools/stats_watch.py, 22 October 2026)
     "atl_reads",
     # The Netherlands' Tweede Kamer (tools/nl_rollcalls.py), created by
     # src/nl_store.ensure_schema -- declared from day one.
