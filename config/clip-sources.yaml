@@ -83,9 +83,11 @@ ca:
     (/embed/en/m/<meeting id>), a Senate speech opens the sitting's debates.
     A person watches there, downloads the speech, and runs
     `cut --pack ... --video FILE`; the tool finds the passage in that file by
-    its words. A request for automated access to the Office of the Speaker was drafted on
-    22 October 2026 for Christopher to send; if granted, record it here and move to
-    `allowed`.
+    its words. Automated access (and an end to the 403) was asked of the Office
+    of the Speaker on 22 October 2026: sent by Christopher to info@parl.gc.ca
+    (General Information, to pass on; the Office publishes no direct address),
+    copy infonet@parl.gc.ca (Technical Support), Gmail thread 1a1642351e99c696.
+    If granted, record it here and move to `allowed`.
   how_to_get: >-
     Open each `watch:` link in sequence.md, go to the time shown, and save the
     speech (the player's own clip or download, or a few minutes around the
