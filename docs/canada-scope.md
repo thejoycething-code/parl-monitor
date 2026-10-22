@@ -1179,7 +1179,7 @@ House source refused us that day:
 |---|---|---|---|---|
 | Bills | `www.parl.ca` (LEGISinfo) in a `ca-rollcalls` gap or the breaker file; ourcommons.ca alone does not | `/bills/?session=45-1` (one request, 194 bills on 22 October); `/bills/45-1/<number>/` for every bill on our ground and every bill new to us | `ca_bills` | a new bill: `name.en` long title, `short_title.en`, `introduced` (introduced_at), `legisinfo_id`, classified on both titles; status: `status_code` mapped to LEGISinfo's own words where the pair was seen beside a stored LEGISinfo row (RoyalAssentGiven, HouseAt2ndReading, SenateAt2ndReading, SenateInCommittee, OutsideOrderPrecedence, BillDefeated; `STATUSES`), else `status.en` verbatim; type from `home_chamber` + `private_member_bill` (a Senate non-government bill gets none: public or private is not said); sponsor from `sponsor_politician_url`, the MP's House PersonId through `ca_openparl_politicians`, never a name; `vote_urls` give a stored division with no bill its bill. LEGISinfo's short title, type and dates are never overwritten. C-1 and S-1 (pro forma) are skipped |
 | Written questions | rides on the speeches part (no extra request) | the sitting's `/speeches/` already read | `ca_questions`, `pq_answers` | h2 "Questions on the Order Paper" / "Questions Passed as Orders for Returns", h3 "Question No.NNNN—": first statement = the asker (`attribution`, politician link to PersonId) and the question text; later statements = the answerer (`attribution`) and the answer; "(Return tabled)" = a return. Kept when on our ground (classified on the question's own words as `tools/ca_chamber.py` does), key `<parl>-<sess>/q-<n>` (the House's), dated the sitting, `source='openparliament'`; pq_answers `reader_version='openparliament-1'`. The Parliamentary Secretary's lists ("answered today: Nos. …", "Questions Nos. … could be made orders for returns") mark a STORED question of ours answered that day, nothing else; a row the House's own pages wrote keeps its words, date and NULL source |
-| MP contacts | an ourcommons.ca refusal (`ca-rollcalls` or `ca-hansard`) | `/politicians/<slug>/` | `mi_contacts`, source `ca-openparliament-contacts`; `mi_runs` | `email`, `voice` (phone), the ourcommons.ca page from `links` (web); sitting MPs only, one a second, each at most every 7 days (`ca_openparl_politicians.contacts_read_at`); a member with none keeps no row. Constituency offices, social accounts and the photo are not read (photos: licence question with Chris) |
+| MP contacts | an ourcommons.ca refusal (`ca-rollcalls` or `ca-hansard`) | `/politicians/<slug>/` | `mi_contacts`, source `ca-openparliament-contacts`; `mi_runs` | `email`, `voice` (phone), the ourcommons.ca page from `links` (web); sitting MPs only, one a second, each at most every 7 days (`ca_openparl_politicians.contacts_read_at`); a member with none keeps no row. Constituency offices, social accounts and the photo are not read (photos: licence question with Chris). Never credited to openparliament.ca (Chris, 22 October 2026) |
 | House committees | an ourcommons.ca refusal | `/committees/?limit=100` (31 committees), `/committees/<slug>/` once for its acronyms (monthly at most), `/committees/meetings/?date__gte=<14 days back>` (65 meetings on 22 October, 27 ahead) | `ca_openparl_committees`, `ca_openparl_meetings` | meeting key `<session>-<ACR>-<n>` as the House keys it; `in_camera`, `has_evidence` as listed. The week ahead (`src/agendas/ca.fill_from_store`) adds the meetings ahead, read this week, when the House's own notices refuse us: "Meeting <n>", House committee: <name>, in camera as listed, linked to the House's notice. The API gives no study titles, so such a point is never on our ground by its own words; the Coverage line credits openparliament.ca |
 
 **What the written questions give, measured (22 October 2026).** The House's
@@ -1196,7 +1196,8 @@ at most mark stored questions answered from the Parliamentary Secretary's
 lists. Older Hansard is rich: the 18 September 2023 sitting's first 500
 statements held 129 questions printed with their answers or returns, 18 on
 our ground (two on MAID statistics). Backfilling 44-1 and earlier would cost
-about one request per sitting and is NOT done; a decision for Chris.
+about one request per sitting and is NOT done; a decision for Chris. (Chris
+decided the same day: backfill it; see "Written-question backfill" below.)
 
 **Not built.** Bill stages and their dates (the API gives none, so "moved
 this week" still comes from LEGISinfo's stage dates); Royal Assent's date
@@ -1210,6 +1211,58 @@ shared client, to confirm the shapes: the bill list and 18 bill records,
 the committee list (twice) and 27 committee records, the meeting list
 (three filters) and one meeting record, one politician, five sittings'
 speeches. The fixtures follow those shapes with invented names and words.
+
+### Written-question backfill, contacts credit, committee subjects, 22 October 2026 (branch `ca-openparl-3`)
+
+Chris's decisions of 22 October 2026:
+
+**A. Written questions and answers from earlier Parliaments.**
+`tools/ca_openparliament.py --backfill-questions --since 2010-01-01 --minutes 300`
+(part 8; the Mini job `jobs/ca-questions-backfill.sh`, by hand, no plist,
+rerun until it says every sitting is done; exit 3 on gaps; publishes the
+store at the end). It lists each session before 45-1 from 44-1 back to 40-3
+(`/debates/?session=&date__gte=`, one request a session) and, newest sitting
+first, reads each sitting's statements (`/speeches/?document=`, 500 a page).
+The API has no heading filter for speeches (its filters are `document`,
+`procedural`, `politician`, `time`, `mentioned_*`, `bill_debated`: checked
+in openparliament's `parliament/hansards/views.py`), so the reader pages in
+the Hansard's order and stops at the end of the rubric (Routine Proceedings)
+that holds "Questions on the Order Paper" and "Questions Passed as Orders for
+Returns"; a sitting with none is read to its end. Storage is the weekly's
+(`store_written`): `ca_questions` source `openparliament`, `pq_answers`
+reader_version `openparliament-1`, on our ground only; a question the
+House's own pages stored, whose answer the House's reader holds, keeps that
+answer (only 45-1 has House rows today, 12 of them). Each finished sitting is
+a row of `ca_openparl_qbackfill` (sitting_date, session, url, done_at, found,
+ours, pages); `ca_openparl_qsessions` says how many sittings a session
+listed, so a finished session is never listed again. The clock is checked
+between sittings.
+
+Measured on a scratch copy of the store (66 live requests: 44-1's list and
+the 61 newest sittings, 65 pages, in 91 seconds): 1.07 pages a sitting,
+about 1.4 s a request, 563 questions printed, 44 on our ground. Our store's
+House Hansard holds 1,654 sittings from 40-3 to 44-1, so the whole backfill
+is about 1,780 requests (7 lists and some 1,770 pages of up to 1.5 MB), about
+45 minutes at that pace and well inside one 300-minute run; budget two runs
+in case older sittings run longer.
+
+**B. MP contact details are never credited to openparliament.ca.** They are
+freely available official information. The `mi_runs` note no longer names
+openparliament.ca; no page or DM shows a source for contacts
+(`src/member_cards.contacts` never did). The source key
+`ca-openparliament-contacts` stays as internal provenance.
+
+**C. Committee meetings' subjects: none to be had.** openparliament's model
+links a meeting to its studies (`CommitteeMeeting.activities` ->
+`CommitteeActivity.name_en`), but the API never serialises them:
+`CommitteeMeeting.to_api_dict` gives date, number, in camera, evidence,
+times, the House's notice/minutes links and session; `Committee.to_api_dict`
+gives names, acronyms by session and subcommittees; the activity pages
+(`/committees/activities/<id>/`) are HTML views of the main site, which we
+never request. Read live on 22 October: the 27 meetings ahead and one meeting
+record carry no subject. So none of the 27 got a title and none is on our
+ground; nothing is guessed (never the committee's name). The week ahead
+keeps "Meeting <n>" until the House's notices answer again.
 
 ## Proposed phasing
 

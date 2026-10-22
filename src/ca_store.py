@@ -413,6 +413,28 @@ SCHEMA = (
         first_seen   TEXT,
         read_at      TEXT
     )""",
+    # The written-question backfill's ledger (22 October 2026: Chris,
+    # backfill written questions and answers from earlier Parliaments;
+    # tools/ca_openparliament.py --backfill-questions). One row per sitting
+    # read to the end of its written questions: a rerun skips it. found is
+    # the questions (and bare numbers) the sitting printed, ours those on our
+    # ground. ca_openparl_qsessions says how many sittings openparliament.ca
+    # listed for a session, so a finished session is never listed again.
+    """CREATE TABLE IF NOT EXISTS ca_openparl_qbackfill (
+        sitting_date TEXT PRIMARY KEY,   -- '2023-09-18' (the House sits once a day)
+        session      TEXT,               -- '44-1'
+        url          TEXT,               -- '/debates/2023/9/18/'
+        done_at      TEXT,
+        found        INTEGER,
+        ours         INTEGER,
+        pages        INTEGER             -- /speeches/ pages read for it
+    )""",
+    """CREATE TABLE IF NOT EXISTS ca_openparl_qsessions (
+        session      TEXT PRIMARY KEY,
+        since        TEXT,               -- the --since it was listed from
+        sittings     INTEGER,
+        listed_at    TEXT
+    )""",
 )
 
 # Provenance (22 October 2026: Chris, openparliament.ca fallback while the
@@ -420,7 +442,10 @@ SCHEMA = (
 # since the same day's second round ca_bills and ca_questions, carry
 # `source`: NULL is the House's (or the Senate's) own record, OPENPARLIAMENT a
 # row tools/ca_openparliament.py wrote from openparliament.ca's
-# republication. Pages that show a source credit OPENPARLIAMENT_CREDIT.
+# republication. Pages that show a source credit OPENPARLIAMENT_CREDIT,
+# except MPs' contact details (22 October 2026: Chris, contact details are
+# freely available official information and are never credited to
+# openparliament.ca; the mi_contacts source key is internal provenance only).
 OPENPARLIAMENT = "openparliament"
 OPENPARLIAMENT_CREDIT = "openparliament.ca (republishing House of Commons data)"
 
