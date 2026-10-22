@@ -10,6 +10,9 @@ and pushed, and the store failure is reported after it.
 
 22 October 2026 (briefs-commit-fix): vote briefs and their ledgers record
 DMs already sent, so they ride along with the raw sidecar, together.
+
+22 October 2026 (deploy-nocommit): a job marked "# mini_run: build-only"
+(the deploy tracker) that fails commits only the sidecars, never its pages.
 """
 
 import os
@@ -53,8 +56,12 @@ class CommitStateTests(unittest.TestCase):
         git(self.clone, "commit", "-q", "-m", "init")
         git(self.clone, "push", "-q", "origin", "HEAD:main")
 
-    def run_block(self, store_changed, raw_changed, sidecar_changed=False, briefs=False):
+    def run_block(self, store_changed, raw_changed, sidecar_changed=False, briefs=False,
+                  job_failed="", build_only=False):
         d = os.path.join(self.clone, "data")
+        if build_only:
+            with open(os.path.join(self.clone, "jobs", "demo.sh"), "w") as h:
+                h.write("# mini_run: build-only\n")
         if briefs:
             for sub, name in (("briefs", "nl-votes-2026-10-06-x.md"), ("vote-briefs", "nl.json")):
                 os.makedirs(os.path.join(d, sub), exist_ok=True)
@@ -74,7 +81,7 @@ class CommitStateTests(unittest.TestCase):
                 h.write('{"sha": "new"}\n')
         with open(os.path.join(d, "note.txt"), "w") as h:
             h.write("changed by the job\n")
-        script = ("set -u\nJOB=demo\nREF=main\njob_failed=\n"
+        script = ("set -u\nJOB=demo\nREF=main\njob_failed='{0}'\n".format(job_failed) +
                   'fail() { echo "FAILED: $*"; exit 7; }\n' + commit_block() + "\necho DONE\n")
         p = subprocess.run(["bash", "-c", script], cwd=self.clone, capture_output=True, text=True,
                            env={**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t",
@@ -110,6 +117,28 @@ class CommitStateTests(unittest.TestCase):
         for f in ("data/raw.json", "data/parl-monitor.db.json", "data/note.txt"):
             self.assertIn(f, remote)
         self.assertNotIn("store not published", remote)
+
+    def test_a_failed_build_commits_only_the_sidecars(self):
+        p, remote = self.run_block(store_changed=False, raw_changed=True,
+                                   job_failed="exit 1", build_only=True)
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)  # 4b reports the failure
+        self.assertIn("sidecars only; build failed", remote)
+        self.assertIn("data/raw.json", remote)
+        self.assertNotIn("note.txt", remote)
+
+    def test_a_failed_build_with_no_publish_commits_nothing(self):
+        p, remote = self.run_block(store_changed=False, raw_changed=False,
+                                   job_failed="exit 1", build_only=True)
+        self.assertEqual(remote.splitlines()[0], "init")
+
+    def test_a_failed_job_not_marked_build_only_commits_data_as_before(self):
+        p, remote = self.run_block(store_changed=False, raw_changed=True, job_failed="exit 1")
+        self.assertIn("data/note.txt", remote)
+        self.assertNotIn("build failed", remote)
+
+    def test_the_deploy_tracker_is_marked_build_only(self):
+        with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as h:
+            self.assertIn("\n# mini_run: build-only\n", h.read())
 
 
 if __name__ == "__main__":

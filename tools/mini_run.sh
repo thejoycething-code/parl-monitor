@@ -225,7 +225,20 @@ store_unpublished=
 if [ data/parl-monitor.db -nt data/.store-pulled ] && git diff --quiet -- data/parl-monitor.db.json; then
   store_unpublished="the job changed the store but did not publish it (db_state.py --push)${job_failed:+; the job itself: $job_failed}"
 fi
-if [ -n "$store_unpublished" ]; then
+# A BUILD that failed commits nothing it built (22 October 2026: the first
+# Mini deploy stopped at its test gate yet committed a half-built
+# partner_site/mp-votes.html, 60 lines short). A job marked
+# "# mini_run: build-only" writes pages, not records: on failure only the
+# sidecars go in, since each records a publish that did happen.
+build_failed=
+if [ -n "$job_failed" ] && grep -q '^# mini_run: build-only' "jobs/$JOB.sh"; then
+  build_failed=1
+fi
+if [ -z "$store_unpublished" ] && [ -n "$build_failed" ]; then
+  for f in data/raw.json data/parl-monitor.db.json; do
+    git diff --quiet -- "$f" || git add -- "$f"
+  done
+elif [ -n "$store_unpublished" ]; then
   # The raw archive is pushed BEFORE the store, so it may already be
   # published when the store loses its upload (9 Oct 2026: the sk backfill
   # lost to a concurrent publish, its raw-2026-10-09.tar was live, its
@@ -251,7 +264,7 @@ else
 fi
 pushed=
 if ! git diff --cached --quiet; then
-  git commit -q -m "$JOB (Mini): $(date -u +%Y-%m-%dT%H:%M)Z${store_unpublished:+ (raw archive and sent briefs only; store not published)}"
+  git commit -q -m "$JOB (Mini): $(date -u +%Y-%m-%dT%H:%M)Z${store_unpublished:+ (raw archive and sent briefs only; store not published)}${build_failed:+ (sidecars only; build failed)}"
   STAGE=push
   for attempt in 1 2 3 4 5 6; do
     if git pull -q --rebase --autostash origin "$REF"; then
