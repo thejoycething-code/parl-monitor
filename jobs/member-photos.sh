@@ -11,7 +11,7 @@
 # it never publishes the store, and mini_run.sh's check that a changed store
 # was published stays quiet because the store is opened read-only.
 #
-# The deploy (.github/workflows/deploy-tracker.yml) packs what is here into
+# The deploy (jobs/deploy-tracker.sh) packs what is here into
 # ONE file per country (partner_site/member-photos/<cc>.json) after pulling
 # the raw archive, so the site's file count barely moves.
 #

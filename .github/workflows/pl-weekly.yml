@@ -1,14 +1,8 @@
 name: Poland weekly
 on:
-  schedule:
-    # Sunday 04:00 UTC, retry 07:00 UTC (9 October 2026). The Sejm sits in
-    # blocks of two to four days, Tuesday to Friday, every two or three
-    # weeks, and takes most votes on a sitting's last day; Sunday morning
-    # reads the whole week, Friday's votes included. Clear of every other
-    # workflow's cron on main and on the country branches: Sunday holds
-    # 01:00, 02:00, 06:00, 15:00, 19:00, 21:00 and 23:00 only.
-    - cron: "0 4 * * 0"
-    - cron: "0 7 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh pl-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

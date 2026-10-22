@@ -7,9 +7,9 @@
 # Delete once the Costa Rica collector is built and dry-run on CI.
 name: Costa Rica probe
 on:
-  push:
-    branches: [costa-rica]
-    paths: [.github/workflows/cr-probe.yml, ops/cr-probe-args.txt]
+  # By hand only (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). It ran on every push to the costa-rica branch.
+  workflow_dispatch:
 permissions:
   contents: read
 defaults:

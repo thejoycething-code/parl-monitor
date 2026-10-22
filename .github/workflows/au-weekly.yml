@@ -1,14 +1,8 @@
 name: Australia weekly
 on:
-  schedule:
-    # Friday 02:00 UTC, retry 04:00 UTC (9 October 2026). Canberra sits
-    # Monday to Thursday; Friday 02:00 UTC is 13:00 in Canberra (AEDT) or
-    # 12:00 (AEST), after OpenAustralia's daily 09:05 Canberra parse has
-    # picked up Thursday's Hansard. Clear of every other workflow's cron:
-    # Friday holds 05:30, 06:00, 07:00, 10:00, 12:00, 13:00-17:00, 21:00 and
-    # 23:00 only, and Friday 06:00-14:00 is kept free for the Ireland weekly.
-    - cron: "0 2 * * 5"
-    - cron: "0 4 * * 5"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh au-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

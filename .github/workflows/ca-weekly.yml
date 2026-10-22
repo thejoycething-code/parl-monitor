@@ -1,19 +1,8 @@
 name: Canada weekly
 on:
-  schedule:
-    # Tuesday 10:00 UTC, retry 12:00. Chosen from the crons of every other
-    # workflow (26 September 2026), because fifteen of them share the
-    # parl-monitor-state group and GitHub keeps only ONE run pending per
-    # group: a second arrival cancels the one already waiting. Tuesday
-    # holds only the day sweep (07:00, 21:00), the division watch (18:00,
-    # 21:00) and the EU day sweep (23:00), so 10:00-18:00 is clear even with
-    # the 3-5 hours of cron drift this repo has measured. Tuesday also comes
-    # after the whole Canadian sitting week and after both Gazette parts
-    # (Part I Saturday, Part II alternate Wednesdays).
-    #
-    # Both slots on the same UTC day so the gate below can compare them.
-    - cron: "0 10 * * 2"
-    - cron: "0 12 * * 2"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh ca-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       backfill:

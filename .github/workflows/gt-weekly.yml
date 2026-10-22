@@ -1,25 +1,10 @@
 name: Guatemala weekly
 on:
-  schedule:
-    # Saturday 07:30 UTC, retry 10:30 UTC (9 October 2026). Guatemala's
-    # plenary sits Tuesday to Thursday and its session and vote pages are up
-    # the same day; Saturday reads the whole week. Moved from 09:00/12:00 at
-    # the countries merge (10 October 2026): Switzerland holds 09:00.
-    #
-    # FORTNIGHTLY (X9, Chris, 10 October 2026): Guatemala and Mexico run on
-    # GitHub Actions every second week, to save Actions minutes. The crons
-    # stay weekly; the gate below lets a scheduled run through only in an
-    # EVEN ISO week (Mexico takes the odd ones, so the two never spend the
-    # same week's minutes), and jobs/gt-weekly.sh skips the Mini's run in an
-    # odd week the same way. A hand dispatch always runs. Across a 53-week
-    # year two odd weeks meet; that costs one extra week's wait, once.
-    #
-    # THE LAPTOP IS REFUSED: www.congreso.gob.gt (Imperva Incapsula) answered
-    # the scoping laptop with 403 challenges and GitHub's runners with 200s.
-    # If the Mac Mini is refused too, the collector exits 1 there, publishes
-    # nothing and does not stamp MINI_LAST_GT_WEEKLY, so this backup runs.
-    - cron: "30 7 * * 6"
-    - cron: "30 10 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh gt-weekly): jobs/gt-weekly.sh runs it there, or dispatches this run (from_mini) when
+  # the Congreso refuses the Mini, and waits for it.
+  # Dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

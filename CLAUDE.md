@@ -53,8 +53,17 @@ what ran where, what failed, what is overdue, and GitHub's minutes.
   the Mini's plan allowance); the paid API judge runs only with UK_PAID_JUDGE=1.
 - **Monday 04:00 London**: the Monday publish (jobs/monday-publish.sh): render,
   post the edition to #campaigns-en-gb, judge evaluation, commit state; then
-  GitHub's Deploy tracker deploys the partner site (the Vercel token is a
-  GitHub secret). A cloud routine pushes a backstop trigger at 06:30.
+  jobs/monday-publish.after.sh queues the Deploy tracker on the Mini
+  (jobs/deploy-tracker.sh: rebuild, the suite as the gate, Vercel deploy with
+  VERCEL_TOKEN from ~/runner/env). To deploy mid-week, on the Mini:
+  `tools/mini_run.sh deploy-tracker`; GitHub's deploy-tracker.yml is the
+  manual fallback only.
+- **GitHub Actions has no schedules** except the US division watch's Senate
+  half, which only GitHub can read (22 October 2026, repo going private on the
+  free plan's minutes). Every other workflow is workflow_dispatch only: the
+  Mini's launchd slots are the clock, and its failure DMs are the alerts
+  (alert.yml is gone). Mexico, Guatemala and the US/Brazil GitHub halves are
+  dispatched by the Mini jobs, which wait for them and fail if they fail.
 - The weeklies, the daily sweeps, the division watch and the monthlies run the
   same way; `ops/launchd/*.plist` hold their times.
 - Local manual runs still work: run_weekly.py / run_monday.py with

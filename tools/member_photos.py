@@ -23,7 +23,7 @@ Exit 0 when every usable route was read in full, 3 when photos were stored
 but something was left or refused ([gap] lines say what), 1 on a failure
 that stored nothing (no store).
 
-PACK (.github/workflows/deploy-tracker.yml, after the raw archive is pulled)
+PACK (jobs/deploy-tracker.sh, after the raw archive is pulled)
 writes partner_site/member-photos/<cc>.json, one file per country, and
 partner_site/photo-credits.html, and prints the deploy's size line.
 """

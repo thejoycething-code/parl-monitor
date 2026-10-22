@@ -1,13 +1,10 @@
 name: Brazil weekly
 on:
-  schedule:
-    # Saturday 09:30 UTC, retry 13:30 UTC (9 October 2026). Brasília sits
-    # Tuesday to Thursday; Saturday 09:30 UTC is 06:30 in Brasília, after
-    # the Câmara's daily rebuild of its bulk vote files (about 04:30-07:20
-    # UTC) has taken in Friday. Moved half an hour from 09:00/13:00 at the countries merge
-    # (10 October 2026): Switzerland and France hold those Saturday hours.
-    - cron: "30 9 * * 6"
-    - cron: "30 13 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh br-weekly): jobs/br-weekly.sh asks this workflow for the GitHub-only
+  # state sources (states_github) through tools/github_half.sh and waits.
+  # Dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

@@ -1,14 +1,8 @@
 name: Argentina weekly
 on:
-  schedule:
-    # Saturday 18:30 UTC, retry 20:30 UTC (9 October 2026). Both chambers of
-    # the National Congress sit mainly on Wednesdays and Thursdays, and the
-    # Senate posts each acta the same night; Saturday 18:30 UTC is 15:30
-    # in Buenos Aires (UTC-3, no daylight saving). Moved from 03:00/05:00 at
-    # the countries merge (10 October 2026): Austria holds those Saturday
-    # slots.
-    - cron: "30 18 * * 6"
-    - cron: "30 20 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh ar-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

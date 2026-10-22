@@ -374,8 +374,9 @@ class WiringTests(unittest.TestCase):
         self.assertIn("job: AR_WEEKLY", wf)
         self.assertIn("bash jobs/ar-weekly.sh", wf)
         self.assertTrue(os.path.exists(os.path.join(ROOT, "jobs", "ar-weekly.sh")))
-        with open(os.path.join(ROOT, ".github", "workflows", "alert.yml"), encoding="utf-8") as fh:
-            self.assertIn('"Argentina weekly"', fh.read())
+        # Watched by the Mac Mini's runner since 22 October 2026 (alert.yml is gone).
+        with open(os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.ar-weekly.plist"), encoding="utf-8") as fh:
+            self.assertIn("<string>ar-weekly</string>", fh.read())
 
 
 if __name__ == "__main__":

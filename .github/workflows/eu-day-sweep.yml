@@ -1,13 +1,8 @@
 name: EU day sweep
 on:
-  schedule:
-    # 23:00 UTC daily. The Parliament sits in blocks and votes around midday
-    # Strasbourg time, publishing roll calls within hours; this is late enough
-    # to catch the day and clear of every other cron in the state group
-    # (day sweep and division watch both sit at 21:00). A non-sitting day
-    # costs one cached calendar lookup, so running it daily is cheaper than
-    # trying to predict the part-sessions.
-    - cron: "0 23 * * *"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh eu-day-sweep); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       since:

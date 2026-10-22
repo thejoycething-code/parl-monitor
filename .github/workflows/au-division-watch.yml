@@ -14,8 +14,9 @@ name: Australia division watch
 # Monday to Thursday, so two slots Tue-Fri: 01:20 London, after the parse in
 # every season, and 06:20 London, for a late or re-posted file.
 on:
-  schedule:
-    - cron: "20 0,5 * * 2-5"       # 01:20 and 06:20 London (BST), the Mini first
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh au-division-watch); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       since:

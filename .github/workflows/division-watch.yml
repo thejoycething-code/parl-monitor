@@ -17,9 +17,9 @@ name: Division watch
 # Touches no store: no pull, no push, no sidecar. The detail payloads are
 # archived under data/raw like every other fetch and published to the raw-archive release.
 on:
-  schedule:
-    - cron: "0 18,21 * * 1-4"      # Mon-Thu evenings, UTC
-    - cron: "0 13,15,17 * * 5"     # Friday afternoons, UTC
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh division-watch); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       date:

@@ -1,15 +1,8 @@
 name: Uruguay weekly
 on:
-  schedule:
-    # Sunday 08:00 UTC, retry 11:00 UTC (9 October 2026). The Cámara de
-    # Representantes sits on Tuesdays and Wednesdays; its open-data files are
-    # regenerated every evening (Last-Modified about 18:30 UTC), and IMPO
-    # publishes a law about a week after promulgation, so once a week is
-    # enough. Moved from Saturday 09:30/12:30 at the countries merge (10
-    # October 2026): Saturday had no free pair of slots left, and Sunday
-    # 08:00 and 11:00 were clear.
-    - cron: "0 8 * * 0"
-    - cron: "0 11 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh uy-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

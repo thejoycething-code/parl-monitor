@@ -1,15 +1,8 @@
 name: Honduras weekly
 on:
-  schedule:
-    # Sunday 14:00 UTC, retry 17:00 UTC (9 October 2026). The Congreso
-    # Nacional sits Tuesday to Thursday; its press office publishes through
-    # Friday, and La Gaceta posts issues one to two weeks after their date,
-    # so a Sunday read loses nothing. Clear of every other workflow's cron
-    # seen on main and the country branches: Sunday holds 01:00, 02:00,
-    # 04:00, 06:00, 07:00, 09:00, 12:00, 12:30, 15:00, 16:30, 19:00 and
-    # 21:00.
-    - cron: "0 14 * * 0"
-    - cron: "0 17 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh hn-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

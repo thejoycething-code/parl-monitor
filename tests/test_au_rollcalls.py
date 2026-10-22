@@ -401,7 +401,7 @@ class ScheduleTests(unittest.TestCase):
 
     def test_the_slots_collide_with_no_other_workflow_and_leave_ireland_room(self):
         import glob
-        self.assertEqual(self.crons, ["0 2 * * 5", "0 4 * * 5"])
+        self.assertEqual(self.crons, [])   # No GitHub cron since 22 October 2026 (Actions minutes): the Mac Mini's plist is the slot.
         others = set()
         for path in glob.glob(os.path.join(ROOT, ".github", "workflows", "*.yml")):
             if path.endswith("au-weekly.yml"):

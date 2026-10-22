@@ -2,7 +2,7 @@
 
     python3 tools/make_debate_packs.py [partner_site]
 
-Runs in every deploy (.github/workflows/deploy-tracker.yml), before the
+Runs in every deploy (jobs/deploy-tracker.sh), before the
 pages are wrapped, so a pack made mid-week shows up at the next deploy.
 """
 

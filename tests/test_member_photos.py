@@ -448,7 +448,7 @@ class JobAndDeployTests(unittest.TestCase):
                     self.assertNotEqual((t.get("Hour"), t.get("Minute", 0)), (14, 10), path)
 
     def test_deploy_packs_after_the_raw_pull_and_before_the_wrap(self):
-        flow = _read(".github", "workflows", "deploy-tracker.yml")
+        flow = _read("jobs", "deploy-tracker.sh")
         pull = flow.index("tools/raw_state.py --pull")
         pack = flow.index("tools/member_photos.py pack partner_site")
         wrap = flow.index("tools/wrap_site.py partner_site")

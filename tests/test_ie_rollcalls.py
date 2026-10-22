@@ -423,7 +423,7 @@ class ScheduleTests(unittest.TestCase):
     def test_the_slot_collides_with_no_other_cron(self):
         crons = self._crons()
         mine = crons.pop("ie-weekly.yml")
-        self.assertEqual(mine, ["30 8 * * 5"])
+        self.assertEqual(mine, [])   # No GitHub cron since 22 October 2026 (Actions minutes): the Mac Mini's plist is the slot.
         for name, theirs in crons.items():
             for c in theirs:
                 minute, hour, _dom, _mon, dow = c.split()

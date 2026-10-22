@@ -1,14 +1,8 @@
 name: France weekly
 on:
-  schedule:
-    # Saturday 13:00 UTC, retry 15:00 UTC (9 October 2026). The Assemblee
-    # nationale sits Tuesday to Thursday, sometimes Monday and Friday, and
-    # refreshes its open-data zips nightly (stamped 22:27-02:06 UTC on 8-9
-    # October 2026), so Saturday 13:00 UTC reads the whole week. Moved from
-    # 03:00/05:00 at the countries merge (10 October 2026): Austria and
-    # Belgium hold the early Saturday slots.
-    - cron: "0 13 * * 6"
-    - cron: "0 15 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh fr-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:
