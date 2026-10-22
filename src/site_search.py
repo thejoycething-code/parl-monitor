@@ -80,6 +80,21 @@ def _issue_pages(site_dir, base="/"):
     return out
 
 
+def _vote_briefs(site_dir, base="/"):
+    """One row per vote brief page (src/vote_brief_pages.py, 22 October 2026),
+    so the UK's search, written after them on Mondays, finds them too."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(site_dir, "vote-briefs", "*.html"))):
+        with open(path, encoding="utf-8") as handle:
+            m = re.search(r"<title>([^<]+)</title>", handle.read(3000))
+        if m:
+            t = html.unescape(m.group(1))
+            name, _sep, when = t.rpartition(" - vote brief, ")
+            out.append({"k": "Vote brief", "t": name or t, "s": "Vote brief · {0}".format(when) if name else "Vote brief",
+                        "u": base + "vote-briefs/" + os.path.basename(path)})
+    return out
+
+
 def build(site_dir, db_path, base="/", extra=None):
     """extra: rows a country edition adds (its issue pages are found here;
     its petitions, questions, debate packs and 5CA members come from
@@ -87,7 +102,9 @@ def build(site_dir, db_path, base="/", extra=None):
     and in `extra` are kept once."""
     rows = _issue_pages(site_dir, base) + _tracker_items(site_dir, base) + _members(db_path)
     have = {(r["k"], r["u"]) for r in rows}
-    return rows + [r for r in extra or () if (r["k"], r["u"]) not in have]
+    rows += [r for r in extra or () if (r["k"], r["u"]) not in have]
+    have = {(r["k"], r["u"]) for r in rows}
+    return rows + [r for r in _vote_briefs(site_dir, base) if (r["k"], r["u"]) not in have]
 
 
 def write(site_dir, db_path, base="/", extra=None):

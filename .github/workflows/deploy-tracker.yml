@@ -136,6 +136,10 @@ jobs:
       - name: Build the Debate packs library
         # One row per UK pack in data/packs/ (src/debate_packs.py, 20 October 2026).
         run: python3 tools/make_debate_packs.py partner_site
+      - name: Build the UK Vote briefs page
+        # One row per UK division brief in data/briefs/ (src/vote_brief_pages.py,
+        # 22 October 2026); the countries' are built by make_country_tracker.
+        run: python3 tools/make_vote_briefs.py partner_site
       - name: Wrap every page in the sidebar
         # Pages rebuilt mid-week by other jobs (country votes, issue pages)
         # come back without the staff site's shared sidebar; idempotent

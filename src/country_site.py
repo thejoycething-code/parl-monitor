@@ -223,7 +223,8 @@ def edition(code):
     the UK's order, each only where the country has the page (20 October
     2026, src/country_pages.py): How did they vote, the 5CA tracker (its
     section of the all-countries page), the country's 5CA sheets and matrix,
-    the edition, Issue pages, Petitions, Questions and answers, Member
+    the edition, Issue pages, Petitions, Questions and answers, Vote
+    briefs (22 October 2026, where data/briefs/ has the edition's), Member
     profiles (21 October 2026, where country_pages.PROFILE_PAGES draws them)
     and Debate packs. A country without packs of its own links the UK's, labelled as
     such (Christopher, 20 October 2026: "Fix the debate packs link so it is
@@ -243,6 +244,8 @@ def edition(code):
         tools.append(("✎", "Petitions", base + "petitions.html", None, False))
     if _has(code, "questions.html"):
         tools.append(("?", "Questions and answers", base + "questions.html", None, False))
+    if _has(code, "vote-briefs.html"):           # 22 October 2026 (src/vote_brief_pages.py)
+        tools.append(("⚑", "Vote briefs", base + "vote-briefs.html", None, False))
     if _has(code, os.path.join("members", "index.html")):
         tools.append(("☺", "Member profiles", base + "members/index.html", None, False))
     tools += [("≣", "Votes in every country", "/votes-countries.html", None, False),
@@ -275,6 +278,8 @@ def country_active(ed, rest):
         return _tool(ed, "5CA sheets and matrix")
     if rest.startswith("debate-packs"):
         return _tool(ed, "Debate packs")
+    if rest.startswith("vote-briefs"):
+        return _tool(ed, "Vote briefs")
     if rest.startswith("members/"):
         return _tool(ed, "Member profiles")
     return None

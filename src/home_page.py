@@ -59,6 +59,7 @@ TOOLS = (
     ("◎", "Issue pages", "/issues.html", "issues", False),
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
+    ("⚑", "Vote briefs", "/vote-briefs.html", None, False),        # the division briefs (src/vote_brief_pages.py, 22 October 2026)
     ("✦", "Debate packs", "/debate-packs.html", None, False),     # UK library (src/debate_packs.py, 20 October 2026)
 )
 
@@ -248,6 +249,7 @@ ACTIVE = (
     (r"^mp-votes\.html$", "/mp-votes.html"), (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^issues?(-.*)?\.html$", "/issues.html"),
     (r"^(home|index)\.html$", "home"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
 
 )
 WRAP_CSS = """
