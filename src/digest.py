@@ -120,6 +120,9 @@ class Edition:
     sitting_missing: list = field(default_factory=list)
     petitions: list = field(default_factory=list)       # dicts, countdown.petitions_from_store
     gov_publications: list = field(default_factory=list)  # dicts, countdown.publications_from_store
+    # Official statistics (22 October 2026): countdown.stats_from_store.
+    stats_released: list = field(default_factory=list)
+    stats_upcoming: list = field(default_factory=list)
     source_notes: list = field(default_factory=list)    # coverage lines for absent sources
     late_detections: int = 0   # actionable devolved items first seen <21 days from deadline
 
@@ -1450,7 +1453,9 @@ def render(edition):
     if block:
         parts.append(block)
     for block in (countdown.render_petitions(edition.petitions, week_commencing=edition.week_commencing),
-                  countdown.render_publications(edition.gov_publications)):
+                  countdown.render_publications(edition.gov_publications),
+                  countdown.render_stats(edition.stats_released, edition.stats_upcoming,
+                                         week_commencing=edition.week_commencing)):
         if block:
             parts.append(block)
 

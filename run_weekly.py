@@ -1511,6 +1511,10 @@ def countdown_from_store(conn, edition, wl=None):
     if note:
         edition.source_notes.append(note)
     rows = cd.merge_consultations(rows, gov_rows)
+    # Official statistics on our ground (tools/stats_watch.py, 22 October 2026).
+    edition.stats_released, edition.stats_upcoming, note = cd.stats_from_store(conn, edition.week_commencing)
+    if note:
+        edition.source_notes.append(note)
     from src import sitting_days
     edition.sitting_line, edition.sitting_missing = sitting_days.sitting_line(conn, edition.week_commencing)
 

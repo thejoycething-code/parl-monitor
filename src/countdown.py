@@ -1157,6 +1157,107 @@ def render_publications(pubs):
     return "\n".join(out)
 
 
+# -- official statistics (22 October 2026) ----------------------------------------
+#
+# stats_releases (tools/stats_watch.py): the UK, Public Health Scotland and
+# National Records of Scotland release calendars, filtered to our topics
+# (config/stats_watch.yaml). Two lists: what came out in the week before the
+# edition, and what is due in the next STATS_AHEAD_WEEKS, each with its date
+# and whether that date is confirmed. Chris, 22 October 2026: watch the
+# abortion statistics, and marriage, conceptions and the rest.
+
+STATS_NOTE = "Official statistics release calendars: not collected yet (stats_watch)."
+STATS_AHEAD_WEEKS = 10
+STATS_UPCOMING_MAX = 12
+STATS_RELEASED_MAX = 8
+STATS_NEW_DAYS = 7
+
+
+def stats_from_store(conn, week_commencing):
+    """(released, upcoming, note). released: releases dated in the seven days
+    before the edition; upcoming: dated (or given a month) from the edition's
+    Monday to STATS_AHEAD_WEEKS on, cancelled ones only when the cancellation
+    is news (seen in the last week). Abortion and the other area-1 topics
+    first in each list, then by date."""
+    if not _has_rows(conn, "stats_releases"):
+        return [], [], STATS_NOTE
+    ws = _date(week_commencing)
+    since = (ws - datetime.timedelta(days=7)).isoformat()
+    until = (ws + datetime.timedelta(weeks=STATS_AHEAD_WEEKS)).isoformat()
+    new_since = (ws - datetime.timedelta(days=STATS_NEW_DAYS)).isoformat()
+    released, upcoming = [], []
+    for r in _select(conn, "stats_releases", ("key", "source", "title", "producer", "release_date", "date_text",
+                                              "state", "url", "areas", "first_seen", "previous_date",
+                                              "date_changed_on")):
+        areas = _areas(r["areas"], hidden=())
+        state = (r["state"] or "").lower()
+        item = {"title": _clean(r["title"]), "url": r["url"], "producer": _clean(r["producer"]),
+                "date": r["release_date"], "date_text": r["date_text"], "state": state, "areas": areas,
+                "new": (r["first_seen"] or "") >= new_since,
+                "moved_from": r["previous_date"] if (r["date_changed_on"] or "") >= new_since else None}
+        when = r["release_date"]
+        if when and since <= when < ws.isoformat():
+            if state != "cancelled":
+                released.append(item)
+            continue
+        if when and ws.isoformat() <= when < until:
+            if state == "cancelled" and not item["new"] and not item["moved_from"]:
+                continue
+            upcoming.append(item)
+        elif not when and r["date_text"]:
+            # A month only (PHS): due inside the window when that month is.
+            m = re.match(r"^([A-Za-z]+)\s+(\d{4})$", r["date_text"].strip())
+            if m and m.group(1) in _MONTHS_LONG:
+                first = datetime.date(int(m.group(2)), _MONTHS_LONG.index(m.group(1)), 1).isoformat()
+                if ws.replace(day=1).isoformat() <= first < until:
+                    item["sort"] = first
+                    upcoming.append(item)
+
+    def order(i):
+        return (0 if 1 in i["areas"] else 1, i.get("date") or i.get("sort") or "9999", i["title"])
+    released.sort(key=order)
+    upcoming.sort(key=order)
+    return released[:STATS_RELEASED_MAX], upcoming[:STATS_UPCOMING_MAX], None
+
+
+def _stats_date(i, year):
+    d = _date(i.get("date"))
+    if d:
+        return day_label(d.isoformat()) + (" {0}".format(d.year) if d.year != year else "")
+    return i.get("date_text") or "Not yet dated"
+
+
+def _stats_line(i, upcoming, year):
+    title = "[{0}]({1})".format(i["title"], i["url"]) if i.get("url") else i["title"]
+    bits = [i["producer"]] if i.get("producer") else []
+    if upcoming:
+        if i["state"] == "cancelled":
+            bits.append("**cancelled**")
+        elif i["state"] in ("provisional", "month only"):
+            bits.append("provisional date")
+        if i.get("moved_from"):
+            bits.append("moved from {0}".format(day_label(i["moved_from"])))
+        elif i.get("new"):
+            bits.append("newly announced")
+    return "- {0} · {1}{2} · {3}".format(_stats_date(i, year), title,
+                                         " ({0})".format(", ".join(bits)) if bits else "",
+                                         issue_label(i["areas"]) or "-")
+
+
+def render_stats(released, upcoming, week_commencing=None):
+    if not released and not upcoming:
+        return None
+    ws = _date(week_commencing) if week_commencing else None
+    year = ws.year if ws else None
+    out = ["## Official statistics", "",
+           "*Releases on our issues from the UK, Scottish and Northern Ireland statistics calendars.*", ""]
+    if released:
+        out += ["**Out last week**", ""] + [_stats_line(i, False, year) for i in released] + [""]
+    if upcoming:
+        out += ["**Coming up**", ""] + [_stats_line(i, True, year) for i in upcoming] + [""]
+    return "\n".join(out)
+
+
 def merge_consultations(rows, govuk_rows):
     """gov.uk consultation rows join the timeline unless the edition's own
     consultation feed already holds them (same URL or same title and day);

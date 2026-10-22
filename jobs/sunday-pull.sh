@@ -36,6 +36,9 @@ python3 tools/pull_division_rolls.py || rc=1
 # writes the gap lines for Monday's footer.
 python3 tools/uk_petitions.py || rc=1
 python3 tools/govuk_docs.py || rc=1
+# Official statistics release calendars (GOV.UK, PHS, NRS) on our topics
+# (22 October 2026; config/stats_watch.yaml).
+python3 tools/stats_watch.py || rc=1
 
 # The archive before the store: a store citing payloads the archive lacks is
 # the worse of the two failures. Both merge, never clobber.
