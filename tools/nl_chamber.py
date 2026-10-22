@@ -237,7 +237,12 @@ def questions(run):
             soorten, run.since),
         "$expand": "ZaakActor($select=ActorNaam,ActorFractie,Relatie,Functie)",
         "$select": "Id,Nummer,Soort,Onderwerp,Titel,GestartOp,Afgedaan",
-        "$orderby": "GestartOp desc", "$top": 250})
+        "$orderby": "GestartOp desc"})
+    # No $top (22 October 2026, branch pq-answers-fix): with "$top": 250 the
+    # portal sends 250 zaken and no nextLink, so a window of more than 250
+    # questions (the questions' one-off backfill to QUESTIONS_FROM, or the
+    # first run's September) was cut at its newest 250 without a word.
+    # Without it the portal pages by 250 with @odata.nextLink (pages()).
     try:
         zaken = pages(run, url, "vragen-" + run.since)
     except FetchError as exc:

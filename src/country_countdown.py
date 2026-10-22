@@ -1047,27 +1047,62 @@ def render_publications(pubs, country):
     return "\n".join(out)
 
 
-SECONDARY_LEG_MAX = 6
+SECONDARY_LEG_MAX = 8
+
+
+def _cell(text):
+    return (text or "").replace("|", "/").replace("\n", " ")
 
 
 def render_secondary_leg(conn, country, since, today, limit=SECONDARY_LEG_MAX):
     """'Secondary legislation': instruments on our ground (src/secondary_leg.py)
-    that moved a step in the edition's window, each with its status read from
-    its steps; None when nothing moved. Their deadlines are rows of the tables."""
+    that moved a step in the edition's window, then those still live (a
+    deadline ahead, or a step in the last src/secondary_leg.LIVE_DAYS), each
+    with its procedure and its status read from its steps; None when the
+    country holds none. A table like the UK's (src/digest.render_si, 21
+    October 2026); the deadlines are also rows of the tables above."""
+    return secondary_leg_block(conn, [country.cc], since, today, limit=limit)
+
+
+def secondary_leg_block(conn, ccs, since, today, limit=SECONDARY_LEG_MAX, names=None):
+    """The block for one country or several (the Latam edition passes its
+    members and `names`, {cc: country name}, which adds a Country column)."""
     from src import secondary_leg
-    got = secondary_leg.recent_rows(conn, country.cc, since, today, limit=limit + 1)
+    got = []
+    for cc in ccs:
+        got += [dict(r, cc=cc) for r in secondary_leg.board_rows(conn, cc, since, today, limit=limit + 1)]
     if not got:
         return None
+    # moved in the window (newest step first), then a deadline ahead (soonest
+    # first), then a recent step (newest first), across the countries asked
+    moved = sorted((r for r in got if r["live"] == "moved"), key=lambda r: r.get("moved") or "", reverse=True)
+    dated = sorted((r for r in got if r["live"] == "deadline"), key=lambda r: r.get("deadline") or "")
+    recent = sorted((r for r in got if r["live"] == "recent"), key=lambda r: r.get("moved") or "", reverse=True)
+    got = moved + dated + recent
+    n_moved = sum(1 for r in got if r["in_window"])
     out = ["## Secondary legislation", "",
-           "*Regulations and decrees on our issues that moved in this edition's window, followed "
-           "through their stages (titles verbatim; deadlines are rows of the tables above).*", ""]
+           "*Regulations and decrees on our issues: {0}, then those still live (a comment or scrutiny "
+           "period running, or a step in the last {1} days), each followed through its recorded stages "
+           "(titles verbatim; deadlines are also rows of the tables above).*".format(
+               "{0} moved in this edition's window".format(n_moved) if n_moved
+               else "none moved in this edition's window", secondary_leg.LIVE_DAYS), ""]
+    head = ["Instrument", "Procedure", "Status", "Issue"]
+    if names:
+        head.insert(0, "Country")
+    out += ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
     for r in got[:limit]:
-        name = secondary_leg.no_dash(r["title"])
+        name = _cell(secondary_leg.no_dash(r["title"]))
         title = "[{0}]({1})".format(name, r["url"]) if r.get("url") else name
         bits = [x for x in (ce.clean(r["kind"]), ce.clean(r["body"])) if x]
-        out.append("- {0}{1} · {2} · {3}".format(title, " ({0})".format(", ".join(bits)) if bits else "",
-                                               ce.clean(r["status"]) or "status not yet recorded",
-                                               _issue(ce.areas_of(r["areas"]))))
+        status = ce.clean(r["status"]) or "status not yet recorded"
+        if r["in_window"]:
+            status = "**Moved since the last edition.** " + status
+        cells = [title + (" ({0})".format(", ".join(bits)) if bits else ""),
+                 ce.clean(secondary_leg.no_dash(r.get("procedure"))) or "none recorded",
+                 status, _issue(ce.areas_of(r["areas"]))]
+        if names:
+            cells.insert(0, names.get(r["cc"], r["cc"].upper()))
+        out.append("| " + " | ".join(_cell(c) for c in cells) + " |")
     if len(got) > limit:
         out += ["", "*More in the store (sec_leg).*"]
     out.append("")

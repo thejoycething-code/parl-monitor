@@ -189,6 +189,48 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(a.asker_id, "5")
 
 
+class KeyLineTests(unittest.TestCase):
+    def test_the_replys_restating_opener_is_not_the_key_line(self):
+        """I 10/19650 (22 October 2026): the line was the opener that names
+        the interpellation and its askers."""
+        t = ("Szanowny Panie Marszałku! Odpowiadając na interpelację nr 19650 Poseł Alicji "
+             "Łepkowskiej-Gołaś i grupy Posłów, w sprawie leczenia, uprzejmie informuję. "
+             "Ministerstwo Zdrowia nie planuje zmian w wykazie leków refundowanych w tym zakresie.")
+        self.assertTrue(pq_answers.key_line(t, [], "pl").startswith("Ministerstwo Zdrowia nie planuje"))
+
+
+class BodyNotYetPublishedTests(unittest.TestCase):
+    """I 10/20480 on 21 October 2026: listed by the API, no reply, /body a
+    404 (published a day or two later)."""
+
+    REC = {"num": 20480, "receiptDate": "2026-10-19", "term": 10, "title": "Interpelacja w sprawie z",
+           "from": ["182", "196"], "to": ["minister zdrowia"], "links": [], "replies": []}
+
+    class Client(FakeClient):
+        def get_text(self, url, feed, slug, timeout=None):
+            if url.endswith("/body"):
+                from src.http import FetchError
+                raise FetchError(url, feed, slug, 1, Exception("HTTP Error 404: Not Found"))
+            return super().get_text(url, feed, slug, timeout)
+
+    def test_no_reply_and_no_body_is_unanswered(self):
+        reader = pl.PolandReader(self.Client({API + "20480": self.REC}))
+        a = reader.fetch({"key": "I 10/20480", "url": None})
+        self.assertEqual(a.status, "unanswered")
+        self.assertIsNone(a.question_text)
+        self.assertEqual(a.asker_id, "182")
+        self.assertEqual(a.due, "2026-11-09")
+        self.assertIn("question text not published yet", a.refs)
+
+    def test_a_reply_with_no_body_is_still_a_gap(self):
+        rec = dict(self.REC, replies=[{"key": "ABC", "from": "minister zdrowia - X Y", "links": [],
+                                       "onlyAttachment": False, "prolongation": False,
+                                       "receiptDate": "2026-10-20"}])
+        reader = pl.PolandReader(self.Client({API + "20480": rec}))
+        with self.assertRaises(Exception):
+            reader.fetch({"key": "I 10/20480", "url": None})
+
+
 class CandidateTests(unittest.TestCase):
     def test_on_ground_only(self):
         conn = db.init_db(db.connect(":memory:"))

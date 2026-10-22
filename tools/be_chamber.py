@@ -192,10 +192,36 @@ DMY = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
 ANSWERED = re.compile(r"r[ée]ponse publi|antwoord gepubliceerd|r[ée]ponse re[çc]ue|antwoord ontvangen", re.I)
 
 
-def search_url(lang, since, leg=LEG):
+# The search answers at most 2,000 questions (22 October 2026, branch
+# pq-answers-fix: deposited since 1 March 2026 it listed exactly 2,000, the
+# oldest of 13 May). A window is asked in slices of WINDOW_DAYS with an upper
+# bound (DEPOTDAT<=; 1 March to 12 May gave 1,457), newest first; a slice that
+# still comes back at the cap is a gap, never silently short.
+WINDOW_DAYS = 45
+SEARCH_CAP = 2000
+
+
+def search_url(lang, since, leg=LEG, until=None):
     from urllib.parse import quote
-    query = "(DEPOTDAT>={0})<and>((accepted)<in>STATUS_SL)".format(since.replace("-", ""))
+    query = "(DEPOTDAT>={0})".format(since.replace("-", ""))
+    if until:
+        query += "<and>(DEPOTDAT<={0})".format(until.replace("-", ""))
+    query += "<and>((accepted)<in>STATUS_SL)"
     return SEARCH.format(lang, leg, quote(query))
+
+
+def windows(since, until, days=WINDOW_DAYS):
+    """[(start, end)] ISO slices covering since..until, newest first; the
+    newest has no upper bound (end None), as the weekly's one request had."""
+    import datetime
+    lo, hi = datetime.date.fromisoformat(since), datetime.date.fromisoformat(until)
+    out, end = [], None
+    while hi >= lo:
+        start = max(lo, hi - datetime.timedelta(days=days - 1))
+        out.append((start.isoformat(), end))
+        hi = start - datetime.timedelta(days=1)
+        end = hi.isoformat()
+    return out
 
 
 def question_key(dossier_id):
@@ -243,16 +269,22 @@ def parse_question_list(raw):
 
 
 def questions(run):
-    lists = {}
-    for lang in ("fr", "nl"):
-        try:
-            raw = run.client.get_bytes(search_url(lang, run.since), FEED,
-                                       "qrva-{0}-{1}".format(lang, run.since))
-        except FetchError as exc:
-            run.gap("written questions since {0} ({1}) unreadable: {2}".format(
-                run.since, lang, str(exc)[:100]))
-            return
-        lists[lang] = parse_question_list(raw)
+    lists = {"fr": {}, "nl": {}}
+    for start, end in windows(run.since, run.today):
+        for lang in ("fr", "nl"):
+            try:
+                raw = run.client.get_bytes(search_url(lang, start, until=end), FEED,
+                                           "qrva-{0}-{1}{2}".format(lang, start,
+                                                                    "-" + end if end else ""))
+            except FetchError as exc:
+                run.gap("written questions since {0} ({1}) unreadable: {2}".format(
+                    start, lang, str(exc)[:100]))
+                return
+            got = parse_question_list(raw)
+            if len(got) >= SEARCH_CAP:
+                run.gap("written questions {0} to {1} ({2}): {3} listed, the search's cap; "
+                        "some may be missing".format(start, end or run.today, lang, len(got)))
+            lists[lang].update(got)
     fr, nl = lists["fr"], lists["nl"]
     if not fr and not nl:
         run.gap("written questions since {0}: the search returned no question".format(run.since))

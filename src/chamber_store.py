@@ -108,6 +108,40 @@ def heartbeat(cc):
 # sittings, the month the new countries were built.
 FIRST_RUN_FROM = "2026-09-01"
 
+# THE QUESTIONS' ONE-OFF BACKFILL (21 October 2026, branch pq-answers-fix).
+# The parity audit found the French, Portuguese, Brazilian and Belgian answer
+# readers finding every question unanswered, and the Dutch and Polish ones
+# thin. Not a reader bug: each reader, asked live that day, reads answered
+# questions correctly (FR QE 12000, PT P/1830, NL 2026Z19366, PL I 10/19596),
+# and the questions on our ground were all tabled since FIRST_RUN_FROM, too
+# recent to be answered. Governments take months: of the Assemblée's
+# questions écrites tabled in September 2026, 48 of 806 had an answer on 21
+# October, against 401 of 560 a year before; Portugal's, 43 of 191; the
+# Câmara's RICs of early September were still with its Mesa, not yet sent to
+# the minister; every Dutch one of September had a delay notice. Croatia's
+# e-Doc walk only ever read since its last lookback (8 questions, none on our
+# ground) because its speeches had already made its first run. So, ONCE per
+# country, the questions step reads back to QUESTIONS_FROM: the questions
+# whose answers are coming in now. Marked done in <cc>_record_reads
+# (QUESTIONS_BACKFILL_DOC) when the step finished inside its budget with no
+# gap; a run the budget or a failed list stopped tries again next week. Countries with an answer reader
+# that needed it only; the others keep their window.
+QUESTIONS_FROM = "2026-03-01"
+QUESTIONS_BACKFILL = ("fr", "pt", "br", "be", "nl", "pl", "hr")
+QUESTIONS_BACKFILL_DOC = "questions-backfill:" + QUESTIONS_FROM
+
+
+def questions_backfill_due(conn, cc):
+    """True when this country's questions have not yet been read back to
+    QUESTIONS_FROM."""
+    if cc not in QUESTIONS_BACKFILL or "questions" not in COUNTRIES.get(cc, ()):
+        return False
+    try:
+        return conn.execute("SELECT 1 FROM {0}_record_reads WHERE doc_id=?".format(cc),
+                            (QUESTIONS_BACKFILL_DOC,)).fetchone() is None
+    except Exception:                                   # noqa: BLE001 - no table yet
+        return False
+
 SPEECH_CAP = 20000          # a whole speech, as Germany keeps (src/stance.py reads it)
 EXCERPT = 260
 WHYLINE_EXCERPT = 120       # the excerpt kept beside a speech's English line
@@ -500,6 +534,14 @@ def shared_speeches(conn, cc):
     return not have or set(SHARED_SPEECH_COLUMNS) <= have
 
 
+def _has_pq_answers(conn):
+    try:
+        return conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND "
+                            "name='pq_answers'").fetchone() is not None
+    except Exception:                                   # noqa: BLE001
+        return False
+
+
 def edition_items(conn, cc, since, until, wl):
     """The country's speeches (one item per debate and sitting) and questions
     on our ground in the window, for src/country_edition.py. [] when the
@@ -556,8 +598,18 @@ def edition_items(conn, cc, since, until, wl):
                            rs[0]["debate"] or "(debate title not published)", areas,
                            min(tiers) if tiers else None, False, url=rs[-1]["url"],
                            lines=lines, terms=rs[0]["matched_terms"], takeaway=take))
-    for r in ce.rows(conn, "SELECT * FROM {0}_questions WHERE {1} ORDER BY date, question_id"
-                     .format(cc, ce.window_sql("date")), (since, until)):
+    # A question asked before the window whose ANSWER came in it is an item
+    # too (21 October 2026, branch pq-answers-fix: answers take months, so
+    # most arrive for questions the edition listed weeks ago, or never did,
+    # QUESTIONS_FROM); it keeps its asked date and its line says when it
+    # was answered (src/pq_answers.annotate).
+    answered_sql = ""
+    if _has_pq_answers(conn):
+        answered_sql = (" OR question_id IN (SELECT question_key FROM pq_answers WHERE cc=? AND "
+                        "status IN ('answered', 'partial') AND {0})".format(ce.window_sql("answered")))
+    for r in ce.rows(conn, "SELECT * FROM {0}_questions WHERE ({1}){2} ORDER BY date, question_id"
+                     .format(cc, ce.window_sql("date"), answered_sql),
+                     (since, until) + ((cc, since, until) if answered_sql else ())):
         watched = r["question_id"] in wl
         if not ce.on_ground(r["areas"], watched):
             continue
@@ -728,16 +780,40 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
         configure(client)
     run = Run(cc, conn, client, today, since, drain.Budget(args.budget_seconds), taxes,
               dry_run=args.dry_run)
-    for name, fn in steps.items():
+    # The questions' one-off backfill (QUESTIONS_FROM): never with an explicit
+    # --since, and its step goes first so the speeches cannot spend its time.
+    backfill = (not args.since and "questions" in steps and questions_backfill_due(conn, cc)
+                and since > QUESTIONS_FROM)
+    order = list(steps.items())
+    if backfill:
+        order.sort(key=lambda kv: kv[0] != "questions")
+    for name, fn in order:
         if args.only and name != args.only:
             continue
         if run.budget.exhausted():
             run.log("  {0}-chamber: no time left for {1}; next run".format(cc, name))
             break
+        filling = backfill and name == "questions"
+        if filling:
+            run.since = QUESTIONS_FROM
+            run.log("  {0}-chamber: questions read back to {1} once (QUESTIONS_FROM)".format(
+                cc, QUESTIONS_FROM))
+        done, gaps_before = False, run.gaps
         try:
             fn(run)
+            # Done only when the step finished in its budget with no new gap
+            # (a list that failed is read again next run, 22 October 2026).
+            done = not run.stopped and run.gaps == gaps_before
         except Exception as exc:                    # noqa: BLE001
             run.gap("{0} failed: {1}: {2}".format(name, type(exc).__name__, str(exc)[:160]))
+        if filling:
+            run.since = since
+            if done and not args.dry_run:
+                mark_read(conn, cc, QUESTIONS_BACKFILL_DOC, "questions", today, None, 0, 0, 0,
+                          today)
+            elif not done:
+                run.log("  {0}-chamber: the questions backfill did not finish; next run "
+                        "again".format(cc))
         if not args.dry_run:
             conn.commit()
     print("{0}-chamber: {1} document(s) read since {2}, {3} segment(s) in them; {4} speech(es) "

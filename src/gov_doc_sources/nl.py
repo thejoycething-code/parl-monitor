@@ -27,8 +27,9 @@ whose Dublin Core meta tags carry the title, type (Wet, AMvB, Koninklijk
 besluit), ministry and issue date. The numbers run in sequence through the
 year, so the reader takes the highest number from the day's page (or, on a
 day with none, probes from an estimate) and walks down, at most
-STB_MAX_PAGES pages, until a publication is older than STB_LOOKBACK_DAYS.
-A Wet is a 'law', everything else a 'regulation'.
+STB_MAX_PAGES pages, until a publication is older than STB_LOOKBACK_DAYS
+(once, on its first run, the whole gov docs window with pages in
+proportion: src/gov_docs.py CATCH-UP, 21 October 2026). A Wet is a 'law', everything else a 'regulation'.
 
 CONSULTATIONS AND DRAFT ORDERS FROM THE WETGEVINGSKALENDER ('ic', 'wgk'; 20
 October 2026, branch gaps-europe). internetconsultatie.nl itself is
@@ -369,8 +370,11 @@ def _stb_page(client, year, number):
 def fetch_staatsblad(client, today, log=print):
     day = datetime.date.fromisoformat(today)
     year = day.year
-    stop = (day - datetime.timedelta(days=STB_LOOKBACK_DAYS)).isoformat()
-    budget = STB_MAX_PAGES
+    lookback = G.catch_up_days(STB_LOOKBACK_DAYS)
+    stop = (day - datetime.timedelta(days=lookback)).isoformat()
+    # a catch-up run (src/gov_docs.py CATCH-UP) gets pages in proportion
+    budget = max(STB_MAX_PAGES, int(STB_MAX_PAGES * lookback / STB_LOOKBACK_DAYS))
+    max_pages = budget
     pages = {}
     try:
         top_list = stb_numbers(client.get_text(STB_TODAY, "nl-govdocs", "stb-today"), year)
@@ -422,7 +426,7 @@ def fetch_staatsblad(client, today, log=print):
     else:
         if budget <= 0:
             log("  nl-govdocs-stb: page budget ({0}) spent at Staatsblad {1}, {2}".format(
-                STB_MAX_PAGES, year, n + 1))
+                max_pages, year, n + 1))
     note = "Staatsblad {0}, {1} down to {2}: {3} publication(s){4}".format(
         year, top, n + 1, len(out), ", {0} number(s) missing".format(missing) if missing else "")
     return G.fetched(out, note=note)
@@ -432,7 +436,7 @@ SOURCES = (
     G.Source(code="kb", name="Kamerbrieven (letters from the government to the Tweede Kamer)",
              url=ODATA, fetch=fetch_kamerbrieven),
     G.Source(code="stb", name="Staatsblad (acts and orders in council)", url=STB_TODAY,
-             fetch=fetch_staatsblad),
+             fetch=fetch_staatsblad, catch_up=True),
     G.Source(code="ic", name="Internet consultations and draft orders in council (the Wetgevingskalender, "
                              "KOOP's repository)", url=WGK_EVENTS.format("YYYY-MM-DD"),
              fetch=fetch_wetgevingskalender),
