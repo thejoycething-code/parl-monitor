@@ -30,6 +30,12 @@ Every vote:
 |---|---|---|---|---|
 | 23 Jun 2026 | FONDO DE APOYO A DEPORTISTAS RETIRADOS Y GESTANTES | camara/2026/576 | author | abortion |
 
+## Committees and groups (5)
+
+- **Committees:** Comisión de Administración (Presidente); Comisión de Inteligencia y Contrainteligencia del Congreso (Integrante); Comisión de Modernización (Presidente); Comisión Legal de Seguimiento a las Actividades de Inteligencia y Contrainteligencia (Integrante); Comisión Segunda (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

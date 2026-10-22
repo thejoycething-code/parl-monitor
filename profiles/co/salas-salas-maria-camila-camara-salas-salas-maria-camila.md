@@ -13,6 +13,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 12 Aug 2026 | NIÑOS SIN REDES | camara/2026/208 | author | parental rights and education, free speech and civil liberties |
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.

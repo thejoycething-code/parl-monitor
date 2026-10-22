@@ -12,6 +12,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 | 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
 
+## Committees and groups (3)
+
+- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 3 of 5 sitting(s), 2026-07-20 to 2026-08-25.

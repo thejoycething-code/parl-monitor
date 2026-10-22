@@ -17,6 +17,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 3 Sep 2025 | PARIDAD ELECTORAL | camara/2025/301 | author | sex-based rights |
 | 20 Aug 2025 | LEY GABRIEL ESTEBAN | camara/2025/254 | author | sex-based rights, marriage and family |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.

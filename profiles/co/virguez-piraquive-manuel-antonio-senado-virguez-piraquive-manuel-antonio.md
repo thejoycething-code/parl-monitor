@@ -16,6 +16,12 @@ Every vote:
 |---|---|---|---|---|
 | 4 Apr 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 58 de 2017 Senado: CONVENIO SOBRE CIBERDELINCUENCIA “POR MEDIO DE LA CUAL SE APRUEBA EL “CONVENIO SOBRE LA CIBERDELI… | free speech and civil liberties, tier 2 |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

@@ -22,6 +22,12 @@ Every vote:
 | 4 Apr 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 58 de 2017 Senado: CONVENIO SOBRE CIBERDELINCUENCIA “POR MEDIO DE LA CUAL SE APRUEBA EL “CONVENIO SOBRE LA CIBERDELI… | free speech and civil liberties, tier 2 |
 | 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… | surrogacy and embryology, tier 2 |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Segunda (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

@@ -13,6 +13,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 1 Oct 2025 | MENORES VICTIMAS DE DELITOS SEXUALES | camara/2025/385 | author | prostitution and trafficking |
 | 30 Jul 2025 | LEY VIENTRES LIBRES DE ALQUILER | camara/2025/131 | author | abortion, surrogacy and embryology |
 
+## Committees and groups (3)
+
+- **Committees:** Comisión Legal de Cuentas (Presidente); Comisión Legal de Ética y Estatuto del Congresista (Integrante); Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.

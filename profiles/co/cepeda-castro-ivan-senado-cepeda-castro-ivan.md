@@ -22,6 +22,12 @@ Every vote:
 | 20 Mar 2018 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 123 de 2016 Senado, 082 de 2015 Cámara: Infertilidad Por medio de la cual se reconoce la infertilidad como una enfer… | surrogacy and embryology, tier 2 |
 | 14 Jun 2017 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 044 de 2015 Senado, 180 de 2015 Cámara: Plasmar voluntad de ser donante de órganos Por medio de la cual se ordena a… | organ donation, tier 1 |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

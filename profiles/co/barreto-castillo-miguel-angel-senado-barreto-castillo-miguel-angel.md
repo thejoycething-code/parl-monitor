@@ -18,6 +18,12 @@ Every vote:
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 9 Jul 2019 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 231 de 2018 Senado, 025 de 2017 Cámara: COMISIÓN DE LA MUJER “POR MEDIO DEL CUAL SE MODIFICA LA LEY 136 DE 1994, EL… | sex-based rights, tier 2 |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Quinta (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

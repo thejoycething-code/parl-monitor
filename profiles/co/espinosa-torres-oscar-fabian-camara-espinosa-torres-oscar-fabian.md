@@ -12,6 +12,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 |  | USO RESPONSABLE DE IA EN EDUCACIÓN BÁSICA Y MEDIA | camara/2026/418 | author | free speech and civil liberties |
 
+## Committees and groups (3)
+
+- **Committees:** Comisión Legal de Ética y Estatuto del Congresista (Presidente); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Segunda (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.

@@ -28,6 +28,12 @@ Every vote:
 | 20 Aug 2025 | LEY GABRIEL ESTEBAN | camara/2025/254 | author | sex-based rights, marriage and family |
 | 29 Jul 2025 | DISPOSITIVOS DE ALEJAMIENTO | camara/2025/101 | author | sex-based rights |
 
+## Committees and groups (4)
+
+- **Committees:** Comisión Cuarta (Presidente); Comisión Especial Vigilancia de Organismos Control Público (Integrante); Comisión Legal para la Equidad de la Mujer (Integrante); Comisión Legal para la Equidad de la Mujer del Congreso (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

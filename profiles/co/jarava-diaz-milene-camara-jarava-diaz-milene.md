@@ -12,6 +12,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 | 11 Aug 2025 | LEY CERO CACHO, CERO VIOLENCIA | camara/2025/212 | author | parental rights and education |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.

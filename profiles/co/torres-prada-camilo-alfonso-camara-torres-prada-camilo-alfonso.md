@@ -13,6 +13,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 4 of 5 sitting(s), 2026-07-20 to 2026-08-25.

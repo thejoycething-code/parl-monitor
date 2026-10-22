@@ -14,6 +14,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 12 Aug 2025 | PROTECCIÓN DE DATOS PERSONALES | camara/2025/214 | author | free speech and civil liberties |
 | 20 Jul 2025 | DERECHO A LA MUERTE DIGNA | camara/2025/6 | author | assisted dying |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Cuarta (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 4 of 5 sitting(s), 2026-07-20 to 2026-08-25.

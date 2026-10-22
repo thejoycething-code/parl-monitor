@@ -29,6 +29,12 @@ Every vote:
 |---|---|---|---|---|
 |  | POR MEDIO DE LA CUAL SE DESARROLLA Y PROTEGE EL ROL CONSTITUCIONAL DE LA FAMILIA COMO INSTITUCIÓN BÁSICA Y NÚCLEO FUNDAMENTAL DE LA SOCIEDA… | senado/2026/214 | author | marriage and family |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión de Ordenamiento Territorial (Integrante); Comisión Segunda (Vicepresidente).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

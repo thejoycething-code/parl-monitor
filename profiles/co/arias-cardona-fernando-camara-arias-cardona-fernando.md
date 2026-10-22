@@ -13,6 +13,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 | 20 Jul 2026 | AMPLIACIÓN DE LA LICENCIA DE PATERNIDAD | camara/2026/14 | author | abortion, marriage and family |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 3 of 5 sitting(s), 2026-07-20 to 2026-08-25.

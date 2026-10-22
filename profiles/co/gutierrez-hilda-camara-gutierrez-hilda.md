@@ -12,6 +12,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 |  | LEY ÉL ES ÉL Y ELLA ES ELLA | camara/2026/367 | author | sex-based rights, parental rights and education, **watched** |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Cuarta (Integrante); Comisión Legal de Ética y Estatuto del Congresista (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.

@@ -13,6 +13,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
 | 29 Jul 2025 | DISPOSITIVOS DE ALEJAMIENTO | camara/2025/101 | author | sex-based rights |
 
+## Committees and groups (4)
+
+- **Committees:** Comisión Cuarta (Integrante); Comisión Especial Vigilancia de Organismos Control Público (Presidenta); Comisión Legal para la Equidad de la Mujer (Presidenta); Comisión Legal para la Equidad de la Mujer del Congreso (Presidenta).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 4 of 5 sitting(s), 2026-07-20 to 2026-08-25.

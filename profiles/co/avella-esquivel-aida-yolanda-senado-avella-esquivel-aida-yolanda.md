@@ -27,6 +27,12 @@ Every vote:
 |---|---|---|---|---|
 | 29 Jul 2025 | DISPOSITIVOS DE ALEJAMIENTO | camara/2025/101 | author | sex-based rights |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Cuarta (Integrante); Comisión de Ordenamiento Territorial (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

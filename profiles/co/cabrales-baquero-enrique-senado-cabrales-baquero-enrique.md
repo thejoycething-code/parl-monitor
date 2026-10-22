@@ -22,6 +22,12 @@ Every vote:
 |---|---|---|---|---|
 | 18 Aug 2026 | FONDO CONTRA LA TRATA Y VIOLENCIA SEXUAL INFANTIL | camara/2026/225 | author | sex-based rights, prostitution and trafficking |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión Cuarta (Integrante); Ética y Estatuto del Congresista (Presidente).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

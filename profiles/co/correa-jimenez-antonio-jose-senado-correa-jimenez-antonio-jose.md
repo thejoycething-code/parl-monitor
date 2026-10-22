@@ -29,6 +29,12 @@ Every vote:
 | 9 Dec 2025 | CONTROL POLÍTICO A DIRECTORES DE UNIDADES ADMINISTRATIVAS | camara/2025/495 | author | free speech and civil liberties |
 |  | POR MEDIO DE LA CUAL SE ESTABLECEN GARANTÍAS REFORZADAS PARA LA PROTECCIÓN DE NIÑOS, NIÑAS Y ADOLESCENTES EN REDES SOCIALES Y SERVICIOS DIG… | senado/2026/180 | author | parental rights and education, free speech and civil liberties |
 
+## Committees and groups (4)
+
+- **Committees:** Comisión de Ordenamiento Territorial (Integrante); Comisión Legal de Paz y Posconflicto (Integrante); Comisión Segunda (Integrante); Ética y Estatuto del Congresista (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

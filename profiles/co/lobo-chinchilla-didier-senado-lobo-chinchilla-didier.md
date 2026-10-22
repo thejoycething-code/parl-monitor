@@ -26,6 +26,12 @@ Every vote:
 |---|---|---|---|---|
 | 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión de Ordenamiento Territorial (Integrante); Comisión Quinta (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

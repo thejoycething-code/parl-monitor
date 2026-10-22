@@ -13,6 +13,12 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 | 25 Aug 2026 | LEY LOS PADRES EDUCAN | camara/2026/273 | author | parental rights and education, **watched** |
 | 28 Jul 2026 | PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN | camara/2026/114 | author | abortion, **watched** |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión de Inteligencia y Contrainteligencia del Congreso (Integrante); Comisión Segunda (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Attendance
 
 - **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.

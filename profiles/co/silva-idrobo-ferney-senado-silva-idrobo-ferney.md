@@ -11,6 +11,12 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 |---|---|---|---|---|
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
+## Committees and groups (2)
+
+- **Committees:** Comisión de Ordenamiento Territorial (Integrante); Comisión Séptima (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

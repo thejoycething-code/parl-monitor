@@ -27,6 +27,12 @@ Every vote:
 |---|---|---|---|---|
 | 9 Dec 2025 | CONTROL POLÍTICO A DIRECTORES DE UNIDADES ADMINISTRATIVAS | camara/2025/495 | author | free speech and civil liberties |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Primera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.

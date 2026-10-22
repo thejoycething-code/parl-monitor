@@ -11,6 +11,12 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 |---|---|---|---|---|
 | 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
 
+## Committees and groups (1)
+
+- **Committees:** Comisión Tercera (Integrante).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
 ## Notes
 
 - Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.
