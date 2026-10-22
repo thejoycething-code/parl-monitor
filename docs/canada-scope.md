@@ -1064,6 +1064,22 @@ second reading on 7 October, negatived 141-187 (Lib 2-166, CPC 133-0, BQ
 speeches in 6 debates; 17 petitions in 8 texts, 7 shown (six C-218 MAID
 texts and e-7005); 2 Gazette items; one leave granted (Alberta v. Wirring).
 
+## Same-day debate feed, 22 October 2026 (branch `ca-live`)
+
+Canada's debate-today feed reads the **Senate**: `src/ca_live.py`, through
+`src/country_live.py` and the 16:45 task's `tools/country_debate_today.py
+--all --write`. The Senate's unrevised Journals are out the same evening in
+Ottawa (21 October's, for a sitting that rose at 15:25, were linked by 20:06),
+and its Debates once published replace them. Nothing of the House qualifies:
+the same-day "blues" are not public, ParlVu disallows every robot, and since
+21 October 2026 www.ourcommons.ca and www.parl.ca answer 403 (Azure
+Application Gateway) to the laptop and the Mini alike, robots.txt included.
+That 403 also stops the weekly's House readers (divisions, Hansard, written
+questions, petitions, committees, LEGISinfo) until it lifts; the daily vote
+reader logged it first at 21:51 London time on 21 October. Because the 16:45
+read is at 11:45 in Ottawa, before the Senate sits, Canada is read for the
+previous weekday. docs/debate-pack-social.md has the measurements.
+
 ## Proposed phasing
 
 1. **Phase 1 (done, scheduled): House divisions, positions, bills.**
