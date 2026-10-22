@@ -157,6 +157,12 @@ class ReportTests(unittest.TestCase):
         topic = [d["key"] for d in inp["divisions"] if not d["on_bill"]]
         self.assertTrue(topic and set(topic) <= set(ENTRIES), topic)
 
+    def test_the_bill_vote_carries_its_meaning_line(self):
+        inp, _ = self.gather(ENTRIES)
+        d = [d for d in inp["divisions"] if d["key"] == "commons-45-1-177"][0]
+        self.assertTrue(d["meaning"], "src/ca_vote_meanings.py gives every Canadian division a line")
+        self.assertIn("second reading", d["meaning"]["yes"].lower())
+
     def test_no_reading_of_the_bill_vote_means_awaiting_sign_off(self):
         inp, cfg = self.gather(ENTRIES)                        # no entry for commons-45-1-177
         entries = cdr.load_entries("ca", cfg)

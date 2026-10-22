@@ -52,8 +52,8 @@ Canadian bill is always '<parl>-<session>/<bill>' ('45-1/C-218', the form
 the Canadian debate packs use), never a bare 'C-218' (the 43rd Parliament's
 C-218 was sports betting). The record is Hansard's English edition (a member
 who spoke French is quoted in its official translation), so nothing waits
-for a translation. Canada has no vote meanings (src/vote_meanings.py reads
-the SPECS countries only): the report shows none. Its entries carry no
+for a translation. Its vote meanings come from src/ca_vote_meanings.py through
+src/vote_meanings.lookup_many, as every country's do. Its entries carry no
 per-entry signer; a confirmed one reads "signed in config/ca_stance.yaml".
 
 THE FOLDER, data/debate-reports/<cc>-<date>-<slug>/ (never inside a debate
@@ -541,6 +541,8 @@ def ca_gather_votes(conn, speakers, areas, date, item_ids=(), chamber=None, limi
     topic = ca_topic_divisions(conn, entries, areas, date, bill_keys, chamber, limit, every)
     divs = [dict(d, on_bill=True) for d in bill] + [dict(d, on_bill=False) for d in topic]
     wanted = {mid for mid, _, _ in matches.values() if mid}
+    from src import vote_meanings as vm
+    meanings = vm.lookup_many(conn, cas.CC, [d["key"] for d in divs], config_dir) if divs else {}
     out = []
     for d in divs:
         pos = cas.positions(conn, d["key"])
@@ -549,7 +551,7 @@ def ca_gather_votes(conn, speakers, areas, date, item_ids=(), chamber=None, limi
             "question": d.get("question") or "", "subject": d.get("subject") or "",
             "result": d.get("result"), "kind": d["kind"], "on_bill": d["on_bill"],
             "tally": dp.tally(_CaSpec, "en", d, pos), "split": dp.group_split(_CaSpec, "en", pos),
-            "meaning": None,                 # no vote meanings for Canada (src/vote_meanings.py)
+            "meaning": meanings.get(d["key"]),   # src/ca_vote_meanings.py through vote_meanings
             "in_scope": True,                # no sign-off scope rule: every vote shown is read
             "derived": False,
             "positions": {str(p["member_id"]): {"position": p["position"], "derived": False}
