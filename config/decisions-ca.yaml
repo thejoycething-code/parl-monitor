@@ -1,4 +1,5 @@
-# DRAFT 22 October 2026 for Chris to confirm.
+# CONFIRMED by Chris 22 October 2026: "Confirm all 15, keep editions DM
+# only". Open entries below still await him.
 #
 # Decisions the CANADA monitor (federal and provinces) is waiting on, and the
 # ones Chris has already made. Same machinery as config/decisions.yaml and
@@ -51,11 +52,14 @@ decisions:
     owner: Christopher
     decide_by: null
     opened: 2026-09-26
-    status: open
-    # AWAITING CHRIS. Source: docs/canada-scope.md, "Open questions for
-    # Christopher" 1: "Answered 9 October 2026: Christopher, by DM ...
-    # Whether a Canadian campaigner or channel gets it later is still open."
-    # The half that is decided is the entry `edition-dm-only` below.
+    status: decided
+    decided_on: 2026-10-22
+    outcome: >-
+      They stay a DM to Chris alone; no Canadian campaigner or channel gets
+      them.
+    # Source: Chris, 22 October 2026: "keep editions DM only". Earlier:
+    # docs/canada-scope.md, "Open questions for Christopher" 1 (answered in
+    # part 9 October 2026); the entry `edition-dm-only` below.
 
   - id: watchlist-review
     decision: Is the Canadian watchlist confirmed as drafted, in particular C-9 as area 8 (freedom of religion), and does S-228 (sterilization procedures) belong to us?

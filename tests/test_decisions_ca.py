@@ -61,8 +61,8 @@ class SchemaTests(unittest.TestCase):
             cls.text = h.read()
         cls.log = decisions.load(CA_LOG)
 
-    def test_it_is_marked_a_draft_for_chris(self):
-        self.assertTrue(self.text.startswith("# DRAFT 22 October 2026 for Chris to confirm"))
+    def test_it_is_marked_confirmed_by_chris(self):
+        self.assertTrue(self.text.startswith("# CONFIRMED by Chris 22 October 2026"))
 
     def test_it_loads_through_the_shared_module(self):
         self.assertGreater(len(self.log), 0)
