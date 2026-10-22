@@ -180,6 +180,8 @@ def fiveca(cc, directory=None):
         if ch.get("cc") != cc:
             continue
         page = "/{0}/5ca-sheets-{1}.html".format(code, ch["key"])
+        if code == "ca":            # Canada's By issue page, on the member's chamber (src/ca_5ca_issues.py)
+            page = "/ca/5ca.html?chamber={0}".format(ch["key"])
         seen = {}
         for area, label in ch["areas"]:
             for r in ch["rows"][area]:

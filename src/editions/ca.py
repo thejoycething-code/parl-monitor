@@ -145,10 +145,10 @@ def _votes(conn, since, until, wl):
             lines.append("Member positions not read yet; the next Canada weekly run fetches "
                          "them.")
         if r["chamber"] == "senate":
-            take = "Senate recorded vote, {0} Parliament, {1} session".format(
+            take = "Senate standing vote, {0} Parliament, {1} session".format(
                 ordinal(r["parliament"]), ordinal(r["session"]))
         else:
-            take = "House of Commons division No. {0}, {1} Parliament, {2} session".format(
+            take = "House of Commons recorded division No. {0}, {1} Parliament, {2} session".format(
                 r["number"], ordinal(r["parliament"]), ordinal(r["session"]))
         if r["bill_number"]:
             take += ", on Bill {0}".format(r["bill_number"])
@@ -342,10 +342,10 @@ READINGS = {
     "side": side,
     "labels": ("Yea", "Nay"),
     "chambers": dict(CHAMBER),
-    "note": ("House of Commons divisions record every member's position with the caucus "
-             "printed on the division; Senate votes every senator's, with the affiliation "
-             "the Senate's vote page names. Paired members place nobody. Positions are "
-             "fetched for divisions on our ground."),
+    "note": ("House of Commons recorded divisions record every member's position with the "
+             "caucus printed on the recorded division; Senate standing votes every senator's, "
+             "with the affiliation the Senate's vote page names. Paired members place nobody. "
+             "Positions are fetched for recorded divisions on our ground."),
     "signing": ("config/ca_stance.yaml, applied by tools/ca_5ca.py; a reading is signed by "
                 "deleting its draft line, as the file's header records"),
 }
