@@ -1,0 +1,198 @@
+"""tools/mcp_sync.py: which 5CA sheets, profiles and editions go to the MCP,
+how store columns are typed, and (with a disposable Postgres) a whole sync.
+
+The sync test runs only when PM_SYNC_TEST_DSN names a database that
+mcp_server/sql/setup.sql has been applied to and that may be emptied: it
+drops every copied table the little store below does not have. Nothing in CI
+sets it; it was run against a local Postgres 16 when the sync was written.
+"""
+import os
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import mcp_sync  # noqa: E402
+
+
+def touch(directory, name, text="", mtime=None):
+    path = os.path.join(directory, name)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+    if mtime is not None:
+        os.utime(path, (mtime, mtime))
+    return path
+
+
+class SheetNameTests(unittest.TestCase):
+    def test_uk_commons_and_peers(self):
+        self.assertEqual(mcp_sync.sheet_of("5ca-abortion-2026-10-20"),
+                         ("uk:commons:abortion", "uk", "commons", "abortion", "2026-10-20"))
+        self.assertEqual(mcp_sync.sheet_of("5ca-assisted-dying-peers-2026-10-20"),
+                         ("uk:lords:assisted-dying", "uk", "lords", "assisted-dying", "2026-10-20"))
+
+    def test_other_countries_name_the_chamber_first(self):
+        self.assertEqual(mcp_sync.sheet_of("ca-5ca-senate-abortion"),
+                         ("ca:senate-abortion", "ca", "senate", "abortion", None))
+        self.assertEqual(mcp_sync.sheet_of("au-5ca-house-gender-2026-09-01"),
+                         ("au:house-gender", "au", "house", "gender", "2026-09-01"))
+
+    def test_devolved_sheets_have_one_chamber(self):
+        self.assertEqual(mcp_sync.sheet_of("sp-5ca-assisted-dying")[2:4], ("holyrood", "assisted-dying"))
+        self.assertEqual(mcp_sync.sheet_of("ni-5ca-abortion")[2], "assembly")
+        self.assertEqual(mcp_sync.sheet_of("sd-5ca-abortion")[2], "senedd")
+
+    def test_anything_else_is_not_a_sheet(self):
+        self.assertIsNone(mcp_sync.sheet_of("notes"))
+
+
+class LatestSheetTests(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+
+    def test_newest_uk_set_only(self):
+        touch(self.dir, "5ca-abortion-2026-10-13.csv")
+        touch(self.dir, "5ca-abortion-2026-10-20.csv")
+        touch(self.dir, "5ca-prostitution-2026-09-01.csv")   # a retired name
+        touch(self.dir, "5ca-abortion-peers-2026-10-06.csv")  # peers keep their own date
+        got = mcp_sync.latest_sheets(self.dir)
+        self.assertEqual(sorted(os.path.basename(v[0]) for v in got.values()),
+                         ["5ca-abortion-2026-10-20.csv", "5ca-abortion-peers-2026-10-06.csv"])
+
+    def test_undated_file_beats_dated_copies(self):
+        touch(self.dir, "ca-5ca-house-abortion-2026-10-01.csv", mtime=2_000_000_000)
+        touch(self.dir, "ca-5ca-house-abortion.csv", mtime=1_000_000_000)
+        got = mcp_sync.latest_sheets(self.dir)
+        self.assertEqual([os.path.basename(v[0]) for v in got.values()], ["ca-5ca-house-abortion.csv"])
+
+    def test_evaluations_are_not_sheets(self):
+        touch(self.dir, "5ca-evaluate-tia-2026-10-20.csv")
+        self.assertEqual(mcp_sync.latest_sheets(self.dir), {})
+
+    def test_rows_carry_placement_and_every_column(self):
+        touch(self.dir, "5ca-abortion-2026-10-20.csv",
+              "Decision-Maker,++,+,0,-,--,Target (Y/N),Based on,Confidence,Evidence items,Comments\n"
+              "Jim Shannon (DUP),x,,,,,N,votes,high,12,Opposed NC1\n"
+              ",,,,,,,,,,\n"
+              "Someone (Lab),,,,,x,N,votes,high,3,\x00Voted for NC1\n")
+        rows = list(mcp_sync.fiveca_rows(self.dir))
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0][6:12], ("Jim Shannon (DUP)", "++", "N", "votes", "high", 12))
+        self.assertEqual(rows[1][5], 3)          # the row number in the file, blanks counted
+        self.assertEqual(rows[1][7], "--")
+        self.assertNotIn("\\u0000", rows[1][12])
+        self.assertIn('"Comments": "Voted for NC1"', rows[1][12])
+
+
+class RepoFileTests(unittest.TestCase):
+    def test_profiles_skip_samples_and_indexes(self):
+        d = tempfile.mkdtemp()
+        touch(d, "de/aaron-valent-68944.md", "# Aaron Valent\nAfD\n")
+        touch(d, "de/index.md", "# index")
+        touch(d, "samples/x.md", "# sample")
+        self.assertEqual([r[:3] for r in mcp_sync.profile_rows(d)],
+                         [("de", "de/aaron-valent-68944.md", "Aaron Valent")])
+
+    def test_editions_get_their_country_and_date(self):
+        d = tempfile.mkdtemp()
+        touch(d, "parliamentary-monitor-2026-10-19.md", "uk")
+        touch(d, "de-monitor-2026-10-18.md", "de")
+        touch(d, "latam/brief.md", "x")
+        got = {r[0]: r[1:3] for r in mcp_sync.edition_rows(d)}
+        self.assertEqual(got["parliamentary-monitor-2026-10-19.md"], ("uk", "2026-10-19"))
+        self.assertEqual(got["de-monitor-2026-10-18.md"], ("de", "2026-10-18"))
+        self.assertEqual(got[os.path.join("latam", "brief.md")], (None, None))
+
+
+class StoreSideTests(unittest.TestCase):
+    def setUp(self):
+        self.path = os.path.join(tempfile.mkdtemp(), "s.db")
+        c = sqlite3.connect(self.path)
+        c.executescript("""
+            CREATE TABLE t (id INTEGER PRIMARY KEY, n INTEGER, x REAL, s TEXT, b BLOB);
+            CREATE INDEX t_s ON t (s);
+            INSERT INTO t VALUES (1, 5, 1.5, 'a', x'00ff'), (2, 'not a number', 2, 'b' || char(0) || 'c', NULL);
+            CREATE TABLE _private (a);
+        """)
+        c.commit()
+        c.close()
+        self.store = mcp_sync.open_store(self.path)
+
+    def test_store_is_read_only(self):
+        with self.assertRaises(sqlite3.OperationalError):
+            self.store.execute("INSERT INTO t (id) VALUES (3)")
+
+    def test_tables_skip_underscored_names(self):
+        self.assertEqual(mcp_sync.store_tables(self.store), ["t"])
+
+    def test_a_column_keeps_its_type_only_when_every_value_fits(self):
+        self.assertEqual(mcp_sync.columns(self.store, "t"), [
+            ("id", "bigint", 1), ("n", "text", 0), ("x", "double precision", 0),
+            ("s", "text", 0), ("b", "bytea", 0)])
+
+    def test_indexes_and_fingerprint(self):
+        self.assertEqual(mcp_sync.indexes(self.store, "t"), [["s"]])
+        n, fp = mcp_sync.fingerprint(self.store, "t")
+        self.assertEqual(n, 2)
+        self.assertEqual(fp, mcp_sync.fingerprint(self.store, "t")[1])
+        self.assertTrue(fp.startswith("2:"))
+
+    def test_text_values(self):
+        self.assertEqual(mcp_sync.text_value("b\x00c"), "bc")
+        self.assertEqual(mcp_sync.text_value(b"\x00\xff"), "00ff")
+        self.assertEqual(mcp_sync.text_value(7), "7")
+        self.assertIsNone(mcp_sync.text_value(None))
+
+
+@unittest.skipUnless(os.environ.get("PM_SYNC_TEST_DSN"), "PM_SYNC_TEST_DSN not set")
+class WholeSyncTests(unittest.TestCase):
+    """A disposable database with setup.sql applied (see the module notes)."""
+
+    def test_copy_then_skip_then_replace(self):
+        import psycopg
+        dsn = os.environ["PM_SYNC_TEST_DSN"]
+        tmp = tempfile.mkdtemp()
+        store = os.path.join(tmp, "s.db")
+        c = sqlite3.connect(store)
+        c.executescript("""
+            CREATE TABLE members (id INTEGER PRIMARY KEY, name TEXT);
+            INSERT INTO members VALUES (1, 'Jim Shannon'), (2, 'O''Brien');
+            CREATE TABLE dup (k INTEGER PRIMARY KEY, v);
+        """)
+        c.commit()
+        c.close()
+        saved = (mcp_sync.FIVECA_DIR, mcp_sync.PROFILES_DIR, mcp_sync.EDITIONS_DIR, mcp_sync.FILE_SETS)
+        mcp_sync.FILE_SETS = ()
+        with psycopg.connect(dsn) as pg:      # start from an empty copy
+            for (name,) in pg.execute("select name from pm._tables").fetchall():
+                pg.execute("drop table if exists pm.{0}".format(mcp_sync.q(name)))
+            pg.execute("delete from pm._tables")
+        try:
+            self.assertEqual(mcp_sync.sync(dsn, store), (2, 0))
+            self.assertEqual(mcp_sync.sync(dsn, store), (0, 2))
+            c = sqlite3.connect(store)
+            c.execute("INSERT INTO members VALUES (3, 'New')")
+            c.commit()
+            c.close()
+            self.assertEqual(mcp_sync.sync(dsn, store), (1, 1))
+            with psycopg.connect(dsn) as pg:
+                self.assertEqual(pg.execute("select count(*) from pm.members").fetchone()[0], 3)
+                # The MCP reads through pm_sql as pm_reader: the swapped-in table
+                # must be readable by it, and the sync's own role must not call it.
+                self.assertTrue(pg.execute(
+                    "select has_table_privilege('pm_reader', 'pm.members', 'select')").fetchone()[0])
+                self.assertFalse(pg.execute(
+                    "select has_function_privilege('pm_sync', 'public.pm_sql(text, int)', 'execute')").fetchone()[0])
+                self.assertEqual(pg.execute(
+                    "select count(*) from pg_tables where schemaname = 'pm' and tablename like '%__load'"
+                ).fetchone()[0], 0)
+        finally:
+            (mcp_sync.FIVECA_DIR, mcp_sync.PROFILES_DIR, mcp_sync.EDITIONS_DIR, mcp_sync.FILE_SETS) = saved
+
+
+if __name__ == "__main__":
+    unittest.main()
