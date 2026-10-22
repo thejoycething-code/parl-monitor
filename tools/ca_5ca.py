@@ -26,8 +26,14 @@ Two kinds of act can place a member once confirmed:
 Everything else is evidence and never places anyone:
   * SPEECHES from Hansard, and on a Senate sheet from the Senate floor
     (tools/ca_senate_debates.py): activity, not direction. A speech's
-    direction is exactly what a person must read, and the no-scoring rule
-    forbids the tool guessing it.
+    direction is exactly what a person must read. Since 22 October 2026
+    the free session judge's stance pass (tools/ca_stance.py) reads
+    speeches and written questions onto the -2..+2 gradient, and its
+    reading is shown on the line ("stance pass +2: why; evidence, not
+    placed"); it still places nobody here. Whether it may, as Germany's
+    does, is Christopher's call.
+  * WRITTEN QUESTIONS a member asked (ca_questions, asker from
+    pq_answers), with the stance pass's reading where read; never placed.
   * PETITIONS an MP presented or authorised. The House's own disclaimer: an
     MP presenting a petition does not endorse it.
   * A PAIRED vote or a Senate ABSTENTION: no direction recorded.
@@ -70,6 +76,7 @@ import csv
 import datetime
 import json
 import os
+import sqlite3
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -77,6 +84,9 @@ sys.path.insert(0, ROOT)
 
 from src import ca_store, db, intel, stance  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
+
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import ca_stance  # noqa: E402  (the stance pass's readings of speeches and questions)
 
 STANCE_PATH = os.path.join(ROOT, "config", "ca_stance.yaml")
 OUT_DIR = os.path.join(ROOT, "data", "5ca")
@@ -325,15 +335,37 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
     # Commons sheet would list someone the sheet never counts -- nor an MP's
     # (a minister answering in the Senate) on a Senate sheet, since only
     # ca_senators make its rows.
+    # 22 October 2026: the stance pass's reading of the speech, where the free
+    # session judge has read it (tools/ca_stance.py), is shown on the line;
+    # it is evidence and still places nobody.
+    read = ca_stance.readings(conn)
     for s in conn.execute("SELECT * FROM ca_speeches WHERE person_id IS NOT NULL "
                           "AND COALESCE(chamber, 'commons') = ?", (chamber,)):
         if _in_area(s["areas"], area):
             where = ("COMMITTEE {0}".format(s["committee"] or "?")
                      if (s["forum"] or "floor") == "committee" else "SPEECH")
+            got = ca_stance.tag(read.get(ca_stance.SPEECH.format(s["speech_id"])))
             rec(s["person_id"])["lines"].append(
-                "{0} {1} {2}: \"{3}\" [activity, not direction]".format(
+                "{0} {1} {2}: \"{3}\" [{4}]".format(
                     s["date"] or "?", where, (s["subject"] or s["rubric"] or "")[:50],
-                    " ".join((s["excerpt"] or "").split())[:100]))
+                    " ".join((s["excerpt"] or "").split())[:100],
+                    "{0}; evidence, not placed".format(got) if got else "activity, not direction"))
+    # Written questions (22 October 2026), a member's own words: evidence
+    # with the stance pass's reading where read; never placed.
+    if chamber == "commons":
+        try:
+            qs = conn.execute("SELECT q.*, a.asker_id FROM ca_questions q LEFT JOIN pq_answers a "
+                              "ON a.cc = 'ca' AND a.question_key = q.question_id").fetchall()
+        except sqlite3.Error:
+            qs = []
+        for q in qs:
+            if q["asker_id"] and _in_area(q["areas"], area):
+                got = ca_stance.tag(read.get(ca_stance.QUESTION.format(q["question_id"])))
+                rec(q["asker_id"])["lines"].append(
+                    "{0} WRITTEN QUESTION {1}: \"{2}\" [{3}]".format(
+                        q["date"] or "?", str(q["question_id"]).split("/")[-1].upper(),
+                        " ".join((q["title"] or "").split())[:100],
+                        "{0}; evidence, not placed".format(got) if got else "not yet read"))
 
     # The absence rule: the latest DECISIVE signed division -- confirmed, and
     # OUR side scoring +2 (C-62's Nay scores -2, but its Yea only +1, so it is

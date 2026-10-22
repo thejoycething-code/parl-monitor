@@ -21,6 +21,13 @@
 # heartbeat is its own ("Editions session judge", tools/coverage.py
 # ON_DEMAND), and a failure DMs through mini_run.sh.
 #
+# CANADA (22 October 2026): the scores below also read the Canada federal
+# edition's divisions, bills, debates and written questions
+# (src/editions/ca.judge_items), on the same cap and in the same fair order,
+# about 8 a week (0 to 14 in the weeks of 21 September to 18 October 2026);
+# and Canada's stance pass reads its speeches and questions after the
+# why-lines, on what they leave (CANADA'S STANCE PASS, below).
+#
 # Order: score; the vote meanings and the why-lines (THE WHY-LINES, below);
 # rewrite in place the editions of the countries scored today
 # (the latest edition of each, within its cadence; the Latam edition when
@@ -173,8 +180,30 @@ else
   # Still 200 with Australia (20 October 2026): 58 to 85 new items a week in
   # all (store 0de35edac113, Sundays 13 September to 18 October), Australia's
   # 21 to 63 in a sitting week and none in a recess; about 150 at worst.
+  WLOG=$(mktemp "${TMPDIR:-/tmp}/editions-whylines.XXXXXX")
   SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import country_whylines; print(country_whylines.PROMPT)')" \
-    bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-200}" 20 || rc=1
+    bash tools/session_judge.sh tools/country_whylines.py "${COUNTRY_WHYLINES_MAX:-200}" 20 > "$WLOG" 2>&1 || rc=1
+  cat "$WLOG"
+  woffered=$(sed -n 's/.*; \([0-9][0-9]*\) offered, cap.*/\1/p' "$WLOG" | tail -1)
+  rm -f "$WLOG"
+  # CANADA'S STANCE PASS (22 October 2026, branch ca-judge-stance;
+  # tools/ca_stance.py): the speeches and written questions on our ground,
+  # read onto the -2..+2 gradient as Westminster's and Germany's are. NO NEW
+  # BUDGET: only what the why-lines left of COUNTRY_WHYLINES_MAX, and at most
+  # CA_STANCE_MAX (40) a week, newest first. A sitting week brings about 30
+  # (27 speeches in each of the weeks of 14 September and 5 October, 1 or 2
+  # written questions), so the cap keeps pace in a normal week; the 24,780
+  # older speeches are never reached this way, by design.
+  wleft=$(( ${COUNTRY_WHYLINES_MAX:-200} - ${woffered:-${COUNTRY_WHYLINES_MAX:-200}} ))
+  cmax=${CA_STANCE_MAX:-40}
+  [ "$wleft" -lt "$cmax" ] && cmax=$wleft
+  if [ "$cmax" -gt 0 ]; then
+    echo "ca stance: $cmax of the why-lines' ${COUNTRY_WHYLINES_MAX:-200} left this week"
+    SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')" \
+      bash tools/session_judge.sh tools/ca_stance.py "$cmax" 20 || rc=1
+  else
+    echo "ca stance: the why-lines used the week's budget; Canada's stances wait a week"
+  fi
   # AUSTRALIA AND CANADA (20 October 2026): their editions are rendered by
   # their own monitors (tools/au_monitor.py, Fridays; tools/ca_monitor.py,
   # Tuesdays), not by edition_judge --rerender, so when the why-lines above
@@ -185,8 +214,11 @@ else
   # agenda run than this store's. Germany needs none: its weekly runs on
   # Sunday at 20:00, after this job, and renders with the lines.
   WEEK_AGO=$(python3 -c 'import datetime; print(datetime.date.today() - datetime.timedelta(days=7))')
+  # Canada also when the scores above read one of its divisions, bills,
+  # debates or questions (22 October 2026: src/editions/ca.judge_items).
   for cc in au ca; do
-    if python3 tools/country_whylines.py --wrote "$cc"; then
+    if python3 tools/country_whylines.py --wrote "$cc" || \
+       { [ "$cc" = ca ] && python3 tools/edition_judge.py --scored-today ca; }; then
       LATEST=$(ls editions/$cc-monitor-*.md 2>/dev/null | sort | tail -1 | sed "s/.*$cc-monitor-\(.*\)\.md/\1/")
       if [ -n "$LATEST" ] && [[ ! "$LATEST" < "$WEEK_AGO" ]]; then
         python3 tools/${cc}_monitor.py --edition --date "$LATEST" \

@@ -1064,6 +1064,35 @@ second reading on 7 October, negatived 141-187 (Lib 2-166, CPC 133-0, BQ
 speeches in 6 debates; 17 petitions in 8 texts, 7 shown (six C-218 MAID
 texts and e-7005); 2 Gazette items; one leave granted (Alberta v. Wirring).
 
+## The free judge and the stance pass for federal items, 22 October 2026 (branch `ca-judge-stance`)
+
+UK parity for 'judge' and 'stance'. Until now the federal edition scored
+only petitions and Supreme Court judgments (`tools/ca_triage.py`), and the
+5CA read votes alone.
+
+- **Judge.** `src/editions/ca.judge_items` hands the Sunday free session
+  judge (`tools/edition_judge.py`, `jobs/editions-session-judge.sh`) the
+  divisions, bills, debates (one item per debate and day, the edition's own
+  line) and written questions of the edition's window. They share the job's
+  cap (SESSION_JUDGE_MAX, 100) in its fair order. Measured on store
+  6abe55149797: 8, 0, 14, 8 and 2 items in the Sundays 27 September to 25
+  October 2026, about 8 a week. `tools/ca_monitor.py` shows "Judge n/3: why"
+  under each; a debate or question scored 0 is held back and counted; a
+  division or bill never is. The Sunday job rewrites the latest Canada
+  edition when it scored any (`edition_judge.py --scored-today ca`).
+- **Stance.** `tools/ca_stance.py` reads members' and senators' speeches
+  (floor and committee, attributed) and written questions on our ground onto
+  the -2..+2 gradient, with Westminster's frame adapted for Canada, through
+  the same session judge (`uk_stance_judge.STANCE_PROMPT`), stored in the
+  `stance` table as 'ca-speech:<id>' and 'ca-question:<id>'. It runs after
+  the why-lines on what they leave of COUNTRY_WHYLINES_MAX, at most
+  CA_STANCE_MAX (40) a week, newest first: a sitting week brings about 30
+  (27 speeches in each of the weeks of 14 September and 5 October). The
+  24,780 older speeches are not reached this way. The 5CA sheets show each
+  reading on the speech or question line and still place nobody: whether a
+  speech reading may place a Canadian member, as Germany's does, is
+  Christopher's decision.
+
 ## Same-day debate feed, 22 October 2026 (branch `ca-live`)
 
 Canada's debate-today feed reads the **Senate**: `src/ca_live.py`, through

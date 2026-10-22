@@ -1,0 +1,174 @@
+"""Canada federal items in the free session judge, and Canada's stance pass
+on speeches and written questions (22 October 2026, branch ca-judge-stance).
+No network, no claude: a store built in memory, queues filled in by hand."""
+
+import importlib.util
+import json
+import os
+import sqlite3
+import sys
+import tempfile
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, edition_judge as ej  # noqa: E402
+from src.editions import ca as ed_ca  # noqa: E402
+
+import ca_stance  # noqa: E402
+
+
+def _load(name):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, "tools", name + ".py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+cam = _load("ca_monitor")
+tej = _load("edition_judge")
+TODAY = "2026-10-11"
+MAID = ("Medical assistance in dying for mental illness alone must never come into force; "
+        "the safeguards in this bill protect the vulnerable. ") * 3
+
+
+def store():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def speech(conn, sid, date, speaker, subject, bill=None, pid="1", chamber=None, forum="floor",
+           areas=(2,), text=MAID):
+    conn.execute("INSERT INTO ca_speeches (speech_id, sitting_key, date, time, subject, bill_number, "
+                 "person_id, speaker, party, text, areas, matched_terms, excerpt, chamber, forum) "
+                 "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                 (sid, "45-1-150", date, "10:00", subject, bill, pid, speaker, "Conservative", text,
+                  json.dumps(list(areas)), json.dumps(["medical assistance in dying"]), text[:200],
+                  chamber, forum))
+
+
+def question(conn, qid, date, areas=(2,)):
+    conn.execute("INSERT INTO ca_questions (question_id, kind, date, title, text, asker, url, areas, "
+                 "matched_terms, tier) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                 (qid, "written", date, "With regard to medical assistance in dying",
+                  "With regard to medical assistance in dying since 2021: (a) how many...",
+                  "Tamara Jansen", "https://www.ourcommons.ca/written-questions/" + qid,
+                  json.dumps(list(areas)), json.dumps(["medical assistance in dying"]), 1))
+
+
+class JudgeItemsTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = store()
+        speech(self.conn, "s1", "2026-10-07", "Tamara Jansen (Abbotsford, CPC)",
+               "Criminal Code — Bill C-218", bill="C-218")
+        speech(self.conn, "s2", "2026-10-07", "Kevin Lamoureux", "Criminal Code — Bill C-218",
+               bill="C-218", pid="2")
+        speech(self.conn, "s3", "2026-10-07", "Some Senator", "Inquiry — MAID", chamber="senate",
+               pid="3")
+        speech(self.conn, "s4", "2026-10-07", "A member", "Committee", forum="committee", pid="4")
+        question(self.conn, "45-1/q-1500", "2026-10-06")
+        question(self.conn, "45-1/q-1501", "2026-10-06", areas=(11,))
+
+    def test_one_item_per_debate_and_day_and_each_question(self):
+        got = ed_ca.judge_items(self.conn, "2026-10-04", TODAY, {})
+        ids = sorted(ej.item_id(it) for it in got)
+        self.assertEqual(ids, ["ca:question:45-1/q-1500", "ca:speech:commons/2026-10-07/C-218",
+                               "ca:speech:senate/2026-10-07/Inquiry_—_MAID"])
+        deb = [it for it in got if it["kind"] == "speech" and "C-218" in it["key"]][0]
+        self.assertIn("2 speech(es) by Tamara Jansen, Kevin Lamoureux", deb["lines"][0])
+        self.assertEqual(deb["tier"], 2)
+
+    def test_the_sunday_judge_offers_them(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            open(os.path.join(tmp, "ca-monitor-2026-10-09.md"), "w").close()
+            items = tej.country_items(self.conn, "ca", TODAY, directory=tmp)
+            self.assertEqual(tej.monitor_since(ed_ca.COUNTRY, TODAY, tmp), "2026-10-02")
+        self.assertIn("ca:speech:commons/2026-10-07/C-218", {ej.item_id(i) for i in items})
+        text = tej.item_text([i for i in items if i["kind"] == "speech"][0])
+        self.assertIn("Country: Canada", text)
+
+    def test_the_edition_shows_the_score_and_holds_back_a_zero(self):
+        ej.write(self.conn, "ca", "ca:speech:commons/2026-10-07/C-218", 3,
+                 "C-218 would stop MAID for mental illness.", TODAY)
+        ej.write(self.conn, "ca", "ca:speech:senate/2026-10-07/Inquiry_—_MAID", 0, "Procedural.", TODAY)
+        ej.write(self.conn, "ca", "ca:question:45-1/q-1500", 2, "Asks for MAID data.", TODAY)
+        cam._JUDGE.clear()
+        names = cam.area_names()
+        deb = "\n".join(cam.debate_section(self.conn, "2026-10-04", TODAY, names))
+        self.assertIn("*Judge 3/3: C-218 would stop MAID for mental illness.*", deb)
+        self.assertIn("1 debate(s) held back: scored 0 by the judge", deb)
+        self.assertNotIn("Inquiry", deb)
+        qs = "\n".join(cam.question_section(self.conn, "2026-10-04", TODAY, names))
+        self.assertIn("*Judge 2/3: Asks for MAID data.*", qs)
+
+    def test_scored_today_flag(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "s.db")
+            disk = db.init_db(sqlite3.connect(path))
+            ej.write(disk, "ca", "ca:question:45-1/q-1500", 2, "x", TODAY)
+            disk.commit()
+            disk.close()
+            self.assertEqual(tej.main(["--db", path, "--date", TODAY, "--scored-today", "ca"]), 0)
+            self.assertEqual(tej.main(["--db", path, "--date", TODAY, "--scored-today", "fr"]), 1)
+
+
+class StanceTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = store()
+        speech(self.conn, "s1", "2026-10-07", "Tamara Jansen (Abbotsford, CPC)", "Criminal Code")
+        speech(self.conn, "s0", "2026-09-20", "Old Speaker", "Criminal Code")
+        speech(self.conn, "s9", "2026-10-08", "A witness", "Committee", pid=None)   # no member
+        speech(self.conn, "s8", "2026-10-08", "Migrant", "Immigration", areas=(11,))
+        question(self.conn, "45-1/q-1500", "2026-10-06")
+
+    def test_evidence_newest_first_members_only(self):
+        refs = [e.ref for e in ca_stance.evidence(self.conn)]
+        self.assertEqual(refs, ["ca-speech:s1", "ca-question:45-1/q-1500", "ca-speech:s0"])
+
+    def test_queue_round_trip(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            q = os.path.join(tmp, "queue.md")
+            self.assertEqual(ca_stance.queue_out(self.conn, q, TODAY, 2, log=lambda *a: None), 2)
+            text = open(q, encoding="utf-8").read()
+            self.assertIn(ca_stance.QUEUE_MARKER, text)
+            self.assertIn("CANADIAN parliamentary", text)
+            text = text.replace("### item: ca-speech:s1\n", "### item: ca-speech:s1\n", 1)
+            filled = []
+            cur = None
+            for line in text.splitlines():
+                if line.startswith("### item: "):
+                    cur = line.split(": ", 1)[1]
+                if line == "STANCE: ":
+                    line = "STANCE: 2" if cur == "ca-speech:s1" else "STANCE: 0"
+                if line == "WHY: ":
+                    line = "WHY: Argues against MAID expansion."
+                filled.append(line)
+            open(q, "w", encoding="utf-8").write("\n".join(filled))
+            self.assertEqual(ca_stance.queue_in(self.conn, q, TODAY, log=lambda *a: None), 2)
+        got = ca_stance.readings(self.conn)
+        self.assertEqual(got["ca-speech:s1"][0], 2)
+        self.assertEqual(ca_stance.tag(got["ca-speech:s1"]),
+                         "stance pass +2: Argues against MAID expansion.")
+        self.assertEqual([e.ref for e in ca_stance.evidence(self.conn)], ["ca-speech:s0"])
+
+    def test_another_judges_file_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            q = os.path.join(tmp, "queue.md")
+            open(q, "w").write("# x\n<!-- de-stance-session-queue v1 -->\n")
+            self.assertIsNone(ca_stance.queue_in(self.conn, q, TODAY, log=lambda *a: None))
+
+
+class JobTests(unittest.TestCase):
+    def test_sunday_job_runs_the_stance_pass_on_the_whylines_budget(self):
+        text = open(os.path.join(ROOT, "jobs", "editions-session-judge.sh"), encoding="utf-8").read()
+        self.assertIn("tools/ca_stance.py", text)
+        self.assertIn("CA_STANCE_MAX:-40", text)
+        self.assertIn("wleft=", text)
+        self.assertIn("edition_judge.py --scored-today ca", text)
+
+
+if __name__ == "__main__":
+    unittest.main()
