@@ -132,7 +132,7 @@ def briefed(it, cache):
         return False
     from src import country_vote_brief as cvb
     if it["cc"] not in cache:
-        cache[it["cc"]] = cvb.load(it["cc"], VOTE_BRIEF_DIR)["sent"] if it["cc"] in cvb.LATAM else {}
+        cache[it["cc"]] = cvb.done(cvb.load(it["cc"], VOTE_BRIEF_DIR)) if it["cc"] in cvb.LATAM else {}
     return cvb.vote_id(it) in cache[it["cc"]]
 
 
