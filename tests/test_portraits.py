@@ -299,7 +299,7 @@ class SourceUrlTest(unittest.TestCase):
         for cc in ("pl", "pt", "be", "hu", "mx", "cl", "pe", "ec", "sv", "gt", "co", "uy"):
             self.assertEqual(pt.SOURCES[cc].licence_class, "unclear_used", cc)
         self.assertFalse([cc for cc, s in pt.SOURCES.items() if s.licence_class == "unclear"])
-        self.assertEqual(pt.usable_countries(), ["at", "br", "ch", "hr", "nl", "pl", "pt"])
+        self.assertEqual(pt.usable_countries(), ["at", "br", "ca", "ch", "hr", "nl", "pl", "pt"])
 
     def test_enabled_but_not_mappable_yet_fetch_nothing(self):
         for cc in ("it", "es", "be", "hu", "cl", "ec", "sv", "ar"):
@@ -357,6 +357,45 @@ class SourceUrlTest(unittest.TestCase):
         self.assertEqual(img, "https://www.parlament.gv.at/dokument/bild/201646/20164630_384.jpg")
         self.assertIsNone(pt.at_photo_in("<html>no photo</html>"))
         self.assertEqual(pt.SOURCES["at"].photo_from_page(c, "name:x", member("X")), (None, None))
+
+    def test_canada_senators_from_the_senate_mps_never_requested(self):
+        # 22 October 2026: www.ourcommons.ca refuses our IP, so an MP is a
+        # recorded gap and nothing is requested; a senator's photo is named by
+        # sencanada.ca's own bio fragment.
+        with open(os.path.join(ROOT, "tests", "fixtures", "portraits", "ca-senator-bio.html"),
+                  encoding="utf-8") as fh:
+            page = fh.read()
+
+        class Pages:
+            urls = []
+
+            def get_text(self, url, feed, slug, archive=True, **kw):
+                self.urls.append(url)
+                return page
+        c = Pages()
+        img, src = pt.SOURCES["ca"].photo_from_page(c, "senator-206019", member("Harder, Peter", "Senate"))
+        self.assertEqual(img, "https://sencanada.ca/media/kizjcgo2/sen_pho_harder_bio_2024.jpg")
+        self.assertIn("senatorId=206019", src)
+        with self.assertRaises(pt.NoRoute):
+            pt.SOURCES["ca"].photo_from_page(c, "25524", member("Pierre Poilievre", "House of Commons"))
+        self.assertEqual(len(c.urls), 1)
+        self.assertFalse([u for u in c.urls if "ourcommons" in u or "parl.ca" in u])
+        self.assertIsNone(pt.ca_photo_in("<div>no photo</div>"))
+        self.assertEqual(pt.SOURCES["ca"].photo_from_page(c, "name:x", member("X")), (None, None))
+
+    def test_canada_commons_gap_is_recorded_without_spending_the_budget(self):
+        tmp = tempfile.mkdtemp()
+        try:
+            client = FakeClient({})
+            got = pt.fetch_country(client, "ca", [(str(n), member("MP", "House of Commons")) for n in range(5)],
+                                   "2026-10-22", max_fetch=1, cache_dir=tmp, shrink_fn=fake_shrink,
+                                   log=lambda *a: None)
+            self.assertEqual((got["missing"], got["left"]), (5, 0))
+            self.assertEqual(client.calls, [])                       # not even robots.txt
+            man = pt.load_manifest("ca", tmp)
+            self.assertEqual(man["missing"]["0"]["why"], pt.CA_COMMONS_GAP)
+        finally:
+            shutil.rmtree(tmp)
 
     def test_licence_doc_records_the_decisions(self):
         with open(os.path.join(ROOT, "docs", "portraits-logos-licences.md"), encoding="utf-8") as fh:

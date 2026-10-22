@@ -25,7 +25,10 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .brand{font-weight:900;font-size:19px;color:#20242a}
 .brand span{color:var(--blue)}
 .tag{font-size:11px;font-weight:700;letter-spacing:.14em;color:#9aa1a9}
-.nav{font-size:13.5px;margin-top:10px}
+/* "topnav", not "nav" (22 October 2026): the staff site's sidebar (tools/wrap_site.py)
+   styles .nav a as stacked flex rows, which turned this line into a list of
+   links between stray "|" lines. */
+.topnav{font-size:13.5px;margin-top:10px}
 .hero{padding:26px 0 6px}
 .kicker{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--blue-deep);margin-bottom:8px}
 .hero h1{font-size:34px;line-height:1.15;margin-bottom:10px}
@@ -90,6 +93,7 @@ table.mrec th{color:#20242a;font-weight:500}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 40px;font-size:12.5px;color:#9aa1a9}
 @media(max-width:560px){.hero h1{font-size:27px}}
 </style>
+<!--__MEMBER_CARD__-->
 </head>
 <body>
 <header><div class="wrap">
@@ -98,7 +102,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 40px;font
 </div></header>
 
 <div class="wrap">
-  <div class="nav"><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></div>
+  <div class="topnav"><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></div>
   <div id="sample"></div>
   <div class="hero">
     <div class="kicker" id="kicker"></div>
@@ -282,18 +286,20 @@ function memberView(i) {
   const against = rows.filter(([d]) => d.rb.includes(i)).length;
   const wu = rows.filter(([d]) => d.v && d.wu.includes(i)), wa = rows.filter(([d]) => d.v && d.wa.includes(i));
   const autoN = [...wu, ...wa].filter(([d]) => d.v.auto).length;
-  const tally = (wu.length || wa.length) ? `<div class="mep-meta"><b>With us ${wu.length}, against us ${wa.length}</b> on the votes here with a verdict${autoN ? ` (${autoN} of them on AUTOMATIC verdicts from our settled positions, not signed off, marked *)` : ""}.</div>` : "";
-  const meta = [m[1] ? `${pchip(m[1])}<b>${esc(m[1])}</b> (latest in the member list)` : "party not given by the source",
-    m[2] ? esc(m[2]) : "", m[3] ? esc(m[3]) : "",
-    m[4] === true ? "sitting" : m[4] === false ? "not on the current list" : "",
-    m[5] ? "named in a record, not matched to one listed member" : "",
-    m[6] ? esc(m[6]) : ""].filter(Boolean).join(" · ");
-  const pic = PORTRAITS[i];
-  const avatar = pic ? `<div class="avatar"><span>${esc(initials(m[0]))}</span><img src="${esc(pic[0])}" alt="" onerror="this.remove()"></div>` : "";
-  const credit = pic ? `<div class="credit">Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.</div>` : "";
-  return `<div class="mepcard"><div class="mephead">${avatar}<div><h2>${esc(m[0])}</h2><div class="mep-meta">${meta}</div></div></div>
-    <div class="mep-meta">${rows.length} position(s) on the votes listed here${against ? `; against their group's majority ${against} time(s)` : ""}.
-    <a href="#">Back to every vote</a></div>${tally}${credit}</div>
+  // The UK's member card (src/member_cards.py, templates/member-card.html).
+  const pic = PORTRAITS[i], c = (DATA.cards || {})[String(i)] || {};
+  const own = DATA.divisions.filter(d => !m[2] || !d.c || d.c === m[2]);
+  const ABSENT = /absent|did not vote|not voting|no vote|no position|ausente|abwesend|nicht abgestimmt|n'a pas|non votant|nie g|nem szavazott|odsotn|nehlasoval|niet gestemd|non ha votato|pair/i;
+  const took = rows.filter(([d, p]) => !DERIVED.has(p[3]) && !ABSENT.test(W[p[1]])).length;
+  const photo = pic ? pic[0] : c.ph;
+  const card = memberCard({
+    name: m[0], photo, party: m[1], colour: COLOURS[m[1]], seat: m[3], chamber: m[2],
+    since: m[6] || "", status: m[4] === false ? "not on the current list" : (m[5] ? "named in a record, not matched to a listed member" : ""),
+    interests: c.int, committees: c.com, groups: c.grp,
+    took: [took, own.length], good: wu.length, bad: wa.length, auto: autoN > 0, rebels: against,
+    fca: c.fca, fcaUrl: c.fcau, profile: c.pf, back: "#",
+    credit: pic ? `Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.` : ""});
+  return `${card}${autoN ? `<p class="meta">* ${autoN} of the good and bad votes rest on AUTOMATIC verdicts from our settled positions, not signed off.</p>` : ""}
     <table class="mrec"><tr><th>Date</th><th>Position</th><th>Party at the vote</th><th>Vote</th></tr>
     ${rows.map(([d,p]) => `<tr><td>${esc(fmtD(d.d))}</td><td><b>${esc(W[p[1]])}</b>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}${d.rb.includes(i) ? ' <small>(against group majority)</small>' : ""}${markOf(d, i)}</td>
       <td>${esc(G[p[2]] || "not known")} <small>(${esc(B[p[3]])})</small></td>

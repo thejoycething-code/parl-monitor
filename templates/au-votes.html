@@ -106,6 +106,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 40px;font
 .hero h1{font-size:29px}}
 .vbox.P{background:#eceef1;color:#5f6670;border:1px solid #dde1e6}
 </style>
+<!--__MEMBER_CARD__-->
 </head>
 <body>
 <header><div class="wrap">
@@ -322,11 +323,12 @@ function renderMember(id){
   const kinds = sp ? Object.entries(sp.kinds).map(([k, n]) => `${KIND[k] || k}: ${n}`).join(", ") : "";
   document.getElementById("main").innerHTML = `
     <a class="back" href="#">← All divisions</a>
-    <div class="mepcard"><h2>${esc(m.name)}</h2>
-      <div class="mep-meta"><b>${esc(partyName(m.party))}</b> · ${esc(CH[m.chamber] || "chamber unknown")} ·
-        ${esc(m.where || "?")} · ${m.in_office ? "Current member" : "Not a current member"}${m.phid
-        ? ` · PHID <a href="https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=${encodeURIComponent(m.phid)}" rel="noopener">${esc(m.phid)}</a>` : ""}</div>
-    </div>
+    ${(() => { const c = (DATA.cards || {})[m.id] || {};
+      return memberCard({name: m.name, photo: c.ph, party: partyName(m.party), seat: m.where, chamber: CH[m.chamber] || "",
+        status: m.in_office ? "" : "not a current member", interests: c.int, committees: c.com, groups: c.grp,
+        ...(sc => ({took: [sc.took, DATA.divisions.filter(d => d.chamber === m.chamber).length], good: sc.good, bad: sc.bad, auto: sc.auto}))(memberCard.score(mine, d => d.pos[m.i])),
+        fca: (x => x.length ? x : c.fca)(memberCard.chips(place, DATA.five_ca_areas, areaName)), fcaUrl: c.fcau, profile: c.pf,
+        lines: m.phid ? [`PHID <a href="https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=${encodeURIComponent(m.phid)}" rel="noopener">${esc(m.phid)}</a>`] : []}); })()}
 
     <h2 class="sec">5CA placement by area</h2>
     <p class="secnote">Placed only from signed readings of votes. Until a reading is signed, an area

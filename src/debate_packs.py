@@ -1466,6 +1466,48 @@ def sidebar_script():
             " if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>")
 
 
+# The country editions' copy (22 October 2026; the UK-parity check of the
+# Canadian staff site: "CA home has no Key debate today card like the UK
+# home"). The same script and box over the edition's own feed,
+# /<code>/debate-today.json (src/country_pages.py: the countries whose chamber
+# publishes the day's business the same day, src/country_live.QUALIFYING),
+# with the edition's paths. A country has no live page and no prep sheet, so
+# the box's buttons open the day's published agenda and the edition's packs.
+# Each swap is checked: a change to TODAY_JS that moves one fails loudly.
+COUNTRY_TODAY_SWAPS = (
+    ("fetch('/debate-today.json'", "fetch('{base}debate-today.json'"),
+    ("'#side a[href=\"/debate-packs.html\"]'", "'#side a[href=\"{base}debate-packs.html\"]'"),
+    ("href=\"/debate-packs/' + esc(p.slug)", "href=\"{base}debate-packs/' + esc(p.slug)"),
+    # A country's pack can be made before the debate (src/country_packs_auto.py):
+    # with no speakers yet it is a prep pack, not "0 speakers".
+    ("' + p.speakers + ' speakers &middot; pack ready</small>'",
+     "' + (p.speakers ? p.speakers + ' speakers &middot; pack ready' : 'Prep pack ready before the debate') + '</small>'"),
+    ("<a class=\"b1\" href=\"/debate-packs/today.html\">Follow it live</a><a class=\"b2\" href=\"/debate-packs.html#coming\">Prep sheet</a>",
+     "' + (e.url ? '<a class=\"b1\" href=\"' + esc(e.url) + '\" target=\"_blank\" rel=\"noopener\">The agenda</a>' : '') + '"
+     "<a class=\"b2\" href=\"{base}debate-packs.html\">Debate packs</a>"),
+)
+
+
+def country_today_js(code):
+    """TODAY_JS for a country edition: its feed and its packs' paths."""
+    base = "/{0}/".format(code)
+    js = TODAY_JS
+    for old, new in COUNTRY_TODAY_SWAPS:
+        if old not in js:
+            raise ValueError("TODAY_JS changed: {0!r} not found".format(old))
+        js = js.replace(old, new.format(base=base))
+    return js
+
+
+def country_sidebar_script(code):
+    """sidebar_script for a country edition: its feed, its packs, its home."""
+    js = country_today_js(code)
+    home = "^\\/{0}\\/(index\\.html)?$".format(re.escape(code))
+    return ("<script>window.PK_TODAY_CSS = " + json.dumps(TODAY_CSS) + ";" + js +
+            "(function(){ function go(){ pkToday(/" + home + "/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); }"
+            " if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>")
+
+
 def checklist_scores(folder):
     """{speaker key: ('yes'|'no', what scored it)} from checklist.md: the
     ONSIDE: lines and the SCORED BY: line under each (src/debatepack.py

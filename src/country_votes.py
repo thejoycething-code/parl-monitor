@@ -417,10 +417,26 @@ def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
         "watchlist_size": len(wl), "area_labels": {str(k): v for k, v in
                                                    ce.AREA_LABELS.items()},
         "attribution": mp.attribution(conn, cc),
+        # The member card's facts (src/member_cards.py, 22 October 2026), by
+        # member index: interests, committees, 5CA chips, profile, photo.
+        "cards": _cards(conn, cc, [by_key[i] for i in range(len(members.items))], member_list, today),
         # The member keys, aligned with "members", for src/portraits.attach;
         # never rendered (render_page drops every "_" key).
         "_keys": [by_key[i] for i in range(len(members.items))],
     }
+
+
+def _cards(conn, cc, keys, member_list, today):
+    """{member index: card facts} (src/member_cards.fields); {} on any failure,
+    so a card never stops a page."""
+    from src import member_cards as mc
+    try:
+        got = mc.fields(conn, cc, [(k, m[0]) for k, m in zip(keys, member_list)], today)
+    except Exception:                                       # noqa: BLE001
+        return {}
+    finally:
+        conn.row_factory = sqlite3.Row
+    return {str(i): got[str(k)] for i, k in enumerate(keys) if str(k) in got}
 
 
 def labels_of(cc):
@@ -502,7 +518,8 @@ def render_page(data, sample=False, template=TEMPLATE):
     # </script> inside a string would close the page's script early.
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     title = "{0}: votes on our ground".format(data["name"])
-    return (page.replace("/*__DATA__*/{}", blob)
+    from src import member_cards as mc
+    return (mc.inject(page).replace("/*__DATA__*/{}", blob)
             .replace("__TITLE__", html.escape(title)))
 
 

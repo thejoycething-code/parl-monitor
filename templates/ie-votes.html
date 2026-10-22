@@ -108,6 +108,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 40px;font
   background:#fbf6e8;border:1px solid #e3d7b5;border-radius:4px;padding:2px 7px;margin-left:8px;vertical-align:middle}
 .vbox.A{background:#eceef1;color:#5f6670;border:1px solid #dde1e6}
 </style>
+<!--__MEMBER_CARD__-->
 </head>
 <body>
 <header><div class="wrap">
@@ -348,11 +349,12 @@ function renderMember(id){
   const ints = (DATA.interests || {})[m.id];
   document.getElementById("main").innerHTML = `
     <a class="back" href="#">← All divisions</a>
-    <div class="mepcard"><h2>${esc(m.name)}</h2>
-      <div class="mep-meta"><b>${esc(partyName(m.party))}</b> · ${esc(HOUSE[m.house] || "House unknown")} ·
-        ${esc(m.where || "?")} · ${m.in_office ? "Sitting" : "Not sitting"} ·
-        <a href="https://www.oireachtas.ie/en/members/member/${encodeURIComponent(m.id)}/" rel="noopener">Oireachtas profile</a></div>
-    </div>
+    ${(() => { const c = (DATA.cards || {})[m.id] || {}, sc = memberCard.score(plen, d => d.pos[m.i]);
+      return memberCard({name: m.name, photo: c.ph, party: partyName(m.party), seat: m.where, chamber: HOUSE[m.house] || "",
+        status: m.in_office ? "" : "not sitting", interests: c.int || (ints ? [(ints.items || []).length, ints.url] : null),
+        committees: c.com, groups: c.grp, took: [sc.took, DATA.divisions.filter(d => !isCommittee(d) && d.house === m.house).length],
+        good: sc.good, bad: sc.bad, auto: sc.auto, fca: (x => x.length ? x : c.fca)(memberCard.chips(place, DATA.five_ca_areas, areaName)), fcaUrl: c.fcau,
+        profile: c.pf, lines: [`<a href="https://www.oireachtas.ie/en/members/member/${encodeURIComponent(m.id)}/" rel="noopener">Oireachtas profile</a>`]}); })()}
 
     <h2 class="sec">5CA placement by area</h2>
     <p class="secnote">Placed only from signed readings of votes and bills. Until a reading is signed,

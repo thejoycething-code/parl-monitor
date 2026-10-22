@@ -498,12 +498,19 @@ def sidebar(active="home", counts=None, built=None, edition=None):
         built="Built {0} · ".format(e(built)) if built else "",
         # Key debate today (debate packs 8A/8C, 20 October 2026): a badge on the
         # Debate packs link and a box on This week, UK edition only.
-        today="" if edition else _today_script())
+        # Since 22 October 2026 a country edition gets it too, over its own
+        # /<code>/debate-today.json, when its build wrote one.
+        today=_today_script(edition))
 
 
-def _today_script():
+def _today_script(edition=None):
     from src import debate_packs
-    return debate_packs.sidebar_script()
+    if not edition:
+        return debate_packs.sidebar_script()
+    code = edition.get("code")
+    if not code or not edition.get("today"):
+        return ""
+    return debate_packs.country_sidebar_script(code)
 
 
 def _card(title, body, link=None, sub=None):

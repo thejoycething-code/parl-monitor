@@ -44,6 +44,20 @@ This is a reading of published terms, not legal advice.
 | Used on Chris's instruction, licence unclear (12 Oct 2026) | 21 | Canada Commons, Saskatchewan, Australia, Spain Senado, Belgian Chamber, Poland (Sejm, Senat), Portugal, Hungary, Argentina Senado, Mexico (both), Chile (Cámara, Senado, BCN), Colombia (both), Peru, Ecuador (site), Bolivia Senado, Uruguay, Guatemala, Panama, El Salvador, Venezuela, Nicaragua |
 | Unclear | 0 | (none since 12 Oct 2026) |
 
+**Canada, 22 October 2026: the Senate built, the Commons a recorded gap.**
+Senators' official portraits come from sencanada.ca's own bio fragment for the
+senator id the store keys (`senator-<id>`; OK internal-only, credited "Senate
+of Canada (official portrait; non-commercial informational use)"): 88 of the
+179 senators on the vote page on the first run; the other 91 are former
+senators whose bio the Senate no longer serves (404, rechecked monthly). House
+of Commons portraits are NOT collected: since 21 October 2026
+www.ourcommons.ca, www.noscommunes.ca and www.parl.ca refuse our IP (the
+laptop, the Mini and Chris's browser share it), so no MP photo is requested,
+none is hotlinked (it would fail for anyone on that IP), and each MP is
+recorded in data/portraits/ca.json as missing with that reason; the card shows
+initials. When the Commons serves us again, the route is the member page's
+`img.ce-mip-mp-picture` (tools/review_photos.py), or ask PhotoService@parl.gc.ca.
+
 **Built (fetching) since 12 October 2026: Brazil and Croatia** (OK with
 attribution), **Netherlands, Austria and Switzerland** (internal use, Chris's
 decision), **Poland (Sejm) and Portugal** (licence unclear, used on Chris's

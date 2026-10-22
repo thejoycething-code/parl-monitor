@@ -75,6 +75,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 40px;font
 @media(max-width:560px){.vrow{flex-direction:column}.vbox{flex:none;width:100%}
 .hero h1{font-size:29px}}
 </style>
+<!--__MEMBER_CARD__-->
 </head>
 <body>
 <header><div class="wrap">
@@ -181,10 +182,11 @@ function renderMEP(id){
   const signed = cardDivs.filter(d => d.verdict);
   const unsigned = cardDivs.filter(d => !d.verdict);
   document.getElementById("main").innerHTML = `
-    <div class="mepcard"><h2>${esc(m.name)}</h2>
-      <div class="mep-meta"><b>${esc(m.country || "?")}</b> · ${esc(m.group || "group unknown")}${
-        m.email ? ` · <a style="color:#fff;text-decoration:underline" href="mailto:${esc(m.email)}">${esc(m.email)}</a>` : ""}</div>
-    </div>
+    ${(() => { const c = (DATA.cards || {})[m.id] || {};
+      return memberCard({name: m.name, photo: c.ph, party: m.group || "", seat: m.country || "", chamber: "European Parliament",
+        interests: c.int, committees: c.com, groups: c.grp, contact: m.email ? {email: m.email} : null,
+        took: [cardDivs.filter(d => votes[d.id]).length, cardDivs.length], good: signed.filter(d => verdictFor(d, votes[d.id]).cls === "G").length,
+        bad: signed.filter(d => verdictFor(d, votes[d.id]).cls === "B").length, fca: c.fca, fcaUrl: c.fcau, profile: c.pf}); })()}
     ${signed.map(row).join("")}
     ${signed.length === 0 ? `<p class="note">No division has a signed verdict
       yet, so every vote below is shown without judgement.</p>` : ""}

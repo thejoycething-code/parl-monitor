@@ -213,7 +213,9 @@ class PageTests(unittest.TestCase):
         self.assertNotIn("/*__DATA__*/", page)
         blob = re.search(r"const DATA = (\{.*?\});\n", page, re.S).group(1)
         self.assertEqual(len(json.loads(blob)["divisions"]), 3)
-        self.assertEqual(page.lower().count("</script>"), 1)
+        # The page's own script and the shared member card's (src/member_cards.py):
+        # no </script> from the data blob.
+        self.assertEqual(page.lower().count("</script>"), 2)
 
     def test_main_writes_the_page_from_a_store_file(self):
         with tempfile.TemporaryDirectory() as tmp:
