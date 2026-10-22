@@ -688,9 +688,13 @@ def decisions_section(code, today, items, config_dir=None):
     rows = decisions.collect(log, [(it.get("title"), it.get("why")) for it in items], today.isoformat(), today)
     bullets = []
     for r in rows["open"]:
-        bullets.append("{0} Owner: {1}; decide by {2}; {3}.".format(
+        # A log entry with no decide-by date (Canada's draft log of 22 October
+        # 2026 sets none the record does not give) says so once, not as
+        # "decide by no date set; no date set".
+        bullets.append("{0} Owner: {1}; {2}.".format(
             _cell(r["decision"]), _cell(r.get("owner")) or "unassigned",
-            _day(r["decide_by"]) if r["decide_by"] else "no date set", decisions._status(r).replace("**", "")))
+            "decide by {0}; {1}".format(_day(r["decide_by"]), decisions._status(r).replace("**", ""))
+            if r["decide_by"] else "no decide-by date set"))
     for r in rows["decided"]:
         bullets.append("Decided {0}: {1} — {2}.".format(_day(r["decided_on"]), _cell(r["decision"]),
                                                        _cell(r.get("outcome")) or "decided"))
