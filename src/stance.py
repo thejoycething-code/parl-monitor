@@ -510,9 +510,14 @@ def apply_overrides(conn, cfg, scored_at):
     organisation's settled judgement on named bills outranks the classifier
     (Christopher, 2026-08-04). Returns the number of refs overridden."""
     ensure_table(conn)
+    # A tracker sign-off outranks a title rule (src/trackerledger.py): until 22
+    # October 2026 this overwrote the signed Abortion (Northern Ireland) lobbies
+    # with -1 every Sunday and the sign-off put -2 back every Monday. How much a
+    # signed division counts is now its signed weight (src/divweights.py).
     rows = conn.execute(
         "SELECT s.ref, MIN(e.line) AS line FROM stance s "
         "JOIN mp_events e ON e.ref = s.ref WHERE e.kind = 'vote' "
+        "AND COALESCE(s.model, '') != 'tracker:signed' "
         "GROUP BY s.ref").fetchall()
     n = 0
     for r in rows:

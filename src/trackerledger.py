@@ -221,10 +221,11 @@ def record_absences(conn, division_id, date, title, areas, present, log=print, v
     return n
 
 
-def apply_signed_stances(conn, cfg, log=print):
+def apply_signed_stances(conn, cfg, log=print, weights=None):
     """A signed-off division's two lobby refs take their stance from the tracker,
-    never from a model: +2 for our side, -2 for the other, in the meaning lines'
-    own words. Returns the number of stance rows written or corrected.
+    never from a model: +w for our side, -w for the other, in the meaning lines'
+    own words, w being the division's signed weight (src/divweights.py: 2 until a
+    person signs 1). Returns the number of stance rows written or corrected.
 
     Why: the nine June 2025 report-stage divisions on the assisted suicide Bill
     were signed off with our side named, and the model scored all eighteen lobby
@@ -234,16 +235,20 @@ def apply_signed_stances(conn, cfg, log=print):
     sign-off outranks the model; an existing model row is overwritten, and a row
     already written here is left alone.
     """
+    from src import divweights
     conn.execute("CREATE TABLE IF NOT EXISTS stance (ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, model TEXT, scored_at TEXT)")
+    if weights is None:
+        weights = divweights.load()
     n = 0
     for d in cfg.get("divisions") or []:
         side = str(d.get("our_side") or "").lower()
         if not d.get("signed_off") or side not in ("aye", "no") or not d.get("id"):
             continue
         prefix = prefix_for(division_key(d))
+        w = divweights.weight(weights, prefix, d["id"])
         for lobby in ("aye", "no"):
             ref = "div:%s%s:%s" % (prefix, d["id"], lobby)
-            score = 2 if lobby == side else -2
+            score = w if lobby == side else -w
             why = (d.get("meaning_aye") if lobby == "aye" else d.get("meaning_no")) or ""
             why = " ".join(str(why).split())
             have = conn.execute("SELECT stance, model FROM stance WHERE ref=?", (ref,)).fetchone()
