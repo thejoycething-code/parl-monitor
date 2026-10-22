@@ -133,6 +133,14 @@ class EditionTests(unittest.TestCase):
         self.assertIn("matched on bill only", text)
         self.assertNotIn("Diesel", text)
 
+    def test_divisions_say_what_a_yea_and_a_nay_meant(self):
+        # src/vote_meanings.py with Canada's rules (src/ca_vote_meanings.py), 22 October 2026.
+        text = self.render()
+        self.assertIn("  - Meaning: **Yea** = to give Bill C-218 (medical assistance in dying) a second "
+                      "reading: agree its principle and send it to committee; **Nay** = against giving "
+                      "it a second reading. _(by rule, from the vote's wording and the bill)_", text)
+        self.assertNotIn("SECRET-DIRECTION", text)
+
     def test_no_verdicts_and_no_em_dashes(self):
         text = self.render()
         self.assertNotIn("—", text)
