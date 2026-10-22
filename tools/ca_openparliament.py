@@ -6,6 +6,8 @@
     python3 tools/ca_openparliament.py --only roster    # roster | divisions | speeches | bills
                                                         # | contacts | committees
     python3 tools/ca_openparliament.py --db /tmp/ca.db  # anywhere but the store
+    python3 tools/ca_openparliament.py --backfill-questions --since 2010-01-01 --minutes 300
+                                                        # earlier sessions' written questions (8)
 
 A FALLBACK, NOTHING MORE (22 October 2026: Chris, openparliament.ca fallback
 while the House refuses us). Since 21 October 2026 www.ourcommons.ca,
@@ -57,17 +59,38 @@ refused it today (--if-refused, TRIGGERS):
      Questions website").
   6. MP CONTACTS (/politicians/<slug>/: email, voice, the House page link)
      -> mi_contacts (source CONTACTS) for sitting MPs, one a second, each at
-     most weekly (ca_openparl_politicians.contacts_read_at).
+     most weekly (ca_openparl_politicians.contacts_read_at). Never credited
+     to openparliament.ca on any page, DM or mi_runs note (22 October 2026:
+     Chris, freely available official information); the source key
+     CONTACTS is internal provenance only.
   7. HOUSE COMMITTEES (/committees/, /committees/<slug>/ once for its
      acronym, /committees/meetings/?date__gte=) -> ca_openparl_committees and
      ca_openparl_meetings, the last fortnight and everything noticed ahead.
      src/agendas/ca.py puts the meetings ahead in the week ahead when the
-     House's own notices refuse us. No study titles: the API gives none.
+     House's own notices refuse us. No study titles: the API gives none
+     (22 October 2026: Chris asked for the meetings' subjects; checked in
+     openparliament's source, michaelmulley/openparliament
+     parliament/committees/models.py, and live: CommitteeMeeting.to_api_dict
+     and Committee.to_api_dict never serialise `activities`, and the
+     activity pages (/committees/activities/<id>/) are HTML views of the
+     main site, which we never request. A meeting's detail record gives
+     times and the House's notice link, nothing of its subject.)
+  8. THE WRITTEN-QUESTION BACKFILL (--backfill-questions --since 2010-01-01
+     --minutes 300; 22 October 2026: Chris, backfill written questions and
+     answers from earlier Parliaments). Every sitting of the sessions before
+     45-1 (BACKFILL_SESSIONS) from --since, newest first: its statements
+     (/speeches/?document=, 500 a page, in the Hansard's order; the API has
+     no heading filter) are read only until the Routine Proceedings that
+     hold the written questions are over, then parted by written_questions()
+     and stored by store_written() exactly as in 5. Each finished sitting
+     is a row of ca_openparl_qbackfill, so a rerun skips it; the clock
+     (--minutes) stops the run cleanly between sittings.
 
 Every row written here carries source='openparliament' (ca_divisions,
 ca_members, ca_sittings, ca_speeches, ca_bills, ca_questions; mi_contacts
 under its own source name); NULL means the House's own. Pages that show a
-source credit src/ca_store.OPENPARLIAMENT_CREDIT.
+source credit src/ca_store.OPENPARLIAMENT_CREDIT, except MPs' contact
+details, which are never credited (see 6).
 
 THE TERMS WE KEEP (openparliament.ca/api/, read 22 October 2026):
   * the shared HttpClient and its User-Agent as-is (CitizenGO-ParlMonitor/1.0
@@ -837,7 +860,15 @@ class OpenparliamentAnswers(pqa.CanadaReader):
     version = "openparliament-1"
 
 
-def store_written(conn, found, session, date, today, slugs=None):
+def _house_answer(conn, key):
+    """True when the House's own reader already holds an answer for `key`
+    (pq_answers from tools/ca_chamber.py): never overwritten from here."""
+    row = conn.execute("SELECT reader_version, status FROM pq_answers WHERE cc='ca' AND question_key=?",
+                       (key,)).fetchone()
+    return bool(row) and str(row[0]) != OpenparliamentAnswers.version and row[1] == "answered"
+
+
+def store_written(conn, found, session, date, today, slugs=None, taxes=None):
     """Store what written_questions() found in one sitting of `session`, dated
     `date`. Returns counts {printed, ours, marked}.
 
@@ -847,17 +878,21 @@ def store_written(conn, found, session, date, today, slugs=None):
     wrote keeps its words, dates and source and gains only the answer date)
     and pq_answers (the answer as printed, or "Return tabled"). A number
     alone marks the stored question of ours with that number answered that
-    day, never anything else."""
+    day, never anything else. A question the House's own pages stored, with
+    an answer the House's reader holds, keeps that answer (22 October 2026:
+    Chris, the backfill never overwrites House-sourced rows); it gains only
+    the answer date it lacked."""
     slugs = slugs or {}
     parl, sess = rc.parse_session(session)
     counts = {"printed": 0, "ours": 0, "marked": 0}
     if not found:
         return counts
     reader = OpenparliamentAnswers(None)
-    taxes = cs.load_taxonomies("ca")
+    taxes = taxes if taxes is not None else cs.load_taxonomies("ca")
     for q in found:
         key = "{0}-{1}/q-{2}".format(parl, sess, q["number"])
-        stored = conn.execute("SELECT answered FROM ca_questions WHERE question_id=?", (key,)).fetchone()
+        stored = conn.execute("SELECT answered, source FROM ca_questions WHERE question_id=?",
+                              (key,)).fetchone()
         if q["text"]:
             counts["printed"] += 1
             title = pqa.title_of(q["text"])
@@ -883,6 +918,9 @@ def store_written(conn, found, session, date, today, slugs=None):
                 r = conn.execute("SELECT date, title, areas FROM ca_questions WHERE question_id=?",
                                  (key,)).fetchone()
                 row = {"key": key, "date": r[0], "title": r[1], "areas": r[2]}
+                if stored[1] != SOURCE and _house_answer(conn, key):
+                    counts["ours"] += 1
+                    continue
             counts["ours"] += 1
             a = pq_answers.Answer(
                 "answered", question_text=q["text"],
@@ -958,9 +996,12 @@ def pull_contacts(conn, client, today, log=print, budget=None, days=CONTACT_DAYS
     if read:
         n = conn.execute("SELECT COUNT(*) FROM mi_contacts WHERE cc='ca' AND source=?",
                          (CONTACTS,)).fetchone()[0]
+        # No credit in the note (22 October 2026: Chris, MPs' contact details
+        # are freely available official information, never credited to
+        # openparliament.ca); the source key above is internal provenance.
         mi.stamp_contacts(conn, "ca", CONTACTS, today, read == len(due),
-                          "{0} MPs' office contact details from {1}".format(
-                              n, ca_store.OPENPARLIAMENT_CREDIT))
+                          "{0} MPs' office contact details (e-mail, Hill telephone, "
+                          "House page)".format(n))
         conn.commit()
     return read, stored, len(due), gaps
 
@@ -1045,6 +1086,129 @@ def pull_committees(conn, client, today, session=CURRENT_SESSION, log=print, bud
     return report
 
 
+# ------------------------------------------------------------------- 8. the written-question backfill
+
+# The sessions before the 45th Parliament since 2010 (our stored House
+# Hansard starts with 40-3 on 3 March 2010), newest first. The 45th
+# Parliament's Hansard prints numbers only, and the weekly reads its sittings.
+BACKFILL_SESSIONS = ("44-1", "43-2", "43-1", "42-1", "41-2", "41-1", "40-3")
+BACKFILL_SINCE = "2010-01-01"
+BACKFILL_MINUTES = 300
+SPEECH_PAGE = 500           # the API's largest page
+QA_SECTIONS = (ORDER_PAPER, RETURNS)
+
+
+def qa_statements(client, url, slug):
+    """(statements, pages): the written-question statements of one sitting
+    (/speeches/?document=<url>, in the Hansard's order), read a page at a
+    time and no further than the end of the rubric (h1, Routine Proceedings)
+    that holds them. A sitting that prints none is read to its end."""
+    out, pages, qa_h1, over = [], 0, None, False
+    next_url = api_url("/speeches/", {"document": url, "limit": SPEECH_PAGE})
+    while next_url and pages < MAX_PAGES and not over:
+        pages += 1
+        got = client.get_json(next_url, FEED, "{0}-p{1}".format(slug, pages), archive=False) or {}
+        for s in got.get("objects") or []:
+            h1, h2 = (en(s.get("h1")) or "").strip(), (en(s.get("h2")) or "").strip().casefold()
+            if h2 in QA_SECTIONS:
+                out.append(statement(s))
+                qa_h1 = qa_h1 or h1 or None
+            elif out and qa_h1 and h1 and h1 != qa_h1:
+                over = True     # past the rubric that held them: nothing more to read
+                break
+        nxt = (got.get("pagination") or {}).get("next_url")
+        next_url = api_url(nxt) if nxt else None
+    return out, pages
+
+
+def backfill_sittings(conn, client, session, since, today, log=print):
+    """[(date, url)] of the session's sittings from `since`, newest first;
+    listed once per session (ca_openparl_qsessions) until every one is done."""
+    row = conn.execute("SELECT since, sittings FROM ca_openparl_qsessions WHERE session=?",
+                       (session,)).fetchone()
+    done = conn.execute("SELECT COUNT(*) FROM ca_openparl_qbackfill WHERE session=? AND sitting_date>=?",
+                        (session, since)).fetchone()[0]
+    if row and row[0] <= since and row[1] is not None and done >= row[1]:
+        return []
+    debates = paged(client, "/debates/", {"session": session, "date__gte": since, "limit": 500},
+                    "debates-" + session)
+    got = sorted({(d["date"], d["url"]) for d in debates if d.get("date") and d.get("url")
+                  and d["date"] >= since}, reverse=True)
+    conn.execute("INSERT INTO ca_openparl_qsessions (session, since, sittings, listed_at) VALUES (?,?,?,?) "
+                 "ON CONFLICT(session) DO UPDATE SET since=excluded.since, sittings=excluded.sittings, "
+                 "listed_at=excluded.listed_at", (session, since, len(got), today))
+    conn.commit()
+    return got
+
+
+def backfill_questions(conn, client, today, since=BACKFILL_SINCE, sessions=BACKFILL_SESSIONS,
+                       budget=None, log=print):
+    """Read the written questions of every sitting not yet done, newest
+    session first, until done or the budget is spent (checked between
+    sittings). Returns a report dict: sittings (read this run), pages,
+    printed, ours, marked, gaps, left (sittings known and not done),
+    stopped (the clock stopped it)."""
+    report = {"sittings": 0, "pages": 0, "printed": 0, "ours": 0, "marked": 0, "gaps": 0,
+              "left": 0, "stopped": False}
+    taxes = cs.load_taxonomies("ca")
+    slugs = {s: v["person_id"] for s, v in known_politicians(conn).items()}
+    refused = False
+    for session in sessions:
+        if refused or report["stopped"]:
+            break
+        if budget is not None and budget.exhausted():
+            report["stopped"] = True
+            break
+        try:
+            sittings = backfill_sittings(conn, client, session, since, today, log)
+        except FetchError as exc:
+            report["gaps"] += 1
+            refused = one_gap(conn, today, "the {0} sittings list".format(session), exc, log)
+            continue
+        done = {r[0] for r in conn.execute("SELECT sitting_date FROM ca_openparl_qbackfill WHERE session=?",
+                                           (session,))}
+        todo = [(d, u) for d, u in sittings if d not in done]
+        if todo:
+            log("ca-openparliament: written questions {0}: {1} sitting(s) to read of {2}".format(
+                session, len(todo), len(sittings)))
+        for i, (date, url) in enumerate(todo):
+            if budget is not None and budget.exhausted():
+                report["stopped"] = True
+                report["left"] += len(todo) - i
+                log(budget.disclose("sittings' written questions", report["sittings"]))
+                break
+            try:
+                statements, pages = qa_statements(client, url, "qbackfill-" + date)
+            except FetchError as exc:
+                report["gaps"] += 1
+                report["left"] += 1
+                if one_gap(conn, today, "written questions of {0}".format(date), exc, log):
+                    refused = True
+                    report["left"] += len(todo) - i - 1
+                    break
+                continue        # not marked done: read again next run
+            found = written_questions(statements)
+            q = store_written(conn, found, session, date, today, slugs, taxes=taxes)
+            conn.execute("INSERT OR REPLACE INTO ca_openparl_qbackfill (sitting_date, session, url, done_at, "
+                         "found, ours, pages) VALUES (?,?,?,?,?,?,?)",
+                         (date, session, url, today, len(found), q["ours"], pages))
+            conn.commit()
+            report["sittings"] += 1
+            report["pages"] += pages
+            for k in ("printed", "ours", "marked"):
+                report[k] += q[k]
+            if q["printed"] or q["marked"]:
+                log("  {0} {1}: {2} printed, {3} on our ground, {4} marked ({5} page(s))".format(
+                    session, date, q["printed"], q["ours"], q["marked"], pages))
+    if report["stopped"] or refused:
+        # What is still to do, from the sessions listed (an unlisted one
+        # counts nothing: the next run lists it).
+        report["left"] = sum(max(0, (n or 0) - conn.execute(
+            "SELECT COUNT(*) FROM ca_openparl_qbackfill WHERE session=?", (s,)).fetchone()[0])
+            for s, n in conn.execute("SELECT session, sittings FROM ca_openparl_qsessions"))
+    return report
+
+
 # ------------------------------------------------------------------- the run
 
 def run(conn, client, today, parts=PARTS, session=CURRENT_SESSION, if_refused=False,
@@ -1119,10 +1283,31 @@ def main(argv=None):
                     help="read a part only if the House refused its collector today (the weekly)")
     ap.add_argument("--limit", type=int, default=DEFAULT_SITTINGS, help="sittings per run")
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
+    ap.add_argument("--backfill-questions", action="store_true",
+                    help="read earlier sessions' written questions and answers (8), nothing else")
+    ap.add_argument("--since", default=BACKFILL_SINCE, help="backfill sittings from this date")
+    ap.add_argument("--minutes", type=float, default=BACKFILL_MINUTES,
+                    help="the backfill's clock, checked between sittings")
+    ap.add_argument("--backfill-sessions", nargs="+", default=list(BACKFILL_SESSIONS),
+                    help="sessions to backfill, in this order")
     args = ap.parse_args(argv)
     han.parse_session(args.session)
     today = datetime.date.today().isoformat()
     conn = ca_store.ensure_schema(db.init_db(db.connect(args.db)))
+    if args.backfill_questions:
+        datetime.date.fromisoformat(args.since)
+        for s in args.backfill_sessions:
+            han.parse_session(s)
+        r = backfill_questions(conn, make_client(), today, since=args.since,
+                               sessions=tuple(args.backfill_sessions),
+                               budget=drain.Budget(args.minutes * 60))
+        conn.close()
+        print("ca-openparliament: written-question backfill: {0} sitting(s) read ({1} page(s)), "
+              "{2} question(s) printed, {3} on our ground, {4} marked answered, {5} gap(s); {6}".format(
+                  r["sittings"], r["pages"], r["printed"], r["ours"], r["marked"], r["gaps"],
+                  "{0} sitting(s) left for the next run".format(r["left"]) if r["left"] or r["stopped"]
+                  else "every sitting listed is done"))
+        return 3 if r["gaps"] else 0
     gaps = run(conn, make_client(), today, parts=tuple(args.only or PARTS), session=args.session,
                if_refused=args.if_refused, budget=drain.Budget(args.budget_seconds),
                limit=args.limit)

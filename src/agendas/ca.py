@@ -48,7 +48,10 @@ in camera as listed, linked to the House's own notice. openparliament.ca
 gives no study titles, so such a point is never on our ground by its own
 words (its title is "Meeting <n>", never the committee's name); it fills the
 week's committee calendar and the Coverage line, which credits
-openparliament.ca. The refusal stays a gap.
+openparliament.ca. The refusal stays a gap. (22 October 2026: Chris asked
+for each meeting's subject; openparliament.ca's API serialises no studies
+or activities for a meeting or a committee, only its HTML pages show them,
+so no title is attached and none is guessed: tools/ca_openparliament.py.)
 
 Classification is the edition adapter's (src/editions/ca.py): the English
 taxonomy unchanged, on each point's own words (studies, the bill line, the

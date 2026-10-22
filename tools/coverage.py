@@ -1392,6 +1392,11 @@ ON_DEMAND = {
                              "parity merge (jobs/latam-courts-backfill.sh): the X8 "
                              "courts, BO4 questions and UY5 Diarios seeded before "
                              "their weeklies take over; no cadence is expected.",
+    "Canada questions backfill": "run by hand on the Mac Mini, repeatedly until "
+                                 "done (jobs/ca-questions-backfill.sh, 22 October "
+                                 "2026): earlier Parliaments' written questions and "
+                                 "answers since 2010 from openparliament.ca's API; "
+                                 "no cadence is expected.",
     "Hungary karzat backfill": "run by hand on the Mac Mini, once "
                                "(jobs/hu-karzat-backfill.sh): the 43rd term's "
                                "papers and votes to 28 August 2026 from karzat's "

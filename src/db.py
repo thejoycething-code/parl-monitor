@@ -1917,6 +1917,8 @@ TABLES = (
     "ca_openparl_politicians",
     "ca_openparl_committees",
     "ca_openparl_meetings",
+    "ca_openparl_qbackfill",
+    "ca_openparl_qsessions",
     "ca_petitions",
     "ca_senators",
     "ca_gazette_issues",

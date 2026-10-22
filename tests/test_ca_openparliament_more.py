@@ -334,7 +334,10 @@ class ContactTests(unittest.TestCase):
         run = self.conn.execute("SELECT last_seen, full_ran, note FROM mi_runs WHERE cc='ca' AND source=?",
                                 (op.CONTACTS,)).fetchone()
         self.assertEqual(run[:2], (TODAY, TODAY))
-        self.assertIn(ca_store.OPENPARLIAMENT_CREDIT, run[2])
+        # Never credited to openparliament.ca (22 October 2026: Chris, freely
+        # available official information).
+        self.assertNotIn("openparliament", run[2].lower())
+        self.assertIn("office contact details", run[2])
 
     def test_read_at_most_weekly(self):
         op.pull_contacts(self.conn, FakeClient(self), TODAY, log=lambda *_: None)
