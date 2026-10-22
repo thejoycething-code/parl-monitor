@@ -84,6 +84,13 @@ collect python3 tools/ca_hansard.py --session 45-1
 # meetings, recent and ahead (the week ahead below reads those ahead when the
 # House's notices refuse it). Never asks the House. api.openparliament.ca is
 # a documented API by Chris's decision (src/robots_guard.DOCUMENTED_APIS).
+# Since 22 October 2026 (Chris, 'Build all 4') also, with the committees'
+# trigger, each meeting ahead's study titles from its page on
+# openparliament.ca's main site (robots.txt read at run time, two seconds
+# apart, each page at most daily), and the Thursday "Business of the House"
+# exchange from the Hansard (no extra request for a sitting read here; one for
+# an earlier Thursday), which the week ahead parses while the Projected Order
+# of Business refuses us.
 collect python3 tools/ca_openparliament.py --session 45-1 --if-refused
 collect python3 tools/ca_senate_debates.py --session 45-1 --budget-seconds 900
 # Written questions and the government's answers (19 October 2026,
@@ -154,6 +161,13 @@ python3 tools/country_agenda.py ca || echo "  [gap] the week-ahead agenda step f
 # failure is a [gap] line.
 python3 tools/member_intel.py ca \
   || echo "  [gap] member-intel: ca not fully read; last week's rows kept"
+# The Library of Parliament's ParlInfo (tools/ca_parlinfo.py; 22 October 2026:
+# Chris, 'Build all 4'): each sitting MP's ParlInfo id from Wikidata (P6616,
+# one SPARQL request), then ONE profile request on lop.parl.ca, robots.txt
+# asked at run time, three seconds apart. ParlInfo answers Cloudflare's bot
+# check (21-22 October 2026), never worked around: a [gap] a week (exit 3)
+# until it answers; then the page is archived and the parser is built from it.
+collect python3 tools/ca_parlinfo.py
 # Length of service (tools/member_service.py, src/member_service.py, 21 October 2026):
 # every House of Commons seat of each sitting MP from the House's own member roles
 # (one request a member, every four weeks, within a 10-minute budget: members not

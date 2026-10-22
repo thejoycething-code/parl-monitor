@@ -73,8 +73,9 @@ refused it today (--if-refused, TRIGGERS):
      parliament/committees/models.py, and live: CommitteeMeeting.to_api_dict
      and Committee.to_api_dict never serialise `activities`, and the
      activity pages (/committees/activities/<id>/) are HTML views of the
-     main site, which we never request. A meeting's detail record gives
-     times and the House's notice link, nothing of its subject.)
+     main site. A meeting's detail record gives times and the House's
+     notice link, nothing of its subject.) Since 22 October 2026 the titles
+     come from the main site's meeting pages instead: part 9.
   8. THE WRITTEN-QUESTION BACKFILL (--backfill-questions --since 2010-01-01
      --minutes 300; 22 October 2026: Chris, backfill written questions and
      answers from earlier Parliaments). Every sitting of the sessions before
@@ -85,6 +86,32 @@ refused it today (--if-refused, TRIGGERS):
      and stored by store_written() exactly as in 5. Each finished sitting
      is a row of ca_openparl_qbackfill, so a rerun skips it; the clock
      (--minutes) stops the run cleanly between sittings.
+
+  9. COMMITTEE STUDY TITLES (22 October 2026: Chris, 'Build all 4'), part
+     'studies', with the committees' trigger. For each House committee
+     meeting ahead (ca_openparl_meetings, today to STUDIES_AHEAD_DAYS on)
+     its page on the MAIN SITE, https://openparliament.ca/committees/
+     <committee>/<session>/<n>/ ("On the agenda": each study or activity
+     linked to /committees/activities/<id>/ with its name, and "scheduled
+     for 11 a.m."), each at most once a day, two seconds apart, robots.txt
+     asked at run time (it disallows only /search, never requested) ->
+     ca_openparl_meeting_studies. src/agendas/ca.py titles each meeting
+     ahead with its studies, so the taxonomy can put one on our ground.
+     A committee page ("Recent studies") is not read: the meeting page
+     names that meeting's own. Credit: OPENPARLIAMENT_CREDIT.
+ 10. BUSINESS OF THE HOUSE (22 October 2026: Chris, 'Build all 4'), part
+     'business'. Every sitting Thursday the Opposition House Leader asks
+     the Government House Leader for the coming business; the exchange is
+     the Hansard's h2 "Business of the House". The speeches read in 3 are
+     scanned for it as they are stored (no extra request); part 'business'
+     reads /speeches/?document= once for a Thursday sitting of the last
+     BUSINESS_DAYS stored before that (ca_house_business_read is the
+     ledger). Every statement under the heading -> ca_house_business, the
+     Government House Leader's (or their parliamentary secretary's) marked
+     answer=1, with the bill links it carries (session and number). The
+     week ahead (src/agendas/ca.py) parses the answer while the Projected
+     Order of Business refuses us. Credit: the Hansard, via
+     OPENPARLIAMENT_CREDIT.
 
 Every row written here carries source='openparliament' (ca_divisions,
 ca_members, ca_sittings, ca_speeches, ca_bills, ca_questions; mi_contacts
@@ -107,7 +134,10 @@ api.openparliament.ca/robots.txt reads "User-agent: * / Disallow: /" (checked
 22 October 2026; the main site's disallows only /search), but the API's own
 page invites programs on the terms above, so the API host is listed in
 src/robots_guard.DOCUMENTED_APIS and fetched without a robots.txt read. The
-main site is never requested. Nobody contacts openparliament.ca without
+main site is requested only for the House committee meetings' pages (part
+9, Chris's approval of 22 October 2026), with its robots.txt read at run time
+through the same guard (it disallows only /search, never requested). Nobody
+contacts openparliament.ca without
 Chris's approval, and its breaking-changes mailing list has NOT been joined
 pending his OK.
 
@@ -154,12 +184,24 @@ TRIGGERS = {"roster": (("ca-rollcalls", "ca-hansard"), HOUSE_HOSTS),
             "speeches": (("ca-hansard",), HOUSE_HOSTS),
             "bills": (("ca-rollcalls",), LEGISINFO_HOSTS),
             "contacts": (("ca-rollcalls", "ca-hansard"), COMMONS_HOSTS),
-            "committees": (("ca-rollcalls", "ca-hansard"), COMMONS_HOSTS)}
-PARTS = ("roster", "divisions", "speeches", "bills", "contacts", "committees")
+            "committees": (("ca-rollcalls", "ca-hansard"), COMMONS_HOSTS),
+            # 22 October 2026 (Chris, 'Build all 4'): the meetings' study
+            # titles with the committees; the Business of the House while
+            # ourcommons.ca (the Projected Order of Business) refuses us.
+            "studies": (("ca-rollcalls", "ca-hansard"), COMMONS_HOSTS),
+            "business": (("ca-rollcalls", "ca-hansard"), COMMONS_HOSTS)}
+PARTS = ("roster", "divisions", "speeches", "bills", "contacts", "committees", "studies",
+         "business")
 CONTACTS = "ca-openparliament-contacts"     # mi_contacts / mi_runs source
 CONTACT_DAYS = 7            # an MP's contact details are read at most weekly
 COMMITTEE_BACK_DAYS = 14    # meetings listed from a fortnight back, and everything ahead
 ACRONYM_DAYS = 28           # a committee's detail record (its acronyms) at most monthly
+SITE_HOST = "openparliament.ca"     # the main site: committee meeting pages only (9)
+SITE = "https://" + SITE_HOST
+SITE_THROTTLE_S = 2.0       # two seconds apart on the main site (Chris, 22 October 2026)
+STUDIES_AHEAD_DAYS = 14     # meeting pages read for the meetings this far ahead
+MAX_MEETING_PAGES = 40      # a run reads at most this many meeting pages
+BUSINESS_DAYS = 14          # Thursdays this far back read for the Business of the House
 
 PROVINCES = {"AB": "Alberta", "BC": "British Columbia", "MB": "Manitoba", "NB": "New Brunswick",
              "NL": "Newfoundland and Labrador", "NS": "Nova Scotia", "NT": "Northwest Territories",
@@ -194,6 +236,7 @@ def make_client(raw_dir=None, log=print):
     wrapped in the robots.txt guard."""
     client = HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"))
     client.set_host_throttle(API_HOST, THROTTLE_S)
+    client.set_host_throttle(SITE_HOST, SITE_THROTTLE_S)
     return robots_guard.guard(client, FEED, log=log)
 
 
@@ -588,6 +631,9 @@ def pull_speeches(conn, client, today, session=CURRENT_SESSION, limit=DEFAULT_SI
         # (not only those on our ground): no further request.
         q = store_written(conn, written_questions([statement(s) for s in speeches]), session,
                           deb.get("date"), today, slugs)
+        # The Business of the House exchange, if the sitting has one (10).
+        store_business(conn, business_statements(speeches, slugs), deb.get("date"), key,
+                       deb.get("url"), today)
         conn.commit()
         log("  {0} {1}: {2} speeches, {3} chair, {4} on our ground (openparliament.ca){5}".format(
             key, deb.get("date"), t["interventions"], t["chair"], t["stored"],
@@ -1086,6 +1132,170 @@ def pull_committees(conn, client, today, session=CURRENT_SESSION, log=print, bud
     return report
 
 
+# ------------------------------------------------------------------- 9. committee study titles
+
+AGENDA_HEAD = re.compile(r"<h2>\s*On the agenda\s*</h2>", re.I)
+ACTIVITY = re.compile(r'<a href="/committees/activities/(\d+)/">(.*?)</a>', re.S)
+SCHEDULED = re.compile(r"scheduled for (\d{1,2})(?::(\d{2}))?\s*([ap])\.m\.", re.I)
+MEETING_PATH = re.compile(r"/committees/[a-z0-9-]+/\d{2}-\d/\d+/")
+
+
+def site_url(path):
+    """https://openparliament.ca<path> for a committee meeting page, and
+    nothing else: never /search, never another host."""
+    parts = urlsplit(path)
+    if parts.netloc and parts.netloc != SITE_HOST:
+        raise ValueError("not openparliament.ca: {0}".format(path))
+    if parts.path.startswith("/search"):
+        raise ValueError("/search is disallowed by openparliament.ca's robots.txt")
+    if not MEETING_PATH.fullmatch(parts.path):
+        raise ValueError("not a committee meeting page: {0}".format(path))
+    return SITE + parts.path
+
+
+def parse_meeting_page(page):
+    """([(activity id, title)], 'HH:MM' or None) from a meeting's page: the
+    "On the agenda" links in the page's order, and the time it is
+    "scheduled for" (a meeting ahead)."""
+    page = page or ""
+    studies = []
+    m = AGENDA_HEAD.search(page)
+    if m:
+        stop = re.search(r"<h2|<footer", page[m.end():])
+        chunk = page[m.end(): m.end() + stop.start() if stop else len(page)]
+        for aid, title in ACTIVITY.findall(chunk):
+            t = " ".join(htmlmod.unescape(TAG.sub(" ", title)).split())
+            if t and aid not in [a for a, _t in studies]:
+                studies.append((aid, t))
+    tm = SCHEDULED.search(page)
+    when = None
+    if tm:
+        h = int(tm.group(1)) % 12 + (12 if tm.group(3).lower() == "p" else 0)
+        when = "{0:02d}:{1}".format(h, tm.group(2) or "00")
+    return studies, when
+
+
+def pull_studies(conn, client, today, log=print, budget=None, days=STUDIES_AHEAD_DAYS,
+                 limit=MAX_MEETING_PAGES):
+    """Each meeting ahead's study titles from its page on the main site, at
+    most once a day. Returns a report dict: due, read, titled, studies, gaps."""
+    end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=days)).isoformat()
+    due = [r[0] for r in conn.execute(
+        "SELECT url FROM ca_openparl_meetings WHERE date >= ? AND date <= ? AND "
+        "(studies_read_at IS NULL OR studies_read_at < ?) ORDER BY date, url", (today, end, today))]
+    report = {"due": len(due), "read": 0, "titled": 0, "studies": 0, "gaps": 0}
+    for url in due[:limit]:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("openparliament.ca meeting pages", report["read"]))
+            break
+        try:
+            page = client.get_text(site_url(url), FEED, "meeting-page-" + "-".join(path_bits(url)[1:]))
+        except ValueError:
+            continue
+        except FetchError as exc:
+            report["gaps"] += 1
+            if one_gap(conn, today, "meeting page {0}".format(url), exc, log):
+                break           # the site refuses us (robots.txt, 429, the breaker)
+            continue
+        studies, when = parse_meeting_page(page)
+        conn.execute("DELETE FROM ca_openparl_meeting_studies WHERE meeting_url=?", (url,))
+        conn.executemany(
+            "INSERT INTO ca_openparl_meeting_studies (meeting_url, activity_id, title, seq, read_at) "
+            "VALUES (?,?,?,?,?)", [(url, aid, t, i, today) for i, (aid, t) in enumerate(studies)])
+        conn.execute("UPDATE ca_openparl_meetings SET studies_read_at=?, time=COALESCE(?, time) "
+                     "WHERE url=?", (today, when, url))
+        conn.commit()
+        report["read"] += 1
+        report["titled"] += 1 if studies else 0
+        report["studies"] += len(studies)
+    if len(due) > limit:
+        log("  studies: {0} meeting page(s) due, {1} read this run; the rest next run".format(
+            len(due), min(limit, report["read"])))
+    return report
+
+
+# ------------------------------------------------------------------- 10. the Business of the House
+
+BUSINESS_HEADING = "business of the house"
+HOUSE_LEADER = re.compile(r"Leader of the Government in the House", re.I)
+BILL_LINK = re.compile(r'href="/bills/(\d{2}-\d)/([CS]-\d{1,4}[A-Z]?)/"')
+
+
+def debate_url(date):
+    """'2026-10-08' -> '/debates/2026/10/8/' (openparliament.ca's own form)."""
+    d = datetime.date.fromisoformat(date)
+    return "/debates/{0}/{1}/{2}/".format(d.year, d.month, d.day)
+
+
+def business_statements(speeches, slugs=None):
+    """Every statement under a "Business of the House" heading, in order:
+    {speech_id, seq, speaker, person_id, answer, text, bills}. answer is 1
+    for the Government House Leader's (or their parliamentary secretary's)."""
+    out = []
+    for i, s in enumerate(speeches or []):
+        heads = [" ".join((en(s.get(k)) or "").split()).casefold() for k in ("h1", "h2", "h3")]
+        if BUSINESS_HEADING not in heads:
+            continue
+        content = en(s.get("content")) or ""
+        label = en(s.get("attribution")) or ""
+        sid = str(s.get("source_id") or "").strip()
+        out.append({"speech_id": sid or "openparliament:{0}#{1}".format(s.get("url") or "", i),
+                    "seq": i, "speaker": label,
+                    "person_id": (slugs or {}).get(slug_of(s.get("politician_url"))),
+                    "answer": int(bool(HOUSE_LEADER.search(label))), "text": text_of(content),
+                    "bills": [list(b) for b in dict.fromkeys(BILL_LINK.findall(content))]})
+    return out
+
+
+def store_business(conn, statements, date, key, url, today):
+    """The sitting's Business of the House statements, and the ledger row."""
+    for st in statements:
+        conn.execute(
+            "INSERT OR REPLACE INTO ca_house_business (speech_id, sitting_date, sitting_key, seq, "
+            "speaker, person_id, answer, text, bills, url, read_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+            (st["speech_id"], date, key, st["seq"], st["speaker"], st["person_id"], st["answer"],
+             st["text"], json.dumps(st["bills"]), url, today))
+    if date:
+        conn.execute("INSERT OR REPLACE INTO ca_house_business_read (sitting_date, url, read_at, "
+                     "found) VALUES (?,?,?,?)", (date, url, today, len(statements)))
+    return len(statements)
+
+
+def pull_business(conn, client, today, log=print, budget=None, days=BUSINESS_DAYS):
+    """The Business of the House of each Thursday sitting of the last `days`
+    stored before part 3 scanned for it: one /speeches/ read each. Returns a
+    report dict: due, read, found, answers, gaps."""
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=days)).isoformat()
+    due = [r[0] for r in conn.execute(
+        "SELECT DISTINCT s.date FROM ca_sittings s LEFT JOIN ca_house_business_read b "
+        "ON b.sitting_date = s.date WHERE s.date >= ? AND s.date <= ? AND b.sitting_date IS NULL "
+        "AND strftime('%w', s.date) = '4' ORDER BY s.date", (since, today))]
+    report = {"due": len(due), "read": 0, "found": 0, "answers": 0, "gaps": 0}
+    slugs = {s: v["person_id"] for s, v in known_politicians(conn).items()}
+    for date in due:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Business of the House sittings", report["read"]))
+            break
+        url = debate_url(date)
+        try:
+            speeches = paged(client, "/speeches/", {"document": url, "limit": SPEECH_PAGE},
+                             "business-" + date)
+        except FetchError as exc:
+            report["gaps"] += 1
+            if one_gap(conn, today, "Business of the House {0}".format(date), exc, log):
+                break
+            continue
+        if not speeches:
+            continue            # not published yet: asked again next run
+        got = business_statements(speeches, slugs)
+        store_business(conn, got, date, None, url, today)
+        conn.commit()
+        report["read"] += 1
+        report["found"] += len(got)
+        report["answers"] += sum(1 for g in got if g["answer"])
+    return report
+
+
 # ------------------------------------------------------------------- 8. the written-question backfill
 
 # The sessions before the 45th Parliament since 2010 (our stored House
@@ -1255,6 +1465,18 @@ def run(conn, client, today, parts=PARTS, session=CURRENT_SESSION, if_refused=Fa
                 gaps += g
                 log("ca-openparliament: MP contacts: {0} of {1} due read, {2} with details".format(
                     read, due, stored))
+            elif part == "studies":
+                r = pull_studies(conn, client, today, log=log, budget=budget)
+                gaps += r["gaps"]
+                log("ca-openparliament: committee study titles: {0} meeting page(s) due, {1} read "
+                    "(openparliament.ca), {2} with titles, {3} title(s)".format(
+                        r["due"], r["read"], r["titled"], r["studies"]))
+            elif part == "business":
+                r = pull_business(conn, client, today, log=log, budget=budget)
+                gaps += r["gaps"]
+                log("ca-openparliament: Business of the House: {0} Thursday sitting(s) due, {1} "
+                    "read, {2} statement(s), {3} answer(s)".format(
+                        r["due"], r["read"], r["found"], r["answers"]))
             else:
                 r = pull_committees(conn, client, today, session=session, log=log, budget=budget)
                 gaps += r["gaps"]

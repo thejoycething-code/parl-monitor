@@ -1264,6 +1264,59 @@ record carry no subject. So none of the 27 got a title and none is on our
 ground; nothing is guessed (never the committee's name). The week ahead
 keeps "Meeting <n>" until the House's notices answer again.
 
+## Four more alternatives to the refused House hosts, 22 October 2026 (branch `ca-alt-sources`)
+
+Chris approved (22 October 2026, "Build all 4") four more sources for what the
+House of Commons' block (www.ourcommons.ca, www.noscommunes.ca, www.parl.ca,
+since 21 October) took away. None of them asks those hosts, and none works
+round a refusal.
+
+| # | Source | Tool | Into | Status |
+|---|---|---|---|---|
+| 1 | Library of Parliament, ParlInfo (lop.parl.ca) | `tools/ca_parlinfo.py` (ca-weekly, before member intel and service) | `ca_parlinfo_ids` (each MP's ParlInfo person ID, from Wikidata P6616) | **Blocked by a bot check.** robots.txt answers 200 and allows `/sites/ParlInfo/default/en_CA/People/Profile?*`, but the profile page and the web API behind it (`/ParlinfoWebAPI/Person/GetPersonWebProfile/<id>`) answer 403 with Cloudflare's "Just a moment..." challenge (`cf-mitigated: challenge`), as on 21 October. One profile request a run (3 s pace), recorded as a gap; nothing parsed, no parser built (its shape has never been seen). The day it answers, the page is archived and the gap says to build the parser from it, into `ms_periods` / `mi_groups` with source `parlinfo` and the credit "Library of Parliament, ParlInfo". The ParlInfo sitting calendar is on the same host: not read |
+| 2 | openparliament.ca's main site, House committee meeting pages | `tools/ca_openparliament.py` part 9 (`studies`) | `ca_openparl_meeting_studies`, `ca_openparl_meetings.studies_read_at`, `.time` | Built. robots.txt read at run time (disallows only `/search`). Each meeting ahead (14 days) has a page (`/committees/<committee>/<session>/<n>/`) whose "On the agenda" names its studies, linked to `/committees/activities/<id>/`, and "scheduled for 3:30 p.m."; read once a day at most, 2 s apart, 40 a run. The committee pages' "Recent studies" are not needed (the meeting page names its own). The week ahead titles each meeting with its studies and classifies them; a bill named in a study is a ref |
+| 3 | The Thursday "Business of the House" (the Hansard, via openparliament.ca's API) | `tools/ca_openparliament.py` part 10 (`business`), `src/agendas/ca.py` (`business_points`) | `ca_house_business`, `ca_house_business_read` | Built. The speeches part already reads every statement of a sitting (it stores only those on our ground in `ca_speeches`), so the h2 "Business of the House" exchange is stored from there with no extra request; part 10 reads `/speeches/?document=` once for a Thursday of the last fortnight read before. The Government House Leader's answer (attribution "Leader of the Government in the House", or the parliamentary secretary's) is parsed while the Projected Order of Business refuses us: each bill named for a day ("tomorrow", "Monday", "Thursday, October 22"), for "next week" or for when the House returns (the Monday after, a week later after a constituency week; the point says the day was not given), each allotted day with its date, each Ways and Means motion; "has now passed" is not business ahead; a bill linked to an earlier Parliament is left out. While the sitting calendar refuses us, the sitting days are the days the statement names and the sittings held (`ca_sittings`, from `/debates/`) |
+| 4 | Wikimedia Commons photos via Wikidata | `src/member_photos.py` (the House of Commons route), `src/ca_wikidata.py`; the weekly member-photos job | `data/member-photos/ca.json` (manifest), `data/raw/member-photos/ca/` | Built. Wikidata has no property for the House's PersonId (checked 22 October), so the MPs are the items with P39 Q15964890 (member of the House of Commons of Canada) qualified P2937 Q134270611 (45th Canadian Parliament) and no end time, matched by riding and name (or the same surname in the same riding; a unique name otherwise; never a riding alone). Each P18 file's licence, author and 240 px thumbnail from the Commons API's imageinfo/extmetadata (50 files a request, `maxlag=5`); only CC0, public domain, CC BY and CC BY-SA (any version), no restriction other than personality rights, an author where attribution is required. Each photo carries its own credit ("<author>, <licence>, via Wikimedia Commons"): on the card (`phc`), in the pack (`photo_credits`) and on photo-credits.html with the licence and file links. A file that loses its free licence loses the photo at the next run. Never openparliament.ca's or the House's portraits |
+
+**Measured on a copy of the store (22 October 2026, sha e322f1a06547, the
+Mini's latest publish; nothing published).**
+
+* ParlInfo: Wikidata lists 342 open 45th-Parliament statements; 331 matched to
+  a sitting MP, 329 of them with a ParlInfo id (`ca_parlinfo_ids`). The one
+  profile asked answered Cloudflare's challenge (403): **0 MPs with ParlInfo
+  service history or associations**.
+* Committees: 35 House committee meetings ahead to 5 November; 24 meeting
+  pages read in the dry run (capped to keep within the 30 requests allowed
+  for building; the weekly reads up to 40), all 24 titled (32 study titles).
+  **0 of the 24 titled meetings is on our ground** this fortnight (the bills
+  studied, C-223, C-226, C-236, C-266, C-267 and C-37, carry no area of ours;
+  the rest are trade, defence, AI, fisheries and committee business).
+* Business of the House: the latest Thursday sitting read is 8 October (the
+  House rose for Thanksgiving week; the 22 October statement is not yet
+  published). Its answer gives **5 points**: Bill C-37 second reading on 9
+  October, Bills C-40, C-38 and C-34 for when the House returns (19 October),
+  and an allotted day on 22 October; C-34 (the safe social media act) is on our
+  ground (watched). As of 22 October none is ahead (the statement is 14 days
+  old, past the 10-day freshness), so the week ahead says so.
+* Photos: of 331 matched MPs, 194 name a Commons image and **192 are freely
+  licensed: 192 MPs gain a photo** over the next member-photos runs (400 a
+  country a run). Two thumbnails were fetched in the dry run.
+
+**Live requests while building:** lop.parl.ca 6 (robots.txt, two profile
+reads, the web API, a headers check, robots.txt in the dry run); openparliament.ca's main
+site 29 (robots.txt twice, the health committee page, 26 meeting pages); its
+API 8; Wikidata and Commons 21 (7 SPARQL, Commons robots.txt, 9 imageinfo
+batches, upload/thumb robots.txt and 2 thumbnails). All through the shared
+client, paced.
+
+**Open questions for Chris.** (a) The Commons API sits under
+`commons.wikimedia.org/w/`, which its robots.txt disallows to crawlers; it is
+listed as a documented API on his instruction to read extmetadata (only that
+path). (b) ParlInfo: ask the Library of Parliament for access (the challenge
+is not ours to pass), or accept Wikidata's P39 terms as a service-history
+source instead (not built). (c) The 5CA page shows the Commons photos without
+a per-photo line; the sidebar's "Photo credits" page carries every credit.
+
 ## Proposed phasing
 
 1. **Phase 1 (done, scheduled): House divisions, positions, bills.**

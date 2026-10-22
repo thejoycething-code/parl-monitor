@@ -165,13 +165,23 @@ class RouteTableTests(unittest.TestCase):
 
     def test_the_blocked_chambers_are_held(self):
         held = {(cc, r.rid) for cc, rs in mph.ROUTES.items() for r in rs if r.hold}
-        for want in (("ca", "house-of-commons"), ("au", "parliament-of-australia"),
+        for want in (("au", "parliament-of-australia"),
                      ("it", "senato-della-repubblica"), ("fr", "assemblee-nationale-and-senat"),
                      ("sk", "narodna-rada-sr"), ("mx", "camara-de-diputados")):
             self.assertIn(want, held)
 
+    def test_canada_house_is_wikimedia_commons_since_22_october(self):
+        # 22 October 2026 (Chris, 'Build all 4'): the House's own portraits stay
+        # unread (ourcommons.ca refuses us); free Commons files, each with its credit.
+        house = next(r for r in mph.ROUTES["ca"] if r.rid == "house-of-commons")
+        self.assertTrue(house.usable and house.per_photo and house.index)
+        self.assertEqual(house.licence_class, "attribution")
+        self.assertIn("commons.wikimedia.org", house.terms_url)
+
     def test_credit_joins_the_fetched_routes(self):
-        self.assertEqual(mph.credit("ca"), "Senate of Canada (official portrait; non-commercial use)")
+        self.assertEqual(mph.credit("ca"), "Wikimedia Commons (each photo's author and licence on "
+                         "its card and the photo credits page); Senate of Canada (official "
+                         "portrait; non-commercial use)")
         self.assertEqual(mph.credit("fr"), "")
 
 
@@ -236,16 +246,19 @@ class FetchTests(Base):
         mph.clear_cache()
         self.assertIsNone(mph.photo_url("us", "A000001", self.manifests, self.photos))
 
-    def test_held_route_is_counted_and_never_asked(self):
+    def test_canadian_house_index_failure_is_a_gap_and_ourcommons_never_asked(self):
+        # Since 22 October 2026 the House's members come from Wikimedia Commons
+        # via Wikidata (tests/test_ca_alt_sources.py); Wikidata unreadable is a
+        # gap for the House and never costs the Senate's photos.
         client = FakeClient({"https://sencanada.ca/en/in-the-chamber/votes/senator/2753/":
                              '<img src="/media/ab/sen_pho_ringuette_official.jpg?quality=95&amp;'
                              'width=155">',
                              "https://sencanada.ca/media/ab/sen_pho_ringuette_official.jpg?"
                              "quality=95&width=155": JPEG + b"pr"})
         got = self.run_country(client, "ca")
-        self.assertEqual((got["sitting"], got["held"], got["fetched"]), (2, 1, 1))
-        self.assertTrue(any("House of Commons (1 member(s))" in g for g in got["gaps"]))
-        self.assertFalse(any("ourcommons" in u for u in client.calls))
+        self.assertEqual((got["sitting"], got["held"], got["fetched"]), (2, 0, 1))
+        self.assertTrue(any(g.startswith("House of Commons: index failed") for g in got["gaps"]))
+        self.assertFalse(any("ourcommons" in u or "openparliament" in u for u in client.calls))
 
     def test_robots_refusal(self):
         got = self.run_country(FakeClient(self.files()), "us",
