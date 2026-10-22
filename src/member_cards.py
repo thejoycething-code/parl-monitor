@@ -48,6 +48,12 @@ FIELDS, per member key (all optional):
   fcau  the edition's 5CA page for the member's chamber.
   pf    the member's profile page (/<edition>/members/<file>.html), when the
         profile exists in profiles/<cc>/.
+  sp    [debates, latest date]: the debates on our ground the member spoke
+        in, the UK card's "spoke in N debates" (22 October 2026, branch
+        ca-debates-link), for an edition whose debate items name who spoke by
+        store key (its adapter sets DEBATE_SPEAKERS: Canada). The same
+        debates as the profile's "Debates on our ground they spoke in"
+        (src/member_profiles.debates_of over the edition's items).
 
 Read-only on the store and the repo. No fetch, no AI call.
 """
@@ -220,6 +226,23 @@ def profile_url(index, key, name):
     return index["base"] + stem + ".html" if stem in index["files"] else None
 
 
+# --- debates spoken in ------------------------------------------------------------------
+
+def spoke(conn, cc, today):
+    """{member key: [debates, latest date]} for an edition whose adapter sets
+    DEBATE_SPEAKERS; {} for any other, or without a store."""
+    if conn is None or not os.path.exists(os.path.join(ROOT, "src", "editions", "{0}.py".format(cc))):
+        return {}
+    import importlib
+    if not getattr(importlib.import_module("src.editions.{0}".format(cc)), "DEBATE_SPEAKERS", False):
+        return {}
+    from src import member_profiles as mp
+    out = {}
+    for key, rows in mp.debates_of(mp.edition_items(conn, cc, today)).items():
+        out[key] = [len(rows), max((r["date"] or "" for r in rows), default="") or None]
+    return out
+
+
 # --- the card's facts -------------------------------------------------------------------
 
 def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
@@ -232,6 +255,10 @@ def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
     seats = groups(conn, cc, today)
     fca = fiveca(cc, fca_dir)
     profiles = profile_urls(cc, profiles_dir)
+    try:
+        debates = spoke(conn, cc, today)
+    except Exception:                                       # noqa: BLE001
+        debates = {}
     out = {}
     for key, name in members:
         key = str(key)
@@ -250,6 +277,8 @@ def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
         url = profile_url(profiles, key, name)
         if url:
             card["pf"] = url
+        if key in debates:
+            card["sp"] = debates[key]
         if card:
             out[key] = card
     return out
@@ -258,7 +287,7 @@ def fields(conn, cc, members, today=None, fca_dir=None, photo_dir=PHOTO_DIR,
 def coverage(cards, total):
     """{field: members with it} for the build log and the PR's table."""
     out = {"members": total}
-    for f in ("ph", "int", "com", "grp", "fca", "pf"):
+    for f in ("ph", "int", "com", "grp", "fca", "pf", "sp"):
         out[f] = sum(1 for c in cards.values() if f in c)
     return out
 

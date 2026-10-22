@@ -27,7 +27,10 @@ WHAT A PROFILE HOLDS, all from the store, nothing personal:
   * bills on our ground they authored or introduced, where the store links
     authors to members (by id, or by an exact name match);
   * questions on our ground they asked, where collected (Slovakia's
-    interpellations, Uruguay's pedidos, Austria's Anfragen).
+    interpellations, Uruguay's pedidos, Austria's Anfragen);
+  * the debates on our ground they spoke in, where the edition's debate
+    items name their speakers (Canada since 22 October 2026: DEBATES
+    SPOKEN IN, below).
 
 ON OUR GROUND IS THE EDITION'S CLASSIFICATION, not a second one. Votes are
 taken from the country's own edition adapter (src/editions/<cc>.py, or
@@ -255,6 +258,7 @@ class Member:
     participation: Optional[dict] = None                         # derived plenary vote participation
     since_vote: list = dataclasses.field(default_factory=list)   # src/country_since_vote.py rows
     placement: Optional[dict] = None    # the country's 5CA row (the EU's briefs/eu-5ca.csv)
+    debates: list = dataclasses.field(default_factory=list)      # DEBATES SPOKEN IN (Canada)
 
 
 class Roster:
@@ -1196,16 +1200,51 @@ def watchlist(cc, config_dir=None):
     return latam.watchlist(cc, config_dir)
 
 
-def vote_items(conn, cc, today, config_dir=None):
-    """The edition's vote items over the whole store: the country's adapter,
+def edition_items(conn, cc, today, config_dir=None):
+    """The edition's items over the whole store: the country's adapter,
     noise rules, mutes and session-judge scores, exactly as an edition."""
     conn.row_factory = sqlite3.Row
     if os.path.exists(edition_module(cc)):
-        got = ce.gather(conn, ce.adapter(cc), ALL_TIME, today, config_dir)
-    else:
-        got = latam.country_items(conn, cc, ALL_TIME, today, ledger={"moves": []},
-                                  config_dir=config_dir)
+        return ce.gather(conn, ce.adapter(cc), ALL_TIME, today, config_dir)
+    return latam.country_items(conn, cc, ALL_TIME, today, ledger={"moves": []},
+                               config_dir=config_dir)
+
+
+def vote_items(conn, cc, today, config_dir=None, got=None):
+    """The edition's vote items over the whole store (edition_items)."""
+    got = edition_items(conn, cc, today, config_dir) if got is None else got
     return [it for it in got if it["kind"] == "vote"]
+
+
+# DEBATES SPOKEN IN (22 October 2026, branch ca-debates-link). The UK card
+# lists what a member said on our ground beside their votes ("spoke in N
+# debates", each linked to Hansard). An edition whose debate items name who
+# spoke by store key (the item's `speakers`; Canada's, src/editions/ca.py
+# DEBATES: House and Senate floor debates per day, committee meetings) gives
+# each member a "Debates on our ground they spoke in" section: the debate,
+# where, the date and the link to the official record, newest first, the
+# latest MAX_LINKED_SHOWN in the table. These are the edition's own debates
+# (its classification, noise rules and the session judge's cut), never a
+# second reading; a speech is activity, not a stance, and no text is shown.
+# A member's debates are a record on our ground (has_record), as a question
+# is: a senator who spoke on assisted dying but has cast no tracked vote now
+# has a profile.
+
+def debates_of(items):
+    """{member key: [debate row]} from the edition's debate items that name
+    their speakers by key."""
+    out = {}
+    for it in items:
+        if it.get("kind") != "speech" or not it.get("speakers"):
+            continue
+        for sp in it["speakers"]:
+            if sp.get("key"):
+                out.setdefault(str(sp["key"]), []).append({
+                    "key": it["key"], "date": it.get("date"), "title": it.get("title"), "url": it.get("url"),
+                    "where": it.get("chamber"), "speeches": sp.get("speeches"),
+                    # The areas of their own speeches there, else the debate's.
+                    "areas": sp.get("areas") or it.get("areas") or []})
+    return out
 
 
 def _query(conn, q):
@@ -1252,7 +1291,12 @@ def build(conn, cc, today, config_dir=None, since_vote=False):
             m.history = spells
     wl = watchlist(cc, config_dir)
     unresolved = unmatched = 0
-    items = vote_items(conn, cc, today, config_dir) if spec.positions else []
+    got = edition_items(conn, cc, today, config_dir) if spec.positions else []
+    items = vote_items(conn, cc, today, config_dir, got)
+    for key, rows_ in debates_of(got).items():
+        m = ros.by_key.get(key)
+        if m is not None:
+            m.debates = sorted(rows_, key=lambda r: (r["date"] or "", r["key"]), reverse=True)
     verdicts = verdicts_of(conn, cc, config_dir) if items else {}
     for it in items:
         div = it.get("division") or it["key"]
@@ -1525,7 +1569,7 @@ def attribution(conn, cc):
 def has_record(m):
     """A member gets a profile for a record on our ground: a vote, a bill, a
     question, or a membership or declared interest the config flags."""
-    return bool(m.votes or m.authored or m.questions
+    return bool(m.votes or m.authored or m.questions or m.debates
                 or any(g.get("flag") for g in m.groups + m.interests))
 
 
@@ -1623,6 +1667,28 @@ def meaning_of(spec, v):
         return None
     return "their vote meant: {0} ({1})".format(
         md(vote_meanings.lower_first(said).rstrip(".")), vote_meanings.source_text(m))
+
+
+def render_debates(m):
+    """'## Debates on our ground they spoke in' (DEBATES SPOKEN IN), or []."""
+    if not m.debates:
+        return []
+    out = ["## Debates on our ground they spoke in ({0})".format(len(m.debates)), "",
+           "The edition's debates on our ground where the record names them as a speaker: a floor "
+           "debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and "
+           "the areas those matched. Activity, not a stance; the words are at the link.", "",
+           "| Date | Debate | Where | Their speeches | Areas |", "|---|---|---|---|---|"]
+    for r in m.debates[:MAX_LINKED_SHOWN]:
+        title = md(ce.clip(r["title"] or "", TITLE_CLIP)) or "(no title)"
+        if r.get("url"):
+            title = "[{0}]({1})".format(title, r["url"])
+        areas = ce.area_text(r["areas"]) or "watched"
+        out.append("| {0} | {1} | {2} | {3} | {4} |".format(
+            (ce.short_date(r["date"]) + " " + r["date"][:4]) if r.get("date") else "", title,
+            md(r.get("where") or ""), r.get("speeches") or "-", areas))
+    if len(m.debates) > MAX_LINKED_SHOWN:
+        out += ["", "{0} earlier debate(s) are in the store.".format(len(m.debates) - MAX_LINKED_SHOWN)]
+    return out + [""]
 
 
 def linked_row(r):
@@ -1756,6 +1822,7 @@ def render_member(data, m, sample=False):
             out += ["", "{0} earlier item(s) are in the store.".format(
                 len(lst) - MAX_LINKED_SHOWN)]
         out.append("")
+    out += render_debates(m)
     out += render_intel(m)
     out += render_attendance(m, data.get("attendance"))
     if m.since_vote:

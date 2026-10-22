@@ -665,10 +665,13 @@ def gather(conn, country, since, until, config_dir=None, dropped=None, review=No
 def collapse_titles(items):
     """One entry for items of one kind (not votes) with the same title: the
     same written question put to every ministry, its fourteen answers. The
-    entry keeps the first key and lists the others in a line."""
+    entry keeps the first key and lists the others in a line. A debate that
+    says who spoke (its `speakers`: Canada's, one per debate and day, 22
+    October 2026) is never folded: "Criminal Code" debated on four days is
+    four debates, and folding them would drop three days' speakers."""
     out, seen = [], {}
     for it in sorted(items, key=lambda i: (i["date"], i["key"])):
-        if it["kind"] == "vote" or not it["title"]:
+        if it["kind"] == "vote" or not it["title"] or it.get("speakers") is not None:
             out.append(it)
             continue
         k = (it["kind"], noise_mod.fold(it["title"]))
