@@ -359,6 +359,11 @@ class Country:
     # (France's scheduled dossier acts, Croatia's session agenda).
     layout: str = "countdown"
     timeline_extra: Optional[Callable] = None
+    # 22 October 2026: for an edition rendered by its own monitor
+    # (edition_judge.FORWARD_CCS), fn(conn, since, until, wl) -> [item] adding
+    # the items the free session judge scores besides the countdown's
+    # forward rows (Canada: divisions, bills, debates, written questions).
+    judge_items: Optional[Callable] = None
 
     @property
     def period(self):

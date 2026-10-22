@@ -1,0 +1,249 @@
+#!/usr/bin/env python3
+"""Where a Canadian parliamentarian stands, from their own words: the stance
+pass for speeches and written questions (22 October 2026).
+
+    python3 tools/ca_stance.py --pending                      # what is unscored
+    python3 tools/ca_stance.py --queue-out /tmp/q.md --limit 20   # for a session
+    python3 tools/ca_stance.py --queue-in /tmp/q.md               # apply its stances
+    python3 tools/ca_stance.py --report                       # placements so far, offline
+
+UK parity (package 'stance', branch ca-judge-stance). Canada's 5CA was read
+from recorded votes only: a speech was "activity, not direction" and a
+written question was not on the sheets at all. Westminster's stance pass
+(src/stance.py, tools/uk_stance_judge.py) and Germany's (tools/de_stance.py)
+read a member's own words onto the -2..+2 gradient; this is the same pass
+for the House of Commons and the Senate of Canada:
+
+  * SPEECHES on our ground in ca_speeches (House Hansard, the Senate floor,
+    and members speaking in committee: tools/ca_hansard.py,
+    ca_senate_debates.py, ca_committees.py), attributed to a member or a
+    senator (person_id, or a senator's speaker_key). Witnesses never: their
+    words are ca_testimony's, and a witness is not on a sheet. Refs
+    'ca-speech:<speech_id>'.
+  * WRITTEN QUESTIONS on our ground in ca_questions (tools/ca_chamber.py),
+    the asker's own words. Refs 'ca-question:<question_id>'. Asking is
+    usually information-seeking, so a 0 is common, as at Westminster.
+
+THE WHOLE TEXT, NOT THE MATCHED PASSAGE (tools/de_stance.py says why: Lord
+Farmer's excerpt read as support for the bill his speech opposed): the
+window stance._evidence_text centres on the excerpt inside the full text.
+
+MIGRATION IS NOT SCORED, nor an area with no stated position
+(stance.positioned): nothing to place against.
+
+FREE ONLY. No paid path here at all: the Sunday editions-session-judge
+(jobs/editions-session-judge.sh) runs it through tools/session_judge.sh
+with uk_stance_judge.STANCE_PROMPT, after the why-lines and only with what
+is left of their weekly budget (COUNTRY_WHYLINES_MAX), at most
+CA_STANCE_MAX (40) a week, newest first. Stored as the UK pass stores
+(stance table, model 'claude-code-session').
+
+WHAT IT CHANGES. tools/ca_5ca.py shows the reading on each speech and
+question line of a sheet ("stance pass +2: why"); it still places nobody:
+a Canadian column moves only on a confirmed vote or sponsorship reading
+(config/ca_stance.yaml). Whether a speech reading may place a member, as
+Germany's does, is Christopher's decision.
+
+ONE WRITER AT A TIME on data/parl-monitor.db.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, stance  # noqa: E402
+
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import uk_stance_judge  # noqa: E402  (the stance queue's reader and prompt)
+
+QUEUE_MARKER = "<!-- ca-stance-session-queue v1 -->"
+SESSION_MODEL = "claude-code-session"
+SPEECH = "ca-speech:{0}"
+QUESTION = "ca-question:{0}"
+
+SYSTEM_PROMPT_CA = stance.SYSTEM_PROMPT.replace(
+    "You are the stance-classification layer of CitizenGO UK's parliamentary monitor.",
+    "You are the stance-classification layer of CitizenGO's CANADIAN parliamentary "
+    "monitor, covering the House of Commons and the Senate of Canada. Never mark a member "
+    "down for not being British: a Canadian matter in these areas is fully in scope. MAID "
+    "(medical assistance in dying) is Canada's statutory name for assisted suicide and "
+    "euthanasia. The inputs are a member's or senator's SPEECH in the chamber or a "
+    "committee (Hansard, the Debates of the Senate), or a WRITTEN QUESTION they put on the "
+    "Order Paper. Judge the speaker's OWN words: a member quoting a petition they present "
+    "is not endorsing it (the House's own rule), and a question that only seeks "
+    "information is 0.", 1)
+assert SYSTEM_PROMPT_CA != stance.SYSTEM_PROMPT
+
+
+def _areas(raw):
+    try:
+        areas = json.loads(raw or "[]")
+    except (TypeError, ValueError):
+        return []
+    hidden = set(stance.HIDDEN_AREAS)
+    return [a for a in stance.positioned(areas) if a not in hidden]
+
+
+def evidence(conn, limit=None):
+    """Unscored Canadian speeches and written questions, newest first, as
+    stance.Evidence."""
+    stance.ensure_table(conn)
+    dated = []
+    for r in conn.execute(
+            "SELECT s.* FROM ca_speeches s LEFT JOIN stance st "
+            "ON st.ref = 'ca-speech:' || s.speech_id WHERE st.ref IS NULL "
+            "AND s.areas IS NOT NULL AND s.areas != '[]' "
+            "AND (s.person_id IS NOT NULL OR s.speaker_key IS NOT NULL)"):
+        areas = _areas(r["areas"])
+        if not areas:
+            continue
+        chamber = "Senate" if r["chamber"] == "senate" else "House of Commons"
+        where = ("committee {0}".format(r["committee"]) if (r["forum"] or "floor") == "committee"
+                 else chamber)
+        line = "{0}{1} in the {2}, {3}: {4}".format(
+            (r["speaker"] or "?").split(" (")[0], " ({0})".format(r["party"]) if r["party"] else "",
+            where, r["date"] or "?", " ".join((r["subject"] or r["rubric"] or "").split())[:120])
+        dated.append(((r["date"] or "", r["time"] or ""), stance.Evidence(
+            ref=SPEECH.format(r["speech_id"]), kind="speech", line=line, areas=areas,
+            text=r["text"] or "", excerpt=r["excerpt"] or "")))
+    try:
+        qs = conn.execute(
+            "SELECT q.* FROM ca_questions q LEFT JOIN stance st "
+            "ON st.ref = 'ca-question:' || q.question_id WHERE st.ref IS NULL "
+            "AND q.areas IS NOT NULL AND q.areas != '[]'").fetchall()
+    except Exception:                                   # noqa: BLE001 - an older store
+        qs = []
+    for r in qs:
+        areas = _areas(r["areas"])
+        if not areas:
+            continue
+        line = "{0}{1}, written question {2} on the Order Paper, {3}: {4}".format(
+            r["asker"] or "?", " ({0})".format(r["party"]) if r["party"] else "",
+            str(r["question_id"]).split("/")[-1].upper(), r["date"] or "?",
+            " ".join((r["title"] or "").split())[:120])
+        dated.append(((r["date"] or "", ""), stance.Evidence(
+            ref=QUESTION.format(r["question_id"]), kind="question", line=line, areas=areas,
+            text=r["text"] or "", excerpt=(r["text"] or "")[:400])))
+    dated.sort(key=lambda d: (d[0], d[1].ref), reverse=True)
+    out = []
+    for when, ev in dated:
+        ev.date = when[0][:10]          # for --pending's weekly count only
+        out.append(ev)
+    return out[:limit] if limit else out
+
+
+def readings(conn):
+    """{ref: (stance, why)} for every Canadian reading stored."""
+    try:
+        return {r[0]: (r[1], r[2]) for r in conn.execute(
+            "SELECT ref, stance, why FROM stance WHERE ref LIKE 'ca-speech:%' "
+            "OR ref LIKE 'ca-question:%'")}
+    except Exception:                                   # noqa: BLE001 - no stance table
+        return {}
+
+
+def tag(reading):
+    """'stance pass +2: why' for a sheet line, or None."""
+    if not reading or reading[0] is None:
+        return None
+    why = " ".join((reading[1] or "").split())[:120]
+    return "stance pass {0:+d}{1}".format(int(reading[0]), ": " + why if why else "")
+
+
+def queue_out(conn, path, today, limit, log=print):
+    """The newest `limit` unscored items, for a Claude Code session."""
+    allev = evidence(conn)
+    chosen = allev[:max(0, limit)]
+    head = uk_stance_judge.HEADER.replace("# UK stance queue", "# Canadian stance queue")
+    blocks = [head.format(today=today, marker=QUEUE_MARKER, system_prompt=SYSTEM_PROMPT_CA.strip())]
+    for ev in chosen:
+        blocks += ["### item: {0}".format(ev.ref),
+                   "- kind: {0} | areas: {1}".format(ev.kind, ", ".join(str(a) for a in ev.areas) or "-"),
+                   "- line: {0}".format(" ".join((ev.line or "").split())),
+                   "- text: {0}".format(" ".join(stance._evidence_text(ev).split())),
+                   "STANCE: ", "WHY: ", ""]
+    d = os.path.dirname(os.path.abspath(path))
+    os.makedirs(d, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(blocks))
+    log("ca-stance: session queue: {0} item(s) written to {1}; {2} unscored in all "
+        "({3} speech(es), {4} question(s)).".format(
+            len(chosen), path, len(allev), sum(e.kind == "speech" for e in allev),
+            sum(e.kind == "question" for e in allev)))
+    return len(chosen)
+
+
+def queue_in(conn, path, today, log=print):
+    """Store a filled-in queue's stances strictly. None if not our file."""
+    results, refused, blank = uk_stance_judge.read_queue(path, QUEUE_MARKER)
+    if refused and refused[0][0] == "(file)":
+        log("  [gap] session queue {0} refused: {1}".format(path, refused[0][1]))
+        return None
+    open_refs = {ev.ref for ev in evidence(conn)}
+    good = []
+    for res in results:
+        if res.ref in open_refs:
+            good.append(res)
+        else:
+            refused.append((res.ref, "not an unscored Canadian speech or question"))
+    stance.store_scores(conn, good, today, model=SESSION_MODEL)
+    conn.commit()
+    for ref, why in refused:
+        log("  [gap] queue item refused: {0}: {1}".format(ref, why))
+    log("ca-stance: session queue: {0} item(s) scored, {1} refused, {2} left blank.".format(
+        len(good), len(refused), len(blank)))
+    return len(good)
+
+
+def report(conn, log=print, top=8):
+    """Members and senators with a reading, by average. Read-only."""
+    rows = conn.execute(
+        "SELECT COALESCE(s.person_id, s.speaker_key) AS who, MAX(s.speaker) AS speaker, "
+        "AVG(st.stance) AS avg, COUNT(*) AS n FROM ca_speeches s JOIN stance st "
+        "ON st.ref = 'ca-speech:' || s.speech_id GROUP BY who ORDER BY avg DESC").fetchall()
+    log("ca-stance: {0} speaker(s) read.".format(len(rows)))
+    for r in list(rows)[:top]:
+        log("  {0:+.1f}  {1}  from {2} speech(es)".format(r["avg"], (r["speaker"] or "?")[:40], r["n"]))
+    return rows
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--date", default=datetime.date.today().isoformat())
+    ap.add_argument("--queue-out", metavar="PATH")
+    ap.add_argument("--queue-in", metavar="PATH")
+    ap.add_argument("--limit", type=int, default=20)
+    ap.add_argument("--pending", action="store_true", help="count what is unscored, offline")
+    ap.add_argument("--report", action="store_true", help="the readings so far, offline")
+    args = ap.parse_args(argv)
+    conn = db.init_db(db.connect(args.db))
+    try:
+        if args.queue_out:
+            queue_out(conn, args.queue_out, args.date, args.limit)
+            return 0
+        if args.queue_in:
+            return 1 if queue_in(conn, args.queue_in, args.date) is None else 0
+        if args.report:
+            report(conn)
+            return 0
+        ev = evidence(conn)
+        week = (datetime.date.fromisoformat(args.date) - datetime.timedelta(days=7)).isoformat()
+        print("ca-stance: {0} unscored ({1} speech(es), {2} question(s)); {3} dated in the last "
+              "seven days. Free session judge only: nothing is sent from here.".format(
+                  len(ev), sum(e.kind == "speech" for e in ev), sum(e.kind == "question" for e in ev),
+                  sum(1 for e in ev if e.date > week)))
+        return 0
+    finally:
+        conn.close()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

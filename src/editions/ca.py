@@ -203,6 +203,89 @@ def items(conn, since, until, wl):
     return _bills(conn, since, until, wl) + _votes(conn, since, until, wl)
 
 
+# --- what the free session judge reads (22 October 2026, branch ca-judge-stance) ------
+#
+# The Canada federal edition (tools/ca_monitor.py) had its petitions and
+# Supreme Court judgments judged (tools/ca_triage.py) and everything else
+# unscored. judge_items() hands tools/edition_judge.py the rest of what the
+# edition shows: the divisions and bills above, one item per DEBATE AND DAY
+# (the edition's own line, debate_key), and each written question on our
+# ground. They are scored in edition_scores on the Sunday judge's shared cap
+# (jobs/editions-session-judge.sh), and ca_monitor shows the score and the
+# why-line beside each. Gazette items, testimony and committee reports stay
+# unscored: the edition shows them as matched.
+
+def debate_key(r):
+    """The edition's debate line, '<chamber>/<date>/<bill or subject>':
+    tools/ca_monitor.debate_section groups on exactly this."""
+    subject = " ".join((r["subject"] or "").split())[:80]
+    return "{0}/{1}/{2}".format(r["chamber"] or "commons", r["date"], r["bill_number"] or subject)
+
+
+def _debates(conn, since, until, wl):
+    groups, order = {}, []
+    for r in ce.rows(conn, "SELECT * FROM ca_speeches WHERE COALESCE(forum, 'floor') = 'floor' "
+                           "AND " + ce.window_sql("date") + " ORDER BY date, time", (since, until)):
+        if not ce.areas_of(r["areas"]):
+            continue
+        k = debate_key(r)
+        if k not in groups:
+            groups[k] = []
+            order.append(k)
+        groups[k].append(r)
+    out = []
+    for k in order:
+        g = groups[k]
+        r = g[0]
+        names = []
+        for s in g:
+            n = (s["speaker"] or "?").split(" (")[0]
+            if n not in names:
+                names.append(n)
+        chamber = "Senate" if (r["chamber"] or "commons") == "senate" else "House of Commons"
+        title = " ".join((r["subject"] or "").split()) or "(untitled debate)"
+        if r["bill_number"]:
+            title = "{0} (Bill {1})".format(title, r["bill_number"])
+        terms = []
+        for s in g:
+            for t in ce.terms_of(s["matched_terms"]):
+                if t not in terms:
+                    terms.append(t)
+        excerpts = [ce.clip(ce.clean(s["excerpt"]), 240) for s in g if s["excerpt"]][:3]
+        it = ce.item("ca", "speech", k, r["date"], title,
+                     # A speech row carries no tier: 2, so the judge reads it in the
+                     # general band, after watched and tier-1 items.
+                     sorted({a for s in g for a in ce.areas_of(s["areas"])}), 2, False,
+                     lines=["{0}: {1} speech(es) by {2}.".format(
+                         chamber, len(g), ", ".join(names[:6]) +
+                         (" and {0} more".format(len(names) - 6) if len(names) > 6 else ""))],
+                     terms=terms, body=" / ".join(excerpts),
+                     takeaway="Debate in the {0} on {1}".format(chamber, r["date"]))
+        out.append(it)
+    return out
+
+
+def _questions(conn, since, until, wl):
+    out = []
+    for r in ce.rows(conn, "SELECT * FROM ca_questions WHERE " + ce.window_sql("date"),
+                     (since, until)):
+        if not ce.areas_of(r["areas"]):
+            continue
+        out.append(ce.item("ca", "question", r["question_id"], r["date"], r["title"],
+                           ce.areas_of(r["areas"]), r["tier"], False, url=r["url"],
+                           terms=r["matched_terms"], body=ce.clip(ce.clean(r["text"]), 600),
+                           takeaway="Written question asked by {0}".format(
+                               ce.clean(r["asker"]) or "a member")))
+    return out
+
+
+def judge_items(conn, since, until, wl):
+    """Everything the federal edition shows that the session judge scores in
+    edition_scores (above): divisions, bills, debates and written questions."""
+    return items(conn, since, until, wl) + _debates(conn, since, until, wl) + \
+        _questions(conn, since, until, wl)
+
+
 # --- the vote pages' readings (src/country_votes.py) -------------------------------
 
 DIVISIONS_SQL = (
@@ -292,7 +375,7 @@ def comment_rows(conn, today, until, wl):
 COUNTRY = ce.Country(
     cc="ca", name="Canada", chamber="House of Commons and Senate", language="English",
     taxonomies=(("taxonomy.yaml", None),),
-    items=items, flag=":flag-ca:",
+    items=items, flag=":flag-ca:", judge_items=judge_items,
     week_ahead=agenda.week_ahead_fn("ca"), ahead_note=agenda.ahead_note_fn("ca"),
     members_note=("The House records every member's position with the caucus at the vote; "
                   "the Senate every senator's, with the affiliation at the vote"),
