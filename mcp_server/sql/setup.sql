@@ -135,7 +135,11 @@ begin
 end
 $$;
 
+-- A new owner needs CREATE on the schema, which Supabase no longer grants on
+-- public (refused on the live project, 22 Oct 2026): lend it for the change.
+grant create on schema public to pm_reader;
 alter function public.pm_sql(text, int) owner to pm_reader;
+revoke create on schema public from pm_reader;
 revoke all on function public.pm_sql(text, int) from public, anon, authenticated;
 grant execute on function public.pm_sql(text, int) to service_role;
 
