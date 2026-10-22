@@ -1120,6 +1120,18 @@ texts and e-7005); 2 Gazette items; one leave granted (Alberta v. Wirring).
    upkeep for a section, or should they wait until the House coverage has
    earned it?
 
+**The decisions log (22 October 2026, Chris: "draft the decisions log").**
+`config/decisions-ca.yaml`, Germany's schema (`config/decisions-de.yaml`,
+`src/decisions.py`), is where these questions and Chris's answers now live:
+8 open (7 awaiting Chris, 1 unassigned) and 14 decided, each citing its
+source. It is a DRAFT for Chris to confirm. The federal edition renders it as
+"Decisions needed" (under Top lines in the classic layout; just before
+Reference in the countdown layout, as Germany's), and the staff site shows it
+on the Canada edition page; no home page carries the card (Christopher, 20
+October 2026). Question 5 above is not logged: both have been collected
+weekly since 26 September and Chris asked for more Senate coverage on 12
+October ("Build both"), so it reads as overtaken rather than open.
+
 ## Government consultations and publications (gov_docs, 16 October 2026)
 
 UK parity for "government consultations and publications": the Canadian
