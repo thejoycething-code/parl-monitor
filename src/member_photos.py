@@ -299,7 +299,7 @@ def _page_photo(pattern, base="", page_fmt=None, flags=re.I):
         m = rx.search(text or "")
         if not m:
             return None, page
-        src = html.unescape(m.group(1))
+        src = _one_url(html.unescape(m.group(1)))
         if src.startswith("//"):
             src = "https:" + src
         elif src.startswith("/"):
@@ -309,6 +309,14 @@ def _page_photo(pattern, base="", page_fmt=None, flags=re.I):
 
 
 OG_IMAGE = r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"'
+
+
+def _one_url(src):
+    """A page that glues its host to an absolute URL ('https://www.bundestag.de'
+    'https://www.bundestag.de/resource/...', seen on one Bundestag page, 22
+    October 2026) means the last absolute URL in it."""
+    i = src.rfind("https://")
+    return src[i:] if i > 0 else src
 CA_SENATE_PHOTO = _page_photo(r'src="(/media/[^"]+?_official[^"/]*?\.(?:jpe?g|png)[^"]*)"',
                               base="https://sencanada.ca")
 PA_PHOTO = _page_photo(r'src="(/Uploads/diputado/imagenes/\d+/[^"]+?\.(?:jpe?g|png))"')
@@ -369,7 +377,7 @@ def _de_photo(client, key, name, hint, index):
     sizes = DE_IMG.findall(text or "")
     if not sizes:
         m = re.search(OG_IMAGE, text or "", re.I)
-        return (html.unescape(m.group(1)) if m else None), page
+        return (_one_url(html.unescape(m.group(1))) if m else None), page
     # the smallest 3x4 rendition at least THUMB px wide
     def width(u):
         return int(u.split("/3x4/")[1].split("/")[0])

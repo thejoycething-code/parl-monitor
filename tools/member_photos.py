@@ -122,7 +122,7 @@ def main(argv=None, client=None, log=print):
     f.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     f.add_argument("--max", type=int, default=400, help="photos fetched per country per run")
     f.add_argument("--budget-seconds", type=int, default=0)
-    f.add_argument("--workers", type=int, default=4)
+    f.add_argument("--workers", type=int, default=8)
     f.add_argument("--date", default=datetime.date.today().isoformat())
     f.add_argument("--photos", default=mph.PHOTOS_DIR)
     f.add_argument("--manifests", default=mph.MANIFEST_DIR)

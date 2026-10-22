@@ -297,6 +297,13 @@ class PageAndIndexRouteTests(unittest.TestCase):
         self.assertEqual(img, base.format(282, 376))              # smallest at least 120 px wide
         self.assertEqual(pg, ix["1"])
 
+    def test_a_glued_double_url_is_read_as_the_last_one(self):
+        page = "https://www.bundestag.de/abgeordnete/biografien/H/heil_hubertus-1"
+        g = self.guarded({page: '<meta property="og:image" content="https://www.bundestag.de'
+                                'https://www.bundestag.de/resource/image/1/2x3/316/475/a/B/heil.jpg"/>'})
+        img, _ = mph._de_photo(g, "1", "Hubertus Heil", None, page)
+        self.assertEqual(img, "https://www.bundestag.de/resource/image/1/2x3/316/475/a/B/heil.jpg")
+
     def test_ch_index_gives_the_person_id_code(self):
         g = self.guarded({mph.CH_ODATA: json.dumps({"d": {"results": [
             {"PersonNumber": 491, "PersonIdCode": 2513}, {"PersonNumber": 10801,
