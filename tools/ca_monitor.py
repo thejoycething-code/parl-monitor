@@ -21,7 +21,11 @@ NO VERDICTS. A division carries the House's own result, its tally and its
 party split, never "a win" or "a defeat". What a Yea meant is a signed human
 reading in config/ca_stance.yaml (tools/ca_5ca.py applies it). The 5CA
 section here says only whether a reading exists and is signed: it never
-states a direction, signed or not.
+states a direction, signed or not. Each division line also says, in plain
+English, what a Yea and a Nay meant (22 October 2026: "to give Bill C-218 a
+second reading ..."), from src/vote_meanings.py with Canada's rules in
+src/ca_vote_meanings.py or a person's line in config/vote-meanings-ca.yaml:
+what each lobby voted FOR, never which side is ours.
 
 INHERITED AREAS ARE MARKED. A Commons division is classified on its own
 subject plus the areas of a watched bill key (config/watchlist-ca.yaml); a
@@ -391,8 +395,27 @@ def measure(r):
     return clip(r["subject"], 90)
 
 
+def meanings_of(conn, groups):
+    """{division key: meaning} for the first division of each group: what a Yea
+    and a Nay meant (src/vote_meanings.py, Canada's rules in
+    src/ca_vote_meanings.py; 22 October 2026). Never fails the edition."""
+    try:
+        from src import vote_meanings
+        return vote_meanings.lookup_many(conn, "ca", [g[0]["division_key"] for g in groups])
+    except Exception:                  # pragma: no cover - a guard
+        return {}
+
+
+def meaning_line(meaning, folded):
+    """'  - Meaning: **Yea** = ...; **Nay** = ... _(by rule, ...)_', or None."""
+    from src import vote_meanings
+    text = vote_meanings.line(meaning, "ca", prefix="Meaning (the latest)" if folded else "Meaning")
+    return "  - {0}".format(oneline(text)) if text else None
+
+
 def division_lines(conn, groups, names, stance):
     out = []
+    meanings = meanings_of(conn, groups)
     for g in groups:
         r = g[0]
         times = " (x{0}, {1} to {2})".format(len(g), day_of(g[-1]["date"]), day_of(r["date"])) \
@@ -406,6 +429,9 @@ def division_lines(conn, groups, names, stance):
                        matched_on(r)))
         if r["bill_number"] and oneline(r["subject"]) != measure(r):
             out.append("  - {0}".format(clip(r["subject"], 200)))
+        said = meaning_line(meanings.get(r["division_key"]), len(g) > 1)
+        if said:
+            out.append(said)
         readings = sorted({reading_status(stance.get(x["division_key"])) for x in g})
         out.append("  - *5CA: {0}.*".format("; ".join(readings)))
         got = [j for j in (judged(conn, "vote", x["division_key"]) for x in g) if j]
