@@ -411,6 +411,12 @@ COMMONS_API = "https://commons.wikimedia.org/w/api.php"
 COMMONS_BATCH = 50
 COMMONS_FREE = re.compile(r"^(?:cc0|pd(?:-[a-z0-9.-]+)?|cc-by(?:-sa)?-\d(?:\.\d)?(?:-[a-z0-9.-]+)?)$")
 COMMONS_OK_RESTRICTIONS = ("", "personality")
+# The European Parliament's own licence template (23 October 2026: Chris,
+# "Yes do accept those"): Commons gives these MEP portraits no machine code,
+# only LicenseShortName "European Parliament". They are the EP's own photos,
+# reused on the same attribution terms the official EP route already follows.
+COMMONS_EP_SHORT = "European Parliament"
+COMMONS_EP_TERMS = "https://www.europarl.europa.eu/legal-notice/en/"
 COMMONS_TERMS = "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia"
 WIKIMEDIA_HOSTS = ("query.wikidata.org", "commons.wikimedia.org", "upload.wikimedia.org",
                    "thumb.wikimedia.org")
@@ -427,18 +433,21 @@ def commons_licence(meta):
     def v(k):
         return ((meta or {}).get(k) or {}).get("value")
     code = (v("License") or "").strip().lower()
-    if not COMMONS_FREE.match(code):
+    ep = not code and _strip_tags(v("LicenseShortName")) == COMMONS_EP_SHORT
+    if not (COMMONS_FREE.match(code) or ep):
         return None
     restrictions = [r.strip() for r in (v("Restrictions") or "").split("|")]
     if any(r not in COMMONS_OK_RESTRICTIONS for r in restrictions):
         return None
+    if ep:
+        code = "european-parliament"
     short = _strip_tags(v("LicenseShortName")) or code.upper()
     author = _strip_tags(v("Artist"))
     needs = str(v("AttributionRequired") or "").lower() == "true"
     if needs and not author:
         return None
-    url = (v("LicenseUrl") or "").strip() or None
-    credit = "{0}, {1}, via Wikimedia Commons".format(author, short) if author \
+    url = (v("LicenseUrl") or "").strip() or (COMMONS_EP_TERMS if ep else None)
+    credit = "{0}, {1}, via Wikimedia Commons".format(author, short) if author and author != short \
         else "{0}, via Wikimedia Commons".format(short)
     return {"code": code, "short": short, "url": url, "author": author or None, "credit": credit}
 
@@ -1158,9 +1167,11 @@ def _commons_members(sql):
 def commons_route(cc, chamber, legislature, sql, cfg):
     """The Route for one COMMONS_CHAMBERS row: a fallback behind the
     country's other routes, each photo under its own free licence."""
+    terms = "free licences only (CC0, public domain, CC BY, CC BY-SA{0}), each photo's own, " \
+            "from Wikimedia Commons via Wikidata".format(
+                ", or the European Parliament's own" if cc == "eu" else "")
     return Route(cc, chamber + " (Wikimedia Commons)", legislature, "attribution",
-                 "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, "
-                 "from Wikimedia Commons via Wikidata", COMMONS_TERMS,
+                 terms, COMMONS_TERMS,
                  "Wikimedia Commons (each photo's author and licence on its card and the photo "
                  "credits page)", _commons_members(sql), photo=_commons_photo,
                  index=_commons_index(cc, chamber, cfg), per_photo=True, fallback=True)

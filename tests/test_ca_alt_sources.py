@@ -132,6 +132,21 @@ class CommonsLicenceTests(unittest.TestCase):
                      "gfdl"):
             self.assertIsNone(mph.commons_licence(self.meta(License=code, Artist="A")), code)
 
+    def test_the_european_parliaments_own_template_is_accepted(self):
+        # 23 October 2026: Chris, "Yes do accept those".
+        got = mph.commons_licence(self.meta(
+            License="", LicenseShortName="European Parliament",
+            Artist="European Parliament", AttributionRequired="true"))
+        self.assertEqual(got["code"], "european-parliament")
+        self.assertEqual(got["url"], mph.COMMONS_EP_TERMS)
+        self.assertEqual(got["credit"], "European Parliament, via Wikimedia Commons")
+        # Only that exact template: another uncoded licence is still refused.
+        self.assertIsNone(mph.commons_licence(self.meta(
+            License="", LicenseShortName="Open Scottish Parliament Licence", Artist="A")))
+        self.assertIsNone(mph.commons_licence(self.meta(
+            License="", LicenseShortName="European Parliament", Artist="A",
+            Restrictions="trademarked")))
+
     def test_restrictions_and_missing_author(self):
         self.assertIsNotNone(mph.commons_licence(self.meta(License="cc0", Restrictions="personality")))
         self.assertIsNone(mph.commons_licence(self.meta(License="cc-by-4.0", Artist="A",
