@@ -127,11 +127,19 @@ class SameStepsAsTheWorkflowTests(unittest.TestCase):
         for text in (flow, script):
             self.assertIn("TRIAGE=auto python3 run_weekly.py --pull", text)
 
-    def test_monday_on_the_mini_deploys_through_github(self):
+    def test_monday_on_the_mini_queues_the_deploy_on_the_mini(self):
+        """22 October 2026 (Actions minutes): the deploy runs on the Mini. The
+        after-step runs while the Monday publish holds the lock, so it must
+        QUEUE a separate mini_run in the background (its own session, so
+        launchd does not reap it), never call it and wait (a deadlock)."""
         after = open(os.path.join(ROOT, "jobs", "monday-publish.after.sh"), encoding="utf-8").read()
-        self.assertIn("gh workflow run deploy-tracker.yml", after)
-        self.assertIn("workflow_dispatch:", open(os.path.join(
-            ROOT, ".github", "workflows", "deploy-tracker.yml"), encoding="utf-8").read())
+        code = "\n".join(ln for ln in after.splitlines() if not ln.lstrip().startswith("#"))
+        self.assertNotIn("gh workflow run", code)
+        self.assertIn('tools/mini_run.sh" deploy-tracker', code)
+        self.assertIn("POSIX::setsid()", code)
+        self.assertIn("nohup", code)
+        self.assertRegex(code, r"< /dev/null &\s*$|< /dev/null &\n")
+        self.assertTrue(os.path.exists(os.path.join(ROOT, "jobs", "deploy-tracker.sh")))
 
     def test_a_stateless_backup_never_touches_the_store(self):
         for wf in self.STATELESS_BACKUPS:

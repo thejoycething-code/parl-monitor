@@ -1,14 +1,8 @@
 name: Switzerland weekly
 on:
-  schedule:
-    # Saturday 09:00 UTC, retry 11:00 UTC (9 October 2026). The Federal
-    # Assembly sits Monday to Friday in three-week sessions (spring, summer,
-    # autumn, winter, plus a Nationalrat special session); Saturday morning
-    # catches the whole sitting week. Clear of every other workflow's cron:
-    # Saturday holds 03:00 and 05:00 (the Austria and Belgium branches),
-    # 06:00, 07:00, 10:00, 14:00, 18:00 and 23:00 only.
-    - cron: "0 9 * * 6"
-    - cron: "0 11 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh ch-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

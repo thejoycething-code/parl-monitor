@@ -1,13 +1,8 @@
 name: Panama weekly
 on:
-  schedule:
-    # Saturday 17:30 UTC, retry 21:30 UTC (9 October 2026). The Asamblea's
-    # plenary sits Monday to Thursday (an orden del dia for each day); by
-    # Saturday the week's stage changes are in segLegis. 17:30 UTC is 12:30 in
-    # Panama, which keeps UTC-5 all year. Moved from 12:00/16:00 at the
-    # countries merge (10 October 2026): Portugal holds Saturday 16:00.
-    - cron: "30 17 * * 6"
-    - cron: "30 21 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh pa-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

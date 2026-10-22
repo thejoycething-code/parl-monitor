@@ -332,15 +332,14 @@ class FailureAlertTests(unittest.TestCase):
                "Historic backfill", "Score stance", "Germany weekly",
                "Provinces weekly")
 
-    def test_the_watcher_exists_and_fires_on_failure_and_cancellation(self):
-        """A job that hits timeout-minutes is reported as 'cancelled' (19 Sept
-        2026: the EU weekly twice); a watcher keyed on 'failure' alone slept."""
-        text = workflow("alert.yml")
-        self.assertIn("workflow_run:", text)
-        self.assertIn("conclusion == 'failure'", text)
-        self.assertIn("conclusion == 'cancelled'", text)
-        self.assertIn("FAILED_CONCLUSION", text)
-        self.assertIn("alert_failure.py", text)
+    def test_the_watcher_is_gone_and_the_mini_alerts_instead(self):
+        """alert.yml went on 22 October 2026 (Chris, "go ahead with 1-3" --
+        repo going private, Actions minutes): every scheduled job runs on the
+        Mac Mini, whose mini_run.sh DMs a failure through the same tool."""
+        self.assertFalse(os.path.exists(os.path.join(ROOT, ".github", "workflows", "alert.yml")))
+        with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as fh:
+            runner = fh.read()
+        self.assertIn("python3 tools/alert_failure.py", runner.split("fail() {", 1)[1].split("\n}\n", 1)[0])
 
     def test_a_cancelled_run_is_named_as_such_in_the_dm(self):
         import importlib.util
@@ -354,11 +353,24 @@ class FailureAlertTests(unittest.TestCase):
         plain = mod.message({"FAILED_WORKFLOW": "EU weekly", "FAILED_CONCLUSION": "failure"})
         self.assertIn("*EU weekly* failed.", plain)
 
-    def test_it_watches_every_stateful_workflow(self):
-        text = workflow("alert.yml")
+    # Hand-only tools: whoever dispatches them watches them.
+    HAND_ONLY = ("Historic backfill", "Score stance")
+    JOBS = {"Sunday pull": "sunday-pull", "Monday publish": "monday-publish",
+            "NI Assembly weekly": "ni-weekly", "Holyrood weekly": "sp-weekly",
+            "Senedd weekly": "sd-weekly", "UPR monthly": "upr-monthly",
+            "Germany weekly": "de-weekly", "Provinces weekly": "prov-weekly"}
+
+    def test_every_stateful_pipeline_runs_where_its_failure_is_told(self):
+        """Each one has a Mac Mini slot (ops/launchd), run by mini_run.sh,
+        whose failures DM Christopher; the hand-only tools have no slot."""
         for name in self.WATCHED:
-            self.assertIn('"{0}"'.format(name), text,
-                          name + " unwatched: its failures would be silent")
+            if name in self.HAND_ONLY:
+                continue
+            job = self.JOBS[name]
+            self.assertTrue(os.path.exists(os.path.join(ROOT, "jobs", job + ".sh")), name)
+            plist = os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.{0}.plist".format(job))
+            with open(plist, encoding="utf-8") as fh:
+                self.assertIn("<string>{0}</string>".format(job), fh.read(), name)
 
     # Workflows that must hold NO Slack credential. The Westminster
     # publishing chain (sunday-pull, monday-publish) legitimately does --
@@ -372,7 +384,7 @@ class FailureAlertTests(unittest.TestCase):
     # prov-weekly.yml left this list on 9 October 2026: it now writes the
     # provinces edition and DMs it to Christopher, as ie-weekly.yml does
     # (tests/test_prov_schedule.py keeps the token to that one step). Its
-    # failure alert is still the watcher's, never a step of its own.
+    # failure alert is the Mini's (mini_run.sh), never a step of its own.
 
     def test_the_watching_briefs_hold_no_slack_credential(self):
         """The property the watcher exists to preserve: had the alert been a
@@ -486,26 +498,17 @@ class CriticalPathTests(unittest.TestCase):
         for tool in self.REFERENCE_TOOLS:
             self.assertIn(tool, text)
 
-    def test_it_runs_on_a_day_nothing_else_uses(self):
-        """Wednesday. Monday has the publish, Thursday the Senedd and UN
-        calls, Friday Holyrood, Saturday NI, Sunday the pull."""
-        import glob
-        import re as _re
-        mine = _re.findall(r'cron: "([^"]+)"', workflow("member-profiles.yml"))
-        self.assertTrue(mine)
-        my_days = {c.split()[-1] for c in mine}
-        for path in sorted(glob.glob(os.path.join(WORKFLOWS, "*.yml"))):
-            name = os.path.basename(path)
-            if name == "member-profiles.yml":
-                continue
-            with open(path, encoding="utf-8") as fh:
-                other = _re.findall(r'cron: "([^"]+)"', fh.read())
-            for c in other:
-                day = c.split()[-1]
-                if day == "*":
-                    continue          # monthly, keyed on day-of-month
-                self.assertNotIn(day, my_days,
-                                 "{0} also runs on day {1}".format(name, day))
+    def test_it_runs_on_its_own_monthly_slot_on_the_mini(self):
+        """Its own day, off the Sunday pull's critical path. Since 22 October
+        2026 the slot is the Mac Mini's alone (the 10th of the month); GitHub
+        keeps the workflow for a hand dispatch, with no cron."""
+        import plistlib
+        self.assertNotIn("cron:", workflow("member-profiles.yml"))
+        with open(os.path.join(ROOT, "ops", "launchd",
+                               "net.citizengo.parlmonitor.member-profiles.plist"), "rb") as fh:
+            slot = plistlib.load(fh)["StartCalendarInterval"]
+        self.assertIn("Day", slot)
+        self.assertNotIn("Weekday", slot)
 
     def test_its_timeout_covers_the_measured_duration(self):
         """100 members took 4.5 minutes, so the House is about 29. A
@@ -1074,8 +1077,10 @@ class RetrySlotsAreGuardedTests(unittest.TestCase):
         return out
 
     def test_every_multi_slot_workflow_guards_its_retry(self):
+        # Since 22 October 2026 no workflow has two slots (the Mini keeps the
+        # clock; GitHub keeps only the US Senate watch's one cron), so this
+        # guards any that come back.
         found = self._scheduled()
-        self.assertTrue(found, "no multi-slot workflows found; the glob is wrong")
         for name, (doc, slots) in found.items():
             if name in self.DIFFERENT_PASSES:
                 continue

@@ -1,13 +1,8 @@
 name: Bolivia weekly
 on:
-  schedule:
-    # Sunday 12:30 UTC, retry 16:30 UTC (9 October 2026). La Paz (UTC-4, no
-    # summer time) sits in plenary through the week and both chambers post
-    # their bill records on weekdays, so Sunday reads the whole week. Clear
-    # of every other workflow's cron: Sunday holds 01:00, 02:00, 06:00,
-    # 15:00, 19:00 and 21:00 only.
-    - cron: "30 12 * * 0"
-    - cron: "30 16 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh bo-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

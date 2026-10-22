@@ -18,15 +18,9 @@ name: Member profiles
 # Thursday the Senedd and UN calls, Friday Holyrood, Saturday NI, Sunday the
 # pull. Tuesday is the only other clear day and is kept spare.
 on:
-  schedule:
-    # MONTHLY, not weekly (22 September 2026). This refreshes the
-    # HISTORICAL depth -- every period each member has served and their
-    # party history -- at about 24 minutes a run. Current name, party and
-    # seat come from tools/pull_commons_roster.py in the Monday publish,
-    # which still runs weekly, so the 5CA never reads a stale party label
-    # off the back of this. Weekly cost about 100 minutes a month to
-    # re-fetch service records that change on a by-election.
-    - cron: "0 8 10 * *"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh member-profiles); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:

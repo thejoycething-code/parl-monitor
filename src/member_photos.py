@@ -39,7 +39,7 @@ So: download once, shrink once, store once, pack at build time.
     provenance), the date fetched, whether the member is sitting, and per
     route the licence, terms URL and credit line; members with no photo are
     listed with the reason and the date checked.
-  * THE PACK is built at deploy time (.github/workflows/deploy-tracker.yml,
+  * THE PACK is built at deploy time (jobs/deploy-tracker.sh,
     after the raw archive is pulled): partner_site/member-photos/<cc>.json,
     ONE file per country holding every sitting member's thumbnail as a data
     URI, plus partner_site/photo-credits.html, the page the sidebar's foot

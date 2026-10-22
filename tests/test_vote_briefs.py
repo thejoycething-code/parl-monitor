@@ -359,7 +359,9 @@ class WiringTests(unittest.TestCase):
             self.assertIn("U05LJP0BT61", job)
 
     def test_each_workflow_is_gated_named_and_alerted_on(self):
-        alert = _read(os.path.join(ROOT, ".github", "workflows", "alert.yml"))
+        # Alerted on by the Mac Mini's runner since 22 October 2026 (alert.yml
+        # is gone); the Senate half, GitHub's alone, DMs its own failure.
+        alert = _read(os.path.join(ROOT, "tools", "mini_run.sh"))
         for cc, (gate, name) in WATCHES.items():
             flow = self._flow(cc)
             self.assertTrue(flow.startswith("name: {0}\n".format(name)), cc)
@@ -369,7 +371,7 @@ class WiringTests(unittest.TestCase):
             self.assertIn("bash jobs/{0}-division-watch.sh".format(cc), flow)
             self.assertIn("group: parl-monitor-state", flow)
             self.assertNotIn("db_state.py", flow)
-            self.assertIn('"{0}"'.format(name), alert)
+            self.assertIn("tools/alert_failure.py", alert)
 
     def test_the_senate_half_runs_on_github_only_and_ungated(self):
         import yaml
@@ -379,11 +381,16 @@ class WiringTests(unittest.TestCase):
         self.assertIn("50 0,3 * * 2-6", senate["if"])
         self.assertIn("50 0,3 * * 2-6", doc["jobs"]["mini-check"]["if"])     # no gate minute spent
         self.assertIn("US_DIVISION_CHAMBER: senate", self._flow("us"))
+        # Nothing on the Mini watches this half, so it reports its own failure.
+        last = senate["steps"][-1]
+        self.assertEqual(last.get("if"), "failure()")
+        self.assertIn("tools/alert_failure.py", last["run"])
+        self.assertIn("SLACK_BOT_TOKEN", last["env"])
 
-    def test_the_mini_runs_the_london_hours_the_crons_name_in_summer(self):
-        """launchd keeps London time; the crons are UTC, written for BST
-        (London = UTC+1), as for the UK division watch. The Senate cron has no
-        Mini half."""
+    def test_the_mini_holds_every_slot_but_the_senate_cron(self):
+        """launchd keeps London time. GitHub's House/Dail/Reps backup crons
+        went on 22 October 2026 (Actions minutes): only the US Senate cron,
+        which has no Mini half, is left."""
         import plistlib
         for cc in WATCHES:
             with open(os.path.join(ROOT, "ops", "launchd",
@@ -391,14 +398,10 @@ class WiringTests(unittest.TestCase):
                 plist = plistlib.load(fh)
             self.assertEqual(plist["ProgramArguments"][-1], "{0}-division-watch".format(cc))
             self.assertTrue(plist["ProgramArguments"][1].startswith("/Users/christopherjoyce/runner/"))
-            london = {(s["Weekday"] % 7, s["Hour"], s["Minute"]) for s in plist["StartCalendarInterval"]}
-            utc = set()
-            for cron in _crons(self._flow(cc)):
-                if cron.startswith("50 0,3"):
-                    continue
-                utc |= _expand(cron)
-            as_london = {((d + (h + 1) // 24) % 7, (h + 1) % 24, m) for d, h, m in utc}
-            self.assertEqual(as_london, london, cc)
+            self.assertTrue(plist["StartCalendarInterval"], cc)
+            left = [c for c in _crons(self._flow(cc)) if not c.startswith("50 0,3")]
+            self.assertEqual(left, [], cc)
+        self.assertEqual(_crons(self._flow("us")), ["50 0,3 * * 2-6"])
 
     def test_no_slot_collides_with_another_workflow(self):
         mine, others = {}, {}

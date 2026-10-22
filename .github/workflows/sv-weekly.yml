@@ -1,14 +1,8 @@
 name: El Salvador weekly
 on:
-  schedule:
-    # Sunday 10:00 UTC, retry 13:00 UTC (9 October 2026). The Asamblea
-    # Legislativa sits in plenary one day a week (usually Wednesday) and lists
-    # each vote the same day; its session archive files the day's dictámenes
-    # and piezas some days later, which the collector retries. Moved an hour
-    # from 09:00/12:00 at the countries merge (10 October 2026): the
-    # Dominican Republic holds those Sunday slots.
-    - cron: "0 10 * * 0"
-    - cron: "0 13 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh sv-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

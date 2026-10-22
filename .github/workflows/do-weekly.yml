@@ -1,15 +1,8 @@
 name: Dominican Republic weekly
 on:
-  schedule:
-    # Sunday 09:00 UTC, retry 12:00 UTC (9 October 2026). The Camara de
-    # Diputados sits in plenary on Tuesdays and Wednesdays (sometimes into
-    # Thursday) and its SIL shows each session's votes within days; Sunday
-    # morning reads the whole week. Clear of every other workflow's cron on
-    # main and on the country branches surveyed that day: Sunday holds
-    # 01:00, 02:00, 04:00, 06:00, 07:00, 12:30, 15:00, 16:30, 19:00 and
-    # 21:00 only.
-    - cron: "0 9 * * 0"
-    - cron: "0 12 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh do-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

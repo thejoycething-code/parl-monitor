@@ -1,15 +1,8 @@
 name: Netherlands weekly
 on:
-  schedule:
-    # Thursday 03:00 UTC, retry 05:00 UTC (9 October 2026). The Tweede Kamer
-    # votes on Tuesdays and the Open Data Portaal publishes the positions up
-    # to a day later (measured: the 21 votes of Thursday 8 October had none
-    # at 06:00 the next morning), so Thursday has Tuesday's whole set. Clear
-    # of every other workflow's cron on main: Thursday holds 05:30 (the
-    # coverage watch, which the 05:00 retry precedes), 06:00, 07:00, 14:00,
-    # 18:00, 21:00 and 23:00 UTC.
-    - cron: "0 3 * * 4"
-    - cron: "0 5 * * 4"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh nl-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

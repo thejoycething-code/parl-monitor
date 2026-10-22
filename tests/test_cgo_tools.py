@@ -416,7 +416,9 @@ class WrapSite(unittest.TestCase):
         shutil.rmtree(site)
 
     def test_the_deploy_and_the_monday_publish_wrap(self):
-        with open(os.path.join(ROOT, ".github", "workflows", "deploy-tracker.yml"), encoding="utf-8") as handle:
+        # The deploy runs jobs/deploy-tracker.sh, on the Mini and in the fallback
+        # workflow alike (22 October 2026).
+        with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as handle:
             wf = handle.read()
         self.assertLess(wf.index("tools/wrap_site.py partner_site"), wf.index("vercel@latest deploy partner_site"))
         with open(os.path.join(ROOT, "run_monday.py"), encoding="utf-8") as handle:

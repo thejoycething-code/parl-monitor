@@ -1,18 +1,8 @@
 name: Germany weekly
 on:
-  schedule:
-    # Sunday 19:00 UTC, retry 21:00. NOT Saturday, deliberately: fifteen
-    # workflows share the parl-monitor-state concurrency group and GitHub
-    # keeps only ONE run pending per group, so a second arrival cancels the
-    # one already waiting. Saturday already holds NI (06:00/14:00), the EU
-    # weekly (10:00/18:00) and the day sweep (07:00); adding a fifth is how
-    # the EU pipeline went dark for eleven days in September with no failed
-    # run to alert on. Sunday evening is clear of the Sunday pull
-    # (01:00-15:00 Sun) and lands before the Monday publish (02:00-07:00).
-    #
-    # Both slots on the same UTC day so the gate below can compare them.
-    - cron: "0 19 * * 0"
-    - cron: "0 21 * * 0"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh de-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:

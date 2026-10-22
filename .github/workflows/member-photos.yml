@@ -15,8 +15,9 @@ name: Member photos
 #
 # READS the store, never writes it: no store publish, no sidecar for it.
 on:
-  schedule:
-    - cron: "10 13 * * 2"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh member-photos); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:

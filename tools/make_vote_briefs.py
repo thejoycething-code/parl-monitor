@@ -2,7 +2,7 @@
 
     python3 tools/make_vote_briefs.py [partner_site]
 
-Runs in every deploy (.github/workflows/deploy-tracker.yml) and in the
+Runs in every deploy (jobs/deploy-tracker.sh) and in the
 Monday publish (run_monday.py), before the pages are wrapped, so a division
 briefed mid-week shows up at the next deploy. The country editions' Vote
 briefs pages are built with their other pages (src/country_pages.build).

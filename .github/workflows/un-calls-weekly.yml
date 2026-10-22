@@ -22,8 +22,9 @@ name: UN calls weekday
 # stateful backup would download and re-upload a 1.1 GB store on weekday
 # mornings to send one message, and queue behind every other store writer.
 on:
-  schedule:
-    - cron: "0 10 * * 1-5"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh un-weekday); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       dry_run:

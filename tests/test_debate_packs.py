@@ -75,7 +75,7 @@ class Library(unittest.TestCase):
         self.assertEqual(home_page.active_for("debate-packs.html"), "/debate-packs.html")
 
     def test_deploy_builds_it_before_wrapping(self):
-        with open(os.path.join(ROOT, ".github", "workflows", "deploy-tracker.yml"), encoding="utf-8") as handle:
+        with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as handle:
             wf = handle.read()
         self.assertLess(wf.index("tools/make_debate_packs.py"), wf.index("tools/wrap_site.py"))
 

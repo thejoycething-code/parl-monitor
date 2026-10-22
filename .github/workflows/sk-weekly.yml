@@ -1,13 +1,8 @@
 name: Slovakia weekly
 on:
-  schedule:
-    # Tuesday 02:00 UTC, retry 04:00 UTC (9 October 2026). The Národná rada
-    # sits Tuesday to Friday in its session weeks, so Tuesday before dawn
-    # reads a complete week. Clear of every other workflow's cron: Tuesday
-    # holds only 10:00 and 12:00 (Canada weekly), and the new country
-    # editions on other branches use Thursday, Friday and Saturday nights.
-    - cron: "0 2 * * 2"
-    - cron: "0 4 * * 2"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh sk-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

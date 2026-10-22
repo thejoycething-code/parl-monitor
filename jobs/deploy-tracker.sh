@@ -1,0 +1,168 @@
+#!/bin/bash
+# Deploy tracker: rebuild the staff site from the store, run the suite as the
+# gate, deploy partner_site/ to Vercel ("CitizenGO Teammates", the project
+# serving parliamentary-monitor.vercel.app), then publish the raw archive.
+#
+# ON THE MAC MINI FIRST (22 October 2026: Chris, "go ahead with 1-3" -- repo
+# going private, Actions minutes). On a GitHub runner the suite alone took
+# 15-35 minutes of a 45-minute job, every deploy; on the Mini it costs no
+# minutes. Run by tools/mini_run.sh deploy-tracker: by hand, and by
+# jobs/monday-publish.after.sh once the Monday publish has landed (it queues
+# this job behind its own lock rather than running it inline). No plist: it
+# has no slot of its own.
+#
+# Called by .github/workflows/deploy-tracker.yml too, the manual fallback
+# (one script, two callers, so the two cannot drift). Each caller fetches the
+# store first and commits afterwards: mini_run.sh commits data/ and the two
+# pages named below; the workflow its own list.
+#
+# READS the store and never writes it: no store publish, no sidecar.
+# Some builders open it through db.init_db, which may apply a migration the
+# published store does not have yet; on the Mini that would change the store
+# without publishing it, and mini_run.sh fails such a run. So the Mini keeps
+# an APFS clone of the store from before the build and puts it back after.
+#
+# THE SUITE IS THE GATE, after the build and before the deploy (29 Sept 2026):
+# it tests exactly the pages about to ship, and a red suite stops the deploy.
+# SKIP_SUITE=true skips it (the workflow's skip_suite input, 22 October 2026):
+# only for a GitHub retry of a deploy whose suite the Mini already ran.
+#
+# NEEDS, on the Mini (docs/mac-mini.md, "Deploy tracker on the Mini"):
+#     VERCEL_TOKEN in ~/runner/env      the Vercel token GitHub holds as the
+#                                       VERCEL_TOKEN secret ("parl-monitor-actions"
+#                                       in Vercel); secrets are write-only, so
+#                                       Chris copies it from Vercel himself
+#     VERCEL_ORG_ID, VERCEL_PROJECT_ID  in ~/runner/env too (optional: the
+#                                       defaults below are the workflow's)
+#     node + npx on PATH                brew install node
+#     pytest, pytest-xdist in the venv  ~/runner/venv/bin/pip install pytest==8.4.2 pytest-xdist==3.8.0
+# VERCEL_ORG_ID and VERCEL_PROJECT_ID are not secrets (the workflow carries
+# them in clear): ~/runner/env's values win, else the workflow's.
+# Each is checked before anything is built, so a missing one fails in seconds.
+#
+# mini_run: commit docs/mp-votes.html partner_site/mp-votes.html
+set -o pipefail
+cd "$(dirname "$0")/.."
+export PYTHONUNBUFFERED=1
+# The country editions' staff-site pages (src/country_site.py) are ON (Christopher,
+# 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
+export TRACKER_COUNTRIES="${TRACKER_COUNTRIES-all}"
+export VERCEL_ORG_ID="${VERCEL_ORG_ID:-team_rpnwoDBcJ5Wz1K5P8UCTGY2k}"
+export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr}"
+RUNNER="${RUNNER_HOME:-$HOME/runner}"
+
+# ~/runner/env holds plain assignments and tools/mini_run.sh sources it
+# without exporting (jobs/hu-weekly.sh, 21 October 2026), so read the token
+# from the file for this job's steps. Never echoed; on GitHub it is a secret.
+if [ -z "${VERCEL_TOKEN:-}" ] && [ -z "${GITHUB_ACTIONS:-}" ] && [ -r "$RUNNER/env" ]; then
+  set -a
+  # shellcheck disable=SC1091
+  . "$RUNNER/env"
+  set +a
+fi
+if [ -z "${VERCEL_TOKEN:-}" ]; then
+  echo "VERCEL_TOKEN is not set: nothing built, nothing deployed." >&2
+  echo "Add it to $RUNNER/env on the Mac Mini (a line VERCEL_TOKEN=..., the same token" >&2
+  echo "as the repo's VERCEL_TOKEN secret), or set the secret for the GitHub fallback." >&2
+  exit 1
+fi
+export VERCEL_TOKEN
+if ! command -v npx >/dev/null 2>&1; then
+  echo "npx is not on PATH: the Vercel CLI cannot run. On the Mini: brew install node" >&2
+  exit 1
+fi
+if [ "${SKIP_SUITE:-}" != "true" ] && ! python3 -c "import pytest, xdist" >/dev/null 2>&1; then
+  echo "pytest and pytest-xdist are missing: the suite cannot gate the deploy." >&2
+  echo "On the Mini: $RUNNER/venv/bin/pip install pytest==8.4.2 pytest-xdist==3.8.0" >&2
+  exit 1
+fi
+
+# The store as pulled, kept aside (Mini only; a clone costs no space on APFS).
+STORE=data/parl-monitor.db
+SNAP=
+if [ -z "${GITHUB_ACTIONS:-}" ] && [ -f "$STORE" ]; then
+  SNAP="$RUNNER/deploy-tracker.store"
+  rm -f "$SNAP"
+  cp -c -p "$STORE" "$SNAP" 2>/dev/null || cp -p "$STORE" "$SNAP" || SNAP=
+fi
+WORK="$(mktemp -d -t deploy-tracker.XXXXXX)"
+restore() {
+  rm -rf "$WORK"
+  if [ -n "$SNAP" ] && [ -f "$SNAP" ]; then
+    if [ "$STORE" -nt "$SNAP" ] || [ "$SNAP" -nt "$STORE" ]; then
+      echo "  the build touched the store; putting the pulled copy back (it is never published from here)"
+      mv -f "$SNAP" "$STORE" && rm -f "$STORE-journal" "$STORE-wal" "$STORE-shm"
+    else
+      rm -f "$SNAP"
+    fi
+  fi
+}
+trap restore EXIT
+
+python3 tools/raw_state.py --pull || exit 1
+
+# Build the tracker, the country pages (the what-changed snapshots stay with
+# the Monday publish: --no-snapshot) and the countries' vote pages, so the
+# shared member card (src/member_cards.py) reaches them on every deploy.
+python3 tools/make_vote_tracker.py || exit 1
+python3 tools/make_country_tracker.py --no-snapshot || exit 1
+python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
+for t in au ie us de; do
+  python3 "tools/make_${t}_votes.py" || echo "[gap] ${t}-votes failed; the committed page stands"
+done
+python3 tools/make_eu_tracker.py || echo "[gap] eu-votes failed; the committed page stands"
+
+# THE TEST GATE, in parallel (pytest-xdist, one process per worker; 20 October
+# 2026). Keep the whole log; on red show the verdict, the failing tests and
+# their assertions (18 Sept 2026: `| tail -3` hid the failure).
+# -p no:cacheprovider: no .pytest_cache in the tree the deploy commits.
+if [ "${SKIP_SUITE:-}" = "true" ]; then
+  echo "test gate SKIPPED (SKIP_SUITE=true): the suite ran elsewhere on this commit"
+else
+  python3 -m pytest -q -n auto -p no:cacheprovider --tb=short tests > "$WORK/suite.log" 2>&1
+  rc=$?
+  grep -E "^[0-9]+ (passed|failed|errors?)|[0-9]+ (passed|failed|errors?).* in [0-9.]+s" "$WORK/suite.log" | tail -1
+  if [ $rc -ne 0 ]; then
+    echo "test gate red: nothing deployed"
+    grep -nE "^(FAILED|ERROR) |^E +|^(tests|tools|src)/[^ ]+:[0-9]+: " "$WORK/suite.log" | head -60
+    exit $rc
+  fi
+fi
+
+# The onside choices and requests made on the site (debate packs items 1 and
+# 2, 20 October 2026): partner_site/api/packs.js keeps them in the site's
+# private Blob store. Its key comes from the Vercel project's settings, stays
+# in this step's files and is never printed. A failure skips the copy; it
+# never stops a deploy.
+(
+  set +e
+  npx --yes vercel@latest env pull "$WORK/site.env" --environment=production --yes \
+    --token "$VERCEL_TOKEN" >/dev/null 2>&1
+  BLOB_READ_WRITE_TOKEN=$(grep '^BLOB_READ_WRITE_TOKEN=' "$WORK/site.env" 2>/dev/null | cut -d= -f2- | tr -d '"')
+  rm -f "$WORK/site.env"
+  if [ -z "$BLOB_READ_WRITE_TOKEN" ]; then echo "no Blob key in the site's settings: skipped"; exit 0; fi
+  [ -n "${GITHUB_ACTIONS:-}" ] && echo "::add-mask::$BLOB_READ_WRITE_TOKEN"
+  export BLOB_READ_WRITE_TOKEN
+  mkdir -p "$WORK/blobjs" && npm i --prefix "$WORK/blobjs" --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1
+  cp tools/pull_pack_inputs.mjs "$WORK/blobjs/" && node "$WORK/blobjs/pull_pack_inputs.mjs" "$PWD/data/packs" \
+    || echo "pull failed: skipped"
+  exit 0
+)
+
+# The Debate packs library and the UK Vote briefs page (the countries' are
+# built by make_country_tracker), the member photos packed one file per
+# country (never fatal: without them the cards show initials), then every
+# page wrapped in the staff site's sidebar (idempotent).
+python3 tools/make_debate_packs.py partner_site || exit 1
+python3 tools/make_vote_briefs.py partner_site || exit 1
+python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
+python3 tools/wrap_site.py partner_site || exit 1
+
+# Vercel prints its labelled lines (Inspect, Production) to STDERR, so both
+# are kept (7 Sept 2026); the summary line never fails a deploy that happened.
+npx --yes vercel@latest deploy partner_site --prod --yes --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
+[ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
+grep -E "Production" "$WORK/deploy.log" | tail -1 || echo "deployed (see log)"
+
+# A division payload fetched for a newly configured id lands here.
+python3 tools/raw_state.py --push || exit 1

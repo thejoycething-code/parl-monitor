@@ -361,20 +361,21 @@ class WorkflowTests(unittest.TestCase):
         self.assertEqual(doc["name"], "Provinces weekly")
         cov = _load("coverage")
         self.assertIn("Provinces weekly", cov.PIPELINES)
-        with open(os.path.join(ROOT, ".github", "workflows", "alert.yml"), encoding="utf-8") as fh:
-            alert = fh.read()
-        self.assertIn('"Provinces weekly"', alert)
+        # Watched by the Mac Mini's runner since 22 October 2026 (alert.yml is gone).
+        with open(os.path.join(ROOT, "ops", "launchd", "net.citizengo.parlmonitor.prov-weekly.plist"), encoding="utf-8") as fh:
+            self.assertIn("<string>prov-weekly</string>", fh.read())
 
     def test_one_writer_at_a_time(self):
         doc, _ = spec()
         self.assertEqual(doc["concurrency"]["group"], "parl-monitor-state")
         self.assertIs(doc["concurrency"]["cancel-in-progress"], False)
 
-    def test_a_weekly_schedule_with_a_gated_retry_slot(self):
+    def test_no_github_schedule_and_the_gate_stays(self):
+        """The Mini's Wednesday plist is the clock since 22 October 2026
+        (Actions minutes); the retry gate stays for a hand dispatch."""
         _doc, on_ = spec()
-        crons = [c["cron"] for c in on_["schedule"]]
-        self.assertEqual(len(crons), 2)
-        self.assertEqual({c.split()[-1] for c in crons}, {"3"}, "both slots on the same day, for the gate")
+        self.assertNotIn("schedule", on_)
+        self.assertIn("workflow_dispatch", on_)
         t = text()
         self.assertIn("needs: gate", t)
         self.assertIn("prov-weekly.yml/runs", t)

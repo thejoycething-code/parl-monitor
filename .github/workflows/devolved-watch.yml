@@ -20,14 +20,9 @@ name: Devolved watch
 # Touches no store: no pull, no push, no sidecar. The payloads it fetches are
 # archived under data/raw and published to the raw-archive release.
 on:
-  schedule:
-    - cron: "30 19 * * 1-4"     # Mon-Thu 20:30 London (BST), the evening pass
-    # Tue, Thu, Fri 12:45 London (BST), the next-day pass. NOT Wednesday on
-    # GitHub: 10:00-18:00 UTC Wednesday belongs to the Provinces weekly in
-    # the parl-monitor-state group (tests/test_prov_schedule.py). The Mini
-    # still runs Wednesday's 12:45, and GitHub's Wednesday evening pass
-    # looks back a week, so the backup loses nothing but a few hours.
-    - cron: "45 11 * * 2,4,5"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh devolved-watch); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       nation:

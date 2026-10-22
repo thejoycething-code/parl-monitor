@@ -1,13 +1,8 @@
 name: Italy weekly
 on:
-  schedule:
-    # Saturday 01:00 UTC, retry 02:00 UTC (9 October 2026). Both chambers sit
-    # Tuesday to Thursday (the Camera sometimes Monday or Friday); Openpolis
-    # publishes a Camera vote the night after. Clear of every other
-    # workflow's cron on main and on the other country branches: Saturday
-    # holds 03:00, 05:00, 06:00, 08:00-11:00, 13:00, 14:00 and 18:00 only.
-    - cron: "0 1 * * 6"
-    - cron: "0 2 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh it-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

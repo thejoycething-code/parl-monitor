@@ -1,20 +1,9 @@
 name: Mexico weekly
 on:
-  schedule:
-    # Saturday 14:30 UTC, retry 16:30 UTC (9 October 2026). The Chamber of
-    # Deputies sits Tuesday to Thursday; Saturday 14:30 UTC is Saturday 08:30
-    # in Mexico City, after the Gaceta has listed the week's iniciativas and
-    # SITL the week's votes. Moved from 03:00/05:00 at the countries merge
-    # (10 October 2026): Austria holds those Saturday slots.
-    #
-    # FORTNIGHTLY (X9, Chris, 10 October 2026): Guatemala and Mexico run on
-    # GitHub Actions every second week, to save Actions minutes. The crons
-    # stay weekly; the gate below lets a scheduled run through only in an
-    # ODD ISO week (Guatemala takes the even ones), and the Mini's clock
-    # (jobs/mx-weekly.sh) dispatches only in an odd week. A hand dispatch
-    # always runs.
-    - cron: "30 14 * * 6"
-    - cron: "30 16 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh mx-weekly): jobs/mx-weekly.sh dispatches this run (from_mini) and waits for it, holding its lock.
+  # Dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

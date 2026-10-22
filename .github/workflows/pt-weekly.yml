@@ -1,15 +1,8 @@
 name: Portugal weekly
 on:
-  schedule:
-    # Saturday 16:00 UTC, retry 19:00 UTC (9 October 2026). The Assembleia
-    # votes in plenary mostly on Fridays and its open-data dumps are
-    # regenerated overnight (the deputies file dates every open term to the
-    # day before), so Saturday afternoon reads Friday's votes. Clear of every
-    # other workflow's cron on main and on the country branches seen that
-    # day: Saturday already holds 03:00, 05:00, 06:00, 08:00, 09:00, 10:00,
-    # 11:00, 13:00, 14:00 and 18:00.
-    - cron: "0 16 * * 6"
-    - cron: "0 19 * * 6"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh pt-weekly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

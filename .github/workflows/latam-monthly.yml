@@ -1,13 +1,8 @@
 name: Latam monthly
 on:
-  schedule:
-    # The 1st of each month, 12:15 UTC, retry 15:15 UTC (10 October 2026).
-    # Nothing else on main starts at :15, and the 1st falls on any weekday,
-    # so the slot was chosen clear of every weekly's hour: the nearest are
-    # Dominican Republic weekly (Sundays 12:00) and Bolivia weekly (Sundays
-    # 12:30), and they only queue behind it in the parl-monitor-state group.
-    - cron: "15 12 1 * *"
-    - cron: "15 15 1 * *"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh latam-monthly); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch:
     inputs:
       reclassify:

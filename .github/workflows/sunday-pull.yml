@@ -1,21 +1,8 @@
 name: Sunday pull
 on:
-  schedule:
-    # Target: 02:00 Europe/London every Sunday (Christopher, 2026-08-17; was
-    # 05:00, and 21:04 before that). Actions cron is UTC-only, so both
-    # candidate UTC slots fire and the London-hour guard picks the right one
-    # across BST/GMT.
-    - cron: "0 1 * * 0"
-    - cron: "0 2 * * 0"
-    # Retry slots. The pull is idempotent per week (pull_log), so extra slots
-    # are free: if the primary ran, these find the marker and exit in seconds;
-    # if it was dropped or died, the week still gets pulled.
-    # The Monday slot is deliberately 02:00 UTC: the publish now starts at
-    # 03:00 UTC in summer, so a last-chance pull has to finish before it. A
-    # cold pull measured 40 minutes, which fits in the hour.
-    - cron: "0 6 * * 0"
-    - cron: "0 15 * * 0"
-    - cron: "0 2 * * 1"
+  # No schedule (22 October 2026: Chris, "go ahead with 1-3" -- repo going
+  # private, Actions minutes). The Mac Mini runs this at its slot
+  # (tools/mini_run.sh sunday-pull); dispatch it here by hand only when the Mini cannot.
   workflow_dispatch: {}
 
 permissions:
