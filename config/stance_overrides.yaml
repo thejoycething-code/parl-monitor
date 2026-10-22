@@ -89,6 +89,19 @@ caps:
     ceiling: 1
     note: "CAPPED at + : voted for the assisted suicide Bill at an earlier stage"
 
+# Floors: one vote that fixes a member's placement, whatever else is on the
+# record. Stricter than a cap: it pins the column rather than limiting it.
+# Rules name exact lobby refs (div:cN:aye), never title substrings.
+floors:
+  # Chris, 22 Oct 2026: "If any MP voted for abortion decrim they are --
+  # regardless of other votes." Crime and Policing Bill New Clause 1 (17 June
+  # 2025, division 2058) and Diana Johnson's Ten Minute Rule motion to
+  # decriminalise abortion (2017, division 243), the Aye lobby of each.
+  - area: 1
+    refs: ["div:c2058:aye", "div:c243:aye"]
+    floor: -2
+    note: "FIXED at -- : voted to decriminalise abortion"
+
 # Areas collated in the ledger but NOT turned into 5CA sheets (Christopher,
 # 2026-08-05). Migration evidence keeps accruing for MP intelligence,
 # timelines and the weekly edition; it simply does not drive campaign

@@ -482,6 +482,51 @@ class AssistedSuicideCapTests(unittest.TestCase):
         self.assertNotIn("CAPPED", row["comments"])
 
 
+class DecriminalisationFloorTests(unittest.TestCase):
+    """Chris, 22 Oct 2026: any MP who voted for abortion decriminalisation is --,
+    regardless of their other votes. Before this rule it held only by tie-breaking:
+    a +2 free vote (NI regulations No) could outrank the NC1 Aye."""
+
+    def _row(self, events, area=1):
+        import sqlite3
+        from src import db, members
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        members.cache_put(conn, members.Member(id=1, name="Test MP", party="Labour", seat="Seat", house="Commons", since="2024-07-04"))
+        conn.execute("UPDATE members SET current_mp = 1")
+        stance.ensure_table(conn)
+        for ref, date, line, sc in events:
+            conn.execute("INSERT INTO mp_events (member_id, date, kind, ref, line, areas) VALUES (1, ?, 'vote', ?, ?, ?)",
+                         (date, ref, line, "[%d]" % area))
+            conn.execute("INSERT INTO stance (ref, stance, why, model, scored_at) VALUES (?, ?, 'w', 'm', '2026-10-22')", (ref, sc))
+        conn.commit()
+        cfg = stance.load_overrides(os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "config", "stance_overrides.yaml"))
+        return stance.suggest_rows(conn, area, full_roster=True, overrides_cfg=cfg, house="Commons")[0]
+
+    def test_nc1_aye_is_minus_minus_despite_a_newer_free_vote_for_us(self):
+        row = self._row((("div:c2058:aye", "2025-06-17", "Voted Aye: Crime and Policing Bill Report Stage: New Clause 1", -2),
+                         ("div:c9001:no", "2026-03-01", "Voted No: Abortion (Northern Ireland) Regulations", 2)))
+        self.assertEqual(row["column"], "--")
+        self.assertEqual(row["decided_ref"], "div:c2058:aye")
+        self.assertIn("FIXED at -- : voted to decriminalise abortion", row["comments"])
+
+    def test_2017_motion_aye_is_minus_minus(self):
+        row = self._row((("div:c243:aye", "2017-03-13", "Voted Aye: Reproductive Health (Access to Terminations)", 0),
+                         ("div:c9002:no", "2024-01-01", "Voted No: Abortion something", 2)))
+        self.assertEqual(row["column"], "--")
+
+    def test_member_without_a_floor_vote_is_unaffected(self):
+        row = self._row((("div:c2058:no", "2025-06-17", "Voted No: Crime and Policing Bill Report Stage: New Clause 1", 2),))
+        self.assertEqual(row["column"], "++")
+        self.assertNotIn("FIXED", row["comments"])
+
+    def test_floor_applies_only_on_its_area(self):
+        row = self._row((("div:c2058:aye", "2025-06-17", "Voted Aye: Crime and Policing Bill Report Stage: New Clause 1", 2),), area=2)
+        self.assertEqual(row["column"], "++")
+
+
 class ExcludedAreaTests(unittest.TestCase):
     def test_excluded_areas_parsed_from_config(self):
         cfg = stance.load_overrides(os.path.join(

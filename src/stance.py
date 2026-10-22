@@ -473,7 +473,7 @@ def load_overrides(path):
     """config/stance_overrides.yaml -> {'overrides': [...], 'free_vote_titles': [...]}"""
     import yaml
     if not os.path.exists(path):
-        return {"overrides": [], "caps": [], "free_vote_titles": [],
+        return {"overrides": [], "caps": [], "floors": [], "free_vote_titles": [],
                 "excluded_from_5ca": []}
     with open(path, "r", encoding="utf-8") as handle:
         raw = yaml.safe_load(handle) or {}
@@ -488,6 +488,7 @@ def load_overrides(path):
         overrides.append(rule)
     return {"overrides": overrides,
             "caps": list(raw.get("caps") or []),
+            "floors": list(raw.get("floors") or []),
             "free_vote_titles": list(raw.get("free_vote_titles") or []),
             "excluded_from_5ca": [int(a) for a in (raw.get("excluded_from_5ca") or [])]}
 
@@ -762,6 +763,23 @@ def applicable_caps(evidence_rows, caps):
     return hits
 
 
+def applicable_floor(evidence_rows, floors, area=None):
+    """The floor rule a member's evidence triggers -> (floor, note, row) or None.
+
+    A floor is the mirror of a cap, and stricter: one named vote fixes the
+    placement, whatever else is on the record. Rules name exact lobby refs,
+    never title substrings ("New Clause 1" is also in "New Clause 106").
+    """
+    for rule in floors or []:
+        if rule.get("area") is not None and area is not None and int(rule["area"]) != int(area):
+            continue
+        refs = set(rule.get("refs") or [])
+        hits = [r for r in evidence_rows if r["ref"] in refs]
+        if hits:
+            return int(rule.get("floor", -2)), rule.get("note") or "", max(hits, key=lambda r: r["date"])
+    return None
+
+
 def suggest_confidence(column, decided_kind, decided_whip, n_events,
                        n_directional, conflict, n_minority=0):
     """(tier, reason) for a placement: 'strong' | 'moderate' | 'thin'.
@@ -978,6 +996,16 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                 stance = ceiling
                 if note:
                     cap_notes.append(note)
+        floor = applicable_floor(evs, (overrides_cfg or {}).get("floors"), area)
+        if floor is not None:
+            # When the floor changes the placement, the floor vote is what
+            # decided it, so the "based on" and "moved" columns follow it. When
+            # the strongest evidence already sits there, it stays the decider:
+            # switching would report members as moved who have not.
+            if stance != floor[0]:
+                best = floor[2]
+            stance = floor[0]
+            cap_notes = [floor[1]] if floor[1] else []
         signs = {(1 if (r["stance"] or 0) > 0 else -1)
                  for r in evs if (r["stance"] or 0) != 0}
         conflict = len(signs) > 1
