@@ -45,17 +45,16 @@ THE TERMS WE KEEP (openparliament.ca/api/, read 22 October 2026):
   * one request at a time, at least THROTTLE_S apart on the API host; a 429
     is a refusal to src/http's breaker, which closes the host for the run;
   * never /search (openparliament.ca/robots.txt: "Disallow: /search");
-  * robots.txt asked at run time through src/robots_guard.guard.
+  * through src/robots_guard.guard, the API host a documented API (below).
 
-ROBOTS.TXT REFUSES THE API HOST TODAY. api.openparliament.ca/robots.txt reads
-"User-agent: * / Disallow: /" (checked 22 October 2026; the main site's
-robots.txt disallows only /search). The guard therefore refuses every API
-request and this reader stores nothing, with ONE [gap] line, until Chris
-decides: a written permission from openparliament.ca recorded in
-src/robots_guard.PERMISSIONS, or listing the API under DOCUMENTED_APIS. Not
-worked around (no request to the API on the main host, no other agent).
-Nobody contacts openparliament.ca without Chris's approval, and its
-breaking-changes mailing list has NOT been joined pending his OK.
+A DOCUMENTED API (Chris, 22 October 2026: "Treat it as a documented API").
+api.openparliament.ca/robots.txt reads "User-agent: * / Disallow: /" (checked
+22 October 2026; the main site's disallows only /search), but the API's own
+page invites programs on the terms above, so the API host is listed in
+src/robots_guard.DOCUMENTED_APIS and fetched without a robots.txt read. The
+main site is never requested. Nobody contacts openparliament.ca without
+Chris's approval, and its breaking-changes mailing list has NOT been joined
+pending his OK.
 
 ONE WRITER AT A TIME on the store. Exit 3 = stored what it could, with gaps.
 """

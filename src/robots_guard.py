@@ -118,6 +118,12 @@ DOCUMENTED_APIS = (
     # Ireland
     "https://api.oireachtas.ie/",
     "https://data.oireachtas.ie/",
+    # Canada: openparliament.ca's documented JSON API, the House fallback
+    # (Chris, 22 October 2026: "Treat it as a documented API"). Its
+    # robots.txt reads "Disallow: /" for every agent; its API page invites
+    # programs (version header, contact in the User-Agent, a rate limit),
+    # and Chris chose this listing over asking for written permission.
+    "https://api.openparliament.ca/",
     # United States
     "https://api.congress.gov/",
     "https://api.govinfo.gov/",

@@ -1151,16 +1151,15 @@ division and sitting stored, whichever source wrote them.
 **Its terms.** The shared HttpClient and its User-Agent as they are (the
 project's contact address, Chris, 22 October 2026); `?version=v1` on every
 request; one request at a time, a second apart on the API host; a 429 is a
-refusal to the breaker; never `/search`; robots.txt asked at run time
-(`src/robots_guard.guard`).
+refusal to the breaker; never `/search`.
 
-**ROBOTS.TXT REFUSES THE API TODAY.** `api.openparliament.ca/robots.txt` is
-`User-agent: * / Disallow: /` (read 22 October 2026; the main site's
-`openparliament.ca/robots.txt` disallows only `/search`). The reader therefore
-stores nothing and records ONE gap a week until Chris decides between a
-written permission from openparliament.ca (`src/robots_guard.PERMISSIONS`, as
-abgeordnetenwatch's) and listing the API under `DOCUMENTED_APIS`. It is not
-worked around. openparliament.ca has NOT been contacted, and the API's
+**A DOCUMENTED API, BY CHRIS'S DECISION.** `api.openparliament.ca/robots.txt`
+is `User-agent: * / Disallow: /` (read 22 October 2026; the main site's
+`openparliament.ca/robots.txt` disallows only `/search`), but the API's page
+invites programs on the terms above. Offered a written permission request or
+a documented-API listing, Chris chose the listing (22 October 2026: "Treat it
+as a documented API"): the API host is in `src/robots_guard.DOCUMENTED_APIS`
+and fetched without a robots.txt read. openparliament.ca has NOT been contacted, and the API's
 low-traffic mailing list for breaking changes has NOT been joined, pending
 Chris's OK. The site also offers a full database download for bulk use, an
 alternative route not taken here. The fixtures

@@ -117,8 +117,10 @@ class ApiTermsTests(unittest.TestCase):
         self.assertIn(DEFAULT_CONTACT, client.user_agent)
         self.assertEqual(client._ua_for("https://api.openparliament.ca/votes/"), client.user_agent)
         self.assertGreaterEqual(client.host_throttle("api.openparliament.ca"), 1.0)
-        # Not a documented-API exemption: robots.txt is asked for the API host.
-        self.assertFalse(robots_guard.is_documented_api("https://api.openparliament.ca/votes/"))
+        # A documented API by Chris's decision (22 October 2026); the main
+        # site, whose robots.txt disallows /search, is not.
+        self.assertTrue(robots_guard.is_documented_api("https://api.openparliament.ca/votes/"))
+        self.assertFalse(robots_guard.is_documented_api("https://openparliament.ca/search/?q=x"))
 
     def test_pagination_follows_next_url(self):
         fake = FakeClient(self)
