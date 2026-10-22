@@ -86,9 +86,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 14 earlier debate(s) are in the store.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Standing Senate Committee on Indigenous Peoples (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
+- **Committees:** Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on Indigenous Peoples (Member); Standing Senate Committee on National Security, Defence and Veterans Affairs (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

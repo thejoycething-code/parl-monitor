@@ -42,9 +42,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 24 Feb 2026 | [Connected Care for Canadians Bill - Second Reading - Debate (Bill S-5)](https://sencanada.ca/en/content/sen/chamber/451/debates/052db_2026-02-24-e) | Senate | 1 | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Committee of Selection (Member); Standing Committee on Audit and Oversight (Deputy Chair); Standing Senate Committee on Energy, the Environment and Natural Resources (Member); Standing Senate Committee on National Finance (Member).
+- **Committees:** Committee of Selection (Member); Standing Committee on Audit and Oversight (Deputy Chair); Standing Senate Committee on Energy, the Environment and Natural Resources (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

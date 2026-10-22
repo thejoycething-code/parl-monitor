@@ -62,6 +62,12 @@ The latest 20:
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Nov 2025 | [An Act to amend the Criminal Code (mischief - religious property)](https://www.parl.ca/legisinfo/en/bill/45-1/c-255) | 45-1/C-255 | sponsor | religious freedom, **watched** |
+
 ## Debates on our ground they spoke in (54)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.

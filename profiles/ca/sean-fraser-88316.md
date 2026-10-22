@@ -62,6 +62,13 @@ The latest 20:
 
 59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Dec 2025 | [Protecting Victims Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-16) | 45-1/C-16 | sponsor | sex-based rights, parental rights and education |
+| 19 Sep 2025 | [Combatting Hate Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-9) | 45-1/C-9 | sponsor | free speech and civil liberties, religious freedom, **watched** |
+
 ## Debates on our ground they spoke in (17)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.

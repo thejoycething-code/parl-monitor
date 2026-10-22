@@ -14,24 +14,26 @@
  "ca-an-act-to-amend-the-criminal-code-medical-assist-45-1-c-218": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder",
    "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1b16dee09e20177080ec416753cc967566e2959a2a275c038df1d05b042d0e9a",
+  "content": "323b7f70665c1467b25c4c2b7c5c0a9c2341009933f6fcf84cb0bf5f93836c44",
   "generated": "2026-10-21",
   "key": "45-1/C-218",
   "ready": false,
-  "sha": "ae302d5409fa162eb489eec072a924e7eed3cb66a603a501c362318349dfcf16",
+  "sha": "04261871235e57a84c6c29a5ef107b06dc6a0426f2eb0ebff5261f52cd1fc0de",
   "title": "An Act to amend the Criminal Code (medical assistance in dying)"
  },
  "ca-an-act-to-amend-the-criminal-code-medical-assist-45-1-s-231": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-10-22 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "4dff17b32ab6535e889528dd2f4d847b30d50a2deb4ac338fbee9fc2a8ec652d",
+  "content": "69777c45b81a1264c0d8c70ef22d68f2c49ab2bd966de8389daad1b7acf30829",
   "generated": "2026-10-21",
   "key": "45-1/S-231",
   "ready": false,
-  "sha": "daa4caa28e5e1d7e49f94f8a7433e4a190f3aa3692e5141009fe8db2cd5e8eda",
+  "sha": "eb9d3f3e57ba5b088642ab4853ed634dc0fe7c7eae93bcc500d1367e6e8466ba",
   "title": "An Act to amend the Criminal Code (medical assistance in dying)"
  }
 }

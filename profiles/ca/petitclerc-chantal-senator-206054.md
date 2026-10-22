@@ -86,9 +86,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 2 earlier debate(s) are in the store.
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Committee of Selection (Deputy Chair); Standing Committee on Rules, Procedures and the Rights of Parliament (Member).
+- **Committees:** Committee of Selection (Deputy Chair); Standing Committee on Rules, Procedures and the Rights of Parliament (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -112,7 +112,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 35 sitting(s) as a member (absences not recorded), 2025-10-01 to 2026-10-08.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 35 of 43 sitting(s), 2025-10-01 to 2026-10-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

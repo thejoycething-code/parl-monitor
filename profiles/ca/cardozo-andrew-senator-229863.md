@@ -77,11 +77,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
+- **Plenary**: present at 82 of 86 sitting(s) (3 excused or with a reason given), 2025-05-26 to 2026-06-18.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 23 sitting(s), 2025-10-20 to 2026-10-05.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) as a member (absences not recorded), 2025-11-17 to 2026-04-30.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2025-10-20 to 2025-10-20.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

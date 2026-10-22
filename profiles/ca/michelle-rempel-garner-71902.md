@@ -62,10 +62,11 @@ The latest 20:
 
 71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 19 Jun 2025 | [Promotion of Safety in the Digital Age Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-216) | 45-1/C-216 | sponsor | parental rights and education, free speech and civil liberties, **watched** |
 |  | [Promotion of Safety in the Digital Age Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-412) | 44-1/C-412 | sponsor | parental rights and education, free speech and civil liberties |
 
 ## Debates on our ground they spoke in (46)

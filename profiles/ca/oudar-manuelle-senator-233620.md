@@ -52,9 +52,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 5 Nov 2024 | [Health of Animals Act - Bill to Amend - Fourteenth Report of Agriculture and Forestry Committee - Debate Continued (Bill C-275)](https://sencanada.ca/en/content/sen/chamber/441/debates/235db_2024-11-05-e) | Senate | 1 | free speech and civil liberties |
 | 21 Mar 2024 | [World Down Syndrome Day](https://sencanada.ca/en/content/sen/chamber/441/debates/187db_2024-03-21-e) | Senate | 1 | abortion |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member); Subcommittee on Human Resources (Chair).
+- **Committees:** Standing Committee on Internal Economy, Budgets and Administration (Member); Standing Senate Committee on Legal and Constitutional Affairs (Member); Standing Senate Committee on National Finance (Member); Subcommittee on Human Resources (Chair).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

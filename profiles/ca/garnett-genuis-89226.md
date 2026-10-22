@@ -62,6 +62,13 @@ The latest 20:
 
 57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Jun 2026 | [An Act to amend the Criminal Code (theft of property of cultural or religious significance)](https://www.parl.ca/legisinfo/en/bill/45-1/c-290) | 45-1/C-290 | sponsor | religious freedom, **watched** |
+| 5 Feb 2026 | [Preventing Coercion of Persons Not Seeking Medical Assistance in Dying Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-260) | 45-1/C-260 | sponsor | assisted dying, **watched** |
+
 ## Debates on our ground they spoke in (567)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.

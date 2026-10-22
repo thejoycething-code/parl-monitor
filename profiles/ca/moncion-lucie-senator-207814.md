@@ -84,9 +84,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 6 Dec 2018 | [Export and Import Permits Act Criminal Code - Bill to Amend - Third Reading (Bill C-47)](https://sencanada.ca/en/content/sen/chamber/421/debates/258db_2018-12-06-e) | Senate | 1 | sex-based rights, free speech and civil liberties |
 | 28 Nov 2017 | [Framework on Palliative Care in Canada Bill - Third Reading - Debate (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/162db_2017-11-28-e) | Senate | 1 | assisted dying |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Committee of Selection (Member); Standing Senate Committee on Official Languages (Member); Standing Senate Committee on Social Affairs, Science and Technology (Member); Subcommittee on Human Resources (Member).
+- **Committees:** Committee of Selection (Member); Standing Senate Committee on Official Languages (Member); Subcommittee on Human Resources (Member).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -105,8 +105,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 of 43 sitting(s), 2025-10-01 to 2026-10-08.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 8 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-06-16.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) as a member (absences not recorded), 2026-04-29 to 2026-10-08.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-06-01.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-09 to 2026-02-09.
 
