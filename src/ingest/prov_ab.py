@@ -205,6 +205,11 @@ def fetch_roster(ctx, legislature):
     if ctx.dry_run:
         return len(rows)
     pages = 0
+    # The current legislature's roster decides who sits, for everyone: a
+    # member it no longer lists is not sitting (22 October 2026; before, a
+    # member of an earlier legislature kept whatever flag they last had).
+    if legislature == _current_legislature():
+        ctx.conn.execute("UPDATE prov_members SET sitting=0 WHERE prov=?", (PROV,))
     for r in rows:
         ps.upsert_member(ctx.conn, PROV, r["mid"], name=r["name"], surname=r["surname"],
                          given=r["given"], riding=r["riding"], party=r["caucus"],

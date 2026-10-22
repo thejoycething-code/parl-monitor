@@ -231,6 +231,11 @@ def run(conn, client, prov, session=None, since=None, until=None, limit=None,
             _add(stats, mod.collect(ctx, **kwargs) or {})
         stats["sessions"] = len(codes)
     if not dry_run:
+        # More sitting members than seats is a roster fault (22 October 2026,
+        # prov_store.SEATS): said every run until the collector is fixed.
+        over = prov_store.sitting_over_seats(conn, prov)
+        if over:
+            ctx.gap(over)
         db.record_gaps(conn, ctx.feed, ctx.gaps)
         report(conn, ctx, stats, log=log)
     else:

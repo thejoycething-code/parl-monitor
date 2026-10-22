@@ -59,6 +59,19 @@ PROVINCES = ("ab", "bc", "mb", "nb", "nl", "ns", "nt", "nu", "on", "pe",
 
 POSITIONS = ("Yea", "Nay", "Abstain")
 
+# SEATS in each legislature (22 October 2026), the ceiling on `sitting`.
+# "Sitting" means a member of the CURRENT legislature who holds a seat now;
+# a store counting more sitting members than seats has kept someone who
+# left, or a member of an earlier legislature (British Columbia held 227
+# for 93 seats, the backfill having marked every parliament's members), or
+# one member under two keys. tools/prov_collect.py records a gap whenever
+# a province's count is over its ceiling (sitting_over_seats). Nova Scotia
+# has 56 since the by-election of 23 June 2026 in the new riding of
+# Chéticamp-Margarees-Pleasant Bay (Claude Bourgeois); the others are the
+# seats of their last general election. A change of seats is a change here.
+SEATS = {"ab": 87, "bc": 93, "mb": 57, "nb": 49, "nl": 40, "ns": 56, "on": 124,
+         "pe": 27, "qc": 125, "sk": 61}
+
 SCHEMA = (
     """CREATE TABLE IF NOT EXISTS prov_members (
         prov         TEXT NOT NULL,
@@ -338,6 +351,23 @@ def tally(printed, votes):
     if not printed or all(printed.get(p) is None for p in POSITIONS):
         problems.append("no printed totals")
     return (not problems), "; ".join(problems) or None
+
+
+def sitting_count(conn, prov):
+    return conn.execute("SELECT COUNT(*) FROM prov_members WHERE prov=? AND sitting=1",
+                        (prov,)).fetchone()[0]
+
+
+def sitting_over_seats(conn, prov):
+    """A gap line when more members are marked sitting than the legislature
+    has seats (SEATS), else None. Never corrects anything: the collector
+    that marks the roster is where a fault is fixed."""
+    seats = SEATS.get(prov)
+    n = sitting_count(conn, prov)
+    if seats is None or n <= seats:
+        return None
+    return ("{0} roster: {1} members marked sitting for {2} seats; the roster keeps a member who "
+            "left, a member of an earlier legislature or one member under two keys".format(prov, n, seats))
 
 
 # -- writes -----------------------------------------------------------------

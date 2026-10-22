@@ -50,7 +50,8 @@
   .mc-contact{width:100%}.mc-sum,.mc-stance,.mc-foot{padding-left:18px;padding-right:18px}}
 </style>
 <script>
-/* memberCard(o): the UK card. o = {name, photo, photoTitle, credit, party, colour,
+/* memberCard(o): the UK card. o = {name, style (a courtesy style printed before the
+   name as the UK card prints a title: "The Honourable" for a Canadian senator), photo, photoTitle, credit, party, colour,
    seat, chamber, since, post, status, interests: [n, url], committees: [],
    groups: [], contact: {email, phone, web}, took: [x, y], good, bad, auto,
    rebels, spoke: [debates, latest date], fca: [[area, "++"|"+"|"0"|"-"|"--"]], fcaUrl,
@@ -101,7 +102,7 @@ function memberCard(o){
   return `<div class="mc-card">
     <div class="mc-head">
       <div class="mc-av"><span>${e(ini)}</span>${o.photo ? `<img src="${e(o.photo)}" alt=""${o.photoTitle ? ` title="${e(o.photoTitle)}"` : ""} onerror="this.remove()">` : ""}</div>
-      <div class="mc-id"><h2>${e(o.name)}</h2>
+      <div class="mc-id"><h2>${o.style ? e(o.style) + " " : ""}${e(o.name)}</h2>
         ${meta ? `<div class="mc-meta">${meta}</div>` : ""}
         ${o.post ? `<div class="mc-line"><b>${e(o.post)}</b></div>` : ""}
         ${intLine}${pills(o.committees, "")}${pills(o.groups, " g")}

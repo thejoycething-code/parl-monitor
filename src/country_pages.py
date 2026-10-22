@@ -1277,6 +1277,11 @@ def fiveca_sheets(code, labels, directory=None, eu_path=None, conn=None):
                         evidence = 0
                     name = re.sub(r"\s*\[[A-Z]+\]$", "", who)
                     name = name.split(" (")[0].split(" - ")[0].strip()
+                    if (cc, part) == ("ca", "senate"):
+                        # The sheet keeps the Senate's 'Simons, Paula' (the
+                        # profiles match on it); the page shows 'Paula Simons'.
+                        from src.member_profiles import senator_display
+                        name = senator_display(name)
                     seat = (r.get("Where") or r.get("Seat") or r.get("Province") or "").strip()
                     if not seat:
                         tail = re.search(r"\)\s*-\s*(.+?)(?:\s*\[[A-Z]+\])?$", who)

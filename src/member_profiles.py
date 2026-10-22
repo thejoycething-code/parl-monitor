@@ -259,6 +259,21 @@ class Member:
     since_vote: list = dataclasses.field(default_factory=list)   # src/country_since_vote.py rows
     placement: Optional[dict] = None    # the country's 5CA row (the EU's briefs/eu-5ca.csv)
     debates: list = dataclasses.field(default_factory=list)      # DEBATES SPOKEN IN (Canada)
+    # How the member is SHOWN, where that differs from the stored name
+    # (senator_display): the stored name stays the key of the profile file and
+    # of every name match, so only the words on the page change.
+    display: Optional[str] = None
+    style: Optional[str] = None         # the courtesy style a card heading carries ("The Honourable")
+
+    @property
+    def shown(self):
+        """The name a page prints: the display form, else the stored name."""
+        return self.display or self.name
+
+    @property
+    def styled(self):
+        """The name with its courtesy style, for a heading: 'The Honourable Paula Simons'."""
+        return "{0} {1}".format(self.style, self.shown) if self.style else self.shown
 
 
 class Roster:
@@ -852,6 +867,26 @@ CA_SENATE_GROUPS = (("ISG", "Independent Senators Group"), ("CSG", "Canadian Sen
                     ("GRO", "Government Representative Office"), ("Lib.", "Senate Liberal Caucus"))
 
 
+# Senators' names (22 October 2026, found building the Canadian 5CA page,
+# #358): the Senate's vote pages and its senator list print 'Simons, Paula',
+# and ca_senators.name keeps that form, which the profile file names
+# (filename) and every name match (the 5CA sheets, member_cards.fold) are
+# built on. The Senate itself SHOWS a senator as 'The Honourable Paula
+# Simons' (sencanada.ca's senator pages), so the pages print 'Paula Simons'
+# in lists and 'The Honourable Paula Simons' where the UK card prints a
+# member's title. Display only: nothing stored, keyed or filed is renamed.
+CA_SENATOR_STYLE = "The Honourable"
+
+
+def senator_display(name):
+    """'Simons, Paula' -> 'Paula Simons'; a name with no comma is returned as it is."""
+    name = " ".join(str(name or "").split())
+    if name.count(",") != 1:
+        return name
+    surname, given = (x.strip() for x in name.split(","))
+    return "{0} {1}".format(given, surname).strip() if given and surname else name
+
+
 def _ca_group(column):
     """SQL: the column with the Senate's group initials spelled out."""
     return "CASE {0} {1} ELSE {0} END".format(column, " ".join(
@@ -1279,6 +1314,10 @@ def roster(conn, spec):
         out.append(Member(str(r[0]), ce.clean(r[1]) or str(r[0]), ce.clean(r[2]) or None,
                           chamber, ce.clean(r[4]) or None,
                           None if cur is None else bool(cur)))
+    if spec.cc == "ca":
+        for m in out:
+            if m.key.startswith("senator-"):
+                m.display, m.style = senator_display(m.name), CA_SENATOR_STYLE
     ros = Roster(out)
     if spec.extra:
         for key, label, value, *_ in _query(conn, spec.extra):
@@ -1741,7 +1780,7 @@ def position_counts(votes, spec=None):
 
 def render_member(data, m, sample=False):
     spec, name = data["spec"], data["name"]
-    out = ["# {0}".format(md(m.name)), ""]
+    out = ["# {0}".format(md(m.styled)), ""]
     if sample:
         out += ["**{0}**: built from a scoping store, never published.".format(SAMPLE_MARK), ""]
     out.append("{0}{1}. From the parliamentary monitor's store; positions are as the record "
@@ -2079,8 +2118,8 @@ def render_flagged(data, written):
                                     key=lambda kv: (kv[0][0], -len(kv[1]["members"]),
                                                     fold(kv[0][1]))):
         names = sorted((members[k] for k in e["members"]), key=lambda m: fold(m.name))
-        listed = ", ".join("[{0}]({1})".format(md(m.name), written[m.key]) if m.key in written
-                           else md(m.name) for m in names)
+        listed = ", ".join("[{0}]({1})".format(md(m.shown), written[m.key]) if m.key in written
+                           else md(m.shown) for m in names)
         what = "declared interest" if field_ == "interests" else e["kind"].replace("_", "-")
         out.append("- **{0}** ({1}; {2}; {3} member(s)): {4}.".format(
             md(name), what, md(e["why"]), len(names), listed))
@@ -2105,7 +2144,7 @@ def render_rebels(data, written):
            "split looks the same, so this is a record to read, never a verdict.", "",
            "| Member | Party | Against | Of votes with a line | Latest |", "|---|---|---|---|---|"]
     for m, against, n in rows:
-        name = "[{0}]({1})".format(md(m.name), written[m.key]) if m.key in written else md(m.name)
+        name = "[{0}]({1})".format(md(m.shown), written[m.key]) if m.key in written else md(m.shown)
         last = against[0]
         out.append("| {0} | {1} | {2} | {3} | {4} {5}: {6} |".format(
             name, md(last["party"]) or "", len(against), n, ce.short_date(last["date"]),
@@ -2255,7 +2294,7 @@ def render_index(data, written, sample=False):
                                         region_label(data["cc"], None)),
             "|---|---|---|---|---|---|---|" + ("---|" if since else "") + ("---|" if fca else "")]
     for m in members:
-        name = "[{0}]({1})".format(md(m.name), written[m.key]) if m.key in written else md(m.name)
+        name = "[{0}]({1})".format(md(m.shown), written[m.key]) if m.key in written else md(m.shown)
         cell = ""
         if since:
             from src import member_service as ms

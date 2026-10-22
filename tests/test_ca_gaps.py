@@ -184,8 +184,12 @@ class Profiles(Base):
         out = os.path.join(self.dir, "profiles")
         written, _ = mp.write(data, out)
         self.assertEqual(written, 6)
+        # The Senate's 'Doe, Jane' is shown as 'Jane Doe' (22 October 2026);
+        # the profile file keeps the name it was always written under.
         with open(os.path.join(out, "ca", "index.md"), encoding="utf-8") as fh:
-            self.assertIn("Doe, Jane", fh.read())
+            self.assertIn("[Jane Doe](doe-jane-senator-9.md)", fh.read())
+        with open(os.path.join(out, "ca", "doe-jane-senator-9.md"), encoding="utf-8") as fh:
+            self.assertTrue(fh.read().startswith("# The Honourable Jane Doe\n"))
 
 
 class VotePages(Base):
