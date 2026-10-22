@@ -241,6 +241,8 @@ class Hungary(unittest.TestCase):
         self.assertEqual([r["text"] for r in anna[3]], ["PÉLDA HOLDING ZRT."])
         self.assertTrue(mr.family_entry("Házastársammal közös ingatlan"))
         self.assertFalse(mr.family_entry("Gyermekvédelmi Alapítvány kuratóriumi tag"))
+        self.assertTrue(mr.family_entry("SE DECLARA QUE DON X, HIJO MAYOR DEL DIPUTADO"))
+        self.assertFalse(mr.family_entry("Comuna de Padre Hurtado"))
 
     def test_member_match_with_a_second_given_name(self):
         from src import member_registers as mr
@@ -276,7 +278,8 @@ class Chile(unittest.TestCase):
              "Tipo de actividad: ECONOMICA; Rubro o Área o Tipo de actividad: ASESOR"),
             ("Comunidades, sociedades, empresas", "Nombre o Razón Social: INVERSIONES EJEMPLO SPA")])
         blob = json.dumps(rows)
-        for s in ("SECRET", "ESPOSA", "11.111.111", "Casado", "SANTIAGO", "RESERVADO"):
+        for s in ("SECRET", "ESPOSA", "11.111.111", "Casado", "SANTIAGO", "RESERVADO", "INVENTADA",
+                  "FARMACIA"):
             self.assertNotIn(s, blob)
 
     def test_fetch_reads_a_declaration_once(self):

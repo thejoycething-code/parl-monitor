@@ -86,7 +86,11 @@ fi
 # Committee seats (tools/member_intel.py cl, src/member_intel.fetch_cl, 21
 # October 2026, UK-parity package 7): every Senate committee with its members
 # from the Senate's public web service (one request), into mi_groups before
-# the profiles read them. A failure is a [gap] line; last week's rows stand.
+# the profiles read them. Since 21 October 2026 (UK-parity package 8) also the
+# legislators' own declared activities and companies from InfoProbidad
+# (src/member_registers.fetch_cl): the 40 MB index and each new declaration,
+# within 15 minutes; the first run reads about 200 pages, later weeks only
+# new declarations. A failure is a [gap] line; last week's rows stand.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_intel.py cl \
     || echo "  [gap] member-intel: cl not fully read; last week's rows kept"

@@ -146,6 +146,12 @@ FAMILY = re.compile(
     r"irm[ãa]os?|irm[ãa]s?|herman[oa]s?|fratell[oi]|sorell[ae]|net[oa]s?|niet[oa]s?|"
     r"famil(?:ia|ía)|genitori|padres|pais)|"
     r"filh[oa]s? menor(?:es)?|hij[oa]s? menor(?:es)?|"
+    # Spanish relatives named outright (21 October 2026, Chile's declarations:
+    # "hijo mayor del diputado"). A bare word for father or mother stays out
+    # (Padre Hurtado, Madre de Dios are places); "e Hijos Ltda." is dropped
+    # with them, the cautious side.
+    r"hij[oa]s?|herman[oa]s?|sobrin[oa]s?|niet[oa]s?|suegr[oa]s?|yerno|nuera|cuñad[oa]s?|"
+    r"parientes?|parentesco|consanguinidad|"
     r"ehefrau|ehemann|ehegatt(?:e|in)|ehepartner(?:in)?|lebenspartner(?:in)?|"
     r"(?:meine[rsmn]?|seine[rsmn]?|ihre[rsmn]?)\s+(?:frau|mann|kinder|sohn|tochter|eltern|"
     r"mutter|vater|bruder|schwester|familie)|"
@@ -1645,7 +1651,7 @@ def fetch_hu(conn, client, today, log=print, budget_s=1200, **_):
         done = mi.download_row(conn, url) if _has_table(conn, "mi_downloads") else None
         if done and done[4]:
             got = {}
-            for r in _stored(conn, "hu", HU_SOURCE, url):
+            for r in keep(_stored(conn, "hu", HU_SOURCE, url)):
                 k = hu_fold(r["name"])
                 got.setdefault(k, (r["name"], r["declared"], False, []))[3].append(r)
             kept += 1
@@ -1716,6 +1722,7 @@ CL_SECTIONS = ("Actividades en que haya participado en los últimos 12 meses",
                "Otras Fuentes de conflicto de intereses")
 CL_NOT = re.compile(r"(?i)c[óo]nyuge|conviviente|dependiente|familiar|pariente")
 CL_DROP_FIELD = re.compile(r"(?i)^r\.?\s*u\.?\s*t\b|estado civil|r[ée]gimen patrimonial")
+CL_PARENT = re.compile(r"(?i)\b(madre|padre|pap[áa]|mam[áa]|familia\w*|afinidad)\b")
 CL_EMPTY = re.compile(r"(?i)^(no tiene informaci[óo]n declarada.*|reservado|-+|)$")
 
 
@@ -1784,6 +1791,11 @@ def parse_cl_declaration(markup, name=None, declared=None, url=None):
                 if len(cells) != 2 or CL_DROP_FIELD.search(cells[0]) or CL_EMPTY.match(cells[1]):
                     continue
                 bits.append("{0}: {1}".format(cells[0], cells[1]))
+            # "Otras fuentes" is where a declarant names a relative's office
+            # ("MADRE; ... presta servicios a la municipalidad"): a bare word
+            # for a parent there drops the item too.
+            if bits and head.startswith("Otras Fuentes") and CL_PARENT.search(" ".join(bits)):
+                continue
             if bits:
                 out.append(mi.interest(name=name, category=head, text="; ".join(bits),
                                        declared=declared, url=url))
@@ -1822,7 +1834,10 @@ def fetch_cl(conn, client, today, log=print, budget_s=900, **_):
         key = cl_match(members, frozenset(_fold(printed).split()))
         done = mi.download_row(conn, url) if _has_table(conn, "mi_downloads") else None
         if done and done[4]:
-            got = _stored(conn, "cl", CL_SOURCE, url)
+            # Kept rows pass the family rule again (it may have grown since).
+            got = [r for r in keep(_stored(conn, "cl", CL_SOURCE, url))
+                   if not (str(r.get("category")).startswith("Otras Fuentes") and
+                           CL_PARENT.search(r.get("text") or ""))]
             kept += 1
         elif time.monotonic() - started > budget_s:
             late += 1
