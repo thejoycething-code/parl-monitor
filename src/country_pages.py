@@ -1271,6 +1271,15 @@ FCA_SWAPS_SHEETS = (
 )
 FCA_SWAPS_MATRIX = (
     ('placeholder="Find a member: name, constituency, party or postcode"', 'placeholder="Find a member: name, seat or party"'),
+    # The UK card's photo is the Members API thumbnail by UK member id; a
+    # country's member ids here are the sheet's row numbers (fiveca_dataset),
+    # so the UK URL drew a stranger's portrait or a broken image (found 22
+    # October 2026). A country card shows the member's initials, as the UK
+    # card does when its image fails (src/member_cards.py has the photos).
+    ("""'<div class="mc"><img class="ph" loading="lazy" alt="" src="https://members-api.parliament.uk/api/Members/' + m.i + '/Thumbnail">'""",
+     """'<div class="mc"><span class="ph" style="display:inline-flex;align-items:center;justify-content:center;'"""
+     """ + 'flex:none;font-weight:700;font-size:15px;color:#4285f4;background:#EAF1FE">' + esc(String(m.n).replace(/\\s*\\[[A-Z]+\\]$/, '')"""
+     """.split(/[\\s,]+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('')) + '</span>'"""),
     ("if (/\\d/.test(q.value)) await postcode(q.value);", ""),
 )
 FCA_SWAPS_CHAMBER = (
@@ -1393,6 +1402,11 @@ def packs_library(code, packs):
     linked under /<code>/debate-packs/."""
     from src import brand, country_site, debate_packs, parties
     page = debate_packs.render([row for _f, row in packs], None, "", {})
+    # The library's key-debate box read the UK's feed (/debate-today.json) and
+    # linked the UK's live page (found 22 October 2026): the country's own.
+    if debate_packs.TODAY_JS not in page:
+        raise ValueError("debate packs template changed: the key-debate script is not the UK's")
+    page = page.replace(debate_packs.TODAY_JS, debate_packs.country_today_js(code))
     base = "/{0}/debate-packs/".format(code)
     page = page.replace('href="/debate-packs/', 'href="' + base)
     page = page.replace("UK packs only for now. Footage is Parliament's, licensed by the Parliamentary Recording Unit: "

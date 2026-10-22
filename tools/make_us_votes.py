@@ -88,7 +88,8 @@ def render(data, template=TEMPLATE):
         page = fh.read()
     # </script> inside a string would close the page's script early.
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return page.replace("/*__DATA__*/{}", blob)
+    from src import member_cards  # the shared member card (22 October 2026)
+    return member_cards.inject(page).replace("/*__DATA__*/{}", blob)
 
 
 def main(argv=None):
@@ -101,6 +102,8 @@ def main(argv=None):
     args = ap.parse_args(argv)
     conn = us_store.ensure_schema(db.connect(args.db))
     data = build_data(conn, args.stance)
+    from src import member_cards
+    member_cards.attach(data, conn, "us", "members")     # the shared member card
     page = render(data)
     for out in args.out or OUT:
         with open(out, "w", encoding="utf-8") as fh:

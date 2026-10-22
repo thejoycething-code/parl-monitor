@@ -74,6 +74,15 @@ jobs:
         # rebuilt from the fresh store so a mid-week deploy carries them too. The
         # what-changed snapshots stay with the Monday publish (--no-snapshot).
         run: python3 tools/make_country_tracker.py --no-snapshot
+      - name: Build the countries' vote pages
+        # The shared member card (src/member_cards.py, 22 October 2026) reaches the
+        # countries' "How did they vote?" pages on the next deploy, not only after
+        # each page's own weekly. Read-only on the store; a failure keeps the
+        # committed page, as the Sunday job does.
+        run: |
+          python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
+          for t in au ie us de; do python3 tools/make_${t}_votes.py || echo "[gap] ${t}-votes failed; the committed page stands"; done
+          python3 tools/make_eu_tracker.py || echo "[gap] eu-votes failed; the committed page stands"
       - name: Test gate
         # AFTER the build (29 Sept 2026). It ran first, so it tested the page
         # as last COMMITTED: on 29 Sept the 07:50 page, which predated the

@@ -180,7 +180,8 @@ def render(data, template=TEMPLATE):
     with open(template, encoding="utf-8") as fh:
         page = fh.read()
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    return page.replace("/*__DATA__*/{}", blob)
+    from src import member_cards  # the shared member card (22 October 2026)
+    return member_cards.inject(page).replace("/*__DATA__*/{}", blob)
 
 
 def main():
@@ -192,6 +193,8 @@ def main():
     args = ap.parse_args()
     conn = db.connect(args.db)
     data = build_data(conn, de_5ca.load_yaml(args.stance), intel.area_names(TAXONOMY))
+    from src import member_cards
+    member_cards.attach(data, conn, "de", "members")     # the shared member card
     conn.close()
     if data is None:
         print("de-votes: the Bundestag roster has never been checked -- run "

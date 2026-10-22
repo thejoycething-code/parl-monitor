@@ -80,6 +80,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 40px;font
 @media(max-width:560px){.vrow{flex-direction:column}.vbox{flex:none;width:100%}
 .hero h1{font-size:29px}}
 </style>
+<!--__MEMBER_CARD__-->
 </head>
 <body>
 <header><div class="wrap">
@@ -227,10 +228,11 @@ function renderMember(id){
   const signed = theirs.filter(d => signedOf(d).length);
   const unsigned = theirs.filter(d => !signedOf(d).length);
   document.getElementById("main").innerHTML = `
-    <div class="mepcard"><h2>${esc(m.name)}</h2>
-      <div class="mep-meta"><b>${esc(m.party)}</b>${m.seat ? " · " + (m.constituency ? "Wahlkreis " : "") + esc(m.seat) : ""}${
-        m.profile ? ` · <a style="color:#fff;text-decoration:underline" href="${esc(m.profile)}">profile</a>` : ""}</div>
-    </div>
+    ${(() => { const c = (DATA.cards || {})[m.id] || {};
+      return memberCard({name: m.name, photo: c.ph, party: m.party, seat: m.seat ? (m.constituency ? "Wahlkreis " : "") + m.seat : "",
+        chamber: "Bundestag", interests: c.int, committees: c.com, groups: c.grp,
+        took: [theirs.filter(d => votes[d.id]).length, theirs.length], fca: c.fca, fcaUrl: c.fcau,
+        profile: c.pf, lines: m.profile ? [`<a href="${esc(m.profile)}" rel="noopener">abgeordnetenwatch profile</a>`] : []}); })()}
     ${signed.map(row).join("")}
     ${theirs.length === 0 ? `<p class="note">No recorded vote on our issues yet.</p>` : ""}
     ${unsigned.length ? `<details style="margin:14px 0">

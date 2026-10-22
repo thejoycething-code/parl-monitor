@@ -108,6 +108,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:18px 0 40px;font
 @media(max-width:560px){.vrow{flex-direction:column}.vbox{flex:none;width:100%}
 .hero h1{font-size:29px}}
 </style>
+<!--__MEMBER_CARD__-->
 </head>
 <body>
 <header><div class="wrap">
@@ -370,12 +371,16 @@ function renderMember(id){
         nW = bills.filter(b => b[3]).length;
   document.getElementById("main").innerHTML = `
     <a class="back" href="#">← All roll calls</a>
-    <div class="mepcard"><h2>${esc(m.name)}</h2>
-      <div class="mep-meta"><b>${esc(partyName(m.party))}</b> · ${esc(CH[m.chamber] || "chamber unknown")} ·
-        ${m.delegate ? "Delegate" : esc(stateName(m.state)) + (m.chamber === "house" && m.district ? ", district " + esc(m.district) : "")}
-        · ${m.in_office ? "In office" : "Not in office"} ·
-        Bioguide <a href="https://bioguide.congress.gov/search/bio/${esc(m.id)}" rel="noopener">${esc(m.id)}</a></div>
-    </div>
+    ${(() => { const c = (DATA.cards || {})[m.id] || {}, sc = memberCard.score(mine, d => d.pos[m.i]);
+      const svc = ((DATA.service || {})[m.id] || [])[0] || "", since = (svc.match(/Serving since:\*\*\s*([^(]+)/) || [])[1];
+      return memberCard({name: m.name, photo: c.ph, party: partyName(m.party), chamber: CH[m.chamber] || "",
+        seat: m.delegate ? "Delegate" : stateName(m.state) + (m.chamber === "house" && m.district ? ", district " + m.district : ""),
+        since: since ? "Serving since " + since.trim() : "", status: m.in_office ? "" : "not in office",
+        interests: c.int || (fd ? [(fd.items || []).length, fd.url] : null),
+        committees: c.com || grp.committees.map(g => g[0]), groups: c.grp || grp.caucus.map(g => g[0]),
+        took: [sc.took, DATA.divisions.filter(d => d.chamber === m.chamber).length], good: sc.good, bad: sc.bad, auto: sc.auto,
+        fca: (x => x.length ? x : c.fca)(memberCard.chips(place, DATA.five_ca_areas, areaName)), fcaUrl: c.fcau, profile: c.pf,
+        lines: [`Bioguide <a href="https://bioguide.congress.gov/search/bio/${esc(m.id)}" rel="noopener">${esc(m.id)}</a>`]}); })()}
 
     ${svcBlock(m)}
 

@@ -207,7 +207,10 @@ class Pages(unittest.TestCase):
 
     def test_home_is_the_uk_dashboard(self):
         page = self.read("es", "index.html")
-        self.assertIn("This week · Sat 17 to Sun 25 October", page)
+        # The UK home's week, Monday to Sunday (rewindow, 22 October 2026), not
+        # the Saturday edition's own "Sat 17 to Sun 25 October".
+        self.assertIn("This week · Mon 19 to Sun 25 October", page)
+        self.assertNotIn("Sat 17 to Sun 25", page)
         self.assertIn('class="card cal"', page)                       # the calendar, from the countdown rows
         self.assertIn("<b>Spain</b>", page)
         self.assertNotRegex(page, r"[\"'`]/tracker/")
@@ -220,7 +223,7 @@ class Pages(unittest.TestCase):
         self.assertIn("Further afield", page)
         self.assertIn("House: report stage", page)                     # an upcoming event of a watched bill
         self.assertIn("Bills we track, all legislatures", page)       # "Live bills" as the UK board
-        self.assertIn("Week of Tuesday 13 October 2026", page)
+        self.assertIn("Week of Monday 19 October 2026", page)      # the home's week, as the UK's
 
     def test_the_home_search_uses_the_countrys_own_index(self):
         page = self.read("ca", "index.html")

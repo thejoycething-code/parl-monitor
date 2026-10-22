@@ -110,6 +110,7 @@ OFF = ("", "0", "off", "no", "false", "none")
 ALL = ("all", "1", "on", "yes", "true")
 WINDOW_DAYS = 183               # gov_docs publications: the tracker's window (tracker_app.WINDOW_DAYS)
 HIDDEN = (11,)                  # migration, hidden in every country edition
+BIG_MAX = 3                     # big dates a country home marks from its watched rows (rewindow)
 
 # The Latin America edition covers the countries without an edition of their own.
 LATAM = ("co", "cl", "pe", "ec", "bo", "uy", "gt", "pa", "hn", "sv", "do")
@@ -256,7 +257,11 @@ def edition(code):
         tools.append(("✦", "Debate packs (UK)", "/debate-packs.html", None, False))
     if tools[0][2] == "/votes-countries.html":         # Latin America, Argentina: no page of their own
         tools = [t for t in tools if t[1] != "Votes in every country"]
-    return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools)}
+    # "today": the edition's key-debate-today feed is on the site (country_pages,
+    # 21 October 2026), so its sidebar carries the UK's badge and This week box
+    # (debate_packs.country_sidebar_script, 22 October 2026).
+    return {"code": code, "name": name_of(code), "base": base, "tools": tuple(tools),
+            "today": _has(code, "debate-today.json")}
 
 
 def _tool(ed, *labels):
@@ -447,6 +452,8 @@ def doc_for(markdown, edition_date, items, today):
             what = "[{0}]({1})".format(_cell(it["title"]), it["url"]) if it.get("url") else _cell(it["title"])
             if it["type"] == "bill" and it.get("next_label"):         # the bill's coming event
                 what += ", " + _cell(it["next_label"])
+            if it.get("why"):                                          # the UK row's italic note
+                what += " *{0}*".format(_cell(it["why"]).replace("*", ""))
             rows.append((it["next"], (it.get("where") or it.get("country") or "").upper(), what,
                          " · ".join(a.lower() for a in it.get("areas") or [])))
     for sec in doc["sections"]:                       # "Dates that matter": **YYYY-MM-DD** bullets
@@ -467,6 +474,77 @@ def doc_for(markdown, edition_date, items, today):
                                   "rows": [[_row_day(r[0]), r[1], r[2], r[3]] for r in mine]})
         doc["sections"].insert(at, sec)
         at += 1
+    return doc
+
+
+def home_week(today):
+    """The Monday of the week a country home shows: this week's, as the UK
+    home's ("Mon 19 to Sun 25 October"); on a Saturday or Sunday the coming
+    week's, which is what the weekend's editions are about."""
+    today = today if isinstance(today, datetime.date) else datetime.date.fromisoformat(str(today))
+    monday = today - datetime.timedelta(days=today.weekday())
+    return monday + datetime.timedelta(days=7) if today.weekday() >= 5 else monday
+
+
+def rewindow(doc, today):
+    """The edition's This week and Further afield, re-cut to the UK home's
+    week (22 October 2026). A countdown edition's This week runs from the
+    edition day to the Sunday of the COMING week (country_countdown.windows),
+    right for the edition but not for a home rebuilt midweek: on Wednesday 21
+    October Canada's home read "Wed 21 October to Sun 1 November" and listed
+    next week's sittings as this week's. Rows before the Monday are dropped
+    (they are past); rows after the Sunday join Further afield. A home with
+    no Big dates of its own (country_home adds the judge-scored ones when the
+    country has a countdown) marks up to BIG_MAX of this week's WATCHED rows
+    (the row's note says "Watched: ...", config/<cc>_watchlist.yaml) as big
+    dates, as the UK home marks its own. The doc is changed in place and
+    returned; a doc without dated When/Where/What tables is left alone."""
+    from src import countdown as cd, home_page
+    secs = [s for s in doc["sections"] if s["name"].lower().startswith(("this week", "further afield"))]
+    tables = [s["tables"][0] for s in secs if s["tables"]]
+    if not secs or any([h.lower() for h in t["head"][:3]] != ["when", "where", "what"] for t in tables):
+        return doc
+    monday = home_week(today)
+    ws, we, fs, he = cd.windows(monday.isoformat())
+    origin = home_page.edition_day(doc.get("date")) or monday
+    head = tables[0]["head"] if tables else ["When", "Where", "What", "Issue"]
+    rows = []
+    for t in tables:
+        for r in t["rows"]:
+            when = home_page.strip_md(r[0]).replace("· BIG DATE", "").strip()
+            day = home_page._when_date(when, min(origin, ws))
+            if day is None:
+                return doc                    # an undated row: keep the edition's own cut
+            rows.append((day, r))
+    rows.sort(key=lambda x: x[0])
+    this = [r for d, r in rows if ws <= d <= we]
+    later = [r for d, r in rows if d > we]
+    if not any(s["name"].lower().startswith("big dates") for s in doc["sections"]):
+        big = [r for r in this if "*Watched" in r[2] and "BIG DATE" not in r[0]][:BIG_MAX]
+        if big:
+            quotes = []
+            for r in big:
+                r[0] = r[0] + " · BIG DATE"
+                d = home_page._when_date(home_page.strip_md(r[0]).replace("· BIG DATE", "").strip(), ws)
+                note = re.search(r"\s\*Watched:\s*([^*]+)\*\s*$", r[2])
+                quotes.append(["BIG DATE · **{0}** · {1}{2}".format(
+                    "{0} {1} {2}".format(d.strftime("%A"), d.day, d.strftime("%B")), home_page.strip_md(r[1]),
+                    " · " + home_page.strip_md(r[3]) if len(r) > 3 and r[3] else ""),
+                    re.sub(r"\s\*[^*]+\*\s*$", "", r[2]).strip()] +
+                    (["*Why it matters:* Watched: {0}".format(note.group(1).strip())] if note else []))
+            at = doc["sections"].index(secs[0])
+            doc["sections"].insert(at, {"level": 2, "name": "Big dates", "intro": [], "items": [],
+                                        "tables": [], "paras": [], "quotes": quotes})
+    for sec, label, mine in ((secs[0], "This week · " + cd.span_label(ws, we), this),
+                             (secs[-1] if len(secs) > 1 else None,
+                              "Further afield · " + cd.span_label(fs, he, long=True), later)):
+        if sec is None:
+            continue
+        sec["name"] = label
+        sec["tables"] = [{"head": head, "rows": mine}] if mine else []
+        sec["paras"] = [] if mine else ["*Nothing dated on our issues in this window.*"]
+        sec["intro"] = []
+    doc["date"] = _long_day(ws.isoformat())
     return doc
 
 
@@ -969,7 +1047,7 @@ def build_edition(site_dir, conn, code, today, labels, sidecar=None, snap_dir=No
     report = {}
     if markdown:
         from src import country_home
-        hdoc = doc_for(markdown, date, items, today)
+        hdoc = rewindow(doc_for(markdown, date, items, today), today)
         hdoc, extra, report = country_home.enrich(hdoc, conn, code, today, labels, items, change_list, since)
         files[os.path.join(base, "index.html")] = home(code, hdoc, {"tracked": len(items)}, built, extra)
         files[os.path.join(base, "edition.html")] = edition_page(code, markdown, date, ref["archive"])

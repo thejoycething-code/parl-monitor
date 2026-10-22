@@ -111,8 +111,10 @@ def build_data(conn):
 def main():
     conn = db.connect(os.path.join(ROOT, "data", "parl-monitor.db"))
     data = build_data(conn)
+    from src import member_cards
+    member_cards.attach(data, conn, "eu", "meps")     # the shared member card
     with open(TEMPLATE, encoding="utf-8") as fh:
-        page = fh.read().replace("/*__DATA__*/{}",
+        page = member_cards.inject(fh.read()).replace("/*__DATA__*/{}",
                                  json.dumps(data, ensure_ascii=False))
     for out in OUT:
         with open(out, "w", encoding="utf-8") as fh:
