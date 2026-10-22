@@ -188,7 +188,8 @@ class SignedStanceTests(unittest.TestCase):
         conn.execute("INSERT INTO stance VALUES ('div:c2052:aye', 0, 'unclear', 'claude', '2026-08-01')")
         conn.commit()
         notes = []
-        n = tl.apply_signed_stances(conn, self.CFG, log=notes.append)
+        # Unweighted (every division counts 2); signed weights are tests/test_divweights.py's.
+        n = tl.apply_signed_stances(conn, self.CFG, log=notes.append, weights={})
         rows = {r[0]: (r[1], r[2][:20], r[3]) for r in conn.execute("SELECT ref, stance, why, model FROM stance")}
         self.assertEqual(rows["div:c2052:aye"][0], 2); self.assertEqual(rows["div:c2052:no"][0], -2)
         self.assertEqual(rows["div:c2052:aye"][2], tl.SIGNED_MODEL)
@@ -196,7 +197,7 @@ class SignedStanceTests(unittest.TestCase):
         self.assertNotIn("div:c999:aye", rows)                       # unsigned: untouched
         self.assertEqual(n, 4)
         self.assertTrue(any("corrected div:c2052:aye" in x for x in notes))
-        self.assertEqual(tl.apply_signed_stances(conn, self.CFG, log=notes.append), 0)   # idempotent
+        self.assertEqual(tl.apply_signed_stances(conn, self.CFG, log=notes.append, weights={}), 0)   # idempotent
 
 
 class StoreTests(unittest.TestCase):
