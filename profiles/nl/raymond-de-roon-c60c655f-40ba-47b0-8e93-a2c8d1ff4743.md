@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commissie voor de Rijksuitgaven (PlvLid, since 18 November 2025); Contactgroep Verenigde Staten (Lid, since 5 March 2019); NAVO Parlementaire Assemblee (PlvLid, since 13 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 26 September 2024); Vaste commissie voor Defensie (PlvLid, since 18 November 2025); Vaste commissie voor Europese Zaken (Lid, since 13 December 2023); Vaste commissie voor Financiën (PlvLid, since 18 November 2025); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 29 January 2026).
+- **Committees:** Commissie voor de Rijksuitgaven (PlvLid, since 18 November 2025); NAVO Parlementaire Assemblee (PlvLid, since 13 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 26 September 2024); Vaste commissie voor Defensie (PlvLid, since 18 November 2025); Vaste commissie voor Europese Zaken (Lid, since 13 December 2023); Vaste commissie voor Financiën (PlvLid, since 18 November 2025); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 29 January 2026).
+- **Cross-party groups:** Contactgroep Verenigde Staten (Lid, since 5 March 2019).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

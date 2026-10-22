@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Contactgroep België (Lid, since 4 March 2025); Vaste commissie voor Defensie (PlvLid, since 18 November 2025); Vaste commissie voor Economische Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Infrastructuur en Waterstaat (Lid, since 6 April 2021); Vaste commissie voor Klimaat en Groene Groei (Lid, since 18 November 2025); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 18 November 2025); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (Plv. lid, since 2 July 2024); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (Lid, since 10 September 2024).
+- **Committees:** Vaste commissie voor Defensie (PlvLid, since 18 November 2025); Vaste commissie voor Economische Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Infrastructuur en Waterstaat (Lid, since 6 April 2021); Vaste commissie voor Klimaat en Groene Groei (Lid, since 18 November 2025); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 18 November 2025); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (Plv. lid, since 2 July 2024); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (Lid, since 10 September 2024).
+- **Cross-party groups:** Contactgroep België (Lid, since 4 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

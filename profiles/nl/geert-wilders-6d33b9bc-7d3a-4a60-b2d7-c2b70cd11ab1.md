@@ -50,7 +50,8 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commissie voor de Inlichtingen- en Veiligheidsdiensten (Lid, since 12 November 2025); Contactgroep Verenigde Staten (Lid, since 23 May 2024); NAVO Parlementaire Assemblee (Lid, since 13 November 2025); OVSE Parlementaire Assemblee (Lid, since 13 November 2025); Parlementaire Assemblee van de Unie voor de Mediterrane Regio (PlvLid, since 13 November 2025); Presidium (Lid, since 2 July 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 8 February 2022); Vaste commissie voor Koninkrijksrelaties (Lid, since 18 November 2025).
+- **Committees:** Commissie voor de Inlichtingen- en Veiligheidsdiensten (Lid, since 12 November 2025); NAVO Parlementaire Assemblee (Lid, since 13 November 2025); OVSE Parlementaire Assemblee (Lid, since 13 November 2025); Parlementaire Assemblee van de Unie voor de Mediterrane Regio (PlvLid, since 13 November 2025); Presidium (Lid, since 2 July 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 8 February 2022); Vaste commissie voor Koninkrijksrelaties (Lid, since 18 November 2025).
+- **Cross-party groups:** Contactgroep Verenigde Staten (Lid, since 23 May 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

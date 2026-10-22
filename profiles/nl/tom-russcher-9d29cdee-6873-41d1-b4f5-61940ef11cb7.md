@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Contactgroep België (Lid, since 20 January 2026); Contactgroep Duitsland (Lid, since 20 January 2026); Contactgroep Frankrijk (Lid, since 20 January 2026); Contactgroep Verenigd Koninkrijk (Lid, since 20 January 2026); Contactgroep Verenigde Staten (Lid, since 20 January 2026); Vaste commissie voor Asiel en Migratie (PlvLid, since 20 January 2026); Vaste commissie voor Binnenlandse Zaken (PlvLid, since 20 January 2026); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (PlvLid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 20 January 2026); Vaste commissie voor Klimaat en Groene Groei (PlvLid, since 15 April 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (PlvLid, since 20 January 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (PlvLid, since 20 January 2026).
+- **Committees:** Vaste commissie voor Asiel en Migratie (PlvLid, since 20 January 2026); Vaste commissie voor Binnenlandse Zaken (PlvLid, since 20 January 2026); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (PlvLid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 20 January 2026); Vaste commissie voor Klimaat en Groene Groei (PlvLid, since 15 April 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (PlvLid, since 20 January 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (PlvLid, since 20 January 2026).
+- **Cross-party groups:** Contactgroep België (Lid, since 20 January 2026); Contactgroep Duitsland (Lid, since 20 January 2026); Contactgroep Frankrijk (Lid, since 20 January 2026); Contactgroep Verenigd Koninkrijk (Lid, since 20 January 2026); Contactgroep Verenigde Staten (Lid, since 20 January 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

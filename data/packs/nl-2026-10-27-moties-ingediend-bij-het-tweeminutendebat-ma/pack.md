@@ -1,6 +1,6 @@
 # Debatdossier: Moties ingediend bij het tweeminutendebat Maximumaantal kinderen per spermadonor volgens het CBO-advies
 
-*Opgesteld op 2026-10-21 uit het bestand; er is niets opgehaald.*
+*Opgesteld op 2026-10-22 uit het bestand; er is niets opgehaald.*
 
 **Datum van het debat:** 2026-10-27  
 **Netherlands**, Tweede Kamer

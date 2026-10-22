@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Vaste commissie voor Justitie en Veiligheid (Lid, since 19 March 2026)** (on our ground: the justice committee); Commissie voor de Rijksuitgaven (PlvLid, since 18 November 2025); Commissie voor het Onderzoek van de Geloofsbrieven (Voorzitter, since 5 September 2023); Contactgroep Verenigde Staten (Lid, since 31 March 2026); Tijdelijke commissie Grondrechten en Constitutionele toetsing (Lid, since 14 November 2024); Vaste commissie voor Asiel en Migratie (Lid, since 3 September 2024); Vaste commissie voor Binnenlandse Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 18 November 2025); Vaste commissie voor Defensie (Lid, since 6 April 2021); Vaste commissie voor Europese Zaken (PlvLid, since 18 November 2025).
+- **Committees:** **Vaste commissie voor Justitie en Veiligheid (Lid, since 19 March 2026)** (on our ground: the justice committee); Commissie voor de Rijksuitgaven (PlvLid, since 18 November 2025); Commissie voor het Onderzoek van de Geloofsbrieven (Voorzitter, since 5 September 2023); Tijdelijke commissie Grondrechten en Constitutionele toetsing (Lid, since 14 November 2024); Vaste commissie voor Asiel en Migratie (Lid, since 3 September 2024); Vaste commissie voor Binnenlandse Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 18 November 2025); Vaste commissie voor Defensie (Lid, since 6 April 2021); Vaste commissie voor Europese Zaken (PlvLid, since 18 November 2025).
+- **Cross-party groups:** Contactgroep Verenigde Staten (Lid, since 31 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

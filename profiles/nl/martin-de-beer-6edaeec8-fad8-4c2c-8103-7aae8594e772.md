@@ -50,7 +50,8 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 3 March 2026)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Contactgroep Verenigd Koninkrijk (Lid, since 31 March 2026); Contactgroep Verenigde Staten (Lid, since 31 March 2026); Interparlementaire Commissie van de Nederlandse Taalunie (Lid, since 17 March 2026); Vaste commissie voor Asiel en Migratie (PlvLid, since 3 March 2026); Vaste commissie voor Defensie (Lid, since 31 March 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (Lid, since 3 March 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 3 March 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (Lid, since 31 March 2026).
+- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 3 March 2026)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Interparlementaire Commissie van de Nederlandse Taalunie (Lid, since 17 March 2026); Vaste commissie voor Asiel en Migratie (PlvLid, since 3 March 2026); Vaste commissie voor Defensie (Lid, since 31 March 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (Lid, since 3 March 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 3 March 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (Lid, since 31 March 2026).
+- **Cross-party groups:** Contactgroep Verenigd Koninkrijk (Lid, since 31 March 2026); Contactgroep Verenigde Staten (Lid, since 31 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

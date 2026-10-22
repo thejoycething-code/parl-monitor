@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Vaste commissie voor Justitie en Veiligheid (PlvLid, since 3 February 2026)** (on our ground: the justice committee); Commissie voor de Verzoekschriften en de Burgerinitiatieven (Lid, since 13 October 2026); Contactgroep Duitsland (Lid, since 1 April 2026); Contactgroep Verenigd Koninkrijk (Lid, since 1 April 2026); Contactgroep Verenigde Staten (Lid, since 1 April 2026); Parlementaire enquêtecommissie Corona (Lid, since 26 February 2026); Vaste commissie voor Asiel en Migratie (Lid, since 3 February 2026).
+- **Committees:** **Vaste commissie voor Justitie en Veiligheid (PlvLid, since 3 February 2026)** (on our ground: the justice committee); Commissie voor de Verzoekschriften en de Burgerinitiatieven (Lid, since 13 October 2026); Parlementaire enquêtecommissie Corona (Lid, since 26 February 2026); Vaste commissie voor Asiel en Migratie (Lid, since 3 February 2026).
+- **Cross-party groups:** Contactgroep Duitsland (Lid, since 1 April 2026); Contactgroep Verenigd Koninkrijk (Lid, since 1 April 2026); Contactgroep Verenigde Staten (Lid, since 1 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

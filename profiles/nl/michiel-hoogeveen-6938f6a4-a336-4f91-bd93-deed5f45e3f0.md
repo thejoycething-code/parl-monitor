@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commissie voor de Rijksuitgaven (Lid, since 19 November 2025); Contactgroep Verenigd Koninkrijk (Lid, since 24 June 2026); Contactgroep Verenigde Staten (Lid, since 24 June 2026); Kunstcommissie (Lid, since 20 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 19 November 2025); Vaste commissie voor Europese Zaken (Lid, since 19 November 2025); Vaste commissie voor Financiën (Lid, since 19 November 2025); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 2 December 2025).
+- **Committees:** Commissie voor de Rijksuitgaven (Lid, since 19 November 2025); Kunstcommissie (Lid, since 20 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 19 November 2025); Vaste commissie voor Europese Zaken (Lid, since 19 November 2025); Vaste commissie voor Financiën (Lid, since 19 November 2025); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 2 December 2025).
+- **Cross-party groups:** Contactgroep Verenigd Koninkrijk (Lid, since 24 June 2026); Contactgroep Verenigde Staten (Lid, since 24 June 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

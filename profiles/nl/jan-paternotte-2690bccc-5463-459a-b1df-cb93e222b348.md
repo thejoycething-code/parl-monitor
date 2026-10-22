@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** **Vaste commissie voor Justitie en Veiligheid (Lid, since 18 November 2025)** (on our ground: the justice committee); **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 18 November 2025)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Commissie voor de Inlichtingen- en Veiligheidsdiensten (Voorzitter, since 10 February 2026); Contactgroep Verenigde Staten (Voorzitter, since 23 April 2026); Vaste commissie voor Asiel en Migratie (Lid, since 18 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 6 April 2021); Vaste commissie voor Europese Zaken (Lid, since 6 April 2021); Vaste commissie voor Koninkrijksrelaties (Lid, since 9 February 2022).
+- **Committees:** **Vaste commissie voor Justitie en Veiligheid (Lid, since 18 November 2025)** (on our ground: the justice committee); **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 18 November 2025)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Commissie voor de Inlichtingen- en Veiligheidsdiensten (Voorzitter, since 10 February 2026); Vaste commissie voor Asiel en Migratie (Lid, since 18 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 6 April 2021); Vaste commissie voor Europese Zaken (Lid, since 6 April 2021); Vaste commissie voor Koninkrijksrelaties (Lid, since 9 February 2022).
+- **Cross-party groups:** Contactgroep Verenigde Staten (Voorzitter, since 23 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

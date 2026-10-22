@@ -1,6 +1,6 @@
 # Debatdossier: Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren
 
-*Opgesteld op 2026-10-21 uit het bestand; er is niets opgehaald.*
+*Opgesteld op 2026-10-22 uit het bestand; er is niets opgehaald.*
 
 **Datum van het debat:** 2026-10-28  
 **Netherlands**

@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commissie voor de Werkwijze (Lid, since 1 April 2026); Contactgroep Verenigd Koninkrijk (Lid, since 17 March 2026); Contactgroep Verenigde Staten (Lid, since 17 March 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 3 February 2026); Vaste commissie voor Defensie (PlvLid, since 3 February 2026).
+- **Committees:** Commissie voor de Werkwijze (Lid, since 1 April 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 3 February 2026); Vaste commissie voor Defensie (PlvLid, since 3 February 2026).
+- **Cross-party groups:** Contactgroep Verenigd Koninkrijk (Lid, since 17 March 2026); Contactgroep Verenigde Staten (Lid, since 17 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** Commissie voor de Rijksuitgaven (Lid, since 19 May 2026); Commissie voor de Verzoekschriften en de Burgerinitiatieven (Lid, since 19 May 2026); Contactgroep Verenigde Staten (Lid, since 19 May 2026); Vaste commissie voor Asiel en Migratie (Lid, since 19 May 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 19 May 2026); Vaste commissie voor Digitale Zaken (Lid, since 19 May 2026); Vaste commissie voor Economische Zaken (Lid, since 19 May 2026); Vaste commissie voor Financiën (Lid, since 19 May 2026); Vaste commissie voor Infrastructuur en Waterstaat (Lid, since 19 May 2026); Vaste commissie voor Koninkrijksrelaties (Lid, since 19 May 2026); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (Lid, since 19 May 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 19 May 2026).
+- **Committees:** Commissie voor de Rijksuitgaven (Lid, since 19 May 2026); Commissie voor de Verzoekschriften en de Burgerinitiatieven (Lid, since 19 May 2026); Vaste commissie voor Asiel en Migratie (Lid, since 19 May 2026); Vaste commissie voor Buitenlandse Zaken (Lid, since 19 May 2026); Vaste commissie voor Digitale Zaken (Lid, since 19 May 2026); Vaste commissie voor Economische Zaken (Lid, since 19 May 2026); Vaste commissie voor Financiën (Lid, since 19 May 2026); Vaste commissie voor Infrastructuur en Waterstaat (Lid, since 19 May 2026); Vaste commissie voor Koninkrijksrelaties (Lid, since 19 May 2026); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (Lid, since 19 May 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 19 May 2026).
+- **Cross-party groups:** Contactgroep Verenigde Staten (Lid, since 19 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

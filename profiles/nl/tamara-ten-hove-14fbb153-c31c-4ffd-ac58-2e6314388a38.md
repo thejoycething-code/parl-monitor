@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Contactgroep Duitsland (Lid, since 1 April 2026); Contactgroep Verenigde Staten (Lid, since 1 April 2026); Vaste commissie voor Defensie (OnderVz, since 26 March 2026); Vaste commissie voor Infrastructuur en Waterstaat (PlvLid, since 2 September 2026).
+- **Committees:** Vaste commissie voor Defensie (OnderVz, since 26 March 2026); Vaste commissie voor Infrastructuur en Waterstaat (PlvLid, since 2 September 2026).
+- **Cross-party groups:** Contactgroep Duitsland (Lid, since 1 April 2026); Contactgroep Verenigde Staten (Lid, since 1 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

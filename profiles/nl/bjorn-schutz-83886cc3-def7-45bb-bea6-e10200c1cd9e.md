@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Commissie voor de Rijksuitgaven (Lid, since 31 March 2026); Contactgroep Frankrijk (Lid, since 26 November 2025); Vaste commissie voor Buitenlandse Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Economische Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Financiën (PlvLid, since 18 November 2025); Vaste commissie voor Infrastructuur en Waterstaat (Lid, since 18 November 2025); Vaste commissie voor Klimaat en Groene Groei (Lid, since 18 November 2025).
+- **Committees:** Commissie voor de Rijksuitgaven (Lid, since 31 March 2026); Vaste commissie voor Buitenlandse Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Economische Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Financiën (PlvLid, since 18 November 2025); Vaste commissie voor Infrastructuur en Waterstaat (Lid, since 18 November 2025); Vaste commissie voor Klimaat en Groene Groei (Lid, since 18 November 2025).
+- **Cross-party groups:** Contactgroep Frankrijk (Lid, since 26 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

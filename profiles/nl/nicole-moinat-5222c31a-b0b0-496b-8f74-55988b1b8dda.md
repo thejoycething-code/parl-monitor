@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 2 September 2026)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Contactgroep Frankrijk (Lid, since 1 April 2026); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 3 February 2026).
+- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 2 September 2026)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 3 February 2026).
+- **Cross-party groups:** Contactgroep Frankrijk (Lid, since 1 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

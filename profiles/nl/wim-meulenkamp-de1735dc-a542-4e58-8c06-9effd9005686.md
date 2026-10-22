@@ -50,7 +50,8 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** Contactgroep Duitsland (Lid, since 31 March 2026); Vaste commissie voor Binnenlandse Zaken (Lid, since 3 March 2026); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (PlvLid, since 3 March 2026); Vaste commissie voor Digitale Zaken (Lid, since 3 March 2026); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (Lid, since 3 March 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (PlvLid, since 3 March 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (OnderVz, since 24 March 2026).
+- **Committees:** Vaste commissie voor Binnenlandse Zaken (Lid, since 3 March 2026); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (PlvLid, since 3 March 2026); Vaste commissie voor Digitale Zaken (Lid, since 3 March 2026); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (Lid, since 3 March 2026); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (PlvLid, since 3 March 2026); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (OnderVz, since 24 March 2026).
+- **Cross-party groups:** Contactgroep Duitsland (Lid, since 31 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

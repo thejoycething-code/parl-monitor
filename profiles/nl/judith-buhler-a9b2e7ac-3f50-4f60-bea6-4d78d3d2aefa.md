@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (7)
 
-- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 18 November 2025)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Benelux Interparlementaire Assemblee (Lid, since 13 November 2025); Commissie voor de Rijksuitgaven (Lid, since 18 November 2025); Contactgroep Duitsland (Lid, since 15 April 2026); Vaste commissie voor Economische Zaken (Lid, since 18 November 2025); Vaste commissie voor Financiën (Lid, since 18 November 2025); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 18 November 2025).
+- **Committees:** **Vaste commissie voor Volksgezondheid, Welzijn en Sport (PlvLid, since 18 November 2025)** (on our ground: the health committee (euthanasia, abortion, embryo law)); Benelux Interparlementaire Assemblee (Lid, since 13 November 2025); Commissie voor de Rijksuitgaven (Lid, since 18 November 2025); Vaste commissie voor Economische Zaken (Lid, since 18 November 2025); Vaste commissie voor Financiën (Lid, since 18 November 2025); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 18 November 2025).
+- **Cross-party groups:** Contactgroep Duitsland (Lid, since 15 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

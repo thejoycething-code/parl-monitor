@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (4)
 
-- **Committees:** Commissie voor de Rijksuitgaven (PlvLid, since 18 November 2025); Commissie voor de Werkwijze (Voorzitter, since 19 November 2025); Contactgroep België (Lid, since 29 January 2025); Presidium (Voorzitter, since 18 November 2025).
+- **Committees:** Commissie voor de Rijksuitgaven (PlvLid, since 18 November 2025); Commissie voor de Werkwijze (Voorzitter, since 19 November 2025); Presidium (Voorzitter, since 18 November 2025).
+- **Cross-party groups:** Contactgroep België (Lid, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Vaste commissie voor Justitie en Veiligheid (PlvLid, since 3 March 2026)** (on our ground: the justice committee); Contactgroep België (Lid, since 11 March 2025); Presidium (Lid, since 20 November 2025); Vaste commissie voor Asiel en Migratie (Lid, since 18 November 2025); Vaste commissie voor Digitale Zaken (Lid, since 12 December 2023); Vaste commissie voor Europese Zaken (Plv. lid, since 6 April 2021); Vaste commissie voor Klimaat en Groene Groei (Plv. lid, since 3 September 2024); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 18 November 2025); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (PlvLid, since 25 November 2025); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (PlvLid, since 18 November 2025); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 18 November 2025).
+- **Committees:** **Vaste commissie voor Justitie en Veiligheid (PlvLid, since 3 March 2026)** (on our ground: the justice committee); Presidium (Lid, since 20 November 2025); Vaste commissie voor Asiel en Migratie (Lid, since 18 November 2025); Vaste commissie voor Digitale Zaken (Lid, since 12 December 2023); Vaste commissie voor Europese Zaken (Plv. lid, since 6 April 2021); Vaste commissie voor Klimaat en Groene Groei (Plv. lid, since 3 September 2024); Vaste commissie voor Koninkrijksrelaties (PlvLid, since 18 November 2025); Vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur (PlvLid, since 25 November 2025); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (PlvLid, since 18 November 2025); Vaste commissie voor Sociale Zaken en Werkgelegenheid (Lid, since 18 November 2025).
+- **Cross-party groups:** Contactgroep België (Lid, since 11 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

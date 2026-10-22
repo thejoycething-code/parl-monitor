@@ -49,7 +49,8 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** **Vaste commissie voor Justitie en Veiligheid (Lid, since 18 November 2025)** (on our ground: the justice committee); Contactgroep Verenigd Koninkrijk (Lid, since 27 May 2026); Kunstcommissie (Lid, since 14 October 2026); OVSE Parlementaire Assemblee (PlvLid, since 13 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Digitale Zaken (Lid, since 18 November 2025); Vaste commissie voor Koninkrijksrelaties (Lid, since 18 November 2025); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (Lid, since 18 November 2025); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (PlvLid, since 18 November 2025).
+- **Committees:** **Vaste commissie voor Justitie en Veiligheid (Lid, since 18 November 2025)** (on our ground: the justice committee); Kunstcommissie (Lid, since 14 October 2026); OVSE Parlementaire Assemblee (PlvLid, since 13 November 2025); Vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking (Lid, since 25 February 2026); Vaste commissie voor Buitenlandse Zaken (PlvLid, since 18 November 2025); Vaste commissie voor Digitale Zaken (Lid, since 18 November 2025); Vaste commissie voor Koninkrijksrelaties (Lid, since 18 November 2025); Vaste commissie voor Onderwijs, Cultuur en Wetenschap (Lid, since 18 November 2025); Vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening (PlvLid, since 18 November 2025).
+- **Cross-party groups:** Contactgroep Verenigd Koninkrijk (Lid, since 27 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

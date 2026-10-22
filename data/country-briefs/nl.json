@@ -67,6 +67,28 @@
   "sha": "5798ac75c7db06cfe659498ddb35a809bcaf850d24fb51897353c3a17dfc0b29",
   "title": "Moties ingediend bij het tweeminutendebat Maximumaantal kinderen per spermadonor volgens het CBO-advies"
  },
+ "nl-onderzoeksrapport-een-onmenselijke-wet-getuigeni-2026p16521": {
+  "changelog": [
+   "2026-10-22 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "47f1f79951bce8c0a33ace569ad0b67969b9f8885c24b1f0cf659ae8532486f7",
+  "generated": "2026-10-22",
+  "key": "2026P16521",
+  "ready": false,
+  "sha": "7534e72b1f8df2cfdd0177ee5c962f3456e814868bf68f72f883c51fb1c6bf57",
+  "title": "Onderzoeksrapport “Een Onmenselijke Wet: Getuigenissen van schade en leed veroorzaakt door de voorwaarden in de wet op de wijziging van geslachtsregistratie in Nederland 1985-2014”"
+ },
+ "nl-reactie-op-een-burgerbrief-over-thuisonderwijs-2026p17054": {
+  "changelog": [
+   "2026-10-22 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "a115fad16d68f2e25c0497a6cca2519a5410100055b2087e63516b51d58b6480",
+  "generated": "2026-10-22",
+  "key": "2026P17054",
+  "ready": false,
+  "sha": "9f6830779d5f39d9dc14846c280053ac3f1840d133512218463d27973660c2c4",
+  "title": "Reactie op een burgerbrief over thuisonderwijs"
+ },
  "nl-reactie-op-motie-van-de-leden-diederik-van-dijk-2026p16138": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell"
@@ -77,5 +99,16 @@
   "ready": false,
   "sha": "b6b15fbf41708d31706ab917af5cb489d775540eab58d075d49add248a94cd3f",
   "title": "Reactie op motie van de leden Diederik van Dijk en Bikker over waarborgen dat contractuele afspraken waar draagmoeders op terugkomen nooit mogen leiden tot feitelijke dwang of scheiding van moeder en kind (Kamerstuk 36835-22)"
+ },
+ "nl-transgenderzorg-2026a07186": {
+  "changelog": [
+   "2026-10-22 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e929f75c5413450270407c6cb8c5aa67304c96f846c353cead4e2fa82b20f615",
+  "generated": "2026-10-22",
+  "key": "2026A07186",
+  "ready": false,
+  "sha": "79921ff0c5605d12a9933d503005ed163595a01b892c2cc7a368d2e22baa79c9",
+  "title": "Transgenderzorg"
  }
 }
