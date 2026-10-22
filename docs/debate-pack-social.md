@@ -475,6 +475,26 @@ that day's record between 23:35 and 00:00 London time. Two more qualify:
 | PT | Diário da Assembleia | about three weeks behind | no |
 | AT | provisional protocol | unchanged (the Nationalrat did not sit this week) | no |
 
+**Canada on its Senate (22 October 2026, branch `ca-live`).** Re-measured on
+the evening of Wednesday 21 October 2026 (20:00 to 21:30 Ottawa time), every
+route asked through src/robots_guard:
+
+| Source | Measured | Same day? |
+|---|---|---|
+| Journals of the Senate, unrevised (sencanada.ca) | issue 94, 21 Oct, linked from the index by 20:06 Ottawa time; the Senate rose at 15:25. Every item of business, whether debated, the senators who moved in it, every question put and division. Not the words | yes, the same evening |
+| Debates of the Senate (sencanada.ca) | 21 Oct's not in the index at 21:30 Ottawa time; 20 Oct's was | no; read instead of the Journals once out |
+| House Hansard XML, Journals, Status of House Business (www.ourcommons.ca, www.parl.ca) | 403 from the Azure Application Gateway to the laptop and the Mini alike since 21 Oct, robots.txt included; the "blues" are never public | no |
+| ParlVu captions (parlvu.parl.gc.ca) | robots.txt `Disallow: /` | not read |
+| openparliament.ca | a mirror of the edited Hansard; its API's robots.txt disallows us | no |
+
+So Canada qualifies on the Senate alone, through `src/ca_live.py`: the day's
+Debates when they are out, else the Journals (each item of business on our
+ground that was debated or moved, its non-procedural movers as the named
+speakers: a floor, not every speaker). The Senate sits after the 16:45 London
+read (11:45 in Ottawa), so `--all` reads Canada for the previous weekday
+(`country_live.read_date`); `--date` reads any day by hand. No live read:
+src/country5ca.py has no Canadian spec. A House debate never reaches the feed.
+
 Italy's walk (tools/it_chamber.walk_start) used to need a recorded vote in the
 window, and dati.camera.it lists votes days late, so an empty scratch store
 found no sitting at all: it now starts from the newest voted sitting in the
