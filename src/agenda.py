@@ -22,6 +22,11 @@ WHAT A COUNTRY SUPPLIES (src/agendas/<cc>.py):
     def fetch(client, today, days, log=print) -> Fetched
     def resolve(conn, refs) -> refs    # optional: printed numbers to store keys
 
+and optionally, for a part of the source that may refuse us while another
+collector stores the same records (Canada, 22 October 2026):
+
+    def fill_from_store(conn, today, days, fetched, log=print) -> Fetched
+
 or, in place of `fetch`, for a country whose forward schedule is already
 read into the store by its own collector (19 October 2026: Ireland's
 tools/ie_schedule.py, the US's tools/us_schedule.py, Australia's
@@ -341,6 +346,11 @@ def collect(conn, cc, client, today, days=FETCH_DAYS, config_dir=None, log=print
         result = mod.read_store(conn, today, days, log)
     else:
         result = mod.fetch(client, today, days, log)
+        # A part of the source that refused us may be filled from what another
+        # collector stored (22 October 2026: Canada's House committee meetings
+        # from openparliament.ca while the House refuses us, src/agendas/ca.py).
+        if hasattr(mod, "fill_from_store"):
+            result = mod.fill_from_store(conn, today, days, result, log)
     for g in result.gaps:
         db.record_gap(conn, "{0}-agenda".format(cc), g, today)
     if result.gaps and not result.points:

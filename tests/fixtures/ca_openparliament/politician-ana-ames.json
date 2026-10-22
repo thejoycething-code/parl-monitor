@@ -1,0 +1,11 @@
+{"name": "Ana Ames", "given_name": "Ana", "family_name": "Ames", "gender": "female", "image": "/media/polpics/ana-ames.jpg",
+ "other_info": {"parl_mp_id": ["1001"], "twitter": ["anaames"],
+                "constituency_offices": ["Main office - Edmonton\n100 Example Street\nPhone: 780-555-0100"]},
+ "links": [{"url": "https://www.ourcommons.ca/members/en/ana-ames(1001)", "note": "Page on ourcommons.ca"}],
+ "email": "ana.ames@parl.gc.ca", "voice": "613-555-0101",
+ "memberships": [
+  {"url": "/politicians/memberships/6001/", "start_date": "2025-04-28", "end_date": null,
+   "party": {"name": {"en": "Conservative"}, "short_name": {"en": "Conservative"}},
+   "label": {"en": "Conservative MP for Edmonton—North"},
+   "riding": {"name": {"en": "Edmonton—North"}, "province": "AB", "id": 48001}}],
+ "url": "/politicians/ana-ames/"}

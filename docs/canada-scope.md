@@ -111,8 +111,10 @@ scraper.
 
 Votes, bills, debates and speeches, current to 25 September 2026 (sitting
 144). This is useful as a cross-check and as a fallback (built as the
-House's fallback on 22 October 2026: see "openparliament.ca as the House's
-fallback" below). **Do not build on it**: it is one volunteer's service, its documentation page sits behind a
+House's fallback on 22 October 2026, and extended the same day to bills,
+written questions, MP contacts and committee meetings: see "openparliament.ca
+as the House's fallback" and "More of the House from openparliament.ca"
+below). **Do not build on it**: it is one volunteer's service, its documentation page sits behind a
 Cloudflare challenge, and the House's own feeds already cover everything it
 serves.
 
@@ -1165,6 +1167,49 @@ Chris's OK. The site also offers a full database download for bulk use, an
 alternative route not taken here. The fixtures
 (`tests/fixtures/ca_openparliament/`) are the API's shapes built from its
 published source code, not captured responses.
+
+### More of the House from openparliament.ca, 22 October 2026 (branch `ca-openparl-more`)
+
+Chris approved (22 October 2026) extending the fallback to what else the
+House's block took away. Same tool (`tools/ca_openparliament.py`, parts 4 to
+7), same terms, same `--if-refused` trigger, each part only when its own
+House source refused us that day:
+
+| Part | Trigger (refused today) | Endpoint | Into | Mapping |
+|---|---|---|---|---|
+| Bills | `www.parl.ca` (LEGISinfo) in a `ca-rollcalls` gap or the breaker file; ourcommons.ca alone does not | `/bills/?session=45-1` (one request, 194 bills on 22 October); `/bills/45-1/<number>/` for every bill on our ground and every bill new to us | `ca_bills` | a new bill: `name.en` long title, `short_title.en`, `introduced` (introduced_at), `legisinfo_id`, classified on both titles; status: `status_code` mapped to LEGISinfo's own words where the pair was seen beside a stored LEGISinfo row (RoyalAssentGiven, HouseAt2ndReading, SenateAt2ndReading, SenateInCommittee, OutsideOrderPrecedence, BillDefeated; `STATUSES`), else `status.en` verbatim; type from `home_chamber` + `private_member_bill` (a Senate non-government bill gets none: public or private is not said); sponsor from `sponsor_politician_url`, the MP's House PersonId through `ca_openparl_politicians`, never a name; `vote_urls` give a stored division with no bill its bill. LEGISinfo's short title, type and dates are never overwritten. C-1 and S-1 (pro forma) are skipped |
+| Written questions | rides on the speeches part (no extra request) | the sitting's `/speeches/` already read | `ca_questions`, `pq_answers` | h2 "Questions on the Order Paper" / "Questions Passed as Orders for Returns", h3 "Question No.NNNN—": first statement = the asker (`attribution`, politician link to PersonId) and the question text; later statements = the answerer (`attribution`) and the answer; "(Return tabled)" = a return. Kept when on our ground (classified on the question's own words as `tools/ca_chamber.py` does), key `<parl>-<sess>/q-<n>` (the House's), dated the sitting, `source='openparliament'`; pq_answers `reader_version='openparliament-1'`. The Parliamentary Secretary's lists ("answered today: Nos. …", "Questions Nos. … could be made orders for returns") mark a STORED question of ours answered that day, nothing else; a row the House's own pages wrote keeps its words, date and NULL source |
+| MP contacts | an ourcommons.ca refusal (`ca-rollcalls` or `ca-hansard`) | `/politicians/<slug>/` | `mi_contacts`, source `ca-openparliament-contacts`; `mi_runs` | `email`, `voice` (phone), the ourcommons.ca page from `links` (web); sitting MPs only, one a second, each at most every 7 days (`ca_openparl_politicians.contacts_read_at`); a member with none keeps no row. Constituency offices, social accounts and the photo are not read (photos: licence question with Chris) |
+| House committees | an ourcommons.ca refusal | `/committees/?limit=100` (31 committees), `/committees/<slug>/` once for its acronyms (monthly at most), `/committees/meetings/?date__gte=<14 days back>` (65 meetings on 22 October, 27 ahead) | `ca_openparl_committees`, `ca_openparl_meetings` | meeting key `<session>-<ACR>-<n>` as the House keys it; `in_camera`, `has_evidence` as listed. The week ahead (`src/agendas/ca.fill_from_store`) adds the meetings ahead, read this week, when the House's own notices refuse us: "Meeting <n>", House committee: <name>, in camera as listed, linked to the House's notice. The API gives no study titles, so such a point is never on our ground by its own words; the Coverage line credits openparliament.ca |
+
+**What the written questions give, measured (22 October 2026).** The House's
+Hansard XML history in the store holds NO written questions: `ca_speeches`
+keeps only Interventions on our ground, and the House prints written answers
+outside Interventions, so none was ever stored (one query over 10,077 House
+floor speeches, 2010 to 2026: no subject "Questions on the Order Paper" or
+"Questions Passed as Orders for Returns"). There is nothing to backfill
+offline. In the 45th Parliament the Hansard prints no questions or answers
+("For text of questions and responses, see Written Questions website"):
+the sittings of 9, 20 and 21 October 2026 on openparliament.ca hold only "I
+would ask that all questions be allowed to stand", so in 45-1 the reader can
+at most mark stored questions answered from the Parliamentary Secretary's
+lists. Older Hansard is rich: the 18 September 2023 sitting's first 500
+statements held 129 questions printed with their answers or returns, 18 on
+our ground (two on MAID statistics). Backfilling 44-1 and earlier would cost
+about one request per sitting and is NOT done; a decision for Chris.
+
+**Not built.** Bill stages and their dates (the API gives none, so "moved
+this week" still comes from LEGISinfo's stage dates); Royal Assent's date
+(only `law: true`); committee evidence (openparliament.ca had evidence for 5
+of the 65 meetings since 8 October; `/speeches/?document=<meeting>` could
+feed `tools/ca_committees.store_meeting`); MP photos, associations and the
+Projected Order of Business (out of scope).
+
+**Live requests while building:** 58, paced a second apart through the
+shared client, to confirm the shapes: the bill list and 18 bill records,
+the committee list (twice) and 27 committee records, the meeting list
+(three filters) and one meeting record, one politician, five sittings'
+speeches. The fixtures follow those shapes with invented names and words.
 
 ## Proposed phasing
 

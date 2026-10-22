@@ -1,0 +1,11 @@
+{"objects": [
+  {"date": "2026-10-29", "number": 50, "in_camera": false, "has_evidence": false,
+   "committee_url": "/committees/health/", "url": "/committees/health/45-1/50/"},
+  {"date": "2026-10-27", "number": 41, "in_camera": true, "has_evidence": false,
+   "committee_url": "/committees/justice/", "url": "/committees/justice/45-1/41/"},
+  {"date": "2026-10-22", "number": 40, "in_camera": false, "has_evidence": false,
+   "committee_url": "/committees/justice/", "url": "/committees/justice/45-1/40/"},
+  {"date": "2026-10-08", "number": 49, "in_camera": false, "has_evidence": true,
+   "committee_url": "/committees/health/", "url": "/committees/health/45-1/49/"}
+ ],
+ "pagination": {"offset": 0, "limit": 500, "next_url": null, "previous_url": null}}

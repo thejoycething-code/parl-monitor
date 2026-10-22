@@ -155,8 +155,13 @@ CANADA WHILE THE HOUSE REFUSES US (22 October 2026, src/ca_member_derived.py):
       and the REGS minutes' list of the members present, with the meeting's
       number and date in the role). The parliamentary associations
       (parl.ca/diplomacy) stay a gap: nothing of them was stored before the
-      refusal. MPs' contact details are published only on www.ourcommons.ca:
-      a gap.
+      refusal. MPs' contact details are published only on www.ourcommons.ca;
+      since 22 October 2026 (Chris, more of the House from openparliament.ca
+      while the House refuses us) tools/ca_openparliament.py reads them as
+      openparliament.ca republishes them (e-mail, Hill telephone, the House
+      page), each sitting MP at most weekly, into mi_contacts (source
+      'ca-openparliament-contacts', put_contact below), only while the House
+      refuses us.
 
 FRANCE'S HATVP DECLARATIONS (additive, 11 October 2026, src/fr_hatvp.py,
 tools/fr_hatvp.py): the declarations of interests and activities of sitting
@@ -432,6 +437,32 @@ def interest(member_key=None, member_ref=None, name=None, category=None, text=No
 
 
 # --- the store -------------------------------------------------------------------------
+
+def put_contact(conn, cc, source, contact, today):
+    """Replace ONE member's contact row of a source read member by member
+    (22 October 2026: Canada's MPs from openparliament.ca, each at most weekly,
+    tools/ca_openparliament.py), so a run cut short by its budget never drops
+    the members it did not reach. A member with nothing published keeps no row.
+    Returns 1 when a row was written."""
+    conn.execute("DELETE FROM mi_contacts WHERE cc=? AND source=? AND member_key=?",
+                 (cc, source, contact.get("member_key")))
+    if not (contact.get("email") or contact.get("phone") or contact.get("web")):
+        return 0
+    conn.execute(
+        "INSERT INTO mi_contacts (cc, source, member_key, member_ref, name, email, phone, fax, web, "
+        "last_seen) VALUES (?,?,?,?,?,?,?,?,?,?)",
+        (cc, source, contact.get("member_key"), contact.get("member_ref"), contact.get("name"),
+         contact.get("email"), contact.get("phone"), contact.get("fax"), contact.get("web"), today))
+    return 1
+
+
+def stamp_contacts(conn, cc, source, today, full, note):
+    """mi_runs for a contacts-only source read member by member."""
+    old = conn.execute("SELECT full_ran FROM mi_runs WHERE cc=? AND source=?", (cc, source)).fetchone()
+    conn.execute("INSERT OR REPLACE INTO mi_runs (cc, source, last_seen, full_ran, groups, interests, note) "
+                 "VALUES (?,?,?,?,0,0,?)",
+                 (cc, source, today, today if full else (old[0] if old else None), note))
+
 
 def replace(conn, cc, source, today, groups=(), interests=(), full=None, note=None,
             contacts=None):

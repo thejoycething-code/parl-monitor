@@ -1,0 +1,9 @@
+{"objects": [
+  {"name": {"en": "Health", "fr": "Santé"}, "short_name": {"en": "Health", "fr": "Santé"},
+   "slug": "health", "parent_url": null, "url": "/committees/health/"},
+  {"name": {"en": "Justice and Human Rights", "fr": "Justice et droits de la personne"},
+   "short_name": {"en": "Justice", "fr": "Justice"}, "slug": "justice", "parent_url": null, "url": "/committees/justice/"},
+  {"name": {"en": "Subcommittee on Agenda and Procedure", "fr": "..."}, "short_name": {"en": "Agenda", "fr": "..."},
+   "slug": "health-sap", "parent_url": "/committees/health/", "url": "/committees/health-sap/"}
+ ],
+ "pagination": {"offset": 0, "limit": 100, "next_url": null, "previous_url": null}}

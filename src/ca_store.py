@@ -382,12 +382,44 @@ SCHEMA = (
         how          TEXT,               -- 'name+riding', 'name', 'parl_mp_id' or 'slug'
         read_at      TEXT
     )""",
+    # House committees and their meetings as openparliament.ca lists them
+    # (22 October 2026: Chris, more of the House from openparliament.ca while
+    # the House refuses us; tools/ca_openparliament.py). The committee's
+    # acronym for a session (HESA, JUST) is read once from its detail record,
+    # so a meeting keys as the House's does ('45-1-HESA-12'). A meeting row
+    # is what the list said on read_at: date, number, in camera, whether
+    # openparliament.ca holds its evidence. src/agendas/ca.py maps the
+    # meetings ahead into the week ahead when the House's own notices refuse
+    # us. No study titles: the API gives none.
+    """CREATE TABLE IF NOT EXISTS ca_openparl_committees (
+        slug         TEXT PRIMARY KEY,   -- 'health', 'justice'
+        name         TEXT,
+        short_name   TEXT,
+        parent_slug  TEXT,               -- a subcommittee's committee
+        acronyms     TEXT,               -- JSON {session: acronym}, from the detail record
+        read_at      TEXT,               -- the list
+        detail_read_at TEXT              -- the detail record
+    )""",
+    """CREATE TABLE IF NOT EXISTS ca_openparl_meetings (
+        url          TEXT PRIMARY KEY,   -- '/committees/health/45-1/12/'
+        committee    TEXT,               -- the slug
+        acronym      TEXT,               -- for the session, when known
+        session      TEXT,               -- '45-1'
+        number       INTEGER,
+        date         TEXT,
+        in_camera    INTEGER,
+        has_evidence INTEGER,
+        meeting_key  TEXT,               -- '45-1-HESA-12' when the acronym is known
+        first_seen   TEXT,
+        read_at      TEXT
+    )""",
 )
 
 # Provenance (22 October 2026: Chris, openparliament.ca fallback while the
-# House refuses us). ca_divisions, ca_members, ca_sittings and ca_speeches
-# carry `source`: NULL is the House's (or the Senate's) own record,
-# OPENPARLIAMENT a row tools/ca_openparliament.py wrote from openparliament.ca's
+# House refuses us). ca_divisions, ca_members, ca_sittings, ca_speeches, and
+# since the same day's second round ca_bills and ca_questions, carry
+# `source`: NULL is the House's (or the Senate's) own record, OPENPARLIAMENT a
+# row tools/ca_openparliament.py wrote from openparliament.ca's
 # republication. Pages that show a source credit OPENPARLIAMENT_CREDIT.
 OPENPARLIAMENT = "openparliament"
 OPENPARLIAMENT_CREDIT = "openparliament.ca (republishing House of Commons data)"
@@ -463,6 +495,15 @@ ADDED_COLUMNS = (
     ("ca_members", "source", "TEXT"),
     ("ca_sittings", "source", "TEXT"),
     ("ca_speeches", "source", "TEXT"),
+    # 22 October 2026 (Chris, more of the House from openparliament.ca while
+    # the House refuses us): bills read from openparliament.ca while LEGISinfo
+    # refuses us, written questions found in the Hansard it republishes, and
+    # when each MP's contact details were last read there (read at most
+    # weekly). ca_questions is chamber_store's table, created after this
+    # module's: add_columns() runs again once it exists (src/db.init_db).
+    ("ca_bills", "source", "TEXT"),
+    ("ca_questions", "source", "TEXT"),
+    ("ca_openparl_politicians", "contacts_read_at", "TEXT"),
 )
 
 
@@ -500,9 +541,16 @@ def speech_title(subject, bill_number=None, long_title=None):
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    return add_columns(conn)
+
+
+def add_columns(conn):
+    """ADDED_COLUMNS, each added if missing. A table not created yet (another
+    module's, as ca_questions) is skipped: src/db.init_db calls this again
+    once every module has made its tables."""
     for table, column, kind in ADDED_COLUMNS:
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
-        if column not in have:
+        if have and column not in have:
             conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, column, kind))
     conn.commit()
     return conn
