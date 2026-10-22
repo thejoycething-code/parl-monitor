@@ -216,6 +216,21 @@ class SweepTests(unittest.TestCase):
         self.assertEqual((row["release_date"], row["previous_date"]), ("2026-11-24", None))
 
 
+class TighteningTests(unittest.TestCase):
+    def test_a_release_off_our_ground_now_is_dropped(self):
+        conn = _store()
+        conn.execute("INSERT INTO stats_releases (key, source, title, release_date, first_seen, last_seen) "
+                     "VALUES ('/government/statistics/announcements/breastfeeding-at-6-to-8-weeks-after-birth"
+                     "-april-2025-to-march-2026-annual-2025-to-2026', 'govuk-calendar', 'Breastfeeding at 6 to "
+                     "8 weeks after birth', '2026-11-03', '2026-10-15', '2026-10-15')")
+        cal = _calendar()
+        self.assertTrue([r for r in cal["results"] if r["title"].startswith("Breastfeeding at 6 to 8 weeks")])
+        _conn, sweep = _run(conn)
+        self.assertGreaterEqual(sweep.stats["dropped"], 1)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM stats_releases WHERE title LIKE 'Breastfeeding%'")
+                         .fetchone()[0], 0)
+
+
 class EditionTests(unittest.TestCase):
     def test_no_rows_is_a_coverage_note(self):
         self.assertEqual(cd.stats_from_store(_store(), "2026-10-26"), ([], [], cd.STATS_NOTE))
@@ -253,6 +268,18 @@ class EditionTests(unittest.TestCase):
         self.assertEqual(len(ab), 1)
         md = cd.render_stats([], upcoming, week_commencing="2027-04-26")
         self.assertIn("- May 2027 · [Abortions Statistics]", md)
+
+    def test_the_first_run_announces_nothing_as_new_and_a_later_one_does(self):
+        conn, _ = _run()
+        conn.row_factory = __import__("sqlite3").Row
+        _r, upcoming, _n = cd.stats_from_store(conn, "2026-10-26")
+        self.assertFalse([u for u in upcoming if u["new"]])
+        conn.execute("UPDATE stats_releases SET first_seen = '2026-10-25' WHERE key = ?", (DHSC,))
+        _r, upcoming, _n = cd.stats_from_store(conn, "2026-10-26")
+        self.assertEqual([u["title"] for u in upcoming if u["new"]],
+                         ["Abortion statistics for England and Wales: 2024"])
+        md = cd.render_stats([], upcoming, week_commencing="2026-10-26")
+        self.assertIn("(DHSC, newly announced)", md)
 
     def test_a_moved_date_says_so(self):
         conn, _ = _run()

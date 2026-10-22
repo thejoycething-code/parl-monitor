@@ -1168,7 +1168,7 @@ def render_publications(pubs):
 
 STATS_NOTE = "Official statistics release calendars: not collected yet (stats_watch)."
 STATS_AHEAD_WEEKS = 10
-STATS_UPCOMING_MAX = 12
+STATS_UPCOMING_MAX = 14
 STATS_RELEASED_MAX = 8
 STATS_NEW_DAYS = 7
 
@@ -1178,13 +1178,17 @@ def stats_from_store(conn, week_commencing):
     before the edition; upcoming: dated (or given a month) from the edition's
     Monday to STATS_AHEAD_WEEKS on, cancelled ones only when the cancellation
     is news (seen in the last week). Abortion and the other area-1 topics
-    first in each list, then by date."""
+    first in each list, then marriage and family, then the rest, by date
+    within each."""
     if not _has_rows(conn, "stats_releases"):
         return [], [], STATS_NOTE
     ws = _date(week_commencing)
     since = (ws - datetime.timedelta(days=7)).isoformat()
     until = (ws + datetime.timedelta(weeks=STATS_AHEAD_WEEKS)).isoformat()
     new_since = (ws - datetime.timedelta(days=STATS_NEW_DAYS)).isoformat()
+    # The first run sees everything for the first time: nothing it stored is
+    # "newly announced".
+    first_run = conn.execute("SELECT MIN(first_seen) FROM stats_releases").fetchone()[0] or ""
     released, upcoming = [], []
     for r in _select(conn, "stats_releases", ("key", "source", "title", "producer", "release_date", "date_text",
                                               "state", "url", "areas", "first_seen", "previous_date",
@@ -1193,7 +1197,7 @@ def stats_from_store(conn, week_commencing):
         state = (r["state"] or "").lower()
         item = {"title": _clean(r["title"]), "url": r["url"], "producer": _clean(r["producer"]),
                 "date": r["release_date"], "date_text": r["date_text"], "state": state, "areas": areas,
-                "new": (r["first_seen"] or "") >= new_since,
+                "new": (r["first_seen"] or "") >= new_since and (r["first_seen"] or "") > first_run,
                 "moved_from": r["previous_date"] if (r["date_changed_on"] or "") >= new_since else None}
         when = r["release_date"]
         if when and since <= when < ws.isoformat():
@@ -1213,8 +1217,11 @@ def stats_from_store(conn, week_commencing):
                     item["sort"] = first
                     upcoming.append(item)
 
+    # Abortion (area 1) first, then marriage and family (area 9: marriages,
+    # births, adoption, children in care), then the rest; by date within each.
     def order(i):
-        return (0 if 1 in i["areas"] else 1, i.get("date") or i.get("sort") or "9999", i["title"])
+        rank = 0 if 1 in i["areas"] else 1 if 9 in i["areas"] else 2
+        return (rank, i.get("date") or i.get("sort") or "9999", i["title"])
     released.sort(key=order)
     upcoming.sort(key=order)
     return released[:STATS_RELEASED_MAX], upcoming[:STATS_UPCOMING_MAX], None

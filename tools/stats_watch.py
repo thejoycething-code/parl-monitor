@@ -354,15 +354,18 @@ class Sweep:
 
     def run(self):
         releases = self.govuk() + self.phs() + self.nrs()
-        kept = moved = 0
+        kept = moved = dropped = 0
         for r in releases:
             got = classify(r.title, self.topics, self.exclude)
             if not got:
+                # Off our ground now (the topic list was tightened): a stored row
+                # for it goes, or the edition would list it for ever.
+                dropped += self.conn.execute("DELETE FROM stats_releases WHERE key = ?", (r.key,)).rowcount
                 continue
             kept += 1
             moved += self.store(r, *got)
         self.conn.commit()
-        self.stats["matched"], self.stats["moved"] = kept, moved
+        self.stats["matched"], self.stats["moved"], self.stats["dropped"] = kept, moved, dropped
         uk_civic_store.record_run(self.conn, FEED, self.today_iso, not self.gaps, len(releases), kept,
                                   "; ".join(self.gaps)[:500] or None)
         return kept
