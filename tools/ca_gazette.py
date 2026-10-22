@@ -582,7 +582,7 @@ def main():
         "AND areas NOT IN ('[]','[11]')", (today,)).fetchone()[0]
     print("  {0} proposed regulation(s) on our ground still open for comment.".format(open_now))
     conn.close()
-    return 1 if gaps else 0
+    return 3 if gaps else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":

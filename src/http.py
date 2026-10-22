@@ -20,6 +20,42 @@ stdlib only (urllib), so it runs without third-party packages. The clock,
 sleeper, jitter source and URL opener are all injectable, which is what makes
 the retry/backoff/throttle behaviour deterministically testable (Checkpoint 1
 requires demonstrating retry under a simulated timeout).
+
+A HOST THAT REFUSES US IS CLOSED FOR THE RUN (22 October 2026). The House of
+Commons' hosts (www.ourcommons.ca, www.noscommunes.ca, www.parl.ca) began
+answering 403 to everything from our address on 21 October, and the next
+day's ca-weekly still sent them some 230 requests: one per petition number
+(184 "[gap] e-N" lines), every committee's report list, the written
+questions, the agenda, each member's roles, the associations, the REGS
+meetings. Each refusal was a gap of its own, and each request may have
+prolonged the block. The Italian Senate's endpoint had done the same the day
+before and was given a gate of its own (tools/it_rollcalls.SenatoGate, #329);
+this is that gate for every host and every country, in the one place every
+request passes:
+
+  * HttpClient counts REFUSALS in a row per host: a request that ends (after
+    its retries) in HTTP 401, 403 or 429. At REFUSALS_TO_CLOSE (3) the host
+    is CLOSED for the rest of the run: every later request to it raises
+    HostClosed (a FetchError, host_skipped=True, attempts 0) without being
+    sent. Any answer from the host (a 2xx, a 404, a 5xx, a timeout) resets
+    the count: only refusals in a row close a host, so a single forbidden
+    document among good ones never does.
+  * A robots.txt that answers 401 or 403 closes its host at once
+    (close_host, called by src/prov_fetch.read_robots): the host is refusing
+    us, robots.txt included, and is read as unreachable.
+  * When the process ends, ONE line per closed host:
+    "[gap] host www.ourcommons.ca closed for this run: refused 3 request(s)
+    in a row (HTTP 403); 181 request(s) not sent". The collectors' own
+    per-request gap lines stop with it (HostClosed carries host_skipped, so
+    a loop over one host's pages can stop asking).
+  * ACROSS A JOB'S STEPS. A run is one process; a Mini job is a dozen
+    collectors in a row. tools/mini_run.sh points PM_HOST_BREAKER at a file
+    of its own for each job, emptied when the job starts: a host closed by
+    one step is closed for the steps after it, so it is not re-asked three
+    times by each. Unset (GitHub, the laptop, the tests), the breaker is
+    per process.
+A refused redirect hop (RobotsRefused) is our own refusal, not the host's,
+and neither counts nor resets.
 """
 
 from __future__ import annotations
@@ -235,6 +271,118 @@ class RobotsRefused(FetchError):
         return self.reason
 
 
+class HostClosed(FetchError):
+    """A request to a host that refused us earlier in this run; never sent
+    (22 October 2026, module docstring). host_skipped=True, as a
+    RobotsRefused for an unreachable host is, so a collector looping over
+    one host's pages can stop asking it."""
+
+    host_skipped = True
+    host_closed = True
+
+    def __init__(self, url, feed, slug, host, reason):
+        super().__init__(url, feed, slug, 0, reason)
+        self.host = host
+        self.reason = reason
+
+    def __str__(self):
+        return "{0} not asked: {1}".format(self.host, self.reason)
+
+
+# The circuit breaker (module docstring): refusals in a row that close a
+# host, the statuses that are refusals, and the environment variable naming
+# a job's shared file of closed hosts.
+REFUSALS_TO_CLOSE = 3
+REFUSAL_STATUS = frozenset({401, 403, 429})
+BREAKER_ENV = "PM_HOST_BREAKER"
+
+
+def refusal_status(exc):
+    """The HTTP status of a refusal (401, 403, 429) a FetchError or an
+    HTTPError carries, else None."""
+    cause = getattr(exc, "cause", exc)
+    code = getattr(cause, "code", None)
+    if not isinstance(code, int):
+        hit = re.search(r"HTTP(?: Error)? (\d{3})\b", str(cause))
+        code = int(hit.group(1)) if hit else None
+    return code if code in REFUSAL_STATUS else None
+
+
+def _shared_closed(path):
+    """{host: reason} from a job's shared breaker file ({} when unreadable)."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            got = json.load(fh)
+    except (OSError, ValueError):
+        return {}
+    return {h: str((v or {}).get("reason") or "closed earlier in this job")
+            for h, v in got.items()} if isinstance(got, dict) else {}
+
+
+def _share_closed(path, host, reason):
+    """Add `host` to a job's shared breaker file. Never fails a request."""
+    try:
+        got = {}
+        try:
+            with open(path, encoding="utf-8") as fh:
+                got = json.load(fh)
+        except (OSError, ValueError):
+            pass
+        if not isinstance(got, dict):
+            got = {}
+        got[host] = {"reason": reason, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+        tmp = "{0}.{1}.tmp".format(path, os.getpid())
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(got, fh, indent=1, sort_keys=True)
+        os.replace(tmp, path)
+    except OSError:
+        pass
+
+
+class ClosedHosts:
+    """For a collector's loop: HostClosed refusals counted per host and given
+    back as ONE gap each, instead of a gap per page never asked for.
+
+        closed = ClosedHosts()
+        ...
+        except FetchError as exc:
+            if closed.take(exc):
+                continue                  # or break: the host is closed
+            gaps.append(...)
+        gaps += closed.gaps()
+    """
+
+    def __init__(self):
+        self.hosts = {}             # host -> [reason, requests not sent]
+
+    def take(self, exc):
+        """True (and counted) when `exc` says the whole host is skipped this
+        run: a HostClosed, or a RobotsRefused for a host whose robots.txt
+        could not be read (host_skipped). Else False: an ordinary gap."""
+        if getattr(exc, "host_closed", False):
+            host = exc.host
+        elif isinstance(exc, RobotsRefused) and exc.host_skipped:
+            host = urlsplit(exc.url or "").netloc
+        else:
+            return False
+        held = self.hosts.setdefault(host, [getattr(exc, "reason", str(exc)), 0])
+        held[1] += 1
+        return True
+
+    def gaps(self, what="page(s)"):
+        return ["{0} not asked for {1} {2} this run: {3}".format(host, n, what, reason)
+                for host, (reason, n) in sorted(self.hosts.items())]
+
+
+class _Breaker:
+    """One host's refusals in a row, and whether it is closed."""
+
+    def __init__(self):
+        self.in_a_row = 0
+        self.closed = None          # the reason, once closed
+        self.skipped = 0            # requests not sent since
+
+
 class _RedirectBlocked(Exception):
     """Raised inside urllib's redirect handling when a hop is refused.
     Deliberately not an OSError, so the retry ladder never retries it;
@@ -433,6 +581,14 @@ class HttpClient:
         self.accept_gzip = bool(accept_gzip)
         self.gzip_hosts = set()
 
+        # The circuit breaker (22 October 2026, module docstring): per host,
+        # refusals in a row; closed hosts are not asked again this run.
+        self.refusals_to_close = REFUSALS_TO_CLOSE
+        self._breakers = {}
+        self._breaker_lock = threading.Lock()
+        self._breaker_file = os.environ.get(BREAKER_ENV) or None
+        self._breaker_told = False
+
     # -- public API ---------------------------------------------------------
 
     def get_json(self, url, feed, slug, timeout=None, archive=True):
@@ -504,6 +660,7 @@ class HttpClient:
             # a ranged check on legnb.ca must wait out its 10 s Crawl-delay too.
             state = self._host_state(urlsplit(url).netloc)
             with state.semaphore:
+                self._breaker_check(url, feed, slug)
                 self._throttle(state)
                 return self._request_with_retries(
                     url, feed, slug, timeout or self.default_timeout,
@@ -530,15 +687,18 @@ class HttpClient:
             headers={"User-Agent": self._ua_for(url),
                      "Content-Type": "application/json",
                      "Accept": "application/json", **(headers or {})})
-        with state.semaphore:
-            self._throttle(state)
+        def send():
             try:
-                response = self._opener.open(request, timeout=timeout)
-                raw = response.read()
+                return self._opener.open(request, timeout=timeout).read()
             except _RedirectBlocked as exc:
                 raise RobotsRefused(url, feed, slug, exc.reason, exc.host_skipped)
             except urllib.error.HTTPError as exc:
                 raise FetchError(url, feed, slug, 1, exc)
+
+        with state.semaphore:
+            self._breaker_check(url, feed, slug)
+            self._throttle(state)
+            raw = self._guarded(url, feed, slug, send)
         self._archive(raw, feed, slug)
         return json.loads(raw.decode("utf-8"))
 
@@ -569,16 +729,19 @@ class HttpClient:
             headers={"User-Agent": self._ua_for(url),
                      "Content-Type": "application/x-www-form-urlencoded",
                      "Accept": "text/html;q=0.9, */*;q=0.8"})
-        with state.semaphore:
-            self._throttle(state)
+        def send():
             try:
-                response = self._opener.open(request, timeout=timeout)
-                raw = response.read()
+                return self._opener.open(request, timeout=timeout).read()
             except _RedirectBlocked as exc:
                 raise RobotsRefused(url, feed, slug, exc.reason, exc.host_skipped)
             except (urllib.error.HTTPError, urllib.error.URLError, socket.timeout,
                     TimeoutError, OSError, http.client.IncompleteRead) as exc:
                 raise FetchError(url, feed, slug, 1, exc)
+
+        with state.semaphore:
+            self._breaker_check(url, feed, slug)
+            self._throttle(state)
+            raw = self._guarded(url, feed, slug, send)
         if archive:
             self._archive(raw, feed, slug)
         return raw.decode(encoding or "utf-8", errors="replace")
@@ -629,6 +792,112 @@ class HttpClient:
             if refused:
                 raise _RedirectBlocked(*refused)
 
+    # -- the circuit breaker (22 October 2026) ---------------------------------
+
+    def _breaker(self, host):
+        lock = self.__dict__.get("_breaker_lock")
+        if lock is None:        # a client built without __init__ (a test double)
+            self._breaker_lock = lock = threading.Lock()
+            self._breakers = {}
+            self._breaker_file = os.environ.get(BREAKER_ENV) or None
+        with lock:
+            b = self._breakers.get(host)
+            if b is None:
+                b = self._breakers[host] = _Breaker()
+            return b
+
+    def host_closed(self, host):
+        """Why `host` is closed for this run, or None. A host closed by an
+        earlier step of the same job (PM_HOST_BREAKER) counts."""
+        b = self._breaker(host)
+        if b.closed is None and self.__dict__.get("_breaker_file"):
+            inherited = _shared_closed(self._breaker_file).get(host)
+            if inherited:
+                b.closed = "closed earlier in this job ({0})".format(inherited)
+        return b.closed
+
+    def close_host(self, host, reason):
+        """Close `host` for the rest of the run (and the job, when
+        PM_HOST_BREAKER names a file). Said once, then summed up at exit."""
+        b = self._breaker(host)
+        if b.closed:
+            return
+        b.closed = reason
+        print("  [breaker] {0}: {1}; not asked again this run".format(host, reason))
+        if self.__dict__.get("_breaker_file"):
+            _share_closed(self._breaker_file, host, reason)
+        self._tell_at_exit()
+
+    def note_skipped(self, url):
+        """Count a request to a closed host that a wrapper refused before it
+        reached this client (src/robots_guard: a host whose robots.txt
+        refused us), so the run's one line counts it too."""
+        host = urlsplit(url).netloc
+        if self.host_closed(host):
+            self._breaker(host).skipped += 1
+
+    def _breaker_check(self, url, feed, slug):
+        host = urlsplit(url).netloc
+        why = self.host_closed(host)
+        if why:
+            self._breaker(host).skipped += 1
+            self._tell_at_exit()
+            raise HostClosed(url, feed, slug, host, why)
+
+    def _breaker_count(self, url, exc):
+        """Count one request's outcome: a refusal adds to the host's run of
+        refusals and closes it at refusals_to_close; anything else resets."""
+        host = urlsplit(url).netloc
+        b = self._breaker(host)
+        status = refusal_status(exc) if exc is not None else None
+        if status is None:
+            b.in_a_row = 0
+            return
+        b.in_a_row += 1
+        limit = self.__dict__.get("refusals_to_close", REFUSALS_TO_CLOSE)
+        if limit and b.in_a_row >= limit and not b.closed:
+            self.close_host(host, "refused {0} request(s) in a row (HTTP {1})".format(
+                b.in_a_row, status))
+
+    def breaker_lines(self):
+        """One '[gap]' line per host closed in this run, with the requests
+        not sent to it. [] when no host was closed or skipped."""
+        out = []
+        for host, b in sorted((self.__dict__.get("_breakers") or {}).items()):
+            if b.closed:
+                out.append("  [gap] host {0} closed for this run: {1}; {2} request(s) not "
+                           "sent".format(host, b.closed, b.skipped))
+        return out
+
+    def _tell_at_exit(self):
+        if self.__dict__.get("_breaker_told"):
+            return
+        self._breaker_told = True
+        import atexit
+
+        def tell(client=self):
+            for line in client.breaker_lines():
+                print(line, flush=True)
+
+        # A strong reference on purpose: a collector's client is usually a
+        # local of main(), gone before the interpreter exits.
+        atexit.register(tell)
+
+    def _guarded(self, url, feed, slug, request):
+        """Run `request()` (one request with its retries) through the
+        breaker: refused before it is sent when the host is closed; its
+        outcome counted. A refused redirect hop is ours, not the host's."""
+        self._breaker_check(url, feed, slug)
+        try:
+            out = request()
+        except RobotsRefused:
+            raise
+        except FetchError as exc:
+            self._breaker_count(url, exc)
+            raise
+        self._breaker_count(url, None)
+        return out
+
     # -- internals ----------------------------------------------------------
 
     def _host_state(self, host):
@@ -651,8 +920,11 @@ class HttpClient:
         # Per-host concurrency cap (handoff section 3). Sequential Phase 1
         # callers never contend; the cap is enforced here for when they don't.
         with state.semaphore:
-            self._throttle(state)
             try:
+                # A closed host is refused before the throttle: a request
+                # never sent does not wait out a Crawl-delay either.
+                self._breaker_check(url, feed, slug)
+                self._throttle(state)
                 raw = self._request_with_retries(url, feed, slug, timeout, extra_headers)
             except RobotsRefused:
                 # A refused redirect hop: never served from the archive.
@@ -716,6 +988,10 @@ class HttpClient:
             state.last_request_at = now
 
     def _request_with_retries(self, url, feed, slug, timeout, extra_headers=None):
+        return self._guarded(url, feed, slug, lambda: self._retry_ladder(
+            url, feed, slug, timeout, extra_headers))
+
+    def _retry_ladder(self, url, feed, slug, timeout, extra_headers=None):
         attempts = 0
         last_error = None
         # 1 initial attempt + up to max_retries further attempts.

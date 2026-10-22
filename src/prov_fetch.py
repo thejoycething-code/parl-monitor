@@ -34,7 +34,7 @@ import time
 import urllib.error
 from urllib.parse import urlsplit
 
-from src.http import ROBOTS_MAX_REDIRECTS, FetchError, slugify
+from src.http import REFUSAL_STATUS, ROBOTS_MAX_REDIRECTS, FetchError, slugify
 
 MIN_THROTTLE = 1.1
 
@@ -137,6 +137,8 @@ def _load_cache(cache_dir, scheme, host, now):
         return None
     if not isinstance(text, str) or age < 0 or age > ROBOTS_CACHE_MAX_AGE:
         return None
+    if got.get("status") in REFUSAL_STATUS:
+        return None     # a refusal saved before 22 October 2026 is not a good read
     return text, age
 
 
@@ -153,7 +155,11 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
         retries off (we retry here, so the attempts are counted and logged);
       * a timeout or connection error is retried: ROBOTS_ATTEMPTS (3) in all,
         ROBOTS_BACKOFF (5 s, 15 s) between them;
-      * a 4xx means no rules (RFC 9309 2.3.1.2), at once;
+      * a 4xx means no rules (RFC 9309 2.3.1.2), at once, EXCEPT 401, 403 and
+        429 (22 October 2026): the host refusing us, read as unreachable at
+        once, no retry and no cached copy, and the host closed for the run
+        (src/http.HttpClient.close_host); a host the run already closed is
+        not asked for robots.txt at all;
       * redirects are followed, at most ROBOTS_MAX_REDIRECTS (5) of them, to
         any host (src/http); more than five is "unavailable": no rules. A
         read that ends on an HTML page (a redirect to a home page, an app
@@ -205,7 +211,26 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
             else:
                 text = client.get_text(url, feed, slug, archive=False)
         except FetchError as exc:
+            if getattr(exc, "host_closed", False):
+                # The host refused us earlier in this run (src/http's
+                # breaker): not asked again, robots.txt included, and no
+                # cached copy stands in for a host that is refusing us.
+                return DISALLOW_ALL, ("robots.txt for {0} not asked: {1}; host skipped this "
+                                      "run".format(host, exc.reason))
             code = _status(exc)
+            if code in REFUSAL_STATUS:
+                # 22 October 2026 (Chris): a robots.txt that answers 401,
+                # 403 or 429 is the host refusing US, not a missing file, so
+                # it is read as unreachable (Disallow: / for the run), at
+                # once, with no retry and no cached copy, and the host is
+                # closed for the run (src/http.HttpClient.close_host). Until
+                # then every 4xx read as "no rules", and the House of
+                # Commons, refusing everything, was asked for every page.
+                close = getattr(client, "close_host", None)
+                if callable(close):
+                    close(host, "robots.txt answered HTTP {0}".format(code))
+                return DISALLOW_ALL, ("robots.txt for {0} answered HTTP {1}: the host refuses "
+                                      "us; host skipped this run".format(host, code))
             if isinstance(code, int) and 300 <= code < 400:
                 # More than ROBOTS_MAX_REDIRECTS (5) redirects: RFC 9309
                 # 2.3.1.2 lets a crawler take the file as unavailable, which

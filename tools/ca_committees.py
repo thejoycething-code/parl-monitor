@@ -97,7 +97,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import ca_store, db, drain, filter as filt  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import ClosedHosts, FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
 
@@ -513,6 +513,7 @@ def pull(conn, client, today, session=CURRENT_SESSION, committees=KEY_COMMITTEES
     s = {"attempted": 0, "read": 0, "speeches": 0, "testimony": 0, "in_camera": 0, "no_evidence": 0,
          "skipped": 0, "title_gated": 0, "listed": 0, "unresolved": 0, "stopped": None}
     gaps = []
+    closed = ClosedHosts()      # a host skipped this run: one gap, not one per list
     for acr in list(committees) + [g for g in gated if g not in committees]:
         if s["stopped"]:
             break
@@ -523,7 +524,8 @@ def pull(conn, client, today, session=CURRENT_SESSION, committees=KEY_COMMITTEES
                 client.get_text(url, FEED, "meetings-{0}-{1}-{2}".format(acr, parl, sess),
                                 archive=False), acr, parl, sess, url)
         except FetchError as exc:
-            gaps.append("{0} {1}: meeting list: {2}".format(acr, session, exc))
+            if not closed.take(exc):
+                gaps.append("{0} {1}: meeting list: {2}".format(acr, session, exc))
             continue
         s["listed"] += len(listing)
         counts = {"read": 0, "camera": 0, "pending": 0, "gated": 0}
@@ -589,6 +591,7 @@ def pull(conn, client, today, session=CURRENT_SESSION, committees=KEY_COMMITTEES
     if s["stopped"] == "failing":
         log("  {0} meetings in a row failed: stopped, the rest are retried on the next "
             "run".format(MAX_FAILING))
+    gaps += closed.gaps("committee meeting list(s)")
     s["gaps"] = db.record_gaps(conn, FEED, gaps, edition=today)
     for g in gaps:
         log("  [gap] " + g[:160])
@@ -625,7 +628,10 @@ def main():
             db.record_gaps(conn, FEED, ["committee home page: {0}".format(exc)], edition=today)
             print("  [gap] committee home page: {0}".format(exc))
         gated = tuple(sorted(set(bases) | set(EXTRA)))
-    members = han.load_roster(conn, client, parl, today)
+    # A refused roster is one gap and the members stored stand (22 October
+    # 2026: it was a traceback that cost the run's committee evidence).
+    members = han.roster_or_gap(conn, client, parl, today, feed=FEED)
+    roster_gap = int(members is None)
     print("ca-committees: {0}, {1} committee(s){2}, roster of {3} member(s), {4} senator(s) "
           "known".format(args.session, len(committees),
                          " + {0} title-gated".format(len([g for g in gated if g not in committees]))
@@ -640,6 +646,7 @@ def main():
               s["no_evidence"], s["skipped"],
               ", {0} off our ground by title".format(s["title_gated"]) if gated else "",
               s["gaps"], " (dry run: nothing kept)" if args.dry_run else ""))
+    s["gaps"] += roster_gap
     if s["listed"] == 0 and not s["gaps"]:
         # A redesign that empties every list must not read as a quiet week.
         db.record_gaps(conn, FEED, ["{0}: every meeting list parsed to nothing".format(
@@ -658,7 +665,7 @@ def main():
                   n("SELECT COUNT(*) FROM ca_speeches WHERE forum='committee' "
                     "AND person_id IS NULL")))
     conn.close()
-    return 1 if s["gaps"] else 0
+    return 3 if s["gaps"] else 0     # 3: stored with gaps (22 October 2026)
 
 
 if __name__ == "__main__":
