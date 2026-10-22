@@ -94,6 +94,14 @@ the edition and the tracker that country_site writes):
                  America's countries each have members/<cc>/. The sidebar
                  links them as "Member profiles"; the search index gains a
                  small row per profile.
+  vote-briefs.html, vote-briefs/<brief>.html
+                 the edition's vote briefs (data/briefs/, the same-day and
+                 post-review briefs DMed to Chris), newest first with the
+                 date, vote, outcome, the with-us verdict where one exists
+                 and the "briefed after the weekly review" marker, filters
+                 by month and area, and one page per brief; linked from the
+                 sidebar ("Vote briefs") only where the edition has briefs.
+                 src/vote_brief_pages.py has the rules (22 October 2026).
   archive/index.html, archive/<date>.html
                  every past edition (editions/<code>-monitor-<date>.md,
                  samples left out), as the UK's archive/; the edition page
@@ -1758,7 +1766,8 @@ def collected(conn, code, gathered, petitions_read, docs, secleg, questions):
 
 
 def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions_dir=None,
-          fiveca_dir=None, packs_dir=None, feed_dir=None, eu_5ca=None, profiles_dir=None):
+          fiveca_dir=None, packs_dir=None, feed_dir=None, eu_5ca=None, profiles_dir=None,
+          briefs_dir=None):
     """Write the edition's reference pages under site_dir/<code>/. Returns
     {"files": [paths], "pages": {kind: count}, "gaps": [lines], "search": [rows]}."""
     from src import country_site, home_page, partner
@@ -1853,6 +1862,14 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
                                                                     separators=(",", ":"))
     pages["debate today"] = 1 if feed is not None else 0
 
+    # Vote briefs (22 October 2026): data/briefs/ as pages (src/vote_brief_pages.py).
+    from src import vote_brief_pages
+    vb_pages, vb_search, vb_rows = vote_brief_pages.pages(code, conn, briefs_dir)
+    for rel, page in vb_pages.items():
+        files[os.path.join(site_dir, rel)] = page
+    search += vb_search
+    pages["vote briefs"] = len(vb_rows)
+
     # Member profiles (21 October 2026): profiles/<cc>/ as pages, where on.
     # The lean profile pages are written as they are (never wrapped), after
     # the wrapped pages, with the shell script cut from the edition's sidebar
@@ -1890,8 +1907,8 @@ def clear(site_dir, code):
     chamber that has gone must not linger)."""
     base = os.path.join(site_dir, code)
     for pattern in ("issue-*.html", "issues.html", "petitions.html", "questions.html", "5ca-*.html",
-                    "debate-packs.html", "debate-today.json"):
+                    "debate-packs.html", "debate-today.json", "vote-briefs.html"):
         for p in glob.glob(os.path.join(base, pattern)):
             os.remove(p)
-    for sub in ("debate-packs", "archive", "members"):
+    for sub in ("debate-packs", "archive", "members", "vote-briefs"):
         shutil.rmtree(os.path.join(base, sub), ignore_errors=True)

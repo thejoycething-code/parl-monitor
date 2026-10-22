@@ -65,6 +65,17 @@ Gazette, the Supreme Court, 5CA status, Coverage). The two classic tables
 above (week_ahead_section) are dropped from the assembled edition. A
 rewrite from a store with an older agenda run keeps the edition on disk.
 
+DECISIONS NEEDED (22 October 2026, Chris: "draft the decisions log"):
+config/decisions-ca.yaml through src/decisions.py, the German edition's
+block (tools/de_monitor.decisions_block) against Canada's own log: what is
+open and awaiting Chris, and what he decided in the last two editions.
+It is written under Top lines in the classic edition and, in the
+countdown edition, closes the promoted sections just before Reference, as
+in the German edition. A why-line (petitions and Supreme Court judgments)
+that calls something an open decision with no log entry is listed as not
+yet logged. A log that cannot be read says so; it never renders as an
+empty week.
+
 A SESSION ENDS. The current session is the newest in the store. A bill of an
 earlier session that never had Royal Assent fell at that session's
 prorogation or dissolution whatever its stored status says (the hard rule:
@@ -94,6 +105,7 @@ TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
 STANCE = os.path.join(ROOT, "config", "ca_stance.yaml")
 OVERRIDES = os.path.join(ROOT, "config", "stance_overrides.yaml")
+DECISIONS = os.path.join(ROOT, "config", "decisions-ca.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
 HIDDEN_AREAS = (11,)
 WEEK_DAYS = 7
@@ -1029,6 +1041,47 @@ def week_ahead_section(conn, today, names):
     return [oneline(x) for x in out], note
 
 
+def decision_mentions(conn, since, today):
+    """(title, why) for the items this edition shows with a judge's why-line:
+    the week's petitions on our ground (the prayer is the title) and the
+    Supreme Court's judgments of the last 90 days. src/decisions.collect
+    lists one whose why-line calls something an open decision and whose
+    title no log entry's `about` names."""
+    out = []
+    for p in petitions_week(conn, since, today):
+        why = p["why_it_matters"] if "why_it_matters" in p.keys() else None
+        if why:
+            out.append((oneline(p["prayer"] or p["petition_id"]), why))
+    quarter = (datetime.date.fromisoformat(today) - datetime.timedelta(days=90)).isoformat()
+    for r in rows(conn, "SELECT * FROM ca_judgments WHERE court='SCC' AND date > ? AND date <= ?",
+                  (quarter, today)):
+        if visible(r["areas"]) and r["why_it_matters"]:
+            out.append((oneline(r["title"] or ""), r["why_it_matters"]))
+    return out
+
+
+def decisions_block(today, mentions):
+    """The decisions the Canada monitor is waiting on (config/decisions-ca.yaml).
+
+    The German edition's block (tools/de_monitor.decisions_block) against
+    Canada's own log, so a why-line that calls something an open decision
+    cannot recur unlogged week after week.
+    """
+    import yaml
+    from src import decisions as dec
+    try:
+        got = dec.collect(dec.load(DECISIONS), mentions, today)
+    except (ValueError, OSError, yaml.YAMLError) as exc:        # noqa: BLE001
+        # A malformed log must SAY so. Returning None would render an edition
+        # with no decisions block, which is what a healthy week looks like.
+        return ("## Decisions needed\n\n*The decisions log could not be "
+                "read: {0}. Fix `config/decisions-ca.yaml`.*\n".format(str(exc)[:120]))
+    block = dec.render(got)
+    # The edition prints no em dash (tests/test_ca_monitor.py): the shared
+    # renderer's "decision — outcome" becomes "decision: outcome".
+    return block.replace(" — ", ": ") if block else block
+
+
 def render_classic(conn, today):
     """The edition as it was before the full countdown layout (19 October
     2026); render_edition re-assembles it."""
@@ -1133,6 +1186,12 @@ def render_classic(conn, today):
         tops.append("- **Supreme Court:** {0} judgment(s) on our ground this week.".format(len(judgments)))
     out += tops or ["*Nothing moved on our ground this week.*"]
     out.append("")
+
+    # Decisions needed, directly under Top lines (Westminster's and Germany's
+    # order); the countdown edition moves it to just before Reference.
+    block = decisions_block(today, decision_mentions(conn, since, today))
+    if block:
+        out += [block.rstrip("\n"), ""]
 
     # Dates that matter
     out += ["## Dates that matter", ""]
@@ -1274,7 +1333,9 @@ def last_bill_division(conn, r):
 REFERENCE_ORDER = ("Top lines", "Dates that matter", "Divisions", "Bills that moved", "New bills",
                    "Live bills", "Royal Assent", "Fallen", "Debate", "Committees", "Canada Gazette",
                    "Supreme Court", "5CA status")
-PROMOTE = (("Petitions", None),)
+# Decisions needed closes the promoted sections, just before Reference, as in
+# the German edition (22 October 2026).
+PROMOTE = (("Petitions", None), ("Decisions needed", None))
 DROPPED = ("This week", "Further afield")
 
 

@@ -225,6 +225,14 @@ if [ -n "$store_unpublished" ]; then
   # folder). Commit that one sidecar -- it records a publish that happened --
   # and nothing else; the store failure is reported after the push.
   git diff --quiet -- data/raw.json || git add -- data/raw.json
+  # Vote briefs and their ledgers record DMs that were SENT, not the store,
+  # so they go in too, together (22 October 2026). On 11 October nl-weekly
+  # sent nine briefs, lost the store race and left them uncommitted; the next
+  # job's reset dropped data/vote-briefs/nl.json, its `git add -A data` swept
+  # the untracked briefs in, and the rerun briefed the same nine bills again.
+  for d in data/briefs data/vote-briefs; do
+    [ -e "$d" ] && git add -A -- "$d"
+  done
 else
   git add -A data
   # A job that writes outside data/ names the folder: "# mini_run: commit editions".
@@ -235,7 +243,7 @@ else
 fi
 pushed=
 if ! git diff --cached --quiet; then
-  git commit -q -m "$JOB (Mini): $(date -u +%Y-%m-%dT%H:%M)Z${store_unpublished:+ (raw archive only; store not published)}"
+  git commit -q -m "$JOB (Mini): $(date -u +%Y-%m-%dT%H:%M)Z${store_unpublished:+ (raw archive and sent briefs only; store not published)}"
   STAGE=push
   for attempt in 1 2 3 4 5 6; do
     if git pull -q --rebase --autostash origin "$REF"; then

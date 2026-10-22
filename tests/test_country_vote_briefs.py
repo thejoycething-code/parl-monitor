@@ -135,6 +135,40 @@ class LedgerTests(Base):
         self.assertEqual(self.run_pass(), 0)                  # de-duplicated
         self.assertEqual(len(self.sent), 1)
 
+    def test_a_first_pass_records_its_votes_as_seed_not_sent(self):
+        # 22 October 2026: "sent" holds only votes a written brief carries.
+        self.items = [vote("v1", watched=True)]
+        self.run_pass()
+        with open(os.path.join(self.ledgers, "xx.json")) as fh:
+            got = json.load(fh)
+        self.assertEqual(got["sent"], {})
+        self.assertEqual(list(got["seed"]), [cvb.vote_id(self.items[0])])
+        self.assertEqual(self.briefs(), [])
+        self.assertEqual(self.run_pass(), 0)                  # seeded votes stay done
+        self.assertIn(cvb.vote_id(self.items[0]), cvb.done(cvb.load("xx", self.ledgers)))
+
+    def test_every_sent_vote_is_in_a_written_brief(self):
+        self.items = []
+        self.run_pass()                                       # seed
+        self.items = [vote("v{0}".format(i), date="2026-10-09", watched=True,
+                           title="Motie abortus {0}".format(i)) for i in range(3)]
+        self.assertEqual(self.run_pass(), 3)
+        sent = cvb.load("xx", self.ledgers)["sent"]
+        text = "".join(open(b, encoding="utf-8").read() for b in self.briefs())
+        self.assertEqual(len(sent), 3)
+        for it in self.items:
+            self.assertIn(cvb.vote_id(it), sent)
+            self.assertIn(it["title"], text)
+
+    def test_an_old_ledger_with_seed_entries_under_sent_still_reads(self):
+        it = vote("v1", watched=True)
+        cvb.save({"cc": "xx", "seeded": TODAY, "held": {}, "sent": {cvb.vote_id(it): TODAY}},
+                 TODAY, self.ledgers)
+        with open(os.path.join(self.ledgers, "xx.json")) as fh:
+            self.assertNotIn("seed", json.load(fh))           # no empty key added
+        self.items = [it]
+        self.assertEqual(self.run_pass(), 0)
+
     def test_without_send_nothing_is_recorded(self):
         self.items = [vote("v1", watched=True)]
         self.run_pass()

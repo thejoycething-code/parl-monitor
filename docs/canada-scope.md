@@ -1093,6 +1093,22 @@ only petitions and Supreme Court judgments (`tools/ca_triage.py`), and the
   speech reading may place a Canadian member, as Germany's does, is
   Christopher's decision.
 
+## Same-day debate feed, 22 October 2026 (branch `ca-live`)
+
+Canada's debate-today feed reads the **Senate**: `src/ca_live.py`, through
+`src/country_live.py` and the 16:45 task's `tools/country_debate_today.py
+--all --write`. The Senate's unrevised Journals are out the same evening in
+Ottawa (21 October's, for a sitting that rose at 15:25, were linked by 20:06),
+and its Debates once published replace them. Nothing of the House qualifies:
+the same-day "blues" are not public, ParlVu disallows every robot, and since
+21 October 2026 www.ourcommons.ca and www.parl.ca answer 403 (Azure
+Application Gateway) to the laptop and the Mini alike, robots.txt included.
+That 403 also stops the weekly's House readers (divisions, Hansard, written
+questions, petitions, committees, LEGISinfo) until it lifts; the daily vote
+reader logged it first at 21:51 London time on 21 October. Because the 16:45
+read is at 11:45 in Ottawa, before the Senate sits, Canada is read for the
+previous weekday. docs/debate-pack-social.md has the measurements.
+
 ## Proposed phasing
 
 1. **Phase 1 (done, scheduled): House divisions, positions, bills.**
@@ -1148,6 +1164,18 @@ only petitions and Supreme Court judgments (`tools/ca_triage.py`), and the
 5. **The Senate and petitions are scrapers**, not feeds. Are they worth the
    upkeep for a section, or should they wait until the House coverage has
    earned it?
+
+**The decisions log (22 October 2026, Chris: "draft the decisions log").**
+`config/decisions-ca.yaml`, Germany's schema (`config/decisions-de.yaml`,
+`src/decisions.py`), is where these questions and Chris's answers now live:
+7 open (6 awaiting Chris, 1 unassigned) and 15 decided, each citing its
+source. It is a DRAFT for Chris to confirm. The federal edition renders it as
+"Decisions needed" (under Top lines in the classic layout; just before
+Reference in the countdown layout, as Germany's), and the staff site shows it
+on the Canada edition page; no home page carries the card (Christopher, 20
+October 2026). Question 5 above is not logged: both have been collected
+weekly since 26 September and Chris asked for more Senate coverage on 12
+October ("Build both"), so it reads as overtaken rather than open.
 
 ## Government consultations and publications (gov_docs, 16 October 2026)
 

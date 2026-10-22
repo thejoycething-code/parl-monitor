@@ -59,10 +59,24 @@ that day's record between 23:35 and 00:00 London time:
              the "blues" (the unedited same-day transcript) are not published
              on any public route; www.ourcommons.ca answered 403 to this
              laptop on 21 October (the Mini reads it for the weekly)
+             (superseded 22 October 2026: see CANADA below)
     pt  no   the Diário da Assembleia follows the sitting by about three
              weeks (unchanged)
     at  no   unchanged (next day or later); the Nationalrat did not sit
              this week, so not re-measured
+
+CANADA (22 October 2026, branch ca-live). Canada qualifies on the SENATE
+alone, read by src/ca_live.py. Measured on Wednesday 21 October 2026, 20:00
+to 21:30 Ottawa time: the Senate's unrevised Journals for that day's sitting
+(it rose at 15:25) were already linked from the journals index, with every
+item of business taken, whether it was debated, each senator who moved in
+it and every recorded division; the Debates (the words) were not yet out,
+and are read instead whenever they are. Nothing of the House qualifies: no
+same-day transcript is public, ParlVu's robots.txt disallows everything, and
+since 21 October www.ourcommons.ca and www.parl.ca answer 403 to both our
+machines. Because the Senate sits after the 16:45 London read (11:45 in
+Ottawa), --all reads Canada for the PREVIOUS weekday (QUALIFYING['ca']['day']
+'previous', read_date()); src/ca_live.py says the rest.
 
 A country outside src/chamber_store.py (Ireland) is read through its own
 adapter module, OWN_READERS, which offers the same speeches(run) a chamber
@@ -136,6 +150,14 @@ QUALIFYING = {
            "when": "after the sitting, the same night",
            "delay": "21 October's sitting (09:35 to 20:20) complete by 00:44 Rome time, 442 turns; "
                     "whether parts appear during the sitting is not yet measured"},
+    # 22 October 2026 (branch ca-live): the Senate only; src/ca_live.py.
+    "ca": {"source": "Journals of the Senate (unrevised), and the Senate Debates once out "
+                     "(sencanada.ca)", "live": False,
+           "when": "after the Senate's sitting, the same evening in Ottawa",
+           "delay": "21 October's Journals (the Senate rose at 15:25) were in the index by 20:06 "
+                    "Ottawa time, its Debates not yet at 21:30; the House publishes nothing the "
+                    "same day and answers 403 since 21 October",
+           "day": "previous"},
 }
 NOT_QUALIFYING = {
     "at": "provisional protocol speech files appear the next day or later (Nationalrat "
@@ -153,9 +175,6 @@ NOT_QUALIFYING = {
     "eu": "the EP Open Data speeches lag at least a day (19 and 20 October's there, none of "
           "21 October's by 00:47 Brussels time); the verbatim CRE pages answer an AWS WAF "
           "challenge, never worked around",
-    "ca": "the Commons' Hansard is the edited Debates, the next day; the same-day 'blues' are "
-          "not published on any public route (and www.ourcommons.ca answered this laptop 403 "
-          "on 21 October 2026)",
     "br": "speeches collected (tools/br_chamber.py) from the Câmara's summaries, which follow "
           "the sitting by days",
     # Speeches collected since 21 October 2026 (branch speeches-questions):
@@ -176,7 +195,7 @@ NOT_QUALIFYING = {
 COUNTRIES = tuple(QUALIFYING)
 # A qualifying country with no chamber collector, read through its own module
 # (dotted path), which offers speeches(run) like tools/<cc>_chamber.py.
-OWN_READERS = {"ie": "src.ie_live"}
+OWN_READERS = {"ie": "src.ie_live", "ca": "src.ca_live"}
 # The live read sets words against votes through src/country5ca.py: only the
 # qualifying countries with a spec there.
 LIVE_READ = tuple(cc for cc in QUALIFYING if cc in c5.SPECS)
@@ -190,6 +209,23 @@ AWAITING = "awaiting sign-off"
 
 def today_local():
     return datetime.date.today().isoformat()
+
+
+def previous_weekday(iso):
+    """The weekday before `iso` (a Monday gives the Friday)."""
+    d = datetime.date.fromisoformat(iso) - datetime.timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= datetime.timedelta(days=1)
+    return d.isoformat()
+
+
+def read_date(cc, today, explicit=False):
+    """The day a run reads for `cc`: `today`, unless the country's chamber
+    sits after the 16:45 London read (QUALIFYING[cc]['day'] == 'previous',
+    Canada) and no --date was given, when it is the previous weekday."""
+    if not explicit and (QUALIFYING.get(cc) or {}).get("day") == "previous":
+        return previous_weekday(today)
+    return today
 
 
 def _minus(iso, days):
