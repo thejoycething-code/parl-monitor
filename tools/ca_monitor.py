@@ -32,9 +32,15 @@ subject alone.
 SCORES ARE OPTIONAL. tools/ca_triage.py scores petitions and Supreme Court
 judgments (0-3 and a why-line). Those are ranked by score and shown at 2 or
 more; an unscored one is shown only on a tier-1 match (never a raw tier-2
-keyword hit), and says it is unscored. Everything else (divisions, bills,
-speeches, testimony, the Gazette) is unscored and says so. The edition
-renders whole with no judge run at all (CLAUDE.md: TRIAGE=stub).
+keyword hit), and says it is unscored. Since 22 October 2026 the free
+session judge (tools/edition_judge.py, the Sunday editions-session-judge)
+also scores the divisions, bills, debates and written questions
+(src/editions/ca.judge_items, edition_scores): each shows its score and
+why-line where read; a debate or question it scored 0 is held back and
+counted, a division or bill never is (a recorded vote and a bill are
+records). Testimony, committee reports and the Gazette stay unscored and
+say so. The edition renders whole with no judge run at all (CLAUDE.md:
+TRIAGE=stub).
 
 THE WEEK AHEAD (16 October 2026, additive): the House's committee notices,
 Projected Order of Business and sitting calendar and the Senate's committee
@@ -58,6 +64,17 @@ lines, Dates that matter, the divisions, the bills, debate, committees, the
 Gazette, the Supreme Court, 5CA status, Coverage). The two classic tables
 above (week_ahead_section) are dropped from the assembled edition. A
 rewrite from a store with an older agenda run keeps the edition on disk.
+
+DECISIONS NEEDED (22 October 2026, Chris: "draft the decisions log"):
+config/decisions-ca.yaml through src/decisions.py, the German edition's
+block (tools/de_monitor.decisions_block) against Canada's own log: what is
+open and awaiting Chris, and what he decided in the last two editions.
+It is written under Top lines in the classic edition and, in the
+countdown edition, closes the promoted sections just before Reference, as
+in the German edition. A why-line (petitions and Supreme Court judgments)
+that calls something an open decision with no log entry is listed as not
+yet logged. A log that cannot be read says so; it never renders as an
+empty week.
 
 A SESSION ENDS. The current session is the newest in the store. A bill of an
 earlier session that never had Royal Assent fell at that session's
@@ -88,6 +105,7 @@ TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 WATCHLIST = os.path.join(ROOT, "config", "watchlist-ca.yaml")
 STANCE = os.path.join(ROOT, "config", "ca_stance.yaml")
 OVERRIDES = os.path.join(ROOT, "config", "stance_overrides.yaml")
+DECISIONS = os.path.join(ROOT, "config", "decisions-ca.yaml")
 REPO = "https://github.com/thejoycething-code/parl-monitor/blob/main/"
 HIDDEN_AREAS = (11,)
 WEEK_DAYS = 7
@@ -162,6 +180,35 @@ def visible(areas_json):
 
 def names_of(areas, names):
     return ", ".join(names.get(a, str(a)) for a in areas)
+
+
+_JUDGE = {}
+
+
+def judge_scores(conn):
+    """{edition item id: (score, why)} for Canada (src/edition_judge.load),
+    read once per store connection."""
+    from src import edition_judge as ej
+    if id(conn) not in _JUDGE:
+        try:
+            _JUDGE.clear()
+            _JUDGE[id(conn)] = ej.load(conn, {"ca"})
+        except sqlite3.Error:
+            _JUDGE[id(conn)] = {}
+    return _JUDGE[id(conn)]
+
+
+def judged(conn, kind, key):
+    """(score, why) the session judge gave one edition item, or None."""
+    from src import edition_judge as ej
+    return judge_scores(conn).get(ej.item_id({"cc": "ca", "kind": kind, "key": key}))
+
+
+def judge_line(got, indent="  "):
+    """'  - *Judge 2/3: why.*' or None."""
+    if not got:
+        return None
+    return "{0}- *Judge {1}/3{2}*".format(indent, got[0], ": " + oneline(got[1]) if got[1] else ".")
 
 
 def score_mark(score):
@@ -353,6 +400,9 @@ def division_lines(conn, groups, names, stance):
             out.append("  - {0}".format(clip(r["subject"], 200)))
         readings = sorted({reading_status(stance.get(x["division_key"])) for x in g})
         out.append("  - *5CA: {0}.*".format("; ".join(readings)))
+        got = [j for j in (judged(conn, "vote", x["division_key"]) for x in g) if j]
+        if got:
+            out.append(judge_line(max(got, key=lambda j: j[0])))
     return out
 
 
@@ -509,6 +559,18 @@ def bill_row(r, names):
         names_of(visible(r["areas"]), names), kind_of(r), stage_of(r), clip(r["sponsor"] or "?", 40))
 
 
+def bill_judge_lines(conn, found):
+    """'- *C-218, judge 3/3: why*' for each judged bill in a table, under it."""
+    out = []
+    for r in found:
+        got = [j for j in (judged(conn, k, r["bill_key"]) for k in ("new", "moved", "law")) if j]
+        if got:
+            j = max(got, key=lambda x: x[0])
+            out.append("- *{0}, judge {1}/3{2}*".format(
+                r["number"], j[0], ": " + oneline(j[1]) if j[1] else "."))
+    return out
+
+
 def divided_bills(found):
     """{(parliament, session, number): latest division date} for bills divided on."""
     out = {}
@@ -539,6 +601,7 @@ SPEECH_WHYLINES = 3         # members' lines under one debate (src/country_whyli
 
 def debate_section(conn, since, today, names):
     from src import country_whylines
+    from src.editions import ca as ed_ca
     said = country_whylines.load(conn, "ca")
     found = speeches_week(conn, since, today)
     groups, order = {}, []
@@ -551,16 +614,22 @@ def debate_section(conn, since, today, names):
     out = ["## Debate on our ground ({0} speeches, {1} debates)".format(len(found), len(groups)), "",
            "*One line per debate and day, with a link to the day's record; never the text. A "
            "speech is activity, not a stance: who speaks on these issues, for or against. "
-           "Unscored.*", ""]
+           "Scored by the free session judge where it has read the debate; one it scored 0 "
+           "is held back and counted.*", ""]
     if not found:
         last = count(conn, "SELECT MAX(date) FROM ca_sittings")
         return out + ["*No speech on our ground in the sittings read this week. The last House "
                       "sitting read is {0}.*".format(last or "none"), ""]
     lines = []
+    held = 0
     for key in order:
         g = groups[key]
         r = g[0]
         chamber = key[0]
+        verdict = judged(conn, "speech", ed_ca.debate_key(r))
+        if verdict and verdict[0] == 0:
+            held += 1
+            continue
         link = (senate_sitting_url(conn, r["sitting_key"]) if chamber == "senate"
                 else hansard_url(r["sitting_key"]))
         people = []
@@ -584,6 +653,8 @@ def debate_section(conn, since, today, names):
             " ({0})".format(", ".join("{0} {1}".format(p, n) for p, n in sorted(
                 parties.items(), key=lambda x: -x[1]))) if parties else "",
             names_of(areas, names)))
+        if verdict:
+            lines[-1] += "\n" + judge_line(verdict)
         # What each member argued, in one line each, where the session judge
         # has written it (the 5CA card's line, 19 October 2026); else nothing.
         shown = 0
@@ -601,6 +672,8 @@ def debate_section(conn, since, today, names):
     out += lines[:SPEECH_LINES]
     if len(lines) > SPEECH_LINES:
         out.append("- and {0} more debate(s).".format(len(lines) - SPEECH_LINES))
+    if held:
+        out.append("- *{0} debate(s) held back: scored 0 by the judge.*".format(held))
     return out + [""]
 
 
@@ -781,6 +854,8 @@ def question_section(conn, since, today, names):
            "*Questions on the Order Paper, in the member's own words; the government has 45 days "
            "to respond. The response's text is on the House's Written Questions site.*", ""]
     answers = _has_answers(conn)
+    held = [r for r in found if (judged(conn, "question", r["question_id"]) or (None,))[0] == 0]
+    found = [r for r in found if r not in held]
     for r in found[:QUESTION_LINES]:
         ans = conn.execute("SELECT a.*, m.party AS party FROM pq_answers a LEFT JOIN ca_members m "
                            "ON m.person_id = a.asker_id WHERE a.cc='ca' AND a.question_key=?",
@@ -791,8 +866,13 @@ def question_section(conn, since, today, names):
             r["question_id"].split("/")[-1].upper(), r["url"], oneline(r["asker"]) or "?",
             " ({0})".format(ans["party"]) if ans and ans["party"] else "", r["date"],
             clip(r["title"], 170), line, names_of(visible(r["areas"]), names)))
+        verdict = judge_line(judged(conn, "question", r["question_id"]))
+        if verdict:
+            out.append(verdict)
     if len(found) > QUESTION_LINES:
         out.append("- and {0} more.".format(len(found) - QUESTION_LINES))
+    if held:
+        out.append("- *{0} question(s) held back: scored 0 by the judge.*".format(len(held)))
     return out + [""]
 
 
@@ -961,6 +1041,47 @@ def week_ahead_section(conn, today, names):
     return [oneline(x) for x in out], note
 
 
+def decision_mentions(conn, since, today):
+    """(title, why) for the items this edition shows with a judge's why-line:
+    the week's petitions on our ground (the prayer is the title) and the
+    Supreme Court's judgments of the last 90 days. src/decisions.collect
+    lists one whose why-line calls something an open decision and whose
+    title no log entry's `about` names."""
+    out = []
+    for p in petitions_week(conn, since, today):
+        why = p["why_it_matters"] if "why_it_matters" in p.keys() else None
+        if why:
+            out.append((oneline(p["prayer"] or p["petition_id"]), why))
+    quarter = (datetime.date.fromisoformat(today) - datetime.timedelta(days=90)).isoformat()
+    for r in rows(conn, "SELECT * FROM ca_judgments WHERE court='SCC' AND date > ? AND date <= ?",
+                  (quarter, today)):
+        if visible(r["areas"]) and r["why_it_matters"]:
+            out.append((oneline(r["title"] or ""), r["why_it_matters"]))
+    return out
+
+
+def decisions_block(today, mentions):
+    """The decisions the Canada monitor is waiting on (config/decisions-ca.yaml).
+
+    The German edition's block (tools/de_monitor.decisions_block) against
+    Canada's own log, so a why-line that calls something an open decision
+    cannot recur unlogged week after week.
+    """
+    import yaml
+    from src import decisions as dec
+    try:
+        got = dec.collect(dec.load(DECISIONS), mentions, today)
+    except (ValueError, OSError, yaml.YAMLError) as exc:        # noqa: BLE001
+        # A malformed log must SAY so. Returning None would render an edition
+        # with no decisions block, which is what a healthy week looks like.
+        return ("## Decisions needed\n\n*The decisions log could not be "
+                "read: {0}. Fix `config/decisions-ca.yaml`.*\n".format(str(exc)[:120]))
+    block = dec.render(got)
+    # The edition prints no em dash (tests/test_ca_monitor.py): the shared
+    # renderer's "decision — outcome" becomes "decision: outcome".
+    return block.replace(" — ", ": ") if block else block
+
+
 def render_classic(conn, today):
     """The edition as it was before the full countdown layout (19 October
     2026); render_edition re-assembles it."""
@@ -974,8 +1095,11 @@ def render_classic(conn, today):
     stance, bill_stance = load_stance()
     scored = count(conn, "SELECT COUNT(*) FROM ca_petitions WHERE triage_score IS NOT NULL") + \
         count(conn, "SELECT COUNT(*) FROM ca_judgments WHERE triage_score IS NOT NULL")
+    scored += len(judge_scores(conn))
     score_note = ("Scores [0-3] and why-lines on petitions and Supreme Court judgments come from "
-                  "the judge (tools/ca_triage.py, Canadian frame); everything else is unscored."
+                  "the judge (tools/ca_triage.py, Canadian frame); on divisions, bills, debates and "
+                  "written questions from the free session judge (tools/edition_judge.py). "
+                  "Testimony, committee reports and the Gazette are unscored."
                   if scored else
                   "**No item is scored yet**: the Canadian judge has not been run, so petitions "
                   "and judgments are shown on tier-1 matches only and nothing is ranked by score.")
@@ -1063,6 +1187,12 @@ def render_classic(conn, today):
     out += tops or ["*Nothing moved on our ground this week.*"]
     out.append("")
 
+    # Decisions needed, directly under Top lines (Westminster's and Germany's
+    # order); the countdown edition moves it to just before Reference.
+    block = decisions_block(today, decision_mentions(conn, since, today))
+    if block:
+        out += [block.rstrip("\n"), ""]
+
     # Dates that matter
     out += ["## Dates that matter", ""]
     for date, what in DATES:
@@ -1106,13 +1236,18 @@ def render_classic(conn, today):
 
     # Bills
     out += ["## Bills that moved this week ({0})".format(len(moved)), "",
-            "*A stage completed, Royal Assent, or a division on the bill this week. Unscored: "
-            "bills are matched on their titles.*", ""]
+            "*A stage completed, Royal Assent, or a division on the bill this week. Bills are "
+            "matched on their titles; the judge's score, where it has read the bill, is under "
+            "the table.*", ""]
     out += ([BILL_HEAD] + [bill_row(r, names) for r in rank_bills(moved)]) if moved \
         else ["*No bill on our ground completed a stage this week.*"]
+    jl = bill_judge_lines(conn, rank_bills(moved))
+    out += ([""] + jl) if jl else []
     out += ["", "## New bills this week ({0})".format(len(new)), ""]
     out += ([BILL_HEAD] + [bill_row(r, names) for r in rank_bills(new)]) if new \
         else ["*None introduced on our ground this week.*"]
+    jl = bill_judge_lines(conn, rank_bills(new))
+    out += ([""] + jl) if jl else []
     out += ["", "## Live bills ({0})".format(len(live)), "",
             "*Bills of the {0} Parliament, {1} session, on our ground, without Royal Assent and "
             "not defeated. Ordered by how far through, then by date. 'Outside the Order of "
@@ -1174,8 +1309,9 @@ def render_classic(conn, today):
              "and courts (CanLII needs a key)." if ahead_note else
              "- **Not collected:** the sitting calendar, the Order Paper, the text of written-question responses, "
              "bill texts (PDF), provincial legislatures and courts (CanLII needs a key)."),
-            "- **Unscored:** divisions, bills, speeches, testimony and the Gazette; the judge "
-            "scores petitions and Supreme Court judgments only.",
+            "- **Unscored:** testimony, committee reports and the Gazette. The judge scores "
+            "petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October "
+            "2026, divisions, bills, debates and written questions (tools/edition_judge.py).",
             "- **Migration** is matched and stored but not shown, as in every edition here.",
             "- Specification and decisions: [docs/canada-scope.md]({0}docs/canada-scope.md).".format(REPO),
             ""]
@@ -1197,7 +1333,9 @@ def last_bill_division(conn, r):
 REFERENCE_ORDER = ("Top lines", "Dates that matter", "Divisions", "Bills that moved", "New bills",
                    "Live bills", "Royal Assent", "Fallen", "Debate", "Committees", "Canada Gazette",
                    "Supreme Court", "5CA status")
-PROMOTE = (("Petitions", None),)
+# Decisions needed closes the promoted sections, just before Reference, as in
+# the German edition (22 October 2026).
+PROMOTE = (("Petitions", None), ("Decisions needed", None))
 DROPPED = ("This week", "Further afield")
 
 

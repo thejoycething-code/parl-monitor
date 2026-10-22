@@ -828,7 +828,7 @@ class EU:
         """The decision ids already briefed, from the ledger's keys
         ('eu|<decision id>|<date>|<title hash>')."""
         from src import country_vote_brief as cvb
-        return {k.split("|")[1] for k in cvb.load("eu", ledger_dir)["sent"] if k.count("|") >= 3}
+        return {k.split("|")[1] for k in cvb.done(cvb.load("eu", ledger_dir)) if k.count("|") >= 3}
 
     @staticmethod
     def collect(conn, client, since, today, log=print, parents_dir=None, ledger_dir=None):

@@ -365,7 +365,7 @@ class VoteBriefs(Base):
                     dm=True, directory=ledger, log=lambda *a: None,
                     sender=lambda *a: self.fail("nothing is sent on a first pass"))
         self.assertEqual(n, 0)
-        self.assertEqual(len(cvb.load("ca", ledger)["sent"]), 1)
+        self.assertEqual(len(cvb.load("ca", ledger)["seed"]), 1)   # seed, not sent (22 Oct)
 
     def test_daily_reader_reads_todays_commons_divisions(self):
         self.assertIn("ca", vs.DAILY)

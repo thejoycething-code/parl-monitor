@@ -147,7 +147,8 @@ class QualifyTests(unittest.TestCase):
         self.assertIn("it", cl.LIVE_READ)
 
     def test_austria_and_question_only_countries_do_not(self):
-        for cc in ("at", "pl", "br", "pt", "de", "eu", "ca"):
+        # Canada qualifies on its Senate since 22 October 2026 (tests/test_ca_live.py).
+        for cc in ("at", "pl", "br", "pt", "de", "eu"):
             self.assertNotIn(cc, cl.QUALIFYING)
             self.assertIn(cc, cl.NOT_QUALIFYING)
         with self.assertRaises(ValueError):

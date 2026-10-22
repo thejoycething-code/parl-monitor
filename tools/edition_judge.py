@@ -106,6 +106,18 @@ def edition_since(country, today, directory=None):
     return (t - datetime.timedelta(days=days)).isoformat()
 
 
+def monitor_since(country, today, directory=None):
+    """The start (exclusive) of an own-monitor edition's window (Canada's
+    tools/ca_monitor.py reads the seven days before its date): the latest
+    edition's within one cadence of today, so the edition just sent and the
+    days since are both read; else one cadence before today."""
+    days = country.cadence_days
+    t = datetime.date.fromisoformat(today)
+    eds = [d for d in ce.editions(country.cc, directory) if d <= today]
+    base = eds[-1] if eds and (t - datetime.date.fromisoformat(eds[-1])).days <= days else today
+    return (datetime.date.fromisoformat(base) - datetime.timedelta(days=days)).isoformat()
+
+
 def _frame(cc):
     if cc in ej.EDITION_CCS + ej.FORWARD_CCS:
         c = ce.adapter(cc)
@@ -117,12 +129,17 @@ def _frame(cc):
 def country_items(conn, cc, today, config_dir=None, directory=None):
     """The items an edition would show for cc, annotated with any scores."""
     if cc in ej.FORWARD_CCS:
-        # Only the countdown's forward rows (src/country_countdown.forward_items):
-        # the edition's other items are scored in their own tables.
+        # The countdown's forward rows (src/country_countdown.forward_items);
+        # the edition's other items are scored in their own tables, except
+        # what the adapter's judge_items adds (Canada, 22 October 2026).
         country = ce.adapter(cc)
         wl = ce.watchlist_of(country, config_dir)
         got = [it for it in country_countdown.forward_items(conn, country, today, wl)
                if not it.get("standing")]
+        if country.judge_items:
+            # 22 October 2026: Canada's divisions, bills, debates and written
+            # questions (src/editions/ca.judge_items), in the edition's window.
+            got += country.judge_items(conn, monitor_since(country, today, directory), today, wl)
         kept, _ = ce.noise_for(country).split(got, config_dir)
         items = ej.annotate(conn, kept)
         return [it for it in items if not (it.get("judge") == 0 and not it["watched"])]
@@ -455,10 +472,17 @@ def main(argv=None):
                    help="rewrite this week's editions of the countries scored today")
     ap.add_argument("--dm", action="store_true",
                     help="with --rerender: one DM to Chris when the lead of an edition changed")
+    q.add_argument("--scored-today", metavar="CC",
+                   help="exit 0 when the session judge scored an item of CC on --date, else 1 "
+                        "(the Sunday job rewrites Canada's own edition on it)")
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))
     conn.row_factory = sqlite3.Row
     today = args.date
+    if args.scored_today:
+        hit = args.scored_today in scored_on(conn, today)
+        conn.close()
+        return 0 if hit else 1
     if args.queue_out:
         queue_out(conn, args.queue_out, today, args.limit)
         return 0
