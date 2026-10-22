@@ -16,11 +16,22 @@ sys.path.insert(0, ROOT)
 from tools import store_sizes
 
 
+def _has_dbstat():
+    try:
+        sqlite3.connect(":memory:").execute("SELECT 1 FROM dbstat LIMIT 1")
+        return True
+    except sqlite3.Error:
+        return False
+
+
 def sha(path):
     with open(path, "rb") as handle:
         return hashlib.sha256(handle.read()).hexdigest()
 
 
+# The Mac Mini's Python 3.14 SQLite is built without dbstat (22 October
+# 2026); the tool says so itself ("this SQLite may lack dbstat").
+@unittest.skipUnless(_has_dbstat(), "this SQLite has no dbstat virtual table")
 class StoreSizesTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()

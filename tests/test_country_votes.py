@@ -307,7 +307,10 @@ class Tool(Base):
             cv.c5.CONFIG = self.cfg
             mp.watchlist = lambda cc, config_dir=None: (
                 {"10/9": {"areas": [1]}} if cc == "pl" else {})
+            # An empty portrait cache: the real data/portraits/ (present on the
+            # Mac Mini) would add a portraits/ folder to the site.
             rc = tool.main(["--db", db, "--out", site, "--date", TODAY,
+                            "--portraits", os.path.join(self.tmp, "no-portraits"),
                             "--country", "pl", "--country", "hr"])
         finally:
             cv.c5.CONFIG, mp.watchlist = old
