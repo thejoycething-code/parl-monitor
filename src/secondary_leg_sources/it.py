@@ -56,6 +56,12 @@ scrutiny date that matters. Read:
     is one short line (senato_gap). Openpolis, the alternative the votes
     use, carries decreti-legge and implementing decrees but not the atti
     del Governo, so there is no second source for this step.
+    22 October 2026 (Chris, 'Action 1'): the Senate's webmaster replied
+    that our address was never blocked (their bot control had refused many
+    connections from Google's subnets in that window; keep the rate low).
+    The query is asked again every run as before, and not at all once
+    another step of the job has met a refusal (src/http's breaker, closed
+    by tools/it_rollcalls.SenatoGate at the first refusal).
 
 The Camera's own SPARQL endpoint (dati.camera.it) was probed first: its
 ocd:richiestaParere records are committee opinions on BILLS in sede

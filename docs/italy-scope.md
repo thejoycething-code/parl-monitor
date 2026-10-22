@@ -476,7 +476,7 @@ the other sixteen councils are listed there with the reason each is not.
 
 ### Chamber layer: debates, speeches and questions (parity layer 5, 10 October 2026)
 
-NOT built. The Senate's SPARQL endpoint (questions as osr:SindacatoIspettivo, speeches as osr:Intervento) answered 403 to every query from the laptop and from the Mac Mini on 10 October 2026, simple ones included; the Italy weekly's own Senate position queries were refused the same way in its last run (gaps in its log). Adding queries to a host that is refusing us would make it worse: ask the Senate's open-data office, or wait for the 403s to clear, before building questions or speeches.
+NOT built. The Senate's SPARQL endpoint (questions as osr:SindacatoIspettivo, speeches as osr:Intervento) answered 403 to every query from the laptop and from the Mac Mini on 10 October 2026, simple ones included; the Italy weekly's own Senate position queries were refused the same way in its last run (gaps in its log). Adding queries to a host that is refusing us would make it worse: ask the Senate's open-data office, or wait for the 403s to clear, before building questions or speeches. (22 October 2026: the Senate's webmaster replied that our address was never blocked, their bot control having refused many connections from Google's subnets; keep the rate low. See "The Senate as the primary source again" below.)
 
 ## Waiting on Chris
 
@@ -734,3 +734,28 @@ refusal, most likely a rate rule tripped by the burst (runs at 22 to 31 a minute
 - **Still a gap while the Senate refuses:** the bill readings of both chambers and their TESEO
   subjects (only the Senate's endpoint has them), the senators list (the stored one is used),
   the Senate's 'laid' step of an atto del Governo (one request a run, one short gap line).
+
+## The Senate as the primary source again (22 October 2026, branch `it-nl-sources`)
+
+Chris, 22 October 2026 ("Action 1"). **The Senate's webmaster replied** (email to
+cjoyce@citizengo.net, 22 October 2026): our address was **never blocked**; their bot control
+had for a while refused many connections from Google's subnets, which is what we met from
+21 October 09:50 UTC. Their advice: **keep a low request rate** (we do: one request every
+2.5 s at most) and **call from our own public address** (we do: the Mini and the laptop share
+one, not a cloud range). One check on 22 October: `https://dati.senato.it/robots.txt` answered
+303, not 403.
+
+What changed:
+
+- **Order:** the Senate's own open data (dati.senato.it/sparql) is asked first again for
+  everything it carries: the senators, the vote list, each vote's positions, the bill readings
+  of both chambers with TESEO, the atti del Governo, the day sweep's new readings. It always was
+  asked first in code (#329 fell back per request); what changes is how little a refusal costs.
+- **Pace:** unchanged, at most one request every 2.5 s, and now applied by
+  `tools/it_rollcalls.sparql` itself, so the daily briefs and the day sweep are paced too.
+- **Stop at the first refusal** (was three in a row): `SENATO_REFUSALS_TO_STOP = 1`. The gate
+  also closes `dati.senato.it` in `src/http`'s breaker, so the run's other Senate readers and,
+  in a Mini job (`PM_HOST_BREAKER`), the job's later steps send it nothing more. One [gap] line.
+- **Openpolis only after a refusal**, as before (`positions_source` 'openpolis'; 'senato' when
+  the Senate answered). The flags "while the Senate refuses" above describe that fallback; the
+  Senate is not treated as refusing by default anywhere (no stored flag, no job switch).

@@ -568,7 +568,9 @@ class IT:
     @staticmethod
     def senate_from_openpolis(client, since, today, log=print):
         """The Senate's votes since `since` from Openpolis (21 October 2026:
-        dati.senato.it refusing our address, tools/it_rollcalls.py). The list
+        dati.senato.it refusing our address, tools/it_rollcalls.py), read
+        ONLY when the Senate's own endpoint has refused: it is the primary
+        source again since 22 October 2026 (the webmaster's reply). The list
         names them; each is read once for its bills, as the Senate's own list
         gives them, so its areas are the weekly's."""
         import it_rollcalls as itr
