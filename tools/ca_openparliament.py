@@ -528,11 +528,19 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None, wl=No
         if rc.on_our_ground(res.issue_areas):
             ours += 1
     conn.commit()
-    want = conn.execute("SELECT division_key, number, areas FROM ca_divisions WHERE chamber='commons' "
-                        "AND parliament=? AND session=? AND positions_fetched=0 AND source=? "
-                        "ORDER BY number", (parl, sess, SOURCE)).fetchall()
+    want = conn.execute("SELECT division_key, parliament, session, number, areas FROM ca_divisions "
+                        "WHERE chamber='commons' AND parliament=? AND session=? AND positions_fetched=0 "
+                        "AND source=? ORDER BY number", (parl, sess, SOURCE)).fetchall()
+    fetched, gaps = fetch_ballots(conn, client, today, want, log=log, budget=budget)
+    return len(rows), ours, fetched, gaps
+
+
+def fetch_ballots(conn, client, today, want, log=print, budget=None):
+    """Each member's ballot for the given (key, parliament, session, number,
+    areas) rows on our ground -> ca_votes, positions_fetched=1. Returns
+    (fetched, gaps)."""
     fetched = gaps = 0
-    for key, number, areas in want:
+    for key, parl, sess, number, areas in want:
         if not rc.on_our_ground(json.loads(areas or "[]")):
             continue
         if budget is not None and budget.exhausted():
@@ -554,10 +562,54 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None, wl=No
             rc._gap(conn, today, "{0} (openparliament.ca): no ballots returned".format(key))
             gaps += 1
             continue
+        short = tally_short(conn, key, people)
+        if short:
+            # A ballot whose member could not be resolved (a budget that ran
+            # out, an unknown politician) is dropped by participants(); storing
+            # the rest would mark the division read with half its members
+            # (23 October 2026: 80-84 stored of 159-170). Left pending instead.
+            rc._gap(conn, today, "{0} (openparliament.ca): ballots short of the tally ({1})".format(key, short))
+            log("  [gap] {0}: ballots short of the tally ({1}); left for the next run".format(key, short))
+            gaps += 1
+            continue
         rc.store_positions(conn, key, people, today)
         conn.commit()
         fetched += 1
-    return len(rows), ours, fetched, gaps
+    return fetched, gaps
+
+
+def tally_short(conn, key, people):
+    """'' when the resolved ballots match the stored Yea and Nay totals, else
+    what is missing ('Yea 80 of 159, Nay 84 of 170')."""
+    row = conn.execute("SELECT yeas, nays FROM ca_divisions WHERE division_key=?", (key,)).fetchone()
+    if not row:
+        return ""
+    got = {"Yea": 0, "Nay": 0}
+    for p in people:
+        if p["position"] in got:
+            got[p["position"]] += 1
+    out = ["{0} {1} of {2}".format(side, got[side], want) for side, want in (("Yea", row[0]), ("Nay", row[1]))
+           if want is not None and got[side] < int(want)]
+    return ", ".join(out)
+
+
+def backfill_ballots(conn, client, today, log=print, budget=None):
+    """The ballots of every STORED House division on our ground that has none
+    (23 October 2026). A division that gained an area by reclassification
+    after its session ended keeps positions_fetched=0 for ever: the House's
+    collector fetches only the current session's, and the House refuses us
+    since 21 October. 149 such divisions on 22 October, 2010 onwards, so a
+    reading on any of them placed nobody. Any session, any source; the
+    Senate's are not on openparliament.ca and are left alone. Returns
+    (wanted, fetched, gaps)."""
+    want = conn.execute(
+        "SELECT division_key, parliament, session, number, areas FROM ca_divisions "
+        "WHERE chamber='commons' AND positions_fetched=0 AND areas IS NOT NULL "
+        "AND areas NOT IN ('', '[]') ORDER BY parliament, session, number").fetchall()
+    want = [w for w in want if rc.on_our_ground(json.loads(w[4] or "[]"))]
+    log("ca-openparliament: {0} stored House division(s) on our ground without ballots".format(len(want)))
+    fetched, gaps = fetch_ballots(conn, client, today, want, log=log, budget=budget)
+    return len(want), fetched, gaps
 
 
 # ------------------------------------------------------------------- 3. speeches
@@ -1512,10 +1564,19 @@ def main(argv=None):
                     help="the backfill's clock, checked between sittings")
     ap.add_argument("--backfill-sessions", nargs="+", default=list(BACKFILL_SESSIONS),
                     help="sessions to backfill, in this order")
+    ap.add_argument("--backfill-ballots", action="store_true",
+                    help="fetch ballots for stored House divisions on our ground that have none")
     args = ap.parse_args(argv)
     han.parse_session(args.session)
     today = datetime.date.today().isoformat()
     conn = ca_store.ensure_schema(db.init_db(db.connect(args.db)))
+    if args.backfill_ballots:
+        wanted, fetched, gaps = backfill_ballots(conn, make_client(), today,
+                                                 budget=drain.Budget(args.minutes * 60))
+        conn.close()
+        print("ca-openparliament: ballot backfill: {0} wanted, {1} fetched, {2} gap(s)".format(
+            wanted, fetched, gaps))
+        return 3 if gaps else 0
     if args.backfill_questions:
         datetime.date.fromisoformat(args.since)
         for s in args.backfill_sessions:

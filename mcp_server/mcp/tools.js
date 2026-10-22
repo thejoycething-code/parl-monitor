@@ -41,6 +41,24 @@ const PREFIXES = {
   us: 'United States', uss: 'US states', uy: 'Uruguay',
 };
 
+// UK tables whose names happen to start with a country code: the UK's own
+// campaign evaluation (src/evaluate.py) and 5CA history (src/stance.py), where
+// "ca" means campaign, not Canada (23 October 2026: read as Canadian).
+const UK_TABLES = new Set(['ca_campaigns', 'ca_predictions', 'ca_outcomes', 'ca_snapshots', 'ca_member_state']);
+
+// What a table holds, where its name or columns would mislead.
+const TABLE_NOTES = {
+  ca_campaigns: 'UK, not Canada: Westminster campaigns opened for the 5CA evaluation (src/evaluate.py); "ca" means campaign.',
+  ca_predictions: 'UK, not Canada: each UK member\'s 5CA placement snapshotted when a campaign opened (src/evaluate.py); "ca" means campaign.',
+  ca_outcomes: 'UK, not Canada: the vote that settled each UK campaign (src/evaluate.py); "ca" means campaign.',
+  ca_snapshots: 'UK, not Canada: dated snapshots of UK 5CA placements (src/stance.py); "ca" means campaign.',
+  ca_member_state: 'UK, not Canada: each UK member\'s latest 5CA placement and its movement (src/stance.py); "ca" means campaign.',
+  ca_senators: 'Canada: every senator seen in a stored Senate vote, sitting or not (former senators included). Whether one sits is not a column: the 5CA treats as sitting those listed on the latest fetched Senate vote.',
+  ca_members: 'Canada: House of Commons members, current and former; `sitting` says which.',
+};
+
+const ukTable = (name) => UK_TABLES.has(name);
+
 // --- formatting --------------------------------------------------------------------
 
 const cell = (v) => (v === null || v === undefined || v === '' ? '' : String(v))
@@ -86,7 +104,7 @@ async function listCoverage(store) {
   for (const t of tables) {
     if (t.name.startsWith('_')) continue;
     const p = t.name.split('_')[0];
-    const key = PREFIXES[p] ? p : 'uk';
+    const key = !ukTable(t.name) && PREFIXES[p] ? p : 'uk';
     byPrefix[key] = byPrefix[key] || { tables: 0, rows: 0 };
     byPrefix[key].tables += 1;
     byPrefix[key].rows += Number(t.rows) || 0;
@@ -100,7 +118,7 @@ async function listCoverage(store) {
   return ok([
     await freshness(store),
     '## Store tables by country\n',
-    'Table names start with the country code (`fr_votes`, `ca_divisions`); UK Westminster tables have no prefix (`members`, `mp_events`, `stance`). Use describe_tables to see them.\n',
+    'Table names start with the country code (`fr_votes`, `ca_divisions`); UK Westminster tables have no prefix (`members`, `mp_events`, `stance`), except five UK campaign tables named `ca_*` (ca = campaign): ' + [...UK_TABLES].join(', ') + '. Use describe_tables to see them.\n',
     table(['Code', 'Country', 'Tables', 'Rows'], Object.entries(byPrefix).sort()
       .map(([k, v]) => [k, name(k), v.tables, v.rows.toLocaleString('en-GB')])),
     '\n## 5CA sheets (get_5ca_sheet)\n',
@@ -245,8 +263,11 @@ async function describeTables(store, { prefix, search }) {
   const rows = await store.sql(
     `select name, rows, synced_at::date synced, jsonb_array_length(columns) cols from _tables
       ${filters.length ? `where ${filters.join(' and ')}` : ''} order by name`, 2000);
-  return ok([`${rows.length} table(s). describe_table gives one table's columns and the store's notes on it.\n`,
-    table(['Table', 'Rows', 'Columns', 'Copied'], rows.map((r) => [r.name, Number(r.rows).toLocaleString('en-GB'), r.cols, r.synced]))].join('\n'));
+  const shown = String(prefix || '').toLowerCase() === 'ca' ? rows.filter((r) => !ukTable(r.name)) : rows;
+  const notes = shown.filter((r) => TABLE_NOTES[r.name]).map((r) => `- \`${r.name}\`: ${TABLE_NOTES[r.name]}`);
+  return ok([`${shown.length} table(s). describe_table gives one table's columns and the store's notes on it.\n`,
+    table(['Table', 'Rows', 'Columns', 'Copied'], shown.map((r) => [r.name, Number(r.rows).toLocaleString('en-GB'), r.cols, r.synced])),
+    notes.length ? `\nNotes:\n${notes.join('\n')}` : ''].join('\n'));
 }
 
 async function describeTable(store, { name }) {
@@ -256,6 +277,7 @@ async function describeTable(store, { name }) {
   const sample = await store.sql(`select * from ${ident(t.name)} limit 3`, 3);
   return ok([
     `## ${t.name}`, `${Number(t.rows).toLocaleString('en-GB')} rows, copied ${t.synced_at}.\n`,
+    TABLE_NOTES[t.name] ? `**Note:** ${TABLE_NOTES[t.name]}\n` : '',
     table(['Column', 'Type'], (t.columns || []).map((c) => [c.name, c.type])),
     t.create_sql ? `\nThe store's definition, with its notes:\n\n\`\`\`sql\n${t.create_sql}\n\`\`\`` : '',
     `\nThree rows:\n\n\`\`\`json\n${JSON.stringify(sample, null, 1).slice(0, 4000)}\n\`\`\``,

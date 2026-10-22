@@ -186,6 +186,31 @@ function fakeStore(answers) {
     assert.match(out.text, /copied 2026-10-23T05:00:00Z/);
   });
 
+  await test('the UK campaign tables named ca_* count as UK, not Canada', async () => {
+    const s = fakeStore([
+      [/from _sync_runs/, [{ finished_at: '2026-10-23T05:00:00Z', store_published_utc: '2026-10-23T03:00:00Z' }]],
+      [/from _tables order by name/, [{ name: 'members', rows: 10 }, { name: 'ca_predictions', rows: 5 },
+        { name: 'ca_member_state', rows: 5 }, { name: 'ca_divisions', rows: 7 }]],
+    ]);
+    const out = await callTool(s, 'list_coverage', {});
+    assert.match(out.text, /\| ca \| Canada \| 1 \| 7 \|/);
+    assert.match(out.text, /\| uk \| UK \(Westminster and shared tables\) \| 3 \| 20 \|/);
+  });
+
+  await test('describe_tables for ca leaves out the UK tables and notes ca_senators', async () => {
+    const s = fakeStore([[/from _tables/, [{ name: 'ca_predictions', rows: 5, cols: 4, synced: '2026-10-23' },
+      { name: 'ca_senators', rows: 179, cols: 6, synced: '2026-10-23' }]]]);
+    const out = await callTool(s, 'describe_tables', { prefix: 'ca' });
+    assert.doesNotMatch(out.text, /\| ca_predictions \|/);
+    assert.match(out.text, /ca_senators`: Canada: every senator seen/);
+  });
+
+  await test('describe_table says a UK ca_ table is not Canadian', async () => {
+    const s = fakeStore([[/from _tables where name/, [{ name: 'ca_predictions', rows: 5, columns: [], create_sql: '' }]]]);
+    const out = await callTool(s, 'describe_table', { name: 'ca_predictions' });
+    assert.match(out.text, /\*\*Note:\*\* UK, not Canada/);
+  });
+
   console.log(`\n${passed} passed, ${failed} failed`);
   process.exit(failed ? 1 : 0);
 })();

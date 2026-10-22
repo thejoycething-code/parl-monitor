@@ -178,6 +178,14 @@ class SheetTests(unittest.TestCase):
         rows, *_ = p5.build_rows(self.conn, "ab", 3, draft, {})
         self.assertTrue(all(r["column"] == "0" for r in rows))
 
+    def test_a_taxonomy_false_positive_is_left_off_the_sheet(self):
+        fp = {self.key: {"key": self.key, "placeable": False,
+                         "reason": "TAXONOMY FALSE POSITIVE: Bill 2, Back to School Act."}}
+        rows, trusted, untrusted, voice = p5.build_rows(self.conn, "ab", 3, fp, {}, amendments={}, party_caps={})
+        self.assertNotIn(self.key, [d["division_key"] for d in trusted])
+        self.assertFalse(any(self.key.split("-")[-1] and "never places" in c
+                             for r in rows for c in r["comments"]))
+
     def test_a_member_amendment_wins_over_the_record_and_says_so(self):
         reading = {self.key: {"key": self.key, "yea": 2, "nay": -2, "why_yea": "t", "why_nay": "t"}}
         amend = {("ab", "0814", 3): {"column": "0", "by": "Greg Tomchyshyn", "dated": "2026-10-16",

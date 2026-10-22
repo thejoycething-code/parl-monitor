@@ -212,6 +212,11 @@ jobs:
         # the House's hosts answer 403. Skips itself when the House answered.
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/ca_openparliament.py --session 45-1 --if-refused | tee /tmp/ca-openparliament.log
+      - name: Ballots for stored House divisions on our ground that have none
+        # 23 October 2026 (tools/ca_openparliament.py --backfill-ballots): a
+        # division reclassified onto our ground after its session ended.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/ca_openparliament.py --backfill-ballots --minutes 10
       - name: Senate debates since the last sitting read
         # 3 October 2026 (tools/ca_senate_debates.py): floor speeches on our
         # ground, chamber='senate'. After ca_senate, which stores the

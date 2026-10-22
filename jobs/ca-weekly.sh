@@ -92,6 +92,12 @@ collect python3 tools/ca_hansard.py --session 45-1
 # an earlier Thursday), which the week ahead parses while the Projected Order
 # of Business refuses us.
 collect python3 tools/ca_openparliament.py --session 45-1 --if-refused
+# Ballots for any STORED House division on our ground that has none (23
+# October 2026): one that gained an area by reclassification after its
+# session keeps positions_fetched=0, and a reading on it places nobody. From
+# openparliament.ca; a division is stored only when its ballots match the
+# House's own tally. Usually nothing to do.
+collect python3 tools/ca_openparliament.py --backfill-ballots --minutes 10
 collect python3 tools/ca_senate_debates.py --session 45-1 --budget-seconds 900
 # Written questions and the government's answers (19 October 2026,
 # tools/ca_chamber.py, tools/pq_answers.py, src/pq_answers_ca.py): the House's
