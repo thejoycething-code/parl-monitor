@@ -68,6 +68,7 @@ import json
 import os
 import re
 
+from src import ca_country_source as cas
 from src import country5ca as c5
 from src import readings5ca as r5
 
@@ -88,7 +89,53 @@ SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{1,60}$")
 # notes; the rest follow the same two-letter pattern and are to be checked in
 # Looker before the first pull. The loader accepts any prefix in the file and
 # reports the ones it saw.
-LIST_PREFIX = {cc: cc.upper() for cc in c5.COUNTRIES}
+# Canada reads through its own source (src/ca_country_source.py), never
+# through src/country5ca.SPECS, whose Sunday drafting would rewrite its
+# hand-signed config/ca_stance.yaml (22 October 2026).
+COUNTRIES = tuple(c5.COUNTRIES) + (cas.CC,)
+LIST_PREFIX = {cc: cc.upper() for cc in COUNTRIES}
+
+
+class _CaSpec:
+    cc, name, chambers, labels = cas.CC, cas.NAME, cas.CHAMBERS, cas.LABELS
+    side = staticmethod(cas.side)
+    refs = staticmethod(cas.refs)
+
+
+def spec_of(cc):
+    if cc == cas.CC:
+        return _CaSpec
+    return c5.SPECS[cc]
+
+
+def known(cc):
+    return cc == cas.CC or cc in c5.SPECS
+
+
+def load_entries(cc, config_dir=None, conn=None):
+    if cc == cas.CC:
+        return cas.load(config_dir, conn)
+    return c5.load(cc, config_dir)
+
+
+def store_divisions(conn, cc):
+    return cas.divisions(conn) if cc == cas.CC else c5.divisions(conn, cc)
+
+
+def store_positions(conn, cc, key):
+    return cas.positions(conn, key) if cc == cas.CC else c5.positions(conn, cc, key)
+
+
+def five_ca_rows(conn, cc, chamber, area, entries, today=None, config_dir=None):
+    if cc == cas.CC:
+        return cas.build_rows(conn, chamber, area, entries, today, config_dir)
+    return c5.build_rows(conn, cc, chamber, area, entries, today)
+
+
+def roster_rows(conn, cc):
+    if cc == cas.CC:
+        return cas.roster_rows(conn)
+    return c5._rows(conn, c5.SPECS[cc].roster_sql)
 
 
 def area_name(area):
@@ -143,23 +190,23 @@ def list_campaigns(cc=None, base=None):
 
 # --- the area in a chamber -------------------------------------------------------------
 
-def area_entries(cc, chamber, area, config_dir=None):
+def area_entries(cc, chamber, area, config_dir=None, conn=None):
     """The stance entries (drafts included) for one chamber and area."""
-    divs, _, _ = c5.load(cc, config_dir)
+    divs, _, _ = load_entries(cc, config_dir, conn)
     return {k: e for k, e in divs.items()
             if area in (e.get("areas") or []) and str(e.get("chamber") or "") == str(chamber)}
 
 
-def chambers_for(cc, area, config_dir=None):
-    divs, _, _ = c5.load(cc, config_dir)
+def chambers_for(cc, area, config_dir=None, conn=None):
+    divs, _, _ = load_entries(cc, config_dir, conn)
     return sorted({str(e.get("chamber") or "") for e in divs.values()
                    if area in (e.get("areas") or [])})
 
 
-def resolve_chamber(cc, area, chamber=None, config_dir=None):
+def resolve_chamber(cc, area, chamber=None, config_dir=None, conn=None):
     """The chamber to use, or raise ValueError saying what to pass."""
-    spec = c5.SPECS[cc]
-    have = chambers_for(cc, area, config_dir)
+    spec = spec_of(cc)
+    have = chambers_for(cc, area, config_dir, conn)
     if chamber:
         matches = [k for k, v in spec.chambers.items()
                    if chamber.lower() in (k.lower(), str(v).lower())]
@@ -181,22 +228,25 @@ def resolve_chamber(cc, area, chamber=None, config_dir=None):
 
 
 def readiness(entries):
-    """{'confirmed': n, 'unconfirmed': n, 'placing': n} over an area's entries."""
+    """{'confirmed': n, 'unconfirmed': n, 'placing': n} over an area's entries.
+    A signed procedural entry (`placeable: false`, never placing anyone) is not
+    waiting for anything, so it is not counted as unconfirmed (22 October 2026:
+    Canada's 205 procedural entries read as "not yet confirmed")."""
     conf = [e for e in entries.values() if r5.status(e) == "confirmed"]
+    waiting = [e for e in entries.values() if r5.status(e) in ("draft", "unread")]
     placing = [e for e in conf if any((e.get(k) or 0) != 0 for k in ("yea", "nay"))]
-    return {"confirmed": len(conf), "unconfirmed": len(entries) - len(conf),
-            "placing": len(placing)}
+    return {"confirmed": len(conf), "unconfirmed": len(waiting), "placing": len(placing)}
 
 
 def placements(conn, cc, chamber, area, config_dir=None, today=None):
     """(rows, readiness): src/country5ca.build_rows over CONFIRMED readings only."""
-    entries = area_entries(cc, chamber, area, config_dir)
-    rows, _, _ = c5.build_rows(conn, cc, chamber, area, entries, today)
+    entries = area_entries(cc, chamber, area, config_dir, conn)
+    rows, _, _ = five_ca_rows(conn, cc, chamber, area, entries, today, config_dir)
     return rows, readiness(entries)
 
 
 def state_line(cc, chamber, area, ready):
-    spec = c5.SPECS[cc]
+    spec = spec_of(cc)
     where = "{0}, {1}, {2}".format(spec.name, spec.chambers.get(chamber, chamber), area_name(area))
     if ready["placing"]:
         return "{0}: {1} confirmed reading(s) place members ({2} not yet confirmed).".format(
@@ -212,13 +262,13 @@ def open_campaign(conn, cc, area, slug, label=None, chamber=None, petitions=None
                   config_dir=None, base=None, today=None):
     """Snapshot the placements as the campaign's prediction. Returns the
     campaign dict (saved). Re-opening keeps targets, outcomes and petitions."""
-    if cc not in c5.SPECS:
+    if not known(cc):
         raise ValueError("unknown country {0}".format(cc))
     if not SLUG.match(slug or ""):
         raise ValueError("slug: lower case letters, digits and hyphens, e.g. 'pl-abortion-2026'")
     if area in r5.excluded_areas(ROOT):
         raise ValueError("{0} is collated only, not a 5CA area".format(area_name(area)))
-    chamber = resolve_chamber(cc, area, chamber, config_dir)
+    chamber = resolve_chamber(cc, area, chamber, config_dir, conn)
     today = today_iso(today)
     rows, ready = placements(conn, cc, chamber, area, config_dir, today)
     old = load_campaign(cc, slug, base) or {}
@@ -232,7 +282,7 @@ def open_campaign(conn, cc, area, slug, label=None, chamber=None, petitions=None
             for r in rows if r.get("sitting")]
     camp = {
         "cc": cc, "slug": slug, "area": area, "chamber": chamber,
-        "label": label or old.get("label") or "{0}: {1}".format(c5.SPECS[cc].name, area_name(area)),
+        "label": label or old.get("label") or "{0}: {1}".format(spec_of(cc).name, area_name(area)),
         "opened": old.get("opened") or today, "snapshot_on": today,
         "state": "placed" if ready["placing"] else AWAITING,
         "readings": ready, "snapshot": snap,
@@ -272,14 +322,14 @@ def candidates(conn, cc, chamber, area, config_dir=None):
     """Members by their vote record on the area's votes whose readings are
     NOT confirmed. Each is labelled NOT_A_TARGET and carries no direction:
     only how they voted, as the chamber records it."""
-    spec = c5.SPECS[cc]
-    entries = area_entries(cc, chamber, area, config_dir)
+    spec = spec_of(cc)
+    entries = area_entries(cc, chamber, area, config_dir, conn)
     pending = sorted((e for e in entries.values() if r5.status(e) != "confirmed"
                       and e.get("placeable") is not False),
                      key=lambda e: (str(e.get("dated") or ""), str(e["key"])))
     per = {}
     for e in pending:
-        for p in c5.positions(conn, cc, str(e["key"])):
+        for p in store_positions(conn, cc, str(e["key"])):
             side = spec.side(p["position"])
             rec = per.setdefault(str(p["member_id"]), {
                 "member_id": str(p["member_id"]), "name": p["name"], "party": p["party"],
@@ -306,9 +356,9 @@ def candidates(conn, cc, chamber, area, config_dir=None):
 
 
 def roster(conn, cc, chamber=None):
-    spec = c5.SPECS[cc]
+    spec = spec_of(cc)
     out = {}
-    for m in c5._rows(conn, spec.roster_sql):
+    for m in roster_rows(conn, cc):
         if chamber and str(m.get("chamber") or chamber) not in (chamber, spec.chambers.get(chamber)):
             continue
         out[str(m["member_id"])] = m
@@ -381,11 +431,11 @@ def drop_targets(camp, member_ids, base=None):
 def find_divisions(conn, cc, term, config_dir=None, limit=25):
     """[(division row, reading status)] whose wording, subject, key or bill
     refs contain the term, newest first."""
-    spec = c5.SPECS[cc]
-    divs, _, _ = c5.load(cc, config_dir)
+    spec = spec_of(cc)
+    divs, _, _ = load_entries(cc, config_dir, conn)
     t = c5.fold(term)
     out = []
-    for r in reversed(c5.divisions(conn, cc)):
+    for r in reversed(store_divisions(conn, cc)):
         hay = " ".join(c5.fold(str(x)) for x in [r["key"], r.get("question"), r.get("subject")]
                        + list(spec.refs(r) or []) if x)
         if t in hay:
@@ -400,10 +450,16 @@ def reading_status(e):
     if not e:
         return "no reading drafted (not watched or tier 1)"
     st = r5.status(e)
+    # An older stance file (Canada's) has no per-entry `status:`; an entry
+    # there is signed unless it says `draft: true`, and who signed it is in
+    # the file's own comments.
+    signed = e.get("status") == "confirmed" or ("status" not in e and not e.get("draft"))
     if st == "confirmed":
-        return "CONFIRMED by {0} on {1}".format(e.get("confirmed_by"), e.get("confirmed_on"))
+        if e.get("confirmed_by"):
+            return "CONFIRMED by {0} on {1}".format(e.get("confirmed_by"), e.get("confirmed_on"))
+        return "CONFIRMED (signed in the stance file)"
     if st == "unplaceable" or (e.get("placeable") is False):
-        return "procedural ({0})".format("confirmed" if e.get("status") == "confirmed" else AWAITING)
+        return "procedural ({0})".format("confirmed" if signed else AWAITING)
     if st == "unread":
         return "needs reading ({0})".format(AWAITING)
     return "draft ({0})".format(AWAITING)
@@ -428,14 +484,14 @@ def record_outcome(camp, conn, key, our_side, by=None, config_dir=None, today=No
         raise ValueError("--our-side must be yes or no: which way a member had to vote, as the "
                          "chamber records it, to be with us")
     cc = camp["cc"]
-    spec = c5.SPECS[cc]
-    row = next((r for r in c5.divisions(conn, cc) if r["key"] == str(key)), None)
+    spec = spec_of(cc)
+    row = next((r for r in store_divisions(conn, cc) if r["key"] == str(key)), None)
     if row is None:
         raise ValueError("no division {0} in the {1} store (find it with `find`)".format(key, cc))
     if str(row.get("chamber")) != str(camp["chamber"]):
         raise ValueError("division {0} is in {1}, the campaign is in {2}".format(
             key, row.get("chamber"), camp["chamber"]))
-    divs, _, _ = c5.load(cc, config_dir)
+    divs, _, _ = load_entries(cc, config_dir, conn)
     e = divs.get(str(key))
     signed = implied_side(e)
     if signed and signed != our_side:
@@ -463,13 +519,13 @@ def score(camp, conn):
     """Per-member outcome rows and the summary (the UK's evaluate.evaluate,
     by the store's own positions)."""
     cc = camp["cc"]
-    spec = c5.SPECS[cc]
+    spec = spec_of(cc)
     targets = {t["member_id"] for t in camp["targets"]}
     if not camp["outcomes"]:
         return {"rows": [], "summary": {}, "targets": []}
     ballots, names = {}, {}
     for o in camp["outcomes"]:
-        for p in c5.positions(conn, cc, o["key"]):
+        for p in store_positions(conn, cc, o["key"]):
             mid = str(p["member_id"])
             names.setdefault(mid, (p["name"], p["party"]))
             side = spec.side(p["position"])
@@ -540,7 +596,7 @@ def score(camp, conn):
 
 
 def score_text(camp, result):
-    spec = c5.SPECS[camp["cc"]]
+    spec = spec_of(camp["cc"])
     s = result["summary"]
     out = ["{0} -- {1}; {2}, area {3} ({4}); snapshot {5}, {6}".format(
         camp["slug"], camp["label"], spec.chambers.get(camp["chamber"], camp["chamber"]),
@@ -696,7 +752,7 @@ def named_members(rows, members):
 
 def performance(cc, camp=None, conn=None, looker_dir=None):
     """(status, lines). status is 'no data' or 'joined'."""
-    spec = c5.SPECS[cc]
+    spec = spec_of(cc)
     rows = read_performance(cc, looker_dir)
     if rows is None:
         return "no data", [

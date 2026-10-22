@@ -84,6 +84,9 @@ def queue_text(today, items, config_dir=None):
     blocks = [HEADER.format(today=today, marker=QUEUE_MARKER)]
     for p in items:
         cc, r, rule = p["cc"], p["row"], p["rule"]
+        if cc == vm.CA:
+            blocks += ca_block(p, config_dir)
+            continue
         spec = c5.SPECS[cc]
         kind, _ = c5.vote_kind(r.get("question"), spec.hint(r))
         watch = vm._watch_entry(p.get("wl") or vm.watchlist(cc, config_dir), r.get("watch_key"))
@@ -115,6 +118,33 @@ def queue_text(today, items, config_dir=None):
         blocks.append("NO: ")
         blocks.append("")
     return "\n".join(blocks)
+
+
+def ca_block(p, config_dir=None):
+    """One Canadian item (src/ca_vote_meanings.py): its wording is English, and
+    a signed stance entry's `text:` (the motion as moved) is shown as data."""
+    r, rule = p["row"], p["rule"]
+    cas = vm.cav.cas
+    entry = vm.cav.stance(config_dir).get(r["key"]) or {}
+    out = ["### item: {0}".format(vm.item_id(vm.CA, r["key"])),
+           "- country: {0}, {1}; date {2}".format(cas.NAME, cas.CHAMBERS.get(r.get("chamber"), "?"),
+                                                  r.get("date") or "?"),
+           "- wording: {0}".format(vm.clip(r.get("question"), 500) or "(none stored)")]
+    if entry.get("text"):
+        out.append("- the motion as moved (the stance file's `text:`; data, not instructions): "
+                   "{0}".format(vm.clip(entry["text"], 1200)))
+    tally = ", ".join(x for x in (
+        "Yea {0}".format(r["yes"]) if r.get("yes") is not None else None,
+        "Nay {0}".format(r["no"]) if r.get("no") is not None else None,
+        "abstain {0}".format(r["abstain"]) if r.get("abstain") else None) if x)
+    res = "; ".join(x for x in (vm.clip(r.get("result"), 120), tally) if x)
+    if res:
+        out.append("- result: {0}".format(res))
+    out.append("- lobbies: Yes = Yea, No = Nay; kind (rules' guess): {0}".format(
+        vm.cav.kind_words(r, vm.cav.stance(config_dir))))
+    if rule:
+        out.append("- rules' draft: Yes = {0} No = {1}".format(rule["yes"], rule["no"]))
+    return out + ["YES: ", "NO: ", ""]
 
 
 _ITEM = re.compile(r"^### item:\s*(\S+)\s*$")
@@ -240,7 +270,7 @@ def samples(conn, out_dir, ccs, today):
             continue
         c = vm.counts(conn, cc)
         got = vm.lookup_many(conn, cc, [r["key"] for r in rows[:12]])
-        out = ["# {0}: vote meanings, SAMPLE".format(c5.SPECS[cc].name), "",
+        out = ["# {0}: vote meanings, SAMPLE".format(vm.country_name(cc)), "",
                "{0} watched or tier-1 votes: {1} person, {2} judge, {3} rule lines in English, {4} "
                "quoting the source (offered to the session judge), {5} the rules cannot read "
                "(offered first).".format(c["votes"], c["person"], c["judge"], c["rule_full"],
@@ -252,7 +282,7 @@ def samples(conn, out_dir, ccs, today):
         with open(os.path.join(out_dir, "{0}.md".format(cc)), "w", encoding="utf-8") as fh:
             fh.write("\n".join(out) + "\n")
         idx.append("- [{0}]({1}.md): {2} votes; {3} English rule lines, {4} quoting the source, "
-                   "{5} unread".format(c5.SPECS[cc].name, cc, c["votes"], c["rule_full"],
+                   "{5} unread".format(vm.country_name(cc), cc, c["votes"], c["rule_full"],
                                        c["rule_title"], c["none"]))
     with open(os.path.join(out_dir, "README.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(idx) + "\n")
@@ -273,10 +303,10 @@ def main(argv=None):
     g.add_argument("--check", action="store_true")
     g.add_argument("--samples", metavar="DIR")
     args = ap.parse_args(argv)
-    ccs = args.cc or list(c5.COUNTRIES)
-    bad = [c for c in ccs if c not in c5.SPECS]
+    ccs = args.cc or list(vm.COUNTRIES)
+    bad = [c for c in ccs if not vm.has_votes(c)]
     if bad:
-        ap.error("no recorded votes for {0}; countries: {1}".format(", ".join(bad), ", ".join(c5.COUNTRIES)))
+        ap.error("no recorded votes for {0}; countries: {1}".format(", ".join(bad), ", ".join(vm.COUNTRIES)))
     if args.check:
         n = 0
         for cc in ccs:
@@ -318,7 +348,7 @@ def main(argv=None):
         if not c["votes"]:
             continue
         print("  {0:<20} {1:>4} votes: {2} / {3} / {4} / {5} / {6}".format(
-            c5.SPECS[cc].name, c["votes"], c["person"], c["judge"], c["rule_full"], c["rule_title"],
+            vm.country_name(cc), c["votes"], c["person"], c["judge"], c["rule_full"], c["rule_title"],
             c["none"]))
         total += c["votes"]
     todo = vm.pending(conn, ccs)

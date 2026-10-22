@@ -735,7 +735,7 @@ def own_votes(subject):
 
 
 # Countries whose committee attendance is collected (src/attendance.py FETCHERS).
-ATTENDANCE_COUNTRIES = ("br", "fr", "cl", "nl", "co")
+ATTENDANCE_COUNTRIES = ("br", "fr", "cl", "nl", "co", "ca")
 # Countries whose packs show the plenary roll beside the speakers and the
 # members to watch (Portugal, whose votes are by group). Chile and Colombia
 # have a plenary roll too; their packs are left as they were.
