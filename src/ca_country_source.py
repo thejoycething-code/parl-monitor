@@ -360,6 +360,29 @@ def roster(conn):
 _CHAIR = ("speaker", "chair", "président", "presidente")
 
 
+# Where a person watches (and downloads) a speech's video (22 October 2026,
+# speech clips). ParlVu's robots.txt disallows every automated request, so the
+# tool never fetches it: it only writes the link a person opens. The House's own
+# Hansard puts a video timestamp beside each intervention (#Int-<id>), and its
+# committee pages embed the meeting's player at /embed/en/m/<meeting id>.
+EMBED = "https://www.ourcommons.ca/embed/en/m/{0}?ml=en&vt=watch"
+
+
+def watch_url(r, site_meeting_id=None, senate_url=None):
+    """The page a person opens to watch the speech at its moment, or None."""
+    chamber = r.get("chamber") or "commons"
+    committee = (r.get("forum") or "floor") == "committee"
+    if committee and chamber == "commons" and site_meeting_id:
+        return EMBED.format(site_meeting_id)
+    if chamber == "senate":
+        return senate_url
+    if not committee:
+        base = _hansard_url(r.get("sitting_key"))
+        sid = str(r.get("speech_id") or "")
+        return "{0}#Int-{1}".format(base, sid) if base and sid.isdigit() else base
+    return None
+
+
 def _hansard_url(sitting_key):
     bits = str(sitting_key or "").split("-")
     return HANSARD.format(*bits) if len(bits) == 3 else None
@@ -424,11 +447,12 @@ def speech_rows(conn, date=None, since=None, until=None):
     if not rows:
         return []
     names = roster(conn)
-    senate_urls, meetings = {}, {}
+    senate_urls, meetings, embeds = {}, {}, {}
     try:
         senate_urls = {r[0]: r[1] for r in conn.execute("SELECT sitting_key, url FROM ca_senate_sittings")}
-        meetings = {r[0]: r[1] for r in conn.execute(
-            "SELECT meeting_key, evidence_url FROM ca_committee_meetings")}
+        meetings, embeds = {}, {}
+        for r in conn.execute("SELECT meeting_key, evidence_url, site_meeting_id FROM ca_committee_meetings"):
+            meetings[r[0]], embeds[r[0]] = r[1], r[2]
     except Exception:                                       # noqa: BLE001
         pass
     out = []
@@ -458,5 +482,8 @@ def speech_rows(conn, date=None, since=None, until=None):
             "excerpt": r["excerpt"], "text": r["text"], "url": url, "areas": r["areas"],
             "matched_terms": r["matched_terms"], "tier": None, "bill_number": r["bill_number"],
             "session": session_of(r["sitting_key"]),
+            "time": r["time"],
+            "watch": watch_url(dict(r, chamber=chamber), embeds.get(r["sitting_key"]),
+                               senate_urls.get(r["sitting_key"])),
         })
     return out
