@@ -846,8 +846,8 @@ def page(folder, names=None, site_dir=None):
         files.append(("Drive folder: every cut, clip and caption file", drive_url, "Parliamentary Monitor"))
     if doc_url:
         files.append(("The report as a Google Doc", doc_url, "Google Docs"))
-    gh = "https://github.com/thejoycething-code/parl-monitor/tree/main/data/packs/" + row["slug"]
-    files.append(("The pack's working files (checklist, shot list, cut notes)", gh, "GitHub"))
+    # No link to the pack's folder on GitHub: the repo is private since 22
+    # October 2026, so staff without access would land on a 404.
     files_tab = '<section data-pane="files"><div class="pk-panel"><div class="pk-files">' + "".join(
         '<a href="{0}" target="_blank" rel="noopener">{1}<span>{2}</span></a>'.format(e(u, quote=True), e(t), e(s)) for t, u, s in files) + '</div></div></section>'
 
