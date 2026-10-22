@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Words since the last vote, for NL, CH, AT, FR and BE (src/country_since_vote.py).
+"""Words since the last vote, for the countries with speeches and votes (src/country_since_vote.py).
 
     python3 tools/country_since_vote.py --cc be                  # every area, to the terminal
     python3 tools/country_since_vote.py --cc fr --area 2 --write # data/briefs/fr-since-vote-area2.md
     python3 tools/country_since_vote.py --cc ch --queue-out /tmp/ch-reads.yaml [--queue-all]
     python3 tools/country_since_vote.py --cc ch --reads /tmp/ch-reads.yaml
+    python3 tools/country_since_vote.py --cc ca --area 2         # Canada (src/ca_country_source.py)
 
 Per area, each member's last recorded vote on it and what they have said on
 it since, with excerpts. The country version of tools/since_last_vote.py.
