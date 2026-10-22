@@ -1,0 +1,14 @@
+{
+  "name": "parl-monitor-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only MCP server over the Parliamentary Monitor's store, for CitizenGO staff (docs/mcp-server.md).",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "tokens": "node scripts/tokens.js",
+    "test": "node scripts/test-tools.js && node scripts/test-oauth.js && node scripts/test-security.js",
+    "test:tools": "node scripts/test-tools.js",
+    "test:oauth": "node scripts/test-oauth.js",
+    "test:security": "node scripts/test-security.js"
+  }
+}

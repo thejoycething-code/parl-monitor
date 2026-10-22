@@ -1,0 +1,472 @@
+"""Copy the store into the MCP's Supabase database (schema pm), nightly.
+
+    python3 tools/mcp_sync.py              # needs PM_SYNC_DSN
+    python3 tools/mcp_sync.py --dry-run    # fingerprints only, no connection
+
+The Parliamentary Monitor MCP (mcp_server/, Chris 22 October 2026: "for
+internal use first so it should get everything readable") answers staff from
+a Postgres copy of the store, because the store is one 2.5 GB SQLite file and
+Vercel can hold none of it. This is the copy. jobs/mcp-sync.sh runs it on the
+Mac Mini after mini_run.sh has pulled the published store.
+
+READ-ONLY on the store: opened with mode=ro, so the run can never change
+what the jobs publish. Writes go only to schema pm, as the pm_sync role
+(mcp_server/sql/setup.sql), which owns that schema and nothing else.
+
+EVERY TABLE, copied only when it changed. Each table's fingerprint is its row
+count plus a BLAKE2 hash of every row in the order SQLite returns them; an
+unchanged table is skipped, so a quiet night moves almost nothing over the
+Mini's home connection. A changed table is loaded beside the live one
+(<name>__load) with COPY, given the store's primary key and indexes, then
+swapped in by a rename inside one transaction: a reader sees the old table
+or the new one, never half of either.
+
+TYPES. SQLite types are advisory, so a column declared INTEGER can hold
+text. A column keeps its declared type (bigint, double precision, bytea)
+only when every value fits it; otherwise it is copied as text. Text values
+with NUL characters, which Postgres refuses, lose them.
+
+ALSO COPIED, from the repo rather than the store: the latest 5CA sheet of
+each kind (data/5ca/*.csv) into pm._fiveca, the member profiles
+(profiles/<cc>/*.md) into pm._profiles and the editions (editions/*.md) into
+pm._editions. Each set is reloaded whole when any of its files changed.
+
+Tables the store no longer has are dropped from pm. pm._tables records what
+each copy held; pm._sync_runs one row per run, for the MCP's freshness line.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime
+import glob
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STORE = os.path.join(ROOT, "data", "parl-monitor.db")
+SIDECAR = os.path.join(ROOT, "data", "parl-monitor.db.json")
+FIVECA_DIR = os.path.join(ROOT, "data", "5ca")
+PROFILES_DIR = os.path.join(ROOT, "profiles")
+EDITIONS_DIR = os.path.join(ROOT, "editions")
+
+SCHEMA = "pm"
+LOAD_SUFFIX = "__load"
+# Bookkeeping tables live in pm beside the copies; a store table can never be
+# named like them (SQLite names starting with an underscore are not used).
+OWN = ("_tables", "_sync_runs", "_fiveca", "_profiles", "_editions")
+PLACEMENTS = ("++", "+", "0", "-", "--")
+CSV_FIELD_LIMIT = 50 * 1024 * 1024
+
+
+# --- the store side ----------------------------------------------------------------
+
+def open_store(path=STORE):
+    return sqlite3.connect("file:{0}?mode=ro".format(path), uri=True)
+
+
+def q(name):
+    """A quoted identifier, for SQLite and Postgres alike."""
+    return '"' + str(name).replace('"', '""') + '"'
+
+
+def store_tables(conn):
+    return [r[0] for r in conn.execute(
+        "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%' "
+        "AND name NOT LIKE '\\_%' ESCAPE '\\' ORDER BY name")]
+
+
+def fingerprint(conn, table):
+    h = hashlib.blake2b(digest_size=16)
+    n = 0
+    for row in conn.execute("SELECT * FROM {0}".format(q(table))):
+        h.update(repr(row).encode("utf-8", "surrogatepass"))
+        n += 1
+    return n, "{0}:{1}".format(n, h.hexdigest())
+
+
+def pg_type(conn, table, column, declared):
+    """bigint / double precision / bytea when every value fits, else text."""
+    d = (declared or "").upper()
+    if "INT" in d:
+        want, pg = ("integer",), "bigint"
+    elif any(k in d for k in ("REAL", "FLOA", "DOUB")):
+        want, pg = ("integer", "real"), "double precision"
+    elif "BLOB" in d:
+        want, pg = ("blob",), "bytea"
+    else:
+        return "text"
+    bad = conn.execute(
+        "SELECT 1 FROM {0} WHERE {1} IS NOT NULL AND typeof({1}) NOT IN ({2}) LIMIT 1".format(
+            q(table), q(column), ", ".join("'{0}'".format(w) for w in want))).fetchone()
+    return "text" if bad else pg
+
+
+def columns(conn, table):
+    """[(name, pg type, pk position)] in the table's order."""
+    out = []
+    for cid, name, declared, notnull, default, pk in conn.execute(
+            "PRAGMA table_info({0})".format(q(table))):
+        out.append((name, pg_type(conn, table, name, declared), pk))
+    return out
+
+
+def indexes(conn, table):
+    """[[column, ...]] for each plain-column index (expression indexes skipped)."""
+    out = []
+    for row in conn.execute("PRAGMA index_list({0})".format(q(table))):
+        cols = [r[2] for r in conn.execute("PRAGMA index_info({0})".format(q(row[1])))]
+        if cols and all(c is not None for c in cols) and cols not in out:
+            out.append(cols)
+    return out
+
+
+def create_sql(conn, table):
+    row = conn.execute("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = ?",
+                       (table,)).fetchone()
+    return row[0] if row else None
+
+
+def clean(value):
+    if isinstance(value, str) and "\x00" in value:
+        return value.replace("\x00", "")
+    return value
+
+
+def text_value(value):
+    """A value bound for a text column: bytes become hex, numbers their text."""
+    if value is None or isinstance(value, str):
+        return clean(value)
+    if isinstance(value, bytes):
+        return value.hex()
+    return str(value)
+
+
+# --- the repo side -----------------------------------------------------------------
+
+def file_set_fingerprint(paths):
+    h = hashlib.blake2b(digest_size=16)
+    for p in sorted(paths):
+        st = os.stat(p)
+        h.update("{0}\0{1}\0{2}\n".format(os.path.relpath(p, ROOT), st.st_size,
+                                          int(st.st_mtime)).encode())
+    return "{0}:{1}".format(len(paths), h.hexdigest())
+
+
+SHEET_RE = (
+    # UK: 5ca-<issue>[-peers]-<YYYY-MM-DD>.csv
+    re.compile(r"^5ca-(?P<issue>.+?)(?P<peers>-peers)?-(?P<date>\d{4}-\d{2}-\d{2})$"),
+    # elsewhere: <cc>-5ca-<chamber>-<issue>.csv, or <cc>-5ca-<issue>.csv
+    re.compile(r"^(?P<cc>[a-z]+)-5ca-(?P<rest>.+)$"),
+)
+
+
+# The devolved sheets name no chamber: <cc>-5ca-<issue>.csv.
+ONE_CHAMBER = {"ni": "assembly", "sp": "holyrood", "sd": "senedd"}
+
+
+def sheet_of(stem):
+    """(key, country, chamber, issue, date) for a 5CA file name, or None.
+    The key names the sheet across dates, so only the latest of each is kept."""
+    m = SHEET_RE[0].match(stem)
+    if m:
+        chamber = "lords" if m.group("peers") else "commons"
+        return ("uk:{0}:{1}".format(chamber, m.group("issue")), "uk", chamber,
+                m.group("issue"), m.group("date"))
+    m = SHEET_RE[1].match(stem)
+    if m:
+        cc, rest = m.group("cc"), m.group("rest")
+        dated = re.match(r"^(.+)-(\d{4}-\d{2}-\d{2})$", rest)
+        date = dated.group(2) if dated else None
+        rest = dated.group(1) if dated else rest
+        if cc in ONE_CHAMBER:
+            chamber, issue = ONE_CHAMBER[cc], rest
+        else:
+            parts = rest.split("-", 1)
+            chamber, issue = (parts[0], parts[1]) if len(parts) == 2 else (None, rest)
+        return ("{0}:{1}".format(cc, rest), cc, chamber, issue, date)
+    return None
+
+
+def latest_sheets(directory=FIVECA_DIR):
+    """{key: (path, country, chamber, issue, date)}, the newest file of each sheet.
+    An undated file is the sheet as it stands (its job rewrites it in place), so
+    it beats the dated copies kept beside it; among dated files the latest wins."""
+    best = {}
+    for path in glob.glob(os.path.join(directory, "*.csv")):
+        stem = os.path.basename(path)[:-4]
+        if "evaluate" in stem:      # a vote's evaluation (5ca-evaluate-tia-*), not a sheet
+            continue
+        got = sheet_of(stem)
+        if not got:
+            continue
+        key, cc, chamber, issue, date = got
+        rank = (date or "9999-99-99", os.path.getmtime(path))
+        if key not in best or rank > best[key][0]:
+            best[key] = (rank, (path, cc, chamber, issue, date))
+    out = {k: v[1] for k, v in best.items()}
+    # The Westminster sheets are written as a set, every one dated the Monday it
+    # was built. One whose latest file is older than its chamber's newest is a
+    # retired name ("prostitution" became "prostitution-trafficking-and-sexual-
+    # exploitation"), not the current view: leave it out. Elsewhere a sheet's
+    # latest file stands, dated or not.
+    newest = {}
+    for path, cc, chamber, issue, date in out.values():
+        if cc == "uk":
+            newest[chamber] = max(newest.get(chamber, ""), date)
+    return {k: v for k, v in out.items() if v[1] != "uk" or v[4] == newest[v[2]]}
+
+
+def placement_of(row):
+    for p in PLACEMENTS:
+        if str(row.get(p) or "").strip():
+            return p
+    return None
+
+
+def _int(v):
+    try:
+        return int(str(v).strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def fiveca_rows(directory=FIVECA_DIR):
+    csv.field_size_limit(CSV_FIELD_LIMIT)
+    for key, (path, cc, chamber, issue, date) in sorted(latest_sheets(directory).items()):
+        sheet = os.path.basename(path)[:-4]
+        with open(path, newline="", encoding="utf-8") as f:
+            # A NUL byte is dropped before the csv module sees it: Python
+            # before 3.11 refuses a line that holds one ("line contains NUL").
+            for i, row in enumerate(csv.DictReader(line.replace("\0", "") for line in f), 1):
+                name = (row.get("Decision-Maker") or "").strip()
+                if not name:
+                    continue
+                yield (sheet, cc, chamber, issue, date, i, clean(name), placement_of(row),
+                       clean(row.get("Target (Y/N)")), clean(row.get("Based on")),
+                       clean(row.get("Confidence")), _int(row.get("Evidence items")),
+                       json.dumps({k: clean(v) for k, v in row.items() if k}, ensure_ascii=False))
+
+
+def profile_rows(directory=PROFILES_DIR):
+    for path in sorted(glob.glob(os.path.join(directory, "*", "*.md"))):
+        cc = os.path.basename(os.path.dirname(path))
+        if cc == "samples" or os.path.basename(path) == "index.md":
+            continue
+        body = open(path, encoding="utf-8").read()
+        first = body.split("\n", 1)[0]
+        name = first[2:].strip() if first.startswith("# ") else os.path.basename(path)[:-3]
+        yield (cc, os.path.relpath(path, directory), clean(name), clean(body))
+
+
+EDITION_DATE = re.compile(r"(\d{4}-\d{2}-\d{2})")
+
+
+def edition_rows(directory=EDITIONS_DIR):
+    for path in sorted(glob.glob(os.path.join(directory, "**", "*.md"), recursive=True)):
+        rel = os.path.relpath(path, directory)
+        base = os.path.basename(path)
+        m = EDITION_DATE.search(base)
+        country = None
+        if base.startswith("parliamentary-monitor-"):
+            country = "uk"          # the Westminster edition's own name
+        elif "-monitor-" in base:
+            country = base.split("-", 1)[0]
+        yield (rel, country, m.group(1) if m else None,
+               clean(open(path, encoding="utf-8").read()))
+
+
+# --- the Postgres side -------------------------------------------------------------
+
+def copy_table(pg, store, table, cols):
+    """Load a store table into pm.<table>__load. Returns the row count."""
+    load = table + LOAD_SUFFIX
+    with pg.cursor() as cur:
+        cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(load)))
+        cur.execute("CREATE TABLE {0}.{1} ({2})".format(
+            SCHEMA, q(load), ", ".join("{0} {1}".format(q(c), t) for c, t, _ in cols)))
+        text_cols = [i for i, (_, t, _) in enumerate(cols) if t == "text"]
+        n = 0
+        with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
+                SCHEMA, q(load), ", ".join(q(c) for c, _, _ in cols))) as cp:
+            for row in store.execute("SELECT {0} FROM {1}".format(
+                    ", ".join(q(c) for c, _, _ in cols), q(table))):
+                if text_cols:
+                    row = list(row)
+                    for i in text_cols:
+                        row[i] = text_value(row[i])
+                cp.write_row(row)
+                n += 1
+    return n
+
+
+def finish_table(pg, table, cols, idx, run_tag):
+    """Key, index and swap pm.<table>__load in for pm.<table>."""
+    load = table + LOAD_SUFFIX
+    pk = [c for c, _, k in sorted(cols, key=lambda c: c[2]) if k]
+    with pg.cursor() as cur:
+        if pk:
+            # SQLite lets a key hold NULLs and duplicates that Postgres refuses;
+            # the copy is still useful without the constraint, so keep it.
+            cur.execute("SAVEPOINT pk")
+            try:
+                cur.execute("ALTER TABLE {0}.{1} ADD PRIMARY KEY ({2})".format(
+                    SCHEMA, q(load), ", ".join(q(c) for c in pk)))
+                cur.execute("RELEASE SAVEPOINT pk")
+            except Exception as e:   # noqa: BLE001 - any refusal leaves it unkeyed
+                cur.execute("ROLLBACK TO SAVEPOINT pk")
+                print("  {0}: no primary key ({1})".format(table, str(e).splitlines()[0]))
+        for i, icols in enumerate(idx):
+            if icols == pk:
+                continue
+            name = "ix_{0}_{1}".format(hashlib.md5(table.encode()).hexdigest()[:12],
+                                       "{0}_{1}".format(run_tag, i))
+            cur.execute("CREATE INDEX {0} ON {1}.{2} ({3})".format(
+                q(name), SCHEMA, q(load), ", ".join(q(c) for c in icols)))
+        cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(table)))
+        cur.execute("ALTER TABLE {0}.{1} RENAME TO {2}".format(SCHEMA, q(load), q(table)))
+        cur.execute("ANALYZE {0}.{1}".format(SCHEMA, q(table)))
+
+
+def record_table(pg, table, rows, fp, cols, sql):
+    with pg.cursor() as cur:
+        cur.execute(
+            "INSERT INTO pm._tables (name, rows, fingerprint, columns, create_sql, synced_at) "
+            "VALUES (%s, %s, %s, %s, %s, now()) ON CONFLICT (name) DO UPDATE SET "
+            "rows = excluded.rows, fingerprint = excluded.fingerprint, "
+            "columns = excluded.columns, create_sql = excluded.create_sql, synced_at = now()",
+            (table, rows, fp, json.dumps([{"name": c, "type": t} for c, t, _ in cols]), sql))
+
+
+def known_fingerprints(pg):
+    with pg.cursor() as cur:
+        cur.execute("SELECT name, fingerprint FROM pm._tables")
+        return dict(cur.fetchall())
+
+
+def reload_set(pg, table, cols, rows):
+    """Replace a bookkeeping table's contents whole, in the caller's transaction."""
+    with pg.cursor() as cur:
+        cur.execute("DELETE FROM pm.{0}".format(table))
+        n = 0
+        with cur.copy("COPY pm.{0} ({1}) FROM STDIN".format(table, ", ".join(cols))) as cp:
+            for row in rows:
+                cp.write_row(row)
+                n += 1
+    return n
+
+
+FILE_SETS = (
+    ("_fiveca", lambda: glob.glob(os.path.join(FIVECA_DIR, "*.csv")),
+     ("sheet", "country", "chamber", "issue", "sheet_date", "row_no", "decision_maker",
+      "placement", "target", "based_on", "confidence", "evidence_items", "data"),
+     fiveca_rows),
+    ("_profiles", lambda: glob.glob(os.path.join(PROFILES_DIR, "*", "*.md")),
+     ("country", "file", "name", "body"), profile_rows),
+    ("_editions", lambda: glob.glob(os.path.join(EDITIONS_DIR, "**", "*.md"), recursive=True),
+     ("file", "country", "published", "body"), edition_rows),
+)
+
+
+def sidecar():
+    try:
+        with open(SIDECAR, encoding="utf-8") as f:
+            d = json.load(f)
+        return d.get("sha256"), d.get("published_utc")
+    except (OSError, ValueError):
+        return None, None
+
+
+def sync(dsn, store_path=STORE, only=None):
+    import psycopg   # the Mini's venv only (docs/mcp-server.md); nothing else needs it
+
+    started = datetime.datetime.now(datetime.timezone.utc)
+    run_tag = started.strftime("%y%m%d%H%M")
+    store = open_store(store_path)
+    loaded = kept = 0
+    with psycopg.connect(dsn, autocommit=False) as pg:
+        pg.execute("SET statement_timeout = 0")
+        known = known_fingerprints(pg)
+        pg.commit()
+        tables = store_tables(store)
+        for table in tables:
+            if only and table not in only:
+                continue
+            t0 = time.time()
+            rows, fp = fingerprint(store, table)
+            if known.get(table) == fp:
+                kept += 1
+                continue
+            cols = columns(store, table)
+            if not cols:
+                continue
+            n = copy_table(pg, store, table, cols)
+            finish_table(pg, table, cols, indexes(store, table), run_tag)
+            record_table(pg, table, n, fp, cols, create_sql(store, table))
+            pg.commit()
+            loaded += 1
+            print("  {0}: {1:,} rows in {2:.0f}s".format(table, n, time.time() - t0))
+        if not only:
+            gone = sorted(set(known) - set(tables) - set(OWN))
+            for table in gone:
+                pg.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(table)))
+                pg.execute("DELETE FROM pm._tables WHERE name = %s", (table,))
+                print("  {0}: gone from the store, dropped".format(table))
+            pg.commit()
+            for name, paths, cols, rows in FILE_SETS:
+                fp = file_set_fingerprint(paths())
+                if known.get(name) == fp:
+                    continue
+                n = reload_set(pg, name, cols, rows())
+                record_table(pg, name, n, fp, [(c, "", 0) for c in cols], None)
+                pg.commit()
+                print("  {0}: {1:,} rows".format(name, n))
+            # The MCP's brute-force log keeps 30 days (mcp_server/sql/setup.sql).
+            pg.execute("DELETE FROM public.pm_auth_failures WHERE at < now() - interval '30 days'")
+            pg.commit()
+        sha, published = sidecar()
+        pg.execute(
+            "INSERT INTO pm._sync_runs (started_at, finished_at, store_sha256, "
+            "store_published_utc, tables_loaded, tables_kept) VALUES (%s, now(), %s, %s, %s, %s)",
+            (started, sha, published, loaded, kept))
+        pg.commit()
+    print("mcp_sync: {0} table(s) copied, {1} unchanged".format(loaded, kept))
+    return loaded, kept
+
+
+def dry_run(store_path=STORE):
+    store = open_store(store_path)
+    for table in store_tables(store):
+        rows, fp = fingerprint(store, table)
+        print("{0}\t{1}\t{2}".format(table, rows, fp))
+    for name, paths, _, _ in FILE_SETS:
+        print("{0}\t-\t{1}".format(name, file_set_fingerprint(paths())))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--dry-run", action="store_true", help="fingerprints only, no connection")
+    ap.add_argument("--table", action="append", help="copy only this table (repeatable)")
+    args = ap.parse_args(argv)
+    if not os.path.exists(STORE):
+        print("mcp_sync: no store at {0}".format(STORE))
+        return 1
+    if args.dry_run:
+        dry_run()
+        return 0
+    dsn = os.environ.get("PM_SYNC_DSN")
+    if not dsn:
+        print("mcp_sync: PM_SYNC_DSN is not set (~/runner/env on the Mini)")
+        return 1
+    sync(dsn, only=set(args.table) if args.table else None)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
