@@ -174,6 +174,24 @@ def westminster_events(conn):
 
 # ---------------------------------------------------------------- gathering
 
+ROSTER = {
+    "mps": "SELECT id, name, party, seat FROM members WHERE current_mp = 1",
+    "peers": "SELECT id, name, party, seat FROM members WHERE current_peer = 1",
+    "msps": "SELECT person_id, CASE WHEN instr(name, ', ') > 0 THEN COALESCE(preferred_name, substr(name, instr(name, ', ') + 2)) "
+            "|| ' ' || substr(name, 1, instr(name, ', ') - 1) ELSE name END, party, constituency FROM sp_members WHERE is_current = 1",
+    "ms": "SELECT person_id, name, party, post FROM sd_members WHERE end_date IS NULL",
+    "mlas": "SELECT person_id, COALESCE(display_name, name), party, constituency FROM ni_members",
+}
+
+
+def roster(conn, slug):
+    """[(key, name, party, seat)]: everyone sitting in a chamber, by its member list."""
+    try:
+        return [(str(r[0]), r[1], r[2], r[3]) for r in conn.execute(ROSTER[slug])]
+    except Exception:                                       # noqa: BLE001
+        return []
+
+
 def gather(conn, today, site_dir):
     """[{chamber row, members: [person]}] for the five chambers."""
     from src import parties, uk_vote_pages as uvp
@@ -210,6 +228,23 @@ def gather(conn, today, site_dir):
     for slug, label, code, chamber, title, parliament in CHAMBERS:
         data = built.get(code)
         people = []
+
+        def _person(key, name, party, seat, votes, own, slug=slug, code=code):
+            f = facts.get(key, {}) if code == "uk" else {}
+            return {
+                "key": key, "slug": slug, "name": name, "party": party, "seat": seat or "",
+                "colour": parties.info(party)[0] if party else None,
+                "votes": votes, "own": own,
+                "took": len(votes), "good": sum(1 for v in votes if v["v"] == "good"),
+                "bad": sum(1 for v in votes if v["v"] == "bad"), "rebels": sum(1 for v in votes if v["reb"]),
+                "auto": any(v["auto"] for v in votes),
+                "facts": f, "chips": chips.get(key, []) if code == "uk" else [],
+                "events": events.get(key, {}) if code == "uk" else None,
+                "said": said.get(key, []) if code == "uk" else [],
+                "photo": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(key) if code == "uk" and key.isdigit() else None,
+                "bio": bios.get("{0}:{1}".format(slug, key)),
+            }
+
         if data:
             words, groups = data["words"], data["groups"]
             keys = data.get("_keys") or []
@@ -238,21 +273,16 @@ def gather(conn, today, site_dir):
                                   "v": verdict, "auto": bool(d.get("v") and d["v"].get("auto")) and verdict is not None,
                                   "reb": i in (d.get("rb") or []), "u": d.get("u"), "a": d.get("a") or [],
                                   "res": d.get("r"), "y": d.get("y"), "n": d.get("n")})
-                f = facts.get(key, {}) if code == "uk" else {}
-                person = {
-                    "key": key, "slug": slug, "name": m[0], "party": m[1], "seat": m[3] or "",
-                    "colour": parties.info(m[1])[0] if m[1] else None,
-                    "votes": votes, "own": len(own),
-                    "took": len(votes), "good": sum(1 for v in votes if v["v"] == "good"),
-                    "bad": sum(1 for v in votes if v["v"] == "bad"), "rebels": sum(1 for v in votes if v["reb"]),
-                    "auto": any(v["auto"] for v in votes),
-                    "facts": f, "chips": chips.get(key, []) if code == "uk" else [],
-                    "events": events.get(key, {}) if code == "uk" else None,
-                    "said": said.get(key, []) if code == "uk" else [],
-                    "photo": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(key) if code == "uk" and key.isdigit() else None,
-                    "bio": bios.get("{0}:{1}".format(slug, key)),
-                }
-                people.append(person)
+                people.append(_person(key, m[0], m[1], m[3], votes, len(own)))
+        # Sitting members no division we hold names (Sinn Féin's abstentionist
+        # MPs, peers who rarely vote, members newly elected): a profile all the
+        # same, from the member list, with an empty voting record (Christopher,
+        # 23 October 2026: "What about the missing politicians. Fill the gaps").
+        seen = {p["key"] for p in people}
+        own = len([d for d in data["divisions"] if not chamber or chamber in (d.get("c") or "")]) if data else 0
+        for key, name, party, seat in roster(conn, slug):
+            if key not in seen:
+                people.append(_person(key, name, party, seat, [], own))
         people.sort(key=lambda p: (p["name"].split()[-1].lower() if p["name"] else "", p["name"]))
         out.append({"slug": slug, "label": label, "code": code, "chamber": chamber, "title": title,
                     "parliament": parliament, "people": people,
@@ -406,7 +436,10 @@ def _votes_tab(person, ch):
     filt = ('<div class="pp-filt"><button class="on" data-f="all">All<em>{0}</em></button><button data-f="good">With us<em>{1}</em></button>'
             '<button data-f="bad">Against us<em>{2}</em></button><button data-f="reb">Against their group<em>{3}</em></button></div>').format(
         len(votes), person["good"], person["bad"], person["rebels"])
-    body = (filt + cards) if votes else '<p class="pp-empty">No recorded vote on our issues in the divisions this monitor tracks.</p>'
+    empty = "No recorded vote on our issues in the divisions this monitor tracks."
+    if person.get("slug") == "mps" and (person.get("party") or "").startswith("Sinn F"):
+        empty = "Sinn Féin MPs don't take their seats at Westminster, so they never vote there."
+    body = (filt + cards) if votes else '<p class="pp-empty">' + empty + '</p>'
     note = ('<p class="pp-note">The divisions, positions and verdicts are the {0} vote page\'s own (<a href="{1}">every division</a>). '
             '{2}</p>').format(e(ch["parliament"]), VOTE_PAGE[ch["code"]],
                               "* An automatic verdict from our settled positions, not signed off." if person["auto"] else "")

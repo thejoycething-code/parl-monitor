@@ -124,3 +124,22 @@ class BiographyAndLinks(unittest.TestCase):
             self.assertNotIn("uk-votes.html#m=", text, rel)
             if rel.startswith("tools/") or rel.endswith("fca_page.html"):     # the matrix template gets its prefix at build
                 self.assertIn("politicians/", text, rel)
+
+
+class EverySittingMember(unittest.TestCase):
+    """Christopher, 23 October 2026: "What about the missing politicians. Fill
+    the gaps." A member no tracked division names still gets a profile."""
+
+    def test_the_roster_fills_what_the_vote_records_miss(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE members (id, name, party, seat, house, current_mp, since, list_as, current_peer)")
+        conn.execute("INSERT INTO members VALUES (4245, 'Paul Maskey', 'Sinn Féin', 'Belfast West', 'Commons', 1, NULL, NULL, 0)")
+        conn.execute("INSERT INTO members VALUES (1, 'Baroness Hale of Richmond', 'Crossbench', NULL, 'Lords', 0, NULL, NULL, 1)")
+        self.assertEqual(politicians.roster(conn, "mps"), [("4245", "Paul Maskey", "Sinn Féin", "Belfast West")])
+        self.assertEqual([r[1] for r in politicians.roster(conn, "peers")], ["Baroness Hale of Richmond"])
+        self.assertEqual(politicians.roster(conn, "msps"), [])                    # no table: no rows, no crash
+
+    def test_an_abstentionist_mp_is_told_apart(self):
+        sf = dict(PERSON, party="Sinn Féin", votes=[], took=0, good=0, bad=0)
+        self.assertIn("never vote there", politicians.profile_page(sf, CH))
+        self.assertIn("No recorded vote", politicians.profile_page(dict(PERSON, votes=[], took=0), CH))
