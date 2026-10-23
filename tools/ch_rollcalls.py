@@ -1222,7 +1222,11 @@ def main():
         print("ch-rollcalls: {0} member(s) sitting since {1}".format(
             pull_members(conn, client, today, since), since))
     if not args.no_businesses:
-        pull_businesses(conn, client, tax, today, args.period)
+        # An earlier period is read whole by its submission period (the
+        # history backfill, 23 October 2026: Chris, "backfill everyone back to
+        # 2010"); before, a non-empty store read by Modified and ignored it.
+        pull_businesses(conn, client, tax, today, args.period,
+                        full=int(args.period) != CURRENT_PERIOD)
     if not args.no_divisions:
         nr, sr, g, cache, sr_found, nr_gaps = pull_divisions(conn, client, tax, today, sessions,
                                                              budget=budget)
