@@ -122,8 +122,16 @@ def sessions_for(since, today):
     return out
 
 
-def uid(session, n):
-    return "CRSANR5L{0}{1}N{2:03d}".format(LEG, session, n)
+def uid(session, n, leg=None):
+    return "CRSANR5L{0}{1}N{2:03d}".format(leg or LEG, session, n)
+
+
+def leg_of(run):
+    """An earlier legislature (--term, the history backfill, 23 October 2026:
+    Chris, "backfill everyone back to 2010"). Asked live that day: the 15th's
+    comptes rendus are at the same /dyn/opendata/ address
+    (CRSANR5L15S2018O1N100, 1.4 MB); the 14th's are not (404)."""
+    return int(getattr(run, "term", None) or LEG)
 
 
 def _local(tag):
@@ -256,8 +264,9 @@ def groups(conn):
 def fetch(run, session, n):
     """The sitting's XML, or None when it is not (yet) there."""
     try:
-        return run.client.get_bytes(OPENDATA.format(uid(session, n)), FEED,
-                                    "cr-{0}".format(uid(session, n)))
+        leg = leg_of(run)
+        return run.client.get_bytes(OPENDATA.format(uid(session, n, leg)), FEED,
+                                    "cr-{0}".format(uid(session, n, leg)))
     except FetchError as exc:
         if cs.not_found(exc):
             return None
@@ -292,8 +301,9 @@ def first_after(run, session):
 
 def speeches(run):
     roster = groups(run.conn)
-    for session in sessions_for(run.since, run.today):
-        prefix = "CRSANR5L{0}{1}N".format(LEG, session)
+    leg = leg_of(run)
+    for session in sessions_for(run.since, getattr(run, "until", None) or run.today):
+        prefix = "CRSANR5L{0}{1}N".format(leg, session)
         row = run.conn.execute("SELECT MAX(doc_id) FROM fr_record_reads WHERE doc_id LIKE ? "
                                "AND status='read'", (prefix + "%",)).fetchone()
         n = int(row[0][len(prefix):]) + 1 if row and row[0] else first_after(run, session)
@@ -304,7 +314,7 @@ def speeches(run):
             try:
                 blob = fetch(run, session, n)
             except FetchError as exc:
-                run.gap("compte rendu {0}: {1}".format(uid(session, n), str(exc)[:100]))
+                run.gap("compte rendu {0}: {1}".format(uid(session, n, leg), str(exc)[:100]))
                 break
             if blob is None:
                 misses += 1
@@ -313,7 +323,7 @@ def speeches(run):
                 n += 1
                 continue
             misses = 0
-            doc_id = uid(session, n)
+            doc_id = uid(session, n, leg)
             try:
                 date, items = parse_sitting(blob)
             except ET.ParseError as exc:
@@ -343,6 +353,11 @@ def speeches(run):
             run.log("  [compte rendu] {0} {1}: {2} speech(es), {3} on our ground".format(
                 doc_id, date, len(items), matched))
             n += 1
+        else:
+            # The walk's cap, not the session's end: said, so a history
+            # backfill period is not taken for finished.
+            run.log("  [compte rendu] {0}: {1} sitting(s) walked this run; the rest next "
+                    "run".format(session, MAX_WALK))
 
 
 # --- questions -----------------------------------------------------------------------

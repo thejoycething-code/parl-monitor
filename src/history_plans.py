@@ -795,11 +795,22 @@ SPEECHES.append(
          periods=once("since-2012", "2012-09-10", ["tools/ni_speeches.py", "--since", "2012-09-01",
                                                    "--budget-seconds", B], 670),
          hosts=("data.niassembly.gov.uk",)))
+SPEECHES.append(
+    Plan("fr", "speeches", "ready", "Assemblée comptes rendus (/dyn/opendata/CRSANR5L<leg>...)",
+         "2017-06-27",
+         "fr_chamber --only speeches --term L walks each session's sittings (60 a run, said when "
+         "capped). Asked 23 October 2026: the 15th's comptes rendus are at the same address "
+         "(CRSANR5L15S2018O1N100), the 14th's are not (404), so the plan starts with the 15th; "
+         "www.assemblee-nationale.fr's robots.txt disallows /opendata/, not /dyn/opendata/.",
+         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+                              ("tools/fr_chamber.py", "--only", "speeches", "--term", str(leg),
+                               "--since", s0, "--until", e0, "--budget-seconds", B), 1000)
+                       for leg, s0, e0 in ((16, "2022-06-28", "2024-06-09"),
+                                           (15, "2017-06-27", "2022-06-21"))),
+         hosts=("www.assemblee-nationale.fr",)))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
-        ("fr", "Assemblée comptes rendus (open data)", "2007", "fr_chamber hard-codes LEG = 17 "
-         "in the CRSANR5L ids."),
         ("hr", "Sabor transcripts (e-Doc)", "2000", "hr_chamber walks transcript ids from the "
          "11th saziv's first (hr_party_history.START) and keeps saziv XI only; earlier sazivi "
          "need their first ids and a resumable walk."),
