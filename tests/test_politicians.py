@@ -143,3 +143,18 @@ class EverySittingMember(unittest.TestCase):
         sf = dict(PERSON, party="Sinn Féin", votes=[], took=0, good=0, bad=0)
         self.assertIn("never vote there", politicians.profile_page(sf, CH))
         self.assertIn("No recorded vote", politicians.profile_page(dict(PERSON, votes=[], took=0), CH))
+
+
+class IndexLinkTests(unittest.TestCase):
+    """23 October 2026: the index linked each card with encodeURIComponent(key),
+    but profile files are written with the key sanitised, so every MS
+    (uk.org.publicwhip/person/...) link was broken. Both sides now sanitise
+    the same way."""
+
+    def test_index_links_use_the_written_file_name(self):
+        import inspect
+        from src import politicians
+        src = inspect.getsource(politicians)
+        self.assertIn("p[0].replace(/[^A-Za-z0-9_-]/g, '-') + '.html\"", src)
+        self.assertIn('re.sub(r"[^A-Za-z0-9_-]", "-", person["key"])', src)
+        self.assertNotIn("encodeURIComponent(p[0]) + '.html", src)
