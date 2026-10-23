@@ -17,6 +17,12 @@
 #                   about twenty minutes to publish
 #     HB_FORCE_HOURS=1  run a plan with quiet hours (Germany's abgeordnetenwatch:
 #                   22:00-06:00 London) outside them
+#     HB_PLANS      instead of HB_COUNTRY/HB_KIND: "nl:votes pl:votes uk:questions"
+#                   run side by side in THIS job, HB_WORKERS (default 4) at a
+#                   time, never two plans on one site at once; HB_MINUTES is
+#                   the clock of the whole job; one publish at the end
+#                   (src/backfill_pool.py; 23 October 2026: Chris, "expedite
+#                   ... running concurrently on the Mini")
 #
 # tools/history_backfill.py runs the country's EXISTING collector period by
 # period (a term, a legislature, a session, a year; src/history_plans.py),
@@ -34,13 +40,20 @@ cd "$(dirname "$0")/.."
 # Its own heartbeat, never a weekly's (tools/coverage.py ON_DEMAND).
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-History backfill}"
 export PYTHONUNBUFFERED=1
-: "${HB_COUNTRY:?HB_COUNTRY=<cc> is required}"
-: "${HB_KIND:?HB_KIND=<kind> is required}"
+if [ -z "${HB_PLANS:-}" ]; then
+  : "${HB_COUNTRY:?HB_COUNTRY=<cc> (or HB_PLANS) is required}"
+  : "${HB_KIND:?HB_KIND=<kind> (or HB_PLANS) is required}"
+fi
 python3 tools/raw_state.py --pull || exit 1
 
 rc=0
-python3 tools/history_backfill.py --country "$HB_COUNTRY" --kind "$HB_KIND" \
-  --since "${HB_SINCE:-2010-01-01}" --minutes "${HB_MINUTES:-240}" || rc=$?
+if [ -n "${HB_PLANS:-}" ]; then
+  python3 tools/history_backfill.py --plans "$HB_PLANS" --workers "${HB_WORKERS:-4}" \
+    --since "${HB_SINCE:-2010-01-01}" --minutes "${HB_MINUTES:-240}" || rc=$?
+else
+  python3 tools/history_backfill.py --country "$HB_COUNTRY" --kind "$HB_KIND" \
+    --since "${HB_SINCE:-2010-01-01}" --minutes "${HB_MINUTES:-240}" || rc=$?
+fi
 
 # The archive before the store; both merge, never clobber. A failed publish
 # is a failure whatever the backfill said.

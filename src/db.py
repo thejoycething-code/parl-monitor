@@ -2492,7 +2492,14 @@ def connect(path):
     # twice. The real fix is batched commits in the bulk writers (done), but
     # the timeout is also raised so a future long writer degrades a
     # concurrent job to slow instead of dead.
-    conn.execute("PRAGMA busy_timeout = 120000")
+    # PM_SQLITE_BUSY_MS (23 October 2026: Chris, "expedite ... running
+    # concurrently on the Mini"): the parallel history backfill runs several
+    # collectors on one store at once and waits longer (src/backfill_pool.py).
+    try:
+        busy = int(os.environ.get("PM_SQLITE_BUSY_MS") or 120000)
+    except ValueError:
+        busy = 120000
+    conn.execute("PRAGMA busy_timeout = {0}".format(max(busy, 1000)))
     return conn
 
 

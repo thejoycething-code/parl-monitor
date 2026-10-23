@@ -330,10 +330,17 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
     deadline = start + minutes * 60
     rc_run = EXIT_OK
     ran = 0
-    fd, counts = tempfile.mkstemp(prefix="hb-counts-", suffix=".json")
-    os.close(fd)
-    with open(counts, "w") as fh:
-        json.dump({}, fh)
+    # One count per host for the WHOLE job when plans run side by side
+    # (src/backfill_pool.py sets HB_SHARED_COUNTS; 23 October 2026: Chris,
+    # "expedite ... running concurrently on the Mini"): the pool owns it.
+    shared = os.environ.get("HB_SHARED_COUNTS") or ""
+    if shared:
+        counts = shared
+    else:
+        fd, counts = tempfile.mkstemp(prefix="hb-counts-", suffix=".json")
+        os.close(fd)
+        with open(counts, "w") as fh:
+            json.dump({}, fh)
     try:
         for p in todo:
             left = deadline - clock()
@@ -374,9 +381,10 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
                 used = json.load(fh)
         except (OSError, ValueError):
             used = {}
-        os.unlink(counts)
+        if not shared:
+            os.unlink(counts)
     if used:
-        log("  requests this run: " + ", ".join("{0} {1}".format(h, n)
+        log(("  requests this job so far: " if shared else "  requests this run: ") + ", ".join("{0} {1}".format(h, n)
                                                 for h, n in sorted(used.items())))
     left = due(plan, since, progress(conn, plan.cc, plan.kind))
     log(left_line(plan, left))
