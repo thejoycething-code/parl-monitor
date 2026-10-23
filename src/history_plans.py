@@ -515,11 +515,23 @@ QUESTIONS = [
                                                    B], 1500),
          hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),
     # Not yet.
-    Plan("fr", "questions", "needs-code", "Assemblée questions dumps per legislature; Sénat SQL",
-         "2007",
-         "fr_chamber hard-codes LEG = 17 in the dumps URL and pq_answers_fr.LEGISLATURE = 17; "
-         "the Sénat's CSV is the last year only (its SQL dump since 1978 is not read). Needs a "
-         "--legislature for 13-16.", est_requests=40),
+    Plan("fr", "questions", "ready",
+         "Assemblée open data: each legislature's QE and QG dumps; keys 'QE <leg>/<n>'",
+         "2012-06-20",
+         "fr_chamber --only questions --term L reads that legislature's dumps "
+         "(Questions_ecrites_XV.json.zip ..., asked live 23 October 2026: 110 MB for the 15th's "
+         "QE, 134 MB for the 14th's); pq_answers_fr reads them by the legislature in the key. "
+         "Offline on the 15th's QG dump: 4,851 questions, dated 2017-07-06 to 2022-02-23 once "
+         "the archived DD/MM/YYYY dates are read. The 14th's single export file is read by "
+         "shape (dump_records), untested on the real file (its download broke): the first run "
+         "says. The 13th has no open data; the Sénat's earlier questions are not read.",
+         periods=tuple(
+             Period("leg-{0}".format(leg), s0, e0,
+                    ("tools/fr_chamber.py", "--only", "questions", "--term", str(leg),
+                     "--since", s0, "--until", e0, "--budget-seconds", B), 4)
+             for leg, s0, e0 in ((16, "2022-06-22", "2024-06-09"), (15, "2017-06-21", "2022-06-21"),
+                                 (14, "2012-06-20", "2017-06-20"))),
+         hosts=("data.assemblee-nationale.fr",), after=answers("fr")),
     Plan("pl", "questions", "ready", "Sejm API interpelacje and zapytania, a term at a time",
          "2011-11-08",
          "pl_chamber --term N lists the whole term (newest first, TERM_PAGES); the answers by "
