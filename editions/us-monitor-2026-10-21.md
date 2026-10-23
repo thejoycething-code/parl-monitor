@@ -13,8 +13,25 @@
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Wed 4 Nov | GOVT | Health and Human Services Department, Children and Families Administration, [Reforming Federal Reporting and Assessments in Child Welfare](http://www.regulations.gov/commenton/ACF-2026-0562-0001), comment period closes (proposed rule) | parental rights and education |
-| Tue 1 Dec | GOVT | Treasury Department, Internal Revenue Service, [Federal Scholarship Tax Credit](http://www.regulations.gov/commenton/IRS-2026-1354-0001), comment period closes (proposed rule) | parental rights and education |
+| Wed 4 Nov | GOVT | Health and Human Services Department; Children and Families Administration, [Reforming Federal Reporting and Assessments in Child Welfare](https://www.federalregister.gov/documents/2026/10/05/2026-20329/reforming-federal-reporting-and-assessments-in-child-welfare), comment period closes | parental rights and education |
+| Tue 1 Dec | GOVT | Treasury Department, Internal Revenue Service, [Federal Scholarship Tax Credit](http://www.regulations.gov/commenton/IRS-2026-1354-0001), comment period closes (proposed rule). *Proposed federal rules on the school scholarship tax credit close for comment on 1 December. They shape how far families can fund school choice, so parental rights groups should consider responding.* | parental rights and education |
+
+## Secondary legislation
+
+*Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).*
+
+| Instrument | Procedure | Status | Issue |
+|---|---|---|---|
+| [Reforming Federal Reporting and Assessments in Child Welfare](https://www.federalregister.gov/documents/2026/10/05/2026-20329/reforming-federal-reporting-and-assessments-in-child-welfare) (Proposed Rule, Health and Human Services Department; Children and Families Administration) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | Proposed 2026-10-05; comment period closes 2026-11-04 | parental rights and education |
+| [Federal Scholarship Tax Credit](https://www.federalregister.gov/documents/2026/10/02/2026-20277/federal-scholarship-tax-credit) (Proposed Rule, Treasury Department; Internal Revenue Service) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | Proposed 2026-10-02; comment period closes 2026-12-01 | parental rights and education |
+| [Federal Scholarship Tax Credit](https://www.federalregister.gov/documents/2026/10/02/2026-20264/federal-scholarship-tax-credit) (Rule, Treasury Department; Internal Revenue Service) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | Registered 2026-10-02 | parental rights and education |
+| [Medicare Program; FY 2027 Hospice Wage Index and Payment Rate Update and Hospice Quality Reporting Program Requirements](https://www.federalregister.gov/documents/2026/04/06/2026-06604/medicare-program-fy-2027-hospice-wage-index-and-payment-rate-update-and-hospice-quality-reporting) (Rule, Health and Human Services Department; Centers for Medicare & Medicaid Services) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | In force 2026-10-01 | assisted dying |
+| [Recodification of Title IX Rules](https://www.federalregister.gov/documents/2026/09/29/2026-19929/recodification-of-title-ix-rules) (Rule, Education Department) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | In force 2026-09-29 | sex-based rights |
+| [Reducing Bureaucracy and Burden for Family Assistance Programs](https://www.federalregister.gov/documents/2026/05/26/2026-10401/reducing-bureaucracy-and-burden-for-family-assistance-programs) (Rule, Health and Human Services Department; Children and Families Administration) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | In force 2026-09-29 | abortion |
+| [Adoption and Foster Care Analysis and Reporting System](https://www.federalregister.gov/documents/2026/08/12/2026-16414/adoption-and-foster-care-analysis-and-reporting-system) (Proposed Rule, Health and Human Services Department; Children and Families Administration) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | Proposed 2026-08-12 | parental rights and education |
+| [Modification of Certain Terminology in Title 21](https://www.federalregister.gov/documents/2026/05/06/2026-08826/modification-of-certain-terminology-in-title-21) (Proposed Rule, Health and Human Services Department; Food and Drug Administration) | Notice and comment (5 U.S.C. 553); Congressional Review Act disapproval (5 U.S.C. 801-808) | Proposed 2026-08-03; comment period closed 2026-10-02 | sex-based rights |
+
+*More in the store (sec_leg).*
 
 ## Reference
 
@@ -202,7 +219,8 @@ _...and 77 more._
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 2 row(s) on our ground or watched to Sun 27 Dec; agenda read Wed 21 Oct (agenda run 2026-10-21), 3 point(s), 0 on our ground or watched.
 - The agenda's own state: the House posted no floor list for the week of 2026-10-26 (it is not sitting).
-- Big dates are rows the free session judge scored 3 (0 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (2 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-10-21, 3175 in the window, 26 on our ground.
 - **Collected:** 39025 bills and resolutions (1593 on our ground), 1917 House and 915 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-10-21.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
