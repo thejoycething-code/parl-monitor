@@ -900,9 +900,14 @@ OTHER += [
               "older to mirror."),
 ]
 OTHER += [
-    needs("uk", "petitions", "petition.parliament.uk", "2010", "Closed petitions of earlier "
-          "Parliaments are on the site's archive (/archived/petitions), which uk_petitions does "
-          "not read.", 4000),
+    Plan("uk", "petitions", "ready", "petition.parliament.uk archive JSON (earlier Parliaments)",
+         "2010",
+         "uk_petitions --archive: every archived petition (2,082 pages of 25 on 23 October 2026), "
+         "kept under the weekly's precision gate, with its archive URL. How far back the "
+         "archive's JSON reaches (the 2010-2015 e-petitions), the first run says.",
+         periods=once("archive", "2010-01-01", ["tools/uk_petitions.py", "--archive",
+                                                "--max-seconds", B], 2100),
+         hosts=("petition.parliament.uk",)),
     needs("de", "petitions", "epetitionen.bundestag.de", "2005", "de_petitions reads the current "
           "petitions only.", 2000),
 ] + [Plan(cc, "petitions", "na", "", note="The country's petitions source lists open (and "
