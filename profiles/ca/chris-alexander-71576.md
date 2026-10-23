@@ -22,19 +22,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 15 February 2012, last 6 October 2014).
+- Recorded at votes in the store: Conservative (first 15 February 2012, last 24 February 2015).
 
-## Votes on our ground (18)
+## Votes on our ground (19)
 
-Recorded positions (18): “Yea” 17, “Nay” 1.
-By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 2; sex-based rights: “Yea” 5; free speech and civil liberties: “Yea” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Yea” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 18 vote(s): with their party's majority 12, against it 6.
+Recorded positions (19): “Yea” 17, “Nay” 2.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 2, “Nay” 1; sex-based rights: “Yea” 5; free speech and civil liberties: “Yea” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Yea” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 19 vote(s): with their party's majority 13, against it 6.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Nay | Conservative (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **with us** (confirmed reading) · their vote meant: to pass Bill C-36 (Protection of Communities and Exploited Persons Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 25 Sep 2014 | Yea | Conservative (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/233) · **watched** · their vote meant: to limit, by time allocation, the time left for debate on Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 16 Jun 2014 | Yea | Conservative (at the vote) | [2nd reading of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Cana…](https://www.ourcommons.ca/members/en/votes/41/2/209) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-36 (Protection of Communities and Exploited Persons Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |

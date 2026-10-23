@@ -23,19 +23,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: NDP (first 21 April 2010, last 6 October 2014).
+- Recorded at votes in the store: NDP (first 21 April 2010, last 24 February 2015).
 
-## Votes on our ground (21)
+## Votes on our ground (22)
 
-Recorded positions (21): “Yea” 13, “Nay” 8.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 2, “Nay” 1; sex-based rights: “Yea” 7; free speech and civil liberties: “Nay” 2; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 3, “Yea” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 21 vote(s): with their party's majority 21, against it 0.
+Recorded positions (22): “Yea” 14, “Nay” 8.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 3, “Nay” 1; sex-based rights: “Yea” 7; free speech and civil liberties: “Nay” 2; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 3, “Yea” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 22 vote(s): with their party's majority 22, against it 0.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 1, against us 12.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Yea | NDP (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | NDP (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | NDP (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | NDP (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
@@ -55,9 +56,8 @@ The latest 20:
 | 9 Feb 2011 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/40/3/165) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-389 (gender identity and gender expression) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 15 Dec 2010 | Nay | NDP (at the vote) | [2nd reading of Bill C-510, An Act to amend the Criminal Code (coercion); on: An Act to amend the Criminal Code (coercion)](https://www.ourcommons.ca/members/en/votes/40/3/151) · **against us** (confirmed reading) | abortion, tier 2 |
 | 8 Dec 2010 | Yea | NDP (at the vote) | [Concurrence at report stage of Bill C-389, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/40/3/141) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-389 (gender identity and gender expression) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 16 Nov 2010 | Nay | NDP (at the vote) | [Bill C-22, An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service (report stage…](https://www.ourcommons.ca/members/en/votes/40/3/128) | free speech and civil liberties, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (1)
 

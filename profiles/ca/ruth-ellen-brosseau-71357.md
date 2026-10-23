@@ -26,19 +26,21 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 15 February 2012, last 7 November 2018).
 
-## Votes on our ground (31)
+## Votes on our ground (34)
 
-Recorded positions (31): “Yea” 16, “Nay” 15.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 4, “Yea” 4; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 3, “Yea” 1; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 5, “Yea” 3; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 31 vote(s): with their party's majority 31, against it 0.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 0, against us 18.
+Recorded positions (34): “Yea” 18, “Nay” 16.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 5, “Nay” 4; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 4, “Yea” 2; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 5, “Yea” 3; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 34 vote(s): with their party's majority 34, against it 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 1, against us 18 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 7 Nov 2018 | Yea | NDP (at the vote) | [2nd reading of Bill C-316, An Act to amend the Canada Revenue Agency Act (organ donors); on: An Act to amend the Canada Revenue Agency Act…](https://www.ourcommons.ca/members/en/votes/42/1/936) · their vote meant: to give Bill C-316 (organ donors) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 23 May 2018 | Yea | NDP (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 23 Mar 2017 | Yea | NDP (at the vote) | [Private Members' Business M-103 (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/237) · **against us** (confirmed reading) · their vote meant: to adopt private member's motion M-103 (Systemic racism and religious discrimination) (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
+| 1 Dec 2016 | Nay | NDP (at the vote) | [Opposition Motion (Cuba)](https://www.ourcommons.ca/members/en/votes/42/1/161) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 19 Oct 2016 | Nay | NDP (at the vote) | [2nd reading of Bill C-225, An Act to amend the Criminal Code (injuring or causing the death of a preborn child while committing an offence)…](https://www.ourcommons.ca/members/en/votes/42/1/131) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 18 Oct 2016 | Yea | NDP (at the vote) | [2nd reading of Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code; on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/42/1/126) · **watched** · **against us** (confirmed reading) · their vote meant: to give Bill C-16 (An Act to amend the Canadian Human Rights Act and the Criminal Code) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 16 Jun 2016 | Nay | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/103) · their vote meant: against that motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -49,16 +51,14 @@ The latest 20:
 | 4 May 2016 | Nay | NDP (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (pre…](https://www.ourcommons.ca/members/en/votes/42/1/48) · their vote meant: against putting the question now; if lost, the motion is set aside (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 May 2016 | Nay | NDP (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/47) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 Mar 2016 | Nay | NDP (at the vote) | [Opposition Motion (Office of Religious Freedom)](https://www.ourcommons.ca/members/en/votes/42/1/22) · **against us** (confirmed reading) | religious freedom, tier 2 |
+| 24 Feb 2015 | Yea | NDP (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | NDP (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | NDP (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | NDP (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 25 Sep 2014 | Nay | NDP (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/233) · **watched** · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 16 Jun 2014 | Nay | NDP (at the vote) | [2nd reading of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Cana…](https://www.ourcommons.ca/members/en/votes/41/2/209) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
-| 12 Jun 2014 | Nay | NDP (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/205) · **watched** · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
-| 28 May 2014 | Yea | NDP (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy)](https://www.ourcommons.ca/members/en/votes/41/2/149) | assisted dying, tier 2 |
-| 28 May 2014 | Yea | NDP (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy) (amendment)](https://www.ourcommons.ca/members/en/votes/41/2/148) | assisted dying, tier 2 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (4)
 

@@ -26,11 +26,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 April 2010, last 11 March 2021).
 
-## Votes on our ground (40)
+## Votes on our ground (41)
 
-Recorded positions (40): “Yea” 22, “Nay” 17, “Paired” 1.
-By area (every vote): abortion: “Nay” 2, “Yea” 1; assisted dying: “Nay” 5, “Yea” 4, “Paired” 1; conversion practices: “Yea” 1; sex-based rights: “Nay” 8; free speech and civil liberties: “Yea” 5, “Nay” 1; religious freedom: “Yea” 5, “Nay” 1; prostitution and trafficking: “Yea” 6, “Nay” 1; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 39 vote(s): with their party's majority 36, against it 3.
+Recorded positions (41): “Yea” 22, “Nay” 18, “Paired” 1.
+By area (every vote): abortion: “Nay” 2, “Yea” 1; assisted dying: “Nay” 6, “Yea” 4, “Paired” 1; conversion practices: “Yea” 1; sex-based rights: “Nay” 8; free speech and civil liberties: “Yea” 5, “Nay” 1; religious freedom: “Yea” 5, “Nay” 1; prostitution and trafficking: “Yea” 6, “Nay” 1; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 40 vote(s): with their party's majority 37, against it 3.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 21, against us 3.
 
 The latest 20:
@@ -53,12 +53,12 @@ The latest 20:
 | 31 May 2016 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance i…](https://www.ourcommons.ca/members/en/votes/42/1/76) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 31 May 2016 | Nay | Conservative (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (recommittal to a c…](https://www.ourcommons.ca/members/en/votes/42/1/75) · their vote meant: against sending it back (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 Mar 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Office of Religious Freedom)](https://www.ourcommons.ca/members/en/votes/42/1/22) · **with us** (confirmed reading) | religious freedom, tier 2 |
+| 24 Feb 2015 | Nay | Conservative (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **with us** (confirmed reading) · their vote meant: to pass Bill C-36 (Protection of Communities and Exploited Persons Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | Conservative (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **with us** (confirmed reading) · their vote meant: to approve Bill C-36 (Protection of Communities and Exploited Persons Act) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | Conservative (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **with us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
-| 25 Sep 2014 | Yea | Conservative (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/233) · **watched** · their vote meant: to limit, by time allocation, the time left for debate on Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (3)
 

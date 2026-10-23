@@ -26,11 +26,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 15 February 2012, last 7 November 2018).
 
-## Votes on our ground (25)
+## Votes on our ground (26)
 
-Recorded positions (25): “Yea” 17, “Nay” 8.
-By area (every vote): abortion: “Nay” 1; assisted dying: “Nay” 5, “Yea” 3; sex-based rights: “Yea” 4; free speech and civil liberties: “Yea” 2, “Nay” 1; religious freedom: “Yea” 3, “Nay” 1; prostitution and trafficking: “Yea” 5, “Nay” 1; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 25 vote(s): with their party's majority 20, against it 5.
+Recorded positions (26): “Yea” 17, “Nay” 9.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Nay” 6, “Yea” 3; sex-based rights: “Yea” 4; free speech and civil liberties: “Yea” 2, “Nay” 1; religious freedom: “Yea” 3, “Nay” 1; prostitution and trafficking: “Yea” 5, “Nay” 1; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 26 vote(s): with their party's majority 21, against it 5.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 9, against us 4.
 
 The latest 20:
@@ -46,6 +46,7 @@ The latest 20:
 | 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (pre…](https://www.ourcommons.ca/members/en/votes/42/1/48) · their vote meant: against putting the question now; if lost, the motion is set aside (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 May 2016 | Nay | Conservative (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/47) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 Mar 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Office of Religious Freedom)](https://www.ourcommons.ca/members/en/votes/42/1/22) · **with us** (confirmed reading) | religious freedom, tier 2 |
+| 24 Feb 2015 | Nay | Conservative (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **with us** (confirmed reading) · their vote meant: to pass Bill C-36 (Protection of Communities and Exploited Persons Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | Conservative (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **with us** (confirmed reading) · their vote meant: to approve Bill C-36 (Protection of Communities and Exploited Persons Act) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | Conservative (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **with us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
@@ -56,9 +57,8 @@ The latest 20:
 | 24 Apr 2013 | Yea | Conservative (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/members/en/votes/41/1/668) · their vote meant: to adopt private member's motion M-382 (Religious freedom) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 20 Mar 2013 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/41/1/645) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to pass Bill C-279 (gender identity and gender expression) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 20 Mar 2013 | Yea | Conservative (at the vote) | [Concurrence at report stage of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender…](https://www.ourcommons.ca/members/en/votes/41/1/644) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to approve Bill C-279 (gender identity and gender expression) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 20 Mar 2013 | Yea | Conservative (at the vote) | [Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression) (report stage amend…](https://www.ourcommons.ca/members/en/votes/41/1/643) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-279 (gender identity and gender expression) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (4)
 

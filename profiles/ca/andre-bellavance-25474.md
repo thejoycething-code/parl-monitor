@@ -22,12 +22,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Bloc Québécois (first 21 April 2010, last 24 April 2013); Independent (first 25 September 2014, last 6 October 2014).
+- Recorded at votes in the store: Bloc Québécois (first 21 April 2010, last 24 April 2013); Independent (first 25 September 2014, last 24 February 2015).
 
-## Votes on our ground (19)
+## Votes on our ground (20)
 
-Recorded positions (19): “Yea” 9, “Nay” 8, “Paired” 2.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Paired” 1; sex-based rights: “Yea” 6, “Paired” 1; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 2, “Yea” 2.
+Recorded positions (20): “Yea” 10, “Nay” 8, “Paired” 2.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Paired” 1, “Yea” 1; sex-based rights: “Yea” 6, “Paired” 1; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 2, “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 15 vote(s): with their party's majority 15, against it 0.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 0, against us 11.
 
@@ -35,6 +35,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Yea | Independent (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | Independent (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 25 Sep 2014 | Nay | Independent (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/233) · **watched** · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 24 Apr 2013 | Yea | Bloc Québécois (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/members/en/votes/41/1/668) · their vote meant: to adopt private member's motion M-382 (Religious freedom) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |

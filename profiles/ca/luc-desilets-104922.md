@@ -27,11 +27,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Bloc Québécois (first 28 October 2020, last 31 October 2024).
 
-## Votes on our ground (40)
+## Votes on our ground (41)
 
-Recorded positions (40): “Yea” 24, “Nay” 16.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 8, “Nay” 7; conversion practices: “Yea” 2; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 7, “Nay” 6; religious freedom: “Yea” 4, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 40 vote(s): with their party's majority 40, against it 0.
+Recorded positions (41): “Yea” 25, “Nay” 16.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 9, “Nay” 7; conversion practices: “Yea” 2; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 7, “Nay” 6; religious freedom: “Yea” 4, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 41 vote(s): with their party's majority 41, against it 0.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 1, against us 13.
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 5 Oct 2022 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 | 21 Jun 2022 | Yea | Bloc Québécois (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: to pass Bill C-11 (Online Streaming Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (11)
 

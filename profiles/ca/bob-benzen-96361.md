@@ -17,19 +17,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 - Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-05-23; weak (automatic verdict, not signed off)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 7 November 2018, last 23 November 2022).
+- Recorded at votes in the store: Conservative (first 23 May 2018, last 23 November 2022).
 
-## Votes on our ground (23)
+## Votes on our ground (25)
 
-Recorded positions (23): “Yea” 14, “Nay” 9.
-By area (every vote): abortion: “Yea” 1; assisted dying: “Nay” 4, “Yea” 3; conversion practices: “Nay” 1, “Yea” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 5, “Nay” 4; religious freedom: “Yea” 3; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 23 vote(s): with their party's majority 23, against it 0.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0.
+Recorded positions (25): “Yea” 16, “Nay” 9.
+By area (every vote): abortion: “Yea” 1; assisted dying: “Nay” 4, “Yea” 4; conversion practices: “Nay” 1, “Yea” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 6, “Nay” 4; religious freedom: “Yea” 3; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 25 vote(s): with their party's majority 25, against it 0.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,6 +47,7 @@ The latest 20:
 | 12 May 2022 | Yea | Conservative (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (amendment);…](https://www.ourcommons.ca/members/en/votes/44/1/88) · **watched** · bill's areas · their vote meant: to amend the second reading motion for Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 12 May 2022 | Yea | Conservative (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (subamendment…](https://www.ourcommons.ca/members/en/votes/44/1/87) · **watched** · bill's areas · their vote meant: to amend the proposed amendment to the second reading motion for Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 May 2022 | Nay | Conservative (at the vote) | [Time allocation for Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts; on: An…](https://www.ourcommons.ca/members/en/votes/44/1/86) · **watched** · bill's areas · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 May 2022 | Yea | Conservative (at the vote) | [Government Business No. 11 (Extension of sitting hours and conduct of extended proceedings (Part II))](https://www.ourcommons.ca/members/en/votes/44/1/70) · bill's areas | assisted dying, tier 1 |
 | 22 Jun 2021 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
 | 2 Jun 2021 | Yea | Conservative (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) · **with us** (confirmed reading) · their vote meant: to give Bill C-233 (sex-selective abortion) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 11 Mar 2021 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** · **with us** (confirmed reading) · their vote meant: against that motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -54,9 +56,8 @@ The latest 20:
 | 22 Feb 2021 | Yea | Conservative (at the vote) | [Opposition Motion (Religious minorities in China)](https://www.ourcommons.ca/members/en/votes/43/2/56) | religious freedom, tier 2 |
 | 22 Feb 2021 | Yea | Conservative (at the vote) | [Opposition Motion (Religious minorities in China) (amendment)](https://www.ourcommons.ca/members/en/votes/43/2/55) | religious freedom, tier 2 |
 | 10 Dec 2020 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/43/2/39) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 3 Dec 2020 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/43/2/27) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

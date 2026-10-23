@@ -22,12 +22,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: NDP (first 15 February 2012, last 24 April 2013); Independent (first 6 October 2014, last 6 October 2014).
+- Recorded at votes in the store: NDP (first 15 February 2012, last 24 April 2013); Independent (first 6 October 2014, last 24 February 2015).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Yea” 7, “Nay” 4.
-By area (every vote): abortion: “Nay” 1; sex-based rights: “Yea” 5; free speech and civil liberties: “Nay” 2; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
+Recorded positions (12): “Yea” 8, “Nay” 4.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 1; sex-based rights: “Yea” 5; free speech and civil liberties: “Nay” 2; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 0, against us 8.
 
@@ -35,6 +35,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Yea | Independent (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | Independent (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 24 Apr 2013 | Yea | NDP (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/members/en/votes/41/1/668) · their vote meant: to adopt private member's motion M-382 (Religious freedom) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 20 Mar 2013 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender exp…](https://www.ourcommons.ca/members/en/votes/41/1/645) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-279 (gender identity and gender expression) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |

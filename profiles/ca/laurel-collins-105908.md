@@ -25,11 +25,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 28 October 2020, last 31 October 2024).
 
-## Votes on our ground (35)
+## Votes on our ground (36)
 
-Recorded positions (35): “Yea” 23, “Nay” 12.
-By area (every vote): assisted dying: “Yea” 7, “Nay” 6; conversion practices: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 8, “Nay” 5; religious freedom: “Yea” 4, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 35 vote(s): with their party's majority 35, against it 0.
+Recorded positions (36): “Yea” 24, “Nay” 12.
+By area (every vote): assisted dying: “Yea” 8, “Nay” 6; conversion practices: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 8, “Nay” 5; religious freedom: “Yea” 4, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 36 vote(s): with their party's majority 36, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 3, against us 7.
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 20 Jun 2022 | Yea | NDP (at the vote) | [Concurrence at report stage of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Ac…](https://www.ourcommons.ca/members/en/votes/44/1/160) · **watched** · bill's areas · their vote meant: to approve Bill C-11 (Online Streaming Act) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jun 2022 | Yea | NDP (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (report stage amendment); on…](https://www.ourcommons.ca/members/en/votes/44/1/159) · **watched** · bill's areas · their vote meant: to adopt a report-stage amendment to Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (15)
 

@@ -28,12 +28,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 21 April 2010, last 31 October 2024).
 
-## Votes on our ground (80)
+## Votes on our ground (83)
 
-Recorded positions (80): “Yea” 45, “Nay” 35.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Yea” 18, “Nay” 17; conversion practices: “Yea” 1; sex-based rights: “Yea” 8; parental rights and education: “Yea” 4; free speech and civil liberties: “Nay” 9, “Yea” 8; religious freedom: “Yea” 5, “Nay” 2; prostitution and trafficking: “Nay” 5, “Yea” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 80 vote(s): with their party's majority 78, against it 2.
-With us or against us, on the 34 recorded vote(s) with a verdict: with us 7, against us 27.
+Recorded positions (83): “Yea” 47, “Nay” 36.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Yea” 19, “Nay” 17; conversion practices: “Yea” 1; sex-based rights: “Yea” 8; parental rights and education: “Yea” 4; free speech and civil liberties: “Nay” 10, “Yea” 9; religious freedom: “Yea” 5, “Nay” 2; prostitution and trafficking: “Nay” 5, “Yea” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 83 vote(s): with their party's majority 81, against it 2.
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 8, against us 27 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 5 Oct 2022 | Nay | NDP (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 | 21 Jun 2022 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: to pass Bill C-11 (Online Streaming Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (33)
 

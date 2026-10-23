@@ -23,12 +23,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Independent (first 11 May 2022, last 19 June 2024).
+- Recorded at votes in the store: Independent (first 2 May 2022, last 19 June 2024).
 
-## Votes on our ground (25)
+## Votes on our ground (26)
 
-Recorded positions (25): “Yea” 19, “Nay” 6.
-By area (every vote): assisted dying: “Yea” 6, “Nay” 2; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 7, “Nay” 4; religious freedom: “Yea” 3; prostitution and trafficking: “Yea” 2.
+Recorded positions (26): “Yea” 20, “Nay” 6.
+By area (every vote): assisted dying: “Yea” 7, “Nay” 2; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 7, “Nay” 4; religious freedom: “Yea” 3; prostitution and trafficking: “Yea” 2.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 20 Jun 2022 | Nay | Independent (at the vote) | [Concurrence at report stage of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Ac…](https://www.ourcommons.ca/members/en/votes/44/1/160) · **watched** · bill's areas · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jun 2022 | Yea | Independent (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (report stage amendment); on…](https://www.ourcommons.ca/members/en/votes/44/1/159) · **watched** · bill's areas · their vote meant: to adopt a report-stage amendment to Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

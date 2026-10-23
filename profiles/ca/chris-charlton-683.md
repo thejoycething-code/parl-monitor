@@ -22,19 +22,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: NDP (first 16 November 2010, last 29 September 2014).
+- Recorded at votes in the store: NDP (first 16 November 2010, last 24 February 2015).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “Yea” 9, “Nay” 6.
-By area (every vote): abortion: “Nay” 1; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 2, “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 15 vote(s): with their party's majority 15, against it 0.
+Recorded positions (16): “Yea” 10, “Nay” 6.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 1; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 2, “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 16 vote(s): with their party's majority 16, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Yea | NDP (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 Sep 2014 | Nay | NDP (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | NDP (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 25 Sep 2014 | Nay | NDP (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/233) · **watched** · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |

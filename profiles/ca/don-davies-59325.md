@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 21 April 2010, last 7 October 2026).
 
-## Votes on our ground (82)
+## Votes on our ground (87)
 
-Recorded positions (82): “Yea” 44, “Nay” 38.
-By area (every vote): abortion: “Nay” 4; assisted dying: “Nay” 17, “Yea” 16; conversion practices: “Yea” 2; sex-based rights: “Yea” 11, “Nay” 1; parental rights and education: “Yea” 7, “Nay” 1; free speech and civil liberties: “Nay” 11, “Yea” 6; religious freedom: “Nay” 6, “Yea” 3; prostitution and trafficking: “Nay” 4, “Yea” 4; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 82 vote(s): with their party's majority 81, against it 1.
-With us or against us, on the 39 recorded vote(s) with a verdict: with us 8, against us 31.
+Recorded positions (87): “Yea” 47, “Nay” 40.
+By area (every vote): abortion: “Nay” 4; assisted dying: “Yea” 18, “Nay” 17; conversion practices: “Yea” 2; sex-based rights: “Yea” 11, “Nay” 1; parental rights and education: “Yea” 7, “Nay” 1; free speech and civil liberties: “Nay” 12, “Yea” 7; religious freedom: “Nay” 7, “Yea” 3; prostitution and trafficking: “Nay” 4, “Yea” 4; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 87 vote(s): with their party's majority 86, against it 1.
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 9, against us 31 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,6 +48,7 @@ The latest 20:
 | 25 Mar 2026 | Nay | NDP (at the vote) | [3rd reading and adoption of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural pl…](https://www.ourcommons.ca/members/en/votes/45/1/93) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 25 Mar 2026 | Nay | NDP (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **against us** (confirmed reading) · their vote meant: against sending it back (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | NDP (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Nay | NDP (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 31 Oct 2024 | Yea | NDP (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **against us** (confirmed reading) · their vote meant: to concur in (adopt) the second report of the Special Joint Committee on Medical Assistance in Dying (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Jun 2024 | Nay | NDP (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 8 May 2024 | Yea | NDP (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
@@ -57,9 +58,8 @@ The latest 20:
 | 14 Jun 2023 | Nay | NDP (at the vote) | [2nd reading of Bill C-311, An Act to amend the Criminal Code (violence against pregnant women); on: An Act to amend the Criminal Code (viol…](https://www.ourcommons.ca/members/en/votes/44/1/377) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 30 Mar 2023 | Yea | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/members/en/votes/44/1/292) · **watched** · bill's areas · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-11 (Online Streaming Act): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 30 Mar 2023 | Nay | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/members/en/votes/44/1/291) · **watched** · bill's areas · their vote meant: against the reasoned amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 22 Mar 2023 | Yea | NDP (at the vote) | [2nd reading of Bill S-224, An Act to amend the Criminal Code (trafficking in persons); on: An Act to amend the Criminal Code (trafficking i…](https://www.ourcommons.ca/members/en/votes/44/1/271) · **watched** · their vote meant: to give Bill S-224 (trafficking in persons) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (64)
 

@@ -24,11 +24,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 8 May 2024, last 7 October 2026).
 
-## Votes on our ground (16)
+## Votes on our ground (17)
 
-Recorded positions (16): “Nay” 10, “Yea” 6.
-By area (every vote): assisted dying: “Nay” 1, “Yea” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 2; free speech and civil liberties: “Nay” 5, “Yea” 3; religious freedom: “Nay” 5, “Yea” 2; prostitution and trafficking: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 16 vote(s): with their party's majority 16, against it 0.
+Recorded positions (17): “Nay” 10, “Yea” 7.
+By area (every vote): assisted dying: “Nay” 1, “Yea” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 2; free speech and civil liberties: “Nay” 5, “Yea” 3; religious freedom: “Nay” 5, “Yea” 3; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 17 vote(s): with their party's majority 17, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0.
 
 Every vote:
@@ -48,6 +48,7 @@ Every vote:
 | 25 Mar 2026 | Yea | Conservative (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **with us** (confirmed reading) · their vote meant: to send Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) back to a committee instead of moving on (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 31 Oct 2024 | Nay | Conservative (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **with us** (confirmed reading) · their vote meant: against concurring in it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Jun 2024 | Yea | Conservative (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill S-224 (trafficking in persons) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 8 May 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |

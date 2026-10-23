@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 16 November 2010, last 1 February 2023).
 
-## Votes on our ground (68)
+## Votes on our ground (72)
 
-Recorded positions (68): “Yea” 35, “Nay” 33.
-By area (every vote): abortion: “Nay” 4; assisted dying: “Nay” 14, “Yea” 13; conversion practices: “Yea” 2; sex-based rights: “Yea” 8; parental rights and education: “Yea” 2; free speech and civil liberties: “Nay” 9, “Yea” 5; religious freedom: “Nay” 3, “Yea” 3; prostitution and trafficking: “Nay” 4, “Yea” 2; organ donation: “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 68 vote(s): with their party's majority 68, against it 0.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 0, against us 31.
+Recorded positions (72): “Yea” 38, “Nay” 34.
+By area (every vote): abortion: “Nay” 4; assisted dying: “Yea” 15, “Nay” 14; conversion practices: “Yea” 2; sex-based rights: “Yea” 8; parental rights and education: “Yea” 2; free speech and civil liberties: “Nay” 10, “Yea” 6; religious freedom: “Nay” 3, “Yea” 3; prostitution and trafficking: “Nay” 4, “Yea” 2; organ donation: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 72 vote(s): with their party's majority 72, against it 0.
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 1, against us 31 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,14 +52,14 @@ The latest 20:
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (amendment);…](https://www.ourcommons.ca/members/en/votes/44/1/88) · **watched** · bill's areas · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (subamendment…](https://www.ourcommons.ca/members/en/votes/44/1/87) · **watched** · bill's areas · their vote meant: against the subamendment (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 May 2022 | Yea | Liberal (at the vote) | [Time allocation for Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts; on: An…](https://www.ourcommons.ca/members/en/votes/44/1/86) · **watched** · bill's areas · their vote meant: to limit, by time allocation, the time left for debate on Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 May 2022 | Yea | Liberal (at the vote) | [Government Business No. 11 (Extension of sitting hours and conduct of extended proceedings (Part II))](https://www.ourcommons.ca/members/en/votes/44/1/70) · bill's areas | assisted dying, tier 1 |
 | 22 Jun 2021 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **against us** (confirmed reading) · their vote meant: to pass Bill C-6 (conversion therapy) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
 | 2 Jun 2021 | Nay | Liberal (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 11 Mar 2021 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-7 (medical assistance in dying): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Mar 2021 | Nay | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (amendment); on: An Act to…](https://www.ourcommons.ca/members/en/votes/43/2/71) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Mar 2021 | Yea | Liberal (at the vote) | [Motion for closure; on: An Act to amend the Criminal Code (medical assistance in dying)](https://www.ourcommons.ca/members/en/votes/43/2/70) · **watched** · bill's areas · their vote meant: to close the debate (closure), so the question is put at the end of the sitting (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 10 Dec 2020 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/43/2/39) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-7 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (9)
 

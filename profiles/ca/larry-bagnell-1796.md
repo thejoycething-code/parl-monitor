@@ -26,12 +26,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 21 April 2010, last 22 June 2021).
 
-## Votes on our ground (42)
+## Votes on our ground (44)
 
-Recorded positions (42): “Nay” 22, “Yea” 20.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 15, “Yea” 12; conversion practices: “Yea” 2; sex-based rights: “Yea” 3; free speech and civil liberties: “Nay” 1, “Yea” 1; religious freedom: “Nay” 3, “Yea” 2; organ donation: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 41, against it 1.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 1, against us 21.
+Recorded positions (44): “Nay” 23, “Yea” 21.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 15, “Yea” 12; conversion practices: “Yea” 2; sex-based rights: “Yea” 3; free speech and civil liberties: “Nay” 2, “Yea” 2; religious freedom: “Nay” 3, “Yea” 2; organ donation: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 44 vote(s): with their party's majority 43, against it 1.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 2, against us 21 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,15 +50,15 @@ The latest 20:
 | 29 Oct 2020 | Yea | Liberal (at the vote) | [2nd reading of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical as…](https://www.ourcommons.ca/members/en/votes/43/2/15) · **watched** · **against us** (confirmed reading) · their vote meant: to give Bill C-7 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 28 Oct 2020 | Yea | Liberal (at the vote) | [2nd reading of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conversion therapy)](https://www.ourcommons.ca/members/en/votes/43/2/14) · their vote meant: to give Bill C-6 (conversion therapy) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
 | 7 Nov 2018 | Yea | Liberal (at the vote) | [2nd reading of Bill C-316, An Act to amend the Canada Revenue Agency Act (organ donors); on: An Act to amend the Canada Revenue Agency Act…](https://www.ourcommons.ca/members/en/votes/42/1/936) · their vote meant: to give Bill C-316 (organ donors) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 23 May 2018 | Yea | Liberal (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 23 Mar 2017 | Yea | Liberal (at the vote) | [Private Members' Business M-103 (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/237) · **against us** (confirmed reading) · their vote meant: to adopt private member's motion M-103 (Systemic racism and religious discrimination) (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
+| 1 Dec 2016 | Nay | Liberal (at the vote) | [Opposition Motion (Cuba)](https://www.ourcommons.ca/members/en/votes/42/1/161) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 19 Oct 2016 | Nay | Liberal (at the vote) | [2nd reading of Bill C-225, An Act to amend the Criminal Code (injuring or causing the death of a preborn child while committing an offence)…](https://www.ourcommons.ca/members/en/votes/42/1/131) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 18 Oct 2016 | Yea | Liberal (at the vote) | [2nd reading of Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code; on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/42/1/126) · **watched** · **against us** (confirmed reading) · their vote meant: to give Bill C-16 (An Act to amend the Canadian Human Rights Act and the Criminal Code) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 16 Jun 2016 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/103) · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-14 (medical assistance in dying): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Jun 2016 | Nay | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/102) · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 15 Jun 2016 | Nay | Liberal (at the vote) | [2nd reading of Bill C-223, An Act to establish the Canadian Organ Donor Registry and to coordinate and promote organ donation throughout Ca…](https://www.ourcommons.ca/members/en/votes/42/1/101) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
-| 31 May 2016 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance i…](https://www.ourcommons.ca/members/en/votes/42/1/76) · their vote meant: to pass Bill C-14 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (8)
 

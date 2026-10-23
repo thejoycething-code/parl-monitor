@@ -26,19 +26,21 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 15 February 2012, last 7 November 2018).
 
-## Votes on our ground (42)
+## Votes on our ground (45)
 
-Recorded positions (42): “Nay” 22, “Yea” 20.
-By area (every vote): abortion: “Nay” 1; assisted dying: “Nay” 13, “Yea” 8; sex-based rights: “Yea” 5; free speech and civil liberties: “Nay” 3, “Yea” 1; religious freedom: “Nay” 2, “Yea” 2; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 42, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 1, against us 19.
+Recorded positions (45): “Nay” 23, “Yea” 22.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Nay” 13, “Yea” 9; sex-based rights: “Yea” 5; free speech and civil liberties: “Nay” 4, “Yea” 2; religious freedom: “Nay” 2, “Yea” 2; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 45 vote(s): with their party's majority 45, against it 0.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 2, against us 19 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 7 Nov 2018 | Yea | NDP (at the vote) | [2nd reading of Bill C-316, An Act to amend the Canada Revenue Agency Act (organ donors); on: An Act to amend the Canada Revenue Agency Act…](https://www.ourcommons.ca/members/en/votes/42/1/936) · their vote meant: to give Bill C-316 (organ donors) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 23 May 2018 | Yea | NDP (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Feb 2017 | Yea | NDP (at the vote) | [Opposition Motion (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/201) · **with us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
+| 1 Dec 2016 | Nay | NDP (at the vote) | [Opposition Motion (Cuba)](https://www.ourcommons.ca/members/en/votes/42/1/161) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 16 Jun 2016 | Nay | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/103) · their vote meant: against that motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Jun 2016 | Yea | NDP (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/102) · their vote meant: to amend the motion responding to the Senate's amendments to Bill C-14 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 15 Jun 2016 | Yea | NDP (at the vote) | [2nd reading of Bill C-223, An Act to establish the Canadian Organ Donor Registry and to coordinate and promote organ donation throughout Ca…](https://www.ourcommons.ca/members/en/votes/42/1/101) · their vote meant: to give Bill C-223 (Canadian Organ Donor Registry Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
@@ -55,10 +57,8 @@ The latest 20:
 | 30 May 2016 | Nay | NDP (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/66) · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 May 2016 | Yea | NDP (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/65) · their vote meant: to adopt a report-stage amendment to Bill C-14 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 18 May 2016 | Nay | NDP (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/63) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 17 May 2016 | Nay | NDP (at the vote) | [Opposition Motion (Freedom of Conscience)](https://www.ourcommons.ca/members/en/votes/42/1/61) · **against us** (confirmed reading) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
-| 4 May 2016 | Yea | NDP (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying); on:…](https://www.ourcommons.ca/members/en/votes/42/1/49) · **against us** (confirmed reading) · their vote meant: to give Bill C-14 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (9)
 

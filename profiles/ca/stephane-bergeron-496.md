@@ -27,11 +27,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Bloc Québécois (first 28 October 2020, last 31 October 2024).
 
-## Votes on our ground (36)
+## Votes on our ground (37)
 
-Recorded positions (36): “Yea” 21, “Nay” 13, “Paired” 2.
-By area (every vote): abortion: “Nay” 1, “Paired” 1; assisted dying: “Yea” 8, “Nay” 7, “Paired” 1; conversion practices: “Yea” 2; parental rights and education: “Yea” 4; free speech and civil liberties: “Nay” 4, “Yea” 4; religious freedom: “Yea” 4, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 34 vote(s): with their party's majority 34, against it 0.
+Recorded positions (37): “Yea” 22, “Nay” 13, “Paired” 2.
+By area (every vote): abortion: “Nay” 1, “Paired” 1; assisted dying: “Yea” 9, “Nay” 7, “Paired” 1; conversion practices: “Yea” 2; parental rights and education: “Yea” 4; free speech and civil liberties: “Nay” 4, “Yea” 4; religious freedom: “Yea” 4, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 35 vote(s): with their party's majority 35, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 1, against us 11.
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 23 Nov 2022 | Yea | Bloc Québécois (at the vote) | [2nd reading of Bill C-291, An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse materia…](https://www.ourcommons.ca/members/en/votes/44/1/221) | parental rights and education, tier 2 |
 | 5 Oct 2022 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 
-16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (13)
 

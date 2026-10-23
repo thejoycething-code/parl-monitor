@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 April 2010, last 7 October 2026).
 
-## Votes on our ground (103)
+## Votes on our ground (107)
 
-Recorded positions (103): “Yea” 57, “Nay” 46.
-By area (every vote): abortion: “Yea” 3, “Nay” 2; assisted dying: “Nay” 21, “Yea” 18; conversion practices: “Yea” 1; sex-based rights: “Nay” 11, “Yea” 1; parental rights and education: “Yea” 5, “Nay” 4; free speech and civil liberties: “Yea” 15, “Nay” 11; religious freedom: “Yea” 11, “Nay” 6; prostitution and trafficking: “Yea” 9, “Nay” 1; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 103 vote(s): with their party's majority 101, against it 2.
-With us or against us, on the 45 recorded vote(s) with a verdict: with us 43, against us 2.
+Recorded positions (107): “Yea” 60, “Nay” 47.
+By area (every vote): abortion: “Yea” 3, “Nay” 2; assisted dying: “Nay” 22, “Yea” 19; conversion practices: “Yea” 1; sex-based rights: “Nay” 11, “Yea” 1; parental rights and education: “Yea” 5, “Nay” 4; free speech and civil liberties: “Yea” 17, “Nay” 11; religious freedom: “Yea” 11, “Nay” 6; prostitution and trafficking: “Yea” 9, “Nay” 1; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 107 vote(s): with their party's majority 105, against it 2.
+With us or against us, on the 46 recorded vote(s) with a verdict: with us 44, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 14 Feb 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/641) · **watched** · their vote meant: to give Bill C-62 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Feb 2024 | Nay | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** · their vote meant: against the reasoned amendment; the second reading motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (14)
 

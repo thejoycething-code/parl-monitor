@@ -24,13 +24,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: NDP (first 11 May 2022, last 31 October 2024).
+- Recorded at votes in the store: NDP (first 2 May 2022, last 31 October 2024).
 
-## Votes on our ground (27)
+## Votes on our ground (28)
 
-Recorded positions (27): “Yea” 17, “Nay” 10.
-By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 4, “Nay” 3; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 8, “Nay” 5; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 27 vote(s): with their party's majority 27, against it 0.
+Recorded positions (28): “Yea” 18, “Nay” 10.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 5, “Nay” 3; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 8, “Nay” 5; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 28 vote(s): with their party's majority 28, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4.
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 21 Jun 2022 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: to pass Bill C-11 (Online Streaming Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jun 2022 | Nay | NDP (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (hoist amendment); on: An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/163) · **watched** · bill's areas · their vote meant: against the hoist; the reading motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (17)
 

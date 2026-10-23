@@ -28,11 +28,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 15 February 2012, last 31 October 2024).
 
-## Votes on our ground (54)
+## Votes on our ground (55)
 
-Recorded positions (54): “Yea” 41, “Nay” 13.
-By area (every vote): abortion: “Yea” 2, “Nay” 1; assisted dying: “Yea” 9, “Nay” 6; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 11, “Nay” 5; religious freedom: “Yea” 6; prostitution and trafficking: “Yea” 9, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 54 vote(s): with their party's majority 50, against it 4.
+Recorded positions (55): “Yea” 42, “Nay” 13.
+By area (every vote): abortion: “Yea” 2, “Nay” 1; assisted dying: “Yea” 10, “Nay” 6; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 11, “Nay” 5; religious freedom: “Yea” 6; prostitution and trafficking: “Yea” 9, “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 55 vote(s): with their party's majority 51, against it 4.
 With us or against us, on the 23 recorded vote(s) with a verdict: with us 19, against us 4.
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 21 Jun 2022 | Yea | Conservative (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (hoist amendment); on: An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/163) · **watched** · bill's areas · their vote meant: to put off Bill C-11 (Online Streaming Act) for some months (a hoist amendment), which in practice drops it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jun 2022 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Ac…](https://www.ourcommons.ca/members/en/votes/44/1/160) · **watched** · bill's areas · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (27)
 

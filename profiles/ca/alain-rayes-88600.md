@@ -28,12 +28,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 March 2016, last 21 June 2022); Independent (first 5 October 2022, last 31 October 2024).
 
-## Votes on our ground (64)
+## Votes on our ground (67)
 
-Recorded positions (64): “Yea” 42, “Nay” 22.
-By area (every vote): abortion: “Nay” 2, “Yea” 1; assisted dying: “Yea” 21, “Nay” 13; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 8, “Nay” 6; religious freedom: “Yea” 7, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 45 vote(s): with their party's majority 33, against it 12.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 12, against us 11.
+Recorded positions (67): “Yea” 45, “Nay” 22.
+By area (every vote): abortion: “Nay” 2, “Yea” 1; assisted dying: “Yea” 22, “Nay” 13; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 10, “Nay” 6; religious freedom: “Yea” 7, “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 48 vote(s): with their party's majority 36, against it 12.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 13, against us 11 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 5 Oct 2022 | Nay | Independent (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 | 21 Jun 2022 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (33)
 

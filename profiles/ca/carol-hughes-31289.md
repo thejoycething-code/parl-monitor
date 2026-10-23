@@ -28,12 +28,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 21 April 2010, last 31 October 2024).
 
-## Votes on our ground (87)
+## Votes on our ground (91)
 
-Recorded positions (87): “Yea” 50, “Nay” 37.
-By area (every vote): abortion: “Nay” 5; assisted dying: “Nay” 18, “Yea” 17; conversion practices: “Yea” 2; sex-based rights: “Yea” 8; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 10, “Nay” 9; religious freedom: “Yea” 7, “Nay” 3; prostitution and trafficking: “Nay” 4, “Yea” 4; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 87 vote(s): with their party's majority 87, against it 0.
-With us or against us, on the 41 recorded vote(s) with a verdict: with us 6, against us 35.
+Recorded positions (91): “Yea” 53, “Nay” 38.
+By area (every vote): abortion: “Nay” 5; assisted dying: “Yea” 19, “Nay” 18; conversion practices: “Yea” 2; sex-based rights: “Yea” 8; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 11, “Nay” 10; religious freedom: “Yea” 7, “Nay” 3; prostitution and trafficking: “Nay” 4, “Yea” 4; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 91 vote(s): with their party's majority 91, against it 0.
+With us or against us, on the 42 recorded vote(s) with a verdict: with us 7, against us 35 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 21 Jun 2022 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: to pass Bill C-11 (Online Streaming Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jun 2022 | Nay | NDP (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (hoist amendment); on: An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/163) · **watched** · bill's areas · their vote meant: against the hoist; the reading motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (11)
 

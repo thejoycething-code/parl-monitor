@@ -25,19 +25,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Liberal (first 28 May 2014, last 31 October 2024).
+- Recorded at votes in the store: Liberal (first 28 May 2014, last 24 September 2025).
 
-## Votes on our ground (65)
+## Votes on our ground (70)
 
-Recorded positions (65): “Yea” 34, “Nay” 31.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 18, “Nay” 17; conversion practices: “Yea” 2; parental rights and education: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 7, “Nay” 6; religious freedom: “Yea” 3, “Nay” 2; prostitution and trafficking: “Nay” 5, “Yea” 2; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 65 vote(s): with their party's majority 65, against it 0.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 0, against us 25.
+Recorded positions (70): “Yea” 37, “Nay” 33.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 20, “Nay” 17; conversion practices: “Yea” 2; parental rights and education: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 8, “Nay” 7; religious freedom: “Nay” 3, “Yea” 3; prostitution and trafficking: “Nay” 5, “Yea” 2; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 70 vote(s): with their party's majority 70, against it 0.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 1, against us 25 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Sep 2025 | Nay | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 31 Oct 2024 | Yea | Liberal (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **against us** (confirmed reading) · their vote meant: to concur in (adopt) the second report of the Special Joint Committee on Medical Assistance in Dying (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Jun 2024 | Nay | Liberal (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 8 May 2024 | Yea | Liberal (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
@@ -57,9 +58,8 @@ The latest 20:
 | 1 Feb 2023 | Yea | Liberal (at the vote) | [Private Members' Business M-62 (Uyghurs and other Turkic Muslims) (amendment)](https://www.ourcommons.ca/members/en/votes/44/1/247) | religious freedom, tier 2 |
 | 23 Nov 2022 | Yea | Liberal (at the vote) | [2nd reading of Bill C-291, An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse materia…](https://www.ourcommons.ca/members/en/votes/44/1/221) | parental rights and education, tier 2 |
 | 5 Oct 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
-| 21 Jun 2022 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: to pass Bill C-11 (Online Streaming Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (6)
 

@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 21 March 2016, last 13 December 2023).
 
-## Votes on our ground (54)
+## Votes on our ground (57)
 
-Recorded positions (54): “Yea” 27, “Nay” 26, “Paired” 1.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 14, “Yea” 12; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 2, “Nay” 1; free speech and civil liberties: “Nay” 7, “Yea” 7; religious freedom: “Nay” 3, “Yea” 3; prostitution and trafficking: “Paired” 1; organ donation: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 53 vote(s): with their party's majority 48, against it 5.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 0, against us 22.
+Recorded positions (57): “Yea” 29, “Nay” 27, “Paired” 1.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 14, “Yea” 13; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 2, “Nay” 1; free speech and civil liberties: “Nay” 8, “Yea” 8; religious freedom: “Nay” 3, “Yea” 3; prostitution and trafficking: “Paired” 1; organ donation: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 56 vote(s): with their party's majority 51, against it 5.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 1, against us 22 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,9 @@ The latest 20:
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (amendment);…](https://www.ourcommons.ca/members/en/votes/44/1/88) · **watched** · bill's areas · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (subamendment…](https://www.ourcommons.ca/members/en/votes/44/1/87) · **watched** · bill's areas · their vote meant: against the subamendment (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 May 2022 | Yea | Liberal (at the vote) | [Time allocation for Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts; on: An…](https://www.ourcommons.ca/members/en/votes/44/1/86) · **watched** · bill's areas · their vote meant: to limit, by time allocation, the time left for debate on Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 22 Jun 2021 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **against us** (confirmed reading) · their vote meant: to pass Bill C-6 (conversion therapy) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
+| 2 May 2022 | Yea | Liberal (at the vote) | [Government Business No. 11 (Extension of sitting hours and conduct of extended proceedings (Part II))](https://www.ourcommons.ca/members/en/votes/44/1/70) · bill's areas | assisted dying, tier 1 |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (7)
 

@@ -25,13 +25,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 28 October 2020, last 31 October 2024); Liberal (first 10 March 2026, last 7 October 2026).
+- Recorded at votes in the store: Conservative (first 28 October 2020, last 31 October 2024); Liberal (first 24 September 2025, last 7 October 2026).
 
-## Votes on our ground (42)
+## Votes on our ground (43)
 
-Recorded positions (42): “Yea” 28, “Nay” 14.
-By area (every vote): abortion: “Yea” 1; assisted dying: “Nay” 7, “Yea” 5; conversion practices: “Yea” 2; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 6, “Nay” 2; free speech and civil liberties: “Yea” 10, “Nay” 5; religious freedom: “Yea” 10, “Nay” 2; prostitution and trafficking: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 40, against it 2.
+Recorded positions (43): “Yea” 29, “Nay” 14.
+By area (every vote): abortion: “Yea” 1; assisted dying: “Nay” 7, “Yea” 5; conversion practices: “Yea” 2; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 6, “Nay” 2; free speech and civil liberties: “Yea” 10, “Nay” 5; religious freedom: “Yea” 11, “Nay” 2; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 43 vote(s): with their party's majority 40, against it 3.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 10, against us 7.
 
 The latest 20:
@@ -51,15 +51,15 @@ The latest 20:
 | 25 Mar 2026 | Nay | Liberal (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **against us** (confirmed reading) · their vote meant: against sending it back (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 23 Mar 2026 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Yea | Liberal (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Yea | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · **against their party's majority** (derived from the roll call) · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 31 Oct 2024 | Nay | Conservative (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **with us** (confirmed reading) · their vote meant: against concurring in it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Jun 2024 | Yea | Conservative (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill S-224 (trafficking in persons) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 14 Feb 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/641) · **watched** · their vote meant: to give Bill C-62 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Feb 2024 | Nay | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** · their vote meant: against the reasoned amendment; the second reading motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 13 Dec 2023 | Yea | Conservative (at the vote) | [2nd reading of Bill S-210, An Act to restrict young persons’ online access to sexually explicit material; on: An Act to restrict young pers…](https://www.ourcommons.ca/members/en/votes/44/1/609) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill S-210 (Protecting Young Persons from Exposure to Pornography Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
 | 30 Mar 2023 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/members/en/votes/44/1/292) · **watched** · bill's areas · their vote meant: against that motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 30 Mar 2023 | Yea | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://www.ourcommons.ca/members/en/votes/44/1/291) · **watched** · bill's areas · their vote meant: to replace the motion responding to the Senate's amendments to Bill C-11 (Online Streaming Act) with the reasoned amendment's answer to the Senate (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (1)
 

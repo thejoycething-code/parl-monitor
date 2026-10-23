@@ -26,14 +26,14 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Bloc Québécois (first 21 March 2016, last 31 October 2024).
+- Recorded at votes in the store: Bloc Québécois (first 21 March 2016, last 31 October 2024); Québec debout (first 23 May 2018, last 23 May 2018).
 
-## Votes on our ground (66)
+## Votes on our ground (69)
 
-Recorded positions (66): “Nay” 34, “Yea” 32.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 22, “Yea” 13; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 8, “Nay” 6; religious freedom: “Yea” 5, “Nay” 4; prostitution and trafficking: “Nay” 1, “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 66 vote(s): with their party's majority 66, against it 0.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 3, against us 22.
+Recorded positions (69): “Nay” 35, “Yea” 34.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 22, “Yea” 14; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 9, “Nay” 7; religious freedom: “Yea” 5, “Nay” 4; prostitution and trafficking: “Nay” 1, “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 69 vote(s): with their party's majority 69, against it 0.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 4, against us 22 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 5 Oct 2022 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 | 21 Jun 2022 | Yea | Bloc Québécois (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: to pass Bill C-11 (Online Streaming Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (11)
 

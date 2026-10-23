@@ -26,11 +26,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 April 2010, last 19 October 2016).
 
-## Votes on our ground (43)
+## Votes on our ground (44)
 
-Recorded positions (43): “Yea” 27, “Nay” 16.
-By area (every vote): abortion: “Nay” 1, “Yea” 1; assisted dying: “Nay” 14, “Yea” 6; sex-based rights: “Yea” 7; free speech and civil liberties: “Yea” 4; religious freedom: “Yea” 2; prostitution and trafficking: “Yea” 6, “Nay” 1; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 43 vote(s): with their party's majority 33, against it 10.
+Recorded positions (44): “Yea” 27, “Nay” 17.
+By area (every vote): abortion: “Nay” 1, “Yea” 1; assisted dying: “Nay” 15, “Yea” 6; sex-based rights: “Yea” 7; free speech and civil liberties: “Yea” 4; religious freedom: “Yea” 2; prostitution and trafficking: “Yea” 6, “Nay” 1; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 44 vote(s): with their party's majority 34, against it 10.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 14, against us 7.
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (pre…](https://www.ourcommons.ca/members/en/votes/42/1/48) · their vote meant: against putting the question now; if lost, the motion is set aside (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 May 2016 | Nay | Conservative (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/47) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (4)
 

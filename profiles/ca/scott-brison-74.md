@@ -24,21 +24,23 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Liberal (first 21 April 2010, last 23 March 2017).
+- Recorded at votes in the store: Liberal (first 21 April 2010, last 23 May 2018).
 
-## Votes on our ground (47)
+## Votes on our ground (50)
 
-Recorded positions (47): “Nay” 26, “Yea” 21.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 13, “Yea” 9; sex-based rights: “Yea” 8; free speech and civil liberties: “Nay” 4, “Yea” 1; religious freedom: “Nay” 3, “Yea” 2; prostitution and trafficking: “Nay” 4, “Yea” 2; organ donation: “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 47 vote(s): with their party's majority 47, against it 0.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 1, against us 24.
+Recorded positions (50): “Nay” 27, “Yea” 23.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 13, “Yea” 10; sex-based rights: “Yea” 8; free speech and civil liberties: “Nay” 5, “Yea” 2; religious freedom: “Nay” 3, “Yea” 2; prostitution and trafficking: “Nay” 4, “Yea” 2; organ donation: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 50 vote(s): with their party's majority 50, against it 0.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 2, against us 24 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 23 May 2018 | Yea | Liberal (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 23 Mar 2017 | Yea | Liberal (at the vote) | [Private Members' Business M-103 (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/237) · **against us** (confirmed reading) · their vote meant: to adopt private member's motion M-103 (Systemic racism and religious discrimination) (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 21 Feb 2017 | Nay | Liberal (at the vote) | [Opposition Motion (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/201) · **against us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
+| 1 Dec 2016 | Nay | Liberal (at the vote) | [Opposition Motion (Cuba)](https://www.ourcommons.ca/members/en/votes/42/1/161) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 19 Oct 2016 | Nay | Liberal (at the vote) | [2nd reading of Bill C-225, An Act to amend the Criminal Code (injuring or causing the death of a preborn child while committing an offence)…](https://www.ourcommons.ca/members/en/votes/42/1/131) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 18 Oct 2016 | Yea | Liberal (at the vote) | [2nd reading of Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code; on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/42/1/126) · **watched** · **against us** (confirmed reading) · their vote meant: to give Bill C-16 (An Act to amend the Canadian Human Rights Act and the Criminal Code) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 16 Jun 2016 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/103) · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-14 (medical assistance in dying): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -55,10 +57,8 @@ The latest 20:
 | 30 May 2016 | Nay | Liberal (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/68) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 May 2016 | Nay | Liberal (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/67) · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 May 2016 | Nay | Liberal (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/66) · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 30 May 2016 | Nay | Liberal (at the vote) | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (report stage amend…](https://www.ourcommons.ca/members/en/votes/42/1/65) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 18 May 2016 | Yea | Liberal (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/63) · their vote meant: to limit, by time allocation, the time left for debate on Bill C-14 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (3)
 

@@ -26,11 +26,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 April 2010, last 16 June 2016).
 
-## Votes on our ground (42)
+## Votes on our ground (43)
 
-Recorded positions (42): “Yea” 22, “Nay” 20.
-By area (every vote): abortion: “Yea” 2; assisted dying: “Nay” 12, “Yea” 9; sex-based rights: “Nay” 7; free speech and civil liberties: “Yea” 4; religious freedom: “Yea” 3; prostitution and trafficking: “Yea” 4, “Nay” 1; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 42, against it 0.
+Recorded positions (43): “Yea” 22, “Nay” 21.
+By area (every vote): abortion: “Yea” 2; assisted dying: “Nay” 13, “Yea” 9; sex-based rights: “Nay” 7; free speech and civil liberties: “Yea” 4; religious freedom: “Yea” 3; prostitution and trafficking: “Yea” 4, “Nay” 1; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 43 vote(s): with their party's majority 43, against it 0.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 22, against us 0.
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 4 May 2016 | Nay | Conservative (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/47) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 Mar 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Office of Religious Freedom)](https://www.ourcommons.ca/members/en/votes/42/1/22) · **with us** (confirmed reading) | religious freedom, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (12)
 

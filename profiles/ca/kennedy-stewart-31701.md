@@ -26,11 +26,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 15 February 2012, last 23 March 2017).
 
-## Votes on our ground (43)
+## Votes on our ground (44)
 
-Recorded positions (43): “Nay” 23, “Yea” 20.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 13, “Yea” 8; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 3, “Yea” 1; religious freedom: “Nay” 2, “Yea” 2; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 43 vote(s): with their party's majority 43, against it 0.
+Recorded positions (44): “Nay” 23, “Yea” 21.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 13, “Yea” 9; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 3, “Yea” 1; religious freedom: “Nay” 2, “Yea” 2; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 44 vote(s): with their party's majority 44, against it 0.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 0, against us 21.
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 18 May 2016 | Nay | NDP (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/63) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 May 2016 | Nay | NDP (at the vote) | [Opposition Motion (Freedom of Conscience)](https://www.ourcommons.ca/members/en/votes/42/1/61) · **against us** (confirmed reading) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (4)
 

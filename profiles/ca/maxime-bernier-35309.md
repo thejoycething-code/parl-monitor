@@ -24,19 +24,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 21 April 2010, last 23 March 2017).
+- Recorded at votes in the store: Conservative (first 21 April 2010, last 23 May 2018).
 
-## Votes on our ground (39)
+## Votes on our ground (40)
 
-Recorded positions (39): “Nay” 21, “Yea” 18.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 12, “Yea” 5; sex-based rights: “Nay” 6, “Yea” 1; free speech and civil liberties: “Yea” 3, “Nay” 1; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Yea” 6; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 39 vote(s): with their party's majority 35, against it 4.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 17, against us 3.
+Recorded positions (40): “Nay” 21, “Yea” 19.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 12, “Yea” 5; sex-based rights: “Nay” 6, “Yea” 1; free speech and civil liberties: “Yea” 4, “Nay” 1; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Yea” 6; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 40 vote(s): with their party's majority 36, against it 4.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 18, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 23 May 2018 | Yea | Conservative (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 23 Mar 2017 | Nay | Conservative (at the vote) | [Private Members' Business M-103 (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/237) · **with us** (confirmed reading) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 18 Oct 2016 | Yea | Conservative (at the vote) | [2nd reading of Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code; on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/42/1/126) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to give Bill C-16 (An Act to amend the Canadian Human Rights Act and the Criminal Code) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 16 Jun 2016 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical a…](https://www.ourcommons.ca/members/en/votes/42/1/103) · their vote meant: against that motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -56,9 +57,8 @@ The latest 20:
 | 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying); on:…](https://www.ourcommons.ca/members/en/votes/42/1/49) · **with us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 May 2016 | Nay | Conservative (at the vote) | [2nd reading of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (pre…](https://www.ourcommons.ca/members/en/votes/42/1/48) · their vote meant: against putting the question now; if lost, the motion is set aside (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 May 2016 | Nay | Conservative (at the vote) | [Time allocation for Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)…](https://www.ourcommons.ca/members/en/votes/42/1/47) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 Mar 2016 | Yea | Conservative (at the vote) | [Opposition Motion (Office of Religious Freedom)](https://www.ourcommons.ca/members/en/votes/42/1/22) · **with us** (confirmed reading) | religious freedom, tier 2 |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (3)
 

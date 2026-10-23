@@ -2,7 +2,7 @@
 
 Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
-- **Party:** Conservative; latest seen in the member list
+- **Party:** Liberal; latest seen in the member list
 - **Constituency (province):** Mississauga - Brampton South (Ontario)
 - **Status:** not on the source's current list
 - **Source id:** `71688`
@@ -22,19 +22,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 15 February 2012, last 6 October 2014).
+- Recorded at votes in the store: Conservative (first 15 February 2012, last 6 October 2014); Liberal (first 24 February 2015, last 24 February 2015).
 
-## Votes on our ground (16)
+## Votes on our ground (17)
 
-Recorded positions (16): “Yea” 13, “Nay” 3.
-By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 2; sex-based rights: “Nay” 1; free speech and civil liberties: “Yea” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Yea” 7, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 16 vote(s): with their party's majority 15, against it 1.
+Recorded positions (17): “Yea” 14, “Nay” 3.
+By area (every vote): abortion: “Nay” 1; assisted dying: “Yea” 3; sex-based rights: “Nay” 1; free speech and civil liberties: “Yea” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Yea” 7, “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 17 vote(s): with their party's majority 16, against it 1.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Yea | Liberal (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **with us** (confirmed reading) · their vote meant: to pass Bill C-36 (Protection of Communities and Exploited Persons Act) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | Conservative (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **with us** (confirmed reading) · their vote meant: to approve Bill C-36 (Protection of Communities and Exploited Persons Act) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | Conservative (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **with us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |

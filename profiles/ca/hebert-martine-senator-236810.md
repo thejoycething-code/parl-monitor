@@ -45,10 +45,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
+- **Plenary**: present at 81 of 86 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-06-18.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) as a member (absences not recorded), 2026-04-20 to 2026-04-20.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-06-17 to 2026-06-17.
 
-Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 21 March 2016, last 7 October 2026).
 
-## Votes on our ground (78)
+## Votes on our ground (82)
 
-Recorded positions (78): “Yea” 46, “Nay” 32.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Yea” 19, “Nay” 17; conversion practices: “Yea” 2; sex-based rights: “Yea” 4, “Nay” 2; parental rights and education: “Yea” 7, “Nay” 2; free speech and civil liberties: “Yea” 14, “Nay” 8; religious freedom: “Yea” 9, “Nay” 6; prostitution and trafficking: “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 78 vote(s): with their party's majority 75, against it 3.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 3, against us 26.
+Recorded positions (82): “Yea” 48, “Nay” 34.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Yea” 20, “Nay” 17; conversion practices: “Yea” 2; sex-based rights: “Yea” 4, “Nay” 2; parental rights and education: “Yea” 7, “Nay” 2; free speech and civil liberties: “Yea” 15, “Nay” 9; religious freedom: “Yea” 9, “Nay” 7; prostitution and trafficking: “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 82 vote(s): with their party's majority 79, against it 3.
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 4, against us 26 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,15 +51,15 @@ The latest 20:
 | 25 Mar 2026 | Nay | Liberal (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **against us** (confirmed reading) · their vote meant: against sending it back (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 23 Mar 2026 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Yea | Liberal (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Nay | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 31 Oct 2024 | Yea | Liberal (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **against us** (confirmed reading) · their vote meant: to concur in (adopt) the second report of the Special Joint Committee on Medical Assistance in Dying (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 May 2024 | Yea | Liberal (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
 | 15 Feb 2024 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act t…](https://www.ourcommons.ca/members/en/votes/44/1/646) · **watched** · their vote meant: to pass Bill C-62 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 15 Feb 2024 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill, (previous question); on: An Act to amend An Act to amend the Criminal Code (medical assistance in dying),…](https://www.ourcommons.ca/members/en/votes/44/1/645) · **watched** · bill's areas · their vote meant: to put the question now on the third reading of Bill C-62 (medical assistance in dying) (the previous question), with no further amendment (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Feb 2024 | Yea | Liberal (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/641) · **watched** · their vote meant: to give Bill C-62 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Feb 2024 | Nay | Liberal (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** · their vote meant: against the reasoned amendment; the second reading motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 13 Feb 2024 | Yea | Liberal (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/639) · their vote meant: to adopt Government Business No. 34, setting how the House deals with Bill C-62 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (10)
 

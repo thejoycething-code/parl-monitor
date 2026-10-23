@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 21 April 2010, last 31 October 2024).
 
-## Votes on our ground (65)
+## Votes on our ground (69)
 
-Recorded positions (65): “Nay” 32, “Yea” 31, “Paired” 2.
-By area (every vote): abortion: “Nay” 4, “Paired” 1; assisted dying: “Nay” 15, “Yea” 11, “Paired” 1; conversion practices: “Yea” 2; sex-based rights: “Yea” 8; parental rights and education: “Yea” 1; free speech and civil liberties: “Nay” 8, “Yea” 6; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 3, “Yea” 2; organ donation: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 63 vote(s): with their party's majority 63, against it 0.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 1, against us 31.
+Recorded positions (69): “Yea” 34, “Nay” 33, “Paired” 2.
+By area (every vote): abortion: “Nay” 4, “Paired” 1; assisted dying: “Nay” 15, “Yea” 13, “Paired” 1; conversion practices: “Yea” 2; sex-based rights: “Yea” 8; parental rights and education: “Yea” 1; free speech and civil liberties: “Nay” 9, “Yea” 7; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 3, “Yea” 2; organ donation: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 67 vote(s): with their party's majority 67, against it 0.
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 2, against us 31 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,15 +51,15 @@ The latest 20:
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (amendment);…](https://www.ourcommons.ca/members/en/votes/44/1/88) · **watched** · bill's areas · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (subamendment…](https://www.ourcommons.ca/members/en/votes/44/1/87) · **watched** · bill's areas · their vote meant: against the subamendment (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 May 2022 | Yea | Liberal (at the vote) | [Time allocation for Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts; on: An…](https://www.ourcommons.ca/members/en/votes/44/1/86) · **watched** · bill's areas · their vote meant: to limit, by time allocation, the time left for debate on Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 May 2022 | Yea | Liberal (at the vote) | [Government Business No. 11 (Extension of sitting hours and conduct of extended proceedings (Part II))](https://www.ourcommons.ca/members/en/votes/44/1/70) · bill's areas | assisted dying, tier 1 |
 | 22 Jun 2021 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **against us** (confirmed reading) · their vote meant: to pass Bill C-6 (conversion therapy) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
 | 2 Jun 2021 | Nay | Liberal (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 11 Mar 2021 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-7 (medical assistance in dying): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Mar 2021 | Nay | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (amendment); on: An Act to…](https://www.ourcommons.ca/members/en/votes/43/2/71) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Mar 2021 | Yea | Liberal (at the vote) | [Motion for closure; on: An Act to amend the Criminal Code (medical assistance in dying)](https://www.ourcommons.ca/members/en/votes/43/2/70) · **watched** · bill's areas · their vote meant: to close the debate (closure), so the question is put at the end of the sitting (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Dec 2020 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/43/2/39) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-7 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 3 Dec 2020 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/43/2/27) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-7 (medical assistance in dying) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (12)
 

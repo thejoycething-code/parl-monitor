@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 April 2010, last 23 November 2022).
 
-## Votes on our ground (74)
+## Votes on our ground (78)
 
-Recorded positions (74): “Yea” 39, “Nay” 35.
-By area (every vote): abortion: “Nay” 2, “Yea” 2; assisted dying: “Nay” 18, “Yea” 12; conversion practices: “Nay” 1, “Yea” 1; sex-based rights: “Nay” 8; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 10, “Nay” 5; religious freedom: “Yea” 7, “Nay” 1; prostitution and trafficking: “Yea” 7, “Nay” 1; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 74 vote(s): with their party's majority 72, against it 2.
-With us or against us, on the 36 recorded vote(s) with a verdict: with us 34, against us 2.
+Recorded positions (78): “Yea” 42, “Nay” 36.
+By area (every vote): abortion: “Nay” 2, “Yea” 2; assisted dying: “Nay” 19, “Yea” 13; conversion practices: “Nay” 1, “Yea” 1; sex-based rights: “Nay” 8; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 12, “Nay” 5; religious freedom: “Yea” 7, “Nay” 1; prostitution and trafficking: “Yea” 7, “Nay” 1; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 78 vote(s): with their party's majority 76, against it 2.
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 35, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,6 +49,7 @@ The latest 20:
 | 12 May 2022 | Yea | Conservative (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (amendment);…](https://www.ourcommons.ca/members/en/votes/44/1/88) · **watched** · bill's areas · their vote meant: to amend the second reading motion for Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 12 May 2022 | Yea | Conservative (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (subamendment…](https://www.ourcommons.ca/members/en/votes/44/1/87) · **watched** · bill's areas · their vote meant: to amend the proposed amendment to the second reading motion for Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 May 2022 | Nay | Conservative (at the vote) | [Time allocation for Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts; on: An…](https://www.ourcommons.ca/members/en/votes/44/1/86) · **watched** · bill's areas · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 May 2022 | Yea | Conservative (at the vote) | [Government Business No. 11 (Extension of sitting hours and conduct of extended proceedings (Part II))](https://www.ourcommons.ca/members/en/votes/44/1/70) · bill's areas | assisted dying, tier 1 |
 | 22 Jun 2021 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
 | 2 Jun 2021 | Yea | Conservative (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) · **with us** (confirmed reading) · their vote meant: to give Bill C-233 (sex-selective abortion) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 11 Mar 2021 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** · **with us** (confirmed reading) · their vote meant: against that motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -57,9 +58,8 @@ The latest 20:
 | 22 Feb 2021 | Yea | Conservative (at the vote) | [Opposition Motion (Religious minorities in China)](https://www.ourcommons.ca/members/en/votes/43/2/56) | religious freedom, tier 2 |
 | 22 Feb 2021 | Yea | Conservative (at the vote) | [Opposition Motion (Religious minorities in China) (amendment)](https://www.ourcommons.ca/members/en/votes/43/2/55) | religious freedom, tier 2 |
 | 10 Dec 2020 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/43/2/39) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 3 Dec 2020 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/43/2/27) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (12)
 

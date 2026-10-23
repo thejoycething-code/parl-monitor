@@ -23,19 +23,20 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Liberal (first 21 April 2010, last 29 September 2014).
+- Recorded at votes in the store: Liberal (first 21 April 2010, last 24 February 2015).
 
-## Votes on our ground (23)
+## Votes on our ground (24)
 
-Recorded positions (23): “Yea” 13, “Nay” 10.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 3; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 4, “Yea” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 23 vote(s): with their party's majority 22, against it 1.
+Recorded positions (24): “Yea” 14, “Nay” 10.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 4; sex-based rights: “Yea” 6; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 4, “Yea” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 24 vote(s): with their party's majority 23, against it 1.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 0, against us 14.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Yea | Liberal (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 Sep 2014 | Nay | Liberal (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | Liberal (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 25 Sep 2014 | Nay | Liberal (at the vote) | [Time allocation for Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of…](https://www.ourcommons.ca/members/en/votes/41/2/233) · **watched** · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
@@ -55,9 +56,8 @@ The latest 20:
 | 9 May 2012 | Nay | Liberal (at the vote) | [Concurrence at report stage of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Cana…](https://www.ourcommons.ca/members/en/votes/41/1/190) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 4 Apr 2012 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-310, An Act to amend the Criminal Code (trafficking in persons); on: An Act to amend the Criminal Cod…](https://www.ourcommons.ca/members/en/votes/41/1/181) · **watched** · their vote meant: to approve Bill C-310 (trafficking in persons) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 15 Feb 2012 | Nay | Liberal (at the vote) | [2nd reading of Bill C-304, An Act to amend the Canadian Human Rights Act (protecting freedom); on: An Act to amend the Canadian Human Right…](https://www.ourcommons.ca/members/en/votes/41/1/133) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
-| 15 Dec 2010 | Nay | Liberal (at the vote) | [2nd reading of Bill C-510, An Act to amend the Criminal Code (coercion); on: An Act to amend the Criminal Code (coercion)](https://www.ourcommons.ca/members/en/votes/40/3/151) · **against us** (confirmed reading) | abortion, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (6)
 

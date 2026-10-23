@@ -28,11 +28,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 15 February 2012, last 25 March 2026); Independent (first 4 June 2026, last 17 June 2026).
 
-## Votes on our ground (90)
+## Votes on our ground (94)
 
-Recorded positions (90): “Yea” 51, “Nay” 39.
-By area (every vote): abortion: “Nay” 4; assisted dying: “Nay” 16, “Yea” 16; conversion practices: “Yea” 2; sex-based rights: “Yea” 10, “Nay” 1; parental rights and education: “Yea” 8, “Nay” 1; free speech and civil liberties: “Nay” 13, “Yea” 11; religious freedom: “Nay” 8, “Yea” 8; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 82 vote(s): with their party's majority 81, against it 1.
+Recorded positions (94): “Yea” 53, “Nay” 41.
+By area (every vote): abortion: “Nay” 4; assisted dying: “Yea” 18, “Nay” 16; conversion practices: “Yea” 2; sex-based rights: “Yea” 10, “Nay” 1; parental rights and education: “Yea” 8, “Nay” 1; free speech and civil liberties: “Nay” 14, “Yea” 11; religious freedom: “Nay” 9, “Yea” 8; prostitution and trafficking: “Nay” 4, “Yea” 3; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 86 vote(s): with their party's majority 85, against it 1.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 8, against us 31.
 
 The latest 20:
@@ -51,6 +51,7 @@ The latest 20:
 | 25 Mar 2026 | Nay | NDP (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **against us** (confirmed reading) · their vote meant: against sending it back (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 23 Mar 2026 | Nay | NDP (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | NDP (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Nay | NDP (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 31 Oct 2024 | Yea | NDP (at the vote) | [Second report of the Special Joint Committee on Medical Assistance in Dying](https://www.ourcommons.ca/members/en/votes/44/1/874) · **against us** (confirmed reading) · their vote meant: to concur in (adopt) the second report of the Special Joint Committee on Medical Assistance in Dying (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 Jun 2024 | Nay | NDP (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 8 May 2024 | Yea | NDP (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
@@ -58,9 +59,8 @@ The latest 20:
 | 15 Feb 2024 | Yea | NDP (at the vote) | [3rd reading and adoption of Bill, (previous question); on: An Act to amend An Act to amend the Criminal Code (medical assistance in dying),…](https://www.ourcommons.ca/members/en/votes/44/1/645) · **watched** · bill's areas · their vote meant: to put the question now on the third reading of Bill C-62 (medical assistance in dying) (the previous question), with no further amendment (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Feb 2024 | Yea | NDP (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act to amend An Ac…](https://www.ourcommons.ca/members/en/votes/44/1/641) · **watched** · their vote meant: to give Bill C-62 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Feb 2024 | Yea | NDP (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: to adopt a reasoned amendment: the House would decline to give Bill C-62 (medical assistance in dying) a second reading for the reasons the amendment states (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 13 Feb 2024 | Yea | NDP (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/639) · their vote meant: to adopt Government Business No. 34, setting how the House deals with Bill C-62 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (32)
 

@@ -24,13 +24,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 11 May 2022, last 31 October 2024).
+- Recorded at votes in the store: Conservative (first 2 May 2022, last 31 October 2024).
 
-## Votes on our ground (28)
+## Votes on our ground (29)
 
-Recorded positions (28): “Yea” 20, “Nay” 8.
-By area (every vote): abortion: “Yea” 1; assisted dying: “Yea” 6, “Nay” 3; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 7, “Nay” 5; religious freedom: “Yea” 3; prostitution and trafficking: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 28 vote(s): with their party's majority 28, against it 0.
+Recorded positions (29): “Yea” 21, “Nay” 8.
+By area (every vote): abortion: “Yea” 1; assisted dying: “Yea” 7, “Nay” 3; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 7, “Nay” 5; religious freedom: “Yea” 3; prostitution and trafficking: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 29 vote(s): with their party's majority 29, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0.
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Nov 2022 | Yea | Conservative (at the vote) | [2nd reading of Bill C-291, An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse materia…](https://www.ourcommons.ca/members/en/votes/44/1/221) | parental rights and education, tier 2 |
 | 5 Oct 2022 | Yea | Conservative (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to give Bill C-230 (intimidation of health care professionals) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (3)
 

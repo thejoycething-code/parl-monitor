@@ -21,13 +21,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Conservative (first 10 March 2026, last 7 October 2026).
+- Recorded at votes in the store: Conservative (first 24 September 2025, last 7 October 2026).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “Nay” 9, “Yea” 3.
-By area (every vote): assisted dying: “Yea” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 5, “Yea” 1; religious freedom: “Nay” 5, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 12 vote(s): with their party's majority 12, against it 0.
+Recorded positions (13): “Nay” 9, “Yea” 4.
+By area (every vote): assisted dying: “Yea” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 5, “Yea” 1; religious freedom: “Nay” 5, “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 13 vote(s): with their party's majority 13, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
 Every vote:
@@ -46,6 +46,7 @@ Every vote:
 | 25 Mar 2026 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural pl…](https://www.ourcommons.ca/members/en/votes/45/1/93) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
 ## Debates on our ground they spoke in (5)
 

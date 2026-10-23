@@ -83,6 +83,12 @@ From the public disclosure summary as of 28 October 2024 the Senate Ethics Offic
 
 The register's own words; nothing here is a judgment of the interest.
 
+## Attendance
+
+- **Plenary**: present at 80 of 86 sitting(s), 2025-05-26 to 2026-06-18.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+
 ## Notes
 
 - Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.

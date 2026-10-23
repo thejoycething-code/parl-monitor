@@ -26,11 +26,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 21 April 2010, last 22 June 2021).
 
-## Votes on our ground (36)
+## Votes on our ground (37)
 
-Recorded positions (36): “Yea” 21, “Nay” 15.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Yea” 7, “Nay” 3; conversion practices: “Yea” 2; sex-based rights: “Yea” 7; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Nay” 4, “Yea” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 36 vote(s): with their party's majority 35, against it 1.
+Recorded positions (37): “Yea” 22, “Nay” 15.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Yea” 8, “Nay” 3; conversion practices: “Yea” 2; sex-based rights: “Yea” 7; free speech and civil liberties: “Nay” 4; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Nay” 4, “Yea” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 37 vote(s): with their party's majority 36, against it 1.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 1, against us 23.
 
 The latest 20:
@@ -49,6 +49,7 @@ The latest 20:
 | 3 Dec 2020 | Nay | Liberal (at the vote) | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (report stage amendment); on: An Act to amend the Criminal Code (…](https://www.ourcommons.ca/members/en/votes/43/2/26) · **watched** · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 Oct 2020 | Yea | Liberal (at the vote) | [2nd reading of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical as…](https://www.ourcommons.ca/members/en/votes/43/2/15) · **watched** · **against us** (confirmed reading) · their vote meant: to give Bill C-7 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 28 Oct 2020 | Yea | Liberal (at the vote) | [2nd reading of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conversion therapy)](https://www.ourcommons.ca/members/en/votes/43/2/14) · their vote meant: to give Bill C-6 (conversion therapy) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
+| 24 Feb 2015 | Yea | Liberal (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: to adopt the opposition day motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | Liberal (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | Liberal (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | Liberal (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
@@ -56,9 +57,8 @@ The latest 20:
 | 16 Jun 2014 | Nay | Liberal (at the vote) | [2nd reading of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Cana…](https://www.ourcommons.ca/members/en/votes/41/2/209) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 28 May 2014 | Yea | Liberal (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy)](https://www.ourcommons.ca/members/en/votes/41/2/149) | assisted dying, tier 2 |
 | 28 May 2014 | Yea | Liberal (at the vote) | [Private Members' Business M-456 (Pan-Canadian Palliative and End-of-life Care Strategy) (amendment)](https://www.ourcommons.ca/members/en/votes/41/2/148) | assisted dying, tier 2 |
-| 24 Apr 2013 | Yea | Liberal (at the vote) | [Private Members' Business M-382 (Religious freedom)](https://www.ourcommons.ca/members/en/votes/41/1/668) · their vote meant: to adopt private member's motion M-382 (Religious freedom) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (7)
 

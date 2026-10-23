@@ -28,11 +28,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 March 2016, last 7 October 2026).
 
-## Votes on our ground (72)
+## Votes on our ground (75)
 
-Recorded positions (72): “Yea” 39, “Nay” 31, “Paired” 2.
-By area (every vote): abortion: “Nay” 1, “Yea” 1; assisted dying: “Nay” 17, “Yea” 17; conversion practices: “Yea” 2; sex-based rights: “Nay” 4, “Yea” 2; parental rights and education: “Nay” 4, “Yea” 4; free speech and civil liberties: “Nay” 9, “Yea” 9, “Paired” 2; religious freedom: “Yea” 6, “Nay” 4, “Paired” 2; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 70 vote(s): with their party's majority 62, against it 8.
+Recorded positions (75): “Yea” 42, “Nay” 31, “Paired” 2.
+By area (every vote): abortion: “Nay” 1, “Yea” 1; assisted dying: “Yea” 18, “Nay” 17; conversion practices: “Yea” 2; sex-based rights: “Nay” 4, “Yea” 2; parental rights and education: “Nay” 4, “Yea” 4; free speech and civil liberties: “Yea” 10, “Nay” 9, “Paired” 2; religious freedom: “Yea” 7, “Nay” 4, “Paired” 2; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 73 vote(s): with their party's majority 65, against it 8.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 19, against us 5.
 
 The latest 20:
@@ -50,6 +50,7 @@ The latest 20:
 | 4 Jun 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-base…](https://www.ourcommons.ca/members/en/votes/45/1/134) | sex-based rights, parental rights and education, tier 2 |
 | 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 19 Jun 2024 | Yea | Conservative (at the vote) | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons) (report stage amendment); on: An Act to amend the Criminal Code (tra…](https://www.ourcommons.ca/members/en/votes/44/1/853) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill S-224 (trafficking in persons) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 8 May 2024 | Yea | Conservative (at the vote) | [2nd reading of Bill C-270, An Act to amend the Criminal Code (pornographic material); on: An Act to amend the Criminal Code (pornographic m…](https://www.ourcommons.ca/members/en/votes/44/1/758) · **watched** · their vote meant: to give Bill C-270 (pornographic material) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
 | 15 Feb 2024 | Yea | Conservative (at the vote) | [3rd reading and adoption of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2; on: An Act t…](https://www.ourcommons.ca/members/en/votes/44/1/646) · **watched** · their vote meant: to pass Bill C-62 (medical assistance in dying) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -58,9 +59,8 @@ The latest 20:
 | 14 Feb 2024 | Nay | Conservative (at the vote) | [2nd reading of Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2 (reasoned amendment); on:…](https://www.ourcommons.ca/members/en/votes/44/1/640) · **watched** · their vote meant: against the reasoned amendment; the second reading motion stays as moved (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 13 Feb 2024 | Yea | Conservative (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/639) · their vote meant: to adopt Government Business No. 34, setting how the House deals with Bill C-62 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 13 Feb 2024 | Yea | Conservative (at the vote) | [Government Business No. 34 (Proceedings on Bill C-62, An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No.…](https://www.ourcommons.ca/members/en/votes/44/1/638) · **against their party's majority** (derived from the roll call) · their vote meant: to amend Government Business No. 34, the motion setting how the House deals with Bill C-62 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 13 Dec 2023 | Yea | Conservative (at the vote) | [2nd reading of Bill S-210, An Act to restrict young persons’ online access to sexually explicit material; on: An Act to restrict young pers…](https://www.ourcommons.ca/members/en/votes/44/1/609) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill S-210 (Protecting Young Persons from Exposure to Pornography Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, tier 2 |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (5)
 

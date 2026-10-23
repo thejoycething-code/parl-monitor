@@ -27,12 +27,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: NDP (first 21 March 2016, last 15 February 2024).
 
-## Votes on our ground (59)
+## Votes on our ground (62)
 
-Recorded positions (59): “Yea” 33, “Nay” 26.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 17, “Yea” 13; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 3; free speech and civil liberties: “Yea” 9, “Nay” 5; religious freedom: “Yea” 6, “Nay” 1; prostitution and trafficking: “Yea” 1; organ donation: “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 59 vote(s): with their party's majority 58, against it 1.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 5, against us 16.
+Recorded positions (62): “Yea” 35, “Nay” 27.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 17, “Yea” 14; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 3; free speech and civil liberties: “Yea” 10, “Nay” 6; religious freedom: “Yea” 6, “Nay” 1; prostitution and trafficking: “Yea” 1; organ donation: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 62 vote(s): with their party's majority 61, against it 1.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 6, against us 16 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 20 Jun 2022 | Yea | NDP (at the vote) | [Concurrence at report stage of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Ac…](https://www.ourcommons.ca/members/en/votes/44/1/160) · **watched** · bill's areas · their vote meant: to approve Bill C-11 (Online Streaming Act) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jun 2022 | Yea | NDP (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (report stage amendment); on…](https://www.ourcommons.ca/members/en/votes/44/1/159) · **watched** · bill's areas · their vote meant: to adopt a report-stage amendment to Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+42 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (11)
 

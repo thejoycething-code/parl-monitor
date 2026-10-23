@@ -26,12 +26,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 21 March 2016, last 23 November 2022).
 
-## Votes on our ground (43)
+## Votes on our ground (45)
 
-Recorded positions (43): “Nay” 23, “Yea” 20.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 15, “Yea” 10; conversion practices: “Yea” 1; sex-based rights: “Yea” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 6, “Nay” 4; religious freedom: “Nay” 4, “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 43 vote(s): with their party's majority 43, against it 0.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 0, against us 18.
+Recorded positions (45): “Nay” 23, “Yea” 22.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 15, “Yea” 11; conversion practices: “Yea” 1; sex-based rights: “Yea” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 7, “Nay” 4; religious freedom: “Nay” 4, “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 45 vote(s): with their party's majority 45, against it 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 1, against us 18 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,6 +47,7 @@ The latest 20:
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (amendment);…](https://www.ourcommons.ca/members/en/votes/44/1/88) · **watched** · bill's areas · their vote meant: against the amendment; the motion stays as moved (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 12 May 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (subamendment…](https://www.ourcommons.ca/members/en/votes/44/1/87) · **watched** · bill's areas · their vote meant: against the subamendment (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 May 2022 | Yea | Liberal (at the vote) | [Time allocation for Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts; on: An…](https://www.ourcommons.ca/members/en/votes/44/1/86) · **watched** · bill's areas · their vote meant: to limit, by time allocation, the time left for debate on Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 May 2022 | Yea | Liberal (at the vote) | [Government Business No. 11 (Extension of sitting hours and conduct of extended proceedings (Part II))](https://www.ourcommons.ca/members/en/votes/44/1/70) · bill's areas | assisted dying, tier 1 |
 | 22 Jun 2021 | Yea | Liberal (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **against us** (confirmed reading) · their vote meant: to pass Bill C-6 (conversion therapy) at third reading in the House of Commons (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
 | 2 Jun 2021 | Nay | Liberal (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 11 Mar 2021 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-7 (medical assistance in dying): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -55,10 +56,9 @@ The latest 20:
 | 3 Dec 2020 | Yea | Liberal (at the vote) | [Concurrence at report stage of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/43/2/27) · **watched** · **against us** (confirmed reading) · their vote meant: to approve Bill C-7 (medical assistance in dying) at report stage, as amended so far, so it goes to third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 3 Dec 2020 | Nay | Liberal (at the vote) | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (report stage amendment); on: An Act to amend the Criminal Code (…](https://www.ourcommons.ca/members/en/votes/43/2/26) · **watched** · **against us** (confirmed reading) · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Nov 2018 | Yea | Liberal (at the vote) | [2nd reading of Bill C-316, An Act to amend the Canada Revenue Agency Act (organ donors); on: An Act to amend the Canada Revenue Agency Act…](https://www.ourcommons.ca/members/en/votes/42/1/936) · their vote meant: to give Bill C-316 (organ donors) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
-| 23 Mar 2017 | Yea | Liberal (at the vote) | [Private Members' Business M-103 (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/237) · **against us** (confirmed reading) · their vote meant: to adopt private member's motion M-103 (Systemic racism and religious discrimination) (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
-| 21 Feb 2017 | Nay | Liberal (at the vote) | [Opposition Motion (Systemic racism and religious discrimination)](https://www.ourcommons.ca/members/en/votes/42/1/201) · **against us** (confirmed reading) | free speech and civil liberties, religious freedom, tier 2 |
+| 23 May 2018 | Yea | Liberal (at the vote) | [Private Members' Business M-168 (Net neutrality)](https://www.ourcommons.ca/members/en/votes/42/1/674) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt private member's motion M-168 (Net neutrality) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (2)
 

@@ -25,11 +25,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 29 October 2020, last 7 October 2026).
 
-## Votes on our ground (24)
+## Votes on our ground (25)
 
-Recorded positions (24): “Nay” 15, “Yea” 9.
-By area (every vote): abortion: “Yea” 1; assisted dying: “Nay” 5, “Yea” 3; conversion practices: “Nay” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 5, “Yea” 2; religious freedom: “Nay” 5, “Yea” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 24 vote(s): with their party's majority 24, against it 0.
+Recorded positions (25): “Nay” 15, “Yea” 10.
+By area (every vote): abortion: “Yea” 1; assisted dying: “Nay” 5, “Yea” 3; conversion practices: “Nay” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 5, “Yea” 2; religious freedom: “Nay” 5, “Yea” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 25 vote(s): with their party's majority 25, against it 0.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0.
 
 The latest 20:
@@ -49,15 +49,15 @@ The latest 20:
 | 25 Mar 2026 | Yea | Conservative (at the vote) | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places) (recommittal to a comm…](https://www.ourcommons.ca/members/en/votes/45/1/92) · **watched** · **with us** (confirmed reading) · their vote meant: to send Bill C-9 (hate propaganda, hate crime and access to religious or cultural places) back to a committee instead of moving on (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 23 Mar 2026 | Nay | Conservative (at the vote) | [Concurrence at report stage of Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural…](https://www.ourcommons.ca/members/en/votes/45/1/86) · **watched** · **with us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 22 Jun 2021 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-6, An Act to amend the Criminal Code (conversion therapy); on: An Act to amend the Criminal Code (conver…](https://www.ourcommons.ca/members/en/votes/43/2/175) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | conversion practices, tier 1 |
 | 2 Jun 2021 | Yea | Conservative (at the vote) | [2nd reading of Bill C-233, An Act to amend the Criminal Code (sex-selective abortion); on: An Act to amend the Criminal Code (sex-selective…](https://www.ourcommons.ca/members/en/votes/43/2/125) · **with us** (confirmed reading) · their vote meant: to give Bill C-233 (sex-selective abortion) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 11 Mar 2021 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the C…](https://www.ourcommons.ca/members/en/votes/43/2/72) · **watched** · **with us** (confirmed reading) · their vote meant: against that motion (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Mar 2021 | Yea | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-7, An Act to amend the Criminal Code (medical assistance in dying) (amendment); on: An Act to…](https://www.ourcommons.ca/members/en/votes/43/2/71) · **watched** · **with us** (confirmed reading) · their vote meant: to amend the motion responding to the Senate's amendments to Bill C-7 (medical assistance in dying) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Mar 2021 | Nay | Conservative (at the vote) | [Motion for closure; on: An Act to amend the Criminal Code (medical assistance in dying)](https://www.ourcommons.ca/members/en/votes/43/2/70) · **watched** · bill's areas · their vote meant: against closing the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 22 Feb 2021 | Yea | Conservative (at the vote) | [Opposition Motion (Religious minorities in China)](https://www.ourcommons.ca/members/en/votes/43/2/56) | religious freedom, tier 2 |
-| 22 Feb 2021 | Yea | Conservative (at the vote) | [Opposition Motion (Religious minorities in China) (amendment)](https://www.ourcommons.ca/members/en/votes/43/2/55) | religious freedom, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

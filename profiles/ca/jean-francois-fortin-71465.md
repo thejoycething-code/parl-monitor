@@ -2,7 +2,7 @@
 
 Canada, House of Commons. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Canada members](index.md).
 
-- **Party:** Independent; latest seen in the member list
+- **Party:** Forces et Démocratie; latest seen in the member list
 - **Constituency (province):** Haute-Gaspésie - La Mitis - Matane - Matapédia (Quebec)
 - **Status:** not on the source's current list
 - **Source id:** `71465`
@@ -21,12 +21,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Bloc Québécois (first 15 February 2012, last 12 June 2014); Independent (first 25 September 2014, last 6 October 2014).
+- Recorded at votes in the store: Bloc Québécois (first 15 February 2012, last 12 June 2014); Independent (first 25 September 2014, last 6 October 2014); Forces et Démocratie (first 24 February 2015, last 24 February 2015).
 
-## Votes on our ground (17)
+## Votes on our ground (18)
 
-Recorded positions (17): “Yea” 9, “Nay” 8.
-By area (every vote): assisted dying: “Nay” 1; sex-based rights: “Yea” 5; free speech and civil liberties: “Nay” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 4, “Yea” 3.
+Recorded positions (18): “Nay” 9, “Yea” 9.
+By area (every vote): assisted dying: “Nay” 2; sex-based rights: “Yea” 5; free speech and civil liberties: “Nay” 3; religious freedom: “Yea” 1; prostitution and trafficking: “Nay” 4, “Yea” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 11 vote(s): with their party's majority 11, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10.
 
@@ -34,6 +34,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Feb 2015 | Nay | Forces et Démocratie (at the vote) | [Opposition Motion (Special committee on the Supreme Court of Canada decision in Carter v. Canada)](https://www.ourcommons.ca/members/en/votes/41/2/340) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Oct 2014 | Nay | Independent (at the vote) | [3rd reading and adoption of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney Ge…](https://www.ourcommons.ca/members/en/votes/41/2/249) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Nay | Independent (at the vote) | [Concurrence at report stage of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney…](https://www.ourcommons.ca/members/en/votes/41/2/236) · **watched** · **against us** (confirmed reading) · their vote meant: against approving it at report stage (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |
 | 29 Sep 2014 | Yea | Independent (at the vote) | [Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General of Canada v. Bedford a…](https://www.ourcommons.ca/members/en/votes/41/2/235) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt a report-stage amendment to Bill C-36 (Protection of Communities and Exploited Persons Act) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 2 |

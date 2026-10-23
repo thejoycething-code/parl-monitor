@@ -21,13 +21,13 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Party history
 
-- Recorded at votes in the store: Liberal (first 4 June 2026, last 7 October 2026).
+- Recorded at votes in the store: Liberal (first 24 September 2025, last 7 October 2026).
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “Yea” 5, “Nay” 4.
-By area (every vote): assisted dying: “Nay” 1; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 3, “Nay” 2; free speech and civil liberties: “Yea” 2, “Nay” 1; religious freedom: “Yea” 2, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 9 vote(s): with their party's majority 9, against it 0.
+Recorded positions (10): “Nay” 5, “Yea” 5.
+By area (every vote): assisted dying: “Nay” 1; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 3, “Nay” 2; free speech and civil liberties: “Yea” 2, “Nay” 1; religious freedom: “Nay” 2, “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
 
 Every vote:
@@ -43,6 +43,7 @@ Every vote:
 | 8 Jun 2026 | Nay | Liberal (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/members/en/votes/45/1/136) | sex-based rights, parental rights and education, tier 2 |
 | 8 Jun 2026 | Nay | Liberal (at the vote) | [C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-based violence, delays and ot…](https://www.ourcommons.ca/members/en/votes/45/1/135) | sex-based rights, parental rights and education, tier 2 |
 | 4 Jun 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-16, An Act to amend certain Acts in relation to criminal and correctional matters (child protection, gender-base…](https://www.ourcommons.ca/members/en/votes/45/1/134) | sex-based rights, parental rights and education, tier 2 |
+| 24 Sep 2025 | Nay | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/members/en/votes/45/1/38) · bill's areas · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
 ## Debates on our ground they spoke in (1)
 

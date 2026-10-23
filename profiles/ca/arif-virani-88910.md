@@ -28,12 +28,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 21 March 2016, last 31 October 2024).
 
-## Votes on our ground (63)
+## Votes on our ground (66)
 
-Recorded positions (63): “Yea” 33, “Nay” 29, “Paired” 1.
-By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 18, “Yea” 17; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 2, “Nay” 1, “Paired” 1; free speech and civil liberties: “Nay” 5, “Yea” 5, “Paired” 1; religious freedom: “Yea” 5, “Nay” 4; prostitution and trafficking: “Nay” 1, “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 62 vote(s): with their party's majority 62, against it 0.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 0, against us 25.
+Recorded positions (66): “Yea” 35, “Nay” 30, “Paired” 1.
+By area (every vote): abortion: “Nay” 3; assisted dying: “Nay” 18, “Yea” 18; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 2, “Nay” 1, “Paired” 1; free speech and civil liberties: “Nay” 6, “Yea” 6, “Paired” 1; religious freedom: “Yea” 5, “Nay” 4; prostitution and trafficking: “Nay” 1, “Yea” 1; organ donation: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 65 vote(s): with their party's majority 65, against it 0.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 1, against us 25 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 23 Nov 2022 | Yea | Liberal (at the vote) | [2nd reading of Bill C-291, An Act to amend the Criminal Code and to make consequential amendments to other Acts (child sexual abuse materia…](https://www.ourcommons.ca/members/en/votes/44/1/221) | parental rights and education, tier 2 |
 | 5 Oct 2022 | Nay | Liberal (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 
-43 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

@@ -71,6 +71,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 1 | assisted dying |
 | 28 Feb 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/099db_2017-02-28-e) | Senate | 1 | sex-based rights |
 
+## Attendance
+
+- **Plenary**: present at 84 of 86 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-06-18.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
+
 ## Notes
 
 - Party: The caucus the House of Commons prints for each member on the recorded division itself, and for senators the affiliation the Senate's vote page names (its recognized group by its full name): party at the vote. Paired members place nobody.

@@ -27,11 +27,11 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Liberal (first 28 October 2020, last 22 March 2023); Independent (first 30 March 2023, last 19 June 2024).
 
-## Votes on our ground (34)
+## Votes on our ground (35)
 
-Recorded positions (34): “Yea” 20, “Nay” 14.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 8, “Nay” 5; conversion practices: “Yea” 2; parental rights and education: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 7, “Nay” 6; religious freedom: “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 23 vote(s): with their party's majority 23, against it 0.
+Recorded positions (35): “Yea” 21, “Nay” 14.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 9, “Nay” 5; conversion practices: “Yea” 2; parental rights and education: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 7, “Nay” 6; religious freedom: “Nay” 1; prostitution and trafficking: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 24 vote(s): with their party's majority 24, against it 0.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 0, against us 13.
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 20 Jun 2022 | Yea | Liberal (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (report stage amendment); on…](https://www.ourcommons.ca/members/en/votes/44/1/159) · **watched** · bill's areas · their vote meant: to adopt a report-stage amendment to Bill C-11 (Online Streaming Act) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jun 2022 | Nay | Liberal (at the vote) | [Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts (report stage amendment); on…](https://www.ourcommons.ca/members/en/votes/44/1/158) · **watched** · bill's areas · their vote meant: against that amendment; the bill stays as the committee reported it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (3)
 

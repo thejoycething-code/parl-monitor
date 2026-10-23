@@ -28,12 +28,12 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: Conservative (first 21 March 2016, last 19 June 2024).
 
-## Votes on our ground (66)
+## Votes on our ground (68)
 
-Recorded positions (66): “Yea” 45, “Nay” 21.
-By area (every vote): abortion: “Yea” 2, “Nay” 1; assisted dying: “Yea” 20, “Nay” 14; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 9, “Nay” 6; religious freedom: “Yea” 8, “Nay” 1; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 66 vote(s): with their party's majority 58, against it 8.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 19, against us 5.
+Recorded positions (68): “Yea” 47, “Nay” 21.
+By area (every vote): abortion: “Yea” 2, “Nay” 1; assisted dying: “Yea” 21, “Nay” 14; conversion practices: “Yea” 2; sex-based rights: “Yea” 1; parental rights and education: “Yea” 4; free speech and civil liberties: “Yea” 10, “Nay” 6; religious freedom: “Yea” 8, “Nay” 1; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 68 vote(s): with their party's majority 60, against it 8.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 20, against us 5 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 5 Oct 2022 | Yea | Conservative (at the vote) | [2nd reading of Bill C-230, An Act to amend the Criminal Code (intimidation of health care professionals); on: An Act to amend the Criminal…](https://www.ourcommons.ca/members/en/votes/44/1/186) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to give Bill C-230 (intimidation of health care professionals) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, religious freedom, tier 1 |
 | 21 Jun 2022 | Nay | Conservative (at the vote) | [3rd reading and adoption of Bill C-11, An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts;…](https://www.ourcommons.ca/members/en/votes/44/1/164) · **watched** · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (34)
 
