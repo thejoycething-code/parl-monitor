@@ -2445,3 +2445,54 @@ Waiting on Chris: accept the counted EU objection dates (or say to hide
 them); `brew install jbig2dec` on the Mini; the Moniteur permission email
 (ask for /eli/arrete/YYYY/MM). KOOP's SRU (repository.overheid.nl/sru) is
 documented but `Disallow: /`: list it only if Chris decides to.
+
+## Source the data where we are short: questions and secondary legislation (23 October 2026, branch `tier2-pq-secleg`)
+
+Chris, 23 October 2026: "Try and source the data where we are short." The
+UK's "Written questions and government answers", "Questions and answers
+page" and "Secondary legislation with scrutiny stages" (with the edition's
+block), for every country the leaders' PRs (#386-#390: DE, US, CA, FR, NL,
+PL) did not cover. Official open data first; website pages only where
+robots.txt allows; nothing bypassed; refusals recorded as gaps. Measured on
+a scratch copy of store sha 8a50c1681d20 (the Mini's publish of 04:23Z),
+dry runs only, nothing published. "Questions (6 months)" is the questions
+page's count, country_home.question_rows over 183 days: rows / answered.
+
+| Country | Questions (6 months): before -> after | Answers: source | Secondary legislation: before -> after | Notes, NA and blocked |
+|---|---|---|---|---|
+| Scotland (Holyrood) | 124 / 103 (unchanged) | sp_items (parliament.scot) | **none -> 417 SSIs read in the year, 6 on our ground** (Hate Crime Act characteristic of sex, affirmative; trafficking; Equality Act duties), in the UK edition's devolved section | legislation.gov.uk feeds and item XML (documented open data, Crawl-delay 5). Annulment periods exclude recesses no source prints: not dated |
+| Wales (Senedd) | 49 / 40 (unchanged) | sd_items | **none -> 168 WSIs, 1 on our ground** (Online Safety Act exemptions, affirmative) | 21 answered Welsh questions have no answer text stored (a backfill for the Senedd reader, not done here) |
+| Northern Ireland | 52 / 45 (unchanged) | ni_items, ni_answers | **none -> 212 NI Statutory Rules, 3 on our ground** (baby loss certificates, miscarriage bereavement pay, the 2026 Act's commencement) | |
+| Ireland | 375 / 370 (unchanged, at parity) | ie_questions, pq_answers_ie | block **not in the edition -> wired** (0 on our ground this week: the isb, motions and orderpaper sources hold none) | Laying and annulment: www.oireachtas.ie publications are robots-disallowed, Iris Oifigiúil Disallow: / (unchanged gap) |
+| Australia | 0 (blocked) | none | block **not in the edition -> wired** (264 open for disallowance, 0 on our ground: only migration) | Questions on Notice and their answers are only on aph.gov.au (403 since 21 October 2026, #354); no other official host republishes them (ParlInfo is aph.gov.au). Blocked, not worked round |
+| EU | 11 / 11 -> **57 / 12** | eu_pqs now listed whole (unanswered too); pq_answers_eu drains its backlog weekly | block **not in the edition -> wired** (DEA/RPS: 120 read, 0 on our ground) | |
+| Hungary | 0 -> **44 / 30** | **new src/pq_answers_hu.py**: the record's events say how each was answered (offline: 25 answered, 8 unanswered, 7 withdrawn of 51); the written answers' PDFs (-0001.pdf) are read on the Mini (11 waiting; the laptop gets the CAPTCHA, a gap, never worked round) | 32 stored (Magyar Közlöny, drafts), block already in the edition | Decrees go before no parliamentary procedure: no scrutiny stage exists |
+| Slovakia | 0 -> **3 / 3** | sk_interpellations now listed; pq_answers_sk unchanged | 1 stored, block in the edition | Nariadenia go before no parliamentary procedure |
+| Spain | 0 -> **1 / 0** (the weekly's first read: 75 questions presented since 2 October, 1 on our ground) | **new weekly step** tools/es_history.py --recent 35 (the Congreso's own search, robots.txt allows, 3 s pace) | 1 stored + the RDL convalidation votes | The Government's answers are BOCG Serie D PDFs reached only through each question's record page: not read (a gap) |
+| Italy | 0 (collector built 21 October, first Mini run pending) | pq_answers_it ready | 7 atti del Governo with opinion deadlines | Senato SPARQL refused on 21 October (its own gate) |
+| Austria | 35 / 35 (at parity) | pq_answers_at | drafts only | Made Verordnungen: RIS is Disallow: / and WAF-challenged (unchanged) |
+| Switzerland | 19 / 19 (at parity) | pq_answers_ch | AS acts, Vernehmlassung (0 on our ground) | Ordinances go before no parliamentary procedure |
+| Belgium | 1 / 0 (backfill draining) | pq_answers_be | **gap unchanged**: the Moniteur's listings are robots-disallowed, belgiquelex 403 | Royal decrees: no parliamentary scrutiny except confirmation laws, not on our ground in be_dossiers |
+| Portugal | 6 / 0 (backfill draining) | pq_answers_pt | 2 stored + apreciações parlamentares (the scrutiny route) | |
+| Croatia | 0 (e-Doc walk finds none on our ground) | pq_answers_hr | 1 stored | Uredbe go before no parliamentary procedure |
+| Brazil | 7 / 0 | pq_answers_br | 1 stored | DOU is Disallow: / (unchanged) |
+| Argentina | 0 (Senate pedidos, first Mini run pending) | Senate only (AR4: hcdn via the Mini's monitor) | DNU and Bicameral dictámenes, block in the edition | **The Jefe de Gabinete's Informes al Congreso** (written answers to both Houses, Const. art. 101) are PDFs on www.argentina.gob.ar, whose robots.txt says `Disallow: /*.pdf$` (asked 23 October 2026): blocked |
+| Mexico | 0 | none | 1 stored | Gaceta preguntas on gaceta.diputados.gob.mx refuse UK addresses; senado.gob.mx 403; a runner probe is needed first (no dispatch from a session): blocked |
+| Chile | 0 | none | gov docs mirror, no procedure (the Contraloría's toma de razón is not parliamentary) | The Cámara's oficios de fiscalización are on www.camara.cl (Cloudflare 403; access asked by Chris); opendata.camara.cl has no oficios service: blocked |
+| Colombia | 0 | none | 5 drafts stored | No general route (probed 20 October): Comisión Quinta answer files only, no question or asker; NA in practice |
+| Ecuador | 0 | none | 2 stored; the Asamblea does not review decrees | fiscalizacion.asambleanacional.gob.ec answers 401 (credentials in its code are never used): blocked, permission needed |
+| Peru | 4 / 0 -> **4 / 4** | the request's own "ATENDIDO" mark; pq_answers_pe | 1 stored | |
+| Uruguay | 23 / 0 -> **23 / 12** (63 on our ground in all: 51 CONTESTADO) | **new src/pq_answers_uy.py**: the answer PDF the Cámara's open data links (documentos.diputados.gub.uy, robots.txt 404): 4 read in the dry run (dates from the reply's own "Montevideo, 18 de agosto de 2026"), 6 answered with no PDF linked, 12 unanswered, 41 more for the Mini's weekly | IMPO decrees (none on our ground) | |
+| Bolivia | 13 / 12 (unchanged, at parity for the Senate) | pq_answers_bo; the Senate's answer date now also marks a request answered | **gap unchanged**: the Gaceta Oficial does not answer | |
+| Guatemala, Honduras, El Salvador, Dominican Republic, Panama | 0 | none | GT, HN gaps unchanged (DCA Cloudflare; La Gaceta subjects only in PDFs); SV, DO, PA gov docs mirror, no procedure | **NA**: no written-question procedure with published answers. SV: correspondence piezas are initiatives (scope doc). DO: requests for information are Cámara resolutions, already in do_bills as initiatives (42 since 2025, none on our ground), and no answer is published. GT, HN, PA: interpelaciones and citaciones are oral, in plenary (already in the votes and agenda records) |
+
+What changed, by file:
+- `src/secondary_leg_sources/_lgu.py`, `sp.py`, `sd.py`, `ni.py`: the devolved instruments; steps made, laid (the body named), approved (undated: affirmative), registered, in force. Run by `bash tools/secondary_leg_step.sh <cc>` in `jobs/{sp,sd,ni}-weekly.sh` and their workflows; shown in the UK edition's "Scotland, Wales and Northern Ireland" section (`run_weekly.devolved_from_store`, `src/digest.render_devolved`).
+- `tools/ie_monitor.py`, `au_monitor.py`, `eu_monitor.py`: `secondary_leg_blocks` into the countdown edition (as US and CA).
+- `src/country_home.own_questions`: Hungary's papers (K, I, A), Slovakia's interpellations, the EU's written questions and Spain's questions on the questions page and the home's "What ministers were asked"; `LATAM_ANSWERED`: Uruguay's, Peru's and Bolivia's own answered marks.
+- `src/pq_answers_hu.py` (run by `tools/chamber_step.sh hu`), `src/pq_answers_uy.py` (a step of `jobs/uy-weekly.sh`).
+- `tools/es_history.py --recent`, a step of `jobs/es-weekly.sh`.
+
+Live requests this round (robots.txt included): legislation.gov.uk 17,
+www.congreso.es about 11, documentos.diputados.gub.uy 7, www.argentina.gob.ar 3,
+www.camara.cl 1. All under 20 a host.

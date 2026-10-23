@@ -538,3 +538,7 @@ clears it in one run.
 ## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
 
 No legitimate current source answered. www.camara.cl answers a Cloudflare "Attention Required" challenge (403), never worked around; the Senate's `wspublico/sesiones.php` gives each sitting's IDIARIO, but `diariosesion.php` returns an image, the appsenado getDocto route 0 bytes, and the new senado.cl JSON:API has no diario type; diarios exist only up to 23 September (IDIARIO 0 since). BCN's `datos.bcn.cl` has the Diarios de Sesión as Akoma Ntoso XML (SPARQL `bcnres:DiarioDeSesion`, crawl-delay 10 s) but the newest was of 5 August 2026 (eleven weeks behind) and its 2026 files carry no speech markup (`debateSection`/`p` only). A gap.
+
+## Written requests (oficios de fiscalización): blocked (23 October 2026, branch `tier2-pq-secleg`)
+
+The Cámara's oficios de fiscalización and their answers are on www.camara.cl, which answers us with a Cloudflare challenge (403 to the pages; its robots.txt is Cloudflare's managed file); opendata.camara.cl offers no oficios service. Not worked round; Chris's access request to the Cámara covers it. See docs/country-parity-handover.md, "Source the data where we are short".

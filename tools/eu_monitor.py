@@ -621,7 +621,8 @@ def render_edition(conn, today):
     notes = mc.notes(conn, eu_edition.COUNTRY, today, cdn, eu_agenda.SOURCE)
     text = mc.assemble(render_classic(conn, today), cdn, today, eu_edition.COUNTRY,
                        promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
-                       coverage="Coverage notes", note_lines=notes, board=False)
+                       coverage="Coverage notes", note_lines=notes, board=False,
+                       extra=secondary_leg_blocks(conn, today))
     path = os.path.join(ROOT, "editions", "eu-monitor-{0}.md".format(today))
     mc.write_guarded(conn, "eu", path, text)
     return path
@@ -721,6 +722,24 @@ def plenary_lines(conn, today, days=30):
             out.append("   _{0} further roll call(s) that day: recital, "
                        "paragraph and amendment splits._".format(rest))
     return out
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    'source the data where we are short'): the delegated acts and RPS measures (the Parliament's objection periods) on our ground in
+    sec_leg (src/secondary_leg_sources/eu.py) that moved in the edition's
+    week, then those still live, each with its procedure and its status read
+    from its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si and as tools/us_monitor.py and ca_monitor.py do.
+    Nothing on our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=7)).isoformat()
+    try:
+        block = ccd.secondary_leg_block(conn, ["eu"], since, today)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
+    return (block,) if block else ()
 
 
 def dm_summary(conn, today):

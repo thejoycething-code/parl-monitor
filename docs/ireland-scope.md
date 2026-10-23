@@ -858,3 +858,7 @@ Handling of Historical Child Sexual Abuse in Day and Boarding Schools
 - Affirmative SI motions on the order paper are a secondary legislation
   step (source `orderpaper`). Laying stays unreadable (robots.txt).
   Details: docs/country-parity-handover.md, last section.
+
+## The edition's secondary legislation block (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+tools/ie_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`, src/country_countdown.secondary_leg_block), as the US and Canadian editions do. Nothing on our ground in sec_leg on store 8a50c1681d20, so no block this week. Questions are at parity (375 on our ground in six months, 370 answered). Laying and annulment stay a gap (www.oireachtas.ie publications robots-disallowed). See docs/country-parity-handover.md, "Source the data where we are short".

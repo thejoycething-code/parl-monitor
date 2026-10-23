@@ -749,7 +749,26 @@ def render_edition(conn, today):
     for old, new in RENAMED:
         classic = classic.replace("\n## " + old + "\n", "\n## " + new + "\n", 1)
     return mc.assemble(classic, cdn, today, au_edition.COUNTRY,
-                       reference_order=REFERENCE_ORDER, dropped=DROPPED, note_lines=notes)
+                       reference_order=REFERENCE_ORDER, dropped=DROPPED, note_lines=notes,
+                       extra=secondary_leg_blocks(conn, today))
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    'source the data where we are short'): the legislative instruments open for disallowance (the Federal Register of Legislation's list, with each House's last day) on our ground in
+    sec_leg (src/secondary_leg_sources/au.py) that moved in the edition's
+    week, then those still live, each with its procedure and its status read
+    from its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si and as tools/us_monitor.py and ca_monitor.py do.
+    Nothing on our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    try:
+        block = ccd.secondary_leg_block(conn, ["au"], since, today)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
+    return (block,) if block else ()
 
 
 def dm_summary(conn, today, path=None):

@@ -48,6 +48,15 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/uy_diario.py \
     || echo "  [gap] uy-diario recorded gaps or failed; the next run retries"
 fi
+# The executive's replies to the pedidos de informes on our ground (23
+# October 2026: Chris, "source the data where we are short";
+# tools/pq_answers.py, src/pq_answers_uy.py): the answer PDF the Cámara's open
+# data links for each one, newest first within five minutes, the rest next
+# week. Exit 3 is gaps recorded; a failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pq_answers.py --cc uy --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || [ $? -eq 3 ] || echo "  [gap] uy-pq-answers failed; last week's answers stand"
+fi
 # Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
 # 20 October 2026): the Executive's decrees from IMPO's decrees base
 # (src/secondary_leg_sources/uy.py), walked at IMPO's Crawl-delay of ten
