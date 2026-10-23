@@ -188,6 +188,32 @@ au_5ca.py, ca_5ca.py, prov_5ca.py, de_5ca.py and make_eu_5ca.py; the newer
 countries' gate also lists a vote with a verdict but no stance entry
 (src/country5ca.with_automatic).
 
+THE MAC MINI'S SUGGESTIONS EVERYWHERE (23 October 2026; branch
+`auto-verdicts`). Chris: "Just go for the Mac Mini suggestions for now. I
+can't score hundreds, even thousands, of votes. We can always amend logic in
+the future." Every members' with-us record, vote verdict, 5CA placement and
+report that was gated on a signed reading now takes the automatic verdict
+wherever no signed reading exists, for every country and chamber; a signed
+reading still wins, evidence only still blocks, and the automatic one keeps
+its label ("AUTOMATIC VERDICT, NOT SIGNED OFF", WITH US* / AGAINST US*) so it
+can be revisited. ONE helper, `automatic(conn, cc)` (below, THE SHARED
+FALLBACK), is what every consumer reads: src/readings5ca.automatic_verdicts
+(all the 5CA tools), `page_automatic` (the US, Irish, Australian and German
+vote pages), the devolved 5CA sheets (tools/sp_5ca.py, sd_5ca.py, ni_5ca.py),
+the country reports (src/country_live.py, country_since_vote.py,
+country_debatereport.py, country_campaign.py, country_briefs.py,
+country_debatepack.py, country5ca_post.py), tools/prov_monitor.py,
+tools/eu_monitor.py's plenary digest and src/vote_brief_pages.py. Newly
+offered to the judge: Holyrood, the Senedd and the Northern Ireland Assembly
+(`DevolvedSource`, cc sp / sd / ni), the Eerste Kamer (`NLSenateSource`,
+nlek) and the Swiss cantonal parliaments (`CantonSource`, chc, roll calls
+only). Westminster is read, not queued: its own 5CA stance judge already
+scores every division lobby (`uk_combined`). Left signed-only on purpose:
+the PUBLIC partner pages that print verdicts under CitizenGO's name (the MP,
+MSP, Senedd, Assembly and EU vote trackers), the vote briefs (facts of the
+record only, by design) and the sign-off workflow itself
+(src/shortlist5ca.py, the counts of signed readings).
+
 Read-only on the store except `vote_verdicts`; no network; no paid AI.
 """
 
@@ -385,6 +411,11 @@ class Source:
     # each returns what its name says; overridden per kind of country
     def divisions(self, conn):
         return []
+
+    def prepare(self, conn):
+        """Read what `entries` needs from the store (a no-op but for the
+        devolved chambers, whose stance files name a division differently)."""
+        return None
 
     def entries(self, config_dir=None):
         return {}
@@ -848,6 +879,253 @@ class ColombiaSource(OwnSource):
         return c5.vote_kind(row.get("question"))[0]
 
 
+# --- the devolved UK chambers -----------------------------------------------------------
+#
+# 23 October 2026: Chris, "Just go for the Mac Mini suggestions for now. I can't
+# score hundreds, even thousands, of votes. We can always amend logic in the
+# future." Holyrood, the Senedd and the Northern Ireland Assembly held recorded
+# votes on our ground whose only verdicts were the handful a person signed
+# (config/holyrood_votes.yaml, senedd_votes.yaml, nia_votes.yaml `signed_off`
+# with `our_side`; config/sp_stance.yaml, sd_stance.yaml, ni_stance.yaml
+# confirmed meaning lines). Each is one more Source: a signed reading from
+# either file still wins, a stance entry with no values (NOT PLACEABLE) or a
+# division struck `not_ours` is respected as evidence only, and the rest is
+# offered to the rules and the Mac Mini judge like every other country.
+# The PUBLIC devolved pages (tools/make_msp_votes.py, make_devolved_votes.py)
+# stay signed-only; the internal 5CA sheets (tools/sp_5ca.py, sd_5ca.py,
+# ni_5ca.py) count the automatic verdicts at +1 / -1.
+
+class DevolvedSource(Source):
+    """One devolved chamber: its own division and vote tables, its signed
+    votes file (`signed_off`, `our_side` for|against) and its stance file
+    (`aye`/`no` or `for`/`against` values, `draft: true`)."""
+
+    def __init__(self, cc, name, labels, div_sql, pos_sql, words, votes_file, stance_file,
+                 stance_key, value_keys, kind_fn=None):
+        super().__init__(cc, name, labels)
+        self.div_sql, self.pos_sql, self.words = div_sql, pos_sql, words
+        self.votes_file, self.stance_file = votes_file, stance_file
+        self.stance_key, self.value_keys = stance_key, value_keys
+        self.kind_fn = kind_fn
+        self._alias = {}          # a stance file's reference -> division keys (`prepare`)
+
+    def prepare(self, conn):
+        """Holyrood's stance file names a division by its motion REFERENCE
+        (S6M-21005), the store by its own key (m7624): map one to the other."""
+        alias = {}
+        for r in _rows(conn, self.div_sql):
+            ref = r.get("reference")
+            if ref:
+                alias.setdefault(str(ref), []).append(str(r["key"]))
+        self._alias = alias
+
+    def divisions(self, conn):
+        rows = _norm_rows(_rows(conn, self.div_sql))
+        for r in rows:
+            r["refs"] = [k for k in (r.get("reference"), r["key"]) if k]
+            r["watch_key"] = None
+            r["hint"] = None
+        return rows
+
+    @staticmethod
+    def _load(path, section="divisions"):
+        try:
+            import yaml
+            with open(path, encoding="utf-8") as handle:
+                got = (yaml.safe_load(handle) or {}).get(section) or []
+        except Exception:          # a missing or malformed file names nothing
+            return []
+        out = []
+        for e in got if isinstance(got, list) else []:
+            if not isinstance(e, dict):
+                continue
+            e = dict(e)
+            if "no" not in e and False in e:      # YAML 1.1: an unquoted `no:` is False
+                e["no"] = e.pop(False)
+            out.append(e)
+        return out
+
+    def entries(self, config_dir=None):
+        base = config_dir or CONFIG
+        out = {}
+        for e in self._load(os.path.join(base, self.stance_file)):
+            ref = str(e.get(self.stance_key) or e.get("key") or "")
+            if not ref:
+                continue
+            entry = dict(e, yea=e.get(self.value_keys[0]), nay=e.get(self.value_keys[1]),
+                         _from="stance")
+            entry["why_yea"] = e.get("why_" + self.value_keys[0])
+            entry["why_nay"] = e.get("why_" + self.value_keys[1])
+            for k in self._alias.get(ref, [ref]):
+                out[k] = entry
+        for d in self._load(os.path.join(base, self.votes_file)):
+            k = str(d.get("key") or "")
+            if not k:
+                continue
+            side = str(d.get("our_side") or "").lower()
+            if d.get("not_ours"):
+                entry = {"key": k, "placeable": False, "_from": "votes",
+                         "reason": "struck as not ours"}
+            elif d.get("signed_off") and side in ("for", "against"):
+                entry = {"key": k, "_from": "votes", "yea": 1 if side == "for" else -1,
+                         "nay": -1 if side == "for" else 1,
+                         "why_yea": d.get("meaning_for") or d.get("meaning_aye"),
+                         "why_nay": d.get("meaning_against") or d.get("meaning_no")}
+            else:
+                continue                     # unsigned: the stance file or the judge decides
+            have = out.get(k)
+            if have is None or self.status(have) != "confirmed" or entry.get("placeable") is False:
+                out[k] = entry
+        return out
+
+    def status(self, entry):
+        if not entry:
+            return "none"
+        if entry.get("placeable") is False:
+            return "unplaceable"
+        if entry.get("draft"):
+            return "draft"
+        if entry.get("yea") is None and entry.get("nay") is None:
+            # A person wrote the entry and gave neither lobby a value: NOT
+            # PLACEABLE, documented (the stance files' own contract).
+            return "unplaceable" if entry.get("_from") == "stance" and \
+                entry.get("sponsored") is None else "unread"
+        return "confirmed"
+
+    def values(self, entry):
+        return (entry or {}).get("yea"), (entry or {}).get("nay")
+
+    def side(self, word):
+        return self.words.get(fold(word))
+
+    def kind(self, row):
+        if self.kind_fn:
+            return self.kind_fn(row)
+        return english_kind(row.get("question"))
+
+    def positions(self, conn, key):
+        return [{"member_id": str(r["member_id"]), "name": r.get("name") or str(r["member_id"]),
+                 "party": r.get("party"), "position": r.get("position"), "derived": False}
+                for r in _rows(conn, self.pos_sql, (key,))]
+
+
+def _sp_kind(row):
+    if row.get("amendment_no") or re.search(r"\.\d+$", str(row.get("reference") or "")):
+        return "amendment"
+    return english_kind(row.get("question"))
+
+
+def _ni_kind(row):
+    if row.get("on_amendment") == 1:
+        return "amendment"
+    if re.search(r"\b(second|final) stage\b", fold(row.get("stage"))):
+        return "final"                       # the Assembly's stage names
+    return stage_kind(row.get("stage"), row.get("question"))
+
+
+def devolved_sources():
+    yn = {"yes": "yea", "no": "nay", "abstain": "abstain", "for": "yea", "against": "nay",
+          "aye": "yea", "abstention": "abstain"}
+    return {
+        "sp": DevolvedSource(
+            "sp", "Scottish Parliament", ("Yes", "No"),
+            "SELECT d.key, 'Scottish Parliament' AS chamber, d.dated AS date, "
+            "TRIM(COALESCE(d.reference, '') || ' ' || COALESCE(d.title, '')) AS question, "
+            "d.title AS subject, d.reference, d.amendment_no, d.areas, d.tier, NULL AS bill_key, "
+            "d.result, d.vote_for AS yes, d.vote_against AS no, d.abstentions AS abstain, "
+            "i.body AS amendment_text FROM sp_divisions d LEFT JOIN sp_items i ON i.id = d.item_id "
+            "WHERE COALESCE(d.source, 'votesmotion') = 'votesmotion'",
+            "SELECT v.person_id AS member_id, COALESCE(m.preferred_name, m.name) AS name, v.party, "
+            "v.vote AS position FROM sp_votes v LEFT JOIN sp_members m ON m.person_id = v.person_id "
+            "WHERE v.division_key = ?",
+            yn, "holyrood_votes.yaml", "sp_stance.yaml", "reference", ("aye", "no"), _sp_kind),
+        "sd": DevolvedSource(
+            "sd", "Senedd", ("For", "Against"),
+            "SELECT key, 'Senedd' AS chamber, dated AS date, title AS question, title AS subject, "
+            "areas, tier, NULL AS bill_key, result, total_for AS yes, total_against AS no, "
+            "total_abstain AS abstain FROM sd_divisions",
+            "SELECT member_id, member_name AS name, NULL AS party, result AS position FROM sd_votes "
+            "WHERE division_key = ?",
+            yn, "senedd_votes.yaml", "sd_stance.yaml", "key", ("for", "against")),
+        "ni": DevolvedSource(
+            "ni", "Northern Ireland Assembly", ("Aye", "No"),
+            "SELECT doc_id AS key, 'Northern Ireland Assembly' AS chamber, dated AS date, "
+            "TRIM(COALESCE(item_name, bill, '') || ': ' || COALESCE(subject, '')) AS question, "
+            "COALESCE(item_name, subject) AS subject, item_name AS stage, on_amendment, areas, "
+            "NULL AS tier, bill AS bill_key, NULL AS result, NULL AS yes, NULL AS no, NULL AS abstain, "
+            "CASE WHEN evidence_source = 'no-text' THEN NULL ELSE evidence END AS amendment_text "
+            "FROM ni_divisions",
+            "SELECT v.person_id AS member_id, COALESCE(m.display_name, m.name, v.member) AS name, "
+            "m.party, v.vote AS position FROM ni_votes v LEFT JOIN ni_members m "
+            "ON m.person_id = v.person_id WHERE v.doc_id = ?",
+            yn, "nia_votes.yaml", "ni_stance.yaml", "doc_id", ("aye", "no"), _ni_kind),
+    }
+
+
+
+# --- the Eerste Kamer and the Swiss cantons (23 October 2026) -------------------------------
+#
+# Chris, 23 October 2026: "Just go for the Mac Mini suggestions for now." Two
+# more chambers held votes on our ground with no verdict of any kind: the Dutch
+# Senate (nl_ek_*, tools/nl_eerstekamer.py; 62 votes on our ground on the store
+# of 23 October, sha f71c0c8b0384) and the Swiss cantonal parliaments
+# (ch_canton_*; 481 on our ground, 203 of them with a recorded roll call, the
+# only ones offered). Neither has a stance file or a 5CA sheet yet, so every
+# verdict is automatic; a signed reading would win as everywhere else.
+
+class NLSenateSource(OwnSource):
+    """The Eerste Kamer: a show of hands names the fracties (DERIVED party
+    lines, never a member's own vote), a roll call names the senators."""
+
+    KINDS = {"bill": "final", "amendment": "amendment"}
+
+    def __init__(self):
+        super().__init__(
+            "nlek", "Eerste Kamer", ("Voor", "Tegen"),
+            "SELECT division_key AS key, 'Eerste Kamer' AS chamber, date, title AS question, "
+            "title AS subject, kind AS ek_kind, areas, tier, dossier AS bill_key, result, "
+            "voor AS yes, tegen AS no, NULL AS abstain FROM nl_ek_divisions",
+            "SELECT kind, actor, fractie, position FROM nl_ek_votes WHERE division_key = ?",
+            {"voor": "yea", "tegen": "nay"})
+
+    def kind(self, row):
+        got = self.KINDS.get(str(row.get("ek_kind") or ""))
+        if got:
+            return got
+        from src import country5ca as c5
+        return c5.vote_kind(row.get("question"))[0]
+
+    def positions(self, conn, key):
+        out = []
+        for r in _rows(conn, self.pos_sql, (key,)):
+            lid = r.get("kind") == "lid"
+            out.append({"member_id": str(r["actor"]) if lid else "fractie:" + str(r["actor"]),
+                        "name": r["actor"], "party": r.get("fractie") or r["actor"],
+                        "position": r.get("position"), "derived": not lid})
+        return out
+
+
+class CantonSource(OwnSource):
+    """The Swiss cantonal parliaments: recorded roll calls only."""
+
+    def __init__(self):
+        super().__init__(
+            "chc", "Swiss cantons", ("Ja", "Nein"),
+            "SELECT d.vote_key AS key, upper(d.canton) || ' cantonal parliament' AS chamber, d.date, "
+            "TRIM(COALESCE(a.kind, '') || ' ' || COALESCE(a.title, '') || ': ' || COALESCE(d.subject, '')) "
+            "AS question, a.title AS subject, d.areas, d.tier, d.act_key AS bill_key, d.result, "
+            "d.yes, d.no, d.abstain FROM ch_canton_divisions d "
+            "LEFT JOIN ch_canton_acts a ON a.act_key = d.act_key "
+            "WHERE EXISTS (SELECT 1 FROM ch_canton_votes v WHERE v.vote_key = d.vote_key)",
+            "SELECT COALESCE(NULLIF(member_id, ''), member) AS member_id, member AS name, "
+            "COALESCE(parl_group, party) AS party, position FROM ch_canton_votes WHERE vote_key = ?",
+            {"ja": "yea", "nein": "nay", "enthaltung": "abstain", "oui": "yea", "non": "nay",
+             "abstention": "abstain", "si": "yea", "no": "nay", "astensione": "abstain"})
+
+    def kind(self, row):
+        from src import country5ca as c5
+        return c5.vote_kind(row.get("question"))[0]
+
 def _sources():
     from src import country5ca as c5
     out = {cc: SpecSource(cc) for cc in c5.COUNTRIES}
@@ -892,6 +1170,9 @@ def _sources():
     out["prov"] = ProvSource()
     out["aus"] = AusStatesSource()
     out["co"] = ColombiaSource()
+    out["nlek"] = NLSenateSource()
+    out["chc"] = CantonSource()
+    out.update(devolved_sources())     # 23 October 2026: Chris, "Just go for the Mac Mini suggestions"
     return out
 
 
@@ -1235,6 +1516,7 @@ def plan(conn, cc, config_dir=None, pos=None, extra=None):
     src = source(cc)
     pos = pos or load_positions()
     extra = extra if extra is not None else load_directions()
+    src.prepare(conn)
     entries = src.entries(config_dir)
     rows = on_ground(src, pos, src.divisions(conn))
     dirs = bill_directions(src, rows, entries, config_dir, extra)
@@ -1984,6 +2266,7 @@ def combined(conn, cc, config_dir=None):
     src = source(cc)
     out = {}
     try:
+        src.prepare(conn)
         entries = src.entries(config_dir)
     except Exception:
         entries = {}
@@ -2116,16 +2399,164 @@ def counts(conn, cc, config_dir=None):
     return c
 
 
+# --- THE SHARED FALLBACK (23 October 2026) ----------------------------------------------
+#
+# Chris, 23 October 2026: "Just go for the Mac Mini suggestions for now. I can't
+# score hundreds, even thousands, of votes. We can always amend logic in the
+# future." Every with-us record, vote verdict and 5CA placement that was gated
+# on a signed reading takes the Mac Mini's AUTOMATIC verdict wherever no signed
+# reading exists, for every country and chamber. A signed reading still wins;
+# the automatic one stays labelled (AUTO_LABEL, the asterisk on WITH US* /
+# AGAINST US*) so it can be revisited. The PUBLIC partner pages that print
+# verdicts (the MP, MSP, Senedd, Assembly and EU trackers) stay signed-only:
+# publishing an unsigned verdict under CitizenGO's name is a separate call.
+
+AUTO_LABEL = "AUTOMATIC VERDICT, NOT SIGNED OFF"
+AUTO_MARK = "*"
+
+
+def automatic(conn, cc, config_dir=None):
+    """{division key: verdict} of one country's or chamber's AUTOMATIC
+    verdicts only (a key with a signed reading, or signed as evidence only,
+    is absent); {} for an unknown code, without the table, or on any
+    failure, so no page or sheet ever fails on it. THE helper every
+    consumer's fallback reads (src/readings5ca.automatic_verdicts,
+    page_automatic, uk_automatic for Westminster)."""
+    try:
+        if cc == "uk":
+            return uk_automatic(conn)
+        if cc not in countries():
+            return {}
+        return {str(k): v for k, v in combined(conn, cc, config_dir).items() if v["automatic"]}
+    except Exception:                                   # noqa: BLE001 - the page stands without
+        return {}
+
+
+def fallback(signed, auto):
+    """The rule in one place: a SIGNED verdict when there is one (any truthy
+    value), else the automatic one (or None)."""
+    return signed if signed else (auto or None)
+
+
+def with_us_word(verdict, lobby):
+    """'WITH US' | 'AGAINST US' (signed) | 'WITH US*' | 'AGAINST US*'
+    (automatic) | None, for a lobby ('yea' | 'nay') against a verdict."""
+    w = with_us(verdict, lobby)
+    if not w:
+        return None
+    word = "WITH US" if w == "with" else "AGAINST US"
+    return word + AUTO_MARK if verdict.get("automatic") else word
+
+
+# --- Westminster ---------------------------------------------------------------------------
+#
+# The Commons and the Lords already had automatic readings before 23 October
+# 2026: the 5CA's `stance` table scores each division lobby (div:c1234:aye,
+# div:c1234:no), by the Mac Mini session judge (tools/uk_stance_judge.py,
+# model 'claude-code-session'), the earlier API pass ('claude-sonnet-...') or
+# a rule ('rule:...'); a SIGNED one is the tracker's sign-off
+# (trackerledger.SIGNED_MODEL 'tracker:signed') or an editorial override
+# (config/stance_overrides.yaml, model 'override'). The UK is not queued to
+# the vote-verdict judge: its own judge already covers it every Sunday
+# (jobs/uk-session-judge.sh). These helpers read a with-us verdict per
+# division out of that table, signed first.
+
+UK_SIGNED_MODELS = ("tracker:signed", "override")
+_UK_REF = re.compile(r"^div:([clh]\d+):(aye|no)$")
+
+
+def uk_divisions(conn):
+    """{division key 'c1234': {'areas': [..], 'date'}} of the Westminster
+    divisions in the ledger (mp_events kind 'vote'), on any area."""
+    out = {}
+    for r in _rows(conn, "SELECT ref, MIN(date) AS date, areas FROM mp_events WHERE kind = 'vote' "
+                         "GROUP BY ref, areas"):
+        m = _UK_REF.match(str(r.get("ref") or ""))
+        if not m:
+            continue
+        d = out.setdefault(m.group(1), {"areas": set(), "date": r.get("date")})
+        d["areas"].update(area_list(r.get("areas")))
+    for d in out.values():
+        d["areas"] = sorted(d["areas"])
+    return out
+
+
+def uk_combined(conn):
+    """{division key 'c1234': verdict} for Westminster, the same shape as
+    `combined`: a lobby pair signed (UK_SIGNED_MODELS) first, else the
+    automatic reading of the two lobby stances. A pair whose stances
+    disagree (both lobbies positive, or both negative) or are both 0 is no
+    verdict."""
+    lobbies = {}
+    for r in _rows(conn, "SELECT ref, stance, why, model, scored_at FROM stance WHERE ref LIKE 'div:%'"):
+        m = _UK_REF.match(str(r.get("ref") or ""))
+        if not m or r.get("stance") is None:
+            continue
+        lobbies.setdefault(m.group(1), {})[m.group(2)] = r
+    out = {}
+    for key, got in lobbies.items():
+        # A signed lobby decides alone: an override on one lobby outranks
+        # the model's score on the other (the 5CA's own rule).
+        signed = any(x.get("model") in UK_SIGNED_MODELS for x in got.values())
+        if signed:
+            got = {k: x for k, x in got.items() if x.get("model") in UK_SIGNED_MODELS}
+        a, n = got.get("aye"), got.get("no")
+        sa = int(a["stance"]) if a else 0
+        sn = int(n["stance"]) if n else 0
+        yes = sa > 0 or sn < 0
+        no = sa < 0 or sn > 0
+        if yes == no:
+            continue
+        side = "yes" if yes else "no"
+        lead = (a if a and sa and (sa > 0) == yes else n) or a or n
+        if signed:
+            out[key] = {"side": side, "automatic": False, "basis": "signed reading", "confidence": None,
+                        "reason": clip(lead.get("why"), 200), "area": None, "version": None}
+        else:
+            model = str(lead.get("model") or "")
+            out[key] = {"side": side, "automatic": True,
+                        "basis": "rules" if model.startswith("rule:") else "judge",
+                        "confidence": "high" if max(abs(sa), abs(sn)) >= 2 else "medium",
+                        "reason": clip(lead.get("why"), MAX_REASON), "area": None, "version": model}
+    return out
+
+
+def uk_automatic(conn):
+    """{division key 'c1234': verdict} of Westminster's AUTOMATIC verdicts only."""
+    return {k: v for k, v in uk_combined(conn).items() if v["automatic"]}
+
+
+def uk_counts(conn):
+    """`counts` for Westminster: the ledger's divisions on settled ground."""
+    pos = load_positions()
+    got = uk_combined(conn)
+    scored = set()
+    for r in _rows(conn, "SELECT ref FROM stance WHERE ref LIKE 'div:%'"):
+        m = _UK_REF.match(str(r.get("ref") or ""))
+        if m:
+            scored.add(m.group(1))
+    c = {"on_ground": 0, "signed": 0, "rules": 0, "judge": 0, "unclear": 0}
+    for key, d in uk_divisions(conn).items():
+        if not ground(pos, d["areas"])[0]:
+            continue
+        c["on_ground"] += 1
+        v = got.get(key)
+        if v and not v["automatic"]:
+            c["signed"] += 1
+        elif v:
+            c[v["basis"]] += 1
+        elif key in scored:
+            c["unclear"] += 1               # scored 0, or the two lobbies disagree
+    c["none"] = c["on_ground"] - c["signed"] - c["rules"] - c["judge"] - c["unclear"]
+    return c
+
+
 def page_automatic(conn, cc, config_dir=None):
     """{division key: {'ours': 'Yea' | 'Nay', 'basis', 'conf', 'why'}} of the
     AUTOMATIC verdicts only, for the US, Irish and Australian vote pages
     (src/us_profiles.py, ie_profiles.py, au_profiles.py), whose signed
     readings use 'Yea' / 'Nay' for the Yes and No lobbies; {} on any failure,
     so a page never fails on it. A signed reading is the page's own gate."""
-    try:
-        got = combined(conn, cc, config_dir)
-    except Exception:
-        return {}
     return {k: {"ours": "Yea" if v["side"] == "yes" else "Nay", "basis": v["basis"],
                 "conf": v.get("confidence"), "why": clean(v.get("reason")) or ""}
-            for k, v in got.items() if v["automatic"]}
+            for k, v in automatic(conn, cc, config_dir).items()}

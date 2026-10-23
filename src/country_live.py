@@ -578,18 +578,44 @@ def match_member(roster, speaker, party=None, person_id=None):
     return None, "ambiguous name" if hits else "not on the roster"
 
 
-def vote_reading(entries, spec, d, p):
+AUTO_STATE = "automatic"
+AUTO_BY = "automatic verdict, not signed off"
+
+
+def automatic_for(conn, cc, config_dir=None):
+    """The Mac Mini's AUTOMATIC verdicts for one country ({} on any failure:
+    a read never fails on them). (23 October 2026: Chris, 'Just go for the
+    Mac Mini suggestions')"""
+    try:
+        from src import vote_verdicts as vv
+        return vv.automatic(conn, cc, config_dir) or {}
+    except Exception:                                   # noqa: BLE001
+        return {}
+
+
+def vote_reading(entries, spec, d, p, auto=None):
     """What one recorded vote means, as far as anyone has signed:
-    {'word', 'side', 'state', 'stance', 'why', 'by', 'derived'}."""
+    {'word', 'side', 'state', 'stance', 'why', 'by', 'derived', 'automatic'}.
+    `auto`: {division key: verdict} from automatic_for. A vote with NO signed
+    reading (none, draft, unread) takes the automatic verdict at +1 / -1,
+    state AUTO_STATE, labelled; a signed reading, or one signed as evidence
+    only, always wins. (23 October 2026: Chris, 'Just go for the Mac Mini
+    suggestions')"""
     side = spec.side(p.get("position"))
     e = entries.get(d["key"])
     st = r5.status(e)
     out = {"word": dp.position_word(spec, "en", p.get("position")), "side": side, "state": st,
-           "stance": None, "why": None, "by": None, "derived": bool(p.get("derived"))}
+           "stance": None, "why": None, "by": None, "derived": bool(p.get("derived")),
+           "automatic": False}
     if st == "confirmed" and side in ("yea", "nay"):
         stance, why = r5.value(e, side)
         out.update({"stance": stance, "why": why,
                     "by": "{0}, {1}".format(e.get("confirmed_by"), e.get("confirmed_on"))})
+    elif auto and side in ("yea", "nay"):
+        stance, why = r5.automatic_value(e, auto.get(str(d["key"])), side)
+        if stance is not None:
+            out.update({"stance": stance, "why": why, "by": AUTO_BY, "state": AUTO_STATE,
+                        "automatic": True})
     return out
 
 
@@ -599,10 +625,11 @@ def member_votes(conn, cc, areas, date, chamber=None, wl=None, limit=TOPIC_VOTES
     spec = c5.SPECS[cc]
     divs = dp.topic_divisions(conn, cc, areas, date, set(), chamber, limit, wl)
     entries = c5.load(cc, config_dir)[0]
+    auto = automatic_for(conn, cc, config_dir)
     out = {}
     for d in divs:
         for p in c5.positions(conn, cc, d["key"]):
-            out.setdefault(str(p["member_id"]), []).append((d, p, vote_reading(entries, spec, d, p)))
+            out.setdefault(str(p["member_id"]), []).append((d, p, vote_reading(entries, spec, d, p, auto)))
     for v in out.values():
         v.sort(key=lambda t: (t[0].get("date") or "", t[0]["key"]), reverse=True)
     return out, divs, entries
@@ -684,7 +711,9 @@ def _vote_line(t):
     d, p, rd = t
     bits = "{0}{1} on {2} ({3})".format(rd["word"], "*" if rd["derived"] else "", dp.clip(
         d.get("question") or d.get("subject") or d["key"], 70), d.get("date") or "?")
-    if rd["stance"] not in (None, 0):
+    if rd["stance"] not in (None, 0) and rd.get("automatic"):
+        bits += ": {0}* ({1})".format("with us" if rd["stance"] > 0 else "against us", AUTO_BY)
+    elif rd["stance"] not in (None, 0):
         bits += ": {0} (confirmed by {1})".format("with us" if rd["stance"] > 0 else "against us",
                                                  rd["by"])
     elif rd["state"] == "confirmed":
@@ -715,6 +744,7 @@ def render(cc, date, debate, rows, divs, as_of=None):
             if got:
                 lines.append(label)
                 for s in got:
+                    # The vote line says when the vote's reading is automatic (with us*).
                     lines.append("- {0} ({1}): words read {2}; {3}".format(
                         s["speaker"], s["party"] or "?", s["read"], _vote_line(s["last_signed"])))
                 lines.append("")
@@ -748,8 +778,12 @@ def render(cc, date, debate, rows, divs, as_of=None):
     if any(t[2]["derived"] for s in rows for t in s["votes"]):
         lines.append("_* a group's show of hands given to each member (X5): never the member's own "
                      "record, never named as a contradiction._")
+    if any(t[2].get("automatic") for s in rows for t in s["votes"]):
+        lines.append("_with us* / against us*: an AUTOMATIC verdict from our settled positions "
+                     "(src/vote_verdicts.py), not signed off; a signed reading always wins._")
     lines.append("_Words are the record's own, matched passage by passage; a vote counts only "
-                 "once a signer confirms what it means. Re-run before the vote._")
+                 "once a signer confirms what it means, or the Mac Mini's automatic verdict "
+                 "gives one (marked *). Re-run before the vote._")
     return "\n".join(lines).rstrip()
 
 

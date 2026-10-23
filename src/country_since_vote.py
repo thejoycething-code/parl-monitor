@@ -165,11 +165,14 @@ def qualifying_of(conn, cc, wl=None, config_dir=None):
     return c5.qualifying(conn, cc, wl)
 
 
-def vote_reading(cc, entries, spec, d, p):
+def vote_reading(cc, entries, spec, d, p, auto=None):
     """src/country_live.vote_reading; for Canada, whose stance file signs in
-    its own comments rather than per entry, the signer is the file."""
-    out = cl.vote_reading(entries, spec, d, p)
-    if cc == cas.CC and out["by"] is not None:
+    its own comments rather than per entry, the signer is the file. `auto`:
+    the automatic verdicts (country_live.automatic_for), the fallback where
+    no reading is signed (23 October 2026: Chris, 'Just go for the Mac Mini
+    suggestions')."""
+    out = cl.vote_reading(entries, spec, d, p, auto)
+    if cc == cas.CC and out["by"] is not None and not out.get("automatic"):
         e = entries.get(d["key"]) or {}
         out["by"] = ("{0}, {1}".format(e["confirmed_by"], e.get("confirmed_on"))
                      if e.get("confirmed_by") else CA_SIGNED)
@@ -299,7 +302,7 @@ def state_of(reading, read):
     """The row's state from the last vote's reading and the read of the words."""
     if reading["derived"]:
         return DERIVED
-    if reading["state"] != "confirmed":
+    if reading["state"] not in ("confirmed", cl.AUTO_STATE):
         return AWAITING
     if reading["stance"] in (None, 0):
         return NO_VALUE
@@ -343,6 +346,7 @@ def gather(conn, cc, areas=None, since=None, until=None, config_dir=None, wl=Non
     divs = area_divisions(conn, cc, wl, until=since or until, config_dir=config_dir)
     last = last_votes(conn, cc, words, divs)
     entries = load_entries(cc, config_dir, conn)[0]
+    auto = cl.automatic_for(conn, cc, config_dir)
     reads = reads or {}
     out, no_vote = {}, {}
     for (a, mid), got in words.items():
@@ -353,7 +357,7 @@ def gather(conn, cc, areas=None, since=None, until=None, config_dir=None, wl=Non
         after = [s for s in got["rows"] if (s.get("date") or "") > (d.get("date") or "")]
         if not after:
             continue
-        reading = vote_reading(cc, entries, spec, d, p)
+        reading = vote_reading(cc, entries, spec, d, p, auto)
         latest = max(s["date"] for s in after)
         key = read_key(a, mid, latest)
         read = None if reading["derived"] else reads.get(key)
@@ -397,7 +401,9 @@ def vote_text(r):
     bits = "{0}{1} on {2} ({3})".format(
         rd["word"], " (the group's vote, X5)" if rd["derived"] else "", dp.clip(what, 120),
         d.get("date") or "?")
-    if rd["stance"] not in (None, 0):
+    if rd["stance"] not in (None, 0) and rd.get("automatic"):
+        bits += ": {0}* ({1})".format("with us" if rd["stance"] > 0 else "against us", cl.AUTO_BY)
+    elif rd["stance"] not in (None, 0):
         bits += ": {0}, confirmed by {1}".format("with us" if rd["stance"] > 0 else "against us",
                                                 rd["by"])
     elif rd["state"] == "confirmed":
@@ -409,6 +415,9 @@ def vote_text(r):
 
 def state_line(r, read_by=None):
     s = r["state"]
+    if s in (OUR_WAY, AWAY, HOLDING) and r["reading"].get("automatic"):
+        return ("**{0}***: words since read \"{1}\" by {2}, against the vote's AUTOMATIC verdict "
+                "(not signed off).").format(s, r["read"], read_by or "a named reader")
     if s in (OUR_WAY, AWAY, HOLDING):
         return "**{0}**: words since read \"{1}\" by {2}, against the confirmed vote.".format(
             s, r["read"], read_by or "a named reader")
@@ -445,7 +454,9 @@ INTRO = ("What each member has said on an area since they last voted on it. Word
          "Drift is NAMED only where a signer has confirmed what that vote means for CitizenGO "
          "AND a person or the free session judge has read the words since; until then rows "
          "are labelled \"awaiting sign-off\" and ranked by recency and volume, never by an "
-         "inferred contradiction. A group's vote given to each member (X5) never names drift.")
+         "inferred contradiction. A group's vote given to each member (X5) never names drift. "
+         "Where no reading is signed, the Mac Mini's AUTOMATIC verdict from our settled positions "
+         "stands in, marked * and \"not signed off\" (23 October 2026).")
 
 
 def render(got, today=None, top=TOP, sample=False):
@@ -468,7 +479,7 @@ def render(got, today=None, top=TOP, sample=False):
     if not got["areas"]:
         out += ["Nobody has spoken on our ground since their last recorded vote on that area.", ""]
     for a, rows in got["areas"].items():
-        confirmed = any(r["reading"]["state"] == "confirmed" for r in rows)
+        confirmed = any(r["reading"]["state"] in ("confirmed", cl.AUTO_STATE) for r in rows)
         out += ["## Area {0}: {1} member(s)".format(area_label(a), len(rows)), ""]
         if not confirmed:
             out += ["*AWAITING SIGN-OFF: no reading of these votes is confirmed for CitizenGO, so "

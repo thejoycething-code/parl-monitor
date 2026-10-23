@@ -128,7 +128,11 @@ def build(nation, areas, names, log=print):
             kept.append((area, label))
         else:
             os.path.exists(out) and os.remove(out)
-            skipped.append((area, "no confirmed act places anyone"))
+            # Since 23 October 2026 (Chris, 'Just go for the Mac Mini
+            # suggestions') a sheet places from signed acts AND from the Mac
+            # Mini's automatic verdicts (+ or - only, rows [AUTOMATIC]);
+            # places_anyone reads either.
+            skipped.append((area, "no signed act or automatic verdict places anyone"))
     return kept, skipped
 
 
@@ -157,9 +161,11 @@ def main():
             # before its verdicts are signed, and the run must say so
             # rather than look like it did nothing.
             detail.append(
-                "{0}: no sheet published -- no confirmed act places anyone "
-                "in any area yet. Sign a division off in config/{1}_stance"
-                ".yaml and this fills itself.".format(
+                "{0}: no sheet published -- no signed act or automatic "
+                "verdict places anyone in any area yet. Sign a division off "
+                "in config/{1}_stance.yaml, or let the Mac Mini judge "
+                "(jobs/vote-verdicts-judge.sh) reach it, and this fills "
+                "itself.".format(
                     nation, NATIONS[nation][1]))
     print("devolved 5CA: " + "; ".join(summary))
     for line in detail:

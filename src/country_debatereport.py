@@ -594,6 +594,7 @@ def gather(cc, debate, date, conn=None, item_ids=(), pack=None, clip_folder=None
         "urls": sorted({u for s in speakers for u in s["urls"]}),
         "speakers_on_ground": len(debate.get("speakers") or []),
         "speakers": speakers, "divisions": divs, "item_ids": ids,
+        "automatic": automatic_of(conn, cc, divs, config_dir),
         "pack": ({"folder": os.path.relpath(pack["_folder"], ROOT), "title": pack.get("title"),
                   "subject": pack.get("subject")} if pack else None),
         "clips": clip_info(cc, clip_folder),
@@ -772,10 +773,37 @@ def read_queue(path, inp, translations, by="the free session judge"):
 
 # --- readings and placements ----------------------------------------------------------------
 
+AUTO_STATE = "automatic"
+AUTO_BY = "automatic verdict, not signed off"
+
+
+def automatic_of(conn, cc, divs, config_dir=None):
+    """{division key: {'side', 'basis', 'confidence', 'reason'}} of the Mac
+    Mini's AUTOMATIC verdicts for the divisions shown ({} on any failure or
+    without a store), kept in inputs.json so rendering needs no store.
+    (23 October 2026: Chris, 'Just go for the Mac Mini suggestions')"""
+    if conn is None:
+        return {}
+    try:
+        from src import vote_verdicts as vv
+        got = vv.automatic(conn, cc, config_dir) or {}
+    except Exception:                                   # noqa: BLE001
+        return {}
+    keys = {str(d["key"]) for d in divs}
+    return {k: {"side": v["side"], "basis": v.get("basis"), "confidence": v.get("confidence"),
+                "reason": v.get("reason")} for k, v in got.items() if k in keys}
+
+
 def readings(inp, entries):
-    """{key: {'state', 'yea', 'nay', 'by'}} for the divisions shown, and
-    whether the report may use placement words: every in-scope division
-    confirmed, and at least one."""
+    """{key: {'state', 'yea', 'nay', 'by', 'automatic'}} for the divisions
+    shown, and whether the report may use placement words: every in-scope
+    division confirmed or carrying an AUTOMATIC verdict, and at least one.
+    A division with no signed reading (none, a draft, unread, or never
+    drafted) takes the Mac Mini's automatic verdict (inputs' `automatic`) at
+    +1 / -1, labelled; a signed reading, or one signed as evidence only,
+    always wins (23 October 2026: Chris, 'Just go for the Mac Mini
+    suggestions')."""
+    auto = inp.get("automatic") or {}
     out = {}
     for d in inp["divisions"]:
         e = entries.get(d["key"])
@@ -785,8 +813,15 @@ def readings(inp, entries):
             # record on the same ground, shown, never read, never blocking.
             # The debated bill's own votes always need their reading.
             st = "not drafted"
-        rec = {"state": st, "yea": None, "nay": None, "by": None}
-        if st == "confirmed":
+        rec = {"state": st, "yea": None, "nay": None, "by": None, "automatic": False}
+        v = auto.get(str(d["key"]))
+        if st in r5.UNSIGNED + ("not drafted",) and v and v.get("side") in ("yes", "no"):
+            ours = 1 if v["side"] == "yes" else -1
+            rec.update({"state": AUTO_STATE, "yea": ours * r5.AUTO_VALUE, "nay": -ours * r5.AUTO_VALUE,
+                        "by": "{0} ({1}{2})".format(AUTO_BY, v.get("basis") or "?",
+                                                    ", " + v["confidence"] if v.get("confidence") else ""),
+                        "automatic": True})
+        elif st == "confirmed":
             rec["yea"], _ = r5.value(e, "yea")
             rec["nay"], _ = r5.value(e, "nay")
             rec["by"] = ("{0}, {1}".format(e.get("confirmed_by"), long_date(e.get("confirmed_on")))
@@ -795,8 +830,17 @@ def readings(inp, entries):
                          "the signer of config/{0}_stance.yaml".format(inp["cc"]))
         out[d["key"]] = rec
     scoped = [r for k, r in out.items() if r["state"] not in ("out of scope", "not drafted")]
-    signed = bool(scoped) and all(r["state"] == "confirmed" for r in scoped)
+    signed = bool(scoped) and all(r["state"] in ("confirmed", AUTO_STATE) for r in scoped)
     return out, signed
+
+
+def _read(r):
+    """Whether a reading carries values: confirmed, or automatic."""
+    return r.get("state") in ("confirmed", AUTO_STATE)
+
+
+def _star(r):
+    return "*" if r.get("automatic") else ""
 
 
 def side_of(cc, position):
@@ -835,7 +879,7 @@ def contradiction(cc, votes, reading_of, read):
         if derived:
             continue
         r = reading_of.get(d["key"]) or {}
-        if r.get("state") != "confirmed":
+        if not _read(r):
             continue
         side = side_of(cc, pos)
         v = r.get(side) if side in ("yea", "nay") else None
@@ -904,6 +948,7 @@ def render_report(inp, entries, translations, reads=None):
     reads = {dp.fold(k): v for k, v in (reads or {}).items()}
     reading_of, signed = readings(inp, entries)
     n_conf = sum(1 for r in reading_of.values() if r["state"] == "confirmed")
+    n_auto = sum(1 for r in reading_of.values() if r.get("automatic"))
     n_scope = sum(1 for r in reading_of.values() if r["state"] not in ("out of scope", "not drafted"))
     country = dp.name_of(cc)
     chamber = chamber_label(inp)
@@ -928,6 +973,11 @@ def render_report(inp, entries, translations, reads=None):
                   "{0} of the {1} readings of the votes below are confirmed.".format(n_conf, n_scope),
                   cc, "none of the votes shown has one" if not n_scope else
                   "{0} of {1} still wait".format(n_scope - n_conf, n_scope)), ""]
+    elif n_auto:
+        L += ["> **{0} reading(s) confirmed, {1} AUTOMATIC.** Where no reading of a vote is "
+              "signed, the Mac Mini's automatic verdict from our settled positions stands in: "
+              "{2}, marked * (with us* / against us*), never signed off. A signed reading always "
+              "wins.".format(n_conf, n_auto, AUTO_BY), ""]
     else:
         L += ["> **Readings confirmed.** Every reading of the votes shown is signed by a named "
               "person; the placements below come from those readings only.", ""]
@@ -997,7 +1047,10 @@ def render_report(inp, entries, translations, reads=None):
                     subject_bit(d), long_date(d.get("date")))
                 r = reading_of.get(d["key"]) or {}
                 side = side_of(cc, pos)
-                if signed and not derived and r.get("state") == "confirmed" and side in ("yea", "nay") \
+                if signed and not derived and r.get("automatic") and side in ("yea", "nay") \
+                        and stance_word(r.get(side)):
+                    line += ": {0}* ({1})".format(stance_word(r.get(side)), r["by"])
+                elif signed and not derived and r.get("state") == "confirmed" and side in ("yea", "nay") \
                         and stance_word(r.get(side)):
                     line += ": {0} (CitizenGO's reading, confirmed by {1})".format(
                         stance_word(r.get(side)), r["by"])
@@ -1009,7 +1062,11 @@ def render_report(inp, entries, translations, reads=None):
         if signed:
             read = reads.get(dp.fold(s["speaker"]))
             kind, d, v = contradiction(cc, votes, reading_of, read) if read else (None, None, None)
-            if kind:
+            if kind and (reading_of.get(d["key"]) or {}).get("automatic"):
+                L.append("- Their words here were read as \"{0}\"; their vote on \"{1}\" was {2}* "
+                         "({3}): they sounded unlike their vote ({4}*).".format(
+                             read, dp.clip(d["question"], 80), stance_word(v), AUTO_BY, kind))
+            elif kind:
                 L.append("- Their words here were read as \"{0}\"; their confirmed vote on \"{1}\" "
                          "was {2}: they sounded unlike their vote ({3}).".format(
                              read, dp.clip(d["question"], 80), stance_word(v), kind))
@@ -1041,7 +1098,14 @@ def render_report(inp, entries, translations, reads=None):
                     yes_l, vm.lower_first(m["yes"]).rstrip("."), no_l,
                     vm.lower_first(m["no"]).rstrip("."), vm.source_text(m)))
             r = reading_of.get(d["key"]) or {}
-            if r.get("state") == "confirmed" and signed:
+            if r.get("automatic") and signed:
+                parts = []
+                for side, label in (("yea", spec_of(cc).labels[0]), ("nay", spec_of(cc).labels[1])):
+                    if stance_word(r.get(side)):
+                        parts.append("{0} was {1}*".format(label, stance_word(r.get(side))))
+                L.append("- CitizenGO's reading: AUTOMATIC VERDICT, NOT SIGNED OFF{0}: {1}.".format(
+                    r["by"][len(AUTO_BY):], "; ".join(parts)))
+            elif r.get("state") == "confirmed" and signed:
                 parts = []
                 for side, label in (("yea", spec_of(cc).labels[0]), ("nay", spec_of(cc).labels[1])):
                     if stance_word(r.get(side)):
@@ -1070,10 +1134,11 @@ def render_report(inp, entries, translations, reads=None):
                 side = side_of(cc, pos)
                 v = r.get(side) if side in ("yea", "nay") else None
                 if v:
-                    (withus if v > 0 else against).append(s["speaker"])
+                    (withus if v > 0 else against).append(s["speaker"] + _star(r))
                     break
         L += ["## Where the speakers stand on the record", "",
-              "From their latest vote with a confirmed reading (derived group votes never count):", "",
+              "From their latest vote with a confirmed reading{0} (derived group votes never "
+              "count):".format(", or an automatic verdict (marked *, not signed off)" if n_auto else ""), "",
               "- Voted with us: {0}.".format(", ".join(withus) or "none"),
               "- Voted against us: {0}.".format(", ".join(against) or "none"), ""]
 
@@ -1103,10 +1168,13 @@ def render_report(inp, entries, translations, reads=None):
           "*Drafted by tools/country_debate_report.py from the record and fixed templates; no paid "
           "AI. Quotations are the record's own words, verbatim, {1}. {0}*".format(
               "AWAITING SIGN-OFF: no verdicts." if not signed else
+              "Placements from confirmed readings and automatic verdicts (marked *, not signed "
+              "off)." if n_auto else
               "Placements from confirmed readings only.",
               "from the record's English edition" if english_record(cc) else
               "in the language spoken; translations are marked with who made them")]
-    state = {"signed": signed, "readings_confirmed": n_conf, "readings_in_scope": n_scope,
+    state = {"signed": signed, "readings_confirmed": n_conf, "readings_automatic": n_auto,
+             "readings_in_scope": n_scope,
              "speakers": len(inp["speakers"]), "votes": len(inp["divisions"])}
     return "\n".join(L).rstrip() + "\n", state
 
@@ -1134,6 +1202,10 @@ def render_social(inp, entries, translations):
         L += ["> DRAFT, AWAITING SIGN-OFF. These posts describe the debate and take no side: no "
               "reading of the votes is confirmed. Nothing here is posted by any tool; the {0} team "
               "writes the final post in {1}.".format(country, LANGUAGES.get(cc, "the country's language")), ""]
+    elif any(r.get("automatic") for r in reading_of.values()):
+        L += ["> DRAFT. Readings confirmed or AUTOMATIC (the Mac Mini's verdicts, not signed off); "
+              "still nothing here is posted by any tool. The {0} team "
+              "writes the final post in {1}.".format(country, LANGUAGES.get(cc, "its language")), ""]
     else:
         L += ["> DRAFT. Readings confirmed; still nothing here is posted by any tool. The {0} team "
               "writes the final post in {1}.".format(country, LANGUAGES.get(cc, "its language")), ""]

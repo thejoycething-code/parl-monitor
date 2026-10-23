@@ -533,10 +533,21 @@ def five_columns(conn, cc, subject, state, today):
     if cc not in c5.SPECS:
         return {"kind": "na"}
     entries = state["entries"]
+    # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. The
+    # automatic verdicts of unsigned votes place at + or - only, labelled
+    # [AUTOMATIC]; a signed reading still wins (src/country5ca.build_rows).
+    automatic = {}
+    try:
+        from src import vote_verdicts as vv
+        automatic = vv.automatic(conn, cc)
+        entries = c5.with_automatic(conn, cc, entries, automatic)
+    except Exception:                                   # noqa: BLE001 - the brief stands without
+        automatic, entries = {}, state["entries"]
     excluded = r5.excluded_areas(ROOT)
     areas = [a for a in subject["areas"] if a not in excluded]
     chambers = sorted({str(r.get("chamber") or "") for r, _, _ in state["readings"]})
-    confirmed = [e for e in entries.values() if r5.status(e) == "confirmed"]
+    confirmed = [e for e in entries.values() if r5.status(e) == "confirmed"
+                 or (str(e.get("key")) in automatic and r5.status(e) in r5.UNSIGNED)]
     if not chambers:
         chambers = sorted({str(e.get("chamber") or "") for e in confirmed
                            if set(e.get("areas") or []) & set(areas)})
@@ -545,10 +556,12 @@ def five_columns(conn, cc, subject, state, today):
             if not any(area in (e.get("areas") or []) and str(e.get("chamber") or "") == ch
                        for e in confirmed):
                 continue
-            rows, listed, _ = c5.build_rows(conn, cc, ch, area, entries, today)
+            rows, listed, _ = c5.build_rows(conn, cc, ch, area, entries, today, automatic=automatic)
             signed = [e for e in listed if r5.status(e) == "confirmed"]
+            auto = r5.automatic_count([str(e["key"]) for e in listed],
+                                      {str(e["key"]): e for e in listed}, automatic)
             placed = [r for r in rows if r["column"] != "0"]
-            if not (signed and placed):
+            if not ((signed or auto) and placed):
                 continue
             s, u = r5.area_counts([{"division_key": str(e["key"])} for e in listed],
                                   {str(e["key"]): e for e in listed})
@@ -560,7 +573,8 @@ def five_columns(conn, cc, subject, state, today):
                 r["target"] = "N" if r["column"] in ("++", "--") else "Y"
             return {"kind": "placed", "chamber": ch, "area": area, "rows": rows, "tally": tally,
                     "signed": s, "unsigned": u,
-                    "footer": r5.readings_line(s, u, "area {0}".format(area)),
+                    "footer": r5.readings_line(s, u, "area {0}".format(area), automatic=auto),
+                    "automatic": auto,
                     "targets": sum(1 for r in rows if r["sitting"] and r["target"] == "Y")}
     return {"kind": "wait"}
 

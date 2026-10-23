@@ -141,11 +141,11 @@ def automatic_verdicts(conn, cc, config_dir=None):
     (src/vote_verdicts.combined, the signed ones left out); {} for a country
     it does not cover, without the table, or on any failure: a sheet never
     fails on it."""
+    # The shared fallback since 23 October 2026 (Chris, "Just go for the Mac
+    # Mini suggestions"): src/vote_verdicts.automatic, {} on any failure.
     try:
         from src import vote_verdicts as vv
-        if cc not in vv.countries():
-            return {}
-        return {str(k): v for k, v in vv.combined(conn, cc, config_dir).items() if v["automatic"]}
+        return vv.automatic(conn, cc, config_dir)
     except Exception:                                   # noqa: BLE001 - the sheet stands without
         return {}
 
