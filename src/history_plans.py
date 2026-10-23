@@ -512,9 +512,22 @@ QUESTIONS = [
                                     (8, "2015-11-12", "2019-11-11", 250),
                                     (7, "2011-11-08", "2015-11-11", 200))),
          hosts=("api.sejm.gov.pl",), after=answers("pl")),
-    Plan("it", "questions", "needs-code", "dati.camera.it SPARQL (sindacato ispettivo)", "2008",
-         "it_chamber and pq_answers_it hard-code LEG = 19; the Senate's questions are not read.",
-         est_requests=3000, hosts=("dati.camera.it",)),
+    Plan("it", "questions", "ready",
+         "dati.camera.it SPARQL: the Camera's sindacato ispettivo, a year at a time per legislature",
+         "2008",
+         "it_chamber --only questions --term L --since/--until: a year per query keeps each "
+         "answer under the SPARQL cap; keys '<L>/<n>'; the answers by pq_answers_it (16th-19th). "
+         "The Senate's questions are not read.",
+         periods=tuple(
+             Period("{0}-{1}".format(leg, y), max(s0, "{0}-01-01".format(y)),
+                    min(e0, "{0}-12-31".format(y)),
+                    ("tools/it_chamber.py", "--only", "questions", "--term", str(leg), "--since",
+                     max(s0, "{0}-01-01".format(y)), "--until", min(e0, "{0}-12-31".format(y)),
+                     "--budget-seconds", B), 2)
+             for leg, s0, e0 in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
+                                 (16, "2008-04-29", "2013-03-14"))
+             for y in range(int(e0[:4]), int(s0[:4]) - 1, -1)),
+         hosts=("dati.camera.it", "www.camera.it"), after=answers("it")),
     Plan("pt", "questions", "needs-code", "Dados Abertos PerguntasRequerimentos per legislature",
          "2009", "pt_chamber uses LEG = CURRENT_LEGISLATURE (XVII); the files exist per "
          "legislature.", est_requests=3000),
@@ -525,9 +538,12 @@ QUESTIONS = [
          "hr_chamber walks Q_MAX = 1500 ids and pq_answers_hr.SAZIV = 11.", est_requests=20000),
     Plan("hu", "questions", "needs-code", "W-API interpellations / written questions", "1990",
          "Term 43 only (hu_wapi.TERM).", est_requests=20000),
-    Plan("sk", "questions", "needs-code", "NR SR open data interpellations", "1994",
-         "sk_rollcalls reads interpellations per --term (with the votes plan) but "
-         "pq_answers_sk.TERM = 9.", est_requests=500),
+    Plan("sk", "questions", "ready", "NR SR open data interpellations (/opendata/ only)", "1994",
+         "sk_rollcalls --term reads each term's interpellations with the votes plan; this reads "
+         "their answers from the open data of their own term (pq_answers_sk). The pages under "
+         "/web/ are never asked (OWNER_SCOPES).",
+         periods=once("answers", "2006-07-04", list(answers("sk")), 1500),
+         hosts=("www.nrsr.sk",), refusals_to_close=1),
     Plan("eu", "questions", "ready", "EP open data API: parliamentary questions, a year at a time",
          "2019",
          "eu_pqs --year Y lists the year and reads each question's record (the title lives "

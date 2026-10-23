@@ -205,7 +205,11 @@ class ItalyAnswerTests(unittest.TestCase):
     def test_key_shape(self):
         from src import pq_answers_it as p
         self.assertEqual(p.number_of("19/4/09012"), "4/09012")
-        self.assertIsNone(p.number_of("18/4/09012"))
+        # Earlier legislatures are read since the history backfill (23 October
+        # 2026: Chris, "backfill everyone back to 2010"); the 15th is not.
+        self.assertEqual(p.number_of("18/4/09012"), "4/09012")
+        self.assertEqual(p.leg_of("18/4/09012"), 18)
+        self.assertIsNone(p.number_of("15/4/09012"))
         self.assertIn("it", __import__("pq_answers").countries())
 
 

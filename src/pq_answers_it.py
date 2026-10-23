@@ -87,9 +87,18 @@ def plain(fragment):
 
 
 def number_of(key):
-    """'19/4/09012' -> '4/09012'; None for another legislature or shape."""
-    m = re.match(r"^{0}/(\d/\d+)$".format(LEG), (key or "").strip())
-    return m.group(1) if m else None
+    """'19/4/09012' -> '4/09012'; None for another shape. Earlier
+    legislatures since the history backfill (23 October 2026): leg_of(key)."""
+    m = re.match(r"^(\d+)/(\d/\d+)$", (key or "").strip())
+    return m.group(2) if m and int(m.group(1)) in LEGISLATURES else None
+
+
+LEGISLATURES = (16, 17, 18, 19)
+
+
+def leg_of(key):
+    m = re.match(r"^(\d+)/", (key or "").strip())
+    return int(m.group(1)) if m else LEG
 
 
 def parse_page(page):
@@ -136,7 +145,7 @@ def parse_page(page):
 
 def answer_from(got, row, number):
     """The Answer for one parsed page."""
-    url = ACT.format(LEG, number)
+    url = ACT.format(leg_of(row["key"]), number)
     asker = got["asker"]
     if asker and got["group"]:
         asker = "{0} ({1})".format(asker, got["group"])
@@ -182,8 +191,10 @@ class ItalyReader(pq_answers.Reader):
         number = number_of(row["key"])
         if not number:
             return pq_answers.unreadable("not a Camera act key of the XIX: {0}".format(row["key"]))
-        page = self.client.get_text(ACT.format(LEG, number), FEED,
-                                    "aic-{0}".format(number.replace("/", "-")), timeout=TIMEOUT,
+        leg = leg_of(row["key"])
+        page = self.client.get_text(ACT.format(leg, number), FEED,
+                                    "aic-{0}{1}".format("" if leg == LEG else "{0}-".format(leg),
+                                                        number.replace("/", "-")), timeout=TIMEOUT,
                                     headers=ACCEPT)
         got = parse_page(page)
         if not got["question"]:
