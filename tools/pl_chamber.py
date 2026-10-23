@@ -256,14 +256,16 @@ def parse_statement(page):
 def sitting_days(run):
     """[(proceeding number, ISO date)] of sitting days from --since to today,
     newest first."""
-    got = run.client.get_json("{0}/term{1}/proceedings".format(API, TERM), FEED, "proceedings",
+    term = term_of(run)
+    got = run.client.get_json("{0}/term{1}/proceedings".format(API, term), FEED,
+                              "proceedings" if term == TERM else "proceedings-t{0}".format(term),
                               timeout=TIMEOUT)
     out = []
     for p in got or []:
         if not p.get("number"):
             continue
         for d in p.get("dates") or []:
-            if run.since <= d <= run.today:
+            if run.since <= d <= (getattr(run, "until", None) or run.today):
                 out.append((p["number"], d))
     return sorted(out, key=lambda x: x[1], reverse=True)
 
@@ -501,7 +503,9 @@ def point_changes(seg, last_head):
 
 
 def speeches(run):
-    roster = members(run.conn)
+    # An earlier term (--term, the history backfill, 23 October 2026).
+    term = term_of(run)
+    roster = members(run.conn, term)
     try:
         days = sitting_days(run)
     except (FetchError, ValueError) as exc:
@@ -517,7 +521,7 @@ def speeches(run):
             continue
         if run.out_of_time("speeches", fetched):
             return
-        base = "{0}/term{1}/proceedings/{2}/{3}/transcripts".format(API, TERM, num, date)
+        base = "{0}/term{1}/proceedings/{2}/{3}/transcripts".format(API, term, num, date)
         try:
             listed = run.client.get_json(base, FEED, "transcripts-{0}-{1}".format(num, date),
                                          timeout=STATEMENT_TIMEOUT)
@@ -608,7 +612,7 @@ def speeches(run):
                             "chamber": None, "debate_id": cs.short_id(num, debate),
                             "debate": debate, "speaker": st.get("name") or got["label"],
                             "party": member[1] if member else None, "role": role_of(st),
-                            "person_id": "{0}/{1}".format(TERM, mid) if member else None,
+                            "person_id": "{0}/{1}".format(term, mid) if member else None,
                             "text": got["text"], "url": url,
                             "title_areas": titles[debate].areas}, m)
             if not run.dry_run:

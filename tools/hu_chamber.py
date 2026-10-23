@@ -160,18 +160,21 @@ def speeches(run):
             run.gap("W-API {0} failed: {1}".format(service, exc))
             return None
 
+    # An earlier term (--term, the history backfill, 23 October 2026: Chris,
+    # "backfill everyone back to 2010"); the current otherwise.
+    term = str(getattr(run, "term", None) or hu_wapi.TERM)
     try:
-        root = ask("ulesnap", p_ckl=hu_wapi.TERM)
+        root = ask("ulesnap", p_ckl=term)
     except hu_wapi.Blocked:
         return
     if root is None:
         return
     days = sorted(((s["date"], s["day_no"]) for s in hu_wapi.parse_sittings(root)
-                   if s["day_no"] and run.since <= s["date"] <= run.today), reverse=True)
+                   if s["day_no"] and run.since <= s["date"] <= (getattr(run, "until", None) or run.today)), reverse=True)
     run.log("  [ülésnapok] {0} sitting day(s) since {1}".format(len(days), run.since))
     fetched = 0
     for date, day_no in days:
-        doc_id = "{0}/{1}".format(hu_wapi.TERM, day_no)
+        doc_id = "{0}/{1}".format(term, day_no)
         if cs.read_state(run.conn, CC, doc_id)[1] == "read":
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
@@ -179,7 +182,7 @@ def speeches(run):
         if run.out_of_time("felszólalások", fetched):
             return
         try:
-            listed = ask("felszolalasok", p_ckl=hu_wapi.TERM, p_nap=day_no)
+            listed = ask("felszolalasok", p_ckl=term, p_nap=day_no)
         except hu_wapi.Blocked:
             return
         if listed is None:
@@ -199,7 +202,7 @@ def speeches(run):
             if run.out_of_time("felszólalások", fetched):
                 break
             try:
-                one = ask("felszolalas", p_ckl=hu_wapi.TERM, p_uln=day_no, p_felsz=r["seq"])
+                one = ask("felszolalas", p_ckl=term, p_uln=day_no, p_felsz=r["seq"])
             except hu_wapi.Blocked:
                 return
             if one is None:
@@ -226,7 +229,7 @@ def speeches(run):
                             "debate": debate, "speaker": got["name"] or name, "party": group,
                             "role": r["role"] or got["position"] or "member",
                             "person_id": got["member_id"], "text": got["text"],
-                            "url": hu_wapi.public_url("felszolalas", p_ckl=hu_wapi.TERM,
+                            "url": hu_wapi.public_url("felszolalas", p_ckl=term,
                                                       p_uln=day_no, p_felsz=r["seq"]),
                             "title_areas": titles[debate].areas}, m)
             if not run.dry_run:
