@@ -879,9 +879,8 @@ def pull_senate(conn, client, first, last, today, tax, wl, log=print, dry=False,
 
 
 def stamp_heartbeat(conn, today):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/us_schedule.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/us_schedule.py")
     conn.commit()
 
 

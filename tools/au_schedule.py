@@ -315,8 +315,8 @@ def store_parliaments(conn, rows, today):
 
 
 def stamp_heartbeat(conn, today, note):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"), note))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      note)
 
 
 # --- the run ---------------------------------------------------------------------

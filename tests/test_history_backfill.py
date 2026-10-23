@@ -355,3 +355,31 @@ class JobTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HeartbeatTests(unittest.TestCase):
+    """A backfill run never stamps the weekly's step heartbeat."""
+
+    def test_step_heartbeat_is_skipped_under_the_backfill(self):
+        from src import db
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE source_runs (source TEXT PRIMARY KEY, last_run TEXT, "
+                     "run_id TEXT, note TEXT)")
+        with mock.patch.dict(os.environ, {"PM_BACKFILL": "1"}):
+            self.assertFalse(db.step_heartbeat(conn, "PL chamber", "2026-10-23", "n"))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM source_runs").fetchone()[0], 0)
+        with mock.patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("PM_BACKFILL", None)
+            self.assertTrue(db.step_heartbeat(conn, "PL chamber", "2026-10-23", "n"))
+        self.assertEqual(conn.execute("SELECT source FROM source_runs").fetchone()[0], "PL chamber")
+
+    def test_the_runner_sets_it_and_no_collector_writes_source_runs_itself(self):
+        self.assertEqual(hb.pacing_env(plan([]), "/tmp/x", base={})["PM_BACKFILL"], "1")
+        import glob
+        for path in glob.glob(os.path.join(ROOT, "src", "*.py")) + \
+                glob.glob(os.path.join(ROOT, "tools", "*.py")):
+            name = os.path.relpath(path, ROOT)
+            if name in ("src/db.py", "tools/db_state.py"):
+                continue
+            src = open(path, encoding="utf-8").read()
+            self.assertNotIn("INTO source_runs", src, name)

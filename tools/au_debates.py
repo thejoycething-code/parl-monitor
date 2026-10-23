@@ -402,8 +402,8 @@ def reclassify(conn, tax=None, log=print, watch=None):
 
 
 def stamp_heartbeat(conn, today, note):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"), note))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      note)
     conn.commit()
 
 
