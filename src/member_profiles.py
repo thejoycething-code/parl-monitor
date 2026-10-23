@@ -1004,7 +1004,12 @@ SPECS = {
         authored=lambda conn, wl: _at_items(conn, wl, False),
         questions=lambda conn, wl: _at_items(conn, wl, True),
         party_note="The Nationalrat and Bundesrat record only each Klub's vote: every member "
-                   "position here is DERIVED from it (X5), by the member's latest Klub."),
+                   "position here is DERIVED from it (X5), by the member's latest Klub.",
+        # 23 October 2026: Chris, 'source the data where we are short'.
+        notes=("Declared interests: the Parliament's own list under § 6 of the "
+               "Unvereinbarkeits- und Transparenz-Gesetz (§ 9 BezBegrBVG): leading positions "
+               "in companies, other paid activities, leading honorary positions and the yearly "
+               "income category, as the member reported them (parlament.gv.at).",)),
     "pt": Spec(
         "pt", "SELECT cad_id, name, party, 'Assembleia da República', circle, "
               "situation LIKE 'Efetiv%' FROM pt_members",

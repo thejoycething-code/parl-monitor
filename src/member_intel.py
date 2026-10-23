@@ -119,8 +119,9 @@ own publication; the HTML ones are asked through src/robots_guard:
       worked around; a gap until the open data carries committees.
 
 NOT BUILT, and why (docs/country-parity-handover.md has the table):
-  * Austria's interests: the Unvereinbarkeits register is HTML per member;
-    meineabgeordneten.at needs a licence (AT5).
+  * Austria's interests: BUILT 23 October 2026 from the Parliament's own
+    § 9 BezBegrBVG lists (src/member_registers.py fetch_at, two JSON pages);
+    meineabgeordneten.at (AT5, licence) is not needed.
   * Spain: the Cortes were dissolved on 5 October (RD 806/2026); declarations
     are scanned PDFs. Committee seats wait for the new Cortes: not before
     23 December 2026 (Chris, 21 October 2026, UK-parity package 7: revisit
@@ -1243,6 +1244,10 @@ def fetch_at(conn, client, today, log=print, **_):
                                                      "at-ausschuesse-{0}".format(gp)), keep=keep)
     log("  at: {0} committee function(s)".format(len(rows)))
     out = {"at-ausschuesse": (rows, [], True, None)}
+    # The § 9 BezBegrBVG register (src/member_registers.py; 23 October 2026:
+    # Chris, 'source the data where we are short'): a failure is a [gap] line.
+    from src import member_registers as mr
+    out = _with_sources(out, "at-unvtrans", mr.fetch_at, log, conn, client, today)
     # The bilateral parliamentary groups (the Parliament's list), 21 October
     # 2026 (UK-parity package 8): a failure is a [gap] line.
     return _with(out, "at-bilaterale-gruppen", fetch_at_groups, log, conn, client, today)
