@@ -325,6 +325,35 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS us_record_speeches_date ON us_record_speeches (date)",
     "CREATE INDEX IF NOT EXISTS us_record_speeches_member ON us_record_speeches (bioguide)",
     "CREATE INDEX IF NOT EXISTS us_record_bills_bill ON us_record_bills (bill_key)",
+    # Rules received by each House under the Congressional Review Act
+    # (src/us_cra.py, 23 October 2026: Chris, parity for the leaders): one row
+    # per executive communication that transmits a rule, from the Record's
+    # "Executive Communications" granules; keyed on the chamber and its EC
+    # number. Every rule communication, ours or not (the join to a stored rule
+    # is by its title, in src/secondary_leg_sources/us.py).
+    """CREATE TABLE IF NOT EXISTS us_cra_receipts (
+        chamber      TEXT NOT NULL,      -- 'House' / 'Senate'
+        ec_number    TEXT NOT NULL,      -- 'EC-4854'
+        congress     INTEGER,
+        record_date  TEXT,               -- the Record's day that printed it
+        received     TEXT,               -- ISO, the date received as printed (else NULL)
+        title        TEXT,               -- the rule's title as printed
+        agency       TEXT,               -- the letter's sender, as printed
+        committee    TEXT,               -- referred to, as printed
+        text         TEXT,               -- the entry, whole
+        package_id   TEXT,
+        granule_id   TEXT,
+        first_seen   TEXT,
+        PRIMARY KEY (chamber, congress, ec_number)
+    )""",
+    # The Record days whose communications were read (src/us_cra.py).
+    """CREATE TABLE IF NOT EXISTS us_cra_days (
+        package_id   TEXT PRIMARY KEY,
+        date         TEXT,
+        receipts     INTEGER,            -- rule communications found
+        status       TEXT,               -- 'read' / 'gap'
+        read_at      TEXT
+    )""",
     # Every order PDF read, once: an order list is final when published, so
     # this is what makes the grant reader incremental.
     """CREATE TABLE IF NOT EXISTS us_court_orders (
@@ -340,7 +369,8 @@ SCHEMA = (
 TABLES = ("us_members", "us_bills", "us_cosponsors", "us_divisions", "us_votes",
           "us_schedule", "us_meetings", "us_schedule_weeks",
           "us_fr_documents", "us_court_cases", "us_court_orders",
-          "us_record_days", "us_record_speeches", "us_record_bills")
+          "us_record_days", "us_record_speeches", "us_record_bills",
+          "us_cra_receipts", "us_cra_days")
 
 MEMBER_UPSERT = (
     "INSERT INTO us_members (bioguide, name, party, state, district, chamber, "

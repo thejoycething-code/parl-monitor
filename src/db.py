@@ -1980,6 +1980,10 @@ TABLES = (
     "us_record_days",
     "us_record_speeches",
     "us_record_bills",
+    # Rules received under the Congressional Review Act (src/us_cra.py, 23
+    # October 2026: Chris, parity for the leaders), same module.
+    "us_cra_receipts",
+    "us_cra_days",
     # The fifty state legislatures (tools/us_states.py, 9 October 2026),
     # created by src/us_states_store.ensure_schema.
     "uss_sessions",

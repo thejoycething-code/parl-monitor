@@ -1345,7 +1345,27 @@ def render_edition(conn, today):
     notes = mc.notes(conn, us_edition.COUNTRY, today, cdn, us_agenda.SOURCE)
     classic = render_classic(conn, today)
     return mc.assemble(classic, cdn, today, us_edition.COUNTRY, reference_order=REFERENCE_ORDER,
-                       dropped=DROPPED, note_lines=notes, extra_sitting=cdn["extra_sitting"])
+                       dropped=DROPPED, note_lines=notes, extra_sitting=cdn["extra_sitting"],
+                       extra=secondary_leg_blocks(conn, today))
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    parity for the leaders): the rules on our ground in sec_leg
+    (src/secondary_leg_sources/us.py: Federal Register proposed and final
+    rules, Congressional Review Act resolutions) that moved in the edition's
+    week, then those still live (a comment period running, or a step in the
+    last secondary_leg.LIVE_DAYS), each with its procedure and its status read
+    from its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si. Its deadlines stay rows of the tables. Nothing on
+    our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    try:
+        return (ccd.secondary_leg_block(conn, ["us"], since, today),)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
 
 
 def dm_summary(conn, today, path=None):
