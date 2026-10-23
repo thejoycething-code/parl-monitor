@@ -32,10 +32,17 @@ class OtherPlanTests(unittest.TestCase):
                 self.assertEqual(p.refusals_to_close, 1, (cc, kind))
                 self.assertGreaterEqual(p.interval(), 5.0, (cc, kind))
 
-    def test_country_secondary_leg_is_not_run_for_past_periods(self):
-        for p in self.plans.values():
-            for period in p.periods:
-                self.assertNotEqual(period.argv[0], "tools/country_secondary_leg.py")
+    def test_country_secondary_leg_runs_only_as_an_offline_mirror_back_to_2010(self):
+        # 23 October 2026: once its run table is left alone under the backfill
+        # (#407), the adapters that mirror a table a history plan fills run
+        # once with a window back to 2010.
+        ran = [p for p in self.plans.values() for period in p.periods
+               if period.argv[0] == "tools/country_secondary_leg.py"]
+        self.assertEqual(sorted(p.cc for p in ran), ["de", "es", "ie", "pt"])
+        for p in ran:
+            argv = p.periods[0].argv
+            self.assertEqual(argv[1], p.cc)
+            self.assertGreaterEqual(int(argv[argv.index("--window-days") + 1]), 6000)
 
 
 if __name__ == "__main__":
