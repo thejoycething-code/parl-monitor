@@ -182,13 +182,12 @@ VOTES = [
          hosts=("www.parlament.gv.at",)),
     Plan("ch", "votes", "ready", "ws.parlament.ch OData: National Council votes by period",
          "2003-12-01",
-         "--no-businesses: on a non-empty store pull_businesses ignores --period (reads by "
-         "Modified), so the businesses wait for a fix. Council of States votes (xlsx per "
-         "session) are not in the period read.",
+         "Businesses of an earlier period are read whole by their submission period. Council "
+         "of States votes (xlsx per session) are not in the period read.",
          periods=terms("ch_rollcalls.py", "--period",
                        [(51, "2019-12-02", "2023-12-03", 3000), (50, "2015-11-30", "2019-12-01", 3000),
                         (49, "2011-12-05", "2015-11-29", 3000), (48, "2007-12-03", "2011-12-04", 3000)],
-                       extra=("--no-businesses",)),
+                       ),
          hosts=("ws.parlament.ch",)),
     Plan("it", "votes", "ready",
          "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), dati.camera.it SPARQL (16th, 17th)",
@@ -336,18 +335,34 @@ VOTES = [
                         (40, "2014-05-06", "2018-05-07", 6000), (39, "2010-05-14", "2014-05-05", 6000),
                         (38, "2006-05-16", "2010-05-13", 6000)]),
          hosts=("www.parlament.hu",)),
-    Plan("mx", "votes", "needs-code", "SITL / Gaceta (GitHub-side: the hosts do not answer the UK)",
-         "2009",
-         "mx_rollcalls.ROMAN = {64..67} (2018 on) and the job runs on GitHub: a Mini backfill "
-         "cannot reach the hosts.", est_requests=15000),
-    Plan("do", "votes", "needs-code", "SIL API", "2020",
-         "do_rollcalls.PERIODS lists 2020-2028; the SIL holds nothing older.", est_requests=2000),
-    Plan("co", "votes", "needs-code", "datos.gov.co Senate file", "2017-02-14",
-         "The Senate file (2017-2024) is read whole already; LEGISLATURAS is hard-coded.",
-         est_requests=50),
-    Plan("sv", "votes", "needs-code", "Asamblea Legislativa vote PDFs", "2012-05-18",
-         "The 2012-2015 PDFs use a fourth layout the parser does not read; 2015-2021 untested.",
-         est_requests=7000, hosts=("www.asamblea.gob.sv",)),
+    Plan("mx", "votes", "na", "SITL / Gaceta (the hosts do not answer the UK)", "2009",
+         "The Chamber's hosts answer GitHub's runners only, so its weekly runs on GitHub; a "
+         "backfill there would be a GitHub dispatch, which CLAUDE.md rules out (backfills run "
+         "on the Mini). mx_rollcalls.ROMAN (64-67) would also need LXI-LXIII.",
+         est_requests=15000),
+    Plan("do", "votes", "ready", "SIL API by period", "2020",
+         "The SIL holds the 2020-2024 period and the current one only; nothing older exists. "
+         "Positions as the weekly reads them (on our ground, watched, contested).",
+         periods=(Period("period-2020-2024", "2020-08-16", "2024-08-15",
+                         ("tools/do_rollcalls.py", "--period", "2020-2024", "--budget-seconds", B),
+                         2000),),
+         hosts=("www.diputadosrd.gob.do",)),
+    Plan("co", "votes", "na", "datos.gov.co Senate file", "2017-02-14",
+         "Already held: co_rollcalls reads the Senate's whole file (14 February 2017 to 25 "
+         "September 2024) every run; Congreso Visible's 2006-2022 votes carry no member "
+         "positions.", est_requests=50),
+    Plan("sv", "votes", "ready", "Asamblea Legislativa vote list and vote PDFs by legislature",
+         "2012-05-18",
+         "--full-list per legislature; the 2015-2018 and 2018-2021 PDF layouts are untested (a "
+         "PDF it cannot read is a gap: the first run says); 2012-2015's CSV-like layout is "
+         "not read, so that legislature needs a parser first. About 300 MB of PDFs archived.",
+         periods=tuple(Period("leg-" + leg, s0, e0,
+                              ("tools/sv_rollcalls.py", "--legislature", leg, "--full-list",
+                               "--budget-seconds", B), 2000)
+                       for leg, s0, e0 in (("2021-2024", "2021-05-01", "2024-04-30"),
+                                           ("2018-2021", "2018-05-01", "2021-04-30"),
+                                           ("2015-2018", "2015-05-01", "2018-04-30"))),
+         hosts=("www.asamblea.gob.sv",)),
     Plan("uy", "votes", "na", "Diario de Sesiones totals", "2014",
          "No nominal roll calls are published; uy_diario.py --all stores totals (latam-courts-"
          "backfill UY5)."),
@@ -563,9 +578,12 @@ QUESTIONS = [
          hosts=("data.europarl.europa.eu",)),
     Plan("es", "questions", "needs-code", "Congreso open data", "2011",
          "No Spanish questions collector exists.", est_requests=20000),
-    Plan("ch", "questions", "needs-code", "ws.parlament.ch Business (interpellations)", "1995",
-         "Questions are businesses: ch_rollcalls' pull_businesses ignores --period on a "
-         "non-empty store.", est_requests=3000),
+    Plan("ch", "questions", "ready", "ws.parlament.ch Business: interpellations and questions",
+         "1995",
+         "The questions are businesses, read per period by the votes plan; this reads the "
+         "Federal Council's answers for those on our ground (pq_answers_ch).",
+         periods=once("answers", "2007-12-03", list(answers("ch")), 2000),
+         hosts=("ws.parlament.ch",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "needs-code", "Congreso API", "2021",
