@@ -63,6 +63,15 @@ jobs:
     # one too. The site had not been redeployed since 7 October.
     timeout-minutes: 45
     steps:
+      # The raw archive outgrew the runner's free disk (23 October 2026: "No
+      # space left on device" in raw_state.py's pull). Toolchains the job never
+      # uses come off first; Python and Node (npx vercel) stay.
+      - name: Free disk space
+        run: |
+          df -h /
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL
+          sudo docker image prune --all --force > /dev/null || true
+          df -h /
       - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
