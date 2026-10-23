@@ -833,3 +833,7 @@ Australian vocabulary above is the lever.
 - Not found anywhere else: the registers of interests, Questions on Notice,
   the Senate Disallowance Alert, the Senate Notice Paper. Details:
   docs/country-parity-handover.md, last section.
+
+## The edition's secondary legislation block; questions still blocked (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+tools/au_monitor.py now carries the UK-style "Secondary legislation" block (`secondary_leg_blocks`). The Register's 264 instruments open for disallowance hold none on our ground (only migration), so no block this week. Questions on Notice and their answers are published only on aph.gov.au (ParlInfo included), which refuses us (403 since 21 October 2026): blocked, never worked round; no other official host republishes them. See docs/country-parity-handover.md, "Source the data where we are short".

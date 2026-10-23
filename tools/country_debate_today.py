@@ -23,6 +23,11 @@ The key debate id is what tools/country_live_debate.py --debate takes.
 Canada (22 October 2026) is read for the PREVIOUS weekday unless --date
 is given: its Senate sits after the 16:45 London read (src/ca_live.py).
 
+The US House (src/us_live.py, the Clerk's floor proceedings) is read for
+the previous weekday too, and Australia's House (src/au_live.py, the
+Votes and Proceedings proof on HouseLive) for the London date (23 October
+2026: Chris, 'source the data where we are short').
+
 --write (21 October 2026) keeps each country's read in
 data/debate-today/<cc>.json (src/country_live.FEED_DIR), a committed file,
 never the store; src/country_pages.py publishes it as the country's

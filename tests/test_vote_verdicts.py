@@ -356,6 +356,39 @@ class ReofferTests(Base):
         self.add_text("pl-10-1-6", "Nowy tekst.")
         self.assertEqual(self.waiting(), {"pl-10-1-6": "inputs"})
 
+    def test_a_bill_summary_reoffers_an_unclear_but_not_a_yes(self):
+        # 23 October 2026: Chris, "Build 2 now". What the store holds about the
+        # bill (src/vote_context.py) is part of what the judge reads: an
+        # UNCLEAR is offered again when it arrives, a YES or NO is not (only
+        # text re-offers those), and the item shows it with the vote's EFFECT.
+        self.answer_all({"pl:pl-10-1-2": ("UNCLEAR", "", "", "A bare number."),
+                         "pl:pl-10-1-5": ("YES", "medium", "7", "It protects speech."),
+                         "pl:pl-10-1-6": ("UNCLEAR", "", "", "No text.")})
+        self.assertEqual(self.waiting(), {})
+        self.conn.executemany(
+            "INSERT INTO pl_processes (process_key, term, number, title, description) VALUES (?,10,?,?,?)",
+            [("10/2110", 2110, "Rządowy projekt ustawy o rejestrowanych związkach partnerskich",
+              "projekt dotyczy wprowadzenia rejestrowanych związków partnerskich dla par tej samej płci"),
+             ("10/50", 50, "Poselski projekt ustawy o mowie", "projekt dotyczy kar za mowę")])
+        self.conn.commit()
+        self.assertEqual(self.waiting(), {"pl-10-1-2": "inputs"})
+        path = os.path.join(self.tmp.name, "q3.md")
+        vv.queue_out(self.conn, path, "2026-10-23", 10, ["pl"], log=QUIET, config_dir=self.cfg)
+        body = read(path)
+        self.assertIn("what was voted on", body)
+        self.assertIn("projekt dotyczy wprowadzenia rejestrowanych", body)
+        self.assertIn("- EFFECT: A YES (Za) vote adopts amendment 1", body)
+        self.assertIn("Judge the CHANGE, not the bill.", body)
+        self.assertIn("states the vote's EFFECT", vv.VERDICT_PROMPT)
+
+    def test_nothing_new_keeps_the_fingerprint(self):
+        row = {"key": "pl-10-1-6", "question": "głosowanie nad całością projektu.", "subject": "Pkt. 5",
+               "areas": "[1]", "process_keys": '["10/999"]'}
+        before = vv.inputs_hash(self.conn, "pl", row, {}, None)
+        self.conn.execute("INSERT INTO pl_processes (process_key, term, number, title) VALUES "
+                          "('10/999', 10, 999, 'Pkt. 5')")          # says nothing the record does not
+        self.assertEqual(vv.inputs_hash(self.conn, "pl", row, {}, None), before)
+
     def test_a_version_bump_reoffers_only_unclears_in_changed_areas(self):
         # POSITIONS VERSIONED PER AREA (version 2): areas 4, 7, 9, 10 and 12
         # changed; area 1 did not. pl-10-1-2 is area 9, pl-10-1-5 area 7,

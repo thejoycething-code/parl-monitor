@@ -114,6 +114,17 @@ fi
 # is gaps recorded. Never fatal: a failure is a [gap] line.
 python3 tools/country_courts.py es --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
   || echo "  [gap] es-courts recorded gaps or failed; the next run retries"
+# Written questions to the Government (23 October 2026: Chris, "source the
+# data where we are short"; tools/es_history.py THE WEEKLY STEP): the XV
+# legislature's newest questions from the Congreso's own search (robots.txt
+# allows it; 3 s a request), back 35 days, those on our ground into
+# es_hist_questions for the questions page. Skipped on GitHub (the Mini's
+# next run catches up). At most five minutes; never fatal.
+if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+  python3 tools/es_history.py --questions --legislature 15 --recent 35 \
+    --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] es-questions recorded gaps or failed; the next run retries"
+fi
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into

@@ -790,7 +790,8 @@ def render_edition(conn, today):
     notes = mc.notes(conn, ie_edition.COUNTRY, today, cdn, ie_agenda.SOURCE)
     return mc.assemble(render_classic(conn, today), cdn, today, ie_edition.COUNTRY,
                        promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
-                       note_lines=notes, extra=publications_blocks(conn, today))
+                       note_lines=notes,
+                       extra=publications_blocks(conn, today) + secondary_leg_blocks(conn, today))
 
 
 def publications_blocks(conn, today):
@@ -820,6 +821,24 @@ def coverage_line(conn, feed, what):
         return "{0}: not read yet".format(what)
     return "{0:,} {1} read in {2} week(s) back to {3}, {4:,} on our ground".format(
         row[1], what, row[0], row[3], row[2])
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    'source the data where we are short'): the statutory instruments and the Oireachtas motions on them on our ground in
+    sec_leg (src/secondary_leg_sources/ie.py) that moved in the edition's
+    week, then those still live, each with its procedure and its status read
+    from its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si and as tools/us_monitor.py and ca_monitor.py do.
+    Nothing on our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    try:
+        block = ccd.secondary_leg_block(conn, ["ie"], since, today)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
+    return (block,) if block else ()
 
 
 def dm_summary(conn, today, path=None):

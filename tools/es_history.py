@@ -6,6 +6,7 @@ that day: "yes, build both ... robots-checked, paced >= 3 s").
 
     python3 tools/es_history.py --questions --legislature 10 --budget-seconds 3600
     python3 tools/es_history.py --interventions --since 2012-01-01 --until 2012-12-31
+    python3 tools/es_history.py --questions --legislature 15 --recent 35   # the weekly step
 
 NOT OPEN DATA. The Congreso's open data holds votes, deputies and
 legislative initiatives only; these come from the website's own searches,
@@ -28,6 +29,18 @@ recruitment PDFs. Both are the JSON the search pages themselves POST to:
     when the INITIATIVE's object is on our ground (title-level, as the
     weekly's division titles are), with the Diario link, in
     es_hist_interventions. Reading the Diario's words is a later step.
+
+THE WEEKLY STEP (23 October 2026: Chris, "source the data where we are
+short"). The Spanish weekly kept no written questions at all. --recent DAYS
+reads the CURRENT legislature's newest pages (the search lists the newest
+first: page 1 of the XV legislature began 184/044855, presented 5 October
+2026, of 44,849) until a whole page was presented before the cut, so the weekly reads
+some fifteen pages a week (some 1,300 questions a month), upserting what is on
+our ground and refreshing the status of what it sees. It marks no page as
+read (the newest pages shift every week). The whole legislature stays the
+backfill's (--questions without --recent, by hand on the Mini). The
+government's answers are BOCG Serie D PDFs reached only through each
+question's own record page; they are not read (a recorded gap).
 
 Paced at ES_PACE_S (3 s) between requests here, whatever the client's
 throttle; resumable by es_hist_reads (a legislature's pages read, a day
@@ -166,6 +179,59 @@ def questions(conn, search, tax, legislature, today, budget_s, log=print):
         page += 1
 
 
+def recent_questions(conn, search, tax, legislature, since, today, budget_s, log=print):
+    """(pages read, kept, gaps, finished): the newest pages of a legislature
+    until a whole page was presented before `since` (ISO; the list is in
+    number order, and a question is numbered when the Mesa qualifies it, so
+    presentation dates interleave), no read marks (THE WEEKLY STEP)."""
+    leg = ROMAN.get(legislature, str(legislature))
+    started, pages, kept, page = time.monotonic(), 0, 0, 1
+    while True:
+        if time.monotonic() - started > budget_s:
+            log("  time budget ({0:.0f}s) reached after {1} page(s); the rest next run".format(budget_s, pages))
+            return pages, kept, 0, False
+        try:
+            got = search.post(QUESTIONS, {"_iniciativas_legislatura": str(legislature),
+                                          "_iniciativas_tipo": WRITTEN_QUESTION,
+                                          "_iniciativas_paginaActual": str(page)},
+                              "preguntas-{0}-recent-p{1}".format(legislature, page))
+        except (FetchError, ValueError) as exc:
+            log("  [gap] {0}: questions {1} page {2}: {3}".format(FEED, leg, page, str(exc)[:120]))
+            return pages, kept, 1, False
+        rows = rows_of(got, "lista_iniciativas")
+        pages += 1
+        newest = None
+        for r in rows:
+            day = iso(r.get("fecha_presentado"))
+            if day and (newest is None or day > newest):
+                newest = day
+            if not r.get("id_iniciativa") or (day and day < since):
+                continue
+            res, ok = classify(tax, r.get("titulo"))
+            if not ok:
+                continue
+            kept += 1
+            upsert_question(conn, leg, r, res, today)
+        conn.commit()
+        if not rows or (newest and newest < since):          # a whole page before the cut
+            return pages, kept, 0, True
+        page += 1
+
+
+def upsert_question(conn, leg, r, res, today):
+    conn.execute(
+        "INSERT INTO es_hist_questions (question_key, legislature, expediente, date, title, "
+        "asker, status, areas, matched_terms, tier, first_seen, last_seen) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(question_key) DO UPDATE SET "
+        "title=excluded.title, status=COALESCE(excluded.status, es_hist_questions.status), "
+        "areas=excluded.areas, matched_terms=excluded.matched_terms, tier=excluded.tier, "
+        "last_seen=excluded.last_seen",
+        ("{0}/{1}".format(leg, r["id_iniciativa"]), leg, r["id_iniciativa"],
+         iso(r.get("fecha_presentado")), r.get("titulo"), r.get("autor"),
+         r.get("resultado_tram"), json.dumps(sorted(res.issue_areas)),
+         json.dumps(res.matched_terms), res.tier, today, today))
+
+
 def interventions(conn, search, tax, since, until, today, budget_s, log=print):
     """(days read, kept, gaps, finished). One day at a time, newest first."""
     started, days, kept = time.monotonic(), 0, 0
@@ -235,6 +301,8 @@ def main(argv=None):
     ap.add_argument("--legislature", type=int)
     ap.add_argument("--since")
     ap.add_argument("--until")
+    ap.add_argument("--recent", type=int, metavar="DAYS",
+                    help="with --questions: the weekly step, the newest pages back DAYS days")
     ap.add_argument("--budget-seconds", type=float, default=3600)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
@@ -247,9 +315,16 @@ def main(argv=None):
     if args.questions:
         if not args.legislature:
             ap.error("--questions needs --legislature")
-        n, kept, gaps, done = questions(conn, search, tax, args.legislature, today,
-                                        args.budget_seconds)
-        what = "page(s) of the {0} legislature's written questions".format(args.legislature)
+        if args.recent:
+            since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=args.recent)).isoformat()
+            n, kept, gaps, done = recent_questions(conn, search, tax, args.legislature, since, today,
+                                                   args.budget_seconds)
+            what = "newest page(s) of the {0} legislature's written questions, since {1}".format(
+                args.legislature, since)
+        else:
+            n, kept, gaps, done = questions(conn, search, tax, args.legislature, today,
+                                            args.budget_seconds)
+            what = "page(s) of the {0} legislature's written questions".format(args.legislature)
     elif args.interventions:
         if not (args.since and args.until):
             ap.error("--interventions needs --since and --until")

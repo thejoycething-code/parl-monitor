@@ -76,7 +76,9 @@ THE SECTIONS, and where each comes from (read only, every one):
   decisions      config/decisions-<cc>.yaml through src/decisions.py, as the
                  UK's config/decisions.yaml: open decisions counting down,
                  recent outcomes, and why-lines calling something an open
-                 decision with no log entry. Only Germany keeps a log.
+                 decision with no log entry. Germany and Canada keep live
+                 logs; every other edition has a DRAFT log (23 October 2026)
+                 for Chris's review, labelled as such on the card.
   bills          the edition's board, renamed "Bills we track, all
                  legislatures", with the regional and state bills on our
                  ground the store holds (REGIONAL below) added under their
@@ -751,14 +753,28 @@ def _names(raw):
     return ", ".join(_clean(x) for x in got if x)
 
 
+# The source's own record that a request was answered (23 October 2026:
+# Chris, "source the data where we are short"): Uruguay's Estado, Peru's
+# attention, Bolivia's answer date. A request so marked is "answered" on the
+# questions page even before pq_answers holds its words (as Hungary's closed
+# papers are, own_questions above); a column absent from the table is no mark.
+LATAM_ANSWERED = {
+    "uy": ("estado", lambda v: (v or "").strip().upper() == "CONTESTADO"),
+    "pe": ("attention", lambda v: (v or "").strip().upper() == "ATENDIDO"),
+    "bo": ("answered", lambda v: bool((v or "").strip())),
+}
+
+
 def latam_questions(conn, cc, since, until):
     """question_rows' dicts from a Latin America request table (LATAM_QUESTIONS)."""
     spec = LATAM_QUESTIONS.get(cc)
     if spec is None or not _table(conn, spec[0]):
         return []
     table, key, text, who, to, url = spec
+    mark = LATAM_ANSWERED.get(cc)
+    extra = (mark[0],) if mark and mark[0] in _cols(conn, table) else ()
     out = []
-    for r in _select(conn, table, (key, "date", text, who, to, url, "areas"),
+    for r in _select(conn, table, (key, "date", text, who, to, url, "areas") + extra,
                      "WHERE substr(date,1,10) >= ? AND substr(date,1,10) <= ?", (since, until)):
         areas = _areas(r["areas"])
         if not areas:
@@ -766,7 +782,94 @@ def latam_questions(conn, cc, since, until):
         out.append({"key": r[key], "title": _clip(r[text], 120) or "Request for information", "url": r[url],
                     "who": _names(r[who]) or "A member", "dept": _clean(r[to]).title() if (r[to] or "").isupper()
                     else (_clean(r[to]) or "the government"), "date": r["date"], "answered": False,
-                    "asked": r[text], "answer": None, "note": "", "why": "", "areas": areas})
+                    "asked": r[text], "answer": None, "note": "", "why": "", "areas": areas,
+                    "recorded": bool(extra) and mark[1](r[extra[0]])})
+    return out
+
+
+# QUESTIONS KEPT IN A COUNTRY'S OWN TABLES (23 October 2026: Chris, "source
+# the data where we are short"). The UK's questions page lists every written
+# question on our ground, answered or not. These countries' questions were
+# stored but never reached the page, because their tables have their own
+# shapes: only their answers in pq_answers showed, so an unanswered question
+# was invisible. Hungary's written questions, interpellations and urgent
+# questions are papers (hu_papers kinds K, I, A, the W-API's irományok);
+# Slovakia's interpellations (sk_interpellations, the NR SR's /opendata/);
+# the European Parliament's written questions (eu_pqs; the asker is an MEP
+# id, named from eu_meps); Spain's written questions to the Government
+# (es_hist_questions, tools/es_history.py, the Congreso's own search).
+# Each row's `key` is the key pq_answers holds its answer under, so an answer
+# joins exactly as the chamber tables' do. `answered` is the source's own
+# record of an answer (a closed paper, a closed interpellation, the
+# Congreso's "Contestada"), shown as "answered" without words until
+# pq_answers holds the text.
+HU_QUESTION_KINDS = {"K": "Question", "I": "Interpellation", "A": "Urgent question"}   # a K is answered in writing or in the sitting
+HU_ANSWERED = ("tárgyalása lezárva",)
+
+
+def own_questions(conn, cc, since, until):
+    """question_rows' dicts (with `key` and `recorded`, the source's own
+    answered flag) from a country's own question table; [] when absent."""
+    out = []
+    if cc == "hu" and _table(conn, "hu_papers"):
+        for r in _select(conn, "hu_papers", ("paper_key", "kind", "title", "status", "submitted_on",
+                                             "submitters", "addressee", "url", "page_url", "areas"),
+                         "WHERE kind IN ('K', 'I', 'A') AND submitted_on >= ? AND submitted_on <= ?",
+                         (since, until)):
+            areas = _areas(r["areas"])
+            if not areas or (r["status"] or "") == "visszavonva":       # withdrawn
+                continue
+            out.append({"key": r["paper_key"], "title": "{0} {1}: {2}".format(
+                            HU_QUESTION_KINDS.get(r["kind"], "Question"), r["paper_key"], _clean(r["title"])),
+                        "url": r["page_url"] or r["url"], "who": _names(r["submitters"]) or "A member",
+                        "dept": _clean(r["addressee"]) or "the Government", "date": r["submitted_on"],
+                        "recorded": (r["status"] or "") in HU_ANSWERED, "asked": r["title"],
+                        "stage": _clean(r["status"]), "areas": areas})
+    elif cc == "sk" and _table(conn, "sk_interpellations"):
+        for r in _select(conn, "sk_interpellations", ("int_id", "subject", "questioner", "addressee", "state",
+                                                      "submitted", "answered", "areas"),
+                         "WHERE submitted >= ? AND submitted <= ?", (since, until)):
+            areas = _areas(r["areas"])
+            if not areas:
+                continue
+            out.append({"key": "int:{0}".format(r["int_id"]),
+                        "title": "Interpellation {0}: {1}".format(r["int_id"], _clean(r["subject"])),
+                        "url": "https://www.nrsr.sk/web/Default.aspx?sid=schodze/interpelacia&ID={0}".format(
+                            r["int_id"]),
+                        "who": _clean(r["questioner"]) or "A member", "dept": _clean(r["addressee"]) or "the Government",
+                        "date": r["submitted"], "recorded": bool(r["answered"]), "asked": r["subject"],
+                        "stage": _clean(r["state"]), "areas": areas})
+    elif cc == "eu" and _table(conn, "eu_pqs"):
+        names = {}
+        if _table(conn, "eu_meps"):
+            names = {str(m["person_id"]): m["name"] for m in _select(conn, "eu_meps", ("person_id", "name"))}
+        for r in _select(conn, "eu_pqs", ("identifier", "date", "title", "asker", "areas"),
+                         "WHERE substr(date,1,10) >= ? AND substr(date,1,10) <= ?", (since, until)):
+            areas = _areas(r["areas"])
+            if not areas:
+                continue
+            who = ", ".join(names.get(a.strip(), "") for a in str(r["asker"] or "").split(";")
+                            if names.get(a.strip()))
+            out.append({"key": r["identifier"], "title": _clean(r["title"]) or r["identifier"],
+                        "url": "https://www.europarl.europa.eu/doceo/document/{0}_EN.html".format(r["identifier"]),
+                        "who": who or "An MEP", "dept": "the Commission", "date": r["date"],
+                        "recorded": False, "asked": r["title"], "stage": "", "areas": areas})
+    elif cc == "es" and _table(conn, "es_hist_questions"):
+        for r in _select(conn, "es_hist_questions", ("question_key", "legislature", "expediente", "date", "title",
+                                                     "asker", "status", "areas"),
+                         "WHERE date >= ? AND date <= ?", (since, until)):
+            areas = _areas(r["areas"])
+            if not areas:
+                continue
+            status = _clean(r["status"])
+            out.append({"key": r["question_key"], "title": _clean(r["title"]) or r["question_key"],
+                        "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas"
+                               "&_iniciativas_legislatura={0}&_iniciativas_id={1}".format(
+                                   r["legislature"], r["expediente"]),
+                        "who": _clean((r["asker"] or "").replace("<br />", "; ")) or "A deputy",
+                        "dept": "the Government", "date": r["date"],
+                        "recorded": status.lower().startswith("contestad"), "asked": r["title"],
+                        "stage": status, "areas": areas})
     return out
 
 
@@ -832,7 +935,20 @@ def question_rows(conn, code, today, days=QUESTIONS_DAYS):
             a = pqa.get((cc, str(r["key"])))
             used.add((cc, str(r["key"])))
             answer = answer_of(a)
-            r.update({"answered": bool(answer), "answer": answer,
+            recorded = r.pop("recorded", False)
+            r.update({"answered": bool(answer) or recorded, "answer": answer,
+                      "date": (a or {}).get("answered") if answer else r["date"]})
+            out.append(r)
+    for cc in ccs:                                      # questions in a country's own table
+        for r in own_questions(conn, cc, since, t):
+            key = str(r.pop("key"))
+            a = pqa.get((cc, key))
+            used.add((cc, key))
+            answer = answer_of(a)
+            recorded = r.pop("recorded")
+            r.update({"answered": bool(answer) or recorded, "answer": answer, "note": "", "why": "",
+                      "dept": (a or {}).get("ministry") or r["dept"],
+                      "asked": (a or {}).get("question_text") or r["asked"],
                       "date": (a or {}).get("answered") if answer else r["date"]})
             out.append(r)
     if code == "de" and _table(conn, "de_vorgaenge"):
@@ -978,31 +1094,54 @@ def dated_rows(items, today, days=7):
 
 def decisions_section(code, today, items, config_dir=None):
     """config/decisions-<cc>.yaml through src/decisions.py, as the UK's
-    block, every line a bullet (home_page._decisions draws bullets)."""
+    block, every line a bullet (home_page._decisions draws bullets).
+
+    A DRAFT log (23 October 2026: Claude drafted every edition's log for
+    Chris's review; src/decisions.meta) is shown with the draft said in the
+    card's first line, each open entry with its recommended option, and its
+    decided entries whatever their age (a draft is read for review, not as a
+    weekly countdown). An entry appended to a live log for review (Germany's)
+    is shown with "Draft:" before it."""
     from src import decisions
     path = os.path.join(config_dir or CONFIG, "decisions-{0}.yaml".format(code))
     if not os.path.exists(path):
         return None, "no decisions log (config/decisions-{0}.yaml)".format(code)
+    info = decisions.meta(path)
     log = decisions.load(path)
     rows = decisions.collect(log, [(it.get("title"), it.get("why")) for it in items], today.isoformat(), today)
+    if info["draft"]:
+        rows["decided"] = [dict(d, decided_on=decisions._iso(d.get("decided_on")))
+                           for d in log if (d.get("status") or "open") == "decided"]
+        rows["decided"].sort(key=lambda r: r["decided_on"] or "", reverse=True)
     bullets = []
     for r in rows["open"]:
         # A log entry with no decide-by date (Canada's draft log of 22 October
         # 2026 sets none the record does not give) says so once, not as
         # "decide by no date set; no date set".
-        bullets.append("{0} Owner: {1}; {2}.".format(
+        line = "{0} Owner: {1}; {2}.".format(
             _cell(r["decision"]), _cell(r.get("owner")) or "unassigned",
             "decide by {0}; {1}".format(_day(r["decide_by"]), decisions._status(r).replace("**", ""))
-            if r["decide_by"] else "no decide-by date set"))
+            if r["decide_by"] else "no decide-by date set")
+        if r.get("recommended"):
+            line += " Recommended: {0}.".format(_cell(r["recommended"]).rstrip("."))
+        if r.get("draft") and not info["draft"]:
+            line = "Draft: " + line
+        bullets.append(line)
     for r in rows["decided"]:
-        bullets.append("Decided {0}: {1} — {2}.".format(_day(r["decided_on"]), _cell(r["decision"]),
-                                                       _cell(r.get("outcome")) or "decided"))
+        line = "Decided {0}: {1} — {2}.".format(_day(r["decided_on"]), _cell(r["decision"]),
+                                               _cell(r.get("outcome")).rstrip(".") or "decided")
+        if r.get("draft") and not info["draft"]:
+            line = "Draft: " + line
+        bullets.append(line)
     for u in rows["unlogged"]:
         bullets.append("Called an open decision, not yet logged: {0}".format(_cell(u["title"])))
     if not bullets:
         return None, "the decisions log has nothing open"
-    return _section("Decisions needed", intro=["From config/decisions-{0}.yaml: who decides, and by when".format(code)],
-                    items=bullets), None
+    intro = ["From config/decisions-{0}.yaml: who decides, and by when".format(code)]
+    if info["draft"]:
+        intro = ["DRAFT for Chris's review ({0}): nothing here is confirmed.".format(
+            _day(info["drafted"]) if info["drafted"] else "undated")] + intro
+    return _section("Decisions needed", intro=intro, items=bullets), None
 
 
 # ---------------------------------------------------------------- 10. bills, all legislatures

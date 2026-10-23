@@ -1543,7 +1543,31 @@ def packs_library(code, packs):
         raise ValueError("debate packs template changed: the lede is not the UK's")
     page = page.replace(lede, "One pack per key debate in {0}: the pack, the members and the onside check.".format(
         country_site.name_of(code)))
+    if not packs:
+        note = empty_library_note(code)
+        if note and EMPTY_UK in page:
+            page = page.replace(EMPTY_UK, html.escape(note))
     return parties.inject(brand.inject(page))
+
+
+EMPTY_UK = "No debate packs yet. The evening check makes one when a key debate happens."
+
+
+def empty_library_note(code):
+    """What an edition's empty pack library says (23 October 2026: Chris, 'source
+    the data where we are short'): the trigger and window of the weekly that
+    makes its packs (src/country_packs_auto.py), or None for an edition no
+    weekly makes packs for."""
+    from src import country_packs_auto as cpa
+    from src import country_site
+    ccs = [cc for cc in country_site.members(code) if cc in cpa.COUNTRIES]
+    if not ccs:
+        return None
+    days = max(cpa.window_days(cc) for cc in ccs)
+    return ("No debate pack yet for {0}. The weekly makes one for a big date, a watched bill on a "
+            "chamber's agenda or a plenary debate on our issues in the next {1} days, and refreshes it "
+            "each week until the debate; nothing has met that yet.").format(
+                country_site.name_of(code), days)
 
 
 def pack_page(code, folder, row):
@@ -1993,6 +2017,11 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
 
     # Debate packs.
     packs = country_packs(code, packs_dir)
+    if not packs and empty_library_note(code):
+        # No pack yet (23 October 2026: Chris, 'source the data where we are
+        # short'): the library still goes up, saying when the weekly makes one,
+        # instead of no page at all.
+        files[os.path.join(base, "debate-packs.html")] = packs_library(code, packs)
     if packs:
         files[os.path.join(base, "debate-packs.html")] = packs_library(code, packs)
         for folder, row in packs:

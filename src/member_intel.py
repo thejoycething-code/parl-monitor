@@ -1233,7 +1233,9 @@ def fetch_it(conn, client, today, log=print, **_):
                 for b in (got.get("results") or {}).get("bindings") or []]
     rows = parse_it_camera(bindings)
     log("  it: {0} Camera organ membership(s)".format(len(rows)))
-    return {"it-camera-organi": (rows, [], True, "Camera only; the Senate's SPARQL refuses us")}
+    out = {"it-camera-organi": (rows, [], True, "Camera only; the Senate's SPARQL refuses us")}
+    # The IPU group's bilateral sections' presidents (23 October 2026: Chris, 'source the data where we are short').
+    return _with(out, "it-uip-sezioni", fetch_it_groups, log, conn, client, today)
 
 
 def fetch_at(conn, client, today, log=print, **_):
@@ -1991,6 +1993,8 @@ def fetch_be(conn, client, today, log=print, **_):
         len(rows), len(coms) - len(empty), len(empty)))
     out = {"be-commissies": (rows, [], True, "{0} bodies read".format(len(coms) - len(empty)))}
     # The Court of Audit's lists of mandates (21 October 2026).
+    # The Belgian IPU group's bilateral sections (23 October 2026: Chris, 'source the data where we are short').
+    out = _with(out, "be-ipu-sections", fetch_be_groups, log, conn, client, today)
     from src import member_registers as mr
     return _with_sources(out, "be-mandaten", mr.fetch_be, log, conn, client, today)
 
@@ -2117,7 +2121,8 @@ def fetch_us_committees(conn, client, today, log=print):
 # section below): Italy's intergruppi (not bodies of either House: no
 # official list; dati.camera.it carries none, and the bilateral sections of
 # the Italian IPU group are on internazionale.camera.it, which answers 403,
-# robots.txt included); Poland's zespoły parlamentarne (www.sejm.gov.pl,
+# robots.txt included; it answered on 23 October 2026: the sections'
+# presidents are read since, fetch_it_groups); Poland's zespoły parlamentarne (www.sejm.gov.pl,
 # robots.txt disallows everything but Googlebot; not in the Sejm API);
 # Australia (aph.gov.au 403); Ireland (no Oireachtas list of friendship or
 # all-party groups: friendship groups are convened under the Ceann
@@ -2125,7 +2130,7 @@ def fetch_us_committees(conn, client, today, log=print):
 # to most pages on 21 October 2026); Spain (the Cortes dissolved on 5
 # October; the Senate's grupos de amistad page answers 403, robots.txt
 # included); Belgium (the bilateral IPU sections are only on
-# ipu.senate.be, 403); Hungary (the 2026-2030 friendship groups are still
+# ipu.senate.be, 403; read since 23 October 2026, fetch_be_groups); Hungary (the 2026-2030 friendship groups are still
 # being formed: the House's list PDF names the groups only, and the
 # memberships are served by an undocumented POST query behind the website's
 # own widget, not the W-API, which has no such service: not used);
@@ -2536,7 +2541,9 @@ def fetch_pt_groups(conn, client, today, log=print):
 #       (one PDF a period, 2026-2027: 67 groups) on www3.hcdn.gob.ar, but
 #       hcdn.gob.ar is not read at all (Chris, 21 October 2026); the Senate's
 #       own page (/micrositios/RInternacionalesOrganismos) still lists the
-#       2021-23 groups (DP 82/2022): stale, not read.
+#       2021-23 groups (DP 82/2022): stale, not read. Its Grupos page
+#       (/micrositios/RInternacionalesGrupos) lists the 2026 groups (DPP
+#       42/26): read since 23 October 2026, fetch_ar_groups.
 #   mx  the grupos de amistad are in the Chamber's Gaceta and on senado.gob.mx:
 #       every Chamber host times out on robots.txt from the UK, the Senate's
 #       answer 403.
@@ -3031,6 +3038,269 @@ def fetch_ec(conn, client, today, log=print, **_):
     return {"ec-grupos-amistad": (rows, [], True, None)}
 
 
+# --- Tier-2 cross-party groups (23 October 2026: Chris, 'source the data where we are short') ---
+#
+# Three more editions' friendship groups, each from the parliament's own
+# publication, asked through src/robots_guard (one or two requests a week each):
+#
+#   ar  the Senate's Grupos Parlamentarios de Amistad, as constituted by DPP
+#       42/26: www.senado.gob.ar/micrositios/RInternacionalesGrupos (robots.txt
+#       shuts out only the Internet Archive's crawlers). One accordion panel a
+#       group (the country), its Presidencia and Vicepresidencia, then every
+#       member as 'SURNAME, Given'. Matched to ar_members (senators) by the
+#       folded name, unique matches only. The page carried the 2021-23 groups
+#       until this term's decree; on 23 October 2026 it lists the 2026 groups
+#       (the Organismos page package 8 looked at is a different list). The
+#       Cámara de Diputados' groups stay unread (www3.hcdn.gob.ar: AR4).
+#   it  the Italian IPU group's Sezioni bilaterali di amicizia, XIX
+#       legislature: internazionale.camera.it/uip/bilaterali-amicizia links
+#       the current list of section presidents (a PDF, 'REV16 ... 16 gennaio
+#       2025'), 85 sections, each 'N. COUNTRY  On./Sen. Given SURNAME  GROUP'.
+#       Presidents only (the list prints no members), deputies and senators,
+#       matched to it_members of the right House by their name words, unique
+#       matches only. internazionale.camera.it answered 403 in package 8 (21
+#       October 2026) and 200 on 23 October 2026: a refusal is a [gap] line.
+#   be  the Belgian IPU group's 74 bilateral sections (groupes d'amitié) of
+#       the federal Parliament: ipu.senate.be/ipu/sections_fr.html, by regional
+#       group, each section's president and vice-president as '(M./Mme Name,
+#       Chambre|Sénat, party)'. Officers only (the page prints no members; it
+#       points to the sections' secretaries, who are staff and never read).
+#       Chamber members matched to be_members by their name words; senators
+#       keep the printed name. Answered 403 on 21 October 2026, 200 on 23
+#       October 2026.
+#
+# Still NOT BUILT, and why (23 October 2026): ie (friendship groups are
+# convened under the Ceann Comhairle; the Oireachtas publishes no list or
+# membership: oireachtas.ie/en/inter-parliamentary-work/ says only that they
+# exist); au (aph.gov.au's Parliamentary Friendship Groups pages: its WAF
+# answers us 403, no other publisher); es (the Cortes dissolved on 5 October
+# 2026; the new Cortes' grupos de amistad not before 23 December 2026, and
+# www.senado.es answers 403); hu (the W-API has no friendship-group service;
+# parlament.hu's pages are behind a CAPTCHA for the laptop and the
+# memberships behind an undocumented widget POST); mx (every Chamber host
+# times out on robots.txt from the UK, the Senate 403); cl (camara.cl
+# Cloudflare 403; the Senate publishes no list); pe (the 2026-2031 ligas are
+# being re-formed in the new bicameral Congress, and www3.congreso.gob.pe's
+# robots.txt disallows the pages as the guard reads it); co (groups are ad hoc
+# accidental committees, no list); uy, gt (403); bo, do, hn, pa, sv (no list).
+
+AR_FRIENDS = AR_SITE + "/micrositios/RInternacionalesGrupos"
+_AR_FR_PANEL = re.compile(
+    r'(?s)class="accordion-toggle"[^>]*>(.*?)<span.*?class="accordion-inner">(.*?)</div>')
+_AR_FR_DECREE = re.compile(r"seg[uú]n\s*<a[^>]*>\s*(DPP\s*[\d/]+)")
+_AR_FR_OFFICE = re.compile(r"^(Presidencia|Vicepresidencia|Secretar[ií]a)\s*:\s*(.+)$")
+_AR_FR_NAME = re.compile(r"^([^,a-zß-öø-ÿ]+),\s*([^,]+)$")   # 'SURNAME, Given': the surname in capitals
+
+
+def ar_friend_name(text):
+    """'ÁVILA,, Beatriz Luisa' / 'TERENZI,Edith Elizabeth' / 'GOERLING LARA,
+    Enrique. Martín' -> 'SURNAME, Given' as printed, its typos tidied; None
+    for a line that is not a name (a regional group's list of countries)."""
+    s = clean(re.sub(r",+\s*", ", ", text or "").replace(".", " "))
+    m = _AR_FR_NAME.match(s)
+    return "{0}, {1}".format(clean(m.group(1)), clean(m.group(2))) if m else None
+
+
+def _br_lines(fragment):
+    import html as _html
+    s = re.sub(r"\s+", " ", fragment or "")             # the source's own line wraps are spaces
+    s = re.sub(r"(?i)<br\s*/?>|</p>", "\n", s)
+    s = _html.unescape(re.sub(r"<[^>]+>", " ", s)).replace("\xa0", " ")
+    return [clean(l) for l in s.split("\n") if clean(l)]
+
+
+def _name_index(rows, words=None):
+    """{folded key: member_key} from (member_key, name) rows, unique names only."""
+    got = {}
+    for key, name in rows:
+        k = words(name) if words else fold(name)
+        if k:
+            got.setdefault(k, set()).add(str(key))
+    return {k: next(iter(v)) for k, v in got.items() if len(v) == 1}
+
+
+def _rows_or_empty(conn, sql):
+    try:
+        return conn.execute(sql).fetchall()
+    except sqlite3.Error:
+        return []
+
+
+def parse_ar_friendship(page, keys=None):
+    """mi_groups rows from the Senate's friendship-group page: every member
+    of each group, with the Presidencia and Vicepresidencia as roles."""
+    import html as _html
+    decree = _AR_FR_DECREE.search(page or "")
+    decree = clean(decree.group(1)) if decree else None
+    out = []
+    for head, body in _AR_FR_PANEL.findall(page or ""):
+        country = clean(_html.unescape(re.sub(r"<[^>]+>", " ", head)))
+        if not country:
+            continue
+        seen = set()
+        for line in _br_lines(body):
+            m = _AR_FR_OFFICE.match(line)
+            role, who = (m.group(1), m.group(2)) if m else ("Integrante", line)
+            who = ar_friend_name(who)
+            if not who or fold(who) in seen:
+                continue
+            seen.add(fold(who))
+            key = (keys or {}).get(fold(who))
+            out.append(group(member_key=key, member_ref=key, name=who, kind="cross_party",
+                             group_type="Grupo Parlamentario de Amistad (Senado{0})".format(
+                                 ", " + decree if decree else ""),
+                             group_key=country, group_name="Grupo de Amistad con " + country,
+                             role=role))
+    return out
+
+
+def fetch_ar_groups(conn, client, today, log=print):
+    """Argentina: the Senate's Grupos Parlamentarios de Amistad (one page)."""
+    from src.robots_guard import guard
+    keys = _name_index(_rows_or_empty(
+        conn, "SELECT member_key, name FROM ar_members WHERE chamber = 'senado' AND current = 1"))
+    rows = parse_ar_friendship(guard(client, FEED).get_text(
+        AR_FRIENDS, FEED, "ar-senado-grupos-amistad", archive=False), keys)  # the page names its staff
+    if not rows:
+        raise ValueError("the Senate's page listed no friendship group")
+    log("  ar: {0} seat(s) in {1} friendship group(s), {2} matched".format(
+        len(rows), len({r["group_key"] for r in rows}), sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+IT_UIP_SITE = "https://internazionale.camera.it"
+IT_UIP_SECTIONS = IT_UIP_SITE + "/uip/bilaterali-amicizia"
+_IT_UIP_PDF = re.compile(r'href="(/sites/internazionale/files/[^"]+\.pdf)"', re.I)
+_IT_UIP_ROW = re.compile(r"^\s*(\d+)\.\s+(.+?)\s{2,}(On\.|Sen\.|Pres\.)\s+(.+?)\s{2,}(\S.*?)\s*$")
+_IT_UIP_REV = re.compile(r"(REV\d+[_ ]\s*\d{1,2}\s+\w+\s+\d{4})")
+
+
+def it_uip_pdf_link(page):
+    got = _IT_UIP_PDF.findall(page or "")
+    return IT_UIP_SITE + got[0] if got else None
+
+
+def _it_words(name):
+    return frozenset(w for w in fold(name).replace("'", " ").replace("’", " ").split() if len(w) > 1)
+
+
+def parse_it_uip_sections(pages, camera=None, senato=None):
+    """mi_groups rows, one a section: its president ('On.' a deputy, 'Sen.' a
+    senator), the section's name with any continuation lines (the countries a
+    grouped section covers)."""
+    out, cur = [], None
+    text = "\n".join(pages or [])
+    rev = _IT_UIP_REV.search(text)
+    for line in text.splitlines():
+        m = _IT_UIP_ROW.match(line)
+        if m:
+            num, country, title, who, party = m.groups()
+            cur = {"num": num, "country": clean(country), "title": title, "who": clean(who),
+                   "party": clean(party)}
+            out.append(cur)
+            continue
+        if cur is not None:
+            indent = len(line) - len(line.lstrip())
+            if line.strip() and indent < 30 and not re.match(r"^\s*\d+\s*$", line):
+                # The countries column wrapping (a grouped section's list); a
+                # wrapped party label sits far right and is not read.
+                cur["country"] = clean(cur["country"] + " " + re.split(r"\s{3,}", line.strip())[0])
+            elif not line.strip():
+                cur = None
+    rows = []
+    for s in out:
+        # 'Pres. CASINI': the section the IPU group's own President (a
+        # senator in the XIX) keeps; looked up in both Houses.
+        senator = s["title"] != "On."
+        key = ((senato if senator else camera) or {}).get(_it_words(s["who"]))
+        if key is None and s["title"] == "Pres.":
+            hits = [k for w, k in list((senato or {}).items()) + list((camera or {}).items())
+                    if _it_words(s["who"]) <= w]
+            key = hits[0] if len(hits) == 1 else None
+        name = re.sub(r"\s+", " ", s["country"]).strip(" ,")
+        rows.append(group(member_key=key, member_ref=key, name=s["who"], kind="cross_party",
+                          group_type="Sezione bilaterale di amicizia UIP ({0})".format(
+                              "Senato" if senator else "Camera"),
+                          group_key=s["num"], group_name="Sezione bilaterale di amicizia " + name,
+                          role="Presidente"))
+    return rows, (rev.group(1) if rev else None)
+
+
+def fetch_it_groups(conn, client, today, log=print):
+    """Italy: the presidents of the Italian IPU group's bilateral sections."""
+    from src.robots_guard import guard
+    from src.member_registers import pdf_layout_pages
+    g = guard(client, FEED)
+    link = it_uip_pdf_link(g.get_text(IT_UIP_SECTIONS, FEED, "it-uip-sezioni"))
+    if not link:
+        raise ValueError("the IPU group's page links no list of sections")
+    camera = _name_index(_rows_or_empty(conn, "SELECT member_key, name FROM it_members "
+                                              "WHERE chamber = 'camera'"), _it_words)
+    senato = _name_index(_rows_or_empty(conn, "SELECT member_key, name FROM it_members "
+                                              "WHERE chamber = 'senato'"), _it_words)
+    rows, rev = parse_it_uip_sections(pdf_layout_pages(g.get_bytes(link, FEED, "it-uip-sezioni-pdf",
+                                                                   timeout=120)), camera, senato)
+    if not rows:
+        raise ValueError("the list of sections named no president")
+    log("  it: {0} section president(s) ({1}), {2} matched".format(
+        len(rows), rev or "undated", sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
+BE_IPU_SECTIONS = "https://ipu.senate.be/ipu/sections_fr.html"
+_BE_SECTION = re.compile(r"^(.+?)\s*\((M\.|Mme)\s+(.+?),\s*(Chambre|S[ée]nat),?\s+(.+?)\)(?:\s*-\s*\(.*\))?$")
+_BE_VICE = re.compile(r"^\(Vice-Pr[ée]sidente?\s*:\s*(M\.|Mme)\s+(.+?),\s*(Chambre|S[ée]nat),\s*(.+?)\)$")
+_BE_REGION = re.compile(r"(?s)<B>(.*?)</B>", re.I)
+
+
+def _be_words(name):
+    return frozenset(fold(name).replace("-", " ").split())
+
+
+def parse_be_ipu_sections(markup, keys=None):
+    """mi_groups rows: each section's president and vice-president, Chamber
+    members matched to be_members by their name words."""
+    import html as _html
+    out, region = [], None
+    for part in re.split(r"(?is)(<B>.*?</B>)", markup or ""):
+        if part[:3].upper() == "<B>":
+            region = clean(_html.unescape(re.sub(r"<[^>]+>", " ", part)))
+            continue
+        section = None
+        for line in _br_lines(part):
+            m = _BE_SECTION.match(line)
+            v = _BE_VICE.match(line)
+            if m and not line.startswith("("):
+                section = clean(m.group(1))
+                who, house, party, role = m.group(3), m.group(4), m.group(5), "Président(e)"
+            elif v and section:
+                who, house, party, role = v.group(2), v.group(3), v.group(4), "Vice-président(e)"
+            else:
+                continue
+            chamber = house == "Chambre"
+            key = (keys or {}).get(_be_words(who)) if chamber else None
+            out.append(group(member_key=key, member_ref=key, name=clean(who), kind="cross_party",
+                             group_type="Section bilatérale UIP ({0}; {1})".format(
+                                 house, region or "Groupe belge"),
+                             group_key=section, group_name="Section bilatérale " + section,
+                             role=role))
+    return out
+
+
+def fetch_be_groups(conn, client, today, log=print):
+    """Belgium: the officers of the Belgian IPU group's bilateral sections."""
+    from src.robots_guard import guard
+    keys = _name_index(_rows_or_empty(conn, "SELECT member_key, name FROM be_members "
+                                            "WHERE current = 1"), _be_words)
+    rows = parse_be_ipu_sections(guard(client, FEED).get_text(
+        BE_IPU_SECTIONS, FEED, "be-ipu-sections", archive=False), keys)  # a staff e-mail in its head
+    if not rows:
+        raise ValueError("the Belgian IPU group's page listed no section")
+    log("  be: {0} officer(s) of {1} bilateral section(s), {2} matched".format(
+        len(rows), len({r["group_key"] for r in rows}), sum(1 for r in rows if r["member_key"])))
+    return rows
+
+
 def _with_sources(out, label, fetch, log, *args, **kw):
     """Add another module's sources ({source: (groups, interests, full,
     note)}) to a country's reply; a failure is a [gap] line and leaves those
@@ -3115,6 +3385,8 @@ def fetch_ar(conn, client, today, log=print, **kw):
     declarations is a [gap] line and never costs the committee seats."""
     from src import member_registers as mr
     out = fetch_ar_committees(conn, client, today, log=log, **kw)
+    # The Senate's friendship groups (23 October 2026: Chris, 'source the data where we are short').
+    out = _with(out, "ar-senado-grupos-amistad", fetch_ar_groups, log, conn, client, today)
     return _with_sources(out, "ar-declaraciones", mr.fetch_ar, log, conn, client, today, **kw)
 
 
