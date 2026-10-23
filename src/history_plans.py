@@ -623,8 +623,12 @@ QUESTIONS = [
                                                        "--budget-seconds", B],
                        first=2019, last=int(TODAY[:4]) - 1, per=12000),
          hosts=("data.europarl.europa.eu",)),
-    Plan("es", "questions", "needs-code", "Congreso open data", "2011",
-         "No Spanish questions collector exists.", est_requests=20000),
+    Plan("es", "questions", "needs-code", "Congreso website initiative search (no open data)", "1977",
+         "Checked 23 October 2026: the Congreso's open data (datos-abiertos) holds votes, "
+         "deputies and legislative initiatives (ProyectosDeLey, ProposicionesDeLey, ...) only; "
+         "written questions (preguntas con respuesta por escrito) are reachable only through the "
+         "website's initiative search (robots.txt allows it). A collector over that search is a "
+         "new kind of source for Spain: Chris to decide.", est_requests=20000),
     Plan("ch", "questions", "ready", "ws.parlament.ch Business: interpellations and questions",
          "1995",
          "The questions are businesses, read per period by the votes plan; this reads the "
@@ -911,7 +915,12 @@ OTHER += [
           "block).", 600),
 ] + [needs(cc, "committees", "", "", "The committee collectors read the current membership and "
            "upcoming meetings only (member_intel, the weeklies).") for cc in
-     ("uk", "ie", "fr", "nl", "pl", "it", "es", "pt", "be", "at", "ch", "hu", "eu", "us", "au")]
+     ("uk", "fr", "nl", "pl", "it", "es", "pt", "be", "at", "ch", "hu", "eu", "us", "au")] + [
+    Plan("ie", "committees", "with-votes", "read by another of ie's plans",
+         note="The Oireachtas committees' debates come with the speeches plan (ie_debates reads "
+              "plenary and committee debates by week) and their divisions with the votes plan "
+              "(ie_rollcalls reads committee divisions per Dáil)."),
+]
 OTHER += [
     Plan("us", "secondary", "ready", "Federal Register API (documented): rules and notices, by year",
          "1994", "On our ground; the API answers at most 10,000 documents a query (API_CAP), so "
