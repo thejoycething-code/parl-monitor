@@ -219,7 +219,61 @@ def candidates(run, newest):
     return out
 
 
+# EARLIER SAZIVI (the history backfill, --until; 23 October 2026: Chris,
+# "backfill everyone back to 2010"). Transcript ids (tdrid) run below the
+# 11th Sabor's first (hph.START) through the earlier sazivi. A backfill run
+# walks down from the lowest id an earlier backfill run reached (the read
+# 'fonogrami-floor', its id in `segments`), TD_MAX_BACKFILL ids a run, keeps
+# transcripts of any saziv whose days fall between --since and --until, and
+# ends when TD_OLD_STREAK transcripts in a row predate --since.
+TD_MAX_BACKFILL = 1500
+TD_OLD_STREAK = 40
+TD_FLOOR_DOC = "fonogrami-floor"
+
+
+def past_speeches(run):
+    members = roster(run.conn)
+    row = run.conn.execute("SELECT segments FROM hr_record_reads WHERE doc_id=?",
+                           (TD_FLOOR_DOC,)).fetchone()
+    top = int(row[0]) - 1 if row and row[0] else hph.START - 1
+    low, old, walked = top + 1, 0, 0
+    for tdrid in range(top, max(0, top - TD_MAX_BACKFILL), -1):
+        if run.out_of_time("transcripts", walked):
+            break
+        low = tdrid
+        walked += 1
+        try:
+            page = run.client.get_text(hph.VIEW.format(tdrid), FEED, "fonogram-{0}".format(tdrid))
+        except FetchError as exc:
+            if cs.not_found(exc):
+                continue
+            run.gap("transcript {0} unreadable: {1}".format(tdrid, str(exc)[:100]))
+            if getattr(exc, "host_skipped", False):
+                break
+            continue
+        got = turns_of(page)
+        if got is None or not got["turns"]:
+            continue
+        days = sorted(t["date"] for t in got["turns"] if t["date"])
+        if days and days[-1] < run.since:
+            old += 1
+            if old >= TD_OLD_STREAK:
+                break
+            continue
+        old = 0
+        if days and days[0] > run.until:
+            continue
+        process(run, tdrid, got, members)
+    if not run.dry_run:
+        cs.mark_read(run.conn, CC, TD_FLOOR_DOC, "speeches", run.today, None, low, 0, 0,
+                     run.today)
+    if old < TD_OLD_STREAK and low > 1:
+        run.log("  [fonogrami] walked down to id {0}; the rest next run".format(low))
+
+
 def speeches(run):
+    if getattr(run, "until", None):
+        return past_speeches(run)
     run.client.enable_gzip(HOST)
     members = roster(run.conn)
     party_roster = hph.members(run.conn) if members else {}

@@ -808,12 +808,20 @@ SPEECHES.append(
                        for leg, s0, e0 in ((16, "2022-06-28", "2024-06-09"),
                                            (15, "2017-06-27", "2022-06-21"))),
          hosts=("www.assemblee-nationale.fr",)))
+SPEECHES.append(
+    Plan("hr", "speeches", "ready", "Sabor transcripts (e-Doc fonogrami), walked down by id", "2003",
+         "hr_chamber --only speeches --since 2010-01-01 --until 2024-05-21: transcript ids below "
+         "the 11th Sabor's first, walked down from the lowest reached ('fonogrami-floor'), 1,500 "
+         "a run, kept when their days fall in the window, until 40 in a row predate 2010. "
+         "edoc.sabor.hr has no robots.txt; 2 s an id. How dense the old ids are, the first run "
+         "says.",
+         periods=once("since-2010", "2010-01-01", ["tools/hr_chamber.py", "--only", "speeches",
+                                                   "--since", "2010-01-01", "--until", "2024-05-21",
+                                                   "--budget-seconds", B], 15000),
+         hosts=("edoc.sabor.hr",)))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
-        ("hr", "Sabor transcripts (e-Doc)", "2000", "hr_chamber walks transcript ids from the "
-         "11th saziv's first (hr_party_history.START) and keeps saziv XI only; earlier sazivi "
-         "need their first ids and a resumable walk."),
         ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
          "let programs read (OWNER_SCOPES): blocked, not code."),
         ("es", "Diario de Sesiones", "1977", "No Spanish speech collector exists."))
