@@ -219,6 +219,14 @@ def main(argv=None):
             print("  {0:<20} {1:>5}: {2} / {3} / {4} / {5} / {6}".format(
                 vv.source(cc).name, c["on_ground"], c["signed"], c["rules"], c["judge"], c["unclear"],
                 c["none"]))
+    if not args.cc:
+        # Westminster reads its automatic verdicts from the 5CA stance judge,
+        # not this queue (src/vote_verdicts.uk_combined; 23 October 2026).
+        c = vv.uk_counts(conn)
+        if c["on_ground"]:
+            print("  {0:<20} {1:>5}: {2} / {3} / {4} / {5} / {6}  (5CA stance judge)".format(
+                "Westminster", c["on_ground"], c["signed"], c["rules"], c["judge"], c["unclear"],
+                c["none"]))
     return 0
 
 

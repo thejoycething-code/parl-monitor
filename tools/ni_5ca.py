@@ -48,6 +48,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, intel, ni_store, stance
+from src import readings5ca as r5
 
 STANCE_PATH = os.path.join(ROOT, "config", "ni_stance.yaml")
 
@@ -82,7 +83,28 @@ def load_stance(path=STANCE_PATH, section="divisions"):
 # Sponsoring a motion outranks signing one, which outranks a question -- the
 # same ordering as the Westminster KIND_WEIGHT (edm 3 > edm-signed 2 > pq 1).
 # A vote stays top because it is the only act with a recorded direction.
-NI_KIND_WEIGHT = {"vote": 5, "motion": 3, "motion-signed": 2, "question": 1}
+NI_KIND_WEIGHT = {"vote": 5, "motion": 3, "motion-signed": 2, "question": 1,
+                  r5.AUTO_KIND: r5.AUTO_WEIGHT}
+
+
+# AUTOMATIC VERDICTS (23 October 2026: Chris, 'Just go for the Mac Mini
+# suggestions'): "I can't score hundreds, even thousands, of votes. We can
+# always amend logic in the future." A recorded vote on a division with NO
+# signed placing entry (none, or `draft: true`) takes the Mac Mini judge's
+# automatic verdict (src/vote_verdicts.py, via src/readings5ca), scored +1 / -1
+# only, weighted under every signed act, every line saying AUTOMATIC and a row
+# it decides marked [AUTOMATIC]. A confirmed entry, including a values-less NOT
+# PLACEABLE one, always wins: it still places nobody.
+def _unsigned_status(entry):
+    if not entry:
+        return "none"
+    return "draft" if entry.get("draft") else "confirmed"
+
+
+def auto_stance(entry, verdict, lobby):
+    """(+/-1, why) for one lobby ('yea' | 'nay') from an automatic verdict,
+    or (None, None) when a signed entry decides the division or none exists."""
+    return r5.automatic_value(entry, verdict, lobby, _unsigned_status)
 
 
 def sponsor_stance(entry, sequence):
@@ -135,7 +157,7 @@ def place(scored):
     return stance.stance_to_column(best[0]), len(signs) > 1, best
 
 
-def build_rows(conn, area, entries, motion_entries=None):
+def build_rows(conn, area, entries, motion_entries=None, automatic=None):
     """One row per sitting MLA, strongest placement first.
 
     Evidence gathered per member: votes on divisions classified into `area`,
@@ -145,6 +167,7 @@ def build_rows(conn, area, entries, motion_entries=None):
     of activity.
     """
     motion_entries = motion_entries or {}
+    automatic = automatic or {}
     today = datetime.date.today().isoformat()
     members = {r["person_id"]: r for r in conn.execute(
         "SELECT person_id, display_name, party, constituency FROM ni_members")}
@@ -174,10 +197,15 @@ def build_rows(conn, area, entries, motion_entries=None):
         label = "{0} VOTE {1}: {2} amendment {3}".format(
             v["dated"] or "?", (v["vote"] or "?").upper(),
             v["bill"] or "?", v["amendment_no"])
+        kind = "vote"
+        if s is None:
+            s, why = auto_stance(entry, automatic.get(str(v["doc_id"])),
+                                 {"aye": "yea", "no": "nay"}.get(v["vote"]))
+            kind = r5.AUTO_KIND
         if s is not None:
-            rec["scored"].append((s, v["dated"] or "", label, "vote"))
+            rec["scored"].append((s, v["dated"] or "", label, kind))
             rec["lines"].append("{0} [{1:+d}: {2}]".format(
-                label, s, " ".join((why or "").split())[:110]))
+                label, s, " ".join((why or "").split())[:110 if kind == "vote" else 240]))
         elif entry and entry.get("draft"):
             rec["lines"].append(label + " [meaning line DRAFT -- not placed]")
         else:
@@ -268,6 +296,7 @@ def build_rows(conn, area, entries, motion_entries=None):
             "n_events": len(rec["lines"]),
             "based_on": based, "confidence": confidence,
             "comments": comments, "designation": rec["designation"]})
+        r5.mark_automatic(rows[-1], decided, today)
     order = {c: i for i, c in enumerate(stance.COLUMNS)}
     rows.sort(key=lambda r: (order[r["column"]], -r["n_events"],
                              r["decision_maker"]))
@@ -297,7 +326,8 @@ def main():
     drafts = sum(1 for e in list(entries.values()) + list(motion_entries.values())
                  if e.get("draft"))
     total_entries = len(entries) + len(motion_entries)
-    rows = build_rows(conn, area, entries, motion_entries)
+    automatic = r5.automatic_verdicts(conn, "ni")   # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'
+    rows = build_rows(conn, area, entries, motion_entries, automatic)
 
     label = names.get(area, "area-{0}".format(area))
     slug = label.lower().replace(" ", "-")
@@ -337,6 +367,9 @@ def main():
         print("  A draft places NOBODY: its votes appear as evidence only. "
               "Review the\n  drafted readings and delete each `draft: true` "
               "line to confirm it.")
+    print("  {0} automatic verdict(s) from our settled positions (src/vote_verdicts.py) "
+          "place at + or - only, never ++ or --; {1} row(s) [AUTOMATIC].".format(
+              len(automatic), sum(1 for r in rows if r.get("automatic"))))
     conflicts = sum(1 for r in rows if r["conflict"])
     if conflicts:
         print("  {0} MLA(s) carry CONFLICTING SIGNALS - flagged in Comments, "

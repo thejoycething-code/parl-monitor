@@ -563,15 +563,27 @@ def placements(conn, cc, areas, config_dir=None, today=None):
     entries = c5.load(cc, config_dir)[0]
     confirmed = [e for e in entries.values() if r5.status(e) == "confirmed"
                  and set(e.get("areas") or []) & set(areas)]
-    if not confirmed:
+    # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. With no
+    # confirmed reading, the automatic verdicts still place (at + or - only,
+    # marked [AUTOMATIC]); the count returned stays the CONFIRMED one.
+    automatic = {}
+    try:
+        from src import vote_verdicts as vv
+        automatic = vv.automatic(conn, cc, config_dir)
+    except Exception:                                   # noqa: BLE001 - the pack stands without
+        automatic = {}
+    if not confirmed and not automatic:
         return {}, 0
     out = {}
-    for sheet in c5.publishable_sheets(conn, cc, config_dir, today, entries):
+    for sheet in c5.publishable_sheets(conn, cc, config_dir, today, entries, automatic):
         if sheet["area"] not in areas or not sheet["rows"]:
             continue
         for row in sheet["rows"]:
             if row.get("column") and row["column"] != "0":
-                derived = " [DERIVED]" if "[DERIVED]" in (row.get("decision_maker") or "") else ""
+                dm = row.get("decision_maker") or ""
+                derived = " [DERIVED]" if "[DERIVED]" in dm else ""
+                if "[AUTOMATIC]" in dm:
+                    derived += " [AUTOMATIC, not signed off]"
                 out.setdefault(str(row["person_id"]), []).append(
                     "{0}: {1}{2}".format(sheet["area"], row["column"], derived))
     return out, len(confirmed)
@@ -938,6 +950,12 @@ def render_pack(pack, sample=False, folder=None):
     if not pack["confirmed"]:
         out += [T("place_awaiting"), ""]
     out += [T("place_note", cc=cc, n=pack["confirmed"]), ""]
+    if pack.get("placements") and any("[AUTOMATIC" in p for ps in pack["placements"].values()
+                                      for p in ps):
+        # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'.
+        out += ["AUTOMATIC VERDICT, NOT SIGNED OFF: placements marked [AUTOMATIC] come from the "
+                "Mac Mini's automatic verdicts on our settled positions (src/vote_verdicts.py), at "
+                "+ or - only; a signed reading always wins.", ""]
 
     # Likely speakers.
     out += ["## " + T("section_speakers"), ""]
@@ -1186,6 +1204,10 @@ def write_pack(pack, folder=None, sample=False, root=None):
                 "hr": "Croatian", "sk": "Slovak", "hu": "Hungarian"}.get(pack["lang"], pack["lang"])
     placement = ("{0} confirmed reading(s) on this topic; columns come from those only.".format(
         pack["confirmed"]) if pack["confirmed"] else
+        # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'.
+        "none confirmed on this topic; members are placed only by AUTOMATIC verdicts from our "
+        "settled positions, not signed off, at + or - only, marked [AUTOMATIC] (sign-off in "
+        "config/{0}_stance.yaml).".format(pack["cc"]) if pack.get("placements") else
         "none confirmed on this topic, so nobody is placed (awaiting sign-off in "
         "config/{0}_stance.yaml).".format(pack["cc"]))
     files = {

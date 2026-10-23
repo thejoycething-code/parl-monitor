@@ -325,6 +325,18 @@ def uk_verdicts(path=None):
     return out
 
 
+def uk_automatic_words(conn):
+    """{Commons division id: words} of Westminster's AUTOMATIC verdicts
+    (src/vote_verdicts.uk_automatic), said to be automatic; {} on failure."""
+    try:
+        from src import vote_verdicts as vv
+        got = vv.automatic(conn, "uk")
+    except Exception:                                       # noqa: BLE001
+        got = {}
+    return {k[1:]: "with us: {0} (automatic, not signed off)".format(
+        "Aye" if v["side"] == "yes" else "No") for k, v in got.items() if k.startswith("c")}
+
+
 def _division_index(conn, cc):
     """{date: [(normalised texts, (yes, no), key)]} of the store's divisions
     for a country, for matching a country vote brief to its division keys."""
@@ -390,6 +402,7 @@ def attach_verdicts(rows, conn=None, uk_path=None):
     if not rows:
         return rows
     uk = uk_verdicts(uk_path) if any(r["code"] == UK for r in rows) else {}
+    uk_auto = None
     vmap, index = {}, {}
     if conn is not None:
         from src import country_pages
@@ -402,6 +415,13 @@ def attach_verdicts(rows, conn=None, uk_path=None):
         r["vote_verdicts"] = [None] * len(r["votes"])
         if r["code"] == UK:
             r["verdict"] = uk.get(r["uk_id"]) if r["uk_id"] else None
+            if r["verdict"] is None and r["uk_id"] and conn is not None:
+                # No tracker entry: the 5CA stance judge's AUTOMATIC reading
+                # of the division's lobbies (23 October 2026: Chris, "Just go
+                # for the Mac Mini suggestions").
+                if uk_auto is None:
+                    uk_auto = uk_automatic_words(conn)
+                r["verdict"] = uk_auto.get(str(r["uk_id"]))
             continue
         if not vmap:
             continue

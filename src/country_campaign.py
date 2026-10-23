@@ -126,10 +126,32 @@ def store_positions(conn, cc, key):
     return cas.positions(conn, key) if cc == cas.CC else c5.positions(conn, cc, key)
 
 
-def five_ca_rows(conn, cc, chamber, area, entries, today=None, config_dir=None):
+def automatic_of(conn, cc, config_dir=None):
+    """{division key: verdict}, the Mac Mini's AUTOMATIC verdicts for a
+    country (src/vote_verdicts.automatic); {} on any failure (23 October
+    2026: Chris, 'Just go for the Mac Mini suggestions')."""
+    if conn is None:
+        return {}
+    try:
+        from src import vote_verdicts as vv
+        return vv.automatic(conn, cc, config_dir)
+    except Exception:                                   # noqa: BLE001 - the campaign stands without
+        return {}
+
+
+def five_ca_rows(conn, cc, chamber, area, entries, today=None, config_dir=None, automatic=None):
+    """The 5CA rows: CONFIRMED readings first, and (23 October 2026: Chris,
+    'Just go for the Mac Mini suggestions') the AUTOMATIC verdicts of the
+    unsigned votes at + or - only, each row they decide labelled [AUTOMATIC]."""
+    if automatic is None:
+        automatic = automatic_of(conn, cc, config_dir)
     if cc == cas.CC:
-        return cas.build_rows(conn, chamber, area, entries, today, config_dir)
-    return c5.build_rows(conn, cc, chamber, area, entries, today)
+        _, bills, _ = cas.load(config_dir)
+        return cas.ca5().build_rows(conn, area, chamber, entries, bills, today, automatic=automatic)
+    listed = {k: e for k, e in c5.with_automatic(conn, cc, entries, automatic).items()
+              if k in entries or (area in (e.get("areas") or [])
+                                  and str(e.get("chamber") or "") == str(chamber))}
+    return c5.build_rows(conn, cc, chamber, area, listed, today, automatic=automatic)
 
 
 def roster_rows(conn, cc):
@@ -227,7 +249,7 @@ def resolve_chamber(cc, area, chamber=None, config_dir=None, conn=None):
         area_name(area), ", ".join(have)))
 
 
-def readiness(entries):
+def readiness(entries, automatic=None):
     """{'confirmed': n, 'unconfirmed': n, 'placing': n} over an area's entries.
     A signed procedural entry (`placeable: false`, never placing anyone) is not
     waiting for anything, so it is not counted as unconfirmed (22 October 2026:
@@ -235,22 +257,41 @@ def readiness(entries):
     conf = [e for e in entries.values() if r5.status(e) == "confirmed"]
     waiting = [e for e in entries.values() if r5.status(e) in ("draft", "unread")]
     placing = [e for e in conf if any((e.get(k) or 0) != 0 for k in ("yea", "nay"))]
-    return {"confirmed": len(conf), "unconfirmed": len(waiting), "placing": len(placing)}
+    out = {"confirmed": len(conf), "unconfirmed": len(waiting), "placing": len(placing)}
+    # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. How many
+    # of the area's votes carry an automatic verdict and no signed reading;
+    # the sign-off counts above are unchanged.
+    out["automatic"] = sum(1 for k in (automatic or {})
+                           if r5.status(entries.get(k)) in r5.UNSIGNED)
+    return out
 
 
 def placements(conn, cc, chamber, area, config_dir=None, today=None):
-    """(rows, readiness): src/country5ca.build_rows over CONFIRMED readings only."""
+    """(rows, readiness): src/country5ca.build_rows over CONFIRMED readings,
+    and the automatic verdicts where none is signed (23 October 2026)."""
     entries = area_entries(cc, chamber, area, config_dir, conn)
-    rows, _, _ = five_ca_rows(conn, cc, chamber, area, entries, today, config_dir)
-    return rows, readiness(entries)
+    automatic = automatic_of(conn, cc, config_dir)
+    rows, listed, _ = five_ca_rows(conn, cc, chamber, area, entries, today, config_dir, automatic)
+    keys = {str(d.get("key") or d.get("division_key")) for d in listed or []
+            if isinstance(d, dict)}
+    area_auto = {k: v for k, v in automatic.items() if k in keys or k in entries}
+    return rows, readiness(entries, area_auto)
 
 
 def state_line(cc, chamber, area, ready):
     spec = spec_of(cc)
     where = "{0}, {1}, {2}".format(spec.name, spec.chambers.get(chamber, chamber), area_name(area))
+    auto = ready.get("automatic") or 0
     if ready["placing"]:
-        return "{0}: {1} confirmed reading(s) place members ({2} not yet confirmed).".format(
-            where, ready["placing"], ready["unconfirmed"])
+        return "{0}: {1} confirmed reading(s) place members ({2} not yet confirmed){3}.".format(
+            where, ready["placing"], ready["unconfirmed"],
+            "; {0} vote(s) carry an automatic verdict, not signed off, placing at + or - "
+            "only".format(auto) if auto else "")
+    if auto:
+        return ("{0}: {1} confirmed reading(s) place anyone; {2} vote(s) carry an AUTOMATIC "
+                "verdict from our settled positions, not signed off, which place members at + or - "
+                "only, labelled [AUTOMATIC] ({3} reading(s) still awaiting sign-off).".format(
+                    where, ready["placing"], auto, ready["unconfirmed"]))
     return ("{0}: {1}. {2} vote reading(s) drafted, {3} confirmed that place anyone. No member "
             "is placed, so no target can be suggested; every member sits at 0 by design.".format(
                 where, AWAITING.upper(), ready["unconfirmed"], ready["placing"]))
@@ -284,7 +325,8 @@ def open_campaign(conn, cc, area, slug, label=None, chamber=None, petitions=None
         "cc": cc, "slug": slug, "area": area, "chamber": chamber,
         "label": label or old.get("label") or "{0}: {1}".format(spec_of(cc).name, area_name(area)),
         "opened": old.get("opened") or today, "snapshot_on": today,
-        "state": "placed" if ready["placing"] else AWAITING,
+        "state": "placed" if ready["placing"] else ("placed (automatic, not signed off)"
+                                                    if ready.get("automatic") else AWAITING),
         "readings": ready, "snapshot": snap,
         "targets": old.get("targets") or [], "outcomes": old.get("outcomes") or [],
         "petitions": sorted(set((old.get("petitions") or []) + [str(p) for p in (petitions or [])])),
@@ -494,6 +536,10 @@ def record_outcome(camp, conn, key, our_side, by=None, config_dir=None, today=No
     divs, _, _ = load_entries(cc, config_dir, conn)
     e = divs.get(str(key))
     signed = implied_side(e)
+    # 23 October 2026: Chris, 'Just go for the Mac Mini suggestions'. With no
+    # signed reading, the automatic verdict is shown beside the stated side
+    # (never a refusal: it is not signed off).
+    auto = None if signed else automatic_of(conn, cc, config_dir).get(str(key))
     if signed and signed != our_side:
         raise ValueError("the CONFIRMED reading of {0} puts our side at {1} ({2}); you said {3}. "
                          "A confirmed reading is changed in config/{4}_stance.yaml, by a named "
@@ -504,8 +550,11 @@ def record_outcome(camp, conn, key, our_side, by=None, config_dir=None, today=No
            "our_side": our_side, "label": spec.labels[0 if our_side == "yes" else 1],
            "reading": reading_status(e), "stated_by": (by or "").strip() or None,
            "basis": "matches the confirmed reading" if signed else
-                    "stated by {0}; no confirmed reading for this vote".format(
-                        (by or "").strip() or "the person who recorded it"),
+                    "stated by {0}; no confirmed reading for this vote{1}".format(
+                        (by or "").strip() or "the person who recorded it",
+                        "; the automatic verdict (not signed off) puts our side at {0}{1}".format(
+                            auto["side"].upper(), "" if auto["side"] == our_side
+                            else ", which DIFFERS") if auto else ""),
            "recorded_on": today_iso(today)}
     camp["outcomes"] = [o for o in camp["outcomes"] if o["key"] != out["key"]] + [out]
     camp["outcomes"].sort(key=lambda o: (str(o.get("date") or ""), o["key"]))

@@ -677,6 +677,13 @@ def plenary_lines(conn, today, days=30):
                   if v.get("signed_off") and v.get("our_side")}
     except Exception:                                       # noqa: BLE001
         pass
+    # The Mac Mini's AUTOMATIC verdicts where nothing is signed (23 October
+    # 2026: Chris, "Just go for the Mac Mini suggestions"), always labelled.
+    try:
+        from src import vote_verdicts as _vv
+        auto = _vv.automatic(conn, "eu")
+    except Exception:                                       # noqa: BLE001
+        auto = {}
     by_date = {}
     for r in rows:
         by_date.setdefault(r["date"], []).append(r)
@@ -700,6 +707,12 @@ def plenary_lines(conn, today, days=30):
                 ours = (c["our_side"] == "favor") == carried
                 line += "  -> *{0}* (signed: our side {1})".format(
                     "WENT OUR WAY" if ours else "WENT AGAINST US", c["our_side"])
+            elif auto.get(str(r["vote_id"])):
+                v = auto[str(r["vote_id"])]
+                ours = (v["side"] == "yes") == carried
+                line += "  -> *{0}** (automatic verdict, not signed off: our side {1})".format(
+                    "WENT OUR WAY" if ours else "WENT AGAINST US",
+                    "favor" if v["side"] == "yes" else "against")
             else:
                 line += "  -> _no verdict signed; places nobody_"
             out.append(line)
