@@ -835,8 +835,16 @@ OTHER = [with_plan(cc, "bills", "the votes plan reads the term's bills ({0})".fo
     Plan("ca", "bills", "ready", "openparliament.ca API: bills by session", "1994",
          "Detail for the bills on our ground, as the weekly.",
          periods=openparl("bills", 300), hosts=("api.openparliament.ca",)),
-    needs("uk", "bills", "Bills API", "2004", "The weekly searches the Bills API by sweep term "
-          "(take=15); a by-session backfill mode is needed.", 3000),
+    Plan("uk", "bills", "ready", "Bills API, a session at a time (uk_bills_history)", "2004",
+         "tools/uk_bills_history.py --session N lists every bill of the session (Session=N; "
+         "asked live 23 October 2026: 24 is 2010-12, 313 bills) and keeps those on our ground by "
+         "title in uk_bills_history, apart from the live board (bills_board feeds the edition "
+         "and the tracker). Session ids are the API's own: 23 (2009-10) to 38; the dates below "
+         "are approximate (the API publishes no session list: /Sessions is a 404).",
+         periods=tuple(Period("session-{0}".format(n), "2009-11-18", "",
+                              ("tools/uk_bills_history.py", "--session", str(n)), 8)
+                       for n in range(38, 22, -1)),
+         hosts=("bills-api.parliament.uk",)),
     needs("ch", "bills", "ws.parlament.ch Business", "1995", "pull_businesses ignores --period on "
           "a non-empty store (reads by Modified).", 3000),
     needs("nl", "bills", "Tweede Kamer OData Zaak", "2008", "No by-date bills read.", 2000),

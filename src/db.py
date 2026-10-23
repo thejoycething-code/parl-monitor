@@ -2386,6 +2386,9 @@ TABLES = (
     # (tools/history_backfill.py, 23 October 2026: Chris, "backfill everyone
     # back to 2010"), created by src/history_backfill.ensure_schema.
     "history_backfill_progress",
+    # Earlier sessions' UK bills on our ground (tools/uk_bills_history.py,
+    # the history backfill), apart from the live board.
+    "uk_bills_history",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",
@@ -2802,4 +2805,10 @@ def init_db(conn):
     uk_civic_store.ensure_schema(conn)
     from src import history_backfill
     history_backfill.ensure_schema(conn)
+    # Earlier sessions' UK bills on our ground (tools/uk_bills_history.py).
+    conn.executescript("""CREATE TABLE IF NOT EXISTS uk_bills_history (
+  bill_id INTEGER PRIMARY KEY, session_id INTEGER, introduced_session_id INTEGER,
+  title TEXT, former_title TEXT, originating_house TEXT, current_house TEXT, stage TEXT,
+  is_act INTEGER, is_defeated INTEGER, withdrawn TEXT, last_update TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT, first_seen TEXT, last_seen TEXT);""")
     return conn
