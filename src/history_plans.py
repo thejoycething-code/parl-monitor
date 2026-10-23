@@ -1007,11 +1007,32 @@ OTHER += [
           note="Checked 23 October 2026: the adapter mirrors gov_docs only{0}, and "
                "tools/country_gov_docs.py reads 92 days back from its run: nothing before "
                "October 2026 to mirror.".format(extra))
-     for cc, extra in (("fr", ""), ("pl", ""), ("at", ""), ("ch", ""), ("hr", ""), ("sk", ""),
+     for cc, extra in (("fr", ""), ("pl", ""), ("ch", ""), ("hr", ""), ("sk", ""),
                        ("br", ""), ("mx", ""), ("co", ""), ("pe", ""), ("ec", ""), ("cl", ""),
                        ("do", ""), ("pa", ""), ("sv", ""),
                        ("nl", " (and the Kamer's voorhang listing, current)"),
                        ("it", " (and the atti del Governo listing, current)"))] + [
+    # Austria (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies): the
+    # Bundesgesetzblatt authentisch (RIS OGD, BgblAuth, from 2004) a year a
+    # period through the weekly's own reader (gov docs source 'bgbl', a date
+    # search under PM_BACKFILL), then the secondary-legislation mirror back to
+    # 2010. RIS-IT Support's hours are London 19:00 to 04:00 (Vienna 20:00 to
+    # 05:00); src/ris_ogd.RisClient also refuses weekday office hours, any
+    # runner but the Mini, and more than 60 requests a process, and keeps 2 s
+    # between requests, whatever the backfill's own pace.
+    Plan("at", "secondary", "ready",
+         "RIS OGD API (BgblAuth), by year, under RIS-IT Support's conditions", "2004",
+         "BGBl I, II and III by Kundmachung date, a year a period (about 750 a year: 8 pages of "
+         "100), classified as the weekly does; the mirror then reads gov_docs back to 2010. "
+         "Only inside RIS's hours (src/ris_ogd.py); a period refused for the hour is retried.",
+         periods=tuple(Period(str(y), "{0}-01-01".format(y),
+                              "" if y == int(TODAY[:4]) else "{0}-12-31".format(y),
+                              ("tools/country_gov_docs.py", "at", "--sources", "bgbl", "--date",
+                               TODAY if y == int(TODAY[:4]) else "{0}-12-31".format(y),
+                               "--window-days", "366"), 8)
+                       for y in range(int(TODAY[:4]), 2009, -1)),
+         hosts=("data.bka.gv.at",), slow_hosts={"data.bka.gv.at": 2.0}, quiet_hours=(19, 4),
+         after=("tools/country_secondary_leg.py", "at", "--window-days", str(SECLEG_WINDOW))),
     needs("hu", "secondary", "Magyar Közlöny (hu_gazette_entries)", "2010",
           "The adapter mirrors hu_gazette_entries; tools/hu_gazette.py takes --since but its "
           "history on magyarkozlony.hu is unchecked: wire a gazette period plan first."),

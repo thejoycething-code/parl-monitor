@@ -127,9 +127,10 @@ BLOCKED = {
     "tir": "lte.tirol.gv.at, the Tiroler Landtag's materials system, disallows every "
            "robot in robots.txt",
 }
-RIS_BLOCKED = ("RIS Landesrecht (adopted Land laws): data.bka.gv.at, the open-data API's "
-               "host, disallows every robot in robots.txt, and www.ris.bka.gv.at answers "
-               "a bot check; parser ready, not read")
+RIS_BLOCKED = ("RIS Landesrecht (adopted Land laws): not in the weekly read; RIS-IT Support's "
+               "permission of 23 October 2026 covers the API, but the read we confirmed to them "
+               "is the Bundesgesetzblatt and the Begutachtungsentwürfe (tools/at_landtage.py "
+               "--ris reads it on request, inside their hours)")
 
 
 def ensure_schema(conn):

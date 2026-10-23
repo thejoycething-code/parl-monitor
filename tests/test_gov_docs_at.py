@@ -84,8 +84,11 @@ class CollectTests(unittest.TestCase):
         self.conn = db.init_db(db.connect(":memory:"))
         load_petitions(self.conn, [MADE_UP])
         self.client = FakeClient(FIX)
+        # The RIS readers (bgbl, begut) have their own tests (tests/test_ris_ogd.py):
+        # their gate depends on the clock.
         self.listed, self.kept, self.gaps = G.collect(self.conn, "at", self.client, TODAY,
-                                                      read_text=False, log=lambda *a: None)
+                                                      read_text=False, log=lambda *a: None,
+                                                      only={"me", "mr", "bka", "soz"})
 
     def row(self, doc_id):
         r = self.conn.execute("SELECT * FROM gov_docs WHERE cc='at' AND doc_id=?", (doc_id,)).fetchone()

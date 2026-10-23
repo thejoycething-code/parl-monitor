@@ -47,10 +47,10 @@ number measured on 12 October 2026), so each Land has its own reader here:
 
 NOT READ: Kärnten (www.ktn.gv.at disallows every robot but Google's and
 Bing's) and Tirol (lte.tirol.gv.at disallows every robot). RIS Landesrecht,
-the adopted Land laws of all nine: data.bka.gv.at disallows every robot and
-www.ris.bka.gv.at answers a bot check, so --ris asks robots.txt first and
-records the refusal as a gap; the parser (parse_ris) is tested on the one
-reply read while probing, before robots.txt was read.
+the adopted Land laws of all nine, is read only with --ris: RIS-IT Support's
+permission (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies) covers the
+API, but the weekly read we confirmed to them is the Bundesgesetzblatt and the
+Begutachtungsentwürfe; --ris obeys their hours and pace (src/ris_ogd.py).
 
 POLITENESS: the honest CitizenGO UA, at least 1.1 s between requests to a
 host (src/prov_fetch.Context), robots.txt read once per host and honoured
@@ -628,7 +628,24 @@ def read_bgld(ctx, st):
 
 
 def read_ris(ctx, st):
-    raw = ctx.text(RIS, "ris-landesrecht", archive=True)
+    # RIS-IT Support's conditions (23 October 2026: RIS-IT Support / Cámara Unidad de
+    # Informática replies), enforced by src/ris_ogd: Vienna 20:00 to 05:00,
+    # weekends or Austrian public holidays only, 2 s apart, one at a time, the
+    # Mini only. Outside them RIS is not asked: a gap, and the next run reads.
+    from src import ris_ogd
+    rc = ris_ogd.wrap(ctx.client)
+    why = rc.refusal(RIS)
+    if why:
+        ctx.gap("ris: " + why)
+        return []
+    plain, ctx.client = ctx.client, rc
+    try:
+        raw = ctx.text(RIS, "ris-landesrecht", archive=True)
+    except ris_ogd.RisClosed as exc:
+        ctx.gap("ris: {0}".format(exc))
+        return []
+    finally:
+        ctx.client = plain
     if raw is None:
         return []
     try:
