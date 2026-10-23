@@ -289,6 +289,8 @@ class PlansTests(unittest.TestCase):
                 tool = os.path.join(ROOT, period.argv[0])
                 self.assertTrue(os.path.exists(tool), (cc, kind, tool))
                 src = open(tool, encoding="utf-8").read()
+                if "cs.main(" in src:       # a chamber tool: src/chamber_store.main's arguments
+                    src += open(os.path.join(ROOT, "src", "chamber_store.py"), encoding="utf-8").read()
                 for arg in period.argv[1:]:
                     if arg.startswith("--"):
                         self.assertIn('"{0}"'.format(arg), src, (cc, kind, period.label, arg))
@@ -355,3 +357,44 @@ class JobTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class UntilTests(unittest.TestCase):
+    """--until: a past period's end, honoured where a list can be bounded."""
+
+    def test_brazil_windows_stop_at_until(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import br_chamber
+        seen = []
+
+        class Client:
+            def get_json(self, url, feed, slug):
+                seen.append(url)
+                return {"dados": []}
+
+        run = mock.Mock(since="2012-01-01", today="2026-10-23", until="2012-12-31",
+                        client=Client(), taxes=[], conn=sqlite3.connect(":memory:"))
+        br_chamber.questions(run)
+        self.assertTrue(seen)
+        self.assertTrue(all("dataApresentacaoFim=2026" not in u for u in seen))
+        self.assertTrue(any("dataApresentacaoFim=2012-12-31" in u for u in seen))
+        self.assertEqual(run.read.call_args[0][0], "ric:2012-01-01:2012-12-31")
+
+    def test_netherlands_filter_has_an_end(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import nl_chamber
+        seen = []
+
+        class Client:
+            def get_json(self, url, feed, slug):
+                seen.append(url)
+                return {"value": []}
+
+        run = mock.Mock(since="2012-01-01", today="2026-10-23", until="2012-12-31",
+                        client=Client(), taxes=[])
+        nl_chamber.questions(run)
+        self.assertIn("GestartOp%20le%202012-12-31T23:59:59Z", seen[0].replace(" ", "%20"))
+        run.until = None
+        seen.clear()
+        nl_chamber.questions(run)
+        self.assertNotIn("GestartOp le", seen[0].replace("%20", " "))

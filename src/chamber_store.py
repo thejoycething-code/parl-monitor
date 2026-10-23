@@ -701,6 +701,12 @@ class Run:
     def __init__(self, cc, conn, client, today, since, budget, taxes, dry_run=False, log=print):
         self.cc, self.conn, self.client, self.today = cc, conn, client, today
         self.since, self.budget, self.taxes = since, budget, taxes
+        # The end of the window, when the history backfill reads a past
+        # period (--until, 23 October 2026: Chris, "backfill everyone back to
+        # 2010"). None: up to today. Only the steps that can bound a list by
+        # date honour it (Netherlands, Brazil); run.today stays the day the
+        # rows are stamped.
+        self.until = None
         self.dry_run, self.log = dry_run, log
         self.docs = self.segments = self.speeches = self.questions = self.gaps = 0
         self.stopped = False
@@ -785,6 +791,8 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
     ap.add_argument("--since", help="ISO date; default {0} days back (documents dated "
                                     "after it are read or re-read)".format(lookback_days))
     ap.add_argument("--only", choices=sorted(steps), help="one feed only")
+    ap.add_argument("--until", help="ISO date: the window's end, for a past period (the history "
+                                    "backfill); honoured by the steps that can bound a list")
     ap.add_argument("--budget-seconds", type=float, default=budget_seconds)
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     ap.add_argument("--reclassify", action="store_true", help="re-derive areas, offline")
@@ -806,6 +814,7 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
         configure(client)
     run = Run(cc, conn, client, today, since, drain.Budget(args.budget_seconds), taxes,
               dry_run=args.dry_run)
+    run.until = args.until
     # The questions' one-off backfill (QUESTIONS_FROM): never with an explicit
     # --since, and its step goes first so the speeches cannot spend its time.
     back_to = questions_from(cc)
@@ -848,7 +857,9 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
               cc, run.docs, since, run.segments, run.speeches, run.questions,
               " (dry run, nothing stored)" if args.dry_run else "", run.gaps,
               "; stopped by the time budget, the rest next run" if run.stopped else ""))
-    if not args.dry_run and not run.gaps:
+    # A past period (--until, the history backfill) is not the weekly's
+    # step: its heartbeat is left alone.
+    if not args.dry_run and not run.gaps and not args.until:
         stamp(conn, heartbeat(cc), today,
               "step heartbeat: tools/{0}_chamber.py".format(cc))
         conn.commit()
