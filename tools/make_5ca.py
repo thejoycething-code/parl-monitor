@@ -108,10 +108,8 @@ def main():
             writer.writerow([r["decision_maker"]] + marks
                             + ["", stance.based_on(r["decided_kind"], r["decided_date"]),
                                confidence, r["n_events"],
-                               # Westminster's vote page by name (23 October 2026:
-                               # mp-votes.html removed; Chris, "Remove the partner vote trackers").
-                               "uk-votes.html#m={0}".format(urllib.parse.quote(
-                                   re.sub(r"\s*\(.*\)$", "", r["decision_maker"] or ""))),
+                               # The member's Politician Profile (23 October 2026).
+                               "politicians/{0}/{1}.html".format("mps" if house == "Commons" else "peers", r["member_id"]),
                                r["comments"],
                                (ev["actual"] if ev else ""),
                                # The outcome refers to the placement AS AT

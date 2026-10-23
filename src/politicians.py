@@ -52,6 +52,7 @@ CHAMBERS = (
 VOTE_PAGE = {"uk": "/uk-votes.html", "sp": "/sp-votes.html", "sd": "/sd-votes.html", "ni": "/ni-votes.html"}
 COLUMN = {0: "++", 1: "+", 2: "0", 3: "-", 4: "--"}
 EVENT_KINDS = (("debate", "Debates"), ("pq", "Questions"), ("edm", "EDMs"))
+BIOS = os.path.join(ROOT, "data", "bios.json")          # tools/fetch_bios.py: Wikidata facts and Wikipedia's lead
 EVENT_CAP = 300
 HIDDEN = {11}                                       # migration: matched, never shown
 
@@ -200,6 +201,11 @@ def gather(conn, today, site_dir):
         finally:
             conn.row_factory = sqlite3.Row
     tracker = _page_data(os.path.join(site_dir, "tracker", "index.html")).get("items") or []
+    try:
+        with open(BIOS, encoding="utf-8") as handle:
+            bios = json.load(handle)
+    except (OSError, ValueError):
+        bios = {}
     out = []
     for slug, label, code, chamber, title, parliament in CHAMBERS:
         data = built.get(code)
@@ -244,6 +250,7 @@ def gather(conn, today, site_dir):
                     "events": events.get(key, {}) if code == "uk" else None,
                     "said": said.get(key, []) if code == "uk" else [],
                     "photo": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(key) if code == "uk" and key.isdigit() else None,
+                    "bio": bios.get("{0}:{1}".format(slug, key)),
                 }
                 people.append(person)
         people.sort(key=lambda p: (p["name"].split()[-1].lower() if p["name"] else "", p["name"]))
@@ -315,6 +322,10 @@ PAGE_CSS = """
 .pp-v { font:700 .74rem Roboto, sans-serif; border-radius:7px; padding:.35rem .5rem; text-align:center; background:#EEF1F6; color:#5F6670; }
 .pp-v.good { background:#DFF3E5; color:#1B7F3B; } .pp-v.bad { background:#FBE1DF; color:#B80000; }
 .pp-empty { color:#5F6670; font-size:.9rem; }
+.pp-bio { font-size:.95rem; line-height:1.65; color:#20242a; margin:0; max-width:46rem; }
+.pp-facts { display:grid; gap:.1rem; }
+.pp-facts div { display:grid; grid-template-columns:7.5rem minmax(0,1fr); gap:.7rem; font-size:.88rem; border-bottom:1px solid #EEF1F6; padding:.45rem 0; }
+.pp-facts .d { font:700 .7rem Roboto, sans-serif; letter-spacing:.06em; text-transform:uppercase; color:#8A9097; }
 .pp-note { color:#8A9097; font-size:.78rem; margin-top:.6rem; }
 @media (max-width: 900px) { .pp-two { grid-template-columns:1fr; } .pp-st { grid-template-columns:5.5rem minmax(0,1fr); } .pp-st .pp-v { grid-column:2; justify-self:start; } }
 """
@@ -417,6 +428,44 @@ def _event_tab(person, kind, label):
         kind, label, len(rows), '<div class="pp-ev">' + lis + '</div>' if lis else '<p class="pp-empty">None on our issues.</p>'))
 
 
+def _age(born, today=None):
+    try:
+        b = datetime.date.fromisoformat(born)
+    except (TypeError, ValueError):
+        return None
+    t = today or datetime.date.today()
+    return t.year - b.year - ((t.month, t.day) < (b.month, b.day))
+
+
+def _bio_tab(person):
+    """Biography (Christopher, 23 October 2026: "Wikipedia and other sources can
+    help greatly"): Wikidata's facts and the lead of the English Wikipedia
+    article, credited under its licence wherever it shows."""
+    b = person.get("bio")
+    if not b:
+        return ('<section data-pane="bio"><div class="pp-panel"><p class="pp-empty">No Wikidata entry is matched to this member yet, '
+                'so there is no biography to show.</p></div></section>')
+    facts = []
+    if b.get("born"):
+        age = _age(b["born"])
+        facts.append(("Born", "{0}{1}{2}".format(_day(b["born"]), " (age {0})".format(age) if age else "", ", " + b["place"] if b.get("place") else "")))
+    if b.get("edu"):
+        facts.append(("Educated at", "; ".join(b["edu"])))
+    if b.get("jobs"):
+        facts.append(("Occupations", "; ".join(j[:1].upper() + j[1:] for j in b["jobs"])))
+    rows = "".join('<div><span class="d">{0}</span><span>{1}</span></div>'.format(e(k), e(v)) for k, v in facts)
+    summ = b.get("summary") or {}
+    text = ('<p class="pp-bio">{0}</p><p class="pp-note">From the Wikipedia article <a href="{1}" target="_blank" rel="noopener">{2}</a>, '
+            'licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. '
+            'Read it there for the full article and its sources.</p>').format(
+        e(summ["text"]), e(summ.get("url") or b.get("wiki")), e(summ.get("title") or "")) if summ.get("text") else (
+        '<p class="pp-empty">No English Wikipedia article.</p>' if not b.get("wiki") else "")
+    return ('<section data-pane="bio"><div class="pp-two"><div class="pp-panel"><h3>Biography</h3>{0}</div>'
+            '<div class="pp-panel"><h3>Facts</h3>{1}<p class="pp-note">From <a href="https://www.wikidata.org/wiki/{2}" target="_blank" '
+            'rel="noopener">Wikidata ({2})</a>, public domain.</p></div></div></section>').format(
+        text, '<div class="pp-facts">' + rows + '</div>' if rows else '<p class="pp-empty">None recorded.</p>', e(b["qid"]))
+
+
 def profile_page(person, ch):
     from src import brand
     latest = [(v["d"], "vote", "Vote", "{0}, {1}: {2}{3}".format(v["bill"], v["stage"], v["word"],
@@ -443,10 +492,10 @@ def profile_page(person, ch):
     counts = {k: len((person["events"] or {}).get(k) or []) for k, _l in EVENT_KINDS}
     kinds = [(k, label) for k, label in EVENT_KINDS if not (k == "edm" and ch["slug"] != "mps")]      # EDMs are the Commons' alone
     tabs = [("overview", "Overview", "")] + [("votes", "Votes", len(person["votes"]))] + [
-        (k, label, counts[k] if person["events"] is not None else "") for k, label in kinds]
+        (k, label, counts[k] if person["events"] is not None else "") for k, label in kinds] + [("bio", "Biography", "")]
     bar = '<nav class="pp-tabs" role="tablist">' + "".join(
         '<button data-tab="{0}" role="tab">{1}{2}</button>'.format(k, label, "<em>{0}</em>".format(n) if n != "" else "") for k, label, n in tabs) + '</nav>'
-    body = overview + _votes_tab(person, ch) + "".join(_event_tab(person, k, label) for k, label in kinds)
+    body = overview + _votes_tab(person, ch) + "".join(_event_tab(person, k, label) for k, label in kinds) + _bio_tab(person)
     page = ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
             "<title>" + e(person["name"]) + " · Politician Profiles</title>"

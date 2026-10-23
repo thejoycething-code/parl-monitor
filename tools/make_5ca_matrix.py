@@ -110,10 +110,8 @@ def main():
                       .replace("__TITLE__", title)
                       .replace("__HOUSE_LABEL__", "House of Commons" if house == "Commons" else "House of Lords")
                       .replace("__WHO__", "MPs" if house == "Commons" else "peers")
-                      # Westminster's vote page, by name, for MPs and peers alike
-                      # (23 October 2026: mp-votes.html removed; Chris, "Remove the
-                      # partner vote trackers").
-                      .replace("__PROFILE_PREFIX__", "/uk-votes.html#m=")
+                      # The member's Politician Profile, by id (23 October 2026).
+                      .replace("__PROFILE_PREFIX__", "/politicians/mps/" if house == "Commons" else "/politicians/peers/")
                       .replace("__STAMP__", datetime.date.today().isoformat())
                       .replace("__DATASET__", dataset.replace("</", "<\\/")))
           with open(path, "w", encoding="utf-8") as handle:
