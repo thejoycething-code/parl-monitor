@@ -8,6 +8,8 @@ everyone back to 2010" ... "I mean votes and everything we record").
     python3 tools/history_backfill.py --status                                 # every plan: left / done
     python3 tools/history_backfill.py --estimate                               # requests, runs, days
     python3 tools/history_backfill.py --inventory                              # what the store holds
+    python3 tools/history_backfill.py --plans "nl:votes pl:votes" --workers 4  # side by side
+    python3 tools/history_backfill.py --plans "..." --dry-run                  # the waves it would run
 
 On the Mini, through mini_run (jobs/history-backfill.sh: pulls the archive,
 runs this, publishes the archive and the store):
@@ -33,7 +35,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, history_backfill as hb, history_inventory, history_plans  # noqa: E402
+from src import backfill_pool, db, history_backfill as hb, history_inventory, history_plans  # noqa: E402
 
 
 def status_lines(conn, plans, since):
@@ -80,8 +82,29 @@ def main(argv=None):
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--estimate", action="store_true")
     ap.add_argument("--inventory", action="store_true")
+    # 23 October 2026: Chris, "expedite ... running concurrently on the Mini"
+    # (src/backfill_pool.py): several plans in one job, never two on one site.
+    ap.add_argument("--plans", help='"cc:kind cc:kind ..." run side by side (HB_PLANS)')
+    ap.add_argument("--workers", type=int, default=backfill_pool.WORKERS_DEFAULT,
+                    help="--plans: how many at once (HB_WORKERS)")
     args = ap.parse_args(argv)
     plans = history_plans.all_plans()
+
+    if args.plans:
+        try:
+            keys = backfill_pool.parse_plans(args.plans, plans)
+        except backfill_pool.PlanListError as exc:
+            print("HB_PLANS: {0}".format(exc))
+            return 1
+        if args.dry_run:
+            items = [(k, backfill_pool.plan_sites(plans[k]), 1) for k in keys]
+            for wave, k in backfill_pool.schedule(items, args.workers):
+                print("  wave {0}: {1}:{2}  ({3})".format(
+                    wave + 1, k[0], k[1], ", ".join(sorted(backfill_pool.plan_sites(plans[k])))))
+            return 0
+        extra = ["--host-cap", str(args.host_cap)] + (["--force-hours"] if args.force_hours else [])
+        return backfill_pool.run_pool(keys, plans, args.db, args.since, args.minutes,
+                                      workers=args.workers, extra=extra)
 
     if args.estimate:
         print("\n".join(estimate_lines(plans, int(args.minutes))))

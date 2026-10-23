@@ -242,3 +242,65 @@ def queue_in_rows(conn, path, marker, sources, label, judge, apply_fn, today, lo
     log("{0}: session queue: {1} item(s) scored, {2} refused, {3} left blank "
         "(they stay pending for the next run).".format(label, scored, len(refused), len(blank)))
     return scored, len(refused), len(blank)
+
+
+# --- several sessions at once (23 October 2026: Chris, "expedite ...
+# running concurrently on the Mini") -------------------------------------------
+#
+# tools/session_judge.sh with JUDGE_WORKERS=N exports N sessions' worth of
+# items in ONE --queue-out, cuts the file into N disjoint queues with the
+# same header (split_queue), runs N `claude -p` sessions at once, each in its
+# own folder on its own file, and then applies the files ONE AFTER ANOTHER
+# with --queue-in: the store is only ever written by one process, and no
+# answer can overwrite another's file. Any judge whose queue is a header
+# followed by "### item:" blocks splits this way.
+
+ITEM_LINE = "### item: "
+
+
+def split_queue(text, n):
+    """The queue `text` cut into at most `n` queues: the header (everything
+    before the first item) repeated on each, the items in order, in
+    contiguous runs as even as can be. Every item lands in exactly one.
+    With n == 1 (or no items) the text comes back unchanged."""
+    lines = text.splitlines(keepends=True)
+    starts = [i for i, l in enumerate(lines) if l.startswith(ITEM_LINE)]
+    if n <= 1 or len(starts) <= 1:
+        return [text]
+    header = "".join(lines[:starts[0]])
+    blocks = ["".join(lines[a:b]) for a, b in zip(starts, starts[1:] + [len(lines)])]
+    n = min(n, len(blocks))
+    size, extra = divmod(len(blocks), n)
+    out, at = [], 0
+    for k in range(n):
+        take = size + (1 if k < extra else 0)
+        part = blocks[at:at + take]
+        at += take
+        body = "".join(part)
+        if not body.endswith("\n"):
+            body += "\n"
+        out.append(header + body)
+    return out
+
+
+def split_queue_file(path, n, out_dir):
+    """Write split_queue(path) as out_dir/1/queue.md, out_dir/2/queue.md ...
+    Returns the folders written (one per non-empty part)."""
+    with open(path, encoding="utf-8") as fh:
+        parts = split_queue(fh.read(), n)
+    dirs = []
+    for k, part in enumerate(parts, 1):
+        d = os.path.join(out_dir, str(k))
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(d, "queue.md"), "w", encoding="utf-8") as fh:
+            fh.write(part)
+        dirs.append(d)
+    return dirs
+
+
+if __name__ == "__main__":                              # tools/session_judge.sh
+    import sys
+    if len(sys.argv) != 5 or sys.argv[1] != "split":
+        sys.exit("usage: python3 src/session_queue.py split QUEUE N OUT_DIR")
+    for d in split_queue_file(sys.argv[2], int(sys.argv[3]), sys.argv[4]):
+        print(d)

@@ -27,6 +27,14 @@
 # each session, for a queue that is not SCORE/WHY (tools/vote_meanings.py
 # passes its YES/NO prompt, MEANING_PROMPT). The tool must still print
 # "session queue: N item(s) scored" from --queue-in.
+# JUDGE_WORKERS (default 1; 23 October 2026: Chris, "expedite ... running
+# concurrently on the Mini"): up to N sessions at once. A round exports N
+# sessions' worth of items in ONE --queue-out, cuts it into N disjoint
+# queues with the same header (src/session_queue.split_queue), runs one
+# `claude -p` per queue in its own folder, waits for all, then applies the
+# queues ONE AFTER ANOTHER with --queue-in: one writer to the store, and no
+# session can touch another's file. Same plan allowance, same confinement,
+# still no API key; N sessions use the allowance N times as fast.
 set -u
 TOOL="${1:?usage: session_judge.sh <judge tool> [max items] [items per session]}"
 MAX="${2:-100}"
@@ -36,6 +44,8 @@ TOOL_ARGS=("$@")                     # e.g. --db for a test store
 MODEL="${CLAUDE_MODEL:-sonnet}"
 ROUND_TIMEOUT="${CLAUDE_ROUND_TIMEOUT:-900}"
 [[ "$MAX" =~ ^[0-9]+$ && "$CHUNK" =~ ^[1-9][0-9]*$ ]] || { echo "max and chunk must be numbers"; exit 2; }
+WORKERS="${JUDGE_WORKERS:-1}"
+[[ "$WORKERS" =~ ^[1-9][0-9]*$ ]] || { echo "JUDGE_WORKERS must be a number from 1"; exit 2; }
 unset ANTHROPIC_API_KEY ANTHROPIC_AUTH_TOKEN
 
 if ! command -v claude >/dev/null 2>&1; then
@@ -74,27 +84,49 @@ PROMPT='Score the judge queue in the file queue.md in this folder. Read it first
 
 TMP=$(mktemp -d "${TMPDIR:-/tmp}/session-judge.XXXXXX")
 trap 'rm -rf "$TMP"' EXIT
-WORK="$TMP/work"                      # the session sees this folder and the queue alone
-mkdir -p "$WORK"
 total=0; offered=0; round=0; rc=0
 while [ "$offered" -lt "$MAX" ]; do
   round=$((round + 1))
-  want=$CHUNK; [ $((MAX - offered)) -lt "$want" ] && want=$((MAX - offered))
-  q="$WORK/queue.md"; rm -f "$q"
-  python3 "$TOOL" "${TOOL_ARGS[@]+"${TOOL_ARGS[@]}"}" --queue-out "$q" --limit "$want" || { echo "  [gap] --queue-out failed"; rc=1; break; }
-  n=$(grep -c '^### item: ' "$q" 2>/dev/null || true)
+  want=$((CHUNK * WORKERS)); [ $((MAX - offered)) -lt "$want" ] && want=$((MAX - offered))
+  rm -rf "$TMP/round" "$TMP/w"; mkdir -p "$TMP/round" "$TMP/w"
+  all="$TMP/round/queue.md"
+  python3 "$TOOL" "${TOOL_ARGS[@]+"${TOOL_ARGS[@]}"}" --queue-out "$all" --limit "$want" || { echo "  [gap] --queue-out failed"; rc=1; break; }
+  n=$(grep -c '^### item: ' "$all" 2>/dev/null || true)
   [ "${n:-0}" -gt 0 ] || { echo "  round $round: nothing pending"; break; }
   offered=$((offered + n))
-  echo "  round $round: $n item(s) to claude ($MODEL)"
-  ( cd "$WORK" && printf '%s' "$PROMPT" | perl -e 'alarm shift; exec @ARGV' "$ROUND_TIMEOUT" \
-      claude "${FLAGS[@]}" ) > "$TMP/claude.log" 2>&1
-  crc=$?
-  [ "$crc" -eq 0 ] || echo "  [gap] claude exited $crc in round $round: $(tail -c 300 "$TMP/claude.log" | tr '\n' ' ')"
-  out=$(python3 "$TOOL" "${TOOL_ARGS[@]+"${TOOL_ARGS[@]}"}" --queue-in "$q") || rc=1
-  echo "$out"
-  got=$(sed -n 's/.*session queue: \([0-9][0-9]*\) item(s) scored.*/\1/p' <<<"$out" | tail -1)
-  total=$((total + ${got:-0}))
-  [ "${got:-0}" -gt 0 ] || { echo "  round $round scored nothing; stopping"; break; }
+  # One folder per session, each holding its queue alone (the session sees
+  # that folder and nothing else).
+  sessions=$(( (n + CHUNK - 1) / CHUNK )); [ "$sessions" -gt "$WORKERS" ] && sessions=$WORKERS
+  dirs=$(python3 "$(dirname "$0")/../src/session_queue.py" split "$all" "$sessions" "$TMP/w") || { echo "  [gap] splitting the queue failed"; rc=1; break; }
+  k=0; pids=()
+  for WORK in $dirs; do
+    k=$((k + 1))
+    m=$(grep -c '^### item: ' "$WORK/queue.md" 2>/dev/null || true)
+    if [ "$sessions" -gt 1 ]; then
+      echo "  round $round, session $k: $m item(s) to claude ($MODEL)"
+    else
+      echo "  round $round: $m item(s) to claude ($MODEL)"
+    fi
+    ( cd "$WORK" && printf '%s' "$PROMPT" | perl -e 'alarm shift; exec @ARGV' "$ROUND_TIMEOUT" \
+        claude "${FLAGS[@]}" ) > "$TMP/claude.$k.log" 2>&1 &
+    pids+=($!)
+  done
+  k=0
+  for pid in "${pids[@]}"; do
+    k=$((k + 1))
+    wait "$pid"; crc=$?
+    [ "$crc" -eq 0 ] || echo "  [gap] claude exited $crc in round $round, session $k: $(tail -c 300 "$TMP/claude.$k.log" | tr '\n' ' ')"
+  done
+  # Applied one after another: the store has one writer.
+  got_round=0
+  for WORK in $dirs; do
+    out=$(python3 "$TOOL" "${TOOL_ARGS[@]+"${TOOL_ARGS[@]}"}" --queue-in "$WORK/queue.md") || rc=1
+    echo "$out"
+    got=$(sed -n 's/.*session queue: \([0-9][0-9]*\) item(s) scored.*/\1/p' <<<"$out" | tail -1)
+    got_round=$((got_round + ${got:-0}))
+  done
+  total=$((total + got_round))
+  [ "$got_round" -gt 0 ] || { echo "  round $round scored nothing; stopping"; break; }
 done
 echo "session judge: $total item(s) scored this run by Claude Code ($MODEL, plan allowance," \
      "no API spend); $offered offered, cap $MAX"

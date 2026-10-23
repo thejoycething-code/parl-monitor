@@ -63,6 +63,7 @@ and neither counts nor resets.
 
 from __future__ import annotations
 
+import contextlib
 import gzip
 import http.client
 import json
@@ -345,6 +346,34 @@ def _host_matches(host, names):
     return False
 
 
+@contextlib.contextmanager
+def _file_lock(path):
+    """An exclusive lock beside a job's shared file, for the read-modify-write
+    of its counts (23 October 2026: Chris, 'expedite ... running
+    concurrently on the Mini': several backfill plans of one job now update
+    PM_HOST_COUNTS and PM_HOST_BREAKER at once). Never fails a request: no
+    fcntl, or an unopenable lock file, means no lock."""
+    fh = None
+    try:
+        import fcntl
+        fh = open(path + ".lock", "a")
+        fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+    except (ImportError, OSError):
+        if fh is not None:
+            fh.close()
+        fh = None
+    try:
+        yield
+    finally:
+        if fh is not None:
+            try:
+                import fcntl
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+            finally:
+                fh.close()
+
+
+
 class Pacing:
     """The backfill's pace, read from the environment (see above)."""
 
@@ -393,16 +422,17 @@ class Pacing:
         self.counts[host] = self.counts.get(host, 0) + 1
         if not self.counts_file:
             return
-        try:
-            with open(self.counts_file) as fh:
-                data = json.load(fh)
-        except (OSError, ValueError):
-            data = {}
-        data[host] = int(data.get(host, 0)) + 1
-        tmp = self.counts_file + ".tmp"
-        with open(tmp, "w") as fh:
-            json.dump(data, fh)
-        os.replace(tmp, self.counts_file)
+        with _file_lock(self.counts_file):
+            try:
+                with open(self.counts_file) as fh:
+                    data = json.load(fh)
+            except (OSError, ValueError):
+                data = {}
+            data[host] = int(data.get(host, 0)) + 1
+            tmp = "{0}.{1}.tmp".format(self.counts_file, os.getpid())
+            with open(tmp, "w") as fh:
+                json.dump(data, fh)
+            os.replace(tmp, self.counts_file)
 
 
 def refusal_status(exc):
@@ -447,14 +477,15 @@ def _write_shared(path, host, entry):
     """Set `host`'s entry in a job's shared breaker file (a closed host is
     never reopened). Never fails a request."""
     try:
-        got = _read_shared(path)
-        if isinstance(got.get(host), dict) and got[host].get("reason"):
-            return
-        got[host] = entry
-        tmp = "{0}.{1}.tmp".format(path, os.getpid())
-        with open(tmp, "w", encoding="utf-8") as fh:
-            json.dump(got, fh, indent=1, sort_keys=True)
-        os.replace(tmp, path)
+        with _file_lock(path):
+            got = _read_shared(path)
+            if isinstance(got.get(host), dict) and got[host].get("reason"):
+                return
+            got[host] = entry
+            tmp = "{0}.{1}.tmp".format(path, os.getpid())
+            with open(tmp, "w", encoding="utf-8") as fh:
+                json.dump(got, fh, indent=1, sort_keys=True)
+            os.replace(tmp, path)
     except OSError:
         pass
 
