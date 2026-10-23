@@ -331,6 +331,36 @@ def choose(members, title, date):
     return hits, how
 
 
+# THE SAME TITLE IN OTHER WORDS (23 October 2026: Chris, 'Do whatever else is
+# possible for parity'). 73 amendment votes the judge left UNCLEAR named texts
+# whose dossier the exact title index missed: "proposition de loi relative à
+# l'accompagnement et aux soins palliatifs" is filed as "... relative aux soins
+# palliatifs et d'accompagnement" (DLR5L17N51672), "officiers de l'état-civil" as
+# "officiers de l'état civil" (DLR5L16N49075). The title's words, as a set (no
+# accents, hyphens and apostrophes split, the articles and prepositions dropped),
+# then name the dossier, only when exactly one dossier's titles carry that set;
+# the amendment is still taken only by its number, the seance and the day.
+_STOP = set("a au aux de des du d l la le les et en un une pour par sur dans avec".split())
+
+
+def word_set(title):
+    t = _fold(title).replace("-", " ").replace("'", " ").replace("’", " ")
+    words = [w for w in re.findall(r"[a-z0-9]+", t) if w not in _STOP]
+    if words[:2] in (["proposition", "loi"], ["projet", "loi"], ["proposition", "resolution"],
+                     ["projet", "resolution"]):
+        words = words[2:]
+    return frozenset(words)
+
+
+def loose_index(index):
+    """{word set: {dossier refs}} from fr_rollcalls.title_index's titles; sets
+    held by more than one dossier are dropped (never guessed between)."""
+    out = {}
+    for title, refs in index.items():
+        out.setdefault(word_set(title), set()).update(refs)
+    return {k: v for k, v in out.items() if len(v) == 1 and len(k) >= 3}
+
+
 class FranceReader(amendtext.Reader):
     cc, table, key_col = "fr", "fr_divisions", "division_key"
 
@@ -375,10 +405,13 @@ class FranceReader(amendtext.Reader):
                     doc_titles = []
                 dossiers[ref] = {"title": title, "doc_titles": doc_titles}
             index = fr.title_index(dossiers)
+            loose = loose_index(index)
             for r in rows:
                 if not r["dossier_ref"]:
                     name = fr.text_name(r["title"] or "")
                     r["dossier_refs"] = sorted(index.get(name) or []) if name else []
+                    if name and not r["dossier_refs"]:
+                        r["dossier_refs"] = sorted(loose.get(word_set(name)) or [])
         return rows
 
     def refs(self, row):

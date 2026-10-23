@@ -115,6 +115,34 @@ class SpainReader(amendtext.Reader):
         return self._tax
 
     def candidates(self, conn):
+        out = self._amendment_candidates(conn)
+        seen = {r["key"] for r in out}
+        out += [r for r in self._initiative_candidates(conn) if r["key"] not in seen]
+        return out
+
+    def _initiative_candidates(self, conn):
+        """THE INITIATIVE ITSELF (23 October 2026: Chris, 'Do whatever else is
+        possible for parity'). A vote on a bill as a whole (its toma en
+        consideración, the totality debate on the bill itself, the dictamen, the
+        votación de conjunto) put the initiative, and the judge saw only its
+        title. Its text is its first BOCG publication (es_initiatives.bocg,
+        BOCG-15-B-148-1: the proposición as presented, Exposición de motivos and
+        articulado), linked by the vote's initiative_key alone."""
+        rows = conn.execute(
+            "SELECT d.division_key, d.date, d.title, d.subgroup, d.areas, d.initiative_key, i.bocg "
+            "FROM es_divisions d JOIN es_initiatives i USING (initiative_key) "
+            "WHERE i.bocg IS NOT NULL AND (COALESCE(TRIM(d.subgroup), '') = '' "
+            "OR d.subgroup LIKE 'Votación del dictamen%' OR d.subgroup LIKE 'Votación de conjunto%' "
+            "OR d.subgroup LIKE 'Votación final%') ORDER BY d.date DESC, d.division_key DESC")
+        out = []
+        for r in rows:
+            d = dict(zip(("key", "date", "bill", "subgroup", "areas", "initiative_key", "bocg"), r))
+            d["title"] = "{0} {1}".format(d["bill"] or "", d["subgroup"] or "").strip()
+            d["whole"] = True
+            out.append(d)
+        return out
+
+    def _amendment_candidates(self, conn):
         rows = conn.execute(
             "SELECT d.division_key, d.date, d.title, d.subgroup, d.areas, d.initiative_key, i.bocg "
             "FROM es_divisions d LEFT JOIN es_initiatives i USING (initiative_key) "
@@ -127,7 +155,29 @@ class SpainReader(amendtext.Reader):
         return out
 
     def refs(self, row):
+        if row.get("whole"):
+            return [row["initiative_key"], "the initiative's text"] if _BOCG.search(row.get("bocg") or "") else []
         return refs_of(row)
+
+    def _fetch_initiative(self, row, refs):
+        m = _BOCG.search(row.get("bocg") or "")
+        url = "https://www.congreso.es/public_oficiales/L{0}/CONG/BOCG/{1}/BOCG-{0}-{1}-{2}-1.PDF".format(
+            m.group("leg"), m.group("ser").upper(), m.group("num"))
+        try:
+            if url not in self._pubs:
+                from src.prov_fetch import pdf_text
+                raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
+                self._pubs[url] = pdf_text(raw) if raw[:5] == b"%PDF-" else ""
+            text = " ".join(_HEADER.sub("\n", self._pubs[url] or "").split())
+        except Exception as exc:                        # noqa: BLE001 - fail loud
+            return amendtext.unreadable(refs, "BOCG of {0}: {1}".format(refs[0], str(exc)[:140]))
+        if not text:
+            return amendtext.unreadable(refs, "no text in {0}".format(url.rsplit("/", 1)[-1]))
+        expo = re.search(r"EXPOSICI[ÓO]N\s+DE\s+MOTIVOS\s*(.*)$", text, re.I | re.S)
+        purpose = (expo.group(1) if expo else text)[:PURPOSE_TEXT + PURPOSE_JUSTIFICATION]
+        return amendtext.Lookup("ok", refs=list(refs), texts=[amendtext.entry(
+            "the initiative as published ({0})".format(url.rsplit("/", 1)[-1][:-4]), "initiative",
+            refs[0], url, purpose, text)])
 
     def _amendment_pubs(self, bocg):
         """[(url, {number: [block]})] for the amendments publications of the
@@ -158,6 +208,8 @@ class SpainReader(amendtext.Reader):
         return out
 
     def fetch(self, row, refs):
+        if row.get("whole"):
+            return self._fetch_initiative(row, refs)
         key, group, nums = refs[0], refs[1], refs[2:]
         try:
             pubs = self._amendment_pubs(row.get("bocg"))
