@@ -112,13 +112,63 @@ DUMP_URLS = {"QE": DUMPS + "questions_ecrites/Questions_ecrites.json.zip",
              "QG": DUMPS + "questions_gouvernement/Questions_gouvernement.json.zip"}
 QUESTION_PAGE = "https://questions.assemblee-nationale.fr/q{0}/{0}-{1}{2}.htm"
 MEMBER = "json/QANR5L{0}{1}{2}.json"
+# EARLIER LEGISLATURES (23 October 2026: Chris, "backfill everyone back to
+# 2010"). The repository keeps each legislature's dumps under its own number,
+# the 14th's and 15th's named with the numeral (Questions_ecrites_XV.json.zip,
+# asked live that day; the 15th's hold one file a question, as the current
+# ones). A question of an earlier legislature is keyed 'QE <leg>/<n>' (a
+# number repeats from one legislature to the next); 'QE <n>' stays the 17th's.
+ARCHIVED = {14: "XIV", 15: "XV"}
+LEGISLATURES = (14, 15, 16, 17)
+_DUMP_NAMES = {"QE": ("questions_ecrites", "Questions_ecrites"),
+               "QG": ("questions_gouvernement", "Questions_gouvernement")}
+
+
+def dump_url(leg, code):
+    """The question dump of one legislature and type ('QE', 'QG')."""
+    folder, name = _DUMP_NAMES[code]
+    return ("https://data.assemblee-nationale.fr/static/openData/repository/{0}/questions/"
+            "{1}/{2}{3}.json.zip".format(leg, folder, name,
+                                         "_" + ARCHIVED[leg] if leg in ARCHIVED else ""))
+
+
+def _question_lists(node):
+    """Every list of question records inside a single-file export."""
+    if isinstance(node, list):
+        if node and isinstance(node[0], dict) and "identifiant" in node[0]:
+            yield node
+        else:
+            for x in node:
+                yield from _question_lists(x)
+    elif isinstance(node, dict):
+        if "identifiant" in node and "type" in node:
+            yield [node]
+            return
+        for v in node.values():
+            yield from _question_lists(v)
+
+
+def dump_records(zf):
+    """Every question object of a dump: a file a question (json/...), or one
+    export file holding them all (an older legislature's)."""
+    names = [n for n in zf.namelist() if n.endswith(".json")]
+    if len(names) == 1 and "/" not in names[0]:
+        for lst in _question_lists(json.loads(zf.read(names[0]))):
+            for q in lst:
+                yield q.get("question", q) if isinstance(q, dict) else q
+        return
+    for n in names:
+        try:
+            yield json.loads(zf.read(n))["question"]
+        except (KeyError, ValueError):
+            continue
 CLOSED_UNANSWERED = {"FM": "fin de mandat", "AU": "retrait à l'initiative de l'auteur",
                      "ID": "retrait pour cause de question identique"}
 
 # The asker as the QE's text opens (tools/fr_chamber.ASKER, the same shape).
 ASKER = re.compile(r"^\s*((?:M\.|Mme)\s+[^,]{2,60}?)\s+(?:appelle|attire|interroge|demande|"
                    r"alerte|souhaite|sollicite|rappelle|signale|expose|questionne|porte)\b")
-KEY = re.compile(r"^\s*(QE|QG|QOSD)\s+(\d+)\s*$")
+KEY = re.compile(r"^\s*(QE|QG|QOSD)\s+(?:(\d+)/)?(\d+)\s*$")
 SENATE_KEY = re.compile(r"^SEQ(\d{2})\d{2}\d+[A-Z]?$")
 SENATE_PAGE = "https://www.senat.fr/questions/base/20{0}/q{1}.html"
 _SECTION = r'<section id="{0}"[^>]*>(.*?)</section>'
@@ -191,20 +241,27 @@ def parse_qg_exchange(html_text):
     return "\n\n".join(t for t in question if t), "\n\n".join(t for t in answer if t), asker, by
 
 
-def parse_question(q):
+def _jo(value):
+    """A JO date as ISO ('14/01/2015' in the archived legislatures' dumps)."""
+    v = (value or "").strip()
+    m = re.match(r"^(\d{2})/(\d{2})/(\d{4})", v)
+    return "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1)) if m else v[:10]
+
+
+def parse_question(q, leg=LEGISLATURE):
     """One dump question (the 'question' object) -> pq_answers.Answer."""
     code = q.get("type") or ""
     num = (q.get("identifiant") or {}).get("numero")
     uid = q.get("uid") or "{0}{1}".format(code, num)
     refs = [uid]
-    url = QUESTION_PAGE.format(LEGISLATURE, num, code)
+    url = QUESTION_PAGE.format(leg, num, code)
     author = (q.get("auteur") or {}).get("identite") or {}
     asker_id = author.get("acteurRef") or None
     attribs = _all((q.get("minAttribs") or {}).get("minAttrib"))
     last = (attribs[-1].get("denomination") or {}) if attribs else {}
     ministry = last.get("developpe") or (q.get("minInt") or {}).get("developpe")
     replies = _all((q.get("textesReponse") or {}).get("texteReponse"))
-    dates = [((r.get("infoJO") or {}).get("dateJO") or "")[:10] for r in replies]
+    dates = [_jo((r.get("infoJO") or {}).get("dateJO")) for r in replies]
     answered = max([d for d in dates if d], default=None)
     for r in replies:
         jo = r.get("infoJO") or {}
@@ -302,24 +359,40 @@ class Dumps:
         self.client = client
         self.zips, self.errors = {}, {}
 
-    def get(self, code):
-        if code in self.zips:
-            return self.zips[code]
-        if code in self.errors:
-            raise LookupError(self.errors[code])
-        url = DUMP_URLS.get(code)
+    def get(self, code, leg=LEGISLATURE):
+        k = code if leg == LEGISLATURE else (code, leg)
+        if k in self.zips:
+            return self.zips[k]
+        if k in self.errors:
+            raise LookupError(self.errors[k])
+        url = DUMP_URLS.get(code) if leg == LEGISLATURE else (
+            dump_url(leg, code) if code in _DUMP_NAMES and leg in LEGISLATURES else None)
         if not url:
-            self.errors[code] = "no dump for question type {0}".format(code)
-            raise LookupError(self.errors[code])
+            self.errors[k] = "no dump for question type {0} of the {1}th".format(code, leg)
+            raise LookupError(self.errors[k])
         try:
-            blob = self.client.get_bytes(url, FEED, "questions-" + code.lower(), archive=False,
-                                         timeout=240)
-            self.zips[code] = zipfile.ZipFile(io.BytesIO(blob))
+            blob = self.client.get_bytes(url, FEED, "questions-" + code.lower() + (
+                "" if leg == LEGISLATURE else "-{0}".format(leg)), archive=False, timeout=600)
+            self.zips[k] = zipfile.ZipFile(io.BytesIO(blob))
         except Exception as exc:                        # noqa: BLE001 - one failure per run
-            self.errors[code] = "{0} dump unreadable: {1}: {2}".format(
+            self.errors[k] = "{0} dump unreadable: {1}: {2}".format(
                 code, type(exc).__name__, str(exc)[:120])
-            raise LookupError(self.errors[code])
-        return self.zips[code]
+            raise LookupError(self.errors[k])
+        return self.zips[k]
+
+    def find(self, code, leg, num):
+        """The question object, from a file-a-question dump or an export's index."""
+        zf = self.get(code, leg)
+        name = MEMBER.format(leg, code, num)
+        if name in zf.NameToInfo:
+            return json.loads(zf.read(name))["question"]
+        idx = self.zips.get(("index", code, leg))
+        if idx is None:
+            idx = {str((q.get("identifiant") or {}).get("numero")): q for q in dump_records(zf)}
+            self.zips[("index", code, leg)] = idx
+        if str(num) not in idx:
+            raise KeyError(name)
+        return idx[str(num)]
 
 
 class FranceReader(pq_answers.Reader):
@@ -352,19 +425,17 @@ class FranceReader(pq_answers.Reader):
         m = KEY.match(str(row["key"]))
         if not m:
             return pq_answers.unreadable("question id {0!r} is not 'QE <n>' or 'QG <n>'".format(row["key"]))
-        code, num = m.group(1), m.group(2)
+        code, leg, num = m.group(1), int(m.group(2) or LEGISLATURE), m.group(3)
+        name = MEMBER.format(leg, code, num)
         try:
-            zf = self.dumps.get(code)
+            q = self.dumps.find(code, leg, num)
         except LookupError as exc:
             return pq_answers.unreadable(str(exc))
-        name = MEMBER.format(LEGISLATURE, code, num)
-        try:
-            q = json.loads(zf.read(name))["question"]
         except KeyError:
             return pq_answers.unreadable("{0} {1} is not in the dump ({2})".format(code, num, name))
         except ValueError as exc:
             return pq_answers.unreadable("{0}: {1}".format(name, str(exc)[:120]))
-        return parse_question(q)
+        return parse_question(q, leg)
 
 
 def make_reader(client):

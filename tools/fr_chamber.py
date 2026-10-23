@@ -355,28 +355,42 @@ def _one(x):
     return x[0] if isinstance(x, list) and x else x
 
 
-def parse_question(q, kind):
+def jo_date(value):
+    """A JO date as ISO: the current dumps print '2025-01-14...', the archived
+    legislatures' '14/01/2015' (23 October 2026)."""
+    v = (value or "").strip()
+    m = re.match(r"^(\d{2})/(\d{2})/(\d{4})", v)
+    return "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1)) if m else v[:10]
+
+
+def parse_question(q, kind, leg=None):
     num = (q.get("identifiant") or {}).get("numero")
     idx = q.get("indexationAN") or {}
     analyses = (idx.get("analyses") or {}).get("analyse")
     analyse = "; ".join(analyses) if isinstance(analyses, list) else (analyses or "")
     tq = _one((q.get("textesQuestion") or {}).get("texteQuestion")) or {}
-    date = ((tq.get("infoJO") or {}).get("dateJO")
-            or ((_one((q.get("minAttribs") or {}).get("minAttrib")) or {}).get("infoJO") or {})
-            .get("dateJO") or "")[:10]
+    rep = _one((q.get("textesReponse") or {}).get("texteReponse")) or {}
+    # A QG of an archived legislature has no texteQuestion: its date is the
+    # sitting's, in the answer's JO (the exchange is one text).
+    date = jo_date((tq.get("infoJO") or {}).get("dateJO")
+                   or ((_one((q.get("minAttribs") or {}).get("minAttrib")) or {}).get("infoJO") or {})
+                   .get("dateJO")
+                   or ((rep.get("infoJO") or {}).get("dateJO") if kind == "government" else None))
     text = re.sub(r"<[^>]+>", " ", tq.get("texte") or "")
     m = ASKER.match(text)
-    rep = _one((q.get("textesReponse") or {}).get("texteReponse")) or {}
-    answered = ((rep.get("infoJO") or {}).get("dateJO") or "")[:10] or None
+    answered = jo_date((rep.get("infoJO") or {}).get("dateJO")) or None
     group = ((q.get("auteur") or {}).get("groupe") or {}).get("abrege")
     code = q.get("type") or ("QE" if kind == "written" else "QG")
-    return {"question_id": "{0} {1}".format(code, num), "kind": kind, "date": date,
+    # An earlier legislature's key carries it (src/pq_answers_fr.KEY).
+    qid = "{0} {1}".format(code, num) if not leg or leg == LEG else "{0} {1}/{2}".format(
+        code, leg, num)
+    return {"question_id": qid, "kind": kind, "date": date,
             "title": analyse or idx.get("rubrique") or "",
             "text": "; ".join(t for t in (idx.get("rubrique"), idx.get("teteAnalyse")) if t),
             "asker": " ".join(m.group(1).split()) if m else None, "party": group,
             "addressee": (q.get("minInt") or {}).get("developpe"),
             "answered": answered if kind == "written" else "untracked",
-            "url": QUESTION_PAGE.format(LEG, num, code)}
+            "url": QUESTION_PAGE.format(leg or LEG, num, code)}
 
 
 def parse_senate_row(r):
@@ -435,7 +449,47 @@ def senate_questions(run):
     run.log("  [questions sénat] {0} published in the last year, {1} on our ground".format(listed, matched))
 
 
+def past_questions(run, leg):
+    """An earlier legislature's questions (--term, the history backfill, 23
+    October 2026: Chris, "backfill everyone back to 2010"), from its own
+    dumps, between --since and --until; the Sénat's are not in this read."""
+    from src import pq_answers_fr as ans
+    until = getattr(run, "until", None) or run.today
+    for kind, code in (("written", "QE"), ("government", "QG")):
+        if run.out_of_time("question dumps", run.questions):
+            return
+        try:
+            blob = run.client.get_bytes(ans.dump_url(leg, code), FEED,
+                                        "questions-{0}-{1}".format(kind, leg), archive=False,
+                                        timeout=600)
+            zf = zipfile.ZipFile(io.BytesIO(blob))
+        except (FetchError, zipfile.BadZipFile) as exc:
+            run.gap("{0} questions dump of the {1}th unreadable: {2}".format(kind, leg,
+                                                                           str(exc)[:100]))
+            continue
+        listed = matched = 0
+        for obj in ans.dump_records(zf):
+            try:
+                q = parse_question(obj, kind, leg)
+            except (KeyError, ValueError, TypeError, AttributeError):
+                continue
+            if not q["date"] or not (run.since <= q["date"] <= until):
+                continue
+            listed += 1
+            m = cs.classify_question(run.taxes, q["title"], q["text"])
+            if not m:
+                continue
+            matched += 1
+            run.question(q, m)
+        run.read("{0}:{1}:{2}:{3}".format(kind, leg, run.since, until), "questions", run.today,
+                 None, listed, matched, len(blob))
+        run.log("  [questions {0}, {1}th] {2} published {3} to {4}, {5} on our ground".format(
+            kind, leg, listed, run.since, until, matched))
+
+
 def questions(run):
+    if getattr(run, "term", None) and int(run.term) != LEG:
+        return past_questions(run, int(run.term))
     # The whole legislature every week (23 October 2026: Chris, parity for the
     # leaders): the dumps hold it all, so nothing before --since is dropped.
     since = min(run.since, LEGISLATURE_START)
