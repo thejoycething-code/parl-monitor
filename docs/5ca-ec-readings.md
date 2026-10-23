@@ -6,10 +6,12 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ec --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ec_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 0 confirmed (0 automatically). 6 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 0 procedural (evidence only), 2 need reading, 0 confirmed (0 automatically). 6 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Needs reading (no box: write the values first)
 
+- `ec-1005089` 2026-10-20 Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley [other]: The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica '): read the question put, then write yea/nay.
+  - Meaning: **Sí** = to approve the text “Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
 - `ec-1004205` 2025-12-09 Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la tr [other]: The kind of vote could not be read from its wording ('Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de per'): read the question put, then write yea/nay.
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)

@@ -17,6 +17,14 @@ _Národná rada Slovenskej republiky. Edition 4, covering 21 October 2026 to 21 
 |---|---|---|---|
 | Mon 2 Nov | GOVT | Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky, [Návrh Opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky o ustanovení súm rodičovského príspevku](https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/511), comment period closes | marriage and family |
 
+## Secondary legislation
+
+*Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).*
+
+| Instrument | Procedure | Status | Issue |
+|---|---|---|---|
+| [Návrh Opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky o ustanovení súm rodičovského príspevku](https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/511) (draft regulation, Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky) | none recorded | Proposed 2026-10-13; comment period closes 2026-11-02 | marriage and family |
+
 ## Reference
 
 ### Bills we track
@@ -39,6 +47,6 @@ _Národná rada Slovenskej republiky. Edition 4, covering 21 October 2026 to 21 
 - Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Government regulations and ministerial decrees through Slov-Lex (mirrored from gov docs): read 2026-10-21, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (2 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 

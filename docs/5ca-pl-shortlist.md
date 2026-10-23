@@ -1,12 +1,12 @@
 # Poland 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 73 readings waiting in `config/pl_stance.yaml` (3 proposed, 62 procedural, 8 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-23, by rules, no AI call. **This list confirms nothing.** It ranks the 81 readings waiting in `config/pl_stance.yaml` (3 proposed, 62 procedural, 16 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc pl --confirm pl-10-58-77 pl-10-58-81 pl-10-58-1 pl-10-58-2 pl-10-58-60 pl-10-58-61 pl-10-63-31 pl-10-63-32 pl-10-45-61 pl-10-45-68 pl-10-45-49 pl-10-45-50 pl-10-45-55 pl-10-45-57 pl-10-45-67 pl-10-57-90 pl-10-45-59 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc pl --confirm pl-10-58-77 pl-10-58-81 pl-10-58-1 pl-10-58-2 pl-10-58-60 pl-10-58-61 pl-10-63-31 pl-10-63-32 pl-10-45-61 pl-10-45-68 pl-10-45-49 pl-10-45-50 pl-10-45-55 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -131,7 +131,31 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-68 --by 'Christopher Joyce'`
 
-### 12. `pl-10-45-49` poprawka 2
+### 12. `pl-10-67-6` poprawka 1
+
+- **Why first (45 points):** amendment-level (lower); watched bill 10/223; contested: 255-171; split PSL-TD, RozwojPlus (3 against their group); meaning line ready; recent.
+- **When / result:** 2026-10-20; Sejm; Za 255, Przeciw 171, Abstain 8
+- **On:** Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)
+- **Area:** abortion
+- **Lobbies:** Za: KO 152, Lewica 21, PSL-TD 21, Konfederacja 15, Polska2050 14, Centrum 14, niez. 6, Razem 4, Demokracja 4, Konfederacja_KP 3, RozwojPlus 1. Przeciw: PiS 135, RozwojPlus 34, PSL-TD 2. Abstain: PSL-TD 7, RozwojPlus 1
+- Meaning: **Za** = to adopt amendment 1 to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-67-6` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-67-6 --by 'Christopher Joyce'`
+
+### 13. `pl-10-67-7` wniosek mniejszości 1
+
+- **Why first (45 points):** amendment-level (lower); watched bill 10/223; split Demokracja, KO, Polska2050, niez. (7 against their group); meaning line ready; recent.
+- **When / result:** 2026-10-20; Sejm; Za 31, Przeciw 399, Abstain 3
+- **On:** Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)
+- **Area:** abortion
+- **Lobbies:** Za: Konfederacja 15, Razem 4, niez. 3, Demokracja 3, Konfederacja_KP 3, Polska2050 2, KO 1. Przeciw: KO 148, PiS 137, RozwojPlus 36, PSL-TD 27, Lewica 21, Centrum 14, Polska2050 12, niez. 3, Demokracja 1. Abstain: RozwojPlus 2, PSL-TD 1
+- Meaning: **Za** = to adopt the committee minority's motion to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-67-7` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-67-7 --by 'Christopher Joyce'`
+
+### 14. `pl-10-45-49` poprawka 2
 
 - **Why first (44 points):** amendment-level (lower); watched bill 10/1757; contested: 261-179; split PiS, Republikanie, niez. (4 against their group); meaning line ready; this year.
 - **When / result:** 2025-11-21; Sejm; Za 261, Przeciw 179
@@ -142,7 +166,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-49 --by 'Christopher Joyce'`
 
-### 13. `pl-10-45-48` poprawki nr 1, 7, 11, 15, 17-18, 20, 24-25, 39, 49, 52 i 55
+### 15. `pl-10-45-48` poprawki nr 1, 7, 11, 15, 17-18, 20, 24-25, 39, 49, 52 i 55
 
 - **Why first (43 points):** amendment-level (lower); watched bill 10/1757; close-ish: 204-237; split niez. (2 against their group); meaning line ready; this year.
 - **When / result:** 2025-11-21; Sejm; Za 204, Przeciw 237
@@ -153,7 +177,31 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Amendment text not readable.)
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-45-48` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-48 --by 'Christopher Joyce'`
 
-### 14. `pl-10-45-50` poprawka 3
+### 16. `pl-10-67-9` poprawka 2
+
+- **Why first (42 points):** amendment-level (lower); watched bill 10/223; contested: 252-172; split PSL-TD (2 against their group); meaning line ready; recent.
+- **When / result:** 2026-10-20; Sejm; Za 252, Przeciw 172, Abstain 12
+- **On:** Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)
+- **Area:** abortion
+- **Lobbies:** Za: KO 152, PSL-TD 22, Lewica 21, Konfederacja 15, Polska2050 14, Centrum 12, niez. 5, Razem 4, Demokracja 4, Konfederacja_KP 3. Przeciw: PiS 137, RozwojPlus 33, PSL-TD 2. Abstain: PSL-TD 6, RozwojPlus 5, niez. 1
+- Meaning: **Za** = to adopt amendment 2 to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-67-9` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-67-9 --by 'Christopher Joyce'`
+
+### 17. `pl-10-67-8` wniosek mniejszości 2
+
+- **Why first (41 points):** amendment-level (lower); watched bill 10/223; split PiS, Polska2050, niez. (5 against their group); meaning line ready; recent.
+- **When / result:** 2026-10-20; Sejm; Za 26, Przeciw 398, Abstain 10
+- **On:** Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)
+- **Area:** abortion
+- **Lobbies:** Za: Konfederacja 15, Demokracja 3, Konfederacja_KP 3, niez. 2, Polska2050 2, PiS 1. Przeciw: KO 152, PiS 135, RozwojPlus 34, PSL-TD 28, Lewica 21, Centrum 13, Polska2050 12, niez. 3. Abstain: Razem 4, RozwojPlus 3, PSL-TD 2, niez. 1
+- Meaning: **Za** = to adopt the committee minority's motion to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-67-8` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-67-8 --by 'Christopher Joyce'`
+
+### 18. `pl-10-45-50` poprawka 3
 
 - **Why first (41 points):** amendment-level (lower); watched bill 10/1757; contested: 255-185; split KO, niez. (4 against their group); meaning line ready; this year.
 - **When / result:** 2025-11-21; Sejm; Za 255, Przeciw 185
@@ -164,7 +212,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-50 --by 'Christopher Joyce'`
 
-### 15. `pl-10-52-78` głosowanie nad przyjęciem wniosku z druków.
+### 19. `pl-10-52-78` głosowanie nad przyjęciem wniosku z druków.
 
 - **Why first (40 points):** tier 1; contested: 255-173; split Konfederacja, niez. (2 against their group); meaning line ready; this year.
 - **When / result:** 2026-02-27; Sejm; Za 255, Przeciw 173, Abstain 1
@@ -175,7 +223,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku z druków.'): read the question put, then write yea/n))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-52-78` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-52-78 --by 'Christopher Joyce'`
 
-### 16. `pl-10-45-55` poprawka 13
+### 20. `pl-10-45-55` poprawka 13
 
 - **Why first (40 points):** amendment-level (lower); watched bill 10/1757; contested: 241-180; split PiS, niez. (2 against their group); meaning line ready; this year.
 - **When / result:** 2025-11-21; Sejm; Za 241, Przeciw 180, Abstain 17
@@ -186,56 +234,14 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-55 --by 'Christopher Joyce'`
 
-### 17. `pl-10-45-57` poprawka 19
-
-- **Why first (40 points):** amendment-level (lower); watched bill 10/1757; contested: 244-178; split PiS, niez. (3 against their group); meaning line ready; this year.
-- **When / result:** 2025-11-21; Sejm; Za 244, Przeciw 178, Abstain 17
-- **On:** Pkt. 14 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną oraz niektórych innych ustaw (druki nr 1757, 1922 i 1922-A)
-- **Area:** free speech and civil liberties
-- Meaning: **Za** = to adopt amendment 19 to 10/1757 (takedown orders for illegal content, the free-speech fight of 2025-26); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Re-words deadlines for police and prosecutors in the decision procedure; procedural drafting.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-57 --by 'Christopher Joyce'`
-
-### 18. `pl-10-45-67` poprawka 33
-
-- **Why first (40 points):** amendment-level (lower); watched bill 10/1757; contested: 259-183; split PiS, niez. (2 against their group); meaning line ready; this year.
-- **When / result:** 2025-11-21; Sejm; Za 259, Przeciw 183
-- **On:** Pkt. 14 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną oraz niektórych innych ustaw (druki nr 1757, 1922 i 1922-A)
-- **Area:** free speech and civil liberties
-- Meaning: **Za** = to adopt amendment 33 to 10/1757 (takedown orders for illegal content, the free-speech fight of 2025-26); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Inspection protocol signing arrangements; technical.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-67 --by 'Christopher Joyce'`
-
-### 19. `pl-10-57-90` poprawka 20
-
-- **Why first (36 points):** amendment-level (lower); watched bill 10/2488; contested: 241-179; split niez. (1 against their group); meaning line ready; this year.
-- **When / result:** 2026-05-15; Sejm; Za 241, Przeciw 179, Abstain 21
-- **On:** Pkt. 26 Sprawozdanie Komisji o rządowym projekcie ustawy o szczególnych środkach ochrony osób uczestniczących w debacie publicznej (druki nr 2488, 2542 i 2542-A)
-- **Area:** free speech and civil liberties
-- Meaning: **Za** = to adopt amendment 20 to 10/2488 (special protection for people in public debate (passed, Dz.U. 2026 poz. 830)); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): KO transitional amendment applying the new article 4[1] to pending cases; procedural, no clear CitizenGO stake.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-57-90 --by 'Christopher Joyce'`
-
-### 20. `pl-10-45-59` poprawka 22
-
-- **Why first (36 points):** amendment-level (lower); watched bill 10/1757; contested: 257-180; split niez. (1 against their group); meaning line ready; this year.
-- **When / result:** 2025-11-21; Sejm; Za 257, Przeciw 180
-- **On:** Pkt. 14 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o świadczeniu usług drogą elektroniczną oraz niektórych innych ustaw (druki nr 1757, 1922 i 1922-A)
-- **Area:** free speech and civil liberties
-- Meaning: **Za** = to adopt amendment 22 to 10/1757 (takedown orders for illegal content, the free-speech fight of 2025-26); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Technical cross-reference correction in the court objection article.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-45-59 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **abortion** (5 waiting): #35 `pl-10-21-81` 2024-11-08, 31 pts; #36 `pl-10-53-63` 2026-03-13, 30 pts; #43 `pl-10-53-64` 2026-03-13, 23 pts
-- **free speech and civil liberties** (57 waiting): #8 `pl-10-63-31` 2026-07-31, 55 pts; #9 `pl-10-63-32` 2026-07-31, 51 pts; #10 `pl-10-45-61` 2025-11-21, 46 pts
-- **marriage and family** (11 waiting): #1 `pl-10-58-59` 2026-05-29, 62 pts; #2 `pl-10-58-77` 2026-05-29, 58 pts; #3 `pl-10-58-81` 2026-05-29, 58 pts
-- **surrogacy and embryology** (2 waiting): #45 `pl-10-1-36` 2023-11-29, 23 pts; #46 `pl-10-1-39` 2023-11-29, 23 pts
+- **abortion** (9 waiting): #12 `pl-10-67-6` 2026-10-20, 45 pts; #13 `pl-10-67-7` 2026-10-20, 45 pts; #16 `pl-10-67-9` 2026-10-20, 42 pts
+- **parental rights and education** (2 waiting): #53 `pl-10-10-14` 2024-04-26, 19 pts; #81 `pl-10-65-89` 2026-09-18, 5 pts
+- **free speech and civil liberties** (58 waiting): #8 `pl-10-63-31` 2026-07-31, 55 pts; #9 `pl-10-63-32` 2026-07-31, 51 pts; #10 `pl-10-45-61` 2025-11-21, 46 pts
+- **religious freedom** (2 waiting): #53 `pl-10-10-14` 2024-04-26, 19 pts; #81 `pl-10-65-89` 2026-09-18, 5 pts
+- **marriage and family** (12 waiting): #1 `pl-10-58-59` 2026-05-29, 62 pts; #2 `pl-10-58-77` 2026-05-29, 58 pts; #3 `pl-10-58-81` 2026-05-29, 58 pts
+- **surrogacy and embryology** (2 waiting): #49 `pl-10-1-36` 2023-11-29, 23 pts; #50 `pl-10-1-39` 2023-11-29, 23 pts
 
 ## How the points work
 

@@ -48,18 +48,18 @@
   "canvas_id": "F0C9RCBK2ET",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0C9RCBK2ET",
   "created_on": "2026-10-18",
-  "fingerprint": "50bcf174c7081afa",
+  "fingerprint": "518bf983cb6fb81c",
   "title": "5CA working draft - Austria, Nationalrat: Religious freedom",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "at|NR|9": {
   "canvas_id": "F0CAAEDA1DJ",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CAAEDA1DJ",
   "created_on": "2026-10-18",
-  "fingerprint": "49bd5dc29166f1f4",
+  "fingerprint": "49bc7d310a3f5970",
   "title": "5CA working draft - Austria, Nationalrat: Marriage and family",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "be|kamer|1": {
@@ -111,18 +111,18 @@
   "canvas_id": "F0CB14PPM08",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CB14PPM08",
   "created_on": "2026-10-18",
-  "fingerprint": "5e252bfbb3687cdc",
+  "fingerprint": "91889029ee87f9da",
   "title": "5CA working draft - Switzerland, Nationalrat: Free speech and civil liberties",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "ch|NR|9": {
   "canvas_id": "F0CA4QC8QF8",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA4QC8QF8",
   "created_on": "2026-10-18",
-  "fingerprint": "706da37fb1ffe547",
+  "fingerprint": "581bd5b6d7923509",
   "title": "5CA working draft - Switzerland, Nationalrat: Marriage and family",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "ch|SR|2": {
@@ -201,9 +201,9 @@
   "canvas_id": "F0CB14X0680",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CB14X0680",
   "created_on": "2026-10-18",
-  "fingerprint": "ab1e5793fe766a49",
+  "fingerprint": "81f7d61059078b2a",
   "title": "5CA working draft - Spain, Congreso: Free speech and civil liberties",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "es|congreso|8": {
@@ -219,36 +219,36 @@
   "canvas_id": "F0CB14VCDPS",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CB14VCDPS",
   "created_on": "2026-10-18",
-  "fingerprint": "f8d7352264404cae",
+  "fingerprint": "ac35b50d2d8f39b2",
   "title": "5CA working draft - Spain, Congreso: Marriage and family",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "fr|an|1": {
   "canvas_id": "F0CA8L6TWP3",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA8L6TWP3",
   "created_on": "2026-10-18",
-  "fingerprint": "35e2f152d424ce20",
+  "fingerprint": "06cb5126b62ac9ea",
   "title": "5CA working draft - France, Assemblée nationale: Abortion",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "fr|an|2": {
   "canvas_id": "F0CA8L7K9KK",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA8L7K9KK",
   "created_on": "2026-10-18",
-  "fingerprint": "dba61605563e8e44",
+  "fingerprint": "7f857de73cf1a5b3",
   "title": "5CA working draft - France, Assemblée nationale: Assisted dying",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "fr|an|7": {
   "canvas_id": "F0CB14Q8FME",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CB14Q8FME",
   "created_on": "2026-10-18",
-  "fingerprint": "55d4b78668baf70e",
+  "fingerprint": "940b9a895a7629fd",
   "title": "5CA working draft - France, Assemblée nationale: Free speech and civil liberties",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "fr|senat|12": {
@@ -282,18 +282,18 @@
   "canvas_id": "F0CB14RLKEU",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CB14RLKEU",
   "created_on": "2026-10-18",
-  "fingerprint": "e932499bf21e457f",
+  "fingerprint": "f327ee74b1bb3990",
   "title": "5CA working draft - France, Sénat: Religious freedom",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "gt|congreso|8": {
   "canvas_id": "F0CA6HXLDKL",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA6HXLDKL",
   "created_on": "2026-10-18",
-  "fingerprint": "b4daafcdf2db9ea7",
+  "fingerprint": "94e1c0cc1242fe7f",
   "title": "5CA working draft - Guatemala, congreso: Religious freedom",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "hu|ogy|7": {
@@ -354,99 +354,99 @@
   "canvas_id": "F0CAAE64TKN",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CAAE64TKN",
   "created_on": "2026-10-18",
-  "fingerprint": "4376b1f6b93100d1",
+  "fingerprint": "178c9d4c49f5fa7b",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Abortion",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|10": {
   "canvas_id": "F0CA1ENLNHK",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA1ENLNHK",
   "created_on": "2026-10-18",
-  "fingerprint": "bcd3c410f19fedd1",
+  "fingerprint": "d88efc33a9528976",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Surrogacy and embryology",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|12": {
   "canvas_id": "F0CA6HRNG9G",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA6HRNG9G",
   "created_on": "2026-10-18",
-  "fingerprint": "6a9a20d8c7b13384",
+  "fingerprint": "7a62f7d8f10c05c2",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Prostitution and trafficking",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|3": {
   "canvas_id": "F0C9RC5S0KH",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0C9RC5S0KH",
   "created_on": "2026-10-18",
-  "fingerprint": "f09d0307abadb4e0",
+  "fingerprint": "3436927037c535b4",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Gender medicine and children",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|4": {
   "canvas_id": "F0CA6HQ91TL",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA6HQ91TL",
   "created_on": "2026-10-18",
-  "fingerprint": "96a311a20ed495e3",
+  "fingerprint": "ce8c5ddab3804671",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Conversion practices",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|5": {
   "canvas_id": "F0CA0GFS2E7",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA0GFS2E7",
   "created_on": "2026-10-18",
-  "fingerprint": "29d37d35c72c2d31",
+  "fingerprint": "98993c677dfcfcc3",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Sex-based rights",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|6": {
   "canvas_id": "F0CB14SD34Y",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CB14SD34Y",
   "created_on": "2026-10-18",
-  "fingerprint": "9231ee70062d907b",
+  "fingerprint": "ca91c009c12f41c5",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Parental rights and education",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|7": {
   "canvas_id": "F0CB14R4ZHN",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CB14R4ZHN",
   "created_on": "2026-10-18",
-  "fingerprint": "8e338998ac411b8f",
+  "fingerprint": "4a661320aafa4efd",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Free speech and civil liberties",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|8": {
   "canvas_id": "F0CA6HR6FU2",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA6HR6FU2",
   "created_on": "2026-10-18",
-  "fingerprint": "645205098d6cc418",
+  "fingerprint": "30779b62037f3f77",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Religious freedom",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "nl|tk|9": {
   "canvas_id": "F0CA0GH76QK",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA0GH76QK",
   "created_on": "2026-10-18",
-  "fingerprint": "27c43bb3392a4319",
+  "fingerprint": "5f2d304517f68005",
   "title": "5CA working draft - Netherlands, Tweede Kamer: Marriage and family",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "pl|sejm|1": {
   "canvas_id": "F0CA1EPEV4M",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA1EPEV4M",
   "created_on": "2026-10-18",
-  "fingerprint": "3a1a7b3e58e119b4",
+  "fingerprint": "dfc426ec8de3523d",
   "title": "5CA working draft - Poland, Sejm: Abortion",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "pl|sejm|4": {
@@ -471,9 +471,9 @@
   "canvas_id": "F0CA8LBP8C9",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CA8LBP8C9",
   "created_on": "2026-10-18",
-  "fingerprint": "f6b60069875a78f9",
+  "fingerprint": "d1994a50de1b23fb",
   "title": "5CA working draft - Poland, Sejm: Parental rights and education",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "pl|sejm|7": {
@@ -489,9 +489,9 @@
   "canvas_id": "F0CAAE8V2SY",
   "canvas_url": "https://citizengo.slack.com/docs/T066M0LAJ/F0CAAE8V2SY",
   "created_on": "2026-10-18",
-  "fingerprint": "956f7ccce568390d",
+  "fingerprint": "44854dd8b1c776fe",
   "title": "5CA working draft - Poland, Sejm: Religious freedom",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-23",
   "withdrawn": false
  },
  "pl|sejm|9": {

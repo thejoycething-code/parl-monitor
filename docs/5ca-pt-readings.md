@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pt --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pt_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 2 procedural (evidence only), 0 need reading, 19 confirmed (13 automatically). 19 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 2 procedural (evidence only), 1 need reading, 19 confirmed (13 automatically). 19 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -21,6 +21,11 @@ Counts: 0 proposed, 2 procedural (evidence only), 0 need reading, 19 confirmed (
 - 2026-03-20; Procedural (Votação do recurso da decisão do PAR:): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground.
 - Meaning: **A favor** = to agree the procedural motion (“Votação do recurso da decisão do PAR:”) on XVII/J/493 (BE bill amending Lei 38/2018 (self-determination of gender identity) and its implementation; rejected on…): the handling, not the substance; **Contra** = against that procedural motion. _(by rule, from the vote's wording and the bill)_
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
+
+## Needs reading (no box: write the values first)
+
+- `XVII/193131` 2026-10-16 Votação na generalidade: [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XVII/J/623: CitizenGO's position on 'Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteraç
+  - Meaning: **A favor** = to approve XVII/J/623 (Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
 

@@ -18,7 +18,7 @@ _Sejm. Edition 3, covering 19 October 2026 to 21 October 2026. Weekly, to Chris 
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Sat 7 Nov | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy - Kodeks karny](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F33663%2F2026), consultation closes. *Poland is consulting until 7 November on criminalising AI-made pornographic deepfakes, an online safety measure to check for overbroad wording before the window closes.* | free speech and civil liberties |
+| Sat 7 Nov | GOVT | Sejm, [Poselski projekt ustawy o zmianie ustawy - Kodeks karny](https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F33663%2F2026), consultation closes. *Consultation closes on 7 November on a bill amending the Criminal Code to widen liability for using digital techniques, including artificial intelligence, to make pornographic content or harm people shown in intimate situations.* | free speech and civil liberties |
 
 ## Key questions
 
@@ -26,12 +26,21 @@ _Sejm. Edition 3, covering 19 October 2026 to 21 October 2026. Weekly, to Chris 
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Mon 19 Oct | SEJM | [I 10/20480](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=20480), Iwona Maria Kozłowska and 2 other(s) (KO): *Interpelacja w sprawie dostępu do leczenia odevixibatem dla pacjentów oczekujących na przeszczep* | to minister zdrowia |
+| Mon 14 Sep | SEJM | [I 10/19796, I 10/19797](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=19796), Olga Ewa Semeniuk-Patkowska (RozwojPlus): *Interpelacja w sprawie przygotowania szkół do prowadzenia obowiązkowych zajęć z edukacji zdrowotnej*; *Interpelacja w sprawie trybu wprowadzenia obowiązkowej edukacji zdrowotnej oraz zapewnienia rodzicom informacji o realizowanych treściach* | Olga Ewa Semeniuk-Patkowska (RozwojPlus) put two interpellations to the education minister, on how schools are prepared for compulsory health education lessons and on how the subject is introduced and how parents are informed of its content; the record says it was answered on 7 October but does not give the answer. The questions concern what parents are told about school teaching. |
+| Fri 11 Sep | SEJM | [I 10/19758](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=19758), Karina Anna Bosak and 2 other(s) (Konfederacja): *Interpelacja w sprawie dokonywania bez podstawy prawnej transkrypcji zagranicznych aktów małżeństwa par jednopłciowych* | to minister cyfryzacji and 1 more; answered 1 Oct by Ministerstwo Cyfryzacji: “Do dnia 22 sierpnia 2026 r. w rejestrze stanu cywilnego sporządzono w drodze transkrypcji 134 akty dotyczące małżeństw osób tej samej płci.” |
 
 ## Consultations
 
 *Open government consultations on our issues; 2 closing inside the 8 weeks are rows of the tables above.*
 
+
+## Secondary legislation
+
+*Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).*
+
+| Instrument | Procedure | Status | Issue |
+|---|---|---|---|
+| [Projekt rozporządzenia Rady Ministrów w sprawie określenia Programu Bonu Senioralnego](https://www.gov.pl/web/premier/projekt-rozporzadzenia-rady-ministrow-w-sprawie-okreslenia-programu-bonu-senioralnego) (draft regulation, Pełnomocnik Rządu do spraw Polityki Senioralnej) | none recorded | Proposed 2026-08-03 | marriage and family |
 
 ## Reference
 
@@ -86,24 +95,24 @@ _Sejm. Edition 3, covering 19 October 2026 to 21 October 2026. Weekly, to Chris 
 | sk/XXVII/369/20 | - | none set | sex-based rights | Świętokrzyskie, December 2020: petition to repeal the position adopted by X/125/19. | no change |
 | sk/XXXV/486/21 | - | none set | sex-based rights | Świętokrzyskie, 22 September 2021: the position 'w sprawie poszanowania wielowiekowej tradycji i kultury Rzeczypospolitej Polskiej oraz równouprawnienia i sprawiedliwego traktowania', adopted when th… | no change |
 
-> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 11 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**15 item(s) on our ground**: 8 recorded votes, 5 stage moves, 1 petition or consultation, 1 question; 10 watched.
+**14 item(s) on our ground**: 8 recorded votes, 5 stage moves, 1 question; 10 watched.
 
 Leading:
-- Stage move: *Poselski projekt ustawy o zmianie ustawy - Kodeks karny* (abortion, watched)
 - Recorded vote: *Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkieg…* (abortion, watched)
 - Recorded vote: *Pkt. 2 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 611, 3202 i 3202-A)* (abortion, watched)
 - Stage move: *Poselski projekt ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności prz…* (abortion, watched)
-- Question: *Interpelacja w sprawie dostępu do leczenia odevixibatem dla pacjentów oczekujących na przeszczep* (organ donation)
+- Stage move: *Poselski projekt ustawy o zmianie ustawy - Kodeks karny* (abortion, watched)
 
 ### Recorded votes
 
 - **6 recorded votes on one item** · 20 Oct to 20 Oct · abortion · **watched**
   *Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)*
   Watched: Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic ground restored).
+  _Judge 3/3: The Sejm passed the abortion bill 233 to 203. Five PSL-TD members broke from their club's majority, and they are the obvious targets for pressure before the Senate and presidential stages._
   - **Decisive vote** (20 Oct): *głosowanie nad całością projektu.*
     Sejm vote 10 at sitting 67, on process 10/223
     Meaning: **Za** = to pass 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…) as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
@@ -129,6 +138,7 @@ Leading:
 - **2 recorded votes on one item** · 20 Oct to 20 Oct · abortion · **watched**
   *Pkt. 2 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 611, 3202 i 3202-A)*
   Watched: Kodeks karny: partial decriminalisation of abortion and of helping a woman to one.
+  _Judge 3/3: The Sejm rejected, 230 to 206, the motion to throw out the Criminal Code bill decriminalising abortion assistance. The bill stays alive, so Polish pro-life supporters must press eight PSL-TD rebels._
   - **Decisive vote** (20 Oct): *głosowanie nad całością projektu.*
     Sejm vote 4 at sitting 67, on process 10/611
     Meaning: **Za** = to pass 10/611 (partial decriminalisation of abortion and of helping a woman to one) as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
@@ -142,15 +152,16 @@ Leading:
 
 ### Stage moves
 
+- **Stage move** · 10/223 · 20 Oct · abortion · tier 1 · **watched**
+  *Poselski projekt ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży*
+  Legislative process 10/223, projekt ustawy; passed; latest stage on 20 October 2026. Status: “III czytanie na posiedzeniu Sejmu”. Watched: Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic ground restored).
+  _Judge 3/3: The Sejm passed the bill restoring the eugenic abortion ground at third reading on 20 October. It now moves on, so pressure on the Senate and the President is the next step._
+  [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=223)
 - **Stage move** · 10/611 · 20 Oct · abortion · tier 1 · **watched**
   *Poselski projekt ustawy o zmianie ustawy - Kodeks karny*
   Legislative process 10/611, projekt ustawy; passed; latest stage on 20 October 2026. Status: “III czytanie na posiedzeniu Sejmu”. Watched: Kodeks karny: partial decriminalisation of abortion and of helping a woman to one.
   _Judge 3/3: A bill to decriminalise abortion and assistance with it has passed first reading and is now in committee. This is the moment to lobby Polish MPs._
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=611)
-- **Stage move** · 10/223 · 20 Oct · abortion · tier 1 · **watched**
-  *Poselski projekt ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży*
-  Legislative process 10/223, projekt ustawy; passed; latest stage on 20 October 2026. Status: “III czytanie na posiedzeniu Sejmu”. Watched: Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic ground restored).
-  [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=223)
 - **Stage move** · 10/3172 · 20 Oct · religious freedom · tier 2
   *Poselski projekt ustawy o zmianie ustawy - Prawo ochrony środowiska*
   Legislative process 10/3172, projekt ustawy; latest stage on 20 October 2026. Status: “Skierowano do I czytania w komisjach”.
@@ -164,21 +175,12 @@ Leading:
   Legislative process 10/671, projekt ustawy; passed; latest stage on 20 October 2026. Status: “Praca w komisjach nad stanowiskiem Senatu”.
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=671)
 
-### Petitions and consultations
-
-- **Petition or consultation** · konsultacje:RPW/31837/2026 · 21 Oct · parental rights and education · tier 2
-  *Poselski projekt ustawy o zmianie ustawy o finansach publicznych oraz ustawy - Prawo oświatowe*
-  Consultation (Sejm): closes 23 Oct. Status: “konsultacje publiczne (ACTIVE)”.
-  Dates: opened 23 September 2026, closes 23 October 2026.
-  In its own words: “rozszerzenia katalogu źródeł dochodów wydzielonego rachunku, obejmując nim odpłatne udostępnianie mienia, odpłatne świadczenie usług przy jego wykorzystaniu, sprzedaż rzeczy wytworzonych oraz wprowadza warunki dopuszczalności tj. zakaz ograniczenia zadań stat…”
-  For campaigns: open, on our ground, closes in 2 days, still taking responses.
-  [Source](https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3206)
-
 ### Questions
 
 - **Question** · I 10/20480 · 19 Oct · organ donation · tier 1
   *Interpelacja w sprawie dostępu do leczenia odevixibatem dla pacjentów oczekujących na przeszczep*
   Interpellation from Iwona Maria Kozłowska and 2 other(s) (KO) to minister zdrowia; no answer recorded yet.
+  _Judge 1/3: A KO interpellation asks about drug access for patients awaiting transplant. It is about treatment funding, not donation ethics or consent, and has no answer yet, so background only._
   [Source](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=20480)
 
 ### Regional assemblies
@@ -208,6 +210,6 @@ Regional coverage:
 - Questions: 2 batch(es) read in the window, 420 questions in them, 12 on our ground.
 - Petitions and consultations: Sejm public consultations on bills: read 21 October 2026, 25 listed, 4 on our ground (from 1342 bills in the term); citizens' bills (Sejm): read 21 October 2026, 2 listed, 0 on our ground (from 1342 bills in the term).
 - Week ahead (the Sejm API's proceedings, with planned sittings): read 21 October 2026, 116 point(s), 8 on our ground or watched; the agenda reaches 23 October 2026; next sitting 21 October 2026.
-- **Left out by the noise filters** (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

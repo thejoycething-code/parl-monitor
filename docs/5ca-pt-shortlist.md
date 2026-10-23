@@ -1,6 +1,6 @@
 # Portugal 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 2 readings waiting in `config/pt_stance.yaml` (0 proposed, 2 procedural, 0 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pt-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-23, by rules, no AI call. **This list confirms nothing.** It ranks the 3 readings waiting in `config/pt_stance.yaml` (0 proposed, 2 procedural, 1 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pt-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -8,9 +8,21 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
     python3 tools/country_5ca.py --cc pt --confirm XVII/171782 XVII/172100 --by 'Christopher Joyce'
 
-## Top 2
+## Top 3
 
-### 1. `XVII/171782` Votação do recurso da decisão do PAR:
+### 1. `XVII/193131` Votação na generalidade:
+
+- **Why first (75 points):** a vote on the whole text; the last such vote on its bill; watched bill XVII/J/623; near-unanimous (160-0, lower); meaning line ready; feeds brief pt-aprova-o-estatuto-do-conselho-nacional-de-procri-xvii-j-623 (NOT READY until signed); recent.
+- **When / result:** 2026-10-16; Assembleia da República; Aprovado
+- **On:** Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho
+- **Area:** surrogacy and embryology
+- **Lobbies:** A favor: PSD 89, CH 60, IL 9, CDS-PP 2. Abstain: PS 58, L 6, PCP 3, BE 1, JPP 1, PAN 1 (counts include members DERIVED from their group's vote, X5)
+- Meaning: **A favor** = to approve XVII/J/623 (Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006) on the general principle (first stage); **Contra** = against approving it in principle. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for XVII/J/623: CitizenGO's position on 'Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006, de 26 de julho' ne
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for XVII/J/623: CitizenGO's position on 'Aprova o estatuto d))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `XVII/193131` in config/pt_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pt --confirm XVII/193131 --by 'Christopher Joyce'`
+
+### 2. `XVII/171782` Votação do recurso da decisão do PAR:
 
 - **Why first (5 points):** procedural (lower); watched bill XVII/J/493; meaning line ready; this year.
 - **When / result:** 2026-03-20; Assembleia da República; Rejeitado
@@ -22,7 +34,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc pt --confirm XVII/171782 --by 'Christopher Joyce'`
 
-### 2. `XVII/172100` Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissão de Assuntos Consti
+### 3. `XVII/172100` Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo CH, solicitando a baixa à Comissão de Assuntos Consti
 
 - **Why first (-10 points):** procedural (lower); watched bill XVII/J/630; near-unanimous (222-0, lower); meaning line ready; this year.
 - **When / result:** 2026-06-12; Assembleia da República; Aprovado
@@ -36,8 +48,9 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **sex-based rights** (1 waiting): #1 `XVII/171782` 2026-03-20, 5 pts
-- **free speech and civil liberties** (1 waiting): #2 `XVII/172100` 2026-06-12, -10 pts
+- **sex-based rights** (1 waiting): #2 `XVII/171782` 2026-03-20, 5 pts
+- **free speech and civil liberties** (1 waiting): #3 `XVII/172100` 2026-06-12, -10 pts
+- **surrogacy and embryology** (1 waiting): #1 `XVII/193131` 2026-10-16, 75 pts
 
 ## How the points work
 

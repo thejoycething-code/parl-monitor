@@ -23,7 +23,8 @@ _Câmara dos Deputados and Senado Federal. Edition 3, covering 18 October 2026 t
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Wed 14 Oct | CÂMARA | [RIC 2747/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647724), Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil.: *Requer ao Ministro de Estado das Comunicações informações sobre a implementação das obrigações da Lei nº 15.211/2025 por prestadoras de telecomunicações e* | to Ministro de Estado das Comunicações |
+| Wed 21 Oct | CÂMARA | [RIC 2790/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648613), Adriana Ventura and 1 other(s) (NOVO): *Requer informações ao Ministro de Estado da Educação sobre o instrumento de parceria, o financiamento, a aprovação ética* | to Ministro de Estado da Educação; Deputies demand answers on a federal university project that recorded, transcribed and classified religious services during the 2026 election. Monitoring of worship is a direct religious freedom issue, and a clear trigger for action. |
+| Wed 14 Oct | CÂMARA | [RIC 2747/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647724), Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil.: *Requer ao Ministro de Estado das Comunicações informações sobre a implementação das obrigações da Lei nº 15.211/2025 por prestadoras de telecomunicações e* | The external committee on preventing child sexual violence asked the Minister of Communications how telecommunications providers are meeting their obligations under a 2025 law; no answer is recorded. The request bears on child protection rules. |
 
 ## Petitions
 
@@ -39,6 +40,14 @@ _Câmara dos Deputados and Senado Federal. Edition 3, covering 18 October 2026 t
 | [SUG 25/2020: Da COMISSÃO DE DIREITOS HUMANOS E LEGISLAÇÃO PARTICIPATIVA, sobre a Sugestão n° 25, de 2020, que "Regulamentação do uso adulto e autocultivo da maconha".](https://www12.senado.leg.br/ecidadania/visualizacaomateria?id=145053) | 22,289 | “em tramitação” | drug decriminalisation |
 
 *9 more open, in the store.*
+
+## Secondary legislation
+
+*Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).*
+
+| Instrument | Procedure | Status | Issue |
+|---|---|---|---|
+| [Decreto nº 13.128 de 28/09/2026](https://legis.senado.leg.br/norma/44076877) (regulation, Presidência da República) | none recorded | Registered 2026-09-28 | gambling and betting |
 
 ## Reference
 
@@ -60,22 +69,23 @@ _Câmara dos Deputados and Senado Federal. Edition 3, covering 18 October 2026 t
 | PL 6583/2013 | - | none set | marriage and family | Estatuto da Família: defines the family entity. | no change |
 | PL 7180/2014 | - | none set | parental rights and education | Escola sem Partido (original bill). | no change |
 
+> **How to read this edition.** Items come from the Brazil store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-br.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Positions are stored for every nominal vote, with each member's party at the vote; most decisions in both houses are symbolic votes, which record no position and are not in the store. A Senate secret ballot records only who voted. A renumbered bill shows both numbers. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-br.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+
 ### In brief
 
-**A quiet week.** Nothing on our ground in the Câmara dos Deputados and Senado Federal between 18 October 2026 and 21 October 2026.
+**1 item(s) on our ground**: 1 question; none watched.
 
-- Watchlist: 13 item(s), none moved.
-- Store last read 21 October 2026.
-- Left out by the noise filters: nothing.
-- Week ahead (the Câmara's eventos and pauta, the Senado's plenary agenda): read 21 October 2026, 8 point(s), 0 on our ground or watched; the agenda reaches 3 November 2026; next sitting 4 November 2026.
+Leading:
+- Question: *Requer informações ao Ministro de Estado da Educação sobre o instrumento de parceria, o financiamento, a aprovação étic…* (religious freedom)
 
-### Coverage notes
+### Questions
 
-- Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
-- Government publications (gov_docs): nothing on our ground in the window.
-- Secondary legislation: Federal decrees from the Senado's legislation open data (mirrored from gov docs): read 2026-10-21, 1 in the window, 1 on our ground.
-- Left out of the tables: 1 excluded title.
-- Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- **Question** · RIC 2790/2026 · 21 Oct · religious freedom · tier 2
+  *Requer informações ao Ministro de Estado da Educação sobre o instrumento de parceria, o financiamento, a aprovação ética, a proteção de dados pessoais e o compartilhamento de dados de pesquisa conduzida por grupo da Universidade Federal do Rio de Janeiro que gravou, transcreveu e classificou celebrações religiosas durante o processo eleitoral de 2026.*
+  Request for information from Adriana Ventura and 1 other(s) (NOVO) to Ministro de Estado da Educação.
+  _Judge 3/3: Deputies demand answers on a federal university project that recorded, transcribed and classified religious services during the 2026 election. Monitoring of worship is a direct religious freedom issue, and a clear trigger for action._
+  No answer yet.
+  [Source](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648613)
 
 ### State assemblies
 
@@ -95,4 +105,27 @@ _Câmara dos Deputados and Senado Federal. Edition 3, covering 18 October 2026 t
   [Source](https://sapl.al.pb.leg.br/materia/141944)
 
 _Read cleanly (15 of 27, last 21 October 2026): ALEAC, ALE-AL, ALEAM, ALECE, ALEGO (adopted laws only), ALEPA, ALEPE, ALEPI, ALEP (adopted laws only), ALEP (bills via open data, unencrypted), ALRN, ALERO, ALESC, ALESP, ALETO. Read with gaps: ALPB (more than 300 bills updated since 2026-09-21; the rest next run), ALERJ (Remote end closed connection without response). Tried, not read this run: ALEMA (robots.txt for sapl.al.ma.leg.br unreachable (<urlopen erro…), ALMG (robots.txt for www.almg.gov.br unreachable (<urlopen error…), ALE-RR (Forbidden). Not read: ALRS (no answer from outside Brazil); CLDF (no answer from outside Brazil); ALES (no answer from outside Brazil); ALMT (its SAPL holds nothing recent; bill report answers GitHub only); ALEMS (bill search behind a proof-of-work captcha); ALAP (no answer from outside Brazil); ALESE (no list of bills found); ALBA (own list stale since July 2025; laws portal disallowed by robots.txt) ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/brazil-regions-scope.md)). Left out by the noise filters: 1 excluded title._
+
+### Watchlist
+
+None of the 13 watched item(s) moved in this edition's period.
+
+### Coverage
+
+- Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
+- Government publications (gov_docs): nothing on our ground in the window.
+- Secondary legislation: Federal decrees from the Senado's legislation open data (mirrored from gov docs): read 2026-10-21, 1 in the window, 1 on our ground.
+- Left out of the tables: 1 excluded title.
+- Big dates are rows the free session judge scored 3 (0 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Store last read 23 October 2026.
+- Collected: every nominal vote of both houses with positions, the Câmara leaders' orientations, and the proposições those votes name (tools/br_rollcalls.py, phase 1).
+- Not yet collected: the bill register (phase 2), so a bill filed but never voted is not seen; tramitação steps (phase 3).
+- State assemblies: the readable Assembleias (São Paulo, Minas Gerais, Rio de Janeiro and the SAPL houses) in their own section below; the coverage line under it names the ones not read and why.
+- The week ahead is the Câmara's pauta (plenary and committees) and the Senado's plenary agenda, matched to bills by number.
+- Areas 14 (gambling and betting) and 15 (drug decriminalisation) are Brazil's own (BR3, BR4).
+- Questions: 1 batch(es) read in the window, 90 questions in them, 2 on our ground.
+- Petitions and consultations: e-Cidadania public vote on bills (Senate): read 21 October 2026, 300 listed, 16 on our ground (the 300 most-voted bills); e-Cidadania ideas (Senate): read 21 October 2026, 0 listed, 0 on our ground (the 0 best-supported open ideas).
+- Week ahead (the Câmara's eventos and pauta, the Senado's plenary agenda): read 21 October 2026, 8 point(s), 0 on our ground or watched; the agenda reaches 3 November 2026; next sitting 4 November 2026.
+- **Left out by the noise filters** (config/edition-noise-br.yaml, config/edition-mute-br.yaml; never a watched item): nothing.
+- Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

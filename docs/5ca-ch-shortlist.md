@@ -1,12 +1,12 @@
 # Switzerland 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 47 readings waiting in `config/ch_stance.yaml` (0 proposed, 27 procedural, 20 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ch-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-23, by rules, no AI call. **This list confirms nothing.** It ranks the 50 readings waiting in `config/ch_stance.yaml` (0 proposed, 27 procedural, 23 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ch-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc ch --confirm nr-33382 sr-8156 nr-35734 sr-8081 sr-8082 nr-35377 nr-32786 sr-7706 nr-32241 nr-32242 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc ch --confirm nr-33382 sr-8156 nr-35734 sr-8081 sr-8082 nr-35377 nr-32786 sr-7706 nr-32241 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -214,7 +214,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc ch --confirm sr-7706 --by 'Christopher Joyce'`
 
-### 18. `nr-33380` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
+### 18. `sr-6450` Art. 8 Ziff. 47quinquies
+
+- **Why first (25 points):** amendment-level (lower); tier 1; close: 22-20; split G, V (2 against their group); meaning line quotes the source.
+- **When / result:** 2024-05-27; Ständerat; Ja; Ja 22, Nein 20
+- **On:** Legislaturplanung 2023-2027
+- **Area:** marriage and family
+- **Lobbies:** Ja: RL 10, S 8, G 2, GL 1, V 1. Nein: M-E 13, V 6, G 1
+- Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Binder). _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. R))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sr-6450` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm sr-6450 --by 'Christopher Joyce'`
+
+### 19. `nr-33380` Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)
 
 - **Why first (24 points):** amendment-level (lower); watched bill 24.026; split M-E (12 against their group); meaning line ready.
 - **When / result:** 2024-09-25; Nationalrat; Ja 153, Nein 40
@@ -226,7 +238,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read )
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `nr-33380` in config/ch_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ch --confirm nr-33380 --by 'Christopher Joyce'`
 
-### 19. `nr-32241` Rückweisungsantrag
+### 20. `nr-32241` Rückweisungsantrag
 
 - **Why first (24 points):** amendment-level (lower); tier 1; close-ish: 87-98; split V (5 against their group); meaning line ready.
 - **When / result:** 2024-03-14; Nationalrat; Ja 87, Nein 98, Abstain 2
@@ -238,22 +250,10 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc ch --confirm nr-32241 --by 'Christopher Joyce'`
 
-### 20. `nr-32242` Rückweisungsantrag
-
-- **Why first (24 points):** amendment-level (lower); tier 1; contested: 82-103; split M-E, V (10 against their group); meaning line ready.
-- **When / result:** 2024-03-14; Nationalrat; Ja 82, Nein 103, Abstain 2
-- **On:** Schweizerisches Zivilgesetzbuch (Doppelnamen bei der Eheschliessung)
-- **Area:** marriage and family
-- **Lobbies:** Ja: V 54, M-E 28. Nein: S 39, RL 25, G 22, V 9, GL 7, M-E 1. Abstain: V 2
-- Meaning: **Ja** = to agree to Thomas Aeschi's motion 2 to send the bill allowing double surnames at marriage back to committee; **Nein** = to reject Thomas Aeschi's motion 2, so the bill allowing double surnames at marriage is not sent back on that basis. _(read by the free session judge)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Motion to send the double-surname bill back to committee; naming rules for spouses have no CitizenGO stake.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc ch --confirm nr-32242 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **abortion** (10 waiting): #38 `nr-33649` 2024-12-09, -73 pts; #39 `nr-33650` 2024-12-09, -73 pts; #40 `nr-33652` 2024-12-09, -76 pts
-- **marriage and family** (37 waiting): #1 `sr-7403` 2025-06-03, 40 pts; #2 `sr-7404` 2025-06-03, 40 pts; #3 `sr-7405` 2025-06-03, 40 pts
+- **abortion** (10 waiting): #41 `nr-33649` 2024-12-09, -73 pts; #42 `nr-33650` 2024-12-09, -73 pts; #43 `nr-33652` 2024-12-09, -76 pts
+- **marriage and family** (40 waiting): #1 `sr-7403` 2025-06-03, 40 pts; #2 `sr-7404` 2025-06-03, 40 pts; #3 `sr-7405` 2025-06-03, 40 pts
 
 ## How the points work
 

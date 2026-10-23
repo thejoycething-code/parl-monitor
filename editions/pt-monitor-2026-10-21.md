@@ -43,10 +43,12 @@ _Assembleia da República. Edition 4, covering 18 October 2026 to 21 October 202
 
 ## Secondary legislation
 
-*Regulations and decrees on our issues that moved in this edition's window, followed through their stages (titles verbatim; deadlines are rows of the tables above).*
+*Regulations and decrees on our issues: 2 moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).*
 
-- [Despacho n.º 12688/2026: Determina a adoção de medidas destinadas a reforçar o acesso dos centros públicos de procriação medicamente assistida a células reprodutivas.](https://diariodarepublica.pt/dr/detalhe/despacho/12688-2026-1182870588) (regulation, Saúde - Gabinete da Secretária de Estado da Saúde) · Registered 2026-10-19 · surrogacy and embryology
-- [Despacho n.º 12687/2026: Atualiza os limites máximos da compensação atribuída aos dadores de gâmetas e revoga o Despacho n.º 3192/2017, de 17 de abril.](https://diariodarepublica.pt/dr/detalhe/despacho/12687-2026-1182870587) (regulation, Saúde - Gabinete da Secretária de Estado da Saúde) · Registered 2026-10-19 · surrogacy and embryology
+| Instrument | Procedure | Status | Issue |
+|---|---|---|---|
+| [Despacho n.º 12688/2026: Determina a adoção de medidas destinadas a reforçar o acesso dos centros públicos de procriação medicamente assistida a células reprodutivas.](https://diariodarepublica.pt/dr/detalhe/despacho/12688-2026-1182870588) (regulation, Saúde - Gabinete da Secretária de Estado da Saúde) | none recorded | **Moved since the last edition.** Registered 2026-10-19 | surrogacy and embryology |
+| [Despacho n.º 12687/2026: Atualiza os limites máximos da compensação atribuída aos dadores de gâmetas e revoga o Despacho n.º 3192/2017, de 17 de abril.](https://diariodarepublica.pt/dr/detalhe/despacho/12687-2026-1182870587) (regulation, Saúde - Gabinete da Secretária de Estado da Saúde) | none recorded | **Moved since the last edition.** Registered 2026-10-19 | surrogacy and embryology |
 
 ## Reference
 
@@ -100,7 +102,7 @@ _Assembleia da República. Edition 4, covering 18 October 2026 to 21 October 202
 | XVII/R/557 | - | none set | prostitution and trafficking | National plan to help women leave prostitution. | no change |
 | XVII/R/897 | - | none set | surrogacy and embryology | IL resolution calling on the Government to regulate surrogacy (gestacao de substituicao) under the existing law. | no change |
 
-> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -111,6 +113,7 @@ _Assembleia da República. Edition 4, covering 18 October 2026 to 21 October 202
 - **Stage move** · XVII/J/176 · 19 Oct · marriage and family · tier 2
   *Alargamento da Licença Parental Inicial*
   Projeto de Lei 176/XVII; by Cidadãos; latest phase on 19 October 2026. Status: “Envio à Comissão para fixação da Redação final”.
+  _Judge 2/3: A citizens' initiative to extend initial parental leave has reached final drafting in committee. It is a pro-family measure close to law, so it belongs in the Portugal edition._
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518)
 - **Stage move** · XVII/R/1067 · 19 Oct · marriage and family · tier 2
   *Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e da segurança social*

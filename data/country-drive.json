@@ -4,16 +4,209 @@
    "cc": "at",
    "id": "1wTt7MR8AbjVrYaRG3KgUk_elWxRn0NJDjsKreuqsARk",
    "month": "2026-10",
-   "sha": "87a192c756388f2b",
+   "sha": "29cab3e0986d0fac",
    "title": "2026-10 AT Brief DRAFT: Anti-Gesichtsverhüllungsgesetz- und Strafgesetzbuch-Novelle 2026 (FPÖ)"
   },
   "at-verscharfung-des-schutzes-vor-zwangsverschleieru-xxviii-a-1059": {
    "cc": "at",
    "id": "1G52fwukZcTJbdeilyajAGYe78j5hp8qrzn9N9uaa83A",
    "month": "2026-10",
-   "sha": "2410b4f9939375da",
+   "sha": "2cd106caa686b02c",
    "title": "2026-10 AT Brief DRAFT: Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ)"
   }
  },
- "packs": {}
+ "packs": {
+  "be-2026-10-20-vraag-van-irina-de-knop-anders-over-het-voor": {
+   "cc": "be",
+   "files": {
+    "README.md": "7ebe0d30aa4c1583a44c7c2d7525b22e",
+    "checklist.md": "bf348fb85b1986047bcfc01b2050ca3e",
+    "members.csv": "519fc341c737d06941703b69698e67c8",
+    "pack.md": "ef672a41259456928257887d66b05a0d",
+    "summary.md": "9a191f9bf4666ee9871fa8afb8139f1a"
+   },
+   "folder_id": "1fk3yP7f9EhG3hQq2c1XNv4H5tQ02fVvG",
+   "url": "https://drive.google.com/drive/folders/1fk3yP7f9EhG3hQq2c1XNv4H5tQ02fVvG"
+  },
+  "be-2026-10-21-de-grondwettelijke-inbedding-van-het-recht-o": {
+   "cc": "be",
+   "files": {
+    "README.md": "564f10443bb7d025f89767155dc8c9a0",
+    "checklist.md": "3fa6902aad7b30fa1165c4e975bb3bfd",
+    "members.csv": "64326c350e7a56736d3fa787aab08471",
+    "pack.md": "f8cbcb7a33dada9aedcfc2eec34f5c53",
+    "summary.md": "216c1281bca04d96205eff4bf2b3016b"
+   },
+   "folder_id": "1SQR7-SJEXxpbMqj1GWzgNbbW_GJm0czr",
+   "url": "https://drive.google.com/drive/folders/1SQR7-SJEXxpbMqj1GWzgNbbW_GJm0czr"
+  },
+  "be-2026-10-21-regeling-van-de-werkzaamheden-ordre-des-trav": {
+   "cc": "be",
+   "files": {
+    "README.md": "5aaffedcd7e5e9aadf557aba8c671a72",
+    "checklist.md": "871e6864785f3c4e1cb9378e5e174e5d",
+    "members.csv": "519fc341c737d06941703b69698e67c8",
+    "pack.md": "50b2be9c2316728b124b7eed0e6653a1",
+    "summary.md": "ae4a0f5484a3e555ec34a3d34ec782e9"
+   },
+   "folder_id": "1nvMWCZJpf8wW8tnMjR304xR-yNoIWnha",
+   "url": "https://drive.google.com/drive/folders/1nvMWCZJpf8wW8tnMjR304xR-yNoIWnha"
+  },
+  "be-2026-10-21-vraag-van-dieter-keuten-vb-over-de-onthoudin": {
+   "cc": "be",
+   "files": {
+    "README.md": "60f114fae7d809e95b68b73276b5da8d",
+    "checklist.md": "b1212998f637182f1de5f0eac7cb4177",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "ba796787a80d4b7d9cc67d9d604954d0",
+    "summary.md": "affeae0efeafe86584bc753f3fd91709"
+   },
+   "folder_id": "1nqNn4h3wkCLusSJDKNyEP5f_MWZu-1D5",
+   "url": "https://drive.google.com/drive/folders/1nqNn4h3wkCLusSJDKNyEP5f_MWZu-1D5"
+  },
+  "ca-2026-10-20-resuming-debate-on-the-motion-of-the-honoura": {
+   "cc": "ca",
+   "files": {
+    "README.md": "b17f8acc58ea90e1d4851804448a9b88",
+    "checklist.md": "028610974208868a91102e477b3dda75",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "cb8c42324c46042ce500e42a402bb164",
+    "summary.md": "0ecb0208034190cd1874f6a99ac11fac"
+   },
+   "folder_id": "18G3z52AVQhH5Wu1imtXhnAeT_rZVy4OZ",
+   "url": "https://drive.google.com/drive/folders/18G3z52AVQhH5Wu1imtXhnAeT_rZVy4OZ"
+  },
+  "ca-2026-10-21-resuming-debate-on-the-motion-of-the-honoura": {
+   "cc": "ca",
+   "files": {
+    "README.md": "a0aad7373f42d3ad58579647691c9b36",
+    "checklist.md": "028610974208868a91102e477b3dda75",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "de90835f217c079618565499f4e18df9",
+    "summary.md": "841fc83b589b6e3ceced5b069550e0e2"
+   },
+   "folder_id": "1VCGvQAFz2ZOy0b9GsNSDnQokOVmnsB96",
+   "url": "https://drive.google.com/drive/folders/1VCGvQAFz2ZOy0b9GsNSDnQokOVmnsB96"
+  },
+  "ca-2026-10-22-resuming-debate-on-the-motion-of-the-honoura": {
+   "cc": "ca",
+   "files": {
+    "README.md": "0cf4349275d0ed772774eb2beed9fa54",
+    "checklist.md": "028610974208868a91102e477b3dda75",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "9a40b501e61ecff92b7575d8fe3cd902",
+    "summary.md": "2f39af21464fbd01983e50478bba5201"
+   },
+   "folder_id": "1AOR2s5OlSdH7l8Br_SMrheaUZEvTnvni",
+   "url": "https://drive.google.com/drive/folders/1AOR2s5OlSdH7l8Br_SMrheaUZEvTnvni"
+  },
+  "ca-2026-10-27-resuming-debate-on-the-motion-of-the-honoura": {
+   "cc": "ca",
+   "files": {
+    "README.md": "af3e688f4a5db2ec15b850a62820a295",
+    "checklist.md": "028610974208868a91102e477b3dda75",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "6afcdf1386c0432ce3e3a3ff68303a63",
+    "summary.md": "b4d124d55df6eaed6e9f12609b365cfe"
+   },
+   "folder_id": "1m0F3blea8eTD7-llCf8ruMIplaFz9yaK",
+   "url": "https://drive.google.com/drive/folders/1m0F3blea8eTD7-llCf8ruMIplaFz9yaK"
+  },
+  "ie-2026-10-21-government-business-media-regulation-bill-20": {
+   "cc": "ie",
+   "files": {
+    "README.md": "fb41f72a79b615f51bbf5ea81643bf5a",
+    "checklist.md": "973cb8b01ef0ee9d7794404313579159",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "e7dc76ee4766dd8975f48cf2cdc8c486",
+    "summary.md": "dacc226a8f9130e6846d93129c67e4bb"
+   },
+   "folder_id": "1XJOrJLI5DebDyDGairtKUBOdWXBCADXs",
+   "url": "https://drive.google.com/drive/folders/1XJOrJLI5DebDyDGairtKUBOdWXBCADXs"
+  },
+  "ie-2026-10-21-private-members-business-independent-and-par": {
+   "cc": "ie",
+   "files": {
+    "README.md": "ae2c0216df427eec5c94e76613195fec",
+    "checklist.md": "10351a7b6447dc28c3d5addca7068e8c",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "9bb253ebb7e63aa6925f573ba400b0fd",
+    "summary.md": "5c39eacc678276a45968fd3d91a8e846"
+   },
+   "folder_id": "1V-JwQsMVz9FXDdFG8IrdXq__jAIMTEDu",
+   "url": "https://drive.google.com/drive/folders/1V-JwQsMVz9FXDdFG8IrdXq__jAIMTEDu"
+  },
+  "it-2026-10-27-seguito-dell-esame-della-proposta-di-legge-n": {
+   "cc": "it",
+   "files": {
+    "README.md": "12db82a98cc13f8de26983f70da34328",
+    "checklist.md": "fbd6d4b37a047e41a12c12984441ab86",
+    "members.csv": "af7591124a356be81f34145de2e293d5",
+    "pack.md": "6075e2cb3aa7c86c03be97cc3dbd4fa8",
+    "summary.md": "ec778395e131e238c7f4cbce8d149059"
+   },
+   "folder_id": "17WaYMLtWHCm8f-HVIAaOGGn3Mgmlbd9u",
+   "url": "https://drive.google.com/drive/folders/17WaYMLtWHCm8f-HVIAaOGGn3Mgmlbd9u"
+  },
+  "it-2026-10-30-modifiche-al-codice-penale-e-altre-disposizi": {
+   "cc": "it",
+   "files": {
+    "README.md": "d5f7d0a1ae9e65f8e3a1dd8dad717dae",
+    "checklist.md": "5b5182a878dff93edd28dac0ce836958",
+    "members.csv": "0e8fc5d058e98d770b3c7f8a991da60a",
+    "pack.md": "7fc86ffbf01957ba673366d2b0ee6b90",
+    "summary.md": "cfe4b57aa88f65b5a02cd39f26b7ec95"
+   },
+   "folder_id": "1auVgFNKo-iiTwN3POgJk2knx0HLmfWXd",
+   "url": "https://drive.google.com/drive/folders/1auVgFNKo-iiTwN3POgJk2knx0HLmfWXd"
+  },
+  "nl-2026-10-27-moties-ingediend-bij-het-tweeminutendebat-ma": {
+   "cc": "nl",
+   "files": {
+    "README.md": "fe4a51be0325c028b7902db72b284851",
+    "checklist.md": "b4bb9e59a4c54c9ff8e9a4ffd92e2417",
+    "members.csv": "fbeb650cd5bd52d6bea54b0998d839ec",
+    "pack.md": "68749da503155c1007f9a171a82def38",
+    "summary.md": "43d3dca61e322b23495911d85304934e"
+   },
+   "folder_id": "1TBjbu9tSosCdK2-n2pl0opSv1V3OL_my",
+   "url": "https://drive.google.com/drive/folders/1TBjbu9tSosCdK2-n2pl0opSv1V3OL_my"
+  },
+  "nl-2026-10-28-kabinetsreactie-advies-gezondheidsraad-trans": {
+   "cc": "nl",
+   "files": {
+    "README.md": "64e540cac37e7de5b96009cf6a067e2a",
+    "checklist.md": "2e8b5cc1814fd1895de825649bc9a015",
+    "members.csv": "9e095d77b0fba5bdcbd7dbe15e80ae8d",
+    "pack.md": "be4127ce4beeefb4d6a48df69aff653c",
+    "summary.md": "a0d23aaa713a808a2674742e5f851dfd"
+   },
+   "folder_id": "1TZJChns0J5ivl91DGBp9sGZd6nqb99i8",
+   "url": "https://drive.google.com/drive/folders/1TZJChns0J5ivl91DGBp9sGZd6nqb99i8"
+  },
+  "pl-2026-10-20-poselski-projekt-ustawy-o-zmianie-ustawy-kod": {
+   "cc": "pl",
+   "files": {
+    "README.md": "cd17c3a0ad8b6902e17e3850bef46356",
+    "checklist.md": "1608053cabee6066826176df39529e38",
+    "members.csv": "df01c739872fbcb100d2f49ea2ce5a7f",
+    "pack.md": "79eb58da42070f20ec73b5ef35ec75f8",
+    "summary.md": "93c513f6d3f5f73a8c8a1094acefdec5"
+   },
+   "folder_id": "1gl-peJ60q92vbUv0R6m6K68oT4iS5v0W",
+   "url": "https://drive.google.com/drive/folders/1gl-peJ60q92vbUv0R6m6K68oT4iS5v0W"
+  },
+  "pt-2026-10-21-aprova-o-estatuto-do-conselho-nacional-de-pr": {
+   "cc": "pt",
+   "files": {
+    "README.md": "395ac4e6f2574c6780d7d84c4f7e08e4",
+    "checklist.md": "8d7bc776947cba859810f9653fa866bb",
+    "members.csv": "145dd3f19ae3efdf160e3bff043e9755",
+    "pack.md": "6a4a19afb6487b52ef264a5413c90610",
+    "summary.md": "f974eea9f16dd1e1506a5ae8834a5d8b"
+   },
+   "folder_id": "1pjHg-avkyMwi6d72AjAAIqO8rSmOqQin",
+   "url": "https://drive.google.com/drive/folders/1pjHg-avkyMwi6d72AjAAIqO8rSmOqQin"
+  }
+ }
 }

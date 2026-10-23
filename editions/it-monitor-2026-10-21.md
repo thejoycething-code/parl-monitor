@@ -10,14 +10,13 @@ _Senato and Camera dei Deputati. Edition 5, covering 20 October 2026 to 21 Octob
 |---|---|---|---|
 | Wed 21 Oct | CAMERA | [Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso (seguito esame C. 1385 Iezzi, C. 2562 Kelany e C. 2702 Bordonali - Rel. Kelany) (Sono previste votazioni)](https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202610&slGiorno=21&shadow_organo_parlamentare=3501), I Commissione (Affari Costituzionali, Della Presidenza Del Consiglio E Interni) | religious freedom |
 | Wed 21 Oct | CAMERA | [Modifiche alla legge 11 febbraio 1992, n. 157, recante norme per la protezione della fauna selvatica omeoterma e per il prelievo venatorio](https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202610&slGiorno=21&shadow_organo_parlamentare=3513), XIII Commissione (Agricoltura) | religious freedom |
-| Tue 27 Oct | CAMERA | [Seguito dell’esame della proposta di legge n. 218 e abbinate - Interventi per la prevenzione e la lotta contro il virus dell’immunodeficienza umana, la sindrome da immunodeficienza acquisita](https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261019), Camera, Assembly | sex-based rights |
-| Fri 30 Oct | CAMERA | [Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso](https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261019), Camera, Assembly | religious freedom |
+| Fri 30 Oct | CAMERA | [Discussione sulle linee generali della proposta di legge n. 2562 e abbinate - Modifiche al codice penale e altre disposizioni in materia di contrasto del fondamentalismo religioso](https://www.camera.it/leg19/proxy19/calendari_assemblea?file=lavori.vigente.20261019), Camera, Assembly. *The Chamber of Deputies holds the general discussion of bill 2562 and linked bills amending the penal code to counter religious fundamentalism, a subject that bears on religious freedom.* | religious freedom |
 
 ## Further afield · Mon 2 November to 27 December
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 8 Dec | DEADLINE | Legge di iniziativa popolare (art. 71 Costituzione), [PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002), referendum or popular initiative closes. *Opposition-led signature drive to open assisted reproduction under Law 40 to single women and female couples, closing 8 December. It challenges Italy's family model and belongs in the weekly edition.* | marriage and family · surrogacy and embryology |
+| Tue 8 Dec | DEADLINE | Legge di iniziativa popolare (art. 71 Costituzione), [PMA PER TUTTE PIÙ DIRITTI PIÙ MAMME](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6800002), referendum or popular initiative closes. *The popular-initiative proposal "PMA per tutte" closes on 8 December; it would amend Law 40/2004 to open medically assisted procreation, now reserved for heterosexual couples, to single women, female couples and others.* | marriage and family · surrogacy and embryology |
 | Sat 12 Dec | DEADLINE | Legge di iniziativa popolare (art. 71 Costituzione), [Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura](https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/6900002), referendum or popular initiative closes | marriage and family |
 
 ## Petitions
@@ -70,7 +69,7 @@ _Senato and Camera dei Deputati. Edition 5, covering 20 October 2026 to 21 Octob
 | tn/XVII/at1818269 | - | none set | abortion | Trento motion: one or more 'culle per la vita' (safe baby boxes) in the province; with us. | no change |
 | tn/XVII/at3007878 | - | none set | assisted dying | Liberi Subito in Trento: provincial assisted-suicide procedures; before the competent committee. | no change |
 
-> **How to read this edition.** Items come from the Italy store, classified by taxonomy-it v0.3 (approved without a native read, X4) and config/watchlist-it.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Italian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both chambers record every member's position, with the group at the vote; nothing is derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-it.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Italy store, classified by taxonomy-it v0.3 (approved without a native read, X4) and config/watchlist-it.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Italian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Both chambers record every member's position, with the group at the vote; nothing is derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-it.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -81,6 +80,7 @@ _Senato and Camera dei Deputati. Edition 5, covering 20 October 2026 to 21 Octob
 - **Stage move** · 19/S.707 · 20 Oct · religious freedom · tier 2
   *Disposizioni sulla formazione e sull'attività degli imam e istituzione del Consiglio nazionale degli imam*
   Ordinary bill 19/S.707 in the Senato; presented by Sen. Cantalamessa Gianluca ed altri; status changed on 20 October 2026. Status: “esame in comm”.
+  _Judge 2/3: A Lega bill in Senate committee would regulate imam training and create a national imams council. State control of clergy sets a precedent for religious freedom, and it also bears on community cohesion._
   [Source](https://www.senato.it/leg/19/BGT/Schede/Ddliter/52697.htm)
 
 ### Regional councils
@@ -93,10 +93,11 @@ None of the 28 watched item(s) moved in this edition's period.
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 6 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 5 row(s) on our ground or watched to Sun 27 Dec; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Atti del Governo before the committees (Camera list and schede; Senato open data): read 2026-10-21, 155 in the window, 7 on our ground (gap: Senato open data (atti del Governo) unreadable: fetch failed after 1 attempt(s) for it-secleg/senato-atti-governo: https://dati.senato.it/sparql?query=SELECT+%3Fdoc+%3Fnumero+%3Ftitolo+%3F); The Gazzetta Ufficiale's decrees and ministerial acts (mirrored from gov docs): read 2026-10-21, 0 in the window, 0 on our ground.
-- Big dates are rows the free session judge scored 3 (2 of 6 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (3 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 - Store last read 21 October 2026.
 - Bills of both chambers and every recorded vote come from dati.senato.it; the Camera's votes from Openpolis (IT2: dati.camera.it as backup is a later phase).

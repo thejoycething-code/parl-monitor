@@ -10,7 +10,7 @@ _Assemblée nationale and Sénat. Edition 4, covering 20 October 2026 to 21 Octo
 |---|---|---|---|
 | Wed 21 Oct | ASSEMBLÉE NATIONALE | [Audition, ouverte à la presse, de Mme Constance Bensussan, directrice générale de la Caisse nationale des allocations familiales, accompagnée de Mme Lucie Gonzalez, directrice des statistiques](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461436), Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul | marriage and family |
 | Wed 28 Oct | ASSEMBLÉE NATIONALE | [Examen du texte](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461417), Commission des affaires européennes | parental rights and education · free speech and civil liberties |
-| Standing note | GOVT | [Aide à mourir: decrees to watch](https://www.assemblee-nationale.fr/dyn/17/dossiers/fin_de_vie_17e), decrees to watch for in the Journal officiel: The decree in Conseil d'État on the procedure (art. 13, L.1111-12-11): information, the request and its confirmation, checking the conditions, access to the art. 427-1 register.; The Haute Autorité de santé's recommendations on the lethal substances and good practice (L.161-37 23° CSS): not a decree; its working group sat until 8 October 2026.; The decree in Conseil d'État on the commission de contrôle et d'évaluation (art. 15, L.1111-12-13 IV): its membership and independence.; The ministerial arrêtés designating the pharmacies à usage intérieur that prepare and dispense the substance (art. 6, L.1111-12-4 VIII; art. 16, L.5121-1).; The decree in Conseil d'État on the information system recording each step, after the CNIL's opinion (art. 15, L.1111-12-13 II).; The decree in Conseil d'État, after the CNIL's opinion, on the register of conscience-clause declarations (L.1111-12-13 I 3°).; The joint health and social security arrêté on prices and fees (art. 17 II), due by about 18 November 2026.; The decree setting when the art. 427-1 register check starts (art. 5 II), by 31 December 2028 at the latest.; The ordonnance extending the law overseas (art. 19), due within a year of promulgation.. *Watched: Droit a l'aide a mourir (dossier 'Fin de vie').* | assisted dying |
+| Standing note | GOVT | [Aide à mourir: decrees to watch](https://www.assemblee-nationale.fr/dyn/17/dossiers/fin_de_vie_17e), decrees to watch for in the Journal officiel: The decree in Conseil d'État on the procedure (art. 13, L.1111-12-11): information, the request and its confirmation, checking the conditions, access to the art. 427-1 register.; The Haute Autorité de santé's recommendations on the lethal substances and good practice (L.161-37 23° CSS): not a decree; its working group sat until 8 October 2026.; The decree in Conseil d'État on the commission de contrôle et d'évaluation (art. 15, L.1111-12-13 IV): its membership and independence.; The ministerial arrêtés designating the pharmacies à usage intérieur that prepare and dispense the substance (art. 6, L.1111-12-4 VIII; art. 16, L.5121-1).; The decree in Conseil d'État on the information system recording each step, after the CNIL's opinion (art. 15, L.1111-12-13 II).; The decree in Conseil d'État, after the CNIL's opinion, on the register of conscience-clause declarations (L.1111-12-13 I 3°).; The joint health and social security arrêté on prices and fees (art. 17 II), due by about 18 November 2026.; The decree setting when the art. 427-1 register check starts (art. 5 II), by 31 December 2028 at the latest.; The ordonnance extending the law overseas (art. 19), due within a year of promulgation.. *This standing note lists the decrees, arrêtés and recommendations still awaited to put France's aide à mourir (assisted dying) law into effect, covering the procedure, the oversight commission, pharmacies and prices.* | assisted dying |
 
 ## Further afield · Mon 2 November to 27 December
 
@@ -22,8 +22,8 @@ _Assemblée nationale and Sénat. Edition 4, covering 20 October 2026 to 21 Octo
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Tue 6 Oct | ASSEMBLÉE NATIONALE | [QE 18741](https://questions.assemblee-nationale.fr/q17/17-18741QE.htm), Mme Constance de Pélichy (LIOT): *Coparentalité après séparation et projet familial* | to Ministère de la justice |
-| Tue 6 Oct | ASSEMBLÉE NATIONALE | [QE 18742](https://questions.assemblee-nationale.fr/q17/17-18742QE.htm), M. Yannick Monnet (GDR): *Inégalité dans les règles d'établissement de la filiation lors d'une AMP* | to Ministère délégué auprès du Premier ministre, chargé de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations |
+| Tue 6 Oct | ASSEMBLÉE NATIONALE | [QE 18741](https://questions.assemblee-nationale.fr/q17/17-18741QE.htm), Mme Constance de Pélichy (LIOT): *Coparentalité après séparation et projet familial* | Constance de Pélichy (LIOT) asked the Ministry of Justice about co-parenting after separation and family planning; no answer is recorded. The question concerns how parental responsibility is shared when a couple separates. |
+| Tue 6 Oct | ASSEMBLÉE NATIONALE | [QE 18742](https://questions.assemblee-nationale.fr/q17/17-18742QE.htm), M. Yannick Monnet (GDR): *Inégalité dans les règles d'établissement de la filiation lors d'une AMP* | Yannick Monnet (GDR) asked the minister for equality between women and men about unequal rules for establishing legal parentage after medically assisted procreation; no answer is recorded. The question concerns how the law assigns parentage in assisted reproduction. |
 
 ## Petitions
 
@@ -54,14 +54,13 @@ _Assemblée nationale and Sénat. Edition 4, covering 20 October 2026 to 21 Octo
 | DLR5L17N53187 | - | none set | free speech and civil liberties | Protect minors from the risks of social networks (ppl25-304): the under-15 social media rule and age checks. | no change |
 | DLR5L17N53403 | - | none set | sex-based rights | Droits des personnes LGBTQIA+, intersex children and 'reconnaissance du genre a l'etat civil'. | no change |
 
-> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
 **2 item(s) on our ground**: 1 new item, 1 petition or consultation; none watched.
 
 Leading:
-- Petition or consultation: *Repérer la désinformation et sanctionner sa diffusion délibérée* (free speech and civil liberties)
 - New item: *La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau d…* (religious freedom)
 
 ### New on our ground
@@ -69,6 +68,7 @@ Leading:
 - **New item** · DLR5L17N55124 · 20 Oct · religious freedom · tier 1
   *La nécessité pour l’Union européenne de se doter d’une stratégie contre l’entrisme islamiste et l’influence du réseau des Frères musulmans*
   Résolution; latest act on 20 October 2026. Status: “Renvoi préalable”.
+  _Judge 2/3: A new French resolution urges an EU strategy against Islamist entryism and the Muslim Brotherhood. It is a political signal on religion in public life, not binding law, so it merits a digest line._
   [Source](https://www.assemblee-nationale.fr/dyn/17/dossiers/necessite_Union_europeenne_doter_strategie_cvontre_entrisme_islamiste_influence_reseau_Freres_musulmans)
 
 ### Petitions and consultations
@@ -76,6 +76,7 @@ Leading:
 - **Petition or consultation** · an:i-7288 · 21 Oct · free speech and civil liberties · tier 1
   *Repérer la désinformation et sanctionner sa diffusion délibérée*
   Petition (Commission des affaires culturelles et de l'éducation): new in this edition. Status: “Enregistrée”.
+  _Judge 1/3: A petition to punish deliberate disinformation has three signatures against 100,000 needed. It signals appetite for speech controls, but has no momentum, so it is background only._
   Signatures: 3; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 9 October 2026, closes 19 June 2029.
   In its own words: “La désinformation est un phénomène grave dont l’ampleur et les effets ne sont pas mesurés de manière”

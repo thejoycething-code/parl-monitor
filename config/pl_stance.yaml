@@ -4135,3 +4135,231 @@ divisions:
     why_nay: "Voted Przeciw on 10/29 (Citizens' bill: protects expressing views grounded in one's religion in the Criminal Code): against rejecting it, with CitizenGO's position."
     reasoning: "Area 7 (free speech and civil liberties), 8 (religious freedom). Bill direction on file for 10/29 (a draft): passing it is WITH us -- Citizens' bill: protects expressing views grounded in one's religion in the Criminal Code. Carried over from the 9th term. This vote is a motion to reject the text (the sides are swapped), so Za is against us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-11"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "pl-10-10-14"
+    status: needs_reading
+    title: "poprawki nr 1-3"
+    "on": "Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy społecznej oraz niektórych innych ustaw (druki nr 274, 305 i 305-A)"
+    dated: "2024-04-26"
+    chamber: "sejm"
+    areas: [6, 8]
+    tier: 1
+    result: "Za 195, Przeciw 233"
+    lobbies: "Za: PiS 174, Konfederacja 17, Kukiz15 2, KO 1, niez. 1. Przeciw: KO 148, Polska2050-TD 31, PSL-TD 28, Lewica 25, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 1-3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-12-17"
+    status: needs_reading
+    title: "poprawka 2"
+    "on": "Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie sygnalistów (druki nr 317, 381 i 381-A)"
+    dated: "2024-05-23"
+    chamber: "sejm"
+    areas: [9]
+    tier: 1
+    result: "Za 236, Przeciw 170, Abstain 21"
+    lobbies: "Za: KO 152, Polska2050-TD 31, PSL-TD 27, Lewica 25, niez. 1. Przeciw: PiS 169, niez. 1. Abstain: Konfederacja 18, Kukiz15 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-39-155"
+    status: needs_reading
+    title: "wniosek mniejszości 6"
+    "on": "Pkt. 65 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw (druki nr"
+    dated: "2025-08-05"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 197, Przeciw 238"
+    lobbies: "Za: PiS 176, Konfederacja 14, Republikanie 4, Konfederacja_KP 3. Przeciw: KO 153, PSL-TD 31, Polska2050-TD 28, Lewica 19, Razem 4, niez. 2, PiS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('wniosek mniejszości 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-61-35"
+    status: needs_reading
+    title: "poprawki nr 4 oraz 6-8"
+    "on": "Pkt. 9 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta (druki nr 2598, 2756 i 2756-A)"
+    dated: "2026-07-03"
+    chamber: "sejm"
+    areas: [7]
+    tier: 1
+    result: "Za 22, Przeciw 238, Abstain 168"
+    lobbies: "Za: Konfederacja 12, Demokracja 3, Konfederacja_KP 3, PiS 2, niez. 1, PSL-TD 1. Przeciw: KO 153, PSL-TD 30, Lewica 21, Polska2050 13, Centrum 12, Razem 4, niez. 4, PiS 1. Abstain: PiS 166, niez. 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 4 oraz 6-8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-65-89"
+    status: needs_reading
+    title: "wniosek mniejszości 1"
+    "on": "Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym zmieniającej niektóre ustawy (druki nr 671, 2881 i 2881-A)"
+    dated: "2026-09-18"
+    chamber: "sejm"
+    areas: [6, 8]
+    tier: 1
+    result: "Za 7, Przeciw 249, Abstain 181"
+    lobbies: "Za: Razem 4, niez. 2, PSL-TD 1. Przeciw: KO 149, PSL-TD 30, Lewica 20, Centrum 15, Konfederacja 15, Polska2050 12, niez. 4, Konfederacja_KP 3, Demokracja 1. Abstain: PiS 139, RozwojPlus 38, Demokracja 2, Konfederacja 1, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-10"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-23"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "głosowanie nad całością projektu."
+    "on": "Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/223"
+    result: "Za 233, Przeciw 203, Abstain 1"
+    lobbies: "Za: KO 152, PSL-TD 24, Lewica 21, Polska2050 14, Centrum 14, Razem 4, niez. 4. Przeciw: PiS 136, RozwojPlus 38, Konfederacja 15, PSL-TD 5, Demokracja 4, Konfederacja_KP 3, niez. 2. Abstain: PSL-TD 1"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted Za on 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Przeciw on 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for 10/223 (a draft): passing it is AGAINST us -- Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic ground restored). This vote is a vote on the whole text or the motion itself, so Za is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-3"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-23"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "wniosek o odrzucenie w całości projektu."
+    "on": "Pkt. 2 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 611, 3202 i 3202-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/611"
+    result: "Za 206, Przeciw 230, Abstain 1"
+    lobbies: "Za: PiS 137, RozwojPlus 38, Konfederacja 15, PSL-TD 8, Demokracja 4, Konfederacja_KP 3, niez. 1. Przeciw: KO 152, Lewica 21, PSL-TD 21, Polska2050 14, Centrum 14, niez. 4, Razem 4. Abstain: PSL-TD 1"
+    vote_kind: "reject"
+    yea: 2
+    why_yea: "Voted Za on 10/611 (Kodeks karny: partial decriminalisation of abortion and of helping a woman to one): for rejecting it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Przeciw on 10/611 (Kodeks karny: partial decriminalisation of abortion and of helping a woman to one): against rejecting it, against CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for 10/611 (a draft): passing it is AGAINST us -- Kodeks karny: partial decriminalisation of abortion and of helping a woman to one. A motion to reject at first reading failed on 8 November 2024, 216 to 232. This vote is a motion to reject the text (the sides are swapped), so Za is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-4"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-23"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "głosowanie nad całością projektu."
+    "on": "Pkt. 2 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy - Kodeks karny (druki nr 611, 3202 i 3202-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/611"
+    result: "Za 217, Przeciw 213, Abstain 3"
+    lobbies: "Za: KO 152, Lewica 21, Centrum 14, Polska2050 12, PSL-TD 10, niez. 4, Razem 4. Przeciw: PiS 137, RozwojPlus 38, Konfederacja 15, PSL-TD 14, Demokracja 4, Konfederacja_KP 3, Polska2050 1, niez. 1. Abstain: PSL-TD 2, Polska2050 1"
+    vote_kind: "final"
+    yea: -2
+    why_yea: "Voted Za on 10/611 (Kodeks karny: partial decriminalisation of abortion and of helping a woman to one): for passing it, against CitizenGO's position."
+    nay: 2
+    why_nay: "Voted Przeciw on 10/611 (Kodeks karny: partial decriminalisation of abortion and of helping a woman to one): against passing it, with CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for 10/611 (a draft): passing it is AGAINST us -- Kodeks karny: partial decriminalisation of abortion and of helping a woman to one. A motion to reject at first reading failed on 8 November 2024, 216 to 232. This vote is a vote on the whole text or the motion itself, so Za is against us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-5"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-10-23"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "wniosek o odrzucenie w całości projektu."
+    "on": "Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/223"
+    result: "Za 200, Przeciw 233, Abstain 4"
+    lobbies: "Za: PiS 136, RozwojPlus 38, Konfederacja 15, Demokracja 4, Konfederacja_KP 3, niez. 2, PSL-TD 2. Przeciw: KO 152, PSL-TD 24, Lewica 21, Polska2050 14, Centrum 14, Razem 4, niez. 4. Abstain: PSL-TD 3, PiS 1"
+    vote_kind: "reject"
+    yea: 2
+    why_yea: "Voted Za on 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ): for rejecting it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Przeciw on 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ): against rejecting it, against CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for 10/223 (a draft): passing it is AGAINST us -- Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic ground restored). This vote is a motion to reject the text (the sides are swapped), so Za is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-6"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/223"
+    result: "Za 255, Przeciw 171, Abstain 8"
+    lobbies: "Za: KO 152, Lewica 21, PSL-TD 21, Konfederacja 15, Polska2050 14, Centrum 14, niez. 6, Razem 4, Demokracja 4, Konfederacja_KP 3, RozwojPlus 1. Przeciw: PiS 135, RozwojPlus 34, PSL-TD 2. Abstain: PSL-TD 7, RozwojPlus 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion). The bill's direction (10/223: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-7"
+    status: needs_reading
+    title: "wniosek mniejszości 1"
+    "on": "Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/223"
+    result: "Za 31, Przeciw 399, Abstain 3"
+    lobbies: "Za: Konfederacja 15, Razem 4, niez. 3, Demokracja 3, Konfederacja_KP 3, Polska2050 2, KO 1. Przeciw: KO 148, PiS 137, RozwojPlus 36, PSL-TD 27, Lewica 21, Centrum 14, Polska2050 12, niez. 3, Demokracja 1. Abstain: RozwojPlus 2, PSL-TD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion). The bill's direction (10/223: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-8"
+    status: needs_reading
+    title: "wniosek mniejszości 2"
+    "on": "Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/223"
+    result: "Za 26, Przeciw 398, Abstain 10"
+    lobbies: "Za: Konfederacja 15, Demokracja 3, Konfederacja_KP 3, niez. 2, Polska2050 2, PiS 1. Przeciw: KO 152, PiS 135, RozwojPlus 34, PSL-TD 28, Lewica 21, Centrum 13, Polska2050 12, niez. 3. Abstain: Razem 4, RozwojPlus 3, PSL-TD 2, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion). The bill's direction (10/223: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "pl-10-67-9"
+    status: needs_reading
+    title: "poprawka 2"
+    "on": "Pkt. 3 Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży (druki nr 223, 3203 i 3203-A)"
+    dated: "2026-10-20"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    watched: "10/223"
+    result: "Za 252, Przeciw 172, Abstain 12"
+    lobbies: "Za: KO 152, PSL-TD 22, Lewica 21, Konfederacja 15, Polska2050 14, Centrum 12, niez. 5, Razem 4, Demokracja 4, Konfederacja_KP 3. Przeciw: PiS 137, RozwojPlus 33, PSL-TD 2. Abstain: PSL-TD 6, RozwojPlus 5, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion). The bill's direction (10/223: against) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"

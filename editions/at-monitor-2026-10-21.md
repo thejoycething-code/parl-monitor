@@ -20,9 +20,9 @@ _Nationalrat and Bundesrat. Edition 4, covering 18 October 2026 to 21 October 20
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Fri 16 Oct | NATIONALRAT | [XXVIII/J/7312](https://www.parlament.gv.at/gegenstand/XXVIII/J/7312): *Inkonsequente Vollziehung des Anti-Gesichtsverhüllungsgesetzes - Frist für die Beantwortung 16.12.2026 (FPÖ)* | no answer yet, due 16 Dec; The FPÖ presses the government on enforcing the face covering ban, which touches religious dress and expression. The answer is due by 16 December, so it is edition material, not an urgent trigger. |
-| Tue 6 Oct | NATIONALRAT | [XXVIII/J/7143](https://www.parlament.gv.at/gegenstand/XXVIII/J/7143): *Bilanz über Eheschließungen und Verpartnerungen - Frist für die Beantwortung 06.12.2026 (FPÖ)* | no answer yet, due 6 Dec |
-| Mon 5 Oct | NATIONALRAT | [XXVIII/J/7132](https://www.parlament.gv.at/gegenstand/XXVIII/J/7132): *Folgeanfrage zu 6329/J "Aktuelle Maßnahmen zum Schutz von Sexarbeitern und gegen Menschenhandel" - Frist für die Beantwortung 05.12.2026 (FPÖ)* | no answer yet, due 5 Dec |
+| Fri 16 Oct | NATIONALRAT | [XXVIII/J/7312](https://www.parlament.gv.at/gegenstand/XXVIII/J/7312): *Inkonsequente Vollziehung des Anti-Gesichtsverhüllungsgesetzes - Frist für die Beantwortung 16.12.2026 (FPÖ)* | The FPÖ submitted a written question on inconsistent enforcement of the law banning face coverings; no answer is recorded, and the deadline for one is 16 December 2026. The law bears on religious dress such as face veils. |
+| Tue 6 Oct | NATIONALRAT | [XXVIII/J/7143](https://www.parlament.gv.at/gegenstand/XXVIII/J/7143): *Bilanz über Eheschließungen und Verpartnerungen - Frist für die Beantwortung 06.12.2026 (FPÖ)* | The FPÖ submitted a written question asking for an overview of marriages and registered partnerships; no answer is recorded, and the deadline for one is 6 December 2026. The question concerns how marriage is used and recorded. |
+| Mon 5 Oct | NATIONALRAT | [XXVIII/J/7132](https://www.parlament.gv.at/gegenstand/XXVIII/J/7132): *Folgeanfrage zu 6329/J "Aktuelle Maßnahmen zum Schutz von Sexarbeitern und gegen Menschenhandel" - Frist für die Beantwortung 05.12.2026 (FPÖ)* | The FPÖ submitted a follow-up to question 6329/J on current measures to protect sex workers and to combat human trafficking; no answer is recorded, and the deadline for one is 5 December 2026. The question concerns how the state regulates prostitution and responds to trafficking. |
 
 ## Petitions
 
@@ -98,7 +98,7 @@ The Land parliaments' own documents on our ground: seven of the nine Landtage, e
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Draft Verordnungen in Begutachtung (mirrored from gov docs): read 2026-10-21, 0 in the window, 0 on our ground.
 - Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 21 October 2026.
+- Store last read 23 October 2026.
 - Votes are read from the history pages of items on our ground; a namentliche Abstimmung's member names (phase 1b) are not read yet.
 - Classification is on titles only (taxonomy-atch); the Parliament's Schlagworte are stored, not matched.
 - Petitions and consultations: Ministerialentwürfe in Begutachtung: read 21 October 2026, 13 listed, 0 on our ground (144 drafts in the period, 13 in or just past Begutachtung); Petitionen and Bürgerinitiativen: read 21 October 2026, 44 listed, 2 on our ground (open Petitionen and Bürgerinitiativen); registered Volksbegehren (BMI): read 21 October 2026, 38 listed, 3 on our ground (registered, collecting declarations; no counts published).

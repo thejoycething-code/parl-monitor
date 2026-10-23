@@ -18,9 +18,11 @@ _Cámara de Diputados. Edition 3, covering 13 October 2026 to 21 October 2026. F
 
 ## Secondary legislation
 
-*Regulations and decrees on our issues that moved in this edition's window, followed through their stages (titles verbatim; deadlines are rows of the tables above).*
+*Regulations and decrees on our issues: 1 moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).*
 
-- [Decreto de entornos digitales seguros para niñas, niños y adolescentes.](https://sidof.segob.gob.mx/notas/5801237) (regulation, Presidencia de la Republica) · Registered 2026-10-14 · parental rights and education · free speech and civil liberties
+| Instrument | Procedure | Status | Issue |
+|---|---|---|---|
+| [Decreto de entornos digitales seguros para niñas, niños y adolescentes.](https://sidof.segob.gob.mx/notas/5801237) (regulation, Presidencia de la Republica) | none recorded | **Moved since the last edition.** Registered 2026-10-14 | parental rights and education · free speech and civil liberties |
 
 ## Reference
 
@@ -41,7 +43,7 @@ _Cámara de Diputados. Edition 3, covering 13 October 2026 to 21 October 2026. F
 | 66/7722 | - | none set | surrogacy and embryology | Maternidad subrogada: new article 67 Bis of the Ley General de Salud (PVEM, Carrillo Soberanis). | no change |
 | 66/774 | - | none set | abortion · religious freedom | Conscientious objection for health professionals, Ley General de Salud (PAN, Ramírez Barba): the positive flank. | no change |
 
-> **How to read this edition.** Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Mexico store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-mx.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote carries each deputy's position and group at the vote. The Senate is not read (MX4, its robots.txt) and appears only where its minutas reach the Chamber. This edition is fortnightly (X9). Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-mx.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -52,14 +54,16 @@ Leading:
 
 ### New on our ground
 
-- **New item** · 66/7978 · 13 Oct · parental rights and education, free speech and civil liberties · tier 1
-  *Que expide la Ley General de Protección del Desarrollo Evolutivo de las Niñas, Niños y Adolescentes en Entornos Digitales.*
-  Iniciativa from a deputy or group (PVEM). Now: sent to committee. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia, con opinión de la Comisión de Presupuesto y Cuenta Pública”.
-  [Source](https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261013-II-3-2.pdf#page=35)
 - **New item** · 66/7954 · 13 Oct · free speech and civil liberties · tier 2
   *Que reforma los artículos 20 Quáter y 20 Sexies, y adiciona un 20 Septies a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencias, en materia de violencia digital facilitada por inteligencia artificial.*
   Iniciativa from a deputy or group (Morena). Now: sent to committee. Status: “Turnada a la Comisión de Igualdad de Género”.
+  _Judge 2/3: A Morena initiative would add AI-enabled digital violence to the women's violence law. Check how broadly it defines online harm, as vague wording could chill speech._
   [Source](https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261013-II-1-3.pdf#page=85)
+- **New item** · 66/7978 · 13 Oct · parental rights and education, free speech and civil liberties · tier 1
+  *Que expide la Ley General de Protección del Desarrollo Evolutivo de las Niñas, Niños y Adolescentes en Entornos Digitales.*
+  Iniciativa from a deputy or group (PVEM). Now: sent to committee. Status: “Turnada a la Comisión de Derechos de la Niñez y Adolescencia, con opinión de la Comisión de Presupuesto y Cuenta Pública”.
+  _Judge 2/3: A PVEM initiative for a general law on children's protection online is in committee. It could bring parental role and online safety overreach questions, so read the text before it moves._
+  [Source](https://gaceta.diputados.gob.mx/PDF/66/2026/oct/20261013-II-3-2.pdf#page=35)
 - **New item** · 66/7976 · 13 Oct · free speech and civil liberties · tier 2
   *Que reforma y adiciona diversas disposiciones de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, del Código Penal Federal, de la Ley General de los Derechos de Niñas, Niños y Adolescentes y de la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, en materia de derechos digitales, datos e identidad biométrica de la niñez y adolescencia.*
   Iniciativa from a deputy or group (PVEM). Now: sent to committee. Status: “Turnada a las Comisiones Unidas de Gobernación y Población, y de Derechos de la Niñez y Adolescencia, con opinión de la Comisión de Justicia”.

@@ -1,12 +1,12 @@
 # Italy 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 59 readings waiting in `config/it_stance.yaml` (2 proposed, 13 procedural, 44 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-it-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-23, by rules, no AI call. **This list confirms nothing.** It ranks the 117 readings waiting in `config/it_stance.yaml` (2 proposed, 13 procedural, 102 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-it-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc it --confirm camera-vs19_563_004 camera-vs19_563_003 camera-vs19_576_018 camera-vs19_576_001 camera-vs19_576_014 camera-vs19_576_016 camera-vs19_576_017 camera-vs19_576_019 camera-vs19_576_021 camera-vs19_576_022 camera-vs19_576_032 senato-19-424-12 senato-19-424-13 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc it --confirm camera-vs19_563_004 camera-vs19_563_003 camera-vs19_576_018 camera-vs19_576_001 camera-vs19_576_014 camera-vs19_576_016 camera-vs19_576_017 camera-vs19_576_019 camera-vs19_576_021 camera-vs19_576_022 camera-vs19_576_032 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -89,7 +89,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc it --confirm camera-vs19_576_014 --by 'Christopher Joyce'`
 
-### 8. `camera-vs19_576_016` EM 3.3 - Votazione
+### 8. `camera-vs19_626_001` MOZ 1-545 NF - Votazione
+
+- **Why first (33 points):** tier 1; close-ish: 122-142; split M-ALT (3 against their group); this year.
+- **When / result:** 2026-03-04; Camera; Respinta
+- **Area:** abortion, sex-based rights, parental rights and education, surrogacy and embryology
+- **Lobbies:** Favorevole: PD-IDP 62, M5S 33, AVS 9, APERRE 6, IVICRE 4, M-MIN 4, M-ALT 3, M-+EUR 1. Contrario: FDI 73, LEGA 32, FI-PPE 30, NM-M-C 4, M-ALT 3
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('MOZ 1-545 NF - Votazione'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('MOZ 1-545 NF - Votazione'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camera-vs19_626_001` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm camera-vs19_626_001 --by 'Christopher Joyce'`
+
+### 9. `camera-vs19_576_016` EM 3.3 - Votazione
 
 - **Why first (33 points):** amendment-level (lower); watched bill 19/C.2423; contested: 99-138; meaning line ready; this year.
 - **When / result:** 2025-12-02; Camera; Respinta
@@ -100,7 +111,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc it --confirm camera-vs19_576_016 --by 'Christopher Joyce'`
 
-### 9. `camera-vs19_576_017` EM 3.6 - Votazione
+### 10. `camera-vs19_576_017` EM 3.6 - Votazione
 
 - **Why first (33 points):** amendment-level (lower); watched bill 19/C.2423; contested: 101-140; meaning line ready; this year.
 - **When / result:** 2025-12-02; Camera; Respinta
@@ -111,7 +122,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc it --confirm camera-vs19_576_017 --by 'Christopher Joyce'`
 
-### 10. `camera-vs19_576_019` ART AGG 3.02 - Votazione
+### 11. `camera-vs19_576_019` ART AGG 3.02 - Votazione
 
 - **Why first (33 points):** amendment-level (lower); watched bill 19/C.2423; contested: 98-141; meaning line ready; this year.
 - **When / result:** 2025-12-02; Camera; Respinta
@@ -122,7 +133,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc it --confirm camera-vs19_576_019 --by 'Christopher Joyce'`
 
-### 11. `camera-vs19_576_021` ODG 9/2423-A E ABB/2 - Votazione Ordine del giorno 9/2423-A E ABB/2
+### 12. `camera-vs19_576_021` ODG 9/2423-A E ABB/2 - Votazione Ordine del giorno 9/2423-A E ABB/2
 
 - **Why first (33 points):** amendment-level (lower); watched bill 19/C.2423; contested: 92-134; meaning line ready; this year.
 - **When / result:** 2025-12-02; Camera; Respinta
@@ -133,7 +144,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc it --confirm camera-vs19_576_021 --by 'Christopher Joyce'`
 
-### 12. `camera-vs19_576_022` ODG 9/2423-A E ABB/3 - Votazione Ordine del giorno 9/2423-A E ABB/3
+### 13. `camera-vs19_576_022` ODG 9/2423-A E ABB/3 - Votazione Ordine del giorno 9/2423-A E ABB/3
 
 - **Why first (33 points):** amendment-level (lower); watched bill 19/C.2423; contested: 94-136; meaning line ready; this year.
 - **When / result:** 2025-12-02; Camera; Respinta
@@ -144,7 +155,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc it --confirm camera-vs19_576_022 --by 'Christopher Joyce'`
 
-### 13. `camera-vs19_576_032` ODG 9/2423-A E ABB/14 - Votazione Ordine del giorno 9/2423-A E ABB/14
+### 14. `camera-vs19_576_032` ODG 9/2423-A E ABB/14 - Votazione Ordine del giorno 9/2423-A E ABB/14
 
 - **Why first (33 points):** amendment-level (lower); watched bill 19/C.2423; contested: 90-134; meaning line ready; this year.
 - **When / result:** 2025-12-02; Camera; Respinta
@@ -154,17 +165,6 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Non-binding motion for teacher training funds and staffing for classroom supervision; resourcing, no clear stake.)
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc it --confirm camera-vs19_576_032 --by 'Christopher Joyce'`
-
-### 14. `camera-vs19_659_006` MOZ 1-571 - Votazione
-
-- **Why first (32 points):** tier 1; contested: 151-111; split FI-PPE, MISTO (7 against their group); this year.
-- **When / result:** 2026-05-13; Camera; Approvata; Favorevole 151, Contrario 111, Abstain 1
-- **Area:** religious freedom, marriage and family, migration
-- **Lobbies:** Favorevole: FDI 77, FI-PPE 33, LEGA 33, MISTO 7, NM(N-C-U-I)-M 1. Contrario: PD-IDP 54, M5S 30, AZ-PER-RE 8, AVS 7, IV-C-RE 5, MISTO 4, FI-PPE 3. Abstain: MISTO 1
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('MOZ 1-571 - Votazione'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('MOZ 1-571 - Votazione'): read the question put, then write yea/nay.))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camera-vs19_659_006` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm camera-vs19_659_006 --by 'Christopher Joyce'`
 
 ### 15. `camera-vs19_582_004` MOZ 1-529 - Votazione
 
@@ -177,7 +177,29 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('MOZ 1-529 - Votazione'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camera-vs19_582_004` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm camera-vs19_582_004 --by 'Christopher Joyce'`
 
-### 16. `camera-vs19_582_002` MOZ 1-524 - Votazione
+### 16. `camera-vs19_179_020` Mozione n. 1-00193 limitatamente al capoverso trentaduesimo della parte dispositiva, QUARTINI ANDREA (M5S) ed altri - Votazione Mozione 1_00
+
+- **Why first (31 points):** tier 1; close-ish: 134-156; split FDI, FI-PPE, LEGA (6 against their group).
+- **When / result:** 2023-10-17; Camera; Respinta; Favorevole 134, Contrario 156, Abstain 7
+- **Area:** abortion
+- **Lobbies:** Favorevole: PD-IDP 63, M5S 41, AZ-PER-RE 13, AVS 9, FI-PPE 4, MISTO 2, LEGA 1, FDI 1. Contrario: FDI 90, LEGA 41, FI-PPE 21, NM(N-C-U-I)-M 4. Abstain: MISTO 5, LEGA 2
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Mozione n. 1-00193 limitatamente al capoverso trentaduesimo della parte dispositiva, QUARTINI ANDREA (M5S) ed altri - Vo'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Mozione n. 1-00193 limitatamente al capoverso trentaduesimo della parte dispositiva, Q))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camera-vs19_179_020` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm camera-vs19_179_020 --by 'Christopher Joyce'`
+
+### 17. `camera-vs19_582_001` MOZ 1-519 NF - Votazione
+
+- **Why first (26 points):** tier 1; contested: 103-142; split M-ALT (1 against their group); this year.
+- **When / result:** 2025-12-11; Camera; Respinta
+- **Area:** free speech and civil liberties
+- **Lobbies:** Favorevole: PD-IDP 57, M5S 35, AVS 9, M-+EUR 1, M-ALT 1. Contrario: FDI 80, LEGA 34, FI-PPE 24, NM-M-C 3, M-ALT 1. Abstain: APERRE 4, IVICRE 4, M-MIN 4, M-ALT 2, NM-M-C 1
+- Meaning: none yet (no line from a person, the judge or the rules).
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('MOZ 1-519 NF - Votazione'): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('MOZ 1-519 NF - Votazione'): read the question put, then write yea/nay.))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camera-vs19_582_001` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm camera-vs19_582_001 --by 'Christopher Joyce'`
+
+### 18. `camera-vs19_582_002` MOZ 1-524 - Votazione
 
 - **Why first (26 points):** tier 1; contested: 145-109; split M-ALT (1 against their group); this year.
 - **When / result:** 2025-12-11; Camera; Approvata
@@ -188,7 +210,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('MOZ 1-524 - Votazione'): read the question put, then write yea/nay.))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `camera-vs19_582_002` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm camera-vs19_582_002 --by 'Christopher Joyce'`
 
-### 17. `senato-19-424-10` Em. 2.0.2 (1a parte) , D'Elia e altri
+### 19. `senato-19-424-10` Em. 2.0.2 (1a parte) , D'Elia e altri
 
 - **Why first (25 points):** amendment-level (lower); watched bill 19/S.1735; meaning line ready; this year.
 - **When / result:** 2026-06-04; Senato; respinto; Favorevole 49, Contrario 80
@@ -200,7 +222,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Split vote (1st part only).)
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senato-19-424-10` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm senato-19-424-10 --by 'Christopher Joyce'`
 
-### 18. `senato-19-424-11` Em. 2.0.104, Maiorino e altri
+### 20. `senato-19-424-11` Em. 2.0.104, Maiorino e altri
 
 - **Why first (25 points):** amendment-level (lower); watched bill 19/S.1735; meaning line ready; this year.
 - **When / result:** 2026-06-04; Senato; respinto; Favorevole 49, Contrario 80
@@ -212,43 +234,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (amendment read, side unclear: Off the bill's subject; may be better not_scored.)
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senato-19-424-11` in config/it_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc it --confirm senato-19-424-11 --by 'Christopher Joyce'`
 
-### 19. `senato-19-424-12` Emm. 3.1 e 3.2
-
-- **Why first (25 points):** amendment-level (lower); watched bill 19/S.1735; meaning line ready; this year.
-- **When / result:** 2026-06-04; Senato; respinto; Favorevole 48, Contrario 79
-- **On:** Disposizioni in materia di consenso informato in ambito scolastico
-- **Area:** parental rights and education
-- **Lobbies:** Favorevole: PD-IDP 24, M5S 15, IV-CR 4, Misto 3, Aut (SVP-PATT, Cb) 2. Contrario: FdI 49, LSP-PSd'Az 16, FI-BP-PPE 11, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 3
-- Meaning: **Favorevole** = adopted amendments 3.1 and 3.2, voted together, changing article 3 of the school informed-consent bill; **Contrario** = rejected those two amendments, leaving article 3 of the school informed-consent bill as drafted. _(read by the free session judge)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Deletes Article 3, the no-new-costs financial clause; a budgetary point with no direct effect on parental consent.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc it --confirm senato-19-424-12 --by 'Christopher Joyce'`
-
-### 20. `senato-19-424-13` Em. 3.3, D'Elia e altri
-
-- **Why first (25 points):** amendment-level (lower); watched bill 19/S.1735; meaning line ready; this year.
-- **When / result:** 2026-06-04; Senato; respinto; Favorevole 48, Contrario 78
-- **On:** Disposizioni in materia di consenso informato in ambito scolastico
-- **Area:** parental rights and education
-- **Lobbies:** Favorevole: PD-IDP 24, M5S 15, IV-CR 4, Misto 3, Aut (SVP-PATT, Cb) 2. Contrario: FdI 49, LSP-PSd'Az 15, FI-BP-PPE 11, Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP 3
-- Meaning: **Favorevole** = adopted amendment 3.3 to article 3 of the school informed-consent bill; **Contrario** = rejected that amendment, leaving article 3 of the school informed-consent bill as drafted. _(read by the free session judge)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Replaces the no-new-costs clause with EUR 5 million a year for alternative activities for pupils opted out; funding )
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc it --confirm senato-19-424-13 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **abortion** (3 waiting): #52 `camera-vs19_331_097` 2024-07-23, -2 pts; #53 `camera-vs19_331_123` 2024-07-23, -2 pts; #54 `camera-vs19_331_124` 2024-07-23, -2 pts
-- **assisted dying** (5 waiting): #28 `camera-vs19_426_034` 2025-02-11, 10 pts; #30 `camera-vs19_414_029` 2025-01-22, 10 pts; #51 `camera-vs19_336_113` 2024-07-30, -2 pts
-- **conversion practices** (3 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #43 `camera-vs19_618_001` 2026-02-18, 0 pts; #44 `camera-vs19_618_004` 2026-02-18, 0 pts
-- **sex-based rights** (4 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #33 `camera-vs19_367_004` 2024-10-17, 5 pts; #43 `camera-vs19_618_001` 2026-02-18, 0 pts
-- **parental rights and education** (29 waiting): #1 `camera-vs19_563_004` 2025-11-11, 85 pts; #2 `camera-vs19_563_003` 2025-11-11, 75 pts; #3 `camera-vs19_618_002` 2026-02-18, 44 pts
-- **free speech and civil liberties** (10 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #15 `camera-vs19_582_004` 2025-12-11, 32 pts; #16 `camera-vs19_582_002` 2025-12-11, 26 pts
-- **religious freedom** (1 waiting): #14 `camera-vs19_659_006` 2026-05-13, 32 pts
-- **marriage and family** (7 waiting): #14 `camera-vs19_659_006` 2026-05-13, 32 pts; #34 `camera-vs19_367_013` 2024-10-17, 5 pts; #36 `camera-vs19_683_009` 2026-06-30, 4 pts
-- **surrogacy and embryology** (4 waiting): #24 `camera-vs19_147_033` 2023-07-26, 23 pts; #41 `camera-vs19_402_109` 2024-12-20, 3 pts; #45 `camera-vs19_147_013` 2023-07-26, 0 pts
-- **migration** (4 waiting): #14 `camera-vs19_659_006` 2026-05-13, 32 pts; #25 `camera-vs19_548_001` 2025-10-15, 13 pts; #26 `camera-vs19_548_003` 2025-10-15, 10 pts
-- **prostitution and trafficking** (6 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #25 `camera-vs19_548_001` 2025-10-15, 13 pts; #26 `camera-vs19_548_003` 2025-10-15, 10 pts
+- **abortion** (14 waiting): #8 `camera-vs19_626_001` 2026-03-04, 33 pts; #16 `camera-vs19_179_020` 2023-10-17, 31 pts; #26 `camera-vs19_314_040` 2024-06-26, 24 pts
+- **assisted dying** (10 waiting): #28 `camera-vs19_598_002` 2026-01-21, 22 pts; #30 `camera-vs19_426_034` 2025-02-11, 22 pts; #35 `camera-vs19_475_012` 2025-05-06, 18 pts
+- **conversion practices** (3 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #92 `camera-vs19_618_001` 2026-02-18, 0 pts; #93 `camera-vs19_618_004` 2026-02-18, 0 pts
+- **sex-based rights** (12 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #8 `camera-vs19_626_001` 2026-03-04, 33 pts; #33 `camera-vs19_367_004` 2024-10-17, 20 pts
+- **parental rights and education** (44 waiting): #1 `camera-vs19_563_004` 2025-11-11, 85 pts; #2 `camera-vs19_563_003` 2025-11-11, 75 pts; #3 `camera-vs19_618_002` 2026-02-18, 44 pts
+- **free speech and civil liberties** (17 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #15 `camera-vs19_582_004` 2025-12-11, 32 pts; #17 `camera-vs19_582_001` 2025-12-11, 26 pts
+- **religious freedom** (1 waiting): #40 `camera-vs19_288_016` 2024-05-07, 16 pts
+- **marriage and family** (23 waiting): #29 `camera-vs19_452_003` 2025-03-20, 22 pts; #38 `camera-vs19_367_013` 2024-10-17, 16 pts; #52 `camera-vs19_128_003` 2023-06-28, 12 pts
+- **surrogacy and embryology** (6 waiting): #8 `camera-vs19_626_001` 2026-03-04, 33 pts; #27 `camera-vs19_147_033` 2023-07-26, 23 pts; #70 `camera-vs19_402_109` 2024-12-20, 6 pts
+- **migration** (11 waiting): #42 `camera-vs19_046_004` 2023-01-31, 14 pts; #43 `camera-vs19_548_001` 2025-10-15, 13 pts; #53 `camera-vs19_727_035` 2026-10-14, 11 pts
+- **prostitution and trafficking** (15 waiting): #3 `camera-vs19_618_002` 2026-02-18, 44 pts; #41 `camera-vs19_168_003` 2023-09-28, 15 pts; #42 `camera-vs19_046_004` 2023-01-31, 14 pts
 
 ## How the points work
 

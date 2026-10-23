@@ -165,3 +165,19 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Conocer el Informe del Proceso de Fiscalización sobre las actuaciones institucionales y administrativas relacionadas con'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "ec-1005089"
+    status: needs_reading
+    title: "Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico ilícito de migrantes, Unificado / Aprobación del texto íntegro del Informe para"
+    "on": "Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico ilícito de migrantes, Unificado"
+    dated: "2026-10-20"
+    chamber: "asamblea"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 144, No 0"
+    lobbies: "Sí: Acción Democrática Nacional (ADN) 51, Revolución Ciudadana 48, ? 26, Pachakutik 7, 26 4, 15 3, Partido Social Cristiano 3, 16 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"

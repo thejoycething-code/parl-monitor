@@ -10,11 +10,11 @@ _Nationalrat and Ständerat. Edition 5, covering 18 October 2026 to 21 October 2
 |---|---|---|---|
 | Wed 21 Oct | CANTON BS | [Sexarbeiterinnen dank Selbstverwaltung](https://grosserrat.bs.ch/ratsbetrieb/ratsprotokolle), chamber business, Grosser Rat; also on the agenda: Stärkung des Bereichs Menschenhandel bei der Kriminalpolizei | prostitution and trafficking |
 | Thu 22 Oct | CANTON BL | [Perspektive Berufsbildung: Geschlechtergerechte MINT-Förderung ab Kindergartenbeginn](https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=51021eaaf2ec4b0ea71dbb45c88f7d66), chamber business, Landrat; also on the agenda: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des | sex-based rights · parental rights and education |
-| Mon 26 Oct | CANTON TI | [Iniziativa popolare legislativa elaborata 2 settembre 2025 presentata da Fiorenzo Dadò (primo firmatario) “Smartphone: a scuola no!” (Esame della ricevibilità - art. 38 Cost. TI)](https://www4.ti.ch/index.php?id=83064&r=1&user_gcparlamento_pi8[attid]=131457&user_gcparlamento_pi8[tatid]=104), chamber business, Gran Consiglio. *A citizen initiative to ban smartphones in Ticino schools reaches its admissibility check, a child protection and school discipline move many parents back, so it belongs in the weekly edition.* | parental rights and education |
+| Mon 26 Oct | CANTON TI | [Iniziativa popolare legislativa elaborata 2 settembre 2025 presentata da Fiorenzo Dadò (primo firmatario) “Smartphone: a scuola no!” (Esame della ricevibilità - art. 38 Cost. TI)](https://www4.ti.ch/index.php?id=83064&r=1&user_gcparlamento_pi8[attid]=131457&user_gcparlamento_pi8[tatid]=104), chamber business, Gran Consiglio. *The Ticino Grand Council examines whether the popular initiative "Smartphone: a scuola no!", submitted by Fiorenzo Dadò and concerning smartphones in schools, is admissible under the cantonal constitution.* | parental rights and education |
 | Tue 27 Oct | CANTON ZH | [28/2021 Finanzierung familienergänzende Kinderbetreuung](https://www.kantonsrat.zh.ch/ratsbetrieb/sitzungenundprotokolle), committee business, Kommission für Bildung und Kultur | marriage and family |
 | Thu 29 Oct | CANTON GE | [Initiative populaire cantonale « Pour une contraception gratuite »](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), chamber business, Grand Conseil | abortion |
 | Thu 29 Oct | CANTON ZG | [Interpellation von Philip C. Brunner, Fabio Iten, Anna Bieri, Gregor Bruhin, Thomas Gwerder, Manuela Käch, Michael Riboni](https://kr-geschaefte.zug.ch/gast/geschaefte/3091), questions, Kantonsrat | marriage and family |
-| Thu 29 Oct | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), motion, Grand Conseil; also on the agenda: Rapport du Conseil d'Etat au Grand Conseil sur la motion de Léna Strasser. *Geneva presses Bern to open assisted reproduction to single women, deliberately creating fatherless families, which makes it a federal law signal worth the weekly edition.* | marriage and family · surrogacy and embryology |
+| Thu 29 Oct | CANTON GE | [Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci, Sophie Bobillier, David Martin, Emilie Fernandez, Marjorie de Chastonay, Julien Nicolet-dit-Félix](https://ge.ch/grandconseil/sessions/seances-odj-lion/115/?session=154), motion, Grand Conseil; also on the agenda: Rapport du Conseil d'Etat au Grand Conseil sur la motion de Léna Strasser. *The Geneva Grand Council takes the health committee's report on a resolution asking the federal parliament to allow single women access to medically assisted reproduction, using the cantonal right of initiative.* | marriage and family · surrogacy and embryology |
 
 ## Further afield · Mon 2 November to 27 December
 
@@ -59,7 +59,7 @@ _Nationalrat and Ständerat. Edition 5, covering 18 October 2026 to 21 October 2
 
 ### In brief
 
-**2 item(s) on our ground**: 2 stage moves; none watched.
+**1 item(s) on our ground**: 1 stage move; none watched.
 Plus **2 item(s) in the Cantons**: 2 stage moves; none watched (their own section below).
 
 ### Stage moves
@@ -70,11 +70,6 @@ Plus **2 item(s) in the Cantons**: 2 stage moves; none watched (their own sectio
   _Judge 1/3: A Swiss domestic violence framework law motion is in committee. It touches family life only indirectly and matched on a loose term, so it is background unless the wording turns to gender definitions._
   French title: *Une loi-cadre pour la protection contre la violence domestique. Pour une réglementation contraignante de la protection, de la prévention et de la répression*
   [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254556)
-- **Stage move** · 25.461 · 20 Oct · sex-based rights · tier 2
-  *Prävention von Schusswaffentötungen in Partnerschaften. Einziehung von Schusswaffen bei konfliktbehafteten Trennungen oder bei Gewaltanwendung*
-  Parliamentary initiative 25.461, submitted by Jaccoud Jessica in the Nationalrat; status changed on 20 October 2026. Status: “In Kommission des Nationalrats”.
-  French title: *Prévention des homicides conjugaux par arme à feu. Confiscation en cas de séparation conflictuelle ou de violences*
-  [Source](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250461)
 
 ### Watchlist
 
@@ -101,9 +96,9 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Cantonal agendas marked be, bl, bs, sg, so: Source: OpenParlData.ch (https://openparldata.ch), CC BY 4.0.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Bundesrat and departmental ordinances (AS) and draft ordinances in Vernehmlassung (mirrored from gov docs): read 2026-10-21, 0 in the window, 0 on our ground.
-- Big dates are rows the free session judge scored 3 (9 of 10 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (10 of 10 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
-- Store last read 21 October 2026.
+- Store last read 23 October 2026.
 - Businesses and Nationalrat votes come from the Parliament's OData service; Ständerat votes from its session spreadsheets.
 - Matched on German (taxonomy-atch), French (taxonomy-fr) and, since CH6, Italian (taxonomy-it, Italy's list without its Italy-only terms) texts.
 - Statuses are the Parliament's own German words. Federal popular votes are a later phase; five cantonal parliaments are read since CH7 (the Cantons section).
@@ -115,9 +110,9 @@ The cantonal parliaments' own business on our ground: Zürich, Bern, Geneva, Vau
 - Landrat Basel-Landschaft is read from data.bl.ch's open-data API with the owner's written permission (13 October 2026; robots.txt there refuses programs): [Geschäfte](https://data.bl.ch/explore/assets/13090/), [Unterlagen](https://data.bl.ch/explore/assets/13130/), [Vorstösser](https://data.bl.ch/explore/assets/13140/), [Abstimmungen](https://data.bl.ch/explore/assets/13080/); free use, source must be cited (opendata.swiss terms_by), Landeskanzlei des Kantons Basel-Landschaft.
 - St. Gallen: its open-data portal's robots.txt disallows /api/ (not read); its parliament is read from its own business system instead (ratsinfo.sg.ch).
 - Aargau: www.ag.ch's robots.txt disallows /grossrat (not read); only the acts published in the Aargauische Gesetzessammlung are read.
-- Lucerne, Valais and the other sixteen cantons are not read yet ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/switzerland-cantons-scope.md)).
+- Lucerne, Valais and the other sixteen cantons' business is not read yet ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/switzerland-cantons-scope.md)); their recorded votes (totals as published) are read from OpenParlData.ch since 23 October 2026, as are Zürich's, Ticino's, Vaud's and Geneva's.
 - Cantonal titles are matched in their own language (taxonomy-atch, taxonomy-fr, taxonomy-it for Ticino); Geneva is read through its keyword search, Vaud from its lists of pending objects, Ticino from the order of the day. Basel-Stadt, Thurgau and Basel-Landschaft fall back to their parliaments' own pages (Basel-Landschaft: its newest documents on baselland.talus.ch) if their exports and APIs fail (a gap line says so).
 - Week ahead (the Parliament Webservices' Meeting and Subject records): read 21 October 2026, 0 point(s), 0 on our ground or watched. no sittings ahead in the open data (the councils sit only in session).
-- **Left out by the noise filters** (config/edition-noise-ch.yaml, config/edition-mute-ch.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-ch.yaml, config/edition-mute-ch.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

@@ -1668,3 +1668,34 @@ divisions:
     read_first: "An amendment, an article or one point ('Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 11 (migration)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "congreso-15-56-42"
+    status: needs_reading
+    title: "Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso Enmiendas 76, 80, 81, 83 y 94."
+    "on": "Dictámenes de Comisiones sobre iniciativas legislativas."
+    dated: "2024-07-23"
+    chamber: "congreso"
+    areas: [5]
+    tier: 1
+    result: "Sí 171, No 175, Abstain 1"
+    lobbies: "Sí: GP 137, GVOX 33, GMx 1. No: GS 119, GSUMAR 25, GR 7, GJxCAT 7, GEH Bildu 6, GMx 6, GV (EAJ-PNV) 5. Abstain: GMx 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso E'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "congreso-15-106-3"
+    status: needs_reading
+    title: "Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de marzo, reguladora del derecho de asociación. Enmiendas presentadas por el Grupo Parlamentario Mixto (Sr. Rego Candamil). Enmienda 3."
+    "on": "Dictámenes de Comisiones sobre iniciativas legislativas."
+    dated: "2025-04-10"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 52, No 298"
+    lobbies: "Sí: GSUMAR 27, GJxCAT 7, GR 7, GEH Bildu 6, GMx 5. No: GP 137, GS 120, GVOX 33, GV (EAJ-PNV) 5, GMx 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de marzo, reguladora del derecho de aso'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"

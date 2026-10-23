@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc es --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/es_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 6 proposed, 13 procedural (evidence only), 6 need reading, 26 confirmed (25 automatically). 37 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 6 proposed, 13 procedural (evidence only), 8 need reading, 26 confirmed (25 automatically). 37 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -163,12 +163,16 @@ Counts: 6 proposed, 13 procedural (evidence only), 6 need reading, 26 confirmed 
   - Meaning: **Sí** = to replace the bill reforming the Criminal Code to protect freedom of expression with the alternative text tabled by Vox; **No** = against replacing the bill with Vox's alternative text. _(read by the free session judge)_
 - `congreso-15-185-3` 2026-06-11 Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueb [amendment]: An amendment, an article or one point ('Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre, por el que se aprueba el texto'): which side is ours depends on its text, which the store 
   - Meaning: **Sí** = to adopt amendment 1 to the text “Proposición de Ley de modificación del Real Decreto Legislativo 8/2015, de 30 de octubre…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `congreso-15-106-3` 2025-04-10 Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de marzo, reguladora del dere [amendment]: An amendment, an article or one point ('Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de marzo, reguladora del derecho de aso'): which side is ours depends on its text, which the store 
+  - Meaning: **Sí** = to adopt amendment 3 to the text “Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 1/2002, de 22 de…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `congreso-15-85-9` 2024-12-12 Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de [amendment]: An amendment, an article or one point ('Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de texto alt'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** Vox alternative text keeps the 2015 citizen-security law instead of the reform; effect on assembly and protest freedoms pulls both ways and I could not read the text.
   - Meaning: **Sí** = voted to replace the organic bill on protecting freedoms and citizen security with the alternative text put forward by VOX; **No** = voted against replacing the bill with the VOX alternative text. _(read by the free session judge)_
 - `congreso-15-85-8` 2024-12-12 Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de [amendment]: An amendment, an article or one point ('Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana. Enmiendas a la totalidad de texto alt'): which side is ours depends on its text, which the store 
   - **Read, side unclear:** PP alternative text keeps the 2015 citizen-security law instead of the reform; effect on assembly and protest freedoms pulls both ways and I could not read the text.
   - Meaning: **Sí** = voted to replace the organic bill on protecting freedoms and citizen security with the alternative text put forward by the People's Party; **No** = voted against replacing the bill with the People's Party alternative text. _(read by the free session judge)_
+- `congreso-15-56-42` 2024-07-23 Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo Parlamentario Popular en el  [amendment]: An amendment, an article or one point ('Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso E'): which side is ours depends on its text, which the store 
+  - Meaning: **Sí** = to adopt the amendment or part put to the vote (“Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas…”) on the text “Proyecto de Ley básica de bomberos forestales. Enmiendas presentadas por el Grupo…”; **No** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
 

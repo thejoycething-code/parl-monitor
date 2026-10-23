@@ -28160,3 +28160,297 @@ divisions:
     read_first: "An amendment, an article or one point ('l'amendement n° 636 de M. Renault après l'article 3 du projet de loi de finances pour 2027 (première lecture).'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 7 (free speech and civil liberties)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-18"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "an-17-1156"
+    status: needs_reading
+    title: "l'amendement n° 163 de M. Gouffier Valente après l'article 13 de la proposition de loi visant à sortir la France du piège du narcotrafic (première lecture)."
+    "on": "Proposition de loi visant à sortir la France du piège du narcotrafic"
+    dated: "2025-03-24"
+    chamber: "an"
+    areas: [12]
+    tier: 1
+    result: "rejeté; Pour 32, Contre 46, Abstain 3"
+    lobbies: "Pour: LFI-NFP 14, ECOS 6, EPR 6, HOR 5, GDR 1. Contre: RN 30, DEM 6, DR 4, SOC 3, EPR 2, UDR 1. Abstain: HOR 1, DR 1, LIOT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 163 de M. Gouffier Valente après l'article 13 de la proposition de loi visant à sortir la France du pièg'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1554"
+    status: needs_reading
+    title: "l'amendement n° 17 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inconditionnelle de Boualem Sansal."
+    "on": "Libération immédiate de Boualem Sansal"
+    dated: "2025-05-06"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "adopté; Pour 75, Contre 40, Abstain 9"
+    lobbies: "Pour: RN 35, DR 9, HOR 9, DEM 9, EPR 7, UDR 4, SOC 1, NI 1. Contre: LFI-NFP 39, ECOS 1. Abstain: SOC 7, GDR 1, EPR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 17 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération im'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1556"
+    status: needs_reading
+    title: "l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inconditionnelle de Boualem Sansal."
+    "on": "Libération immédiate de Boualem Sansal"
+    dated: "2025-05-06"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "adopté; Pour 144, Contre 33, Abstain 1"
+    lobbies: "Pour: RN 63, EPR 22, SOC 14, DR 12, DEM 12, HOR 11, UDR 5, NI 2, LIOT 2, GDR 1. Contre: ECOS 15, LFI-NFP 13, SOC 2, EPR 1, NI 1, DR 1. Abstain: GDR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 16 de M. Bouyx à l'article unique de la proposition de résolution européenne appelant à la libération im'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1563"
+    status: needs_reading
+    title: "l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libération immédiate et inconditionnelle de Boualem Sansal."
+    "on": "Libération immédiate de Boualem Sansal"
+    dated: "2025-05-06"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 80, Contre 132, Abstain 1"
+    lobbies: "Pour: RN 70, UDR 9, NI 1. Contre: EPR 37, SOC 22, DR 18, LFI-NFP 14, DEM 14, HOR 10, ECOS 9, LIOT 4, NI 3, GDR 1. Abstain: DR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 22 de M. Jacobelli à l'article unique de la proposition de résolution européenne appelant à la libératio'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1571"
+    status: needs_reading
+    title: "l'amendement n° 33 de M. Gustave à l'article premier de la proposition de loi relative à la lutte contre l'antisémitisme, le racisme, les discriminations, les violences et la haine dans l'enseignement supérieur (première lecture)."
+    "on": "Proposition de loi relative à la lutte contre l'antisémitisme dans l'enseignement supérieur"
+    dated: "2025-05-06"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 64, Contre 109"
+    lobbies: "Pour: LFI-NFP 32, SOC 15, ECOS 14, GDR 1, LIOT 1, RN 1. Contre: RN 43, EPR 25, HOR 17, DR 9, UDR 5, DEM 4, NI 2, LIOT 2, SOC 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 33 de M. Gustave à l'article premier de la proposition de loi relative à la lutte contre l'antisémitisme'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1591"
+    status: needs_reading
+    title: "le sous-amendement n° 77 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la proposition de loi relative à la lutte contre l'antisémitisme, le racisme, les discriminations, les violences et la haine dans l'enseign"
+    "on": "Proposition de loi relative à la lutte contre l'antisémitisme dans l'enseignement supérieur"
+    dated: "2025-05-07"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 53, Contre 127"
+    lobbies: "Pour: LFI-NFP 35, ECOS 14, GDR 4. Contre: RN 29, EPR 28, SOC 22, HOR 15, DEM 14, DR 9, UDR 5, LIOT 4, NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('le sous-amendement n° 77 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la proposition de l'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1592"
+    status: needs_reading
+    title: "le sous-amendement n° 74 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la proposition de loi relative à la lutte contre l'antisémitisme, le racisme, les discriminations, les violences et la haine dans l'enseign"
+    "on": "Proposition de loi relative à la lutte contre l'antisémitisme dans l'enseignement supérieur"
+    dated: "2025-05-07"
+    chamber: "an"
+    areas: [7]
+    tier: 1
+    result: "rejeté; Pour 54, Contre 123, Abstain 1"
+    lobbies: "Pour: LFI-NFP 35, ECOS 14, GDR 4, SOC 1. Contre: RN 29, EPR 26, SOC 21, DEM 14, HOR 14, DR 9, UDR 5, LIOT 4, NI 1. Abstain: SOC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('le sous-amendement n° 74 de M. Boyard à l'amendement n° 46 de M. Henriet à l'article 3 (supprimé) de la proposition de l'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1614"
+    status: needs_reading
+    title: "l'amendement n° 434 de Mme Besse à l'article premier de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-12"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 76, Contre 97, Abstain 6"
+    lobbies: "Pour: RN 54, DR 10, UDR 9, NI 1, EPR 1, HOR 1. Contre: EPR 24, SOC 21, LFI-NFP 16, DEM 12, HOR 11, ECOS 5, GDR 3, DR 2, NI 1, RN 1, LIOT 1. Abstain: RN 4, DR 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 434 de Mme Besse à l'article premier de la proposition de loi relative à l'accompagnement et aux soins p'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1653"
+    status: needs_reading
+    title: "l'amendement n° 394 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-14"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 54, Contre 79, Abstain 2"
+    lobbies: "Pour: RN 41, DR 7, UDR 5, HOR 1. Contre: LFI-NFP 23, SOC 16, EPR 14, HOR 9, ECOS 9, DEM 4, GDR 2, NI 2. Abstain: RN 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 394 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliati'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1654"
+    status: needs_reading
+    title: "l'amendement n° 395 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-14"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 55, Contre 78, Abstain 4"
+    lobbies: "Pour: RN 42, DR 7, UDR 5, HOR 1. Contre: LFI-NFP 23, SOC 15, EPR 15, HOR 9, ECOS 9, DEM 3, GDR 2, NI 2. Abstain: RN 3, LFI-NFP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 395 de M. Bentz à l'article 5 de la proposition de loi relative à l'accompagnement et aux soins palliati'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1670"
+    status: needs_reading
+    title: "l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-14"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "adopté; Pour 85, Contre 60, Abstain 4"
+    lobbies: "Pour: RN 46, HOR 10, DR 8, DEM 7, EPR 5, UDR 4, GDR 3, LIOT 1, NI 1. Contre: LFI-NFP 23, SOC 20, EPR 9, ECOS 6, HOR 1, LIOT 1. Abstain: EPR 2, DEM 1, LIOT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 316 de M. Le Fur et les amendements identiques suivants à l'article 8 de la proposition de loi relative '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1728"
+    status: needs_reading
+    title: "l'amendement n° 592 de M. Gernigon à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-16"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 33, Contre 50, Abstain 3"
+    lobbies: "Pour: RN 19, DR 7, UDR 4, DEM 3. Contre: LFI-NFP 21, SOC 8, EPR 8, HOR 5, ECOS 4, GDR 2, NI 1, LIOT 1. Abstain: RN 2, EPR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 592 de M. Gernigon à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins pall'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1734"
+    status: needs_reading
+    title: "l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-16"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 21, Contre 63, Abstain 7"
+    lobbies: "Pour: RN 19, NI 1, UDR 1. Contre: LFI-NFP 18, EPR 13, SOC 9, HOR 6, ECOS 6, DEM 5, GDR 2, RN 2, LIOT 2. Abstain: DR 6, RN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 519 de Mme Pollet à l'article 10 de la proposition de loi relative à l'accompagnement et aux soins palli'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-1769"
+    status: needs_reading
+    title: "l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à l'accompagnement et aux soins palliatifs (première lecture)."
+    dated: "2025-05-16"
+    chamber: "an"
+    areas: [2]
+    tier: 1
+    result: "rejeté; Pour 35, Contre 52, Abstain 1"
+    lobbies: "Pour: LFI-NFP 19, SOC 9, ECOS 6, GDR 1. Contre: RN 25, EPR 10, DR 7, HOR 4, DEM 4, SOC 2. Abstain: LIOT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 655 de M. Clouet à l'article 19 de la proposition de loi relative à l'accompagnement et aux soins pallia'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-2818"
+    status: needs_reading
+    title: "l'amendement n° 30 de M. Gillet à l'article premier et rapport annexé du projet de loi de programmation pour la refondation de Mayotte (première lecture)."
+    "on": "Projet de loi de programmation pour la refondation de Mayotte"
+    dated: "2025-06-27"
+    chamber: "an"
+    areas: [11]
+    tier: 1
+    result: "rejeté; Pour 13, Contre 17"
+    lobbies: "Pour: RN 11, LIOT 1, UDR 1. Contre: LFI-NFP 7, ECOS 3, DEM 3, HOR 2, SOC 1, GDR 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 30 de M. Gillet à l'article premier et rapport annexé du projet de loi de programmation pour la refondat'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-2826"
+    status: needs_reading
+    title: "l'amendement n° 261 de Mme Abomangoli et l'amendement identique suivant à l'article premier et rapport annexé du projet de loi de programmation pour la refondation de Mayotte (première lecture)."
+    "on": "Projet de loi de programmation pour la refondation de Mayotte"
+    dated: "2025-06-27"
+    chamber: "an"
+    areas: [11]
+    tier: 1
+    result: "rejeté; Pour 14, Contre 35"
+    lobbies: "Pour: LFI-NFP 8, ECOS 5, GDR 1. Contre: RN 22, DEM 8, HOR 2, UDR 2, LIOT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 261 de Mme Abomangoli et l'amendement identique suivant à l'article premier et rapport annexé du projet '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-2849"
+    status: needs_reading
+    title: "l'amendement n° 50 de M. Gillet à l'article premier et rapport annexé du projet de loi de programmation pour la refondation de Mayotte (première lecture)."
+    "on": "Projet de loi de programmation pour la refondation de Mayotte"
+    dated: "2025-06-27"
+    chamber: "an"
+    areas: [11]
+    tier: 1
+    result: "adopté; Pour 28, Contre 26, Abstain 1"
+    lobbies: "Pour: RN 27, UDR 1. Contre: DEM 8, LFI-NFP 6, ECOS 5, SOC 3, HOR 2, EPR 2. Abstain: LIOT 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 50 de M. Gillet à l'article premier et rapport annexé du projet de loi de programmation pour la refondat'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-3623"
+    status: needs_reading
+    title: "l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)."
+    "on": "Projet de loi de financement de la sécurité sociale pour 2026"
+    dated: "2025-11-09"
+    chamber: "an"
+    areas: [10]
+    tier: 1
+    result: "adopté; Pour 46, Contre 45, Abstain 54"
+    lobbies: "Pour: LFI-NFP 23, ECOS 10, SOC 9, DR 3, GDR 1. Contre: EPR 22, DEM 10, HOR 7, UDDPLR 5, LIOT 1. Abstain: RN 33, SOC 14, LIOT 4, DR 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (p'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-3656"
+    status: needs_reading
+    title: "l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture)."
+    "on": "Projet de loi de financement de la sécurité sociale pour 2026"
+    dated: "2025-11-09"
+    chamber: "an"
+    areas: [1]
+    tier: 1
+    result: "rejeté; Pour 87, Contre 128, Abstain 4"
+    lobbies: "Pour: SOC 30, LFI-NFP 30, ECOS 20, GDR 4, LIOT 2, DEM 1. Contre: RN 67, EPR 27, DEM 14, HOR 9, UDDPLR 6, DR 4, NI 1. Abstain: LIOT 2, DR 1, DEM 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (p'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "an-17-8698"
+    status: needs_reading
+    title: "l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants (seconde délibération) (première lecture)."
+    "on": "Apporter une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants"
+    dated: "2026-10-13"
+    chamber: "an"
+    areas: [12]
+    tier: 1
+    result: "adopté; Pour 287, Contre 0, Abstain 3"
+    lobbies: "Pour: RN 64, SOC 47, EPR 37, LFI-NFP 32, ECOS 28, DR 20, HOR 19, DEM 15, UDDPLR 10, GDR 7, NI 4, LIOT 4. Abstain: NI 1, LIOT 1, ECOS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au p'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ch_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed (14 automatically). 9 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 27 procedural (evidence only), 23 need reading, 26 confirmed (14 automatically). 9 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -234,6 +234,12 @@ Counts: 0 proposed, 27 procedural (evidence only), 20 need reading, 26 confirmed
 - `nr-33378` 2024-09-25 Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel) [amendment]: An amendment, an article or one point ('Art. 36 (gilt für alle auf der Fahne aufgeführten Artikel)'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Competing options on the tax tariff or deduction detail of individual taxation; the family-policy effect pulls both ways and I did not read the full Fahne text, so no safe call.
   - Meaning: **Ja** = for the committee minority's proposal (II Bertschy) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…); **Nein** = for the committee minority's proposal (III Wermuth). _(by rule, from the vote's wording and the bill)_
+- `sr-6450` 2024-05-27 Art. 8 Ziff. 47quinquies [amendment]: An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Binder). _(by rule, from the vote's wording and the bill)_
+- `nr-32372` 2024-04-16 Art. 8 Ziff. 47quater [amendment]: An amendment, an article or one point ('Art. 8 Ziff. 47quater'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Wettstein). _(by rule, from the vote's wording and the bill)_
+- `nr-32369` 2024-04-16 Art. 8 Ziff. 45bis [amendment]: An amendment, an article or one point ('Art. 8 Ziff. 45bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal on the text “Legislaturplanung 2023-2027”; **Nein** = for the committee minority's proposal (Mettler). _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
 

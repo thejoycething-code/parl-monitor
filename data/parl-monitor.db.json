@@ -1,13 +1,13 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.db.gz",
-  "bytes": 2705420288,
-  "gz_bytes": 530066909,
-  "gz_sha256": "cda5ded1b961d1ee441b6952c33fd9204dac09aa5c0f819ae2b9a48c322719e8",
+  "bytes": 2706497536,
+  "gz_bytes": 530365048,
+  "gz_sha256": "524ef38ed2b129843c30994aba860ee811e8bf2e01fe6520e83023f82f5d1743",
   "note": "Derived state; the bytes live as a gzipped release asset. See tools/db_state.py.",
   "published_at": "local",
-  "published_utc": "2026-10-23T16:34:17Z",
-  "sha256": "170caa6b833e4714e097a1e2e0766f8e598ad059823718e8e37a54f82fd3dd76",
+  "published_utc": "2026-10-23T19:55:50Z",
+  "sha256": "b4a31162f237c6872e50ced5645aa522dec36644c70bad2753ef90898920915a",
   "tables": {
     "amendment_text": 50476,
     "api_spend": 5416,
@@ -155,7 +155,7 @@
     "country_petition_runs": 60,
     "country_petition_snapshots": 7743,
     "country_petitions": 3061,
-    "country_whylines": 0,
+    "country_whylines": 177,
     "cv_divisions": 604,
     "cv_votes": 392405,
     "de_affiliations": 2799,
@@ -193,7 +193,7 @@
     "ec_roster": 151,
     "ec_rulings": 1475,
     "ec_votes": 75569,
-    "edition_scores": 202,
+    "edition_scores": 302,
     "editions": 10,
     "edm_signatures": 874,
     "es_divisions": 2187,
@@ -452,7 +452,7 @@
     "sp_scored": 2182,
     "sp_supports": 9023,
     "sp_votes": 384993,
-    "stance": 51679,
+    "stance": 54715,
     "stats_releases": 0,
     "sv_dictamenes": 302,
     "sv_divisions": 787,
@@ -505,7 +505,7 @@
     "uy_questions": 2589,
     "uy_sittings": 668,
     "ve_news": 27,
-    "vote_meanings": 2749,
-    "vote_verdicts": 5090
+    "vote_meanings": 3285,
+    "vote_verdicts": 5086
   }
 }

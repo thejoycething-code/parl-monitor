@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 3 proposed, 62 procedural (evidence only), 8 need reading, 111 confirmed (101 automatically). 8 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 3 proposed, 62 procedural (evidence only), 16 need reading, 115 confirmed (105 automatically). 9 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -416,12 +416,24 @@ Counts: 3 proposed, 62 procedural (evidence only), 8 need reading, 111 confirmed
 
 ## Needs reading (no box: write the values first)
 
+- `pl-10-67-9` 2026-10-20 poprawka 2 [amendment]: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 2 to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-67-8` 2026-10-20 wniosek mniejszości 2 [amendment]: An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the committee minority's motion to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-67-7` 2026-10-20 wniosek mniejszości 1 [amendment]: An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the committee minority's motion to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-67-6` 2026-10-20 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-65-89` 2026-09-18 wniosek mniejszości 1 [amendment]: An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the committee minority's motion to the text “Pkt. 14 Sprawozdanie Komisji o poselskim projekcie ustawy o wychowaniu patriotycznym…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-64-63` 2026-09-04 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Check (text: https://api.sejm.gov.pl/sejm/term10/prints/2993/2993-uchwa%C5%82a.docx)
   - Meaning: **Za** = to adopt amendment 1 to 10/2694 (Second DSA implementation bill: UKE as the digital services coordinator, disinformation and illegal-content…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-63-30` 2026-07-31 poprawka 2 [amendment]: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Check council composition effect (text: https://api.sejm.gov.pl/sejm/term10/prints/2815-A/2815-A.pdf)
   - Meaning: **Za** = to adopt amendment 2 to 10/2694 (Second DSA implementation bill: UKE as the digital services coordinator, disinformation and illegal-content…); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-61-35` 2026-07-03 poprawki nr 4 oraz 6-8 [amendment]: An amendment, an article or one point ('poprawki nr 4 oraz 6-8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 4 to the text “Pkt. 9 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o prawach…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-58-59` 2026-05-29 poprawka 12 [amendment]: An amendment, an article or one point ('poprawka 12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Check. (text: https://api.sejm.gov.pl/sejm/term10/prints/2593-A/2593-A.pdf)
   - Meaning: **Za** = to adopt amendment 12 to 10/2110 (registered cohabitation contracts); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
@@ -433,6 +445,10 @@ Counts: 3 proposed, 62 procedural (evidence only), 8 need reading, 111 confirmed
 - `pl-10-45-48` 2025-11-21 poprawki nr 1, 7, 11, 15, 17-18, 20, 24-25, 39, 49, 52 i 55 [amendment]: An amendment, an article or one point ('poprawki nr 1, 7, 11, 15, 17-18, 20, 24-25, 39, 49, 52 i 55'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - **Read, side unclear:** Amendment text not readable.
   - Meaning: **Za** = to adopt amendments 1, 7, 11, 15 and 17 to 10/1757 (takedown orders for illegal content, the free-speech fight of 2025-26); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-12-17` 2024-05-23 poprawka 2 [amendment]: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 2 to the text “Pkt. 4 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie sygnalistów (druki nr…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-10-14` 2024-04-26 poprawki nr 1-3 [amendment]: An amendment, an article or one point ('poprawki nr 1-3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 3 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-9-38` 2024-04-12 wniosek o niezwłoczne przystąpienie do drugiego czytania projektu ustawy [other]: The kind of vote could not be read from its wording ('wniosek o niezwłoczne przystąpienie do drugiego czytania projektu ustawy'): read the question put, then write yea/nay.
   - Meaning: **Za** = to move straight to the second reading of the resolution setting up a special committee to examine bills on the right to abortion; **Przeciw** = to refuse an immediate second reading of the resolution setting up a special committee on abortion bills. _(read by the free session judge)_
 - `pl-10-1-36` 2023-11-29 poprawki nr 1 i 4 [amendment]: An amendment, an article or one point ('poprawki nr 1 i 4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -440,6 +456,26 @@ Counts: 3 proposed, 62 procedural (evidence only), 8 need reading, 111 confirmed
   - Meaning: **Za** = to adopt amendments 1 and 4 to 10/31 (state-funded IVF programme); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
+
+### [x] `pl-10-67-5` wniosek o odrzucenie w całości projektu.
+
+- Za +2 / Przeciw -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-23 (auto-checks v1 (2026-10-11))
+- Meaning: **Za** = to reject 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…) outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+
+### [x] `pl-10-67-4` głosowanie nad całością projektu.
+
+- Za -2 / Przeciw +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-23 (auto-checks v1 (2026-10-11))
+- Meaning: **Za** = to pass 10/611 (partial decriminalisation of abortion and of helping a woman to one) as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+
+### [x] `pl-10-67-3` wniosek o odrzucenie w całości projektu.
+
+- Za +2 / Przeciw -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-23 (auto-checks v1 (2026-10-11))
+- Meaning: **Za** = to reject 10/611 (partial decriminalisation of abortion and of helping a woman to one) outright at this stage (a motion to reject); **Przeciw** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
+
+### [x] `pl-10-67-10` głosowanie nad całością projektu.
+
+- Za -2 / Przeciw +2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-10-23 (auto-checks v1 (2026-10-11))
+- Meaning: **Za** = to pass 10/223 (Amends the 1993 family planning act to reverse the Constitutional Tribunal's October 2020 ruling (eugenic…) as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `pl-10-65-11` głosowanie nad ponownym uchwaleniem ustawy
 
@@ -999,6 +1035,7 @@ Counts: 3 proposed, 62 procedural (evidence only), 8 need reading, 111 confirmed
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
 - `pl-10-63-44` 2026-07-31 wniosek o odrzucenie projektu w pierwszym czytaniu.
+- `pl-10-39-155` 2025-08-05 wniosek mniejszości 6
 - `pl-10-38-40` 2025-07-09 głosowanie nad całością projektu.
 - `pl-10-38-39` 2025-07-09 wniosek mniejszości 4
 - `pl-10-38-38` 2025-07-09 wniosek mniejszości 3

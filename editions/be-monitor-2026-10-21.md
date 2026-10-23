@@ -125,7 +125,7 @@ The community and regional parliaments' own documents on our ground: education, 
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: not tracked (the Moniteur belge / Belgisch Staatsblad disallows /eli/, /cgi/, /mopdf/ and every listing path in robots.txt and belgiquelex.be answers 403 (src/gov_doc_sources/be.py); the Council of State lists royal decrees only after publication, by matter and without titles (its texts under /dbx/ are disallowed), and no route gives drafts, since its opinions on draft decrees are published only once the decree is (checked 20 October 2026)).
 - Big dates are rows the free session judge scored 3 (0 of 6 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 21 October 2026.
+- Store last read 23 October 2026.
 - Dossier pages carry no history, so there are no stage moves; new dossiers are those deposited in the week.
 - The week ahead is the Chamber's plenary and committee agendas (eMeeting), published about a week ahead.
 - The Senate is not collected yet. Written questions are listed by their titles; the minister's answer is read from the question's own page.

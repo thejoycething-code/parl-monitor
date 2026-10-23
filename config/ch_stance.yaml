@@ -1581,3 +1581,49 @@ divisions:
     why_nay: "Voted Nein on 25.4892 (Po): against passing it, against CitizenGO's position."
     reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). Bill direction on file for 25.4892 (a draft): passing it is WITH us -- Po. 25.4892 binding age verification against online pornography for minors. Neither 'Pornografie' nor 'Altersverifikation' is a German term; the French list has 'vérification de l'âge' but the French . This vote is a vote on the whole text or the motion itself, so Ja is with us."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-10-23 by tools/country_5ca.py (rules, no AI) ---
+  - key: "nr-32369"
+    status: needs_reading
+    title: "Art. 8 Ziff. 45bis"
+    "on": "Legislaturplanung 2023-2027"
+    dated: "2024-04-16"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 110, Nein 76"
+    lobbies: "Ja: V 60, RL 26, M-E 24. Nein: S 39, G 22, GL 10, M-E 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 8 Ziff. 45bis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "nr-32372"
+    status: needs_reading
+    title: "Art. 8 Ziff. 47quater"
+    "on": "Legislaturplanung 2023-2027"
+    dated: "2024-04-16"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "Ja 124, Nein 61, Abstain 1"
+    lobbies: "Ja: V 60, M-E 28, RL 26, GL 10. Nein: S 39, G 22. Abstain: M-E 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 8 Ziff. 47quater'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"
+
+  - key: "sr-6450"
+    status: needs_reading
+    title: "Art. 8 Ziff. 47quinquies"
+    "on": "Legislaturplanung 2023-2027"
+    dated: "2024-05-27"
+    chamber: "SR"
+    areas: [9]
+    tier: 1
+    result: "Ja; Ja 22, Nein 20"
+    lobbies: "Ja: RL 10, S 8, G 2, GL 1, V 1. Nein: M-E 13, V 6, G 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art. 8 Ziff. 47quinquies'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-10-23"

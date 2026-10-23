@@ -8,6 +8,14 @@
    "sha256": "ef9713f9a0d78dea416a48dd4049f0519034e33d79c7ba15054c567b442ee732",
    "bytes": 5836
   },
+  "10802": {
+   "file": "cfc90ba04a564d9f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10802.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10802.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "55601a306464eb132eab17f1cb3f2801538a5ecaa906de8c05c10272793e7697",
+   "bytes": 6662
+  },
   "10803": {
    "file": "205c8a155f16d757.jpg",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10803.jpg",
@@ -23,6 +31,14 @@
    "fetched": "2026-10-18",
    "sha256": "0a16d5a9915c975267212e4dd44f90751014e9acfb42de297581308a40ec360e",
    "bytes": 6401
+  },
+  "10805": {
+   "file": "a6fbc67cf8603e34.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10805.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10805.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "4b0f748de8ebcdc7500c9aafa1e2ec1fde772100b449d2751f0fe208780791dc",
+   "bytes": 3241
   },
   "10806": {
    "file": "1c278ce99cba595f.jpg",
@@ -160,11 +176,259 @@
    "sha256": "b7d110ad30db75f4b9c20f3e68cabf752f4e57055abd1b0a805ad435f2821f2b",
    "bytes": 6434
   },
+  "10823": {
+   "file": "66df6290bbbce363.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10823.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10823.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "fe137d0d09cb0f5846a6971f205cc53bd1fca01d93f9b6d388c903653c6d77fe",
+   "bytes": 6075
+  },
+  "10824": {
+   "file": "5878fbac9573e462.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10824.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10824.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "87c7562ae2c5d26ed019b5139deb5ad340ceb6049e90a1e8d7c5cabcf3e20b24",
+   "bytes": 3743
+  },
+  "10825": {
+   "file": "606267361273e287.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10825.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10825.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "bbb4b93c1b63f89f2c3f74e09c0c5619a8e892471320c74f68c835a57f438a9b",
+   "bytes": 4303
+  },
+  "10826": {
+   "file": "62da3ecfb52ed872.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10826.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10826.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "7c3bce2650410b00c5ee5419d5721a545cedb047209f16c8f6b1cda7151c5469",
+   "bytes": 6331
+  },
+  "10827": {
+   "file": "9199da4e0cc2d542.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10827.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10827.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "68c26074f8395eed72a3defa37220a4a63386bb72a4e906c1768b67aac3a2ef8",
+   "bytes": 3422
+  },
+  "10828": {
+   "file": "416013b8daef8dc9.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10828.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10828.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "501da1cefae4ae6d195d8f166fe4f9e0e2b1a72dd7bb01797f6dcb4a33fcd033",
+   "bytes": 6494
+  },
+  "10829": {
+   "file": "99d28dc7009b4030.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10829.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10829.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "b2b5f5df53ea07672d253b8339824db33d20ed2bd227ddf614cde42cfe2559c4",
+   "bytes": 6887
+  },
+  "10830": {
+   "file": "ea52d5f64c533fde.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10830.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10830.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "26ee6549d7d904482d3723d70dd81144aec83d085d93babc88e76b7fa7783e58",
+   "bytes": 6386
+  },
+  "10831": {
+   "file": "15f215f45574b4ac.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10831.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10831.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "789a330fee080928fc3244b896f872aecbbc7f44d6405e0fbae3261d1cbe1823",
+   "bytes": 6128
+  },
+  "10832": {
+   "file": "232c62bc656c015c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10832.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10832.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "ccdb6fb372d891804e7cd1501e726878e36ba76618a7e79a160f8155ef51526e",
+   "bytes": 6849
+  },
+  "10833": {
+   "file": "f79ed0649c0b5757.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10833.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10833.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "21d30439f7046deca7f113ba870c0d4d7952cd4ad5d2f0b8ed5361b362bbbffd",
+   "bytes": 3604
+  },
+  "10834": {
+   "file": "bd2f8419585af182.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10834.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10834.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "d0fcb303af3e9cfe2f9f35ea78cca0b9ecb929cd04e87796809bc0343d4df633",
+   "bytes": 6650
+  },
+  "10835": {
+   "file": "231e26004b18be8d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10835.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10835.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "d59c4de65df3677eaa4f0de29c4a2c2845816d339307346cf8df34c509ec0a28",
+   "bytes": 6126
+  },
+  "10836": {
+   "file": "ca43700a9735dfe0.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10836.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10836.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "3b739fa2ce2bd3c759b00a4db78fa02a5fdf9ec7608791f297863a3d5f4a5db0",
+   "bytes": 6640
+  },
+  "10838": {
+   "file": "045fc1f420311588.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10838.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10838.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "fb19ebaf541054a67391cfb06f800bb6f4cf22c69cd4186be8d6b53cc3d81bd0",
+   "bytes": 3431
+  },
+  "10839": {
+   "file": "1e3f0cb113a1cead.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10839.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10839.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "e43f6db18fe69a9bf79255d051c5be42f8c0fd7975626ab021b32775b1d32c08",
+   "bytes": 6336
+  },
+  "10840": {
+   "file": "7d7ff55310b8cfc8.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10840.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10840.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "cf9644decb014e1878ab8038ad0342d70f3af2e86ab6aaac9b9967c325a975c7",
+   "bytes": 5975
+  },
+  "10841": {
+   "file": "5e12cef280431491.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10841.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10841.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "c896fd53b0dae3508881717e1ec769f0abf55ca2c85462af5f39e9b4c8da4aba",
+   "bytes": 9588
+  },
+  "10842": {
+   "file": "3ab425ace3858bff.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10842.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10842.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "352e6d692d28d143cd8e22438cc29dbe9d51b779d68fe47039e124589f4010e5",
+   "bytes": 6340
+  },
+  "10843": {
+   "file": "6900f96898d71217.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10843.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10843.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "68a947d1a5de57223511c17e8285c0adfe45d14e15ca5bb6b2df8f3a0e8cf5b8",
+   "bytes": 3455
+  },
+  "10844": {
+   "file": "916359d72875ae4a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10844.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10844.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "fe39a1181cf40f70f0855cc28e6851334e50d75d3b05acbf1dc703069a05a43c",
+   "bytes": 5996
+  },
+  "10845": {
+   "file": "6d948b4e94d0e829.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10845.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10845.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "3a3991cce830a547ef0b864004731b4699a3e3dab52b89aab3da19f04b6a95bd",
+   "bytes": 6624
+  },
+  "10846": {
+   "file": "54ed17ec1ef9fc5d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10846.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10846.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "aceff7b089fda58bab9582d4afe139cea3e7202ec59b2e0063cae53b99da9754",
+   "bytes": 6378
+  },
+  "10847": {
+   "file": "7ba25a8ac60263c2.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10847.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10847.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "258cdc66fa44fa5d9f93823ce48520b0854a56b6a4d0e295a759de0095fa95b6",
+   "bytes": 5728
+  },
+  "10848": {
+   "file": "ee77e3dbe37c3a0e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10848.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10848.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "96c17454e1020df609985f4571e43afdbfbd9388ce4710ba6508ebb64791a7c7",
+   "bytes": 6020
+  },
+  "10849": {
+   "file": "666165d1495bde95.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10849.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10849.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "83a3a24f63144fedd8ae8287482a1e88598aca667e87c6f1b82bc3ddbb0defd5",
+   "bytes": 6295
+  },
+  "10850": {
+   "file": "59d409b0b2071b0f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10850.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10850.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "ca493cb6c86d4fcc6e3fb985af4d3808c3199dfe7edcaab536a041bd2b96d026",
+   "bytes": 3545
+  },
+  "10851": {
+   "file": "c371544a048d83f0.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10851.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10851.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "1c1ac654cfe2e9d1c94b9449078343e643f692a25bec9cf511e7ab9bc733f025",
+   "bytes": 6109
+  },
+  "10852": {
+   "file": "c19ea9bf665d26c4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10852.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/10852.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "e5526a788ca8a16f993d551366590ab4cddbe75b98c0dc120801df1ac0f47d9f",
+   "bytes": 6671
+  },
+  "1106": {
+   "file": "9b42c60dfb2b5a8e.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1106.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1106.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "5dbabf18195fa4d60e219845cbc3225236b96e8f74d3401d5797e3573b58274a",
+   "bytes": 1702
+  },
   "1109": {
    "file": "2f70e239c7a5d803.jpg",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1109.jpg",
    "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1109.jpg",
    "fetched": "2026-10-18",
+   "sha256": "5dbabf18195fa4d60e219845cbc3225236b96e8f74d3401d5797e3573b58274a",
+   "bytes": 1702
+  },
+  "1120": {
+   "file": "1592af7e76a7114b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1120.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1120.jpg",
+   "fetched": "2026-10-23",
    "sha256": "5dbabf18195fa4d60e219845cbc3225236b96e8f74d3401d5797e3573b58274a",
    "bytes": 1702
   },
@@ -175,13 +439,256 @@
    "fetched": "2026-10-18",
    "sha256": "5dbabf18195fa4d60e219845cbc3225236b96e8f74d3401d5797e3573b58274a",
    "bytes": 1702
+  },
+  "11404": {
+   "file": "7f60301ea0a36c2b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11404.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11404.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "7aa4433abfee8dc348a7a7b6eb6d5a987554e997df59af6fcf835f46ff71ae30",
+   "bytes": 6442
+  },
+  "11504": {
+   "file": "11fa60d5da56a016.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11504.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11504.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "9f65923c50e5985473c552329902bddc9881fb989117c5154db4c468f59728c8",
+   "bytes": 3656
+  },
+  "11505": {
+   "file": "3b19dabb9ed30b09.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11505.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11505.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "5e3e28f7a3797d0ed5449857451d14b898620db45f9573478e35de5a328a3b09",
+   "bytes": 3700
+  },
+  "11506": {
+   "file": "1dc2b9184a11c01b.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11506.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11506.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "a8b8646492d7352df81c27191944abcebc9f6787536616ffd12782d4d5102632",
+   "bytes": 6470
+  },
+  "11507": {
+   "file": "1f526755cde23158.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11507.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11507.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "b0c256d7294f498976fb5cbc63477683e3cfe1f4ac75e252beb8bf95ca0f91dc",
+   "bytes": 3068
+  },
+  "11508": {
+   "file": "d1dd309a1f3474fd.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11508.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/11508.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "43e6d17e2e8ff977b2b2b8686053d6d7d246f327a0f0ecfb5355eaf3b011a725",
+   "bytes": 5908
+  },
+  "1159": {
+   "file": "0fb0a8a62cbe899f.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1159.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1159.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "e342f5a44063802bff4c3e340352d6f8d5866c6d555355caa82c8b61429d634c",
+   "bytes": 4089
+  },
+  "14105": {
+   "file": "0c3c1acae713fbc3.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14105.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14105.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "49cccecaf4bbc2fef32dd45af5792809fd4bd1849d4853d671a4f2913f634f02",
+   "bytes": 3677
+  },
+  "14803": {
+   "file": "00ecf5dfceacd190.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14803.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14803.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "e4bb15c41aba8e70bc1b2ee7e74e424e6ba4508d39dc90205e098e0fa5d33ecd",
+   "bytes": 3292
+  },
+  "14809": {
+   "file": "ee6dee569ece527d.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14809.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14809.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "3361434b79e169a8303998d36e8053cf913c937d96d954aee54334aebf93ac51",
+   "bytes": 2949
+  },
+  "14810": {
+   "file": "9416b9ee3ce23605.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14810.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/14810.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "ba5250d5438c20bb9e36b78251e28717a721e929e7493f72d652550a9ca1f335",
+   "bytes": 3303
+  },
+  "15004": {
+   "file": "da002e2df253c362.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15004.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15004.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "d966140e8aad03e94c811f200ead3ce1c1f3f10d126b4a580e7e77822088c24b",
+   "bytes": 3172
+  },
+  "15304": {
+   "file": "76585d2f1704e2b6.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15304.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15304.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "983f4893e2068a0b03c9a411ac9a3741c894087bfa9f9e568e2471ad08eee6e0",
+   "bytes": 3717
+  },
+  "15601": {
+   "file": "2eed333db67c0803.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15601.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/15601.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "d96ef01ca684c23804d5a2da4a6ba40d2836d092f3612dc32d30c2655e0a1700",
+   "bytes": 3513
+  },
+  "16109": {
+   "file": "c004e938d151b6fc.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16109.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16109.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "abc66d1dbe658decf053ec904c227c4af2dbff77432993ba00e7440812c9dfd7",
+   "bytes": 3254
+  },
+  "16706": {
+   "file": "074771733bb9621a.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16706.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16706.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "55248f0e5fb4210ca165779ed511f9061a03dc46f89ac036077f6fdca7e8d367",
+   "bytes": 3739
+  },
+  "16804": {
+   "file": "eb248c06d3189c81.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16804.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16804.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "a154ed319849072a11d1177c51a9ce953dc43550560033e7c35c31f8231137d4",
+   "bytes": 3824
+  },
+  "16902": {
+   "file": "34e42d1279fc1bdc.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16902.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16902.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "b88341f519dc5097c740597b4778d71f6c5fb7c826d18f40bda23427e222467b",
+   "bytes": 3551
+  },
+  "16905": {
+   "file": "07fa224816cd1aee.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16905.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/16905.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "fb6c791e806dc1abfc309ec3cfbf00d87dc0c81791335d483623b44f7046a1bc",
+   "bytes": 3348
+  },
+  "17101": {
+   "file": "3ee2de6cf051c90c.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17101.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17101.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "5a8866d1bfe9a9c39b4add805293355dd145ca7016c9986f75dca19170f20aba",
+   "bytes": 4075
+  },
+  "17201": {
+   "file": "8c78fa53e3f4a1ae.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17201.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17201.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "ba70e67e50f2e8ebd3a43ed08c47697048be6ec9ad41610c960b27ee38082356",
+   "bytes": 3613
+  },
+  "17301": {
+   "file": "92eeedc0c509d3a9.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17301.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17301.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "3720d29d981c4571712b6e2cf4bd96779f2a6b1488e3480c65f87cc46889af64",
+   "bytes": 3772
+  },
+  "17401": {
+   "file": "df5f16a9133f94d1.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17401.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17401.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "701876eaa4466c5b94abca384632b8c644d0112aa7a8be1dd5e9b97b47cc09e3",
+   "bytes": 3812
+  },
+  "17404": {
+   "file": "f23cee539fa33a30.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17404.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/17404.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "390a25b31db87960629b71dabee137ab0724a106fada9fdc31b29db06083cf04",
+   "bytes": 3344
+  },
+  "18110": {
+   "file": "0c84cbd0744e77ff.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18110.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18110.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "ad5a68c05167053a83a807b2e4b3145674e454fa7f1cb4a687d732c8391dbf26",
+   "bytes": 4173
+  },
+  "4049": {
+   "file": "b1d49039967f7fd4.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4049.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4049.jpg",
+   "fetched": "2026-10-23",
+   "sha256": "a73f93dfcde50f3e616a5506a4ee5d7140e8d62196fe35a42109bf001de57fd7",
+   "bytes": 3651
   }
  },
  "missing": {
+  "1279": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-9fd21ec59a17b645: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/1279.jpg"
+  },
+  "3871": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-4fd67f03c9511028: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3871.jpg"
+  },
+  "3882": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-93dc2cb64a10010c: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3882.jpg"
+  },
+  "3887": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-c48c68f82c9e8a33: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3887.jpg"
+  },
   "3890": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-df4ccf660d92878b: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3890.jpg"
+  },
+  "3891": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-917863be130a113a: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3891.jpg"
+  },
+  "3897": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-ceffdcb1aadf2115: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3897.jpg"
+  },
+  "3899": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-f4aa168bc42f0bca: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/3899.jpg"
   },
   "3901": {
    "checked": "2026-10-18",
@@ -228,6 +735,16 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-fb0a89208aa0d38a: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4053.jpg"
   },
+  "4055": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-38f6567cab76d3ed: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4055.jpg"
+  },
+  "4056": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-3d4a5c468bccb0c2: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4056.jpg"
+  },
   "4057": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-87d6a08ed0e53654: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -237,6 +754,11 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-3dac77529dc5aa74: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4058.jpg"
+  },
+  "4059": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-d29667fbb2ec302b: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4059.jpg"
   },
   "4060": {
    "checked": "2026-10-18",
@@ -258,10 +780,30 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-3b187240c29fd05d: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4070.jpg"
   },
+  "4072": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-a4c9938952fd8e33: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4072.jpg"
+  },
+  "4074": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-37a800548fc01fd1: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4074.jpg"
+  },
+  "4075": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-b179ca68adfd62fb: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4075.jpg"
+  },
   "4077": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-f9100ae90639e687: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4077.jpg"
+  },
+  "4078": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-e95666ac68e82ea4: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4078.jpg"
   },
   "4083": {
    "checked": "2026-10-18",
@@ -272,6 +814,11 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-19659e34b8125e83: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4090.jpg"
+  },
+  "4093": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-a79141fe15a71322: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4093.jpg"
   },
   "4094": {
    "checked": "2026-10-18",
@@ -298,6 +845,11 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-fcd6e47442fb40aa: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4109.jpg"
   },
+  "4116": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-b6f0a056211a1570: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4116.jpg"
+  },
   "4118": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-af0e32cd5b7c1b8b: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -318,10 +870,25 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-83ba354455606272: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4125.jpg"
   },
+  "4128": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-0fecfe796f3cebc1: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4128.jpg"
+  },
   "4130": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-83f44c8e69a8eb12: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4130.jpg"
+  },
+  "4131": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-c45a45509a5a8d73: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4131.jpg"
+  },
+  "4134": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-f166048d6fb38c89: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4134.jpg"
   },
   "4137": {
    "checked": "2026-10-18",
@@ -343,6 +910,21 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-d494d9da2ea46248: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4144.jpg"
   },
+  "4151": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-01a779d7b59498f9: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4151.jpg"
+  },
+  "4152": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-3bb71b088e688eee: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4152.jpg"
+  },
+  "4153": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-bf1d3bbc7feae12c: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4153.jpg"
+  },
   "4154": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-5488b5f57ca8892a: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -362,6 +944,11 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-16cae4ea9cb650e8: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4158.jpg"
+  },
+  "4159": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-16a416dc0768a53d: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4159.jpg"
   },
   "4160": {
    "checked": "2026-10-18",
@@ -403,6 +990,11 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-7b74575fecc579bb: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4169.jpg"
   },
+  "4172": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-8ef8af707daaa2b7: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4172.jpg"
+  },
   "4173": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-1ffd6b1e6d55c840: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -423,10 +1015,25 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-93037c6308effca3: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4177.jpg"
   },
+  "4179": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-30e22c3aeecdeef1: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4179.jpg"
+  },
+  "4181": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-5cb8fd377a6e0d27: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4181.jpg"
+  },
   "4184": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-2dd545ed01b144fd: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4184.jpg"
+  },
+  "4189": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-71f9da787013e837: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4189.jpg"
   },
   "4190": {
    "checked": "2026-10-18",
@@ -467,6 +1074,21 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-4df7adde87b80f10: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4202.jpg"
+  },
+  "4204": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-5c5af838ea967e22: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4204.jpg"
+  },
+  "4206": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-d6b921ce93f6474c: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4206.jpg"
+  },
+  "4207": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-664b0ec2b6bd0af8: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4207.jpg"
   },
   "4208": {
    "checked": "2026-10-18",
@@ -518,6 +1140,11 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-3751d247493039b9: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4223.jpg"
   },
+  "4224": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-87ea7b5e5cc4a22a: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4224.jpg"
+  },
   "4225": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-3228fbec24ea876e: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -548,6 +1175,41 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-b4fe5bed487365f7: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4236.jpg"
   },
+  "4237": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-207238207b1c21d1: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4237.jpg"
+  },
+  "4239": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-578fc554ad4ca287: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4239.jpg"
+  },
+  "4240": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-403667553498df15: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4240.jpg"
+  },
+  "4241": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-858011a0f35faf85: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4241.jpg"
+  },
+  "4242": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-73e062cc48878f84: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4242.jpg"
+  },
+  "4243": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-a5cc040dbb73e42a: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4243.jpg"
+  },
+  "4244": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-36e2268cf83f25b3: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4244.jpg"
+  },
   "4245": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-12f64411e42768f8: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -562,6 +1224,16 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-bb7aa5a065e5d980: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4247.jpg"
+  },
+  "4249": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-304eba530ae8e734: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4249.jpg"
+  },
+  "4250": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-1d05c5478179123d: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4250.jpg"
   },
   "4252": {
    "checked": "2026-10-18",
@@ -598,6 +1270,16 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-ce48efb31d90241f: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4259.jpg"
   },
+  "4260": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-3ec93aaa96f8d2f1: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4260.jpg"
+  },
+  "4261": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-b0f0ccea46a70293: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4261.jpg"
+  },
   "4262": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-275dc65644b29251: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -628,6 +1310,11 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-234306c0b6eff1f3: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4268.jpg"
   },
+  "4270": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-504e88ac365350eb: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4270.jpg"
+  },
   "4271": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-30f732d7d66e65c7: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -642,6 +1329,11 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-b35f0fe50be58407: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4275.jpg"
+  },
+  "4277": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-eb5d10956220a178: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4277.jpg"
   },
   "4278": {
    "checked": "2026-10-18",
@@ -662,6 +1354,11 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-98342528b574fdcb: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4282.jpg"
+  },
+  "4283": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-fb51e9878257a82c: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4283.jpg"
   },
   "4284": {
    "checked": "2026-10-18",
@@ -718,20 +1415,55 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-d7bf28b4d5da051b: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4296.jpg"
   },
+  "4297": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-12dbdd0ff760251f: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4297.jpg"
+  },
   "4298": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-d015f9e984b26024: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4298.jpg"
+  },
+  "4299": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-44674eebd3cabe76: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4299.jpg"
+  },
+  "4300": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-05810a31a7f2df79: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4300.jpg"
+  },
+  "4303": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-43c41457c4681dea: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4303.jpg"
   },
   "4305": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-93892552fcf705b9: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4305.jpg"
   },
+  "4306": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-d476dba25e14e22a: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4306.jpg"
+  },
+  "4309": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-b37da9e182db546f: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4309.jpg"
+  },
   "4310": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-5f439cb0a7d9407d: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4310.jpg"
+  },
+  "4311": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-2c357e386f80a134: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4311.jpg"
   },
   "4312": {
    "checked": "2026-10-18",
@@ -783,6 +1515,11 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-4d1f776f53a2ad80: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4324.jpg"
   },
+  "4325": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-78076637ce374616: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4325.jpg"
+  },
   "4326": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-6e60bad310fd781e: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -803,6 +1540,11 @@
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-9a2a493fdc6132a2: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4331.jpg"
   },
+  "4332": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-92313afe5de144af: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4332.jpg"
+  },
   "4333": {
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-a0127948311b99d1: https://www.parlament.ch/SiteCollectionImages/profil/",
@@ -817,6 +1559,21 @@
    "checked": "2026-10-18",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-4330e08f0bbaa137: https://www.parlament.ch/SiteCollectionImages/profil/",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4335.jpg"
+  },
+  "491": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-014a1aa3f7a2c657: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/491.jpg"
+  },
+  "806": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-264bb3273d03cef7: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/806.jpg"
+  },
+  "825": {
+   "checked": "2026-10-23",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/ch-5375ef76b6dc19bb: https://www.parlament.ch/SiteCollectionImages/profil/",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/825.jpg"
   }
  },
  "country": "ch",

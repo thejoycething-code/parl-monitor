@@ -1,5 +1,37 @@
 {
  "members": {
+  "12741": {
+   "file": "8ab4b3c5379a7e37.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201432/20143273_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/12741",
+   "fetched": "2026-10-23",
+   "sha256": "cc7aed9686999011945156d588f05f79b32f9491c76bc63548fd7b08c6977b36",
+   "bytes": 7958
+  },
+  "145": {
+   "file": "50336bc687eb161e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201448/20144872_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/145",
+   "fetched": "2026-10-23",
+   "sha256": "25e6920b416ff39a598e0b4b2a4e3a2f252e7d617b70009cc004a7f31f0fd499",
+   "bytes": 3565
+  },
+  "14769": {
+   "file": "19bd7cf795db48ad.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143179_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14769",
+   "fetched": "2026-10-23",
+   "sha256": "7e3f3fb98efbe34125d24d665d8d53f53dea66a316c268a0710504cb05db3cc3",
+   "bytes": 7879
+  },
+  "14795": {
+   "file": "0e3594cc20368f46.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163234_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14795",
+   "fetched": "2026-10-23",
+   "sha256": "8ac32e38fd786c88000e8187c5c58d84a7e841d2b58945e16d69414574c17c37",
+   "bytes": 7968
+  },
   "14835": {
    "file": "d6a2a8ab744a47e5.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142625_384.jpg",
@@ -8,6 +40,30 @@
    "sha256": "5d14a0ec4379c1a55447d78a526c4a3c24930c64a890c340d8d4b29fe853ddf0",
    "bytes": 8813
   },
+  "14842": {
+   "file": "78d47591a5ac97df.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069571_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14842",
+   "fetched": "2026-10-23",
+   "sha256": "f45820b41b37b107d6326b39a31998cf9c81cbf249a894c4a3885b64a81e8c42",
+   "bytes": 7629
+  },
+  "14844": {
+   "file": "fe6a68275526c691.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164636_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14844",
+   "fetched": "2026-10-23",
+   "sha256": "550e256e4c5510524666000280f6c7c0ea894d996537a1aa34b668b818a009e8",
+   "bytes": 7984
+  },
+  "14896": {
+   "file": "1b636c79dc1c51e1.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143355_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/14896",
+   "fetched": "2026-10-23",
+   "sha256": "dbe6b439907dccf05f565725de5812a97967950a329e001f8357af81435cb0ea",
+   "bytes": 8426
+  },
   "1567": {
    "file": "541f30554e2caa24.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069576_384.jpg",
@@ -15,6 +71,30 @@
    "fetched": "2026-10-18",
    "sha256": "37b986a2cd4b5703386a2751e38f85ba17e355633b817a96e5d1ba41f6917567",
    "bytes": 8202
+  },
+  "16218": {
+   "file": "c8a0b6197adc3843.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143150_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/16218",
+   "fetched": "2026-10-23",
+   "sha256": "318bc2fe74e779695a0cc34fc08b645f123f53f05264869a692405c64b5c8eb2",
+   "bytes": 7856
+  },
+  "16234": {
+   "file": "4d588e466981fc06.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146198_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/16234",
+   "fetched": "2026-10-23",
+   "sha256": "7dea444c77895c902782a6f920a3a5c5e4ccea2c242a90a572da7f9444f2e2d0",
+   "bytes": 7999
+  },
+  "17881": {
+   "file": "fe52526d6b2fa9a6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181201_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/17881",
+   "fetched": "2026-10-23",
+   "sha256": "2001023984ac75856b2be85ff6c7fe1e255ce8c02c6a8d4e396a33c52b923f1c",
+   "bytes": 4354
   },
   "18446": {
    "file": "5504889ece6c7204.jpg",
@@ -64,6 +144,86 @@
    "sha256": "3e1f0525b50e723d14294a74a23622fe02c5a63a2a7ef6e9494e7efc85b51595",
    "bytes": 7630
   },
+  "1974": {
+   "file": "8fffb7eb63008e7f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143147_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1974",
+   "fetched": "2026-10-23",
+   "sha256": "1b07031257d9cd7709b02266c385558bc772ffb95f0ce50132ed7f3a500b379e",
+   "bytes": 8191
+  },
+  "1975": {
+   "file": "97265864d4de7d16.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157908_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1975",
+   "fetched": "2026-10-23",
+   "sha256": "e20525d1140b4aaa0c60f2d6ea13bf53f191cf9e3606fb35ba7e0480232233ee",
+   "bytes": 7522
+  },
+  "1977": {
+   "file": "15afd7262ebd18f6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142639_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1977",
+   "fetched": "2026-10-23",
+   "sha256": "a2f5bb36a44a972f55bfd2a701c980dc1e7b5415c5727c8164ad2ac460a67234",
+   "bytes": 8066
+  },
+  "1979": {
+   "file": "e411a490148911bb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201678/20167848_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1979",
+   "fetched": "2026-10-23",
+   "sha256": "e03c057d285fb69dec81c5fedaefaa54de5fb4f38c8809e932767e4def11ee85",
+   "bytes": 8331
+  },
+  "1980": {
+   "file": "09bc328680cd1c65.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157933_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1980",
+   "fetched": "2026-10-23",
+   "sha256": "08d8404e8648f752ac9dfaf3d03cfaa7b3e48243432ba719d0f56b1eab8fcf45",
+   "bytes": 8071
+  },
+  "1981": {
+   "file": "ea1b37da89c9714a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143161_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1981",
+   "fetched": "2026-10-23",
+   "sha256": "f4a4b1065e8fa98f213ead6dc654dc7303f73898e166f47452e79b5031d1764e",
+   "bytes": 7954
+  },
+  "1986": {
+   "file": "e0f34ffa3c10d294.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144539_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1986",
+   "fetched": "2026-10-23",
+   "sha256": "9b7c0c941f7cca23fd4a6228fa8bfac387c18e89e7a7e1d1bc52ee3364fcb43d",
+   "bytes": 7524
+  },
+  "1987": {
+   "file": "a93cf93db3ae6d49.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142647_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/1987",
+   "fetched": "2026-10-23",
+   "sha256": "859cc6716529f7f6357e868f999bb2de4153192d0ef7e64c17f44ef602e3b972",
+   "bytes": 7832
+  },
+  "2001": {
+   "file": "9195f873d1715b75.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142651_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2001",
+   "fetched": "2026-10-23",
+   "sha256": "0553802bdce804be1401b569dd4e9cabfecac24e5070b7d206198a06d1b0719b",
+   "bytes": 7864
+  },
+  "20056": {
+   "file": "5040e28d2b6142cf.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069596_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/20056",
+   "fetched": "2026-10-23",
+   "sha256": "93198d964ddd15dec237590afb43c0041dc44448be42f163117061d535b6f33d",
+   "bytes": 8035
+  },
   "20230": {
    "file": "67b3d83282afb015.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164633_384.jpg",
@@ -95,6 +255,22 @@
    "fetched": "2026-10-18",
    "sha256": "c6f151290fb8f1616789a37231d8e073e9da0747ee4cfbb40cb98c5cccbdef40",
    "bytes": 7376
+  },
+  "2122": {
+   "file": "ce1d36430e448692.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157953_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2122",
+   "fetched": "2026-10-23",
+   "sha256": "6711a1e19f5c9f678ef36f195edfe45897f0736c9d4938d0f7a0ce9a340ed0f0",
+   "bytes": 7671
+  },
+  "2189": {
+   "file": "bb56c52b96fa088c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157912_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2189",
+   "fetched": "2026-10-23",
+   "sha256": "c3779c7bf2e098134010473487f23c957e2cfb207cb69e7f1f167050de0d01eb",
+   "bytes": 7774
   },
   "22822": {
    "file": "b4c8eec842289477.jpg",
@@ -128,6 +304,70 @@
    "sha256": "94995ba43ad96c966f99c0390e822d0558647ceba0a59ebf754818fd7ac54505",
    "bytes": 3670
   },
+  "23167": {
+   "file": "2d8a13b32d033428.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143351_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/23167",
+   "fetched": "2026-10-23",
+   "sha256": "15b7b2eedf1aaf0d275b09759a6ac5582e0b8efbbdfc8bbb2921af7506536195",
+   "bytes": 7546
+  },
+  "2327": {
+   "file": "4afad81da6487f5d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157961_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2327",
+   "fetched": "2026-10-23",
+   "sha256": "13d6d3d147f6d418bcbbe239b13fdbf1c9773a985eb77b9aa48dacd35e8f69a9",
+   "bytes": 7791
+  },
+  "2329": {
+   "file": "a11e499ed0f91399.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163229_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2329",
+   "fetched": "2026-10-23",
+   "sha256": "9be823688b111c286b714de506fe415ec24f2e49f6fed62299649be7dee6d96d",
+   "bytes": 7951
+  },
+  "2330": {
+   "file": "cf2ad82fb83125f8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142649_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2330",
+   "fetched": "2026-10-23",
+   "sha256": "e21488768b753954ce4d3a145a99649c73131458279749f6dcd1812a680d9bcf",
+   "bytes": 8011
+  },
+  "2332": {
+   "file": "aaccb8bb2b4c442a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142676_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2332",
+   "fetched": "2026-10-23",
+   "sha256": "510588c74b9294fbeb8ef815708e322944558c1a30d6521ff51296adc6158fdb",
+   "bytes": 7798
+  },
+  "2334": {
+   "file": "edf513b51da80299.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142653_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2334",
+   "fetched": "2026-10-23",
+   "sha256": "9e3c009827ea2ef6d9e5e2e710869ba44a2025c28a1e3cda9c21429c0ecac0c2",
+   "bytes": 8103
+  },
+  "2337": {
+   "file": "d0e22df5b52f9fad.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143354_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2337",
+   "fetched": "2026-10-23",
+   "sha256": "84c9b72e8fc51a522e8aa1b701c035b7f3952b16ab2a3b264b6dd19433e06898",
+   "bytes": 7700
+  },
+  "2339": {
+   "file": "dbf91818e8d53646.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146192_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/2339",
+   "fetched": "2026-10-23",
+   "sha256": "a8a3f4b6e9f4784a097af72f0b5f1bc66006533413b0449dfbc985d11db12f72",
+   "bytes": 8157
+  },
   "2343": {
    "file": "f7df8cb47630b8cd.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143160_384.jpg",
@@ -159,6 +399,14 @@
    "fetched": "2026-10-18",
    "sha256": "a4ba10e1d077651d140378b9be0216b464e14924f9d5855c566f4b89bf00e3a1",
    "bytes": 7871
+  },
+  "23967": {
+   "file": "0ad3f8221ab560e8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201067/20106791_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/23967",
+   "fetched": "2026-10-23",
+   "sha256": "6c85524b6229a885c6a69ab7dbead8ea44b7d95616eea3f3f260e9142956b1ed",
+   "bytes": 7939
   },
   "23968": {
    "file": "a8b1e3cbcf7bade5.jpg",
@@ -296,6 +544,14 @@
    "sha256": "566b93037f50aa4ddcf07f64484ab6ad39423a562c9eea834ccbdbfaab746bc4",
    "bytes": 7872
   },
+  "30653": {
+   "file": "35ab7f4d26ce5479.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201117/20111788_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30653",
+   "fetched": "2026-10-23",
+   "sha256": "1b00a312f34b582c76714e43494e4fbdbf88c80bbcb19142a374c9b367cc82ba",
+   "bytes": 7926
+  },
   "30655": {
    "file": "f9216ba730e57c04.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146190_384.jpg",
@@ -408,6 +664,14 @@
    "sha256": "5a57f88b766d97f3cde80d839a8b51ca9a29f020f59f34fd4e3dfacaf208f39c",
    "bytes": 7887
   },
+  "30669": {
+   "file": "6fc23d44532a82d8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143149_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30669",
+   "fetched": "2026-10-23",
+   "sha256": "ec2232948d0ef6b699804f801e507b1ab8fd640275e16db58f31434e49ff3160",
+   "bytes": 7818
+  },
   "30670": {
    "file": "f5f9dea8940e8479.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142636_384.jpg",
@@ -472,6 +736,142 @@
    "sha256": "a908bb975cf45bf4b1200de45f42cbd07f77558db021686f8f442a23dec39bf1",
    "bytes": 8114
   },
+  "30694": {
+   "file": "3fdb7e608e21d9df.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143362_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30694",
+   "fetched": "2026-10-23",
+   "sha256": "18e47011a09270b21f8aeda2e8e699302108064db2f7dbcfdf8933fd5b1e866f",
+   "bytes": 7621
+  },
+  "30695": {
+   "file": "5648dcc3c646a864.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143155_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30695",
+   "fetched": "2026-10-23",
+   "sha256": "13e7a22681944b4592199d4e4a92fd4b933c127ec49f9d82515ae914530d7950",
+   "bytes": 7731
+  },
+  "30697": {
+   "file": "722759b5a2b1c669.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143157_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30697",
+   "fetched": "2026-10-23",
+   "sha256": "f2486bd8a898272837e18413d1585b8acbdcc11f4de4223a65f0193971c7898f",
+   "bytes": 7976
+  },
+  "30698": {
+   "file": "b01ee70bf84ef213.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144509_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30698",
+   "fetched": "2026-10-23",
+   "sha256": "fcc41cbc8c19e09fe27b71449bd81f9a08e8996deb4dc65a3278751e5cef934e",
+   "bytes": 7900
+  },
+  "30700": {
+   "file": "0e5892f74928de68.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143158_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30700",
+   "fetched": "2026-10-23",
+   "sha256": "2f6541feb2e7df12063614a558b43046518d4ca5255fc31a18a0c0f487ba9b2a",
+   "bytes": 7923
+  },
+  "30701": {
+   "file": "1f4a44a11407eaa4.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142644_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30701",
+   "fetched": "2026-10-23",
+   "sha256": "fc13ee324cb3096bd735d453c7741c6bb54be19efd9eb3511aecd1ff3c91ecd0",
+   "bytes": 7962
+  },
+  "30702": {
+   "file": "26af0c22a01646ad.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143163_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30702",
+   "fetched": "2026-10-23",
+   "sha256": "45a0d0dbb7ed283e6d70269c5cb2ed3b459151a7b7242e499d7e0714047703b4",
+   "bytes": 7695
+  },
+  "30704": {
+   "file": "8129afbf2dc8a142.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143346_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30704",
+   "fetched": "2026-10-23",
+   "sha256": "c8b19804c3f0cbb42c819720340a38863c6d4d886dbbfdc6037f6c167f0a0753",
+   "bytes": 8127
+  },
+  "30705": {
+   "file": "fe9b5ee60166f3bb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143347_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30705",
+   "fetched": "2026-10-23",
+   "sha256": "0591463c022d6737897668cfd1767fa034e98426ce109ba36a26b2cb01f6818f",
+   "bytes": 7799
+  },
+  "30706": {
+   "file": "eb56a4ca4f6f2823.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142661_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30706",
+   "fetched": "2026-10-23",
+   "sha256": "78049d8979669ebdf401973ec92aac5610dd76b3124b039da9cbe156fefde8f6",
+   "bytes": 7822
+  },
+  "30707": {
+   "file": "990fb5a26ed50027.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143359_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30707",
+   "fetched": "2026-10-23",
+   "sha256": "bcde8c3802ab5de6349e5bbb3caa5a4dda9ed594a239f22c05dc933000439a9e",
+   "bytes": 7472
+  },
+  "30708": {
+   "file": "4fcd9520d915411a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201461/20146193_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30708",
+   "fetched": "2026-10-23",
+   "sha256": "12c965411cf4d14ffa98182f2ce08f8311d9b349aacb0a7f7bf13cba6f578f47",
+   "bytes": 7485
+  },
+  "30709": {
+   "file": "9cb05f7eab802044.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143365_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30709",
+   "fetched": "2026-10-23",
+   "sha256": "47cda2808953a62f9ecb3343b69936cf51640bd75a9900d2cfd7d4f9d6e5bcd9",
+   "bytes": 7845
+  },
+  "30717": {
+   "file": "9b616925410788b8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142633_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30717",
+   "fetched": "2026-10-23",
+   "sha256": "d11213a8aa6c583d84f5bfd611cb58f899e99cd926c3edb687cb55537a90ed44",
+   "bytes": 8503
+  },
+  "30719": {
+   "file": "64037732e8df4c5a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142638_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30719",
+   "fetched": "2026-10-23",
+   "sha256": "75e3026c560f4a7c0a8dd05d27797eb704dc4223c6796a5163e29603c8b1b5fc",
+   "bytes": 7957
+  },
+  "30722": {
+   "file": "162791029a43503a.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142652_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30722",
+   "fetched": "2026-10-23",
+   "sha256": "0801175016728b37318a0b331f176dae15f38a7bdfeded96ca1f183bc810b0fe",
+   "bytes": 7922
+  },
+  "30723": {
+   "file": "ad24524a1d0aa989.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143177_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/30723",
+   "fetched": "2026-10-23",
+   "sha256": "575ba58a05c3ff7230c2863f26f50d215bcb2ede58ad84b89b491eaf31130e39",
+   "bytes": 7949
+  },
   "31080": {
    "file": "a3e701e40411467b.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181203_384.jpg",
@@ -487,6 +887,14 @@
    "fetched": "2026-10-18",
    "sha256": "1a339d26ec93f6a943cc6c9ef5a6a8116453300680ff37543dec8e2781d33a30",
    "bytes": 7407
+  },
+  "3133": {
+   "file": "0f74939d53f6b05d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157957_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/3133",
+   "fetched": "2026-10-23",
+   "sha256": "8c82c0a29acc29dbe5c809ebec3629ef75e140265c9e3b494a84d5cc198a7774",
+   "bytes": 8574
   },
   "31470": {
    "file": "22d8cc12e6173f76.jpg",
@@ -632,6 +1040,38 @@
    "sha256": "2a9207a2751bd00b5b32ed5a9ea127b0e5fccc67500be78bf9c57d9245443ad8",
    "bytes": 7876
   },
+  "32567": {
+   "file": "4325671944b1d44d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157960_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32567",
+   "fetched": "2026-10-23",
+   "sha256": "e5836e000b38eb3eb8afd96786f59ec77e26ddd28d119d9136525cba10168829",
+   "bytes": 7664
+  },
+  "32568": {
+   "file": "781541281064fbaa.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157931_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32568",
+   "fetched": "2026-10-23",
+   "sha256": "dba8d5c5da43c596e56fd00ddd2f9ff6d9825957d61162cea534ddf61613a24f",
+   "bytes": 7894
+  },
+  "32569": {
+   "file": "90e1d9b7ecff9c56.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157911_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32569",
+   "fetched": "2026-10-23",
+   "sha256": "16854410060cc15e54675bcac6f1e583d64defba09c8b39d1b32afce114f5d85",
+   "bytes": 7926
+  },
+  "32570": {
+   "file": "2cb5502f7986bbbe.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157930_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/32570",
+   "fetched": "2026-10-23",
+   "sha256": "36ea9761ce9c34a9a434fd23e3460bd59ef732cf9c9ae707e5ae9732df7ea059",
+   "bytes": 7946
+  },
   "3270": {
    "file": "5cafac9dbb4b3adc.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201646/20164635_384.jpg",
@@ -759,6 +1199,30 @@
    "fetched": "2026-10-18",
    "sha256": "8bbff81815a60915195c40a78a0c9650b5105e5528429309053c03ec13f9ebbb",
    "bytes": 7927
+  },
+  "35487": {
+   "file": "26f0635dbdbbab09.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142654_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35487",
+   "fetched": "2026-10-23",
+   "sha256": "03ee7257e12a0540b8e75d3c16bc34ba14655bd72f6fb81c2a8c55419461f102",
+   "bytes": 8039
+  },
+  "35489": {
+   "file": "5aad024531a166aa.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201918/20191860_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35489",
+   "fetched": "2026-10-23",
+   "sha256": "3bff1260b6590483defcaff60b03ed6ab3cb869f43dcc0104c7f8be913b5a72b",
+   "bytes": 3751
+  },
+  "35497": {
+   "file": "56e8eb2776023a14.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143348_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/35497",
+   "fetched": "2026-10-23",
+   "sha256": "8e469e254d277f95340c15ed9d2be472994714a3dd965c80d81b1855c08d338c",
+   "bytes": 7826
   },
   "35514": {
    "file": "757c03605a0cfb6a.jpg",
@@ -920,6 +1384,38 @@
    "sha256": "14d1228b7462a0f8adcebc3b36b2a2d80ec5124642bd7d96d565ee80aef5f870",
    "bytes": 7847
   },
+  "52727": {
+   "file": "169a1fc925db4a66.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201678/20167849_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/52727",
+   "fetched": "2026-10-23",
+   "sha256": "c3f0f4dd67ab7a5a686efb84cbec669fd5b796c4c208731b7f26e5a8ca973561",
+   "bytes": 7720
+  },
+  "5438": {
+   "file": "8499fc5ad3be9269.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163222_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5438",
+   "fetched": "2026-10-23",
+   "sha256": "f9e5a2ec8ae9c1f26da350aa35dd50a0dcad081697e9c313fafafc0eb9b72e6b",
+   "bytes": 8007
+  },
+  "5486": {
+   "file": "1a9127fcc0e42fd6.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142656_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5486",
+   "fetched": "2026-10-23",
+   "sha256": "b06d5ca8e8f22ffa23890b427a4759ca6c12bfab0394f53f5a79ba51c8974e13",
+   "bytes": 7911
+  },
+  "55227": {
+   "file": "a0e217629295853d.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143156_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/55227",
+   "fetched": "2026-10-23",
+   "sha256": "2dd18e52387817b125d401e1ec7ef12a0abf1cd4a8ba937e03b962af56afedb1",
+   "bytes": 7732
+  },
   "5557": {
    "file": "b9e7f55615ed546b.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/200695/20069508_384.jpg",
@@ -927,6 +1423,118 @@
    "fetched": "2026-10-18",
    "sha256": "337a54ee11e5efa005b8eb25d5a2969c8e3361e12f60663d5daa25e80b772d33",
    "bytes": 7569
+  },
+  "5623": {
+   "file": "9a75eaf808610f8c.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142642_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5623",
+   "fetched": "2026-10-23",
+   "sha256": "bc3c712b45d608f745f559391bc9955de7297663c8ba3b4b1b3bc89d42136948",
+   "bytes": 7695
+  },
+  "5626": {
+   "file": "8d7b7bd14327341b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157954_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5626",
+   "fetched": "2026-10-23",
+   "sha256": "de0efa9ac2fc769f3baf85ef656ffdae843d4f8226f1ebd4460df8de4bc09899",
+   "bytes": 7948
+  },
+  "5627": {
+   "file": "2aeb4fc36977d9f4.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142659_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5627",
+   "fetched": "2026-10-23",
+   "sha256": "c3369a19e2705237dbd9974a928d3d2e457ef8b2c473101289e14d1c1151506a",
+   "bytes": 8252
+  },
+  "5630": {
+   "file": "b6cef1067b94b682.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143175_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5630",
+   "fetched": "2026-10-23",
+   "sha256": "e46aecba3bee5dc16b3d8121fd76f97dd578ec68d087363b467476453e9083fd",
+   "bytes": 8051
+  },
+  "5632": {
+   "file": "3b07a8b302314d11.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157962_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5632",
+   "fetched": "2026-10-23",
+   "sha256": "f796e57273527b7b6e42bc360cb619f55b5d63412a0e1d65ccbccd9d805d29e6",
+   "bytes": 8058
+  },
+  "5633": {
+   "file": "ab5eeefea8211d22.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157963_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5633",
+   "fetched": "2026-10-23",
+   "sha256": "f5e4245a0e30885a86aa619c894cd068738bc10848103f683b582c4a66071c3b",
+   "bytes": 7710
+  },
+  "5634": {
+   "file": "7d63ec400bb65da3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163232_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5634",
+   "fetched": "2026-10-23",
+   "sha256": "5d99e60639abe3547b217a3bd1314c4c3e35e98ee8424d50eb37d75ec7a72a73",
+   "bytes": 8140
+  },
+  "5639": {
+   "file": "049305fc2e949b0e.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143344_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5639",
+   "fetched": "2026-10-23",
+   "sha256": "379f43a926283b934d59ef1641124a7b4786cf3d3307ba9ef08118159af03a1a",
+   "bytes": 7973
+  },
+  "5641": {
+   "file": "5253cb52cabfea30.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143164_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5641",
+   "fetched": "2026-10-23",
+   "sha256": "62e86aa777242cd3b3944d856af4a47c3ea2a9f6b78a102c90ede84eeb193247",
+   "bytes": 7572
+  },
+  "5643": {
+   "file": "b842288f897d1839.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201445/20144515_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5643",
+   "fetched": "2026-10-23",
+   "sha256": "88978a3a95b0366ba9f93e2fd758eef2ebd60b90c9e138ffdc1b3a89072a1be0",
+   "bytes": 8277
+  },
+  "5644": {
+   "file": "8f4ee9c84d2c5e35.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142665_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5644",
+   "fetched": "2026-10-23",
+   "sha256": "114e8fcabac2141498f9b2d2dc05c6a07ac2b7612f634a90295c77b2a5f73e76",
+   "bytes": 8007
+  },
+  "5645": {
+   "file": "484b60ee7916e7cb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142667_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5645",
+   "fetched": "2026-10-23",
+   "sha256": "61adb0ddd17b1050c0d4f9778e4a5ae2da0f2e8e4f10286ae0f708e6a9a908fc",
+   "bytes": 7922
+  },
+  "5646": {
+   "file": "e6ceb9ba46a00beb.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142668_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5646",
+   "fetched": "2026-10-23",
+   "sha256": "3260533c67b18eee2b984f82050a1a4b0b098564d47ac147160a1bb2895cf8f2",
+   "bytes": 7988
+  },
+  "5647": {
+   "file": "cdc1d0df5ecef0be.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142671_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5647",
+   "fetched": "2026-10-23",
+   "sha256": "8c55567ac77223552abb96add0b2bf766926cee84ae59f2e62a8e8b6a6787edf",
+   "bytes": 8049
   },
   "5650": {
    "file": "b3127db559f42d94.jpg",
@@ -1040,6 +1648,30 @@
    "sha256": "016e279d6c07279246df9e251d7ff6fbf7066fe146c99a44b998f10e7ca4a7f5",
    "bytes": 7865
   },
+  "5932": {
+   "file": "27e4a36cc42f2381.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201812/20181200_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/5932",
+   "fetched": "2026-10-23",
+   "sha256": "9c062dbad1ea01a0c1c946d442a50cbef64cd72ab9b3098b159c5a6c9f3eacc5",
+   "bytes": 3998
+  },
+  "60446": {
+   "file": "309ab53c3926c598.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163223_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/60446",
+   "fetched": "2026-10-23",
+   "sha256": "4d6cc0eb6a13cbe5e86f7142a853b75f4623c253b4118d8b13b400cc0be746c5",
+   "bytes": 7926
+  },
+  "6151": {
+   "file": "b5a5667361f72c21.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142632_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6151",
+   "fetched": "2026-10-23",
+   "sha256": "02292219ced3561bfa911ad6fe17bf8ba1aaf64b1fd0203df27a77bfc319477e",
+   "bytes": 8130
+  },
   "61639": {
    "file": "524421c491319d68.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143148_384.jpg",
@@ -1064,6 +1696,14 @@
    "sha256": "4e55f1d15089d263dad3c304e8fb98a6baccd7f3f22d1195327bcff8026e8936",
    "bytes": 8035
   },
+  "6498": {
+   "file": "3ac2069318a10393.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157956_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6498",
+   "fetched": "2026-10-23",
+   "sha256": "9cfe1adcf78198b91c6fb9811a5c989f51a81ee047e0abd58bda30bed580f569",
+   "bytes": 7949
+  },
   "6502": {
    "file": "5baf5fbf4ed62684.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201433/20143358_384.jpg",
@@ -1071,6 +1711,14 @@
    "fetched": "2026-10-18",
    "sha256": "4e727fe70a45737eeddc50bcde5b925ccf5fd6b59b83a9ea0a021e8b8a767da7",
    "bytes": 7961
+  },
+  "6506": {
+   "file": "e93b79d580973810.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157909_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/6506",
+   "fetched": "2026-10-23",
+   "sha256": "dc7d25b4e739210d57e7b7b353c7d8afb7075f4d9ab7ae3a9a07650f9a118d19",
+   "bytes": 7492
   },
   "65219": {
    "file": "2e71d30de7f6685c.jpg",
@@ -1088,6 +1736,22 @@
    "sha256": "56d5f31e7b6dfc12325fbbd3c05057a6cb44a02c2187349670f9e6b7da2faa6d",
    "bytes": 8292
   },
+  "67199": {
+   "file": "207842fe418fd023.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157927_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/67199",
+   "fetched": "2026-10-23",
+   "sha256": "d32b3691c67b1c3d5c05aadc6ffc85ecd92944f6c735a4486cfc82203f77a8eb",
+   "bytes": 7844
+  },
+  "72999": {
+   "file": "1185dce9349dba91.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157926_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/72999",
+   "fetched": "2026-10-23",
+   "sha256": "a905d19799f2b66ae3f805916c1c76d9a3e9a5429b1256b108b0ee9524fc371d",
+   "bytes": 7798
+  },
   "78586": {
    "file": "742ccba8f91e59f4.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143154_384.jpg",
@@ -1095,6 +1759,14 @@
    "fetched": "2026-10-18",
    "sha256": "419f56f991d4935d2c3352e921fef04a4aa1fbe1af686407d22ceb74021529e0",
    "bytes": 7737
+  },
+  "80479": {
+   "file": "795b287f838d653f.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157964_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/80479",
+   "fetched": "2026-10-23",
+   "sha256": "d63f0f87f32f34f8aa9d75ab4be0ee5a8eabe9cc082e562203f4b3d8ac16a070",
+   "bytes": 7541
   },
   "8242": {
    "file": "a1198bb109496a54.jpg",
@@ -1111,6 +1783,14 @@
    "fetched": "2026-10-18",
    "sha256": "fa3d0ac6c4b61972509da39b2365c6c2d64dad920b0b2613ddd1317331736572",
    "bytes": 7660
+  },
+  "83113": {
+   "file": "51b13ce62e125ca2.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201238/20123879_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83113",
+   "fetched": "2026-10-23",
+   "sha256": "4776b58317bb1f7011e1e909d9646c4abdc7bfeefc86614dd75f9872e6fb7e8a",
+   "bytes": 7648
   },
   "83124": {
    "file": "5f406c5ad5fd5ab1.jpg",
@@ -1144,6 +1824,54 @@
    "sha256": "74ba3450ac46c36811491f2be2728629d3bd2282b03cf7e50e8f97b4b4b7b36e",
    "bytes": 7864
   },
+  "83148": {
+   "file": "2cb2e1ed5e1fb1a0.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201746/20174601_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83148",
+   "fetched": "2026-10-23",
+   "sha256": "719329c1d99ccfb4960e94b4ad6367d09101d8cf2c6bf58fabccc25c6407c400",
+   "bytes": 3740
+  },
+  "83150": {
+   "file": "d67297cb2c812d28.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157959_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83150",
+   "fetched": "2026-10-23",
+   "sha256": "07ce60a3811766ad8a37f67f3eb56833936e67a8d09f72d52187e0cb7135c0ee",
+   "bytes": 7846
+  },
+  "83153": {
+   "file": "9ffc61517062eca3.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201426/20142669_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83153",
+   "fetched": "2026-10-23",
+   "sha256": "413cd088175d5b7ee91134668731163e388aa9878509b803785c0c8bcbb6f2c7",
+   "bytes": 7708
+  },
+  "83299": {
+   "file": "0d9f68bd00729473.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201632/20163225_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83299",
+   "fetched": "2026-10-23",
+   "sha256": "8a13552b646305c1d5b5f91a3571fd4acdbdc2c73972f5074c9ad8af39a45c7c",
+   "bytes": 7866
+  },
+  "83300": {
+   "file": "e74cc501d1c4f7f8.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201579/20157958_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83300",
+   "fetched": "2026-10-23",
+   "sha256": "deec8196f5f83aad161e6e042f70532f298cc76674bd0e40e9cf0f3828bc22b7",
+   "bytes": 7785
+  },
+  "83409": {
+   "file": "981c7b3e790c711b.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143152_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/83409",
+   "fetched": "2026-10-23",
+   "sha256": "fcc47809cd10eae767942edd73cac7c18b6582bf11f70c9c0b43dbab47ed5b27",
+   "bytes": 7892
+  },
   "84868": {
    "file": "0ed8408958b938d3.jpg",
    "image_url": "https://www.parlament.gv.at/dokument/bild/201811/20181199_384.jpg",
@@ -1151,6 +1879,14 @@
    "fetched": "2026-10-18",
    "sha256": "83d6f1c06a411e46be35d5df35c8e40a194e673113e071f308035742ea97900b",
    "bytes": 3776
+  },
+  "86613": {
+   "file": "f58a7ee638f68067.jpg",
+   "image_url": "https://www.parlament.gv.at/dokument/bild/201431/20143166_384.jpg",
+   "page_url": "https://www.parlament.gv.at/person/86613",
+   "fetched": "2026-10-23",
+   "sha256": "1683e20ad71ff03ff5a9b557847be5913992932d5e864f33d68d908ae801f439",
+   "bytes": 7773
   },
   "86618": {
    "file": "08e4bc01465ca7ee.jpg",

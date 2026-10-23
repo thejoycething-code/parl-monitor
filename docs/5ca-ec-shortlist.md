@@ -1,12 +1,24 @@
 # Ecuador 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-18, by rules, no AI call. **This list confirms nothing.** It ranks the 1 readings waiting in `config/ec_stance.yaml` (0 proposed, 0 procedural, 1 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ec-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-10-23, by rules, no AI call. **This list confirms nothing.** It ranks the 2 readings waiting in `config/ec_stance.yaml` (0 proposed, 0 procedural, 2 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ec-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
-## Top 1
+## Top 2
 
-### 1. `ec-1004205` Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico i
+### 1. `ec-1005089` Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de p
+
+- **Why first (8 points):** tier 1; near-unanimous (144-0, lower); meaning line quotes the source; recent.
+- **When / result:** 2026-10-20; asamblea; Sí 144, No 0
+- **On:** Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico ilícito de migrantes, Unificado
+- **Area:** migration, prostitution and trafficking
+- **Lobbies:** Sí: Acción Democrática Nacional (ADN) 51, Revolución Ciudadana 48, ? 26, Pachakutik 7, 26 4, 15 3, Partido Social Cristiano 3, 16 2
+- Meaning: **Sí** = to approve the text “Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica…” at its second debate (the Assembly's final vote); **No** = against approving it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica '): read the question put, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgáni))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `ec-1005089` in config/ec_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc ec --confirm ec-1005089 --by 'Christopher Joyce'`
+
+### 2. `ec-1004205` Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico i
 
 - **Why first (0 points):** tier 1; near-unanimous (0-67, lower); this year.
 - **When / result:** 2025-12-09; asamblea; Sí 0, No 67, Abstain 80
@@ -20,8 +32,8 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **migration** (1 waiting): #1 `ec-1004205` 2025-12-09, 0 pts
-- **prostitution and trafficking** (1 waiting): #1 `ec-1004205` 2025-12-09, 0 pts
+- **migration** (2 waiting): #1 `ec-1005089` 2026-10-20, 8 pts; #2 `ec-1004205` 2025-12-09, 0 pts
+- **prostitution and trafficking** (2 waiting): #1 `ec-1005089` 2026-10-20, 8 pts; #2 `ec-1004205` 2025-12-09, 0 pts
 
 ## How the points work
 

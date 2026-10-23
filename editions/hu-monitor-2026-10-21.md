@@ -20,7 +20,24 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 3, covering 15 Oc
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Fri 16 Oct | ORSZÁGGYŰLÉS | [K/853](https://www.parlament.hu/irom43/00853/00853.pdf): *Maradnak-e a családtámogatások?* | - |
+| Fri 16 Oct | ORSZÁGGYŰLÉS | [K/853](https://www.parlament.hu/irom43/00853/00853.pdf): *Maradnak-e a családtámogatások?* | Zsófia Koncz (Fidesz) asked the state secretary at the Ministry of Social and Family Affairs whether family support payments will continue; no answer is recorded, and the record lists the matter as closed. The question concerns the future of family support policy. |
+
+## Secondary legislation
+
+*Regulations and decrees on our issues: none moved in this edition's window, then those still live (a comment or scrutiny period running, or a step in the last 92 days), each followed through its recorded stages (titles verbatim; deadlines are also rows of the tables above).*
+
+| Instrument | Procedure | Status | Issue |
+|---|---|---|---|
+| [A Magyar Nemzeti Bank előtti egyes hatósági ügyekben az elektronikus kapcsolattartás szabályairól](https://magyarkozlony.hu/) (rendelet, MNB) | none recorded | Registered 2026-10-14 | marriage and family |
+| [Társadalmi egyeztetés az anyakönyvvezető és az anyakönyvi szervek eljárásáról és kijelöléséről szóló 174/2017. (VI. 30.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-az-anyakonyvvezeto-es-az-anyakonyvi-szervek-eljarasarol-es-kijeloleserol-szolo-174-2017-vi-30-korm-rendelet-modositasarol) (draft regulation, Vidék- és Településfejlesztési Minisztérium) | none recorded | Proposed 2026-10-12; comment period closed 2026-10-20 | marriage and family |
+| [Társadalmi egyeztetés a gyermeket nevelő családok otthonfelújítási támogatásáról szóló 518/2020. (XI. 25.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-gyermeket-nevelo-csaladok-otthonfelujitasi-tamogatasarol-szolo-518-2020-xi-25-korm-rendelet-modositasarol) (draft regulation, Vidék- és Településfejlesztési Minisztérium) | none recorded | Proposed 2026-10-12; comment period closed 2026-10-20 | marriage and family |
+| [Társadalmi egyeztetés a fiatalok, valamint a többgyermekes családok lakáscélú kölcsöneinek állami támogatásáról szóló 134/2009. (VI. 23.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-fiatalok-valamint-a-tobbgyermekes-csaladok-lakascelu-kolcsoneinek-allami-tamogatasarol-szolo-134-2009-vi-23-korm-rendelet-modositasarol) (draft regulation, Vidék- és Településfejlesztési Minisztérium) | none recorded | Proposed 2026-10-12; comment period closed 2026-10-20 | marriage and family |
+| [Társadalmi egyeztetés az állami köznevelési közfeladat ellátásában fenntartóként részt vevő szervekről, valamint a Klebelsberg Központról szóló 134/2016. (VI. 10.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-az-allami-koznevelesi-kozfeladat-ellatasaban-fenntartokent-reszt-vevo-szervekrol-valamint-a-klebelsberg-kozpontrol-szolo-134-2016-vi-10-korm-rendelet-modositasarol) (draft regulation, Oktatási és Gyermekügyi Minisztérium) | none recorded | Proposed 2026-10-07; comment period closed 2026-10-15 | parental rights and education |
+| [Társadalmi egyeztetés a nemzeti köznevelésről szóló törvény végrehajtásáról szóló 229/2012. (VIII. 28.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-nemzeti-koznevelesrol-szolo-torveny-vegrehajtasarol-szolo-229-2012-viii-28-korm-rendelet-modositasarol) (draft regulation, Oktatási és Gyermekügyi Minisztérium) | none recorded | Proposed 2026-10-07; comment period closed 2026-10-15 | parental rights and education |
+| [Társadalmi egyeztetés a Nemzeti Köznevelési Infrastruktúra Fejlesztési Program II. ütemében megvalósuló iskolafejlesztésekkel összefüggő Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-nemzeti-koznevelesi-infrastruktura-fejlesztesi-program-ii-utemeben-megvalosulo-iskolafejlesztesekkel-osszefuggo-korm-rendelet-modositasarol) (draft regulation, Oktatási és Gyermekügyi Minisztérium) | none recorded | Proposed 2026-10-07; comment period closed 2026-10-15 | parental rights and education |
+| [Társadalmi egyeztetés a külföldről hazatérő tanuló nemzeti köznevelési rendszerben való felzárkóztatásáról szóló 213/2025. (VII. 22.) Korm. rendelet módosításáról](https://kormany.hu/dokumentumtar/tarsadalmi-egyeztetes-a-kulfoldrol-hazatero-tanulo-nemzeti-koznevelesi-rendszerben-valo-felzarkoztatasarol-szolo-213-2025-vii-22-korm-rendelet-modositasarol) (draft regulation, Oktatási és Gyermekügyi Minisztérium) | none recorded | Proposed 2026-10-07; comment period closed 2026-10-15 | parental rights and education |
+
+*More in the store (sec_leg).*
 
 ## Reference
 
@@ -42,7 +59,7 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 3, covering 15 Oc
 | T/51 | - | none set | - | Sixteenth amendment to the Fundamental Law; passed 15 June 2026 (135-50-6, two-thirds of all MPs needed), promulgated in Magyar Közlöny No. 74 of 19 June 2026. | no change |
 | T/573 | - | none set | prostitution and trafficking | Chemical castration for paedophile offenders. | no change |
 
-> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -76,6 +93,7 @@ Leading:
 - **Question** · K/853 · 16 Oct · marriage and family · tier 1
   *Maradnak-e a családtámogatások?*
   Written question K/853, submitted 16 October 2026 by Dr. Koncz Zsófia (Fidesz). Put to the Szociális és Családügyi Minisztérium államtitkára. Status on 21 October 2026, as recorded: “tárgyalása lezárva”.
+  _Judge 2/3: Fidesz asks the family ministry whether family support payments will survive. The question itself signals worry over the future of Hungary's family policy, so any answer is worth tracking in the weekly edition._
   Matched: családtámogatás*.
   [Source](https://www.parlament.hu/irom43/00853/00853.pdf)
 - **Question** · A/882 · 19 Oct · free speech and civil liberties · tier 2
@@ -88,6 +106,7 @@ Leading:
 - **Gazette notice** · 76/2026. (X. 19.) OGY határozat · 19 Oct · free speech and civil liberties · tier 2
   *A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról*
   Resolution 76/2026 of the Országgyűlés, published in Magyar Közlöny No. 154 of 19 October 2026, page 5192.
+  _Judge 1/3: Parliament elected a member of the media regulator's council. This is a personnel appointment, not a speech rule, so it is background on who oversees Hungarian media._
   Matched: Médiatanács*.
   [Source](https://magyarkozlony.hu/dokumentumok/2c5a558d4c3553671fd23d21be38b58d89aab8fd/megtekintes)
 
