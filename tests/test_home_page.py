@@ -135,7 +135,9 @@ class Render(unittest.TestCase):
     def test_calendar_sits_beside_this_week(self):
         page = self._page("2026-10-19")
         top = page.split('<div class="wk2">', 1)[1].split('<div class="grid">', 1)[0]
-        self.assertIn('<div class="card cal">', top)               # beside This week, not in the right column
+        # Since 23 October 2026 every card carries its template id (Chris, the
+        # UK dashboard as the template: src/home_template.py).
+        self.assertIn('<div data-sec="calendar" class="card cal">', top)      # beside This week, not in the right column
         self.assertNotIn("cal-ev", page)                          # it marks days; it does not list them again
         self.assertIn("<b>October 2026</b>", page)
         self.assertIn("<b>December 2026</b>", page)            # the furthest date (Fri 4 Dec)

@@ -749,4 +749,12 @@ def vercel_json():
     every other page."""
     conf = {"version": 2, "public": False, "github": {"enabled": False},
             "redirects": [{"source": a, "destination": b, "permanent": True} for a, b in DE_ISSUE_REDIRECTS]}
+    # /uk/ is the United Kingdom edition, which is the site's root (23 October
+    # 2026: Chris, the UK dashboard as the template): every country edition
+    # lives at /<code>/, so the UK answers at /uk/ too. Not permanent, so the
+    # UK can move under /uk/ one day without browsers holding the old answer.
+    conf["redirects"] += [{"source": a, "destination": b, "permanent": False} for a, b in UK_ALIAS]
     return json.dumps(conf, indent=2) + "\n"
+
+
+UK_ALIAS = (("/uk", "/"), ("/uk/:path*", "/:path*"))

@@ -26,7 +26,7 @@ import html
 import os
 import re
 
-from src import country_site, parties
+from src import country_site, home_template, parties
 from src.partner import _inline, topic_rank
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -455,12 +455,17 @@ def side_head(edition=None):
     switcher only when TRACKER_COUNTRIES turns them on (src/country_site.py);
     switched off, this is the UK edition's switcher unchanged."""
     menu = []
+    # The edition being read is marked in the switcher, the United Kingdom at
+    # the site's root (23 October 2026: Chris, the UK dashboard as the template).
+    current = edition["code"] if edition and edition.get("code") else "gb"
     for group, rows in country_site.switcher_groups(COUNTRIES):
         menu.append("<h6>{0}</h6>".format(e(group)))
         for code, name, status, href in rows:
-            menu.append('<{0} {1}class="{2}">{3} {4} <span class="st {5}">{6}</span></{0}>'.format(
+            cls = ("" if status == "live" else "dim") + (" cur" if code == current else "")
+            menu.append('<{0} {1}class="{2}"{7}>{3} {4} <span class="st {5}">{6}</span></{0}>'.format(
                 "a" if href else "span", 'href="{0}" '.format(href) if href else "",
-                "" if status == "live" else "dim", flag(code), e(name), status, STATUS_WORD[status]))
+                cls.strip(), flag(code), e(name), status, STATUS_WORD[status],
+                ' aria-current="page"' if code == current else ""))
     home = "/{0}/".format(edition["code"]) if edition and edition.get("code") else "/"
     return """<a class="logo" href="{home}" title="This week"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
@@ -516,6 +521,14 @@ def _today_script(edition=None):
 def _card(title, body, link=None, sub=None):
     head = '<h2>{0}{1}</h2>'.format(e(title), ' <a href="{0}">{1}</a>'.format(e(link[0]), e(link[1])) if link else "")
     return '<div class="card">{0}{1}{2}</div>'.format(head, '<p class="sub">{0}</p>'.format(md(sub)) if sub else "", body)
+
+
+def empty_card(sid, line):
+    """A skeleton section with nothing to show: the same card, its heading
+    and link, and one honest line (src/home_template.py; 23 October 2026:
+    Chris, the UK dashboard as the template)."""
+    return home_template.tag(_card(home_template.HEADING[sid], '<p class="gap">{0}</p>'.format(e(line)),
+                                   link=home_template.LINKS.get(sid)), sid)
 
 
 def _generic(sec):
@@ -1423,6 +1436,40 @@ def render(doc, counts=None, built=None, extra=None):
     if "parliamentarians on our issues" in named:
         main.append(("parliamentarians", _people(named["parliamentarians on our issues"], extra.get("members"),
                                                  words=extra.get("people_words"))))
+    # THE TEMPLATE (23 October 2026: Chris, the UK dashboard as the template).
+    # Every edition's home carries the same sections in the same order
+    # (src/home_template.SKELETON); one an edition has no data for is the
+    # same card with an honest line, never dropped. Key questions with no
+    # written-answers card to fold into become that card's rows.
+    ed = extra.get("edition") or home_template.edition_words()
+    gaps = extra.get("gaps") or {}
+    gap = lambda sid: home_template.gap_line(sid, ed, gaps)                  # noqa: E731
+    if not any(k.startswith("what ministers were asked") for k, _h in main):
+        keyq = next((kv for kv in side if kv[0].startswith("key questions")), None)
+        if keyq is not None:
+            side.remove(keyq)
+            stub = {"name": home_template.HEADING["ministers"], "intro": [], "paras": [], "tables": [],
+                    "items": [], "quotes": []}
+            main.append(("what ministers were asked", _ministers(stub, named.get("key questions"), extra.get("pq_areas"))))
+    slots = {"what ministers were asked": "ministers", "parliamentarians": "parliamentarians",
+             "statements": "statements", "early day motions": "edms", "courts": "courts"}
+
+    def fill_slots(col, wanted):
+        out = []
+        for k, h in col:
+            sid = next((v for p, v in slots.items() if k.startswith(p)), None)
+            if sid is None:
+                out.append((k, home_template.tag(h, "x-" + re.sub(r"[^a-z0-9]+", "-", k).strip("-")[:40])))
+            elif h:
+                out.append((k, home_template.tag(h, sid)))
+        have = {next((v for p, v in slots.items() if k.startswith(p)), None) for k, _h in out}
+        for prefix, sid in wanted:
+            if sid not in have:
+                out.append((prefix, empty_card(sid, gap(sid))))
+        return out
+
+    main = fill_slots(main, (("what ministers were asked", "ministers"), ("parliamentarians", "parliamentarians")))
+    side = fill_slots(side, (("statements", "statements"), ("early day motions", "edms"), ("courts", "courts")))
     side.sort(key=lambda kv: next((i for i, k in enumerate(order) if kv[0].startswith(k)), len(order)))
     # Main column: further afield straight after this week (which runs full
     # width above), then the written answers, the parliamentarians, then
@@ -1435,36 +1482,44 @@ def render(doc, counts=None, built=None, extra=None):
     # older edition's prose or other table keeps its own card, as before.
     further = named.get("further afield")
     if further and (_rows(further) is None or _rows(named.get("this week")) is None):
-        main.insert(0, ("further afield", _further(further)))
+        main.insert(0, ("further afield", home_template.tag(_further(further), "x-further-afield")))
     words = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six"}
     if bigs:
         headline = "{0} big date{1} this week".format(words.get(len(bigs), str(len(bigs))), "" if len(bigs) == 1 else "s")
     else:
-        headline = "This week in Parliament"
+        headline = home_template.headline(ed)
     sitting = "".join('<span class="{0}">{1}</span>'.format("off" if _not_sitting(s) else "", md(s)) for s in doc["sitting"])
+    if not sitting:
+        sitting = '<span class="off gap">{0}</span>'.format(e(gap("header")))
     with open(TEMPLATE, encoding="utf-8") as handle:
         page = handle.read()
-    edition_line = "Week of {0}".format(doc["date"]) if doc["date"] else "This week"
+    # The header names the edition and its legislature (the UK's at the root).
+    edition_line = "{0} · {1} · {2}".format(
+        ed["name"], ed["legislature"], "Week of {0}".format(doc["date"]) if doc["date"] else "This week")
     counts = dict(counts or {})
     this_week = named.get("this week")
     bills = named.get("bills we track") or named.get("active bills board")
+    # This week and the calendar side by side at the top, Further afield
+    # folded under This week, every item once (Christopher, 20 October
+    # 2026; docs/cgo-home-week-options-2.html, F1). The big-date cards
+    # repeated This week, so the dates are marked in the list instead.
+    week = (week_card(this_week, named.get("further afield"), start or datetime.date.today(), big_days,
+                      [re.sub(r"\]\(.*", "", b["body"]).strip("*[") for b in bigs]) if this_week else "")
+    week = home_template.tag(week, "this-week") or empty_card("this-week", gap("this-week"))
+    cal = home_template.tag(_calendar(doc, start), "calendar") or empty_card("calendar", gap("calendar"))
+    changed = home_template.tag(changed, "what-changed") or empty_card("what-changed", gap("what-changed"))
     fill = {
+        "TITLE": e("{0} · Parliamentary Monitor · CitizenGO".format(ed["name"])),
+        "EDITION_CODE": e(ed["code"]),
         "SIDEBAR": sidebar("home", counts, built),
         "EDITION_LINE": e(edition_line),
         "HEADLINE": e(headline),
         "SITTING": sitting,
-        # This week and the calendar side by side at the top, Further afield
-        # folded under This week, every item once (Christopher, 20 October
-        # 2026; docs/cgo-home-week-options-2.html, F1). The big-date cards
-        # repeated This week, so the dates are marked in the list instead.
         "BIGS": "",
-        "THIS_WEEK": '<div class="wk2">{0}{1}</div>'.format(
-            week_card(this_week, named.get("further afield"), start or datetime.date.today(), big_days,
-                      [re.sub(r"\]\(.*", "", b["body"]).strip("*[") for b in bigs]),
-            '<div class="wk2-side">{0}{1}</div>'.format(_calendar(doc, start), changed)) if this_week else "",
+        "THIS_WEEK": '<div class="wk2">{0}{1}</div>'.format(week, '<div class="wk2-side">{0}{1}</div>'.format(cal, changed)),
         "MAIN": "".join(h for _, h in main),
-        "SIDE": ("" if this_week else changed) + "".join(h for _, h in side),     # no This week: keep it in the column
-        "BOTTOM": _bills(bills) if bills else "",
+        "SIDE": "".join(h for _, h in side),
+        "BOTTOM": home_template.tag(_bills(bills), "bills") if bills else empty_card("bills", gap("bills")),
         "COVERAGE": '<ul class="cov"><li><b>Coverage notes:</b> {0}</li></ul>'.format(
             "; ".join(md(c) for c in coverage)) if coverage else "",
     }

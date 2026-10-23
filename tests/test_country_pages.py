@@ -504,7 +504,12 @@ class RetiredGermanPages(unittest.TestCase):
         self.assertEqual(committed, partner.vercel_json())
         conf = json.loads(committed)
         self.assertEqual((conf["version"], conf["public"], conf["github"]), (2, False, {"enabled": False}))
-        self.assertTrue(all(r["permanent"] for r in conf["redirects"]))
+        # The retired German addresses are permanent; the /uk/ alias of the
+        # root is not (23 October 2026: Chris, the UK dashboard as the template).
+        self.assertTrue(all(r["permanent"] for r in conf["redirects"] if r["source"].startswith("/de-")))
+        self.assertEqual([(r["source"], r["destination"], r["permanent"]) for r in conf["redirects"]
+                          if not r["source"].startswith("/de-")],
+                         [("/uk", "/", False), ("/uk/:path*", "/:path*", False)])
 
     def test_the_old_pages_are_gone_and_nothing_links_them(self):
         names = os.listdir(SITE)
