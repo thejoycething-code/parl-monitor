@@ -1,0 +1,332 @@
+{
+ "OgdSearchResult": {
+  "OgdDocumentResults": {
+   "Hits": {
+    "@pageNumber": "1",
+    "@pageSize": "100",
+    "#text": "5"
+   },
+   "OgdDocumentReference": [
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_I_69",
+        "Applikation": "BgblAuth",
+        "Organ": "BMJ (Bundesministerium für Justiz)",
+        "Einbringer": "BMJ (Bundesministerium für Justiz)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/eli/bgbl/I/2026/69/20260729"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Sterbeverfügungsgesetz-Novelle 2026",
+        "Titel": "Bundesgesetz, mit dem das Sterbeverfügungsgesetz geändert wird (Sterbeverfügungsgesetz-Novelle 2026 – StVfG-Nov 2026)",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/69/20260729",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. I Nr. 69/2026",
+         "Teil": "Teil1",
+         "Ausgabedatum": "2026-07-29",
+         "Typ": "Bundesgesetz",
+         "Gesetzgebungsperiode": "XXVIII",
+         "DatumNationalrat": "2026-07-07",
+         "NummerNationalrat": "87",
+         "Regierungsvorlage": {
+          "item": "525"
+         },
+         "AusschussberichtNationalrat": {
+          "item": "567"
+         },
+         "Aenderung": {
+          "item": "11836"
+         },
+         "DatumBundesrat": "2026-07-15",
+         "NummerBundesrat": "993",
+         "AusschussberichtBundesrat": {
+          "item": "11848"
+         },
+         "AlteDokumentnummer": "BGBLA_2026_I_69"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_69/BGBLA_2026_I_69.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_69/BGBLA_2026_I_69.html"
+          },
+          {
+           "DataType": "Rtf",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_69/BGBLA_2026_I_69.rtf"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_69/BGBLA_2026_I_69.pdf"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_II_309",
+        "Applikation": "BgblAuth",
+        "Organ": "BMLUK (Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft)",
+        "Einbringer": "BMLUK (Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/eli/bgbl/II/2026/309/20261022"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Änderung der GAP-Strategieplan-Anwendungsverordnung",
+        "Titel": "Verordnung des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, mit der die GAP-Strategieplan-Anwendungsverordnung geändert wird",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/II/2026/309/20261022",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. II Nr. 309/2026",
+         "Teil": "Teil2",
+         "Ausgabedatum": "2026-10-22",
+         "Typ": "Verordnung",
+         "AlteDokumentnummer": "BGBLA_2026_II_309"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_309/BGBLA_2026_II_309.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_309/BGBLA_2026_II_309.html"
+          },
+          {
+           "DataType": "Rtf",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_309/BGBLA_2026_II_309.rtf"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_309/BGBLA_2026_II_309.pdf"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_I_89",
+        "Applikation": "BgblAuth",
+        "Organ": "BKA (Bundeskanzleramt)",
+        "Einbringer": "BKA (Bundeskanzleramt)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/eli/bgbl/I/2026/89/20261019"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Aufhebung des § 5 Abs. 1 Z 17 und des § 722 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes durch den Verfassungsgerichtshof",
+        "Titel": "Kundmachung des Bundeskanzlers über die Aufhebung des § 5 Abs. 1 Z 17 und des § 722 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes durch den Verfassungsgerichtshof",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/89/20261019",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. I Nr. 89/2026",
+         "Teil": "Teil1",
+         "Ausgabedatum": "2026-10-19",
+         "Typ": "Kundmachung",
+         "AlteDokumentnummer": "BGBLA_2026_I_89"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_89/BGBLA_2026_I_89.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_89/BGBLA_2026_I_89.html"
+          },
+          {
+           "DataType": "Rtf",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_89/BGBLA_2026_I_89.rtf"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_89/BGBLA_2026_I_89.pdf"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_I_88",
+        "Applikation": "BgblAuth",
+        "Organ": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)",
+        "Einbringer": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/eli/bgbl/I/2026/88/20261016"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Änderung des Allgemeinen Sozialversicherungsgesetzes, des Gewerblichen Sozialversicherungsgesetzes, des Bauern-Sozialversicherungsgesetzes, des Freiberuflichen-Sozialversicherungsgesetzes, des Arbeitsmarktservicegesetzes, des Arbeitsmarktpolitik-Finanzierungsgesetzes, des Einkommensteuergesetzes 1988, des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes, des Pensionskassengesetzes, des Betriebspensionsgesetzes, des Landarbeitsgesetzes 2021, des Pensionskassenvorsorgegesetzes, des Versicherungssteuergesetzes 1953, des Bankwesengesetzes, des Einlagensicherungs- und Anlegerentschädigungsgesetzes und des DORA-Vollzugsgesetzes",
+        "Titel": "Bundesgesetz, mit dem das Allgemeine Sozialversicherungsgesetz, das Gewerbliche Sozialversicherungsgesetz, das Bauern-Sozialversicherungsgesetz, das Freiberuflichen-Sozialversicherungsgesetz, das Arbeitsmarktservicegesetz, das Arbeitsmarktpolitik-Finanzierungsgesetz, das Einkommensteuergesetz 1988, das Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz, das Pensionskassengesetz, das Betriebspensionsgesetz, das Landarbeitsgesetz 2021, das Pensionskassenvorsorgegesetz, das Versicherungssteuergesetz 1953, das Bankwesengesetz, das Einlagensicherungs- und Anlegerentschädigungsgesetz und das DORA-Vollzugsgesetz geändert werden",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/I/2026/88/20261016",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. I Nr. 88/2026",
+         "Teil": "Teil1",
+         "Ausgabedatum": "2026-10-16",
+         "Typ": "Bundesgesetz",
+         "Gesetzgebungsperiode": "XXVIII",
+         "DatumNationalrat": "2026-09-23",
+         "NummerNationalrat": "96",
+         "Regierungsvorlage": {
+          "item": "592"
+         },
+         "AusschussberichtNationalrat": {
+          "item": "606"
+         },
+         "Aenderung": {
+          "item": "11865"
+         },
+         "DatumBundesrat": "2026-10-08",
+         "NummerBundesrat": "996",
+         "AusschussberichtBundesrat": {
+          "item": "11871"
+         },
+         "AlteDokumentnummer": "BGBLA_2026_I_88"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_88/BGBLA_2026_I_88.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_88/BGBLA_2026_I_88.html"
+          },
+          {
+           "DataType": "Rtf",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_88/BGBLA_2026_I_88.rtf"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_88/BGBLA_2026_I_88.pdf"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BGBLA_2026_III_132",
+        "Applikation": "BgblAuth",
+        "Organ": "BMEIA (Bundesministerium für europäische und internationale Angelegenheiten)",
+        "Einbringer": "BMEIA (Bundesministerium für europäische und internationale Angelegenheiten)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/eli/bgbl/III/2026/132/20261013"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Änderung der Vereinbarung zwischen dem Bundesministerium für Europa, Integration und Äußeres der Republik Österreich und dem Auswärtigen Amt der Bundesrepublik Deutschland über die Vertretung der Republik Österreich im Verfahren der Erteilung von Schengenvisa",
+        "Titel": "Änderung der Vereinbarung zwischen dem Bundesministerium für Europa, Integration und Äußeres der Republik Österreich und dem Auswärtigen Amt der Bundesrepublik Deutschland über die Vertretung der Republik Österreich im Verfahren der Erteilung von Schengenvisa",
+        "Eli": "https://www.ris.bka.gv.at/eli/bgbl/III/2026/132/20261013",
+        "BgblAuth": {
+         "Bgblnummer": "BGBl. III Nr. 132/2026",
+         "Teil": "Teil3",
+         "Ausgabedatum": "2026-10-13",
+         "Typ": "Sonstiges",
+         "AlteDokumentnummer": "BGBLA_2026_III_132"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": {
+        "ContentType": "MainDocument",
+        "Name": "Hauptdokument",
+        "Urls": {
+         "ContentUrl": [
+          {
+           "DataType": "Xml",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_132/BGBLA_2026_III_132.xml"
+          },
+          {
+           "DataType": "Html",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_132/BGBLA_2026_III_132.html"
+          },
+          {
+           "DataType": "Rtf",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_132/BGBLA_2026_III_132.rtf"
+          },
+          {
+           "DataType": "Authentisch",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_III_132/BGBLA_2026_III_132.pdf"
+          }
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

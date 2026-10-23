@@ -336,10 +336,12 @@ def parse_bgbl(doc):
     return total, out
 
 
-# Field names a Begut reply may carry its dates under. The handbook lists
-# the sortable columns (Kurztitel, EinbringendeStelle, EndeBegutachtungsfrist)
-# but prints no Begut result; until a live reply is read these are matched
-# loosely, and a reply with drafts but no closing date at all is a gap.
+# Field names a Begut reply carries its dates under. The handbook prints no
+# Begut result; the live reply of 23 October 2026 (20:05 Vienna, inside RIS's
+# hours) has Begut/EinbringendeStelle, BeginnBegutachtungsfrist,
+# EndeBegutachtungsfrist, Schlagworte and Abkuerzung. The other names are
+# kept as fallbacks, and a reply with drafts but no closing date at all is
+# a gap (the shape changed).
 _BEGUT_END = ("EndeBegutachtungsfrist", "Begutachtungsfrist", "BegutachtungsfristEnde",
               "BegutachtungsfristBis", "Fristende")
 _BEGUT_START = ("BeginnBegutachtungsfrist", "BegutachtungsfristBeginn", "BegutachtungsfristVon",
@@ -375,7 +377,9 @@ def parse_begut(doc):
             "begut", doc_id, title, draft_kind(long_title or title),
             body=b.get("EinbringendeStelle") or tech.get("Einbringer") or tech.get("Organ"),
             published=opened, closing_date=closes, url=url,
-            summary=long_title if long_title != title else None,
+            summary=" ".join(x for x in (long_title if long_title != title else "",
+                                         "Schlagworte: " + b["Schlagworte"] if isinstance(b.get("Schlagworte"), str)
+                                         and b["Schlagworte"].strip() else "") if x) or None,
             status="Begutachtung{0}; RIS, CC BY 4.0".format(" bis " + closes if closes else ""),
             refs=[r for r in (gz, doc_id) if r]))
     return total, out, seen
@@ -445,20 +449,49 @@ def fetch_begut(client, today, log=print, conn=None, window_days=G.WINDOW_DAYS):
     if result.entries and not any(e.get("closing_date") for e in result.entries):
         result = result._replace(gaps=list(result.gaps) + [
             "Begut: {0} drafts read but none with a Begutachtungsfrist; the reply's Begut fields "
-            "were {1} (the shape is unverified live: add the date field to _BEGUT_END)".format(
+            "were {1} (has the shape changed? add the date field to _BEGUT_END)".format(
                 len(result.entries), sorted(keys)[:12])])
     return result
 
 
+_COMMON = ("bundesgesetz", "bundesgesetze", "verordnung", "verordnungen", "anderung", "anderungen",
+           "novelle", "geandert", "gesetzes", "bundesministerium", "bundesministerin")
+
+
+def _stems(title):
+    """Distinctive word stems of a title: words of 8+ letters, folded, their
+    first 9 letters ('universitatsgesetz' and 'universitatsgesetzes' share
+    'universit'), common legislative words left out."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (title or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return {w[:9] for w in re.findall(r"[a-z]{8,}", t) if w not in _COMMON}
+
+
+def same_draft(ris, me_title, me_closes):
+    """A RIS draft and a Parliament 'me' draft are the same when their
+    Begutachtungsfrist is the same day, they are the same kind (law or
+    Verordnung) and their titles share a distinctive
+    word ("Chemikaliengesetz, Fluorierte Treibhausgase-Gesetz ..." and
+    "Bundesgesetz, mit dem das Chemikaliengesetz 1996 ... geändert werden").
+    Measured on the live reply of 23 October 2026 against the store's 13 'me'
+    drafts: their titles never match exactly."""
+    if not me_closes or ris.get("closing_date") != me_closes:
+        return False
+    if draft_kind(me_title) != ris.get("doc_type"):
+        return False                # a Verordnung is not the Gesetz it implements
+    return bool(_stems(ris.get("title")) & _stems(me_title))
+
+
 def settle_begut(conn, cc, entries):
-    """Leave to 'me' (the Parliament's list) a RIS draft that is the same
-    draft: titles equal once folded."""
+    """Leave to 'me' (the Parliament's list, which the petitions layer and
+    the countdown already show) a RIS draft that is the same draft."""
     try:
-        me = {_fold(r[0]) for r in conn.execute(
-            "SELECT title FROM country_petitions WHERE cc = ? AND source = 'me'", (cc,))}
+        me = conn.execute("SELECT title, closes FROM country_petitions WHERE cc = ? AND source = 'me'",
+                          (cc,)).fetchall()
     except Exception:                                   # noqa: BLE001
         return entries
-    return [e for e in entries if _fold(e["title"]) not in me]
+    return [e for e in entries if not any(same_draft(e, t, c) for t, c in me)]
 
 
 def _fold(title):

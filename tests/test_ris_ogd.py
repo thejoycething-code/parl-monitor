@@ -3,17 +3,17 @@ RIS-IT Support's written conditions (23 October 2026: RIS-IT Support / Cámara U
 Informática replies): src/ris_ogd.py, the BGBl and Begutachtungsentwürfe readers
 in src/gov_doc_sources/at.py, the permission in src/robots_guard.py.
 
-No live RIS request was made while building (18:29 on a Friday in Vienna,
-outside RIS's hours). The fixtures in tests/fixtures/ris/ follow the
+bgbl-live-2026-10-23.json and begut-live-2026-10-23.json are live replies
+of 23 October 2026, read at 20:05 Vienna (inside RIS's hours; 5 requests in
+all, through RisClient), trimmed to a few records. The others follow the
 documentation on data.gv.at (OGD-RIS API and Service Handbuch V2_6):
 bgbl-handbook-example.json is the Service Handbuch's BgblAuth result
 (BGBLA_2021_II_388) as JSON in the API's convention (the live LgblAuth reply
 in tests/fixtures/at_landtage/ris-landesrecht.json shows that form); the
 other bgbl-*.json rows are made up (titled TEST ROW). The handbooks print no
-Begut result, so begut-*.json are made up on the sortable columns
-(EinbringendeStelle, EndeBegutachtungsfrist); begut-unknown-shape.json names
-its frist differently, to test the gap. Replace them with live replies on
-the first run in RIS's hours."""
+Begut result, so begut-search.json is made up on the fields the live reply
+confirmed; begut-unknown-shape.json names its frist differently, to test the
+gap."""
 
 import datetime
 import json
@@ -271,6 +271,29 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(len(urls), 3)
         self.assertTrue(all(u.startswith(R.DOCS) for u in urls))
 
+    def test_live_bgbl_of_23_october(self):
+        total, got = at.parse_bgbl(fx("bgbl-live-2026-10-23.json"))
+        kinds = {e["status"].split("(")[1].split(")")[0]: e["doc_type"] for e in got}
+        self.assertEqual(kinds, {"Bundesgesetz": "law", "Verordnung": "regulation", "Kundmachung": "publication",
+                                 "Sonstiges": "publication"})
+        sv = [e for e in got if "Sterbeverfügung" in e["title"]][0]
+        self.assertEqual(sv["doc_type"], "law")
+        self.assertTrue(sv["url"].startswith("https://www.ris.bka.gv.at/eli/bgbl/I/2026/"))
+        taxes, wl = G.taxonomies("at"), G.watchlist("at")
+        kept = G.classify(sv, taxes, wl)
+        self.assertTrue(G.on_ground(kept))
+        self.assertIn(2, kept["areas"])
+
+    def test_live_begut_of_23_october(self):
+        total, got, keys = at.parse_begut(fx("begut-live-2026-10-23.json"))
+        self.assertEqual(keys, {"Abkuerzung", "BeginnBegutachtungsfrist", "EinbringendeStelle",
+                                "EndeBegutachtungsfrist", "Schlagworte"})
+        e = got[0]
+        self.assertEqual((e["doc_type"], e["published"], e["closing_date"]), ("bill_draft", "2026-10-15", "2026-11-26"))
+        self.assertTrue(e["body"].startswith("BMLUK"))
+        self.assertIn("Schlagworte: F-Gase", e["summary"])
+        self.assertTrue(all(x["closing_date"] for x in got))
+
     def test_begut(self):
         total, got, keys = at.parse_begut(fx("begut-search.json"))
         e = got[0]
@@ -336,13 +359,29 @@ class ReaderTests(unittest.TestCase):
         served = Served([("Begut", fx("begut-unknown-shape.json"))])
         res = at.fetch_begut(ris(served), TODAY, conn=store_with_runs())
         self.assertEqual(len(res.entries), 1)
-        self.assertTrue(any("Frist" in g and "unverified" in g for g in res.gaps))
+        self.assertTrue(any("Frist" in g and "shape changed" in g for g in res.gaps))
+
+    def test_same_draft_by_frist_kind_and_title_words(self):
+        ris = at.G.entry("begut", "X", "Bundesgesetz, mit dem das Chemikaliengesetz 1996, das Fluorierte "
+                         "Treibhausgase-Gesetz 2009 und das Biozidproduktegesetz geändert werden", "bill_draft",
+                         closing_date="2026-11-26")
+        me = "Chemikaliengesetz, Fluorierte Treibhausgase-Gesetz 2009, Biozidproduktegesetz, Änderung"
+        self.assertTrue(at.same_draft(ris, me, "2026-11-26"))
+        self.assertFalse(at.same_draft(ris, me, "2026-11-27"))
+        vo = dict(ris, title="Verordnung über Qualifikationsmaßnahmen bei fluorierten Treibhausgasen",
+                  doc_type="regulation_draft")
+        self.assertFalse(at.same_draft(vo, me, "2026-11-26"))
+        other = dict(ris, title="Bundesgesetz, mit dem das Universitätsgesetz 2002 geändert wird")
+        self.assertFalse(at.same_draft(other, me, "2026-11-26"))
+        self.assertTrue(at.same_draft(dict(other, closing_date="2026-10-22"),
+                                      "Universitätsgesetz, Hochschul-Qualitätssicherungsgesetz", "2026-10-22"))
 
     def test_begut_the_same_draft_as_the_parliaments_is_left_to_me(self):
         conn = store_with_runs()
-        conn.execute("INSERT INTO country_petitions (cc, item_id, source, kind, title, last_seen) VALUES "
+        conn.execute("INSERT INTO country_petitions (cc, item_id, source, kind, title, closes, last_seen) VALUES "
                      "('at', 'me:XXVIII/ME/999', 'me', 'consultation', "
-                     "'Fortpflanzungsmedizingesetz, Änderung (TEST ROW, not a real draft)', '2026-10-11')")
+                     "'Fortpflanzungsmedizingesetz, Änderung (TEST ROW, not a real draft)', '2026-11-20', "
+                     "'2026-10-11')")
         _, got, _ = at.parse_begut(fx("begut-search.json"))
         kept = at.settle_begut(conn, "at", got)
         self.assertEqual([e["doc_id"] for e in kept], ["begut:BEGUT_TEST_1"])
