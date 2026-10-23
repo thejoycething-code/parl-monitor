@@ -413,8 +413,8 @@ def process(run, n, doc_id, date, url, turns):
 
 # --- questions -------------------------------------------------------------------------
 
-def q_questions(since):
-    return ("SELECT ?a ?id ?type ?date ?creator ?desc ?end ?risp ?destl ?altro WHERE {{ "
+def q_questions(since, leg=LEG, until=None):
+    q = ("SELECT ?a ?id ?type ?date ?creator ?desc ?end ?risp ?destl ?altro WHERE {{ "
             "?a a ocd:aic ; dc:type ?type ; dc:date ?date ; dc:identifier ?id ; "
             "ocd:rif_leg <http://dati.camera.it/ocd/legislatura.rdf/repubblica_{0}> . "
             "FILTER(?date >= \"{1}\") FILTER(!STRENDS(STR(?a), \"_S\")) "
@@ -422,6 +422,14 @@ def q_questions(since):
             "OPTIONAL {{ ?a ocd:endDate ?end }} OPTIONAL {{ ?a ocd:risposta ?risp }} "
             "OPTIONAL {{ ?a ocd:destinatario ?dest . ?dest rdfs:label ?destl }} "
             "OPTIONAL {{ ?a ocd:altro_firmatario ?altro }} }}").format(LEG, compact(since))
+    if leg != LEG or until:
+        # An earlier legislature and a period's end (the history backfill,
+        # 23 October 2026: Chris, "backfill everyone back to 2010").
+        q = q.replace("repubblica_{0}>".format(LEG), "repubblica_{0}>".format(leg))
+        if until:
+            q = q.replace('FILTER(!STRENDS', 'FILTER(?date <= "{0}") FILTER(!STRENDS'.format(
+                compact(until) + "99"))
+    return q
 
 
 _HEAD = re.compile(r"(?is)^.*?\bseduta n\.\s*\d+\s*")
@@ -469,7 +477,7 @@ def group_rows(rows):
     return list(acts.values())
 
 
-def parse_act(a):
+def parse_act(a, leg=LEG):
     kind = KINDS.get((a.get("type") or "").upper())
     if not kind:
         return None
@@ -483,10 +491,10 @@ def parse_act(a):
     answered = None
     if a.get("risp"):
         answered = ymd(a.get("end")) or "yes"
-    return {"question_id": "{0}/{1}".format(LEG, number), "kind": kind,
+    return {"question_id": "{0}/{1}".format(leg, number), "kind": kind,
             "date": ymd(a.get("date")), "title": title, "asker": asker,
             "party": group, "addressee": "; ".join(a["dest"]) or addressed,
-            "answered": answered, "url": ACT.format(LEG, number),
+            "answered": answered, "url": ACT.format(leg, number),
             "text": body[:QUESTION_WORDS]}
 
 
@@ -496,15 +504,18 @@ def cs_clip(text, n):
 
 
 def questions(run):
+    leg = int(getattr(run, "term", None) or LEG)
+    until = getattr(run, "until", None)
     try:
-        rows = sparql(run, q_questions(run.since), "aic-{0}".format(run.since))
+        rows = sparql(run, q_questions(run.since, leg, until), "aic-{0}{1}".format(
+            "" if leg == LEG else "{0}-".format(leg), run.since))
     except (FetchError, ValueError) as exc:
         run.gap("dati.camera.it questions since {0} unreadable: {1}".format(run.since,
                                                                             str(exc)[:100]))
         return
     listed = matched = 0
     for a in group_rows(rows):
-        q = parse_act(a)
+        q = parse_act(a, leg)
         if not q or not q["date"] or q["date"] < run.since:
             # A date range opening before the window (dc:date '20240620-...'):
             # an older act, not new in the window.

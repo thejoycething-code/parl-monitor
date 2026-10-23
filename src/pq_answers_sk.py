@@ -118,8 +118,10 @@ class SlovakiaReader(pq_answers.Reader):
     def __init__(self, client, ocr_mod=None):
         self.client = client
         self.ocr_mod = ocr_mod
-        self._records = None
-        self._members = None
+        # Per term (the history backfill reads earlier terms' interpellations,
+        # 23 October 2026: Chris, "backfill everyone back to 2010").
+        self._records = {}
+        self._members = {}
 
     def candidates(self, conn):
         return pq_answers.on_ground_rows(
@@ -132,19 +134,19 @@ class SlovakiaReader(pq_answers.Reader):
     def _od(self, path, slug):
         return self.client.get_json(OPENDATA + path, FEED, slug, timeout=TIMEOUT)
 
-    def records(self):
-        if self._records is None:
-            got = self._od("Interpellation/Interpellations?termNr={0}".format(TERM),
-                           "interpellations-{0}".format(TERM))
-            self._records = {int(r["id"]): r for r in got or [] if r.get("id") is not None}
-        return self._records
+    def records(self, term=TERM):
+        if term not in self._records:
+            got = self._od("Interpellation/Interpellations?termNr={0}".format(term),
+                           "interpellations-{0}".format(term))
+            self._records[term] = {int(r["id"]): r for r in got or [] if r.get("id") is not None}
+        return self._records[term]
 
-    def members(self):
-        if self._members is None:
-            got = self._od("MP/MembersOfParliament?termNr={0}".format(TERM), "members-{0}".format(TERM))
-            self._members = {r["personKey"]: r["mpId"] for r in got or []
-                             if r.get("personKey") and r.get("mpId") is not None}
-        return self._members
+    def members(self, term=TERM):
+        if term not in self._members:
+            got = self._od("MP/MembersOfParliament?termNr={0}".format(term), "members-{0}".format(term))
+            self._members[term] = {r["personKey"]: r["mpId"] for r in got or []
+                                   if r.get("personKey") and r.get("mpId") is not None}
+        return self._members[term]
 
     def doc_text(self, doc_id):
         raw = self.client.get_bytes(DOWNLOAD.format(doc_id), FEED, "doc-{0}".format(doc_id),
@@ -153,10 +155,12 @@ class SlovakiaReader(pq_answers.Reader):
 
     def fetch(self, row):
         iid = int(row["int_id"])
-        rec = self.records().get(iid)
+        term = int(row["term"] or TERM) if "term" in row.keys() else TERM
+        rec = self.records(term).get(iid)
         if rec is None:
             return pq_answers.unreadable("interpellation {0} is not in the open data of term {1}"
-                                         .format(iid, TERM))
+                                         .format(iid, term))
+        rec = dict(rec, _term=term)
         url = WEB.format(iid)
         why = self.web_refusal(url)
         if why:
@@ -166,7 +170,7 @@ class SlovakiaReader(pq_answers.Reader):
         refs = ["int:{0}".format(iid)] + ["doc:{0}".format(d) for d, k, _ in docs if k != "other"]
         if rec.get("registrationNrInt"):
             refs.append(rec["registrationNrInt"])
-        mp = self.members().get(rec.get("questionerPersonKey"))
+        mp = self.members(rec.get("_term", TERM)).get(rec.get("questionerPersonKey"))
         a = pq_answers.Answer("unanswered", asker=rec.get("questionerPersonName"),
                               asker_id=None if mp is None else str(mp), url=url, refs=refs,
                               language="sk")
@@ -231,7 +235,7 @@ class SlovakiaReader(pq_answers.Reader):
         if rec.get("answerBillNr"):
             refs.append("answer print {0}".format(str(rec["answerBillNr"]).strip()))
         refs.append("text not read: {0}".format(why.split(";")[0]))
-        mp = self.members().get(rec.get("questionerPersonKey"))
+        mp = self.members(rec.get("_term", TERM)).get(rec.get("questionerPersonKey"))
         a = pq_answers.Answer("unanswered", asker=rec.get("questionerPersonName"),
                               asker_id=None if mp is None else str(mp), url=url, refs=refs,
                               language="sk")
