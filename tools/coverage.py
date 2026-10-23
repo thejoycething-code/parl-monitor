@@ -1179,6 +1179,11 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 23 October 2026 (Chris, "backfill everyone back to 2010"): earlier
+    # sessions' UK bills, written only by the by-hand history backfill
+    # (tools/uk_bills_history.py), never by a scheduled job.
+    "uk_bills_history": "written only by the by-hand history backfill (tools/uk_bills_history.py); "
+                        "no cadence: its progress is history_backfill_progress",
     # 21 October 2026 (UK-parity package 7): read in the same W-API step as
     # hu_committees (watched); a row exists only while a committee has an
     # invitation out (3 of 28 bodies on 21 October), so a quiet week is not a stale feed.
