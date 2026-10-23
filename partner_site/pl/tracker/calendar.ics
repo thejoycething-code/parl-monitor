@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:pl-row-aaaea339c6-20261023@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Date: Rozpatrzenie opinii komisji sejmowych o rządowym projekcie ustawy budżetowej na rok 2027 (druk nr 3150):
+CATEGORIES:Parental rights education
+DESCRIPTION:Komisja finansów publicznych
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=FPB
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-c69098f450-20261023@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Closes: Poselski projekt ustawy o zmianie ustawy o finansach publicznych oraz ustawy - Prawo oświatowe
+CATEGORIES:Parental rights education
+DESCRIPTION:A Polish bill on school income from renting property and selling goods is pure public finance with no bearing on curriculum or parental rights\, so background at most.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/druk.xsp?nr=3206
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-7f268a4dc1-20261107@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Closes: Poselski projekt ustawy o zmianie ustawy - Kodeks karny
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Poland is consulting until 7 November on criminalising AI-made pornographic deepfakes\, an online safety measure to check for overbroad wording before the window closes.
+URL:https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F33663%2F2026
+END:VEVENT
+END:VCALENDAR

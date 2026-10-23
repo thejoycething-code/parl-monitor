@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:au-row-b3f6147044-20261027@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Date: Conversion Practices Prohibition Bill 2026 (No. 45): Second reading.
+CATEGORIES:Conversion practices
+DESCRIPTION:Bill stage\, house of assembly
+URL:https://search.parliament.tas.gov.au/search/isysquery/7eb1b238-8067-494a-81ab-a64fea26d094/3/doc/NP5227102026.docx
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-56df819ff5-20261027@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Date: Criminal Procedure (Child Protection R estraining Orders) Amendment Bill (No 32) (Minister for Infrastructure and Transport) - second reading
+CATEGORIES:Parental rights education
+DESCRIPTION:Bill stage\, house of assembly
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-11218eed16-20261028@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Adjourned debate on motion of the Hon. S. L. Game - I. That a Select Committee be established to inquire into and report on young people seeking assistance for gender dysphoria in South Australia and related matters
+CATEGORIES:Gender medicine children
+DESCRIPTION:Motion\, legislative council
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-cbab2f76a3-20261028@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Foster and Kinship Carer Week Adjourned debate on the motion of the Minister for Child Protection - That this House - acknowledges Foster and Kinship Carer Week\; values the commitment and dedication of foster
+CATEGORIES:Parental rights education
+DESCRIPTION:Motion\, house of assembly
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-c508d488b5-20261028@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: The Minister for Child Protection to move - That this House - recognises National Child Protection Week 2026\; expresses its commitment to ensuring every child's physical\, cultural\, social
+CATEGORIES:Parental rights education
+DESCRIPTION:Chamber business\, house of assembly
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-eaba795571-20261110@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Report of the Auditor-General 2025-26 - consideration in Committee: Minister for Police\, Minister for Correctional Services and Minister for Consumer and Business Affairs for 30 minutes. Minister for Education
+CATEGORIES:Parental rights education
+DESCRIPTION:Chamber business\, house of assembly
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+END:VCALENDAR

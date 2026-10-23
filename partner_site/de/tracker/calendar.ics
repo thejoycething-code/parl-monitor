@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CitizenGO//Parliamentary Monitor//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:de-row-5c252cf895-20261028@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Date: Abschließender Bericht nach § 36 Satz 3 des Medienstaatsvertrages über die Ergebnisse der Prüfung „ Auslandsstudios des NDR“ Unterrichtung - Drs. 19/10849
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Committee business\, unterausschuss "medien"
+URL:https://www.landtag-niedersachsen.de/parlamentsdokumente/tagesordnungen_ausschuesse/19_wp/uamedien/Einl-044-Si-Wa_am_28.10.2026_Internet.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-1c24f7759f-20261104@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Date: Gesundheit: 63. Sitzung des Ausschusses für Gesundheit am Mittwoch\, dem 4. November 2026\, 18:00 Uhr - öffentliche Anhörung
+CATEGORIES:Organ donation and transplant ethics
+DESCRIPTION:Gesundheit
+URL:https://www.bundestag.de/resource/blob/1225748/to_063.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-848eeb58fc-20261105@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Date: TOP 14: Beratung der Beschlussempfehlung und des Berichts des Ausschusses für Bildung\, Familie\, Senioren\, Frauen und Jugend zu dem Antrag der Abgeordneten Kerstin Przygodda\, Martin Reichardt\, Sebastian Maack
+CATEGORIES:Freedom of religion\,Marriage family\,Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:Plenary\; also on the agenda: top 18: beratung des antrags der fraktion der afd straftaten gegen kirchen
+URL:https://www.bundestag.de/resource/blob/473452/Tagesordnung-komplett.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-90dd215010-20261110@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Drs. 23/3039 Bürgerschaftliches Ersuchen vom 15. Januar 2025: „Für eine Entkriminalisierung von Schwangerschaftsabbrüchen“ - Drs. 22/17542 (Unterrichtung durch die Präsidentin der Bürgerschaft)
+CATEGORIES:Abortion
+DESCRIPTION:Committee business\, ausschuss für gleichstellung und antidiskriminierung
+URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5b61ae8c97e5ace1564de/261110-dl-data.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-ea99d24fc9-20261110@parl-monitor
+DTSTAMP:20261023T060000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Date: Drs. 23/3811 Gleichstellungsbeauftragte - ihre Aufgaben und Ressourcen. Wie läuft es in den Dienststellen? (Große Anfrage SPD\, GRÜNE)
+CATEGORIES:Sex based rights
+DESCRIPTION:Questions\, ausschuss für gleichstellung und antidiskriminierung
+URL:https://www.hamburgische-buergerschaft.de/resource/blob/1102804/012b3f34b3e5b61ae8c97e5ace1564de/261110-dl-data.pdf
+END:VEVENT
+END:VCALENDAR
