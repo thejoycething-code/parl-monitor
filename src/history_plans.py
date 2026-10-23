@@ -776,6 +776,16 @@ SPEECHES.append(
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
                                  (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
          hosts=("www.lachambre.be",)))
+SPEECHES.append(
+    Plan("ni", "speeches", "ready", "NI Assembly Official Report open data (hansard.asmx)",
+         "2012-09-10",
+         "tools/ni_speeches.py: every sitting the report list names (666 from 10 September 2012, "
+         "asked 23 October 2026; nothing earlier is in the open data), members' speeches "
+         "passage-matched and kept on our ground in ni_speeches; resumes by ni_speech_reads. "
+         "Archived sittings are read from data/raw, not fetched again.",
+         periods=once("since-2012", "2012-09-10", ["tools/ni_speeches.py", "--since", "2012-09-01",
+                                                   "--budget-seconds", B], 670),
+         hosts=("data.niassembly.gov.uk",)))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
@@ -788,7 +798,6 @@ SPEECHES += [
          "let programs read (OWNER_SCOPES): blocked, not code."),
         ("sp", "Holyrood Official Report", "1999", "No speech collector reads the Official "
          "Report by year."),
-        ("ni", "AIMS Hansard", "2007", "ni_hansard reads amendment text, not speeches."),
         ("es", "Diario de Sesiones", "1977", "No Spanish speech collector exists."))
 ]
 SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
