@@ -64,8 +64,8 @@ KINDS = ("votes", "members", "questions", "speeches", "bills", "committees",
 # A plan's status. Only "ready" plans run.
 STATUSES = {
     "ready": "wired to an existing collector; runs",
-    "with-votes": "collected by the same country's votes plan (the roster of each term; "
-                  "Wales's speeches)",
+    "with-votes": "collected by another of the country's plans, usually its votes plan (the "
+                  "roster of each term, its bills; Wales's speeches); the note says which",
     "needs-code": "the collector cannot yet reach that far back (the note says what to change)",
     "blocked": "the only source refuses us; never requested",
     "excluded": "a standing rule keeps it out of a by-hand backfill",

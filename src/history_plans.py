@@ -653,11 +653,111 @@ SPEECHES += [
 ]
 SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
                                               p.history_from, p.note) for p in SPEECHES]
+# --- BILLS, COMMITTEES, SECONDARY LEGISLATION, PETITIONS, REGISTERS --------------------
+# Part (d). Most bills come with the votes: the collector reads the term's
+# bills (or items, dossiers, processes) beside its divisions. A register of
+# interests is a point-in-time document: no source publishes the past ones
+# as history, so registers are na everywhere.
+
+def with_plan(cc, kind, note):
+    return Plan(cc, kind, "with-votes", "read by another of {0}'s plans".format(cc), note=note)
+
+
+def needs(cc, kind, source, frm, note, est=0):
+    return Plan(cc, kind, "needs-code", source, frm, note, est_requests=est)
+
+
+OPENPARL = (("44-1", "2021-11-22", "2025-03-23"), ("43-2", "2020-09-23", "2021-08-15"),
+            ("43-1", "2019-12-05", "2020-08-18"), ("42-1", "2015-12-03", "2019-09-11"),
+            ("41-2", "2013-10-16", "2015-08-02"), ("41-1", "2011-06-02", "2013-09-13"),
+            ("40-3", "2010-01-01", "2011-03-26"))
+
+
+def openparl(part, est):
+    return tuple(Period(s0, a, b, ("tools/ca_openparliament.py", "--session", s0, "--only", part,
+                                   "--budget-seconds", B), est) for s0, a, b in OPENPARL)
+
+
+OTHER = [with_plan(cc, "bills", "the votes plan reads the term's bills ({0})".format(what))
+         for cc, what in (("ie", "ie_rollcalls"), ("us", "us_rollcalls: BILLSTATUS"),
+                          ("br", "br_rollcalls: proposições"), ("it", "it_rollcalls: ddl"),
+                          ("pl", "pl_rollcalls: processes and prints"), ("at", "at_rollcalls: items"),
+                          ("fr", "fr_rollcalls: dossiers"), ("pt", "pt_rollcalls: Iniciativas"),
+                          ("sk", "sk_rollcalls: prints"), ("ec", "ec_rollcalls"),
+                          ("cl", "cl_rollcalls"), ("gt", "gt_rollcalls: initiatives"),
+                          ("au", "au_rollcalls: bills and Acts"), ("es", "es_rollcalls"),
+                          ("sp", "sp_divisions' motions dump"))] + [
+    with_plan("de", "bills", "the questions plan's de_documents reads Vorgänge and Drucksachen "
+                             "(bills, Anfragen and answers) together"),
+    Plan("ca", "bills", "ready", "openparliament.ca API: bills by session", "1994",
+         "Detail for the bills on our ground, as the weekly.",
+         periods=openparl("bills", 300), hosts=("api.openparliament.ca",)),
+    needs("uk", "bills", "Bills API", "2004", "The weekly searches the Bills API by sweep term "
+          "(take=15); a by-session backfill mode is needed.", 3000),
+    needs("ch", "bills", "ws.parlament.ch Business", "1995", "pull_businesses ignores --period on "
+          "a non-empty store (reads by Modified).", 3000),
+    needs("nl", "bills", "Tweede Kamer OData Zaak", "2008", "No by-date bills read.", 2000),
+    needs("be", "bills", "La Chambre LISTDOC", "1995", "be_rollcalls' dossier index is "
+          "parameterised (LISTDOC legislat=N) but capped at DOSSIER_CAP a run: wire with the "
+          "votes plan's legislatures once #399 is in.", 2000),
+    needs("eu", "bills", "Legislative Observatory", "1994", "eu_dossiers reads the watchlist only.",
+          0),
+]
+OTHER += [
+    Plan("de", "committees", "ready", "Bundestag committee documents (dserver)", "2009",
+         "de_committees from 2010, on our ground; the Bundestag is paced at 5 s and closed at "
+         "its first refusal.",
+         periods=once("since-2010", "2010-01-01", ["tools/de_committees.py", "--since",
+                                                   "2010-01-01", "--pages", "60"], 1200),
+         hosts=("dserver.bundestag.de",), refusals_to_close=1),
+    Plan("sp", "committees", "ready", "Holyrood open data committees by year", "1999",
+         "sp_committees --year Y.",
+         periods=years("sp_committees.py", lambda y, s0, e0: ["--year", str(y)], per=50),
+         hosts=("data.parliament.scot",)),
+    needs("ca", "committees", "openparliament.ca API: committee meetings", "2006",
+          "pull_committees reads meetings from a fortnight back (COMMITTEE_BACK_DAYS), not by "
+          "session; the store already reaches March 2010 from the House's own pages (before the "
+          "block).", 600),
+] + [needs(cc, "committees", "", "", "The committee collectors read the current membership and "
+           "upcoming meetings only (member_intel, the weeklies).") for cc in
+     ("uk", "ie", "fr", "nl", "pl", "it", "es", "pt", "be", "at", "ch", "hu", "eu", "us", "au")]
+OTHER += [
+    Plan("us", "secondary", "ready", "Federal Register API (documented): rules and notices, by year",
+         "1994", "On our ground; the API answers at most 10,000 documents a query (API_CAP), so "
+         "a year a period.",
+         periods=years("us_federal_register.py", lambda y, s0, e0: ["--since", s0, "--until", e0],
+                       last=int(TODAY[:4]) - 1, per=600),
+         hosts=("www.federalregister.gov",)),
+    Plan("ca", "secondary", "ready", "Canada Gazette Parts I and II, yearly archive pages", "1998",
+         "Backfilled to 2010 on 28 September 2026; a rerun fills gaps.",
+         periods=once("since-2010", "2010-01-01", ["tools/ca_gazette.py", "--since", "2010-01-01",
+                                                   "--budget-seconds", B], 3000),
+         hosts=("gazette.gc.ca",)),
+    needs("uk", "secondary", "Statutory Instruments API, legislation.gov.uk", "1987",
+          "The weekly searches SIs by sweep term (take=25); a by-year mode is needed.", 5000),
+] + [needs(cc, "secondary", "src/secondary_leg_sources/<cc>.py", "",
+           "tools/country_secondary_leg.py reads a window back from --date and stamps the "
+           "weekly's run table (sec_leg_runs): a period mode that leaves it alone is needed.")
+     for cc in ("fr", "nl", "pl", "it", "es", "pt", "at", "ch", "hr", "hu", "sk", "br", "mx",
+                "co", "pe", "ec", "de", "ie", "au")]
+OTHER += [
+    needs("uk", "petitions", "petition.parliament.uk", "2010", "Closed petitions of earlier "
+          "Parliaments are on the site's archive (/archived/petitions), which uk_petitions does "
+          "not read.", 4000),
+    needs("de", "petitions", "epetitionen.bundestag.de", "2005", "de_petitions reads the current "
+          "petitions only.", 2000),
+] + [Plan(cc, "petitions", "na", "", note="The country's petitions source lists open (and "
+          "recently closed) petitions only (tools/country_petitions.py).")
+     for cc in ("fr", "nl", "pl", "it", "pt", "be", "at", "ch", "sk", "co", "ar")]
+OTHER += [Plan(cc, "registers", "na", "", note="A register of interests is published as it "
+               "stands; past declarations are not offered as history (the store keeps what it "
+               "read each week from then on).")
+          for cc in ("uk", "ca", "us", "ie", "de", "fr", "nl", "ch", "pt", "cl")]
 
 
 def all_plans():
     """Every plan, keyed (cc, kind)."""
     out = {}
-    for p in VOTES + MEMBERS + QUESTIONS + SPEECHES:
+    for p in VOTES + MEMBERS + QUESTIONS + SPEECHES + OTHER:
         out[(p.cc, p.kind)] = p
     return out
