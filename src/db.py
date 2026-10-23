@@ -2253,6 +2253,13 @@ TABLES = (
     "mx_divisions",
     "mx_votes",
     "mx_reservas",                  # tools/mx_reservas.py (20 October 2026; GitHub-side)
+    # tools/mx_gaceta.py (23 October 2026; GitHub-side): the actas' seat
+    # changes, the SITL curricula, and (chamber_store, kind 'proposicion')
+    # the proposiciones con punto de acuerdo.
+    "mx_seat_events",
+    "mx_profiles",
+    "mx_questions",
+    "mx_record_reads",
     # Mexico's 32 state congresses (tools/mxs_collect.py, 12 October 2026),
     # created by src/mxs_store.ensure_schema -- declared from day one.
     "mxs_items",

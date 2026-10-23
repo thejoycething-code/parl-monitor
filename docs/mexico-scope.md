@@ -350,7 +350,7 @@ runner, as the US Senate probe was.
 
 ## Phase plan
 
-**Week ahead (11 October 2026): not built.** The Chamber's hosts refuse UK addresses (X9), so the Gaceta's orden del día could not be probed from the laptop, and it is printed on the morning of the sitting, never a week ahead. A GitHub-side reader of the day's orden del día is left to a later decision.
+**Week ahead (11 October 2026): not built.** (Built 23 October 2026: see "The GitHub half widened" below.) The Chamber's hosts refuse UK addresses (X9), so the Gaceta's orden del día could not be probed from the laptop, and it is printed on the morning of the sitting, never a week ahead. A GitHub-side reader of the day's orden del día is left to a later decision.
 
 1. **Phase 1 (built):** deputies, iniciativas with progress, every vote
    with every position, linked to iniciativas through the Gaceta.
@@ -530,6 +530,22 @@ reservas (30 desechadas, 12 retiradas, 3 aceptadas), tied to dip-66-119
 - **The Chamber's Gaceta** lists the rare iniciativas ciudadanas among its iniciativas, which the GitHub-run collector already stores as bills; its hosts refuse UK connections, so no petitions reader could be verified from here.
 - Government consultations (CONAMER, DOF draft NOMs) are consultations, already in `src/gov_doc_sources/mx.py`.
 
-## Written questions: not built (21 October 2026, parity package 10, branch `speeches-questions`)
+## Written questions: not built (21 October 2026, parity package 10, branch `speeches-questions`; proposiciones built 23 October 2026, below)
 
 The Gaceta's preguntas (and proposiciones asking the Executive for information) are on gaceta.diputados.gob.mx, which refuses UK addresses (TCP timeout from the laptop again on 21 October 2026) and answers only GitHub's runners; www.senado.gob.mx answered 403. Nothing could be measured from here and no workflow may be dispatched from a session, so no collector was built blind. A gap until a runner-side probe is run.
+
+
+## The GitHub half widened (23 October 2026: Chris, 'Try everything here now'; branch `sk-mx`)
+
+`tools/mx_gaceta.py`, a step of `jobs/mx-collect.sh` after the reservas and before length of service, inside the existing fortnightly `mx-weekly.yml` run (no new schedule, no new workflow). One walk of the Gaceta's day issues (`/Gaceta/66/<yyyy>/<mon>/<yyyymmdd>.html`, a 404 is a day without one) from tomorrow back ten days; every issue read is shared by the four readers:
+
+| Reader | Source | Stored | Notes |
+|---|---|---|---|
+| Agenda (`src/agendas/mx.py`) | each issue's **Anexo O / OV** (the plenary's orden del día; the Gaceta posts it "la noche previa a la sesión") and its **Convocatorias / Citatorios** (committee meetings with their own orden del día) | `country_agenda` (cc `mx`), the edition's week ahead (`src/editions/mx.py` now has `week_ahead`) | convocatorias reach one to seven days ahead (issues of 7-13 October 2026); a Saturday run sees the last sitting's orden del día (past) and next week's committee meetings. Orden del día points are keyed by section and words, not by sitting, because the pending iniciativas are reprinted at every sitting (383 on 2 December 2025); no refs (the orden del día prints no iniciativa numbers; bills are matched by key only) |
+| Proposiciones (`read_proposiciones`) | each issue's **Anexo III** index and its group pages **III-1 ... III-n** | `mx_questions`, kind `proposicion`, on our ground only (taxonomy-es for mx over the title and text); answer `untracked` | `src/chamber_store.COUNTRIES` gains `mx: (questions,)`, so the edition's "asked" section, coverage's `mx_record_reads` (one row per issue, `prop/<date>`) and the `MX chamber` heartbeat follow |
+| Seat changes (`seat_events`) | each issue's **Proyecto de Acta**: "rinde protesta de ley y entra en funciones" (a deputy taking the seat mid-term), "solicita licencia ... a partir del ...", "informa(n) su reincorporación ... a partir del ..." (days spelt out or in figures) | `mx_seat_events` (member_key when the words of the name match one deputy, in any order) | measured on the 211 day issues archived by the 21 October run: 13 oaths, 8 leaves, 9 returns since October 2024. `src/member_service.from_mx_store` dates a mid-term deputy's period from the oath (DAY precision); the others keep the legislature (TERM) |
+| Profiles (`--profiles`, every 28 days) | SITL `curricula.php?dipt=N`, one per sitting deputy | `mx_profiles`: principio de elección, entidad, distrito, curul, suplente, commissions with the post held | 499 requests at SITL's one a second, its own ten-minute budget, oldest-read first; three unreadable or field-less pages stop it (a changed layout). SITL prints no seat dates: those come from the actas above. Birth date, telephone and e-mail are not stored |
+
+**Unmeasured live.** The hosts refuse UK addresses (and Anthropic's fetcher: connection refused on 23 October 2026), so the readers were built on the day issues in the raw archive of the 21 October run and on Wayback copies (orden del día of 2 December 2025, Anexo III and III-2, curricula of dipt 102 from February 2026). The first runner run's `mx-gaceta:` and `mx-agenda:` lines (now in the run summary) say what was read.
+
+**Actions minutes.** About 15 Gaceta requests for the walk and the ordenes del día plus about 25 for the proposiciones (a sitting day has one Anexo III of four to seven group pages) at one a second: about two minutes a run, so about 4 minutes a month at two runs a month (X9). The curricula add up to ten minutes once every 28 days. With job overhead, about **15 minutes a month** more, on top of the current 300-400; the pull job's 95-minute timeout is unchanged (the 21 October run took 28 minutes).

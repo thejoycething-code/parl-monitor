@@ -130,13 +130,48 @@ SCHEMA = SCHEMA + (
     )""",
 )
 
+# The GitHub half widened (23 October 2026: Chris, 'Try everything here now';
+# tools/mx_gaceta.py). Seat changes narrated by the Gaceta's Proyecto de Acta
+# (a deputy's oath on taking a seat, a leave, a return), and each sitting
+# deputy's SITL curricula. Written only by tools/mx_gaceta.py.
+SCHEMA = SCHEMA + (
+    """CREATE TABLE IF NOT EXISTS mx_seat_events (
+        event_key    TEXT PRIMARY KEY,   -- sha1 of name|event|effective
+        legislature  INTEGER NOT NULL,
+        member_key   TEXT,               -- '66/<dipt>' when the name matches one deputy
+        name         TEXT,               -- as the acta prints it
+        party        TEXT,               -- as the acta prints it, if it does
+        event        TEXT NOT NULL,      -- 'protesta' (takes the seat) / 'licencia' / 'reincorporacion'
+        effective    TEXT,               -- ISO: the oath's sitting, or 'a partir del ...'
+        sitting      TEXT,               -- ISO: the sitting the acta narrates
+        seat         TEXT,               -- 'cuarto distrito electoral del estado de Veracruz'
+        text         TEXT,               -- the acta's sentence, verbatim
+        url          TEXT,               -- the Gaceta day issue carrying the acta
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS mx_profiles (
+        member_key   TEXT PRIMARY KEY,   -- '66/<dipt>'
+        principio    TEXT,               -- 'Mayoría Relativa' / 'Representación Proporcional'
+        entidad      TEXT,
+        distrito     TEXT,               -- the district number, or the circunscripción
+        curul        TEXT,               -- the seat in the chamber, 'K-407'
+        suplente     TEXT,               -- the substitute elected with the deputy
+        commissions  TEXT,               -- JSON: [{"name", "role", "comt"}]
+        url          TEXT,
+        read_on      TEXT,
+        first_seen   TEXT
+    )""",
+)
+
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
 # the shared shape (src/courts.py); written only by tools/country_courts.py mx.
 from src import courts as _courts  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("mx")
 
-TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reservas", "mx_rulings")
+TABLES = ("mx_members", "mx_iniciativas", "mx_divisions", "mx_votes", "mx_reservas", "mx_rulings",
+          "mx_seat_events", "mx_profiles")
 
 
 def ensure_schema(conn):

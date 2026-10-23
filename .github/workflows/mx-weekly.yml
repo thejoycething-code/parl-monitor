@@ -93,7 +93,9 @@ jobs:
     # and drained on later runs (docs/mexico-scope.md). Later weeks read the
     # week's new votes and re-read the Gaceta lists (about 5 MB). The state
     # congresses step (tools/mxs_collect.py, 12 October 2026) adds at most 15
-    # minutes on its own clock.
+    # minutes on its own clock. The Gaceta walk (tools/mx_gaceta.py, 23 October
+    # 2026) adds about two minutes a run and, every 28 days, up to ten for the
+    # SITL curricula, inside this timeout (the 21 October run took 28 minutes).
     timeout-minutes: 95
     env:
       PYTHONUNBUFFERED: "1"
@@ -131,7 +133,7 @@ jobs:
           {
             echo "## Mexico weekly"
             echo '```'
-            grep -hE "mx-rollcalls:|mxs:|store:|\[gap\]" /tmp/mx-weekly.log 2>/dev/null | head -60 || echo "(no summary lines)"
+            grep -hE "mx-rollcalls:|mx-gaceta:|mx-agenda:|mxs:|store:|\[gap\]" /tmp/mx-weekly.log 2>/dev/null | head -60 || echo "(no summary lines)"
             echo '```'
             TOTAL=$({ grep -hc "\[gap\]" /tmp/mx-weekly.log 2>/dev/null \
                       || true; } | awk '{s+=$1} END {print s+0}')
