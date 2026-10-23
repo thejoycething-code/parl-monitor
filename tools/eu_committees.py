@@ -203,7 +203,10 @@ def pull_meetings(conn, client, today, log=print):
     return n, gaps
 
 
-def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S):
+def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=DOC_FETCH_CAP):
+    """`year` (the history backfill's --docs-year, 23 October 2026: Chris,
+    "backfill everyone back to 2010"): that year's committee documents, not
+    this year's; `cap` the record fetches of the run."""
     budget = drain.Budget(budget_s)
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
@@ -211,9 +214,10 @@ def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S):
     stubs, offset = [], 0
     while True:
         try:
-            reply = client.get_json(DOCS.format(today[:4], offset),
+            reply = client.get_json(DOCS.format(year or today[:4], offset),
                                     "eu-committees",
-                                    "docs-{0}".format(offset), archive=False)
+                                    "docs-{0}{1}".format("{0}-".format(year) if year else "", offset),
+                                    archive=False)
         except (FetchError, ValueError) as exc:
             log("  [gap] committee-documents: {0}".format(exc))
             return 0, 0, 1
@@ -228,9 +232,9 @@ def pull_docs(conn, client, today, log=print, budget_s=BUDGET_S):
         cmte = ident.split("-", 1)[0]
         if cmte not in COMMITTEES or ident in known:
             continue
-        if new >= DOC_FETCH_CAP:
+        if new >= cap:
             log("  fetch cap ({0}) reached; the rest drains on later runs "
-                "-- disclosed, not silent".format(DOC_FETCH_CAP))
+                "-- disclosed, not silent".format(cap))
             break
         if budget.exhausted():
             log(budget.disclose("document fetches", new))
@@ -270,6 +274,17 @@ def main():
     conn = db.init_db(db.connect(os.path.join(ROOT, "data",
                                               "parl-monitor.db")))
     today = datetime.date.today().isoformat()
+    if "--docs-year" in sys.argv:
+        # The history backfill: one year's documents of the watched
+        # committees, nothing else (no meetings or agendas: those look ahead).
+        year = int(sys.argv[sys.argv.index("--docs-year") + 1])
+        new, ours, dgaps = pull_docs(conn, client, today, year=year, cap=3000,
+                                     budget_s=float(sys.argv[sys.argv.index("--budget-seconds") + 1])
+                                     if "--budget-seconds" in sys.argv else BUDGET_S)
+        print("eu-committees: {0} document(s) of {1} read, {2} on our ground; {3} gap(s).".format(
+            new, year, ours, dgaps))
+        conn.close()
+        return 3 if dgaps else 0
     meetings, mgaps = pull_meetings(conn, client, today)
     new, ours, dgaps = pull_docs(conn, client, today)
     am, ap, ao, agaps = pull_agendas(conn, client, today)
