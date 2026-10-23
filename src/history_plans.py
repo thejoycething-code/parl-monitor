@@ -14,7 +14,8 @@ votes, questions a term) and the collectors' request patterns (a list page
 per N items, one detail per item read): what a term costs at the plan's
 pace. They size the job; the run's own 'requests this run' line measures it.
 
-History checked live on 23 October 2026 (10 requests in all):
+History checked live on 23 October 2026 (10 requests for votes, 9 for
+questions; each plan's note says what was asked):
   * abgeordnetenwatch /parliament-periods?parliament=5: Bundestag ids 83
     (2009-10-27 to 2013-10-22), 97, 111, 132, 161.
   * data.assemblee-nationale.fr: the scrutins zip at the collector's path
@@ -345,9 +346,159 @@ MEMBERS = [
 ]
 
 
+# --- WRITTEN QUESTIONS AND THE GOVERNMENT'S ANSWERS -----------------------------------
+# The collectors store only the questions on our ground, as the weeklies do;
+# the answers are read for those by the country's answer reader
+# (tools/pq_answers.py, `after` the periods, newest first, in the time left).
+
+def answers(cc):
+    return ("tools/pq_answers.py", "--cc", cc, "--budget-seconds", B)
+
+
+def chamber_years(cc, first=2010, est=0):
+    """tools/<cc>_chamber.py --only questions, a year at a time (--since/--until)."""
+    return years("{0}_chamber.py".format(cc),
+                 lambda y, s, e: ["--only", "questions", "--since", s, "--until", e,
+                                  "--budget-seconds", B], first=first, per=est)
+
+
+QUESTIONS = [
+    Plan("uk", "questions", "ready",
+         "Written Questions API, every sweep term a year at a time (the MP ledger backfill)",
+         "2014-05",
+         "The API's history starts in May 2014 (asked live on 23 October 2026: one question "
+         "tabled before 2014, 25,195 to the end of 2014); earlier written answers are in "
+         "Hansard only "
+         "(not wired). Stores ledger rows (mp_events) for questions on our ground; "
+         "backfill_pq_text.py then reads their text and answers.",
+         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500),
+         hosts=("questions-statements-api.parliament.uk",
+                "oralquestionsandmotions-api.parliament.uk"),
+         after=("tools/backfill_pq_text.py", "--limit", "2000")),
+    Plan("sp", "questions", "ready", "Holyrood open data: written questions by year",
+         "1999", "Every question kept and classified; answers for those on our ground.",
+         periods=years("sp_pull.py", lambda y, s, e: ["--year", str(y), "--questions-only"],
+                       per=2),
+         hosts=("data.parliament.scot",)),
+    Plan("ni", "questions", "ready", "AIMS questions search, back to 2008",
+         "2008", "Term-searched (on our ground); the search has no date filter, so one window "
+         "from 2010 (the window is applied after the fetch).",
+         periods=once("since-2010", "2010-01-01", ["tools/ni_pull.py", "--since", "2010-01-01"],
+                      600),
+         hosts=("data.niassembly.gov.uk", "aims.niassembly.gov.uk")),
+    Plan("sd", "questions", "ready", "record.senedd.wales written questions, walking ids back",
+         "2016-05-11",
+         "sd_pull --backfill walks back from the lowest stored id (WQ ids are dense; the store "
+         "reaches December 2020) to the floor; the Fifth Senedd (May 2016) is the floor here "
+         "because the Fourth Assembly's record is not exported.",
+         periods=once("to-2016-05", "2016-05-11", ["tools/sd_pull.py", "--backfill", "--floor",
+                                                   "2016-05-11"], 25000),
+         hosts=("record.senedd.wales",)),
+    Plan("ie", "questions", "ready", "Oireachtas API questions, by week, newest first",
+         "1997",
+         "On our ground, with the answers (ie_questions stores pq_answers itself); resumes "
+         "by the weeks read (ie_windows).",
+         periods=once("since-2010", "2010-01-01", ["tools/ie_questions.py", "--since",
+                                                   "2010-01-01", "--budget-seconds", B], 30000),
+         hosts=("api.oireachtas.ie",)),
+    Plan("ca", "questions", "ready",
+         "openparliament.ca API: written questions in the sittings' statements, 40-3 to 44-1",
+         "2010-03-03",
+         "Built and run in October 2026 (#376: 1,660 sittings, 543 on our ground); a rerun "
+         "only finishes what is left.",
+         periods=once("since-2010", "2010-01-01", ["tools/ca_openparliament.py",
+                                                   "--backfill-questions", "--since", "2010-01-01",
+                                                   "--minutes", "{minutes}"], 2000),
+         hosts=("api.openparliament.ca",)),
+    Plan("de", "questions", "ready",
+         "DIP: Vorgänge and Drucksachen (Kleine Anfragen and their Antworten) by title term",
+         "2009-10-27",
+         "On our ground by the German terms; the answers' text by pq_answers (a Drucksache). "
+         "The Bundestag blocked our address on 24 September: 5 s, closed at the first refusal.",
+         periods=once("since-2010", "2010-01-01", ["tools/de_documents.py", "--mode", "terms",
+                                                   "--since", "2010-01-01", "--pages", "60",
+                                                   "--budget-seconds", B], 4000),
+         hosts=("search.dip.bundestag.de",), refusals_to_close=1, after=answers("de")),
+    Plan("nl", "questions", "ready", "Tweede Kamer OData: Kamervragen (Zaak) by year",
+         "2008",
+         "A year a period (--until bounds the OData filter); answers by the Kamer's OData. "
+         "Asked live on 23 October 2026: 6,860 Schriftelijke vragen started by the end of "
+         "2010, the earliest in 2007.",
+         periods=chamber_years("nl", est=60), hosts=("gegevensmagazijn.tweedekamer.nl",),
+         after=answers("nl")),
+    Plan("br", "questions", "ready", "Câmara API: requerimentos de informação (RIC) by year",
+         "2001",
+         "Listed in windows within the year (--until); authors asked for those on our ground. "
+         "Asked live on 23 October 2026: 751 RICs presented in 2010.",
+         periods=chamber_years("br", est=120), hosts=("dadosabertos.camara.leg.br",),
+         after=answers("br")),
+    Plan("at", "questions", "ready", "Parliament Filter API: J/AB items (with the votes plan)",
+         "1918",
+         "The questions (J) and answers (AB) are items at_rollcalls reads per GP: run the "
+         "votes plan first; this reads the answers' text for the items on our ground.",
+         periods=once("answers", "2008-10-28", list(answers("at")), 3000),
+         hosts=("www.parlament.gv.at",)),
+    Plan("bo", "questions", "ready", "Senate peticiones de informe escrito (every page, once)",
+         "2015", "Already in latam-courts-backfill (BO4); a rerun is cheap.",
+         periods=once("all", "2015-01-01", ["tools/bo_questions.py", "--backfill"], 100),
+         hosts=("apisi.senado.gob.bo", "diputados.gob.bo")),
+    Plan("ar", "questions", "ready", "Senate asuntos entrados (senado.gob.ar only, never hcdn)",
+         "2010",
+         "Pedidos de informes in the Senate's asuntos entrados, a sitting at a time, resumed by "
+         "the sittings read; the Diputados' are hcdn (AR4) and stay out.",
+         periods=once("since-2010", "2010-01-01", ["tools/ar_chamber.py", "--only", "questions",
+                                                   "--since", "2010-01-01", "--budget-seconds",
+                                                   B], 1500),
+         hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),
+    # Not yet.
+    Plan("fr", "questions", "needs-code", "Assemblée questions dumps per legislature; Sénat SQL",
+         "2007",
+         "fr_chamber hard-codes LEG = 17 in the dumps URL and pq_answers_fr.LEGISLATURE = 17; "
+         "the Sénat's CSV is the last year only (its SQL dump since 1978 is not read). Needs a "
+         "--legislature for 13-16.", est_requests=40),
+    Plan("pl", "questions", "needs-code", "Sejm API interpelacje / zapytania", "2011-11-08",
+         "pl_chamber uses TERM = 10 in every URL and pq_answers_pl refuses term != 10; terms 7-9 "
+         "need a --term. Asked live on 23 October 2026: term 6's interpellations list is empty, "
+         "term 7's is not (term 6's votings are there).", est_requests=60000, hosts=("api.sejm.gov.pl",)),
+    Plan("it", "questions", "needs-code", "dati.camera.it SPARQL (sindacato ispettivo)", "2008",
+         "it_chamber and pq_answers_it hard-code LEG = 19; the Senate's questions are not read.",
+         est_requests=3000, hosts=("dati.camera.it",)),
+    Plan("pt", "questions", "needs-code", "Dados Abertos PerguntasRequerimentos per legislature",
+         "2009", "pt_chamber uses LEG = CURRENT_LEGISLATURE (XVII); the files exist per "
+         "legislature.", est_requests=3000),
+    Plan("be", "questions", "needs-code", "La Chambre QRVA (archive zips per legislature)", "1995",
+         "be_chamber uses LEG = CURRENT_LEGISLATURE (56) and a 45-day window.", est_requests=2000,
+         hosts=("www.lachambre.be",)),
+    Plan("hr", "questions", "needs-code", "e-Doc cards", "2011",
+         "hr_chamber walks Q_MAX = 1500 ids and pq_answers_hr.SAZIV = 11.", est_requests=20000),
+    Plan("hu", "questions", "needs-code", "W-API interpellations / written questions", "1990",
+         "Term 43 only (hu_wapi.TERM).", est_requests=20000),
+    Plan("sk", "questions", "needs-code", "NR SR open data interpellations", "1994",
+         "sk_rollcalls reads interpellations per --term (with the votes plan) but "
+         "pq_answers_sk.TERM = 9.", est_requests=500),
+    Plan("eu", "questions", "needs-code", "EP open data: parliamentary questions", "2009",
+         "eu_pqs reads the current year only (LIST.format(today[:4])); a --year is needed.",
+         est_requests=3000, hosts=("data.europarl.europa.eu",)),
+    Plan("es", "questions", "needs-code", "Congreso open data", "2011",
+         "No Spanish questions collector exists.", est_requests=20000),
+    Plan("ch", "questions", "needs-code", "ws.parlament.ch Business (interpellations)", "1995",
+         "Questions are businesses: ch_rollcalls' pull_businesses ignores --period on a "
+         "non-empty store.", est_requests=3000),
+    Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
+         "The file holds the current legislature only."),
+    Plan("pe", "questions", "needs-code", "Congreso API", "2021",
+         "pe_questions has PERIOD = 2026 and no period argument.", est_requests=2000),
+    Plan("au", "questions", "blocked", "aph.gov.au Questions on Notice", "",
+         "Only on www.aph.gov.au / parlinfo, which refuse us (WAF 403); OpenAustralia has no "
+         "written questions."),
+    Plan("us", "questions", "na", "", "",
+         "Congress has no written parliamentary questions."),
+]
+
+
 def all_plans():
     """Every plan, keyed (cc, kind)."""
     out = {}
-    for p in VOTES + MEMBERS:
+    for p in VOTES + MEMBERS + QUESTIONS:
         out[(p.cc, p.kind)] = p
     return out
