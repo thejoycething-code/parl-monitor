@@ -2393,6 +2393,14 @@ TABLES = (
     # (tools/ni_speeches.py, the history backfill).
     "ni_speeches",
     "ni_speech_reads",
+    # Spain's written questions and debate interventions of earlier
+    # legislatures, and what was read (tools/es_history.py, the history backfill).
+    "es_hist_questions",
+    "es_hist_interventions",
+    "es_hist_reads",
+    # UK select committee reports and Government responses of past years
+    # (tools/uk_committees_history.py, the history backfill).
+    "uk_committee_pubs_history",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",
@@ -2823,4 +2831,22 @@ def init_db(conn):
   areas TEXT, matched_terms TEXT, excerpt TEXT, first_seen TEXT, last_seen TEXT);
 CREATE TABLE IF NOT EXISTS ni_speech_reads (
   dated TEXT PRIMARY KEY, speeches INTEGER, ours INTEGER, read_on TEXT);""")
+    # Spain's written questions and debate interventions of earlier
+    # legislatures, on our ground (tools/es_history.py, 23 October 2026).
+    conn.executescript("""CREATE TABLE IF NOT EXISTS es_hist_questions (
+  question_key TEXT PRIMARY KEY,  -- '<legislature>/<expediente>': 'X/184/000001'
+  legislature TEXT, expediente TEXT, date TEXT, title TEXT, asker TEXT, status TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS es_hist_interventions (
+  intervention_key TEXT PRIMARY KEY,  -- '<legislature>/<YYYYMMDD>/<doc>'
+  legislature TEXT, date TEXT, speaker TEXT, role TEXT, sitting TEXT, initiative TEXT,
+  initiative_title TEXT, diario TEXT, url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS uk_committee_pubs_history (
+  publication_id INTEGER PRIMARY KEY, published TEXT, type TEXT, committee TEXT, house TEXT,
+  description TEXT, business TEXT, responding_department TEXT, response_to INTEGER, url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS es_hist_reads (
+  kind TEXT NOT NULL, read_key TEXT NOT NULL, items INTEGER, ours INTEGER, read_on TEXT,
+  PRIMARY KEY (kind, read_key));""")
     return conn

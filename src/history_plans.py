@@ -623,12 +623,23 @@ QUESTIONS = [
                                                        "--budget-seconds", B],
                        first=2019, last=int(TODAY[:4]) - 1, per=12000),
          hosts=("data.europarl.europa.eu",)),
-    Plan("es", "questions", "needs-code", "Congreso website initiative search (no open data)", "1977",
-         "Checked 23 October 2026: the Congreso's open data (datos-abiertos) holds votes, "
-         "deputies and legislative initiatives (ProyectosDeLey, ProposicionesDeLey, ...) only; "
-         "written questions (preguntas con respuesta por escrito) are reachable only through the "
-         "website's initiative search (robots.txt allows it). A collector over that search is a "
-         "new kind of source for Spain: Chris to decide.", est_requests=20000),
+    Plan("es", "questions", "ready",
+         "Congreso website initiative search (tipo 184, written questions), a legislature at a time",
+         "2008",
+         "tools/es_history.py --questions --legislature N: the search's own JSON (robots.txt "
+         "allows it; not open data), 25 a page at 3 s, classified on the title (taxonomy-es), "
+         "kept on our ground in es_hist_questions; resumes by the pages read. Asked live 23 "
+         "October 2026: 82,299 in the X legislature, so a legislature is about 3,300 requests.",
+         periods=tuple(Period("leg-{0}".format(n), s0, e0,
+                              ("tools/es_history.py", "--questions", "--legislature", str(n),
+                               "--budget-seconds", B), est)
+                       for n, s0, e0, est in ((14, "2019-12-03", "2023-05-29", 3500),
+                                              (13, "2019-05-21", "2019-09-24", 300),
+                                              (12, "2016-07-19", "2019-03-05", 3000),
+                                              (11, "2016-01-13", "2016-05-03", 300),
+                                              (10, "2011-12-13", "2015-10-27", 3300),
+                                              (9, "2008-04-01", "2011-09-27", 3300))),
+         hosts=("www.congreso.es",), slow_hosts={"www.congreso.es": 3.0}),
     Plan("ch", "questions", "ready", "ws.parlament.ch Business: interpellations and questions",
          "1995",
          "The questions are businesses, read per period by the votes plan; this reads the "
@@ -823,12 +834,24 @@ SPEECHES.append(
                                                    "--since", "2010-01-01", "--until", "2024-05-21",
                                                    "--budget-seconds", B], 15000),
          hosts=("edoc.sabor.hr",)))
+SPEECHES.append(
+    Plan("es", "speeches", "ready",
+         "Congreso website Intervenciones search, a year at a time (debate interventions)", "2008",
+         "tools/es_history.py --interventions --since/--until: every weekday's interventions "
+         "(162 on 17 February 2015, asked live), 25 a page at 3 s. TITLE-LEVEL: a row names the "
+         "speaker, the sitting, the initiative debated and the Diario de Sesiones page, not the "
+         "words, so an intervention is kept when the initiative's object is on our ground, with "
+         "the Diario link, in es_hist_interventions. Reading the Diario's words is a later step.",
+         periods=years("es_history.py", lambda y, s0, e0: ["--interventions", "--since", s0,
+                                                           "--until", min(e0, TODAY),
+                                                           "--budget-seconds", B],
+                       last=2023, per=1000),
+         hosts=("www.congreso.es",), slow_hosts={"www.congreso.es": 3.0}))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
         ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
-         "let programs read (OWNER_SCOPES): blocked, not code."),
-        ("es", "Diario de Sesiones", "1977", "No Spanish speech collector exists."))
+         "let programs read (OWNER_SCOPES): blocked, not code."),)
 ]
 SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
                                               p.history_from, p.note) for p in SPEECHES]
@@ -915,7 +938,26 @@ OTHER += [
           "block).", 600),
 ] + [needs(cc, "committees", "", "", "The committee collectors read the current membership and "
            "upcoming meetings only (member_intel, the weeklies).") for cc in
-     ("uk", "fr", "nl", "pl", "it", "es", "pt", "be", "at", "ch", "hu", "eu", "us", "au")] + [
+     ("fr", "nl", "pl", "it", "es", "pt", "be", "at", "ch", "hu", "us", "au")] + [
+    Plan("uk", "committees", "ready", "Committees API publications (reports, Government responses), "
+         "by year", "2010",
+         "tools/uk_committees_history.py --year Y: types 1, 2 and 12 (asked live 23 October "
+         "2026: 235 in 2010, 706 in 2016), classified by the weekly's gate and kept on our ground "
+         "in uk_committee_pubs_history, apart from the weekly's items.",
+         periods=years("uk_committees_history.py", lambda y, s0, e0: ["--year", str(y)],
+                       last=int(TODAY[:4]) - 1, per=15),
+         hosts=("committees-api.parliament.uk",)),
+    Plan("eu", "committees", "ready", "EP open data committee documents of the watched committees, "
+         "by year", "2013",
+         "eu_committees --docs-year Y: the year's committee-documents list and each watched "
+         "committee's document record (LIBE, FEMM, JURI, EMPL, CULT, DROI), 3,000 a run, as the "
+         "weekly stores them (eu_cmte_docs, which already reaches 2013). Meetings and agendas "
+         "look ahead and are not backfilled.",
+         periods=years("eu_committees.py", lambda y, s0, e0: ["--docs-year", str(y),
+                                                              "--budget-seconds", B],
+                       first=2013, last=int(TODAY[:4]) - 1, per=1500),
+         hosts=("data.europarl.europa.eu",)),
+] + [
     Plan("ie", "committees", "with-votes", "read by another of ie's plans",
          note="The Oireachtas committees' debates come with the speeches plan (ie_debates reads "
               "plenary and committee debates by week) and their divisions with the votes plan "
