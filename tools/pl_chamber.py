@@ -129,18 +129,27 @@ MAX_PAGES = 30
 BACKFILL_PAGES = 150
 TIMEOUT = 150
 LISTS = (("interpellation", "interpellations"), ("written", "writtenQuestions"))
+# An earlier term, whole (--term, the history backfill; 23 October 2026:
+# Chris, "backfill everyone back to 2010"). A term holds some 20,000 to
+# 30,000 interpellations; the 6th term's list is empty (asked that day), so
+# the earliest is the 7th (from 8 November 2011).
+TERM_PAGES = 400
 
 
-def members(conn):
+def term_of(run):
+    return int(getattr(run, "term", None) or TERM)
+
+
+def members(conn, term=TERM):
     """{api id: (name, club)} from pl_members, the weekly's roster; {} without it."""
     try:
         return {str(r[0]): (r[1], r[2]) for r in conn.execute(
-            "SELECT mp_id, name, club FROM pl_members WHERE term=?", (TERM,))}
+            "SELECT mp_id, name, club FROM pl_members WHERE term=?", (term,))}
     except Exception:                               # noqa: BLE001
         return {}
 
 
-def parse(rec, kind, roster):
+def parse(rec, kind, roster, term=TERM):
     signers = [str(int(x)) if str(x).isdigit() else str(x) for x in rec.get("from") or []]
     first = roster.get(signers[0]) if signers else None
     asker = first[0] if first else ("deputy {0}".format(signers[0]) if signers else None)
@@ -152,7 +161,7 @@ def parse(rec, kind, roster):
     link = next((l.get("href") for l in rec.get("links") or []
                  if l.get("rel") == "web-description"), None)
     return {"question_id": "{0} {1}/{2}".format("I" if kind == "interpellation" else "Z",
-                                                TERM, rec.get("num")),
+                                                term, rec.get("num")),
             "kind": kind, "date": (rec.get("receiptDate") or "")[:10],
             "title": rec.get("title") or "", "text": None, "asker": asker,
             "party": first[1] if first else None,
@@ -162,16 +171,19 @@ def parse(rec, kind, roster):
 
 
 def questions(run):
-    roster = members(run.conn)
+    term = term_of(run)
+    roster = members(run.conn, term)
     for kind, path in LISTS:
         listed, page, done = [], 0, False
-        cap = MAX_PAGES if run.since >= cs.QUESTIONS_FROM else BACKFILL_PAGES
+        cap = (TERM_PAGES if term != TERM else
+               MAX_PAGES if run.since >= cs.QUESTIONS_FROM else BACKFILL_PAGES)
         while page < cap and not done:
             url = "{0}/term{1}/{2}?limit={3}&offset={4}&sort_by=-receiptDate".format(
-                API, TERM, path, PAGE, page * PAGE)
+                API, term, path, PAGE, page * PAGE)
             try:
-                got = run.client.get_json(url, FEED, "{0}-{1}-p{2}".format(path, run.since, page),
-                                          timeout=TIMEOUT)
+                got = run.client.get_json(url, FEED, "{0}-{1}{2}-p{3}".format(
+                    path, "" if term == TERM else "t{0}-".format(term), run.since, page),
+                    timeout=TIMEOUT)
             except (FetchError, ValueError) as exc:
                 run.gap("{0} since {1}, page {2}: {3}".format(path, run.since, page,
                                                               str(exc)[:100]))
@@ -186,13 +198,14 @@ def questions(run):
             page += 1
         matched = 0
         for rec in listed:
-            q = parse(rec, kind, roster)
+            q = parse(rec, kind, roster, term)
             m = cs.classify_question(run.taxes, q["title"])
             if not m:
                 continue
             matched += 1
             run.question(q, m)
-        run.read("{0}:{1}:{2}".format(path, run.since, run.today), "questions", run.today, None,
+        run.read("{0}:{1}{2}:{3}".format(path, "" if term == TERM else "t{0}:".format(term),
+                                         run.since, run.today), "questions", run.today, None,
                  len(listed), matched, 0)
         run.log("  [{0}] {1} received since {2}, {3} on our ground".format(
             path, len(listed), run.since, matched))

@@ -498,10 +498,20 @@ QUESTIONS = [
          "fr_chamber hard-codes LEG = 17 in the dumps URL and pq_answers_fr.LEGISLATURE = 17; "
          "the Sénat's CSV is the last year only (its SQL dump since 1978 is not read). Needs a "
          "--legislature for 13-16.", est_requests=40),
-    Plan("pl", "questions", "needs-code", "Sejm API interpelacje / zapytania", "2011-11-08",
-         "pl_chamber uses TERM = 10 in every URL and pq_answers_pl refuses term != 10; terms 7-9 "
-         "need a --term. Asked live on 23 October 2026: term 6's interpellations list is empty, "
-         "term 7's is not (term 6's votings are there).", est_requests=60000, hosts=("api.sejm.gov.pl",)),
+    Plan("pl", "questions", "ready", "Sejm API interpelacje and zapytania, a term at a time",
+         "2011-11-08",
+         "pl_chamber --term N lists the whole term (newest first, TERM_PAGES); the answers by "
+         "pq_answers_pl, which reads terms 7-10. Asked live on 23 October 2026: term 6's "
+         "interpellations list is empty, term 7's is not.",
+         periods=tuple(
+             Period("term-{0}".format(t), s0, e0,
+                    ("tools/pl_chamber.py", "--only", "questions", "--term", str(t), "--since",
+                     (datetime.date.fromisoformat(s0) - datetime.timedelta(days=1)).isoformat(),
+                     "--budget-seconds", B), est)
+             for t, s0, e0, est in ((9, "2019-11-12", "2023-11-12", 300),
+                                    (8, "2015-11-12", "2019-11-11", 250),
+                                    (7, "2011-11-08", "2015-11-11", 200))),
+         hosts=("api.sejm.gov.pl",), after=answers("pl")),
     Plan("it", "questions", "needs-code", "dati.camera.it SPARQL (sindacato ispettivo)", "2008",
          "it_chamber and pq_answers_it hard-code LEG = 19; the Senate's questions are not read.",
          est_requests=3000, hosts=("dati.camera.it",)),
@@ -518,9 +528,16 @@ QUESTIONS = [
     Plan("sk", "questions", "needs-code", "NR SR open data interpellations", "1994",
          "sk_rollcalls reads interpellations per --term (with the votes plan) but "
          "pq_answers_sk.TERM = 9.", est_requests=500),
-    Plan("eu", "questions", "needs-code", "EP open data: parliamentary questions", "2009",
-         "eu_pqs reads the current year only (LIST.format(today[:4])); a --year is needed.",
-         est_requests=3000, hosts=("data.europarl.europa.eu",)),
+    Plan("eu", "questions", "ready", "EP open data API: parliamentary questions, a year at a time",
+         "2019",
+         "eu_pqs --year Y lists the year and reads each question's record (the title lives "
+         "there), as the weekly does, keeping every row with its areas; --cap 3000 a run, so a "
+         "year takes some four runs. Before the 9th term the API's holdings are unknown: the "
+         "plan starts in 2019, as the votes' does.",
+         periods=years("eu_pqs.py", lambda y, s0, e0: ["--year", str(y), "--cap", "3000",
+                                                       "--budget-seconds", B],
+                       first=2019, last=int(TODAY[:4]) - 1, per=12000),
+         hosts=("data.europarl.europa.eu",)),
     Plan("es", "questions", "needs-code", "Congreso open data", "2011",
          "No Spanish questions collector exists.", est_requests=20000),
     Plan("ch", "questions", "needs-code", "ws.parlament.ch Business (interpellations)", "1995",
