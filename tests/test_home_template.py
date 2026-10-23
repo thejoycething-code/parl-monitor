@@ -161,7 +161,7 @@ class EmptyStates(unittest.TestCase):
         page = home_page.render(doc, {}, None, extra)
         self.assertIn('<p class="gap">No court is collected for Canada yet.</p>', page)
 
-    def test_key_questions_without_answers_fill_the_ministers_card(self):
+    def test_key_questions_without_answers_keep_the_card_but_are_not_drawn(self):
         md = ("# Monitor\n\n### Edition 1 · Monday 19 October 2026\n\n## Key questions\n\n"
               "| Member | House | Question | Why it matters |\n|---|---|---|---|\n"
               "| A Member | Dáil | [On X](https://example.org/q1) | Because |\n")
@@ -169,7 +169,7 @@ class EmptyStates(unittest.TestCase):
                                 {"uk_layout": True, "edition": home_template.edition_words("ie")})
         self.assertEqual(home_template.skeleton_of(page), list(home_template.IDS))
         self.assertRegex(page, r'data-sec="ministers" class="card"><h2>What ministers were asked, and what they said')
-        self.assertIn("On X", page)
+        self.assertNotIn("On X", page)          # no answer to show (23 October 2026)
 
     def test_gap_lines_from_the_adapter_report(self):
         report = {"courts": (None, "no court collector for this edition"), "publications": (None, "x"),

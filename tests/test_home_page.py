@@ -116,7 +116,8 @@ class Render(unittest.TestCase):
 
     def test_written_answers_are_grouped_and_expanded(self):
         page = self._page("2026-10-19")
-        self.assertEqual(len(re.findall(r'class="qa(?: is-key)?"', page)), 8 + 3)    # 8 replies + 3 key-only cards (20542 is already in a group)
+        # 8 replies; the 3 key questions with no answer in the edition are left off (23 October 2026)
+        self.assertEqual(len(re.findall(r'class="qa(?: is-key)?"', page)), 8)
         self.assertIn("<b>Migration</b><span>4 questions</span>", page)
         self.assertIn("<b>Sex based rights</b><span>1 question · 1 key</span>", page)
         self.assertIn('<b>Suella Braverman</b> <span class="ptag" style="background:#1EB8D0;color:#2B2F33" title="Reform UK">Reform</span>Fareham and Waterlooville asked <b>Home Office</b>', page)
@@ -126,10 +127,8 @@ class Render(unittest.TestCase):
     def test_question_topics_follow_the_breakfast_briefing_with_migration_last(self):
         page = self._page("2026-10-19")
         topics = re.findall(r'<details class="qg"[^>]*><summary><b>([^<]+)</b>', page)
-        # Without a store, key questions the groups do not carry sit in their
-        # own group, just above Migration.
         self.assertEqual(topics, ["Free speech, privacy and civil liberties", "Sex based rights",
-                                  "Surrogacy embryology", "Other key questions", "Migration"])
+                                  "Surrogacy embryology", "Migration"])
         self.assertIn('<details class="qg" open><summary><b>Free speech', page)   # the first group opens
 
     def test_calendar_sits_beside_this_week(self):
@@ -160,41 +159,23 @@ class Render(unittest.TestCase):
         self.assertTrue(ofcom["url"].startswith("https://"))
         self.assertFalse(any(ev["title"].lower().startswith("all week") for ev in evs))
 
-    def test_key_questions_folded_into_their_issues(self):
-        import sqlite3
-        db = os.path.join(self.dir, "store.db")
-        conn = sqlite3.connect(db)
-        conn.executescript("""
-            CREATE TABLE items (title, url, event_date, why_it_matters, issue_areas, item_type, tier);
-            CREATE TABLE petition_snapshots (petition_id, captured_at, signatures);
-            CREATE TABLE members (id, name);
-        """)
-        base = "https://questions-statements.parliament.uk/written-questions/detail/"
-        conn.executemany("INSERT INTO items (url, issue_areas, item_type) VALUES (?, ?, 'question')", [
-            (base + "2026-09-17/HL3714", "[3]"), (base + "2026-09-11/HL3453", "[3]"),
-            (base + "2026-09-08/27883", "[2]"), (base + "2026-08-28/20542", "[5]")])
-        conn.commit(); conn.close()
-        path = home_page.build(self.dir, partner.redact(_edition("2026-10-19")), {}, "Mon 19 Oct 2026", db=db)
-        with open(path, encoding="utf-8") as handle:
-            page = handle.read()
+    def test_key_questions_without_an_answer_are_left_off(self):
+        """Only questions with an answer show on the home (Christopher, 23
+        October 2026): a key question the grouped answers carry is badged;
+        one they do not (no answer text) is not drawn at all."""
+        page = self._page("2026-10-19")
         groups = re.findall(r'<details class="qg"[^>]*><summary><b>([^<]+)</b><span>([^<]+)</span>', page)
         self.assertEqual(groups, [
             ("Free speech, privacy and civil liberties", "2 questions · 2 key"),
-            ("Gender medicine children", "7 questions · 2 key"),        # HL3710–HL3714 and HL3452, HL3453
-            ("Sex based rights", "1 question · 1 key"),                 # the group's own answer is 20542
-            ("Assisted dying", "1 question · 1 key"),
+            ("Sex based rights", "1 question · 1 key"),
             ("Surrogacy embryology", "6 questions"), ("Migration", "4 questions")])
-        self.assertEqual(page.count('<span class="key">KEY</span>'), 6)
-        # A key answer leads its group; one already in the group is badged, not repeated.
-        free = page[page.index("<b>Free speech, privacy"):page.index("<b>Gender medicine children")]
+        self.assertEqual(page.count('<span class="key">KEY</span>'), 3)
+        self.assertNotIn("Euthanasia</a>", page)
+        self.assertNotIn("Gender Dysphoria", page)
+        free = page[page.index("<b>Free speech, privacy"):page.index("<b>Sex based rights")]
         self.assertEqual(free.count("Anti-Muslim Hostility</a>"), 1)
         self.assertEqual(free.count('class="qa is-key"'), 2)
         self.assertNotIn("<h2>Key questions", page)
-
-    def test_uins_count_ranges_and_lists(self):
-        self.assertEqual(home_page._uins("HL3710–HL3714"), 5)
-        self.assertEqual(home_page._uins("HL3452, HL3453"), 2)
-        self.assertEqual(home_page._uins("20542"), 1)
 
     def test_bill_stage_tracks(self):
         st = lambda *a: "".join({"done": "#", "now": "@", "": "."}[x] for _, x in home_page.stage_track(*a))

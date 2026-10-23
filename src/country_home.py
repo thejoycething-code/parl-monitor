@@ -65,8 +65,8 @@ THE SECTIONS, and where each comes from (read only, every one):
                  Bundestag questions (de_vorgaenge), from the last
                  QUESTIONS_DAYS. An answer is quoted verbatim (pq_answers'
                  key_line); Ireland's is the collector's one-line summary and
-                 says so; a question with no answer stored says "tabled", not
-                 "answered". The edition's own question tables are folded in
+                 says so; a question with no answer stored is left off the
+                 home (23 October 2026). The edition's own question tables are folded in
                  (Key questions as the UK folds its own; Germany's and
                  Ireland's question sections are this card's rows).
   what changed   the tracker's snapshot diff (tracker_app.changes against the
@@ -995,11 +995,13 @@ def ministers_section(conn, code, today, labels):
     if conn is None:
         return None, "no store"
     days = QUESTIONS_DAYS_MONTHLY if code == "latam" else QUESTIONS_DAYS
-    qs = question_rows(conn, code, today, days)
+    # Only questions with an answer to show (Christopher, 23 October 2026):
+    # a tabled one, or one recorded as answered with no words stored, is left
+    # to the country's questions page.
+    qs = [q for q in question_rows(conn, code, today, days) if q["answer"]]
     if not qs:
-        return None, "no question on our ground stored in the last {0} days".format(days)
+        return None, "no answered question on our ground stored in the last {0} days".format(days)
     shown = qs[:QUESTIONS_MAX]
-    answered = sum(1 for q in qs if q["answered"])
     groups = {}
     for q in shown:
         groups.setdefault(labels.get(q["areas"][0], str(q["areas"][0])), []).append(q)
@@ -1023,10 +1025,10 @@ def ministers_section(conn, code, today, labels):
                              else "*Answered:* " + _clip(q["answer"], 500))
             if q["why"]:
                 paras.append("*Why it matters:* " + _clip(q["why"], 300))
-    intro = "{0} question{1} on our issues from the last {2}, {3} with an answer in the store".format(
-        len(qs), "" if len(qs) == 1 else "s", "three weeks" if days == 21 else "{0} days".format(days), answered)
+    intro = "{0} answered question{1} on our issues from the last {2}".format(
+        len(qs), "" if len(qs) == 1 else "s", "three weeks" if days == 21 else "{0} days".format(days))
     if len(qs) > len(shown):
-        intro += "; the {0} shown are the answered first, then the newest".format(len(shown))
+        intro += "; the {0} newest are shown".format(len(shown))
     sec = _section("What ministers were asked - and what they said", intro=[intro + "."], paras=paras)
     note = None
     if not _table(conn, "pq_answers"):
