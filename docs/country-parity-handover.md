@@ -2496,3 +2496,35 @@ What changed, by file:
 Live requests this round (robots.txt included): legislation.gov.uk 17,
 www.congreso.es about 11, documentos.diputados.gub.uy 7, www.argentina.gob.ar 3,
 www.camara.cl 1. All under 20 a host.
+
+## Cross-party groups, tier 2 (23 October 2026, branch `tier2-groups`)
+
+Chris, 23 October 2026: "Try and source the data where we are short." The
+UK-parity audit of 21 October listed 18 editions short on cross-party groups
+(the APPG equivalent); package 8 (#349, 22 October) had since built CH, PL,
+AT, HR, the EP's intergroups, the Dutch contactgroepen and Ecuador. This
+round re-asked every remaining source and built the three that answer, as
+sources beside each country's committee seats (src/member_intel.py; the
+existing weeklies' `tools/member_intel.py <cc>` step, no job change; a
+refusal is a `[gap]` line and leaves last run's rows):
+
+| cc | Source | Rows (live, 23 Oct, laptop scratch store) |
+|---|---|---|
+| ar | the Senate's Grupos Parlamentarios de Amistad, DPP 42/26 (www.senado.gob.ar/micrositios/RInternacionalesGrupos, `ar-senado-grupos-amistad`): every member, Presidencia and Vicepresidencia | 420 seats in 32 groups, 418 matched to ar_members |
+| it | the Italian IPU group's Sezioni bilaterali di amicizia, presidents only (internazionale.camera.it, the PDF of 16 January 2025, `it-uip-sezioni`) | 85 sections, 79 presidents matched (deputies and senators) |
+| be | the Belgian IPU group's 74 bilateral sections, president and vice-president (ipu.senate.be, `be-ipu-sections`) | 126 officers of 66 sections (8 vacant), 65 Chamber members matched; senators by printed name |
+
+No on-our-ground flags proposed: every group is a bilateral or regional
+friendship group (none named for the Holy See).
+
+Still not built, with the reason (module notes in src/member_intel.py):
+IE (the Oireachtas publishes no list or membership of its friendship
+groups); AU (aph.gov.au 403, no other publisher); ES (Cortes dissolved;
+revisit after 23 December 2026); HU (no W-API service; parlament.hu behind a
+CAPTCHA, memberships behind an undocumented widget POST: ask the OGYH to add
+the baráti csoportok to the W-API); MX (hosts refuse the UK); CL (camara.cl
+Cloudflare; the Senate publishes no list); PE (2026-2031 ligas still being
+re-formed; www3.congreso.gob.pe disallowed as the guard reads it); CO, BO,
+DO, HN, PA, SV (no list); UY, GT (403); Argentina's Cámara (hcdn, AR4).
+CA's associations stay on their last rows (parl.ca refused since 21 October:
+never ourcommons.ca/parl.ca).
