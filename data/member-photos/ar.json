@@ -735,6 +735,19 @@
    "credit": "Fuente: Honorable Camara de Diputados de la Nacion",
    "fetched": false,
    "hold": "no sitting deputies in the store yet, and the hcdn.gob.ar hosts are the Mini's scheduled monitor's only (AR4)"
+  },
+  {
+   "route": "camara-de-diputados-wikimedia-commons",
+   "chamber": "Cámara de Diputados (Wikimedia Commons)",
+   "legislature": "2025-2027",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
   }
  ]
 }

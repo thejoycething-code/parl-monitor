@@ -110,6 +110,22 @@
    "bytes": 4903,
    "sitting": true
   },
+  "A000383": {
+   "name": "Alan Armstrong",
+   "route": "congress-wikimedia-commons",
+   "file": "9c8792191b7c1502.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Alan_S_Armstrong_official_portrait_%28crop%29.jpg/250px-Alan_S_Armstrong_official_portrait_%28crop%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Alan_S_Armstrong_official_portrait_(crop).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 8197,
+   "sitting": true,
+   "credit": "Daniel Rios, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Daniel Rios",
+   "source_file": "Alan S Armstrong official portrait (crop).jpg",
+   "wikidata": "Q138781196"
+  },
   "B000490": {
    "name": "Sanford D. Bishop, Jr.",
    "route": "congress",
@@ -500,6 +516,22 @@
    "bytes": 4521,
    "sitting": true
   },
+  "B001321": {
+   "name": "Tom Barrett",
+   "route": "congress-wikimedia-commons",
+   "file": "95ee1135e8200078.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Rep._Tom_Barrett_official_photo%2C_119th_Congress_%28cropped%29.jpg/250px-Rep._Tom_Barrett_official_photo%2C_119th_Congress_%28cropped%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Rep._Tom_Barrett_official_photo,_119th_Congress_(cropped).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 6122,
+   "sitting": true,
+   "credit": "House Creative Services, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "House Creative Services",
+   "source_file": "Rep. Tom Barrett official photo, 119th Congress (cropped).jpg",
+   "wikidata": "Q18684588"
+  },
   "B001322": {
    "name": "Michael Baumgartner",
    "route": "congress",
@@ -509,6 +541,38 @@
    "fetched": "2026-10-22",
    "bytes": 9247,
    "sitting": true
+  },
+  "B001323": {
+   "name": "Nicholas J. Begich III",
+   "route": "congress-wikimedia-commons",
+   "file": "cb8aad7905fe46e9.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nick_Begich_III.jpg/250px-Nick_Begich_III.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Nick_Begich_III.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 7160,
+   "sitting": true,
+   "credit": "House Creative Services, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "House Creative Services",
+   "source_file": "Nick Begich III.jpg",
+   "wikidata": "Q113676482"
+  },
+  "B001324": {
+   "name": "Wesley Bell",
+   "route": "congress-wikimedia-commons",
+   "file": "2b3a4ad6651eb1e6.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rep._Wesley_Bell_Official_Portrait.jpg/250px-Rep._Wesley_Bell_Official_Portrait.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Rep._Wesley_Bell_Official_Portrait.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5873,
+   "sitting": true,
+   "credit": "Ike Hayman, House Creative Services, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Ike Hayman, House Creative Services",
+   "source_file": "Rep. Wesley Bell Official Portrait.jpg",
+   "wikidata": "Q23806350"
   },
   "B001325": {
    "name": "Sheri Biggs",
@@ -539,6 +603,22 @@
    "fetched": "2026-10-22",
    "bytes": 9780,
    "sitting": true
+  },
+  "B001328": {
+   "name": "Everton Blair Jr.",
+   "route": "congress-wikimedia-commons",
+   "file": "89158cc27600450f.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Everton_Blair%2C_official_portrait_%28119th_Congress%29.jpg/250px-Everton_Blair%2C_official_portrait_%28119th_Congress%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Everton_Blair,_official_portrait_(119th_Congress).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 6253,
+   "sitting": true,
+   "credit": "U.S. House of Representatives, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "U.S. House of Representatives",
+   "source_file": "Everton Blair, official portrait (119th Congress).jpg",
+   "wikidata": "Q141178872"
   },
   "C000059": {
    "name": "Ken Calvert",
@@ -1650,6 +1730,22 @@
    "bytes": 9169,
    "sitting": true
   },
+  "F000485": {
+   "name": "Clay Fuller",
+   "route": "congress-wikimedia-commons",
+   "file": "803c5dab9af7c929.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Clay_Fuller_official_congressional_photograph_119th_congress.jpg/250px-Clay_Fuller_official_congressional_photograph_119th_congress.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Clay_Fuller_official_congressional_photograph_119th_congress.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 6056,
+   "sitting": true,
+   "credit": "Unknown author Unknown author, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Unknown author Unknown author",
+   "source_file": "Clay Fuller official congressional photograph 119th congress.jpg",
+   "wikidata": "Q138355765"
+  },
   "G000359": {
    "name": "Lindsey Graham",
    "route": "congress",
@@ -1980,6 +2076,54 @@
    "bytes": 4731,
    "sitting": true
   },
+  "G000606": {
+   "name": "Adelita S. Grijalva",
+   "route": "congress-wikimedia-commons",
+   "file": "70bc525b6f441b88.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Rep._Adelita_Grijalva_Official_Portrait.jpg/250px-Rep._Adelita_Grijalva_Official_Portrait.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Rep._Adelita_Grijalva_Official_Portrait.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 6332,
+   "sitting": true,
+   "credit": "Damien Salas, Office of the Clerk U.S.House of Representatives, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Damien Salas, Office of the Clerk U.S.House of Representatives",
+   "source_file": "Rep. Adelita Grijalva Official Portrait.jpg",
+   "wikidata": "Q134612342"
+  },
+  "G000607": {
+   "name": "James Gallagher",
+   "route": "congress-wikimedia-commons",
+   "file": "f8a1b0c74384c207.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/James_Gallagher%2C_official_portrait_%28119th_Congress%29.jpg/250px-James_Gallagher%2C_official_portrait_%28119th_Congress%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:James_Gallagher,_official_portrait_(119th_Congress).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5419,
+   "sitting": true,
+   "credit": "U.S. House of Representatives, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "U.S. House of Representatives",
+   "source_file": "James Gallagher, official portrait (119th Congress).jpg",
+   "wikidata": "Q18686250"
+  },
+  "G000608": {
+   "name": "Darline Graham",
+   "route": "congress-wikimedia-commons",
+   "file": "8f67c3274a9e9e6f.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Official_portrait_of_Darline_Graham%2C_member_of_the_United_States_Senate_from_South_Carolina_%282026%29.jpg/250px-Official_portrait_of_Darline_Graham%2C_member_of_the_United_States_Senate_from_South_Carolina_%282026%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Darline_Graham,_member_of_the_United_States_Senate_from_South_Carolina_(2026).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5630,
+   "sitting": true,
+   "credit": "Rosa Pineda, United States Senate, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Rosa Pineda, United States Senate",
+   "source_file": "Official portrait of Darline Graham, member of the United States Senate from South Carolina (2026).jpg",
+   "wikidata": "Q140537772"
+  },
   "H000273": {
    "name": "John W. Hickenlooper",
    "route": "congress",
@@ -2309,6 +2453,22 @@
    "fetched": "2026-10-22",
    "bytes": 9756,
    "sitting": true
+  },
+  "H001104": {
+   "name": "Jon Husted",
+   "route": "congress-wikimedia-commons",
+   "file": "8cf35a1433d34725.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sen._Jon_Husted_official_portrait%2C_119th_Congress.jpg/250px-Sen._Jon_Husted_official_portrait%2C_119th_Congress.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sen._Jon_Husted_official_portrait,_119th_Congress.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5830,
+   "sitting": true,
+   "credit": "United States Senate, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "United States Senate",
+   "source_file": "Sen. Jon Husted official portrait, 119th Congress.jpg",
+   "wikidata": "Q6270269"
   },
   "I000056": {
    "name": "Darrell Issa",
@@ -3639,6 +3799,38 @@
    "fetched": "2026-10-22",
    "bytes": 4763,
    "sitting": true
+  },
+  "M001245": {
+   "name": "Christian D. Menefee",
+   "route": "congress-wikimedia-commons",
+   "file": "b49fd0eeec7daa25.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Christian_Menefee%2C_official_portrait_%28119th_Congress%29.jpg/250px-Christian_Menefee%2C_official_portrait_%28119th_Congress%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Christian_Menefee,_official_portrait_(119th_Congress).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 6563,
+   "sitting": true,
+   "credit": "U.S. House of Representatives, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "U.S. House of Representatives",
+   "source_file": "Christian Menefee, official portrait (119th Congress).jpg",
+   "wikidata": "Q114397549"
+  },
+  "M001246": {
+   "name": "Analilia Mejia",
+   "route": "congress-wikimedia-commons",
+   "file": "5d6346ec9b1337b8.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Analilia_Mejia%2C_official_portrait_%28119th_Congress%29.jpg/250px-Analilia_Mejia%2C_official_portrait_%28119th_Congress%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Analilia_Mejia,_official_portrait_(119th_Congress).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 6288,
+   "sitting": true,
+   "credit": "U.S. House of Representatives, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "U.S. House of Representatives",
+   "source_file": "Analilia Mejia, official portrait (119th Congress).jpg",
+   "wikidata": "Q138142530"
   },
   "N000002": {
    "name": "Jerrold Nadler",
@@ -4980,6 +5172,22 @@
    "bytes": 9720,
    "sitting": true
   },
+  "T000489": {
+   "name": "Sylvester Turner",
+   "route": "congress-wikimedia-commons",
+   "file": "bca93020fe4ca361.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Turner_Sylvester_119th_Congress_%28cropped1%29.jpg/250px-Turner_Sylvester_119th_Congress_%28cropped1%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Turner_Sylvester_119th_Congress_(cropped1).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 6245,
+   "sitting": true,
+   "credit": "Ike Hayman, House Creative Services, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "Ike Hayman, House Creative Services",
+   "source_file": "Turner Sylvester 119th Congress (cropped1).jpg",
+   "wikidata": "Q16751186"
+  },
   "T000490": {
    "name": "David J. Taylor",
    "route": "congress",
@@ -5119,6 +5327,22 @@
    "fetched": "2026-10-22",
    "bytes": 9789,
    "sitting": true
+  },
+  "V000139": {
+   "name": "Matt Van Epps",
+   "route": "congress-wikimedia-commons",
+   "file": "954e3c5a80029404.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Rep._Matt_Van_Epps_official_portrait%2C_119th_Congress.jpg/250px-Rep._Matt_Van_Epps_official_portrait%2C_119th_Congress.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Rep._Matt_Van_Epps_official_portrait,_119th_Congress.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 4368,
+   "sitting": true,
+   "credit": "House Creative Services, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "House Creative Services",
+   "source_file": "Rep. Matt Van Epps official portrait, 119th Congress.jpg",
+   "wikidata": "Q136749822"
   },
   "W000187": {
    "name": "Maxine Waters",
@@ -5350,6 +5574,38 @@
    "bytes": 9269,
    "sitting": true
   },
+  "W000831": {
+   "name": "James R. Walkinshaw",
+   "route": "congress-wikimedia-commons",
+   "file": "873c99fbd7f7b078.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/James_Walkinshaw.jpg/250px-James_Walkinshaw.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:James_Walkinshaw.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5631,
+   "sitting": true,
+   "credit": "US Congress, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "US Congress",
+   "source_file": "James Walkinshaw.jpg",
+   "wikidata": "Q135132001"
+  },
+  "W000832": {
+   "name": "Aisha Wahab",
+   "route": "congress-wikimedia-commons",
+   "file": "08db226bca4b6c7a.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aisha_Wahab%2C_official_portrait_-_2026.jpg/250px-Aisha_Wahab%2C_official_portrait_-_2026.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Aisha_Wahab,_official_portrait_-_2026.jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5542,
+   "sitting": true,
+   "credit": "U.S. House of Representatives, Public domain, via Wikimedia Commons",
+   "licence": "Public domain",
+   "licence_url": null,
+   "author": "U.S. House of Representatives",
+   "source_file": "Aisha Wahab, official portrait - 2026.jpg",
+   "wikidata": "Q115794283"
+  },
   "Y000064": {
    "name": "Todd Young",
    "route": "congress",
@@ -5381,88 +5637,7 @@
    "sitting": true
   }
  },
- "missing": {
-  "A000383": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/A000383.jpg",
-   "why": "fetch failed: r-photos/us-4d5ea0b32824: https://unitedstates.github.io/images/congress/225x275/A000383.jpg (HTTP Error 404: Not Found)"
-  },
-  "B001321": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001321.jpg",
-   "why": "fetch failed: r-photos/us-8d97cee40a88: https://unitedstates.github.io/images/congress/225x275/B001321.jpg (HTTP Error 404: Not Found)"
-  },
-  "B001323": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001323.jpg",
-   "why": "fetch failed: r-photos/us-71edce07d9ad: https://unitedstates.github.io/images/congress/225x275/B001323.jpg (HTTP Error 404: Not Found)"
-  },
-  "B001324": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001324.jpg",
-   "why": "fetch failed: r-photos/us-fb20d164e20f: https://unitedstates.github.io/images/congress/225x275/B001324.jpg (HTTP Error 404: Not Found)"
-  },
-  "B001328": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001328.jpg",
-   "why": "fetch failed: r-photos/us-dfccb3bad069: https://unitedstates.github.io/images/congress/225x275/B001328.jpg (HTTP Error 404: Not Found)"
-  },
-  "F000485": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000485.jpg",
-   "why": "fetch failed: r-photos/us-c503796152d2: https://unitedstates.github.io/images/congress/225x275/F000485.jpg (HTTP Error 404: Not Found)"
-  },
-  "G000606": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000606.jpg",
-   "why": "fetch failed: r-photos/us-779e34eebb3c: https://unitedstates.github.io/images/congress/225x275/G000606.jpg (HTTP Error 404: Not Found)"
-  },
-  "G000607": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000607.jpg",
-   "why": "fetch failed: r-photos/us-43778232b1c0: https://unitedstates.github.io/images/congress/225x275/G000607.jpg (HTTP Error 404: Not Found)"
-  },
-  "G000608": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/G000608.jpg",
-   "why": "fetch failed: r-photos/us-f10893f71a97: https://unitedstates.github.io/images/congress/225x275/G000608.jpg (HTTP Error 404: Not Found)"
-  },
-  "H001104": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/H001104.jpg",
-   "why": "fetch failed: r-photos/us-c2fe767d5a85: https://unitedstates.github.io/images/congress/225x275/H001104.jpg (HTTP Error 404: Not Found)"
-  },
-  "M001245": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001245.jpg",
-   "why": "fetch failed: r-photos/us-20a62f16d425: https://unitedstates.github.io/images/congress/225x275/M001245.jpg (HTTP Error 404: Not Found)"
-  },
-  "M001246": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/M001246.jpg",
-   "why": "fetch failed: r-photos/us-d31abca79e96: https://unitedstates.github.io/images/congress/225x275/M001246.jpg (HTTP Error 404: Not Found)"
-  },
-  "T000489": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/T000489.jpg",
-   "why": "fetch failed: r-photos/us-f55538fe915e: https://unitedstates.github.io/images/congress/225x275/T000489.jpg (HTTP Error 404: Not Found)"
-  },
-  "V000139": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/V000139.jpg",
-   "why": "fetch failed: r-photos/us-f2b657915859: https://unitedstates.github.io/images/congress/225x275/V000139.jpg (HTTP Error 404: Not Found)"
-  },
-  "W000831": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/W000831.jpg",
-   "why": "fetch failed: r-photos/us-01150ac91c3d: https://unitedstates.github.io/images/congress/225x275/W000831.jpg (HTTP Error 404: Not Found)"
-  },
-  "W000832": {
-   "checked": "2026-10-22",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/W000832.jpg",
-   "why": "fetch failed: r-photos/us-79bd189b3b4b: https://unitedstates.github.io/images/congress/225x275/W000832.jpg (HTTP Error 404: Not Found)"
-  }
- },
+ "missing": {},
  "country": "us",
  "routes": [
   {
@@ -5475,6 +5650,19 @@
    "credit": "U.S. Government Publishing Office (public domain), via unitedstates/images",
    "fetched": true,
    "hold": null
+  },
+  {
+   "route": "congress-wikimedia-commons",
+   "chamber": "Congress (Wikimedia Commons)",
+   "legislature": "119th Congress",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
   }
  ]
 }

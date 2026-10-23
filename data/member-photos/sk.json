@@ -1,6 +1,1192 @@
 {
- "members": {},
- "missing": {},
+ "members": {
+  "1114": {
+   "name": "Šimečka, Michal",
+   "route": "narodna-rada-sr-wikimedia-commons",
+   "file": "03b60c14c086a210.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Michal_%C5%A0ime%C4%8Dka_pri_predstavovan%C3%AD_volebn%C3%A9ho_programu_%28cropped%29.jpg/250px-Michal_%C5%A0ime%C4%8Dka_pri_predstavovan%C3%AD_volebn%C3%A9ho_programu_%28cropped%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Michal_%C5%A0ime%C4%8Dka_pri_predstavovan%C3%AD_volebn%C3%A9ho_programu_(cropped).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 4621,
+   "sitting": true,
+   "credit": "Progresívne Slovensko, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Progresívne Slovensko",
+   "source_file": "Michal Šimečka pri predstavovaní volebného programu (cropped).jpg",
+   "wikidata": "Q64159898"
+  },
+  "1201": {
+   "name": "Migaľ, Samuel",
+   "route": "narodna-rada-sr-wikimedia-commons",
+   "file": "1d93a64f473bdb63.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Samuel_Miga%C4%BE%2C_Slovak_Minister_for_Investments%2C_Regional_Development_and_Informatization_P067438-905183_%28cropped%29.jpg/250px-Samuel_Miga%C4%BE%2C_Slovak_Minister_for_Investments%2C_Regional_Development_and_Informatization_P067438-905183_%28cropped%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Samuel_Miga%C4%BE,_Slovak_Minister_for_Investments,_Regional_Development_and_Informatization_P067438-905183_(cropped).jpg",
+   "fetched": "2026-10-23",
+   "bytes": 5825,
+   "sitting": true,
+   "credit": "Bogdan Hoyaux, CC BY 4.0, via Wikimedia Commons",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Bogdan Hoyaux",
+   "source_file": "Samuel Migaľ, Slovak Minister for Investments, Regional Development and Informatization P067438-905183 (cropped).jpg",
+   "wikidata": "Q131544768"
+  }
+ },
+ "missing": {
+  "1008": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1009": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1019": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1023": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1025": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1032": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1034": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1037": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1042": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1046": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1054": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1058": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1065": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1069": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1071": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1072": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1075": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1081": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1087": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1088": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1115": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1116": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1117": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1118": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1119": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1120": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1121": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1122": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1123": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1124": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1125": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1126": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1127": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1128": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1129": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1130": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1131": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1132": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1133": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1134": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1135": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1136": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1137": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1138": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1139": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1140": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1141": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1142": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1143": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1144": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1145": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1146": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1147": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1148": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1149": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1150": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1151": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1152": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1153": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1154": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1155": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1156": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1157": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1158": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1159": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1160": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1161": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1162": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1163": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1164": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1165": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1166": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1168": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1169": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1170": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1171": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1172": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1173": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1174": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1175": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1176": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1177": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1178": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1179": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1180": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1181": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1182": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1183": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1184": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1185": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1186": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1187": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1188": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1189": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1190": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1191": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1192": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1193": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1194": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1195": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1196": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1197": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1198": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1199": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1200": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1202": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1203": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1204": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1205": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1206": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1207": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1208": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1210": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1211": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1212": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1213": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1214": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1216": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1217": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1218": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1219": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1220": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1221": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1222": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1223": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1224": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1225": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "1227": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "147": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "233": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "238": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "271": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "293": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "322": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "36": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "40": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "61": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "656": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "668": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "671": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "682": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "685": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "689": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "691": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "705": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "732": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "733": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "738": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "761": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "762": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "767": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "769": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "773": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "779": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "780": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "785": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "790": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "795": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "808": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "858": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "859": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "861": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "862": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "871": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "873": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "874": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "877": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "879": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "880": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "885": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "891": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "892": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "899": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "900": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "905": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "907": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "910": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "918": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "92": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "929": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "930": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "931": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "940": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "941": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "961": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "962": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "966": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "971": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "974": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "976": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "991": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  },
+  "997": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "narodna-rada-sr-wikimedia-commons": "2026-10-23"
+   }
+  }
+ },
  "country": "sk",
  "routes": [
   {
@@ -13,6 +1199,19 @@
    "credit": "",
    "fetched": false,
    "hold": "all rights reserved (not allowed); www.nrsr.sk admits programs to /opendata/ only, which has no photos"
+  },
+  {
+   "route": "narodna-rada-sr-wikimedia-commons",
+   "chamber": "Národná rada SR (Wikimedia Commons)",
+   "legislature": "9. volebné obdobie",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
   }
  ]
 }

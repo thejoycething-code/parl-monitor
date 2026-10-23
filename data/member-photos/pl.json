@@ -4614,6 +4614,19 @@
    "credit": "Sejm RP (official portrait)",
    "fetched": true,
    "hold": null
+  },
+  {
+   "route": "sejm-wikimedia-commons",
+   "chamber": "Sejm (Wikimedia Commons)",
+   "legislature": "X kadencja",
+   "licence_class": "attribution",
+   "licence": "free licences only (CC0, public domain, CC BY, CC BY-SA), each photo's own, from Wikimedia Commons via Wikidata",
+   "terms_url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+   "credit": "Wikimedia Commons (each photo's author and licence on its card and the photo credits page)",
+   "fetched": true,
+   "hold": null,
+   "per_photo": true,
+   "fallback": true
   }
  ]
 }
