@@ -707,6 +707,9 @@ class Run:
         # date honour it (Netherlands, Brazil); run.today stays the day the
         # rows are stamped.
         self.until = None
+        # An earlier term or legislature (--term, the history backfill): only
+        # the steps that take one read it; None is the current.
+        self.term = None
         self.dry_run, self.log = dry_run, log
         self.docs = self.segments = self.speeches = self.questions = self.gaps = 0
         self.stopped = False
@@ -791,6 +794,8 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
     ap.add_argument("--since", help="ISO date; default {0} days back (documents dated "
                                     "after it are read or re-read)".format(lookback_days))
     ap.add_argument("--only", choices=sorted(steps), help="one feed only")
+    ap.add_argument("--term", help="an earlier term or legislature for the steps that take one "
+                                   "(the history backfill): Poland's Sejm term, ...")
     ap.add_argument("--until", help="ISO date: the window's end, for a past period (the history "
                                     "backfill); honoured by the steps that can bound a list")
     ap.add_argument("--budget-seconds", type=float, default=budget_seconds)
@@ -815,6 +820,7 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
     run = Run(cc, conn, client, today, since, drain.Budget(args.budget_seconds), taxes,
               dry_run=args.dry_run)
     run.until = args.until
+    run.term = args.term
     # The questions' one-off backfill (QUESTIONS_FROM): never with an explicit
     # --since, and its step goes first so the speeches cannot spend its time.
     back_to = questions_from(cc)
@@ -859,7 +865,7 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
               "; stopped by the time budget, the rest next run" if run.stopped else ""))
     # A past period (--until, the history backfill) is not the weekly's
     # step: its heartbeat is left alone.
-    if not args.dry_run and not run.gaps and not args.until:
+    if not args.dry_run and not run.gaps and not args.until and not args.term:
         stamp(conn, heartbeat(cc), today,
               "step heartbeat: tools/{0}_chamber.py".format(cc))
         conn.commit()

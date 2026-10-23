@@ -89,6 +89,9 @@ LETTERHEAD_CHARS = 2500
 _ONLY_ATTACHMENT = re.compile(r"(?i)treść odpowiedzi znajduje się w załącznik")
 
 
+TERMS = (7, 8, 9, 10)
+
+
 def parse_key(key):
     """('interpellations' | 'writtenQuestions', term, num) or None."""
     m = _KEY.match((key or "").strip())
@@ -185,9 +188,9 @@ class PolandReader(pq_answers.Reader):
             return self.client.get_text(url, FEED, slug, timeout=TIMEOUT)
         return self.client.get_bytes(url, FEED, slug, timeout=TIMEOUT)
 
-    def reply_text(self, path, num, rep):
+    def reply_text(self, path, num, rep, term=10):
         """(text, Odpowiadający line, method) of one substantive reply."""
-        page = self._get("{0}/term10/{1}/{2}/reply/{3}/body".format(API, path, num, rep["key"]),
+        page = self._get("{0}/term{4}/{1}/{2}/reply/{3}/body".format(API, path, num, rep["key"], term),
                          "{0}-{1}-reply-{2}".format(path, num, rep["key"]), "text")
         head, words = body_parts(page)
         responding = re.sub(r"^Odpowiadając[ya]:\s*", "", head.get("intAuthor") or "")
@@ -213,15 +216,20 @@ class PolandReader(pq_answers.Reader):
         if not parsed:
             return pq_answers.unreadable("not a Sejm question key: {0}".format(row["key"]))
         path, term, num = parsed
-        if term != 10:
-            return pq_answers.unreadable("term {0} is not read (term 10 only)".format(term))
-        rec = self._get("{0}/term10/{1}/{2}".format(API, path, num), "{0}-{1}".format(path, num))
+        # Earlier terms since the history backfill (23 October 2026: Chris,
+        # "backfill everyone back to 2010"): the 7th on (the 6th has no list).
+        if term not in TERMS:
+            return pq_answers.unreadable("term {0} is not read (terms {1}-{2})".format(
+                term, min(TERMS), max(TERMS)))
+        tag = "" if term == 10 else "t{0}-".format(term)
+        rec = self._get("{0}/term{3}/{1}/{2}".format(API, path, num, term),
+                        "{0}{1}-{2}".format(tag, path, num))
         if not isinstance(rec, dict) or rec.get("num") is None:
             return pq_answers.unreadable("the API returned no question {0}".format(row["key"]))
         replies = sorted(rec.get("replies") or [], key=lambda r: r.get("receiptDate") or "")
         try:
-            qpage = self._get("{0}/term10/{1}/{2}/body".format(API, path, num),
-                              "{0}-{1}-body".format(path, num), "text")
+            qpage = self._get("{0}/term{3}/{1}/{2}/body".format(API, path, num, term),
+                              "{0}{1}-{2}-body".format(tag, path, num), "text")
         except Exception as exc:                        # noqa: BLE001 - FetchError, or a stub's
             # A question is listed a day or two before its body is published
             # (I 10/20480 and 20456 on 21 October 2026: the record, no reply,
@@ -256,7 +264,7 @@ class PolandReader(pq_answers.Reader):
         parts, ministries, by, methods = [], [], None, set()
         for rep in real:
             try:
-                text, responding, method = self.reply_text(path, num, rep)
+                text, responding, method = self.reply_text(path, num, rep, term)
             except pq_scan.Unreadable as exc:
                 return pq_answers.unreadable("reply {0}: {1}".format(rep["key"], exc), refs)
             methods.add(method)
