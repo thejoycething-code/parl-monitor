@@ -300,6 +300,111 @@ REFUSAL_STATUS = frozenset({401, 403, 429})
 BREAKER_ENV = "PM_HOST_BREAKER"
 
 
+# PACING FOR THE HISTORY BACKFILL (23 October 2026: Chris, "backfill everyone
+# back to 2010"). tools/history_backfill.py runs the existing collectors as
+# subprocesses, years at a time, and every request they send passes here, so
+# the backfill's pace is set in ONE place from the environment, without
+# touching a collector. Unset (every weekly, every test), nothing changes.
+#
+#   PM_PACE_FLOOR=2.0              every host at least this many seconds apart
+#   PM_PACE_HOSTS=h=5,.d=6         a larger floor for named hosts (a host that
+#                                  refused us before; a permission's terms)
+#   PM_BLOCKED_HOSTS=h,.d          never sent: refused here as HostClosed
+#                                  (.ourcommons.ca, .parl.ca, www.aph.gov.au ...)
+#                                  A name starting with '.' is a domain and
+#                                  every host under it; else that host only.
+#   PM_HOST_CAP=N                  at most N requests to one host in the job;
+#   PM_HOST_COUNTS=<file>          counted across the job's steps in this file
+#   PM_REFUSALS_TO_CLOSE=N         the breaker's count (default 3) for this run
+#
+# The floor is kept with its own clock per host, beside (never instead of)
+# the client's throttle and a robots.txt Crawl-delay: the larger wins. A 429
+# under pacing is retried ONCE, after Retry-After or PACE_429_WAIT_S,
+# whichever is longer; a second refusal is a FetchError the breaker counts.
+PACE_FLOOR_ENV = "PM_PACE_FLOOR"
+PACE_HOSTS_ENV = "PM_PACE_HOSTS"
+BLOCKED_HOSTS_ENV = "PM_BLOCKED_HOSTS"
+HOST_CAP_ENV = "PM_HOST_CAP"
+HOST_COUNTS_ENV = "PM_HOST_COUNTS"
+REFUSALS_ENV = "PM_REFUSALS_TO_CLOSE"
+PACE_429_WAIT_S = 30.0
+
+
+def _host_matches(host, names):
+    """True when `host` is one of `names`. A name starting with a dot
+    ('.parl.ca') is a suffix: the domain and every host under it; any other
+    name is that host exactly (aph.gov.au is refused, handbookapi.aph.gov.au,
+    a documented API, is not)."""
+    host = (host or "").lower().split(":")[0]
+    for n in names:
+        if n.startswith("."):
+            if host == n[1:] or host.endswith(n):
+                return True
+        elif host == n:
+            return True
+    return False
+
+
+class Pacing:
+    """The backfill's pace, read from the environment (see above)."""
+
+    def __init__(self, env=None):
+        env = os.environ if env is None else env
+        self.floor = float(env.get(PACE_FLOOR_ENV) or 0.0)
+        self.hosts = {}
+        for part in (env.get(PACE_HOSTS_ENV) or "").split(","):
+            if "=" in part:
+                h, v = part.split("=", 1)
+                self.hosts[h.strip().lower()] = float(v)
+        self.blocked = tuple(h.strip().lower() for h in (env.get(BLOCKED_HOSTS_ENV) or "")
+                             .split(",") if h.strip())
+        self.cap = int(env.get(HOST_CAP_ENV) or 0)
+        self.counts_file = env.get(HOST_COUNTS_ENV) or None
+        self.refusals = int(env.get(REFUSALS_ENV) or 0)
+        self.counts = {}
+        self.last = {}
+
+    @property
+    def active(self):
+        return bool(self.floor or self.hosts or self.blocked or self.cap)
+
+    def interval(self, host):
+        named = [v for n, v in self.hosts.items() if _host_matches(host, (n,))]
+        return max([self.floor] + named)
+
+    def refusal(self, host):
+        """Why a request to `host` is not sent, or None."""
+        if self.blocked and _host_matches(host, self.blocked):
+            return "never requested by the history backfill (blocked host)"
+        if self.cap and self.count(host) >= self.cap:
+            return "request cap {0} reached for this run".format(self.cap)
+        return None
+
+    def count(self, host):
+        if self.counts_file:
+            try:
+                with open(self.counts_file) as fh:
+                    return int(json.load(fh).get(host, 0))
+            except (OSError, ValueError):
+                return 0
+        return self.counts.get(host, 0)
+
+    def add(self, host):
+        self.counts[host] = self.counts.get(host, 0) + 1
+        if not self.counts_file:
+            return
+        try:
+            with open(self.counts_file) as fh:
+                data = json.load(fh)
+        except (OSError, ValueError):
+            data = {}
+        data[host] = int(data.get(host, 0)) + 1
+        tmp = self.counts_file + ".tmp"
+        with open(tmp, "w") as fh:
+            json.dump(data, fh)
+        os.replace(tmp, self.counts_file)
+
+
 def refusal_status(exc):
     """The HTTP status of a refusal (401, 403, 429) a FetchError or an
     HTTPError carries, else None."""
@@ -604,6 +709,11 @@ class HttpClient:
         # The circuit breaker (22 October 2026, module docstring): per host,
         # refusals in a row; closed hosts are not asked again this run.
         self.refusals_to_close = REFUSALS_TO_CLOSE
+        # The history backfill's pace (Pacing above); inert unless its
+        # environment is set.
+        self.pacing = Pacing()
+        if self.pacing.refusals:
+            self.refusals_to_close = self.pacing.refusals
         self._breakers = {}
         self._breaker_lock = threading.Lock()
         self._breaker_file = os.environ.get(BREAKER_ENV) or None
@@ -918,6 +1028,7 @@ class HttpClient:
         breaker: refused before it is sent when the host is closed; its
         outcome counted. A refused redirect hop is ours, not the host's."""
         self._breaker_check(url, feed, slug)
+        self._pace(url, feed, slug)
         try:
             out = request()
         except RobotsRefused:
@@ -927,6 +1038,28 @@ class HttpClient:
             raise
         self._breaker_count(url, None)
         return out
+
+    def _pace(self, url, feed, slug):
+        """The history backfill's gate (Pacing): a blocked host or a spent
+        request cap is refused before sending (HostClosed, so a collector's
+        loop stops asking); else the host's floor is waited out and the
+        request counted. Nothing when no pacing is set."""
+        pacing = self.__dict__.get("pacing")
+        if pacing is None or not pacing.active:
+            return
+        host = urlsplit(url).netloc
+        why = pacing.refusal(host)
+        if why:
+            self._breaker(host).skipped += 1
+            raise HostClosed(url, feed, slug, host, why)
+        gap = pacing.interval(host)
+        if gap:
+            last = pacing.last.get(host)
+            now = self._clock()
+            if last is not None and now - last < gap:
+                self._sleep(gap - (now - last))
+            pacing.last[host] = self._clock()
+        pacing.add(host)
 
     # -- internals ----------------------------------------------------------
 
@@ -1039,6 +1172,12 @@ class HttpClient:
                     # (Retry-After in seconds, capped), never less than the
                     # backoff (16 October 2026, abgeordnetenwatch's condition).
                     wait_at_least = _retry_after_seconds(exc.headers)
+                    pacing = self.__dict__.get("pacing")
+                    if pacing is not None and pacing.active:
+                        # The history backfill: once, after a long wait.
+                        if attempts >= 2:
+                            raise FetchError(url, feed, slug, attempts, exc)
+                        wait_at_least = max(wait_at_least, PACE_429_WAIT_S)
                 self.last_headers = dict(exc.headers.items()) if exc.headers else {}
                 if exc.code not in _RETRYABLE_STATUS:
                     raise FetchError(url, feed, slug, attempts, exc)

@@ -1,0 +1,357 @@
+"""The history backfill to 2010 (23 October 2026: Chris, "backfill everyone
+back to 2010" ... "I mean votes and everything we record"): the pacing every
+collector's requests pass through (src/http.Pacing), the resumable period
+runner (src/history_backfill.py), the plans (src/history_plans.py) and the
+store inventory (src/history_inventory.py). No network: scripted openers and
+a scripted runner."""
+
+import datetime
+import io
+import json
+import os
+import re
+import sqlite3
+import sys
+import tempfile
+import unittest
+import urllib.error
+from contextlib import redirect_stdout
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import http, history_backfill as hb, history_inventory, history_plans  # noqa: E402
+
+
+class Body:
+    def __init__(self, body=b"ok"):
+        self.body = body
+
+    def read(self):
+        return self.body
+
+    def close(self):
+        pass
+
+
+class Opener:
+    def __init__(self, answers=None):
+        self.answers = answers or {}
+        self.sent = []
+
+    def open(self, request, timeout=None):
+        url = request.full_url
+        self.sent.append(url)
+        queue = self.answers.get(url.split("/")[2], [b"ok"])
+        got = queue.pop(0) if len(queue) > 1 else queue[0]
+        if isinstance(got, int):
+            raise urllib.error.HTTPError(url, got, "status", {"Retry-After": "7"}, None)
+        return Body(got)
+
+
+class Clock:
+    def __init__(self):
+        self.t = 0.0
+        self.sleeps = []
+
+    def __call__(self):
+        return self.t
+
+    def sleep(self, s):
+        self.sleeps.append(round(s, 3))
+        self.t += s
+
+
+def paced_client(env, opener, clock, tmp):
+    with mock.patch.dict(os.environ, env, clear=False):
+        for k in ("PM_HOST_BREAKER",):
+            os.environ.pop(k, None)
+        return http.HttpClient(raw_dir=tmp, archive_date="2026-10-23", throttle=0.0,
+                               sleep=clock.sleep, clock=clock, rng=lambda: 0.0, opener=opener)
+
+
+class PacingTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+
+    def test_no_environment_no_pacing(self):
+        with mock.patch.dict(os.environ, {}, clear=False):
+            for k in ("PM_PACE_FLOOR", "PM_PACE_HOSTS", "PM_BLOCKED_HOSTS", "PM_HOST_CAP"):
+                os.environ.pop(k, None)
+            self.assertFalse(http.Pacing().active)
+
+    def test_floor_and_slow_host_are_waited_out(self):
+        clock, opener = Clock(), Opener()
+        c = paced_client({"PM_PACE_FLOOR": "2", "PM_PACE_HOSTS": ".bundestag.de=5"}, opener,
+                         clock, self.tmp)
+        for _ in range(3):
+            c.get_text("https://api.sejm.gov.pl/x", "f", "s", archive=False)
+        for _ in range(2):
+            c.get_text("https://search.dip.bundestag.de/x", "f", "s", archive=False)
+        self.assertEqual(clock.sleeps, [2.0, 2.0, 5.0])
+        self.assertEqual(len(opener.sent), 5)
+
+    def test_blocked_hosts_are_never_sent_and_suffixes_are_exact(self):
+        clock, opener = Clock(), Opener()
+        env = {"PM_PACE_FLOOR": "2",
+               "PM_BLOCKED_HOSTS": ",".join(hb.BLOCKED_HOSTS)}
+        c = paced_client(env, opener, clock, self.tmp)
+        for url in ("https://www.ourcommons.ca/x", "https://lop.parl.ca/x",
+                    "https://www.aph.gov.au/x", "https://parlinfo.aph.gov.au/x"):
+            with self.assertRaises(http.HostClosed) as cm:
+                c.get_text(url, "f", "s", archive=False)
+            self.assertIn("blocked host", str(cm.exception))
+        # a documented API under aph.gov.au is not refused
+        self.assertEqual(c.get_text("https://handbookapi.aph.gov.au/api/x", "f", "s",
+                                    archive=False), "ok")
+        self.assertEqual(opener.sent, ["https://handbookapi.aph.gov.au/api/x"])
+
+    def test_the_cap_is_shared_across_the_runs_processes(self):
+        counts = os.path.join(self.tmp, "counts.json")
+        with open(counts, "w") as fh:
+            json.dump({"api.sejm.gov.pl": 2}, fh)     # an earlier period's requests
+        clock, opener = Clock(), Opener()
+        c = paced_client({"PM_HOST_CAP": "3", "PM_HOST_COUNTS": counts}, opener, clock, self.tmp)
+        self.assertEqual(c.get_text("https://api.sejm.gov.pl/1", "f", "s", archive=False), "ok")
+        with self.assertRaises(http.HostClosed) as cm:
+            c.get_text("https://api.sejm.gov.pl/2", "f", "s", archive=False)
+        self.assertIn("request cap 3 reached", str(cm.exception))
+        self.assertEqual(json.load(open(counts))["api.sejm.gov.pl"], 3)
+        self.assertEqual(len(opener.sent), 1)
+
+    def test_a_429_is_retried_once_after_a_long_wait(self):
+        clock, opener = Clock(), Opener({"dati.senato.it": [429]})
+        c = paced_client({"PM_PACE_FLOOR": "2", "PM_REFUSALS_TO_CLOSE": "1"}, opener, clock,
+                         self.tmp)
+        with redirect_stdout(io.StringIO()):
+            with self.assertRaises(http.FetchError):
+                c.get_text("https://dati.senato.it/sparql", "f", "s", archive=False)
+            with self.assertRaises(http.HostClosed):
+                c.get_text("https://dati.senato.it/sparql", "f", "s2", archive=False)
+        self.assertEqual(len(opener.sent), 2)                 # once, then retried once
+        self.assertIn(hb_wait(), clock.sleeps)
+        self.assertIn("HTTP 429", c.host_closed("dati.senato.it"))
+
+
+def hb_wait():
+    return http.PACE_429_WAIT_S
+
+
+# --- the runner ---------------------------------------------------------------------
+
+def plan(periods, **kw):
+    ps = tuple(hb.Period("t{0}".format(n), s, e, ("tools/x.py", "--t", str(n),
+                                                  "--budget-seconds", "{budget}"), 100)
+               for n, s, e in periods)
+    return hb.Plan("pl", "votes", kw.pop("status", "ready"), "test", periods=ps, **kw)
+
+
+class Runner:
+    def __init__(self, outcomes, clock=None, cost=600):
+        self.outcomes = list(outcomes)
+        self.calls = []
+        self.clock, self.cost = clock, cost
+
+    def __call__(self, argv, env, timeout, log=print):
+        self.calls.append((list(argv), env, timeout))
+        if self.clock:
+            self.clock.t += self.cost
+        return self.outcomes.pop(0) if self.outcomes else (0, "ok\n")
+
+
+class RunTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.out = []
+        self.log = self.out.append
+        self.p = plan([(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
+                       (7, "2011-11-08", "2015-11-11"), (6, "2007-11-05", "2011-11-07"),
+                       (5, "2005-10-19", "2007-11-04")])
+
+    def run_(self, runner, **kw):
+        clock = kw.pop("clock", Clock())
+        return hb.run(self.conn, self.p, runner=runner, clock=clock, log=self.log, **kw)
+
+    def test_newest_first_since_filter_and_done_rows_skipped_next_run(self):
+        r = Runner([(0, "8 sittings read\n")] * 4)
+        self.assertEqual(self.run_(r), hb.EXIT_OK)
+        self.assertEqual([c[0][2] for c in r.calls], ["9", "8", "7", "6"])   # term 5 ends before 2010
+        rows = hb.progress(self.conn)
+        self.assertEqual({k[2]: v["status"] for k, v in rows.items()},
+                         {"t9": "done", "t8": "done", "t7": "done", "t6": "done"})
+        r2 = Runner([])
+        self.assertEqual(self.run_(r2), hb.EXIT_OK)
+        self.assertEqual(r2.calls, [])
+        self.assertIn("done back to its earliest period", self.out[-1])
+
+    def test_a_collector_stopped_by_its_budget_is_partial_and_ends_the_run(self):
+        r = Runner([(0, "  time budget (900s) reached after 40 votes; the rest drains on later "
+                        "runs -- disclosed, not silent\n")])
+        self.assertEqual(self.run_(r), hb.EXIT_OK)
+        self.assertEqual(len(r.calls), 1)
+        self.assertEqual(hb.progress(self.conn)[("pl", "votes", "t9")]["status"], "partial")
+        self.assertIn("4 period(s) left: t9, t8, t7, t6", self.out[-1])
+        # the next run starts with the same period again
+        r2 = Runner([(0, "done\n")] * 4)
+        self.run_(r2)
+        self.assertEqual(r2.calls[0][0][2], "9")
+        self.assertEqual(hb.progress(self.conn)[("pl", "votes", "t9")]["runs"], 2)
+
+    def test_gaps_exit_3_and_a_closed_host_stops_the_run(self):
+        r = Runner([(3, "  [gap] votings 8/12: HTTP 500\n"),
+                    (3, "  [breaker] api.sejm.gov.pl: refused 2 request(s) in a row (HTTP 429)\n")])
+        self.assertEqual(self.run_(r), hb.EXIT_GAPS)
+        self.assertEqual(len(r.calls), 2)
+        self.assertIn("stopped: a host refused us", "\n".join(self.out))
+
+    def test_a_failed_collector_stops_the_run(self):
+        r = Runner([(1, "Traceback ...\n")])
+        self.assertEqual(self.run_(r), hb.EXIT_GAPS)
+        self.assertEqual(len(r.calls), 1)
+        self.assertEqual(hb.progress(self.conn)[("pl", "votes", "t9")]["status"], "failed")
+
+    def test_the_clock_leaves_periods_for_the_next_run_and_budgets_the_collector(self):
+        clock = Clock()
+        r = Runner([(0, "ok\n")] * 4, clock=clock, cost=50 * 60)
+        self.run_(r, clock=clock, minutes=120)
+        self.assertEqual(len(r.calls), 3)                # 0, 50, 100 min; 20 min left < 5
+        self.assertEqual(r.calls[0][0][-1], str(120 * 60 - hb.SHUTDOWN_GRACE_S))
+        self.assertIn("1 period(s) left: t6", self.out[-1])
+
+    def test_the_environment_carries_the_pace(self):
+        r = Runner([(0, "ok\n")] * 4)
+        self.p.slow_hosts = {"api.sejm.gov.pl": 4.0}
+        self.p.refusals_to_close = 1
+        self.run_(r)
+        env = r.calls[0][1]
+        self.assertEqual(env["PM_PACE_FLOOR"], "2.0")
+        self.assertIn("api.sejm.gov.pl=4.0", env["PM_PACE_HOSTS"])
+        self.assertIn(".bundestag.de=5.0", env["PM_PACE_HOSTS"])
+        self.assertIn(".ourcommons.ca", env["PM_BLOCKED_HOSTS"])
+        self.assertEqual(env["PM_REFUSALS_TO_CLOSE"], "1")
+        self.assertEqual(env["PM_HOST_CAP"], str(hb.HOST_CAP_DEFAULT))
+        # one counts file for the whole run, gone afterwards
+        self.assertEqual(len({c[1]["PM_HOST_COUNTS"] for c in r.calls}), 1)
+        self.assertFalse(os.path.exists(env["PM_HOST_COUNTS"]))
+
+    def test_dry_run_and_plans_that_are_not_ready_run_nothing(self):
+        r = Runner([])
+        self.assertEqual(self.run_(r, dry_run=True), hb.EXIT_OK)
+        self.assertEqual(r.calls, [])
+        self.assertIn("would run t9", "\n".join(self.out))
+        self.p.status = "needs-code"
+        self.p.note = "ROMAN starts at 14"
+        self.assertEqual(self.run_(r), hb.EXIT_OK)
+        self.assertEqual(r.calls, [])
+        self.assertIn("needs-code -- ROMAN starts at 14", self.out[-1])
+
+    def test_quiet_hours(self):
+        self.p.quiet_hours = (22, 6)
+        london = datetime.datetime(2026, 10, 23, 23, 0)
+        self.assertTrue(hb.in_quiet_hours(self.p, london))
+        self.assertTrue(hb.in_quiet_hours(self.p, london.replace(hour=3)))
+        self.assertFalse(hb.in_quiet_hours(self.p, london.replace(hour=12)))
+
+    def test_outcome(self):
+        self.assertEqual(hb.outcome(0, "pl: 412 votings stored\n"), ("done", False))
+        self.assertEqual(hb.outcome(0, "x; next run\n")[0], "partial")
+        self.assertEqual(hb.outcome(0, "[breaker] h: refused\n"), ("partial", True))
+        self.assertEqual(hb.outcome(3, "[gap] x\n"), ("partial", False))
+        self.assertEqual(hb.outcome(2, ""), ("failed", True))
+
+    def test_estimate(self):
+        p = plan([(9, "2019-11-12", "2023-11-12")])
+        p.periods[0].est_requests = 7200
+        reqs, hours, runs, days = hb.estimate(p, minutes=240)
+        self.assertEqual((reqs, round(hours, 1), runs, days), (7200, 4.0, 1, 1))
+        p.hosts = ("dati.senato.it",)
+        self.assertEqual(hb.estimate(p, minutes=240)[2], 3)        # 5 s a request: 10 hours
+
+
+class PlansTests(unittest.TestCase):
+    plans = history_plans.all_plans()
+
+    def test_every_plan_is_well_formed(self):
+        for (cc, kind), p in self.plans.items():
+            self.assertIn(kind, hb.KINDS, cc)
+            self.assertIn(p.status, hb.STATUSES, (cc, kind))
+            if p.status == "ready":
+                self.assertTrue(p.periods, (cc, kind))
+                labels = [x.label for x in p.periods]
+                self.assertEqual(len(labels), len(set(labels)), (cc, kind))
+            elif p.status in ("needs-code", "blocked", "excluded", "na"):
+                self.assertTrue(p.note, (cc, kind))
+
+    def test_every_ready_plan_runs_an_existing_tool_with_flags_it_has(self):
+        for (cc, kind), p in self.plans.items():
+            for period in p.periods:
+                tool = os.path.join(ROOT, period.argv[0])
+                self.assertTrue(os.path.exists(tool), (cc, kind, tool))
+                src = open(tool, encoding="utf-8").read()
+                for arg in period.argv[1:]:
+                    if arg.startswith("--"):
+                        self.assertIn('"{0}"'.format(arg), src, (cc, kind, period.label, arg))
+
+    def test_periods_reach_2010_and_run_newest_first(self):
+        for (cc, kind), p in self.plans.items():
+            if p.status != "ready":
+                continue
+            dated = [x for x in p.periods if re.match(r"\d{4}-\d{2}-\d{2}$", x.start)]
+            self.assertTrue(any(x.start <= "2010-01-01" for x in dated)
+                            or p.history_from > "2010", (cc, kind, p.history_from))
+
+    def test_no_plan_asks_a_blocked_host(self):
+        for (cc, kind), p in self.plans.items():
+            for h in p.hosts:
+                self.assertFalse(http._host_matches(h, hb.BLOCKED_HOSTS + p.blocked), (cc, h))
+
+    def test_argentina_stays_out_under_ar4(self):
+        self.assertEqual(self.plans[("ar", "votes")].status, "excluded")
+
+    def test_the_hosts_that_refused_us_close_at_the_first_refusal(self):
+        self.assertEqual(self.plans[("it", "votes")].refusals_to_close, 1)
+        self.assertGreaterEqual(self.plans[("it", "votes")].interval(), 5.0)
+        self.assertEqual(self.plans[("de", "votes")].quiet_hours, (22, 6))
+
+
+class InventoryTests(unittest.TestCase):
+    def test_earliest_dates_per_country_and_kind(self):
+        conn = sqlite3.connect(":memory:")
+        conn.executescript("""
+            CREATE TABLE pl_divisions (division_key TEXT, sitting_day INT, voted_at TEXT);
+            INSERT INTO pl_divisions VALUES ('a', 1, '2023-11-28T10:00:00'), ('b', 2, '2026-10-06T11:13:27');
+            CREATE TABLE bo_questions (id TEXT, date TEXT);
+            INSERT INTO bo_questions VALUES ('x', '0202-11-04'), ('y', '2015-03-02');
+            CREATE TABLE pl_members (id TEXT);
+            INSERT INTO pl_members VALUES ('m');
+            CREATE TABLE sec_leg (cc TEXT, stage_date TEXT);
+            INSERT INTO sec_leg VALUES ('pl', '2026-08-03');
+            CREATE TABLE mp_events (date TEXT, kind TEXT);
+            INSERT INTO mp_events VALUES ('2014-06-11', 'pq'), ('2006-05-12', 'vote');
+        """)
+        have = history_inventory.held(conn)
+        self.assertEqual(have[("pl", "votes")]["from"], "2023-11-28")
+        self.assertEqual(have[("bo", "questions")]["from"], "2015-03-02")   # a mistyped year
+        self.assertEqual(have[("pl", "members")]["rows"], 1)
+        self.assertEqual(have[("pl", "secondary")]["from"], "2026-08-03")
+        self.assertEqual(have[("uk", "questions")]["from"], "2014-06-11")
+        self.assertEqual(have[("uk", "votes")]["from"], "2006-05-12")
+        lines = history_inventory.report(conn, history_plans.all_plans())
+        self.assertTrue(any(l.startswith("| pl | votes | 2023-11-28 | 2 | 2007-11-05 | ready")
+                            for l in lines), lines[:5])
+
+
+class JobTests(unittest.TestCase):
+    def test_the_job_requires_a_country_and_a_kind_and_publishes(self):
+        src = open(os.path.join(ROOT, "jobs", "history-backfill.sh"), encoding="utf-8").read()
+        self.assertIn('${HB_COUNTRY:?', src)
+        self.assertIn('${HB_KIND:?', src)
+        self.assertIn("tools/history_backfill.py --country", src)
+        self.assertLess(src.index("raw_state.py --push"), src.index("db_state.py --push"))
+        self.assertFalse(os.path.exists(os.path.join(ROOT, "ops", "launchd",
+                                                     "history-backfill.plist")))
+
+
+if __name__ == "__main__":
+    unittest.main()

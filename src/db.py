@@ -2381,6 +2381,10 @@ TABLES = (
     "sec_leg",
     "sec_leg_steps",
     "sec_leg_runs",
+    # The history backfill's progress, a row per country, kind and period
+    # (tools/history_backfill.py, 23 October 2026: Chris, "backfill everyone
+    # back to 2010"), created by src/history_backfill.ensure_schema.
+    "history_backfill_progress",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",
@@ -2771,4 +2775,6 @@ def init_db(conn):
     petitions.ensure_schema(conn)
     from src import uk_civic_store
     uk_civic_store.ensure_schema(conn)
+    from src import history_backfill
+    history_backfill.ensure_schema(conn)
     return conn

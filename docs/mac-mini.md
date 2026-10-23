@@ -1149,3 +1149,17 @@ Chris: "Build the same member cards for every country." The card shows each memb
 - **The deploy** (`jobs/deploy-tracker.sh`, "the member photos packed"; on the Mini since 22 October 2026) writes `partner_site/member-photos/<cc>.json` and `partner_site/photo-credits.html` after pulling the raw archive (both gitignored), and prints the deploy's size line.
 - **Held, never asked:** the routes with a `hold` in `src/member_photos.ROUTES`, and the hosts in `HELD_HOSTS` (ourcommons.ca, noscommunes.ca, parl.ca, senato.it, aph.gov.au) on any machine; the hcdn.gob.ar hosts except from the Mini's scheduled run.
 - **Install on the Mini** (after the merge, once the runner clone has pulled main): `cp ops/launchd/net.citizengo.parlmonitor.member-photos.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.member-photos.plist`.
+
+## The history backfill to 2010, by hand, a country and a kind at a time (23 October 2026)
+
+Chris, 23 October 2026: "Can we backfill everyone back to 2010?" ... "I mean votes and everything we record". One framework for every country and kind: `tools/history_backfill.py` (`src/history_backfill.py`, the plans in `src/history_plans.py`), run on the Mini through `jobs/history-backfill.sh`. No plist, no workflow: Claude or Chris starts it, repeatedly, until `--status` says nothing is left.
+
+    cd ~ && HB_COUNTRY=pl HB_KIND=votes JOB_TIMEOUT=15600 nohup \
+      ~/runner/parl-monitor/tools/mini_run.sh history-backfill \
+      >> ~/runner/logs/history-backfill.log 2>&1 &
+
+- **What it runs:** the country's existing collector, one period at a time (a term, a legislature, a session, a year), newest first, with the argument that selects that period (`pl_rollcalls.py --term 8`, `ie_rollcalls.py --dail 32 --seanad 25 --since ...`). The collector's own storage rule stands: only items on our ground where the weekly applies it, every division and the roster where the weekly keeps them.
+- **Resumable:** `history_backfill_progress` (a row per country, kind and period). A period is done only when its collector exited 0 and did not say it stopped early ("time budget ... reached", "next run"); every later run skips it. The last line of a run names the periods left.
+- **Pacing** (`src/http.Pacing`, set for the collector by environment): 2 s between requests to one host at least; 5 s or more for a host that refused us before (the Bundestag, the Italian Senate) or whose terms say so (abgeordnetenwatch, Crawl-delays); never the Canadian House's hosts or aph.gov.au; at most `--host-cap` (6,000) requests to one host in a run; a 429's Retry-After honoured and retried once; the breaker closes a host at its first or second refusal and the run stops there. One subprocess at a time.
+- **What is left, what it costs, what we hold:** `python3 tools/history_backfill.py --status`, `--estimate` (requests, hours at the pace, runs of 240 minutes, days at one a day) and `--inventory` (the store's earliest date and rows per country and kind beside the plan's "source offers from").
+- **Heartbeat name:** "History backfill" (`tools/coverage.py` ON_DEMAND), never a weekly's.
