@@ -345,25 +345,25 @@ class WrapSite(unittest.TestCase):
             '<body class="x"><div class="masthead">old</div><h1>Issues</h1></body></html>')
 
     def test_a_page_gets_the_sidebar_once(self):
-        once = home_page.wrap(self.PAGE, "issue-abortion.html")
+        once = home_page.wrap(self.PAGE, "petitions.html")
         self.assertEqual(once.count('id="side"'), 1)
-        self.assertIn('<a href="/issues.html" class="on">', once)
+        self.assertIn('<a href="/petitions.html" class="on">', once)
         self.assertIn('<body class="x" data-cgo>', once)
         self.assertIn('<div class="cgo-page"><div class="masthead">', once)
         self.assertIn("body[data-cgo] .masthead { display:none; }", once)
-        self.assertEqual(home_page.wrap(once, "issue-abortion.html"), once)
+        self.assertEqual(home_page.wrap(once, "petitions.html"), once)
 
     def test_an_old_sidebar_is_brought_up_to_date(self):
-        once = home_page.wrap(self.PAGE, "issue-abortion.html")
+        once = home_page.wrap(self.PAGE, "petitions.html")
         old = once.replace('<div class="foot">', '<a href="/edition.html">This week\'s edition (as in Slack)</a>'
                            '<div class="foot">Built Mon 12 Oct 2026 · ', 1)
-        fresh = home_page.wrap(old, "issue-abortion.html")
+        fresh = home_page.wrap(old, "petitions.html")
         self.assertNotIn("/edition.html", fresh)
         self.assertNotIn("Slack", fresh)
         self.assertIn("Built Mon 12 Oct 2026 · ", fresh)
-        self.assertIn('<a href="/issues.html" class="on">', fresh)
+        self.assertIn('<a href="/petitions.html" class="on">', fresh)
         self.assertEqual(fresh.count('id="side"'), 1)
-        self.assertEqual(home_page.wrap(fresh, "issue-abortion.html"), fresh)
+        self.assertEqual(home_page.wrap(fresh, "petitions.html"), fresh)
 
     def test_pages_with_their_own_sidebar_are_left_alone(self):
         tracker = '<html><body><nav class="side" id="side"></nav></body></html>'
@@ -371,10 +371,10 @@ class WrapSite(unittest.TestCase):
 
     def test_active_links(self):
         for path, href in (("5ca-peers.html", "/5ca.html"), ("5ca.html", "/5ca.html"), ("5ca-matrix.html", "/5ca.html"),
-                           ("issue-abortion.html", "/issues.html"), ("petitions.html", "/petitions.html")):
+                           ("petitions.html", "/petitions.html")):
             self.assertEqual(home_page.active_for(path), href, path)
         # No sidebar link for these since 19 October 2026 (UK focus, no editions).
-        for path in ("pl-votes.html", "archive/2026-10-12.html", "edition.html", "something-else.html"):
+        for path in ("issue-abortion.html", "pl-votes.html", "archive/2026-10-12.html", "edition.html", "something-else.html"):
             self.assertIsNone(home_page.active_for(path), path)
 
     def test_the_whole_site(self):

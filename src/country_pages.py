@@ -14,30 +14,12 @@ plainly that it is not collected, never filled.
 WHAT EACH COUNTRY EDITION GETS, under partner_site/<code>/ (beside the home,
 the edition and the tracker that country_site writes):
 
-  issues.html, issue-<area>.html
-                 one page per campaign area, the UK's issue pages
-                 (src/issuepages.py) generalised, as Germany's older ones
-                 were: the bills we track on the area
-                 (the tracker's bills, with stage and what is next), what the
-                 edition carried in the last six months, every recorded vote
-                 with its tally, what a Yes meant (src/vote_meanings.py) and
-                 its VERDICT where the store holds one (see VERDICTS), the
-                 debates (with who spoke, each linked to their profile,
-                 where the edition's items name them: Canada since 22
-                 October 2026, see DEBATES), the questions with the government's answer
-                 (pq_answers' key line), the petitions, the government's
-                 publications (gov_docs) and secondary legislation (sec_leg).
-                 A bill with more than GROUP_OVER votes on a page is drawn
-                 one row per article (see VOTES, GROUPED). Germany's page
-                 adds what its older pages showed: who has spoken and how
-                 the stance pass read them, the committee papers, the
-                 Constitutional Court and the Bundestag's and the Länder's
-                 recorded votes (german_extra). The older pages themselves,
-                 /de-issues.html and /de-issue-<area>.html (src/de_issuepages.py),
-                 were retired on 20 October 2026 and their addresses redirect
-                 here (partner.DE_ISSUE_REDIRECTS, in partner_site/vercel.json).
-                 The page's own drawing is the UK's: Markdown through
-                 partner.to_html.
+  (no issue pages) the issue pages were removed from every edition on 23
+                 October 2026 (Christopher); their addresses, and Germany's
+                 older /de-issue*.html ones, redirect to the edition's home
+                 (partner.ISSUE_REDIRECTS, in partner_site/vercel.json). The
+                 per-area helpers below (issue_data, issue_html,
+                 german_extra) are no longer called for pages.
   petitions.html the UK's petitions page (partner.build_petitions_page): the
                  movers, then one table per platform, from country_petitions
                  (src/petitions.py), with Germany's Bundestag e-petitions
@@ -1961,40 +1943,9 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     pages["questions"] = len(qs)
     pages["questions_earlier"] = len(older)
 
-    # Issue pages.
-    docs, secleg = gov_doc_rows(conn, code, today), sec_leg_rows(conn, code, today)
-    vmap = verdicts(conn, country_site.members(code)) if conn is not None else {}
-    arts = vote_articles(conn, gathered) if conn is not None else {}
-    missing = collected(conn, code, gathered, pet_read, docs, secleg, qs)
-    link_speakers(gathered, profiles_dir)
-    index = ["# Issues: {0}".format(country), "",
-             "One page per campaign area: the bills we track, the edition's items, the recorded votes, debates, "
-             "questions and answers, petitions, government publications and secondary legislation the {0} monitor "
-             "holds on it. Refreshed with the edition.".format(country), "",
-             "| Area | Bills we track | Items since {0} | Votes | Debates | Questions | Petitions |".format(
-                 (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()), "|---|---|---|---|---|---|---|"]
-    n_issue = 0
-    for area in sorted(a for a in labels if a not in HIDDEN):
-        name = labels[area]
-        data = issue_data(area, name, tracker_items, gathered, qs, pet_rows, docs, secleg, vmap, today, arts)
-        extra = german_extra(conn, area, name, today) if code == "de" and conn is not None else ""
-        rel = "issue-{0}.html".format(slug(name))
-        files[os.path.join(base, rel)] = issue_html(data, name, country, today, missing, extra)
-        n_issue += 1
-        index.append("| [{0}](/{1}/{2}) | {3} | {4} | {5} | {6} | {7} | {8} |".format(
-            name, code, rel, len(data["bills"]), len(data["items"]), len(data["votes"]), len(data["debates"]),
-            len(data["questions"]), len(data["petitions"])))
-        search.append({"k": "Issue", "t": name, "s": "Issue page: everything on our ground in {0}".format(country),
-                       "u": "/{0}/{1}".format(code, rel)})
-    index.append("")
-    if missing:
-        index += ["*Not collected for {0}: {1}.*".format(country, "; ".join(missing)), ""]
-    if vmap:
-        index += ["*Verdicts on recorded votes: {0} in the store.*".format(len(vmap)), ""]
-    else:
-        index += ["*No vote verdicts in the store yet: every vote says \"not decided\" until one is settled.*", ""]
-    files[os.path.join(base, "issues.html")] = partner.to_html("\n".join(index), "Issues - {0}".format(country))
-    pages["issues"] = n_issue + 1
+    # Issue pages were removed on 23 October 2026 (Christopher): every
+    # edition's old /<code>/issue*.html addresses redirect to its home
+    # (partner.vercel_json); clear() still sweeps any left from earlier builds.
 
     # The 5CA.
     n_fca, first_sheets = 0, None

@@ -245,8 +245,6 @@ def edition(code):
         if sheets:
             tools.append(("◐", "5CA sheets and matrix", sheets, None, False))
     tools.append(("▤", "This week's edition", base + "edition.html", None, False))
-    if _has(code, "issues.html"):
-        tools.append(("◎", "Issue pages", base + "issues.html", None, False))
     if _has(code, "petitions.html"):
         tools.append(("✎", "Petitions", base + "petitions.html", None, False))
     if _has(code, "questions.html"):
@@ -279,8 +277,6 @@ def country_active(ed, rest):
     ('issue-abortion.html' -> its Issue pages link), or None."""
     if rest.endswith("edition.html") or rest.startswith("archive/"):
         return ed["base"] + "edition.html"
-    if re.match(r"^issues?(-.*)?\.html$", rest):
-        return _tool(ed, "Issue pages")
     if rest == "petitions.html":
         return _tool(ed, "Petitions")
     if rest == "questions.html":

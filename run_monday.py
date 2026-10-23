@@ -303,15 +303,6 @@ def main():
     pet_page = _petitions_page.build(
         os.path.join(ROOT, "partner_site"), pq_conn,
         _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))
-    # Issue pages (Christopher, 2026-09-07): one page per area, everything the
-    # store holds on it, read only.
-    from src import issuepages as _issuepages
-    try:
-        issue_paths = _issuepages.build(os.path.join(ROOT, "partner_site"), pq_conn,
-                                        _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))
-        print("issue pages: {0} written".format(len(issue_paths)))
-    except Exception as exc:                                # noqa: BLE001
-        print("issue pages: skipped ({0})".format(exc))
     # The tracker app (Christopher, 2026-10-18): every tracked item in one
     # full-page view, with calendar, RSS and CSV. Other parliaments' bills
     # (the sidecar tools/make_country_votes.py writes) wait for their own

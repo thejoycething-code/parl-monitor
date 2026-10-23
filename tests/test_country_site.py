@@ -231,7 +231,7 @@ class Pages(unittest.TestCase):
         rows = json.loads(self.read("ca", "search.json"))
         self.assertTrue(rows and all(r["u"].startswith("/ca/") for r in rows))
         self.assertTrue(any(r["u"].startswith("/ca/tracker/#item/") for r in rows))
-        self.assertTrue(any(r["k"] == "Issue" and r["u"] == "/ca/issue-abortion.html" for r in rows))
+        self.assertFalse(any(r["k"] == "Issue" for r in rows))          # issue pages removed 23 Oct 2026
 
     def test_tracker(self):
         page = self.read("ca", "tracker", "index.html")

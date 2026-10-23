@@ -6,69 +6,34 @@
   },
   "redirects": [
     {
+      "source": "/issues.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/issue-:area.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/de-issues.html",
-      "destination": "/de/issues.html",
-      "permanent": true
+      "destination": "/de/",
+      "permanent": false
     },
     {
-      "source": "/de-issue-abortion.html",
-      "destination": "/de/issue-abortion.html",
-      "permanent": true
+      "source": "/de-issue-:area.html",
+      "destination": "/de/",
+      "permanent": false
     },
     {
-      "source": "/de-issue-assisted-dying.html",
-      "destination": "/de/issue-assisted-dying.html",
-      "permanent": true
+      "source": "/:code/issues.html",
+      "destination": "/:code/",
+      "permanent": false
     },
     {
-      "source": "/de-issue-gender-medicine-children.html",
-      "destination": "/de/issue-gender-medicine-children.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-conversion-practices.html",
-      "destination": "/de/issue-conversion-practices.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-sex-based-rights.html",
-      "destination": "/de/issue-sex-based-rights.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-parental-rights-education.html",
-      "destination": "/de/issue-parental-rights-education.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-free-speech-online-safety.html",
-      "destination": "/de/issue-free-speech-privacy-and-civil-liberties.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-freedom-of-religion.html",
-      "destination": "/de/issue-freedom-of-religion.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-marriage-family.html",
-      "destination": "/de/issue-marriage-family.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-surrogacy-embryology.html",
-      "destination": "/de/issue-surrogacy-embryology.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-prostitution.html",
-      "destination": "/de/issue-prostitution-trafficking-and-sexual-exploitation.html",
-      "permanent": true
-    },
-    {
-      "source": "/de-issue-organ-donation.html",
-      "destination": "/de/issue-organ-donation-and-transplant-ethics.html",
-      "permanent": true
+      "source": "/:code/issue-:area.html",
+      "destination": "/:code/",
+      "permanent": false
     },
     {
       "source": "/uk",

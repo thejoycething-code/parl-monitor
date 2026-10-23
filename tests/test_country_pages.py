@@ -10,6 +10,7 @@ as they were. These tests build from a small fixture store and fixture
 
 import datetime
 import json
+import re
 import os
 import shutil
 import sqlite3
@@ -128,23 +129,12 @@ class Build(unittest.TestCase):
             return h.read()
 
     def test_files_and_no_migration(self):
-        for rel in ("issues.html", "issue-abortion.html", "petitions.html", "questions.html",
+        for rel in ("petitions.html", "questions.html",
                     "5ca-sheets-sejm.html", "5ca-matrix-sejm.html", "5ca-chamber-sejm.html", "debate-packs.html",
                     "archive/index.html", "archive/2026-10-18.html"):
             self.assertTrue(os.path.exists(os.path.join(self.site, "pl", rel)), rel)
-        self.assertFalse(os.path.exists(os.path.join(self.site, "pl", "issue-migration.html")))
-        self.assertNotIn("Migration", self.read("issues.html"))
-
-    def test_issue_page(self):
-        page = self.read("issue-abortion.html")
-        for text in ("Bills we track (1)", "Projekt ustawy - Kodeks karny", "2026-10-28: Drugie czytanie",
-                     "Recorded votes (1)", "232 for, 199 against", "To pass the bill.", "not decided",
-                     "Questions and answers (1)", "Ministerstwo nie planuje zmian.", "Petitions (1)",
-                     "Government publications (1)", "Rozporządzenie w sprawie aborcji"):
-            self.assertIn(text, page)
-        self.assertNotIn("Migration vote", page)
-        self.assertIn("Not collected for Poland", page)          # secondary legislation, debates
-        self.assertIn('href="/pl/issues.html" class="on"', page)
+        for rel in ("issues.html", "issue-abortion.html"):           # issue pages removed 23 Oct 2026
+            self.assertFalse(os.path.exists(os.path.join(self.site, "pl", rel)), rel)
 
     def test_petitions_page(self):
         page = self.read("petitions.html")
@@ -192,7 +182,8 @@ class Build(unittest.TestCase):
         self.assertIn("/pl/archive/", country_pages.archive_nav("pl", self.res["archive"]))
 
     def test_sidebar_links_only_the_pages_there(self):
-        for href in ('href="/pl/issues.html"', 'href="/pl/petitions.html"', 'href="/pl/questions.html"',
+        self.assertNotIn('href="/pl/issues.html"', self.side)
+        for href in ('href="/pl/petitions.html"', 'href="/pl/questions.html"',
                      'href="/pl/5ca-sheets-sejm.html"', 'href="/pl/debate-packs.html"'):
             self.assertIn(href, self.side)
         self.assertNotIn("Debate packs (UK)", self.side)
@@ -207,7 +198,8 @@ class Build(unittest.TestCase):
 
     def test_search_rows(self):
         kinds = {r["k"] for r in self.res["search"]}
-        self.assertTrue({"Issue", "Petition", "Question", "Member", "Event"} <= kinds)
+        self.assertTrue({"Petition", "Question", "Member", "Event"} <= kinds)
+        self.assertNotIn("Issue", kinds)
         self.assertTrue(all(r["u"].startswith("/pl/") for r in self.res["search"]))
 
 
@@ -476,26 +468,16 @@ class GermanSections(unittest.TestCase):
         self.assertEqual(country_pages.german_extra(self._conn(), 1, "Abortion", TODAY), "")
 
 
-class RetiredGermanPages(unittest.TestCase):
-    """The older German issue pages are gone and their addresses redirect,
-    permanently, to the Germany edition's own pages."""
+class RetiredIssuePages(unittest.TestCase):
+    """Issue pages are gone from the UK and every edition (23 October 2026),
+    as the older German ones went on 20 October; their addresses go home."""
 
-    OLD = ("abortion", "assisted-dying", "conversion-practices", "free-speech-online-safety", "freedom-of-religion",
-           "gender-medicine-children", "marriage-family", "organ-donation", "parental-rights-education",
-           "prostitution", "sex-based-rights", "surrogacy-embryology")
-
-    def test_every_old_address_redirects_to_the_page_for_its_area(self):
+    def test_old_addresses_go_to_the_edition_home(self):
         from src import partner
-        got = dict(partner.DE_ISSUE_REDIRECTS)
-        self.assertEqual(got.pop("/de-issues.html"), "/de/issues.html")
-        self.assertEqual(sorted(got), sorted("/de-issue-{0}.html".format(s) for s in self.OLD))
-        old_names = intel.area_names(os.path.join(ROOT, "config", "taxonomy-de.yaml"))
-        labels = _labels()
-        for area, name in old_names.items():
-            if area in country_pages.HIDDEN:
-                continue
-            source = "/de-issue-{0}.html".format(country_pages.slug(name))
-            self.assertEqual(got[source], "/de/issue-{0}.html".format(country_pages.slug(labels[area])), source)
+        got = dict(partner.ISSUE_REDIRECTS)
+        self.assertEqual(got, {"/issues.html": "/", "/issue-:area.html": "/", "/de-issues.html": "/de/",
+                               "/de-issue-:area.html": "/de/", "/:code/issues.html": "/:code/",
+                               "/:code/issue-:area.html": "/:code/"})
 
     def test_the_committed_vercel_json_carries_them(self):
         from src import partner
@@ -504,21 +486,17 @@ class RetiredGermanPages(unittest.TestCase):
         self.assertEqual(committed, partner.vercel_json())
         conf = json.loads(committed)
         self.assertEqual((conf["version"], conf["public"], conf["github"]), (2, False, {"enabled": False}))
-        # The retired German addresses are permanent; the /uk/ alias of the
-        # root is not (23 October 2026: Chris, the UK dashboard as the template).
-        self.assertTrue(all(r["permanent"] for r in conf["redirects"] if r["source"].startswith("/de-")))
-        self.assertEqual([(r["source"], r["destination"], r["permanent"]) for r in conf["redirects"]
-                          if not r["source"].startswith("/de-")],
-                         [("/uk", "/", False), ("/uk/:path*", "/:path*", False)])
+        self.assertFalse(any(r["permanent"] for r in conf["redirects"]))
+        self.assertEqual([(r["source"], r["destination"]) for r in conf["redirects"] if r["source"].startswith("/uk")],
+                         [("/uk", "/"), ("/uk/:path*", "/:path*")])
 
-    def test_the_old_pages_are_gone_and_nothing_links_them(self):
+    def test_the_pages_are_gone_and_nothing_links_them(self):
         names = os.listdir(SITE)
-        self.assertEqual([n for n in names if n.startswith("de-issue")], [])
-        for rel in ("issues.html", "edition.html"):
-            with open(os.path.join(SITE, rel), encoding="utf-8") as h:
-                page = h.read()
-            self.assertNotIn('href="/de-issue', page, rel)
-            self.assertIn('href="/de/issues.html"', page, rel)
+        self.assertEqual([n for n in names if re.match(r"^(de-)?issues?(-.*)?\.html$", n)], [])
+        with open(os.path.join(SITE, "edition.html"), encoding="utf-8") as h:
+            page = h.read()
+        self.assertNotIn("issues.html", page)
+        self.assertNotIn('href="/issue-', page)
 
 
 class UKUnchanged(unittest.TestCase):
