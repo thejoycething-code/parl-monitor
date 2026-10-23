@@ -582,9 +582,16 @@ QUESTIONS = [
                                  ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
                                  ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
          hosts=("www.parlamento.pt", "app.parlamento.pt"), after=answers("pt")),
-    Plan("be", "questions", "needs-code", "La Chambre QRVA (archive zips per legislature)", "1995",
-         "be_chamber uses LEG = CURRENT_LEGISLATURE (56) and a 45-day window.", est_requests=2000,
-         hosts=("www.lachambre.be",)),
+    Plan("be", "questions", "ready", "La Chambre QRVA search, a legislature at a time", "1995",
+         "be_chamber --only questions --term N: the legislature's search in 45-day slices "
+         "(the search answers 2,000 at most; a slice at the cap is a gap); the answers from "
+         "each question's stored page (pq_answers_be). Crawl-delay 5 s.",
+         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+                              ("tools/be_chamber.py", "--only", "questions", "--term", str(leg),
+                               "--since", s0, "--until", e0, "--budget-seconds", B), 90)
+                       for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
+                                 (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
+         hosts=("www.lachambre.be",), after=answers("be")),
     Plan("hr", "questions", "ready", "e-Doc question cards, walked down by id", "2011",
          "hr_chamber --only questions --since 2010-01-01 --until <the weekly's window>: a walk "
          "that resumes below the lowest id reached (the 'pitanja-floor' read), 3,000 cards a "
@@ -757,13 +764,23 @@ SPEECHES.append(
                                  ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
                                  ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
          hosts=("debates.parlamento.pt",)))
+SPEECHES.append(
+    Plan("be", "speeches", "ready", "La Chambre plenary records (CRIV), a legislature at a time",
+         "1995",
+         "be_chamber --only speeches --term N: the legislature's plenary list (legislat=N), "
+         "200 sittings a run. The records' layout before the 56th is untested: a record it "
+         "cannot read is a gap, and the first run says. Crawl-delay 5 s.",
+         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+                              ("tools/be_chamber.py", "--only", "speeches", "--term", str(leg),
+                               "--since", s0, "--until", e0, "--budget-seconds", B), 220)
+                       for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
+                                 (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
+         hosts=("www.lachambre.be",)))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
         ("fr", "Assemblée comptes rendus (open data)", "2007", "fr_chamber hard-codes LEG = 17 "
          "in the CRSANR5L ids."),
-        ("be", "La Chambre CRIV", "1995", "be_chamber uses the current legislature and a 45-day "
-         "window."),
         ("hr", "Sabor transcripts (e-Doc)", "2000", "hr_chamber walks transcript ids from the "
          "11th saziv's first (hr_party_history.START) and keeps saziv XI only; earlier sazivi "
          "need their first ids and a resumable walk."),
@@ -823,9 +840,9 @@ OTHER = [with_plan(cc, "bills", "the votes plan reads the term's bills ({0})".fo
     needs("ch", "bills", "ws.parlament.ch Business", "1995", "pull_businesses ignores --period on "
           "a non-empty store (reads by Modified).", 3000),
     needs("nl", "bills", "Tweede Kamer OData Zaak", "2008", "No by-date bills read.", 2000),
-    needs("be", "bills", "La Chambre LISTDOC", "1995", "be_rollcalls' dossier index is "
-          "parameterised (LISTDOC legislat=N) but capped at DOSSIER_CAP a run: wire with the "
-          "votes plan's legislatures once #399 is in.", 2000),
+    with_plan("be", "bills", "the votes plan's be_rollcalls --legislature N reads that "
+                             "legislature's dossier index (LISTDOC legislat=N) and its dossiers, "
+                             "DOSSIER_CAP a run"),
     needs("eu", "bills", "Legislative Observatory", "1994", "eu_dossiers reads the watchlist only.",
           0),
 ]
