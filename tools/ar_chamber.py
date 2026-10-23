@@ -60,6 +60,12 @@ QUESTIONS: pedidos de informes, from the Asuntos Entrados.
     question: stored with its S. number ('S-1618/26'), the senator(s), the
     committee it went to, the sitting's date, and the entry's own words as
     its title (classified on them).
+  * OLDER LAYOUT (every sitting before about 2020): the same projects sit under
+    "PROYECTOS PRESENTADOS  DESTINO", a senator with several named once in a
+    header ("Del Senador MARINO:") and each project below reading "De
+    Comunicación, solicitando informes ...". Both layouts are read by
+    entries_in(); a sitting read by an older reader (READER) is read again
+    (23 October 2026: Chris, 'Do whatever else is possible for parity').
   * ANSWERED: the Senate does not publish the Executive's replies against
     the expediente in any list we read, so `answered` is 'untracked': the
     edition says nothing of an answer, rather than "no answer yet".
@@ -75,6 +81,7 @@ import os
 import re
 import sys
 import unicodedata
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -304,16 +311,45 @@ def process(run, doc_id, date, url, kind, turns, roster):
 
 # --- questions: pedidos de informes in the Asuntos Entrados ---------------------------
 
-_ENTRY = re.compile(r"(?s)De\s+(Comunicaci[óo]n|Resoluci[óo]n)\s+de(?:l| la)\s+Senador(?:a|es|as)?\s+"
-                    r"(.+?),\s+(que\s.+?)\s+S\.\s*(\d[\d.]*)\s*/\s*(\d{2})\b\s*(.*?)(?=\n\s*\n|\nDe\s|$)")
-_ASKS = re.compile(r"(?i)\binform(?:e|es|ar|ación)\b")
+# Two layouts, one reader (23 October 2026: Chris, 'Do whatever else is possible for
+# parity'). The projects of senators sit under "SENADORES  DESTINO" in the recent
+# Asuntos Entrados and under "PROYECTOS PRESENTADOS  DESTINO" in the older ones (every
+# document back to 2010 that the history backfill reads: 2 November 2011, 13 November
+# 2013, 22 October 2014 and 17 July 2019 were checked). In both, a senator with several
+# projects is named once in a header ending in ':' ("Del Senador CANO:", "De los
+# Senadores NEGRE DE ALONSO y RODRIGUEZ SAA:", "De Ley del Senador CAPITANICH:") and
+# each project below it carries only its words, or "De Comunicación, solicitando
+# informes ..." (the older participle; the recent entries say "que solicita"). The
+# first reader matched only the one-line "De Comunicación del Senador X, que ..." form
+# under SENADORES, so every sitting before the layout change read as 0 pedidos.
+# READER marks what each sitting was read with: a sitting read by an older reader is
+# read again (questions(), below).
+READER = "ae-2"
+_TYPE = r"(Ley|Declaraci[óo]n|Comunicaci[óo]n|Resoluci[óo]n|Decreto)"
+_SEN = r"S\s?e\s?n\s?a\s?d\s?o\s?r(?:a|es|as)?"      # the PDFs break words: "Se nador"
+_WHO = r"de(?:l| la| los| las)\s+" + _SEN + r"\s+"
+_HEAD_FULL = re.compile(r"(?is)^De\s+" + _TYPE + r"\s*,?\s*" + _WHO + r"(.+?)\s*:$")
+_HEAD_WHO = re.compile(r"(?is)^D(?:e|el)(?:\s+la|\s+los|\s+las)?\s+" + _SEN + r"\s+(.+?)\s*:$")
+_LEAD = re.compile(r"(?is)^De\s+" + _TYPE + r"\b.*:$")      # "De Comunicación solicitando informes sobre:"
+_HEAD_TYPE = re.compile(r"(?is)^De\s+" + _TYPE + r"\s*:$")
+_FULL = re.compile(r"(?is)^De\s+" + _TYPE + r"\s*,?\s*" + _WHO
+                   + r"(.+?)[,;]\s+(?=[a-záéíóúñ¿“\"(])(.+)$")
+_BARE = re.compile(r"(?is)^De\s+" + _TYPE + r"\s*(?:,\s*|\s+(?!de(?:l| la| los| las)\s))(.+)$")
+_START = re.compile(r"(?i)^De\s+" + _TYPE + r"\b")
+_LOWER = re.compile(r"[a-záéíóúñ]{2}")
+_SNUM = re.compile(r"^\s*S\s*[.-]\s*(\d[\d.]*)\s*/\s*(\d{2})\b")
+_NOISE = re.compile(r"Fecha de Cierre|D\s?I\s?R\s?E\s?C\s?C\s?I|M\s?E\s?S\s?A\s+D\s?E\s+E\s?N\s?T|"
+                    r"\bA[ñn]o del\b|^\s*\d{1,3}\s*$")
+_ASKS = re.compile(r"(?i)\binform(?:e|es|ar|aci[óo]n)\b")
 TYPES = {"comunicacion": ("PC", "Proyecto de comunicación"),
          "resolucion": ("PR", "Proyecto de resolución")}
 
 
 def senadores_section(text):
-    """The SENADORES section of an Asuntos Entrados (projects of senators)."""
-    m = re.search(r"\n\s*SENADORES\s+DESTINO", text or "")
+    """The section of an Asuntos Entrados holding the senators' projects:
+    "SENADORES  DESTINO" (recent) or "PROYECTOS PRESENTADOS  DESTINO" (older)."""
+    m = (re.search(r"\n\s*SENADORES\s+DESTINO", text or "")
+         or re.search(r"\n\s*PROYECTOS\s+PRESENTADOS\s+DESTINO", text or ""))
     if not m:
         return ""
     rest = text[m.end():]
@@ -321,21 +357,153 @@ def senadores_section(text):
     return rest[:end.start()] if end else rest
 
 
-def requests_in(text):
-    """[{'number', 'year', 'type', 'kind', 'senators', 'words', 'committee'}]."""
-    lines = [ln for ln in (senadores_section(text) or "").split("\n")
-             if not re.search(r"Fecha de Cierre|Año del 120|^\s*\d{1,3}\s*$", ln)]
-    flat = "\n".join(lines)
-    out = []
-    for m in _ENTRY.finditer(flat):
-        kind = fold(m.group(1))
-        words = " ".join(m.group(3).split())
-        if not _ASKS.search(words):
+def _paragraphs(lines):
+    out, cur = [], []
+    for ln in lines:
+        if ln.strip():
+            cur.append(ln.strip())
+        elif cur:
+            out.append(" ".join(cur))
+            cur = []
+    if cur:
+        out.append(" ".join(cur))
+    return [" ".join(p.split()) for p in out]
+
+
+def _committee(lines, i):
+    """The committee lines after an S. number: upper-case lines (blank ones
+    between them allowed) up to the first line with lower-case words."""
+    got, j = [], i
+    while j < len(lines) and len(got) < 6:
+        ln = lines[j].strip()
+        if ln and (_LOWER.search(ln) or _SNUM.match(ln)):
+            break
+        if ln:
+            got.append(ln)
+        elif got and j + 1 < len(lines) and not lines[j + 1].strip():
+            j += 1
+            break
+        j += 1
+    return " ".join(got) or None, j
+
+
+def _names(who):
+    """Senators' names as the headers print them: upper case, joined by 'y'."""
+    return who if who and not _LOWER.search(re.sub(r"(?i)\b(?:y|e|otros|otras)\b", "", who)) else None
+
+
+def _split_who(who, words):
+    """'BASUALDO solicitando se agilice ...' (no comma after the name): the names
+    up to the first lower-case word that is not part of a name, the rest back to
+    the words."""
+    toks = (who or "").split()
+    keep = {"y", "e", "de", "del", "la", "las", "los", "el", "otros", "otras", "senador",
+            "senadora", "reproducido"}
+    for k, tok in enumerate(toks):
+        if _LOWER.search(tok) and fold(tok).strip(",;") not in keep and tok[:1].islower():
+            return " ".join(toks[:k]).strip(" ,;") or None, " ".join(toks[k:] + [words]).strip()
+    return who, words
+
+
+def entries_in(text):
+    """Every project in the senators' section, either layout:
+    [{'number', 'year', 'kind' (folded: 'ley', 'comunicacion', ...), 'senators', 'words',
+    'committee'}]. A header's senators and kind carry to the entries below it."""
+    lines = [ln for ln in (senadores_section(text) or "").split("\n") if not _NOISE.search(ln)]
+    out, pending, kind, who, lead, i = [], [], None, None, "", 0
+    while i < len(lines):
+        m = _SNUM.match(lines[i])
+        if not m:
+            pending.append(lines[i])
+            i += 1
             continue
-        code, label = TYPES.get(kind, ("PC", "Proyecto"))
-        out.append({"number": m.group(4).replace(".", ""), "year": m.group(5), "type": code,
-                    "kind": label, "senators": " ".join(m.group(2).split()),
-                    "words": words, "committee": " ".join(m.group(6).split()) or None})
+        committee, i = _committee(lines, i + 1)
+        body = []
+        for para in _paragraphs(pending):
+            if not _LOWER.search(para):             # a stray committee line
+                continue
+            h = _HEAD_FULL.match(para)
+            if h and _names(h.group(2)):
+                kind, who, lead, body = fold(h.group(1)), h.group(2), "", []
+                continue
+            h = _HEAD_TYPE.match(para)
+            if h:
+                kind, lead, body = fold(h.group(1)), "", []
+                continue
+            h = _HEAD_WHO.match(para)
+            if h and _names(h.group(1)) and not _FULL.match(para):
+                who, kind, lead, body = h.group(1), None, "", []
+                continue
+            if _LEAD.match(para):                   # an intro shared by the items below
+                f = _FULL.match(para)
+                b = _BARE.match(para)
+                if f:
+                    kind = fold(f.group(1))
+                    who, lead = _split_who(f.group(2), f.group(3))
+                elif b:
+                    kind, lead = fold(b.group(1)), b.group(2)
+                body = []
+                continue
+            if _START.match(para):
+                body, lead = [], ""                 # a new project: what came before was not
+            body.append(para)
+        pending = []
+        words = " ".join(body)
+        e_kind, e_who = kind, who
+        if lead and not _START.match(words):
+            words = lead + " " + words
+        f = _FULL.match(words)
+        if f:
+            e_kind = fold(f.group(1))
+            e_who, words = _split_who(f.group(2), f.group(3))
+            kind, who, lead = e_kind, e_who, ""     # the next bare entries are theirs too
+        else:
+            b = _BARE.match(words)
+            if b:
+                e_kind, words = fold(b.group(1)), b.group(2)
+        if not words or not e_kind:
+            continue
+        out.append({"number": m.group(1).replace(".", ""), "year": m.group(2), "kind": e_kind,
+                    "senators": " ".join((e_who or "").split()) or None,
+                    "words": " ".join(words.split()), "committee": committee})
+    return out
+
+
+def requests_in(text):
+    """The pedidos de informes: [{'number', 'year', 'type', 'kind', 'senators',
+    'words', 'committee'}]. A project of COMUNICACIÓN or RESOLUCIÓN whose words
+    ask for information."""
+    out = []
+    for e in entries_in(text):
+        if e["kind"] not in TYPES or not _ASKS.search(e["words"]):
+            continue
+        code, label = TYPES[e["kind"]]
+        out.append({"number": e["number"], "year": e["year"], "type": code, "kind": label,
+                    "senators": e["senators"] or "", "words": e["words"],
+                    "committee": e["committee"]})
+    return out
+
+
+def asuntos(rows, since):
+    """[(date, [url, ...])] from the export, oldest first. A sitting with more than
+    one Asuntos Entrados (two sessions on 1 June 2016) reads them all as one; a
+    Word copy listed beside the PDF (2 November 2011) is left for the PDF; the
+    file names carry spaces and accents ("SESION 17-09-14.pdf", "sesión08-06-2016.pdf"),
+    sent percent-encoded (23 October 2026: Chris, 'Do whatever else is possible for
+    parity')."""
+    by = {}
+    for r in rows:
+        url = local_url(r.get("URL"))
+        date = dmy(r.get("FECHA REUNION")) or (r.get("FECHA REUNION") or "")[:10]
+        if not url or not re.match(r"\d{4}-\d{2}-\d{2}$", date or "") or date < since:
+            continue
+        url = quote(url, safe=":/%?=&")
+        if url not in by.setdefault(date, []):
+            by[date].append(url)
+    out = []
+    for date in sorted(by):
+        pdfs = [u for u in by[date] if ".pdf/" in u.lower() or u.lower().endswith(".pdf")]
+        out.append((date, pdfs or by[date]))
     return out
 
 
@@ -346,24 +514,27 @@ def questions(run):
     except (FetchError, ValueError) as exc:
         run.gap("Senate Asuntos Entrados list unreadable: {0}".format(str(exc)[:100]))
         return
-    todo = sorted({(dmy(r.get("FECHA REUNION")) or (r.get("FECHA REUNION") or "")[:10],
-                    local_url(r.get("URL"))) for r in rows if r.get("URL")})
-    todo = [(d, u) for d, u in todo if d and re.match(r"\d{4}-\d{2}-\d{2}$", d) and d >= run.since]
+    todo = asuntos(rows, run.since)
     run.log("  [asuntos entrados] {0} Senate sitting(s) since {1}".format(len(todo), run.since))
-    for date, url in todo:
+    for date, urls in todo:
         doc_id = "ae/{0}".format(date)
-        if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+        version, status = cs.read_state(run.conn, CC, doc_id)
+        if status == "read" and version == READER:
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
             continue
         if run.out_of_time("asuntos entrados", run.docs):
             return
-        try:
-            raw = run.client.get_bytes(url, FEED, "ae-{0}".format(date), timeout=TIMEOUT)
-            text = pdf_text(raw) if raw[:5].startswith(b"%PDF") else ""
-        except (FetchError, ValueError) as exc:
-            if not cs.not_found(exc):
-                run.gap("Asuntos Entrados {0} unreadable: {1}".format(date, str(exc)[:100]))
+        texts = []
+        for url in urls:
+            try:
+                raw = run.client.get_bytes(url, FEED, "ae-{0}".format(date), timeout=TIMEOUT)
+                texts.append(pdf_text(raw) if raw[:5].startswith(b"%PDF") else "")
+            except (FetchError, ValueError) as exc:
+                if not cs.not_found(exc):
+                    run.gap("Asuntos Entrados {0} unreadable: {1}".format(date, str(exc)[:100]))
+        text = "\n".join(t for t in texts if t)
+        if not texts:
             continue
         if not text:
             run.gap("Asuntos Entrados {0}: no text".format(date))
@@ -384,7 +555,7 @@ def questions(run):
                               r"(?i)poder ejecutivo|ministerio|jefatura", q["words"]) else None,
                           "answered": "untracked",
                           "url": VER_EXP.format(q["number"], q["year"], q["type"])}, m)
-        run.read(doc_id, "questions", date, None, len(got), matched, len(text))
+        run.read(doc_id, "questions", date, READER, len(got), matched, len(text))
         run.log("  [asuntos entrados] {0}: {1} pedido(s) de informes, {2} on our ground".format(
             date, len(got), matched))
 
