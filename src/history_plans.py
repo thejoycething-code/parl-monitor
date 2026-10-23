@@ -601,8 +601,12 @@ QUESTIONS = [
                                                    "--since", "2010-01-01", "--until", "2024-05-15",
                                                    "--budget-seconds", B], 20000),
          hosts=("edoc.sabor.hr",), after=answers("hr")),
-    Plan("hu", "questions", "needs-code", "W-API interpellations / written questions", "1990",
-         "Term 43 only (hu_wapi.TERM).", est_requests=20000),
+    Plan("hu", "questions", "na", "W-API iromanyok (K and I papers)", "1990",
+         note="Current term only (23 October 2026): the written questions and interpellations "
+              "are papers (kinds K and I) from the W-API's iromanyok, documented as 'every paper "
+              "of the current term' with no term parameter (src/hu_wapi.py); the W-API's public "
+              "page answers the laptop with a CAPTCHA (docs/hungary-scope.md), and karzat's "
+              "mirror holds the current term only."),
     Plan("sk", "questions", "ready", "NR SR open data interpellations (/opendata/ only)", "1994",
          "sk_rollcalls --term reads each term's interpellations with the votes plan; this reads "
          "their answers from the open data of their own term (pq_answers_sk). The pages under "
@@ -933,8 +937,10 @@ OTHER += [
          periods=once("archive", "2010-01-01", ["tools/uk_petitions.py", "--archive",
                                                 "--max-seconds", B], 2100),
          hosts=("petition.parliament.uk",)),
-    needs("de", "petitions", "epetitionen.bundestag.de", "2005", "de_petitions reads the current "
-          "petitions only.", 2000),
+    Plan("de", "petitions", "na", "epetitionen.bundestag.de", "2005",
+         note="Not asked (23 October 2026, coordinator): the Bundestag blocked our address on 24 "
+              "September 2026, so a backfill never touches its hosts; de_petitions reads the "
+              "current petitions only."),
 ] + [Plan(cc, "petitions", "na", "", note="The country's petitions source lists open (and "
           "recently closed) petitions only (tools/country_petitions.py).")
      for cc in ("fr", "nl", "pl", "it", "pt", "be", "at", "ch", "sk", "co", "ar")]
