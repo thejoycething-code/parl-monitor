@@ -273,9 +273,8 @@ def main(argv=None):
         since = args.since or resume_since(conn, state)
         gaps += run_state(conn, client, state, tax, since, budget, today, now, args.dry_run)
     if not args.dry_run:
-        conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                     "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                          "step heartbeat: tools/mxs_collect.py"))
+        db.step_heartbeat(conn, HEARTBEAT, today,
+                          "step heartbeat: tools/mxs_collect.py")
     conn.commit()
     summary(conn)
     conn.close()

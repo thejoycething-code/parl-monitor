@@ -128,7 +128,9 @@ def windows(since, until, days=WINDOW_DAYS):
 
 def questions(run):
     listed = []
-    for start, end in windows(run.since, run.today):
+    # A past period's end (the history backfill's --until, 23 October 2026).
+    until = getattr(run, "until", None) or run.today
+    for start, end in windows(run.since, until):
         url = ("{0}/proposicoes?siglaTipo=RIC&dataApresentacaoInicio={1}&dataApresentacaoFim={2}"
                "&itens={3}&ordem=DESC&ordenarPor=id".format(API, start, end, PAGE))
         page = 1
@@ -164,7 +166,7 @@ def questions(run):
                       "title": ementa, "text": None, "asker": name, "party": party,
                       "addressee": addressee(ementa), "answered": "untracked",
                       "url": PAGE_URL.format(p["id"])}, m)
-    run.read("ric:{0}:{1}".format(run.since, run.today), "questions", run.today, None,
+    run.read("ric:{0}:{1}".format(run.since, until), "questions", run.today, None,
              len(listed), matched, 0)
     run.log("  [ric] {0} request(s) for information presented since {1}, {2} on our ground"
             .format(len(listed), run.since, matched))

@@ -89,3 +89,16 @@ class StrandedFilesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SiteLeftoversTests(unittest.TestCase):
+    """23 October 2026: a weekly that commits partner_site/ swept in 739 pages
+    a deploy had left behind. Untracked build output there goes before every
+    job, after the clone is brought up to date."""
+
+    def test_untracked_site_output_is_cleared_before_the_job(self):
+        with open(os.path.join(ROOT, "tools", "mini_run.sh"), encoding="utf-8") as h:
+            src = h.read()
+        clean = src.index("git clean -q -fd -- partner_site")
+        self.assertGreater(clean, src.index('git rebase -q "origin/$REF"'))
+        self.assertLess(clean, src.index('STAGE="fetch the store"'))

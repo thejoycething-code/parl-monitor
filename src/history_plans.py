@@ -1,0 +1,504 @@
+"""The history backfill's plans, country by country and kind by kind (23
+October 2026: Chris, "backfill everyone back to 2010" ... "I mean votes and
+everything we record"). The framework is src/history_backfill.py.
+
+Each plan runs an EXISTING collector with the argument that selects a past
+period (a term, a legislature, a session, a year), so the source, the parser
+and the storage rule (only items on our ground where the weekly applies it;
+every division and the roster where the weekly keeps them) stay the weekly's.
+A plan the collector cannot yet serve says why (status needs-code, with the
+constant to change), and a source that refuses us is never asked (blocked).
+
+ESTIMATES are orders of magnitude from the scope docs' counts (sittings,
+votes, questions a term) and the collectors' request patterns (a list page
+per N items, one detail per item read): what a term costs at the plan's
+pace. They size the job; the run's own 'requests this run' line measures it.
+
+History checked live on 23 October 2026 (10 requests for votes, 9 for
+questions; each plan's note says what was asked):
+  * abgeordnetenwatch /parliament-periods?parliament=5: Bundestag ids 83
+    (2009-10-27 to 2013-10-22), 97, 111, 132, 161.
+  * data.assemblee-nationale.fr: the scrutins zip at the collector's path
+    exists for the 16th and 17th legislatures only; the 15th and 14th are
+    named Scrutins_XV / Scrutins_XIV (the 14th's is 0.7 MB); the 13th
+    (2007-2012) has none.
+"""
+
+from __future__ import annotations
+
+import datetime
+
+from src.history_backfill import Period, Plan
+
+TODAY = datetime.date.today().isoformat()
+B = "{budget}"
+
+
+def terms(tool, flag, rows, extra=(), budget=True, per=0):
+    """Periods for a collector taking one term per run, newest first. `rows`
+    is [(term, start, end, est_requests?)], end '' for the open one."""
+    out = []
+    for row in rows:
+        term, start, end = row[:3]
+        est = row[3] if len(row) > 3 else per
+        argv = ["tools/" + tool, flag, str(term)] + list(extra)
+        if budget:
+            argv += ["--budget-seconds", B]
+        out.append(Period("{0}-{1}".format(flag.strip("-"), term), start, end, tuple(argv), est))
+    return tuple(out)
+
+
+def years(tool, argv_for, first=2010, last=None, per=0, prefix=""):
+    """One period a calendar year, newest first; argv_for(year, start, end)."""
+    last = last or int(TODAY[:4])
+    out = []
+    for y in range(last, first - 1, -1):
+        start, end = "{0}-01-01".format(y), "{0}-12-31".format(y)
+        out.append(Period(prefix + str(y), start, "" if y == int(TODAY[:4]) else end,
+                          tuple(["tools/" + tool] + list(argv_for(y, start, end))), per))
+    return tuple(out)
+
+
+def once(label, start, argv, est=0):
+    """A single period: a collector that reads from a date to today and
+    resumes by itself (it skips what it already stored)."""
+    return (Period(label, start, "", tuple(argv), est),)
+
+
+# --- VOTES (divisions with every member's position) and their rosters -----------------
+
+VOTES = [
+    # United Kingdom. Before the Commons Votes API (9 March 2016) the
+    # divisions come from Hansard (title-matched to the ledger, the rest to
+    # the review queue; Commons only); since, from the Votes APIs. Both by
+    # year, as backfill.yml runs them.
+    Plan("uk", "votes", "ready",
+         "Hansard divisions to March 2016, then the Commons and Lords Votes APIs",
+         "2010-01-01",
+         "As the weekly: divisions found by the sweep terms and on our ground; "
+         "pull_division_rolls keeps every Commons position since July 2024. Lords before "
+         "2016: none (Hansard path is Commons only).",
+         periods=years("backfill_divisions.py", lambda y, s, e: [max(s, "2016-03-09"), e],
+                       first=2016, per=600, prefix="votes-api-")
+         + years("backfill_hansard_divisions.py", lambda y, s, e: [s, min(e, "2016-03-08")],
+                 first=2010, last=2016, per=900, prefix="hansard-"),
+         hosts=("commonsvotes-api.parliament.uk", "lordsvotes-api.parliament.uk",
+                "hansard-api.parliament.uk")),
+    # Scotland: one year of votesmotion a request; the motions dump first
+    # (a division is classified only when its motion is in sp_items).
+    Plan("sp", "votes", "ready", "Holyrood open data: votesmotion by year (and the motions dump)",
+         "1999", "Every division and every MSP's vote, as the weekly.",
+         periods=once("motions", "2010-01-01", ["tools/sp_pull.py", "--motions-since",
+                                                "2010-01-01"], 3)
+         + years("sp_divisions.py", lambda y, s, e: ["--year", str(y)], per=2),
+         hosts=("data.parliament.scot",)),
+    # Wales: the Record's XML export starts with the Fifth Senedd (May 2016).
+    Plan("sd", "votes", "ready", "record.senedd.wales XMLExport, by Senedd",
+         "2016-05-11",
+         "The Fourth Assembly (2011-2016) is not exported: 2010 to May 2016 cannot be filled.",
+         periods=(Period("parl-700", "2021-05-06", "2026-05-06",
+                         ("tools/sd_divisions.py", "--parl", "700", "--floor", "2021-05-06"), 900),
+                  Period("parl-401", "2016-05-11", "2021-05-05",
+                         ("tools/sd_divisions.py", "--parl", "401", "--floor", "2016-05-11"), 900)),
+         hosts=("record.senedd.wales",)),
+    # Northern Ireland: one request a year; every division stored, member
+    # votes for the classified ones.
+    Plan("ni", "votes", "ready", "data.niassembly.gov.uk divisions, a year a request",
+         "2011", "Member votes for classified divisions (--classified); run ni_classify "
+         "--apply between passes, as backfill.yml does.",
+         periods=once("since-2010", "2010-01-01", ["tools/ni_divisions.py", "--since",
+                                                   "2010-01-01", "--classified"], 400),
+         hosts=("data.niassembly.gov.uk",)),
+    Plan("ie", "votes", "ready", "Oireachtas API divisions, members and bills by Dáil/Seanad",
+         "1922",
+         "Every division, every vote, every member (full, as the weekly).",
+         periods=tuple(
+             Period("dail-{0}".format(d), start, end,
+                    ("tools/ie_rollcalls.py", "--dail", str(d), "--seanad", str(s), "--since",
+                     max(start, "2010-01-01"), "--budget-seconds", B), 2500)
+             for d, s, start, end in ((33, 26, "2020-02-08", "2024-11-28"),
+                                      (32, 25, "2016-02-26", "2020-02-07"),
+                                      (31, 24, "2011-02-25", "2016-02-25"),
+                                      (30, 23, "2007-05-24", "2011-02-24"))),
+         hosts=("api.oireachtas.ie", "data.oireachtas.ie")),
+    Plan("de", "votes", "ready",
+         "abgeordnetenwatch API (written permission) by Bundestag legislature",
+         "2009-10-27",
+         "Named votes with every MdB's position. Permission: at most 1 request a second, "
+         "large pulls 22:00-06:00, so the plan runs only then.",
+         periods=terms("de_rollcalls.py", "--legislature",
+                       [(132, "2021-10-26", "2025-03-24", 900),
+                        (111, "2017-10-24", "2021-10-25", 900),
+                        (97, "2013-10-22", "2017-10-24", 700),
+                        (83, "2009-10-27", "2013-10-22", 700)],
+                       extra=("--parliament", "5")),
+         hosts=("www.abgeordnetenwatch.de",), quiet_hours=(22, 6)),
+    Plan("fr", "votes", "ready",
+         "Assemblée open data: Scrutins and AMO zips per legislature",
+         "2012-06-20",
+         "The collector's path serves the 16th and 17th legislatures only. The 15th and 14th "
+         "zips are named Scrutins_XV / Scrutins_XIV (tools/fr_rollcalls.SCRUTINS needs the "
+         "suffix); the 13th (2007-2012) has no scrutins in open data.",
+         periods=terms("fr_rollcalls.py", "--legislature", [(16, "2022-06-22", "2024-06-09", 6)],
+                       budget=False),
+         hosts=("data.assemblee-nationale.fr",)),
+    Plan("nl", "votes", "ready", "Tweede Kamer OData: Besluit/Stemming from a date",
+         "2008-09-09",
+         "Every decision and position, as the weekly. One window from 2010 (the collector has "
+         "no end date) that resumes by itself; members: the current roster only, so earlier "
+         "voters are added as the weekly adds absent ones.",
+         periods=once("since-2010", "2010-01-01", ["tools/nl_rollcalls.py", "--since",
+                                                   "2010-01-01", "--budget-seconds", B], 9000),
+         hosts=("gegevensmagazijn.tweedekamer.nl",)),
+    Plan("pl", "votes", "ready", "Sejm API: sittings and votings by term",
+         "2007-11-05",
+         "Every voting and position, the term's MPs. Whether the API holds the 6th term's "
+         "votings is not documented: the first run says.",
+         periods=terms("pl_rollcalls.py", "--term",
+                       [(9, "2019-11-12", "2023-11-12", 7000), (8, "2015-11-12", "2019-11-11", 7000),
+                        (7, "2011-11-08", "2015-11-11", 7000), (6, "2007-11-05", "2011-11-07", 6000)],
+                       extra=("--recent", "0")),
+         hosts=("api.sejm.gov.pl",)),
+    Plan("pt", "votes", "ready",
+         "Assembleia da República Dados Abertos: the Iniciativas file per legislature",
+         "1976",
+         "Group-level votes on initiatives, as the weekly (66-100 MB a file, few requests).",
+         periods=terms("pt_rollcalls.py", "--legislature",
+                       [("XVI", "2024-03-26", "2025-06-02", 10), ("XV", "2022-03-29", "2024-03-25", 10),
+                        ("XIV", "2019-10-25", "2022-03-28", 10), ("XIII", "2015-10-23", "2019-10-24", 10),
+                        ("XII", "2011-06-20", "2015-10-22", 10), ("XI", "2009-10-15", "2011-06-19", 10)]),
+         hosts=("www.parlamento.pt", "app.parlamento.pt")),
+    Plan("at", "votes", "ready",
+         "Parliament Filter API items by Gesetzgebungsperiode; history pages for votes",
+         "1918",
+         "Party-level votes from the history pages of items on our ground, as the weekly; "
+         "members: the current roster only (WFW_002/005).",
+         periods=terms("at_rollcalls.py", "--gp",
+                       [("XXVII", "2019-10-23", "2024-10-23", 1500), ("XXVI", "2017-11-09", "2019-10-22", 800),
+                        ("XXV", "2013-10-29", "2017-11-08", 1500), ("XXIV", "2008-10-28", "2013-10-28", 1500)]),
+         hosts=("www.parlament.gv.at",)),
+    Plan("ch", "votes", "ready", "ws.parlament.ch OData: National Council votes by period",
+         "2003-12-01",
+         "--no-businesses: on a non-empty store pull_businesses ignores --period (reads by "
+         "Modified), so the businesses wait for a fix. Council of States votes (xlsx per "
+         "session) are not in the period read.",
+         periods=terms("ch_rollcalls.py", "--period",
+                       [(51, "2019-12-02", "2023-12-03", 3000), (50, "2015-11-30", "2019-12-01", 3000),
+                        (49, "2011-12-05", "2015-11-29", 3000), (48, "2007-12-03", "2011-12-04", 3000)],
+                       extra=("--no-businesses",)),
+         hosts=("ws.parlament.ch",)),
+    Plan("it", "votes", "ready",
+         "dati.senato.it SPARQL by legislature (Senate votes and positions)",
+         "2008-04-29",
+         "Senate only (--no-camera): the Camera side reads the 19th legislature only "
+         "(CAMERA_LEGISLATURE_START). The Senate is paced at 5 s and closed at its first refusal.",
+         periods=terms("it_rollcalls.py", "--legislature",
+                       [(18, "2018-03-23", "2022-10-12", 1500), (17, "2013-03-15", "2018-03-22", 1500),
+                        (16, "2008-04-29", "2013-03-14", 1500)],
+                       extra=("--no-camera", "--positions-chamber", "senato")),
+         hosts=("dati.senato.it",), refusals_to_close=1),
+    Plan("sk", "votes", "ready",
+         "NR SR open data (/opendata/ only): votes, prints and members by term",
+         "1994",
+         "Vote totals only: positions are on /web/ pages the owner does not let programs read "
+         "(OWNER_SCOPES), so --positions none and --no-documents.",
+         periods=terms("sk_rollcalls.py", "--term",
+                       [(8, "2020-03-20", "2023-10-24", 300), (7, "2016-03-23", "2020-03-19", 300),
+                        (6, "2012-04-04", "2016-03-22", 300), (5, "2010-07-08", "2012-04-03", 200),
+                        (4, "2006-07-04", "2010-07-07", 300)],
+                       extra=("--positions", "none", "--no-documents")),
+         hosts=("www.nrsr.sk",), refusals_to_close=1),
+    Plan("us", "votes", "ready",
+         "House Clerk roll calls by Congress, with GovInfo BILLSTATUS and the legislators files",
+         "1990",
+         "House roll calls with every position; the Senate's votes (senate.gov refuses the "
+         "Mini) stay with the GitHub half, so --no-senate. BILLSTATUS before the 113th "
+         "Congress: the first run says.",
+         periods=terms("us_rollcalls.py", "--congress",
+                       [(118, "2023-01-03", "2025-01-03", 1500), (117, "2021-01-03", "2023-01-03", 1500),
+                        (116, "2019-01-03", "2021-01-03", 1500), (115, "2017-01-03", "2019-01-03", 1500),
+                        (114, "2015-01-06", "2017-01-03", 1400), (113, "2013-01-03", "2015-01-03", 1400),
+                        (112, "2011-01-05", "2013-01-03", 1700), (111, "2009-01-06", "2011-01-03", 1700)],
+                       extra=("--no-senate",)),
+         hosts=("clerk.house.gov", "www.govinfo.gov", "unitedstates.github.io")),
+    Plan("ca", "votes", "ready",
+         "openparliament.ca API (documented; the House's own hosts refuse us): divisions by session",
+         "2010-03-03",
+         "Every division; ballots on our ground only, as the weekly. Senate votes are "
+         "published from 42-1 (December 2015) on sencanada.ca: not in this plan.",
+         periods=tuple(
+             Period(s, start, end, ("tools/ca_openparliament.py", "--session", s, "--only",
+                                    "divisions", "--budget-seconds", B), est)
+             for s, start, end, est in (("44-1", "2021-11-22", "2025-03-23", 300),
+                                        ("43-2", "2020-09-23", "2021-08-15", 120),
+                                        ("43-1", "2019-12-05", "2020-08-18", 60),
+                                        ("42-1", "2015-12-03", "2019-09-11", 450),
+                                        ("41-2", "2013-10-16", "2015-08-02", 250),
+                                        ("41-1", "2011-06-02", "2013-09-13", 400),
+                                        ("40-3", "2010-03-03", "2011-03-26", 150))),
+         hosts=("api.openparliament.ca",)),
+    Plan("br", "votes", "ready",
+         "Câmara and Senado Dados Abertos: votes from a year",
+         "2003",
+         "Every vote and position, as the weekly. One window from 2010 (--from-year) that "
+         "resumes by itself; the roster is the current legislature's.",
+         periods=once("since-2010", "2010-01-01", ["tools/br_rollcalls.py", "--from-year", "2010",
+                                                   "--budget-seconds", B], 40000),
+         hosts=("dadosabertos.camara.leg.br", "legis.senado.leg.br")),
+    Plan("cl", "votes", "ready",
+         "Cámara opendata (votes by year); Senate votes per bill on our ground",
+         "2002",
+         "The Cámara's roster is the current period's only (retornarDiputadosPeriodoActual).",
+         periods=once("since-2010", "2010-01-01", ["tools/cl_rollcalls.py", "--since", "2010-01-01",
+                                                   "--budget-seconds", B], 8000),
+         hosts=("opendata.camara.cl", "tramitacion.senado.cl")),
+    Plan("ec", "votes", "ready", "Asamblea Nacional ecurul open data by legislative period",
+         "2009-07-31",
+         "Every vote and position; the member register holds every member since 2009. "
+         "Periods 6-8 were read in full by the weekly's build.",
+         periods=terms("ec_rollcalls.py", "--period",
+                       [(5, "2017-05-14", "2021-05-13", 3000), (4, "2013-05-14", "2017-05-13", 3000),
+                        (2, "2009-07-31", "2013-05-13", 3000)], extra=("--full",)),
+         hosts=("datos.asambleanacional.gob.ec",)),
+    Plan("gt", "votes", "ready", "Congreso de Guatemala: sessions and roll calls from a date",
+         "2009-03-12",
+         "Positions from 2011 (electronic voting); members: the current roster only. Behind "
+         "an Incapsula challenge: paced at 5 s, closed at the first refusal.",
+         periods=once("since-2010", "2010-01-01", ["tools/gt_rollcalls.py", "--since", "2010-01-01",
+                                                   "--budget-seconds", B], 6000),
+         hosts=("www.congreso.gob.gt",), refusals_to_close=1),
+    # Needs code, blocked, excluded, none.
+    Plan("au", "votes", "needs-code", "OpenAustralia day files (documented), handbook API",
+         "2006-02",
+         "au_rollcalls.PARLIAMENTS lists the 46th-48th only; add the 43rd (2010-09-28), 44th "
+         "(2013-11-12) and 45th (2016-08-30) with their dates and FIRST_BILL_IDS. Never "
+         "aph.gov.au / parlinfo (WAF 403).", est_requests=4000,
+         hosts=("data.openaustralia.org.au",)),
+    Plan("eu", "votes", "needs-code", "EP open data API (documented)", "2019",
+         "eu_rollcalls reads a lookback (LOOKBACK_DAYS = 60) and the 10th term's roster; it needs "
+         "a --since/--term. Roll-call positions before 2019 are in the EP's XML/PDF minutes, not "
+         "the API.", est_requests=6000, hosts=("data.europarl.europa.eu",)),
+    Plan("es", "votes", "needs-code", "Congreso de los Diputados open data", "2011",
+         "es_rollcalls.ROMAN starts at 14 (XIV, 2019); add IX-XIII and check the votaciones "
+         "files' layout for the X legislature (2011) on.", est_requests=20000,
+         hosts=("www.congreso.es",)),
+    Plan("be", "votes", "needs-code", "La Chambre plenary reports (CRI)", "1995",
+         "be_rollcalls' CRI_LIST has no legislature parameter (current only); members and "
+         "LISTDOC are parameterised. 2010 needs legislatures 52, 53, 54, 55.",
+         est_requests=6000, hosts=("www.lachambre.be",)),
+    Plan("hr", "votes", "needs-code", "Sabor pages (robots.txt asked)", "2000",
+         "hr_rollcalls.SAZIV_NODE = {11: ..., 10: ...}; the 6th-9th sazivi's node ids must be "
+         "found (docs: 9th = 170).", est_requests=12000, hosts=("www.sabor.hr",)),
+    Plan("hu", "votes", "needs-code", "Országgyűlés W-API (token HU_WAPI_TOKEN)", "1990",
+         "hu_rollcalls.days_to_read clamps to TERM_START (term 43); the karzat mirror holds "
+         "every vote since 1990 but hu_karzat_backfill filters to the term. Terms 39-42 "
+         "(2010-2026) need the clamp lifted.", est_requests=30000,
+         hosts=("www.parlament.hu",)),
+    Plan("mx", "votes", "needs-code", "SITL / Gaceta (GitHub-side: the hosts do not answer the UK)",
+         "2009",
+         "mx_rollcalls.ROMAN = {64..67} (2018 on) and the job runs on GitHub: a Mini backfill "
+         "cannot reach the hosts.", est_requests=15000),
+    Plan("do", "votes", "needs-code", "SIL API", "2020",
+         "do_rollcalls.PERIODS lists 2020-2028; the SIL holds nothing older.", est_requests=2000),
+    Plan("co", "votes", "needs-code", "datos.gov.co Senate file", "2017-02-14",
+         "The Senate file (2017-2024) is read whole already; LEGISLATURAS is hard-coded.",
+         est_requests=50),
+    Plan("sv", "votes", "needs-code", "Asamblea Legislativa vote PDFs", "2012-05-18",
+         "The 2012-2015 PDFs use a fourth layout the parser does not read; 2015-2021 untested.",
+         est_requests=7000, hosts=("www.asamblea.gob.sv",)),
+    Plan("uy", "votes", "na", "Diario de Sesiones totals", "2014",
+         "No nominal roll calls are published; uy_diario.py --all stores totals (latam-courts-"
+         "backfill UY5)."),
+    Plan("pe", "votes", "na", "", "2026",
+         "Vote PDFs are published for the 2026 chambers only; the old Diario's host is "
+         "Disallow: /."),
+    Plan("bo", "votes", "na", "", note="Bolivia publishes no roll calls."),
+    Plan("hn", "votes", "na", "", note="Honduras publishes no roll calls."),
+    Plan("pa", "votes", "na", "", note="Panama publishes no per-member votes."),
+    Plan("ar", "votes", "excluded", "senado.gob.ar actas by year", "2004",
+         "ar_rollcalls always knocks votaciones.hcdn.gob.ar (knock_votaciones); AR4 keeps the "
+         "hcdn hosts to the scheduled monitor, so a by-hand run is out until the knock can be "
+         "turned off (Senate-only --years would then be ready).", est_requests=3000),
+]
+
+# Rosters: where a votes plan reads the term's members, the members kind is
+# that plan; else what is missing.
+MEMBERS = [
+    Plan(cc, "members", "with-votes", "the term's roster, read by the votes plan")
+    for cc in ("ie", "de", "fr", "pl", "pt", "sk", "us", "ec", "sp", "ni", "it", "br")
+] + [
+    Plan("uk", "members", "needs-code", "Members API", "1800s",
+         "pull_commons_roster.py reads the current House; past members are in the Members "
+         "API (and member_service): a --since mode is needed.", est_requests=4000),
+    Plan("nl", "members", "needs-code", "Tweede Kamer OData", "2008",
+         "nl_rollcalls reads FractieZetelPersoon with TotEnMet eq null (current only).",
+         est_requests=300),
+    Plan("at", "members", "needs-code", "Parliament Filter API", "1918",
+         "at_rollcalls reads WFW_002/005 (current); listeId=10008 holds every member since 1918.",
+         est_requests=200),
+    Plan("ch", "members", "with-votes", "ws.parlament.ch MemberCouncil by period"),
+    Plan("ca", "members", "needs-code", "openparliament.ca politicians", "1994",
+         "--only roster reads the current MPs only.", est_requests=1500),
+    Plan("cl", "members", "needs-code", "Cámara opendata", "2002",
+         "retornarDiputadosPeriodoActual only.", est_requests=10),
+    Plan("gt", "members", "needs-code", "", "", "Current roster only.", est_requests=10),
+    Plan("sd", "members", "with-votes", "Senedd members from the Record's export"),
+]
+
+
+# --- WRITTEN QUESTIONS AND THE GOVERNMENT'S ANSWERS -----------------------------------
+# The collectors store only the questions on our ground, as the weeklies do;
+# the answers are read for those by the country's answer reader
+# (tools/pq_answers.py, `after` the periods, newest first, in the time left).
+
+def answers(cc):
+    return ("tools/pq_answers.py", "--cc", cc, "--budget-seconds", B)
+
+
+def chamber_years(cc, first=2010, est=0):
+    """tools/<cc>_chamber.py --only questions, a year at a time (--since/--until)."""
+    return years("{0}_chamber.py".format(cc),
+                 lambda y, s, e: ["--only", "questions", "--since", s, "--until", e,
+                                  "--budget-seconds", B], first=first, per=est)
+
+
+QUESTIONS = [
+    Plan("uk", "questions", "ready",
+         "Written Questions API, every sweep term a year at a time (the MP ledger backfill)",
+         "2014-05",
+         "The API's history starts in May 2014 (asked live on 23 October 2026: one question "
+         "tabled before 2014, 25,195 to the end of 2014); earlier written answers are in "
+         "Hansard only "
+         "(not wired). Stores ledger rows (mp_events) for questions on our ground; "
+         "backfill_pq_text.py then reads their text and answers.",
+         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500),
+         hosts=("questions-statements-api.parliament.uk",
+                "oralquestionsandmotions-api.parliament.uk"),
+         after=("tools/backfill_pq_text.py", "--limit", "2000")),
+    Plan("sp", "questions", "ready", "Holyrood open data: written questions by year",
+         "1999", "Every question kept and classified; answers for those on our ground.",
+         periods=years("sp_pull.py", lambda y, s, e: ["--year", str(y), "--questions-only"],
+                       per=2),
+         hosts=("data.parliament.scot",)),
+    Plan("ni", "questions", "ready", "AIMS questions search, back to 2008",
+         "2008", "Term-searched (on our ground); the search has no date filter, so one window "
+         "from 2010 (the window is applied after the fetch).",
+         periods=once("since-2010", "2010-01-01", ["tools/ni_pull.py", "--since", "2010-01-01"],
+                      600),
+         hosts=("data.niassembly.gov.uk", "aims.niassembly.gov.uk")),
+    Plan("sd", "questions", "ready", "record.senedd.wales written questions, walking ids back",
+         "2016-05-11",
+         "sd_pull --backfill walks back from the lowest stored id (WQ ids are dense; the store "
+         "reaches December 2020) to the floor; the Fifth Senedd (May 2016) is the floor here "
+         "because the Fourth Assembly's record is not exported.",
+         periods=once("to-2016-05", "2016-05-11", ["tools/sd_pull.py", "--backfill", "--floor",
+                                                   "2016-05-11"], 25000),
+         hosts=("record.senedd.wales",)),
+    Plan("ie", "questions", "ready", "Oireachtas API questions, by week, newest first",
+         "1997",
+         "On our ground, with the answers (ie_questions stores pq_answers itself); resumes "
+         "by the weeks read (ie_windows).",
+         periods=once("since-2010", "2010-01-01", ["tools/ie_questions.py", "--since",
+                                                   "2010-01-01", "--budget-seconds", B], 30000),
+         hosts=("api.oireachtas.ie",)),
+    Plan("ca", "questions", "ready",
+         "openparliament.ca API: written questions in the sittings' statements, 40-3 to 44-1",
+         "2010-03-03",
+         "Built and run in October 2026 (#376: 1,660 sittings, 543 on our ground); a rerun "
+         "only finishes what is left.",
+         periods=once("since-2010", "2010-01-01", ["tools/ca_openparliament.py",
+                                                   "--backfill-questions", "--since", "2010-01-01",
+                                                   "--minutes", "{minutes}"], 2000),
+         hosts=("api.openparliament.ca",)),
+    Plan("de", "questions", "ready",
+         "DIP: Vorgänge and Drucksachen (Kleine Anfragen and their Antworten) by title term",
+         "2009-10-27",
+         "On our ground by the German terms; the answers' text by pq_answers (a Drucksache). "
+         "The Bundestag blocked our address on 24 September: 5 s, closed at the first refusal.",
+         periods=once("since-2010", "2010-01-01", ["tools/de_documents.py", "--mode", "terms",
+                                                   "--since", "2010-01-01", "--pages", "60",
+                                                   "--budget-seconds", B], 4000),
+         hosts=("search.dip.bundestag.de",), refusals_to_close=1, after=answers("de")),
+    Plan("nl", "questions", "ready", "Tweede Kamer OData: Kamervragen (Zaak) by year",
+         "2008",
+         "A year a period (--until bounds the OData filter); answers by the Kamer's OData. "
+         "Asked live on 23 October 2026: 6,860 Schriftelijke vragen started by the end of "
+         "2010, the earliest in 2007.",
+         periods=chamber_years("nl", est=60), hosts=("gegevensmagazijn.tweedekamer.nl",),
+         after=answers("nl")),
+    Plan("br", "questions", "ready", "Câmara API: requerimentos de informação (RIC) by year",
+         "2001",
+         "Listed in windows within the year (--until); authors asked for those on our ground. "
+         "Asked live on 23 October 2026: 751 RICs presented in 2010.",
+         periods=chamber_years("br", est=120), hosts=("dadosabertos.camara.leg.br",),
+         after=answers("br")),
+    Plan("at", "questions", "ready", "Parliament Filter API: J/AB items (with the votes plan)",
+         "1918",
+         "The questions (J) and answers (AB) are items at_rollcalls reads per GP: run the "
+         "votes plan first; this reads the answers' text for the items on our ground.",
+         periods=once("answers", "2008-10-28", list(answers("at")), 3000),
+         hosts=("www.parlament.gv.at",)),
+    Plan("bo", "questions", "ready", "Senate peticiones de informe escrito (every page, once)",
+         "2015", "Already in latam-courts-backfill (BO4); a rerun is cheap.",
+         periods=once("all", "2015-01-01", ["tools/bo_questions.py", "--backfill"], 100),
+         hosts=("apisi.senado.gob.bo", "diputados.gob.bo")),
+    Plan("ar", "questions", "ready", "Senate asuntos entrados (senado.gob.ar only, never hcdn)",
+         "2010",
+         "Pedidos de informes in the Senate's asuntos entrados, a sitting at a time, resumed by "
+         "the sittings read; the Diputados' are hcdn (AR4) and stay out.",
+         periods=once("since-2010", "2010-01-01", ["tools/ar_chamber.py", "--only", "questions",
+                                                   "--since", "2010-01-01", "--budget-seconds",
+                                                   B], 1500),
+         hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),
+    # Not yet.
+    Plan("fr", "questions", "needs-code", "Assemblée questions dumps per legislature; Sénat SQL",
+         "2007",
+         "fr_chamber hard-codes LEG = 17 in the dumps URL and pq_answers_fr.LEGISLATURE = 17; "
+         "the Sénat's CSV is the last year only (its SQL dump since 1978 is not read). Needs a "
+         "--legislature for 13-16.", est_requests=40),
+    Plan("pl", "questions", "needs-code", "Sejm API interpelacje / zapytania", "2011-11-08",
+         "pl_chamber uses TERM = 10 in every URL and pq_answers_pl refuses term != 10; terms 7-9 "
+         "need a --term. Asked live on 23 October 2026: term 6's interpellations list is empty, "
+         "term 7's is not (term 6's votings are there).", est_requests=60000, hosts=("api.sejm.gov.pl",)),
+    Plan("it", "questions", "needs-code", "dati.camera.it SPARQL (sindacato ispettivo)", "2008",
+         "it_chamber and pq_answers_it hard-code LEG = 19; the Senate's questions are not read.",
+         est_requests=3000, hosts=("dati.camera.it",)),
+    Plan("pt", "questions", "needs-code", "Dados Abertos PerguntasRequerimentos per legislature",
+         "2009", "pt_chamber uses LEG = CURRENT_LEGISLATURE (XVII); the files exist per "
+         "legislature.", est_requests=3000),
+    Plan("be", "questions", "needs-code", "La Chambre QRVA (archive zips per legislature)", "1995",
+         "be_chamber uses LEG = CURRENT_LEGISLATURE (56) and a 45-day window.", est_requests=2000,
+         hosts=("www.lachambre.be",)),
+    Plan("hr", "questions", "needs-code", "e-Doc cards", "2011",
+         "hr_chamber walks Q_MAX = 1500 ids and pq_answers_hr.SAZIV = 11.", est_requests=20000),
+    Plan("hu", "questions", "needs-code", "W-API interpellations / written questions", "1990",
+         "Term 43 only (hu_wapi.TERM).", est_requests=20000),
+    Plan("sk", "questions", "needs-code", "NR SR open data interpellations", "1994",
+         "sk_rollcalls reads interpellations per --term (with the votes plan) but "
+         "pq_answers_sk.TERM = 9.", est_requests=500),
+    Plan("eu", "questions", "needs-code", "EP open data: parliamentary questions", "2009",
+         "eu_pqs reads the current year only (LIST.format(today[:4])); a --year is needed.",
+         est_requests=3000, hosts=("data.europarl.europa.eu",)),
+    Plan("es", "questions", "needs-code", "Congreso open data", "2011",
+         "No Spanish questions collector exists.", est_requests=20000),
+    Plan("ch", "questions", "needs-code", "ws.parlament.ch Business (interpellations)", "1995",
+         "Questions are businesses: ch_rollcalls' pull_businesses ignores --period on a "
+         "non-empty store.", est_requests=3000),
+    Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
+         "The file holds the current legislature only."),
+    Plan("pe", "questions", "needs-code", "Congreso API", "2021",
+         "pe_questions has PERIOD = 2026 and no period argument.", est_requests=2000),
+    Plan("au", "questions", "blocked", "aph.gov.au Questions on Notice", "",
+         "Only on www.aph.gov.au / parlinfo, which refuse us (WAF 403); OpenAustralia has no "
+         "written questions."),
+    Plan("us", "questions", "na", "", "",
+         "Congress has no written parliamentary questions."),
+]
+
+
+def all_plans():
+    """Every plan, keyed (cc, kind)."""
+    out = {}
+    for p in VOTES + MEMBERS + QUESTIONS:
+        out[(p.cc, p.kind)] = p
+    return out

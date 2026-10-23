@@ -101,6 +101,15 @@ floors:
     refs: ["div:c2058:aye", "div:c243:aye"]
     floor: -2
     note: "FIXED at -- : voted to decriminalise abortion"
+  # Chris, 23 Oct 2026: a member who voted against decriminalisation (No on
+  # New Clause 1, division 2058) AND for the Abortion (Northern Ireland)
+  # Regulations 2021 (Aye, division 1022) is a mixed record: 0, whatever
+  # else is on the record (Tom Tugendhat was + under the NI cap). Both
+  # lobbies are needed; the decriminalisation floor above comes first.
+  - area: 1
+    refs_all: ["div:c2058:no", "div:c1022:aye"]
+    floor: 0
+    note: "FIXED at 0 : mixed record - voted against decriminalising abortion (NC1, 2025) but for the Northern Ireland abortion regulations (2021)"
 
 # Areas collated in the ledger but NOT turned into 5CA sheets (Christopher,
 # 2026-08-05). Migration evidence keeps accruing for MP intelligence,

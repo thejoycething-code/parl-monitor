@@ -1,0 +1,49 @@
+#!/bin/bash
+# Everything we record, back to 1 January 2010, a country and a kind at a
+# time, BY HAND on the Mac Mini, repeatedly until the log says nothing is
+# left (23 October 2026: Chris, "backfill everyone back to 2010" ... "I mean
+# votes and everything we record"). Not a feed and not scheduled (no plist,
+# no workflow): Claude or Chris starts it, one run at a time.
+#
+#   cd ~ && HB_COUNTRY=pl HB_KIND=votes JOB_TIMEOUT=15600 nohup \
+#     ~/runner/parl-monitor/tools/mini_run.sh history-backfill \
+#     >> ~/runner/logs/history-backfill.log 2>&1 &
+#
+#     HB_COUNTRY    the edition's code (required): uk sp sd ni ie de fr nl pl ...
+#     HB_KIND       votes | members | questions | speeches | bills | committees |
+#                   secondary | petitions | registers (required)
+#     HB_SINCE      back to this date (default 2010-01-01)
+#     HB_MINUTES    the clock (default 240); keep JOB_TIMEOUT above it with
+#                   about twenty minutes to publish
+#     HB_FORCE_HOURS=1  run a plan with quiet hours (Germany's abgeordnetenwatch:
+#                   22:00-06:00 London) outside them
+#
+# tools/history_backfill.py runs the country's EXISTING collector period by
+# period (a term, a legislature, a session, a year; src/history_plans.py),
+# newest first, skipping the periods history_backfill_progress marks done,
+# one request at a time: 2 s between requests to a host at least, 5 s or
+# more for a host that refused us before, never a blocked host (the
+# Canadian House's, aph.gov.au), a cap per host per run, Retry-After
+# honoured, and the run stops at a host the breaker closes. Exit 3: stored
+# what it could, with gaps. `--status` / `--estimate` / `--inventory` print
+# what is left, what it costs and what the store holds. Then the raw archive
+# and the store are published, as every collector's job. Never beside
+# another job that writes the store (mini_run's lock).
+set -o pipefail
+cd "$(dirname "$0")/.."
+# Its own heartbeat, never a weekly's (tools/coverage.py ON_DEMAND).
+export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-History backfill}"
+export PYTHONUNBUFFERED=1
+: "${HB_COUNTRY:?HB_COUNTRY=<cc> is required}"
+: "${HB_KIND:?HB_KIND=<kind> is required}"
+python3 tools/raw_state.py --pull || exit 1
+
+rc=0
+python3 tools/history_backfill.py --country "$HB_COUNTRY" --kind "$HB_KIND" \
+  --since "${HB_SINCE:-2010-01-01}" --minutes "${HB_MINUTES:-240}" || rc=$?
+
+# The archive before the store; both merge, never clobber. A failed publish
+# is a failure whatever the backfill said.
+python3 tools/raw_state.py --push || rc=1
+python3 tools/db_state.py --push || rc=1
+exit $rc

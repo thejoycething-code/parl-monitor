@@ -256,6 +256,7 @@ SCHEMA = (
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
 # the shared shape (src/courts.py); written only by tools/country_courts.py ie.
 from src import courts as _courts  # noqa: E402
+from src import db  # noqa: E402
 
 SCHEMA = SCHEMA + _courts.schema("ie")
 
@@ -378,5 +379,5 @@ def record_week(conn, feed, week_of, status, records, items, ours, by_area, toda
 
 def stamp(conn, heartbeat, today, note):
     """A STEP heartbeat in source_runs (tools/coverage.py AWAITING_FIRST_RUN)."""
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (heartbeat, today, os.environ.get("GITHUB_RUN_ID"), note))
+    db.step_heartbeat(conn, heartbeat, today,
+                      note)
