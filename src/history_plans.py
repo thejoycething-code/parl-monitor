@@ -519,7 +519,11 @@ QUESTIONS = [
          "2010",
          "Pedidos de informes in the Senate's asuntos entrados, a sitting at a time, resumed by "
          "the sittings read; the Diputados' are hcdn (AR4) and stay out.",
-         periods=once("since-2010", "2010-01-01", ["tools/ar_chamber.py", "--only", "questions",
+         # 'since-2010-ae2': the first pass ('since-2010') read every sitting before the
+         # recent layout as 0 pedidos and was marked done; the new label is a fresh,
+         # pending period, and ar_chamber re-reads each sitting read by an older reader
+         # (READER) (23 October 2026: Chris, 'Do whatever else is possible for parity').
+         periods=once("since-2010-ae2", "2010-01-01", ["tools/ar_chamber.py", "--only", "questions",
                                                    "--since", "2010-01-01", "--budget-seconds",
                                                    B], 1500),
          hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),

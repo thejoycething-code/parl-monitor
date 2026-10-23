@@ -12,6 +12,12 @@ Fixtures in tests/fixtures/speeches_questions/, all real replies, trimmed:
   ar-vt-0924.txt.gz      the text layer of the Senate's versión taquigráfica of
                          24 September 2026, its first 120,000 characters
   ar-ae-0924.txt.gz      the text layer of that sitting's Asuntos Entrados
+  ar-ae-20111102.txt.gz  the text layers of the Asuntos Entrados of 2 November
+  ar-ae-20141022.txt.gz  2011, 22 October 2014 and 17 July 2019 (the older
+  ar-ae-20190717.txt.gz  layout: PROYECTOS PRESENTADOS, senators' headers), each
+                         its cover and everything from ASUNTOS PARTICULARES on
+                         (23 October 2026: Chris, 'Do whatever else is possible
+                         for parity')
 """
 
 import gzip
@@ -291,6 +297,122 @@ class ArgentinaTests(unittest.TestCase):
         g = next(g for g in got if g["number"] == "1618")
         self.assertEqual(g["type"], "PC")
         self.assertEqual(g["senators"], "MORENO")
+
+
+class ArgentinaOlderAsuntosTests(unittest.TestCase):
+    """The history backfill read every sitting before the recent layout as 0
+    pedidos (23 October 2026: Chris, 'Do whatever else is possible for parity')."""
+
+    @classmethod
+    def setUpClass(cls):
+        import ar_chamber
+        cls.ar = ar_chamber
+
+    def by_number(self, name):
+        return {g["number"]: g for g in self.ar.requests_in(fixture(name))}
+
+    def test_every_project_is_read_in_each_layout(self):
+        import re
+        for name in ("ar-ae-20111102.txt.gz", "ar-ae-20141022.txt.gz", "ar-ae-20190717.txt.gz",
+                     "ar-ae-0924.txt.gz"):
+            text = fixture(name)
+            section = self.ar.senadores_section(text)
+            self.assertTrue(section, name)
+            numbers = re.findall(r"(?m)^\s*S\s*\.\s*(\d[\d.]*)\s*/\s*\d{2}\b", section)
+            got = self.ar.entries_in(text)
+            self.assertEqual(len(got), len(numbers), name)
+            self.assertTrue(all(e["senators"] for e in got), name)
+
+    def test_2014_headers_and_participles(self):
+        got = self.by_number("ar-ae-20141022.txt.gz")
+        self.assertGreater(len(got), 40)
+        self.assertEqual(got["2936"]["senators"], "MARINO")       # "Del Senador MARINO:" header
+        self.assertTrue(got["2936"]["words"].startswith("solicitando informes"))
+        self.assertEqual(got["2940"]["senators"], "ELIAS DE PEREZ")
+        self.assertEqual(got["2978"]["senators"], "CIMADEVILLA y MORALES")
+        self.assertEqual(got["2978"]["type"], "PC")
+
+    def test_2011_shared_intro_and_broken_words(self):
+        got = self.by_number("ar-ae-20111102.txt.gz")
+        self.assertGreater(len(got), 30)
+        self.assertEqual(got["2323"]["senators"], "PEREZ ALSINA")
+        self.assertIn("Ruta Nacional", got["2323"]["words"])       # the intro carried down
+        self.assertTrue(got["2323"]["words"].startswith("solicitando informes sobre"))
+        everything = {e["number"]: e for e in self.ar.entries_in(fixture("ar-ae-20111102.txt.gz"))}
+        self.assertEqual(everything["2099"]["senators"], "CANO")   # "del Se nador CANO"
+        self.assertEqual(everything["2229"]["kind"], "ley")
+
+    def test_2019_and_the_recent_grouped_header(self):
+        got = self.by_number("ar-ae-20190717.txt.gz")
+        self.assertEqual(got["1483"]["senators"], "CATALFAMO")      # "que so licita informes"
+        recent = {e["number"]: e for e in self.ar.entries_in(fixture("ar-ae-0924.txt.gz"))}
+        self.assertEqual((recent["1603"]["kind"], recent["1603"]["senators"]), ("ley", "CAPITANICH"))
+
+    def test_listing_prefers_the_pdf_and_encodes_names(self):
+        rows = [{"URL": "https://www.senado.gov.ar/parlamentario/parlamentaria/sesion02-11-11.pdf/"
+                        "downloadEntrados", "FECHA REUNION": "2011-11-02"},
+                {"URL": "https://www.senado.gov.ar/parlamentario/parlamentaria/sesion02-11-11.doc/"
+                        "downloadEntrados", "FECHA REUNION": "2011-11-02"},
+                {"URL": "https://www.senado.gov.ar/parlamentario/parlamentaria/SESION 17-09-14.pdf/"
+                        "downloadEntrados", "FECHA REUNION": "2014-09-17"},
+                {"URL": "https://www.senado.gov.ar/parlamentario/parlamentaria/miniSesión01-06-2016"
+                        ".pdf/downloadEntrados", "FECHA REUNION": "2016-06-01"},
+                {"URL": "https://www.senado.gov.ar/parlamentario/parlamentaria/sesiónesp01-06-2016"
+                        ".pdf/downloadEntrados", "FECHA REUNION": "2016-06-01"},
+                {"URL": "https://www.senado.gov.ar/x/old.pdf/downloadEntrados",
+                 "FECHA REUNION": "2009-12-01"}]
+        got = dict(self.ar.asuntos(rows, "2010-01-01"))
+        self.assertEqual(sorted(got), ["2011-11-02", "2014-09-17", "2016-06-01"])
+        self.assertEqual(len(got["2011-11-02"]), 1)
+        self.assertIn(".pdf/", got["2011-11-02"][0])
+        self.assertIn("SESION%2017-09-14.pdf", got["2014-09-17"][0])
+        self.assertTrue(got["2014-09-17"][0].startswith("https://www.senado.gob.ar/"))
+        self.assertEqual(len(got["2016-06-01"]), 2)
+        self.assertIn("miniSesi%C3%B3n01", got["2016-06-01"][0])
+
+    def test_a_sitting_read_by_the_older_reader_is_read_again(self):
+        import json
+
+        conn = store()
+        cs.mark_read(conn, "ar", "ae/2014-10-22", "questions", "2014-10-22", None, 0, 0, 1000,
+                     "2026-10-22")                                   # the first reader: 0
+        cs.mark_read(conn, "ar", "ae/2019-07-17", "questions", "2019-07-17", self.ar.READER, 51,
+                     3, 1000, "2026-10-22")                          # already re-read
+        asked = []
+        texts = {"sesion22-10-14": fixture("ar-ae-20141022.txt.gz")}
+
+        class Client:
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                if "DatosAbiertos" in url:
+                    return json.dumps({"table": {"rows": [
+                        {"URL": "https://www.senado.gov.ar/parlamentario/parlamentaria/"
+                                "sesion22-10-14.pdf/downloadEntrados", "FECHA REUNION": "2014-10-22"},
+                        {"URL": "https://www.senado.gov.ar/parlamentario/parlamentaria/"
+                                "sesionordinaria17-07-19.pdf/downloadEntrados",
+                         "FECHA REUNION": "2019-07-17"}]}}).encode()
+                return b"%PDF-1.4 sesion22-10-14"
+
+        run = Recorder("ar", conn)
+        run.client = Client()
+        run.since = "2010-01-01"
+        real = self.ar.pdf_text
+        self.ar.pdf_text = lambda raw: texts["sesion22-10-14"]
+        try:
+            self.ar.questions(run)
+        finally:
+            self.ar.pdf_text = real
+        self.assertEqual(len(asked), 2)                    # the list, then 2014 only
+        self.assertIn("sesion22-10-14", asked[1])
+        self.assertEqual(cs.read_state(conn, "ar", "ae/2014-10-22"), (self.ar.READER, "read"))
+        segments = conn.execute("SELECT segments FROM ar_record_reads WHERE doc_id=?",
+                                ("ae/2014-10-22",)).fetchone()[0]
+        self.assertGreater(segments, 40)
+
+    def test_backfill_period_is_fresh(self):
+        from src import history_plans
+        plan = history_plans.all_plans()[("ar", "questions")]
+        self.assertEqual([p.label for p in plan.periods], ["since-2010-ae2"])
 
 
 class HungaryTests(unittest.TestCase):
