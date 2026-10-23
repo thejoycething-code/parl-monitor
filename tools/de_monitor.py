@@ -967,38 +967,76 @@ def countdown(conn, today, vgs=None):
             "board_next": board_next, "inherited": inherited}
 
 
+ANSWERED_QUESTION_TYPES = KEY_QUESTION_TYPES + ("Schriftliche Frage", "Mündliche Frage")
+
+
+def stored_answers(conn):
+    """{vorgang id: pq_answers row} for the Bundestag's questions whose answer
+    src/pq_answers_de.py has read from DIP; {} when the store has none."""
+    if conn is None:
+        return {}
+    try:
+        rows = conn.execute("SELECT question_key, status, answered, due, ministry, answered_by, asker, "
+                            "key_line, url FROM pq_answers WHERE cc='de'").fetchall()
+    except Exception:                                   # noqa: BLE001 - pre-migration store
+        return {}
+    return {str(r["question_key"]): dict(r) for r in rows}
+
+
 def key_questions(vgs, today, limit=6, conn=None):
-    """Kleine and Große Anfragen on our ground dated in the last three weeks,
-    scored 2 or 3 by the judge (unscored: tier 1 counts 2), one Fraktion's
-    questions of one day on one area as one row, best first; as
-    src/country_countdown.render_key_questions reads them. With `conn`, a
-    row's why is the session judge's two-sentence line where written
-    (src/country_whylines.py, 19 October 2026)."""
+    """Key questions, as the UK's (src/countdown.key_questions): the questions
+    on our ground the Federal Government ANSWERED in the last three weeks, and
+    the Kleine and Große Anfragen dated in them, scored 2 or 3 by the judge
+    (unscored: tier 1 counts 2), one asker's questions of one day on one area
+    as one row, best first; as src/country_countdown.render_key_questions
+    reads them. With `conn`, a row's why is the session judge's two-sentence
+    line where written (src/country_whylines.py, 19 October 2026).
+
+    THE ANSWERS (23 October 2026: Chris, 'Do whatever else is possible for
+    parity'). The 441 answers src/pq_answers_de.py has read from DIP (the
+    Antwort Drucksache of a Kleine or Große Anfrage, a Schriftliche Frage's
+    block in the week's collected Drucksache, a Mündliche Frage's turn in the
+    Plenarprotokoll) now reach the block: a Schriftliche or Mündliche Frage
+    answered in the window is a row, dated by its answer, under the member
+    who asked, and every row carries the answering ministry and the answer's
+    key line, one sentence verbatim (never the answer: CLAUDE.md)."""
     since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=21)).isoformat()
+    answers = stored_answers(conn)
     picked = []
     for r in vgs:
-        if (r["vorgangstyp"] or "") not in KEY_QUESTION_TYPES or hidden_only(r):
+        typ = (r["vorgangstyp"] or "")
+        if typ not in ANSWERED_QUESTION_TYPES or hidden_only(r):
             continue
+        a = answers.get(str(r["vorgang_id"]))
+        got = a if a and a["status"] in ("answered", "partial") and a["answered"] else None
         d = str(r["datum"] or "")[:10]
-        if not d or d < since or d > today:
+        if got and since <= got["answered"][:10] <= today:
+            d = got["answered"][:10]
+        elif typ not in KEY_QUESTION_TYPES or not d or d < since or d > today:
             continue
         s = _score(r)
         s = s if s is not None else (2 if r["tier"] == 1 else 1)
         if s >= 2:
-            picked.append((s, d, r))
+            picked.append((s, d, r, a))
     clusters, index = [], {}
-    for s, d, r in sorted(picked, key=lambda x: (-x[0], x[1])):
-        asker = oneline(r["initiative"] or "")
+    for s, d, r, a in sorted(picked, key=lambda x: (-x[0], x[1])):
+        asker = oneline(r["initiative"] or "") or oneline((a or {}).get("asker") or "")
         area = (visible_areas(r) or [0])[0]
         k = (asker.lower() or str(r["vorgang_id"]), d, area)
         c = index.get(k)
         if c is None:
+            answered = "beantwortet" == (r["stand"] or "").strip().lower() or (
+                a is not None and a["status"] in ("answered", "partial"))
             c = {"date": d, "asker": asker, "party": "", "addressee": "",
-                 "answered": "answered" if "beantwortet" == (r["stand"] or "").strip().lower() else None,
+                 "answered": "answered" if answered else None,
                  "score": s, "url": _dip(r["vorgang_id"], r["titel"]), "why": _why(r).strip() or None,
-                 "areas": visible_areas(r), "refs": [], "titles": [], "where": "BUNDESTAG"}
+                 "areas": visible_areas(r), "refs": [], "titles": [], "where": "BUNDESTAG",
+                 "answer": None}
             index[k] = c
             clusters.append(c)
+        if a is not None and (c["answer"] is None or (a.get("key_line") and not c["answer"].get("key_line"))):
+            c["answer"] = {"status": a["status"], "answered": a["answered"], "due": a["due"],
+                           "ministry": a["ministry"], "key_line": a["key_line"]}
         c["refs"].append(str(r["vorgang_id"]))
         t = _clip(oneline(r["titel"]), 160)
         if t and t not in c["titles"]:
@@ -1081,8 +1119,9 @@ def _render_edition(conn, today, review=None, draft_until=None):
     block = ccd.render_key_questions(kq)
     if block:
         out.append(block.replace("several from one member on one day as one row",
-                                 "Kleine and Große Anfragen, several from one Fraktion on one day "
-                                 "as one row"))
+                                 "Kleine and Große Anfragen and the questions the Federal Government "
+                                 "answered, several from one Fraktion or member on one day as one row, "
+                                 "each with the answer's key line where DIP's answer has been read"))
     pets = take("Open for co-signature")
     if pets:
         pets[0] = pets[0].replace("## Open for co-signature", "## Petitions · open for co-signature", 1)
@@ -1162,8 +1201,8 @@ def countdown_notes(conn, today, cdn, pub_note, kq):
                  "row itself); a row with no score shows on its tier and is never a big date."
                  .format(judged, len(rows), cdn["inherited"]))
     if not kq:
-        notes.append("Key questions: no Kleine or Große Anfrage on our ground scored 2 or 3 (or "
-                     "tier 1 while unread) in the last three weeks.")
+        notes.append("Key questions: no Kleine or Große Anfrage, and no question answered, on our "
+                     "ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.")
     return notes
 
 
