@@ -133,12 +133,15 @@ VOTES = [
                        extra=("--parliament", "5")),
          hosts=("www.abgeordnetenwatch.de",), quiet_hours=(22, 6)),
     Plan("fr", "votes", "ready",
-         "Assemblée open data: Scrutins and AMO zips per legislature",
+         "Assemblée open data: Scrutins and Dossiers zips per legislature, AMO30 for the voters",
          "2012-06-20",
-         "The collector's path serves the 16th and 17th legislatures only. The 15th and 14th "
-         "zips are named Scrutins_XV / Scrutins_XIV (tools/fr_rollcalls.SCRUTINS needs the "
-         "suffix); the 13th (2007-2012) has no scrutins in open data.",
-         periods=terms("fr_rollcalls.py", "--legislature", [(16, "2022-06-22", "2024-06-09", 6)],
+         "The 15th and 14th are read from their archived zips (Scrutins_XV, Dossiers_Legislatifs_"
+         "XIV ...; tools/fr_rollcalls.ARCHIVED): offline on 23 October 2026 they gave 4,417 and "
+         "1,354 scrutins (the 14th's file stops at 24 November 2016). The 13th (2007-2012) has "
+         "no scrutins in open data, so 2010 to June 2012 cannot be filled.",
+         periods=terms("fr_rollcalls.py", "--legislature", [(16, "2022-06-22", "2024-06-09", 6),
+                                                            (15, "2017-06-21", "2022-06-21", 4),
+                                                            (14, "2012-06-20", "2017-06-20", 4)],
                        budget=False),
          hosts=("data.assemblee-nationale.fr",)),
     Plan("nl", "votes", "ready", "Tweede Kamer OData: Besluit/Stemming from a date",
@@ -187,15 +190,25 @@ VOTES = [
                        extra=("--no-businesses",)),
          hosts=("ws.parlament.ch",)),
     Plan("it", "votes", "ready",
-         "dati.senato.it SPARQL by legislature (Senate votes and positions)",
+         "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), dati.camera.it SPARQL (16th, 17th)",
          "2008-04-29",
-         "Senate only (--no-camera): the Camera side reads the 19th legislature only "
-         "(CAMERA_LEGISLATURE_START). The Senate is paced at 5 s and closed at its first refusal.",
-         periods=terms("it_rollcalls.py", "--legislature",
-                       [(18, "2018-03-23", "2022-10-12", 1500), (17, "2013-03-15", "2018-03-22", 1500),
-                        (16, "2008-04-29", "2013-03-14", 1500)],
-                       extra=("--no-camera", "--positions-chamber", "senato")),
-         hosts=("dati.senato.it",), refusals_to_close=1),
+         "Each legislature twice: the Senate (--no-camera), paced at 5 s and closed at its first "
+         "refusal, then the Camera (--no-senate). Openpolis lists the 18th's Camera votes and "
+         "none of the 17th's (asked 23 October 2026), so the 16th and 17th read dati.camera.it "
+         "(IT_CAMERA_SOURCE=camera), which answered 502 that day: the first run says.",
+         periods=tuple(
+             p for leg, s, e in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
+                                 (16, "2008-04-29", "2013-03-14"))
+             for p in (
+                 Period("senato-{0}".format(leg), s, e,
+                        ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-camera",
+                         "--positions-chamber", "senato", "--budget-seconds", B), 1500),
+                 Period("camera-{0}".format(leg), s, e,
+                        ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-senate",
+                         "--positions-chamber", "camera", "--budget-seconds", B), 8000,
+                        env=None if leg == 18 else {"IT_CAMERA_SOURCE": "camera"}))),
+         hosts=("dati.senato.it", "dati.camera.it", "service.opdm.openpolis.io"),
+         refusals_to_close=1),
     Plan("sk", "votes", "ready",
          "NR SR open data (/opendata/ only): votes, prints and members by term",
          "1994",

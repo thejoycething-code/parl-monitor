@@ -119,6 +119,7 @@ class Period:
     argv: tuple                   # the collector's command, from the repo root;
                                   # '{budget}' becomes the seconds this period may take
     est_requests: int = 0         # the plan's estimate for this period
+    env: dict = None              # extra environment for this period's collector
 
 
 @dataclass
@@ -340,7 +341,9 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
             log("  {0} {1} {2} ({3} to {4}): {5}".format(
                 plan.cc, plan.kind, p.label, p.start, p.end or "now", " ".join(argv)))
             t0 = clock()
-            rc, out = runner(argv, pacing_env(plan, counts, cap), left, log)
+            env = pacing_env(plan, counts, cap)
+            env.update(p.env or {})
+            rc, out = runner(argv, env, left, log)
             status, stop = outcome(rc, out)
             record(conn, plan, p, status, rc, clock() - t0, last_line(out))
             ran += 1
