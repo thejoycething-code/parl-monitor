@@ -4,8 +4,10 @@
     data = us_profiles.build(conn, entries, bill_entries, area_names)
 
 Christopher (9 October 2026) asked for member profiles and vote pages with
-parity to the UK, starting with the US. tools/make_us_votes.py renders this
-into partner_site/us-votes.html; nothing here fetches, posts or writes.
+parity to the UK, starting with the US. src/older_vote_pages.py gives this
+to the shared template, partner_site/us-votes.html (tools/make_country_votes.py;
+until 23 October 2026 tools/make_us_votes.py rendered it on a template of its own) (23 October 2026: Chris, 'Move them onto the shared template');
+nothing here fetches, posts or writes.
 
 WHAT A PROFILE HOLDS: identity (Bioguide, party, state and district, chamber,
 in office or not) and the member's record ON OUR GROUND only:

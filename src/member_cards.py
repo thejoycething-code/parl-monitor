@@ -21,8 +21,8 @@ UK card for them, in two halves:
 
 Each vote page keeps its own data and its own tallies (the shapes differ:
 src/country_votes.py for the 21 countries on templates/country-votes.html,
-and the older editions' own tools for Australia, Ireland, the US, Germany
-and the EU), and calls memberCard with what it has; this module never
+and, since 23 October 2026 (Chris, 'Move them onto the shared template'),
+the older editions too through src/older_vote_pages.py), and calls memberCard with what it has; this module never
 re-derives a vote.
 
 FIELDS, per member key (all optional):

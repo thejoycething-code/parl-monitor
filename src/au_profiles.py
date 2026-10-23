@@ -6,8 +6,9 @@ from the store alone.
 
 Christopher (9 October 2026) asked for member profiles and public vote pages
 for Ireland and Australia once the US version was merged. This is the US
-build (src/us_profiles.py) on the Australian store. tools/make_au_votes.py
-renders it into partner_site/au-votes.html; nothing here fetches, posts or
+build (src/us_profiles.py) on the Australian store. src/older_vote_pages.py
+gives it to the shared template, partner_site/au-votes.html (tools/make_au_votes.py
+rendered it on its own template until then) (23 October 2026: Chris, 'Move them onto the shared template'); nothing here fetches, posts or
 writes.
 
 WHAT A PROFILE HOLDS: identity (OpenAustralia person ID, the APH Handbook's

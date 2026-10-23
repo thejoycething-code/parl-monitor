@@ -10,7 +10,8 @@ Chris's decision of 20 October 2026 (branch country-member-records): keep
 US financial disclosures in, the US analogue of the UK's register of
 members' financial interests, into the shared mi_interests table (cc 'us',
 source 'us-fd'), shown on the US member pages (src/us_profiles.py,
-templates/us-votes.html).
+templates/us-votes.html until 23 October 2026; since then the shared
+template's member section, src/older_vote_pages.py).
 
 THE LAW, SHOWN WHEREVER THE DATA IS. 5 U.S.C. 13107(c) makes it unlawful to
 obtain or use these reports for any commercial purpose (other than news

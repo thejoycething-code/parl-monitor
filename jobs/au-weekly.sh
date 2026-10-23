@@ -134,14 +134,11 @@ fi
 # never a lost week.
 python3 tools/au_5ca.py --all || echo "  [gap] the 5CA sheets failed; last week's stand"
 
-# The vote tracker and member profiles (tools/make_au_votes.py ->
-# partner_site/au-votes.html and docs/au-votes.html): offline, from the same
-# store, seconds, AFTER the 5CA step because profiles show 5CA placements and
-# both read config/au_stance.yaml the same way. Directions only from SIGNED
-# readings; with none signed the page shows the record and labels nobody.
-# Committed with this run; the partner site ships it at its next deploy.
-python3 tools/make_au_votes.py \
-  || echo "  [gap] the Australian vote tracker failed to build; last week's page stands"
+# The vote page (partner_site/au-votes.html) is no longer built here (23 October 2026: Chris, 'Move them onto the shared template'):
+# tools/make_country_votes.py writes it on the shared template
+# (src/older_vote_pages.py) at every deploy (jobs/deploy-tracker.sh) and in the
+# Sunday editions-session-judge job. tools/make_au_votes.py and the docs/ copy
+# are gone.
 
 TODAY=$(date +%Y-%m-%d)
 # Government consultations and publications (tools/gov_docs_step.sh,

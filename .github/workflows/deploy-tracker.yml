@@ -99,7 +99,7 @@ jobs:
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "bot@parl-monitor.invalid"
-          git add data/raw.json partner_site/uk-votes.html partner_site/sp-votes.html partner_site/sd-votes.html partner_site/ni-votes.html partner_site/eu-votes.html 2>/dev/null || true
+          git add data/raw.json partner_site/uk-votes.html partner_site/sp-votes.html partner_site/sd-votes.html partner_site/ni-votes.html partner_site/eu-votes.html partner_site/de-votes.html partner_site/us-votes.html partner_site/ie-votes.html partner_site/au-votes.html 2>/dev/null || true
           # Onside choices and requests made on the site (debate packs items 1 and 2).
           git add data/packs/*/checklist.md data/packs/*/site-inputs.json data/packs/*/votes.json 2>/dev/null || true
           # Each country's tracker snapshot, so "What changed since last Monday"

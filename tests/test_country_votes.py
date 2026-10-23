@@ -394,4 +394,6 @@ class OlderEditions(unittest.TestCase):
             self.assertNotIn("ar-votes.html", fh.read())
         with open(os.path.join(site, "bill-timelines.html"), encoding="utf-8") as fh:
             self.assertIn('<h2 id="us">United States</h2>', fh.read())
-        self.assertFalse(os.path.exists(os.path.join(site, "us-votes.html")))  # its own tool's
+        # (23 October 2026: Chris, 'Move them onto the shared template'): the US page is the shared
+        # builder's now (src/older_vote_pages.py); it was its own tool's.
+        self.assertTrue(os.path.exists(os.path.join(site, "us-votes.html")))

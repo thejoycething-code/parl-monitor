@@ -20,7 +20,9 @@ from src import member_cards as mc  # noqa: E402
 
 # templates/eu-votes.html went with the old EU tracker (23 October 2026: Chris, "Remove the partner vote trackers"): the EU
 # page is country-votes now.
-TEMPLATES = ("country-votes", "au-votes", "ie-votes", "us-votes", "de-votes")
+# (23 October 2026: Chris, 'Move them onto the shared template'): au-, ie-, us- and de-votes
+# templates are gone; their pages are the shared template's.
+TEMPLATES = ("country-votes",)
 
 
 def _store():

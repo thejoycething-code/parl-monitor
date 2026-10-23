@@ -236,8 +236,10 @@ class UsGroups(unittest.TestCase):
         self.assertEqual(us_profiles.member_groups(sqlite3.connect(":memory:"), {"S001": 0}), {})
 
     def test_the_template_draws_them(self):
-        page = open(os.path.join(ROOT, "templates", "us-votes.html"), encoding="utf-8").read()
-        self.assertIn("DATA.groups", page)
+        # (23 October 2026: Chris, 'Move them onto the shared template'): templates/us-votes.html is
+        # gone; the seats are the shared template's member sections.
+        page = open(os.path.join(ROOT, "src", "older_vote_pages.py"), encoding="utf-8").read()
+        self.assertIn('old.get("groups")', page)
         self.assertIn("Caucus officer seats", page)
         self.assertIn("ON OUR GROUND", page)
 

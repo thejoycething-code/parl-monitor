@@ -5,8 +5,9 @@
 
 Christopher (9 October 2026) asked for member profiles and public vote pages
 for Ireland and Australia once the US version was merged. This is the US
-build (src/us_profiles.py) on the Oireachtas store. tools/make_ie_votes.py
-renders it into partner_site/ie-votes.html; nothing here fetches, posts or
+build (src/us_profiles.py) on the Oireachtas store. src/older_vote_pages.py
+gives it to the shared template, partner_site/ie-votes.html (tools/make_ie_votes.py
+rendered it on its own template until then) (23 October 2026: Chris, 'Move them onto the shared template'); nothing here fetches, posts or
 writes.
 
 WHAT A PROFILE HOLDS: identity (memberCode, party, constituency or Seanad

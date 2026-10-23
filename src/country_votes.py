@@ -8,9 +8,9 @@
 
     python3 tools/make_country_votes.py         # the weekly step
 
-What the UK, Germany, the US, Ireland and Australia have on the partner site
-(tools/make_vote_tracker.py, make_de_votes.py, make_us_votes.py,
-make_ie_votes.py, make_au_votes.py), for every new country whose store holds
+What the UK, Germany, the US, Ireland and Australia had on the partner site
+(their own builders until October 2026; all on this template since 23
+October 2026), for every new country whose store holds
 member-level or party-group votes: Italy, Switzerland, France, the
 Netherlands, Belgium, Austria, Portugal, Poland, Slovakia, Croatia, Spain,
 Hungary, Brazil, Argentina, Mexico, Chile, Peru, Ecuador, the Dominican
@@ -99,9 +99,10 @@ is CONFIRMED only when readings5ca.status says so; one signed as evidence
 only (placeable: false) shows "evidence only", with no direction.
 
 THE OLDER EDITIONS AND ARGENTINA (additive, 21 October 2026; UK-parity
-work package 7). Germany, the US, Ireland and Australia keep their own vote
-pages (OWN_TOOL; the EU's own tracker was removed on 23 October 2026, Chris:
-"Remove the partner vote trackers", and its page is built here), but their bills now join bill-timelines.html and the tracker
+work package 7). Germany, the US, Ireland and Australia's vote pages are now
+built on this template too (ADAPTED, src/older_vote_pages.py; 23 October
+2026: Chris, 'Move them onto the shared template'; the EU's own tracker was
+removed the same day and its page is built here), and their bills join bill-timelines.html and the tracker
 sidecar (OLDER, beside timelines(): watched, on our ground in the current
 parliament's bill table, or voted on in a vote on our ground; with their own
 schedules and the edition's votes). The page lists at most PAGE_MAX_BILLS a
@@ -139,9 +140,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Every country with member-level or party-group votes (Uruguay's profiles
 # hold questions only: no votes we can reach).
-# Germany has its own vote page (tools/make_de_votes.py, partner_site/de-votes.html,
-# since September 2026); its profile spec (16 October 2026) must not make a
-# second page under the same name (OWN_PAGE, additive).
+# Germany's vote page is built by src/older_vote_pages.py (ADAPTED below; it
+# had its own tool, tools/make_de_votes.py, from September 2026 until 23
+# October 2026), which keeps the sitting-member bridge and the reading states;
+# its profile spec (16 October 2026) must not make a second page under the
+# same name (OWN_PAGE, additive).
 OWN_PAGE = ("de",)
 COUNTRIES = tuple(cc for cc, s in mp.SPECS.items() if s.positions is not None
                   and cc not in OWN_PAGE)
@@ -863,9 +866,9 @@ def sk_slovlex(conn, bills, wl):
 
 # --- the older editions (21 October 2026) ----------------------------------------------
 #
-# Germany, the US, Ireland, Australia and the EU have had vote pages of their
-# own since before this module (tools/make_de_votes.py, make_us_votes.py,
-# make_ie_votes.py, make_au_votes.py, make_eu_votes.py), so they are not in
+# Germany, the US, Ireland, Australia and the EU had vote pages of their
+# own from before this module (their own tools until 23 October 2026, when
+# all moved onto this template: ADAPTED below), so they are not in
 # COUNTRIES and, until this date, their bills were in no bill timeline: the
 # UK-parity audit found them on tracker item pages only, and the country
 # trackers (src/country_site.py) fell back to the edition's own bills table.
@@ -891,12 +894,15 @@ def sk_slovlex(conn, bills, wl):
 # edition shows on it, with the tally line the edition prints, and for the EU
 # each adopted text with the plenary votes on its adoption day.
 OLDER = ("de", "us", "ie", "au", "eu")
-# The older editions whose vote page is still their own tool's. The EU's
-# own tracker (tools/make_eu_tracker.py) was removed with the other partner
-# vote trackers (23 October 2026: Chris, "Remove the partner vote trackers"):
-# its eu-votes.html is now built here from its Spec, like every country's,
-# with automatic verdicts as the fallback; its bills keep the OLDER timeline.
-OWN_TOOL = ("de", "us", "ie", "au")
+# The older editions whose vote page is built on this template by their own
+# data adapter, src/older_vote_pages.py (23 October 2026: Chris, 'Move them
+# onto the shared template'; until then each had its own tool and template,
+# tools/make_de_votes.py, make_us_votes.py, make_ie_votes.py, make_au_votes.py,
+# now removed). The EU's own tracker (tools/make_eu_tracker.py) was removed
+# with the other partner vote trackers the same day: its eu-votes.html is
+# built here from its Spec, like every country's; its bills keep the OLDER
+# timeline.
+ADAPTED = ("de", "us", "ie", "au")
 TIMELINE_COUNTRIES = COUNTRIES + tuple(cc for cc in OLDER if cc not in COUNTRIES)
 
 GROUND = {

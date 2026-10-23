@@ -19,9 +19,21 @@ on our ground, and which joins the tracker only once it has a vote. With
 --country, only those countries are rebuilt and the tracker and timelines
 cover only them, so the weekly step runs without it.
 
-The older editions (Germany, the US, Ireland, Australia; 21 October 2026,
-country_votes.OWN_TOOL) keep their own vote pages and tools; this step adds
-their bills to the timelines and the tracker sidecar, nothing else.
+The older editions (Germany, the US, Ireland, Australia): their bills join
+the timelines and the tracker sidecar (21 October 2026), and since 23 October
+2026 (Chris, 'Move them onto the shared template') this step also writes
+their vote pages, de-votes.html, us-votes.html, ie-votes.html and
+au-votes.html, on the shared template from their data adapter
+(src/older_vote_pages.py, country_votes.ADAPTED): every field their own
+pages showed (US financial disclosures, cosponsors, caucus and committee
+seats; Ireland's register of interests, Private Members' bills, questions and
+speeches; Australia's pairs and speeches, motions and notices; Germany's
+reading states and earlier-term votes) in the template's generic sections,
+automatic verdicts as the labelled fallback. Their own tools
+(tools/make_de_votes.py, make_us_votes.py, make_ie_votes.py,
+make_au_votes.py) and templates are gone; the addresses are unchanged, so
+nothing is redirected. The docs/ copies the old US, Irish and Australian
+tools wrote are no longer made.
 
 THE PARTNER VOTE TRACKERS ARE GONE (23 October 2026: Chris, "Remove the
 partner vote trackers. The old pages should fall away."). This step now also
@@ -116,17 +128,18 @@ def main(argv=None):
     os.makedirs(args.out, exist_ok=True)
     conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
     rc, datas, tls = 0, [], []
+    from src import older_vote_pages as ovp
     for cc in countries:
         path = os.path.join(args.out, cv.page_name(cc))
-        if cc in cv.OWN_TOOL:       # their own vote page and tool; timelines only here
-            rc |= _timelines(conn, cc, args.date, tls)
-            continue
         try:
-            data = cv.build(conn, cc, args.date)
+            # The older editions' pages from their data adapter (23 October 2026).
+            data = ovp.build(conn, cc, args.date) if cc in cv.ADAPTED else cv.build(conn, cc, args.date)
         except Exception:  # one country's failure never costs the others
             traceback.print_exc()
             print("  [gap] country-votes {0}: failed; last week's page stands".format(cc))
             rc = 1
+            if cc in cv.ADAPTED:    # their bills still join the timelines, as before
+                rc |= _timelines(conn, cc, args.date, tls)
             continue
         if not data["divisions"] and cc in cv.KEEP_EMPTY:
             data["empty"] = cv.empty_note(conn, cc, args.date)
@@ -134,7 +147,8 @@ def main(argv=None):
             print("country-votes {0}: no vote on our ground; the page says so -> {1} ({2:,} "
                   "bytes): {3}".format(cc, os.path.relpath(path, ROOT) if path.startswith(ROOT)
                                        else path, size, data["empty"]))
-        elif not data["divisions"]:
+        elif not data["divisions"] and cc not in cv.ADAPTED:
+            # An older edition's page always stands (it says how many votes it holds).
             if os.path.exists(path):
                 os.remove(path)
             print("country-votes {0}: no vote on our ground; no page".format(cc))
