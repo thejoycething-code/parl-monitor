@@ -493,6 +493,10 @@ QUESTION_KINDS = {
     "written": "Written question", "oral": "Oral question",
     "interpellation": "Interpellation", "request": "Request for information",
     "government": "Question to the government", "urgent": "Urgent question",
+    # The French Sénat's (tools/fr_chamber.py, 23 October 2026: Chris, parity
+    # for the leaders), told apart from the Assemblée's in the edition's line.
+    "senate written": "Written question (Sénat)", "senate oral": "Oral question (Sénat)",
+    "senate government": "Question to the government (Sénat)",
 }
 
 
