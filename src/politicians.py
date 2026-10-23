@@ -613,7 +613,7 @@ INDEX_JS = r"""
     n.textContent = rows.length + ' of ' + c.people.length;
     grid.innerHTML = rows.map(function(p){
       var ini = p[1].split(/\s+/).filter(function(w){ return /^[A-Za-zÀ-ÿ]/.test(w) && !/^(Mr|Mrs|Ms|Miss|Dr|Sir|Dame|Lord|Lady|Baroness|Baron|Viscount|Earl|The|Rt|Hon|Professor|Prof)\.?$/i.test(w); }).slice(0, 2).map(function(w){ return w[0]; }).join('');
-      return '<a class="pi-c" href="/politicians/' + cur + '/' + encodeURIComponent(p[0]) + '.html"><span class="pi-av">' + esc(ini) +
+      return '<a class="pi-c" href="/politicians/' + cur + '/' + p[0].replace(/[^A-Za-z0-9_-]/g, '-') + '.html"><span class="pi-av">' + esc(ini) +
         (p[6] ? '<img loading="lazy" alt="" src="' + esc(p[6]) + '" onerror="this.remove()">' : '') + '</span><span><b>' + esc(p[1]) + '</b><small>' +
         (typeof ptag === 'function' ? ptag(p[2]) : esc(p[2]) + ' · ') + esc(p[3]) + '</small></span><span class="pi-s">' +
         (p[4] ? '<span class="g">' + p[4] + ' good</span><br>' : '') + (p[5] ? '<span class="b">' + p[5] + ' bad</span>' : '') + '</span></a>';
