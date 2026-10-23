@@ -174,6 +174,13 @@ if [ -n "$STRANDED" ]; then
 fi
 git checkout -q "$REF" 2>/dev/null || git checkout -q -b "$REF" "origin/$REF" || fail "checkout $REF"
 git rebase -q "origin/$REF" || { git rebase --abort; fail "rebase onto origin/$REF"; }
+# The staff site's build output is the deploy's alone (23 October 2026). A
+# deploy leaves its pages in partner_site/ (the country folders, vote briefs,
+# packs), and a weekly that commits partner_site/ for its own page swept them
+# all in: au-weekly committed 739 of them at 01:39 that morning, without the
+# search index that lists them, and the next deploy's suite stopped. Untracked
+# files there are rebuilt by every deploy, so they go before each job.
+git clean -q -fd -- partner_site
 [ -f "jobs/$JOB.sh" ] || fail "no jobs/$JOB.sh on $REF"
 # The update brought a different wrapper: run that one instead, holding the lock.
 if [ -z "${MINI_RUN_FRESH:-}" ] && [ "$(shasum tools/mini_run.sh | cut -c1-40)" != "$SELF_SUM" ]; then
