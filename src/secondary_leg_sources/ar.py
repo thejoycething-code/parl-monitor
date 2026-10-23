@@ -48,7 +48,13 @@ presidency's decrees. What is read:
     expediente the register does not hold yet (its backfill walks back to
     March 2024 a month at a time) is kept under 'dnu:HCDN<id>' with no
     title words and so no areas: listed, never on our ground, until the
-    register catches up and the next run joins it.
+    register catches up and the next run joins it. Since 23 October 2026
+    (Chris, "Do whatever else is possible for parity"; 125 of 127 were
+    unjoined) the unjoined ids are left in ar_reads ('secleg/dnu-unjoined')
+    and the AR weekly's next datos.hcdn.gob.ar turn asks the register for
+    those expedientes by id (tools/ar_rollcalls.pull_dnu_expedientes): the
+    Senate's open data has no expedientes dataset and no PROYECTO_ID, so the
+    join can only come from HCDN, and only the scheduled monitor asks it.
   * MEMBERS' RESOLUTIONS to reject a decree "en los términos de la Ley
     26.122" (ar_bills, tipo RESOLUCION): a 'motion' step in that House on
     the register's date.
@@ -241,6 +247,39 @@ def build(bills, dictamenes, divisions, bo_rows):
     return out
 
 
+UNJOINED_KEY = "secleg/dnu-unjoined"     # tools/ar_rollcalls.DNU_UNJOINED_KEY
+
+
+def unjoined_ids(dictamenes, bills):
+    """The dictámenes' PROYECTO_IDs no expediente in the register carries."""
+    have = {b.get("proyecto_id") for b in bills if b.get("proyecto_id")}
+    return sorted({d["proyecto_id"] for d in dictamenes if d["proyecto_id"] not in have})
+
+
+def record_unjoined(conn, dictamenes, bills, today):
+    """Leave the unjoined ids for the AR weekly's next datos.hcdn.gob.ar turn
+    (tools/ar_rollcalls.pull_dnu_expedientes), which asks the register for
+    those expedientes by id (23 October 2026: Chris, 'Do whatever else is
+    possible for parity'). The Senate's open data has no expedientes dataset
+    and no PROYECTO_ID, so the join cannot come from it; HCDN is asked only by
+    the scheduled monitor (AR4), never here."""
+    import json
+    have = {r[0] for r in _rows_plain(conn, "SELECT proyecto_id FROM ar_bills WHERE proyecto_id IS NOT NULL")}
+    ids = [i for i in unjoined_ids(dictamenes, bills) if i not in have]
+    try:
+        conn.execute("INSERT OR REPLACE INTO ar_reads (read_key, kind, payload, read_on) VALUES (?,?,?,?)",
+                     (UNJOINED_KEY, "secleg", json.dumps({"ids": ids, "dictamenes": len(dictamenes)}), today))
+    except Exception:                                       # noqa: BLE001 - a store without ar_reads
+        pass
+
+
+def _rows_plain(conn, sql):
+    try:
+        return conn.execute(sql).fetchall()
+    except Exception:                                       # noqa: BLE001
+        return []
+
+
 def read_dnu(conn, client, today, log):
     import datetime
     gaps = []
@@ -262,9 +301,12 @@ def read_dnu(conn, client, today, log):
                           "WHERE cc='ar' AND source='bo' AND title LIKE 'Decreto %'")
     insts = build(bills, dictamenes, divisions, bo_rows)
     joined = sum(1 for k in insts if "/" in k)
+    if dictamenes:
+        record_unjoined(conn, dictamenes, bills, today)
     note = ("{0} Bicameral dictamen(es) since {1}; {2} decree(s) from the register, {3} dictamen(es) not yet "
-            "joined to one; Senate actas on decrees: {4}; the Diputados' votes are not collected").format(
-        len(dictamenes), since, joined, len(insts) - joined, len(divisions))
+            "joined to one (their expedientes are asked of the register by id on the AR weekly's next "
+            "datos.hcdn.gob.ar turn); Senate actas on decrees: {4}; the Diputados' votes are not "
+            "collected").format(len(dictamenes), since, joined, len(insts) - joined, len(divisions))
     return SL.got(insts.values(), note=note, gaps=gaps)
 
 

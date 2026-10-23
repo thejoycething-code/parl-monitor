@@ -1074,6 +1074,81 @@ def pull_watched(conn, client, today, tax, wl, log=print, wl_path=None):
     return stored, missing, 0
 
 
+# --- the decrees' expedientes (23 October 2026) -----------------------------------
+#
+# Chris, 23 October 2026: "Do whatever else is possible for parity". The
+# secondary legislation step (src/secondary_leg_sources/ar.py, Ley 26.122)
+# reads the Comisión Bicameral's dictámenes from HCDN's open data, and a
+# dictamen names its expediente by HCDN's PROYECTO_ID alone: 125 of the 127
+# since October 2023 could not be joined to their decree, because the
+# register (above) had not reached their months. The Senate's open data has
+# no expedientes dataset and its pages carry no PROYECTO_ID, so the join
+# needs HCDN's register: the step leaves the unjoined ids in ar_reads
+# (DNU_UNJOINED_KEY), and this turn of the run's one datos.hcdn.gob.ar
+# request (after the roster and the watched keys, before the month of the
+# register) asks for those expedientes BY ID, in one query, and stores them
+# as the register does. Once they are in ar_bills the step joins them, and
+# the turn is not taken again (AR4: only the scheduled monitor asks HCDN).
+
+DNU_UNJOINED_KEY = "secleg/dnu-unjoined"
+DNU_IDS_MAX = 200
+
+
+def dnu_unjoined(conn):
+    """The dictámenes' PROYECTO_IDs the secondary legislation step could not
+    join, less those ar_bills now holds; [] when none is recorded."""
+    try:
+        row = conn.execute("SELECT payload FROM ar_reads WHERE read_key=?", (DNU_UNJOINED_KEY,)).fetchone()
+    except Exception:                                   # noqa: BLE001 - an old store
+        return []
+    if not row or not row[0]:
+        return []
+    try:
+        ids = json.loads(row[0]).get("ids") or []
+    except (TypeError, ValueError, AttributeError):
+        return []
+    have = {r[0] for r in conn.execute("SELECT proyecto_id FROM ar_bills WHERE proyecto_id IS NOT NULL")}
+    return sorted({str(i) for i in ids if re.match(r"^HCDN\d+$", str(i))} - have)
+
+
+def proyecto_ids_sql(ids):
+    quoted = ",".join("'{0}'".format(i) for i in sorted(ids)[:DNU_IDS_MAX])
+    return ('SELECT "PROYECTO_ID","TITULO","PUBLICACION_FECHA","PUBLICACION_ID","CAMARA_ORIGEN",'
+            '"EXP_DIPUTADOS","EXP_SENADO","TIPO","AUTOR" FROM "{0}" WHERE "PROYECTO_ID" IN ({1}) '
+            "LIMIT {2}".format(PROYECTOS_RES, quoted, DATOS_WINDOW_CAP))
+
+
+def pull_dnu_expedientes(conn, client, today, tax, wl, log=print, wl_path=None):
+    """The decrees' expedientes the Bicameral's dictámenes name, by
+    PROYECTO_ID, in one request. Returns (stored, still unjoined, gaps)."""
+    ids = dnu_unjoined(conn)
+    if not ids:
+        return 0, [], 0
+    try:
+        payload = client.get_json(_sql_url(proyecto_ids_sql(ids)), FEED, "hcdn-proyectos-dnu")
+        recs = payload["result"]["records"]
+    except (FetchError, KeyError, TypeError, ValueError) as exc:
+        _gap(conn, today, "hcdn proyectos (the decrees' expedientes): {0}".format(exc))
+        conn.commit()
+        log("  [gap] hcdn the decrees' expedientes: {0}".format(str(exc)[:80]))
+        return 0, ids, 1
+    stored = 0
+    wanted = set(ids)
+    for r in recs:
+        rec = proyecto_record(r)
+        if not rec or rec.get("proyecto_id") not in wanted:
+            continue
+        store_bill(conn, tax, wl, rec, today, wl_path)
+        stored += 1
+    conn.commit()
+    left = dnu_unjoined(conn)
+    if left:
+        # Not a gap: an id the register does not print (none expected).
+        log("  decrees' expedientes not in the register: {0}{1}".format(
+            ", ".join(left[:10]), " and {0} more".format(len(left) - 10) if len(left) > 10 else ""))
+    return stored, left, 0
+
+
 def diputados_sql(today):
     return ('SELECT "ID","APELLIDO","NOMBRE","DISTRITO","INICIO","FIN","BLOQUE","BLOQUE_INICIO",'
             '"BLOQUE_FIN" FROM "{0}" WHERE "FIN" >= \'{1}\' LIMIT 2000'.format(DIPUTADOS_RES, today))
@@ -1349,7 +1424,8 @@ def pull_datos(conn, client, today, tax, wl, members=True, proyectos=True, since
                log=print, wl_path=None, budget=None, fallback_client=None):
     """This run's one datos.hcdn.gob.ar request (see the docstring): the
     roster when due, else the watched expedientes while one is missing, else
-    one month of the register. A refused roster is a gap, and then (with a
+    the decrees' expedientes the Bicameral's dictámenes name while one is
+    unjoined (23 October 2026), else one month of the register. A refused roster is a gap, and then (with a
     fallback_client) the roster is read from Spanish Wikipedia instead.
     Returns (what was asked, gaps)."""
     due = roster_due(conn, today) if members else None
@@ -1384,6 +1460,12 @@ def pull_datos(conn, client, today, tax, wl, members=True, proyectos=True, since
             "still missing; {2} gap(s); the register waits for a later run".format(
                 n, len(missing), g))
         return "watched", g
+    if not since and dnu_unjoined(conn):
+        n, left, g = pull_dnu_expedientes(conn, client, today, tax, wl, log=log, wl_path=wl_path)
+        log("ar-rollcalls: datos.hcdn.gob.ar request: the decrees' expedientes the Bicameral's "
+            "dictámenes name: {0} stored, {1} still unjoined; {2} gap(s); the register waits for a "
+            "later run".format(n, len(left), g))
+        return "decrees", g
     rows, ours, g = pull_proyectos(conn, client, today, tax, wl, since=since, log=log,
                                    wl_path=wl_path, budget=budget, max_requests=DATOS_MAX_REQUESTS)
     log("ar-rollcalls: datos.hcdn.gob.ar request: the register: {0} Diputados expediente(s) "
