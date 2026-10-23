@@ -89,6 +89,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/member_service.py do \
     || echo "  [gap] member-service: do not fully read; last run's rows kept"
 fi
+# The sittings ahead (tools/country_agenda.py do, src/agenda.py; 23 October 2026:
+# Chris, 'source the data where we are short'): the Cámara de Diputados' order of the day (src/agendas/do.py: the SIL's sesion/ordenes and one PDF a sitting, at most four),
+# into country_agenda after the collector so the bills they name match this
+# week's store, for the Latam monitor's countdown. A failure is a [gap] line;
+# last week's points stand.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/country_agenda.py do || echo "  [gap] the week-ahead agenda step failed"
+fi
 # Member profiles (tools/member_profiles.py, src/member_profiles.py): profiles/do/
 # rewritten from the store just collected and committed with it; never posted
 # or DMed. A failure is a [gap] line and never costs the store.

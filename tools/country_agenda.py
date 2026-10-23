@@ -42,8 +42,12 @@ from src.robots_guard import guard  # noqa: E402
 # sittings announced ahead and the plenary's convened days (src/agendas/hr.py).
 # Colombia (21 October 2026): both chambers' sittings ahead (src/agendas/co.py),
 # read by jobs/co-weekly.sh for the Latam monitor's countdown.
+# Peru, the Dominican Republic and Chile (23 October 2026: Chris, 'source the
+# data where we are short'): Peru's two chambers' Agenda del Pleno, the
+# Dominican Cámara's order of the day and the Chilean Cámara's sittings
+# convened ahead (src/agendas/pe.py, do.py, cl.py), read by their weeklies.
 COUNTRIES = ("nl", "pl", "ch", "br", "it", "fr", "at", "es", "ar", "be", "pt", "sk", "de", "ca",
-             "ie", "us", "au", "eu", "hu", "hr", "co")
+             "ie", "us", "au", "eu", "hu", "hr", "co", "pe", "do", "cl")
 
 
 def main(argv=None):
