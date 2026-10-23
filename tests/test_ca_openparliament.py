@@ -235,7 +235,10 @@ class DivisionTests(unittest.TestCase):
         self.conn = store()
         self.fake = FakeClient(self)
         op.pull_roster(self.conn, self.fake, TODAY, log=lambda *_: None)
-        self.result = op.pull_divisions(self.conn, self.fake, TODAY, log=lambda *_: None)
+        # The fixture holds 3 ballots of a 186-137 division, so the tally
+        # check (#380) is set aside here; TallyTests below exercise it.
+        with mock.patch.object(op, "tally_short", lambda conn, key, people: ""):
+            self.result = op.pull_divisions(self.conn, self.fake, TODAY, log=lambda *_: None)
 
     def test_new_divisions_after_the_last_stored_with_the_houses_words(self):
         rows = self.conn.execute("SELECT division_key, date, result, yeas, nays, paired, bill_number, "
@@ -261,6 +264,32 @@ class DivisionTests(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT name, constituency FROM ca_members WHERE "
                                            "person_id='1001'").fetchone(),
                          ("Ana Ames", "Edmonton—North"))
+
+
+class TallyTests(unittest.TestCase):
+    """Ballots are stored only when they make up the House's own tally
+    (#380, 23 October 2026): a division read with half its members would
+    count as read for ever."""
+
+    def setUp(self):
+        self.conn = store()
+        self.fake = FakeClient(self)
+        op.pull_roster(self.conn, self.fake, TODAY, log=lambda *_: None)
+        self.result = op.pull_divisions(self.conn, self.fake, TODAY, log=lambda *_: None)
+
+    def test_ballots_short_of_the_tally_are_left_pending_with_a_gap(self):
+        self.assertEqual(self.conn.execute("SELECT positions_fetched FROM ca_divisions WHERE "
+                                           "division_key='commons-45-1-179'").fetchone(), (0,))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM ca_votes WHERE "
+                                           "division_key='commons-45-1-179'").fetchone(), (0,))
+        self.assertEqual(self.result[3], 1)
+
+    def test_tally_short_names_what_is_missing(self):
+        people = [{"position": "Yea"}, {"position": "Nay"}, {"position": "Paired"}]
+        self.assertEqual(op.tally_short(self.conn, "commons-45-1-179", people),
+                         "Yea 1 of 186, Nay 1 of 137")
+        self.conn.execute("UPDATE ca_divisions SET yeas=1, nays=1 WHERE division_key='commons-45-1-179'")
+        self.assertEqual(op.tally_short(self.conn, "commons-45-1-179", people), "")
 
 
 class SpeechTests(unittest.TestCase):
