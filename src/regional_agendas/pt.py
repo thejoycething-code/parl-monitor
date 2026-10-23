@@ -27,6 +27,16 @@ the monitor's own user agent:
            announced about a week ahead, so the forward horizon is the
            current or next period only. Committee convocations
            (www.alra.pt "Convocatórias") render nothing server-side: not read.
+           TLS (23 October 2026: Chris, 'source the data where we are
+           short'): agenda.alra.pt sends only its own certificate (CN
+           *.alra.pt), not the DigiCert Global G2 TLS RSA SHA256 2020 CA1
+           intermediate that signed it. A client that already holds that
+           intermediate (the laptop's keychain: verified on 23 October)
+           reads the page; one that does not fails verification, which is
+           what the Mini's 21 October run hit on robots.txt. Verification is
+           never switched off: the fix is the Assembly's server sending its
+           chain (or Chris approving the public intermediate in the Mini's
+           trust store); until then the Mini's run records a gap.
   madeira  BLOCKED. www.alram.pt (Umbraco) renders its plenary and committee
            meeting lists ('Lista de Reuniões do Plenário'), the events
            calendar and the document search in the browser from scripts

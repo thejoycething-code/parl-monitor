@@ -946,8 +946,8 @@ REGIONS = {
                          "every path, robots.txt included"),
     "cl": ra.region("Castilla y León", reader=read_cl),
     "pv": ra.region("País Vasco", status="no-route",
-                    note="legebiltzarra.eus does not answer from the laptop (connect timeout, 12 and "
-                         "16 October 2026); re-probe from GitHub's runners"),
+                    note="legebiltzarra.eus does not answer from the laptop (connect timeout, 12, 16 "
+                         "and 23 October 2026); re-probe from GitHub's runners"),
     "cn": ra.region("Canarias", reader=read_cn),
     "cm": ra.region("Castilla-La Mancha", status="blocked",
                     note="the agenda is an iframe of /web2/paginas/calendario.php and robots.txt "
@@ -956,8 +956,8 @@ REGIONS = {
                     note="asambleamurcia.es robots.txt: 'Disallow: /' for every agent"),
     "ar": ra.region("Aragón", reader=read_ar),
     "ib": ra.region("Illes Balears", status="no-route",
-                    note="parlamentib.es does not answer from the laptop (connect timeout, 12 and 16 "
-                         "October 2026); re-probe from GitHub's runners"),
+                    note="parlamentib.es does not answer from the laptop (connect timeout, 12, 16 and "
+                         "23 October 2026); re-probe from GitHub's runners"),
     "ex": ra.region("Extremadura", status="blocked",
                     note="asambleaex.es robots.txt: 'Disallow: /' for every agent (Crawl-delay 60)"),
     "as": ra.region("Asturias", status="blocked",

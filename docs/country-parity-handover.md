@@ -2445,3 +2445,36 @@ Waiting on Chris: accept the counted EU objection dates (or say to hide
 them); `brew install jbig2dec` on the Mini; the Moniteur permission email
 (ask for /eli/arrete/YYYY/MM). KOOP's SRU (repository.overheid.nl/sru) is
 documented but `Disallow: /`: list it only if Chris decides to.
+
+## Regional gaps re-sourced (23 October 2026, branch `tier2-regional`)
+
+Chris, 23 October 2026: "Try and source the data where we are short."
+
+- **Swiss cantons' recorded votes from OpenParlData.ch.** `tools/ch_cantons.py`
+  gains a last step (`fetch_opd_votes`, one list request a run, a quarter on
+  the first read): the votes, totals as published, of every canton with no
+  vote source of its own here (`OPD_VOTE_CANTONS`; Bern, both Basels,
+  St. Gallen and Thurgau keep their own; Aargau stays refused), into
+  `ch_canton_divisions` keyed `<canton>/v/opd-<id>`, `counts_from`
+  'OpenParlData.ch', classified on the business's own title. Live read: 484
+  votes since 23 July in nine cantons (Lucerne 128, Valais 95, Ticino 89,
+  Fribourg 61, Zürich 46, Jura 23, Uri 16, Glarus 13, Schwyz 13), 9 on our
+  ground; going back further, Obwalden, Zug, Solothurn, Schaffhausen and
+  Appenzell Ausserrhoden have votes too. Cantons with recorded votes: 5 own
+  sources + 14 through OpenParlData = 19 of 26. The Swiss edition names the
+  new cantons and prints the CC BY 4.0 source line. OpenParlData was approved
+  by Chris on 16 October for the cantons it covers except Aargau (agendas);
+  this applies the same approval to its votes: flagged for Chris.
+- **Re-probed no-route regions** (one robots.txt request each): Sardegna now
+  answers 403 (blocked); Bolzano's sitting calendar comes from the CMS's
+  delivery API (deliver.kontent.ai), whose robots.txt disallows it
+  (blocked); País Vasco, Illes Balears, Piemonte, Abruzzo, Valle d'Aosta
+  and Opolskie still time out. Azores: agenda.alra.pt omits its intermediate
+  certificate (DigiCert Global G2 TLS RSA SHA256 2020 CA1), which is why the
+  Mini failed verification on 21 October; verification is never switched
+  off (the Assembly's server config, or Chris approving the intermediate on
+  the Mini).
+- **San Juan (Argentina)**: the Cámara's orders of the day are published
+  (Joomla RSS, a convocation decree and a PDF annex, readable) two days
+  before each sitting, so the Saturday weekly never finds one ahead; left
+  as no-route with that reason.
