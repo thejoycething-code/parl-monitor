@@ -50,7 +50,7 @@ class Profiles(unittest.TestCase):
 
     def test_tabs_and_the_votes_tab_keeps_the_old_structure(self):
         page = politicians.profile_page(PERSON, CH)
-        self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "votes", "debate", "pq", "edm"])
+        self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "votes", "debate", "pq", "edm", "bio"])
         self.assertLess(page.index("Live now"), page.index("The record"))
         self.assertIn("<b>Terminally Ill Adults (End of Life) Bill</b>", page)
         self.assertIn('class="pp-v good">No · with us', page)
@@ -94,3 +94,33 @@ class ScottishNames(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BiographyAndLinks(unittest.TestCase):
+    """Christopher, 23 October 2026: "start on the Biography tab and links from
+    the 5CA and packs"."""
+
+    def test_biography_credits_wikipedia_and_wikidata(self):
+        bio = {"qid": "Q478702", "born": "1955-03-25", "place": "Banbridge", "edu": [], "jobs": ["farmer"],
+               "wiki": "https://en.wikipedia.org/wiki/Jim_Shannon",
+               "summary": {"text": "Jim Shannon is a DUP politician.", "title": "Jim Shannon", "url": "https://en.wikipedia.org/wiki/Jim_Shannon"}}
+        page = politicians.profile_page(dict(PERSON, bio=bio), CH)
+        self.assertIn('data-tab="bio"', page)
+        self.assertIn("Jim Shannon is a DUP politician.", page)
+        self.assertIn("CC BY-SA 4.0", page)
+        self.assertIn("https://www.wikidata.org/wiki/Q478702", page)
+        self.assertIn("25 Mar 1955", page)
+        self.assertIn("Farmer", page)
+        self.assertIn("No Wikidata entry is matched", politicians.profile_page(dict(PERSON, bio=None), CH))
+
+    def test_5ca_and_packs_link_to_profiles_by_id(self):
+        from src import debate_packs
+        self.assertEqual(debate_packs.profile_link("Ann", "4131", "Commons"), '<a class="plink" href="/politicians/mps/4131.html">Ann</a>')
+        self.assertEqual(debate_packs.profile_link("Lord X", "497", "Lords"), '<a class="plink" href="/politicians/peers/497.html">Lord X</a>')
+        self.assertEqual(debate_packs.profile_link("The Chair", "The Chair", "Commons"), "The Chair")
+        for rel in ("templates/fca_page.html", "templates/fca_matrix.html", "tools/make_5ca_matrix.py", "tools/make_5ca_web.py", "tools/make_5ca.py"):
+            with open(os.path.join(ROOT, rel), encoding="utf-8") as handle:
+                text = handle.read()
+            self.assertNotIn("uk-votes.html#m=", text, rel)
+            if rel.startswith("tools/") or rel.endswith("fca_page.html"):     # the matrix template gets its prefix at build
+                self.assertIn("politicians/", text, rel)

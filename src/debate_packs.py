@@ -694,7 +694,7 @@ def page(folder, names=None, site_dir=None):
                        '<button data-copy="{copy}">Copy</button>{play}<button data-ask="card" data-quote="{qattr}" data-speaker="{name}" data-key="{key}">Make a card</button>'
                        '<a href="{link}" target="_blank" rel="noopener">Hansard ↗</a></div></div>').format(
                 qattr=e(text, quote=True), key=e(key_by_name.get(name, ""), quote=True),
-                text=e(text), tag=_ptag(party), name=e(name), seat=e(" · " + seat) if seat else "",
+                text=e(text), tag=_ptag(party), name=profile_link(e(name), key_by_name.get(name), row["house"]), seat=e(" · " + seat) if seat else "",
                 copy=e('"{0}" ({1}, {2})'.format(text, name, party), quote=True),
                 play='<button data-at="{0}" data-label="{1}">▶ Play {2}</button>'.format(at, e("{0}, {1}".format(name, clock), quote=True), e(clock))
                 if at is not None else "", link=e(link, quote=True))
@@ -751,14 +751,15 @@ def page(folder, names=None, site_dir=None):
         if why:
             counts["surprise"] += 1
             sur_cards += '<div><b>{tag}{name}</b><span>{why}</span>{play}</div>'.format(
-                tag=_ptag(p["party"]), name=e(name), why=e(why),
+                tag=_ptag(p["party"]), name=profile_link(e(name), key, row["house"]), why=e(why),
                 play='<button data-at="{0}" data-label="{1}">▶ {2}</button>'.format(p["at"], e("{0}, {1}".format(name, p["rose"]), quote=True), e(p["rose"]))
                 if p["at"] is not None else "")
         play = ('<button data-at="{0}" data-label="{1}">▶ {2}</button>'.format(p["at"], e("{0}, {1}".format(name, p["rose"]), quote=True), e(p["rose"]))
                 if p["at"] is not None else "")
         sp_rows += ('<tr class="{hot}" data-g="{g}"><td>{tag}<b>{name}</b><small>{seat}</small>{flag}</td><td>{rose}</td><td>{n}</td><td>{mins}</td>'
                     '<td>{dir}</td><td>{rec}</td>{votes}<td>{verdict}</td><td>{play}</td></tr>').format(
-            hot="pk-hot" if why else "", g=" ".join(gs + (["surprise"] if why else [])), tag=_ptag(p["party"]), name=e(name), seat=e(p["seat"]),
+            hot="pk-hot" if why else "", g=" ".join(gs + (["surprise"] if why else [])), tag=_ptag(p["party"]),
+            name=profile_link(e(name), key, row["house"]), seat=e(p["seat"]),
             flag='<span class="pk-flag">⚑ {0}</span>'.format(e(why)) if why else "", rose=e(p["rose"]), n=len(p["rows"]),
             mins=e("{0} min".format(max(1, round(secs / 60)))), dir=e(p["direction"]),
             rec="" if minister or not area_full else _rec_chip(rec), votes="".join(vcells), verdict=verdict, play=play)
@@ -797,7 +798,8 @@ def page(folder, names=None, site_dir=None):
                     sp = next((pp for nn, pp in speakers.items() if key_by_name.get(nn) == mid), None)
                     if sp and said_side(sp["direction"], scores.get(mid, (sp["onside"], ""))[0]) > 0 and side != g:
                         flag = '<span class="pk-flag">⚑ spoke with us</span>'
-                items += '<li class="{0}" data-g="{1}">{2}{3}{4}</li>'.format("sp" if mid in speaker_ids else "", " ".join(gs), _ptag(party), e(mname), flag)
+                items += '<li class="{0}" data-g="{1}">{2}{3}{4}</li>'.format("sp" if mid in speaker_ids else "", " ".join(gs), _ptag(party),
+                                                                     profile_link(e(mname), mid, row["house"]), flag)
             cols += '<div class="{0}"><h5>{1} · {2}{3}</h5><ul>{4}</ul></div>'.format(
                 "neutral" if not g else ("good" if side == g else "bad"), label, v["aye_count" if side == "aye" else "no_count"] or len(v[k]),
                 "" if not g else (" (with us)" if side == g else " (against us)"), items)
@@ -987,11 +989,21 @@ def _past_quotes(root, area, names, limit=3):
     return out
 
 
-def _who_list(ms, n=6):
+def profile_link(name_html, key, house):
+    """A member's name linked to their Politician Profile (src/politicians.py,
+    23 October 2026), for a Westminster member with a numeric id; else the name."""
+    slug = {"Commons": "mps", "Lords": "peers"}.get((house or "").split(" ")[0])
+    if slug and str(key or "").isdigit():
+        return '<a class="plink" href="/politicians/{0}/{1}.html">{2}</a>'.format(slug, key, name_html)
+    return name_html
+
+
+def _who_list(ms, n=6, house=None):
     from src import parties
     if not ms:
         return '<span class="mu">None on record yet</span>'
-    return "".join('<span class="cu-m">{0}{1}</span>'.format(parties.tag(m.get("p")), html.escape(m.get("n", ""))) for m in ms[:n]) + (
+    return "".join('<span class="cu-m">{0}{1}</span>'.format(parties.tag(m.get("p")), profile_link(html.escape(m.get("n", "")), m.get("i"), house))
+                   for m in ms[:n]) + (
         ' <span class="mu">+{0} more</span>'.format(len(ms) - n) if len(ms) > n else "")
 
 
@@ -1017,7 +1029,7 @@ def coming_up_html(site_dir, root=PACKS, today=None):
             '<a href="/tracker/#item/{id}">In the tracker</a></div></div></details>').format(
             when=e(when), title=e(g["title"]), where=e(g["where"]), lead=e(" · led by " + g["lead"]) if g["lead"] else "",
             areas=e(", ".join(short_area(a) for a in g["areas"])), area=e(short_area(area).lower() if area != "Assisted dying" else "assisted dying"),
-            house=e(g["house"] or "Commons"), allies=_who_list(allies), opp=_who_list(opp, 4), past=past_html,
+            house=e(g["house"] or "Commons"), allies=_who_list(allies, house=g["house"] or "Commons"), opp=_who_list(opp, 4, house=g["house"] or "Commons"), past=past_html,
             why='<p class="mu">{0}</p>'.format(e(g["why"])) if g.get("why") else "", url=e(g["url"] or "#", quote=True), id=e(g["id"] or "", quote=True)))
     if not cards:
         return ""
@@ -1285,7 +1297,8 @@ tr.pk-hot td { background:#FFF8DC; } tr.pk-hot td:first-child { box-shadow:inset
 .pk-sq { display:inline-grid; place-items:center; min-width:2rem; height:1.35rem; border-radius:6px; font:900 .7rem Roboto, sans-serif; }
 .pk-sq.s2 { background:#1B7F3B; color:#fff; } .pk-sq.s1 { background:#DDF1DE; color:#1B7F3B; box-shadow:inset 0 0 0 2px #1B7F3B; } .pk-sq.s0 { background:#FBD85D; color:#2B2F33; }
 .pk-sq.sm1 { background:#FBE1DF; color:#B80000; box-shadow:inset 0 0 0 2px #B80000; } .pk-sq.sm2 { background:#B80000; color:#fff; } .pk-sq.sn { background:#C9CED6; color:#fff; }
-.v-good { color:#1B7F3B; font-weight:700; } .v-bad { color:#B80000; font-weight:700; } .v-none { color:#8A9097; }
+.v-good { color:#1B7F3B; font-weight:700; }
+a.plink { color:inherit; text-decoration:none; border-bottom:1px dotted #8A9097; } a.plink:hover { color:#2F6FE0; border-color:#2F6FE0; } .v-bad { color:#B80000; font-weight:700; } .v-none { color:#8A9097; }
 .pk-div { border-top:1px solid #EEF1F6; padding-top:.6rem; margin-top:.6rem; }
 .pk-div summary { cursor:pointer; font-weight:700; font-size:.92rem; list-style:none; display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
 .pk-div summary::-webkit-details-marker { display:none; }
