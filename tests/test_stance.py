@@ -526,6 +526,24 @@ class DecriminalisationFloorTests(unittest.TestCase):
         row = self._row((("div:c2058:aye", "2025-06-17", "Voted Aye: Crime and Policing Bill Report Stage: New Clause 1", 2),), area=2)
         self.assertEqual(row["column"], "++")
 
+    NC1_NO = ("div:c2058:no", "2025-06-17", "Voted No: Crime and Policing Bill Report Stage: New Clause 1", 2)
+    NI_2021_AYE = ("div:c1022:aye", "2021-04-27", "Voted Aye: Abortion (Northern Ireland) Regulations 2021", -2)
+
+    def test_nc1_no_and_ni_2021_aye_is_mixed_zero(self):
+        # Tom Tugendhat's record: NC1 No, NC106 Aye (in-person consultation), NI 2021 Aye.
+        row = self._row((self.NC1_NO, self.NI_2021_AYE,
+                         ("div:c2059:aye", "2025-06-17", "Voted Aye: Crime and Policing Bill Report Stage: New Clause 106", 2)))
+        self.assertEqual(row["column"], "0")
+        self.assertIn("FIXED at 0 : mixed record", row["comments"])
+        self.assertNotIn("CAPPED", row["comments"])
+
+    def test_mixed_rule_needs_both_votes(self):
+        self.assertEqual(self._row((self.NC1_NO,))["column"], "++")
+        self.assertEqual(self._row((self.NI_2021_AYE,))["column"], "--")
+
+    def test_mixed_rule_applies_only_on_its_area(self):
+        self.assertNotEqual(self._row((self.NC1_NO, self.NI_2021_AYE), area=2)["column"], "0")
+
 
 class ExcludedAreaTests(unittest.TestCase):
     def test_excluded_areas_parsed_from_config(self):

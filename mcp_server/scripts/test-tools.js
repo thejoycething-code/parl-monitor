@@ -121,6 +121,7 @@ function fakeStore(answers) {
     assert.ok(out.text.includes(DRAFT_NOTE));
     const ev = s.seen.find((x) => /mp_events e/.test(x.q)).q;
     assert.ok(ev.includes("e.areas ~ '(^|[^0-9])1([^0-9]|$)'"), ev);
+    assert.strictEqual(out.structured, undefined, 'a structured copy hides the record from clients');
   });
   await test('get_member (UK) refuses a key that is not a member id', async () => {
     await assert.rejects(callTool(fakeStore([]), 'get_member', { country: 'uk', key: '1 or 1=1' }), /no UK member|member id/);
