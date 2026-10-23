@@ -172,6 +172,7 @@ python3 tools/make_vote_briefs.py partner_site || exit 1
 # Politician Profiles: every sitting MP, peer, MSP, MS and MLA (src/politicians.py,
 # 23 October 2026), from the vote pages' own data, the 5CA and the tracker built above.
 python3 tools/make_politicians.py partner_site || exit 1
+python3 tools/make_petitions_page.py partner_site || exit 1
 python3 tools/member_photos.py pack partner_site || echo "member photos not packed; cards show initials"
 python3 tools/wrap_site.py partner_site || exit 1
 
