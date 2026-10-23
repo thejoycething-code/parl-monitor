@@ -350,6 +350,39 @@ def decisions_url(start):
     return url(DECISIONS.format(flt=flt, exp=DECISION_EXPAND))
 
 
+# A YEAR OF BILLS (the history backfill, 23 October 2026: Chris, "backfill
+# everyone back to 2010"): every Zaak of Soort 'Wetgeving' started in a year,
+# with its Kamerstukdossier, stored in nl_zaken as the weekly stores the zaken
+# it meets in votes (classified on their own words and dossier titles).
+BILLS = ("Zaak?$filter=Verwijderd eq false and Soort eq 'Wetgeving' and "
+         "GestartOp ge {0}T00:00:00Z and GestartOp le {1}T23:59:59Z"
+         "&$select=Id,Nummer,Soort,Titel,Onderwerp,GestartOp,Kabinetsappreciatie,Afgedaan"
+         "&$expand=Kamerstukdossier($select=Nummer,Toevoeging,Titel)")
+
+
+def pull_bills(conn, client, today, year, tax, log=print):
+    """(read, ours, gaps) for one year's bills."""
+    start, end = "{0}-01-01".format(year), "{0}-12-31".format(year)
+    rows, next_url, i = [], url(BILLS.format(start, end)), 0
+    try:
+        while next_url:
+            page = client.get_json(next_url, FEED, "wetgeving-{0}-p{1:03d}".format(year, i))
+            rows += page.get("value") or []
+            next_url, i = page.get("@odata.nextLink"), i + 1
+    except (FetchError, ValueError) as exc:
+        _gap(conn, today, "bills {0}, page {1}: {2}".format(year, i, exc))
+        log("  [gap] bills {0} page {1}: {2}".format(year, i, str(exc)[:80]))
+        return len(rows), 0, 1
+    ours = 0
+    for raw in rows:
+        z = parse_zaak(raw)
+        if not z["nummer"]:
+            continue
+        ours += bool(store_zaak(conn, z, tax, today))
+    conn.commit()
+    return len(rows), ours, 0
+
+
 def pull_decisions(conn, client, today, start, tax, log=print, budget=None,
                    watch_path=None, max_pages=None):
     """Every vote on a voting day from `start` on. Returns a dict of counts."""
@@ -526,6 +559,8 @@ def main(argv=None):
     ap.add_argument("--members-since", help="also every member whose seat ended since this ISO "
                                             "date (the history backfill's roster)")
     ap.add_argument("--members-only", action="store_true", help="the roster, no votes")
+    ap.add_argument("--bills-year", type=int, help="that year's bills (Zaak Soort Wetgeving), "
+                                                    "no votes: the history backfill")
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored zaken and votes, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
@@ -549,6 +584,12 @@ def main(argv=None):
         summary(conn)
         conn.close()
         return 0
+    if args.bills_year:
+        read, ours, g = pull_bills(conn, client, today, args.bills_year, tax)
+        print("nl-rollcalls: {0} bill(s) started in {1}, {2} on our ground; {3} gap(s)".format(
+            read, args.bills_year, ours, g))
+        conn.close()
+        return (3 if read else 1) if g else 0
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
     if not args.no_members:

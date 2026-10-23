@@ -851,7 +851,12 @@ OTHER = [with_plan(cc, "bills", "the votes plan reads the term's bills ({0})".fo
          hosts=("bills-api.parliament.uk",)),
     needs("ch", "bills", "ws.parlament.ch Business", "1995", "pull_businesses ignores --period on "
           "a non-empty store (reads by Modified).", 3000),
-    needs("nl", "bills", "Tweede Kamer OData Zaak", "2008", "No by-date bills read.", 2000),
+    Plan("nl", "bills", "ready", "Tweede Kamer OData: Zaak Soort Wetgeving, a year at a time", "2008",
+         "nl_rollcalls --bills-year Y: every bill started in the year with its dossier, stored "
+         "in nl_zaken as the weekly stores the zaken its votes meet (classified on their own "
+         "words and dossier titles).",
+         periods=years("nl_rollcalls.py", lambda y, s0, e0: ["--bills-year", str(y)], per=3),
+         hosts=("gegevensmagazijn.tweedekamer.nl",)),
     with_plan("be", "bills", "the votes plan's be_rollcalls --legislature N reads that "
                              "legislature's dossier index (LISTDOC legislat=N) and its dossiers, "
                              "DOSSIER_CAP a run"),
