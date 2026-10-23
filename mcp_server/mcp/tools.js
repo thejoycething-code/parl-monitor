@@ -197,7 +197,9 @@ async function getMember(store, { country, key, kind, area, limit }) {
       events.map((e) => [e.date, e.kind, clip(e.line, 140), areasOf(e.areas), e.stance, clip(e.why, 140)])),
     await placementsFor(store, m.name),
     `\n${DRAFT_NOTE}`,
-  ].join('\n'), { member: m });
+  // No structured copy: clients that get one show it in place of the text, and
+  // the record (the whole point of this tool) lived only in the text.
+  ].join('\n'));
 }
 
 async function get5caSheet(store, { country, issue, chamber, placement, include_comments: comments, limit }) {

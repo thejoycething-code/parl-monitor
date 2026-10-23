@@ -769,12 +769,20 @@ def applicable_floor(evidence_rows, floors, area=None):
     A floor is the mirror of a cap, and stricter: one named vote fixes the
     placement, whatever else is on the record. Rules name exact lobby refs,
     never title substrings ("New Clause 1" is also in "New Clause 106").
+    A rule with refs_all fires only when the member is in every one of
+    those lobbies: a mixed record pinned to one column.
     """
     for rule in floors or []:
         if rule.get("area") is not None and area is not None and int(rule["area"]) != int(area):
             continue
-        refs = set(rule.get("refs") or [])
-        hits = [r for r in evidence_rows if r["ref"] in refs]
+        refs_all = set(rule.get("refs_all") or [])
+        if refs_all:
+            hits = [r for r in evidence_rows if r["ref"] in refs_all]
+            if {r["ref"] for r in hits} != refs_all:
+                hits = []
+        else:
+            refs = set(rule.get("refs") or [])
+            hits = [r for r in evidence_rows if r["ref"] in refs]
         if hits:
             return int(rule.get("floor", -2)), rule.get("note") or "", max(hits, key=lambda r: r["date"])
     return None
