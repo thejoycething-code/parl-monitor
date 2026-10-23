@@ -1092,6 +1092,18 @@ def _render_edition(conn, today, review=None, draft_until=None):
     block = ccd.render_publications(pubs, _country())
     if block:
         out.append(block)
+    # The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    # parity for the leaders): the Verordnungen on our ground in sec_leg
+    # (src/secondary_leg_sources/de.py: every Rechtsverordnung in DIP with its
+    # Bundesrat and Bundestag steps and promulgation, the ministries' drafts
+    # from gov docs), each with its procedure and status, as the other
+    # countdown editions print it (src/country_countdown.secondary_leg_block).
+    # When it prints, the older Reference table of Rechtsverordnung Vorgänge
+    # (stage words only) is left out, so nothing shows twice.
+    block = ccd.secondary_leg_block(conn, ["de"], (ws - datetime.timedelta(days=7)).isoformat(), today)
+    if block:
+        out.append(block)
+        take("Secondary legislation")
     dec = take("Decisions needed")
     if dec:
         out += dec
@@ -1139,6 +1151,8 @@ def countdown_notes(conn, today, cdn, pub_note, kq):
         notes.append("The Landtage's forward agendas: not collected yet (regional_agenda).")
     if pub_note:
         notes.append(pub_note)
+    from src import secondary_leg
+    notes += secondary_leg.coverage_lines(conn, "de")      # 23 October 2026: Chris, parity for the leaders
     if cdn["gone"]:
         from src import country_edition as ce
         notes.append("Left out of the tables: {0}.".format(ce.dropped_text(cdn["gone"])))
