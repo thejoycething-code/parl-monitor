@@ -670,6 +670,8 @@ documented open-data APIs (BOE, Rechtspraak, RIS). Probed 20 and 21 October
 | uy_diario | www.diputados.gub.uy (PDFs) | scraper | yes | allowed |
 | us_division_brief | www.govinfo.gov/bulkdata/ | API | API | |
 | us_division_brief | clerk.house.gov, www.senate.gov | scraper | yes | allowed |
+| us_live (via country_debate_today, 23 Oct 2026) | clerk.house.gov/floor/<date>.xml | scraper | yes | allowed |
+| au_live (via country_debate_today, 23 Oct 2026) | live.reps.gov.au/docs/vp/<date> | scraper | yes | robots.txt 404: no rules |
 | us_federal_register | www.federalregister.gov/api/ | API | no | |
 | us_record | api.govinfo.gov | API | API | |
 | us_record | www.govinfo.gov (metadata, content) | scraper | yes | allowed |
