@@ -843,11 +843,21 @@ def question_rows(conn, code, today, days=QUESTIONS_DAYS):
             areas = _areas(r["areas"])
             if not areas or (r["triage_score"] is not None and r["triage_score"] < 2):
                 continue
+            # Joined to its answer (23 October 2026: Chris, parity for the
+            # leaders): pq_answers keys a Bundestag question on its Vorgang id
+            # (src/pq_answers_de.py), so the row carries the Federal
+            # Government's answer, ministry and asker instead of showing as
+            # unanswered with the answer listed again below it.
+            a = pqa.get(("de", str(r["vorgang_id"])))
+            used.add(("de", str(r["vorgang_id"])))
+            answer = answer_of(a)
             out.append({"title": r["titel"], "url": "https://dip.bundestag.de/vorgang/{0}".format(r["vorgang_id"]),
-                        "who": "{0} ({1})".format(r["initiative"] or "Members", r["vorgangstyp"]),
-                        "dept": "the Federal Government", "date": r["datum"], "answered": False,
-                        "asked": "", "answer": None, "why": r["why_it_matters"] or "",
-                        "note": "", "areas": areas, "stage": r["stand"]})
+                        "who": (a or {}).get("asker") or "{0} ({1})".format(r["initiative"] or "Members",
+                                                                             r["vorgangstyp"]),
+                        "dept": (a or {}).get("ministry") or "the Federal Government",
+                        "date": (a or {}).get("answered") if answer else r["datum"], "answered": bool(answer),
+                        "asked": (a or {}).get("question_text") or "", "answer": answer,
+                        "why": r["why_it_matters"] or "", "note": "", "areas": areas, "stage": r["stand"]})
     for (cc, key), a in pqa.items():                     # answers whose question no table above holds
         if (cc, key) in used or not answer_of(a):
             continue
