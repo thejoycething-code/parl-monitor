@@ -88,6 +88,14 @@ members the official route left without a photo, the official route being
 tried again for them every RECHECK_MISSING_DAYS. `tools/member_photos.py
 commons-dry-run` counts what it would add without fetching an image.
 
+THE UK'S DEVOLVED CHAMBERS (23 October 2026: Chris, 'Find me profile
+images for MLAs, MSs and MSPs') are three more codes, as the UK edition's
+vote pages key them: 'sp' (MSPs: the Scottish Parliament's own portraits,
+named by its open data member list), 'ni' (MLAs: the Assembly's own, built
+from the PersonId) and 'sd' (MSs: the Senedd's host refuses us, so Wikimedia
+Commons, where the Senedd Commission's CC BY 4.0 official photos are filed),
+each with a Commons fallback.
+
 THE ITALIAN SENATE (22 October 2026) is asked again: its webmaster wrote
 that our IP was never blocked and dati.senato.it answers again (PR #373).
 The photo is built from the store's key (dati.senato.it names it
@@ -167,6 +175,9 @@ HELD_HOSTS = {
     "aph.gov.au": "aph.gov.au answers 403",
     "parlinfo.aph.gov.au": "aph.gov.au answers 403",
     "handbookapi.aph.gov.au": "aph.gov.au answers 403",
+    # 23 October 2026 (Chris, 'Find me profile images for MLAs, MSs and MSPs'):
+    # the Senedd's ModernGov host, which alone serves the Members' photos.
+    "business.senedd.wales": "business.senedd.wales answers our User-Agent with 403",
 }
 # The Italian Senate is asked again (22 October 2026: Chris, Commons for every
 # chamber). Its webmaster wrote that our IP was never blocked (their bot
@@ -729,6 +740,63 @@ def _ch_photo(key, name, hint, index):
             "https://www.parlament.ch/de/biografie?CouncillorId={0}".format(key))
 
 
+# --- the devolved chambers (23 October 2026: Chris, 'Find me profile images for MLAs, MSs
+# and MSPs') -------------------------------------------------------------------------------
+#
+# The UK edition's devolved vote pages (sp-votes.html, sd-votes.html,
+# ni-votes.html, src/uk_vote_pages.py) and the Politician Profiles
+# (src/politicians.py) key each member by the store's person_id, so each
+# chamber is its own "country" here under the vote page's code: 'sp'
+# (sp_members.person_id, the Scottish Parliament's PersonID), 'sd'
+# (sd_members.person_id, the parlparse id 'uk.org.publicwhip/person/<n>')
+# and 'ni' (ni_members.person_id, the Assembly's PersonId). Licences read on
+# 23 October 2026 (docs/portraits-logos-licences.md).
+
+# Scotland: the Parliament's open data member list (data.parliament.scot/api/
+# members, the holyrood collector's own source; one read a run) names each
+# MSP's official portrait (PhotoURL, on the Parliament's Third Light picture
+# library: every one of the 129 sitting MSPs had one on 11 September 2026).
+SP_MEMBERS = "https://data.parliament.scot/api/members"
+SP_TERMS = "https://www.parliament.scot/about/copyright"
+
+
+def _sp_index(client, members, log):
+    got = client.get_json(SP_MEMBERS, FEED, "sp-members", archive=False) or []
+    out = {}
+    for r in got if isinstance(got, list) else []:
+        url = (r.get("PhotoURL") or "").strip()
+        if r.get("PersonID") is not None and url.startswith("https://"):
+            out[str(r["PersonID"])] = url
+    return {k: out[k] for k in members if k in out}
+
+
+def _sp_photo(key, name, hint, index):
+    if not index or not str(key).isdigit():
+        return None, None
+    return index, "{0}/{1}".format(SP_MEMBERS, key)
+
+
+# Northern Ireland: the Assembly's open data (data.niassembly.gov.uk, the NI
+# collector's source) gives each MLA's MemberImgUrl as
+# aims.niassembly.gov.uk/images/mla/<PersonId>_s.jpg (a 112 x 149 portrait;
+# read 23 October 2026), so the URL is built from the store's key; the page
+# is the member's AIMS record (the URL Wikidata's P5870 formatter gives).
+NI_TERMS = "https://www.niassembly.gov.uk/about-the-assembly/corporate-information/copyright"
+NI_PHOTO = _id_photo("https://aims.niassembly.gov.uk/images/mla/{k}_s.jpg",
+                     "https://aims.niassembly.gov.uk/mlas/details.aspx?&aff=&per={k}&sel=&ind=0"
+                     "&prv=0")
+
+# Wales: the Senedd releases its Members' photos under CC BY 4.0 (with its own
+# conditions: never to ridicule, shock or offend), but serves them only from
+# business.senedd.wales (senedd.wales/people/<id> names
+# business.senedd.wales/UserData/.../Info0000<id>/bigpic.jpg), and that host
+# answers our User-Agent with 403, robots.txt included (tools/sd_members.py
+# found the same WAF). So the official route is held and every MS takes the
+# Wikimedia Commons fallback below, where the Senedd Commission's own 2026
+# official photos are filed under the same CC BY 4.0.
+SD_TERMS = ("https://senedd.cymru/commission/access-to-information/"
+            "copyright-and-conditions-of-use-information-photos-of-members-of-the-senedd/")
+
 IT_LEG = "19"
 BE_LEG = "56"
 
@@ -995,6 +1063,37 @@ ROUTES = {
            "SELECT member_id, name, slug FROM pa_members",
            photo_from_page=_pa_page),
     ],
+    # The UK's devolved chambers, one code each as the vote pages key them
+    # (23 October 2026: Chris, 'Find me profile images for MLAs, MSs and MSPs').
+    "sp": [
+        _r("sp", "Scottish Parliament", "Session 7 (2026-)", "attribution",
+           "Scottish Parliament Copyright Licence (aligned with OGL v3.0); images not for party "
+           "political purposes or advertising endorsement",
+           SP_TERMS,
+           "Scottish Parliament (official portrait). Contains information licensed under the "
+           "Scottish Parliament Copyright Licence",
+           "SELECT person_id, name, NULL FROM sp_members WHERE is_current = 1",
+           photo=_sp_photo, index=_sp_index),
+    ],
+    "sd": [
+        _r("sd", "Senedd Cymru", "Seventh Senedd (2026-)", "attribution",
+           "CC BY 4.0 with the Senedd's conditions (never to ridicule, shock or offend)",
+           SD_TERMS, "Senedd Commission / Comisiwn y Senedd (CC BY 4.0)",
+           "SELECT person_id, name, NULL FROM sd_members WHERE end_date IS NULL",
+           hold="business.senedd.wales, the only host serving the Members' photos, answers our "
+                "User-Agent with 403 (robots.txt included); Wikimedia Commons stands in"),
+    ],
+    "ni": [
+        _r("ni", "Northern Ireland Assembly", "Seventh Assembly (2022-)", "internal",
+           "non-commercial reuse without permission; not for advertising, endorsement, "
+           "commercial gain or party political purposes (Assembly copyright guidelines)",
+           NI_TERMS,
+           "Parliamentary copyright images are reproduced with the permission of the Northern "
+           "Ireland Assembly Commission",
+           "SELECT person_id, COALESCE(display_name, name), NULL FROM ni_members WHERE "
+           "last_seen = (SELECT MAX(last_seen) FROM ni_members)",
+           photo=NI_PHOTO),
+    ],
 }
 
 
@@ -1154,6 +1253,29 @@ COMMONS_CHAMBERS = [
      "SELECT mp_key, name, NULL, NULL FROM pl_members WHERE active = 1",
      _C(("Q19269361",), terms=("Q123110896",), since="2023-11-13", recent="2019-11-12",
         langs="pl,en")),
+    # The UK's devolved chambers (23 October 2026: Chris, 'Find me profile
+    # images for MLAs, MSs and MSPs'). Position items read on Wikidata that
+    # day. Wales: every MS (the official route is held); its items carry the
+    # TheyWorkForYou ID (P2171), the parlparse number the store keys by, and
+    # the Senedd ID (P4651), which the store does not hold. Scotland: a
+    # fallback behind the Parliament's own portraits; Wikidata keeps no
+    # Scottish Parliament ID property, so the region or constituency and the
+    # name decide. Northern Ireland: a fallback; the Assembly's own PersonId
+    # is Wikidata's Northern Ireland Assembly ID (P5870).
+    ("sd", "Senedd Cymru", "Seventh Senedd (2026-)",
+     "SELECT person_id, name, person_id, post FROM sd_members WHERE end_date IS NULL",
+     _C(("Q139980843",), since="2026-05-07", id_prop="P2171",
+        id_strip="uk.org.publicwhip/person/", langs="en,cy")),
+    ("sp", "Scottish Parliament", "Session 7 (2026-)",
+     "SELECT person_id, CASE WHEN instr(name, ', ') > 0 THEN COALESCE(preferred_name, "
+     "substr(name, instr(name, ', ') + 2)) || ' ' || substr(name, 1, instr(name, ', ') - 1) "
+     "ELSE name END, NULL, constituency FROM sp_members WHERE is_current = 1",
+     _C(("Q139718506",), since="2026-05-07", recent="2021-05-13")),
+    ("ni", "Northern Ireland Assembly", "Seventh Assembly (2022-)",
+     "SELECT person_id, COALESCE(display_name, name), person_id, constituency FROM ni_members "
+     "WHERE last_seen = (SELECT MAX(last_seen) FROM ni_members)",
+     _C(("Q3272410",), terms=("Q115176481",), since="2022-05-13", recent="2017-03-13",
+        id_prop="P5870")),
 ]
 
 
@@ -1715,7 +1837,8 @@ COUNTRY_NAMES = {
     "ch": "Switzerland", "pl": "Poland", "sk": "Slovakia", "hr": "Croatia", "hu": "Hungary",
     "br": "Brazil", "ar": "Argentina", "mx": "Mexico", "cl": "Chile", "co": "Colombia",
     "pe": "Peru", "ec": "Ecuador", "gt": "Guatemala", "sv": "El Salvador", "uy": "Uruguay",
-    "do": "Dominican Republic", "hn": "Honduras", "bo": "Bolivia", "pa": "Panama"}
+    "do": "Dominican Republic", "hn": "Honduras", "bo": "Bolivia", "pa": "Panama",
+    "sp": "Scotland", "sd": "Wales", "ni": "Northern Ireland"}
 
 
 def credits_page(manifest_dir=MANIFEST_DIR, packed=None, by_route=None):

@@ -392,12 +392,49 @@ def build(conn, code, today, config_dir=None, max_divisions=cv.MAX_DIVISIONS):
         "chambers": sorted({d["c"] for d in divisions if d["c"]}),
         "readings": readings, "watchlist_size": 0,
         "area_labels": {str(k): v for k, v in ce.AREA_LABELS.items()},
-        "attribution": ATTRIBUTION[code], "cards": {},
+        "attribution": ATTRIBUTION[code],
+        # The devolved members' cards carry their photos (23 October 2026: Chris,
+        # 'Find me profile images for MLAs, MSs and MSPs'): src/member_photos.py
+        # collects them under the page's own code ('sp', 'sd', 'ni') by the
+        # store's person_id, the key this page's members carry.
+        "cards": {} if code == "uk" else _devolved_cards(conn, code, by_key, ros, today),
+        "photo_credit": None if code == "uk" else _photo_credit(code),
         # The member keys (store ids), aligned with "members", for the Politician
         # Profiles (src/politicians.py, 23 October 2026); never rendered
         # (render_page drops every "_" key).
         "_keys": [by_key[i] for i in range(len(idx_members.items))],
     }
+
+
+def _devolved_cards(conn, code, by_key, ros, today):
+    """{member index: card facts} for a devolved chamber's page: the shared
+    card's facts (src/member_cards.fields through country_votes._cards), the
+    photo among them; {} on any failure, so a card never stops a page."""
+    keys = [by_key[i] for i in range(len(by_key))]
+    try:
+        return cv._cards(conn, code, keys, [ros.by_key[k] for k in keys], str(today))
+    except Exception:                                       # noqa: BLE001
+        return {}
+    finally:
+        conn.row_factory = sqlite3.Row
+
+
+def _photo_credit(code):
+    """{credit, terms, own} for the page's photos: the official route's credit
+    line and terms (shown under an official photo on the card and in the
+    notes), and whether Wikimedia Commons photos (each with its own credit,
+    'phc') can show. None when no route of the chamber is fetched."""
+    try:
+        from src import member_photos as mph
+    except ImportError:
+        return None
+    routes = [r for r in mph.ROUTES.get(code, []) if r.usable]
+    official = [r for r in routes if not r.per_photo]
+    if not routes:
+        return None
+    return {"credit": official[0].credit if official else None,
+            "terms": official[0].terms_url if official else None,
+            "own": any(r.per_photo for r in routes)}
 
 
 def build_all(conn, today, out_dir, sample=False, config_dir=None, codes=CODES):

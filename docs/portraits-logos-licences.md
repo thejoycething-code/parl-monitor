@@ -38,8 +38,8 @@ This is a reading of published terms, not legal advice.
 
 | Class | Count | Legislatures |
 |---|---|---|
-| OK with attribution | 9 | UK, Ireland (Houses-owned images), US (GPO set), European Parliament, Bundestag (per image), Spain Congreso, Croatia, Brazil (Câmara and Senado), Argentina Diputados |
-| OK internal-only | 12 | Canada Senate, Ontario, Quebec, Alberta, Manitoba, New Brunswick, Nova Scotia, Italy (Camera and Senato), Netherlands, Austria, Switzerland, Belgian Senate (IT, NL, AT, CH enabled by Chris, 12 Oct 2026) |
+| OK with attribution | 11 | UK, Ireland (Houses-owned images), US (GPO set), European Parliament, Bundestag (per image), Spain Congreso, Croatia, Brazil (Câmara and Senado), Argentina Diputados, Scottish Parliament, Senedd (CC BY 4.0; its photo host refuses us) |
+| OK internal-only | 13 | Canada Senate, Ontario, Quebec, Alberta, Manitoba, New Brunswick, Nova Scotia, Italy (Camera and Senato), Netherlands, Austria, Switzerland, Belgian Senate (IT, NL, AT, CH enabled by Chris, 12 Oct 2026), Northern Ireland Assembly (23 Oct 2026) |
 | Not allowed | 8 | British Columbia, PEI, France (AN and Sénat), Slovakia, Bolivia Diputados, Honduras, Dominican Republic (Cámara; Senado by robots.txt), Congreso Visible (CO) |
 | Used on Chris's instruction, licence unclear (12 Oct 2026) | 21 | Canada Commons, Saskatchewan, Australia, Spain Senado, Belgian Chamber, Poland (Sejm, Senat), Portugal, Hungary, Argentina Senado, Mexico (both), Chile (Cámara, Senado, BCN), Colombia (both), Peru, Ecuador (site), Bolivia Senado, Uruguay, Guatemala, Panama, El Salvador, Venezuela, Nicaragua |
 | Unclear | 0 | (none since 12 Oct 2026) |
@@ -57,6 +57,36 @@ none is hotlinked (it would fail for anyone on that IP), and each MP is
 recorded in data/portraits/ca.json as missing with that reason; the card shows
 initials. When the Commons serves us again, the route is the member page's
 `img.ce-mip-mp-picture` (tools/review_photos.py), or ask PhotoService@parl.gc.ca.
+
+**The UK's devolved chambers, 23 October 2026 (Chris, "Find me profile
+images for MLAs, MSs and MSPs").** Terms read that day; robots.txt checked
+on every host. Built in `src/member_photos.py` under the codes the UK
+edition's vote pages use (`sp`, `sd`, `ni`, keyed by each store's
+person_id), official portraits first, Wikimedia Commons (free licences only,
+each photo's own credit) as the fallback, never guessed.
+
+| Chamber | Photo source | Terms | Class | Credit shown |
+|---|---|---|---|---|
+| Scottish Parliament (MSPs) | `PhotoURL` in the open data member list, data.parliament.scot/api/members (images on the Parliament's Third Light library, scottishparliament.chorus-mk.thirdlight.com; robots.txt 404 on all three hosts, so allowed) | [Scottish Parliament Copyright Licence](https://www.parliament.scot/about/copyright), "aligned with OGLv3.0"; downloadable images "not to be used in connection with party political purposes" nor advertising endorsement; no suggestion of official status. (The current page names no "Open Scottish Parliament Licence", only this licence.) | OK with attribution | "Scottish Parliament (official portrait). Contains information licensed under the Scottish Parliament Copyright Licence" (the licence's own attribution sentence) |
+| Senedd (MSs) | business.senedd.wales/UserData/.../Info0000&lt;id&gt;/bigpic.jpg, named on senedd.wales/people/&lt;id&gt; | [Senedd photo terms](https://senedd.cymru/commission/access-to-information/copyright-and-conditions-of-use-information-photos-of-members-of-the-senedd/): all photos of current and former Members under CC BY 4.0, plus the Senedd's conditions (never used to expose the person to ridicule or contempt, or to shock, insult or offend). Not the OGL. | OK with attribution, but **held**: business.senedd.wales answers our User-Agent with 403 (robots.txt too; the same WAF tools/sd_members.py met), so no official photo is requested. Every MS takes Wikimedia Commons, where the Senedd Commission's 2026 official photos are filed under CC BY 4.0, matched by the TheyWorkForYou ID (P2171, the parlparse number the store keys by), else seat and name | each photo's own (author, licence, via Wikimedia Commons) |
+| Northern Ireland Assembly (MLAs) | aims.niassembly.gov.uk/images/mla/&lt;PersonId&gt;_s.jpg (the open data's `MemberImgUrl`, built from the store's key; robots.txt 404) | [Assembly copyright guidelines](https://www.niassembly.gov.uk/about-the-assembly/corporate-information/copyright): photographic images may be reused without permission for non-commercial use; not for advertising, endorsement, commercial gain or party political purposes, nor to bring the Assembly into disrepute. Parliamentary copyright, not the OGL. | OK internal-only (non-commercial staff and partner pages, as decided for the internal class on 12 Oct 2026) | "Parliamentary copyright images are reproduced with the permission of the Northern Ireland Assembly Commission" (the Assembly's own wording) |
+
+Commons fallbacks: Scotland by the Wikidata position "Member of the 7th
+Scottish Parliament" (Q139718506; Wikidata keeps no Scottish Parliament
+member ID property), seat and name; Wales "Member of the 7th Senedd"
+(Q139980843); Northern Ireland "Member of the Legislative Assembly of
+Northern Ireland" (Q3272410) in the 7th Assembly (Q115176481), matched by
+the Northern Ireland Assembly ID (P5870, the Assembly's PersonId). The vote
+pages (sp-, sd-, ni-votes.html) and the Politician Profiles show each photo
+with its credit, and photo-credits.html lists every route and Commons file.
+
+Dry run, 23 October 2026 (store sha 170caa6b; the Scottish API and Wikidata
+read live, the NI list from the archived open data of 19 September):
+Scotland 129 MSPs, 127 with an official portrait, 1 from Commons, 1 none;
+Wales 96 MSs, 0 official (held), 92 from Commons (26 matched by the
+TheyWorkForYou ID, 69 by seat and name; 3 files not freely licensed), 4
+none; Northern Ireland 90 MLAs, 90 official. The Scottish originals are 3-4
+MB each (shrunk to 120 px on arrival; only the thumbnail is kept).
 
 **Built (fetching) since 12 October 2026: Brazil and Croatia** (OK with
 attribution), **Netherlands, Austria and Switzerland** (internal use, Chris's

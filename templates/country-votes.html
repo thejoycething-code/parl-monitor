@@ -344,7 +344,7 @@ function memberView(i) {
     took: [took, own.length], good: wu.length, bad: wa.length, auto: autoN > 0, rebels: against,
     fca: c.fca, fcaUrl: c.fcau, profile: c.pf, back: "#", spoke: c.sp, post: c.pst,
     lines: (c.ln || []).map(([lab, text, url]) => `${esc(lab)}${text ? " " : ""}${url ? `<a href="${esc(url)}" rel="noopener">${esc(text || url)}</a>` : esc(text || "")}`),
-    credit: pic ? `Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.` : (c.ph && c.phc ? `Photo: ${esc(c.phc)} (<a href="/photo-credits.html">credits</a>).` : "")});
+    credit: pic ? `Photo: ${esc(DATA.portrait_credit)}${pic[1] ? ` (<a href="${esc(pic[1])}">source</a>)` : ""}.` : (c.ph && c.phc ? `Photo: ${esc(c.phc)} (<a href="/photo-credits.html">credits</a>).` : (c.ph && DATA.photo_credit && DATA.photo_credit.credit ? `Photo: ${esc(DATA.photo_credit.credit)} (<a href="/photo-credits.html">credits</a>).` : ""))});
   const table = (rs) => `<table class="mrec"><tr><th>Date</th><th>Position</th><th>Party at the vote</th><th>Vote</th></tr>
     ${rs.map(([d,p]) => `<tr><td>${esc(fmtD(d.d))}</td><td><b>${esc(W[p[1]])}</b>${DERIVED.has(p[3]) ? '<span class="der">DERIVED</span>' : ""}${d.rb.includes(i) ? ' <small>(against group majority)</small>' : ""}${markOf(d, i)}</td>
       <td>${esc(G[p[2]] || "not known")} <small>(${esc(B[p[3]])})</small></td>
@@ -477,6 +477,8 @@ document.getElementById("notes").innerHTML = [
   ...(DATA.extra_notes || []).map(([lab, text]) => `<p><b>${esc(lab)}.</b> ${esc(text)}</p>`),
   DATA.attribution ? `<p><b>Source attribution:</b> ${esc(DATA.attribution)}.</p>` : "",
   DATA.portrait_credit ? `<p><b>Portraits:</b> ${esc(DATA.portrait_credit)}${DATA.portrait_terms ? ` (<a href="${esc(DATA.portrait_terms)}">terms</a>)` : ""}. Thumbnails of the parliament's official photos, kept on this site, never linked from the parliament's own servers.</p>` : "",
+  // The devolved chambers' photos (src/member_photos.py; 23 October 2026: Chris, 'Find me profile images for MLAs, MSs and MSPs').
+  DATA.photo_credit ? `<p><b>Photos:</b> ${DATA.photo_credit.credit ? `${esc(DATA.photo_credit.credit)}${DATA.photo_credit.terms ? ` (<a href="${esc(DATA.photo_credit.terms)}">terms</a>)` : ""}. ` : ""}${DATA.photo_credit.own ? "Where the parliament's own portrait is not available, a photo from Wikimedia Commons under its own free licence, credited on the card. " : ""}Thumbnails kept on this site, never linked from the source's servers; every credit is on the <a href="/photo-credits.html">photo credits</a> page.</p>` : "",
   Object.keys(COLOURS).length ? `<p><b>Party colours</b> are the colour chips Wikidata records for each party or group; party logos are not shown (they are trademarks).</p>` : "",
 ].join("");
 document.getElementById("footer").textContent =

@@ -157,7 +157,7 @@ class HeldHostsTests(unittest.TestCase):
 class RouteTableTests(unittest.TestCase):
     EDITIONS = ("ca", "us", "ie", "au", "eu", "de", "fr", "es", "it", "pt", "nl", "be", "at",
                 "ch", "pl", "sk", "hr", "hu", "br", "ar", "mx", "cl", "co", "pe", "ec", "gt",
-                "sv", "uy", "do", "hn", "bo", "pa")
+                "sv", "uy", "do", "hn", "bo", "pa", "sp", "sd", "ni")
 
     def test_every_edition_has_a_route(self):
         for cc in self.EDITIONS:

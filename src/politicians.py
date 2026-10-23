@@ -172,6 +172,36 @@ def westminster_events(conn):
     return out
 
 
+# ---------------------------------------------------------------- photos
+
+def _devolved_photo(code, key):
+    """{src, credit} for an MSP, MS or MLA with a collected photo (src/
+    member_photos.py under the vote page's code; 23 October 2026: Chris, 'Find
+    me profile images for MLAs, MSs and MSPs'), else None (the card shows
+    initials). The photo is the thumbnail itself (a data URI), never a link to
+    the parliament's server; the credit is the photo's own (Wikimedia Commons)
+    or its route's."""
+    try:
+        from src import member_photos as mph
+        got = mph.photo(code, key)
+    except Exception:                                       # noqa: BLE001
+        return None
+    if not got:
+        return None
+    return {"src": got["src"], "credit": got.get("credit")}
+
+
+def _photo_src(photo):
+    return photo.get("src") if isinstance(photo, dict) else photo
+
+
+def photo_pack(code):
+    """The site path of the chamber's packed photos (tools/member_photos.py
+    pack), which the index fetches once instead of carrying every thumbnail."""
+    from src import member_photos as mph
+    return "/" + mph.pack_path(code)
+
+
 # ---------------------------------------------------------------- gathering
 
 ROSTER = {
@@ -241,7 +271,8 @@ def gather(conn, today, site_dir):
                 "facts": f, "chips": chips.get(key, []) if code == "uk" else [],
                 "events": events.get(key, {}) if code == "uk" else None,
                 "said": said.get(key, []) if code == "uk" else [],
-                "photo": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(key) if code == "uk" and key.isdigit() else None,
+                "photo": ("https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(key) if key.isdigit() else None)
+                         if code == "uk" else _devolved_photo(code, key),
                 "bio": bios.get("{0}:{1}".format(slug, key)),
             }
 
@@ -392,7 +423,11 @@ def card_input(person, ch):
         lines.append('<a href="{0}" target="_blank" rel="noopener">{1}</a> on X'.format(
             e(f["x"]), e("@" + f["x"].rstrip("/").rsplit("/", 1)[-1])))
     since = "{0} since {1}".format({"mps": "MP", "peers": "Peer"}.get(ch["slug"], ch["label"][:-1]), f["since"]) if f.get("since") else ""
-    return {"name": person["name"], "photo": person["photo"], "party": person["party"], "colour": person["colour"],
+    photo = person["photo"]
+    credit = ('Photo: {0} (<a href="/photo-credits.html">credits</a>).'.format(e(photo["credit"]))
+              if isinstance(photo, dict) and photo.get("credit") else None)
+    return {"name": person["name"], "photo": _photo_src(photo), "credit": credit,
+            "party": person["party"], "colour": person["colour"],
             "seat": person["seat"], "chamber": ch["parliament"], "since": since, "post": f.get("post"),
             "interests": f.get("int"), "committees": f.get("com"), "contact": f.get("ct"),
             "took": [person["took"], person["own"]], "good": person["good"], "bad": person["bad"],
@@ -592,6 +627,16 @@ INDEX_JS = r"""
     document.getElementById('pi-votes').href = D[slug].votes;
     try { history.replaceState(null, '', '#' + slug); } catch (e) {}
     draw();
+    // A devolved chamber's photos: its pack, fetched once (src/member_photos.py).
+    var c = D[slug];
+    if (c.pack && !c.packed) {
+      c.packed = true;
+      fetch(c.pack).then(function(r){ return r.ok ? r.json() : null; }).then(function(pk){
+        if (!pk || !pk.photos) return;
+        c.people.forEach(function(p){ if (!p[6] && pk.photos[p[0]]) p[6] = pk.photos[p[0]]; });
+        if (cur === slug) draw();
+      }).catch(function(){});
+    }
   }
   tabs.forEach(function(t){ t.onclick = function(){ open(t.dataset.c); }; });
   [q, party, who].forEach(function(el){ el.addEventListener('input', draw); });
@@ -605,8 +650,15 @@ def index_page(chambers, site_dir):
     from src import brand, parties
     data, groups = {}, (_page_data(os.path.join(site_dir, "5ca.html")).get("groups") or {})
     for ch in chambers:
+        # A devolved chamber's photos are thumbnails (data URIs): the index
+        # fetches its chamber's pack once (p[6] stays empty) rather than carry
+        # them all; Westminster's are links to the Members API, as before.
+        devolved = ch["code"] != "uk"
         data[ch["slug"]] = {"votes": VOTE_PAGE[ch["code"]], "people": [
-            [p["key"], p["name"], p["party"], p["seat"], p["good"], p["bad"], p["photo"]] for p in ch["people"]]}
+            [p["key"], p["name"], p["party"], p["seat"], p["good"], p["bad"], None if devolved else _photo_src(p["photo"])]
+            for p in ch["people"]]}
+        if devolved and any(p["photo"] for p in ch["people"]):
+            data[ch["slug"]]["pack"] = photo_pack(ch["code"])
     tabs = '<nav class="pi-tabs" role="tablist">' + "".join(
         '<button data-c="{0}" role="tab">{1}<em>{2}</em></button>'.format(ch["slug"], e(ch["label"]), len(ch["people"])) for ch in chambers) + '</nav>'
     bar = ('<div class="pi-bar"><input id="pi-q" type="search" placeholder="Find by name or seat" aria-label="Find a politician">'
