@@ -2389,6 +2389,10 @@ TABLES = (
     # Earlier sessions' UK bills on our ground (tools/uk_bills_history.py,
     # the history backfill), apart from the live board.
     "uk_bills_history",
+    # Northern Ireland plenary speeches on our ground and the sittings read
+    # (tools/ni_speeches.py, the history backfill).
+    "ni_speeches",
+    "ni_speech_reads",
     # Canadian provinces (tools/prov_collect.py), created by
     # src/prov_store.ensure_schema -- declared from day one, unlike ca_*.
     "prov_members",
@@ -2811,4 +2815,12 @@ def init_db(conn):
   title TEXT, former_title TEXT, originating_house TEXT, current_house TEXT, stage TEXT,
   is_act INTEGER, is_defeated INTEGER, withdrawn TEXT, last_update TEXT,
   areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT, first_seen TEXT, last_seen TEXT);""")
+    # Northern Ireland plenary speeches on our ground (tools/ni_speeches.py,
+    # 23 October 2026), and each sitting read, so a rerun reads the rest.
+    conn.executescript("""CREATE TABLE IF NOT EXISTS ni_speeches (
+  speech_key TEXT PRIMARY KEY,    -- 'nis<the Speaker component id>'
+  dated TEXT, person_id TEXT, speaker TEXT, heading TEXT,
+  areas TEXT, matched_terms TEXT, excerpt TEXT, first_seen TEXT, last_seen TEXT);
+CREATE TABLE IF NOT EXISTS ni_speech_reads (
+  dated TEXT PRIMARY KEY, speeches INTEGER, ours INTEGER, read_on TEXT);""")
     return conn

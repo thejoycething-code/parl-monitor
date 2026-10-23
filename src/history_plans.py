@@ -623,8 +623,12 @@ QUESTIONS = [
                                                        "--budget-seconds", B],
                        first=2019, last=int(TODAY[:4]) - 1, per=12000),
          hosts=("data.europarl.europa.eu",)),
-    Plan("es", "questions", "needs-code", "Congreso open data", "2011",
-         "No Spanish questions collector exists.", est_requests=20000),
+    Plan("es", "questions", "needs-code", "Congreso website initiative search (no open data)", "1977",
+         "Checked 23 October 2026: the Congreso's open data (datos-abiertos) holds votes, "
+         "deputies and legislative initiatives (ProyectosDeLey, ProposicionesDeLey, ...) only; "
+         "written questions (preguntas con respuesta por escrito) are reachable only through the "
+         "website's initiative search (robots.txt allows it). A collector over that search is a "
+         "new kind of source for Spain: Chris to decide.", est_requests=20000),
     Plan("ch", "questions", "ready", "ws.parlament.ch Business: interpellations and questions",
          "1995",
          "The questions are businesses, read per period by the votes plan; this reads the "
@@ -785,20 +789,45 @@ SPEECHES.append(Plan(
     note="the votes plan's sp_divisions --year Y reads the year's plenary Official Report (one "
          "fetch) and keeps every MSP's contribution on our ground in sp_events, "
          "passage-matched, with the divisions."))
+SPEECHES.append(
+    Plan("ni", "speeches", "ready", "NI Assembly Official Report open data (hansard.asmx)",
+         "2012-09-10",
+         "tools/ni_speeches.py: every sitting the report list names (666 from 10 September 2012, "
+         "asked 23 October 2026; nothing earlier is in the open data), members' speeches "
+         "passage-matched and kept on our ground in ni_speeches; resumes by ni_speech_reads. "
+         "Archived sittings are read from data/raw, not fetched again.",
+         periods=once("since-2012", "2012-09-10", ["tools/ni_speeches.py", "--since", "2012-09-01",
+                                                   "--budget-seconds", B], 670),
+         hosts=("data.niassembly.gov.uk",)))
+SPEECHES.append(
+    Plan("fr", "speeches", "ready", "Assemblée comptes rendus (/dyn/opendata/CRSANR5L<leg>...)",
+         "2017-06-27",
+         "fr_chamber --only speeches --term L walks each session's sittings (60 a run, said when "
+         "capped). Asked 23 October 2026: the 15th's comptes rendus are at the same address "
+         "(CRSANR5L15S2018O1N100), the 14th's are not (404), so the plan starts with the 15th; "
+         "www.assemblee-nationale.fr's robots.txt disallows /opendata/, not /dyn/opendata/.",
+         periods=tuple(Period("leg-{0}".format(leg), s0, e0,
+                              ("tools/fr_chamber.py", "--only", "speeches", "--term", str(leg),
+                               "--since", s0, "--until", e0, "--budget-seconds", B), 1000)
+                       for leg, s0, e0 in ((16, "2022-06-28", "2024-06-09"),
+                                           (15, "2017-06-27", "2022-06-21"))),
+         hosts=("www.assemblee-nationale.fr",)))
+SPEECHES.append(
+    Plan("hr", "speeches", "ready", "Sabor transcripts (e-Doc fonogrami), walked down by id", "2003",
+         "hr_chamber --only speeches --since 2010-01-01 --until 2024-05-21: transcript ids below "
+         "the 11th Sabor's first, walked down from the lowest reached ('fonogrami-floor'), 1,500 "
+         "a run, kept when their days fall in the window, until 40 in a row predate 2010. "
+         "edoc.sabor.hr has no robots.txt; 2 s an id. How dense the old ids are, the first run "
+         "says.",
+         periods=once("since-2010", "2010-01-01", ["tools/hr_chamber.py", "--only", "speeches",
+                                                   "--since", "2010-01-01", "--until", "2024-05-21",
+                                                   "--budget-seconds", B], 15000),
+         hosts=("edoc.sabor.hr",)))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
-        ("fr", "Assemblée comptes rendus (open data)", "2007", "fr_chamber hard-codes LEG = 17 "
-         "in the CRSANR5L ids."),
-        ("hr", "Sabor transcripts (e-Doc)", "2000", "hr_chamber walks transcript ids from the "
-         "11th saziv's first (hr_party_history.START) and keeps saziv XI only; earlier sazivi "
-         "need their first ids and a resumable walk."),
         ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
          "let programs read (OWNER_SCOPES): blocked, not code."),
-        ("ni", "AIMS Hansard (hansard.asmx, components by plenary date)", "2007",
-         "ni_hansard reads a sitting's components for amendment text only. A speech collector "
-         "needs a home first: NI has no speeches table (ni_items feeds the NI edition, and "
-         "chamber_store's tables are the country editions')."),
         ("es", "Diario de Sesiones", "1977", "No Spanish speech collector exists."))
 ]
 SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
@@ -886,7 +915,12 @@ OTHER += [
           "block).", 600),
 ] + [needs(cc, "committees", "", "", "The committee collectors read the current membership and "
            "upcoming meetings only (member_intel, the weeklies).") for cc in
-     ("uk", "ie", "fr", "nl", "pl", "it", "es", "pt", "be", "at", "ch", "hu", "eu", "us", "au")]
+     ("uk", "fr", "nl", "pl", "it", "es", "pt", "be", "at", "ch", "hu", "eu", "us", "au")] + [
+    Plan("ie", "committees", "with-votes", "read by another of ie's plans",
+         note="The Oireachtas committees' debates come with the speeches plan (ie_debates reads "
+              "plenary and committee debates by week) and their divisions with the votes plan "
+              "(ie_rollcalls reads committee divisions per Dáil)."),
+]
 OTHER += [
     Plan("us", "secondary", "ready", "Federal Register API (documented): rules and notices, by year",
          "1994", "On our ground; the API answers at most 10,000 documents a query (API_CAP), so "
