@@ -353,6 +353,11 @@ def store(conn, cc, entries, today, src=None):
 
 
 def record_run(conn, cc, source, today, listed, ground, details, note):
+    # A history backfill run (PM_BACKFILL=1, 23 October 2026: Chris,
+    # "backfill everyone back to 2010") is not the weekly's run: its row
+    # would say the weekly's step ran. src/db.step_heartbeat, for run tables.
+    if os.environ.get("PM_BACKFILL") == "1":
+        return
     conn.execute(
         "INSERT INTO country_petition_runs (cc, source, run_date, listed, on_ground, details, "
         "note) VALUES (?,?,?,?,?,?,?) ON CONFLICT(cc, source, run_date) DO UPDATE SET "
