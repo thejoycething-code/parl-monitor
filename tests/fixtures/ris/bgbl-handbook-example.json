@@ -1,0 +1,62 @@
+{
+ "OgdSearchResult": {
+  "OgdDocumentResults": {
+   "Hits": {
+    "@pageNumber": "1",
+    "@pageSize": "100",
+    "#text": "1"
+   },
+   "OgdDocumentReference": {
+    "Data": {
+     "Metadaten": {
+      "Technisch": {
+       "ID": "BGBLA_2021_II_388",
+       "Applikation": "BgblAuth",
+       "Organ": "BMKOES (Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport)",
+       "Einbringer": "BMKOES (Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport)",
+       "ImportTimestamp": {
+        "@xsi:nil": "true"
+       }
+      },
+      "Allgemein": {
+       "DokumentUrl": "https://www.ris.bka.gv.at/eli/bgbl/II/2021/388/20210908"
+      },
+      "Bundesrecht": {
+       "Kurztitel": "BMKÖS-Datenaufbewahrungsverordnung – BMKÖS-DAV",
+       "Titel": "Verordnung des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport, mit der abweichend von § 280a Abs. 2 bis 5 BDG 1979 kürzere oder längere Fristen für Aufbewahrungspflichten vorgesehen werden (BMKÖS-Datenaufbewahrungsverordnung – BMKÖS-DAV)",
+       "Eli": "https://www.ris.bka.gv.at/eli/bgbl/II/2021/388/20210908",
+       "BgblAuth": {
+        "Bgblnummer": "BGBl. II Nr. 388/2021",
+        "Teil": "Teil2",
+        "Ausgabedatum": "2021-09-08",
+        "Typ": "Verordnung"
+       }
+      }
+     },
+     "Dokumentliste": {
+      "ContentReference": {
+       "ContentType": "MainDocument",
+       "Name": "Hauptdokument",
+       "Urls": {
+        "ContentUrl": [
+         {
+          "DataType": "Xml",
+          "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2021_II_388/BGBLA_2021_II_388.xml"
+         },
+         {
+          "DataType": "Html",
+          "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2021_II_388/BGBLA_2021_II_388.html"
+         },
+         {
+          "DataType": "Authentisch",
+          "Url": "https://ogd.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2021_II_388/BGBLA_2021_II_388.pdfsig"
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -522,7 +522,7 @@ robots.txt, read 16 October 2026:
 
 Blocked, and the routes tried:
 
-- **RIS OGD API** (`https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BgblAuth...`, the documented open-data API of the Bundesgesetzblatt, listed on data.gv.at with its documentation at `https://data.bka.gv.at/ris/ogd/v2.6/Documents/Dokumentation_OGD-RIS_API.pdf`). Refused by the guard: `https://data.bka.gv.at/robots.txt` reads `User-agent: *` / `Disallow: /` (its only other lines name `DG_JUSTICE_CRAWLER` and an ECLI sitemap). Not fetched. Whether the documented API belongs in DOCUMENTED_APIS is for the lead to decide; until then made law (BGBl I and II) is not read.
+- **RIS OGD API**: refused by robots.txt (`User-agent: *` / `Disallow: /`) until October 2026. **Read since 23 October 2026** under RIS-IT Support's written permission: see "RIS: the Bundesgesetzblatt and the Begutachtungsentwürfe" below.
 - **RIS website** (www.ris.bka.gv.at): answers 503 with a "Security Check" page (a Myra WAF challenge) to our identified agent, robots.txt included. Never bypassed.
 - **Sozialministerium RSS** (`/.syndication/`): disallowed by robots.txt; the Aktuelles listing is read instead. Its press releases page sends readers to APA-OTS (www.ots.at; robots.txt allows the article pages, the OTS API needs a key): not used.
 - **Justiz press releases** (www.justiz.gv.at, `Allow: *`): read once; it lists court and prosecution office notices, not the ministry's drafts, so it is not a source.
@@ -534,3 +534,41 @@ Examples:
 - "Nationaler Verweisungsmechanismus (NVM) zur Bekämpfung von Menschenhandel – Umsetzung der Richtlinie (EU) 2024/1712; Kenntnisnahme" (paper 64/13), `publication`, Bundesregierung (Ministerrat), 64. Ministerrat am 30. September 2026 (area 12).
 - "Integrationsministerin Bauer: "Dürfen beim Religionsunterricht nicht auf einem Auge blind sein"", `press_release`, Bundeskanzleramt, 28 September 2026 (area 8).
 - Mirrored, off our ground: "Zivildienstgesetz, Änderung", `bill_draft`, Büro der Bundesministerin für Europa, Integration und Familie, closes 12 November 2026.
+
+## RIS: the Bundesgesetzblatt and the Begutachtungsentwürfe (23 October 2026)
+
+(23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies.) RIS-IT Support (Bundeskanzleramt, ris.it@bka.gv.at) replied on 23 October 2026 to our request of 16 October: the OGD RIS API (JSON, `https://data.bka.gv.at/ris/api/v2.6/`) and the OGD RIS SERVICE (XML, `https://data.bka.gv.at/ris/ogd/v2.6/ogdrisservice.asmx`) are public, with no registration; documentation in the OGD catalogue (https://www.data.gv.at/datasets/0fb9ae1a-92cb-4ab8-a589-470c16d4fe21?locale=de: the OGD-RIS API Handbuch V2_6 and Service Handbuch V2_6) and the FAQ (https://www.ris.bka.gv.at/UI/Ogd.aspx). "Unsere robots.txt wurde überarbeitet, sodass ein Zugriff durch Ihre Anwendung nun möglich sein sollte." Their conditions, verbatim:
+
+> Höchstens 0,5 Requests pro Sekunde (d.h. eine Pause von mindestens zwei Sekunden zwischen den Abfragen); keine parallelen Verbindungen; Durchführung der Abfragen nur außerhalb der Bürozeiten (d.h. zwischen 20:00 und 05:00 Uhr; Sommerzeit: UTC+2, Winterzeit: UTC+1) oder an Wochenenden bzw. österreichischen Feiertagen
+
+and: no bulk downloads; the History query for changes; documents only through the ContentUrl addresses the API returns (`ogd.ris.bka.gv.at/Dokumente/...`). Licence CC BY 4.0.
+
+**Confirmed to RIS-IT Support on 23 October 2026** (Chris approved; the coordinator sent it): our address, 31.51.160.254 (the Mac Mini), our User-Agent, and that we follow every rule above, for a weekly read of the Bundesgesetzblatt and the Begutachtungsentwürfe, with attribution. Recorded in `src/robots_guard.PERMISSIONS` and docs/robots-runtime.md ("Written permissions").
+
+**How each rule is kept** (`src/ris_ogd.py`, `RisClient`, wrapped around the client of every RIS reader; `tests/test_ris_ogd.py`):
+
+| Rule | In code |
+|---|---|
+| ≤ 0.5 requests a second, ≥ 2 s between queries | 2.0 s from the end of one RIS request to the start of the next, in the process, across RIS's hosts; the HTTP client's host throttle set to 2 s as well; retries back off 2, 8 and 20 s |
+| no parallel connections | a process-wide lock: one RIS request at a time |
+| only 20:00 to 05:00 Vienna, weekends or Austrian holidays | asked before **every** request, in Europe/Vienna time (summer and winter time follow on their own); the 13 statutory holidays (Neujahr, Heilige Drei Könige, Ostermontag, Staatsfeiertag, Christi Himmelfahrt, Pfingstmontag, Fronleichnam, Mariä Himmelfahrt, Nationalfeiertag, Allerheiligen, Mariä Empfängnis, Christtag, Stefanitag; Easter computed; Karfreitag is not one since 2019). Outside: no request, a gap ("outside the RIS window ... next window ..."), the reader skips |
+| from the address we gave | never from GitHub's runners (`GITHUB_ACTIONS=true` refuses): the Mini only |
+| no bulk downloads | at most 60 RIS requests a process, at most 10 pages of 100 a query; the rest wait a week |
+| the History query for changes | each reader's weekly read is `History?Anwendung=<BgblAuth|Begut>&AenderungenVon=<last ok run − 1 day>&AenderungenBis=<today>`; a date search only on a reader's first run (its 92-day window) and in the history backfill |
+| documents only via returned ContentUrls | a `ogd.ris.bka.gv.at/Dokumente/` URL is refused unless a reply of the same process returned it; nothing else on data.bka.gv.at but the listed interfaces and robots.txt; www.ris.bka.gv.at (the website, a Myra WAF) never. No reader fetches documents today: the listing is the record |
+| attribution | every RIS row's status says "RIS, CC BY 4.0"; every run's note ends "Quelle: RIS (Rechtsinformationssystem des Bundes, Bundeskanzleramt), data.bka.gv.at, CC BY 4.0" |
+
+**Readers** (`src/gov_doc_sources/at.py`, gov docs sources `bgbl` and `begut`, both `read_text=False`):
+
+- **`bgbl`**: the Bundesgesetzblatt authentisch (`Applikation=BgblAuth`), Teile I, II and III, keyed by RIS's ID (`BGBLA_2026_II_901`), the BGBl number in refs. A Verordnung is a `regulation`, a Bundesgesetz or BVG a `law`, a Kundmachung or anything else a `publication`; published = Ausgabedatum; the URL the ELI (www.ris.bka.gv.at/eli/..., a link for people, not fetched). On our ground under the gov docs precision gate (a made law or regulation needs a tier-1 term or a watched key in its title).
+- **`begut`**: the Begutachtungsentwürfe (`Applikation=Begut`), every ministry's draft law or Verordnung out for comment, a `bill_draft` or `regulation_draft` with the Begutachtungsfrist as its closing date (a countdown deadline). The Parliament's Filter list 81 (`me`) has only the drafts sent to Parliament; a RIS draft that is the same draft as an `me` one is left to `me` (`settle_begut`: the same Begutachtungsfrist, the same kind, law or Verordnung, and a shared distinctive title word, since the two lists never word a title the same way). **Shape confirmed live** on 23 October 2026: `Bundesrecht/Begut` carries `EinbringendeStelle`, `BeginnBegutachtungsfrist`, `EndeBegutachtungsfrist`, `Schlagworte` and `Abkuerzung` (the handbooks print no Begut result); the Schlagworte go into the summary, so they are classified too. A reply with drafts but no Frist at all is a gap naming the fields it saw.
+
+**Secondary legislation** (`src/secondary_leg_sources/at.py`, mirroring gov docs): a draft Verordnung is `proposed` with its Frist a `comment_closes` deadline; a made Verordnung in BGBl II is `registered` on its Ausgabedatum, and closes its draft (`final`) when the titles match.
+
+**Schedule.** The Austrian weekly runs on Saturdays at 03:00 London, 04:00 Vienna (ops/launchd/net.citizengo.parlmonitor.at-weekly.plist): inside RIS's window on two counts, so no separate night step is needed. A run outside the window (the GitHub fallback, a manual run in office hours) records a gap and asks nothing; since each weekly read is a History query from the last ok run, the next run in the window catches up what was skipped.
+
+**Also under the permission, also gated:** the VfGH reader (`src/court_sources/at.py`, Judikatur; outside the window the Court's own press feed only) and `tools/at_landtage.py --ris` (RIS Landesrecht, on request only: not in the weekly read we confirmed).
+
+**History backfill** (`src/history_plans.py`, at:secondary): the BGBl by Kundmachung date, a year a period, 2010 to now, through the same reader (`tools/country_gov_docs.py at --sources bgbl --date <31 Dec> --window-days 366`, a date search under PM_BACKFILL), about 8 requests a year, only between 19:00 and 04:00 London, then the secondary-legislation mirror back to 2010. RisClient's gate applies there too. This is more than the weekly read we confirmed: about 130 requests in all, paced and in the window, not a dump; if RIS-IT Support would rather be told first, hold the plan.
+
+**Live dry run, 23 October 2026, 20:05 Vienna** (inside the window: a Friday after 20:00; from 31.51.160.254, the address given to RIS-IT Support; 5 requests in all through `RisClient`, 2 s apart, nothing stored): robots.txt now holds only the `DG_JUSTICE_CRAWLER` group and sitemaps (no rule for us). **Begutachtungsentwürfe** (`ImRisSeit=DreiMonaten`): 37 drafts (24 laws, 13 Verordnungen), every one with a Frist, 21 still open; 12 are the same drafts as the Parliament's `me` list and are left to it, 25 new to us; 0 on our ground this week. **Bundesgesetzblatt** since 23 July 2026: 164 documents in two pages (89 Verordnungen in BGBl II, 32 Bundesgesetze in BGBl I, 39 Kundmachungen, 4 'Sonstiges' in BGBl III), **1 on our ground**: the Sterbeverfügungsgesetz-Novelle 2026 (BGBl I, Ausgabedatum 29 July 2026; area 2, Sterbeverfügung). Three more matched tier 2 only (a Kinderbetreuungsgeld amendment, the Budgetbegleitgesetz 2027-2028, the Eltern-Kind-Pass programme) and stay out under the gov docs precision gate; the Vertriebenen-Verordnung matched area 11 (migration) only, never on our ground. **History** for BgblAuth 16 to 23 October: 11 changes. Trimmed replies are the test fixtures `tests/fixtures/ris/*-live-2026-10-23.json`.

@@ -1,0 +1,1820 @@
+{
+ "OgdSearchResult": {
+  "OgdDocumentResults": {
+   "Hits": {
+    "@pageNumber": "1",
+    "@pageSize": "100",
+    "#text": "3"
+   },
+   "OgdDocumentReference": [
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BEGUT_1174CDB5_3F55_443A_A112_175692DE8744",
+        "Applikation": "Begut",
+        "Organ": "BMLUK (Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "Geaendert": "2026-10-15",
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_1174CDB5_3F55_443A_A112_175692DE8744"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Bundesgesetz, mit dem das Chemikaliengesetz 1996, das Fluorierte Treibhausgase-Gesetz 2009 und das Biozidproduktegesetz geändert werden",
+        "Titel": "Bundesgesetz, mit dem das Chemikaliengesetz 1996, das Fluorierte Treibhausgase-Gesetz 2009 und das Biozidproduktegesetz geändert werden",
+        "Begut": {
+         "EinbringendeStelle": "BMLUK (Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft)",
+         "BeginnBegutachtungsfrist": "2026-10-15",
+         "EndeBegutachtungsfrist": "2026-11-26",
+         "Schlagworte": "F-Gase, Biozide, Chemikalien"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": [
+        {
+         "ContentType": "MainDocument",
+         "Name": "Hauptdokument",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744.html"
+           },
+           {
+            "DataType": "Rtf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744.rtf"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0007.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0007.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0008.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0008.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0009.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0009.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0010.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0010.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0011.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0011.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0012.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0012.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0013.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0013.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0014.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0014.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0015.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0015.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0016.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0016.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0017.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0017.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0018.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0018.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0019.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0019.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0020.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0020.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0021.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0021.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0022.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0022.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0023.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0023.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0024.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0024.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0025.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0025.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0026.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0026.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0027.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0027.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0028.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0028.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0029.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0029.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0030.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0030.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0031.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0031.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0032.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0032.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0033.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0033.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0034.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0034.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0035.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0035.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0036.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0036.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0037.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0037.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0038.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0038.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0039.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0039.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0040.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0040.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0041.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0041.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0042.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0042.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0043.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0043.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0044.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0044.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0045.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0045.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0046.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0046.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0047.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0047.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0048.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0048.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0049.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0049.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0050.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0050.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0051.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0051.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0052.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0052.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0053.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0053.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0054.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0054.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0055.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0055.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0056.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0056.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0057.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0057.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0058.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0058.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0059.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0059.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0060.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0060.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0061.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0061.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0062.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0062.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0063.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0063.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0064.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Temp6ae771d7-2d1e-41e9-8909-8f2dfdaa852c.0064.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0007.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0007.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempa392af9c-0b72-478a-a42f-71da88142a4c.0008.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempa392af9c-0b72-478a-a42f-71da88142a4c.0008.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0007.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0007.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0008.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0008.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0009.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0009.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0010.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Tempb9d70e26-3524-4f55-b30d-4cd42cf5b4fe.0010.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "Erläuterungen Artikelgesetz",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0001_527E1FFA_D443_45BE_83E3_3F967754E3F2.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0001_527E1FFA_D443_45BE_83E3_3F967754E3F2.html"
+           },
+           {
+            "DataType": "Rtf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0001_527E1FFA_D443_45BE_83E3_3F967754E3F2.rtf"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0001_527E1FFA_D443_45BE_83E3_3F967754E3F2.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "TGÜ_Artikelgesetz",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0002_D2F65E9C_2789_4D20_B549_FD6A0160E153.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0002_D2F65E9C_2789_4D20_B549_FD6A0160E153.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0002_D2F65E9C_2789_4D20_B549_FD6A0160E153.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "Vorblatt, WFA Artikelgesetz",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0003_9E7241D0_650D_4C17_89CE_67592602A18D.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0003_9E7241D0_650D_4C17_89CE_67592602A18D.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Materialien_0003_9E7241D0_650D_4C17_89CE_67592602A18D.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Letter",
+         "Name": "Begleitschreiben Begutachtungsentwurf",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Schreiben_0001_467B4FE8_D6E1_4296_A730_B92417CDD263.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Schreiben_0001_467B4FE8_D6E1_4296_A730_B92417CDD263.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_1174CDB5_3F55_443A_A112_175692DE8744/Schreiben_0001_467B4FE8_D6E1_4296_A730_B92417CDD263.pdf"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE",
+        "Applikation": "Begut",
+        "Organ": "BMLUK (Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "Geaendert": "2026-10-15",
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Verordnung, mit der die Verordnung über Qualifikationsmaßnahmen im Zusammenhang mit KFZ-Klimaanlagen, die Verordnung über Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit elektrischen Schaltanlagen, die Verordnung über Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang ortsfesten Brandschutzsystemen und Feuerlöschern und die Verordnung über Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Kälte- und Klimaanlagen sowie Wärmepumpen geändert werden und Verordnung über Qualifikationsmaßnahmen im Zusammenhang mit der Rückgewinnung von treibhausgasehältigen Lösungsmitteln aus Einrichtungen",
+        "Titel": "Verordnung des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft, mit der die Verordnung über Qualifikationsmaßnahmen im Zusammenhang mit KFZ-Klimaanlagen, die Verordnung über Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit elektrischen Schaltanlagen, die Verordnung über Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang ortsfesten Brandschutzsystemen und Feuerlöschern und die Verordnung über Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Kälte- und Klimaanlagen sowie Wärmepumpen geändert werden und Verordnung über Qualifikationsmaßnahmen im Zusammenhang mit der Rückgewinnung von treibhausgasehältigen Lösungsmitteln aus Einrichtungen",
+        "Begut": {
+         "EinbringendeStelle": "BMLUK (Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft)",
+         "BeginnBegutachtungsfrist": "2026-10-15",
+         "EndeBegutachtungsfrist": "2026-11-26",
+         "Schlagworte": "F-Gase"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": [
+        {
+         "ContentType": "MainDocument",
+         "Name": "Hauptdokument",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE.html"
+           },
+           {
+            "DataType": "Rtf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE.rtf"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp089691e3-7359-49ef-804e-8b5c5fab0552.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp089691e3-7359-49ef-804e-8b5c5fab0552.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp089691e3-7359-49ef-804e-8b5c5fab0552.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp089691e3-7359-49ef-804e-8b5c5fab0552.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp089691e3-7359-49ef-804e-8b5c5fab0552.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp089691e3-7359-49ef-804e-8b5c5fab0552.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp089691e3-7359-49ef-804e-8b5c5fab0552.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp089691e3-7359-49ef-804e-8b5c5fab0552.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp68af08b2-ef27-4895-a768-b5f79bf12686.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp68af08b2-ef27-4895-a768-b5f79bf12686.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp68af08b2-ef27-4895-a768-b5f79bf12686.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp68af08b2-ef27-4895-a768-b5f79bf12686.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp68af08b2-ef27-4895-a768-b5f79bf12686.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp68af08b2-ef27-4895-a768-b5f79bf12686.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0007.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0007.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0008.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0008.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0009.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0009.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0010.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp6a877b62-54e5-40b7-afdf-6f2c4539e737.0010.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Temp9daa50dd-d050-468f-893f-d9f55a7da45c.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0007.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0007.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0008.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0008.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempb4087478-7627-4047-a053-ae957f9877bf.0009.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempb4087478-7627-4047-a053-ae957f9877bf.0009.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0007.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0007.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0008.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Tempcbf197b5-309a-4b2f-9554-f9c8b734a817.0008.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "Erläuterungen Artikelverordnung",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0001_F91F60B1_CA8C_4FFF_8611_7E55E4E18B63.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0001_F91F60B1_CA8C_4FFF_8611_7E55E4E18B63.html"
+           },
+           {
+            "DataType": "Rtf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0001_F91F60B1_CA8C_4FFF_8611_7E55E4E18B63.rtf"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0001_F91F60B1_CA8C_4FFF_8611_7E55E4E18B63.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "TGÜ_Artikel_1",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0002_92298534_6B5A_4B01_96D8_B4C9847153FC.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0002_92298534_6B5A_4B01_96D8_B4C9847153FC.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0002_92298534_6B5A_4B01_96D8_B4C9847153FC.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "TGÜ_Artikel_2",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0003_F721BCED_84A4_42D6_81B8_CFB77BA20202.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0003_F721BCED_84A4_42D6_81B8_CFB77BA20202.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0003_F721BCED_84A4_42D6_81B8_CFB77BA20202.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "TGÜ_Artikel_3",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0004_54012608_F394_43F8_B1B3_C96317142F48.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0004_54012608_F394_43F8_B1B3_C96317142F48.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0004_54012608_F394_43F8_B1B3_C96317142F48.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "TGÜ_Artikel_4",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0005_1E38746E_428E_4130_A09C_DF7E54F072B6.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0005_1E38746E_428E_4130_A09C_DF7E54F072B6.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0005_1E38746E_428E_4130_A09C_DF7E54F072B6.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "Vorblatt, WFA ArtikelVO",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0006_E4199A62_D0BD_48BE_A8B8_9AA161BF67FE.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0006_E4199A62_D0BD_48BE_A8B8_9AA161BF67FE.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Materialien_0006_E4199A62_D0BD_48BE_A8B8_9AA161BF67FE.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Letter",
+         "Name": "Begleitschreiben Begutachtungsentwurf",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Schreiben_0001_5EBDC369_41AE_43C3_831C_E9AD23C0634F.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Schreiben_0001_5EBDC369_41AE_43C3_831C_E9AD23C0634F.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_7A666965_3F0A_4245_A21D_C01419C4D0FE/Schreiben_0001_5EBDC369_41AE_43C3_831C_E9AD23C0634F.pdf"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "Data": {
+      "Metadaten": {
+       "Technisch": {
+        "ID": "BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566",
+        "Applikation": "Begut",
+        "Organ": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)",
+        "ImportTimestamp": {
+         "@xsi:nil": "true",
+         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance"
+        }
+       },
+       "Allgemein": {
+        "Geaendert": "2026-10-21",
+        "DokumentUrl": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Begut&Dokumentnummer=BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566"
+       },
+       "Bundesrecht": {
+        "Kurztitel": "Novelle der Bauarbeiterschutzverordnung zur Anpassung an die Flüssiggasverordnung 2025",
+        "Titel": "Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz, mit der die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz über Sicherheit und Gesundheitsschutz auf Baustellen und auf auswärtigen Arbeitsstellen (Bauarbeiterschutzverordnung – BauV) geändert wird",
+        "Begut": {
+         "Abkuerzung": "BauV-Novelle Flüssiggas",
+         "EinbringendeStelle": "BMASGPK (Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz)",
+         "BeginnBegutachtungsfrist": "2026-10-21",
+         "EndeBegutachtungsfrist": "2026-11-18"
+        }
+       }
+      },
+      "Dokumentliste": {
+       "ContentReference": [
+        {
+         "ContentType": "MainDocument",
+         "Name": "Hauptdokument",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566.html"
+           },
+           {
+            "DataType": "Rtf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566.rtf"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0003.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0003.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0004.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0004.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0005.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0005.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0006.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0006.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0007.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0007.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0008.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp0f9aead7-0cb8-4048-a6cf-7c314b05dd1c.0008.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp4b1f92ff-41ad-45e5-acd1-341363c45032.0001.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp4b1f92ff-41ad-45e5-acd1-341363c45032.0001.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "EmbeddedAttachment",
+         "Name": "Temp4b1f92ff-41ad-45e5-acd1-341363c45032.0002.gif",
+         "Urls": {
+          "ContentUrl": {
+           "DataType": "Gif",
+           "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Temp4b1f92ff-41ad-45e5-acd1-341363c45032.0002.gif"
+          }
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "Erläuterungen",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0001_D44AF520_1770_46A1_AEF3_B5C01B0F2266.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0001_D44AF520_1770_46A1_AEF3_B5C01B0F2266.html"
+           },
+           {
+            "DataType": "Rtf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0001_D44AF520_1770_46A1_AEF3_B5C01B0F2266.rtf"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0001_D44AF520_1770_46A1_AEF3_B5C01B0F2266.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "Textgegenüberstellung",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0002_ECD1F85C_0002_425B_A40E_61ED1E07A9DB.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0002_ECD1F85C_0002_425B_A40E_61ED1E07A9DB.html"
+           },
+           {
+            "DataType": "Rtf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0002_ECD1F85C_0002_425B_A40E_61ED1E07A9DB.rtf"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0002_ECD1F85C_0002_425B_A40E_61ED1E07A9DB.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Material",
+         "Name": "Vorblatt und WFA",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0003_89D1FEFB_AA14_4921_9B13_EC4172E14073.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0003_89D1FEFB_AA14_4921_9B13_EC4172E14073.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Materialien_0003_89D1FEFB_AA14_4921_9B13_EC4172E14073.pdf"
+           }
+          ]
+         }
+        },
+        {
+         "ContentType": "Letter",
+         "Name": "Begleitschreiben Begutachtungsentwurf",
+         "Urls": {
+          "ContentUrl": [
+           {
+            "DataType": "Xml",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Schreiben_0001_2B4C6250_F4D1_4A80_A2D6_6B0E94C60523.xml"
+           },
+           {
+            "DataType": "Html",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Schreiben_0001_2B4C6250_F4D1_4A80_A2D6_6B0E94C60523.html"
+           },
+           {
+            "DataType": "Pdf",
+            "Url": "https://ogd.ris.bka.gv.at/Dokumente/Begut/BEGUT_6A7272C6_F603_4C66_A8EE_3A8A4B956566/Schreiben_0001_2B4C6250_F4D1_4A80_A2D6_6B0E94C60523.pdf"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -31,8 +31,9 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-# The third argument keeps 300 s for the amendment-text step below.
-python3 tools/cl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 300)" || rc=$?
+# The third argument keeps 300 s for the amendment-text step below and 180 s
+# for the resolutions step (23 October 2026).
+python3 tools/cl_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 480)" || rc=$?
 # What a vote is ON, not just its title (20 October 2026, tools/amendment_text.py,
 # src/amendtext_cl.py): the Cámara's votes on "Proyecto de Resolución N° 72" and
 # "Proyecto de Acuerdo N° 20" carry no text in its open data, and www.camara.cl
@@ -47,6 +48,21 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/amendment_text.py --cc cl --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] the amendment text step failed (exit $r); last week's reads stand"
+  fi
+fi
+# The Cámara's resolutions (tools/cl_resolutions.py; 23 October 2026: RIS-IT
+# Support / Cámara Unidad de Informática replies): the Unidad de Informática asked us to
+# use the Open Data, never www.camara.cl. This year's and last year's
+# proyectos de resolución (two lists) into cl_resolutions, then the authors
+# of those the votes name (at most 40 details, 2 s apart), so the vote
+# verdicts judge reads what a "Proyecto de Resolución N° 72" vote asked
+# (src/vote_context.py). After the collector, before the briefs. A failure
+# is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/cl_resolutions.py --budget-seconds "$(bash tools/collector_budget.sh 180 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] cl-resolutions failed (exit $r); last week's resolutions stand"
   fi
 fi
 # Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py):

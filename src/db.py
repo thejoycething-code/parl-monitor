@@ -2205,6 +2205,7 @@ TABLES = (
     "cl_bills",
     "cl_divisions",
     "cl_votes",
+    "cl_resolutions",            # 23 October 2026: the Cámara's proyectos de resolución
     # Dominican Republic Congress (tools/do_rollcalls.py), created by
     # src/do_store.ensure_schema -- declared from day one.
     "do_members",

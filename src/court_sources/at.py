@@ -21,6 +21,13 @@ this reader stops with a gap and asks nothing else. www.ris.bka.gv.at, the
 website, still answers a WAF "Security Check" and is never fetched; its
 document links are stored for readers, not followed.
 
+RIS-IT SUPPORT'S CONDITIONS (23 October 2026: RIS-IT Support / Cámara Unidad de Informática
+replies). The written permission (src/robots_guard.PERMISSIONS) now covers
+this API, and every request goes through src/ris_ogd.RisClient: only Vienna
+20:00 to 05:00, weekends or Austrian public holidays, at least 2 s apart,
+one at a time, from the Mini only. Outside that window RIS is not asked: the
+gap is recorded and the Court's own press feed (not RIS) is read instead.
+
 WHAT IS READ: the Rechtssätze (the court's own headnotes) of each decision:
 Geschaeftszahl, Entscheidungsdatum, Entscheidungsart (Erkenntnis,
 Beschluss), Schlagworte (keywords), Leitsatz, Normen (the provisions in
@@ -38,6 +45,7 @@ from __future__ import annotations
 import re
 
 from src import courts
+from src import ris_ogd
 from src.http import FetchError
 
 COURT = "Verfassungsgerichtshof"
@@ -151,6 +159,14 @@ def read_press(client, since, today):
 
 def read(client, since, today, log=print, out_of_time=lambda: False):
     rows, gaps = {}, []
+    ris = ris_ogd.wrap(client)
+    plain = ris._client                   # the press feed is not RIS
+    closed = ris.refusal()
+    if closed:
+        # Not RIS's hours (or not the Mini): the press feed only.
+        more, more_gaps = read_press(plain, since, today)
+        return more, ["RIS OGD (Vfgh) not asked: " + closed] + more_gaps
+    client = ris
     for page in range(1, MAX_PAGES + 1):
         if out_of_time():
             gaps.append("budget spent at page {0}; the next run reads the rest".format(page))
@@ -158,11 +174,11 @@ def read(client, since, today, log=print, out_of_time=lambda: False):
         try:
             doc = client.get_json(API.format(since, today, page), "at-courts",
                                   "vfgh-{0}-p{1}".format(today, page))
-        except FetchError as exc:
+        except (FetchError, ris_ogd.RisClosed) as exc:
             gaps.append("RIS OGD (Vfgh) unreadable: {0}".format(str(exc)[:160]))
             if page == 1:
                 # RIS refused or down: the Court's own press feed instead.
-                more, more_gaps = read_press(client, since, today)
+                more, more_gaps = read_press(plain, since, today)
                 for r in more:
                     rows.setdefault(r["ruling_key"], r)
                 gaps += more_gaps

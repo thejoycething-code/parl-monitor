@@ -94,8 +94,10 @@ through src/robots_guard, on the store of that day (sha 1bb53b0adf4d):
     recent delegated acts and RPS measures (the EP's API): fisheries,
     financial standards, chemicals, food; Switzerland's 110 acts and
     ordinances in the AS (fedlex) and 34 drafts in Vernehmlassung; Austria's
-    13 drafts in Begutachtung (made Verordnungen are not readable: RIS is
-    Disallow: /); Italy's 261 acts in the Gazzetta's 30-day list (the only
+    13 drafts in Begutachtung (made Verordnungen were not readable then:
+    RIS was Disallow: /; since 23 October 2026 RIS-IT Support's written
+    conditions let src/gov_doc_sources/at.py read the BGBl and the
+    Begutachtungsentwürfe); Italy's 261 acts in the Gazzetta's 30-day list (the only
     listing it publishes); Croatia's 207 Narodne novine acts and Poland's 218
     Dziennik Ustaw acts (tier 2 matches only: textbooks, a maternity
     benefit form, a housing price decree, which the precision gate keeps

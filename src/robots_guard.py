@@ -290,6 +290,34 @@ PERMISSIONS = (
         "opvraagbaar.\" (User-Agent appreciated; about 100 requests a minute is typical; "
         "back off on a 429.)",
         "docs/robots-runtime.md#written-permissions"),
+    # Austria, RIS (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies).
+    # RIS-IT Support (Bundeskanzleramt) answered our request of 16 October:
+    # the OGD RIS API (JSON) and OGD RIS SERVICE (XML) are public, no
+    # registration, and robots.txt was revised so our application may read
+    # them. Narrow prefixes: the API controllers we read, the SOAP service,
+    # and the documents host's /Dokumente/ (fetched only through a ContentUrl
+    # a reply returned). Every condition is enforced in src/ris_ogd.RisClient,
+    # whatever this guard says: the window, the 2 s gap, one connection, the
+    # Mini only, the cap. www.ris.bka.gv.at (the website) is not covered.
+    Permission(
+        tuple("https://data.bka.gv.at/ris/api/v2.6/" + c for c in
+              ("Bundesrecht", "History", "Judikatur", "Landesrecht"))
+        + ("https://data.bka.gv.at/ris/ogd/v2.6/ogdrisservice.asmx",
+           "https://ogd.ris.bka.gv.at/Dokumente/"),
+        "Austria RIS: RIS-IT Support, Bundeskanzleramt (ris.it@bka.gv.at)",
+        "2026-10-23",
+        "\"Höchstens 0,5 Requests pro Sekunde (d.h. eine Pause von mindestens zwei Sekunden "
+        "zwischen den Abfragen); keine parallelen Verbindungen; Durchführung der Abfragen nur "
+        "außerhalb der Bürozeiten (d.h. zwischen 20:00 und 05:00 Uhr; Sommerzeit: UTC+2, "
+        "Winterzeit: UTC+1) oder an Wochenenden bzw. österreichischen Feiertagen\". No bulk "
+        "downloads; the History query for changes; documents only via the ContentUrl addresses "
+        "the API returns (ogd.ris.bka.gv.at/Dokumente/...). \"Unsere robots.txt wurde überarbeitet, "
+        "sodass ein Zugriff durch Ihre Anwendung nun möglich sein sollte.\" On 23 October 2026 "
+        "(Chris approved) we sent RIS-IT Support our address (31.51.160.254, the Mac Mini) and "
+        "User-Agent and confirmed all of these rules, for a weekly read of the "
+        "Bundesgesetzblatt and the Begutachtungsentwürfe with attribution (CC BY 4.0). "
+        "Enforced in src/ris_ogd.py.",
+        "docs/robots-runtime.md#written-permissions"),
 )
 
 
@@ -340,6 +368,20 @@ OWNER_SCOPES = (
         "2026-10-21",
         "Automated access is permitted to the /opendata/ section only. (Paraphrased.)",
         "docs/robots-runtime.md#owner-scopes"),
+    # Chile: the Cámara de Diputadas y Diputados (23 October 2026: RIS-IT
+    # Support / Cámara Unidad de Informática replies). ofciudad@congreso.cl,
+    # for the Unidad de Informática, answered our request for resolution
+    # texts: the website is not for automated use; use the Open Data web
+    # services instead (opendata.camara.cl, a different host, untouched by
+    # this scope). So www.camara.cl is never asked, by any path.
+    Scope(
+        ("www.camara.cl", "camara.cl"),
+        (),
+        "Cámara de Diputadas y Diputados de Chile: Unidad de Informática (ofciudad@congreso.cl)",
+        "2026-10-23",
+        "The website is not for automated use; use Open Data "
+        "(opendata.camara.cl/camaradiputados/WServices/) instead. (Paraphrased.)",
+        "docs/robots-runtime.md#owner-scopes"),
 )
 
 
@@ -348,8 +390,9 @@ def scope_refusal(url, scopes=None):
     else why it is refused. Never fetched, never asked of robots.txt."""
     for sc in (OWNER_SCOPES if scopes is None else scopes):
         if sc.governs(url) and not sc.admits(url):
-            return ("{0} lets programs read {1} only ({2}, {3}); {4} not fetched".format(
-                sc.hosts[0], " and ".join(sc.paths), sc.granted_by.split(":")[0], sc.date, url))
+            what = "{0} only".format(" and ".join(sc.paths)) if sc.paths else "nothing"
+            return ("{0} lets programs read {1} ({2}, {3}); {4} not fetched".format(
+                sc.hosts[0], what, sc.granted_by.split(":")[0], sc.date, url))
     return None
 
 

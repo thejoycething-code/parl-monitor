@@ -48,6 +48,8 @@ def main(argv=None):
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--date", help="read as if on this ISO date")
     ap.add_argument("--window-days", type=int, default=gov_docs.WINDOW_DAYS)
+    ap.add_argument("--sources", help="comma-separated source codes: read only these (the "
+                    "history backfill's Austrian BGBl periods: --sources bgbl)")
     ap.add_argument("--reclassify", action="store_true", help="re-derive areas, offline")
     ap.add_argument("--deadlines", action="store_true",
                     help="print the open consultations on our ground, offline")
@@ -77,8 +79,9 @@ def main(argv=None):
     rc = 0
     for cc in args.cc:
         try:
-            listed, kept, gaps = gov_docs.collect(conn, cc, client, today,
-                                                  window_days=args.window_days)
+            listed, kept, gaps = gov_docs.collect(
+                conn, cc, client, today, window_days=args.window_days,
+                only=set(args.sources.split(",")) if args.sources else None)
         except Exception as exc:                            # noqa: BLE001
             print("  [gap] {0}-govdocs failed: {1}".format(cc, str(exc)[:200]))
             db.record_gap(conn, "{0}-govdocs".format(cc), "failed: {0}".format(str(exc)[:200]), today)

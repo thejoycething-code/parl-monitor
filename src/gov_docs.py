@@ -172,6 +172,11 @@ class Source:
     # store (the internetconsultatie RSS feed, which carries no dates, against
     # the Wetgevingskalender's consultations; 22 October 2026).
     settle: Optional[Callable] = None
+    # 23 October 2026 (RIS-IT Support / Cámara Unidad de Informática replies): a reader
+    # that asks the store what it last read (Austria's RIS readers take the
+    # History query from their last ok run) is called fetch(client, today,
+    # log, conn=conn, window_days=window_days).
+    wants_conn: bool = False
 
 
 def fetched(entries, note=None, gaps=(), answered=False):
@@ -493,7 +498,7 @@ def feed_name(cc, code):
 
 
 def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, window_days=WINDOW_DAYS,
-            read_text=True):
+            read_text=True, only=None):
     """One country's gov docs: fetch (or mirror), classify, read the text of
     what title and summary missed (read_text; off in the readers' own tests,
     whose fixture clients serve listings, not documents), keep what is on our
@@ -507,6 +512,8 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
     wl = watchlist(cc, config_dir)
     total = kept_total = gaps_total = 0
     for src in mod.SOURCES:
+        if only and src.code not in only:
+            continue
         feed = feed_name(cc, src.code)
         started = time.monotonic()
         catching = (src.catch_up and src.mirror is None
@@ -518,6 +525,8 @@ def collect(conn, cc, client, today, config_dir=None, log=print, mod=None, windo
         try:
             if src.mirror is not None:
                 result = src.mirror(conn, cc, today)
+            elif src.wants_conn:
+                result = src.fetch(client, today, log, conn=conn, window_days=window_days)
             else:
                 result = src.fetch(client, today, log)
         except Exception as exc:                        # noqa: BLE001

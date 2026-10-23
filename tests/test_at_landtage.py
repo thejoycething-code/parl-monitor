@@ -350,14 +350,33 @@ class Pull(unittest.TestCase):
         self.assertIn("55 pages in the window; the first 40 were read", gaps[0])
 
     def test_robots_disallow_is_honoured_and_is_a_gap(self):
+        from unittest import mock
+        from src import ris_ogd
         conn = fresh_db()
         client = FakeClient(robots={"data.bka.gv.at": "User-agent: *\nDisallow: /\n"})
-        (seen, _, gaps), _ = self.run_land(conn, "ris", client)
+        # Inside RIS's hours (src/ris_ogd.py), so robots.txt is what refuses.
+        with mock.patch.object(ris_ogd, "refusal", lambda now=None, env=None: None):
+            (seen, _, gaps), _ = self.run_land(conn, "ris", client)
         self.assertEqual(seen, 0)
         self.assertEqual(client.fetched, [])                 # never asked
         self.assertIn("robots.txt disallows", gaps[0])
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps WHERE feed='at-landtage'"
                                       ).fetchone()[0], 1)
+
+    def test_ris_outside_its_hours_is_a_gap_and_never_asked(self):
+        # 23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies.
+        import datetime
+        from src import ris_ogd
+        friday_evening = datetime.datetime(2026, 10, 23, 16, 29, tzinfo=datetime.timezone.utc)
+        conn = fresh_db()
+        client = FakeClient()
+        from unittest import mock
+        real = ris_ogd.refusal
+        with mock.patch.object(ris_ogd, "refusal", lambda now=None, env=None: real(friday_evening, {})):
+            (seen, _, gaps), _ = self.run_land(conn, "ris", client)
+        self.assertEqual(seen, 0)
+        self.assertEqual(client.fetched, [])
+        self.assertIn("outside the RIS window", gaps[0])
 
     def test_wien_disallowed_paths_are_never_used(self):
         rules = "User-agent: *\nDisallow: /infodat/ergli\nDisallow: /infodat/sukri\n"
