@@ -369,21 +369,28 @@ MEMBERS = [
     Plan(cc, "members", "with-votes", "the term's roster, read by the votes plan")
     for cc in ("ie", "de", "fr", "pl", "pt", "sk", "us", "ec", "sp", "ni", "it", "br")
 ] + [
-    Plan("uk", "members", "needs-code", "Members API", "1800s",
-         "pull_commons_roster.py reads the current House; past members are in the Members "
-         "API (and member_service): a --since mode is needed.", est_requests=4000),
-    Plan("nl", "members", "needs-code", "Tweede Kamer OData", "2008",
-         "nl_rollcalls reads FractieZetelPersoon with TotEnMet eq null (current only).",
-         est_requests=300),
-    Plan("at", "members", "needs-code", "Parliament Filter API", "1918",
-         "at_rollcalls reads WFW_002/005 (current); listeId=10008 holds every member since 1918.",
-         est_requests=200),
-    Plan("ch", "members", "with-votes", "ws.parlament.ch MemberCouncil by period"),
-    Plan("ca", "members", "needs-code", "openparliament.ca politicians", "1994",
-         "--only roster reads the current MPs only.", est_requests=1500),
-    Plan("cl", "members", "needs-code", "Cámara opendata", "2002",
-         "retornarDiputadosPeriodoActual only.", est_requests=10),
-    Plan("gt", "members", "needs-code", "", "", "Current roster only.", est_requests=10),
+    Plan("uk", "members", "with-votes", "Members API, one member at a time",
+         note="The votes, questions and speeches backfills resolve each member they meet "
+              "through src/members.resolve (the Members API, cached in the store), so a 2011 "
+              "division names its MPs without a roster pass."),
+    Plan("nl", "members", "ready", "Tweede Kamer OData FractieZetelPersoon: seats ended since 2010",
+         "2008",
+         "nl_rollcalls --members-since 2010-01-01 --members-only adds every member whose seat "
+         "ended since then, where the store does not know them (a sitting member keeps the "
+         "sitting record). Run before the votes plan.",
+         periods=once("since-2010", "2010-01-01", ["tools/nl_rollcalls.py", "--members-since",
+                                                   "2010-01-01", "--members-only"], 40),
+         hosts=("gegevensmagazijn.tweedekamer.nl",)),
+    Plan("at", "members", "na", "", note="Austria's votes are recorded by club (at_votes: klub, "
+         "position), so no past roster is needed to attribute them; listeId=10008 holds every "
+         "member since 1918 if one is wanted."),
+    Plan("ca", "members", "na", "", note="Already held: ca_members has 993 people from earlier "
+         "Parliaments (read from the House's pages before the block), and openparliament's "
+         "ballots carry the politician."),
+    Plan("cl", "members", "na", "", note="Already held: cl_party_spells reaches back to 1990 "
+         "(392 spells), and the Cámara's vote records carry each deputy."),
+    Plan("gt", "members", "na", "", note="Guatemala's positions are stored by the name the vote "
+         "page prints (gt_votes.name_key), so no past roster is needed."),
     Plan("sd", "members", "with-votes", "Senedd members from the Record's export"),
 ]
 
