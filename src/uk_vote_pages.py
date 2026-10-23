@@ -186,7 +186,11 @@ def _party_on(spells, member, date):
 
 def _devolved_members(conn, code):
     sql = {
-        "sp": "SELECT person_id, COALESCE(preferred_name, name), party, constituency, is_current FROM sp_members",
+        # "Dunbar, Jackie" with preferred name "Jackie": the member is Jackie Dunbar
+        # (23 October 2026: the page and the profiles printed "Jackie" alone).
+        "sp": "SELECT person_id, CASE WHEN instr(name, ', ') > 0 THEN COALESCE(preferred_name, substr(name, instr(name, ', ') + 2)) "
+              "|| ' ' || substr(name, 1, instr(name, ', ') - 1) ELSE COALESCE(preferred_name, name) END, party, constituency, "
+              "is_current FROM sp_members",
         "sd": "SELECT person_id, name, party, post, CASE WHEN end_date IS NULL THEN 1 ELSE 0 END FROM sd_members",
         "ni": "SELECT person_id, COALESCE(display_name, name), party, constituency, NULL FROM ni_members",
     }[code]
@@ -389,6 +393,10 @@ def build(conn, code, today, config_dir=None, max_divisions=cv.MAX_DIVISIONS):
         "readings": readings, "watchlist_size": 0,
         "area_labels": {str(k): v for k, v in ce.AREA_LABELS.items()},
         "attribution": ATTRIBUTION[code], "cards": {},
+        # The member keys (store ids), aligned with "members", for the Politician
+        # Profiles (src/politicians.py, 23 October 2026); never rendered
+        # (render_page drops every "_" key).
+        "_keys": [by_key[i] for i in range(len(idx_members.items))],
     }
 
 

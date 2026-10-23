@@ -57,7 +57,10 @@ TOOLS = (
     # Westminster's vote page on the shared template since 23 October 2026
     # (src/uk_vote_pages.py; Chris, "Remove the partner vote trackers"): the
     # old /mp-votes.html is gone and not redirected.
-    ("✓", "How did they vote?", "/uk-votes.html", None, False),
+    # Politician Profiles take the place of "How did they vote?" (Christopher, 23
+    # October 2026): every MP, peer, MSP, MS and MLA, each with their votes under
+    # the profile (src/politicians.py); the vote pages stay, linked from there.
+    ("✓", "Politician Profiles", "/politicians.html", None, False),
     ("◐", "5CA", "/5ca.html", None, False),      # By issue and Matrix, MPs and peers: the page's own toolbar
     ("◎", "Issue pages", "/issues.html", "issues", False),
     ("✎", "Petitions", "/petitions.html", "petitions", False),
@@ -249,9 +252,10 @@ def shell(active, counts=None, built=None, edition=None):
 
 # Which sidebar link is "on" for a page the shell wraps, by its path on the site.
 ACTIVE = (
-    (r"^(uk|sp|sd|ni)-votes\.html$", "/uk-votes.html"), (r"^5ca(-.*)?\.html$", "/5ca.html"),
+    (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^issues?(-.*)?\.html$", "/issues.html"),
-    (r"^(home|index)\.html$", "home"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
+    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
 
 )

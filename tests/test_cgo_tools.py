@@ -41,9 +41,9 @@ def _sheet(path, rows):
 
 class SharedSidebar(unittest.TestCase):
     def test_a_tool_link_is_marked_active(self):
-        side = home_page.sidebar("/uk-votes.html")      # mp-votes.html until 23 October 2026
+        side = home_page.sidebar("/politicians.html")   # Politician Profiles since 23 October 2026
         self.assertEqual(side.count('class="on"'), 1)
-        self.assertIn('<a href="/uk-votes.html" class="on">', side)
+        self.assertIn('<a href="/politicians.html" class="on">', side)
 
     def test_css_is_scoped_to_the_sidebar(self):
         css = home_page.sidebar_css()
@@ -72,10 +72,11 @@ class UkVotePage(unittest.TestCase):
         from src import country_votes as cv
         page = cv.render_page({"cc": "uk", "name": "Westminster", "divisions": []})
         wrapped = home_page.wrap(page, "uk-votes.html")
-        self.assertIn('<a href="/uk-votes.html" class="on">', wrapped)
+        # Under Politician Profiles since 23 October 2026.
+        self.assertIn('<a href="/politicians.html" class="on">', wrapped)
         self.assertNotIn("mp-votes.html", wrapped)
         for rel in ("sp-votes.html", "sd-votes.html", "ni-votes.html"):
-            self.assertIn('<a href="/uk-votes.html" class="on">', home_page.wrap(page, rel))
+            self.assertIn('<a href="/politicians.html" class="on">', home_page.wrap(page, rel))
 
 
 class FcaToolbar(unittest.TestCase):
