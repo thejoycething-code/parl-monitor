@@ -68,6 +68,15 @@ CC = "be"
 FEED = "be-chamber"
 LEG = be.CURRENT_LEGISLATURE
 MAX_SITTINGS = 12
+# An earlier legislature (--term, the history backfill, 23 October 2026:
+# Chris, "backfill everyone back to 2010"): its own plenary list
+# (be_rollcalls.cri_list) and its questions' search; more sittings a run,
+# said when the cap stops it.
+MAX_SITTINGS_TERM = 200
+
+
+def leg_of(run):
+    return int(getattr(run, "term", None) or LEG)
 
 BLOCK = re.compile(r"(?is)<(p|h[1-4])\b[^>]*>(.*?)</\1>")
 NUMBERED = re.compile(r"^(\d{2})\.(\d{2})\s+(.+?)\s*(?:\(([^()]{1,40})\))?\s*:\s*(.*)$", re.S)
@@ -119,14 +128,20 @@ def parse_record(raw):
 
 
 def speeches(run):
+    leg = leg_of(run)
     try:
-        listed = be.parse_sitting_list(be.decode(run.client.get_bytes(be.CRI_LIST, FEED,
-                                                                      "cri-list")), LEG)
+        listed = be.parse_sitting_list(be.decode(run.client.get_bytes(
+            be.cri_list(leg), FEED, "cri-list" if leg == LEG else "cri-list-{0}".format(leg))), leg)
     except FetchError as exc:
         run.gap("plenary listing unreadable: {0}".format(str(exc)[:100]))
         return
-    for number in sorted(listed, reverse=True)[:MAX_SITTINGS]:
-        doc_id = "{0}/{1}".format(LEG, number)
+    cap = MAX_SITTINGS if leg == LEG else MAX_SITTINGS_TERM
+    until = getattr(run, "until", None)
+    if len(listed) > cap and leg != LEG:
+        run.log("  [CRIV] {0} sitting(s) listed, {1} a run; the rest next run".format(
+            len(listed), cap))
+    for number in sorted(listed, reverse=True)[:cap]:
+        doc_id = "{0}/{1}".format(leg, number)
         old, status = cs.read_state(run.conn, CC, doc_id)
         if status == "read":
             if not run.dry_run:
@@ -136,9 +151,10 @@ def speeches(run):
             continue
         if run.out_of_time("sittings", run.docs):
             return
-        url = be.CRIV.format(LEG, number)
+        url = be.CRIV.format(leg, number)
         try:
-            raw = run.client.get_bytes(url, FEED, "cri-{0}".format(number))
+            raw = run.client.get_bytes(url, FEED, "cri-{0}".format(number) if leg == LEG
+                                       else "cri-{0}-{1}".format(leg, number))
         except FetchError as exc:
             run.gap("sitting {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
             continue
@@ -151,6 +167,8 @@ def speeches(run):
             break
         if date <= run.since:
             break
+        if until and date > until:
+            continue
         titles, kept, matched = {}, [], 0
         for i, (item_no, debate, who, party, text, office) in enumerate(items):
             if debate not in titles:
@@ -269,13 +287,19 @@ def parse_question_list(raw):
 
 
 def questions(run):
+    leg = leg_of(run)
+    until = getattr(run, "until", None)
     lists = {"fr": {}, "nl": {}}
-    for start, end in windows(run.since, run.today):
+    slices = windows(run.since, until or run.today)
+    if until and slices:
+        slices[0] = (slices[0][0], until)
+    for start, end in slices:
         for lang in ("fr", "nl"):
             try:
-                raw = run.client.get_bytes(search_url(lang, start, until=end), FEED,
-                                           "qrva-{0}-{1}{2}".format(lang, start,
-                                                                    "-" + end if end else ""))
+                raw = run.client.get_bytes(search_url(lang, start, leg, until=end), FEED,
+                                           "qrva-{0}{1}-{2}{3}".format(
+                                               lang, "" if leg == LEG else "-{0}".format(leg),
+                                               start, "-" + end if end else ""))
             except FetchError as exc:
                 run.gap("written questions since {0} ({1}) unreadable: {2}".format(
                     start, lang, str(exc)[:100]))
@@ -304,7 +328,7 @@ def questions(run):
                       "text": title_fr if title_nl and title_fr else None,
                       "asker": base.get("asker"), "party": base.get("party"),
                       "addressee": n.get("addressee") or f.get("addressee"), "answered": answered,
-                      "url": QRVA_PAGE.format("nl" if n else "fr", LEG, base["dossier_id"])}, m)
+                      "url": QRVA_PAGE.format("nl" if n else "fr", leg, base["dossier_id"])}, m)
     run.read("qrva:{0}:{1}".format(run.since, run.today), "questions", run.today, None,
              len(set(fr) | set(nl)), matched, 0)
     run.log("  [qrva] {0} written question(s) deposited since {1}, {2} on our ground".format(
