@@ -88,6 +88,32 @@ AMO10 = (BASE + "amo/deputes_actifs_mandats_actifs_organes/"
          "AMO10_deputes_actifs_mandats_actifs_organes.json.zip")
 AMO30 = (BASE + "amo/tous_acteurs_mandats_organes_xi_legislature/"
          "AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip")
+# Earlier legislatures (23 October 2026: Chris, "backfill everyone back to
+# 2010"). The open-data repository keeps the 14th and 15th under names with
+# the legislature's numeral (Scrutins_XV.json.zip, Dossiers_Legislatifs_XIV
+# ...), asked live that day; the 15th's zips hold one file a record, as the
+# current ones do, the 14th's ONE file each ({"scrutins": {"scrutin": [...]}},
+# {"export": {"dossiersLegislatifs": ..., "textesLegislatifs": ...}}), which
+# members_of reads as records. No AMO10 (sitting deputies) is kept for them:
+# their deputies are named from the current AMO30 (every deputy since 2002).
+# The 13th (2007-2012) has no scrutins in open data.
+ARCHIVED = {14: "XIV", 15: "XV"}
+
+
+def scrutins_url(legislature):
+    if legislature in ARCHIVED:
+        return BASE.format(legislature) + "loi/scrutins/Scrutins_{0}.json.zip".format(
+            ARCHIVED[legislature])
+    return SCRUTINS.format(legislature)
+
+
+def dossiers_url(legislature):
+    if legislature in ARCHIVED:
+        return (BASE.format(legislature) + "loi/dossiers_legislatifs/"
+                "Dossiers_Legislatifs_{0}.json.zip".format(ARCHIVED[legislature]))
+    return DOSSIERS.format(legislature)
+
+
 # A scrutin already stored is re-read for this many days: a mise au point
 # is published after the vote, and the positions file is replaced whole.
 REFRESH_DAYS = 30
@@ -181,11 +207,36 @@ def get_zip(client, url, slug, zip_dir=None, log=print):
     return zipfile.ZipFile(io.BytesIO(blob))
 
 
+# An archived legislature's single-file export: the folder a record would
+# be in -> (the path to its list, the key each record is wrapped in).
+SINGLE_FILE = {
+    "json/": (("scrutins", "scrutin"), "scrutin"),
+    "json/dossierParlementaire/": (("export", "dossiersLegislatifs", "dossier"), None),
+    "json/document/": (("export", "textesLegislatifs", "document"), "document"),
+}
+
+
 def members_of(zf, folder):
-    """Every JSON record in one folder of a zip ('json/acteur/', ...)."""
-    for name in zf.namelist():
-        if name.startswith(folder) and name.endswith(".json"):
-            yield name, json.loads(zf.read(name))
+    """Every JSON record in one folder of a zip ('json/acteur/', ...). A zip
+    holding one export file (the 14th legislature's) yields its records in
+    the same shape, wrapped as a record file wraps them."""
+    names = zf.namelist()
+    if any(n.startswith(folder) for n in names) or folder not in SINGLE_FILE:
+        for name in names:
+            if name.startswith(folder) and name.endswith(".json"):
+                yield name, json.loads(zf.read(name))
+        return
+    single = [n for n in names if n.endswith(".json") and "/" not in n]
+    if len(single) != 1:
+        return
+    path, wrap = SINGLE_FILE[folder]
+    node = json.loads(zf.read(single[0]))
+    for key in path:
+        node = (node or {}).get(key) if isinstance(node, dict) else None
+    if isinstance(node, dict):
+        node = [node]
+    for i, rec in enumerate(node or []):
+        yield "{0}#{1}".format(single[0], i), ({wrap: rec} if wrap else rec)
 
 
 # --- deputies and groups -----------------------------------------------------
@@ -363,7 +414,7 @@ def pull_dossiers(conn, client, today, legislature=LEGISLATURE, tax=None, wl=Non
     read, ours): the dict is what the scrutins are joined against."""
     tax = tax if tax is not None else filt.load_taxonomy(taxonomy_path(), country=TAXONOMY_COUNTRY)
     wl = wl if wl is not None else empty_watchlist()
-    dossiers = read_dossiers(get_zip(client, DOSSIERS.format(legislature), "dossiers", zip_dir))
+    dossiers = read_dossiers(get_zip(client, dossiers_url(legislature), "dossiers", zip_dir))
     ours = 0
     for d in dossiers.values():
         res = classify_dossier(tax, wl, d)
@@ -526,7 +577,7 @@ def pull_scrutins(conn, client, today, dossiers, legislature=LEGISLATURE, tax=No
     Returns (stored, ours, gaps)."""
     tax = tax if tax is not None else filt.load_taxonomy(taxonomy_path(), country=TAXONOMY_COUNTRY)
     wl = wl if wl is not None else empty_watchlist()
-    zf = get_zip(client, SCRUTINS.format(legislature), "scrutins", zip_dir)
+    zf = get_zip(client, scrutins_url(legislature), "scrutins", zip_dir)
     return store_scrutins(conn, zf, today, dossiers, legislature, tax, wl, log)
 
 
@@ -624,7 +675,10 @@ def main():
     tax = filt.load_taxonomy(taxonomy_path(), country=TAXONOMY_COUNTRY)
     wl = empty_watchlist()
     gaps = 0
-    if not args.no_members:
+    if args.legislature in ARCHIVED:
+        print("fr-rollcalls: legislature {0} is archived: no sitting deputies' file; voters "
+              "named from AMO30".format(args.legislature))
+    elif not args.no_members:
         try:
             print("fr-rollcalls: {0} sitting deputy(ies)".format(
                 pull_members(conn, client, today, args.legislature, args.zip_dir)))
@@ -657,7 +711,9 @@ def main():
             print("  [gap] scrutins: {0}".format(str(exc)[:90]))
             gaps += 1
         try:
-            _n, unknown = fill_departed(conn, client, today, args.legislature, args.zip_dir)
+            _n, unknown = fill_departed(
+                conn, client, today,
+                LEGISLATURE if args.legislature in ARCHIVED else args.legislature, args.zip_dir)
             if unknown:
                 _gap(conn, today, "{0} voter(s) named in no AMO file".format(unknown))
                 gaps += 1

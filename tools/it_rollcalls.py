@@ -119,7 +119,14 @@ SENATO_SPARQL = "https://dati.senato.it/sparql"
 CAMERA_SPARQL = "https://dati.camera.it/sparql"
 CAMERA_SOURCES = ("auto", "openpolis", "camera")
 # The 19th legislature's first Camera sitting; the first run reads from here.
-CAMERA_LEGISLATURE_START = {19: "2022-10-13"}
+# Earlier legislatures for the history backfill (23 October 2026: Chris,
+# "backfill everyone back to 2010"), each with its last day so a month
+# window never runs past it. Asked live that day: Openpolis lists the 18th's
+# Camera votes (7,716) and none of the 17th's, so the 16th and 17th are read
+# from dati.camera.it (IT_CAMERA_SOURCE=camera).
+CAMERA_LEGISLATURE_START = {16: "2008-04-29", 17: "2013-03-15", 18: "2018-03-23",
+                            19: "2022-10-13"}
+CAMERA_LEGISLATURE_END = {16: "2013-03-14", 17: "2018-03-22", 18: "2022-10-12"}
 OPENPOLIS = "https://service.opdm.openpolis.io/api-openparlamento/v1/{0}/"
 TAXONOMY_IT = os.path.join(ROOT, "config", "taxonomy-it.yaml")
 TAXONOMY_EN = os.path.join(ROOT, "config", "taxonomy.yaml")
@@ -1078,6 +1085,7 @@ def camera_sparql_list(conn, client, today, leg, cutoff, log=print, budget=None)
     comes back at the 10,000-row cap may be truncated: a gap."""
     start = cutoff or CAMERA_LEGISLATURE_START.get(int(leg), "2022-10-13")
     end = (datetime.date.fromisoformat(today) + datetime.timedelta(days=1)).isoformat()
+    end = min(end, CAMERA_LEGISLATURE_END.get(int(leg), end))
     seen, gaps = [], 0
     for lo, hi in _months(start, end):
         if budget is not None and budget.exhausted():
