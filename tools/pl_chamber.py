@@ -122,6 +122,11 @@ PAGE = 200
 # backfill (src/chamber_store.QUESTIONS_FROM) met that cap at 18 March with
 # 2,000 interpellations since 1 March; 30 pages leave room for it.
 MAX_PAGES = 30
+# The whole term, once (23 October 2026: Chris, parity for the leaders;
+# src/chamber_store.QUESTIONS_TERM_FROM): about 20,300 interpellations and
+# 4,100 written questions since 13 November 2023, so a read reaching back
+# before QUESTIONS_FROM may take up to this many pages a list.
+BACKFILL_PAGES = 150
 TIMEOUT = 150
 LISTS = (("interpellation", "interpellations"), ("written", "writtenQuestions"))
 
@@ -160,7 +165,8 @@ def questions(run):
     roster = members(run.conn)
     for kind, path in LISTS:
         listed, page, done = [], 0, False
-        while page < MAX_PAGES and not done:
+        cap = MAX_PAGES if run.since >= cs.QUESTIONS_FROM else BACKFILL_PAGES
+        while page < cap and not done:
             url = "{0}/term{1}/{2}?limit={3}&offset={4}&sort_by=-receiptDate".format(
                 API, TERM, path, PAGE, page * PAGE)
             try:

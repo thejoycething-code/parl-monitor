@@ -592,3 +592,11 @@ Examples:
 - "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren", publication, minister van Volksgezondheid, Welzijn en Sport, 13 October 2026.
 - "IGJ Jaarrapportage 2025 Wet afbreking zwangerschap (Wafz)", publication, minister van Volksgezondheid, Welzijn en Sport, 12 October 2026.
 - Wet strafbaarstelling conversiehandelingen (Staatsblad 2026, 294), law, Ministerie van Justitie en Veiligheid.
+
+## Parity for the leaders: written questions back to the Kamer's installation (23 October 2026, branch `leaders-pq-secleg-nl`)
+
+Chris, 23 October 2026: bring the Netherlands to the UK's "Written questions and government answers", per the UK Parity audit of 21 October. The questions' one-off backfill reached back only to 1 March 2026; `src/chamber_store.QUESTIONS_TERM_FROM` now takes the Netherlands back to the current Kamer's installation (12 November 2025), once, by the same rule (first in the step, marked done only when it finished in its budget with no gap). The weekly does it on its next run (about ten OData pages); the answers drain newest first five minutes a week, or sooner with the by-hand Mini job `jobs/questions-term-backfill.sh`.
+
+**Measured on a copy of store f71c0c8b0384:** 2,246 Kamervragen tabled since 12 November 2025 (9 OData pages), 167 on our ground stored (126 before); answers for 10 of the new ones read in the dry run (60 in all, 47 answered), 16 left for the next run.
+
+Secondary legislation is unchanged: the Staatsblad (KOOP's SRU since 22 October), the Kamer's voorhang Zaken with their printed term (the scrutiny deadline) and the Wetgevingskalender's drafts already give the UK's shape (laid, scrutiny deadline, registered), and the edition prints the block; on 22 October two instruments were on our ground.

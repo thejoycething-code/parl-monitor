@@ -1403,6 +1403,12 @@ ON_DEMAND = {
                                  "2026): earlier Parliaments' written questions and "
                                  "answers since 2010 from openparliament.ca's API; "
                                  "no cadence is expected.",
+    "Questions term backfill": "run by hand on the Mac Mini, repeatedly until "
+                               "done (jobs/questions-term-backfill.sh, 23 October "
+                               "2026): the Netherlands' and Poland's written "
+                               "questions and answers back to the start of the term; "
+                               "the weeklies do the same five minutes at a time; "
+                               "no cadence is expected.",
     "Hungary karzat backfill": "run by hand on the Mac Mini, once "
                                "(jobs/hu-karzat-backfill.sh): the 43rd term's "
                                "papers and votes to 28 August 2026 from karzat's "

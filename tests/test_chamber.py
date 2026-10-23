@@ -563,20 +563,20 @@ class QuestionsBackfillTests(unittest.TestCase):
 
     def test_once_first_and_back_to_questions_from(self):
         _, log = self.main()
-        self.assertEqual(self.calls[0], ("questions", cs.QUESTIONS_FROM))
+        self.assertEqual(self.calls[0], ("questions", cs.questions_from("nl")))
         self.assertEqual(self.calls[1][0], "speeches")
-        self.assertGreater(self.calls[1][1], cs.QUESTIONS_FROM)   # speeches keep their window
+        self.assertGreater(self.calls[1][1], cs.questions_from("nl"))   # speeches keep their window
         self.assertIn("read back to", log)
         self.calls.clear()
         self.main()
         self.assertEqual([c[0] for c in self.calls], ["speeches", "questions"])
-        self.assertGreater(self.calls[1][1], cs.QUESTIONS_FROM)
+        self.assertGreater(self.calls[1][1], cs.questions_from("nl"))
 
     def test_a_backfill_the_budget_stopped_is_tried_again(self):
         self.main(stop=True)
         self.calls.clear()
         self.main()
-        self.assertEqual(self.calls[0], ("questions", cs.QUESTIONS_FROM))
+        self.assertEqual(self.calls[0], ("questions", cs.questions_from("nl")))
 
     def test_a_backfill_with_a_gap_is_tried_again(self):
         steps = self.steps()
@@ -590,6 +590,21 @@ class QuestionsBackfillTests(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             cs.main("nl", steps, ["--db", self.db, "--raw-dir", self.dir.name])
         self.assertTrue(cs.questions_backfill_due(db.connect(self.db), "nl"))
+
+    def test_the_leaders_read_back_to_the_terms_start(self):
+        """23 October 2026: Chris, parity for the leaders."""
+        self.assertEqual(cs.questions_from("nl"), "2025-11-12")
+        self.assertEqual(cs.questions_from("pl"), "2023-11-13")
+        self.assertEqual(cs.questions_from("pt"), cs.QUESTIONS_FROM)
+        conn = db.connect(self.db)
+        # a country whose March backfill was done reads back to the term once more
+        cs.mark_read(conn, "nl", cs.QUESTIONS_BACKFILL_DOC, "questions", "2026-10-21", None, 0, 0, 0,
+                     "2026-10-21")
+        conn.commit()
+        self.assertTrue(cs.questions_backfill_due(conn, "nl"))
+        self.main()
+        self.assertEqual(self.calls[0], ("questions", "2025-11-12"))
+        self.assertFalse(cs.questions_backfill_due(db.connect(self.db), "nl"))
 
     def test_never_with_an_explicit_since_or_outside_the_list(self):
         self.main("--since", "2026-10-01")
