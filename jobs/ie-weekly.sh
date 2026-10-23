@@ -163,14 +163,11 @@ python3 tools/ie_5ca.py --all | tee "$LOG_DIR/ie-5ca.log" \
 python3 tools/member_intel.py ie | tee "$LOG_DIR/ie-member-intel.log" \
   || echo "  [gap] member-intel: ie not fully read; last run's rows kept"
 
-# The vote tracker and member profiles (tools/make_ie_votes.py ->
-# partner_site/ie-votes.html and docs/ie-votes.html): offline, from the same
-# store, seconds, AFTER the 5CA step because profiles show 5CA placements and
-# both read config/ie_stance.yaml the same way. Directions only from SIGNED
-# readings; with none signed the page shows the record and labels nobody.
-# Committed with this run; the partner site ships it at its next deploy.
-python3 tools/make_ie_votes.py | tee "$LOG_DIR/ie-votes.log" \
-  || echo "  [gap] the Irish vote tracker failed to build; last week's page stands"
+# The vote page (partner_site/ie-votes.html) is no longer built here (23 October 2026: Chris, 'Move them onto the shared template'):
+# tools/make_country_votes.py writes it on the shared template
+# (src/older_vote_pages.py) at every deploy (jobs/deploy-tracker.sh) and in the
+# Sunday editions-session-judge job. tools/make_ie_votes.py and the docs/ copy
+# are gone.
 
 TODAY=$(date +%Y-%m-%d)
 # Court rulings (tools/country_courts.py, src/court_sources/ie.py; parity

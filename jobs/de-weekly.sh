@@ -14,7 +14,7 @@
 # DE_TRIAGE_PAID=1 / DE_STANCE_PAID=1 they leave their rows to the free
 # session judge (jobs/europe-session-judge.sh, Mondays 14:30). The edition is DMed.
 #
-# mini_run: commit editions reviews docs/judge-eval.md partner_site/de-votes.html profiles
+# mini_run: commit editions reviews docs/judge-eval.md profiles
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -86,16 +86,15 @@ rc=0
 # and keeps its stored rows, never the run's.
 bash tools/regional_agenda_step.sh de "$SECONDS"
 
-# The 5CA sheets (tools/de_5ca.py, data/5ca/de-5ca-bundestag-*.csv) and the
-# vote page (tools/make_de_votes.py, partner_site/de-votes.html): offline, from
-# the store as it stands, seconds to run, as the US, Irish and Australian
-# weeklies run theirs. They run whatever the collectors did. Only SIGNED
+# The 5CA sheets (tools/de_5ca.py, data/5ca/de-5ca-bundestag-*.csv): offline,
+# from the store as it stands, seconds to run. The vote page
+# (partner_site/de-votes.html) is no longer built here (23 October 2026: Chris, 'Move them onto the shared template'):
+# tools/make_country_votes.py writes it on the shared template at every deploy
+# and in the Sunday editions-session-judge job. They run whatever the collectors did. Only SIGNED
 # readings in config/de_stance.yaml place anyone or colour a vote. A failure is
 # a gap, never a lost week: last week's sheets and page stand.
 python3 tools/de_5ca.py --all \
   || echo "  [gap] de-5ca: the 5CA sheets failed; last week's stand"
-python3 tools/make_de_votes.py \
-  || echo "  [gap] de-votes: the vote page failed; last week's stands"
 
 # THE SHARED COUNTRY FRAMEWORKS (16 October 2026, branch de-ca-gaps), read
 # through the reader adapter src/editions/de.py; each failure is a [gap]

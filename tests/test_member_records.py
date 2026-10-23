@@ -517,8 +517,12 @@ class USDisclosureTests(unittest.TestCase):
         self.assertEqual(fd.NOTICE, "Financial disclosure data: by law (5 U.S.C. 13107(c)) not "
                          "for any commercial use or for soliciting money for any political, "
                          "charitable or other purpose.")
-        tpl = open(os.path.join(ROOT, "templates", "us-votes.html"), encoding="utf-8").read()
-        self.assertIn("DATA.fd_notice", tpl)
+        # (23 October 2026: Chris, 'Move them onto the shared template'): templates/us-votes.html is
+        # gone; the notice heads the shared template's financial disclosure section.
+        tpl = open(os.path.join(ROOT, "src", "older_vote_pages.py"), encoding="utf-8").read()
+        self.assertIn('"note": old.get("fd_notice")', tpl)
+        self.assertIn("secnote strong", open(os.path.join(ROOT, "templates", "country-votes.html"),
+                                             encoding="utf-8").read())
         self.assertIn(fd.NOTICE.rstrip("."), mi.SOURCE_LINES["us-fd"])
         from src import us_profiles
         self.assertEqual(us_profiles.FD_NOTICE, fd.NOTICE)

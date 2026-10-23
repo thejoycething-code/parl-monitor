@@ -122,10 +122,9 @@ python3 tools/raw_state.py --pull || exit 1
 # eu-votes.html of old) are gone (23 October 2026: Chris, 'Remove the partner vote trackers'); the UK's chambers and the EU
 # are built by make_country_votes on the shared template.
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
+# Germany's, the US's, Ireland's and Australia's pages too, from their data
+# adapter (src/older_vote_pages.py) (23 October 2026: Chris, 'Move them onto the shared template'); their own tools are gone.
 python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
-for t in au ie us de; do
-  python3 "tools/make_${t}_votes.py" || echo "[gap] ${t}-votes failed; the committed page stands"
-done
 
 # THE TEST GATE, in parallel (pytest-xdist, one process per worker; 20 October
 # 2026). Keep the whole log; on red show the verdict, the failing tests and

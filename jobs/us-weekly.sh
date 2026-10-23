@@ -401,15 +401,11 @@ US_FD_BUDGET="$(bash tools/collector_budget.sh 900 "$SECONDS")" \
 python3 tools/member_service.py us | tee "$LOG/us-member-service.log" \
   || echo "  [gap] member-service: us not fully read; last run's rows kept"
 
-# The vote tracker and member profiles (tools/make_us_votes.py ->
-# partner_site/us-votes.html and docs/us-votes.html): offline, from the same
-# store, seconds, AFTER the 5CA step because profiles show 5CA placements and
-# both read config/us_stance.yaml the same way. Directions only from SIGNED
-# readings; with none signed the page shows the record and labels nobody.
-# The page is committed with this run; the partner site ships it at its next
-# deploy (Monday publish's Deploy tracker deploys the committed partner_site/).
-python3 tools/make_us_votes.py | tee "$LOG/us-votes.log" \
-  || echo "  [gap] the US vote tracker failed to build; last week's page stands"
+# The vote page (partner_site/us-votes.html) is no longer built here (23 October 2026: Chris, 'Move them onto the shared template'):
+# tools/make_country_votes.py writes it on the shared template
+# (src/older_vote_pages.py) at every deploy (jobs/deploy-tracker.sh) and in the
+# Sunday editions-session-judge job. tools/make_us_votes.py and the docs/ copy
+# are gone.
 
 TODAY=$(date +%Y-%m-%d)
 # Government consultations and publications (tools/gov_docs_step.sh,

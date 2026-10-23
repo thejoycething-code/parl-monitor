@@ -464,10 +464,11 @@ class PageTests(unittest.TestCase):
         page = read(os.path.join(ROOT, "templates", "country-votes.html"))
         self.assertIn("AUTOMATIC VERDICT, NOT SIGNED OFF", page)
         self.assertIn("not signed off", page)
-        for cc in ("us", "ie", "au", "de"):
-            t = read(os.path.join(ROOT, "templates", "{0}-votes.html".format(cc)))
-            self.assertIn("NOT SIGNED OFF", t.upper(), cc)
-            self.assertIn("WITH US*", t, cc)
+        # (23 October 2026: Chris, 'Move them onto the shared template'): the us-, ie-, au- and
+        # de-votes templates are gone; their pages are this template's, which marks
+        # a member's vote on an automatic verdict "with us*" / "against us*".
+        self.assertIn('with us${d.v.auto ? "*" : ""}', page)
+        self.assertIn('against us${d.v.auto ? "*" : ""}', page)
 
 
 PURPOSE = ("Skreśla rejestrację umów o wspólnym pożyciu dla par tej samej płci w urzędzie stanu "

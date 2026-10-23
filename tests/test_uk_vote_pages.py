@@ -209,7 +209,7 @@ class EveryEditionHasAVotePageTests(unittest.TestCase):
 
     def test_the_eu_page_is_the_shared_template(self):
         self.assertIn("eu", cv.COUNTRIES)
-        self.assertNotIn("eu", cv.OWN_TOOL)
+        self.assertNotIn("eu", cv.ADAPTED)       # OWN_TOOL until 23 October 2026
         with open(os.path.join(SITE, "eu-votes.html"), encoding="utf-8") as h:
             self.assertIn("const DATA = {", h.read())
 
