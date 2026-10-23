@@ -50,6 +50,17 @@ first report, which names no instrument, so reports are not read. The
 supporting documents are scanned correspondence (no text). Coming-into-force
 dates are in each regulation's own text, which the collector does not keep
 for Part II; not tracked.
+
+THE MINUTES ARE NEVER ASKED WHILE THE HOUSE BLOCKS US (23 October 2026:
+Chris, parity for the leaders). www.parl.ca, like www.ourcommons.ca, has
+refused our address since 21 October 2026 (403 on every page; the job's
+circuit breaker closed it after three refusals). The REGS meetings list and
+minutes are on www.parl.ca and nowhere else (the committee publishes no
+feed, and the Canada Gazette prints no committee step), so while REGS_BLOCKED
+is set read() does not ask for them at all: the instruments come from the
+Gazette alone, with the permanent referral named in their procedure, and the
+run records the missing committee steps as a gap in so many words. Clear
+REGS_BLOCKED the day the House answers again; read_regs is unchanged.
 """
 
 from __future__ import annotations
@@ -63,7 +74,11 @@ from src.http import FetchError
 
 CC = "ca"
 PROCEDURE = ("Canada Gazette Part I comment period; permanent referral to the Standing Joint "
-             "Committee for the Scrutiny of Regulations (its decisions read from its minutes)")
+             "Committee for the Scrutiny of Regulations (Statutory Instruments Act, s. 19)")
+# The House's hosts refuse us (see THE MINUTES ARE NEVER ASKED above); None
+# the day they answer again.
+REGS_BLOCKED = ("www.parl.ca refuses our address (403 since 21 October 2026), so the Scrutiny of "
+                "Regulations committee's minutes are not asked for; no committee step is recorded")
 SESSION = ("45", "1")
 REGS_MEETINGS = "https://www.parl.ca/Committees/en/REGS/Meetings?parl={0}&session={1}"
 REGS_MINUTES = "https://www.parl.ca/DocumentViewer/en/{0}-{1}/REGS/meeting-{2}/minutes"
@@ -205,7 +220,11 @@ def read(conn, client, today, log):
     if not rows:
         return SL.got([], gaps=["ca_gazette_items holds no proposed or registered regulations "
                                 "(has tools/ca_gazette.py run?)"])
-    regs, gaps = read_regs(client, log)
+    if REGS_BLOCKED:
+        regs, gaps = {}, [REGS_BLOCKED]
+        log("  ca: REGS: not asked ({0})".format(REGS_BLOCKED))
+    else:
+        regs, gaps = read_regs(client, log)
     insts = build(rows, regs)
     linked = sum(1 for i in insts.values() if any(s["step"] == "final" for s in i["steps"]))
     held = {ref for i in insts.values() for ref in i["refs"] + [i["inst_id"].split(":", 1)[1]]}
