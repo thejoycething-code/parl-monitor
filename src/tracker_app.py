@@ -314,8 +314,8 @@ def collect_petitions(conn, today, labels, excluded=None):
             "url": r["url"].replace(".json", ""), "areas": [labels.get(a, str(a)) for a in areas],
             "why": None, "where": "Westminster e-petition",
             "stage": "{0:,} signatures{1}".format(r["signatures"], " (+{0:,})".format(gain) if gain else ""),
-            "next": _date(r["scheduled_debate_date"]) or _date(r["closing_date"]),
-            "next_label": "Debate" if r["scheduled_debate_date"] else "Closes",
+            "next": _date(r["scheduled_debate_date"]),          # debates only on the calendar (Christopher, 23 Oct 2026)
+            "next_label": "Debate" if r["scheduled_debate_date"] else "No debate scheduled",
             "signatures": r["signatures"], "gain": gain, "target": target,
             "moved": "new" if p["new"] else ("moved" if gain and gain >= 100 else "same"),
             "facts": [["Signatures", "{0:,}".format(r["signatures"])],

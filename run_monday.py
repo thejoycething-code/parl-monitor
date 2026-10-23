@@ -299,7 +299,8 @@ def main():
     # The petitions companion page: petitions are kept out of the report
     # (Christopher, 2026-09-07) and surface here instead.
     from src import intel as _intel
-    pet_page = partner.build_petitions_page(
+    from src import petitions_page as _petitions_page    # the restyled page (23 Oct 2026)
+    pet_page = _petitions_page.build(
         os.path.join(ROOT, "partner_site"), pq_conn,
         _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))
     # Issue pages (Christopher, 2026-09-07): one page per area, everything the
