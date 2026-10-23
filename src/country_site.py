@@ -986,8 +986,11 @@ def _with_sidebar(page, side):
 def home(code, doc, counts, built, extra=None):
     """The dashboard home of a country edition: home_page.render's page, the
     country's sidebar and paths. `extra` is src/country_home.enrich's."""
-    from src import home_page
-    page = home_page.render(doc, counts, built, dict(extra or {}, uk_layout=True))     # the UK home's cards only
+    from src import home_page, home_template
+    # The UK home's template, section for section, in the country's own
+    # words (23 October 2026: Chris, the UK dashboard as the template).
+    page = home_page.render(doc, counts, built, dict(extra or {}, uk_layout=True,       # the UK home's cards only
+                                                     edition=home_template.edition_words(code)))
     page = _paths(page, code)
     return _with_sidebar(page, home_page.sidebar("home", counts, built, edition(code)))
 

@@ -69,6 +69,16 @@
       "source": "/de-issue-organ-donation.html",
       "destination": "/de/issue-organ-donation-and-transplant-ethics.html",
       "permanent": true
+    },
+    {
+      "source": "/uk",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/uk/:path*",
+      "destination": "/:path*",
+      "permanent": false
     }
   ]
 }

@@ -1265,8 +1265,35 @@ def enrich(doc, conn, code, today, labels, items, change_list=None, prev_date=No
                          "sub": people_sub,
                          "more": country_site.fiveca_page(code),
                          "more_text": "All {0} placed on the 5CA sheets →"},
+        "gaps": gap_lines(code, report, prev_date),
     }
     return doc, extra, report
+
+
+def gap_lines(code, report, prev_date=None):
+    """The empty-state line for each template section this edition has no
+    data for, in plain words from what the adapter found (23 October 2026:
+    Chris, the UK dashboard as the template: a section with no data is the
+    UK's card with an honest line, never dropped). Sections not named here
+    take src/home_template.EMPTY's line."""
+    out = {}
+    note = (report.get("courts") or (None, ""))[1] or ""
+    if "no court collector" in note:
+        out["courts"] = "No court is collected for {name} yet."
+    elif not (report.get("courts") or (None,))[0]:
+        out["courts"] = "No ruling on our issues from {name}'s courts in the last %d months." % round(COURTS_DAYS / 30.5)
+    if not (report.get("publications") or (None,))[0]:
+        out["statements"] = "No government publication on our issues in the last %d weeks." % (PUBLICATIONS_DAYS // 7)
+    if not (report.get("ministers") or (None,))[0]:
+        days = QUESTIONS_DAYS_MONTHLY if code == "latam" else QUESTIONS_DAYS
+        out["ministers"] = "No question to the government on our issues in the last {0}.".format(
+            "three weeks" if days == 21 else "{0} days".format(days))
+    if not (report.get("what changed") or (None,))[0]:
+        out["what-changed"] = ("Nothing on the tracker moved since its snapshot of {0}.".format(_day(prev_date))
+                               if prev_date else "Nothing on the tracker is dated in the last 30 days.")
+    if not (report.get("bills") or (None,))[0]:
+        out["bills"] = "No bill on our issues in passage in the {legislature}."
+    return out
 
 
 def report_lines(code, report):
