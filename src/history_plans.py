@@ -562,9 +562,17 @@ QUESTIONS = [
                                  (16, "2008-04-29", "2013-03-14"))
              for y in range(int(e0[:4]), int(s0[:4]) - 1, -1)),
          hosts=("dati.camera.it", "www.camera.it"), after=answers("it")),
-    Plan("pt", "questions", "needs-code", "Dados Abertos PerguntasRequerimentos per legislature",
-         "2009", "pt_chamber uses LEG = CURRENT_LEGISLATURE (XVII); the files exist per "
-         "legislature.", est_requests=3000),
+    Plan("pt", "questions", "ready", "Dados Abertos PerguntasRequerimentos, a legislature at a time",
+         "2009",
+         "pt_chamber --only questions --term XV ...: that legislature's file (one request "
+         "after its folder); the answers by pq_answers_pt from the same file.",
+         periods=tuple(Period("leg-" + leg, s0, e0,
+                              ("tools/pt_chamber.py", "--only", "questions", "--term", leg,
+                               "--since", s0, "--until", e0, "--budget-seconds", B), 4)
+                       for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
+                                 ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
+                                 ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
+         hosts=("www.parlamento.pt", "app.parlamento.pt"), after=answers("pt")),
     Plan("be", "questions", "needs-code", "La Chambre QRVA (archive zips per legislature)", "1995",
          "be_chamber uses LEG = CURRENT_LEGISLATURE (56) and a 45-day window.", est_requests=2000,
          hosts=("www.lachambre.be",)),
@@ -720,13 +728,24 @@ SPEECHES += [
                                       (16, "2008-04-29", "2013-03-14")], "www.camera.it", 1500),
          hosts=("www.camera.it", "dati.camera.it")),
 ]
+SPEECHES.append(
+    Plan("pt", "speeches", "ready", "Diário da Assembleia da República, I Série, by legislature",
+         "1976",
+         "pt_chamber --only speeches --term XV ...: every session's issues, up to 400 a run. "
+         "debates.parlamento.pt asks 20 s between requests (robots.txt), and the plan keeps it: "
+         "a legislature of some 400 issues is about three runs.",
+         periods=tuple(Period("leg-" + leg, s0, e0,
+                              ("tools/pt_chamber.py", "--only", "speeches", "--term", leg,
+                               "--since", s0, "--until", e0, "--budget-seconds", B), 450)
+                       for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
+                                 ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
+                                 ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
+         hosts=("debates.parlamento.pt",)))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
         ("fr", "Assemblée comptes rendus (open data)", "2007", "fr_chamber hard-codes LEG = 17 "
          "in the CRSANR5L ids."),
-        ("pt", "Diário da Assembleia", "1976", "pt_chamber reads XV on (LEG_NUM) and MAX_ISSUES = 12; "
-         "debates.parlamento.pt asks 20 s between requests."),
         ("be", "La Chambre CRIV", "1995", "be_chamber uses the current legislature and a 45-day "
          "window."),
         ("hr", "Sabor transcripts", "2000", "hr_chamber reads the 11th saziv only (START)."),
