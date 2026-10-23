@@ -153,6 +153,12 @@ jobs:
         # just refreshed; the old mla-votes.html is gone (23 October 2026: Chris, 'Remove the partner vote trackers').
         # Deployed with the partner site; committed below so the deploy finds it.
         run: python3 tools/make_country_votes.py --country ni | tee /tmp/ni-profiles.log
+      - name: Secondary legislation (NISR on legislation.gov.uk)
+        # 23 October 2026 (Chris, "source the data where we are short"): the
+        # Northern Ireland Statutory Rules on our ground, with their making, laying and coming
+        # into force (src/secondary_leg_sources/ni.py). Never fatal.
+        if: always()
+        run: bash tools/secondary_leg_step.sh ni | tee /tmp/ni-secleg.log
       - name: Health summary
         # The tools print their gaps and then exit 0, so a PARTIAL refresh is
         # a green tick with the detail buried in the log. Lifting the gap lines

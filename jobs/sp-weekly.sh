@@ -32,6 +32,12 @@ python3 tools/dv_petitions.py --nation scotland || rc=1
 python3 tools/sp_score.py --apply || rc=1
 python3 tools/devolved_5ca.py --nation scotland || rc=1
 python3 tools/make_country_votes.py --country sp || rc=1
+# Secondary legislation (23 October 2026: Chris, "source the data where we
+# are short"): the Scottish Statutory Instruments on our ground from legislation.gov.uk
+# with their making, laying and coming into force (tools/secondary_leg_step.sh,
+# src/secondary_leg_sources/sp.py), for the UK edition's devolved section.
+# Never fatal: a source that failed is a [gap] line and a gaps row.
+bash tools/secondary_leg_step.sh sp
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1

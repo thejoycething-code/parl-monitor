@@ -631,3 +631,7 @@ Doc types: consulta pública previa = 'consultation'; audiencia e información p
 ## Speeches and questions (21 October 2026, parity packages 10 and 11)
 
 Not built: the Cortes are dissolved until 23 December 2026. The Congreso's Diario de Sesiones and its preguntas (XVI legislature) are the sources to build from then.
+
+## Written questions every week (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
+
+The weekly kept no written questions. `tools/es_history.py --questions --legislature 15 --recent 35` (a step of jobs/es-weekly.sh, Mini only) reads the Congreso's own search newest first (page 1 of the XV legislature began 184/044855; 44,849 in all) until a whole page was presented before the cut, keeping those on our ground in es_hist_questions; `src/country_home.own_questions` puts them on the questions page. Measured live: 3 pages (75 questions presented since 2 October), 1 on our ground (ley mordaza, area 7). The Government's answers are BOCG Serie D PDFs reached only through each question's record page: not read, a recorded gap. See docs/country-parity-handover.md, "Source the data where we are short".

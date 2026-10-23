@@ -176,8 +176,11 @@ def notes(conn, today, cdn):
                " ({0})".format(", ".join("{0} {1}".format(latam.NAMES.get(c, c), n)
                                          for c, n in sorted(by.items(), key=lambda x: str(x[0]))))
                if by else ""),
-           "No Latam chamber's forward agenda is collected besides Honduras's sessions, so a "
-           "country with nothing dated ahead has no rows; no date is inferred."]
+           # 23 October 2026 (Chris, 'source the data where we are short'):
+           # Peru, the Dominican Republic and Chile joined Colombia.
+           "Chambers' forward agendas are collected for Honduras (sessions), Colombia, Peru and "
+           "the Dominican Republic (orders of the day) and Chile (the Cámara's sittings, no "
+           "business); a country with nothing dated ahead has no rows; no date is inferred."]
     if cdn["gone"]:
         out.append("Left out of the tables: {0}.".format(ce.dropped_text(cdn["gone"])))
     judged = sum(1 for r in rows if r.score is not None)

@@ -458,6 +458,9 @@ from a source that publishes them the same day, measured on the live sources on
 | BE | Integraal Verslag (lachambre.be) | the Thursday plenary's record the same evening (8 Oct stamped 18:54, 1 Oct 19:05, 24 Sep 18:24; 17 Sep reissued 23 Sep) | yes, after the plenary |
 | AT | provisional protocol, speech by speech | the next day or later (NR 28 Sep: sampled speeches all stamped 29 Sep; BR 8 Oct: two of six sampled still unpublished on 10 Oct) | no |
 | PL, BR, PT | questions only | no speech source | no |
+| US (23 Oct 2026) | the Clerk's House Floor Proceedings, clerk.house.gov/floor/<YYYYMMDD>.xml (src/us_live.py) | kept during the sitting, each action within minutes; the record of business and movers, not the words | yes, read for the previous weekday |
+| AU (23 Oct 2026) | Votes and Proceedings proof via HouseLive, live.reps.gov.au/docs/vp/<date> (src/au_live.py) | the evening of the sitting in Canberra, before the 16:45 London read; hour to confirm on 26 Oct | yes, after the sitting; the Senate (aph.gov.au, 403) not read |
+| MX (23 Oct 2026) | none reachable | both chambers' hosts refuse the UK | no |
 | IT, ES, HR, SK, HU, Latam | no speech collector | | no |
 
 **More countries (21 October 2026, UK-parity package 10).** Re-measured on the

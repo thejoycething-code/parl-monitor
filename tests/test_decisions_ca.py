@@ -71,7 +71,9 @@ class SchemaTests(unittest.TestCase):
         with open(DE_LOG, encoding="utf-8") as h:
             de = yaml.safe_load(h)["decisions"]
         de_keys = set().union(*(set(d) for d in de))
-        self.assertTrue(de_keys <= KEYS, de_keys - KEYS)
+        # Germany's log carries draft entries for review (23 October 2026),
+        # which may add the review keys (src/decisions.DRAFT_KEYS).
+        self.assertTrue(de_keys <= KEYS | set(decisions.DRAFT_KEYS), de_keys - KEYS)
         for d in self.log:
             self.assertTrue(set(d) <= KEYS, (d["id"], set(d) - KEYS))
             for k in ("id", "decision", "about", "owner", "decide_by", "opened", "status"):

@@ -158,6 +158,22 @@ QUALIFYING = {
                     "Ottawa time, its Debates not yet at 21:30; the House publishes nothing the "
                     "same day and answers 403 since 21 October",
            "day": "previous"},
+    # 23 October 2026: Chris, 'source the data where we are short'. The US House
+    # (src/us_live.py) and Australia's House of Representatives (src/au_live.py).
+    "us": {"source": "House Floor Proceedings (Clerk of the House, clerk.house.gov)", "live": True,
+           "when": "during the sitting, each floor action within minutes",
+           "delay": "the Clerk's floor file is kept during the sitting (22 October's actions each "
+                    "updated within two minutes, the file complete by 01:45 the next morning); "
+                    "the 16:45 read is late morning in Washington, so --all reads the previous "
+                    "weekday; members named only where they moved, called up or offered",
+           "day": "previous"},
+    "au": {"source": "Votes and Proceedings of the House of Representatives (proof, via HouseLive, "
+                     "live.reps.gov.au)", "live": False,
+           "when": "after the sitting, the same evening in Canberra",
+           "delay": "the proof of the day's Votes and Proceedings is up the evening of the sitting "
+                    "in Canberra, before the 16:45 London read (02:45 or 03:45 there the next "
+                    "morning); its exact hour is to be confirmed on the next sitting day (26 "
+                    "October 2026). The Senate's record is on aph.gov.au (403): not read"},
 }
 NOT_QUALIFYING = {
     "at": "provisional protocol speech files appear the next day or later (Nationalrat "
@@ -176,7 +192,11 @@ NOT_QUALIFYING = {
           "21 October's by 00:47 Brussels time); the verbatim CRE pages answer an AWS WAF "
           "challenge, never worked around",
     "br": "speeches collected (tools/br_chamber.py) from the Câmara's summaries, which follow "
-          "the sitting by days",
+          "the sitting by days; the Senate's open data (legis.senado.leg.br/dadosabertos/"
+          "plenario/lista/discursos) lists each sitting's speeches with a summary, but carries "
+          "no publication time, and the Senate has not sat since 9 October (the election "
+          "recess, runoff 25 October): how soon a sitting's speeches appear is to be measured "
+          "on its first sitting day in November (23 October 2026)",
     # Speeches collected since 21 October 2026 (branch speeches-questions):
     "pt": "speeches collected (tools/pt_chamber.py) from the Diário da Assembleia, which "
           "follows the sitting by about three weeks (the newest on 21 October 2026 was of "
@@ -185,6 +205,9 @@ NOT_QUALIFYING = {
           "taquigráficas, which follow the sitting by weeks (the newest on 21 October 2026 "
           "was of 24 September); the Diputados' hosts are Mini-only (AR4)",
     "es": "no speech source: the Cortes are dissolved until 23 December",
+    # 23 October 2026: Chris, 'source the data where we are short'.
+    "mx": "both chambers' hosts refuse connections from the UK (laptop and Mini); the Gaceta "
+          "and the Diario de los Debates cannot be read the same day or at all from here",
     "hr": "speeches collected (tools/hr_chamber.py) but the transcripts follow the sitting "
           "by days (the newest on 11 October 2026 was of 29 September)",
     "sk": "speeches collected (tools/sk_chamber.py) but the text lags the sitting: on 11 "
@@ -195,7 +218,7 @@ NOT_QUALIFYING = {
 COUNTRIES = tuple(QUALIFYING)
 # A qualifying country with no chamber collector, read through its own module
 # (dotted path), which offers speeches(run) like tools/<cc>_chamber.py.
-OWN_READERS = {"ie": "src.ie_live", "ca": "src.ca_live"}
+OWN_READERS = {"ie": "src.ie_live", "ca": "src.ca_live", "us": "src.us_live", "au": "src.au_live"}
 # The live read sets words against votes through src/country5ca.py: only the
 # qualifying countries with a spec there.
 LIVE_READ = tuple(cc for cc in QUALIFYING if cc in c5.SPECS)
