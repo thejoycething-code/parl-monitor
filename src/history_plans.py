@@ -555,9 +555,109 @@ QUESTIONS = [
 ]
 
 
+# --- SPEECHES AND DEBATES --------------------------------------------------------------
+# Every collector here classifies a speech on its own words and stores only
+# those on our ground, as the weeklies do.
+
+def chamber_since(cc, est, start="2010-01-01"):
+    return once("since-2010", start, ["tools/{0}_chamber.py".format(cc), "--only", "speeches",
+                                      "--since", start, "--budget-seconds", B], est)
+
+
+SPEECHES = [
+    Plan("uk", "speeches", "ready", "Hansard API, every sweep term a year at a time",
+         "1909", "The ledger already reaches 2010 (backfill_hansard, August 2026); a rerun "
+         "fills what a failed window left.",
+         periods=years("backfill_hansard.py", lambda y, s0, e0: [s0, e0], per=2000),
+         hosts=("hansard-api.parliament.uk",)),
+    Plan("de", "speeches", "ready", "DIP Plenarprotokolle, a year at a time",
+         "1949", "The store already reaches January 2010; a rerun fills gaps. The Bundestag "
+         "blocked our address on 24 September: 5 s, closed at the first refusal.",
+         periods=years("de_speeches.py", lambda y, s0, e0: ["--since", s0, "--until", e0,
+                                                            "--limit", "120"], per=200),
+         hosts=("search.dip.bundestag.de",), refusals_to_close=1),
+    Plan("us", "speeches", "ready", "GovInfo Congressional Record (CREC), a year at a time",
+         "1994", "On our ground, as the weekly; GovInfo's documented API.",
+         periods=years("us_record.py", lambda y, s0, e0: ["--since", s0, "--until", e0,
+                                                          "--budget-seconds", B],
+                       last=int(TODAY[:4]) - 1, per=1500),
+         hosts=("api.govinfo.gov",)),
+    Plan("ie", "speeches", "ready", "Oireachtas API debates by week (plenary and committee)",
+         "1919", "Resumes by the weeks read (ie_windows).",
+         periods=once("since-2010", "2010-01-01", ["tools/ie_debates.py", "--since", "2010-01-01",
+                                                   "--budget-seconds", B], 20000),
+         hosts=("api.oireachtas.ie",)),
+    Plan("ca", "speeches", "ready", "openparliament.ca API: House statements by session",
+         "1994", "The store already reaches March 2010 (ca-backfill); a rerun fills gaps.",
+         periods=tuple(
+             Period(sess, s0, e0, ("tools/ca_openparliament.py", "--session", sess, "--only",
+                                   "speeches", "--limit", "400", "--budget-seconds", B), 3000)
+             for sess, s0, e0 in (("44-1", "2021-11-22", "2025-03-23"), ("43-2", "2020-09-23", "2021-08-15"),
+                                  ("43-1", "2019-12-05", "2020-08-18"), ("42-1", "2015-12-03", "2019-09-11"),
+                                  ("41-2", "2013-10-16", "2015-08-02"), ("41-1", "2011-06-02", "2013-09-13"),
+                                  # Prorogued 30 December 2009 to 3 March 2010: nothing sat.
+                                  ("40-3", "2010-01-01", "2011-03-26"))),
+         hosts=("api.openparliament.ca",)),
+    Plan("au", "speeches", "ready", "OpenAustralia debates by Parliament (documented)", "2006-02",
+         "au_debates --parliament N; the 42nd-45th need au_rollcalls.PARLIAMENTS (#399).",
+         periods=terms("au_debates.py", "--parliament",
+                       [(47, "2022-07-26", "2025-03-28", 700), (46, "2019-07-02", "2022-04-11", 700),
+                        (45, "2016-08-30", "2019-04-11", 700), (44, "2013-11-12", "2016-05-09", 700),
+                        (43, "2010-09-28", "2013-08-05", 700), (42, "2008-02-12", "2010-07-19", 700)]),
+         hosts=("data.openaustralia.org.au", "www.openaustralia.org.au")),
+    Plan("eu", "speeches", "ready", "EP open data API speeches by search term", "2019",
+         "eu_speeches --days covering back to the 9th term's first sitting (2 July 2019).",
+         periods=once("since-2019", "2019-07-02", [
+             "tools/eu_speeches.py", "--days",
+             str((datetime.date.today() - datetime.date(2019, 7, 2)).days)], 3000),
+         hosts=("data.europarl.europa.eu",)),
+    Plan("nl", "speeches", "ready", "Tweede Kamer OData Verslagen (VLOS), plenary", "2013",
+         "One window from 2010 that resumes by the reports read; VLOS reports begin around "
+         "2013: the first run says.",
+         periods=chamber_since("nl", 4000), hosts=("gegevensmagazijn.tweedekamer.nl",)),
+    Plan("ch", "speeches", "ready", "ws.parlament.ch OData Transcript", "1999",
+         "One window from 2010 that resumes by the days read.",
+         periods=chamber_since("ch", 6000), hosts=("ws.parlament.ch",)),
+    Plan("br", "speeches", "ready", "Câmara SitCamaraWS discursos, a year at a time", "2001",
+         "--until bounds the list; on our ground only.",
+         periods=years("br_chamber.py", lambda y, s0, e0: ["--only", "speeches", "--since", s0,
+                                                           "--until", e0, "--budget-seconds", B],
+                       per=400),
+         hosts=("www.camara.leg.br", "dadosabertos.camara.leg.br")),
+    Plan("ar", "speeches", "ready", "Senate versiones taquigráficas (senado.gob.ar only)", "2010",
+         "A sitting at a time, resumed by the sittings read; never hcdn (AR4).",
+         periods=chamber_since("ar", 2000), hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),
+    Plan("sd", "speeches", "with-votes", "the Record's XML export, read by sd_divisions"),
+]
+SPEECHES += [
+    Plan(cc, "speeches", "needs-code", src_, frm, note)
+    for cc, src_, frm, note in (
+        ("fr", "Assemblée comptes rendus (open data)", "2007", "fr_chamber hard-codes LEG = 17 "
+         "in the CRSANR5L ids."),
+        ("pl", "Sejm API transcripts", "1997", "pl_chamber uses TERM = 10 in the proceedings URLs "
+         "(--term reads questions only)."),
+        ("it", "Camera stenografici", "2008", "it_chamber hard-codes LEG = 19."),
+        ("pt", "Diário da Assembleia", "1976", "pt_chamber reads XV on (LEG_NUM) and MAX_ISSUES = 12; "
+         "debates.parlamento.pt asks 20 s between requests."),
+        ("be", "La Chambre CRIV", "1995", "be_chamber uses the current legislature and a 45-day "
+         "window."),
+        ("at", "Parliament Stenographische Protokolle", "1996", "at_chamber hard-codes GP = XXVIII."),
+        ("hr", "Sabor transcripts", "2000", "hr_chamber reads the 11th saziv only (START)."),
+        ("hu", "W-API felszólalások", "1990", "hu_chamber reads hu_wapi.TERM only."),
+        ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
+         "let programs read (OWNER_SCOPES): blocked, not code."),
+        ("sp", "Holyrood Official Report", "1999", "No speech collector reads the Official "
+         "Report by year."),
+        ("ni", "AIMS Hansard", "2007", "ni_hansard reads amendment text, not speeches."),
+        ("es", "Diario de Sesiones", "1977", "No Spanish speech collector exists."))
+]
+SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
+                                              p.history_from, p.note) for p in SPEECHES]
+
+
 def all_plans():
     """Every plan, keyed (cc, kind)."""
     out = {}
-    for p in VOTES + MEMBERS + QUESTIONS:
+    for p in VOTES + MEMBERS + QUESTIONS + SPEECHES:
         out[(p.cc, p.kind)] = p
     return out

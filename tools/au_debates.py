@@ -420,6 +420,9 @@ def main():
     ap.add_argument("--raw-dir", help="raw tree for the client (nothing is archived)")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--limit", type=int, help="stop after this many day files")
+    # An earlier Parliament (the history backfill, 23 October 2026: Chris,
+    # "backfill everyone back to 2010"); au_rollcalls.PARLIAMENTS names them.
+    ap.add_argument("--parliament", type=int, default=aur.CURRENT_PARLIAMENT)
     ap.add_argument("--dry-run", action="store_true", help="list the days that would be read")
     ap.add_argument("--reclassify", action="store_true",
                     help="queue every day to be read again (the text is not stored)")
@@ -430,7 +433,7 @@ def main():
         reclassify(conn)
         return 0
     s = pull(conn, make_client(args.raw_dir), today, budget=drain.Budget(args.budget_seconds),
-             limit=args.limit, dry=args.dry_run)
+             limit=args.limit, dry=args.dry_run, parliament=args.parliament)
     if args.dry_run:
         print("au-debates: {0} day file(s) to read; nothing read (dry run)".format(s["left"]))
         return 0
