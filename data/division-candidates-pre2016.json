@@ -1,7 +1,896 @@
 {
- "start": "2016-03-01",
- "end": "2016-03-08",
- "generated": "2026-09-29",
+ "start": "2010-01-01",
+ "end": "2010-12-31",
+ "generated": "2026-10-23",
  "ledgered": [],
- "candidates": []
+ "candidates": [
+  {
+   "id": 20440,
+   "external_id": "10011210000597",
+   "section_ext": "1001119000001",
+   "date": "2010-01-11",
+   "title": "Children, Schools and Families Bill",
+   "ayes": 282,
+   "noes": 206,
+   "question": "That the following provisions shall apply to the Children, Schools and Families Bill:.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-01-11/debates/1001119000001/",
+   "day_areas": {
+    "6": 28
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20439,
+   "external_id": "1001126000505",
+   "section_ext": "1001119000001",
+   "date": "2010-01-11",
+   "title": "Children, Schools and Families Bill",
+   "ayes": 287,
+   "noes": 206,
+   "question": "That the Bill be now read a Second time.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-01-11/debates/1001119000001/",
+   "day_areas": {
+    "6": 28
+   },
+   "hidden_only": false,
+   "tracked": true
+  },
+  {
+   "id": 20438,
+   "external_id": "1001125000546",
+   "section_ext": "1001119000001",
+   "date": "2010-01-11",
+   "title": "Children, Schools and Families Bill",
+   "ayes": 211,
+   "noes": 288,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move an amendment, to leave out from “That” to the end of the Question and add: “this House declines to give a Second Reading to the Children, Schools and Families Bill because it adds hugely to the bureaucratic burdens on schools ",
+   "mover": "Mr. David Laws (Yeovil) (LD)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-01-11/debates/1001119000001/",
+   "day_areas": {
+    "6": 28
+   },
+   "hidden_only": false,
+   "tracked": true
+  },
+  {
+   "id": 1726,
+   "external_id": "10090827001224",
+   "section_ext": "10090819000002",
+   "date": "2010-09-08",
+   "title": "Crime and Policing",
+   "ayes": 324,
+   "noes": 230,
+   "question": "That the proposed words be there added.",
+   "proposed": "I beg to move an amendment, to leave out from “House” to the end of the Question and add: “notes the appalling fiscal deficit left by the last Government and reiterates the urgent need to restore the nation to economic health; recognises th",
+   "mover": "The Secretary of State for the Home Department (Mrs Theresa May)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-09-08/debates/10090819000002/",
+   "day_areas": {
+    "1": 13,
+    "11": 1
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20599,
+   "external_id": "1002244001717",
+   "section_ext": "10022358000002",
+   "date": "2010-02-23",
+   "title": "Children, Schools and Families Bill",
+   "ayes": 268,
+   "noes": 177,
+   "question": "That the Bill be now read the Third time.",
+   "proposed": "I beg to move, That the Bill be now read the Third time. I hope to leave time for other hon. Members to say a few words, so I shall be brief. I would like to thank members of the Public Bill Committee. We did not always agree, but we had in",
+   "mover": "Mr. Coaker",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-23/debates/10022358000002/",
+   "day_areas": {
+    "6": 9,
+    "1": 1
+   },
+   "hidden_only": false,
+   "tracked": true
+  },
+  {
+   "id": 20598,
+   "external_id": "1002244001716",
+   "section_ext": "10022358000002",
+   "date": "2010-02-23",
+   "title": "Children, Schools and Families Bill",
+   "ayes": 386,
+   "noes": 41,
+   "question": "That amendments 67 to 70, 3, 93 to 98, 111 to 132 and 99 to 107 be made.— (Mr.",
+   "proposed": "Amendment proposed : 107, page 52, leave out line 20.",
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-23/debates/10022358000002/",
+   "day_areas": {
+    "6": 9,
+    "1": 1
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20597,
+   "external_id": "1002244001715",
+   "section_ext": "10022358000002",
+   "date": "2010-02-23",
+   "title": "Children, Schools and Families Bill",
+   "ayes": 173,
+   "noes": 280,
+   "question": "That the clause be added to the Bill.",
+   "proposed": "New Clause 7: Limitations on publication of information",
+   "mover": "Mr. Bellingham",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-23/debates/10022358000002/",
+   "day_areas": {
+    "6": 9,
+    "1": 1
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20596,
+   "external_id": "10022386000562",
+   "section_ext": "10022358000002",
+   "date": "2010-02-23",
+   "title": "Children, Schools and Families Bill",
+   "ayes": 172,
+   "noes": 277,
+   "question": "That the clause be read a Second time.",
+   "proposed": "I beg to move, That the clause be read a Second time.",
+   "mover": "Tim Loughton (East Worthing and Shoreham) (Con)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-23/debates/10022358000002/",
+   "day_areas": {
+    "6": 9,
+    "1": 1
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20642,
+   "external_id": "100302107000671",
+   "section_ext": "10030263000002",
+   "date": "2010-03-02",
+   "title": "Constitutional Reform and Governance Bill",
+   "ayes": 135,
+   "noes": 312,
+   "question": "That the amendment be made.",
+   "proposed": "Amendment proposed: 3, page 97, leave out lines 36 to 40 and insert—",
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-03-02/debates/10030263000002/",
+   "day_areas": {
+    "7": 6
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20641,
+   "external_id": "10030299000648",
+   "section_ext": "10030263000002",
+   "date": "2010-03-02",
+   "title": "Constitutional Reform and Governance Bill",
+   "ayes": 45,
+   "noes": 388,
+   "question": "That the amendment be made.",
+   "proposed": "Amendment proposed : 10, in page 95, line 21, leave out from ‘procession’ to end of line 18 on page 55 and insert ‘or a public assembly that is having the effect of preventing reasonable access to the Houses of Parliament. (2) The Speaker o",
+   "mover": "David Howarth",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-03-02/debates/10030263000002/",
+   "day_areas": {
+    "7": 6
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20640,
+   "external_id": "10030263001388",
+   "section_ext": "10030263000004",
+   "date": "2010-03-02",
+   "title": "Constitutional Reform and Governance Bill (Programme) (No. 6)",
+   "ayes": 272,
+   "noes": 226,
+   "question": "That the Order of 20 October 2009 in the last Session of Parliament (Constitutional Reform and Governance Bill (Programme)) be varied as follows: 1.",
+   "proposed": "I beg to move, That the Order of 20 October 2009 in the last Session of Parliament (Constitutional Reform and Governance Bill (Programme)) be varied as follows: 1. Paragraphs 6 and 7 of the Order shall be omitted. 2. Proceedings on consider",
+   "mover": "The Secretary of State for Justice and Lord Chancellor (Mr. Jack Straw)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-03-02/debates/10030263000004/",
+   "day_areas": {
+    "7": 6
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 20639,
+   "external_id": "10030263001387",
+   "section_ext": "10030263000003",
+   "date": "2010-03-02",
+   "title": "Constitutional Reform and Governance Bill (Money) (No. 4)",
+   "ayes": 331,
+   "noes": 161,
+   "question": "That, for the purposes of any Act resulting from the Constitutional Reform and Governance Bill, it is expedient to authorise— (1) the payment out of the Consolidated Fund of sums required by the Electoral Commission to meet— (a) the charges payable to Regional Counting Officers in connection with a referendum held on the voting system for parliamentary elections, and (b) sums payable in respect of increases in superannuation contributions required to be paid by local authorities in consequence of fees paid as part of those charges, and (2) the payment out of money provided by Parliament of any expenditure incurred by virtue of the Act by the National Archives or any other government department.",
+   "proposed": "I beg to move, That, for the purposes of any Act resulting from the Constitutional Reform and Governance Bill, it is expedient to authorise— (1) the payment out of the Consolidated Fund of sums required by the Electoral Commission to meet— ",
+   "mover": "The Secretary of State for Justice and Lord Chancellor (Mr. Jack Straw)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-03-02/debates/10030263000003/",
+   "day_areas": {
+    "7": 6
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1711,
+   "external_id": "1007226001190",
+   "section_ext": "10072126000004",
+   "date": "2010-07-21",
+   "title": "Academies Bill [Lords]",
+   "ayes": 213,
+   "noes": 317,
+   "question": "That the amendment be made.",
+   "proposed": "Amendment proposed : 33, page 7, line 13, leave out subsection (1) and insert—",
+   "mover": "Vernon Coaker",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-21/debates/10072126000004/",
+   "day_areas": {
+    "6": 3
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1710,
+   "external_id": "1007221001650",
+   "section_ext": "10072126000004",
+   "date": "2010-07-21",
+   "title": "Academies Bill [Lords]",
+   "ayes": 213,
+   "noes": 322,
+   "question": "That the amendment be made.",
+   "proposed": "Amendment proposed : 14, page 4, line 21, leave out subsections (3) and (4).— (Vernon Coaker.)",
+   "mover": "Vernon Coaker",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-21/debates/10072126000004/",
+   "day_areas": {
+    "6": 3
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1709,
+   "external_id": "1007221001649",
+   "section_ext": "10072126000004",
+   "date": "2010-07-21",
+   "title": "Academies Bill [Lords]",
+   "ayes": 213,
+   "noes": 327,
+   "question": "That the amendment be made.",
+   "proposed": "Amendment proposed : 27, page 2, line 8, at end insert—",
+   "mover": "Vernon Coaker",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-21/debates/10072126000004/",
+   "day_areas": {
+    "6": 3
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1708,
+   "external_id": "1007221001648",
+   "section_ext": "10072126000004",
+   "date": "2010-07-21",
+   "title": "Academies Bill [Lords]",
+   "ayes": 118,
+   "noes": 321,
+   "question": null,
+   "proposed": "Amendment proposed : 23, page 2, line 8, at end insert—",
+   "mover": "Diana R. Johnson",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-21/debates/10072126000004/",
+   "day_areas": {
+    "6": 3
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1707,
+   "external_id": "10072152001371",
+   "section_ext": "10072126000004",
+   "date": "2010-07-21",
+   "title": "Academies Bill [Lords]",
+   "ayes": 200,
+   "noes": 314,
+   "question": "That the amendment be made.",
+   "proposed": "Amendment proposed : 26, in clause 1, page 2, line 2, at end insert— ( ) the school has a curriculum which includes personal, social and health education as a statutory entitlement for all pupils;’.",
+   "mover": "Diana R. Johnson",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-21/debates/10072126000004/",
+   "day_areas": {
+    "6": 3
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1706,
+   "external_id": "10072152001370",
+   "section_ext": "10072126000004",
+   "date": "2010-07-21",
+   "title": "Academies Bill [Lords]",
+   "ayes": 202,
+   "noes": 312,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move amendment 20, page 1, line 22, at end insert— (za) if the school is an additional school, the school meets a proven need for additional capacity in the area in which the school is situated;’.",
+   "mover": "Mr Iain Wright",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-21/debates/10072126000004/",
+   "day_areas": {
+    "6": 3
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1705,
+   "external_id": "10072126001846",
+   "section_ext": "10072126000004",
+   "date": "2010-07-21",
+   "title": "Academies Bill [Lords]",
+   "ayes": 226,
+   "noes": 319,
+   "question": null,
+   "proposed": "I beg to move amendment 28, page 1, line 18, leave out from ‘(6)’ to end of line 20. Just so that I start off on the right foot, is it Mr Hoyle or Mr Deputy Speaker?",
+   "mover": "Vernon Coaker (Gedling) (Lab)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-21/debates/10072126000004/",
+   "day_areas": {
+    "6": 3
+   },
+   "hidden_only": false,
+   "tracked": false
+  },
+  {
+   "id": 1731,
+   "external_id": "10091526001931",
+   "section_ext": "10091526000003",
+   "date": "2010-09-15",
+   "title": "Identity Documents Bill",
+   "ayes": 193,
+   "noes": 311,
+   "question": "That the clause be read a Second time.",
+   "proposed": "New Clause 4: Transfer of information from National Identity Register to Identity and Passport Service",
+   "mover": "Tony Cunningham",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-09-15/debates/10091526000003/",
+   "day_areas": {
+    "3": 1,
+    "5": 2
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20781,
+   "external_id": "1004088001556",
+   "section_ext": "10040767000001",
+   "date": "2010-04-07",
+   "title": "Digital Economy Bill [Lords]",
+   "ayes": 189,
+   "noes": 47,
+   "question": "That the Bill be now read the Third time.",
+   "proposed": "New Clause 2: Consultation and Parliamentary scrutiny",
+   "mover": "Mr. Timms",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-04-07/debates/10040767000001/",
+   "day_areas": {
+    "7": 2
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20780,
+   "external_id": "1004088001555",
+   "section_ext": "10040767000001",
+   "date": "2010-04-07",
+   "title": "Digital Economy Bill [Lords]",
+   "ayes": 197,
+   "noes": 40,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move amendment 2, page 11, line 23, leave out from ‘transparent’ to end of line 26.",
+   "mover": "Mr. Timms",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-04-07/debates/10040767000001/",
+   "day_areas": {
+    "7": 2
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1701,
+   "external_id": "10072011000737",
+   "section_ext": "10071915000001",
+   "date": "2010-07-19",
+   "title": "Academies Bill [Lords]",
+   "ayes": 322,
+   "noes": 238,
+   "question": "That the following provisions shall apply to the Academies Bill [ Lords ]:.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-19/debates/10071915000001/",
+   "day_areas": {
+    "6": 2
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1700,
+   "external_id": "1007203001182",
+   "section_ext": "10071915000001",
+   "date": "2010-07-19",
+   "title": "Academies Bill [Lords]",
+   "ayes": 326,
+   "noes": 236,
+   "question": "That the Bill be now read a Second time.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-19/debates/10071915000001/",
+   "day_areas": {
+    "6": 2
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1699,
+   "external_id": "1007203001181",
+   "section_ext": "10071915000001",
+   "date": "2010-07-19",
+   "title": "Academies Bill [Lords]",
+   "ayes": 234,
+   "noes": 333,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move, That this House declines to give a Second Reading to the Academies Bill [ Lords ] because it creates the legal framework for the expensive free market schools reforms which will be funded by scrapping existing school building",
+   "mover": "Ed Balls (Morley and Outwood) (Lab/Co-op)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-19/debates/10071915000001/",
+   "day_areas": {
+    "6": 2
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20562,
+   "external_id": "1002091000853",
+   "section_ext": "10020848000001",
+   "date": "2010-02-08",
+   "title": "Terrorist Asset-Freezing (Temporary Provisions) Bill",
+   "ayes": 302,
+   "noes": 42,
+   "question": "That the clause, as amended, stand part of the Bill.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-08/debates/10020848000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20561,
+   "external_id": "1002091000852",
+   "section_ext": "10020848000001",
+   "date": "2010-02-08",
+   "title": "Terrorist Asset-Freezing (Temporary Provisions) Bill",
+   "ayes": 53,
+   "noes": 254,
+   "question": "That the amendment be made.",
+   "proposed": "Amendments to the 2009 Order] ’.",
+   "mover": "David Howarth",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-08/debates/10020848000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20560,
+   "external_id": "10020848000596",
+   "section_ext": "10020848000001",
+   "date": "2010-02-08",
+   "title": "Terrorist Asset-Freezing (Temporary Provisions) Bill",
+   "ayes": 125,
+   "noes": 307,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move amendment 1, page 1, line 3, leave out ‘31 December 2010’and insert ‘31 March 2010’.",
+   "mover": "Mr. Mark Hoban (Fareham) (Con)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-08/debates/10020848000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20559,
+   "external_id": "10020813000855",
+   "section_ext": "10020813000004",
+   "date": "2010-02-08",
+   "title": "Terrorist Asset-Freezing (Temporary Provisions) Bill (Allocation of Time)",
+   "ayes": 376,
+   "noes": 56,
+   "question": "That the following provisions shall apply to the Terrorist Asset-Freezing (Temporary Provisions) Bill.",
+   "proposed": "I beg to move, That the following provisions shall apply to the Terrorist Asset-Freezing (Temporary Provisions) Bill: Timetable 1.–(1) Proceedings on Second Reading, in Committee, on consideration and on Third Reading shall be completed at ",
+   "mover": "The Exchequer Secretary to the Treasury (Sarah McCarthy-Fry)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-02-08/debates/10020813000004/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20779,
+   "external_id": "10040729001317",
+   "section_ext": "10040729000004",
+   "date": "2010-04-07",
+   "title": "Business of the House",
+   "ayes": 314,
+   "noes": 49,
+   "question": null,
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-04-07/debates/10040729000004/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 20778,
+   "external_id": "10040729001316",
+   "section_ext": "10040729000004",
+   "date": "2010-04-07",
+   "title": "Business of the House",
+   "ayes": 238,
+   "noes": 36,
+   "question": "That the Question be now put.",
+   "proposed": "I beg to move, That the following provisions shall have effect— Sittings on 7 and 8 April: general 1. At the sittings today and tomorrow— (1) any Motion made by a Minister of the Crown may be proceeded with, though opposed, until any hour, ",
+   "mover": "The Leader of the House of Commons (Ms Harriet Harman)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-04-07/debates/10040729000004/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1676,
+   "external_id": "10060811000643",
+   "section_ext": "1006079000001",
+   "date": "2010-06-07",
+   "title": "Constitution and Home Affairs",
+   "ayes": 251,
+   "noes": 347,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move an amendment, at the end of the Question to add: “but, whilst welcoming the progress made by the previous administration to reform and improve the constitutional arrangements of the United Kingdom, respectfully believe that su",
+   "mover": "Mr Jack Straw (Blackburn) (Lab)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-06-07/debates/1006079000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1679,
+   "external_id": "1006163001123",
+   "section_ext": "10061550000001",
+   "date": "2010-06-15",
+   "title": "Backbench Business Committee",
+   "ayes": 171,
+   "noes": 263,
+   "question": null,
+   "proposed": "Amendment proposed to motion 2: (b), in paragraph 3, leave out “Session” and insert “Parliament”.— [Mr Allen.]",
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-06-15/debates/10061550000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1678,
+   "external_id": "1006163001122",
+   "section_ext": "10061550000001",
+   "date": "2010-06-15",
+   "title": "Backbench Business Committee",
+   "ayes": 100,
+   "noes": 331,
+   "question": "That the following new Standing Order be made:— (1) There shall be a select committee, called the Backbench Business Committee, to determine the backbench business to be taken in the House and in Westminster Hall on days, or parts of days, allotted for backbench business. (2) The committee shall consist of a chair and seven other Members, of whom four shall be a quorum. (3) The chair and other members of the committee shall continue as members of the committee for the remainder of the Session in which they are elected unless replaced under the provisions of Standing Order No. (Election of Backbench Business Committee). (4) The chair and members of the committee shall be elected in accordance with the provisions of Standing Order No. (Election of Backbench Business Committee). (5) No Member who is a Minister of the Crown or parliamentary private secretary or a principal opposition front-bench spokesperson shall be eligible to be the chair or a member of the committee: the Speaker’s decision shall be final on such matters. (6) The committee shall have power to invite Government officials to attend all or part of any of its meetings. (7) The committee shall determine the backbench business to be taken— (a) in the House on any day, or any part of any day, allotted under paragraph (3A) of Standing Order No. 14, and (b) in Westminster Hall, in accordance with paragraph (3A) of Standing Order No. 10, and shall report its determinations to the House. (8) At the commencement of any business in the House or in Westminster Hall which has been determined by the committee, a member of the committee shall make a brief statement of no more than five minutes explaining the committee’s reasons for its determination.",
+   "proposed": "I beg to move, That the following new Standing Order be made:— (1) There shall be a select committee, called the Backbench Business Committee, to determine the backbench business to be taken in the House and in Westminster Hall on days, or ",
+   "mover": "The Leader of the House of Commons (Sir George Young)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-06-15/debates/10061550000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1718,
+   "external_id": "10072645001227",
+   "section_ext": "10072611000001",
+   "date": "2010-07-26",
+   "title": "Academies Bill [Lords]",
+   "ayes": 0,
+   "noes": 0,
+   "question": "That the Bill be now read the Third time.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-26/debates/10072611000001/",
+   "day_areas": {
+    "6": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1717,
+   "external_id": "10072645001226",
+   "section_ext": "10072611000001",
+   "date": "2010-07-26",
+   "title": "Academies Bill [Lords]",
+   "ayes": 223,
+   "noes": 315,
+   "question": "That the clause be added to the Bill.",
+   "proposed": "New Clause 7: Social cohesion",
+   "mover": "Mr Iain Wright",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-26/debates/10072611000001/",
+   "day_areas": {
+    "6": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1716,
+   "external_id": "10072640000691",
+   "section_ext": "10072611000001",
+   "date": "2010-07-26",
+   "title": "Academies Bill [Lords]",
+   "ayes": 319,
+   "noes": 222,
+   "question": "That the clause stand part of the Bill.",
+   "proposed": "I beg to move amendment 79, page 4, line 8, at end add— ‘(8) Before making an Academy order in respect of a maintained school under this section, the Secretary of State shall consult with— (a) the local authority, (b) any other local author",
+   "mover": "Mr Iain Wright",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-26/debates/10072611000001/",
+   "day_areas": {
+    "6": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1715,
+   "external_id": "10072634001236",
+   "section_ext": "10072611000001",
+   "date": "2010-07-26",
+   "title": "Academies Bill [Lords]",
+   "ayes": 227,
+   "noes": 310,
+   "question": "That the amendment be made.",
+   "proposed": "Amendment proposed: 78, page 3, line 11, at end insert—",
+   "mover": "Mr Coaker",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-26/debates/10072611000001/",
+   "day_areas": {
+    "6": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1714,
+   "external_id": "10072634001235",
+   "section_ext": "10072611000001",
+   "date": "2010-07-26",
+   "title": "Academies Bill [Lords]",
+   "ayes": 229,
+   "noes": 303,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move amendment 8, page 3, line 11, at end insert— ‘(1A) In the case of a member or members of a governing body objecting to an application under subsection (1), there shall be a ballot of the parents of children enrolled at the sch",
+   "mover": "Dr John Pugh (Southport) (LD)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-07-26/debates/10072611000001/",
+   "day_areas": {
+    "6": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1786,
+   "external_id": "10111746000824",
+   "section_ext": "10111744000001",
+   "date": "2010-11-17",
+   "title": "NHS Reorganisation",
+   "ayes": 239,
+   "noes": 317,
+   "question": "That this House believes that the Government is pursuing a reform agenda in health that represents an ideological gamble with successful services and has failed to honour the pledges made in the Coalition Agreement to provide real-terms increases each year to health funding; further believes that the Government is failing to honour its pledge in the Coalition Agreement by forcing the NHS in England through a high-cost, high-risk internal reorganisation as set out in the health White Paper; is concerned that the combination of a real cut to funding for NHS healthcare and the £3 billion reorganisation planned by the Secretary of State for Health will put the NHS under great pressure and that services to patients will suffer; supports the aims of increasing clinician involvement and improving patient care, but is concerned that the Government’s plans will lead to a less consistent, reliable and responsive health service for patients which is also more inefficient, secretive and fragmented; and calls on the Secretary of State for Health to listen to the warnings from patients’ groups, health professionals and NHS experts and to rethink and put the White Paper reforms on hold, so that in this period of financial constraint the efforts of all in the NHS can be dedicated to improving patient care and making sound efficiency savings that are reused for frontline NHS services.",
+   "proposed": "I beg to move, That this House believes that the Government is pursuing a reform agenda in health that represents an ideological gamble with successful services and has failed to honour the pledges made in the Coalition Agreement to provide",
+   "mover": "John Healey (Wentworth and Dearne) (Lab)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-11-17/debates/10111744000001/",
+   "day_areas": {
+    "1": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1797,
+   "external_id": "10112477002224",
+   "section_ext": "10112474000001",
+   "date": "2010-11-24",
+   "title": "Bookmakers and Planning (Haringey)",
+   "ayes": 517,
+   "noes": 26,
+   "question": null,
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-11-24/debates/10112474000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1796,
+   "external_id": "10112477002223",
+   "section_ext": "10112474000001",
+   "date": "2010-11-24",
+   "title": "Bookmakers and Planning (Haringey)",
+   "ayes": 520,
+   "noes": 27,
+   "question": null,
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-11-24/debates/10112474000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1795,
+   "external_id": "10112477002222",
+   "section_ext": "10112474000001",
+   "date": "2010-11-24",
+   "title": "Bookmakers and Planning (Haringey)",
+   "ayes": 338,
+   "noes": 216,
+   "question": null,
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-11-24/debates/10112474000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1794,
+   "external_id": "10112477002221",
+   "section_ext": "10112474000001",
+   "date": "2010-11-24",
+   "title": "Bookmakers and Planning (Haringey)",
+   "ayes": 337,
+   "noes": 217,
+   "question": null,
+   "proposed": "Motion made and Question proposed, That this House do now adjourn. —( Philip Dunne.)",
+   "mover": "Philip Dunne",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-11-24/debates/10112474000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1811,
+   "external_id": "10120761000681",
+   "section_ext": "10120737000002",
+   "date": "2010-12-07",
+   "title": "European Union Bill",
+   "ayes": 195,
+   "noes": 330,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move an amendment, to leave out from “That” to the end of the Question and add: “this House declines to give a second reading to the European Union Bill on the grounds that, while the principle of referendums on significant constit",
+   "mover": "Yvette Cooper (Normanton, Pontefract and Castleford) (Lab)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-12-07/debates/10120737000002/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1814,
+   "external_id": "1012097000639",
+   "section_ext": "10120877000001",
+   "date": "2010-12-08",
+   "title": "Business of the House (Thursday)",
+   "ayes": 305,
+   "noes": 202,
+   "question": "That, at the sitting on Thursday 9 December, the Speaker shall put the Questions necessary to dispose of proceedings on the Motion in the name of Secretary Vince Cable relating to Higher Education Higher Amount and, notwithstanding the provisions of Standing Order No. 16 (Proceedings under an Act or on European Union documents), on the Motion in the name of Secretary Vince Cable on the draft Higher Education (Basic Amount) (England) Regulations not later than five hours after the commencement of proceedings on the first motion, or at 5.30 pm, whichever is the earlier; such Questions shall include the Questions on any Amendments selected by the Speaker which may then be moved; proceedings may continue after the moment of interruption; and Standing Order No. 41A (Deferred divisions) shall not apply.",
+   "proposed": "I beg to move, That, at the sitting on Thursday 9 December, the Speaker shall put the Questions necessary to dispose of proceedings on the Motion in the name of Secretary Vince Cable relating to Higher Education Higher Amount and, notwithst",
+   "mover": "The Leader of the House of Commons (Sir George Young)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-12-08/debates/10120877000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1819,
+   "external_id": "1012142001816",
+   "section_ext": "10121326000001",
+   "date": "2010-12-13",
+   "title": "Police Reform and Social Responsibility Bill",
+   "ayes": 304,
+   "noes": 225,
+   "question": "That, for the purposes of any Act resulting from the Police Reform and Social Responsibility Bill, it is expedient to authorise.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-12-13/debates/10121326000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1818,
+   "external_id": "1012142001815",
+   "section_ext": "10121326000001",
+   "date": "2010-12-13",
+   "title": "Police Reform and Social Responsibility Bill",
+   "ayes": 320,
+   "noes": 230,
+   "question": "That the following provisions shall apply to the Police Reform and Social Responsibility Bill:.",
+   "proposed": null,
+   "mover": null,
+   "hansard": "https://hansard.parliament.uk/Commons/2010-12-13/debates/10121326000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  },
+  {
+   "id": 1817,
+   "external_id": "1012142001814",
+   "section_ext": "10121326000001",
+   "date": "2010-12-13",
+   "title": "Police Reform and Social Responsibility Bill",
+   "ayes": 230,
+   "noes": 321,
+   "question": "That the amendment be made.",
+   "proposed": "I beg to move, That this House declines to give a Second Reading to the Police Reform and Social Responsibility Bill because it introduces an expensive set of reforms which will do nothing to bring the police closer to the communities they ",
+   "mover": "Ed Balls (Morley and Outwood) (Lab/Co-op)",
+   "hansard": "https://hansard.parliament.uk/Commons/2010-12-13/debates/10121326000001/",
+   "day_areas": {
+    "7": 1
+   },
+   "hidden_only": true,
+   "tracked": false
+  }
+ ]
 }
