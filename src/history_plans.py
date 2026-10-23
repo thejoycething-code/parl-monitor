@@ -636,21 +636,54 @@ SPEECHES = [
          periods=chamber_since("ar", 2000), hosts=("www.senado.gob.ar",), blocked=(".hcdn.gob.ar",)),
     Plan("sd", "speeches", "with-votes", "the Record's XML export, read by sd_divisions"),
 ]
+def chamber_terms(cc, rows, host, est):
+    """tools/<cc>_chamber.py --only speeches --term T for each (term, start, end)."""
+    return tuple(Period("term-{0}".format(t), s0, e0,
+                        ("tools/{0}_chamber.py".format(cc), "--only", "speeches", "--term", str(t),
+                         "--since", s0, "--until", e0, "--budget-seconds", B), est)
+                 for t, s0, e0 in rows)
+
+
+SPEECHES += [
+    Plan("pl", "speeches", "ready", "Sejm API transcripts, a term at a time", "2007",
+         "pl_chamber --term N: the term's sitting days and each statement; on our ground. How "
+         "far back the per-statement transcripts go is not documented: the first run says.",
+         periods=chamber_terms("pl", [(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
+                                      (7, "2011-11-08", "2015-11-11"), (6, "2007-11-05", "2011-11-07")],
+                               "api.sejm.gov.pl", 20000),
+         hosts=("api.sejm.gov.pl",)),
+    Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
+         "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
+         periods=chamber_terms("hu", [(42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
+                                      (40, "2014-05-06", "2018-05-07"), (39, "2010-05-14", "2014-05-05"),
+                                      (38, "2006-05-16", "2010-05-13")], "www.parlament.hu", 15000),
+         hosts=("www.parlament.hu",)),
+    Plan("at", "speeches", "ready", "Parliament protocols by GP (Filter API, then history pages)",
+         "1996",
+         "at_chamber --term XXIV..XXVII; the older protocols' page layout is untested: a "
+         "page it cannot read is a gap, and the first run says.",
+         periods=chamber_terms("at", [("XXVII", "2019-10-23", "2024-10-23"),
+                                      ("XXVI", "2017-11-09", "2019-10-22"),
+                                      ("XXV", "2013-10-29", "2017-11-08"),
+                                      ("XXIV", "2008-10-28", "2013-10-28")], "www.parlament.gv.at", 3000),
+         hosts=("www.parlament.gv.at",)),
+    Plan("it", "speeches", "ready", "Camera stenografici, a legislature at a time", "2008",
+         "it_chamber --term N walks the legislature's sittings (MAX_WALK a run) from its first "
+         "with a vote on dati.camera.it.",
+         periods=chamber_terms("it", [(18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
+                                      (16, "2008-04-29", "2013-03-14")], "www.camera.it", 1500),
+         hosts=("www.camera.it", "dati.camera.it")),
+]
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
         ("fr", "Assemblée comptes rendus (open data)", "2007", "fr_chamber hard-codes LEG = 17 "
          "in the CRSANR5L ids."),
-        ("pl", "Sejm API transcripts", "1997", "pl_chamber uses TERM = 10 in the proceedings URLs "
-         "(--term reads questions only)."),
-        ("it", "Camera stenografici", "2008", "it_chamber hard-codes LEG = 19."),
         ("pt", "Diário da Assembleia", "1976", "pt_chamber reads XV on (LEG_NUM) and MAX_ISSUES = 12; "
          "debates.parlamento.pt asks 20 s between requests."),
         ("be", "La Chambre CRIV", "1995", "be_chamber uses the current legislature and a 45-day "
          "window."),
-        ("at", "Parliament Stenographische Protokolle", "1996", "at_chamber hard-codes GP = XXVIII."),
         ("hr", "Sabor transcripts", "2000", "hr_chamber reads the 11th saziv only (START)."),
-        ("hu", "W-API felszólalások", "1990", "hu_chamber reads hu_wapi.TERM only."),
         ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
          "let programs read (OWNER_SCOPES): blocked, not code."),
         ("sp", "Holyrood Official Report", "1999", "No speech collector reads the Official "

@@ -152,8 +152,8 @@ def q_sittings(since):
             "ocd:rif_seduta ?s . FILTER(?date >= \"{0}\") }}".format(compact(since)))
 
 
-def sitting_number(iri):
-    m = re.search(r"/s{0}_(\d+)$".format(LEG), iri or "")
+def sitting_number(iri, leg=LEG):
+    m = re.search(r"/s{0}_(\d+)$".format(leg), iri or "")
     return int(m.group(1)) if m else None
 
 
@@ -269,7 +269,7 @@ def turns_of(page):
     return turns
 
 
-def walk_start(run, known):
+def walk_start(run, known, leg=LEG):
     """(the sitting number to start from, the numbers with a vote in the
     window): the lowest sitting with a vote in the window, else the newest
     already read, else the newest with a vote in the LOOKBACK_DAYS before
@@ -280,7 +280,7 @@ def walk_start(run, known):
         run.gap("dati.camera.it sittings since {0} unreadable: {1}".format(run.since,
                                                                            str(exc)[:100]))
         rows = []
-    nums = sorted({n for n in (sitting_number(r.get("s")) for r in rows) if n})
+    nums = sorted({n for n in (sitting_number(r.get("s"), leg) for r in rows) if n})
     if nums:
         return nums[0], nums
     if known:
@@ -300,17 +300,17 @@ def walk_start(run, known):
     except (FetchError, ValueError) as exc:
         run.gap("dati.camera.it sittings since {0} unreadable: {1}".format(since, str(exc)[:100]))
         return None, []
-    wider = [n for n in (sitting_number(r.get("s")) for r in rows) if n]
+    wider = [n for n in (sitting_number(r.get("s"), leg) for r in rows) if n]
     return (max(wider) if wider else None), []
 
 
-def known_sittings(conn):
+def known_sittings(conn, leg=LEG):
     """{number: (date, status)} of the sittings already read."""
     out = {}
     try:
         for doc_id, date, status in conn.execute(
                 "SELECT doc_id, date, status FROM it_record_reads WHERE feed='speeches'"):
-            m = re.match(r"^{0}/(\d+)$".format(LEG), doc_id or "")
+            m = re.match(r"^{0}/(\d+)$".format(leg), doc_id or "")
             if m:
                 out[int(m.group(1))] = (date, status)
     except Exception:                               # noqa: BLE001 - a store without the table
@@ -334,8 +334,11 @@ def due(entry, today):
 
 
 def speeches(run):
-    known = known_sittings(run.conn)
-    start, voted = walk_start(run, known)
+    # An earlier legislature (--term, the history backfill, 23 October 2026:
+    # Chris, "backfill everyone back to 2010"); the current otherwise.
+    leg = int(getattr(run, "term", None) or LEG)
+    known = known_sittings(run.conn, leg)
+    start, voted = walk_start(run, known, leg)
     if not start:
         run.log("  [stenografici] no sitting found since {0}".format(run.since))
         return
@@ -344,7 +347,7 @@ def speeches(run):
     top = max(voted + list(known) + [start])
     n, empty, read = start, 0, 0
     while read < MAX_WALK and not (n > top and empty >= EMPTY_STOP):
-        doc_id = "{0}/{1:04d}".format(LEG, n)
+        doc_id = "{0}/{1:04d}".format(leg, n)
         entry = known.get(n)
         if not due(entry, run.today):
             if not run.dry_run:
@@ -353,9 +356,9 @@ def speeches(run):
             continue
         if run.out_of_time("stenografici", read):
             return
-        url = STENO.format(LEG, n)
+        url = STENO.format(leg, n)
         try:
-            page = run.client.get_text(url, FEED, "stenografico-{0}-{1:04d}".format(LEG, n),
+            page = run.client.get_text(url, FEED, "stenografico-{0}-{1:04d}".format(leg, n),
                                        timeout=TIMEOUT, headers=ACCEPT)
         except FetchError as exc:
             if not cs.not_found(exc):
