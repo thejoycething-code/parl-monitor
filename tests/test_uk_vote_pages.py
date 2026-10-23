@@ -193,8 +193,10 @@ class EveryEditionHasAVotePageTests(unittest.TestCase):
     """Every edition's sidebar "How did they vote?" opens a page the site has."""
 
     def test_the_uk_sidebar(self):
+        # Politician Profiles took the link's place (23 October 2026); the UK's
+        # vote pages stay, each linked from the profiles.
         tool = home_page.TOOLS[0]
-        self.assertEqual(tool[1:3], ("How did they vote?", "/uk-votes.html"))
+        self.assertEqual(tool[1:3], ("Politician Profiles", "/politicians.html"))
         for code in uvp.CODES:
             self.assertTrue(os.path.exists(os.path.join(SITE, uvp.page_name(code))), code)
 

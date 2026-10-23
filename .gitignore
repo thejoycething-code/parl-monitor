@@ -65,6 +65,9 @@ data/robots-cache/
 # rebuilt by both deploys (the Monday publish and the Deploy tracker), so the
 # Monday commit of partner_site/ does not carry a second copy of them.
 partner_site/*/members/
+# Politician Profiles (src/politicians.py, 23 October 2026): ~1,600 pages, ~86 MB,
+# built by every deploy and never committed.
+partner_site/politicians/
 partner_site/profile-pages.css
 
 # Member photos for the cards (src/member_photos.py, 22 October 2026): the

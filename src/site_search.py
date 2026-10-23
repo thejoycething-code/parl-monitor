@@ -65,9 +65,9 @@ def _members(db_path):
     except sqlite3.Error:
         return []
     return [{"k": "MP" if mp else "Peer", "t": name, "s": " · ".join(x for x in (party, seat) if x),
-             # Westminster's vote page, by name (23 October 2026: mp-votes.html
-             # removed; Chris, "Remove the partner vote trackers").
-             "u": "/uk-votes.html#m={0}".format(urllib.parse.quote(name or ""))}
+             # The member's Politician Profile (src/politicians.py, 23 October 2026),
+             # which carries their votes under it.
+             "u": "/politicians/{0}/{1}.html".format("mps" if mp else "peers", mid)}
             for mid, name, party, seat, mp in rows]
 
 

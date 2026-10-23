@@ -287,7 +287,7 @@ class Render(unittest.TestCase):
     def test_sidebar_tools_and_countries(self):
         page = self._page("2026-10-19")
         # /uk-votes.html replaced /mp-votes.html (23 October 2026: Chris, "Remove the partner vote trackers").
-        for href in ("/uk-votes.html", "/5ca.html", "/issues.html", "/petitions.html",
+        for href in ("/politicians.html", "/5ca.html", "/issues.html", "/petitions.html",
                      "/questions.html", "/tracker/#calendar"):
             self.assertIn('href="{0}"'.format(href), page)
         # Christopher, 19 October 2026: no editions, no Slack, and the UK
@@ -344,8 +344,9 @@ class SiteSearch(unittest.TestCase):
         rows = json.load(open(site_search.write(tmp, db), encoding="utf-8"))
         by = {r["t"]: r for r in rows}
         # Westminster's page on the shared template, by name (23 October 2026: Chris, "Remove the partner vote trackers").
-        self.assertEqual(by["Wes Streeting"]["u"], "/uk-votes.html#m=Wes%20Streeting")
-        self.assertEqual(by["Lord Blencathra"]["u"], "/uk-votes.html#m=Lord%20Blencathra")
+        # Their Politician Profile since 23 October 2026 (src/politicians.py).
+        self.assertTrue(by["Wes Streeting"]["u"].startswith("/politicians/mps/"))
+        self.assertEqual(by["Lord Blencathra"]["u"], "/politicians/peers/497.html")
         self.assertEqual(by["Lord Blencathra"]["k"], "Peer")
         self.assertNotIn("Former Member", by)                                    # sitting members only
         self.assertEqual(by["PQ 123 (Commons): Hospices"]["u"], "/tracker/#item/pq-1")

@@ -1,0 +1,96 @@
+"""Politician Profiles (src/politicians.py, 23 October 2026)."""
+
+import os
+import re
+import sqlite3
+import unittest
+
+from src import home_page, politicians
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+PERSON = {
+    "key": "4131", "slug": "mps", "name": "Jim Shannon", "party": "Democratic Unionist Party", "seat": "Strangford",
+    "colour": "#D46A4C", "own": 85, "took": 2, "good": 1, "bad": 0, "rebels": 0, "auto": False,
+    "votes": [
+        {"d": "2026-09-11", "bill": "Terminally Ill Adults (End of Life) Bill", "stage": "Second Reading", "word": "No",
+         "party": "Democratic Unionist Party", "v": "good", "auto": False, "reb": False, "u": None, "a": [2],
+         "res": None, "y": None, "n": None},
+        {"d": "2026-10-13", "bill": "Courts and Tribunals Bill", "stage": "Third Reading", "word": "No",
+         "party": "Democratic Unionist Party", "v": None, "auto": False, "reb": False, "u": None, "a": [6],
+         "res": None, "y": None, "n": None}],
+    "facts": {"ct": {"email": "a@parliament.uk", "phone": "020 0000 0000", "web": "https://x.test"},
+              "com": ["A Bill Committee"], "maj": [5131, "2024"], "int": [3, "https://members.parliament.uk/member/4131/registeredinterests"],
+              "since": "2010", "x": "https://twitter.com/example"},
+    "chips": [["Abortion", "++"]], "photo": "https://members-api.parliament.uk/api/Members/4131/Thumbnail",
+    "events": {"debate": [("2026-10-14", "Spoke: a debate", "https://hansard.parliament.uk/Commons/2026-10-14/debates/X/")],
+               "pq": [("2026-10-13", "Surrogacy: Reform", None)], "edm": []},
+    "said": [("A quote.", "2026-09-11", "Terminally Ill Adults (End of Life) Bill", "2026-09-11-tia", "https://h/#c")],
+}
+CH = {"slug": "mps", "label": "MPs", "code": "uk", "chamber": "Commons", "title": "Member of Parliament",
+      "parliament": "House of Commons", "people": [PERSON], "live": [("2026-11-27", "Hospice Funding Bill", "Second Reading", None, ["Assisted dying"])]}
+
+
+class Profiles(unittest.TestCase):
+    def test_a_stage_is_never_a_bill_of_its_own(self):
+        self.assertEqual(politicians.bill_and_stage("Courts and Tribunals Bill Report Stage: Amendment 18"),
+                         ("Courts and Tribunals Bill", "Report Stage: Amendment 18"))
+        self.assertEqual(politicians.bill_and_stage("Health Bill [HL] Committee: Amendment 4"), ("Health Bill [HL]", "Committee: Amendment 4"))
+        self.assertEqual(politicians.bill_and_stage("A motion"), ("A motion", "Division"))
+
+    def test_the_card_is_todays_vote_card_with_contact_details(self):
+        o = politicians.card_input(PERSON, CH)
+        self.assertEqual(o["contact"]["email"], "a@parliament.uk")
+        self.assertEqual(o["since"], "MP since 2010")
+        self.assertEqual(o["took"], [2, 85])
+        self.assertIn("Majority <b>5,131</b> at the 2024 general election", o["lines"])
+        page = politicians.profile_page(PERSON, CH)
+        self.assertIn("<!--__MEMBER_CARD__-->", page)                 # the shared card (src/member_cards.py)
+        self.assertNotIn("+22", page)
+
+    def test_tabs_and_the_votes_tab_keeps_the_old_structure(self):
+        page = politicians.profile_page(PERSON, CH)
+        self.assertEqual(re.findall(r'data-tab="(\w+)"', page), ["overview", "votes", "debate", "pq", "edm"])
+        self.assertLess(page.index("Live now"), page.index("The record"))
+        self.assertIn("<b>Terminally Ill Adults (End of Life) Bill</b>", page)
+        self.assertIn('class="pp-v good">No · with us', page)
+
+    def test_peers_and_devolved_members_have_no_edm_tab(self):
+        peer = dict(PERSON, slug="peers", events={"debate": [], "pq": [], "edm": []})
+        page = politicians.profile_page(peer, dict(CH, slug="peers", parliament="House of Lords"))
+        self.assertNotIn('data-tab="edm"', page)
+        msp = dict(PERSON, slug="msps", events=None, facts={}, chips=[], said=[])
+        page = politicians.profile_page(msp, dict(CH, slug="msps", code="sp", parliament="Scottish Parliament"))
+        self.assertIn("Not collected for this parliament yet", page)
+
+    def test_the_index_has_a_tab_per_chamber(self):
+        chambers = [dict(CH, slug=s, label=l, code=c, people=[]) for s, l, c in
+                    (("mps", "MPs", "uk"), ("peers", "Peers", "uk"), ("msps", "MSPs", "sp"), ("ms", "MSs", "sd"), ("mlas", "MLAs", "ni"))]
+        page = politicians.index_page(chambers, "/nonexistent")
+        self.assertEqual(re.findall(r'data-c="(\w+)"', page), ["mps", "peers", "msps", "ms", "mlas"])
+        self.assertIn("Politician Profiles", page)
+
+    def test_sidebar_link_and_deploy_and_never_committed(self):
+        self.assertIn(("✓", "Politician Profiles", "/politicians.html", None, False), home_page.TOOLS)
+        self.assertEqual(home_page.active_for("politicians/mps/4131.html"), "/politicians.html")
+        self.assertEqual(home_page.active_for("uk-votes.html"), "/politicians.html")
+        with open(os.path.join(ROOT, "jobs", "deploy-tracker.sh"), encoding="utf-8") as handle:
+            job = handle.read()
+        self.assertLess(job.index("tools/make_politicians.py"), job.index("tools/wrap_site.py"))
+        with open(os.path.join(ROOT, ".gitignore"), encoding="utf-8") as handle:
+            self.assertIn("partner_site/politicians/", handle.read())
+
+
+class ScottishNames(unittest.TestCase):
+    def test_an_msp_is_named_in_full(self):
+        from src import uk_vote_pages
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE sp_members (person_id, name, preferred_name, is_current, first_seen, last_seen, party, constituency)")
+        conn.execute("INSERT INTO sp_members VALUES (16175, 'Dunbar, Jackie', 'Jackie', 1, '', '', 'Scottish National Party', 'Aberdeen Donside')")
+        conn.row_factory = sqlite3.Row
+        members = uk_vote_pages._devolved_members(conn, "sp")
+        self.assertEqual(members[0].name, "Jackie Dunbar")
+
+
+if __name__ == "__main__":
+    unittest.main()
