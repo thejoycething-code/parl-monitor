@@ -785,6 +785,16 @@ SPEECHES.append(Plan(
     note="the votes plan's sp_divisions --year Y reads the year's plenary Official Report (one "
          "fetch) and keeps every MSP's contribution on our ground in sp_events, "
          "passage-matched, with the divisions."))
+SPEECHES.append(
+    Plan("ni", "speeches", "ready", "NI Assembly Official Report open data (hansard.asmx)",
+         "2012-09-10",
+         "tools/ni_speeches.py: every sitting the report list names (666 from 10 September 2012, "
+         "asked 23 October 2026; nothing earlier is in the open data), members' speeches "
+         "passage-matched and kept on our ground in ni_speeches; resumes by ni_speech_reads. "
+         "Archived sittings are read from data/raw, not fetched again.",
+         periods=once("since-2012", "2012-09-10", ["tools/ni_speeches.py", "--since", "2012-09-01",
+                                                   "--budget-seconds", B], 670),
+         hosts=("data.niassembly.gov.uk",)))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
@@ -795,10 +805,6 @@ SPEECHES += [
          "need their first ids and a resumable walk."),
         ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
          "let programs read (OWNER_SCOPES): blocked, not code."),
-        ("ni", "AIMS Hansard (hansard.asmx, components by plenary date)", "2007",
-         "ni_hansard reads a sitting's components for amendment text only. A speech collector "
-         "needs a home first: NI has no speeches table (ni_items feeds the NI edition, and "
-         "chamber_store's tables are the country editions')."),
         ("es", "Diario de Sesiones", "1977", "No Spanish speech collector exists."))
 ]
 SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
