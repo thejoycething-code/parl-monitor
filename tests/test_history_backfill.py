@@ -289,6 +289,8 @@ class PlansTests(unittest.TestCase):
                 tool = os.path.join(ROOT, period.argv[0])
                 self.assertTrue(os.path.exists(tool), (cc, kind, tool))
                 src = open(tool, encoding="utf-8").read()
+                if "cs.main(" in src:       # a chamber tool: src/chamber_store.main's arguments
+                    src += open(os.path.join(ROOT, "src", "chamber_store.py"), encoding="utf-8").read()
                 for arg in period.argv[1:]:
                     if arg.startswith("--"):
                         self.assertIn('"{0}"'.format(arg), src, (cc, kind, period.label, arg))

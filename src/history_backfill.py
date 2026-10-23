@@ -237,7 +237,9 @@ def pacing_env(plan, counts_file, cap=HOST_CAP_DEFAULT, base=None):
 
 
 def fill(argv, budget_s):
-    return [a.replace("{budget}", str(int(budget_s))) for a in argv]
+    """'{budget}' becomes the period's seconds, '{minutes}' its minutes."""
+    return [a.replace("{budget}", str(int(budget_s))).replace("{minutes}", str(int(budget_s // 60)))
+            for a in argv]
 
 
 def subprocess_runner(argv, env, timeout, log=print):

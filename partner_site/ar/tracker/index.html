@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Parliamentary Monitor tracker</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="alternate" type="application/rss+xml" title="What changed" href="/ar/tracker/feed.xml">
+<style>
+/* CitizenGO palette: #4285f4 / #FFFFFF / #EEEEEE / #52575C; tags #DB544F #55B159 #FFEBAD.
+   Built by src/tracker_app.py from templates/tracker_app.html; mockup docs/tracker-shell-mockup.html. */
+:root { --sidebg:#FFFFFF; --head:#2B2F33; --green-d:#2E8B3A; --amber-d:#B07F00; --line2:#EEF1F6; --blue:#4285f4; --ink:#52575C; --grey:#EEEEEE; --line:#DDE2E8; --red:#DB544F;
+        --green:#55B159; --amber:#FFEBAD; --soft:#F6F8FB; --side:#3A3F44; --side2:#30353A; --bg:#F3F5F8; --card:#FFFFFF; }
+* { box-sizing:border-box; }
+html, body { margin:0; }
+body { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--blue); text-decoration:none; } a:hover { text-decoration:underline; }
+button, input, select, textarea { font:inherit; color:inherit; }
+.app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* ---------- sidebar ---------- */
+.side { background:var(--sidebg); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
+.nav .n.hot { background:var(--red); color:#FFF; }
+.side .foot a { display:block; padding:.12rem 0; }
+
+.main { min-width:0; }
+.top { position:sticky; top:0; z-index:5; background:#FFF; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:.7rem; padding:.55rem 1.3rem; }
+.burger { display:none; background:none; border:0; font-size:1.3rem; cursor:pointer; }
+.search { flex:1; max-width:34rem; position:relative; }
+.search input { width:100%; border:1px solid var(--line); border-radius:6px; padding:.45rem 2rem .45rem .7rem; font-size:.9em; background:var(--soft); }
+.search kbd { position:absolute; right:.5rem; top:.45rem; font-size:.7em; border:1px solid var(--line); border-radius:3px; padding:0 .3em; background:#FFF; opacity:.7; }
+.spacer { flex:1; }
+.topbtn { border:1px solid var(--line); background:#FFF; border-radius:6px; padding:.35rem .7rem; font-size:.85em; cursor:pointer; white-space:nowrap; position:relative; }
+.topbtn .badge { position:absolute; top:-.4rem; right:-.4rem; background:var(--red); color:#FFF; font-size:.68em; border-radius:999px; padding:0 .4em; font-weight:700; }
+.page { padding:1.3rem 1.5rem 3rem; max-width:80rem; }
+.page h1 { font-size:1.4rem; margin:0 0 .15rem; line-height:1.25; }
+.sub { opacity:.8; margin:0 0 1.1rem; font-size:.92em; }
+.view { display:none; } .view.on { display:block; }
+.muted { opacity:.72; } .small { font-size:.85em; }
+.type { display:inline-block; font-size:.66em; font-weight:700; letter-spacing:.05em; text-transform:uppercase; border-radius:3px; padding:.1em .45em; white-space:nowrap; color:#FFF; background:#8A9097; }
+.t-bill{background:#4285f4}.t-si{background:#7B61C9}.t-consult{background:#1C8C8C}.t-pet{background:#C77412}
+.t-amend{background:#3B6FD1}.t-vote{background:#52575C}.t-pq{background:#7C8288}.t-event{background:#2E8B57}
+.t-edm{background:#A54E8D}.t-evidence{background:#16797A}.t-report{background:#6B7280}.t-statement{background:#3E7C3E}
+.area { display:inline-block; font-size:.7em; font-weight:500; background:var(--grey); border-radius:3px; padding:.06em .45em; white-space:nowrap; }
+.tag { display:inline-block; font-size:.66em; font-weight:700; letter-spacing:.04em; border-radius:3px; padding:.08em .45em; }
+.tag.ACT { background:var(--red); color:#FFF; } .tag.WATCH { background:var(--amber); } .tag.NOTE { background:var(--grey); }
+.due { display:inline-block; font-weight:700; font-size:.78em; padding:.15em .55em; border-radius:4px; white-space:nowrap; }
+.due.far{background:var(--grey)} .due.mid{background:var(--amber)} .due.soon{background:var(--red);color:#FFF}
+.due.none{background:#FFF;border:1px solid var(--line);font-weight:500}
+.mv { font-size:.66em; font-weight:700; letter-spacing:.04em; border-radius:999px; padding:.08em .55em; white-space:nowrap; }
+.mv.new{background:var(--red);color:#FFF}.mv.moved{background:var(--green);color:#FFF}
+.star { background:none; border:0; cursor:pointer; font-size:1.05rem; color:#B8BEC5; padding:0 .1rem; line-height:1; }
+.star.on { color:#E0B000; }
+.grid { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:1rem; }
+.panel { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.9rem 1rem; min-width:0; }
+.panel h3 { margin:0 0 .6rem; font-size:.95rem; display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; }
+.panel h3 a, .panel h3 span { font-size:.78em; font-weight:400; }
+.span8{grid-column:span 8}.span4{grid-column:span 4}.span6{grid-column:span 6}.span12{grid-column:span 12}
+.stats { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.8rem; grid-column:span 12; }
+.stat { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.7rem .9rem; }
+.stat b { display:block; font-size:1.5rem; line-height:1.1; } .stat span { font-size:.78em; opacity:.8; }
+.stat.alert b { color:var(--red); }
+.feed { list-style:none; margin:0; padding:0; }
+.feed li { display:grid; grid-template-columns:minmax(0,1fr); padding:.5rem 0; border-top:1px solid var(--grey); font-size:.88em; }
+.feed li:first-child { border-top:0; }
+.chg { display:block; font-size:.86em; margin-top:.1rem; }
+.chg del { opacity:.6; } .chg ins { text-decoration:none; font-weight:700; color:#2E7D32; }
+.agenda { list-style:none; margin:0; padding:0; }
+.agenda li { display:flex; gap:.7rem; padding:.45rem 0; border-top:1px solid var(--grey); font-size:.86em; }
+.agenda li:first-child { border-top:0; }
+.agenda .d { min-width:2.8rem; text-align:center; line-height:1.1; }
+.agenda .d b { display:block; font-size:1.15rem; } .agenda .d span { font-size:.72em; text-transform:uppercase; opacity:.75; }
+.bar { height:.45rem; background:var(--grey); border-radius:999px; overflow:hidden; margin:.25rem 0 .1rem; }
+.bar i { display:block; height:100%; background:#C77412; }
+.toolbar { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-bottom:.8rem; }
+.chips { display:flex; flex-wrap:wrap; gap:.35rem; }
+.chips button { border:1px solid var(--line); background:#FFF; border-radius:999px; padding:.22em .75em; font-size:.8em; cursor:pointer; }
+.chips button.on { background:var(--ink); border-color:var(--ink); color:#FFF; }
+.toolbar select, .toolbar input { border:1px solid var(--line); border-radius:6px; padding:.3rem .45rem; font-size:.84em; background:#FFF; max-width:100%; }
+.toolbar .right { margin-left:auto; display:flex; gap:.4rem; flex-wrap:wrap; }
+.btn { border:1px solid var(--blue); color:var(--blue); background:#FFF; border-radius:5px; padding:.3em .75em; font-size:.82em; cursor:pointer; white-space:nowrap; display:inline-block; }
+.btn:hover { text-decoration:none; } .btn.primary { background:var(--blue); color:#FFF; }
+.row { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.7rem .9rem; margin:.5rem 0;
+       display:grid; grid-template-columns:1.6rem minmax(0,1fr) 12rem 10rem; gap:.2rem .9rem; align-items:start; }
+.row:hover { border-color:var(--blue); }
+.row h4 { margin:.05rem 0 .1rem; font-size:.97rem; font-weight:500; line-height:1.3; }
+.row h4 a { color:var(--ink); } .row h4 a:hover { color:var(--blue); }
+.meta { font-size:.8em; display:flex; flex-wrap:wrap; gap:.3rem .45rem; align-items:center; }
+.why { font-size:.85em; margin:.25rem 0 0; }
+.col { font-size:.8em; overflow-wrap:anywhere; }
+.col .k { display:block; font-size:.72em; text-transform:uppercase; letter-spacing:.05em; opacity:.65; }
+.empty { padding:1.5rem; text-align:center; opacity:.7; background:var(--card); border:1px dashed var(--line); border-radius:8px; }
+.more { display:block; margin:.8rem auto; }
+.dwrap { display:grid; grid-template-columns:minmax(0,1fr) 18rem; gap:1.2rem; }
+.crumb { font-size:.8em; opacity:.8; margin-bottom:.4rem; }
+.dtitle { display:flex; gap:1rem; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; }
+.dtitle h1 { max-width:48rem; }
+.actions { display:flex; gap:.4rem; flex-wrap:wrap; }
+.strip { display:grid; grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr)); gap:.6rem 1rem; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.75rem .9rem; margin:.8rem 0; }
+.strip div { font-size:.88em; overflow-wrap:anywhere; } .strip .k { display:block; font-size:.66em; text-transform:uppercase; letter-spacing:.06em; opacity:.65; }
+.whybox { border-left:4px solid var(--blue); background:var(--card); padding:.65rem .9rem; border-radius:0 6px 6px 0; margin:.2rem 0 1rem; }
+.whybox b { color:var(--blue); }
+.whybox .ai { font-size:.74em; opacity:.75; margin-top:.3rem; }
+.tl { position:relative; display:flex; padding:2.6rem .5rem 2.3rem; overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:8px; margin-bottom:.8rem; }
+.tl .st { position:relative; flex:1 0 5.8rem; text-align:center; font-size:.72em; }
+.tl .st::before { content:""; position:absolute; top:.45rem; left:-50%; right:50%; height:3px; background:#C8D0DC; }
+.tl .st:first-child::before { display:none; }
+.tl .st.d::before, .tl .st.n::before { background:var(--green); }
+.tl .st i { display:block; width:1rem; height:1rem; margin:0 auto; border-radius:50%; border:3px solid #C8D0DC; background:#FFF; position:relative; z-index:1; }
+.tl .st.d i { background:var(--green); border-color:var(--green); }
+.tl .st.n i { border-color:var(--blue); box-shadow:0 0 0 4px #4285f433; }
+.tl .st .t { position:absolute; bottom:1.6rem; left:0; right:0; font-weight:500; line-height:1.15; padding:0 .15rem; }
+.tl .st .w { position:absolute; top:1.5rem; left:0; right:0; opacity:.8; }
+.tl .st.n .w, .tl .st.n .t { color:var(--blue); font-weight:700; opacity:1; }
+.call { border-radius:6px; padding:.55rem .8rem; margin:.45rem 0; font-size:.87em; }
+.call.warn { background:var(--amber); } .call.info { background:var(--card); border:1px solid var(--line); }
+.tabs { display:flex; gap:.2rem; border-bottom:1px solid var(--line); margin:1rem 0 .8rem; overflow-x:auto; }
+.tabs button { border:0; background:none; padding:.5rem .8rem; cursor:pointer; font-size:.88em; border-bottom:3px solid transparent; white-space:nowrap; }
+.tabs button.on { border-bottom-color:var(--blue); color:var(--blue); font-weight:500; }
+.tabp { display:none; } .tabp.on { display:block; }
+.hist { list-style:none; margin:0 0 0 .4rem; padding:0; border-left:2px solid var(--line); }
+.hist li { position:relative; padding:.1rem 0 .8rem 1rem; font-size:.87em; }
+.hist li::before { content:""; position:absolute; left:-.42rem; top:.4rem; width:.7rem; height:.7rem; border-radius:50%; background:#FFF; border:2px solid var(--blue); }
+.hist li.future::before { border-style:dashed; border-color:#9AA0A6; }
+.hist .w { font-size:.8em; opacity:.7; display:block; }
+aside .box { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:.7rem .85rem; margin-bottom:.8rem; }
+aside h5 { margin:0 0 .4rem; font-size:.7rem; text-transform:uppercase; letter-spacing:.07em; opacity:.75; }
+aside ul { list-style:none; margin:0; padding:0; }
+aside li { font-size:.84em; padding:.35rem 0; border-top:1px solid var(--grey); line-height:1.35; }
+aside li:first-child { border-top:0; }
+aside li .s { display:block; font-size:.86em; opacity:.75; }
+aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); border-radius:6px; padding:.4rem; font-size:.85em; }
+.calhead { display:flex; align-items:center; gap:.5rem; margin-bottom:.6rem; }
+.calhead h2 { margin:0; font-size:1.05rem; min-width:9rem; }
+.cal { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.cal .dow { background:var(--soft); font-size:.72em; font-weight:500; padding:.35rem .45rem; border-bottom:1px solid var(--line); }
+.cal .day { min-height:6.4rem; border-top:1px solid var(--grey); border-left:1px solid var(--grey); padding:.25rem .3rem .4rem; font-size:.72em; min-width:0; }
+.cal .day:nth-child(7n+1) { border-left:0; }
+.cal .day.out { background:#FAFAFB; color:#B0B5BA; } .cal .day.past { background:#F6F7F9; }
+.cal .day.today { box-shadow:inset 0 0 0 2px var(--blue); }
+.cal .num { font-weight:700; }
+.ev { display:block; border-radius:3px; padding:.12rem .3rem; margin-top:.2rem; line-height:1.25; background:var(--soft); color:var(--ink); border-left:3px solid #8A9097; overflow-wrap:anywhere; }
+.ev:hover { text-decoration:none; background:#E8EEF8; }
+.ev.bill{border-color:#4285f4}.ev.si{border-color:#7B61C9}.ev.consult,.ev.evidence{border-color:#1C8C8C}.ev.pet{border-color:#C77412}.ev.event{border-color:#2E8B57}.ev.foreign{border-color:#A54E8D}
+.listcal { display:none; }
+.listcal h4 { margin:.9rem 0 .2rem; font-size:.85em; }
+.note { font-size:.8em; background:var(--card); border-left:3px solid var(--blue); padding:.5rem .8rem; margin:1.2rem 0 0; border-radius:0 4px 4px 0; max-width:60rem; }
+@media (max-width: 900px) {
+  .app { grid-template-columns:minmax(0,1fr); }
+  .side { position:fixed; left:0; top:0; bottom:0; width:17rem; z-index:20; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .burger { display:block; }
+  .top { padding:.5rem .8rem; } .hide-s { display:none; }
+  .page { padding:1rem .9rem 3rem; }
+  .span8,.span4,.span6 { grid-column:span 12; }
+  .stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .row { grid-template-columns:1.4rem minmax(0,1fr); } .row .col { grid-column:2; }
+  .dwrap { grid-template-columns:minmax(0,1fr); }
+  .cal { display:none; } .listcal { display:block; }
+}
+.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+}
+@media print { .side, .top, .actions, .star, aside .notes { display:none !important; } .app { display:block; } body { background:#FFF; } }
+</style></head><body>
+<div class="app">
+<nav class="side" id="side" aria-label="Main">
+  <a class="logo" href="/ar/" title="This week"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
+  <details class="edition">
+    <summary><span class="flag">🇦🇷</span><span><b>Argentina</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
+    <div class="menu"><h6>Full monitor</h6><a href="/" class="">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="cur" aria-current="page">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
+  </details>
+  <div class="nav">
+    <a href="/ar/" class=""><span class="nic">◉</span>This week</a><a href="/ar/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a><a href="/ar/tracker/#tracker/all" class="on"><span class="nic">≡</span>Everything we track<span class="n">22</span></a>
+    <h6>Tools</h6><a href="/ar-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/5ca-countries.html" class=""><span class="nic">◐</span>5CA tracker</a><a href="/ar/edition.html" class=""><span class="nic">▤</span>This week&#x27;s edition</a><a href="/ar/issues.html" class=""><span class="nic">◎</span>Issue pages</a><a href="/ar/members/index.html" class=""><span class="nic">☺</span>Member profiles</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><a href="/bill-timelines.html" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/debate-packs.html" class=""><span class="nic">✦</span>Debate packs (UK)</a>
+  </div>
+  <div class="foot">Built 2026-10-23 · CitizenGO staff only · <a href="/photo-credits.html" style="color:inherit">Photo credits</a></div>
+</nav>
+<div class="main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/ar/search.json" placeholder="Search questions, Bills, MPs, peers, petitions, issues …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    load().then(all => {
+      const hits = all.filter(x => ws.every(w => x.f.includes(w))).sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])));
+      const g = {}; hits.slice(0, 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      res.innerHTML = hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + '</small></a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”.</div>';
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a) location.href = a.href; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar-->
+  <header class="top">
+    <button class="burger" aria-label="Menu" id="burger">&#9776;</button>
+    <div class="search"><input id="q" type="search" placeholder="Search everything we track" aria-label="Search"><kbd>/</kbd></div>
+    <span class="spacer"></span>
+    <a class="topbtn hide-s" href="#home" id="sinceBtn">What changed</a>
+    <a class="topbtn hide-s" href="#watch">Watch list</a>
+    <a class="topbtn hide-s" href="/ar/tracker/calendar.ics" title="Calendar feed for Outlook or Google">Calendar feed</a>
+    <button class="topbtn hide-s" onclick="window.print()">Print or save PDF</button>
+  </header>
+  <div class="page">
+    <section class="view" id="v-home"></section>
+    <section class="view" id="v-tracker"></section>
+    <section class="view" id="v-watch"></section>
+    <section class="view" id="v-item"></section>
+    <section class="view" id="v-calendar"></section>
+  </div>
+</div>
+</div>
+<script>
+const DATA = {"changes": [], "items": [{"areas": ["Abortion"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-51b55abb0f", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "caba:2068-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Abortion", "Marriage and family"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-39cdf69e76", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "caba:2498-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Conversion practices"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-91190d43bc", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "caba:2563-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Abortion", "Marriage and family"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-bbf70a6c90", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "caba:2565-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Parental rights and education"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-b005b4d63b", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "caba:2686-E-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Assisted dying"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-a329d0edeb", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/2721-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Parental rights and education"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-683d8f20c3", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/2777-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Assisted dying"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-cd8dc99b20", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/2907-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Parental rights and education", "Free speech and civil liberties"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-92937d0aba", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/3022-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Prostitution and trafficking"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-8f59b1de5c", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/3116-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Abortion", "Marriage and family"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-25452b6788", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/3336-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Abortion", "Marriage and family"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-fe91412c29", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/3390-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Prostitution and trafficking"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-f48f03a628", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/3943-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Abortion", "Marriage and family"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-abe6232f4e", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/4139-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Parental rights and education", "Free speech and civil liberties"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-57ba938b91", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/4477-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Parental rights and education", "Marriage and family"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-2166a1c2dd", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/4642-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Abortion", "Marriage and family"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-dbda238909", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/4645-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Conversion practices", "Religious freedom"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-b58309a051", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/4772-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Prostitution and trafficking"], "callouts": [], "cc": "ar", "country": "Argentina", "date": null, "events": [], "facts": [["From", "this week's edition"]], "flag": "🇦🇷", "id": "ar-ed-0ec3b59363", "keys": [], "links": [], "moved": "same", "next": null, "next_label": "Date to be announced", "related": [], "stage": "", "timeline": [], "title": "dip/4948-D-2026", "type": "bill", "url": null, "where": "-", "why": null}, {"areas": ["Parental rights education"], "callouts": [], "cc": "ar", "country": "Argentina", "date": "2026-10-06", "events": [], "facts": [["Reference", "dip/5342-D-2026"], ["What", "New on our ground"], ["Date", "2026-10-06"]], "flag": "🇦🇷", "id": "ar-dip-5342-D-2026", "keys": ["dip/5342-D-2026"], "links": [{"text": "Source", "url": "https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=5342-D-2026"}], "moved": "same", "next": null, "next_label": "Last activity", "related": [], "stage": "New on our ground", "timeline": [], "title": "EXPRESAR BENEPLÁCITO POR EL VIGÉSIMO ANIVERSARIO DE LA SANCIÓN DE LA LEY 26150, DE EDUCACIÓN SEXUAL INTEGRAL, Y EXHORTAR AL PODER EJECUTIVO NACIONAL A GARANTIZAR SU EFECTIVO CUMPLIMIENTO.", "type": "bill", "url": "https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=5342-D-2026", "where": "Argentina", "why": "Diputados draft resolution: a motion of approval or recognition. Filed by Osuna, Blanca Ines"}, {"areas": ["Prostitution, trafficking and sexual exploitation"], "callouts": [], "cc": "ar", "country": "Argentina", "date": "2026-10-05", "events": [], "facts": [["Reference", "dip/5323-D-2026"], ["What", "New on our ground"], ["Date", "2026-10-05"]], "flag": "🇦🇷", "id": "ar-dip-5323-D-2026", "keys": ["dip/5323-D-2026"], "links": [{"text": "Source", "url": "https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=5323-D-2026"}], "moved": "same", "next": null, "next_label": "Last activity", "related": [], "stage": "New on our ground", "timeline": [], "title": "MODIFICACION DEL CODIGO PENAL DE LA NACION, SOBRE AGRAVAMIENTO Y PRESCRIPCION DE PENAS POR DELITOS CONTRA LA INTEGRIDAD SEXUAL.", "type": "bill", "url": "https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=5323-D-2026", "where": "Argentina", "why": "Diputados bill. Filed by Gallardo, Maria Virginia. Lapses 29 February 2028 without a sanction (Ley 13.640)"}, {"areas": ["Parental rights education"], "callouts": [], "cc": "ar", "country": "Argentina", "date": "2026-10-05", "events": [], "facts": [["Reference", "dip/5270-D-2026"], ["What", "New on our ground"], ["Date", "2026-10-05"]], "flag": "🇦🇷", "id": "ar-dip-5270-D-2026", "keys": ["dip/5270-D-2026"], "links": [{"text": "Source", "url": "https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=5270-D-2026"}], "moved": "same", "next": null, "next_label": "Last activity", "related": [], "stage": "New on our ground", "timeline": [], "title": "EXPRESAR BENEPLACITO POR EL 20° ANIVERSARIO DE LA LEY 26150 DE EDUCACION SEXUAL INTEGRAL (ESI), SANCIONADA EL 4 DE OCTUBRE DE 2006.", "type": "bill", "url": "https://www.hcdn.gob.ar/proyectos/proyectoTP.jsp?exp=5270-D-2026", "where": "Argentina", "why": "Diputados draft resolution: a motion of approval or recognition. Filed by Paulon, Esteban"}], "meta": {"areas": ["Abortion", "Assisted dying", "Conversion practices", "Free speech and civil liberties", "Marriage and family", "Parental rights and education", "Parental rights education", "Prostitution and trafficking", "Prostitution, trafficking and sexual exploitation", "Religious freedom"], "built": "2026-10-23", "countries": [["ar", "Argentina"]], "since": null}};
+const ITEMS = DATA.items, BY = Object.fromEntries(ITEMS.map(i => [i.id, i]));
+const TODAY = DATA.meta.built;
+const TYPES = {bill:['Bill','Bills'], amend:['Amendment','Amendments'], si:['SI','Secondary legislation'],
+  consult:['Consultation','Consultations'], evidence:['Call for evidence','Calls for evidence'], pet:['Petition','Petitions'],
+  event:['Sitting','Sittings and debates'], statement:['Statement','Statements'], pq:['Question','Written questions'],
+  edm:['EDM','Early day motions'], vote:['Vote','Votes'], report:['Report','Committee reports'],
+  judgment:['Judgment','Judgments'], regulator:['Regulator','Regulators']};
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const watched = new Set(store.get('pm-watch', []));
+const lastVisit = store.get('pm-last-built', null);
+const fmtD = (s, year) => s ? new Date(s + 'T12:00:00Z').toLocaleDateString('en-GB', {day:'numeric', month:'short', year: year || s.slice(0,4) !== TODAY.slice(0,4) ? 'numeric' : undefined, timeZone:'UTC'}) : '';
+const days = s => Math.round((Date.parse(s + 'T12:00:00Z') - Date.parse(TODAY + 'T12:00:00Z')) / 864e5);
+const isUK = i => true;
+const typeChip = i => `<span class="type t-${esc(i.type)}">${esc(i.cc !== 'ar' ? (i.flag + ' ' + TYPES[i.type][0]) : TYPES[i.type][0])}</span>`;
+function due(i) {
+  if (!i.next) return `<span class="due none">${esc(i.next_label || 'TBA')}</span>`;
+  const d = days(i.next);
+  if (d < 0) return `<span class="due far">${fmtD(i.next)}</span>`;
+  return `<span class="due ${d <= 8 ? 'soon' : d <= 21 ? 'mid' : 'far'}">${fmtD(i.next)} &middot; ${d === 0 ? 'today' : d + (d === 1 ? ' day' : ' days')}</span>`;
+}
+const mv = i => i.moved === 'new' ? '<span class="mv new">NEW</span>' : i.moved === 'moved' ? '<span class="mv moved">moved</span>' : '';
+const tag = i => i.priority ? `<span class="tag ${esc(i.priority)}">${esc(i.priority)}</span>` : '';
+
+// ---------- sidebar ----------
+function renderNav(view, type) {
+  // The sidebar is the site's shared one (src/home_page.py); here it only
+  // marks where you are: the calendar, or everything we track.
+  document.querySelectorAll('#side .nav a').forEach(a => {
+    const h = a.getAttribute('href');
+    a.classList.toggle('on', view === 'calendar' ? h === '/ar/tracker/#calendar' : h === '/ar/tracker/#tracker/all');
+  });
+}
+
+// ---------- rows ----------
+function rowHtml(i) {
+  return `<div class="row">
+    <button class="star ${watched.has(i.id) ? 'on' : ''}" data-id="${esc(i.id)}" aria-label="Watch" title="Add to watch list">&#9733;</button>
+    <div><div class="meta">${tag(i)}${typeChip(i)}${(i.areas || []).map(a => `<span class="area">${esc(a)}</span>`).join('')}${mv(i)}</div>
+      <h4><a href="#item/${encodeURIComponent(i.id)}">${esc(i.title)}</a></h4>
+      ${i.parent ? `<div class="meta">to the ${esc(i.parent)}</div>` : ''}${i.why ? `<p class="why">${esc(i.why)}</p>` : ''}</div>
+    <div class="col"><span class="k">Where it stands</span>${esc(i.where)}${i.stage ? `<br><b>${esc(i.stage)}</b>` : ''}</div>
+    <div class="col"><span class="k">${esc(i.next_label || 'Next')}</span>${due(i)}</div></div>`;
+}
+
+// ---------- home ----------
+function renderHome() {
+  const upcoming = ITEMS.filter(i => i.next && days(i.next) >= 0 && days(i.next) <= 14).sort((a, b) => a.next.localeCompare(b.next));
+  const deadlines = ITEMS.filter(i => i.next && days(i.next) >= 0 && days(i.next) <= 35 &&
+                                 /close|period ends|closes/i.test(i.next_label || '')).sort((a, b) => a.next.localeCompare(b.next));
+  const pets = ITEMS.filter(i => i.type === 'pet' && i.gain).sort((a, b) => b.gain - a.gain).slice(0, 4);
+  const newAm = DATA.changes.filter(c => c.kind === 'new' && BY[c.id] && BY[c.id].type === 'amend').length;
+  const unseen = lastVisit && lastVisit < TODAY;
+  const chg = DATA.changes.map(c => {
+    const i = BY[c.id];
+    const what = c.kind === 'new' ? '<ins>New</ins>' : c.kind === 'gone' ? 'Left the tracker' :
+      c.kind === 'signatures' ? `Signatures <del>${Number(c.old).toLocaleString('en-GB')}</del> &rarr; <ins>${Number(c.new).toLocaleString('en-GB')}</ins>` :
+      c.kind === 'date' ? `Date <del>${esc(fmtD(c.old) || 'none')}</del> &rarr; <ins>${esc(fmtD(c.new))}</ins>` :
+      c.old == null ? `Moved: now <ins>${esc(c.new || 'recorded')}</ins>` :
+      `<del>${esc(c.old || 'none')}</del> &rarr; <ins>${esc(c.new || 'none')}</ins>`;
+    return `<li><span>${i ? typeChip(i) + ' ' : ''}<b>${i ? `<a href="#item/${encodeURIComponent(i.id)}">${esc(i.title)}</a>` : esc(c.title || c.id)}</b><span class="chg">${what}</span></span></li>`;
+  });
+  document.getElementById('v-home').innerHTML = `
+    <h1>This week</h1>
+    <p class="sub">Built ${fmtD(TODAY, true)}. Everything we track, by what needs attention.</p>
+    <div class="grid">
+      <div class="stats">
+        <div class="stat ${deadlines.filter(i => days(i.next) <= 21).length ? 'alert' : ''}"><b>${deadlines.filter(i => days(i.next) <= 21).length}</b><span>deadlines in the next 21 days</span></div>
+        <div class="stat"><b>${upcoming.length}</b><span>dated items in the next 14 days</span></div>
+        <div class="stat"><b>${DATA.changes.length}</b><span>changes since ${DATA.meta.since ? fmtD(DATA.meta.since) : 'the first build'}</span></div>
+        <div class="stat"><b>${newAm}</b><span>new amendments on watched bills</span></div>
+        <div class="stat"><b>${pets[0] ? '+' + pets[0].gain.toLocaleString('en-GB') : '0'}</b><span>fastest petition this week</span></div>
+      </div>
+      <div class="panel span8"><h3>What changed ${unseen ? '<span class="mv new">since your last visit</span>' : ''}<span>${DATA.meta.since ? 'since the ' + fmtD(DATA.meta.since) + ' build' : 'first build: nothing to compare yet'}</span></h3>
+        ${chg.length ? `<ul class="feed">${chg.slice(0, 12).join('')}</ul>${chg.length > 12 ? `<p class="small"><a href="/ar/tracker/feed.xml">All ${chg.length} in the RSS feed</a></p>` : ''}` : '<p class="small muted">No changes recorded.</p>'}</div>
+      <div class="panel span4"><h3>Next 14 days <a href="#calendar">Calendar</a></h3>
+        ${upcoming.length ? `<ul class="agenda">${upcoming.slice(0, 10).map(i => `<li><span class="d"><span>${new Date(i.next + 'T12:00Z').toLocaleDateString('en-GB', {weekday:'short', timeZone:'UTC'})}</span><b>${+i.next.slice(8)}</b></span><span>${typeChip(i)} <a href="#item/${encodeURIComponent(i.id)}">${esc(i.title)}</a><br><span class="small muted">${esc(i.next_label)}</span></span></li>`).join('')}</ul>` : '<p class="small muted">Nothing dated yet.</p>'}</div>
+      <div class="panel span6"><h3>Deadlines <a href="#calendar">All dates</a></h3>
+        ${deadlines.length ? deadlines.map(i => `<div style="display:flex;justify-content:space-between;gap:.6rem;padding:.4rem 0;border-top:1px solid var(--grey);font-size:.86em"><span>${typeChip(i)} <a href="#item/${encodeURIComponent(i.id)}">${esc(i.title)}</a><br><span class="small muted">${esc(i.next_label)}</span></span>${due(i)}</div>`).join('') : '<p class="small muted">No closing dates in the next five weeks.</p>'}</div>
+      <div class="panel span6"><h3>Petitions on the move <a href="#tracker/pet">All</a></h3>
+        ${pets.length ? pets.map(p => `<div style="margin:.2rem 0 .7rem;font-size:.86em"><a href="#item/${encodeURIComponent(p.id)}"><b>${esc(p.title)}</b></a> <span class="mv moved">+${p.gain.toLocaleString('en-GB')}</span>
+          <div class="bar"><i style="width:${Math.min(100, p.signatures / p.target * 100).toFixed(1)}%"></i></div>
+          <span class="small muted">${p.signatures.toLocaleString('en-GB')} of ${p.target.toLocaleString('en-GB')} ${p.target === 10000 ? 'for a Government response' : 'for a debate'}</span></div>`).join('') : '<p class="small muted">No weekly movement recorded yet.</p>'}</div>
+    </div>
+    <p class="note">Your watch list, notes and the "since your last visit" marker are kept in this browser only. Subscribe to the <a href="/ar/tracker/calendar.ics">calendar feed</a> or the <a href="/ar/tracker/feed.xml">what-changed RSS</a>.</p>`;
+}
+
+// ---------- tracker ----------
+let F = {type:'all', area:'', cc:'', q:'', sort:'next', limit:60};
+function filtered() {
+  const q = F.q.toLowerCase();
+  let list = ITEMS.filter(i => (F.type === 'all' || (F.type === 'foreign' ? !isUK(i) : isUK(i) && i.type === F.type))
+    && (!F.area || (i.areas || []).includes(F.area)) && (!F.cc || i.cc === F.cc)
+    && (!q || [i.title, i.why, i.where, i.stage, (i.areas || []).join(' ')].join(' ').toLowerCase().includes(q)));
+  const nk = i => i.next ? (days(i.next) >= 0 ? '0' + i.next : '1' + (9e15 - Date.parse(i.next))) : '2';
+  if (F.sort === 'next') list.sort((a, b) => nk(a).localeCompare(nk(b)));
+  if (F.sort === 'moved') list.sort((a, b) => (b.moved !== 'same') - (a.moved !== 'same') || (b.date || '').localeCompare(a.date || ''));
+  if (F.sort === 'title') list.sort((a, b) => a.title.localeCompare(b.title));
+  return list;
+}
+function renderTracker() {
+  const present = ['all'].concat(Object.keys(TYPES).filter(t => ITEMS.some(i => isUK(i) && i.type === t)));
+  if (ITEMS.some(i => !isUK(i))) present.push('foreign');
+  const name = t => t === 'all' ? 'All' : t === 'foreign' ? 'Other parliaments' : TYPES[t][1];
+  const list = filtered();
+  document.getElementById('v-tracker').innerHTML = `
+    <h1>${esc(F.type === 'all' ? 'Everything we track' : name(F.type))}${F.area ? ': ' + esc(F.area) : ''}</h1>
+    <p class="sub">${list.length} item${list.length === 1 ? '' : 's'}${F.q ? ' matching "' + esc(F.q) + '"' : ''}. Star an item to put it on your watch list.</p>
+    <div class="toolbar">
+      <div class="chips">${present.map(t => `<button data-type="${t}" class="${F.type === t ? 'on' : ''}">${esc(name(t))}</button>`).join('')}</div>
+      <div class="right">
+        <select id="fArea" aria-label="Area"><option value="">All areas</option>${DATA.meta.areas.map(a => `<option ${F.area === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select>
+        <select id="fCc" aria-label="Parliament"><option value="">All parliaments</option>${DATA.meta.countries.map(([cc, n]) => `<option value="${esc(cc)}" ${F.cc === cc ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>
+        <select id="fSort" aria-label="Sort"><option value="next">Sort: next date</option><option value="moved" ${F.sort === 'moved' ? 'selected' : ''}>Recently moved</option><option value="title" ${F.sort === 'title' ? 'selected' : ''}>Title</option></select>
+        <a class="btn" href="/ar/tracker/items.csv">CSV</a>
+      </div>
+    </div>
+    ${list.length ? list.slice(0, F.limit).map(rowHtml).join('') : '<div class="empty">Nothing matches these filters.</div>'}
+    ${list.length > F.limit ? `<button class="btn more" id="more">Show ${Math.min(60, list.length - F.limit)} more of ${list.length - F.limit}</button>` : ''}`;
+  document.querySelectorAll('#v-tracker .chips button').forEach(b => b.onclick = () => { location.hash = '#tracker/' + b.dataset.type + (F.area ? '/' + encodeURIComponent(F.area) : ''); });
+  document.getElementById('fArea').onchange = e => { location.hash = '#tracker/' + F.type + (e.target.value ? '/' + encodeURIComponent(e.target.value) : ''); };
+  document.getElementById('fCc').onchange = e => { F.cc = e.target.value; F.limit = 60; renderTracker(); };
+  document.getElementById('fSort').onchange = e => { F.sort = e.target.value; renderTracker(); };
+  const m = document.getElementById('more'); if (m) m.onclick = () => { F.limit += 60; renderTracker(); };
+}
+
+// ---------- watch ----------
+function icsFor(list) {
+  const e = s => String(s || '').replace(/([,;\\])/g, '\\$1').replace(/\n/g, ' ');
+  const ev = list.filter(i => i.next && days(i.next) >= 0).map(i => {
+    const d = i.next.replace(/-/g, ''), n = new Date(Date.parse(i.next + 'T12:00Z') + 864e5).toISOString().slice(0, 10).replace(/-/g, '');
+    return ['BEGIN:VEVENT', 'UID:' + i.id + '-' + d + '@parl-monitor', 'DTSTAMP:' + TODAY.replace(/-/g, '') + 'T060000Z',
+      'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + n, 'SUMMARY:' + e(i.next_label + ': ' + i.title).slice(0, 250),
+      i.url ? 'URL:' + i.url : null, 'END:VEVENT'].filter(Boolean).join('\r\n');
+  });
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CitizenGO//Parliamentary Monitor watch list//EN'].concat(ev, ['END:VCALENDAR']).join('\r\n') + '\r\n';
+}
+function renderWatch() {
+  const list = ITEMS.filter(i => watched.has(i.id));
+  document.getElementById('v-watch').innerHTML = `<h1>Watch list</h1>
+    <p class="sub">${list.length} starred item${list.length === 1 ? '' : 's'}, kept in this browser.</p>
+    <div class="toolbar"><div class="right" style="margin-left:0"><button class="btn primary" id="wIcs" ${list.length ? '' : 'disabled'}>Add these dates to my calendar (.ics)</button></div></div>
+    ${list.length ? list.map(rowHtml).join('') : '<div class="empty">Star any item (&#9733;) to follow it here.</div>'}`;
+  const b = document.getElementById('wIcs');
+  if (b) b.onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsFor(list)], {type:'text/calendar'})); a.download = 'watch-list.ics'; a.click(); };
+}
+
+// ---------- item ----------
+function renderItem(id) {
+  const i = BY[id];
+  const el = document.getElementById('v-item');
+  if (!i) { el.innerHTML = '<h1>Not on the tracker</h1><p class="sub">This item is no longer tracked. <a href="#tracker/all">Back to the tracker</a></p>'; return; }
+  const rel = (i.related || []).map(r => BY[r]).filter(Boolean);
+  const peers = ITEMS.filter(x => x.id !== i.id && x.type === i.type && x.cc === i.cc && (x.areas || []).some(a => (i.areas || []).includes(a))).slice(0, 5);
+  const ev = (i.events || []).slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const tabs = [];
+  if (ev.length) tabs.push(['History', `<ul class="hist">${ev.map(e => `<li class="${(e.date || '') > TODAY ? 'future' : ''}"><span class="w">${esc(fmtD(e.date, true))}${e.houses && e.houses.length ? ' &middot; ' + esc(e.houses.join(' and ')) : ''}</span>${e.link ? `<a href="${esc(e.link)}" rel="noopener">${esc(e.text)}</a>` : esc(e.text)}</li>`).join('')}</ul>`]);
+  if (rel.length) tabs.push(['Linked items (' + rel.length + ')', rel.map(rowHtml).join('')]);
+  if (i.links && i.links.length) tabs.push(['Papers and links', `<ul class="hist">${i.links.map(l => `<li><a href="${esc(l.url)}" rel="noopener">${esc(l.text)}</a></li>`).join('')}</ul>`]);
+  const notes = store.get('pm-notes', {});
+  el.innerHTML = `<div class="dwrap"><div>
+    <div class="crumb"><a href="#tracker/${i.cc === 'uk' ? esc(i.type) : 'foreign'}">${esc(i.cc === 'uk' ? TYPES[i.type][1] : 'Other parliaments')}</a>${(i.areas || []).length ? ' / ' + (i.areas || []).map(a => `<a href="#tracker/all/${encodeURIComponent(a)}">${esc(a)}</a>`).join(', ') : ''}</div>
+    <div class="dtitle"><h1>${esc(i.title)}</h1>
+      <div class="actions"><button class="star btn ${watched.has(i.id) ? 'on' : ''}" data-id="${esc(i.id)}">&#9733; ${watched.has(i.id) ? 'Watching' : 'Watch'}</button>
+      ${i.next && days(i.next) >= 0 ? '<button class="btn" id="oneIcs">Add date to calendar</button>' : ''}
+      ${i.url ? `<a class="btn" href="${esc(i.url)}" rel="noopener">Official record</a>` : ''}</div></div>
+    <div class="meta">${tag(i)}${typeChip(i)}${mv(i)}</div>
+    <div class="strip"><div><span class="k">Where</span>${esc(i.where)}</div><div><span class="k">Status</span>${esc(i.stage || 'Recorded')}</div>
+      <div><span class="k">${esc(i.next_label || 'Next')}</span>${due(i)}</div>
+      ${(i.facts || []).filter(([k]) => !['Stage', 'House'].includes(k)).map(([k, v]) => `<div><span class="k">${esc(k)}</span>${esc(v)}</div>`).join('')}</div>
+    ${i.why ? `<div class="whybox"><b>Why it matters:</b> ${esc(i.why)}<div class="ai">&#9881; Drafted by the monitor's judge and checked before publishing.</div></div>` : ''}
+    ${(i.timeline || []).length ? `<div class="tl">${i.timeline.map(s => `<div class="st ${esc(s.state)}"><span class="t">${esc(s.label)}</span><i></i><span class="w">${s.date ? esc(fmtD(s.date)) : s.state === 'n' ? 'now' : '&nbsp;'}</span></div>`).join('')}</div>` : ''}
+    ${i.type === 'pet' ? `<div class="panel" style="margin-bottom:.8rem"><b>${i.signatures.toLocaleString('en-GB')}</b> signatures<div class="bar" style="height:.7rem"><i style="width:${Math.min(100, i.signatures / 100000 * 100).toFixed(2)}%"></i></div><div class="small muted" style="display:flex;justify-content:space-between"><span>10,000: Government response</span><span>100,000: considered for debate</span></div></div>` : ''}
+    ${(i.callouts || []).map(c => `<div class="call ${esc(c.kind)}">${c.link ? `<a href="${esc(c.link)}" rel="noopener">${esc(c.text)}</a>` : esc(c.text)}</div>`).join('')}
+    ${tabs.length ? `<div class="tabs">${tabs.map((t, n) => `<button class="${n ? '' : 'on'}" data-tab="${n}">${esc(t[0])}</button>`).join('')}</div>${tabs.map((t, n) => `<div class="tabp ${n ? '' : 'on'}" data-tab="${n}">${t[1]}</div>`).join('')}` : ''}
+  </div><aside>
+    ${rel.length ? `<div class="box"><h5>Linked on our board</h5><ul>${rel.slice(0, 6).map(r => `<li>${typeChip(r)} <a href="#item/${encodeURIComponent(r.id)}">${esc(r.title)}</a><span class="s">${esc(r.stage || '')}</span></li>`).join('')}</ul></div>` : ''}
+    ${peers.length ? `<div class="box"><h5>More on the same ground</h5><ul>${peers.map(r => `<li><a href="#item/${encodeURIComponent(r.id)}">${esc(r.title)}</a><span class="s">${esc(r.stage || '')}</span></li>`).join('')}</ul></div>` : ''}
+    <div class="box notes"><h5>My notes</h5><textarea id="note" placeholder="Notes on this item, kept in this browser.">${esc(notes[i.id] || '')}</textarea></div>
+    <div class="box"><h5>Follow this</h5><ul><li><a href="/ar/tracker/feed.xml">What changed (RSS)</a><span class="s">For any feed reader</span></li><li><a href="/ar/tracker/calendar.ics">Calendar feed (.ics)</a></li></ul></div>
+  </aside></div>`;
+  el.querySelectorAll('.tabs button').forEach(b => b.onclick = () => el.querySelectorAll('[data-tab]').forEach(x => x.classList.toggle('on', x.dataset.tab === b.dataset.tab)));
+  document.getElementById('note').oninput = e => { const n = store.get('pm-notes', {}); n[i.id] = e.target.value; store.set('pm-notes', n); };
+  const one = document.getElementById('oneIcs');
+  if (one) one.onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([icsFor([i])], {type:'text/calendar'})); a.download = 'date.ics'; a.click(); };
+}
+
+// ---------- calendar ----------
+let calMonth = TODAY.slice(0, 7);
+function renderCalendar() {
+  const [y, m] = calMonth.split('-').map(Number);
+  const first = new Date(Date.UTC(y, m - 1, 1)), start = new Date(first); start.setUTCDate(1 - ((first.getUTCDay() + 6) % 7));
+  const dated = {};
+  ITEMS.forEach(i => { (i.next ? [i.next] : []).concat((i.events || []).filter(e => e.date && e.date >= TODAY && e.date !== i.next).map(e => e.date)).forEach(d => (dated[d] = dated[d] || []).push(i)); });
+  const evA = (i, d) => `<a class="ev ${i.cc === 'uk' ? esc(i.type) : 'foreign'}" href="#item/${encodeURIComponent(i.id)}" title="${esc(i.title)}">${esc(i.cc === 'uk' ? '' : i.flag + ' ')}${esc(i.title.length > 70 ? i.title.slice(0, 68) + '...' : i.title)}</a>`;
+  let cells = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d => `<div class="dow">${d}</div>`).join(''), list = '';
+  for (let k = 0; k < 42; k++) {
+    const d = new Date(start); d.setUTCDate(start.getUTCDate() + k);
+    const iso = d.toISOString().slice(0, 10), es = dated[iso] || [];
+    cells += `<div class="day ${d.getUTCMonth() !== m - 1 ? 'out' : ''} ${iso < TODAY ? 'past' : ''} ${iso === TODAY ? 'today' : ''}"><div class="num">${d.getUTCDate()}</div>${es.slice(0, 4).map(i => evA(i, iso)).join('')}${es.length > 4 ? `<span class="small muted">+${es.length - 4} more</span>` : ''}</div>`;
+    if (es.length && d.getUTCMonth() === m - 1 && iso >= TODAY) list += `<h4>${d.toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short', timeZone:'UTC'})}</h4>${es.map(i => evA(i, iso)).join('')}`;
+  }
+  const label = first.toLocaleDateString('en-GB', {month:'long', year:'numeric', timeZone:'UTC'});
+  document.getElementById('v-calendar').innerHTML = `<h1>Calendar</h1>
+    <p class="sub">Every dated item we track: sittings, bill stages, SI deadlines, consultation and petition closes, other parliaments.</p>
+    <div class="toolbar"><div class="calhead"><button class="btn" id="calPrev" aria-label="Previous month">&larr;</button><h2>${label}</h2><button class="btn" id="calNext" aria-label="Next month">&rarr;</button><button class="btn" id="calToday">Today</button></div>
+      <div class="right"><a class="btn primary" href="/ar/tracker/calendar.ics">Subscribe (.ics)</a></div></div>
+    <div class="cal">${cells}</div><div class="listcal">${list || '<p class="small muted">Nothing dated from today in this month.</p>'}</div>`;
+  const shift = n => { const d = new Date(Date.UTC(y, m - 1 + n, 1)); calMonth = d.toISOString().slice(0, 7); renderCalendar(); };
+  document.getElementById('calPrev').onclick = () => shift(-1);
+  document.getElementById('calNext').onclick = () => shift(1);
+  document.getElementById('calToday').onclick = () => { calMonth = TODAY.slice(0, 7); renderCalendar(); };
+}
+
+// ---------- router ----------
+function route() {
+  const parts = (location.hash || '#home').slice(1).split('/').map(decodeURIComponent);
+  let view = ['home', 'tracker', 'watch', 'item', 'calendar'].includes(parts[0]) ? parts[0] : 'home';
+  if (view === 'tracker') { F.type = parts[1] && (TYPES[parts[1]] || parts[1] === 'foreign') ? parts[1] : 'all'; F.area = parts[2] || ''; F.limit = 60; renderTracker(); }
+  if (view === 'home') renderHome();
+  if (view === 'watch') renderWatch();
+  if (view === 'item') renderItem(parts.slice(1).join('/'));
+  if (view === 'calendar') renderCalendar();
+  document.querySelectorAll('.view').forEach(s => s.classList.toggle('on', s.id === 'v-' + view));
+  renderNav(view, F.type);
+  document.getElementById('side').classList.remove('open');
+  window.scrollTo(0, 0);
+}
+document.addEventListener('click', e => {
+  const s = e.target.closest('.star'); if (!s) return;
+  e.preventDefault();
+  const id = s.dataset.id; watched.has(id) ? watched.delete(id) : watched.add(id);
+  store.set('pm-watch', [...watched]);
+  document.querySelectorAll('.star').forEach(x => { if (x.dataset.id === id) { x.classList.toggle('on', watched.has(id)); if (x.classList.contains('btn')) x.innerHTML = '&#9733; ' + (watched.has(id) ? 'Watching' : 'Watch'); } });
+  renderNav((location.hash.slice(1).split('/')[0]) || 'home', F.type);
+});
+const q = document.getElementById('q');
+q.addEventListener('input', () => { F.q = q.value.trim(); if (!location.hash.startsWith('#tracker')) location.hash = '#tracker/all'; else renderTracker(); });
+document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
+document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); } });
+document.getElementById('burger').onclick = () => document.getElementById('side').classList.toggle('open');
+const builtEl = document.getElementById('built'); if (builtEl) builtEl.textContent = 'Built ' + fmtD(TODAY, true);
+window.addEventListener('hashchange', route);
+route();
+store.set('pm-last-built', TODAY);
+</script>
+</body></html>
