@@ -110,6 +110,13 @@ class RunTests(unittest.TestCase):
         self.assertIsNone(self.conn.execute("SELECT detail_read FROM cl_resolutions WHERE "
                                             "res_key='2026-2030:76'").fetchone()[0])
 
+    def test_backlog_years_for_votes_not_found(self):
+        self.conn.execute("INSERT INTO cl_divisions (division_key, chamber, date, kind, description) VALUES "
+                          "('camara-52745', 'camara', '2025-03-04', 'Proyecto de Resolución', "
+                          "'Proyecto de Resolución N° 1363')")
+        self.assertEqual(clr.backlog_years(self.conn, [2026]), [2025, 2024])
+        self.assertEqual(clr.backlog_years(self.conn, [2026, 2025]), [2024])
+
     def test_unreadable_year_is_a_gap(self):
         listed, details, gaps = clr.run(fresh(), Client([]), [2025], TODAY, log=lambda *a: None)
         self.assertEqual(listed, 0)

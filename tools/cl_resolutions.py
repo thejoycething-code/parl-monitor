@@ -1,7 +1,8 @@
 """The Cámara de Diputadas y Diputados' proyectos de resolución, from its Open
 Data (23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies).
 
-    python3 tools/cl_resolutions.py                     # this year and last, details due
+    python3 tools/cl_resolutions.py                     # this year and last (and up to two older
+                                                        # years votes still need), details due
     python3 tools/cl_resolutions.py --year 2024         # one year (the backfill)
     python3 tools/cl_resolutions.py --max-details 0     # lists only
 
@@ -200,6 +201,20 @@ def due_details(conn, limit):
     return [(r[0], r[1]) for r in (named + rest)[:max(0, limit)]]
 
 
+def backlog_years(conn, have=(), cap=2):
+    """Older years to list for votes whose resolution is not stored yet: the
+    vote's year and the year before (a resolution is listed by the year it was
+    entered, often the year before its vote), newest first, at most `cap`.
+    Measured 23 October 2026: the 2024 to 2026 lists find 520 of the 547
+    stored resolution votes; the other 27 (votes of 2024) were entered in 2023."""
+    stored = {r[0] for r in conn.execute("SELECT res_key FROM cl_resolutions")}
+    want = set()
+    for key, date in voted_keys(conn).items():
+        if key not in stored and date:
+            want |= {int(date[:4]), int(date[:4]) - 1}
+    return sorted(want - set(have), reverse=True)[:cap]
+
+
 def run(conn, client, years, today, max_details=MAX_DETAILS, log=print, budget=None, clock=None):
     """Read the years' lists and the due details (no new detail once `budget`
     seconds have passed). Returns (listed, details, gaps)."""
@@ -258,8 +273,10 @@ def main(argv=None):
                     help="start no new detail read after this many seconds")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
-    years = args.year or [int(today[:4]), int(today[:4]) - 1]
     conn = db.init_db(db.connect(args.db))
+    years = args.year or [int(today[:4]), int(today[:4]) - 1]
+    if not args.year:
+        years += backlog_years(conn, years)
     listed, details, gaps = run(conn, make_client(), years, today, args.max_details,
                                 budget=args.budget_seconds)
     print("cl-resolutions: {0} listed, {1} details read, {2} gap(s)".format(listed, details, len(gaps)))

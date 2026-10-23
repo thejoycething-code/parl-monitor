@@ -563,7 +563,9 @@ each '<period>:<number>' and a vote finds its resolution by the period of its
 own date (`cl_store.period_for`, `resolution_key`).
 
 **The reader** (`tools/cl_resolutions.py`, a step of jobs/cl-weekly.sh after
-the collector): this year's and last year's lists (two requests), every
+the collector): this year's and last year's lists (two requests), plus up to
+two older years that stored votes still need (a resolution is listed by the
+year it was entered, often the year before its vote), every
 resolution stored with its areas from taxonomy-es (cl) on the materia;
 then the details of those the stored votes name (newest vote first), then
 the newest, at most 40 a run within 180 s; a detail is read again when the
@@ -576,8 +578,19 @@ UNCLEAR answer is offered again under the re-offer rule), its status and its
 authors as the mover. The BCN's diary reading (`src/amendtext_cl.py`) stays
 as the amendment text; it lags weeks behind, the Open Data does not.
 
-**Live requests while building:** 2 of the 20 allowed for the reader (the
-2026 list and resolution 8875), then the dry run's lists (see the PR).
+**Dry run, 23 October 2026** (store sha 170caa6b833e, read-only; 4 live
+requests in all, of the 20 allowed: the 2026, 2025 and 2024 lists and
+resolution 8875): Chile had 98 UNCLEAR vote verdicts. Only **1** is a vote on a
+numbered resolution (camara-52745, N° 1.363 of 2022-2026, 4 March 2025:
+"Solicita a S. E. el Presidente de la República hacer presente la urgencia en
+la discusión del proyecto de ley que modifica ..." the Ley 19.638 on
+churches); it now gains the materia as a core line and is re-offered. The
+other 97 are bill votes ("Boletín N° ...", 94; a comisión investigadora, an
+"Otros" line, one Senate bill line), which this source does not touch. Of all
+547 stored Cámara resolution votes, the 2024 to 2026 lists find 520 (all of
+2025 and 2026; 136 of 163 in 2024, the rest entered in 2023). 499 resolutions
+listed, 22 with areas on the materia.
+
 
 ## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
 
