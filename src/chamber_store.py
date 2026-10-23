@@ -129,16 +129,38 @@ FIRST_RUN_FROM = "2026-09-01"
 QUESTIONS_FROM = "2026-03-01"
 QUESTIONS_BACKFILL = ("fr", "pt", "br", "be", "nl", "pl", "hr")
 QUESTIONS_BACKFILL_DOC = "questions-backfill:" + QUESTIONS_FROM
+# THE WHOLE TERM FOR THE LEADERS (23 October 2026: Chris, parity for the
+# leaders). The UK keeps every written question of the session with its
+# answer; March 2026 left the Netherlands without the Kamer's first four
+# months and Poland without two and a half years of its term. These read
+# back to the start of the current term instead, once, by the same rule
+# (first, marked done in <cc>_record_reads under their own date only when
+# the step finished in its budget with no gap). France reads its whole
+# legislature every week from its dumps (tools/fr_chamber.py), so needs none.
+QUESTIONS_TERM_FROM = {
+    "nl": "2025-11-12",         # the Tweede Kamer installed after the election of 29 October 2025
+    "pl": "2023-11-13",         # the Sejm's 10th term
+}
+
+
+def questions_from(cc):
+    """How far back this country's questions are read once: the start of the
+    term for the leaders (QUESTIONS_TERM_FROM), else QUESTIONS_FROM."""
+    return QUESTIONS_TERM_FROM.get(cc, QUESTIONS_FROM)
+
+
+def backfill_doc(cc):
+    return "questions-backfill:" + questions_from(cc)
 
 
 def questions_backfill_due(conn, cc):
     """True when this country's questions have not yet been read back to
-    QUESTIONS_FROM."""
+    questions_from(cc)."""
     if cc not in QUESTIONS_BACKFILL or "questions" not in COUNTRIES.get(cc, ()):
         return False
     try:
         return conn.execute("SELECT 1 FROM {0}_record_reads WHERE doc_id=?".format(cc),
-                            (QUESTIONS_BACKFILL_DOC,)).fetchone() is None
+                            (backfill_doc(cc),)).fetchone() is None
     except Exception:                                   # noqa: BLE001 - no table yet
         return False
 
@@ -786,8 +808,9 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
               dry_run=args.dry_run)
     # The questions' one-off backfill (QUESTIONS_FROM): never with an explicit
     # --since, and its step goes first so the speeches cannot spend its time.
+    back_to = questions_from(cc)
     backfill = (not args.since and "questions" in steps and questions_backfill_due(conn, cc)
-                and since > QUESTIONS_FROM)
+                and since > back_to)
     order = list(steps.items())
     if backfill:
         order.sort(key=lambda kv: kv[0] != "questions")
@@ -799,9 +822,9 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
             break
         filling = backfill and name == "questions"
         if filling:
-            run.since = QUESTIONS_FROM
-            run.log("  {0}-chamber: questions read back to {1} once (QUESTIONS_FROM)".format(
-                cc, QUESTIONS_FROM))
+            run.since = back_to
+            run.log("  {0}-chamber: questions read back to {1} once ({2})".format(
+                cc, back_to, "the term's start" if cc in QUESTIONS_TERM_FROM else "QUESTIONS_FROM"))
         done, gaps_before = False, run.gaps
         try:
             fn(run)
@@ -813,7 +836,7 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
         if filling:
             run.since = since
             if done and not args.dry_run:
-                mark_read(conn, cc, QUESTIONS_BACKFILL_DOC, "questions", today, None, 0, 0, 0,
+                mark_read(conn, cc, backfill_doc(cc), "questions", today, None, 0, 0, 0,
                           today)
             elif not done:
                 run.log("  {0}-chamber: the questions backfill did not finish; next run "
