@@ -104,6 +104,13 @@ WHERE = {
     "mx": ((r"senado", "SENADO"),), "mx_default": "DIPUTADOS",
     # Colombia (21 October 2026, src/agendas/co.py): 'Senado, ...' / 'Cámara, ...'.
     "co": ((r"^senado", "SENADO"),), "co_default": "CÁMARA",
+    # Chile, Peru and the Dominican Republic (src/agendas/cl.py, pe.py, do.py,
+    # 23 October 2026: Chris, "Do whatever else is possible for parity"): their
+    # sittings by chamber, so the Latam monitor's rows and sitting-days line say
+    # 'Cámara' or 'Senado', never the country code.
+    "cl": (), "cl_default": "CÁMARA",
+    "pe": ((r"senado", "SENADO"),), "pe_default": "CÁMARA",
+    "do": (), "do_default": "CÁMARA",
     # Germany (16 October 2026, tools/de_monitor.py): the shared agenda reads
     # the Bundestag only (src/agendas/de.py); a Bundesrat row would say so.
     "de": ((r"^bundesrat", "BUNDESRAT"),), "de_default": "BUNDESTAG",
