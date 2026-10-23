@@ -45,7 +45,10 @@ identifiers the vote row carries; never by guessing from a title):
   ch   the business's type, author and titles (ch_businesses)
   it   the bill's short title, nature and initiative (it_bills)
   fr   the dossier's procedure and initiator (fr_dossiers)
-  cl   the bill's subjects, authors and initiative (cl_bills)
+  cl   the bill's subjects, authors and initiative (cl_bills); for a Cámara
+       vote on a numbered resolution, its materia, status and authors
+       (cl_resolutions, matched by number within the vote's legislative
+       period; 23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies)
   sv   the committee and its result (sv_dictamenes)
   eu   nothing new offline: the EP's amendment texts arrive through
        src/amendtext_eu.py (jobs/eu-weekly.sh, from 24 October 2026), and
@@ -359,9 +362,33 @@ def _fr(conn, row):
     return out, mover
 
 
+def _cl_resolution(conn, row):
+    """A Cámara vote on "Proyecto de Resolución N° 76": the resolution of that
+    number IN THE PERIOD of the vote's date (numbers restart each period),
+    from cl_resolutions (tools/cl_resolutions.py, the Cámara's Open Data;
+    23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies)."""
+    from src import cl_store
+    if row.get("chamber") not in (None, "camara"):
+        return [], None
+    key = cl_store.resolution_key(row.get("date"), row.get("question"))
+    if not key:
+        return [], None
+    r = _one(conn, "SELECT number, period, status, materia, authors FROM cl_resolutions WHERE res_key = ?", (key,))
+    if not r or not r.get("materia"):
+        return [], None
+    out = [("resolución N° {0} ({1})".format(r["number"], r["period"]), r["materia"], True)]
+    if r.get("status"):
+        out.append(("the resolution's status", r["status"], False))
+    names = []
+    for a in json.loads(r.get("authors") or "[]") if r.get("authors") else []:
+        if isinstance(a, dict) and a.get("name"):
+            names.append(a["name"])
+    return out, ", ".join(names[:4]) + (" and {0} more".format(len(names) - 4) if len(names) > 4 else "") or None
+
+
 def _cl(conn, row):
     if not row.get("boletin"):
-        return [], None
+        return _cl_resolution(conn, row)
     b = _one(conn, "SELECT title, subjects, authors, initiative FROM cl_bills WHERE boletin = ?", (row["boletin"],))
     if not b:
         return [], None
@@ -395,7 +422,7 @@ READERS = {"nl": _nl, "us": _us, "pl": _pl, "at": _at, "au": _au, "ie": _ie, "es
 SOURCES = {"nl": "nl_zaken", "us": "us_bills, us_divisions", "pl": "pl_processes, pl_divisions",
            "at": "at_items", "au": "au_bills", "ie": "ie_bills", "es": "es_initiatives",
            "mx": "mx_iniciativas, mx_reservas", "gt": "gt_initiatives", "sk": "sk_bills",
-           "ch": "ch_businesses", "it": "it_bills", "fr": "fr_dossiers", "cl": "cl_bills",
+           "ch": "ch_businesses", "it": "it_bills", "fr": "fr_dossiers", "cl": "cl_bills, cl_resolutions",
            "sv": "sv_dictamenes"}
 
 
@@ -430,7 +457,7 @@ def context(conn, cc, row):
 def _what(row, ctx):
     """How the effect sentence names the text voted on."""
     for label, text in (ctx or {}).get("lines") or []:
-        if label.startswith(("bill", "print", "iniciativa", "boletín", "item", "the initiative", "business",
+        if label.startswith(("bill", "print", "iniciativa", "boletín", "resolución", "item", "the initiative", "business",
                              "dossier", "title")):
             return "“{0}”".format(clip(text, 140))
     subject = clean(row.get("subject"))

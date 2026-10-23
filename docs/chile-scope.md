@@ -535,6 +535,50 @@ The full backlog takes about 30 minutes at 10 s a request; the weekly step
 reads what 300 s allow. `jobs/amendtext-backfill.sh` with `AMENDTEXT_CC=cl`
 clears it in one run.
 
+## Resolutions from the Cámara's Open Data (23 October 2026)
+
+(23 October 2026: RIS-IT Support / Cámara Unidad de Informática replies.) The Cámara's
+Unidad de Informática (reply from ofciudad@congreso.cl, 23 October 2026)
+answered Chris's request of 20 October: the website is not for automated
+use; use the Open Data instead. **www.camara.cl is therefore an owner scope
+that admits nothing** (`src/robots_guard.OWNER_SCOPES`): no collector may ask
+it, by any path, on any redirect hop. Its addresses stay in the store as
+links for people.
+
+The Open Data has a resolutions service after all (`WSProyectosResolucion.asmx`,
+not among the services probed on 19 October):
+
+- `retornarProyectosResolucionXAnno?prmAnno=YYYY`: every resolution entered
+  that year, with `Id`, `Numero`, `FechaIngreso`, `Estado` (En trámite,
+  Aprobado, Rechazado, Retirado, Inadmisible), `Materia` and `Periodo` (Id and
+  Nombre). 309 in 2026 on 23 October (numbers 1 to about 200 of 2026-2030 and
+  up to 1.691 of 2022-2026).
+- `retornarProyectoResolucion?prmProyectoResolucionId=N`: one resolution, adding
+  `Autores` (each deputy's Cámara Id, the key of `cl_members` as 'D-<Id>', and
+  their order) and `RespuestasRecibidas` (the oficios answered).
+
+**Numbers are unique per legislative period** (the Cámara's periods run from
+11 March: 2022-2026, 2026-2030), so `cl_resolutions` (src/cl_store.py) keys
+each '<period>:<number>' and a vote finds its resolution by the period of its
+own date (`cl_store.period_for`, `resolution_key`).
+
+**The reader** (`tools/cl_resolutions.py`, a step of jobs/cl-weekly.sh after
+the collector): this year's and last year's lists (two requests), every
+resolution stored with its areas from taxonomy-es (cl) on the materia;
+then the details of those the stored votes name (newest vote first), then
+the newest, at most 40 a run within 180 s; a detail is read again when the
+status changes. 2 s between requests (the client's throttle and the host's).
+`--year` reads an older year.
+
+**For the judge** (`src/vote_context.py`): a Cámara vote on "Proyecto de
+Resolución N° 76" now carries the resolution's materia (a core line, so an
+UNCLEAR answer is offered again under the re-offer rule), its status and its
+authors as the mover. The BCN's diary reading (`src/amendtext_cl.py`) stays
+as the amendment text; it lags weeks behind, the Open Data does not.
+
+**Live requests while building:** 2 of the 20 allowed for the reader (the
+2026 list and resolution 8875), then the dry run's lists (see the PR).
+
 ## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
 
 No legitimate current source answered. www.camara.cl answers a Cloudflare "Attention Required" challenge (403), never worked around; the Senate's `wspublico/sesiones.php` gives each sitting's IDIARIO, but `diariosesion.php` returns an image, the appsenado getDocto route 0 bytes, and the new senado.cl JSON:API has no diario type; diarios exist only up to 23 September (IDIARIO 0 since). BCN's `datos.bcn.cl` has the Diarios de Sesión as Akoma Ntoso XML (SPARQL `bcnres:DiarioDeSesion`, crawl-delay 10 s) but the newest was of 5 August 2026 (eleven weeks behind) and its 2026 files carry no speech markup (`debateSection`/`p` only). A gap.

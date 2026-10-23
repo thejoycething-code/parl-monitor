@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProyectosResolucionColeccion xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://opendata.camara.cl/camaradiputados/v1">
+    <ProyectoResolucion>
+    <Id>8940</Id>
+    <Numero>130</Numero>
+    <FechaIngreso>2026-05-19T17:09:10</FechaIngreso>
+    <Estado Valor="1">En trámite</Estado>
+    <Materia>Solicita a S. E. el Presidente de la República la adopción de medidas urgentes para el control de internos vinculados al crimen organizado en el sistema penitenciario.</Materia>
+    <Periodo>
+      <Id>11</Id>
+      <Nombre>2026-2030</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+  <ProyectoResolucion>
+    <Id>8973</Id>
+    <Numero>159</Numero>
+    <FechaIngreso>2026-06-15T12:23:33</FechaIngreso>
+    <Estado Valor="1">En trámite</Estado>
+    <Materia>Solicita a S. E. el Presidente de la República instruir al Ministro de Seguridad Pública presentar un plan de seguridad destinado al sector rural.</Materia>
+    <Periodo>
+      <Id>11</Id>
+      <Nombre>2026-2030</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+  <ProyectoResolucion>
+    <Id>8875</Id>
+    <Numero>76</Numero>
+    <FechaIngreso>2026-04-13T17:53:18</FechaIngreso>
+    <Estado Valor="1">En trámite</Estado>
+    <Materia>Solicita a S. E. el Presidente de la República adoptar medidas para modificar y complementar la ley N° 21.545 garantizando la transición a la vida adulta, cobertura de salud efectiva y seguridad para personas con trastorno del espectro autista (tea).</Materia>
+    <Periodo>
+      <Id>11</Id>
+      <Nombre>2026-2030</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+  <ProyectoResolucion>
+    <Id>8987</Id>
+    <Numero>169</Numero>
+    <FechaIngreso>2026-07-07T12:20:18</FechaIngreso>
+    <Estado Valor="1">En trámite</Estado>
+    <Materia>Solicita a S. E. el Presidente de la República para que adopte a la brevedad medidas para facilitar el uso de las Fuerzas Armadas en labores estratégicas de seguridad a nivel nacional en los términos que indica.</Materia>
+    <Periodo>
+      <Id>11</Id>
+      <Nombre>2026-2030</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+  <ProyectoResolucion>
+    <Id>8889</Id>
+    <Numero>88</Numero>
+    <FechaIngreso>2026-04-21T19:32:50</FechaIngreso>
+    <Estado Valor="1">En trámite</Estado>
+    <Materia>Solicita a S. E. el Presidente de la República revertir la decisión de salirse como miembro pleno del Comité para el Ejercicio de los Derechos Inalienables del Pueblo Palestino, impulsora de la solución de dos Estados, Israel y Palestina, que vivan uno junto al otro dentro de fronteras seguras y reconocidas contenida en la Resolución 1397 (2002), aprobada por el Consejo de Seguridad en su 4489ª sesión, celebrada el 12 de marzo de 2002.</Materia>
+    <Periodo>
+      <Id>11</Id>
+      <Nombre>2026-2030</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+  <ProyectoResolucion>
+    <Id>8914</Id>
+    <Numero>106</Numero>
+    <FechaIngreso>2026-05-07T12:57:50</FechaIngreso>
+    <Estado Valor="1">En trámite</Estado>
+    <Materia>Solicita a S.E. el Presidente de la República instruir a los Ministerios del Interior y Seguridad Pública, Salud, Ciencias y Justicia, la elaboración y ejecución de un Plan Nacional de Vigilancia Epidemiológica de Sustancias Psicotrópicas en Aguas Residuales, incorporando análisis de alta resolución (tecnologías OMICS) y estándares de la Agencia de Drogas de la Unión Europea (EUDA), con monitoreo permanente en recintos estratégicos del Estado.</Materia>
+    <Periodo>
+      <Id>11</Id>
+      <Nombre>2026-2030</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+  <ProyectoResolucion>
+    <Id>8778</Id>
+    <Numero>1690</Numero>
+    <FechaIngreso>2026-01-12T15:10:53</FechaIngreso>
+    <Estado Valor="3">Aprobado</Estado>
+    <Materia>Solicita a las autoridades de Gobierno medidas paliativas y rectificatorias de la grave situación de contaminación que afecta al lago Vichuquén.</Materia>
+    <Periodo>
+      <Id>10</Id>
+      <Nombre>2022-2026</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+  <ProyectoResolucion>
+    <Id>8779</Id>
+    <Numero>1691</Numero>
+    <FechaIngreso>2026-01-12T15:12:08</FechaIngreso>
+    <Estado Valor="3">Aprobado</Estado>
+    <Materia>Solicita a S. E. el Presidente de la República que considere la adopción de las siguientes que se proponen para abordar la situación de contaminación del lago Vichuquén mediante la implementación de un plan de recuperación ambiental integral,  destinado a restablecer la calidad de sus aguas, proteger la salud de la población y recuperar las condiciones ecológicas del ecosistema  lacustre.</Materia>
+    <Periodo>
+      <Id>10</Id>
+      <Nombre>2022-2026</Nombre>
+    </Periodo>
+  </ProyectoResolucion>
+</ProyectosResolucionColeccion>

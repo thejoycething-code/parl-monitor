@@ -629,6 +629,9 @@ FEEDS = [
     ("cl_members", "last_seen", 7, 4, "Deputies and senators (Chile weekly)"),
     ("cl_bills", "last_seen", 7, 4, "Bills by boletín (Chile weekly)"),
     ("cl_divisions", "last_seen", 31, 31, "Cámara and Senate votes (Chile weekly)"),
+    # 23 October 2026: the Cámara's resolutions (tools/cl_resolutions.py),
+    # this year's and last year's lists re-read and re-stamped every run.
+    ("cl_resolutions", "last_seen", 7, 4, "Cámara resolutions from the Open Data (Chile weekly)"),
     # Dominican Republic (9 October 2026). MEASURED which re-stamp: the whole
     # 2024-2028 iniciativa list and the legislator list are re-read every
     # run, so bills and members move every week, recess included. Sessions
