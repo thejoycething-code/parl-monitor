@@ -1409,6 +1409,11 @@ ON_DEMAND = {
                                "questions and answers back to the start of the term; "
                                "the weeklies do the same five minutes at a time; "
                                "no cadence is expected.",
+    "History backfill": "run by hand on the Mac Mini, a country and a kind at a "
+                        "time, repeatedly until done (jobs/history-backfill.sh, 23 "
+                        "October 2026: Chris, 'backfill everyone back to 2010'): the "
+                        "existing collectors period by period, paced; no cadence is "
+                        "expected.",
     "Hungary karzat backfill": "run by hand on the Mac Mini, once "
                                "(jobs/hu-karzat-backfill.sh): the 43rd term's "
                                "papers and votes to 28 August 2026 from karzat's "
