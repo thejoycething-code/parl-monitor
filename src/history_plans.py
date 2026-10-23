@@ -322,9 +322,18 @@ VOTES = [
                        [(55, "2019-06-20", "2024-06-09", 1500), (54, "2014-06-19", "2019-05-26", 1500),
                         (53, "2010-07-06", "2014-05-25", 1500), (52, "2007-06-28", "2010-05-06", 1200)]),
          hosts=("www.lachambre.be",)),
-    Plan("hr", "votes", "needs-code", "Sabor pages (robots.txt asked)", "2000",
-         "hr_rollcalls.SAZIV_NODE = {11: ..., 10: ...}; the 6th-9th sazivi's node ids must be "
-         "found (docs: 9th = 170).", est_requests=12000, hosts=("www.sabor.hr",)),
+    Plan("hr", "votes", "ready", "Sabor agenda pages by saziv (robots.txt asked)", "2000",
+         "hr_rollcalls --saziv N --all-sessions: the saziv's agenda items and their votes. The "
+         "6th-9th sazivi's node ids were read from the site's own saziv selector on 23 October "
+         "2026 (164, 166, 168, 170); whether their items carry vote records as the 10th's and "
+         "11th's do, the first run says. The Sabor's pages take 4-10 s each.",
+         periods=tuple(Period("saziv-{0}".format(n), s0, e0,
+                              ("tools/hr_rollcalls.py", "--saziv", str(n), "--all-sessions",
+                               "--budget-seconds", B), 3000)
+                       for n, s0, e0 in ((10, "2020-07-22", "2024-05-15"), (9, "2016-10-14", "2020-07-21"),
+                                         (8, "2015-12-28", "2016-10-13"), (7, "2011-12-22", "2015-12-27"),
+                                         (6, "2008-01-11", "2011-12-21"))),
+         hosts=("www.sabor.hr",), slow_hosts={"www.sabor.hr": 5.0}),
     Plan("hu", "votes", "ready", "Országgyűlés W-API (token HU_WAPI_TOKEN): a term's sitting days and votes",
          "1990",
          "hu_rollcalls --term N reads the term's sitting days (ulesnap) and each day's votes, "
@@ -556,8 +565,15 @@ QUESTIONS = [
     Plan("be", "questions", "needs-code", "La Chambre QRVA (archive zips per legislature)", "1995",
          "be_chamber uses LEG = CURRENT_LEGISLATURE (56) and a 45-day window.", est_requests=2000,
          hosts=("www.lachambre.be",)),
-    Plan("hr", "questions", "needs-code", "e-Doc cards", "2011",
-         "hr_chamber walks Q_MAX = 1500 ids and pq_answers_hr.SAZIV = 11.", est_requests=20000),
+    Plan("hr", "questions", "ready", "e-Doc question cards, walked down by id", "2011",
+         "hr_chamber --only questions --since 2010-01-01 --until <the weekly's window>: a walk "
+         "that resumes below the lowest id reached (the 'pitanja-floor' read), 3,000 cards a "
+         "run, until 25 cards in a row were tabled before 2010; the answers by pq_answers_hr. "
+         "edoc.sabor.hr has no robots.txt; 2 s a card.",
+         periods=once("since-2010", "2010-01-01", ["tools/hr_chamber.py", "--only", "questions",
+                                                   "--since", "2010-01-01", "--until", "2024-05-15",
+                                                   "--budget-seconds", B], 20000),
+         hosts=("edoc.sabor.hr",), after=answers("hr")),
     Plan("hu", "questions", "needs-code", "W-API interpellations / written questions", "1990",
          "Term 43 only (hu_wapi.TERM).", est_requests=20000),
     Plan("sk", "questions", "ready", "NR SR open data interpellations (/opendata/ only)", "1994",
@@ -717,7 +733,9 @@ SPEECHES += [
          "debates.parlamento.pt asks 20 s between requests."),
         ("be", "La Chambre CRIV", "1995", "be_chamber uses the current legislature and a 45-day "
          "window."),
-        ("hr", "Sabor transcripts", "2000", "hr_chamber reads the 11th saziv only (START)."),
+        ("hr", "Sabor transcripts (e-Doc)", "2000", "hr_chamber walks transcript ids from the "
+         "11th saziv's first (hr_party_history.START) and keeps saziv XI only; earlier sazivi "
+         "need their first ids and a resumable walk."),
         ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
          "let programs read (OWNER_SCOPES): blocked, not code."),
         ("sp", "Holyrood Official Report", "1999", "No speech collector reads the Official "

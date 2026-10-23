@@ -71,6 +71,13 @@ SITE = "https://www.sabor.hr"
 CURRENT_SAZIV = 11
 # The Sabor's own node id for each saziv, as its search form prints them.
 SAZIV_NODE = {11: 144982, 10: 117053}
+# The 6th to 9th for the history backfill (23 October 2026: Chris, "backfill
+# everyone back to 2010"), read that day from the saziv selector of the
+# agenda page (pregled-dnevnih-redova): 9th 170 (14.10.2016-22.7.2020), 8th
+# 168 (28.12.2015-14.10.2016), 7th 166 (22.12.2011-28.12.2015), 6th 164
+# (11.1.2008-22.12.2011). Whether their agenda items carry vote records as
+# the 10th's and 11th's do, the first run says.
+SAZIV_NODE.update({9: 170, 8: 168, 7: 166, 6: 164})
 AGENDA = (SITE + "/hr/sjednice/pregled-dnevnih-redova?field_saziv_target_id={0}"
           "&field_plenarna_sjednica_target_id={1}")
 AGENDA_INDEX = SITE + "/hr/sjednice/pregled-dnevnih-redova?field_saziv_target_id={0}"
