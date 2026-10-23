@@ -107,16 +107,26 @@ def parse(rec):
             "url": DETAIL.format(rec.get("Id")) if rec.get("Id") else None}
 
 
+def leg_of(run):
+    """The legislature read (roman): --term (the history backfill, 23 October
+    2026: Chris, "backfill everyone back to 2010") or the current."""
+    return str(getattr(run, "term", None) or LEG).upper()
+
+
 def questions(run):
     pt.DATASETS.setdefault("questions", DATASET)
+    leg = leg_of(run)
+    until = getattr(run, "until", None)
     try:
-        recs = pt.fetch_dataset(run.client, "questions", LEG)
+        recs = pt.fetch_dataset(run.client, "questions", leg)
     except (FetchError, ValueError) as exc:
-        run.gap("PerguntasRequerimentos {0} unreadable: {1}".format(LEG, str(exc)[:100]))
+        run.gap("PerguntasRequerimentos {0} unreadable: {1}".format(leg, str(exc)[:100]))
         return
     listed = matched = 0
     for rec in recs if isinstance(recs, list) else []:
         q = parse(rec)
+        if until and q["date"] and q["date"] > until:
+            continue
         if not q["date"] or q["date"] <= run.since:
             # Re-read an older question only to record its answer, when stored.
             if q["answered"] and run.conn.execute(
@@ -141,8 +151,12 @@ def questions(run):
 
 DAR = "https://debates.parlamento.pt"
 DAR_FEED = "pt-dar"
-LEG_NUM = {"XV": "15", "XVI": "16", "XVII": "17", "XVIII": "18"}
+LEG_NUM = {"XI": "11", "XII": "12", "XIII": "13", "XIV": "14", "XV": "15", "XVI": "16",
+           "XVII": "17", "XVIII": "18"}
 MAX_ISSUES = 12           # issues read in one run, at most (each costs 20 s of crawl-delay)
+# An earlier legislature (--term, the history backfill): every session of it,
+# and as many issues as the run's budget allows (at 20 s each, robots.txt).
+MAX_ISSUES_TERM = 400
 _ISSUE = re.compile(r'href="(/catalogo/r3/dar/01/(\d+)/(\d+)/(\d+)/(\d{4}-\d{2}-\d{2}))"')
 _SESSION = re.compile(r'href="/catalogo/r3/dar/01/(\d+)/(\d+)"')
 _PAGE = re.compile(r'(?is)<div class="waypointMarker" data-page="\d+">(.*?)</div>')
@@ -220,10 +234,13 @@ def sitting_title(date):
 def issues(run):
     """[(path, leg, session, issue, date)] of the current legislature's latest
     sessions, oldest first."""
-    leg = LEG_NUM.get(LEG, "17")
+    roman = leg_of(run)
+    leg = LEG_NUM.get(roman, "17")
     page = run.client.get_text("{0}/catalogo/r3/dar/01/{1}".format(DAR, leg), DAR_FEED,
                                "dar-leg-{0}".format(leg), archive=False)
-    sessions = sorted({int(s) for lg, s in _SESSION.findall(page) if lg == leg})[-2:]
+    sessions = sorted({int(s) for lg, s in _SESSION.findall(page) if lg == leg})
+    if roman == LEG:
+        sessions = sessions[-2:]
     out = set()
     for ses in sessions:
         listing = run.client.get_text("{0}/catalogo/r3/dar/01/{1}/{2:02d}".format(DAR, leg, ses),
@@ -240,16 +257,22 @@ def speeches(run):
     except (FetchError, ValueError) as exc:
         run.gap("Diário da Assembleia catalogue unreadable: {0}".format(str(exc)[:100]))
         return
-    todo = [x for x in listed if x[4] >= run.since]
+    until = getattr(run, "until", None) or "9999"
+    todo = [x for x in listed if run.since <= x[4] <= until]
+    roman = leg_of(run)
+    cap = MAX_ISSUES if roman == LEG else MAX_ISSUES_TERM
     run.log("  [DAR] {0} issue(s) of the I Série since {1}".format(len(todo), run.since))
     fetched = 0
     for path, lg, sn, num, date in todo:
-        doc_id = "{0}/{1}/{2}".format(LEG, sn, num)
+        doc_id = "{0}/{1}/{2}".format(roman, sn, num)
         if cs.read_state(run.conn, CC, doc_id)[1] == "read":
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
             continue
-        if fetched >= MAX_ISSUES or run.out_of_time("Diário issues", fetched):
+        if fetched >= cap:
+            run.log("  [DAR] {0} issue(s) read this run; the rest next run".format(fetched))
+            return
+        if run.out_of_time("Diário issues", fetched):
             return
         url = DAR + path + "?sft=true"
         try:
