@@ -890,6 +890,6 @@ REGIONS = {
                     note="bip.lubuskie.pl has only a live-stream page for sittings; no timetable or "
                          "porządek obrad found"),
     "op": ra.region("Opolskie", status="no-route",
-                    note="bip.opolskie.pl does not answer (robots.txt timed out three times, 13 and "
-                         "16 October 2026)"),
+                    note="bip.opolskie.pl does not answer (robots.txt timed out three times, 13, 16 "
+                         "and 23 October 2026)"),
 }

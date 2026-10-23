@@ -731,29 +731,40 @@ REGIONS = {
     "emr": ra.region("Emilia-Romagna", reader=read_emr),
     "pie": ra.region("Piemonte", status="no-route",
                      note="cr.piemonte.it did not answer from the UK (timeout, 16 October "
-                          "2026, as on 12 October)"),
+                          "2026, as on 12 October; robots.txt timed out three times again on 23 "
+                          "October)"),
     "pug": ra.region("Puglia", status="blocked",
                      note="consiglio.puglia.it robots.txt: 'User-agent: *' 'Disallow: /'"),
     "tos": ra.region("Toscana", reader=read_tos),
     "cal": ra.region("Calabria", reader=read_cal),
-    "sar": ra.region("Sardegna", status="no-route",
-                     note="consiglio.regione.sardegna.it refused the connection / timed out "
-                          "from the UK (16 October 2026)"),
+    # Re-probed 23 October 2026 (Chris, 'source the data where we are short'):
+    # the host answers now, and refuses us.
+    "sar": ra.region("Sardegna", status="blocked",
+                     note="consiglio.regione.sardegna.it answers 403 to its home page (robots.txt a "
+                          "404; 23 October 2026; it timed out on 16 October); never bypassed"),
     "lig": ra.region("Liguria", status="no-route",
                      note="consiglio.liguria.it did not answer (connection failed, 16 October "
                           "2026); the council's pages inside regione.liguria.it carry news, "
                           "no agenda list"),
     "mar": ra.region("Marche", reader=read_mar),
     "abr": ra.region("Abruzzo", status="no-route",
-                     note="consiglio.regione.abruzzo.it timed out from the UK (16 October 2026)"),
+                     note="consiglio.regione.abruzzo.it timed out from the UK (16 October 2026; "
+                          "robots.txt again on 23 October)"),
     "fvg": ra.region("Friuli Venezia Giulia", status="no-route",
                      note="consiglio.regione.fvg.it home redirects to a 404 for our client; "
                           "its acts are an ASP.NET postback form and robots.txt disallows "
                           "/pagine/attivita/; no agenda feed found"),
     "tn": ra.region("Provincia autonoma di Trento", reader=read_tn),
-    "bz": ra.region("Provincia autonoma di Bolzano (Südtiroler Landtag)", status="no-route",
-                    note="consiglio-bz.org serves a JavaScript shell (3.6 KB) with no agenda "
-                         "in the page; the data API behind it was not probed"),
+    # The data API probed 23 October 2026 (Chris, 'source the data where we
+    # are short'): the shell's script (shp.js) reads the sitting calendar
+    # ('appointment_item', category 'landtag') from the Kontent.ai delivery
+    # API, deliver.kontent.ai/<project>/items, whose robots.txt disallows it;
+    # its other API (api-idap.landtag-bz.org/ws.php, POST) searches acts, not
+    # sittings.
+    "bz": ra.region("Provincia autonoma di Bolzano (Südtiroler Landtag)", status="blocked",
+                    note="consiglio-bz.org is a JavaScript shell whose sitting calendar comes from "
+                         "deliver.kontent.ai (the CMS's delivery API), and that host's robots.txt "
+                         "disallows it (23 October 2026)"),
     "taa": ra.region("Trentino-Alto Adige (Consiglio regionale)", status="no-route",
                      note="consiglio.regione.taa.it: few sittings, robots.txt disallows "
                           "/api/; no agenda page found"),
@@ -769,5 +780,6 @@ REGIONS = {
                      note="consiglio.regione.molise.it answers HTTP 500 (16 October 2026; a "
                           "self-signed certificate on 12 October)"),
     "vda": ra.region("Valle d'Aosta", status="no-route",
-                     note="consiglio.vda.it timed out from the UK (16 October 2026)"),
+                     note="consiglio.vda.it timed out from the UK (16 October 2026; robots.txt "
+                          "again on 23 October)"),
 }
