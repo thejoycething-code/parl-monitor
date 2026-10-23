@@ -206,6 +206,21 @@ else
   else
     echo "ca stance: the why-lines used the week's budget; Canada's stances wait a week"
   fi
+  # THE STANCE PASS FOR TWENTY EDITIONS (23 October 2026: Chris, "Do
+  # whatever else is possible for parity"; src/stance_pass.py,
+  # tools/stance_pass.py): the US, Ireland, Australia, the EU, the European
+  # and Latin American editions' speeches and questions on our ground, read
+  # onto -2..+2 as Canada's are above, by the same free judge. Its OWN cap,
+  # STANCE_PASS_MAX (100) a week, in sessions of 20 (JUDGE_WORKERS applies),
+  # in the module's fair order: whole speeches, then passages, then
+  # questions, the countries in turn, newest first. The backlog on store
+  # 075b376e48c1 (23 October 2026) was 4,870 items, most of them Ireland's
+  # 2,502 questions; tools/stance_pass.py --pending counts it. The readings
+  # are AUTOMATIC: they place a member on a 5CA only where no signed reading
+  # does, labelled [SPEECH READING], from the next weekly's sheets.
+  echo "stance pass: at most ${STANCE_PASS_MAX:-100} speeches and questions this week"
+  SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "tools"); import uk_stance_judge as s; print(s.STANCE_PROMPT)')" \
+    bash tools/session_judge.sh tools/stance_pass.py "${STANCE_PASS_MAX:-100}" 20 || rc=1
   # AUSTRALIA AND CANADA (20 October 2026): their editions are rendered by
   # their own monitors (tools/au_monitor.py, Fridays; tools/ca_monitor.py,
   # Tuesdays), not by edition_judge --rerender, so when the why-lines above

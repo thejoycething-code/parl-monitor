@@ -780,11 +780,13 @@ def _eu_placement(conn, ros, path=None):
         for r in reader:
             who = " ".join((r.get("Decision-Maker") or "").split())
             automatic = who.endswith("[AUTOMATIC]")
-            name = re.sub(r"\s*\[[A-Z]+\]$", "", who).strip()
+            speech = who.endswith("[SPEECH READING]")      # 23 October 2026, src/stance_pass.py
+            name = re.sub(r"\s*\[[A-Z ]+\]$", "", who).strip()
             key = by.get((name, (r.get("Country") or "").strip()))
             if key and key in ros.by_key:
                 out[key] = {"column": (r.get("Column") or "").strip(),
-                            "comments": ce.clean(r.get("Comments")), "automatic": automatic}
+                            "comments": ce.clean(r.get("Comments")), "automatic": automatic,
+                            "speech": speech}
     signed = 0
     if evidence:
         body = evidence.split(":", 1)[-1]
@@ -854,6 +856,65 @@ def _ca_placement(conn, ros, sheet_dir=None):
                 meta["speech"] += speech
                 meta["automatic"] += automatic
     return out, meta
+
+
+SHEET_TAGS = re.compile(r"(\s*\[(?:FORMER|AUTOMATIC|SPEECH READING|DERIVED)\])+\s*$")
+
+
+def _sheet_placement(cc):
+    """fn(conn, roster) -> ({member key: {areas: [...]}}, meta) from a new
+    country's 5CA sheets (data/5ca/<cc>-5ca-<chamber>-<area>.csv,
+    src/country5ca.py), as _ca_placement reads Canada's (23 October 2026).
+    Matched by the name the sheet prints, folded, to exactly one member of
+    the profiles' roster, or nothing."""
+    def run(conn, ros, sheet_dir=None):
+        import csv
+        from src import country5ca as c5
+        from src import readings5ca as r5
+        from src.latam import AREA_LABELS
+        sheet_dir = sheet_dir or CA_5CA
+        paths = sorted(glob.glob(os.path.join(sheet_dir, "{0}-5ca-*.csv".format(cc))))
+        if not paths:
+            return {}, None
+        slugs = sorted(((r5.slug(n), n) for n in AREA_LABELS.values()), key=lambda p: -len(p[0]))
+        spec = c5.SPECS.get(cc)
+        chamber_names = {r5.slug(str(k)): v for k, v in ((spec.chambers or {}).items() if spec else ())}
+        by = {}
+        for m in ros.by_key.values():
+            k = c5.fold(m.name)
+            by[k] = None if k in by else m.key
+        csv.field_size_limit(1 << 24)
+        out, meta = {}, {"path": os.path.relpath(sheet_dir, ce.ROOT) + "/{0}-5ca-*.csv".format(cc),
+                         "sheets": len(paths), "speech": 0, "automatic": 0, "multi": True}
+        for path in paths:
+            base = os.path.basename(path)[len(cc) + 5:-4]
+            hit = next(((sl, n) for sl, n in slugs if base.endswith("-" + sl)), None)
+            if not hit:
+                continue
+            chamber = base[:-(len(hit[0]) + 1)]
+            with open(path, encoding="utf-8", newline="") as fh:
+                for r in csv.DictReader(fh):
+                    who = " ".join((r.get("Decision-Maker") or "").split())
+                    column = next((c for c in ("++", "+", "0", "-", "--")
+                                   if (r.get(c) or "").strip() == "1"), None)
+                    if not column:
+                        continue
+                    speech = "[SPEECH READING]" in who
+                    automatic = "[AUTOMATIC]" in who
+                    if column == "0" and not speech:
+                        continue
+                    key = by.get(c5.fold(SHEET_TAGS.sub("", who).split(" (")[0].strip()))
+                    if not key or key not in ros.by_key:
+                        continue
+                    out.setdefault(key, {"areas": []})["areas"].append({
+                        "area": hit[1], "chamber": chamber_names.get(chamber, chamber),
+                        "column": column, "based_on": (r.get("Based on") or "").strip(),
+                        "confidence": (r.get("Confidence") or "").strip(),
+                        "speech": speech, "automatic": automatic})
+                    meta["speech"] += speech
+                    meta["automatic"] += automatic
+        return out, meta
+    return run
 
 
 AS_LISTED_ROSTER = "as listed on the member roster, not party at the vote, X6"
@@ -1220,6 +1281,25 @@ SPECS = {
         party_note="Uruguay publishes no member-level votes we can reach (the Parliament's "
                    "main site refuses us): profiles hold questions only."),
 }
+
+# THE NEW COUNTRIES' 5CA PLACEMENTS (23 October 2026: Chris, "Do whatever
+# else is possible for parity"; branch stance-pass): Canada's "## 5CA
+# placement" for every edition whose sheets src/country5ca.py writes
+# (data/5ca/<cc>-5ca-<chamber>-<area>.csv), saying which rows rest on the
+# stance pass's SPEECH READINGS (src/stance_pass.py, automatic, not signed
+# off) and which on AUTOMATIC verdicts. Nothing changes for a country with no
+# sheet.
+SHEET_PLACEMENT = ("fr", "es", "it", "pt", "nl", "be", "at", "ch", "pl", "sk", "hr", "hu", "br",
+                   "ar", "mx", "pe")
+for _cc in SHEET_PLACEMENT:
+    if _cc in SPECS and SPECS[_cc].placement is None:
+        SPECS[_cc] = dataclasses.replace(
+            SPECS[_cc], placement=_sheet_placement(_cc),
+            notes=tuple(SPECS[_cc].notes) + (
+                "5CA placement: the country's 5CA sheets (data/5ca/{0}-5ca-*.csv, src/country5ca.py), "
+                "from votes a named person signed off; where none places the member, from SPEECH "
+                "READINGS, the free session judge's reading of their own speeches and questions "
+                "(src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.".format(_cc),))
 
 COUNTRIES = tuple(SPECS)
 
@@ -1919,6 +1999,9 @@ def render_placement(data, m):
     if p.get("automatic"):
         line += ": AUTOMATIC, placed by automatic verdicts from our settled positions only, " \
                 "not signed off"
+    elif p.get("speech"):
+        line += ": SPEECH READING, placed by the stance pass's automatic reading of their own " \
+                "words, not signed off"
     elif col != "0":
         line += ": from the roll calls on our ground a named person signed off"
     out.append("- Column: " + line + ".")

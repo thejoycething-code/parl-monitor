@@ -1784,6 +1784,15 @@ def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
                 r["lines"].append("{0} [{1}]".format(
                     label, "awaiting sign-off -- not placed" if st in ("draft", "unread")
                     else r5.not_placed(e)))
+    # THE STANCE PASS (23 October 2026: Chris, "Do whatever else is possible
+    # for parity"; src/stance_pass.py): the free judge's AUTOMATIC readings of
+    # a member's own speeches and questions on this area, for the members of
+    # this chamber's roster. They place by Canada's rule (stance_pass.
+    # finish_row): only where no signed reading does, labelled [SPEECH READING].
+    from src import stance_pass as sp
+    for pid, got in sp.member_reads(conn, cc, area).items():
+        if pid in roster:
+            rec(pid).setdefault("read", []).extend(got)
     decisive = [e for e in listed if _is_confirmed(e)
                 and max(e.get("yea") or 0, e.get("nay") or 0) >= 2]
     latest = decisive[-1] if decisive else None
@@ -1800,9 +1809,10 @@ def build_rows(conn, cc, chamber, area, entries, today=None, automatic=None):
                 cap = ("CAPPED at +: recorded as '{0}' on the latest confirmed decisive vote "
                        "({1}, {2}). ++ means 'will vote with us'.".format(
                            got["position"], latest.get("dated"), r5.clip(latest.get("title"), 60)))
-        row = r5.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name") or r["name"],
-                            m.get("party") or r["party"], None, sitting, cap_note=cap, today=today)
-        best = r5.place(r["scored"], WEIGHTS)[2]
+        row = sp.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name") or r["name"],
+                            m.get("party") or r["party"], None, sitting, cap_note=cap, today=today,
+                            read=r.get("read"))
+        best = None if row["speech_reading"] else r5.place(r["scored"], WEIGHTS)[2]
         if best is not None and best[3] == "automatic":
             row["based_on"] = "AUTOMATIC verdict from our settled positions, {0}".format(best[1][:10])
             row["confidence"] = "weak (automatic verdict, not signed off)"
@@ -1869,10 +1879,21 @@ def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None, auto
     if automatic is None:
         automatic = automatic_verdicts(conn, cc, config_dir) if conn is not None else {}
     entries = with_automatic(conn, cc, entries, automatic)
-    for chamber, area in sheet_pairs(cc, entries):
+    # The stance pass's readings (23 October 2026, src/stance_pass.py) can
+    # place a member on an area no vote reading reaches: such an area gets a
+    # sheet in each of the country's chambers, kept only if someone is placed.
+    read_areas = stance_pass_areas(conn, cc)
+    pairs = sheet_pairs(cc, entries)
+    chambers = sorted({c for c, _a in pairs}) or sorted({str(m.get("chamber") or "") for m in (
+        _rows(conn, SPECS[cc].roster_sql) if read_areas and conn is not None else [])})
+    excluded = r5.excluded_areas(ROOT) if read_areas else set()
+    pairs = sorted(set(pairs) | {(c, a) for c in chambers for a in read_areas if a not in excluded},
+                   key=lambda p: (str(p[0]), p[1]))
+    for chamber, area in pairs:
         listed_here = [e for e in entries.values()
                        if area in (e.get("areas") or []) and str(e.get("chamber") or "") == chamber]
-        if not any(_is_confirmed(e) or str(e["key"]) in automatic for e in listed_here):
+        if not any(_is_confirmed(e) or str(e["key"]) in automatic for e in listed_here) \
+                and area not in read_areas:
             # No confirmed reading here: nothing can place anyone, so the store
             # is not even read (a country awaiting sign-off needs no store).
             yield {"chamber": chamber, "area": area, "rows": None, "listed": listed_here,
@@ -1884,6 +1905,18 @@ def publishable_sheets(conn, cc, config_dir=None, today=None, entries=None, auto
                               {str(e["key"]): e for e in listed})
         yield {"chamber": chamber, "area": area, "rows": rows if placed else None,
                "listed": listed, "signed": s, "unsigned": u, "placed": len(placed)}
+
+
+def stance_pass_areas(conn, cc):
+    """The areas with at least one stance-pass reading for this country
+    (src/stance_pass.py); empty without a store or a reading."""
+    if conn is None:
+        return set()
+    try:
+        from src import stance_pass as sp
+        return sp.areas_read(conn, cc)
+    except Exception:                                   # noqa: BLE001 - an older store
+        return set()
 
 
 def run_sheets(conn, cc, config_dir=None, out_dir=None, today=None, log=print):
@@ -1908,6 +1941,9 @@ def run_sheets(conn, cc, config_dir=None, out_dir=None, today=None, log=print):
         if any("[AUTOMATIC]" in r["decision_maker"] for r in rows):
             footer += (" Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled "
                        "positions (config/settled_positions.yaml), not signed off: at + or - only.")
+        if any(r.get("speech_reading") for r in rows):
+            from src import stance_pass as sp
+            footer += " " + sp.READ_NOTE
         tally = r5.write_sheet(path, rows, footer)
         written.append(path)
         log("  {0} {1} {2}: {3} placed; {4} confirmed / {5} unconfirmed -> {6}  ({7})".format(

@@ -66,6 +66,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, eureadings
 from src import readings5ca as r5
+from src import stance_pass as sp
 
 OUT = os.path.join(ROOT, "briefs", "eu-5ca.csv")
 CONFIG = os.path.join(ROOT, "config", "eu_divisions.yaml")
@@ -110,7 +111,13 @@ def present_on(conn, date):
         "ON d.vote_id = v.vote_id WHERE d.date = ?", (date,))}
 
 
-def placements(conn, divisions, automatic=()):
+def placements(conn, divisions, automatic=(), reads=None):
+    """`reads` (23 October 2026: Chris, "Do whatever else is possible for
+    parity"; src/stance_pass.py): {MEP id: [(stance, date, line, kind)]},
+    the free judge's AUTOMATIC readings of their own speeches and questions
+    on our ground. They place an MEP only where no signed division does, and
+    before any automatic verdict (Canada's rule), labelled [SPEECH READING]."""
+    reads = reads or {}
     meps = {r["person_id"]: dict(r) for r in
             conn.execute("SELECT * FROM eu_meps").fetchall()}
     votes = {}
@@ -167,7 +174,19 @@ def placements(conn, divisions, automatic=()):
         else:
             col = "0"
         name = m.get("name")
-        if col == "0" and automatic:
+        read = reads.get(pid) or []
+        rcol = None
+        if col == "0" and not withs and not againsts and read:
+            rcol, decided, conf = sp.read_column(read)
+            if rcol is not None and not any(s[0] for s in read) and automatic:
+                rcol = None             # a neutral reading never outranks an automatic verdict
+        if rcol is not None:
+            col = rcol
+            name = "{0}{1}".format(name, sp.READ_TAG)
+            notes.insert(0, "SPEECH READING: placed by {0}, {1}; {2}. {3}".format(
+                sp.READ_LABEL[decided[3]], decided[1] or "?", conf,
+                "; ".join(s[2] for s in sorted(read, key=lambda s: s[1] or "", reverse=True)[:3])))
+        elif col == "0" and automatic:
             aw = aa = 0
             for d in automatic:
                 pos = (votes.get(pid) or {}).get(d["vote_id"])
@@ -217,13 +236,18 @@ def main(argv=None):
     conn = db.connect(args.db)
     divisions = signed_divisions(conn, args.config)
     automatic = automatic_divisions(conn)
-    if not divisions and not automatic:
+    reads = {}
+    for area in sorted(sp.areas_read(conn, "eu")):
+        for pid, got in sp.member_reads(conn, "eu", area).items():
+            have = reads.setdefault(pid, [])
+            have.extend(g for g in got if g not in have)   # an item on two areas counts once
+    if not divisions and not automatic and not reads:
         print("eu-5ca: NO signed-off divisions - the grid is deliberately "
               "not built. Sign verdicts in config/eu_divisions.yaml first; "
               "a grid on unsigned meanings is the Lords inversion with a "
               "spreadsheet.")
         return 0
-    rows = placements(conn, divisions, automatic)
+    rows = placements(conn, divisions, automatic, reads)
     out = args.out
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     with open(out, "w", encoding="utf-8", newline="") as fh:
@@ -244,6 +268,8 @@ def main(argv=None):
           "-> {3}".format(len(rows), len(divisions), len(automatic), out))
     print("  {0} placed by automatic verdicts only (at + or -)".format(
         sum(1 for r in rows if (r["name"] or "").endswith("[AUTOMATIC]"))))
+    print("  {0} placed by speech and question readings (stance pass, automatic)".format(
+        sum(1 for r in rows if (r["name"] or "").endswith(sp.READ_TAG.strip()))))
     print("  " + "  ".join("{0} x{1}".format(c, tally.get(c, 0))
                            for c in ("++", "+", "0", "-", "--")))
     capped = sum(1 for r in rows if r["comments"].startswith("CAPPED"))
