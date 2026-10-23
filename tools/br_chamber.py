@@ -278,9 +278,11 @@ def deputies(conn):
 
 def speeches(run):
     from src.noise import fold
+    # A past period's end (the history backfill's --until, 23 October 2026).
+    until = getattr(run, "until", None) or run.today
     try:
-        raw = run.client.get_text(LIST.format(_br(run.since), _br(run.today)), FEED,
-                                  "discursos-{0}-{1}".format(run.since, run.today), timeout=120)
+        raw = run.client.get_text(LIST.format(_br(run.since), _br(until)), FEED,
+                                  "discursos-{0}-{1}".format(run.since, until), timeout=120)
         listed = listed_speeches(raw)
     except (FetchError, ValueError, SyntaxError) as exc:
         run.gap("speech list since {0} unreadable: {1}".format(run.since, str(exc)[:100]))
