@@ -159,14 +159,11 @@ class Sections(unittest.TestCase):
         self.assertEqual(ch.publications_section(self.conn, "es", TODAY, LABELS)[0], None)
 
     def test_ministers_without_pq_answers(self):
+        # Only answered questions reach the home (23 October 2026): with no
+        # answers stored, the card has nothing to draw.
         sec, note = ch.ministers_section(self.conn, "pl", TODAY, LABELS)
-        self.assertIn("pq_answers not in the store", note)
-        page = home_page._ministers(sec)
-        self.assertIn("tabled 12 Oct", page)
-        self.assertNotIn("answered 12 Oct", page)
-        self.assertIn("Jan Kowal (PiS)", page)
-        self.assertIn("minister edukacji", page)
-        self.assertNotIn("Off ground", page)
+        self.assertIsNone(sec)
+        self.assertIn("no answered question", note)
 
     def test_ministers_with_pq_answers(self):
         self.conn.executescript("""CREATE TABLE pq_answers (cc TEXT, question_key TEXT, status TEXT,
@@ -181,6 +178,8 @@ class Sections(unittest.TestCase):
         self.assertIn("answered 16 Oct", page)
         self.assertIn("Minister Edukacji", page)
         self.assertIn("Odpowiedź.", page)
+        self.assertNotIn("tabled 12 Oct", page)                               # the unanswered one is left off
+        self.assertIn("1 answered question on our issues", page)
         qs = ch.question_rows(self.conn, "pl", TODAY)
         self.assertEqual([q["answered"] for q in qs], [True, False])           # answered first
 
@@ -303,8 +302,9 @@ class ThinHomes(unittest.TestCase):
         self.assertEqual(rows[0]["who"], "Dolores González")
         self.assertEqual(rows[0]["dept"], "Presidencia De La República")
         self.assertFalse(rows[0]["answered"])
-        sec, _note = ch.ministers_section(self.conn, "latam", TODAY, LABELS)
-        self.assertIn("from the last 45 days", sec["intro"][0])
+        sec, note = ch.ministers_section(self.conn, "latam", TODAY, LABELS)
+        self.assertIsNone(sec)                                    # unanswered: not on the home
+        self.assertIn("in the last 45 days", note)
 
     def test_eu_grid_placements(self):
         with open(os.path.join(self.tmp, "eu-5ca.csv"), "w", encoding="utf-8") as h:

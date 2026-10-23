@@ -806,15 +806,6 @@ _ASKED = re.compile(r"^\*\*\[(.+?)\*\* - (.*?) asked (.*?), (answered|tabled) (.
 _GROUP = re.compile(r"^\*\*([^*\[]+)\*\* \((\d+) questions?\)$")
 
 
-def _uins(label):
-    """'HL3710–HL3714' -> 5, '20542' -> 1, 'HL3452, HL3453' -> 2."""
-    n = 0
-    for part in re.split(r",\s*", label or ""):
-        m = re.match(r"^(\D*)(\d+)\s*[–-]\s*\D*(\d+)$", part.strip())
-        n += (int(m.group(3)) - int(m.group(2)) + 1) if m and int(m.group(3)) >= int(m.group(2)) else 1
-    return max(n, 1)
-
-
 def _key_rows(key_sec):
     """The edition's Key questions table as {url, label, who, title, when, house, why}."""
     t = key_sec["tables"][0] if key_sec and key_sec["tables"] else None
@@ -829,10 +820,6 @@ def _key_rows(key_sec):
         out.append({"label": m.group(1), "url": m.group(2), "who": who.strip(), "title": title.strip() or m.group(1),
                     "when": strip_md(r[0]), "house": strip_md(r[1]).title(), "why": r[3]})
     return out
-
-
-def _norm(label):
-    return " ".join(re.sub(r"[^a-z]+", " ", (label or "").lower()).split())
 
 
 def _tail(url):
@@ -861,16 +848,16 @@ def member_html(text):
     return "<b>{0}</b> {1}{2}".format(e(name), parties.tag(party), e(seat))
 
 
-def _ministers(sec, key_sec=None, pq_areas=None):
+def _ministers(sec, key_sec=None):
     """Every written answer the edition carries, grouped by issue: who asked
     which department, why it matters, and the question and answer behind a
     click (Christopher, 2026-10-19: "maybe this should be expanded").
 
     The edition's Key questions are folded in (Christopher, 19 October 2026,
-    proposal 2 of docs/home-ui-mockups.html): a KEY badge on the answer when
-    the group already carries it, a card of its own in its issue's group
-    (the store's area for it) when not, key answers first in each group.
-    Groups follow the Breakfast Briefing's order, Migration last."""
+    proposal 2 of docs/home-ui-mockups.html): a KEY badge on the answer the
+    group carries, key answers first in each group. Only questions with an
+    answer to show are drawn (Christopher, 23 October 2026). Groups follow
+    the Breakfast Briefing's order, Migration last."""
     groups, cur, q = [], None, None
     for line in sec["paras"]:
         g = _GROUP.match(line)
@@ -895,24 +882,20 @@ def _ministers(sec, key_sec=None, pq_areas=None):
                 q["answer_note"], q["answer"] = m.group(1) or "", m.group(2)
         elif line.startswith("*Why it matters:*"):
             q["why"] = line[len("*Why it matters:*"):].strip()
-    keys = _key_rows(key_sec)
-    pq_areas = pq_areas or {}
-    for k in keys:
+    for k in _key_rows(key_sec):
         hit = next((q for g in groups for q in g["qs"]
                     if any(u == k["url"] or _tail(u) == _tail(k["url"]) for _, u in q["links"])), None)
         if hit:
             hit["key"] = True
-            continue
-        area = area_label(pq_areas.get(k["url"])) or "Other key questions"
-        g = next((g for g in groups if _norm(g["area"]) == _norm(area)), None)
-        if g is None:
-            g = {"area": area, "n": 0, "qs": []}
-            groups.append(g)
-        g["n"] += _uins(k["label"])
-        g["qs"].append({"links": [(k["title"], k["url"])], "who": k["who"], "dept": "", "when": k["when"],
-                        "house": k["house"], "label": k["label"], "asked": [], "answer": "", "answer_note": "",
-                        "why": k["why"], "key": True})
-    if not any(g["qs"] for g in groups):
+        # A key question the grouped answers do not carry has no answer text
+        # to show, so it is left off (Christopher, 23 October 2026: "only
+        # show questions with answers on the home page").
+    for g in groups:            # a tabled question, or one whose answer the store lacks: off the home too
+        drop = [q for q in g["qs"] if not q["answer"]]
+        g["qs"] = [q for q in g["qs"] if q["answer"]]
+        g["n"] = max(g["n"] - sum(max(len(q["links"]), 1) for q in drop), len(g["qs"]))
+    groups = [g for g in groups if g["qs"]]
+    if not groups:
         lead = " ".join(sec["intro"]) or "Written answers on our issues."
         return _card(sec["name"], '<p class="para">{0}</p>'.format(md(lead)),
                      link=("/questions.html", "Read them all →"))
@@ -923,10 +906,7 @@ def _ministers(sec, key_sec=None, pq_areas=None):
         for q in sorted(g["qs"], key=lambda q: not q.get("key")):
             title = ", ".join(t for t, _ in q["links"])
             badge = '<span class="key">KEY</span>' if q.get("key") else ""
-            if q["dept"]:
-                who = '<div class="qa-who">{0} asked <b>{1}</b></div>'.format(member_html(q["who"]), e(q["dept"]))
-            else:       # a key question the grouped answers did not carry: the edition gives member and number only
-                who = '<div class="qa-who">{0} · {1} · {2}</div>'.format(member_html(q["who"]), e(q.get("house", "")), e(q.get("label", "")))
+            who = '<div class="qa-who">{0} asked <b>{1}</b></div>'.format(member_html(q["who"]), e(q["dept"]))
             qa = ('<details><summary>Question and answer</summary><div class="qa-q"><span>Asked</span>{0}</div>'
                   '<div class="qa-a"><span>Answered{1}</span>{2}</div></details>').format(
                       "".join("<p>{0}</p>".format(md(x)) for x in q["asked"]),
@@ -1099,7 +1079,7 @@ def enrich(db_path, doc):
     there is one: ministerial statements with their House, petition counts a
     week apart, and Parliament member ids for photos. Read only; any failure
     leaves the page as the markdown alone would draw it."""
-    out = {"statements": [], "petitions": {}, "members": {}, "pq_areas": {}}
+    out = {"statements": [], "petitions": {}, "members": {}}
     if not db_path or not os.path.exists(db_path):
         return out
     import sqlite3
@@ -1138,15 +1118,6 @@ def enrich(db_path, doc):
                                  "ORDER BY captured_at DESC LIMIT 2", (pid,)).fetchall()
             if len(snaps) == 2:
                 out["petitions"][pid] = (snaps[0][1], snaps[1][1])
-        # The key questions' issues, for those the grouped answers do not carry.
-        urls = [u for sec in doc["sections"] if sec["name"].lower().startswith("key questions")
-                for t in sec["tables"] for r in t["rows"] if len(r) > 2
-                for u in re.findall(r"\]\((https?://[^)\s]+)\)", r[2])]
-        for u in urls:
-            row = conn.execute("SELECT issue_areas FROM items WHERE item_type = 'question' AND url = ? "
-                               "AND issue_areas IS NOT NULL LIMIT 1", (u,)).fetchone()
-            if row and _area_ids(row[0]):
-                out["pq_areas"][u] = _area_ids(row[0])[0]
         for mid, name in conn.execute("SELECT id, name FROM members"):
             out["members"].setdefault(name, mid)
     except sqlite3.Error:
@@ -1415,7 +1386,7 @@ def render(doc, counts=None, built=None, extra=None):
             continue          # the UK home has neither; a country's stay on its edition page
         for prefix, fn, colname in LAYOUT:
             if low.startswith(prefix):
-                html_ = fn(sec, named.get("key questions"), extra.get("pq_areas")) if fn is _ministers else fn(sec)
+                html_ = fn(sec, named.get("key questions")) if fn is _ministers else fn(sec)
                 (main if colname == "main" else side).append((prefix, html_))
                 break
         else:
@@ -1457,7 +1428,7 @@ def render(doc, counts=None, built=None, extra=None):
             side.remove(keyq)
             stub = {"name": home_template.HEADING["ministers"], "intro": [], "paras": [], "tables": [],
                     "items": [], "quotes": []}
-            main.append(("what ministers were asked", _ministers(stub, named.get("key questions"), extra.get("pq_areas"))))
+            main.append(("what ministers were asked", _ministers(stub, named.get("key questions"))))
     slots = {"what ministers were asked": "ministers", "parliamentarians": "parliamentarians",
              "statements": "statements", "early day motions": "edms", "courts": "courts"}
 
