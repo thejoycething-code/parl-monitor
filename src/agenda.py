@@ -307,6 +307,11 @@ def store(conn, cc, points, today):
 
 
 def record_run(conn, cc, today, result, n_ground):
+    # A history backfill run (PM_BACKFILL=1, 23 October 2026: Chris,
+    # "backfill everyone back to 2010") is not the weekly's run: its row
+    # would say the weekly's step ran. src/db.step_heartbeat, for run tables.
+    if os.environ.get("PM_BACKFILL") == "1":
+        return
     conn.execute(
         "INSERT INTO country_agenda_runs (cc, run_date, items, on_ground, horizon, "
         "next_sitting, note) VALUES (?,?,?,?,?,?,?) ON CONFLICT(cc, run_date) DO UPDATE SET "

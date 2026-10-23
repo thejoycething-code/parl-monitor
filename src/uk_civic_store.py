@@ -35,6 +35,8 @@ writes these tables.
 
 from __future__ import annotations
 
+import os
+
 SCHEMA = (
     """CREATE TABLE IF NOT EXISTS uk_petitions (
         petition_id        INTEGER PRIMARY KEY,
@@ -146,6 +148,12 @@ def ensure_schema(conn):
 
 
 def record_run(conn, source, run_date, ok, fetched=None, matched=None, detail=None):
+    # A history backfill run (PM_BACKFILL=1, 23 October 2026: Chris,
+    # "backfill everyone back to 2010") is not the weekly's run: its row
+    # would say the weekly's step ran. src/db.step_heartbeat, for run tables.
+    if os.environ.get("PM_BACKFILL") == "1":
+        conn.commit()
+        return
     conn.execute("INSERT OR REPLACE INTO uk_civic_runs (source, run_date, ok, fetched, matched, detail) "
                  "VALUES (?,?,?,?,?,?)", (source, run_date, 1 if ok else 0, fetched, matched, detail))
     conn.commit()

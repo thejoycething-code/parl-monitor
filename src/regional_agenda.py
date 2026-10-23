@@ -363,6 +363,11 @@ def prune(conn, cc, code, units, keys):
 
 
 def record_run(conn, cc, code, today, status, items=0, on_ground=0, horizon=None, note=""):
+    # A history backfill run (PM_BACKFILL=1, 23 October 2026: Chris,
+    # "backfill everyone back to 2010") is not the weekly's run: its row
+    # would say the weekly's step ran. src/db.step_heartbeat, for run tables.
+    if os.environ.get("PM_BACKFILL") == "1":
+        return
     conn.execute(
         "INSERT OR REPLACE INTO regional_agenda_runs (cc, region, run_date, status, items, "
         "on_ground, horizon, note) VALUES (?,?,?,?,?,?,?,?)",
