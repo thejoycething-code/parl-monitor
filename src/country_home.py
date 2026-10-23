@@ -76,7 +76,9 @@ THE SECTIONS, and where each comes from (read only, every one):
   decisions      config/decisions-<cc>.yaml through src/decisions.py, as the
                  UK's config/decisions.yaml: open decisions counting down,
                  recent outcomes, and why-lines calling something an open
-                 decision with no log entry. Only Germany keeps a log.
+                 decision with no log entry. Germany and Canada keep live
+                 logs; every other edition has a DRAFT log (23 October 2026)
+                 for Chris's review, labelled as such on the card.
   bills          the edition's board, renamed "Bills we track, all
                  legislatures", with the regional and state bills on our
                  ground the store holds (REGIONAL below) added under their
@@ -1092,31 +1094,54 @@ def dated_rows(items, today, days=7):
 
 def decisions_section(code, today, items, config_dir=None):
     """config/decisions-<cc>.yaml through src/decisions.py, as the UK's
-    block, every line a bullet (home_page._decisions draws bullets)."""
+    block, every line a bullet (home_page._decisions draws bullets).
+
+    A DRAFT log (23 October 2026: Claude drafted every edition's log for
+    Chris's review; src/decisions.meta) is shown with the draft said in the
+    card's first line, each open entry with its recommended option, and its
+    decided entries whatever their age (a draft is read for review, not as a
+    weekly countdown). An entry appended to a live log for review (Germany's)
+    is shown with "Draft:" before it."""
     from src import decisions
     path = os.path.join(config_dir or CONFIG, "decisions-{0}.yaml".format(code))
     if not os.path.exists(path):
         return None, "no decisions log (config/decisions-{0}.yaml)".format(code)
+    info = decisions.meta(path)
     log = decisions.load(path)
     rows = decisions.collect(log, [(it.get("title"), it.get("why")) for it in items], today.isoformat(), today)
+    if info["draft"]:
+        rows["decided"] = [dict(d, decided_on=decisions._iso(d.get("decided_on")))
+                           for d in log if (d.get("status") or "open") == "decided"]
+        rows["decided"].sort(key=lambda r: r["decided_on"] or "", reverse=True)
     bullets = []
     for r in rows["open"]:
         # A log entry with no decide-by date (Canada's draft log of 22 October
         # 2026 sets none the record does not give) says so once, not as
         # "decide by no date set; no date set".
-        bullets.append("{0} Owner: {1}; {2}.".format(
+        line = "{0} Owner: {1}; {2}.".format(
             _cell(r["decision"]), _cell(r.get("owner")) or "unassigned",
             "decide by {0}; {1}".format(_day(r["decide_by"]), decisions._status(r).replace("**", ""))
-            if r["decide_by"] else "no decide-by date set"))
+            if r["decide_by"] else "no decide-by date set")
+        if r.get("recommended"):
+            line += " Recommended: {0}.".format(_cell(r["recommended"]).rstrip("."))
+        if r.get("draft") and not info["draft"]:
+            line = "Draft: " + line
+        bullets.append(line)
     for r in rows["decided"]:
-        bullets.append("Decided {0}: {1} — {2}.".format(_day(r["decided_on"]), _cell(r["decision"]),
-                                                       _cell(r.get("outcome")) or "decided"))
+        line = "Decided {0}: {1} — {2}.".format(_day(r["decided_on"]), _cell(r["decision"]),
+                                               _cell(r.get("outcome")).rstrip(".") or "decided")
+        if r.get("draft") and not info["draft"]:
+            line = "Draft: " + line
+        bullets.append(line)
     for u in rows["unlogged"]:
         bullets.append("Called an open decision, not yet logged: {0}".format(_cell(u["title"])))
     if not bullets:
         return None, "the decisions log has nothing open"
-    return _section("Decisions needed", intro=["From config/decisions-{0}.yaml: who decides, and by when".format(code)],
-                    items=bullets), None
+    intro = ["From config/decisions-{0}.yaml: who decides, and by when".format(code)]
+    if info["draft"]:
+        intro = ["DRAFT for Chris's review ({0}): nothing here is confirmed.".format(
+            _day(info["drafted"]) if info["drafted"] else "undated")] + intro
+    return _section("Decisions needed", intro=intro, items=bullets), None
 
 
 # ---------------------------------------------------------------- 10. bills, all legislatures
