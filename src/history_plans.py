@@ -782,6 +782,9 @@ SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.sou
 # interests is a point-in-time document: no source publishes the past ones
 # as history, so registers are na everywhere.
 
+SECLEG_WINDOW = (datetime.date.today() - datetime.date(2010, 1, 1)).days + 1
+
+
 def with_plan(cc, kind, note):
     return Plan(cc, kind, "with-votes", "read by another of {0}'s plans".format(cc), note=note)
 
@@ -858,11 +861,44 @@ OTHER += [
          hosts=("gazette.gc.ca",)),
     needs("uk", "secondary", "Statutory Instruments API, legislation.gov.uk", "1987",
           "The weekly searches SIs by sweep term (take=25); a by-year mode is needed.", 5000),
-] + [needs(cc, "secondary", "src/secondary_leg_sources/<cc>.py", "",
-           "tools/country_secondary_leg.py reads a window back from --date and stamps the "
-           "weekly's run table (sec_leg_runs): a period mode that leaves it alone is needed.")
-     for cc in ("fr", "nl", "pl", "it", "es", "pt", "at", "ch", "hr", "hu", "sk", "br", "mx",
-                "co", "pe", "ec", "de", "ie", "au")]
+] + [
+    # A period mode for tools/country_secondary_leg.py (23 October 2026): its
+    # adapters MIRROR tables other collectors fill, so the backfill re-runs
+    # an adapter once with a window back to 2010 (--window-days), offline,
+    # after the plan that fills its table; the weekly's run table is left
+    # alone (PM_BACKFILL, #407). Only the adapters whose table a history plan
+    # fills reach back: each was checked (src/secondary_leg_sources/<cc>.py).
+    Plan(cc, "secondary", "ready", "src/secondary_leg_sources/{0}.py mirroring {1}".format(cc, table),
+         frm, "Offline: mirrors {0}, filled back to {1} by the {2} plan; run it after that "
+              "plan.{3}".format(table, frm, after_plan, extra),
+         periods=once("mirror-2010", "2010-01-01", ["tools/country_secondary_leg.py", cc,
+                                                    "--window-days", str(SECLEG_WINDOW)], 1),
+         # Germany's adapter also asks DIP once: the Bundestag closes at its first refusal.
+         hosts=("search.dip.bundestag.de",) if cc == "de" else (),
+         refusals_to_close=1 if cc == "de" else 2)
+    for cc, table, frm, after_plan, extra in (
+        ("de", "de_vorgaenge (DIP Verordnungen)", "2010", "DE questions (de_documents)", ""),
+        ("es", "es_divisions (the Reales Decretos-ley's convalidation votes)", "2012", "ES votes", ""),
+        ("ie", "ie_divisions and ie_schedule (motions on statutory instruments)", "2007",
+         "IE votes", " Its isb source fetches the current listing only."),
+        ("pt", "pt_initiatives (apreciações parlamentares)", "2009", "PT votes",
+         " Its gov docs part reaches back no further than gov docs."))
+] + [Plan(cc, "secondary", "na", "src/secondary_leg_sources/{0}.py".format(cc),
+          note="Checked 23 October 2026: the adapter mirrors gov_docs only{0}, and "
+               "tools/country_gov_docs.py reads 92 days back from its run: nothing before "
+               "October 2026 to mirror.".format(extra))
+     for cc, extra in (("fr", ""), ("pl", ""), ("at", ""), ("ch", ""), ("hr", ""), ("sk", ""),
+                       ("br", ""), ("mx", ""), ("co", ""), ("pe", ""), ("ec", ""), ("cl", ""),
+                       ("do", ""), ("pa", ""), ("sv", ""),
+                       ("nl", " (and the Kamer's voorhang listing, current)"),
+                       ("it", " (and the atti del Governo listing, current)"))] + [
+    needs("hu", "secondary", "Magyar Közlöny (hu_gazette_entries)", "2010",
+          "The adapter mirrors hu_gazette_entries; tools/hu_gazette.py takes --since but its "
+          "history on magyarkozlony.hu is unchecked: wire a gazette period plan first."),
+    Plan("au", "secondary", "na", "Federal Register of Legislation (FRL)", "",
+         note="Checked: au_instruments is filled from the FRL API's current listing; nothing "
+              "older to mirror."),
+]
 OTHER += [
     needs("uk", "petitions", "petition.parliament.uk", "2010", "Closed petitions of earlier "
           "Parliaments are on the site's archive (/archived/petitions), which uk_petitions does "
