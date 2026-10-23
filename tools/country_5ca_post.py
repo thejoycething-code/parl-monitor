@@ -4,7 +4,8 @@
 tools/republish_canvas.py).
 
     python3 tools/country_5ca_post.py --cc pl --dry-run                  # print what would be posted
-    python3 tools/country_5ca_post.py --cc pl                            # canvases, Chris alone
+    python3 tools/country_5ca_post.py --cc pl                            # rewrite existing canvases, Chris alone
+    python3 tools/country_5ca_post.py --cc pl --create                   # and make new ones (by hand only)
     python3 tools/country_5ca_post.py --cc pl --area 1 --to both         # one area: canvas and a DM
     python3 tools/country_5ca_post.py --cc pl --area 1 --chamber sejm --to dm
     python3 tools/country_5ca_post.py --all-countries --refresh          # the weekly step
@@ -18,6 +19,12 @@ rerun rewrites the same canvas in place (ids in
 data/5ca/country-post-state.json). --refresh rewrites only canvases whose
 confirmed readings changed. Nothing confirmed or nothing changed: no Slack
 call, no message. One DM per run lists the canvases touched (--no-dm: none).
+
+NO NEW CANVAS UNLESS ASKED (23 October 2026: Chris, "Don't send me 5CA
+canvases unless requested or built elsewhere"): without --create a run only
+rewrites canvases that already exist (built earlier or elsewhere, ids in the
+state file); a sheet with no canvas is listed as held. --create is for a run
+by hand; no scheduled job passes it.
 
 Countries: {countries}.
 """
@@ -48,6 +55,9 @@ def main(argv=None, transport=None, secrets=None):
                     help="a canvas for Chris alone (default), a DM to him, or both")
     ap.add_argument("--refresh", action="store_true",
                     help="only what changed since the last post (the weekly step)")
+    ap.add_argument("--create", action="store_true",
+                    help="also create canvases for sheets that have none yet (by hand only; "
+                         "without it only existing canvases are rewritten)")
     ap.add_argument("--dry-run", action="store_true", help="print what would be posted; send nothing")
     ap.add_argument("--no-dm", action="store_true", help="no summary DM listing the canvases")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -74,7 +84,8 @@ def main(argv=None, transport=None, secrets=None):
         ap.error("--cc CC or --all-countries")
     _done, gaps = cp.run(ccs, stores, args.db, args.config_dir, args.state, args.to,
                          args.refresh, args.dry_run, args.area, args.chamber, args.today,
-                         secrets=secrets, transport=transport, announce=not args.no_dm)
+                         secrets=secrets, transport=transport, announce=not args.no_dm,
+                         create=args.create)
     return 1 if gaps else 0
 
 

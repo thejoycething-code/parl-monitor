@@ -27,6 +27,7 @@ import json
 import os
 import re
 import sqlite3
+import urllib.parse
 
 KIND = {"pq": "Question", "bill": "Bill", "pet": "Petition", "event": "Event", "statement": "Statement",
         "amend": "Amendment", "vote": "Vote", "judgment": "Judgment", "consult": "Consultation",
@@ -64,7 +65,10 @@ def _members(db_path):
     except sqlite3.Error:
         return []
     return [{"k": "MP" if mp else "Peer", "t": name, "s": " · ".join(x for x in (party, seat) if x),
-             "u": "/mp-votes.html#mp-{0}".format(mid)} for mid, name, party, seat, mp in rows]
+             # Westminster's vote page, by name (23 October 2026: mp-votes.html
+             # removed; Chris, "Remove the partner vote trackers").
+             "u": "/uk-votes.html#m={0}".format(urllib.parse.quote(name or ""))}
+            for mid, name, party, seat, mp in rows]
 
 
 def _issue_pages(site_dir, base="/"):

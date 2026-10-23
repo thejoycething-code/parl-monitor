@@ -178,8 +178,6 @@ jobs:
         # SEQUENTIAL with the steps above: same SQLite file throughout,
         # and the edition renders what the collectors and judge just wrote.
         run: python3 tools/eu_monitor.py --edition --dm | tee /tmp/eu-monitor.log
-      - name: Build "How did your MEP vote?"
-        run: python3 tools/make_eu_tracker.py | tee /tmp/eu-tracker.log
       - name: Refresh the EU 5CA (signed divisions only)
         run: python3 tools/make_eu_5ca.py | tee /tmp/eu-5ca.log
       - name: Length of service (EP terms and groups)

@@ -226,7 +226,8 @@ class DeployTrackerTests(unittest.TestCase):
         tested the committed page, and a stale page blocked its own rebuild."""
         src = self._job()
         gate = "python3 -m pytest -q -n auto -p no:cacheprovider"   # in parallel since 20 October 2026
-        self.assertLess(src.index("make_vote_tracker.py"), src.index(gate))
+        # The build is make_country_votes.py since the MP tracker went (23 October 2026: Chris, "Remove the partner vote trackers").
+        self.assertLess(src.index("make_country_votes.py"), src.index(gate))
         self.assertLess(src.index(gate), src.index("vercel@latest deploy"))
         # The runner has neither by default: the workflow installs both.
         self.assertIn("pytest-xdist==", self._src())

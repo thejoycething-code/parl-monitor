@@ -25,6 +25,7 @@ import datetime
 import os
 import re
 import sys
+import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -107,7 +108,10 @@ def main():
             writer.writerow([r["decision_maker"]] + marks
                             + ["", stance.based_on(r["decided_kind"], r["decided_date"]),
                                confidence, r["n_events"],
-                               "mp-votes.html#mp-{0}".format(r["member_id"]),
+                               # Westminster's vote page by name (23 October 2026:
+                               # mp-votes.html removed; Chris, "Remove the partner vote trackers").
+                               "uk-votes.html#m={0}".format(urllib.parse.quote(
+                                   re.sub(r"\s*\(.*\)$", "", r["decision_maker"] or ""))),
                                r["comments"],
                                (ev["actual"] if ev else ""),
                                # The outcome refers to the placement AS AT

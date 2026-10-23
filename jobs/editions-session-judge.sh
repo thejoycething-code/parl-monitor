@@ -67,10 +67,12 @@
 # that places someone, removed when none has; Monday's deploy ships it),
 # then the 5CA canvases for Chris alone (tools/country_5ca_post.py --refresh,
 # 11 October 2026: only the canvases whose CONFIRMED readings changed are
-# rewritten in place, a newly publishable area gets a canvas shared with his
-# user id, never a channel; one DM lists them; nothing confirmed or nothing
-# changed, no Slack call and no message; ids in
-# data/5ca/country-post-state.json),
+# rewritten in place, shared with his user id, never a channel; one DM lists
+# them; nothing confirmed or nothing changed, no Slack call and no message; ids
+# in data/5ca/country-post-state.json. NO NEW CANVAS is created here
+# (23 October 2026: Chris, "Don't send me 5CA canvases unless requested or
+# built elsewhere"): a newly publishable area waits for a run by hand with
+# --create; never pass --create in this job),
 # then the weekly "stances awaiting sign-off" digest, one DM to Chris, once
 # per ISO week, led by each country's top 5 to sign (tools/stance_digest.py).
 # A failure is a [gap] line; the judge still runs. They read the store and write no table, so they need no

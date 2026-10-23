@@ -476,9 +476,9 @@ function render(){
       '<span class="cf cf' + r.f + '" title="' +
       (TIER[r.f] + ": " + (DATA.reasons[r.fr] || "")).replace(/"/g, "&quot;") +
       '">' + DOT[r.f] + '</span>';
-  const PP = "__PROFILE_PREFIX__";  // empty when no profile page exists (peers)
+  const PP = "__PROFILE_PREFIX__";  // Westminster's vote page by name (uk-votes.html)
   const nameCell = r => (PP
-      ? '<a href="' + PP + r.m.i + '">' + r.m.n + '</a>'
+      ? '<a href="' + PP + encodeURIComponent(r.m.n) + '">' + r.m.n + '</a>'
       : r.m.n) +
       ((r.fl & 1) ? ' <span class="flag w" title="Wavering: backed our side in votes, or thin majority with recent words not hostile">W</span>' : '') +
       ((r.fl & 2) ? ' <span class="flag t" title="Targeted by one of our campaigns">T</span>' : '') +
@@ -721,8 +721,10 @@ def main():
           page = (brand.inject(parties.inject(PAGE)).replace("__BANNER__", banner)
                       .replace("__HOUSE_NAME__", "House of Commons" if house == "Commons" else "House of Lords")
                       .replace("__WHO__", "MPs" if house == "Commons" else "peers")
-                      .replace("__PROFILE_PREFIX__",
-                               "mp-votes.html#mp-" if house == "Commons" else "")
+                      # Westminster's vote page, by name, for MPs and peers alike
+                      # (23 October 2026: mp-votes.html removed; Chris, "Remove the
+                      # partner vote trackers").
+                      .replace("__PROFILE_PREFIX__", "/uk-votes.html#m=")
                       .replace("__TITLE__", title)
                       .replace("__SUBTITLE__", subtitle)
                       .replace("__HOUSE__", house)

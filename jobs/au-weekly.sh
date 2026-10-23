@@ -25,7 +25,7 @@
 #     AU_PUBLISH=false      collect and write the edition only. The GitHub workflow sets it and
 #                           publishes in its own steps, under the same
 #                           condition as its commit step, as every store
-#                           workflow there does (tests/test_vote_tracker_display.py
+#                           workflow there does (tests/test_workflow_guards.py
 #                           StorePublishGuardTests). On the Mini, publishing is
 #                           this script's last step, as mini_run.sh requires.
 #

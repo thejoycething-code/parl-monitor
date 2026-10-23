@@ -99,8 +99,9 @@ is CONFIRMED only when readings5ca.status says so; one signed as evidence
 only (placeable: false) shows "evidence only", with no direction.
 
 THE OLDER EDITIONS AND ARGENTINA (additive, 21 October 2026; UK-parity
-work package 7). Germany, the US, Ireland, Australia and the EU keep their
-own vote pages, but their bills now join bill-timelines.html and the tracker
+work package 7). Germany, the US, Ireland and Australia keep their own vote
+pages (OWN_TOOL; the EU's own tracker was removed on 23 October 2026, Chris:
+"Remove the partner vote trackers", and its page is built here), but their bills now join bill-timelines.html and the tracker
 sidecar (OLDER, beside timelines(): watched, on our ground in the current
 parliament's bill table, or voted on in a vote on our ground; with their own
 schedules and the edition's votes). The page lists at most PAGE_MAX_BILLS a
@@ -253,7 +254,7 @@ def verdict_of(v):
             "conf": v.get("confidence"), "why": ce.clean(v.get("reason")) or None}
 
 
-def with_us_marks(cc, rows, verdict, groups):
+def with_us_marks(cc, rows, verdict, groups, side=None):
     """([member indexes with us], [against us], [group indexes whose derived
     line was with us], [against]) for one division with a verdict: RECORDED
     Yes and No only (a DERIVED group vote, X5, is never counted); a party's
@@ -261,19 +262,23 @@ def with_us_marks(cc, rows, verdict, groups):
     party at the vote."""
     if not verdict:
         return [], [], [], []
+    # `side` (23 October 2026): a chamber with no country5ca Spec or reader
+    # adapter (src/uk_vote_pages.py: Westminster and the devolved chambers)
+    # passes its own reader of a stored position.
+    side = side or (lambda w: side_of(cc, w))
     from src import party_line as pl
     from src import vote_verdicts as vv
     wu, wa = [], []
     for mi, _party, word, basis in rows:
         if basis is None:
             continue
-        w = vv.with_us(verdict, side_of(cc, word))
+        w = vv.with_us(verdict, side(word))
         if w == "with":
             wu.append(mi)
         elif w == "against":
             wa.append(mi)
     counted = [(mi, g, w) for mi, g, w, basis in rows if g and at_vote_basis(basis)]
-    line = pl.with_us_line(pl.majorities(counted, lambda w: side_of(cc, w), REBEL_MIN_GROUP), verdict)
+    line = pl.with_us_line(pl.majorities(counted, side, REBEL_MIN_GROUP), verdict)
     pw = sorted(groups(g) for g, x in line.items() if x == "with")
     pa = sorted(groups(g) for g, x in line.items() if x == "against")
     return sorted(wu), sorted(wa), pw, pa
@@ -299,7 +304,7 @@ class _Index:
         return self._at[value]
 
 
-def rebels(cc, rows):
+def rebels(cc, rows, side=None):
     """Member indexes whose recorded Yes or No went against their group's
     Yes/No majority. `rows` are (member index, group, word, basis) for one
     division. Left out: derived (X5) and as-listed (X6) parties, members with
@@ -307,7 +312,7 @@ def rebels(cc, rows):
     arithmetic is src/party_line.py's, shared with the member profiles."""
     from src import party_line as pl
     counted = [(mi, g, w) for mi, g, w, basis in rows if g and at_vote_basis(basis)]
-    return sorted(pl.against(counted, lambda w: side_of(cc, w), REBEL_MIN_GROUP))
+    return sorted(pl.against(counted, side or (lambda w: side_of(cc, w)), REBEL_MIN_GROUP))
 
 
 def build(conn, cc, today, config_dir=None, max_divisions=MAX_DIVISIONS):
@@ -546,6 +551,7 @@ def render_page(data, sample=False, template=TEMPLATE):
 # Canada page): they now open the country's own edition on the staff site,
 # its home and this week's edition (src/country_site.py; Latin America's
 # countries share /latam/).
+UK_CODES = ("uk", "sp", "sd", "ni")
 TOPNAV_UK = '<a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a>'
 
 
@@ -553,6 +559,10 @@ def topnav(cc):
     from src import country_site
     if not cc:
         return TOPNAV_UK
+    if cc in UK_CODES:
+        # Westminster and the devolved chambers (src/uk_vote_pages.py, 23 October
+        # 2026): the UK edition is the site's root.
+        return '<a href="/">Tracker</a> | <a href="/edition.html">This week\'s edition</a>'
     base = "/latam/" if cc in country_site.LATAM else "/{0}/".format(cc)
     return '<a href="{0}">Tracker</a> | <a href="{0}edition.html">This week\'s edition</a>'.format(base)
 
@@ -881,7 +891,13 @@ def sk_slovlex(conn, bills, wl):
 # edition shows on it, with the tally line the edition prints, and for the EU
 # each adopted text with the plenary votes on its adoption day.
 OLDER = ("de", "us", "ie", "au", "eu")
-TIMELINE_COUNTRIES = COUNTRIES + OLDER
+# The older editions whose vote page is still their own tool's. The EU's
+# own tracker (tools/make_eu_tracker.py) was removed with the other partner
+# vote trackers (23 October 2026: Chris, "Remove the partner vote trackers"):
+# its eu-votes.html is now built here from its Spec, like every country's,
+# with automatic verdicts as the fallback; its bills keep the OLDER timeline.
+OWN_TOOL = ("de", "us", "ie", "au")
+TIMELINE_COUNTRIES = COUNTRIES + tuple(cc for cc in OLDER if cc not in COUNTRIES)
 
 GROUND = {
     "us": "SELECT bill_key, areas, triage_score FROM us_bills "

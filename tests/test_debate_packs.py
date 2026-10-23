@@ -258,7 +258,9 @@ class ThirdRound(unittest.TestCase):
         page("5ca-matrix.html", {"areas": ["Sex based rights", "Surrogacy embryology"], "members": [
             {"i": 1, "n": "Ann Ally", "c": [0, 4]}, {"i": 2, "n": "Bob Other", "c": [0, 0]}]})
         page("5ca.html", {"groups": {"cabinet": ["7"], "shadow": ["1"], "ministers": ["7"], "marginal": []}})
-        page("mp-votes.html", {"divisions": [{"id": 75, "good": "no"}]})
+        # uk-votes.html since 23 October 2026 (Chris, "Remove the partner vote trackers").
+        page("uk-votes.html", {"divisions": [{"k": "c75", "v": {"s": "no", "auto": False}},
+                                             {"k": "c76", "v": {"s": "yes", "auto": True}}]})
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -287,9 +289,11 @@ class ThirdRound(unittest.TestCase):
     def test_quotes_go_on_mp_profiles(self):
         said = debate_packs.quotes_by_member(self.tmp.name)
         self.assertEqual(said["1"][0][0], "Babies are not goods to be ordered.")
-        with open(os.path.join(ROOT, "templates", "vote-tracker.html"), encoding="utf-8") as handle:
-            t = handle.read()
-        self.assertIn("${saidRow(m)}", t)
+
+    def test_good_sides_reads_signed_verdicts_from_westminsters_page(self):
+        # 23 October 2026 (Chris, "Remove the partner vote trackers"): from
+        # uk-votes.html, signed only (an automatic one has no label in a pack).
+        self.assertEqual(debate_packs.good_sides(self.site), {"75": "no"})
 
     def test_8_today_data_box_badge_and_debate_day_page(self):
         data = debate_packs.today_data(self.site, self.tmp.name, datetime.date(2026, 9, 7))

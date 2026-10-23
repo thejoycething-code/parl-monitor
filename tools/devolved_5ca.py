@@ -23,8 +23,10 @@ medicine, sex-based rights, parental rights), Wales 1 (assisted dying,
 TWO DIFFERENT SIGN-OFF SURFACES, and they are easy to confuse. The
 TRACKER pages are gated by `signed_off` in config/senedd_votes.yaml and
 nia_votes.yaml, and neither Welsh nor NI division is signed -- which is
-why ms-votes.html and mla-votes.html still say nothing about what a vote
-MEANT. These sheets are placed by config/{sp,sd,ni}_stance.yaml instead,
+why the old ms-votes.html and mla-votes.html said nothing about what a
+vote MEANT (both removed 23 October 2026, Chris, 'Remove the partner vote
+trackers'; sd-votes.html and ni-votes.html on the shared template carry the
+signed reading, else the automatic verdict, labelled). These sheets are placed by config/{sp,sd,ni}_stance.yaml instead,
 where a human has already confirmed 27, 5 and 4 acts respectively. A
 nation can therefore have 5CA placements while its tracker stays silent,
 and that is not an inconsistency: the stance file says what an aye meant

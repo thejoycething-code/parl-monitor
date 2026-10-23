@@ -7,9 +7,11 @@
 # (tests/test_mini_jobs.py holds the two together). As there, the first three steps stop at the first failure and the rest run whatever happened.
 # Whatever was gathered is published, as the workflow's guarded publish
 # steps do.
-# The MLA votes page, rebuilt with each member's record on our ground,
-# goes out with the commit (the workflow's `git add` names the same files).
-# mini_run: commit partner_site/mla-votes.html docs/mla-votes.html
+# The Assembly's vote page on the shared template (ni-votes.html, src/uk_vote_pages.py),
+# rebuilt from this run's store, goes out with the commit (the workflow's
+# `git add` names the same file). The old mla-votes.html is gone
+# (23 October 2026: Chris, 'Remove the partner vote trackers').
+# mini_run: commit partner_site/ni-votes.html
 set -o pipefail
 cd "$(dirname "$0")/.."
 # The heartbeat (source_runs, stamped when the store is published) is keyed on the
@@ -29,7 +31,7 @@ python3 tools/ni_committees.py || rc=1
 python3 tools/dg_consultations.py --nation ni || rc=1
 python3 tools/devolved_score.py --nation ni --apply || rc=1
 python3 tools/devolved_5ca.py --nation ni || rc=1
-python3 tools/make_devolved_votes.py --nation ni || rc=1
+python3 tools/make_country_votes.py --country ni || rc=1
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1

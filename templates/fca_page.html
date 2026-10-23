@@ -118,7 +118,7 @@ const order = (a, b) => (group === "cabinet" || group === "shadow") ? G[group][a
 function mrow(m){
   const [id, name, p, seat, conf] = m;
   const post = group !== "all" && POST[id] ? `<span class="post">${esc(POST[id])}</span>` : "";
-  return `<div class="mrow"><img loading="lazy" src="https://members-api.parliament.uk/api/Members/${esc(id)}/Thumbnail" alt=""><span><b><a href="/mp-votes.html#mp-${esc(id)}">${esc(name)}</a></b><small>${ptag(p)}${esc(seat)}${conf === "thin" ? ' <span class="thin">thin</span>' : ""}</small>${post}</span></div>`;
+  return `<div class="mrow"><img loading="lazy" src="https://members-api.parliament.uk/api/Members/${esc(id)}/Thumbnail" alt=""><span><b><a href="/uk-votes.html#m=${esc(encodeURIComponent(name))}">${esc(name)}</a></b><small>${ptag(p)}${esc(seat)}${conf === "thin" ? ' <span class="thin">thin</span>' : ""}</small>${post}</span></div>`;
 }
 function matches(m){ return inGroup(m) && (!party || (party === "Others" ? !MAIN.includes(fam(m[2])) : fam(m[2]) === party))
   && (!q || (m[1] + " " + m[2] + " " + m[3]).toLowerCase().includes(q)); }

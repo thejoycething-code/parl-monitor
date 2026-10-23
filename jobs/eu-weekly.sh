@@ -60,7 +60,9 @@ rc=0
   # countdown tables, before the edition. A failure is a [gap], never the run's.
   python3 tools/country_agenda.py eu || echo "  [gap] the shared agenda step failed for eu"
   python3 tools/eu_monitor.py --edition --dm
-  python3 tools/make_eu_tracker.py
+  # The old "How did your MEP vote?" tracker (tools/make_eu_tracker.py) is gone
+  # (23 October 2026: Chris, 'Remove the partner vote trackers'): eu-votes.html is the shared
+  # template's, built by tools/make_country_votes.py (Sunday editions-session-judge, every deploy).
   python3 tools/make_eu_5ca.py
 ) || rc=1
 # Length of service (tools/member_service.py, src/member_service.py, 21 October

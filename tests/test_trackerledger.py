@@ -208,9 +208,7 @@ class StoreTests(unittest.TestCase):
         path = os.path.join(ROOT, "data", "parl-monitor.db")
         if not os.path.exists(path):
             self.skipTest("no store")
-        sys.path.insert(0, os.path.join(ROOT, "tools"))
-        import make_vote_tracker
-        cfg = make_vote_tracker.load_config()
+        cfg = tl.load_config()
         signed = {int(d["id"]) for d in cfg.get("divisions") or [] if d.get("id") and d.get("signed_off")}
         conn = sqlite3.connect("file:%s?mode=ro" % path, uri=True)
         try:
