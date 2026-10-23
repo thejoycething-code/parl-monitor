@@ -71,19 +71,6 @@ def _members(db_path):
             for mid, name, party, seat, mp in rows]
 
 
-def _issue_pages(site_dir, base="/"):
-    out = []
-    for path in sorted(glob.glob(os.path.join(site_dir, "issue-*.html"))):
-        with open(path, encoding="utf-8") as handle:
-            m = re.search(r"<title>([^<]+)</title>", handle.read(2000))
-        if m:
-            # "Abortion - issue page"; a country's "Abortion - Canada issue page"
-            name = re.sub(r" - (?:[^-]+ )?issue page$", "", html.unescape(m.group(1))).strip()
-            out.append({"k": "Issue", "t": name, "s": "Issue page: everything on our ground",
-                        "u": base + os.path.basename(path)})
-    return out
-
-
 def _vote_briefs(site_dir, base="/"):
     """One row per vote brief page (src/vote_brief_pages.py, 22 October 2026),
     so the UK's search, written after them on Mondays, finds them too."""
@@ -104,7 +91,7 @@ def build(site_dir, db_path, base="/", extra=None):
     its petitions, questions, debate packs and 5CA members come from
     src/country_pages.py, which knows their pages). Issue rows found here
     and in `extra` are kept once."""
-    rows = _issue_pages(site_dir, base) + _tracker_items(site_dir, base) + _members(db_path)
+    rows = _tracker_items(site_dir, base) + _members(db_path)          # issue pages removed 23 Oct 2026
     have = {(r["k"], r["u"]) for r in rows}
     rows += [r for r in extra or () if (r["k"], r["u"]) not in have]
     have = {(r["k"], r["u"]) for r in rows}

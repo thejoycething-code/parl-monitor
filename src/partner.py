@@ -603,8 +603,7 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
            countries_5ca_nav(site_dir) +
            '<a href="/questions.html">Questions and answers</a> | '
            '<a href="/petitions.html">E-petitions on our ground</a> | '
-           '<a href="/issues.html">Issue pages</a> | '
-           '<a href="/de/issues.html">Germany issue pages</a><br>' +
+           '<br>' +
            vote_pages_nav(site_dir) + 'Archive: ' +
            " | ".join('<a href="/archive/{0}.html">{0}</a>'.format(w)
                       for w in sorted(archive_weeks, reverse=True)) + "</nav>")
@@ -723,39 +722,28 @@ export default async function middleware(request) {
         handle.write(vercel_json())
 
 
-# The older German issue pages (src/de_issuepages.py, tools/de_issues.py) were
-# retired on 20 October 2026: the Germany edition's own issue pages,
-# /de/issues.html and /de/issue-<area>.html (src/country_pages.py, PR #297),
-# carry everything they showed. Every old address is sent permanently (308)
-# to its new one, so a link in an old edition, an email or a bookmark keeps
-# working. Three areas were renamed between the German taxonomy and the shared
-# one (free speech, prostitution, organ donation), so the list is spelled
-# out rather than derived; tests/test_country_pages.py checks every
-# destination is the page the build writes for that area.
-DE_ISSUE_REDIRECTS = (
-    ("/de-issues.html", "/de/issues.html"),
-    ("/de-issue-abortion.html", "/de/issue-abortion.html"),
-    ("/de-issue-assisted-dying.html", "/de/issue-assisted-dying.html"),
-    ("/de-issue-gender-medicine-children.html", "/de/issue-gender-medicine-children.html"),
-    ("/de-issue-conversion-practices.html", "/de/issue-conversion-practices.html"),
-    ("/de-issue-sex-based-rights.html", "/de/issue-sex-based-rights.html"),
-    ("/de-issue-parental-rights-education.html", "/de/issue-parental-rights-education.html"),
-    ("/de-issue-free-speech-online-safety.html", "/de/issue-free-speech-privacy-and-civil-liberties.html"),
-    ("/de-issue-freedom-of-religion.html", "/de/issue-freedom-of-religion.html"),
-    ("/de-issue-marriage-family.html", "/de/issue-marriage-family.html"),
-    ("/de-issue-surrogacy-embryology.html", "/de/issue-surrogacy-embryology.html"),
-    ("/de-issue-prostitution.html", "/de/issue-prostitution-trafficking-and-sexual-exploitation.html"),
-    ("/de-issue-organ-donation.html", "/de/issue-organ-donation-and-transplant-ethics.html"),
+# Issue pages were removed from the UK and every country edition on 23
+# October 2026 (Christopher). Their old addresses, and the German ones retired
+# on 20 October before them, go to the edition's home, so a link in an old
+# edition, an email or a bookmark still lands somewhere. Not permanent, in
+# case the pages come back in another form.
+ISSUE_REDIRECTS = (
+    ("/issues.html", "/"),
+    ("/issue-:area.html", "/"),
+    ("/de-issues.html", "/de/"),
+    ("/de-issue-:area.html", "/de/"),
+    ("/:code/issues.html", "/:code/"),
+    ("/:code/issue-:area.html", "/:code/"),
 )
 
 
 def vercel_json():
     """partner_site/vercel.json: the deploy settings, and the permanent
-    redirects from retired addresses (DE_ISSUE_REDIRECTS). The page a
+    redirects from retired addresses (ISSUE_REDIRECTS). The page a
     redirect lands on sits behind the passphrase gate (middleware.js) like
     every other page."""
     conf = {"version": 2, "public": False, "github": {"enabled": False},
-            "redirects": [{"source": a, "destination": b, "permanent": True} for a, b in DE_ISSUE_REDIRECTS]}
+            "redirects": [{"source": a, "destination": b, "permanent": False} for a, b in ISSUE_REDIRECTS]}
     # /uk/ is the United Kingdom edition, which is the site's root (23 October
     # 2026: Chris, the UK dashboard as the template): every country edition
     # lives at /<code>/, so the UK answers at /uk/ too. Not permanent, so the

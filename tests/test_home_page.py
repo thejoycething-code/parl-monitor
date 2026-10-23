@@ -268,7 +268,7 @@ class Render(unittest.TestCase):
     def test_sidebar_tools_and_countries(self):
         page = self._page("2026-10-19")
         # /uk-votes.html replaced /mp-votes.html (23 October 2026: Chris, "Remove the partner vote trackers").
-        for href in ("/politicians.html", "/5ca.html", "/issues.html", "/petitions.html",
+        for href in ("/politicians.html", "/5ca.html", "/petitions.html",
                      "/questions.html", "/tracker/#calendar"):
             self.assertIn('href="{0}"'.format(href), page)
         # Christopher, 19 October 2026: no editions, no Slack, and the UK
@@ -333,7 +333,7 @@ class SiteSearch(unittest.TestCase):
         self.assertEqual(by["PQ 123 (Commons): Hospices"]["u"], "/tracker/#item/pq-1")
         self.assertEqual(by["PQ 123 (Commons): Hospices"]["x"], "Assisted dying")  # found by its issue
         self.assertEqual(by["Courts and Tribunals Bill"]["k"], "Bill")
-        self.assertEqual(by["Abortion"]["u"], "/issue-abortion.html")
+        self.assertNotIn("Abortion", by)                                         # issue pages removed 23 Oct 2026
         shutil.rmtree(tmp)
 
     def test_the_box_searches_in_place(self):

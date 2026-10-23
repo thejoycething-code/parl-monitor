@@ -62,7 +62,6 @@ TOOLS = (
     # the profile (src/politicians.py); the vote pages stay, linked from there.
     ("✓", "Politician Profiles", "/politicians.html", None, False),
     ("◐", "5CA", "/5ca.html", None, False),      # By issue and Matrix, MPs and peers: the page's own toolbar
-    ("◎", "Issue pages", "/issues.html", "issues", False),
     ("✎", "Petitions", "/petitions.html", "petitions", False),
     ("?", "Questions and answers", "/questions.html", None, False),
     ("⚑", "Vote briefs", "/vote-briefs.html", None, False),        # the division briefs (src/vote_brief_pages.py, 22 October 2026)
@@ -253,7 +252,6 @@ def shell(active, counts=None, built=None, edition=None):
 # Which sidebar link is "on" for a page the shell wraps, by its path on the site.
 ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
-    (r"^issues?(-.*)?\.html$", "/issues.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
     (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"),
