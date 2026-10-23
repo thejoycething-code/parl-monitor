@@ -583,3 +583,35 @@ Favorevole: 166 with us, 109 against, 4 abstained, 121 did not vote; the
 placement held for 251 of 252 members it tested (flagged circular: the vote
 predates the snapshot). Before sign-off the same campaign suggests nobody
 and lists 350 candidates by vote record over 42 unconfirmed votes.
+## The stance pass for twenty editions (23 October 2026, branch `stance-pass`)
+
+Chris, 23 October 2026: "Do whatever else is possible for parity". Canada's
+and Germany's stance pass (a member's own speeches and questions read onto
+-2..+2 by the free session judge) now covers the US, Ireland, Australia, the
+EU, France, Spain, Italy, Portugal, the Netherlands, Belgium, Austria,
+Switzerland, Poland, Slovakia, Croatia, Hungary, Brazil, Argentina, Mexico
+and the Latam monitor, through ONE module with an adapter per store
+(`src/stance_pass.py`; `tools/stance_pass.py --pending` counts the backlog).
+
+* Queued only when on our ground (migration and position-less areas left
+  out) and attributed to a member of the country's 5CA roster (the source's
+  member id, else the printed name); ministers and other government
+  speakers never. Uruguay and Bolivia have no 5CA: counted, not queued.
+* Where a store holds only the matched passage (US, IE, AU and EU speeches)
+  or only a question's title (most chamber collectors, the EU, Slovakia's
+  interpellations, Peru), the judge is told so, and a passage reading is a
+  weaker kind than a whole speech.
+* The Sunday editions-session-judge runs it after Canada's pass, on its own
+  cap, STANCE_PASS_MAX (100) a week, sessions of 20, whole speeches first,
+  the countries in turn, newest first.
+* Placement is Canada's rule in every builder (`stance_pass.finish_row`;
+  `src/country5ca.py`, `tools/us_5ca.py`, `tools/ie_5ca.py`,
+  `tools/au_5ca.py`, `tools/make_eu_5ca.py`): a signed reading decides; else
+  the readings (Germany's side rule, strongest tier present); else an
+  automatic verdict. A row a reading decides says [SPEECH READING] and "automatic,
+  not signed off"; an area no vote reading reaches gets a sheet when a
+  reading places someone on it. The member profiles read the new countries'
+  sheets ("## 5CA placement", `src/member_profiles.SHEET_PLACEMENT`).
+* Backlog on store 075b376e48c1 (23 October 2026): 4,870 items (Ireland
+  3,247, of them 2,502 questions; Australia 785; the rest 838): about 49
+  judge-days at 100 a day, 17 with JUDGE_WORKERS=3.

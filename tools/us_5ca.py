@@ -71,6 +71,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, intel, us_store  # noqa: E402
 from src import readings5ca as r5  # noqa: E402
+from src import stance_pass as sp  # noqa: E402
 
 STANCE_PATH = os.path.join(ROOT, "config", "us_stance.yaml")
 DOC_PATH = os.path.join(ROOT, "docs", "5ca-us-readings.md")
@@ -227,6 +228,13 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
                                  "\"{2}\" [activity, not direction]".format(
                                      (last["date"] or "?")[:10], len(rows), r5.clip(last["title"], 70)))
 
+    # THE STANCE PASS (23 October 2026: Chris, "Do whatever else is possible
+    # for parity"; src/stance_pass.py): the free judge's AUTOMATIC readings of
+    # a member's own words on this area place by Canada's rule
+    # (stance_pass.finish_row), only where no signed reading does.
+    for pid, got in sp.member_reads(conn, "us", area).items():
+        if pid in sitting or pid in per:
+            rec(pid).setdefault("read", []).extend(got)
     decisive = r5.decisive(divisions, entries)
     latest = decisive[-1] if decisive else None
     rows = []
@@ -245,8 +253,9 @@ def build_rows(conn, area, chamber, entries, bill_entries, today=None, automatic
         where = m.get("state") or ""
         if chamber == "house" and m.get("district"):
             where = "{0}-{1}".format(where, m["district"])
-        row = r5.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name"), m.get("party"),
-                            where, is_sitting, cap_note=cap, today=today)
+        row = sp.finish_row(pid, r["lines"], r["scored"], WEIGHTS, m.get("name"), m.get("party"),
+                            where, is_sitting, cap_note=cap, today=today,
+                                  read=r.get("read"))
         row["cosponsored"] = r["cosponsored"]
         rows.append(row)
     return r5.sort_rows(rows), divisions, latest
@@ -261,7 +270,10 @@ def run(conn, area, chamber, entries, bill_entries, names, out_dir, log=print, a
     path = os.path.join(out_dir, "us-5ca-{0}-{1}.csv".format(chamber, r5.slug(name)))
     signed, unsigned = r5.area_counts(divisions, entries)
     auto = r5.automatic_count([d["division_key"] for d in divisions], entries, automatic)
-    tally = r5.write_sheet(path, rows, r5.readings_line(signed, unsigned, name, auto))
+    footer = r5.readings_line(signed, unsigned, name, auto)
+    if any(r.get("speech_reading") for r in rows):
+        footer += " " + sp.READ_NOTE          # 23 October 2026, src/stance_pass.py
+    tally = r5.write_sheet(path, rows, footer)
     sitting = [r for r in rows if r["sitting"]]
     log("{0} {1}: {2} sitting (+{3} former), {4} with evidence, {5} cosponsoring, {6} placed; "
         "{7} roll call(s), readings {8} signed / {9} -> {10}".format(
