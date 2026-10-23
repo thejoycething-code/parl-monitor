@@ -268,31 +268,60 @@ VOTES = [
                                                    "--budget-seconds", B], 6000),
          hosts=("www.congreso.gob.gt",), refusals_to_close=1),
     # Needs code, blocked, excluded, none.
-    Plan("au", "votes", "needs-code", "OpenAustralia day files (documented), handbook API",
+    Plan("au", "votes", "ready", "OpenAustralia day files (documented), by Parliament and chamber",
          "2006-02",
-         "au_rollcalls.PARLIAMENTS lists the 46th-48th only; add the 43rd (2010-09-28), 44th "
-         "(2013-11-12) and 45th (2016-08-30) with their dates and FIRST_BILL_IDS. Never "
-         "aph.gov.au / parlinfo (WAF 403).", est_requests=4000,
+         "au_rollcalls.PARLIAMENTS now holds the 42nd to 45th. Every division with every vote. "
+         "Members from the handbook API's current Parliament only, so past members are named "
+         "from the day files. Never aph.gov.au or parlinfo (WAF 403).",
+         periods=tuple(
+             Period("{0}-{1}".format(parl, ch), s0, e0,
+                    ("tools/au_rollcalls.py", "--parliament", str(parl), "--chamber", ch,
+                     "--no-members", "--budget-seconds", B), 600)
+             for parl, s0, e0 in ((45, "2016-08-30", "2019-04-11"), (44, "2013-11-12", "2016-05-09"),
+                                  (43, "2010-09-28", "2013-08-05"), (42, "2008-02-12", "2010-07-19"))
+             for ch in ("house", "senate")),
          hosts=("data.openaustralia.org.au",)),
-    Plan("eu", "votes", "needs-code", "EP open data API (documented)", "2019",
-         "eu_rollcalls reads a lookback (LOOKBACK_DAYS = 60) and the 10th term's roster; it needs "
-         "a --since/--term. Roll-call positions before 2019 are in the EP's XML/PDF minutes, not "
-         "the API.", est_requests=6000, hosts=("data.europarl.europa.eu",)),
-    Plan("es", "votes", "needs-code", "Congreso de los Diputados open data", "2011",
-         "es_rollcalls.ROMAN starts at 14 (XIV, 2019); add IX-XIII and check the votaciones "
-         "files' layout for the X legislature (2011) on.", est_requests=20000,
+    Plan("eu", "votes", "ready", "EP open data API (documented): a year's sittings and their roll calls",
+         "2019",
+         "eu_rollcalls --year: every sitting of the year, the roll calls of the votes on our "
+         "ground, the roster of the year's term. Asked 23 October 2026: the API lists no "
+         "meetings for 2012 or 2018 (answered 500 for 2019 that day): before the 9th term the "
+         "roll calls are only in the EP's minutes, not the API.",
+         periods=years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y)], first=2019,
+                       last=int(TODAY[:4]) - 1, per=600),
+         hosts=("data.europarl.europa.eu",)),
+    Plan("es", "votes", "ready", "Congreso open data: votaciones day pages and vote files by legislature",
+         "2012-01-11",
+         "es_rollcalls.ROMAN now runs from the IX. Asked 23 October 2026: 194 voting days for "
+         "the X (from 11 January 2012), 96 for the XII; the IX (2008-2011) is tried last and its "
+         "first run says. Members: the active and departed lists the Congreso publishes now; "
+         "positions are stored under the printed name (no published deputy id).",
+         periods=terms("es_rollcalls.py", "--legislature",
+                       [(14, "2019-12-03", "2023-05-29", 4500), (13, "2019-05-21", "2019-09-24", 300),
+                        (12, "2016-07-19", "2019-03-05", 3000), (11, "2016-01-13", "2016-05-03", 200),
+                        (10, "2011-12-13", "2015-10-27", 6000), (9, "2008-04-01", "2011-09-27", 5000)]),
          hosts=("www.congreso.es",)),
-    Plan("be", "votes", "needs-code", "La Chambre plenary reports (CRI)", "1995",
-         "be_rollcalls' CRI_LIST has no legislature parameter (current only); members and "
-         "LISTDOC are parameterised. 2010 needs legislatures 52, 53, 54, 55.",
-         est_requests=6000, hosts=("www.lachambre.be",)),
+    Plan("be", "votes", "ready", "La Chambre plenary records (CRI) by legislature",
+         "2007",
+         "be_rollcalls lists an earlier legislature's sittings with legislat=N (asked 23 October "
+         "2026: 199 sittings of the 53rd). The record's layout before the 56th is untested: "
+         "a sitting it cannot parse is a gap, and the first run says. Crawl-delay 5 s.",
+         periods=terms("be_rollcalls.py", "--legislature",
+                       [(55, "2019-06-20", "2024-06-09", 1500), (54, "2014-06-19", "2019-05-26", 1500),
+                        (53, "2010-07-06", "2014-05-25", 1500), (52, "2007-06-28", "2010-05-06", 1200)]),
+         hosts=("www.lachambre.be",)),
     Plan("hr", "votes", "needs-code", "Sabor pages (robots.txt asked)", "2000",
          "hr_rollcalls.SAZIV_NODE = {11: ..., 10: ...}; the 6th-9th sazivi's node ids must be "
          "found (docs: 9th = 170).", est_requests=12000, hosts=("www.sabor.hr",)),
-    Plan("hu", "votes", "needs-code", "Országgyűlés W-API (token HU_WAPI_TOKEN)", "1990",
-         "hu_rollcalls.days_to_read clamps to TERM_START (term 43); the karzat mirror holds "
-         "every vote since 1990 but hu_karzat_backfill filters to the term. Terms 39-42 "
-         "(2010-2026) need the clamp lifted.", est_requests=30000,
+    Plan("hu", "votes", "ready", "Országgyűlés W-API (token HU_WAPI_TOKEN): a term's sitting days and votes",
+         "1990",
+         "hu_rollcalls --term N reads the term's sitting days (ulesnap) and each day's votes, "
+         "then positions as the budget allows (ours first). The token is read from ~/runner/env "
+         "and never printed.",
+         periods=terms("hu_rollcalls.py", "--term",
+                       [(42, "2022-05-02", "2026-05-08", 6000), (41, "2018-05-08", "2022-05-01", 6000),
+                        (40, "2014-05-06", "2018-05-07", 6000), (39, "2010-05-14", "2014-05-05", 6000),
+                        (38, "2006-05-16", "2010-05-13", 6000)]),
          hosts=("www.parlament.hu",)),
     Plan("mx", "votes", "needs-code", "SITL / Gaceta (GitHub-side: the hosts do not answer the UK)",
          "2009",

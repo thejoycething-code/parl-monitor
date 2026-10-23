@@ -88,7 +88,12 @@ THROTTLE_S = 1.0
 # within two weeks.
 REREAD_DAYS = 14
 HIDDEN_AREAS = (11,)   # migration: collated, never campaigned (repo-wide rule)
-ROMAN = {14: "XIV", 15: "XV", 16: "XVI", 17: "XVII", 18: "XVIII"}
+# IX-XIII for the history backfill (23 October 2026: Chris, "backfill
+# everyone back to 2010"). Asked live that day: the votaciones page lists 194
+# voting days for the X (11 January 2012 to 20 October 2015) and 96 for the
+# XII; the IX (2008-2011) is the oldest named here and its first run says.
+ROMAN = {9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "XIII", 14: "XIV", 15: "XV", 16: "XVI",
+         17: "XVII", 18: "XVIII"}
 
 
 # --- small helpers ------------------------------------------------------------

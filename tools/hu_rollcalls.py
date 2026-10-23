@@ -103,6 +103,21 @@ TERM_START = "2026-05-09"
 RECHECK_DAYS = 14         # sitting days re-read every run (late corrections)
 REFRESH_DAYS = 6          # a paper in progress is read again after this many days
 CURRENT_TERM = int(hu_wapi.TERM)   # 43; with TERM_START, moved when a new term begins
+# Earlier terms for the history backfill (23 October 2026: Chris, "backfill
+# everyone back to 2010"): --term N reads that term's sitting days (ulesnap
+# p_ckl=N) and their votes, day by day, between its first sitting and the
+# next term's. The W-API's szavazasok is asked by date, as for the current
+# term; the karzat mirror (tools/hu_karzat_backfill.py) stays the 43rd's.
+TERM_STARTS = {38: "2006-05-16", 39: "2010-05-14", 40: "2014-05-06", 41: "2018-05-08",
+               42: "2022-05-02", 43: TERM_START}
+
+
+def term_span(term):
+    """(first day, last day or None) of a term."""
+    start = TERM_STARTS[term]
+    nxt = TERM_STARTS.get(term + 1)
+    end = (datetime.date.fromisoformat(nxt) - datetime.timedelta(days=1)).isoformat() if nxt else None
+    return start, end
 MANDATES_S = 420          # at most this much of a run on members' records (step 1b)
 EMPTY_RETRY_DAYS = 7      # see mandates_queue
 BUDGET_S = 1200
@@ -497,7 +512,7 @@ def record_source(conn, today):
 
 # --- what to read -------------------------------------------------------------------
 
-def days_to_read(conn, today, since=None, sittings=None):
+def days_to_read(conn, today, since=None, sittings=None, floor=TERM_START, until=None):
     """The sitting days whose votes to (re)read: every day never read, the
     last RECHECK_DAYS days, and every day from `since`. Without the sitting
     days (ulesnap failed) every weekday since the last vote read is asked."""
@@ -508,13 +523,13 @@ def days_to_read(conn, today, since=None, sittings=None):
     if sittings:
         days = sorted(s["date"] for s in sittings if s["date"] <= today)
     else:
-        last = max(read, default=TERM_START)
+        last = max(read, default=floor)
         d, days = datetime.date.fromisoformat(min(last, recheck)), []
         while d.isoformat() <= today:
             if d.weekday() < 5:
                 days.append(d.isoformat())
             d += datetime.timedelta(days=1)
-    return [d for d in days if d >= TERM_START and (
+    return [d for d in days if d >= floor and (until is None or d <= until) and (
         (since and d >= since) or d >= recheck or d not in read)]
 
 
@@ -551,7 +566,7 @@ def details_queue(conn, today):
 
 # --- the run ----------------------------------------------------------------------
 
-def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None):
+def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None, term=None):
     """One collection. Returns a summary dict; never raises on a source failure."""
     s = {"members": 0, "mandates": 0, "mandate_rows": 0, "mandates_empty": [],
          "unknown_seats": set(), "unnumbered_terms": set(), "left_mandates": 0,
@@ -618,7 +633,7 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None):
             ", ".join(sorted(s["unnumbered_terms"]))))
     sittings = None
     if not s["blocked"]:
-        root = ask("ulesnap", p_ckl=hu_wapi.TERM)
+        root = ask("ulesnap", p_ckl=str(term) if term else hu_wapi.TERM)
         if root is not None:
             sittings = hu_wapi.parse_sittings(root)
             s["sittings"] = store_sittings(conn, sittings, today)
@@ -652,7 +667,8 @@ def run(conn, api, today, budget, tax, wl, since=None, log=print, limit=None):
                 gap("bizottsag: {0} of {1} committee(s) read; last run's seats kept".format(
                     n, len(listed_bodies)))
     izon = by_izon(conn)
-    for day in ([] if s["blocked"] else days_to_read(conn, today, since, sittings)):
+    floor, until = term_span(term) if term else (TERM_START, None)
+    for day in ([] if s["blocked"] else days_to_read(conn, today, since, sittings, floor, until)):
         root = ask("szavazasok", p_datum_tol=hu_wapi.api_date(day), p_datum_ig=hu_wapi.api_date(day))
         if root is None:
             if s["blocked"]:
@@ -804,6 +820,8 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
     ap.add_argument("--since", help="re-read every sitting day's votes from this ISO date")
     ap.add_argument("--limit", type=int, help="read at most this many votes' positions")
+    ap.add_argument("--term", type=int, choices=sorted(TERM_STARTS),
+                    help="an earlier term's sitting days and votes (the history backfill)")
     ap.add_argument("--reclassify", action="store_true")
     ap.add_argument("--summary", action="store_true", help="print the store's counts, offline")
     args = ap.parse_args(argv)
@@ -828,7 +846,7 @@ def main(argv=None):
         return 3
     started = time.monotonic()
     s = run(conn, api, today, drain.Budget(args.budget_seconds), tax, wl, since=args.since,
-            limit=args.limit)
+            limit=args.limit, term=args.term)
     print("hu-rollcalls: {members} member(s), {mandates} member record(s) read ({mandate_rows} "
           "mandate(s)), {sittings} sitting day(s), {days} day(s) of votes "
           "read ({votes} vote(s)), {papers} paper(s) listed, {committees} committee(s) "

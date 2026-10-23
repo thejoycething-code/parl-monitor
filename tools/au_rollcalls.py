@@ -85,6 +85,11 @@ CHAMBERS = (("house", "representatives"), ("senate", "senate"))
 # blocker vote audit's backfill (13 October 2026; Senate 15 June 2021).
 PARLIAMENTS = {46: ("2019-07-02", "2022-04-11"), 47: ("2022-07-26", "2025-03-28"),
                48: ("2025-07-22", None)}
+# The 42nd to 45th for the history backfill (23 October 2026: Chris,
+# "backfill everyone back to 2010"): OpenAustralia's day files go back to
+# February 2006 (docs/australia-scope.md); aph.gov.au is never asked.
+PARLIAMENTS.update({42: ("2008-02-12", "2010-07-19"), 43: ("2010-09-28", "2013-08-05"),
+                    44: ("2013-11-12", "2016-05-09"), 45: ("2016-08-30", "2019-04-11")})
 CURRENT_PARLIAMENT = 48
 # The lowest bill ID each Parliament can have introduced, by prefix. MEASURED
 # 9 October 2026, because OpenAustralia resolves some bill tags BY TITLE and
