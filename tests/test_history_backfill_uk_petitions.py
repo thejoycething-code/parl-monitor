@@ -49,5 +49,22 @@ class ArchiveTests(unittest.TestCase):
         self.assertTrue(all(u.startswith(up.ARCHIVE_PAGE.format("")) for u in urls))
 
 
+    def test_a_current_row_is_never_replaced(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        conn.row_factory = sqlite3.Row
+        conn.execute("INSERT INTO uk_petitions (petition_id, title, url, signatures, first_seen, "
+                     "last_seen) VALUES (1, 'Current one', 'https://petition.parliament.uk/petitions/1', "
+                     "99, '2026-10-20', '2026-10-20')")
+        client = Client([{"data": [row(1, "Ban abortion after 12 weeks")], "links": {"next": None}}])
+        tax = up.filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+        wl = up.filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+        sweep = up.Sweep(client, conn, tax, wl, datetime.date(2026, 10, 23), log=lambda *a: None)
+        self.assertEqual(sweep.archive(), (1, 0))
+        self.assertEqual(sweep.skipped_owned, 1)
+        got = conn.execute("SELECT title, url, signatures FROM uk_petitions").fetchall()
+        self.assertEqual([tuple(r) for r in got],
+                         [("Current one", "https://petition.parliament.uk/petitions/1", 99)])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -205,9 +205,17 @@ class Sweep:
             return out, False
         return out, True
 
+    def owned_by_current(self, pid):
+        """True when uk_petitions holds `pid` from the current site (its URL is
+        not the archive's): the archive never replaces it."""
+        row = self.conn.execute("SELECT url FROM uk_petitions WHERE petition_id = ?",
+                                (pid,)).fetchone()
+        return bool(row and row[0] and not str(row[0]).startswith(ARCHIVE_PAGE.format("")))
+
     def archive(self):
         """Every archived petition on our ground, stored with its archive URL.
         Returns (pages read, kept)."""
+        self.skipped_owned = 0
         url, pages, kept = ARCHIVE_API, 0, 0
         while url and pages < ARCHIVE_MAX_PAGES:
             if self.clock() > self.deadline:
@@ -227,7 +235,13 @@ class Sweep:
                 if p.id in self.excluded:
                     continue
                 r, ok = on_our_ground(self.tax, self.wl, p)
-                if ok:
+                if ok and self.owned_by_current(p.id):
+                    # Never replace a row the current reader owns (23 October
+                    # 2026): asked live that day, the archive's ids ran up to
+                    # 560,948 and the current Parliament's from 700,143, so
+                    # they should never meet; if they do, the current wins.
+                    self.skipped_owned += 1
+                elif ok:
                     store(self.conn, p, r, self.today_iso, url=ARCHIVE_PAGE.format(p.id))
                     kept += 1
             self.conn.commit()
@@ -326,8 +340,9 @@ def main(argv=None):
             sweep.gap("archive failed: {0}".format(str(exc)[:200]))
             pages, kept = 0, 0
         write_gaps(conn, today, sweep.gaps)
-        print("uk_petitions: archive, {0} page(s) read, {1} on our ground; {2} gap(s)".format(
-            pages, kept, len(sweep.gaps)))
+        print("uk_petitions: archive, {0} page(s) read, {1} on our ground ({2} left to the "
+              "current reader's row); {3} gap(s)".format(
+                  pages, kept, getattr(sweep, "skipped_owned", 0), len(sweep.gaps)))
         return (3 if pages else 1) if sweep.gaps else 0
     try:
         stats = sweep.run(full_closed=args.full_closed, settings=settings or {})
