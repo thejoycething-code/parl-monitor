@@ -2228,15 +2228,31 @@ def from_mx_store(conn, client, today, log=print, **_):
         if leg == latest:
             f = fold(n)
             by_name[f] = None if f in by_name else k
+    # A deputy who took the seat mid-term (a substitute, a special election)
+    # has the oath's day from the Gaceta's Proyecto de Acta (mx_seat_events,
+    # tools/mx_gaceta.py, 23 October 2026: Chris, 'Try everything here now'):
+    # that legislature's period is then DAY precision from the oath. The
+    # deputies sworn in with the legislature keep the term record.
+    oaths = {}
+    for key, day in _store_rows(conn, "SELECT member_key, MIN(effective) FROM mx_seat_events "
+                                      "WHERE event = 'protesta' AND member_key IS NOT NULL "
+                                      "AND effective IS NOT NULL GROUP BY member_key"):
+        oaths[key] = day
     periods = []
     for k, n, leg, party in rows:
         key = k if leg == latest else by_name.get(fold(n))
         if key:
+            if k in oaths:
+                periods.append(period(key, k, n, "Cámara de Diputados", "{0}".format(leg),
+                                      oaths[k], None, "day", None, party))
+                continue
             periods.append(period(key, k, n, "Cámara de Diputados", "{0}".format(leg), None,
                                   None, "term", None, party))
-    log("  mx: {0} term record(s) from the store".format(len(periods)))
+    log("  mx: {0} term record(s) from the store, {1} dated by the oath".format(
+        len(periods), sum(1 for k in oaths if any(p["member_ref"] == k for p in periods))))
     return {"mx-sitl": (periods, [], {
-        "covers": "the legislatures the store has read from SITL only; no seat dates",
+        "covers": "the legislatures the store has read from SITL; the day a deputy who took "
+                  "the seat mid-term was sworn in, from the Gaceta's actas",
         "covers_from": None})}
 
 

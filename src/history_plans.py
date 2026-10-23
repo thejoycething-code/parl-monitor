@@ -851,14 +851,27 @@ SPEECHES.append(
                                                            "--budget-seconds", B],
                        last=2023, per=1000),
          hosts=("www.congreso.es",), slow_hosts={"www.congreso.es": 3.0}))
-SPEECHES += [
-    Plan(cc, "speeches", "needs-code", src_, frm, note)
-    for cc, src_, frm, note in (
-        ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
-         "let programs read (OWNER_SCOPES): blocked, not code."),)
-]
-SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
-                                              p.history_from, p.note) for p in SPEECHES]
+# Slovakia (23 October 2026: Chris, 'Try everything here now'). The NR SR's
+# debate record and its transcript library are both on www.nrsr.sk (/web/,
+# /dl/), which the owner does not let programs read (OWNER_SCOPES); the
+# Czech side of the joint library (www.psp.cz/eknih/) links every term
+# after 2010 back to nrsr.sk. SloPal, a CC BY 4.0 corpus of the NR SR's
+# plenary transcripts 2001-2024 published on Hugging Face, is read instead,
+# from Hugging Face's dataset-viewer API: never from nrsr.sk.
+SPEECHES.append(
+    Plan("sk", "speeches", "ready",
+         "SloPal corpus (NaiveNeuron, CC BY 4.0) via Hugging Face's dataset-viewer API",
+         "2001",
+         "tools/sk_slopal.py: 330,183 speeches of 2001-2024 in 3,302 pages of 100, read in the "
+         "corpus's own order (not by date), the 2010-2024 speeches on our ground kept in "
+         "sk_speeches (speech_id slopal/<id>), resumable by page. Asked live on 23 October 2026: "
+         "3 pages, 146 speeches dated 2010-2024, 6 on our ground, about 5 s a page at the 3 s "
+         "pace. The current (9th) term is not in the corpus after 2024 and has no other route.",
+         periods=once("2010-2024", "2010-01-01",
+                      ["tools/sk_slopal.py", "--since", "2010-01-01", "--until", "2024-12-31",
+                       "--budget-seconds", B], 3302),
+         hosts=("datasets-server.huggingface.co", "huggingface.co"),
+         slow_hosts={"datasets-server.huggingface.co": 3.0}))
 # --- BILLS, COMMITTEES, SECONDARY LEGISLATION, PETITIONS, REGISTERS --------------------
 # Part (d). Most bills come with the votes: the collector reads the term's
 # bills (or items, dossiers, processes) beside its divisions. A register of

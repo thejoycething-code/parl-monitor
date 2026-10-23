@@ -1170,6 +1170,7 @@ AWAITING_FIRST_RUN.update({
                              "{1}; its tables fill on the step's first run"
                              .format(cc.upper(), "11 October 2026" if cc in ("hr", "sk")
                                      else "21 October 2026" if cc in ("it", "ar", "hu")
+                                     else "23 October 2026" if cc == "mx"
                                      else "10 October 2026"))
     for cc in _chamber.COUNTRIES})
 
@@ -1179,6 +1180,15 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 23 October 2026 (Chris, 'Try everything here now'): Mexico's seat changes
+    # from the Gaceta's actas (tools/mx_gaceta.py). An oath, a leave or a
+    # return comes every month or two (30 from October 2024 to October 2026),
+    # and only the actas of the walk's ten days are re-read, so the table can
+    # rightly stand still for months; the step's own health is the MX chamber
+    # heartbeat and mx_record_reads.
+    "mx_seat_events": "seat changes the Gaceta's actas narrate, every month or two; the "
+                      "tools/mx_gaceta.py step is watched by its MX chamber heartbeat and "
+                      "mx_record_reads",
     # 23 October 2026 (Chris, "backfill everyone back to 2010"): earlier
     # sessions' UK bills, written only by the by-hand history backfill
     # (tools/uk_bills_history.py), never by a scheduled job.

@@ -97,6 +97,11 @@ COUNTRIES = {
 }
 # Portugal's speeches joined its questions on 21 October 2026 (additive).
 COUNTRIES["pt"] = ("questions", "speeches")
+# Mexico's proposiciones con punto de acuerdo (23 October 2026: Chris, 'Try
+# everything here now'): the Gaceta's Anexo III, read on GitHub's runners by
+# tools/mx_gaceta.py, kind 'proposicion'. No speeches (the Diario de los
+# Debates is not read).
+COUNTRIES["mx"] = ("questions",)
 
 
 def heartbeat(cc):
@@ -519,6 +524,9 @@ QUESTION_KINDS = {
     # for the leaders), told apart from the Assemblée's in the edition's line.
     "senate written": "Written question (Sénat)", "senate oral": "Oral question (Sénat)",
     "senate government": "Question to the government (Sénat)",
+    # Mexico's (tools/mx_gaceta.py): a deputy's motion asking the Executive or
+    # another body to act or report, turned to a committee.
+    "proposicion": "Proposición con punto de acuerdo",
 }
 
 

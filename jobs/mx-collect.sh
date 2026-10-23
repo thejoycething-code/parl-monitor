@@ -47,6 +47,20 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/mx_reservas.py --budget-seconds 300 \
     || echo "  [gap] mx-reservas recorded gaps or failed; the next run retries"
 fi
+# The GitHub half widened (23 October 2026: Chris, 'Try everything here now';
+# tools/mx_gaceta.py, src/agendas/mx.py): one walk of the Gaceta's day issues
+# from tomorrow back ten days for the plenary's orden del día and the
+# committees' convocatorias (country_agenda), the proposiciones con punto de
+# acuerdo on our ground (mx_questions) and the seat changes the actas narrate
+# (mx_seat_events: oaths, leaves, returns); and, every 28 days, each sitting
+# deputy's SITL curricula (mx_profiles; 499 pages at one a second, its own
+# ten-minute budget). Before the length-of-service step, which reads the oaths.
+# About 50 requests a run besides the curricula. Exit 3 is gaps recorded;
+# never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/mx_gaceta.py --profiles --budget-seconds 300 --profile-budget-seconds 600 \
+    || echo "  [gap] mx-gaceta recorded gaps or failed; the next run retries"
+fi
 # Length of service (tools/member_service.py, src/member_service.py): every period each
 # member has sat, from the SITL legislatures already in the store, no fetch;
 # (the tool skips a read that is not due), before the profiles and vote pages read it.
