@@ -780,6 +780,11 @@ SPEECHES.append(
                        for leg, s0, e0 in ((55, "2019-06-20", "2024-06-09"), (54, "2014-06-19", "2019-05-26"),
                                  (53, "2010-07-06", "2014-05-25"), (52, "2007-06-28", "2010-05-06"))),
          hosts=("www.lachambre.be",)))
+SPEECHES.append(Plan(
+    "sp", "speeches", "with-votes", "read by another of sp's plans",
+    note="the votes plan's sp_divisions --year Y reads the year's plenary Official Report (one "
+         "fetch) and keeps every MSP's contribution on our ground in sp_events, "
+         "passage-matched, with the divisions."))
 SPEECHES += [
     Plan(cc, "speeches", "needs-code", src_, frm, note)
     for cc, src_, frm, note in (
@@ -790,9 +795,10 @@ SPEECHES += [
          "need their first ids and a resumable walk."),
         ("sk", "NR SR debate record", "1994", "Its pages are on /web/, which the owner does not "
          "let programs read (OWNER_SCOPES): blocked, not code."),
-        ("sp", "Holyrood Official Report", "1999", "No speech collector reads the Official "
-         "Report by year."),
-        ("ni", "AIMS Hansard", "2007", "ni_hansard reads amendment text, not speeches."),
+        ("ni", "AIMS Hansard (hansard.asmx, components by plenary date)", "2007",
+         "ni_hansard reads a sitting's components for amendment text only. A speech collector "
+         "needs a home first: NI has no speeches table (ni_items feeds the NI edition, and "
+         "chamber_store's tables are the country editions')."),
         ("es", "Diario de Sesiones", "1977", "No Spanish speech collector exists."))
 ]
 SPEECHES = [p if not (p.cc == "sk") else Plan("sk", "speeches", "blocked", p.source,
