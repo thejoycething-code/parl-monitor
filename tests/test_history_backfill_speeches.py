@@ -24,9 +24,14 @@ class SpeechPlanTests(unittest.TestCase):
         self.assertIn(br_chamber._br("2012-12-31"), url)
         self.assertNotIn(br_chamber._br("2026-10-23"), url)
 
-    def test_slovak_speeches_are_blocked_not_code(self):
+    def test_slovak_speeches_read_slopal_never_nrsr(self):
+        # 23 October 2026: Chris, 'Try everything here now'. The NR SR's own
+        # record stays unasked (OWNER_SCOPES); SloPal is read from Hugging Face.
         plans = history_plans.all_plans()
-        self.assertEqual(plans[("sk", "speeches")].status, "blocked")
+        plan = plans[("sk", "speeches")]
+        self.assertEqual(plan.status, "ready")
+        self.assertFalse(any("nrsr" in h for h in plan.hosts))
+        self.assertEqual(plan.periods[0].argv[0], "tools/sk_slopal.py")
         self.assertEqual(plans[("ar", "speeches")].blocked, (".hcdn.gob.ar",))
 
     def test_australia_debates_take_a_parliament(self):
