@@ -44,7 +44,12 @@ RESULTS = ("https://data.europarl.europa.eu/api/v2/meetings/{0}"
 EVENT = ("https://data.europarl.europa.eu/api/v2/events/{0}"
          "?format=application%2Fld%2Bjson")
 MEPS = ("https://data.europarl.europa.eu/api/v2/meps"
-        "?parliamentary-term=10&limit=1000&format=application%2Fld%2Bjson")
+        "?parliamentary-term={0}&limit=1000&format=application%2Fld%2Bjson")
+TERM = 10
+# The term a year's votes belong to, for the history backfill's --year
+# (23 October 2026: Chris, "backfill everyone back to 2010"). The API's
+# meetings start with the 9th term: asked that day, 2012 and 2018 listed none.
+TERM_FROM = {9: 2019, 10: 2024}
 LOOKBACK_DAYS = 60
 
 
@@ -53,9 +58,15 @@ def pid(uri):
     return str(uri).rsplit("/", 1)[-1]
 
 
-def refresh_roster(conn, client, today, log=print):
+def term_of(year):
+    """The parliamentary term sitting in `year`'s later months."""
+    return max([t for t, y in TERM_FROM.items() if y <= year] or [min(TERM_FROM)])
+
+
+def refresh_roster(conn, client, today, log=print, term=TERM):
     try:
-        reply = client.get_json(MEPS, "eu-rollcalls", "meps", archive=False)
+        reply = client.get_json(MEPS.format(term), "eu-rollcalls",
+                                "meps" if term == TERM else "meps-{0}".format(term), archive=False)
     except (FetchError, ValueError) as exc:
         log("  [gap] roster: {0}".format(exc))
         return 0
@@ -84,6 +95,15 @@ def past_sittings(client, today, days=None):
             d = m.get("activity_date")
             if d and start.isoformat() <= d <= today:
                 out.append((m["activity_id"], d))
+    return sorted(out, key=lambda x: x[1])
+
+
+def year_sittings(client, year, today):
+    """[(sitting id, date)] of every plenary meeting in `year`, to today."""
+    reply = client.get_json(MEETINGS.format(year), "eu-rollcalls",
+                            "meetings-{0}".format(year), archive=False)
+    out = [(m["activity_id"], m["activity_date"]) for m in reply.get("data") or []
+           if m.get("activity_date") and m["activity_date"] <= today]
     return sorted(out, key=lambda x: x[1])
 
 
@@ -404,9 +424,25 @@ def main():
     # recover it. A gap needs a wider window, the way the Westminster
     # backfills do.
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else LOOKBACK_DAYS
-    roster = refresh_roster(conn, client, today)
+    # --year Y: every sitting of a past year, with the roster of its term
+    # (the history backfill, 23 October 2026).
+    year = int(sys.argv[sys.argv.index("--year") + 1]) if "--year" in sys.argv else None
+    sittings = None
+    if year:
+        roster = refresh_roster(conn, client, today, term=term_of(year))
+        if term_of(year) != TERM:
+            roster += refresh_roster(conn, client, today)
+        try:
+            sittings = year_sittings(client, year, today)
+        except (FetchError, ValueError) as exc:
+            print("  [gap] eu-rollcalls meetings {0}: {1}".format(year, exc))
+            conn.close()
+            return 3
+        days = len(sittings)
+    else:
+        roster = refresh_roster(conn, client, today)
     seen, matched, gaps = pull(conn, client, today, days=days,
-                               refetch="--refetch" in sys.argv)
+                               refetch="--refetch" in sys.argv, sittings=sittings)
     print("eu-rollcalls: {0} MEPs on the roster; {1} plenary votes in {2} "
           "days, {3} on our ground, {4} gap(s).".format(
               roster, seen, days, matched, gaps))

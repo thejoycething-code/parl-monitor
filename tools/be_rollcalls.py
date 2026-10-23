@@ -105,6 +105,17 @@ CRAWL_DELAY_S = 5.0                 # robots.txt, measured 9 October 2026
 CURRENT_LEGISLATURE = 56            # elected 9 June 2024
 CRI_LIST = (HOST + "/kvvcr/showpage.cfm?section=/cricra&language=fr&cfm=dcricra.cfm"
             "?type=plen&cricra=cri&count=all")
+# An earlier legislature's plenary list (23 October 2026: Chris, "backfill
+# everyone back to 2010"): the same page with legislat=N, asked live that day
+# (199 sittings of the 53rd). The record's layout before the 56th is untested:
+# a sitting it cannot parse is a gap, as for the current one.
+CRI_LIST_LEGISLATURE = CRI_LIST + "&legislat={0}"
+
+
+def cri_list(legislature):
+    return CRI_LIST if legislature == CURRENT_LEGISLATURE else CRI_LIST_LEGISLATURE.format(legislature)
+
+
 CRIV = HOST + "/doc/PCRI/html/{0}/ip{1:03d}x.html"
 MEMBERS_CURRENT = HOST + "/kvvcr/showpage.cfm?section=/depute&language=fr&cfm=/site/wwwcfm/depute/cvlist54.cfm"
 MEMBERS_LEGISLATURE = (HOST + "/kvvcr/showpage.cfm?section=/depute&language=fr&cfm=cvlist54.cfm"
@@ -745,7 +756,10 @@ def store_sitting(conn, legislature, number, raw, parsed, today, index=None):
 def pull_sittings(conn, client, today, legislature=CURRENT_LEGISLATURE, budget=None,
                   limit=None, log=print):
     """Read every sitting not yet stored, and the newest REREAD_LAST again."""
-    listed = parse_sitting_list(decode(client.get_bytes(CRI_LIST, FEED, "cri-list")), legislature)
+    listed = parse_sitting_list(decode(client.get_bytes(
+        cri_list(legislature), FEED,
+        "cri-list" if legislature == CURRENT_LEGISLATURE else "cri-list-{0}".format(legislature))),
+        legislature)
     if not listed:
         raise ValueError("the plenary listing names no sitting of legislature {0}".format(legislature))
     stored = {n for (n,) in conn.execute("SELECT number FROM be_sittings WHERE legislature=?",
@@ -854,7 +868,7 @@ def main():
     today = datetime.date.today().isoformat()
     leg = args.legislature
     if args.dry_run:
-        listed = parse_sitting_list(decode(client.get_text(CRI_LIST, FEED, "dry-cri-list",
+        listed = parse_sitting_list(decode(client.get_text(cri_list(leg), FEED, "dry-cri-list",
                                                            archive=False)), leg)
         if not listed:
             print("be-rollcalls: NO SITTINGS LISTED for legislature {0}".format(leg))
