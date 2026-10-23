@@ -751,6 +751,7 @@ PERMISSIONS.
 | src/gov_doc_sources/nl.py ('ic') | repository.officiele-overheidspublicaties.nl (/wgk/) | KOOP's bulk repository | 404, no rules; asked every run | the Wetgevingskalender's daily event files and fiches |
 | src/pq_answers_de.py | dserver.bundestag.de (/btp/) | the Bundestag's open-data XML | 404, no rules; asked | the Plenarprotokoll XML DIP links (fundstelle.xml_url) |
 | src/pq_answers_at.py | www.parlament.gv.at (/dokument/XXVIII/NRSITZ/...html) | web pages | allowed for these paths | the Fragestunde's protocol fragments |
+| src/pq_answers_es.py (23 Oct 2026) | www.congreso.es (/es/busqueda-de-iniciativas mostrarDetalle record pages; /l15p/ registered question and reply PDFs) | web pages + PDFs | robots.txt disallows only some BOCG Serie B and recruitment PDFs; asked every run; paced 3 s | the written question's record page and the reply the BOCG Serie D lists for it; the Serie D issue itself is not downloaded |
 | src/pq_answers_hr.py | edoc.sabor.hr (/Views/ZastupnickoPitanjeView.aspx) | web pages | 404, no rules | the oral question's fonogram |
 | src/amendtext_it.py | dati.camera.it/sparql | API (exempt, as before) | - | now the fallback for motion texts |
 

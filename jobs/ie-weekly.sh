@@ -163,6 +163,15 @@ python3 tools/ie_5ca.py --all | tee "$LOG_DIR/ie-5ca.log" \
 python3 tools/member_intel.py ie | tee "$LOG_DIR/ie-member-intel.log" \
   || echo "  [gap] member-intel: ie not fully read; last run's rows kept"
 
+# Length of service (tools/member_service.py ie, src/member_service.fetch_ie; 23
+# October 2026: Chris, "Do whatever else is possible for parity"): every Dáil and
+# Seanad membership of each member, dated party spells, offices and committee
+# seats from the Oireachtas members API (one House a request, back to the first
+# membership of any member held; about 25 requests, every four weeks), before the
+# vote page reads it. A failure is a [gap] line; last run's rows stand.
+python3 tools/member_service.py ie | tee "$LOG_DIR/ie-member-service.log" \
+  || echo "  [gap] member-service: ie not fully read; last run's rows kept"
+
 # The vote page (partner_site/ie-votes.html) is no longer built here (23 October 2026: Chris, 'Move them onto the shared template'):
 # tools/make_country_votes.py writes it on the shared template
 # (src/older_vote_pages.py) at every deploy (jobs/deploy-tracker.sh) and in the

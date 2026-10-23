@@ -94,6 +94,10 @@ parliament's own open data, no key, no login, robots.txt respected):
       date of nomination, DAY precision) and, while the House refuses us,
       a DERIVED row per member from the store (src/ca_member_derived.py):
       see "DERIVED PRECISION" below.
+  ie  (23 October 2026) the Oireachtas members API, one House a request back
+      to the first membership of any member held: every Dáil and Seanad
+      membership (DAY precision), dated party spells, offices and committee
+      seats (fetch_ie). FULL_HISTORY (the Dáil since 1919).
   ec, sv, gt, co, uy  no source gives a member's service: nothing is said.
 
 WHAT A PROFILE OR PAGE MAY SAY, AND NOTHING MORE:
@@ -177,7 +181,7 @@ SCHEMA = (
         member_key  TEXT,
         member_ref  TEXT,
         name        TEXT,
-        kind        TEXT NOT NULL,      -- 'group' (fraktion, klub, club) | 'party'
+        kind        TEXT NOT NULL,      -- 'group' (fraktion, klub, club) | 'party'; Ireland also 'office', 'committee'
         party       TEXT NOT NULL,      -- verbatim
         party_ref   TEXT,               -- the label or id the vote record uses, where known
         start       TEXT NOT NULL,
@@ -2236,17 +2240,167 @@ def from_mx_store(conn, client, today, log=print, **_):
         "covers_from": None})}
 
 
+# Ireland (23 October 2026: Chris, "Do whatever else is possible for parity").
+# The Oireachtas members API (api.oireachtas.ie/v1/members, a documented open
+# API: robots_guard.DOCUMENTED_APIS) lists a House's members with, for that
+# House, the membership's dates, the represented constituency or panel, every
+# dated party spell, every dated office (Minister, Minister of State,
+# Ceann Comhairle, Taoiseach) and every dated committee seat. One House a
+# request: the current Dáil and Seanad, then each earlier one, newest first,
+# until a House ended before the first membership of any member the store
+# holds (the memberCode carries it: 'Micheál-Martin.D.1989-06-29'), so every
+# membership of every current member is read (about 25 requests, monthly).
+# Before 23 October the cards had only ie_members' latest start and end.
+# Periods: one per membership (DAY precision, chamber 'dail' or 'seanad',
+# term '34th Dáil'); spells: kind 'party' (dated), 'office' and 'committee'
+# (dated; read by spell_lines, never by the party-on-the-day logic, which
+# asks for kind 'group'). The Dáil is in the record from the 1st Dáil of
+# 1919 and the Seanad from 1938, so the source is FULL_HISTORY.
+IE_RECORD = "ie-oireachtas"
+FULL_HISTORY[IE_RECORD] = "1919"
+IE_API = "https://api.oireachtas.ie/v1/members?chamber={0}&house_no={1}&limit=500"
+IE_CHAMBERS = ("dail", "seanad")
+IE_CURRENT = {"dail": 34, "seanad": 27}
+CHAMBER_WORDS["ie"] = {"dail": "Dáil Éireann", "seanad": "Seanad Éireann"}
+
+
+def ie_first_day(code):
+    """'Micheál-Martin.D.1989-06-29' -> '1989-06-29' (the memberCode's date)."""
+    m = re.search(r"\.[DS]\.(\d{4}-\d{2}-\d{2})$", code or "")
+    return m.group(1) if m else None
+
+
+def _ie_committee_name(c):
+    names = [n for n in (c.get("committeeName") or []) if n.get("nameEn")]
+    names.sort(key=lambda n: ((n.get("dateRange") or {}).get("start") or ""))
+    return clean(names[-1]["nameEn"]) if names else None
+
+
+def parse_ie_house(reply, keep=None):
+    """(periods, spells, (earliest start, latest end or None)) from one House's
+    /v1/members reply; only members in `keep` when given."""
+    periods, spells, starts, ends = [], [], [], []
+    for r in (reply or {}).get("results") or []:
+        m = r.get("member") or {}
+        code = m.get("memberCode")
+        for ms_ in m.get("memberships") or []:
+            x = ms_.get("membership") or {}
+            rng = x.get("dateRange") or {}
+            starts.append(iso(rng.get("start")) or "")
+            ends.append(iso(rng.get("end")) if rng.get("end") else None)
+            if not code or (keep is not None and code not in keep):
+                continue
+            house = x.get("house") or {}
+            chamber = house.get("houseCode")
+            parties = sorted((p.get("party") or {} for p in x.get("parties") or []),
+                             key=lambda p: ((p.get("dateRange") or {}).get("start") or ""))
+            seat = ", ".join(clean((rp.get("represent") or {}).get("showAs"))
+                             for rp in x.get("represents") or [] if (rp.get("represent") or {}).get("showAs"))
+            periods.append(period(code, code, m.get("fullName"), chamber, house.get("showAs"),
+                                  rng.get("start"), rng.get("end"), "day",
+                                  parties[-1].get("showAs") if parties else None, None, seat or None))
+            for p in parties:
+                d = p.get("dateRange") or {}
+                if p.get("showAs") and d.get("start"):
+                    spells.append(spell(code, code, m.get("fullName"), "party", p["showAs"],
+                                        p.get("partyCode"), d.get("start"), d.get("end")))
+            for o in x.get("offices") or []:
+                o = o.get("office") or {}
+                d = o.get("dateRange") or {}
+                name = (o.get("officeName") or {}).get("showAs")
+                if name and d.get("start"):
+                    spells.append(spell(code, code, m.get("fullName"), "office", name, None,
+                                        d.get("start"), d.get("end")))
+            for c in x.get("committees") or []:
+                d = c.get("memberDateRange") or {}
+                name = _ie_committee_name(c)
+                if name and d.get("start"):
+                    spells.append(spell(code, code, m.get("fullName"), "committee", name,
+                                        str(c.get("committeeID") or "") or None, d.get("start"),
+                                        d.get("end")))
+    bounds = (min((s for s in starts if s), default=None),
+              None if not ends or any(e is None for e in ends) else max(ends))
+    return periods, spells, bounds
+
+
+def fetch_ie(conn, client, today, log=print, **_):
+    keep = keys(conn, "SELECT member_code FROM ie_members")
+    firsts = [d for d in (ie_first_day(k) for k in keep) if d]
+    floor = min(firsts) if firsts else None
+    current = dict(IE_CURRENT)
+    for house, no in _store_rows(conn, "SELECT house, MAX(house_no) FROM ie_members GROUP BY house"):
+        if house in current and no:
+            current[house] = max(current[house], int(no))
+    periods, spells, asked = [], [], 0
+    for chamber in IE_CHAMBERS:
+        n = current[chamber]
+        while n >= 1:
+            reply = client.get_json(IE_API.format(chamber, n), FEED, "ie-members-{0}-{1}".format(chamber, n))
+            asked += 1
+            ps, ss, (_first, last_end) = parse_ie_house(reply, keep)
+            periods += ps
+            spells += ss
+            # Every House before this one ended before any member we hold first sat.
+            if floor and last_end and last_end < floor:
+                break
+            n -= 1
+    log("  ie: {0} membership(s), {1} party, {2} office and {3} committee spell(s) of {4} member(s); "
+        "{5} House listing(s) read".format(
+            len(periods), sum(1 for x in spells if x["kind"] == "party"),
+            sum(1 for x in spells if x["kind"] == "office"),
+            sum(1 for x in spells if x["kind"] == "committee"),
+            len({p["member_key"] for p in periods}), asked))
+    return {IE_RECORD: (periods, spells, {
+        "covers": "every Dáil and Seanad membership of each member, with dated party spells, offices "
+                  "and committee seats, from the Oireachtas members API (the Dáil since 1919, the "
+                  "Seanad since 1938)", "covers_from": None})}
+
+
+def spell_lines(s, today, limit=8):
+    """The profile's lines for the dated party, office and committee spells
+    a source gives beyond the periods (Ireland, 23 October 2026), Markdown
+    bold kept; [] when there are none. Newest first, `limit` of each."""
+    out = []
+
+    def when(a, b):
+        if not b or b >= today:
+            return "from {0}".format(long_date(a))
+        return "{0} to {1}".format(long_date(a), long_date(b))
+    parties = []
+    for p, a, b in merged_spells(s.spells, kind="party"):
+        # One party across a dissolution is one line: the gap is the
+        # Houses', not the member's party.
+        if parties and parties[-1][0] == p:
+            parties[-1][2] = None if b is None or parties[-1][2] is None else max(b, parties[-1][2])
+            continue
+        parties.append([p, a, b])
+    if parties:
+        items = ["{0} ({1})".format(p, when(a, b)) for p, a, b in reversed(parties)]
+        out.append("**Party:** {0}".format("; ".join(items[:limit]) + (
+            "; and {0} earlier".format(len(items) - limit) if len(items) > limit else "")))
+    for kind, label in (("office", "Offices"), ("committee", "Committees")):
+        got = merged_spells(s.spells, kind=kind)
+        if kind == "committee":
+            got = [g for g in got if not g[2] or g[2] >= today] or got[-limit:]
+        if not got:
+            continue
+        items = ["{0} ({1})".format(p, when(a, b)) for p, a, b in sorted(got, key=lambda g: g[1], reverse=True)]
+        out.append("**{0}:** {1}".format(label, "; ".join(items[:limit]) + (
+            "; and {0} more".format(len(items) - limit) if len(items) > limit else "")))
+    return out
+
+
 FETCHERS = {"ch": fetch_ch, "nl": fetch_nl, "fr": fetch_fr, "at": fetch_at, "pt": fetch_pt,
             "it": fetch_it, "es": fetch_es, "pl": fetch_pl, "br": fetch_br, "sk": fetch_sk,
             "hr": fetch_hr, "be": fetch_be, "cl": from_cl_store, "hu": from_hu_store,
             "ar": from_ar_store, "pe": from_pe_store, "do": from_do_store, "mx": from_mx_store,
-            "ca": fetch_ca, "us": fetch_us, "eu": fetch_eu}
+            "ca": fetch_ca, "us": fetch_us, "eu": fetch_eu, "ie": fetch_ie}
 COUNTRIES = tuple(FETCHERS)
 # How often each country's source is re-read: weekly where it is one or two
 # requests, monthly where it is a request a member or a dozen large files.
 STALE_DAYS = {"ch": 7, "nl": 7, "cl": 7, "hu": 7, "ar": 7, "pe": 7, "do": 7, "mx": 7,
               "fr": 28, "at": 28, "pt": 28, "it": 28, "es": 28, "pl": 28, "br": 28,
-              "sk": 28, "hr": 28, "be": 28, "ca": 7, "us": 7, "eu": 28}
+              "sk": 28, "hr": 28, "be": 28, "ca": 7, "us": 7, "eu": 28, "ie": 28}
 # Per-member sources take a time budget (seconds); members not reached keep
 # last run's rows.
 BUDGET = {"at": 900, "br": 1500, "ca": 600, "eu": 1200, "hr": 400}

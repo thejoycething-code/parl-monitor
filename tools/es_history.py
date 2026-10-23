@@ -40,7 +40,9 @@ our ground and refreshing the status of what it sees. It marks no page as
 read (the newest pages shift every week). The whole legislature stays the
 backfill's (--questions without --recent, by hand on the Mini). The
 government's answers are BOCG Serie D PDFs reached only through each
-question's own record page; they are not read (a recorded gap).
+question's own record page; src/pq_answers_es.py reads them (tools/pq_answers.py
+--cc es, the weekly's next step; 23 October 2026: Chris, "Do whatever else is
+possible for parity").
 
 Paced at ES_PACE_S (3 s) between requests here, whatever the client's
 throttle; resumable by es_hist_reads (a legislature's pages read, a day

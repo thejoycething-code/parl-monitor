@@ -19,6 +19,9 @@ the monitors), in this order:
     FURTHER AFIELD (the next Monday to eight weeks on), When | Where | What |
     Issue, every row tagged with its country and where it happens
     ("COLOMBIA GOVT", "HONDURAS CONGRESO");
+  * SITTING THIS WEEK (23 October 2026: Chris, "Do whatever else is possible
+    for parity"): one line per chamber from the sittings sources the store
+    holds (sitting_line below), as the other editions' line;
   * REFERENCE: This month, the country sections, Venezuela, Nicaragua and
     Coverage, demoted one level, with the countdown's coverage lines at the
     head of Coverage.
@@ -147,16 +150,111 @@ def timeline(conn, today, config_dir=None, dropped=None, ccs=None):
     return rows
 
 
+# --- the sitting-days line (23 October 2026) ---------------------------------------
+#
+# Chris, 23 October 2026: "Do whatever else is possible for parity". The UK's
+# and the country editions' "Sitting this week" line, for the Latam monitor,
+# from what the store already holds and only that: the shared agenda of the
+# countries with an agenda module (Colombia's Cámara and Senate, Chile's
+# Cámara sittings 'Citada', Peru's two chambers' and the Dominican Cámara's
+# orders of the day: src/country_countdown.sitting_line, per chamber), the
+# Panamanian Asamblea's orders of the day (pa_agenda: one per plenary sitting,
+# dated) and Honduras's sessions (hn_sessions, the Congress's own schedule).
+# A country whose source has not been read is left out of the line and named
+# in `missing`; nothing is inferred from a past sitting pattern.
+
+def _table(conn, name):
+    return ccd._table(conn, name)
+
+
+SITTING_ORDER = ("co", "cl", "pe", "do", "pa", "hn")
+
+
+def _pa_line(conn, ws, we):
+    if not _table(conn, "pa_agenda"):
+        return None
+    got = ccd._select(conn, "pa_agenda", ("date", "last_seen"), "WHERE date IS NOT NULL")
+    if not got:
+        return None
+    import datetime
+    week = sorted({g["date"][:10] for g in got if ws.isoformat() <= g["date"][:10] <= we.isoformat()})
+    if week:
+        return "Asamblea sitting (plenary {0})".format(
+            ccd._days_text([datetime.date.fromisoformat(d) for d in week]))
+    latest = max(g["date"][:10] for g in got)
+    return "Asamblea: no order of the day posted for this week yet (latest {0})".format(
+        cd.day_label(latest))
+
+
+def _hn_line(conn, ws, we):
+    if not _table(conn, "hn_sessions"):
+        return None
+    got = ccd._select(conn, "hn_sessions", ("list_name", "schedule", "last_seen"), "WHERE schedule IS NOT NULL")
+    if not got:
+        return None
+    import datetime
+    week = [g for g in got if ws.isoformat() <= g["schedule"][:10] <= we.isoformat()]
+    plen = [datetime.date.fromisoformat(g["schedule"][:10]) for g in week
+            if (g["list_name"] or "").strip().lower().startswith("plenari")]
+    other = [datetime.date.fromisoformat(g["schedule"][:10]) for g in week
+             if not (g["list_name"] or "").strip().lower().startswith("plenari")]
+    if plen:
+        return "Congreso sitting (plenary {0})".format(ccd._days_text(plen))
+    later = sorted(g["schedule"][:10] for g in got if g["schedule"][:10] > we.isoformat()
+                   and (g["list_name"] or "").strip().lower().startswith("plenari"))
+    text = "Congreso: no plenary on the published schedule this week"
+    if other:
+        text += " (committees meeting {0})".format(ccd._days_text(other))
+    if later:
+        text += ", next plenary {0}".format(cd.day_label(later[0]))
+    else:
+        latest = max(g["schedule"][:10] for g in got)
+        read = max((g["last_seen"] or "")[:10] for g in got)
+        if latest < ws.isoformat():
+            text += " (latest session {0}{1})".format(
+                cd.day_label(latest), ", schedule read {0}".format(cd.day_label(read)) if read else "")
+    return text
+
+
+def sitting_line(conn, today, ccs=None):
+    """(line, missing): who sits this week across the Latam countries whose
+    store holds a forward sitting source, each part led by the country's
+    name ('Chile, Cámara sitting (plenary Mon 26, Tue 27 and Wed 28 Oct)')."""
+    import types
+    ws, we, _fs, _he = ccd.windows(today)
+    want = [cc for cc in SITTING_ORDER if cc in (ccs or latam.COLLECTED)]
+    parts, missing = [], []
+    for cc in want:
+        name = latam.NAMES.get(cc, cc)
+        if cc == "pa":
+            got = _pa_line(conn, ws, we)
+        elif cc == "hn":
+            got = _hn_line(conn, ws, we)
+        else:
+            line, miss = ccd.sitting_line(conn, types.SimpleNamespace(cc=cc), today)
+            got = None if (miss and not line) else line
+            if not got and miss:
+                missing.append("{0}: {1}".format(name, "; ".join(miss)))
+                continue
+        if got:
+            parts += ["{0}, {1}".format(name, p) for p in got.split(" · ")]
+        else:
+            missing.append("{0}: its sittings source has not been read".format(name))
+    return (" · ".join(parts) if parts else None), missing
+
+
 def build(conn, today, config_dir=None):
     """{rows, big, line, missing, gone, wl, run}: the shape
-    src/monitor_countdown.assemble and dm_lines read. No sitting-days line:
-    no Latam source publishes a sitting calendar we read."""
+    src/monitor_countdown.assemble and dm_lines read. The sitting-days line
+    (23 October 2026) is sitting_line's, from the sittings sources the store
+    holds."""
     gone = []
     rows = timeline(conn, today, config_dir, gone)
     # No Context line from a recorded vote: the eleven stores keep no shared
     # bill key for a consultation or a session point; the judge's why-line shows.
     big = sorted((r for r in rows if r.big), key=lambda r: r.sort_key())
-    return {"rows": rows, "big": big, "line": None, "missing": [], "gone": gone, "wl": {},
+    line, missing = sitting_line(conn, today)
+    return {"rows": rows, "big": big, "line": line, "missing": missing, "gone": gone, "wl": {},
             "run": None}
 
 

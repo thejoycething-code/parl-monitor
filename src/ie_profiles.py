@@ -61,6 +61,13 @@ COMPACT VOTES. Positions are one string per division, one character per member
 in `members` order: Y Ta, N Nil, A Staon (a recorded abstention), O any other
 recorded answer, '.' not on that division.
 
+LENGTH OF SERVICE (23 October 2026: Chris, "Do whatever else is possible for
+parity"): `service` carries each member's lines from src/member_service.py:
+every Dáil and Seanad membership, first elected, terms and years served,
+dated party spells, offices and committee seats, from the Oireachtas members
+API (tools/member_service.py ie), where the page had only ie_members' latest
+start and end.
+
 DECLARED INTERESTS AND THE PARTY LINE (additive, 19 October 2026, branch
 country-member-records): `interests` carries each member's entries in the
 Register of Members' Interests (src/member_registers.py, mi_interests source
@@ -320,6 +327,7 @@ def build(conn, entries, bill_entries, area_names, placements=None, today=None):
         "speeches": speeches,
         "placements": out_place,
         "interests": interests,
+        "service": member_service(conn, index, today),
         "readings": {"divisions_signed": sum(1 for d in out_divs if d["reading"] == "signed"),
                      "divisions_awaiting": sum(1 for d in out_divs
                                                if d["reading"] == "awaiting sign-off"),
@@ -334,6 +342,24 @@ def derived_against(rows):
     party is the one the vote record names."""
     from src import party_line as pl
     return sorted(pl.against(rows, lambda c: {"Y": "yea", "N": "nay"}.get(c)))
+
+
+def member_service(conn, index, today):
+    """{memberCode: [line]} of each member's service (23 October 2026: Chris,
+    'Do whatever else is possible for parity'): src/member_service.lines over
+    every Dáil and Seanad membership the Oireachtas members API gives
+    (tools/member_service.py ie), and spell_lines for the dated party spells,
+    offices and committee seats, Markdown bold kept for the page to render.
+    {} when the store has no Irish service rows yet."""
+    from src import member_service as ms
+    try:
+        svc = ms.load(conn, "ie")
+    except Exception:                                   # noqa: BLE001 - an old store
+        return {}
+    if not svc:
+        return {}
+    return {k: ms.lines("ie", s, svc["covers"], today) + ms.spell_lines(s, today)
+            for k, s in svc["by_key"].items() if k in index}
 
 
 def member_interests(conn, index):

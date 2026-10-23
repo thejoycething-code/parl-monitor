@@ -124,6 +124,17 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   python3 tools/es_history.py --questions --legislature 15 --recent 35 \
     --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || echo "  [gap] es-questions recorded gaps or failed; the next run retries"
+  # The Government's answers to those questions (23 October 2026: Chris, "Do
+  # whatever else is possible for parity"; tools/pq_answers.py,
+  # src/pq_answers_es.py): each question's record page on www.congreso.es and
+  # the reply the BOCG Serie D lists for it, 3 s a request, newest first, at
+  # most five minutes; the rest next week. Exit 3 is gaps recorded.
+  r=0
+  python3 tools/pq_answers.py --cc es --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] es-pq-answers exited $r; last week's reads stand"
+  fi
 fi
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
