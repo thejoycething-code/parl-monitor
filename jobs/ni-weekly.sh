@@ -32,6 +32,12 @@ python3 tools/dg_consultations.py --nation ni || rc=1
 python3 tools/devolved_score.py --nation ni --apply || rc=1
 python3 tools/devolved_5ca.py --nation ni || rc=1
 python3 tools/make_country_votes.py --country ni || rc=1
+# Secondary legislation (23 October 2026: Chris, "source the data where we
+# are short"): the Northern Ireland Statutory Rules on our ground from legislation.gov.uk
+# with their making, laying and coming into force (tools/secondary_leg_step.sh,
+# src/secondary_leg_sources/ni.py), for the UK edition's devolved section.
+# Never fatal: a source that failed is a [gap] line and a gaps row.
+bash tools/secondary_leg_step.sh ni
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1

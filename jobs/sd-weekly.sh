@@ -33,6 +33,12 @@ python3 tools/dv_petitions.py --nation wales || rc=1
 python3 tools/devolved_score.py --nation wales --apply || rc=1
 python3 tools/devolved_5ca.py --nation wales || rc=1
 python3 tools/make_country_votes.py --country sd || rc=1
+# Secondary legislation (23 October 2026: Chris, "source the data where we
+# are short"): the Welsh Statutory Instruments on our ground from legislation.gov.uk
+# with their making, laying and coming into force (tools/secondary_leg_step.sh,
+# src/secondary_leg_sources/sd.py), for the UK edition's devolved section.
+# Never fatal: a source that failed is a [gap] line and a gaps row.
+bash tools/secondary_leg_step.sh sd
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1

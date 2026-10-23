@@ -1188,8 +1188,11 @@ EXEMPT = {
                    "cadence: its progress is ni_speech_reads and history_backfill_progress",
     "ni_speech_reads": "the sittings tools/ni_speeches.py has read (by-hand history backfill); "
                        "no cadence",
-    "es_hist_questions": "written only by the by-hand history backfill (tools/es_history.py); no "
-                         "cadence",
+    # 23 October 2026 (Chris, "source the data where we are short"): also
+    # the Spanish weekly's questions step (es_history.py --recent), which
+    # keeps only questions on our ground: a week may add none.
+    "es_hist_questions": "the Spanish weekly's questions step and the by-hand history backfill "
+                         "(tools/es_history.py) keep only questions on our ground; no cadence",
     "es_hist_interventions": "written only by the by-hand history backfill (tools/es_history.py); "
                              "no cadence",
     "es_hist_reads": "what tools/es_history.py has read (by-hand history backfill); no cadence",

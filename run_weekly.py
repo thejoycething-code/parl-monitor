@@ -1250,6 +1250,29 @@ def devolved_from_store(conn, week_commencing, days=30, hidden=(11,), cap=6):
                 "result": (r["result"] or "?")[:40]})
     out["divisions"].sort(key=lambda v: v["dated"], reverse=True)
     out["divisions"] = out["divisions"][:cap]
+
+    # Secondary legislation (23 October 2026: Chris, "source the data where
+    # we are short"): the SSIs, WSIs and NI Statutory Rules on our ground in
+    # sec_leg (src/secondary_leg_sources/sp.py, sd.py, ni.py, legislation.gov.uk),
+    # those that moved in the last week first, then those still live, each
+    # with its procedure (the instrument's own words) and its status read
+    # from its recorded steps, as Westminster's SIs sit in the edition.
+    out["secleg"] = []
+    try:
+        from src import secondary_leg
+        until = week_commencing
+        week_ago = (datetime.date.fromisoformat(week_commencing)
+                    - datetime.timedelta(days=7)).isoformat()
+        for cc, where in (("sp", "Holyrood"), ("sd", "Senedd"), ("ni", "NI Assembly")):
+            # a year, not secondary_leg.LIVE_DAYS: the devolved
+            # instruments are few (ten in the year to 23 October 2026)
+            for r in secondary_leg.board_rows(conn, cc, week_ago, until, limit=cap, live_days=365):
+                out["secleg"].append({"title": secondary_leg.no_dash(r["title"]), "url": r.get("url"),
+                                      "where": where, "procedure": secondary_leg.no_dash(r.get("procedure")),
+                                      "status": r.get("status"), "moved": bool(r.get("in_window"))})
+    except Exception:                                   # noqa: BLE001 - never costs the edition
+        out["secleg"] = []
+    out["secleg"] = out["secleg"][:cap * 2]
     return out
 
 
