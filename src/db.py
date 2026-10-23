@@ -8,6 +8,7 @@ digest". The schema below is the handoff section 5 model verbatim, with
 
 from __future__ import annotations
 
+import os
 import sqlite3
 
 SCHEMA = """
@@ -2504,6 +2505,30 @@ def _migrate_gaps(conn):
                  "ON gaps (edition, feed, detail)")
     conn.commit()
     return max(removed, 0)
+
+
+# A STEP heartbeat (source_runs, tools/coverage.py) says the weekly's step
+# ran. A history backfill runs the same collectors for past periods
+# (tools/history_backfill.py sets PM_BACKFILL=1 for them, 23 October 2026:
+# Chris, "backfill everyone back to 2010"), and its run must not stamp the
+# weekly's heartbeat: a backfill would mask a dead weekly. Every step
+# heartbeat goes through here.
+BACKFILL_ENV = "PM_BACKFILL"
+
+
+def backfill_run():
+    """True inside a history backfill run (PM_BACKFILL=1)."""
+    return os.environ.get(BACKFILL_ENV) == "1"
+
+
+def step_heartbeat(conn, source, last_run, note):
+    """Stamp `source`'s step heartbeat in source_runs, unless this is a
+    history backfill run. True when stamped."""
+    if backfill_run():
+        return False
+    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
+                 "VALUES (?,?,?,?)", (source, last_run, os.environ.get("GITHUB_RUN_ID"), note))
+    return True
 
 
 def init_db(conn):

@@ -805,9 +805,8 @@ def read_michigan(conn, client, tax, wl, today, budget, max_bills=MI_MAX_BILLS, 
 # --- the run ----------------------------------------------------------------------
 
 def stamp_heartbeat(conn, today):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (HEARTBEAT, today, os.environ.get("GITHUB_RUN_ID"),
-                                      "step heartbeat: tools/us_states_github.py"))
+    db.step_heartbeat(conn, HEARTBEAT, today,
+                      "step heartbeat: tools/us_states_github.py")
     conn.commit()
 
 

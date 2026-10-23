@@ -486,8 +486,8 @@ def read_state(conn, cc, doc_id):
 
 def stamp(conn, heartbeat, today, note):
     """A STEP heartbeat in source_runs (tools/coverage.py AWAITING_FIRST_RUN)."""
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) "
-                 "VALUES (?,?,?,?)", (heartbeat, today, os.environ.get("GITHUB_RUN_ID"), note))
+    from src import db
+    db.step_heartbeat(conn, heartbeat, today, note)
 
 
 def gap(conn, feed, detail, log=print):

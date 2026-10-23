@@ -96,9 +96,8 @@ def reader_for(prov):
 
 
 def stamp(conn, today=None):
-    conn.execute("INSERT OR REPLACE INTO source_runs (source, last_run, run_id, note) VALUES (?,?,?,?)",
-                 (HEARTBEAT, (today or datetime.date.today()).isoformat(), os.environ.get("GITHUB_RUN_ID"),
-                  "step heartbeat: tools/prov_speeches.py"))
+    db.step_heartbeat(conn, HEARTBEAT, (today or datetime.date.today()).isoformat(),
+                      "step heartbeat: tools/prov_speeches.py")
 
 
 def run(conn, client, prov, session=None, since=None, until=None, limit=None,

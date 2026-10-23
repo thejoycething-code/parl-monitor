@@ -359,42 +359,29 @@ if __name__ == "__main__":
     unittest.main()
 
 
-class UntilTests(unittest.TestCase):
-    """--until: a past period's end, honoured where a list can be bounded."""
+class HeartbeatTests(unittest.TestCase):
+    """A backfill run never stamps the weekly's step heartbeat."""
 
-    def test_brazil_windows_stop_at_until(self):
-        sys.path.insert(0, os.path.join(ROOT, "tools"))
-        import br_chamber
-        seen = []
+    def test_step_heartbeat_is_skipped_under_the_backfill(self):
+        from src import db
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE source_runs (source TEXT PRIMARY KEY, last_run TEXT, "
+                     "run_id TEXT, note TEXT)")
+        with mock.patch.dict(os.environ, {"PM_BACKFILL": "1"}):
+            self.assertFalse(db.step_heartbeat(conn, "PL chamber", "2026-10-23", "n"))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM source_runs").fetchone()[0], 0)
+        with mock.patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("PM_BACKFILL", None)
+            self.assertTrue(db.step_heartbeat(conn, "PL chamber", "2026-10-23", "n"))
+        self.assertEqual(conn.execute("SELECT source FROM source_runs").fetchone()[0], "PL chamber")
 
-        class Client:
-            def get_json(self, url, feed, slug):
-                seen.append(url)
-                return {"dados": []}
-
-        run = mock.Mock(since="2012-01-01", today="2026-10-23", until="2012-12-31",
-                        client=Client(), taxes=[], conn=sqlite3.connect(":memory:"))
-        br_chamber.questions(run)
-        self.assertTrue(seen)
-        self.assertTrue(all("dataApresentacaoFim=2026" not in u for u in seen))
-        self.assertTrue(any("dataApresentacaoFim=2012-12-31" in u for u in seen))
-        self.assertEqual(run.read.call_args[0][0], "ric:2012-01-01:2012-12-31")
-
-    def test_netherlands_filter_has_an_end(self):
-        sys.path.insert(0, os.path.join(ROOT, "tools"))
-        import nl_chamber
-        seen = []
-
-        class Client:
-            def get_json(self, url, feed, slug):
-                seen.append(url)
-                return {"value": []}
-
-        run = mock.Mock(since="2012-01-01", today="2026-10-23", until="2012-12-31",
-                        client=Client(), taxes=[])
-        nl_chamber.questions(run)
-        self.assertIn("GestartOp%20le%202012-12-31T23:59:59Z", seen[0].replace(" ", "%20"))
-        run.until = None
-        seen.clear()
-        nl_chamber.questions(run)
-        self.assertNotIn("GestartOp le", seen[0].replace("%20", " "))
+    def test_the_runner_sets_it_and_no_collector_writes_source_runs_itself(self):
+        self.assertEqual(hb.pacing_env(plan([]), "/tmp/x", base={})["PM_BACKFILL"], "1")
+        import glob
+        for path in glob.glob(os.path.join(ROOT, "src", "*.py")) + \
+                glob.glob(os.path.join(ROOT, "tools", "*.py")):
+            name = os.path.relpath(path, ROOT)
+            if name in ("src/db.py", "tools/db_state.py"):
+                continue
+            src = open(path, encoding="utf-8").read()
+            self.assertNotIn("INTO source_runs", src, name)

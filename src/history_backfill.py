@@ -231,6 +231,8 @@ def pacing_env(plan, counts_file, cap=HOST_CAP_DEFAULT, base=None):
     env["PM_HOST_COUNTS"] = counts_file
     env["PM_REFUSALS_TO_CLOSE"] = str(plan.refusals_to_close)
     env["PYTHONUNBUFFERED"] = "1"
+    # The collectors leave the weekly's step heartbeat alone (src/db.step_heartbeat).
+    env["PM_BACKFILL"] = "1"
     return env
 
 
