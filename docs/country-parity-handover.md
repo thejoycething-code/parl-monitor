@@ -2446,6 +2446,25 @@ them); `brew install jbig2dec` on the Mini; the Moniteur permission email
 (ask for /eli/arrete/YYYY/MM). KOOP's SRU (repository.overheid.nl/sru) is
 documented but `Disallow: /`: list it only if Chris decides to.
 
+## Registers of interests: the short editions (23 October 2026, branch `tier2-registers`)
+
+Chris, 23 October 2026: "Try and source the data where we are short."
+Every edition's register cell was checked again against the code (the
+21 October audit predates #349, which added HU, HR and CL).
+
+| Edition | Before | After | Source, or why not |
+|---|---|---|---|
+| AT | blocked ("licence") | **built** | The licence (AT5) was meineabgeordneten.at's. The Parliament prints the register itself: the § 9 BezBegrBVG lists (Unv-Transparenz-G § 6: leading positions in companies, other paid activities, leading honorary positions, yearly income category) for the Nationalrat and the Bundesrat, each one page served as JSON with `?json=TRUE`; two requests a week, `src/member_registers.py fetch_at`, source `at-unvtrans`, a step of `jobs/at-weekly.sh` through `tools/member_intel.py at`. 23 Oct: 1,574 items of 181 NR members, 629 of 60 BR members |
+| EU, BE, BR, AR | partial (0 rows: weekly ran before #321) | wired | already steps of their weeklies (`tools/member_intel.py eu/be/br/ar`); rows arrive with the next Mini run |
+| HU, HR, CL | none | built (#349) | as #349 |
+| ES | none | NA until the new Cortes | dissolved 5 Oct (RD 806/2026); declarations are scanned PDFs; revisit after 23 Dec 2026 |
+| IT | none | NA | Camera: declarations are scanned images (no text layer, no OCR of declarations), the patrimonial documents on gdppdf01.camera.it (robots.txt Disallow: /); the Senate refuses us (403) |
+| PL | none | NA | Sejm: www.sejm.gov.pl Disallow: / for all but Googlebot, the Sejm API has no declarations; Senate: www.senat.gov.pl answers a Cloudflare challenge (23 Oct). The asset forms mix marital joint property in any case |
+| SK | blocked | blocked | www.nrsr.sk behind BunkerWeb; /opendata/ (asked 23 Oct) has no declarations |
+| AU | blocked | blocked | aph.gov.au 403; per-member scanned PDFs with spouse columns; OpenAustralia carries links only |
+| MX | none | blocked | both chambers' hosts refuse UK connections; the PDN declarations system (S1) has no provider for either chamber |
+| Latam (CO, PE, EC, UY, DO, PA, SV, GT, HN, BO, NI) | none | NA | CO: open data is yes/no flags with a spouse flag, declarations behind reCAPTCHA; PE, EC: CAPTCHA; UY, DO: robots 503 / WAF; the rest publish no register we may read (`src/member_registers.py`, package 8 notes) |
+
 ## Source the data where we are short: questions and secondary legislation (23 October 2026, branch `tier2-pq-secleg`)
 
 Chris, 23 October 2026: "Try and source the data where we are short." The

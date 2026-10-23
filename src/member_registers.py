@@ -1899,3 +1899,111 @@ def fetch_cl(conn, client, today, log=print, budget_s=900, **_):
 #     read.
 #   * Spain: the Cortes were dissolved on 5 October 2026; revisit when the new
 #     Cortes sit (not before 23 December 2026). Australia: aph.gov.au 403.
+
+
+# AUSTRIA (source 'at-unvtrans'; 23 October 2026: Chris, 'source the data
+# where we are short'). The audit's "licence forbids reuse" was
+# meineabgeordneten.at's (AT5); the Parliament publishes the register
+# itself. Members of the Nationalrat and the Bundesrat report, under § 6 of
+# the Unvereinbarkeits- und Transparenz-Gesetz with § 9 BezBegrBVG:
+#   Z 1  leading positions in AGs, GmbHs, foundations and savings banks (an
+#        asterisk marks one that brings no pecuniary advantage);
+#   Z 2  other activities that bring pecuniary advantage (lit. a employment,
+#        b self-employment, c local office, ...);
+#   Z 3  leading honorary positions (unpaid);
+#   the yearly income category (1 to 5, the bands as printed).
+# The Parliament prints the whole list of each chamber on one page,
+# /person/unvtrans/BezBegrBVGPar9-NR.html and -BR.html, and serves each page
+# as JSON with ?json=TRUE (the switch every parlament.gv.at page takes, as
+# src/member_service.py reads the biographies): two requests a week. Each
+# member's block names the member ("Abgeordnete X", "Bundesrat Y"), links
+# the biography (/person/<PAD>: at_members.pad) and gives the "Stand" date.
+# The register is the member's own: the Act asks nothing of a spouse or
+# relative, and the family rule (keep) runs over every row all the same.
+# robots.txt allows /person/ (asked through the guard). Measured 23 October
+# 2026: 183 Nationalrat and 60 Bundesrat members.
+
+AT_SITE = "https://www.parlament.gv.at"
+AT_UNVTRANS = AT_SITE + "/person/unvtrans/BezBegrBVGPar9-{0}.html?json=TRUE"
+AT_SOURCE = "at-unvtrans"
+AT_PAD = re.compile(r'/person/(\d+)')
+AT_STAND = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})")
+AT_TITLES = re.compile(r"^(?:Abgeordnete[r]?|Bundesrat|Bundesrätin|Mitglied des Bundesrates)\s+")
+AT_LIT = re.compile(r"^lit\.\s*([a-z])\s*:\s*")
+AT_NOTHING = re.compile(r"(?i)^(-|keine( meldepflicht)?|meldefrist.*)?$")
+
+
+def _at_text(value):
+    """A cell as plain text: tags and &nbsp; gone."""
+    text = re.sub(r"<[^>]+>", "", str(value if value is not None else ""))
+    return mi.clean(_html.unescape(text).replace("\xa0", " "))
+
+
+def _at_date(text):
+    m = AT_STAND.search(text or "")
+    return "{0}-{1:02d}-{2:02d}".format(m.group(3), int(m.group(2)), int(m.group(1))) if m else None
+
+
+def _at_rows(table):
+    return ((table or {}).get("data") or {}).get("rows") or []
+
+
+def parse_at_unvtrans(reply, chamber, keys=None):
+    """mi_interests rows from one chamber's § 9 BezBegrBVG list (the page's
+    JSON). keys: the store's PADs (a set) or None to keep every member."""
+    url = AT_UNVTRANS.format(chamber).replace("?json=TRUE", "")
+    out = []
+    for block in (reply or {}).get("content") or []:
+        if block.get("rendertype") != "unvtrans":
+            continue
+        data = block.get("data") or {}
+        m = AT_PAD.search(data.get("headerText") or "")
+        if not m:
+            continue
+        pad = m.group(1)
+        if keys is not None and pad not in keys:
+            continue
+        name = AT_TITLES.sub("", _at_text(data.get("header")))
+        declared = _at_date(data.get("headerLabel"))
+        u = data.get("unvtransData") or {}
+
+        def add(category, text, role=None, paid=None, start=None):
+            out.append(mi.interest(member_key=pad, member_ref=pad, name=name,
+                                   category=category, text=text, role=role, paid=paid,
+                                   start=start, declared=declared, url=url))
+        for body, post in _at_rows(u.get("z1Table")):
+            post_raw = str(post or "")
+            unpaid = "*" in re.sub(r"<[^>]+>", "", post_raw)
+            add(_at_text(u.get("z1Header")), _at_text(body), _at_text(post_raw).replace("*", "").strip(),
+                "keine Vermögensvorteile" if unpaid else "Vermögensvorteile")
+        for body, post in _at_rows(u.get("z2Table")):
+            body = _at_text(body)
+            lit = AT_LIT.match(body)
+            body = AT_LIT.sub("", body)
+            add(_at_text(u.get("z2Header")), body or _at_text(post), _at_text(post),
+                "Vermögensvorteile (lit. {0})".format(lit.group(1)) if lit else "Vermögensvorteile")
+        for body, post in _at_rows(u.get("z3Table")):
+            add(_at_text(u.get("z3Header")), _at_text(body), _at_text(post),
+                "keine Vermögensvorteile")
+        for year, band in _at_rows(u.get("einkTable")):
+            band = _at_text(band)
+            if AT_NOTHING.match(band):
+                continue
+            add(_at_text(u.get("einkHeader")), "Einkommenskategorie {0} für {1}".format(band, year),
+                paid=band, start="{0}-01-01".format(year) if str(year).isdigit() else None)
+    return keep([r for r in out if r["text"]])
+
+
+def fetch_at(conn, client, today, log=print, **_):
+    """Austria: the § 9 BezBegrBVG lists of both chambers (two requests)."""
+    from src.robots_guard import guard
+    g = guard(client, FEED)
+    keys = mi.member_keys(conn, "SELECT pad FROM at_members")
+    rows = []
+    for chamber in ("NR", "BR"):
+        rows += parse_at_unvtrans(g.get_json(AT_UNVTRANS.format(chamber), FEED,
+                                             "at-unvtrans-{0}".format(chamber.lower())),
+                                  chamber, keys)
+    log("  at: {0} declared item(s) of {1} member(s) (Unv-Transparenz-G § 6, both chambers)"
+        .format(len(rows), len({r["member_key"] for r in rows})))
+    return {AT_SOURCE: ([], rows, True, None)}
