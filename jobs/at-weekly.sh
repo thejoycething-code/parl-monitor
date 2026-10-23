@@ -134,6 +134,8 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   fi
 fi
 # Member intelligence (tools/member_intel.py, src/member_intel.py): committee functions, the parlament.gv.at Filter API, two requests,
+# and the declared interests (§ 9 BezBegrBVG lists of both chambers, two more; 23 October 2026: Chris,
+# 'source the data where we are short'),
 # into mi_groups / mi_interests before the profiles read them. A failure is a
 # [gap] line; last week's rows stand and the store is still published.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
