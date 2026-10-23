@@ -66,6 +66,14 @@ SUBJECTS = ODATA + "SubjectBusiness?$filter=BusinessNumber%20eq%20{0}%20and%20La
 TRANSCRIPT = (ODATA + "Transcript?$filter=IdSubject%20eq%20{0}L%20and%20Language%20eq%20'DE'&$format=json"
               "&$select=ID,SortOrder,Text,MeetingDate,CouncilId&$orderby=SortOrder")
 FEED = "ch-amendment-text"
+# A Vorstoss or a Federal Council bill voted as a whole (23 October 2026: Chris,
+# 'Do whatever else is possible for parity'): its own submitted text.
+BUSINESS = (ODATA + "Business?$filter=({0})%20and%20Language%20eq%20'DE'&$format=json"
+            "&$select=ID,BusinessShortNumber,BusinessTypeAbbreviation,Title,Description,"
+            "SubmittedText,ReasonText,InitialSituation")
+BUSINESS_PAGE = "https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId={0}"
+BUSINESS_BATCH = 25
+VORSTOSS = ("Mo.", "Po.", "Pa. Iv.", "Kt. Iv.", "Pet.", "Iv. pa.", "Iv. ct.", "BRG")
 PURPOSE_CHARS = amendtext.OPERATIVE_CHARS
 COUNCIL_ID = {"NR": 1, "SR": 2}
 MAX_PAGES = 20
@@ -73,7 +81,9 @@ MAX_PAGES = 20
 # Votes whose options are procedural, or on a Vorstoss whose own text the
 # collector already matches: entering into the bill, referral back,
 # write-off, giving effect to an initiative, adopting a motion, an order
-# motion, the vote on the whole, the spending brake. Not read.
+# motion, the vote on the whole, the spending brake. Not read as proposals; since
+# 23 October 2026 such a vote on a Vorstoss or a Federal Council bill reads the
+# business's own Curia Vista text instead (_business_candidates).
 PROCEDURAL = re.compile(r"Eintreten|entrer\s+en\s+mati|Rückweis|renvo[iy]|Classement|classer|Abschreib|"
                         r"die\s+Motion|Folge\s+geben|keine\s+Folge|donner\s+suite|der\s+Motion|la\s+motion|des\s+Postulat|"
                         r"du\s+postulat|Ordnungsantrag|motion\s+d.ordre|Gesamtabstimmung|vote\s+sur\s+l.ensemble|"
@@ -215,6 +225,47 @@ class SwitzerlandReader(amendtext.Reader):
         return self._tax
 
     def candidates(self, conn):
+        out = self._proposal_candidates(conn)
+        seen = {r["key"]: r for r in out}
+        self._pending = []
+        for r in self._business_candidates(conn):
+            if r["key"] in seen:            # a proposal vote: the business is its fallback
+                seen[r["key"]].update(business_type=r["business_type"], short_number=r["short_number"])
+            else:
+                out.append(r)
+            if r["business"] not in self._pending:
+                self._pending.append(r["business"])
+        return out
+
+    def _business_candidates(self, conn):
+        """THE BUSINESS ITSELF (23 October 2026: Chris, 'Do whatever else is
+        possible for parity'). A vote on a Vorstoss (motion, postulate,
+        parliamentary or cantonal initiative, petition: adopt it, give it effect)
+        or on a Federal Council bill as a whole puts the business, and the judge
+        saw only its title: 169 of the 198 Swiss votes it left UNCLEAR with no
+        text were such votes. Their text is the business's own, in Curia Vista
+        (the Business entity of the same OData service): the SubmittedText
+        (what a Vorstoss asks; its ReasonText as body) or, for a Federal Council
+        bill, its Description and InitialSituation. Linked by business_id
+        (Business.ID) alone."""
+        try:
+            rows = conn.execute(
+                "SELECT d.division_key, d.date, d.council, d.business_id, d.subject, d.meaning_yes, "
+                "d.meaning_no, d.areas, b.business_type, b.short_number FROM ch_divisions d "
+                "JOIN ch_businesses b USING (business_id) WHERE b.business_type IN ({0}) "
+                "ORDER BY d.date DESC, d.division_key DESC".format(",".join("?" * len(VORSTOSS))),
+                VORSTOSS).fetchall()
+        except Exception:                               # noqa: BLE001 - an older store
+            return []
+        out = []
+        for k, d, c, b, s, my, mn, a, bt, sn in rows:
+            out.append({"key": k, "date": d, "council": c, "business": b, "subject": s, "yes": my,
+                        "no": mn, "areas": a, "business_type": bt, "short_number": sn,
+                        "title": "{0} {1} | {2} / {3}".format(bt, sn, " ".join((s or "").split())[:120],
+                                                              my, mn)})
+        return out
+
+    def _proposal_candidates(self, conn):
         rows = conn.execute(
             "SELECT division_key, date, council, business_id, subject, meaning_yes, meaning_no, areas "
             "FROM ch_divisions WHERE business_id IS NOT NULL AND (meaning_yes LIKE '%Minderheit%' OR "
@@ -234,6 +285,8 @@ class SwitzerlandReader(amendtext.Reader):
     def refs(self, row):
         sides = self._sides(row)
         if not sides or PROCEDURAL.search(" ".join(str(row.get(k) or "") for k in ("subject", "yes", "no"))):
+            if row.get("business_type") in VORSTOSS:
+                return ["business {0}".format(row["business"]), "the business itself"]
             return []
         return ["business {0}".format(row["business"]), "{0} {1}".format(row["council"], row["date"]),
                 "; ".join("{0}{1}{2}".format(s[1], " " + s[2] if s[2] else "", " " + s[3] if s[3] else "")
@@ -264,7 +317,50 @@ class SwitzerlandReader(amendtext.Reader):
                     texts.append((int(r.get("SortOrder") or 0), _clean(r.get("Text"))))
         return " [VS] ".join(t for _, t in sorted(texts))
 
+    def _business(self, business):
+        """The Curia Vista record of a business (DE), asked BUSINESS_BATCH at a time."""
+        cache = self.__dict__.setdefault("_records", {})
+        if business not in cache:
+            want = [business] + [b for b in getattr(self, "_pending", []) if b not in cache and b != business]
+            want = want[:BUSINESS_BATCH]
+            flt = "%20or%20".join("ID%20eq%20{0}".format(int(b)) for b in want)
+            d = self.client.get_json(BUSINESS.format(flt), FEED, "business-{0}".format(business),
+                                     archive=False) or {}
+            d = d.get("d") or []
+            d = d.get("results", []) if isinstance(d, dict) else d
+            for b in want:
+                cache[b] = None
+            for r in d:
+                cache[int(r.get("ID"))] = r
+        return cache.get(int(business))
+
+    def _fetch_business(self, row, refs):
+        try:
+            rec = self._business(int(row["business"]))
+        except Exception as exc:                        # noqa: BLE001 - fail loud
+            return amendtext.unreadable(refs, "Curia Vista: {0}".format(str(exc)[:140]))
+        if not rec:
+            return amendtext.unreadable(refs, "no Curia Vista record for business {0}".format(row["business"]))
+        name = "{0} {1}".format(rec.get("BusinessTypeAbbreviation") or row.get("business_type") or "",
+                                rec.get("BusinessShortNumber") or row.get("short_number") or "").strip()
+        url = BUSINESS_PAGE.format(int(row["business"]))
+        if (rec.get("BusinessTypeAbbreviation") or row.get("business_type")) == "BRG":
+            purpose = _clean(rec.get("Description"))
+            body = " ".join(x for x in (purpose, _clean(rec.get("InitialSituation"))) if x)
+            label = "{0}: the Federal Council's bill".format(name)
+        else:
+            purpose = _clean(rec.get("SubmittedText"))
+            reason = _clean(rec.get("ReasonText"))
+            body = " ".join(x for x in (purpose, "Begründung: " + reason if reason else "") if x)
+            label = "{0}: submitted text".format(name)
+        if not purpose and not body:
+            return amendtext.unreadable(refs, "{0}: Curia Vista has no submitted text".format(name))
+        return amendtext.Lookup("ok", refs=list(refs), texts=[amendtext.entry(
+            label, "business", name, url, purpose or body, body, purpose_chars=PURPOSE_CHARS)])
+
     def fetch(self, row, refs):
+        if "the business itself" in refs:
+            return self._fetch_business(row, refs)
         sides = self._sides(row)
         try:
             text = self._day(row["business"], row["council"], row["date"][:10])

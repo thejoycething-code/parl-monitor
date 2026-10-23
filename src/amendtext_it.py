@@ -144,12 +144,48 @@ _OPENS = re.compile(
 _SIGNED = re.compile(r"^(?:\((?:[16]-\d{3,5}|\d+/)|9/\d)", re.M)     # "(1-00191)(Nuova ...", "9/1866-A/2. L'Abbate."
 
 
-def refs_of(title, key):
+# THE SHORT TITLES (23 October 2026: Chris, 'Do whatever else is possible for
+# parity'). From the 19th legislature's later sittings the Camera's open data
+# titles a vote by the item's code alone: "EM 3.8 - Votazione", "EM 2.19, 2.20 -
+# Votazione", "SUBEM 0.1.600.5 - Votazione", "ART AGG 8.03 - Votazione", "ODG
+# 9/2528/21 - Votazione Ordine del giorno 9/2528/21", sometimes after the act
+# ("DDL 2528 - EM 1.1 - Votazione", "DDL 2423-A E ABB - EM 1.144", "PDL 1693-A -
+# ODG 9/1693-A/1"). 5,600 such votes (2,940 EM, 1,905 ODG, 626 ART AGG) were never
+# candidates. They are spelt out to the long forms the reader knows, the act taken
+# from the title's own "DDL/PDL n" or, when the title names none, from the bill the
+# vote was recorded under (it_divisions.bill_key '19/C.3118'); with neither, an
+# amendment is not read (its number alone is not unique).
+_SHORT_ACT = re.compile(r"^(?:DDL|PDL|DOC)\s+0*(?P<act>\d+)(?:-[A-Z]+)?(?:\s+E\s+ABB\.?)?\s+-\s+", re.I)
+_SHORT = re.compile(r"^(?P<code>EM|SUBEM|ART\.?\s*AGG\.?|ODG)\s+(?P<rest>\S.*)$")
+_SHORT_WORDS = {"EM": "Emendamento", "SUBEM": "Subemendamento", "ODG": "Ordine del giorno n."}
+_BILL_ACT = re.compile(r"(?:^|/)C\.\s*0*(?P<act>\d+)", re.I)
+
+
+def expand_short(title, bill_key=None):
+    """A short Camera title in the long form refs_of reads, or the title as it was."""
+    t = " ".join((title or "").split())
+    act = None
+    m = _SHORT_ACT.match(t)
+    if m:
+        act, t = m.group("act"), t[m.end():]
+    s = _SHORT.match(t)
+    if not s:
+        return title
+    code = re.sub(r"[\s.]", "", s.group("code").upper())
+    word = _SHORT_WORDS.get(code, "Articolo aggiuntivo")
+    rest = s.group("rest")
+    if act is None and bill_key:
+        b = _BILL_ACT.search(str(bill_key))
+        act = b.group("act") if b else None
+    return "{0} {1}{2}".format(word, rest, " DDL n. {0}".format(act) if act and code != "ODG" else "")
+
+
+def refs_of(title, key, bill_key=None):
     """The Camera identifiers a vote names: ['seduta 554', 'eme 7-bis.1 ac 2662'] etc., or []."""
     m = _KEY.match(key or "")
     if not m or int(m.group("leg")) != LEGISLATURE:
         return []
-    t = " ".join((title or "").split())
+    t = " ".join(expand_short(title, bill_key).split())
     sed = "seduta {0}".format(int(m.group("sed")))
     a = _AMEND.match(t)
     if a:
@@ -481,15 +517,21 @@ class ItalyReader(amendtext.Reader):
 
     def candidates(self, conn):
         rows = conn.execute(
-            "SELECT division_key, date, title, areas FROM it_divisions WHERE chamber='camera' AND "
+            "SELECT division_key, date, title, areas, bill_key FROM it_divisions WHERE chamber='camera' AND "
             "(title LIKE 'Emendament%' OR title LIKE 'Identici%' OR title LIKE 'Articol_ aggiuntiv%' "
             "OR title LIKE 'Subemendament%' OR title LIKE 'Ordine del giorno n.%' "
             "OR title LIKE 'Mozione n.%' OR title LIKE 'Risoluzione n.%' OR title LIKE 'MOZ %' "
-            "OR title LIKE 'RIS %') ORDER BY date DESC, division_key DESC")
-        return [dict(zip(("key", "date", "title", "areas"), r)) for r in rows]
+            "OR title LIKE 'RIS %' "
+            # the short titles (expand_short; 23 October 2026)
+            "OR title LIKE 'EM %' OR title LIKE 'SUBEM %' OR title LIKE 'ART AGG %' OR title LIKE 'ODG %' "
+            "OR title LIKE 'DDL % - EM %' OR title LIKE 'PDL % - EM %' OR title LIKE 'DDL % - SUBEM %' "
+            "OR title LIKE 'PDL % - SUBEM %' OR title LIKE 'DDL % - ART AGG %' OR title LIKE 'PDL % - ART AGG %' "
+            "OR title LIKE 'DDL % - ODG %' OR title LIKE 'PDL % - ODG %') "
+            "ORDER BY date DESC, division_key DESC")
+        return [dict(zip(("key", "date", "title", "areas", "bill_key"), r)) for r in rows]
 
     def refs(self, row):
-        return refs_of(row.get("title"), row.get("key"))
+        return refs_of(row.get("title"), row.get("key"), row.get("bill_key"))
 
     def _page(self, sed):
         if sed not in self._pages:
