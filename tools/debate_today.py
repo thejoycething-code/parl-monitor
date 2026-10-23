@@ -29,8 +29,8 @@ def main():
     ap.add_argument("--date", default=dt.today_london())
     ap.add_argument("--key", type=int, default=dt.KEY_SPEAKERS, help="speakers that make a key debate")
     args = ap.parse_args()
-    import make_vote_tracker
-    cfg = make_vote_tracker.load_config()
+    from src import trackerledger as _tl_cfg
+    cfg = _tl_cfg.load_config()
     terms = {}
     for i in cfg.get("issues") or []:
         for t in i.get("debate_match") or []:

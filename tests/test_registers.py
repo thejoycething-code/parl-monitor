@@ -22,7 +22,10 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import db, members
 
-import make_vote_tracker as mvt
+# The MP vote page (tools/make_vote_tracker.py, templates/vote-tracker.html)
+# and its tests here (APPG titles on the card, page additions, live bills) were
+# removed on 23 October 2026 (Chris, "Remove the partner vote trackers"). The
+# registers' loaders and the 5CA's loyalty column are still tested below.
 
 
 def _load(name):
@@ -36,36 +39,6 @@ def _load(name):
 appgs = _load("load_appgs")
 rolls = _load("pull_division_rolls")
 pbc = _load("pull_pbc_attendance")
-
-
-def template():
-    with open(os.path.join(ROOT, "templates", "vote-tracker.html"),
-              encoding="utf-8") as fh:
-        return fh.read()
-
-
-class AppgTitleTests(unittest.TestCase):
-    """The register puts its boilerplate in three different places."""
-
-    def test_all_three_title_arrangements_shorten(self):
-        self.assertEqual(
-            mvt.appg_short("All-Party Parliamentary Group on Dying Well"),
-            "Dying Well")
-        self.assertEqual(
-            mvt.appg_short("All-Party Parliamentary Pro-Life Group"),
-            "Pro-Life")
-        self.assertEqual(
-            mvt.appg_short("Christians in Parliament All-Party "
-                           "Parliamentary Group"),
-            "Christians in Parliament")
-        self.assertEqual(
-            mvt.appg_short("All-Party Parliamentary Group for Choice "
-                           "at the End of Life"),
-            "Choice at the End of Life")
-
-    def test_registered_contact_is_plumbing_not_an_office(self):
-        self.assertEqual(mvt.appg_role("Chair & Registered Contact"), "Chair")
-        self.assertEqual(mvt.appg_role("Co-Chair"), "Co-Chair")
 
 
 class AppgLoaderTests(unittest.TestCase):
@@ -217,40 +190,6 @@ class AlignmentComputeTests(unittest.TestCase):
 
 
 class PageAdditionsTests(unittest.TestCase):
-    def test_the_order_paper_panel_renders_on_the_landing_state(self):
-        # Mockup A (Christopher, 2026-08-31), below the search box: the
-        # panel lives inside renderEmpty's output, which is what puts it
-        # under the search bar and off the member views.
-        flat = " ".join(template().split())
-        self.assertIn("${orderPaperHTML()}", flat)
-        self.assertIn("Before Parliament now", flat)
-        self.assertNotIn("coming_up", flat, "the strip is superseded")
-
-    def test_every_named_live_bill_links_to_its_official_page(self):
-        # Asked for the band's "Later" list; applied everywhere a live Bill
-        # is named -- a named Bill with nowhere to click is a dead end.
-        flat = " ".join(template().split())
-        self.assertIn("https://bills.parliament.uk/bills/${id}", flat)
-        self.assertIn("${g.bills.map(billLink)", flat)
-
-
-    def test_interests_are_a_count_and_the_official_link(self):
-        flat = " ".join(template().split())
-        self.assertIn("if (!m.interests) return \"\";", flat)
-        self.assertIn("members.parliament.uk/member/${m.id}/registeredinterests",
-                      flat)
-
-    def test_appg_offices_render_as_pills_and_only_resolved_ones_ship(self):
-        flat = " ".join(template().split())
-        self.assertIn("APPG", flat)
-        with open(os.path.join(ROOT, "tools", "make_vote_tracker.py"),
-                  encoding="utf-8") as fh:
-            tool = fh.read()
-        self.assertIn("AND member_id IS NOT NULL", tool,
-                      "an unresolved officer name must never reach a page")
-        self.assertIn("SELECT MAX(edition) FROM appg_officers", tool,
-                      "a superseded register edition is history, not fact")
-
     def test_the_5ca_carries_loyalty_but_only_where_it_is_computed(self):
         with open(os.path.join(ROOT, "tools", "make_5ca_web.py"),
                   encoding="utf-8") as fh:
@@ -258,61 +197,6 @@ class PageAdditionsTests(unittest.TestCase):
         self.assertIn("FROM mp_alignment", tool)
         self.assertIn('m.al == null ? ""', tool,
                       "a member with no rolls (peers) shows nothing, not 0%")
-
-
-class LiveBillsTests(unittest.TestCase):
-    """The live_bills payload behind the panel and the band: every live
-    Bill, uncapped, TBA included -- with two deliberate exclusions."""
-
-    def _build(self, rows):
-        conn = sqlite3.connect(":memory:")
-        conn.row_factory = sqlite3.Row
-        db.init_db(conn)
-        for r in rows:
-            conn.execute("INSERT INTO bills_board (bill_id, title, house, "
-                         "stage, next_key_date, areas, status) "
-                         "VALUES (?,?,?,?,?,?,?)", r)
-        members.cache_put(conn, members.Member(
-            id=1, name="Aye MP", party="Labour", seat="Seat",
-            house="Commons", since="2024-07-04", list_as="Aye MP"))
-        conn.execute("UPDATE members SET current_mp = 1")
-        conn.commit()
-        cfg = {"issues": [{"id": "iss", "name": "An issue", "area": 2,
-                           "bill": "A Bill", "note": "n", "status": "s"}],
-               "divisions": [], "hidden_areas": [11]}
-        dataset, _ = mvt.build(conn, cfg, {})
-        return dataset["live_bills"]
-
-    def test_all_live_bills_ship_dated_first_then_tba_no_cap(self):
-        rows = [
-            (1, "Bill E", "Commons", "2nd reading", "2099-01-05", "2", "live"),
-            (2, "Bill TBA", "Lords", "2nd reading", "TBA", "1", "live"),
-            (3, "Bill A", "Commons", "2nd reading", "2099-01-02", "2", "live"),
-            (4, "Closed", "Commons", "Royal Assent", "2099-01-01", "2", "closed"),
-            (5, "Bill C", "Commons", "2nd reading", "2099-01-03", "6", "live"),
-            (6, "Bill D", "Commons", "2nd reading", "2099-01-04", "6", "live"),
-        ]
-        got = self._build(rows)
-        self.assertEqual([b["title"] for b in got],
-                         ["Bill A", "Bill C", "Bill D", "Bill E", "Bill TBA"])
-        self.assertIsNone(got[-1]["date"])
-
-    def test_a_hidden_area_bill_never_ships(self):
-        # Migration is captured but never published (Christopher,
-        # 2026-08-06). The Immigration and Asylum Bill sits live on the
-        # board with a TBA date; without this filter, the panel would have
-        # been the first place it leaked.
-        rows = [(1, "Immigration and Asylum Bill", "Commons", "2nd reading",
-                 "TBA", "11", "live"),
-                (2, "Ours", "Commons", "2nd reading", "2099-01-01", "2", "live")]
-        got = self._build(rows)
-        self.assertEqual([b["title"] for b in got], ["Ours"])
-
-    def test_a_past_dated_row_is_board_lag_not_business(self):
-        rows = [(1, "Stale", "Commons", "2nd reading", "2020-01-01", "2", "live"),
-                (2, "Fresh", "Commons", "2nd reading", "2099-01-01", "2", "live")]
-        got = self._build(rows)
-        self.assertEqual([b["title"] for b in got], ["Fresh"])
 
 
 if __name__ == "__main__":

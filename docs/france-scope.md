@@ -356,7 +356,7 @@ not conflicts of meaning. Everything else is new and France-only:
 the plist, `.github/workflows/fr-weekly.yml` and this document.
 
 One wiring lesson for the other branches: `tests/test_raw_state.py` and
-`tests/test_vote_tracker_display.py` search workflow and job text for the
+`tests/test_workflow_guards.py` search workflow and job text for the
 literal strings `db_state.py --push` and `raw_state.py --push`, comments
 included. A comment that names `db_state.py --push` before the script
 publishes the archive fails the suite. The Australia branch's

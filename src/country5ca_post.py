@@ -36,6 +36,13 @@ longer publishable with a "no confirmed reading places anyone now" note.
 Nothing changed, or nothing confirmed (the state on 11 October 2026): no
 Slack call and no message at all.
 
+NO NEW CANVAS UNLESS ASKED (23 October 2026: Chris, "Don't send me 5CA
+canvases unless requested or built elsewhere"). A run only REWRITES canvases
+that already exist (an id in the state file: built earlier or elsewhere); a
+sheet with no canvas yet is listed as held and nothing is created, unless the
+run was asked to create (`create=True`, tools/country_5ca_post.py --create,
+by hand). No scheduled job passes it. A held sheet sends no DM either.
+
 Read-only on the store and the stance files; writes only the state file.
 """
 
@@ -327,17 +334,33 @@ def plan(ccs, stores, default_db, config_dir=None, state=None, refresh=False, ar
     return todo, gaps
 
 
+def held_back(todo, to, create):
+    """(todo, held): a NEW canvas is made only when asked (`create`, 23
+    October 2026: Chris, "Don't send me 5CA canvases unless requested or built
+    elsewhere"); a DM-only run makes no canvas, so nothing is held from it."""
+    if create or to == "dm":
+        return list(todo), []
+    return ([t for t in todo if t["action"] != "create"],
+            [t for t in todo if t["action"] == "create"])
+
+
 def run(ccs, stores, default_db, config_dir=None, state_path=None, to="canvas", refresh=False,
         dry_run=False, area=None, chamber=None, today=None, secrets=None, transport=None,
-        announce=True, log=print):
+        announce=True, log=print, create=False):
     """Plan, then post to Chris alone (or print, with dry_run). Returns
-    (done, gaps): done is the list of items acted on, with their results."""
+    (done, gaps): done is the list of items acted on, with their results.
+    Without `create`, only canvases that already exist are rewritten: a sheet
+    with no canvas yet is held back and logged (held_back)."""
     if to not in TARGETS:
         raise ValueError("to must be one of {0}".format(", ".join(TARGETS)))
     today = today or datetime.date.today().isoformat()
     state = load_state(state_path)
     todo, gaps = plan(ccs, stores, default_db, config_dir, state, refresh, area, chamber,
                       today, log, "dm_fingerprint" if to == "dm" else "fingerprint")
+    todo, held = held_back(todo, to, create)
+    for t in held:
+        log("  held: {0}: no canvas yet, and none is created without --create "
+            "(23 October 2026: Chris, 'Don't send me 5CA canvases unless requested')".format(t["title"]))
     if not todo:
         log("5CA posts: nothing to post ({0}).".format(
             "no confirmed reading changed" if state else "no confirmed reading places anyone"))

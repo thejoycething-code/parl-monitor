@@ -148,8 +148,9 @@ class StoreShapeTests(unittest.TestCase):
         """COLLECTED BUT NOT DISPLAYED (Christopher, 2026-08-31). When a
         page starts reading committee_attendance, this test should be
         replaced by tests of what it shows."""
-        for fname in ("make_vote_tracker.py", "make_msp_votes.py"):
-            path = os.path.join(ROOT, "tools", fname)
+        # The UK's vote pages since 23 October 2026: Chris, "Remove the partner vote trackers".
+        for fname in ("src/uk_vote_pages.py", "tools/make_country_votes.py"):
+            path = os.path.join(ROOT, fname)
             with open(path, encoding="utf-8") as fh:
                 self.assertNotIn("committee_attendance", fh.read(),
                                  "{0} reads the attendance table; the "

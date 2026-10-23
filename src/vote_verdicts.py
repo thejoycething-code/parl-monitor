@@ -209,10 +209,13 @@ offered to the judge: Holyrood, the Senedd and the Northern Ireland Assembly
 nlek) and the Swiss cantonal parliaments (`CantonSource`, chc, roll calls
 only). Westminster is read, not queued: its own 5CA stance judge already
 scores every division lobby (`uk_combined`). Left signed-only on purpose:
-the PUBLIC partner pages that print verdicts under CitizenGO's name (the MP,
-MSP, Senedd, Assembly and EU vote trackers), the vote briefs (facts of the
+the vote briefs (facts of the
 record only, by design) and the sign-off workflow itself
-(src/shortlist5ca.py, the counts of signed readings).
+(src/shortlist5ca.py, the counts of signed readings). The PUBLIC partner
+trackers (MP, MSP, Senedd, Assembly, EU) were signed-only too until they were
+removed the same day (Chris, "Remove the partner vote trackers"); every
+edition's vote page is now the shared template (src/country_votes.py,
+src/uk_vote_pages.py), automatic verdicts labelled.
 
 Read-only on the store except `vote_verdicts`; no network; no paid AI.
 """
@@ -892,7 +895,9 @@ class ColombiaSource(OwnSource):
 # division struck `not_ours` is respected as evidence only, and the rest is
 # offered to the rules and the Mac Mini judge like every other country.
 # The PUBLIC devolved pages (tools/make_msp_votes.py, make_devolved_votes.py)
-# stay signed-only; the internal 5CA sheets (tools/sp_5ca.py, sd_5ca.py,
+# stayed signed-only until they were removed (23 October 2026: Chris, "Remove
+# the partner vote trackers"); their replacements on the shared template
+# (src/uk_vote_pages.py) read `combined`, automatic labelled. The internal 5CA sheets (tools/sp_5ca.py, sd_5ca.py,
 # ni_5ca.py) count the automatic verdicts at +1 / -1.
 
 class DevolvedSource(Source):
@@ -2407,9 +2412,10 @@ def counts(conn, cc, config_dir=None):
 # on a signed reading takes the Mac Mini's AUTOMATIC verdict wherever no signed
 # reading exists, for every country and chamber. A signed reading still wins;
 # the automatic one stays labelled (AUTO_LABEL, the asterisk on WITH US* /
-# AGAINST US*) so it can be revisited. The PUBLIC partner pages that print
-# verdicts (the MP, MSP, Senedd, Assembly and EU trackers) stay signed-only:
-# publishing an unsigned verdict under CitizenGO's name is a separate call.
+# AGAINST US*) so it can be revisited. The PUBLIC partner trackers that were
+# signed-only (MP, MSP, Senedd, Assembly, EU) were removed the same day (Chris,
+# "Remove the partner vote trackers"); their replacements on the shared
+# template show the automatic verdict with this label.
 
 AUTO_LABEL = "AUTOMATIC VERDICT, NOT SIGNED OFF"
 AUTO_MARK = "*"

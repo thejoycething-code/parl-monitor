@@ -94,7 +94,9 @@ def whatson_reread_and_judge(week, judge_max=40, chunk=20, log=print):
 
 def tracker_url():
     base = (run_weekly.load_settings().get("partner_site_url") or "").rstrip("/")
-    return base + "/mp-votes.html" if base else None
+    # Westminster's vote page (23 October 2026: mp-votes.html removed; Chris,
+    # "Remove the partner vote trackers").
+    return base + "/uk-votes.html" if base else None
 
 
 def edition_number(conn, week):
@@ -377,11 +379,12 @@ def main():
                         # one also has no raw payload yet for the page to render.
                         # First run, 2026-09-10: 13 of 23 signed-off divisions.
                         ("tracker ledger", ["tools/ledger_tracker_divisions.py"]),
-                        ("vote tracker", ["tools/make_vote_tracker.py"]),
-                        ("msp votes", ["tools/make_msp_votes.py"]),
-                        # Wales and NI in one call: the tool builds every
-                        # nation when it is given no arguments.
-                        ("ms/mla votes", ["tools/make_devolved_votes.py"]),
+                        # The UK's vote pages on the shared template (src/uk_vote_pages.py):
+                        # Westminster, Holyrood, the Senedd and the NI Assembly. The old
+                        # partner trackers (mp-votes, msp-votes, ms-votes, mla-votes) are
+                        # gone (23 October 2026: Chris, "Remove the partner vote trackers").
+                        ("uk vote pages", ["tools/make_country_votes.py", "--country", "uk", "--country", "sp",
+                                           "--country", "sd", "--country", "ni"]),
                         ("5ca sheets", ["tools/make_5ca_web.py"]),
                         ("5ca matrix", ["tools/make_5ca_matrix.py"]),
                         ("briefs", ["tools/make_briefs.py"]),

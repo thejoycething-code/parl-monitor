@@ -19,9 +19,19 @@ on our ground, and which joins the tracker only once it has a vote. With
 --country, only those countries are rebuilt and the tracker and timelines
 cover only them, so the weekly step runs without it.
 
-The older editions (Germany, the US, Ireland, Australia, the EU; 21 October
-2026, country_votes.OLDER) keep their own vote pages and tools; this step
-adds their bills to the timelines and the tracker sidecar, nothing else.
+The older editions (Germany, the US, Ireland, Australia; 21 October 2026,
+country_votes.OWN_TOOL) keep their own vote pages and tools; this step adds
+their bills to the timelines and the tracker sidecar, nothing else.
+
+THE PARTNER VOTE TRACKERS ARE GONE (23 October 2026: Chris, "Remove the
+partner vote trackers. The old pages should fall away."). This step now also
+writes the EU's eu-votes.html from its Spec, and Westminster's, Holyrood's,
+the Senedd's and the NI Assembly's pages on the same template
+(src/uk_vote_pages.py): uk-votes.html, sp-votes.html, sd-votes.html and
+ni-votes.html, with automatic verdicts as the fallback, labelled. The old
+mp-votes.html, msp-votes.html, ms-votes.html and mla-votes.html are not
+built or redirected anywhere: their addresses 404. With --country, the UK
+pages are built only when asked for (--country uk, sp, sd or ni).
 
 Portraits (12 October 2026, src/portraits.py): for a country whose photo
 licence is OK, the thumbnails tools/fetch_portraits.py cached under
@@ -83,7 +93,8 @@ def _timelines(conn, cc, today, tls):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--country", action="append", help="country code (repeatable); default "
-                    "every country: " + " ".join(cv.TIMELINE_COUNTRIES))
+                    "every country: " + " ".join(cv.TIMELINE_COUNTRIES) + ", and the UK's "
+                    "chambers uk, sp, sd, ni")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--out", default=os.path.join(ROOT, "partner_site"))
     ap.add_argument("--date", default=datetime.date.today().isoformat())
@@ -92,7 +103,10 @@ def main(argv=None):
     ap.add_argument("--sample", action="store_true",
                     help="mark every page SAMPLE (a scoping store, never published)")
     args = ap.parse_args(argv)
-    countries = args.country or list(cv.TIMELINE_COUNTRIES)
+    from src import uk_vote_pages as uvp
+    asked = args.country or list(cv.TIMELINE_COUNTRIES) + list(uvp.CODES)
+    uk_codes = [c for c in asked if c in uvp.CODES]
+    countries = [c for c in asked if c not in uvp.CODES]
     bad = [c for c in countries if c not in cv.TIMELINE_COUNTRIES]
     if bad:
         ap.error("no vote page or timeline for: " + ", ".join(bad))
@@ -104,7 +118,7 @@ def main(argv=None):
     rc, datas, tls = 0, [], []
     for cc in countries:
         path = os.path.join(args.out, cv.page_name(cc))
-        if cc in cv.OLDER:          # their own vote page and tool; timelines only here
+        if cc in cv.OWN_TOOL:       # their own vote page and tool; timelines only here
             rc |= _timelines(conn, cc, args.date, tls)
             continue
         try:
@@ -142,6 +156,12 @@ def main(argv=None):
                   + ("; {0} portrait(s)".format(len(data["portraits"])) if data.get("portraits")
                      else ""))
         rc |= _timelines(conn, cc, args.date, tls)
+    if uk_codes:   # Westminster and the devolved chambers (src/uk_vote_pages.py)
+        got = uvp.build_all(conn, args.date, args.out, sample=args.sample, codes=tuple(uk_codes))
+        rc |= int(any(v is None for v in got.values()))
+    if not countries:
+        conn.close()
+        return rc
     tracker = os.path.join(args.out, "votes-countries.html")
     size = _write(tracker, cv.render_tracker(datas, args.date, sample=args.sample))
     print("country-votes: tracker, {0} -> {1} ({2:,} bytes)".format(

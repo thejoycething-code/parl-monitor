@@ -541,10 +541,17 @@ def build_questions_page(site_dir, week, pq_rows, area_labels=None, background=N
 # new vote pages from the partner index"). Each is built by its weekly and
 # committed under partner_site/, so a page is linked only once it exists:
 # never a link to a page the site does not have yet.
+#
+# The old partner vote trackers (msp-, ms-, mla-votes.html and the old EU
+# tracker) were removed on 23 October 2026 (Chris, "Remove the partner vote
+# trackers. The old pages should fall away."): Holyrood, the Senedd and the
+# Assembly have pages on the shared template (src/uk_vote_pages.py), and the
+# EU's eu-votes.html is the shared template's. No redirects: the old
+# addresses 404.
 VOTE_PAGES = (
-    ("msp-votes.html", "Scotland (MSPs)"),
-    ("ms-votes.html", "Wales (MSs)"),
-    ("mla-votes.html", "Northern Ireland (MLAs)"),
+    ("sp-votes.html", "Scottish Parliament"),
+    ("sd-votes.html", "Senedd"),
+    ("ni-votes.html", "Northern Ireland Assembly"),
     ("eu-votes.html", "European Parliament"),
     ("de-votes.html", "Germany"),
     ("ie-votes.html", "Ireland"),
@@ -587,7 +594,7 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
     page = to_html(partner_markdown, title)
 
     nav = ('<nav><a href="/"><strong>Tracker: everything we follow</strong></a> | '
-           '<a href="/mp-votes.html">How did my MP vote?</a> | '
+           '<a href="/uk-votes.html">How did they vote? (Westminster)</a> | '
            '<a href="/5ca-sheets.html">5CA sheets</a> | '
            '<a href="/5ca-peers.html">5CA peers</a> | '
            '<a href="/5ca-matrix.html">Cross-issue matrix</a> | '

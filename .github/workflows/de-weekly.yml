@@ -218,8 +218,7 @@ jobs:
           python3 tools/de_5ca.py --all | tee /tmp/de-5ca.log \
             || echo "  [gap] de-5ca: the 5CA sheets failed; last week's stand" | tee -a /tmp/de-5ca.log
       - name: Build the vote page
-        # partner_site/de-votes.html, as tools/make_eu_tracker.py builds
-        # eu-votes.html: committed below, shipped by the Monday Deploy
+        # partner_site/de-votes.html: committed below, shipped by the Monday Deploy
         # tracker behind the passphrase. Directions only from signed readings.
         if: always() && steps.fetch.outcome == 'success'
         run: |

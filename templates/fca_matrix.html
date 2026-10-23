@@ -128,7 +128,7 @@ table.mx { border-collapse:separate; border-spacing:0; width:100%; font-size:.86
 
 <script>
 const DATA = __DATASET__;
-const PP = "__PROFILE_PREFIX__";  // empty when no profile page exists (peers)
+const PP = "__PROFILE_PREFIX__";  // Westminster's vote page by name (uk-votes.html, 23 October 2026)
 const SYM = ["++","+","0","−","−−"];
 const CSVSYM = ["++","+","0","-","--"];
 /* Christopher, 20 October 2026: strong and leaning must differ at a glance,
@@ -164,7 +164,7 @@ const fc = i => ' style="--fc:' + fcol.get(i) + '"';
 let group = "all", view = "cards", party = new Set(), pcConstituency = null, sortArea = null, sortDir = -1, limit = 60;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function norm(s){ return (s||"").toLowerCase().replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
-const name = m => PP ? '<a href="' + PP + m.i + '">' + esc(m.n) + '</a>' : esc(m.n);
+const name = m => PP ? '<a href="' + PP + encodeURIComponent(m.n) + '">' + esc(m.n) + '</a>' : esc(m.n);
 const net = m => '<span class="nt ' + (m.t > 0 ? "pos" : m.t < 0 ? "neg" : "") + '">' + (m.t > 0 ? "+" : "") + m.t + '</span>';
 
 $("qtabs").innerHTML = GROUPS.map(([k, label, , f]) => '<button data-g="' + k + '" class="' + (k === group ? "on" : "") + '">' + label +

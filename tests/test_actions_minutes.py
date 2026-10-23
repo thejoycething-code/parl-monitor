@@ -137,7 +137,10 @@ class DeployOnTheMiniTests(unittest.TestCase):
         with open(job, encoding="utf-8") as fh:
             src = fh.read()
         # mini_run.sh commits what the workflow commits outside data/.
-        self.assertRegex(src, r"(?m)^# mini_run: commit docs/mp-votes\.html partner_site/mp-votes\.html$")
+        # The UK's and the EU's vote pages on the shared template since 23 October 2026: Chris, "Remove the partner vote trackers".
+        self.assertRegex(src, r"(?m)^# mini_run: commit partner_site/uk-votes\.html partner_site/sp-votes\.html "
+                              r"partner_site/sd-votes\.html partner_site/ni-votes\.html partner_site/eu-votes\.html$")
+        self.assertNotIn("mp-votes.html", src.split("set -o pipefail")[0].split("mini_run: commit")[-1])
         # The token check comes before the first real step.
         self.assertLess(src.index("VERCEL_TOKEN is not set"), src.index("tools/raw_state.py --pull"))
         # The token is passed, never echoed.

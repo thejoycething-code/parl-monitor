@@ -85,7 +85,9 @@ happens when the wiring is approved.
    - **MEP enrichment**: country + political group per MEP (719/743;
      the rest between groups, NULL never guessed), incremental weekly.
    - **"How did your MEP vote?"** (templates/eu-votes.html via
-     tools/make_eu_tracker.py): search by name or country, verdict-led
+     tools/make_eu_tracker.py; REMOVED 23 October 2026, Chris: "Remove the
+     partner vote trackers": eu-votes.html is now the shared template's,
+     tools/make_country_votes.py): search by name or country, verdict-led
      cards, group-cohesion lines. The gate is structural: unsigned
      divisions ship WITHOUT verdict fields in the page data, so an
      unsigned meaning cannot be coloured.

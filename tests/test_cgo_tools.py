@@ -41,9 +41,9 @@ def _sheet(path, rows):
 
 class SharedSidebar(unittest.TestCase):
     def test_a_tool_link_is_marked_active(self):
-        side = home_page.sidebar("/mp-votes.html")
+        side = home_page.sidebar("/uk-votes.html")      # mp-votes.html until 23 October 2026
         self.assertEqual(side.count('class="on"'), 1)
-        self.assertIn('<a href="/mp-votes.html" class="on">', side)
+        self.assertIn('<a href="/uk-votes.html" class="on">', side)
 
     def test_css_is_scoped_to_the_sidebar(self):
         css = home_page.sidebar_css()
@@ -62,48 +62,20 @@ class SharedSidebar(unittest.TestCase):
         self.assertTrue(bottom.startswith("</div></div>"))
 
 
-class MpVotePage(unittest.TestCase):
-    def setUp(self):
-        self.mvt = _tool("make_vote_tracker")
-        self.dir = tempfile.mkdtemp()
+class UkVotePage(unittest.TestCase):
+    """The MP vote page (tools/make_vote_tracker.py) and its tests were removed
+    on 23 October 2026 (Chris, "Remove the partner vote trackers"): Westminster
+    has the shared template's page, uk-votes.html (src/uk_vote_pages.py), which
+    the site wrap puts in the UK sidebar with its link on."""
 
-    def tearDown(self):
-        shutil.rmtree(self.dir)
-
-    def test_placements_from_the_newest_sheet_per_issue(self):
-        _sheet(os.path.join(self.dir, "5ca-assisted-dying-2026-10-12.csv"),
-               [("Rachael Maskell (Labour, York Central)", "--", "thin", "3", 4471)])
-        _sheet(os.path.join(self.dir, "5ca-assisted-dying-2026-10-19.csv"),
-               [("Rachael Maskell (Labour, York Central)", "++", "strong (decided by a free vote)", "30", 4471),
-                ("Totals - 650 decision-makers", "-", "", "", None)])
-        _sheet(os.path.join(self.dir, "5ca-parental-rights-education-2026-10-19.csv"),
-               [("Rachael Maskell (Labour, York Central)", "--", "strong", "12", 4471),
-                ("Nobody (Labour, Nowhere)", "0", "", "0", 1)])
-        _sheet(os.path.join(self.dir, "5ca-gender-medicine-children-2026-10-19.csv"),
-               [("Rachael Maskell (Labour, York Central)", "0", "thin", "2", 4471)])
-        _sheet(os.path.join(self.dir, "5ca-assisted-dying-peers-2026-10-19.csv"),
-               [("A Peer (Crossbench, Life peer)", "++", "strong", "5", 9)])
-        _sheet(os.path.join(self.dir, "5ca-prostitution-2026-08-04.csv"),        # an issue no longer in the taxonomy
-               [("Rachael Maskell (Labour, York Central)", "++", "thin", "1", 4471)])
-        got = self.mvt.fca_placements(self.dir, NAMES)
-        self.assertEqual(got["4471"], [["Assisted dying", "++", "strong"],
-                                        ["Gender medicine children", "0", "thin"],
-                                        ["Parental rights education", "--", "strong"]])
-        self.assertNotIn("1", got)            # no evidence, no chip
-        self.assertNotIn("9", got)            # peers' sheets are not the Commons
-
-    def test_the_page_carries_the_sidebar_and_the_5ca_row(self):
-        with open(os.path.join(ROOT, "templates", "vote-tracker.html"), encoding="utf-8") as handle:
-            template = handle.read()
-        page = self.mvt.render_page(template, {"divisions": [], "generated": "2026-10-19 13:00 local",
-                                               "fca": {"4471": [["Assisted dying", "++", "strong"]]}})
-        for marker in ("/*__SHELL_CSS__*/", "<!--__SHELL_OPEN__-->", "<!--__SHELL_CLOSE__-->", "__DATASET__"):
-            self.assertNotIn(marker, page)
-        self.assertIn('<a href="/mp-votes.html" class="on">', page)
-        self.assertIn("function fcaRow(m)", page)
-        self.assertIn("${fcaRow(m)}", page)
-        self.assertIn(".cgo-main .topbar{display:none}", page)
-        self.assertIn("Members API", page)                          # the portrait credit stays
+    def test_the_wrap_gives_westminsters_page_the_uk_sidebar(self):
+        from src import country_votes as cv
+        page = cv.render_page({"cc": "uk", "name": "Westminster", "divisions": []})
+        wrapped = home_page.wrap(page, "uk-votes.html")
+        self.assertIn('<a href="/uk-votes.html" class="on">', wrapped)
+        self.assertNotIn("mp-votes.html", wrapped)
+        for rel in ("sp-votes.html", "sd-votes.html", "ni-votes.html"):
+            self.assertIn('<a href="/uk-votes.html" class="on">', home_page.wrap(page, rel))
 
 
 class FcaToolbar(unittest.TestCase):

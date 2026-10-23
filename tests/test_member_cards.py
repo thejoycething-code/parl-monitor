@@ -18,7 +18,9 @@ sys.path.insert(0, ROOT)
 from src import country_pages, country_site, debate_packs, home_page  # noqa: E402
 from src import member_cards as mc  # noqa: E402
 
-TEMPLATES = ("country-votes", "au-votes", "ie-votes", "us-votes", "de-votes", "eu-votes")
+# templates/eu-votes.html went with the old EU tracker (23 October 2026: Chris, "Remove the partner vote trackers"): the EU
+# page is country-votes now.
+TEMPLATES = ("country-votes", "au-votes", "ie-votes", "us-votes", "de-votes")
 
 
 def _store():

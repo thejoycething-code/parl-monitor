@@ -1101,7 +1101,9 @@ def apply_all(root=PACKS):
 # Idea 6 as Christopher chose it (20 October 2026): "Record quotes but don't
 # create a page for them, we place them on an updated MP profile page." Every
 # onside quote from every UK pack, by member id, for the "What they've said"
-# row on How did your MP vote? (tools/make_vote_tracker.py, DATA.said).
+# row on How did your MP vote? (tools/make_vote_tracker.py, DATA.said). That
+# page was removed on 23 October 2026 (Chris, "Remove the partner vote
+# trackers"); the quotes stay readable here for whatever shows them next.
 
 def quotes_by_member(root=PACKS):
     """{member id: [[quote, date, debate title, pack slug, hansard link], ...]}, newest first."""
@@ -1160,9 +1162,18 @@ def records(site_dir, house, area_name):
 
 
 def good_sides(site_dir):
-    """{division id: 'aye' | 'no'}: the side that is with us, from How did your MP vote?"""
-    data = _page_data(os.path.join(site_dir, "mp-votes.html"))
-    return {str(d["id"]): d["good"] for d in data.get("divisions") or [] if d.get("good")}
+    """{Commons division id: 'aye' | 'no'}: the side that is with us, from
+    Westminster's vote page (uk-votes.html, src/uk_vote_pages.py; 23 October
+    2026, when mp-votes.html was removed: Chris, "Remove the partner vote
+    trackers"). SIGNED verdicts only, as before: a pack's vote cells print
+    "with us" with no label, so an automatic verdict is not used here."""
+    data = _page_data(os.path.join(site_dir, "uk-votes.html"))
+    out = {}
+    for d in data.get("divisions") or []:
+        k, v = str(d.get("k") or ""), d.get("v")
+        if k.startswith("c") and v and not v.get("auto") and v.get("s") in ("yes", "no"):
+            out[k[1:]] = "aye" if v["s"] == "yes" else "no"
+    return out
 
 
 def fetch_votes(folder, opener=None, log=print):

@@ -23,10 +23,25 @@ area. Idempotent -- record_votes upserts on (member, kind, ref) -- and it never
 touches a division that already has rows, so a sweep-found division is left alone.
 """
 
+import os
+
 from src import intel
 from src.ingest import divisions as dv
 
 LEDGER_KIND = "vote"
+CONFIG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                      "config", "vote_tracker.yaml")
+
+
+def load_config(path=CONFIG):
+    """config/vote_tracker.yaml: the divisions we care about, their issues and
+    meaning lines. Moved here from tools/make_vote_tracker.py when the MP vote
+    tracker page was removed (23 October 2026: Chris, "Remove the partner vote
+    trackers"); the ledger, the debate watch and Westminster's page on the
+    shared template (src/uk_vote_pages.py) still read it."""
+    import yaml
+    with open(path, encoding="utf-8") as handle:
+        return yaml.safe_load(handle) or {}
 
 
 def prefix_for(house):

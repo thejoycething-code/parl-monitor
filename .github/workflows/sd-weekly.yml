@@ -154,14 +154,12 @@ jobs:
         # not published state. Offline, no API calls; a sheet that places
         # nobody is deleted and the run says so.
         run: python3 tools/devolved_5ca.py --nation wales | tee /tmp/sd-5ca.log
-      - name: Rebuild the MS votes page with each member's record
+      - name: Rebuild the Senedd's vote page on the shared template
         if: always()
-        # Member profiles on our ground (Christopher, 2026-10-09: parity
-        # with Westminster): divisions with the signed 5CA reading, questions,
-        # motions, speeches and 5CA placement per area, offline from the store
-        # this run just refreshed (src/devolved_intel.py). Deployed with the
-        # partner site; committed below so the deploy finds it.
-        run: python3 tools/make_devolved_votes.py --nation wales | tee /tmp/sd-profiles.log
+        # sd-votes.html (src/uk_vote_pages.py), offline from the store this run
+        # just refreshed; the old ms-votes.html is gone (23 October 2026: Chris, 'Remove the partner vote trackers').
+        # Deployed with the partner site; committed below so the deploy finds it.
+        run: python3 tools/make_country_votes.py --country sd | tee /tmp/sd-profiles.log
       - name: Health summary
         # The tools print their gaps and then exit 0, so a PARTIAL refresh is
         # a green tick with the detail buried in the log. Lifting the gap lines
@@ -226,7 +224,7 @@ jobs:
         run: |
           git config user.name "parl-monitor bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ partner_site/ms-votes.html docs/ms-votes.html
+          git add data/ partner_site/sd-votes.html
           git diff --cached --quiet || git commit -m "Senedd weekly: $(date -u +%Y-%m-%dT%H:%M)Z"
           # The sidecar MUST land: the store was already published above,
           # so a failed push leaves the release ahead of the repo -- the

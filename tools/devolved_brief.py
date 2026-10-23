@@ -65,7 +65,10 @@ NATIONS = ("scotland", "wales", "ni")
 LABEL = {"scotland": "Holyrood", "wales": "Senedd", "ni": "Assembly"}
 CHAMBER = {"scotland": "Scottish Parliament", "wales": "Senedd Cymru",
            "ni": "Northern Ireland Assembly"}
-PAGE = {"scotland": "msp-votes.html", "wales": "ms-votes.html", "ni": "mla-votes.html"}
+# Each chamber's vote page on the shared template (src/uk_vote_pages.py; 23 October
+# 2026: the old msp-, ms- and mla-votes pages removed; Chris, "Remove the partner
+# vote trackers").
+PAGE = {"scotland": "sp-votes.html", "wales": "sd-votes.html", "ni": "ni-votes.html"}
 SITE = "https://parliamentary-monitor.vercel.app/"
 STANCE_FILE = {"scotland": "config/sp_stance.yaml", "wales": "config/sd_stance.yaml",
                "ni": "config/ni_stance.yaml"}

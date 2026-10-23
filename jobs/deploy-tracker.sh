@@ -13,7 +13,7 @@
 #
 # Called by .github/workflows/deploy-tracker.yml too, the manual fallback
 # (one script, two callers, so the two cannot drift). Each caller fetches the
-# store first and commits afterwards: mini_run.sh commits data/ and the two
+# store first and commits afterwards: mini_run.sh commits data/ and the
 # pages named below; the workflow its own list.
 #
 # READS the store and never writes it: no store publish, no sidecar.
@@ -40,7 +40,7 @@
 # them in clear): ~/runner/env's values win, else the workflow's.
 # Each is checked before anything is built, so a missing one fails in seconds.
 #
-# mini_run: commit docs/mp-votes.html partner_site/mp-votes.html
+# mini_run: commit partner_site/uk-votes.html partner_site/sp-votes.html partner_site/sd-votes.html partner_site/ni-votes.html partner_site/eu-votes.html
 # mini_run: build-only
 # (a failed deploy commits none of its pages, only the sidecars: mini_run.sh step 4)
 set -o pipefail
@@ -118,13 +118,14 @@ python3 tools/raw_state.py --pull || exit 1
 # Build the tracker, the country pages (the what-changed snapshots stay with
 # the Monday publish: --no-snapshot) and the countries' vote pages, so the
 # shared member card (src/member_cards.py) reaches them on every deploy.
-python3 tools/make_vote_tracker.py || exit 1
+# The old partner vote trackers (make_vote_tracker, make_eu_tracker: mp-votes.html,
+# eu-votes.html of old) are gone (23 October 2026: Chris, 'Remove the partner vote trackers'); the UK's chambers and the EU
+# are built by make_country_votes on the shared template.
 python3 tools/make_country_tracker.py --no-snapshot || exit 1
 python3 tools/make_country_votes.py || echo "[gap] the new-country vote pages failed; the committed ones stand"
 for t in au ie us de; do
   python3 "tools/make_${t}_votes.py" || echo "[gap] ${t}-votes failed; the committed page stands"
 done
-python3 tools/make_eu_tracker.py || echo "[gap] eu-votes failed; the committed page stands"
 
 # THE TEST GATE, in parallel (pytest-xdist, one process per worker; 20 October
 # 2026). Keep the whole log; on red show the verdict, the failing tests and
