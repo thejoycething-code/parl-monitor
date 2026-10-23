@@ -515,11 +515,57 @@ Every question to the government on our campaign areas in the last six months, w
 {tables}
 """
 
+# ANSWERED EARLIER (23 October 2026: Chris, parity for the leaders). The UK
+# keeps every written question of the session with its answer; a country
+# whose store holds answers older than six months (Canada's written questions
+# from earlier Parliaments, read from openparliament.ca's Hansard; France's
+# whole legislature) shows the most recent EARLIER_MAX of them under the
+# six months' tables, newest first, so the page is not empty of answers when
+# the latest ones cannot be read (Canada's 45th Parliament, whose answers
+# are only on the House's refused site). Answered questions only; the same
+# columns plus the issue.
+EARLIER_MAX = 100
+EARLIER_DAYS = 365 * 20
 
-def questions_page(code, rows, labels):
-    from src import country_site, partner
+
+def earlier_rows(conn, code, today, limit=EARLIER_MAX):
+    """Answered questions on our ground dated before the six months, newest
+    first, at most `limit`: country_home.question_rows over EARLIER_DAYS."""
+    from src import country_home
+    if conn is None:
+        return []
+    cut = (today - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
+    try:
+        rows = country_home.question_rows(conn, code, today, days=EARLIER_DAYS)
+    except Exception:                                   # noqa: BLE001 - never costs the page
+        return []
+    out = [dict(q, key_line=q["answer"], ministry=q["dept"]) for q in rows
+           if q["answered"] and q.get("answer") and (q["date"] or "") < cut and q["areas"]]
+    out.sort(key=lambda q: q["date"] or "", reverse=True)
+    return out[:limit]
+
+
+def earlier_block(rows, labels):
     if not rows:
+        return ""
+    out = ["## Answered earlier (the {0} most recent before the last six months)".format(len(rows)), "",
+           "| Member | Question | Asked of | Answered | Issue | The answer's key line |",
+           "|---|---|---|---|---|---|"]
+    for q in rows:
+        out.append("| {0} | {1} | {2} | {3} | {4} | “{5}” |".format(
+            _x(q["who"]) or "-", _link(q["title"], q.get("url")), _x(q["dept"]) or "-",
+            (q["date"] or "")[:10] or "-", _x(", ".join(labels.get(a, str(a)) for a in q["areas"])),
+            _x(q["key_line"])))
+    return "\n".join(out) + "\n"
+
+
+def questions_page(code, rows, labels, earlier=None):
+    from src import country_site, partner
+    if not rows and not earlier:
         return None
+    if not rows:
+        return QUESTIONS_PAGE.format(country=country_site.name_of(code), tables=(
+            "*No question on our ground in the last six months.*\n\n" + earlier_block(earlier, labels)))
     grouped = {}
     for q in rows:
         grouped.setdefault(labels.get(q["areas"][0], str(q["areas"][0])), []).append(q)
@@ -541,6 +587,8 @@ def questions_page(code, rows, labels):
                 (q["date"] or "")[:10] or "-", _x(_clip(q.get("asked") or q.get("takeaway") or "", 400)) or "-",
                 answer))
         blocks.append("")
+    if earlier:
+        blocks.append(earlier_block(earlier, labels))
     return QUESTIONS_PAGE.format(country=country_site.name_of(code), tables="\n".join(blocks))
 
 
@@ -1877,7 +1925,8 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     pages["petitions"] = len(pet_rows)
 
     qs = question_rows(conn, code, today, gathered)
-    md = questions_page(code, qs, labels)
+    older = earlier_rows(conn, code, today)
+    md = questions_page(code, qs, labels, earlier=older)
     if md:
         files[os.path.join(base, "questions.html")] = partner.to_html(md, "Questions and answers - {0}".format(country))
         search += [{"k": "Question", "t": q["title"] or "Question", "s": " · ".join(
@@ -1886,6 +1935,7 @@ def build(site_dir, conn, code, today, labels, tracker_items, gathered, editions
     else:
         gaps.append("{0} questions: none on our ground stored in six months".format(code))
     pages["questions"] = len(qs)
+    pages["questions_earlier"] = len(older)
 
     # Issue pages.
     docs, secleg = gov_doc_rows(conn, code, today), sec_leg_rows(conn, code, today)
