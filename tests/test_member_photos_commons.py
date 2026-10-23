@@ -157,7 +157,10 @@ class TableTests(unittest.TestCase):
             ("sk", "Národná rada SR"), ("sv", "Asamblea Legislativa"),
             ("uy", "Cámara de Representantes"), ("ar", "Cámara de Diputados"),
             ("eu", "European Parliament"), ("us", "Congress"), ("de", "Bundestag"),
-            ("it", "Camera dei deputati"), ("it", "Senato della Repubblica"), ("pl", "Sejm")}
+            ("it", "Camera dei deputati"), ("it", "Senato della Repubblica"), ("pl", "Sejm"),
+            # the UK's devolved chambers (23 October 2026)
+            ("sd", "Senedd Cymru"), ("sp", "Scottish Parliament"),
+            ("ni", "Northern Ireland Assembly")}
 
     def test_every_chamber_has_its_commons_route(self):
         have = {(r[0], r[1]) for r in mph.COMMONS_CHAMBERS}
