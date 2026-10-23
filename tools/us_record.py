@@ -843,8 +843,21 @@ def main():
         summary(conn)
         if not gaps:
             stamp(conn, today)
+        # The rules each House received under the Congressional Review Act,
+        # from the same days' "Executive Communications" (src/us_cra.py, 23
+        # October 2026: Chris, parity for the leaders). Its gaps are its own
+        # (feed us-cra) and never fail the speeches' run.
+        from src import us_cra
+        try:
+            us_cra.read(conn, client, today, budget=drain.Budget(CRA_BUDGET_S))
+        except Exception as exc:                        # noqa: BLE001
+            db.record_gap(conn, us_cra.FEED, "failed: {0}".format(str(exc)[:200]), today)
+            print("  [gap] us-cra: {0}".format(str(exc)[:200]))
     conn.close()
     return 1 if gaps else 0
+
+
+CRA_BUDGET_S = 300
 
 
 if __name__ == "__main__":
