@@ -928,6 +928,20 @@ R3_CSS = """
 .qs-item { display:grid; gap:.45rem; }
 .qs-item .acts { display:flex; flex-wrap:wrap; gap:.3rem; }
 .qs-item .acts button, .qs-item .acts a { font:700 .72rem Roboto, sans-serif; color:#2F6FE0; background:#E8F0FE; border:0; border-radius:999px; padding:.3rem .6rem; cursor:pointer; text-decoration:none; }
+.qs-frame { position:relative; }
+.qs-arrow { position:absolute; top:50%; transform:translateY(-50%); width:2rem; height:2rem; border-radius:50%; border:0; background:#fffd; color:#20242a;
+  font:900 1.1rem/1 Roboto, sans-serif; cursor:pointer; box-shadow:0 1px 4px #0003; opacity:0; transition:opacity .15s; z-index:2; }
+.qs-arrow.l { left:.4rem; } .qs-arrow.r { right:.4rem; }
+.qs-frame:hover .qs-arrow, .qs-arrow:focus-visible { opacity:1; }
+@media (hover: none) { .qs-arrow { opacity:.85; } }
+.qs-strip { display:flex; justify-content:space-between; align-items:center; gap:.4rem; flex-wrap:wrap; }
+.qs-sws { display:flex; gap:.3rem; flex-wrap:wrap; }
+.qs-sw { width:1.15rem; height:1.15rem; border-radius:50%; border:1.5px solid #D6DCE5; padding:0; cursor:pointer; }
+.qs-sw.on { outline:2px solid #4285f4; outline-offset:1px; }
+.qs-rt { display:inline-flex; background:#EEF1F6; border-radius:999px; padding:2px; }
+.qs-rt button { border:0; background:none; font:700 .72rem Roboto, sans-serif; padding:.28rem .55rem; border-radius:999px; color:#5F6670; cursor:pointer; }
+.qs-rt button.on { background:#fff; color:#4285f4; box-shadow:0 1px 2px #0002; }
+.qs-item .acts button.p { background:#4285f4; color:#fff; }
 .qc { --w:1080px; position:relative; width:100%; overflow:hidden; border-radius:10px; container-type:inline-size; }
 .qc.r11 { aspect-ratio:1/1; } .qc.r45 { aspect-ratio:4/5; }
 .qc .in { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between; padding:7cqw; box-sizing:border-box; }
@@ -966,38 +980,60 @@ R3_JS = r"""
   var tq = document.getElementById('pk-trq');
   if (tq) tq.addEventListener('input', function(){ var q = this.value.toLowerCase();
     [].forEach.call(document.querySelectorAll('#pk-tr button'), function(b){ b.hidden = q.length > 2 && b.textContent.toLowerCase().indexOf(q) < 0; }); });
-  // P4B/P4C: the quote card studio
-  var Q = window.PK_QS || [], tpl = 'blue', ratio = 'r11', side = 'all', grid = document.getElementById('qs-grid');
-  function card(x, i){
-    var cap = ratio === 'r11' ? 200 : 260, txt = x.q;
+  // P4B/P4C: the quote card studio. Each card keeps its own template and size
+  // (Christopher, 24 October 2026: option B, 4:5 by default, with D's swipe).
+  var Q = window.PK_QS || [], TPL = window.PK_TPL || [], side = 'all', grid = document.getElementById('qs-grid'), ST = {};
+  var SW = {blue:'#4285f4', ink:'#16202e', paper:'#F7F1E3', bold:'#FBD85D', split:'#ffffff', photo:'#C9D3E3', headline:'#ffffff', minimal:'#f2f2f2'};
+  function st(i){ return ST[i] || (ST[i] = {t: 'blue', r: 'r45'}); }
+  function drive(id){ return 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(id); }
+  function inner(x, i){
+    var s = st(i), tpl = s.t, ratio = s.r, cap = ratio === 'r11' ? 200 : 260, txt = x.q;
     if (txt.length > cap) { var cut = txt.slice(0, cap), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
       txt = end > 80 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '') + '…'; }
     var len = txt.length, cls = 'qc t-' + tpl + ' ' + ratio + (len > 170 ? ' xlong' : len > 110 ? ' long' : '');
     var q = tpl === 'ink' ? '<span>' + esc(txt) + '</span>' : esc(txt);
     var top = tpl === 'photo' ? '<div class="face" style="background-image:url(' + esc(x.ph || '') + ')"></div>' : tpl === 'headline' ? '<div class="kick">SAID IN PARLIAMENT</div>' :
       (tpl === 'minimal' || tpl === 'bold' ? '' : '<div class="mark">“</div>');
-    return '<div class="qs-item" data-side="' + x.s + '"><div class="' + cls + '" id="qc-' + i + '" style="--pc:' + esc(x.c || '#4285f4') + '"><div class="in">' + top +
+    var dots = TPL.map(function(t){ return '<button class="qs-sw' + (t[0] === tpl ? ' on' : '') + '" data-tpl="' + t[0] + '" title="' + esc(t[1]) + '" aria-label="' + esc(t[1]) + ' template" style="background:' + SW[t[0]] + '"></button>'; }).join('');
+    var clip = x.v ? '<a class="qs-clip" href="' + drive(x.v) + '" title="' + esc(x.vl || '') + '">⬇ Clip</a>' + (x.vs ? '<a href="' + drive(x.vs) + '">Subtitles (.srt)</a>' : '')
+                   : '<span class="pk-note" style="margin:0">No clip of this speaker yet</span>';
+    return '<div class="qs-frame"><div class="' + cls + '" id="qc-' + i + '" style="--pc:' + esc(x.c || '#4285f4') + '"><div class="in">' + top +
       '<div class="q">' + (tpl === 'paper' || tpl === 'minimal' ? '“' + q + '”' : q) + '</div>' +
       '<div class="by">' + esc(x.n) + '<small>' + esc(x.r) + ' · ' + esc(x.d) + '</small></div><div class="brand">CITIZENGO</div></div></div>' +
-      '<div class="acts"><button data-png="' + i + '">Download PNG</button><button data-copy="' + esc('"' + x.q + '" (' + x.n + ')') + '">Copy text</button>' +
-      (x.a != null ? '<button data-at="' + x.a + '" data-label="' + esc(x.n) + '">▶ Play</button>' : '') +
+      '<button class="qs-arrow l" data-step="-1" aria-label="Previous template">‹</button><button class="qs-arrow r" data-step="1" aria-label="Next template">›</button></div>' +
+      '<div class="qs-strip"><span class="qs-sws">' + dots + '</span><span class="qs-rt"><button data-ratio="r45" class="' + (ratio === 'r45' ? 'on' : '') + '">4:5</button>' +
+      '<button data-ratio="r11" class="' + (ratio === 'r11' ? 'on' : '') + '">1:1</button></span></div>' +
+      '<div class="acts"><button data-png="' + i + '" class="p">Download PNG</button>' + clip + '<button data-copy="' + esc('"' + x.q + '" (' + x.n + ')') + '">Copy text</button>' +
       (x.h ? '<a href="' + esc(x.h) + '" target="_blank" rel="noopener">Hansard ↗</a>' : '') +
-      (x.s === 'for' ? '<button data-ask="card" data-quote="' + esc(x.q) + '" data-speaker="' + esc(x.n) + '" data-key="' + esc(x.k || '') + '">Ask for a designed card</button>' : '') + (x.s === 'against' ? '<small class="pk-note" style="margin:0">picked by length, not judgement</small>' : '') + '</div></div>';
+      (x.s === 'for' ? '<button data-ask="card" data-quote="' + esc(x.q) + '" data-speaker="' + esc(x.n) + '" data-key="' + esc(x.k || '') + '">Ask for a designed card</button>' : '') +
+      (x.s === 'against' ? '<small class="pk-note" style="margin:0">picked by length, not judgement</small>' : '') + '</div>';
   }
   function draw(){ if (!grid) return; var list = Q.map(function(x, i){ return [x, i]; }).filter(function(p){ return side === 'all' || p[0].s === side; });
-    grid.innerHTML = list.map(function(p){ return card(p[0], p[1]); }).join('') || '<p class="pk-empty">No quote on this side.</p>'; }
-  function seg(id, set){ var el = document.getElementById(id); if (!el) return; el.addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
-    [].forEach.call(el.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); set(b.dataset.v); draw(); }); }
-  seg('qs-side', function(v){ side = v; }); seg('qs-tpl', function(v){ tpl = v; }); seg('qs-ratio', function(v){ ratio = v; });
+    grid.innerHTML = list.map(function(p){ return '<div class="qs-item" data-i="' + p[1] + '">' + inner(p[0], p[1]) + '</div>'; }).join('') || '<p class="pk-empty">No quote on this side.</p>'; }
+  function redraw(item){ var i = +item.dataset.i; item.innerHTML = inner(Q[i], i); }
+  function step(item, d){ var s = st(+item.dataset.i), k = TPL.map(function(t){ return t[0]; }).indexOf(s.t); s.t = TPL[(k + d + TPL.length) % TPL.length][0]; redraw(item); }
+  var sideBar = document.getElementById('qs-side');
+  if (sideBar) sideBar.addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return;
+    [].forEach.call(sideBar.querySelectorAll('button'), function(x){ x.classList.toggle('on', x === b); }); side = b.dataset.v; draw(); });
+  if (grid) {
+    grid.addEventListener('click', function(ev){ var item = ev.target.closest('.qs-item'); if (!item) return; var b;
+      if ((b = ev.target.closest('[data-tpl]'))) { st(+item.dataset.i).t = b.dataset.tpl; redraw(item); }
+      else if ((b = ev.target.closest('[data-ratio]'))) { st(+item.dataset.i).r = b.dataset.ratio; redraw(item); }
+      else if ((b = ev.target.closest('[data-step]'))) { step(item, +b.dataset.step); } });
+    var x0 = null, y0 = null;
+    grid.addEventListener('touchstart', function(ev){ if (!ev.target.closest('.qs-frame')) return; x0 = ev.touches[0].clientX; y0 = ev.touches[0].clientY; }, {passive: true});
+    grid.addEventListener('touchend', function(ev){ if (x0 == null) return; var dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0;
+      var item = ev.target.closest('.qs-item'); x0 = null; if (item && Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) step(item, dx < 0 ? 1 : -1); });
+  }
   draw();
   document.addEventListener('click', function(ev){
     var b = ev.target.closest('[data-png]'); if (!b) return;
-    var el = document.getElementById('qc-' + b.dataset.png);
+    var i = b.dataset.png, el = document.getElementById('qc-' + i), s = st(i);
     function go(){ var w = el.getBoundingClientRect().width;
       window.html2canvas(el, {scale: 1080 / w, useCORS: true, backgroundColor: null}).then(function(c){
-        var a = document.createElement('a'); a.download = 'quote-' + b.dataset.png + '-' + tpl + '-' + (ratio === 'r11' ? '1x1' : '4x5') + '.png'; a.href = c.toDataURL('image/png'); a.click(); })
+        var a = document.createElement('a'); a.download = 'quote-' + i + '-' + s.t + '-' + (s.r === 'r11' ? '1x1' : '4x5') + '.png'; a.href = c.toDataURL('image/png'); a.click(); })
       .catch(function(){ alert('Could not make the image (a portrait from another site can block it): try another template.'); }); }
-    if (window.html2canvas) go(); else { var s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'; s.onload = go; document.head.appendChild(s); }
+    if (window.html2canvas) go(); else { var sc = document.createElement('script'); sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'; sc.onload = go; document.head.appendChild(sc); }
   });
   // P7: find a member in the division lists
   var vf = document.getElementById('vt-find');
@@ -1280,6 +1316,26 @@ def page(folder, names=None, site_dir=None):
     sides_html = ('<div class="pk-sides"><div class="f"><h3>For us · {0}</h3><ul>{1}</ul></div><div class="a"><h3>Against us · {2}</h3><ul>{3}</ul></div></div>').format(
         n_for, side_list("for"), n_against, side_list("against"))
 
+    clip_base = next((s_["clock"] - s_["at"] for s_ in shots if s_["clock"] is not None and s_["at"] is not None), 0)
+    clips_ = []
+    for f_ in vids:
+        m_ = re.match(r"speech-\d+-(.+?)-(\d{2})(\d{2})(\d{2})(-4x5)?(-trim)?\.mp4$", f_.get("name", ""))
+        if m_:
+            clips_.append((m_.group(1), int(m_.group(2)) * 3600 + int(m_.group(3)) * 60 + int(m_.group(4)), bool(m_.group(5)), bool(m_.group(6)), f_))
+
+    def clip_for(name_, at_):
+        """The speaker's speech clip nearest the quote (starting at or before it
+        where one does), the 4:5 cut first: (video id, captions id, label)."""
+        slug_ = re.sub(r"[^a-z0-9]+", "-", (name_ or "").lower()).strip("-")
+        mine_ = [c_ for c_ in clips_ if c_[0] == slug_ or slug_.endswith(c_[0]) or c_[0].endswith(slug_)]
+        if not mine_:
+            return None
+        when_ = None if at_ is None else at_ + clip_base
+        mine_.sort(key=lambda c_: (when_ is not None and c_[1] > when_ + 60, abs((when_ or c_[1]) - c_[1]), not c_[2], c_[3]))
+        f_ = mine_[0][4]
+        cap_ = captions.get(f_["name"])
+        return {"v": f_["id"], "vs": cap_["id"] if cap_ else "", "vl": _video_label(f_["name"])}
+
     try:
         long_date = datetime.date.fromisoformat(row["date"]).strftime("%-d %B %Y")
     except ValueError:
@@ -1289,23 +1345,24 @@ def page(folder, names=None, site_dir=None):
         k_ = key_by_name.get(name_, "")
         for text_, link_ in items_:
             at_, _c = cue(text_, link_)
-            studio.append({"q": text_, "n": name_, "k": k_, "r": PARTY_NAMES.get(party_, party_) + (", " + seat_ if seat_ else ""), "d": long_date,
-                           "s": "for", "a": at_, "h": link_, "c": _parties.info(PARTY_NAMES.get(party_, party_))[0] if party_ else "#5B6770",
-                           "ph": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(k_) if k_.isdigit() else ""})
+            studio.append(dict({"q": text_, "n": name_, "k": k_, "r": PARTY_NAMES.get(party_, party_) + (", " + seat_ if seat_ else ""), "d": long_date,
+                                "s": "for", "a": at_, "h": link_, "c": _parties.info(PARTY_NAMES.get(party_, party_))[0] if party_ else "#5B6770",
+                                "ph": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(k_) if k_.isdigit() else ""},
+                               **(clip_for(name_, at_) or {})))
     for name_, party_, seat_, text_, at_ in against_quotes(folder, speakers):
         k_ = key_by_name.get(name_, "")
-        studio.append({"q": text_, "n": name_, "r": PARTY_NAMES.get(party_, party_) + (", " + seat_ if seat_ else ""), "d": long_date,
-                       "s": "against", "a": at_, "h": "", "c": _parties.info(PARTY_NAMES.get(party_, party_))[0] if party_ else "#5B6770",
-                       "ph": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(k_) if k_.isdigit() else ""})
+        studio.append(dict({"q": text_, "n": name_, "r": PARTY_NAMES.get(party_, party_) + (", " + seat_ if seat_ else ""), "d": long_date,
+                            "s": "against", "a": at_, "h": "", "c": _parties.info(PARTY_NAMES.get(party_, party_))[0] if party_ else "#5B6770",
+                            "ph": "https://members-api.parliament.uk/api/Members/{0}/Thumbnail".format(k_) if k_.isdigit() else ""},
+                           **(clip_for(name_, at_) or {})))
     quotes_tab = ('<section data-pane="quotes"><div class="pk-panel"><div class="qs-bar">'
                   '<div class="seg" id="qs-side"><button data-v="all" class="on">All</button><button data-v="for">For us</button><button data-v="against">Against</button></div>'
-                  '<div class="seg" id="qs-tpl">' + "".join('<button data-v="{0}" class="{1}">{2}</button>'.format(k_, "on" if i_ == 0 else "", e(l_))
-                                                            for i_, (k_, l_) in enumerate(CARD_TEMPLATES)) + '</div>'
-                  '<div class="seg" id="qs-ratio"><button data-v="r11" class="on">1:1</button><button data-v="r45">4:5</button></div></div>'
+                  '</div>'
                   '<div class="qs-grid" id="qs-grid"></div><p class="pk-note">For us: whole sentences from speakers scored onside, each linked to Hansard. '
-                  'Against: one sentence from each speaker read as against us, picked by length, not judgement. Download makes a 1080-pixel PNG. '
+                  'Against: one sentence from each speaker read as against us, picked by length, not judgement. Each card has its own template and size '
+                  '(swipe or use the arrows to try templates); Download makes a 1080-pixel PNG. Clip downloads the speaker\'s clip and its subtitles from Drive. '
                   'Portraits are Parliament\'s (CC BY 3.0).</p></div>'
-                  '<script>window.PK_QS = ' + json.dumps(studio, ensure_ascii=False).replace("</", "<\\/") + ';</script></section>') if studio else \
+                  '<script>window.PK_TPL = ' + json.dumps(CARD_TEMPLATES) + ';window.PK_QS = ' + json.dumps(studio, ensure_ascii=False).replace("</", "<\\/") + ';</script></section>') if studio else \
         '<section data-pane="quotes"><div class="pk-panel"><p class="pk-empty">No quotes yet: they are taken from speakers scored onside.</p></div></section>'
     nq = sum(1 for x_ in studio if x_["s"] == "for")
 
