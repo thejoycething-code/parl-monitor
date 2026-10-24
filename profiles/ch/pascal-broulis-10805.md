@@ -17,6 +17,14 @@ Group spells, as the source dates them: RL (4 December 2023 to now).
 
 Party spells, as the source dates them: FDP-Liberale (4 December 2023 to now).
 
+## 5CA placement
+
+- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: RL (first 5 December 2023, last 2 October 2026).
@@ -24,7 +32,7 @@ Party spells, as the source dates them: FDP-Liberale (4 December 2023 to now).
 ## Votes on our ground (102)
 
 Recorded positions (102): “Ja” 73, “Nein” 26, “Enthaltung” 2, “Nicht teilgenommen” 1.
-By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Nein” 2, “Ja” 1; gender medicine and children: “Ja” 1; sex-based rights: “Ja” 11, “Nein” 3; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 10, “Nein” 2; religious freedom: “Ja” 1; marriage and family: “Ja” 55, “Nein” 19, “Enthaltung” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 6, “Nein” 2.
+By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Nein” 2, “Ja” 1; sex-based rights: “Ja” 11, “Nein” 3; parental rights and education: “Ja” 2; free speech and civil liberties: “Ja” 10, “Nein” 2; religious freedom: “Ja” 1; marriage and family: “Ja” 55, “Nein” 19, “Enthaltung” 2, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 6, “Nein” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 77, against it 17.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 3, against us 12 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -33,7 +41,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Sep 2026 | Ja | RL (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
-| 24 Sep 2026 | Ja | RL (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) · **against their party's majority** (derived from the roll call) | gender medicine and children, sex-based rights, tier 2 |
+| 24 Sep 2026 | Ja | RL (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
 | 19 Jun 2026 | Ja | RL (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 4 Jun 2026 | Ja | RL (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 20 Mar 2026 | Ja | RL (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passing the final law that lets married people combine both surnames into a double-barrelled name (read by the free session judge) | marriage and family, tier 1 |
@@ -55,9 +63,10 @@ The latest 20:
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (15)
 
 - **Committees:** Finanzkommission Ständerat (Mitglied); Finanzkommission Ständerat Subkommission 3 (EDI/UVEK) (Mitglied); Legislaturplanungskommission Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied); Staatspolitische Kommission Ständerat (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); Auslandschweizer (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Genf International (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Schweiz - Griechenland (Mitglied); Sport (Mitglied); Uhrenindustrie (Coprésident/e).
 - **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Stellvertreter/in); Delegation für die Beziehungen zum Französischen Parlament (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

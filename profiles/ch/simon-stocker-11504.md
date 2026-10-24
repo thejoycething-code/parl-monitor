@@ -18,6 +18,13 @@ Group spells, as the source dates them: S (4 December 2023 to 24 March 2025).
 
 Party spells, as the source dates them: SP (4 December 2023 to 24 March 2025).
 
+## 5CA placement
+
+- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: S (first 5 December 2023, last 21 March 2025).
@@ -44,7 +51,7 @@ The latest 20:
 | 4 Mar 2025 | Ja | S (at the vote) | [Art. 33 Abs. 3bis DBG; on: «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiative und i…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee majority's proposal on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 4 Mar 2025 | Ja | S (at the vote) | [Abstimmung über das Eintreten; on: «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiative)». Volksinitiati…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026) · **watched** · **against us** (confirmed reading) · their vote meant: for the committee majority's proposal (Eintreten) on 24.026 (BRG 24.026, the federal message on the popular initiative for marital-status-independent individual taxation…) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 20 Dec 2024 | Ja | S (at the vote) | [Schlussabstimmung; on: Bundesgesetz über den elektronischen Identitätsnachweis und andere elektronische Nachweise](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230073) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
-| 18 Dec 2024 | Nein | S (at the vote) | [Abstimmung über die pa. Iv. 21.513, 21.514, 21.515, 21.516, 21.522 und 21.527; on: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müss…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210527) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | sex-based rights, free speech and civil liberties |
+| 18 Dec 2024 | Nein | S (at the vote) | [Abstimmung über die pa. Iv. 21.513, 21.514, 21.515, 21.516, 21.522 und 21.527; on: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müss…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210527) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee minority's proposal (Folge geben) (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
 | 11 Dec 2024 | Ja | S (at the vote) | [Abstimmung über das Eintreten; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 | 11 Dec 2024 | Ja | S (at the vote) | [Gesamtabstimmung; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |
 | 11 Dec 2024 | Ja | S (at the vote) | [Art. 22 Abs. 4 AVIG; on: Überführung der Anstossfinanzierung in eine zeitgemässe Lösung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210403) | marriage and family, tier 2 |

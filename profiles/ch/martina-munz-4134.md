@@ -18,16 +18,25 @@ Group spells, as the source dates them: S (9 September 2013 to 1 December 2024).
 
 Party spells, as the source dates them: SP (9 September 2013 to 1 December 2024).
 
+## 5CA placement
+
+- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-24; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-27; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: S (first 4 December 2023, last 27 September 2024).
+- Recorded at votes in the store: S (first 2 December 2019, last 27 September 2024).
 
-## Votes on our ground (87)
+## Votes on our ground (390)
 
-Recorded positions (87): “Ja” 66, “Nein” 19, “Nicht teilgenommen” 2.
-By area (every vote): abortion: “Ja” 11, “Nein” 3; assisted dying: “Ja” 2; gender medicine and children: “Ja” 1; conversion practices: “Ja” 1; sex-based rights: “Ja” 20, “Nein” 1; parental rights and education: “Ja” 5, “Nein” 1; free speech and civil liberties: “Ja” 5; religious freedom: “Ja” 6, “Nein” 2, “Nicht teilgenommen” 1; marriage and family: “Ja” 37, “Nein” 14, “Nicht teilgenommen” 1; prostitution and trafficking: “Ja” 10, “Nein” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 85, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (390): “Ja” 269, “Nein” 114, “Nicht teilgenommen” 6, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 16, “Nein” 5; assisted dying: “Ja” 5; gender medicine and children: “Ja” 10, “Nein” 2; conversion practices: “Ja” 7, “Nein” 1; sex-based rights: “Ja” 44, “Nein” 11; parental rights and education: “Ja” 23, “Nein” 1; free speech and civil liberties: “Ja” 16, “Nein” 3; religious freedom: “Ja” 13, “Nein” 11, “Nicht teilgenommen” 1; marriage and family: “Ja” 154, “Nein” 82, “Nicht teilgenommen” 4, “Enthaltung” 1; surrogacy and embryology: “Ja” 3; prostitution and trafficking: “Ja” 19, “Nein” 4; organ donation: “Ja” 14, “Nein” 3, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 383 vote(s): with their party's majority 381, against it 2.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 4, against us 12 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +55,7 @@ The latest 20:
 | 25 Sep 2024 | Ja | S (at the vote) | [Annahme der Motion; on: Übermässige Exponierung von Kindern im Internet (Sharenting und kommerzielle Nutzung von Bildern). Für eine garanti…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233693) · bill's areas | parental rights and education |
 | 24 Sep 2024 | Nein | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Für einen verstärkten Schutz unbegleiteter minderjähriger Flüchtlinge bis zum Alter von 25 Jah…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230301) · bill's areas | parental rights and education |
 | 24 Sep 2024 | Nein | S (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Unterstützung für Frauen nach einer Fehl- oder Totgeburt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220308) · bill's areas | abortion |
-| 24 Sep 2024 | Nein | S (at the vote) | [Antrag der Mehrheit (Abschreibung); on: Für eine Übernahme der Arztkosten bei Schwangerschaftsabbrüchen vor der dreizehnten Woche](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190308) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 24 Sep 2024 | Nein | S (at the vote) | [Antrag der Mehrheit (Abschreibung); on: Für eine Übernahme der Arztkosten bei Schwangerschaftsabbrüchen vor der dreizehnten Woche](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20190308) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: for the committee minority's proposal (keine Abschreibung) (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 19 Sep 2024 | Ja | S (at the vote) | [Annahme des Postulates; on: Kennzeichnungspflicht für retuschierte Personenbilder](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233620) · bill's areas | parental rights and education |
 | 12 Sep 2024 | Ja | S (at the vote) | [Antrag der Kommission (Annahme des Postulates); on: Einführung von Bedingungen für die ausländische Finanzierung von Gebetshäusern und Bild…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243473) · bill's areas | religious freedom |
 | 11 Sep 2024 | Ja | S (at the vote) | [Annahme des Postulates; on: Sexueller Missbrauch in Organisationen mit einem Auftrag in der Betreuung von vulnerablen Personen in der Schwe…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243472) · bill's areas | religious freedom |
@@ -54,14 +63,15 @@ The latest 20:
 | 11 Sep 2024 | Ja | S (at the vote) | [Gesamtabstimmung; on: Verlängerung der Bundesbeiträge an die familienergänzende Kinderbetreuung bis Ende des Jahres 2026](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230478) | marriage and family, tier 2 |
 | 11 Sep 2024 | Ja | S (at the vote) | [Art. 1 - Ausgabenbremse; on: Verlängerung der Bundesbeiträge an die familienergänzende Kinderbetreuung bis Ende des Jahres 2026](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20230478) | marriage and family, tier 2 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+370 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 18 Sep 2024 | [Trifluoracetat ist reproduktionstoxisch, es verursacht Missbildungen bei Kaninchen. Wird es in der Schweiz in Pflanzenschutzmitteln verbote…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243915) | 24.3915 | submitted by | abortion |
 | 18 Sep 2024 | [Bleibelastung in Wohn-, Schul- und Arbeitsräumen. Vorsorgeprinzip wird nicht eingehalten](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243914) | 24.3914 | submitted by | abortion |
+| 3 May 2023 | [ÖV-Tickets bequem lösen auch für Reisende mit Sehbehinderung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233528) | 23.3528 | submitted by | parental rights and education |
 
 ## Notes
 

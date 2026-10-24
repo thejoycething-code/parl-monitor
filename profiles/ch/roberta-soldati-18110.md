@@ -17,6 +17,10 @@ Group spells, as the source dates them: V (28 September 2026 to now).
 
 Party spells, as the source dates them: SVP (28 September 2026 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: V (first 28 September 2026, last 2 October 2026).

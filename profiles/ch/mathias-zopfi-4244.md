@@ -17,6 +17,14 @@ Group spells, as the source dates them: G (2 December 2019 to now).
 
 Party spells, as the source dates them: GPS (2 December 2019 to 3 December 2023); GRÜNE (4 December 2023 to now).
 
+## 5CA placement
+
+- assisted dying (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: G (first 5 December 2023, last 2 October 2026).
@@ -24,7 +32,7 @@ Party spells, as the source dates them: GPS (2 December 2019 to 3 December 2023)
 ## Votes on our ground (102)
 
 Recorded positions (102): “Ja” 65, “Nein” 29, “Nicht teilgenommen” 7, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Ja” 2, “Nein” 1; gender medicine and children: “Ja” 1; sex-based rights: “Ja” 11, “Nein” 3; parental rights and education: “Nein” 2; free speech and civil liberties: “Ja” 8, “Nein” 3, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 48, “Nein” 22, “Nicht teilgenommen” 6, “Enthaltung” 1; prostitution and trafficking: “Ja” 7, “Nein” 1.
+By area (every vote): abortion: “Ja” 6, “Nein” 1; assisted dying: “Ja” 2, “Nein” 1; sex-based rights: “Ja” 11, “Nein” 3; parental rights and education: “Nein” 2; free speech and civil liberties: “Ja” 8, “Nein” 3, “Nicht teilgenommen” 1; religious freedom: “Ja” 1; marriage and family: “Ja” 48, “Nein” 22, “Nicht teilgenommen” 6, “Enthaltung” 1; prostitution and trafficking: “Ja” 7, “Nein” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 89, against it 1.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 1, against us 14 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -33,7 +41,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Sep 2026 | Nein | G (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
-| 24 Sep 2026 | Ja | G (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | gender medicine and children, sex-based rights, tier 2 |
+| 24 Sep 2026 | Ja | G (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | sex-based rights, tier 2 |
 | 19 Jun 2026 | Ja | G (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 4 Jun 2026 | Ja | G (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 20 Mar 2026 | Ja | G (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) · their vote meant: passing the final law that lets married people combine both surnames into a double-barrelled name (read by the free session judge) | marriage and family, tier 1 |
@@ -55,9 +63,17 @@ The latest 20:
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Dec 2022 | [Sensibilisierung und Ausbildung des Grenzwachtkorps zur Einhaltung der Menschen- und Grundrechte](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20224373) | 22.4373 | submitted by | abortion |
+| 17 Jun 2021 | [Anpassung von Artikel 276 StGB und Artikel 98 MStG an die heutige Realität zur Stärkung der Meinungsäusserungsfreiheit](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210464) | 21.464 | submitted by | free speech and civil liberties |
+
+## Committees and groups (25)
 
 - **Committees:** Finanzkommission Ständerat (Mitglied); Finanzkommission Ständerat Subkommission 4 (EJPD/VBS) (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Präsident/in); Staatspolitische Kommission Ständerat (Mitglied).
+- **Cross-party groups:** Bergbevölkerung (Mitglied); Biodiversität und Artenschutz (Mitglied); Bürgergemeinden und Korporationen (Mitglied); Care Leaving - ehemalige Heim- und Pflegekinder (Präsident/in); Elektromobilität (Mitglied); Energieversorgung (Mitglied); Glasfasernetz Schweiz (Präsident/in); Kommunalpolitik (Mitglied); Kultur (Mitglied); lingua e cultura rumantscha (Mitglied); Schweiz - Griechenland (Mitglied); Schweiz - Sri Lanka (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Tibet (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Sport (Mitglied); TC Bundeshaus (Mitglied); Textilwirtschaft (Mitglied); Volkskultur & Volksmusik (Co-Präsident/in).
 - **Delegations:** Delegation bei der parlamentarischen Versammlung der NATO (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

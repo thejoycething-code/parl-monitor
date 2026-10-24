@@ -1,6 +1,6 @@
 # Campaigns Brief (DRAFT): Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizellen
 
-> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Do not launch, target or recommend anything from this draft until they are confirmed.**
+> **NOT READY: awaiting sign-off. No position of CitizenGO's on this bill is on file yet. Readings of its votes awaiting confirmation: 1. Do not launch, target or recommend anything from this draft until they are confirmed.**
 
 > Draft generated on 2026-10-17 from the parliamentary record. The facts come from the record; [CAMPAIGNER: ...] marks what a campaigner writes. No AI model wrote any of it.
 
@@ -41,7 +41,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: In Kommission des Nationalrats (2026-10-16)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11.
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Nationalrat: V 67, S 41, M-E 31, RL 28, G 22, GL 10, - 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -90,7 +90,7 @@ All members of the Nationalrat (Ratsmitglieder).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Nationalrat: V 67, S 41, M-E 31, RL 27, G 23, GL 11.
+1. **Vote arithmetic:** seats in the Nationalrat: V 67, S 41, M-E 31, RL 28, G 22, GL 10, - 1.
 2. **Earlier votes:** 2026-06-09 'Proposition de la majorité (donner suite à l'initiative)' (Ja 124, Nein 62, Abst. 6)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+5CA awaiting sign-off. Readings of this bill's votes waiting for a named person: 1. Nobody is placed and no target is set until they are confirmed.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,9 @@ Left blank at build time (rulebook cell 35).
 - Key dates: introduced 2025-02-21; last recorded event 2026-10-16; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-21; delivery 2026-11-11 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `25.405`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 25.405 --by NAME`.
-- No watched or tier-1 vote on this bill in the store yet.
+- Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
+  - `nr-36318` 2026-06-09 Proposition de la majorité (donner suite à l'initiative): no entry yet (drafted on Sunday's 5CA step)
+- Confirm in docs/5ca-ch-readings.md (tick, then `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME`).
 - Recorded votes on the bill (1), newest last:
   - 2026-06-09 NR 'Proposition de la majorité (donner suite à l'initiative)' Ja 124, Nein 62, Abst. 6
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
@@ -178,3 +180,4 @@ Changelog:
 
 - 2026-10-17 tools/country_briefs.py drafted every cell
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
+- 2026-10-24 tools/country_briefs.py refreshed by the builder

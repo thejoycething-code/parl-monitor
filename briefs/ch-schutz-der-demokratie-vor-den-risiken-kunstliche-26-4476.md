@@ -35,13 +35,13 @@ Freedom
 
 What: Schutz der Demokratie vor den Risiken künstlicher Intelligenz. Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: Eingereicht (last recorded event: 2026-10-01). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 127 with us, 56 against, 18 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 137 with us, 59 against, 5 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Schutz der Demokratie vor den Risiken künstlicher Intelligenz (26.4476)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: Eingereicht (2026-10-01)
 - Next date: none published
-- 5CA summary: 127 with us, 56 against, 18 undecided or with no record (Nationalrat).
+- 5CA summary: 137 with us, 59 against, 5 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 18; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 127 with us, 56 against, 18 undecided or with no record (Nationalrat).
+1. **Vote arithmetic:** 137 with us, 59 against, 5 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Nationalrat): ++ x127  + x0  0 x18  - x0  -- x56. Targets (Y): 18. The sheet is beside this file: ch-schutz-der-demokratie-vor-den-risiken-kunstliche-26-4476-5ca.csv.
+Five Column Analysis (Nationalrat): ++ x127  + x10  0 x5  - x3  -- x56. Targets (Y): 18. The sheet is beside this file: ch-schutz-der-demokratie-vor-den-risiken-kunstliche-26-4476-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `26.4476`. Add a `bill_directions` line (direction with/against, why) to config/ch_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc ch --confirm-direction 26.4476 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: NR free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 1 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: NR free speech and civil liberties, from CONFIRMED readings only. Readings for area 7: 1 signed, 9 unsigned; 9 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Swiss: ss, never ß).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -176,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-10-24 tools/country_briefs.py refreshed by the builder

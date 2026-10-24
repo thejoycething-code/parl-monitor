@@ -18,16 +18,26 @@ Group spells, as the source dates them: V (3 December 2007 to 19 September 2025)
 
 Party spells, as the source dates them: SVP (3 December 2007 to 19 September 2025).
 
+## 5CA placement
+
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-24; weak (automatic verdict, not signed off)).
+- conversion practices (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-16; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-13; weak (automatic verdict, not signed off)).
+- sex-based rights (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-05; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: V (first 4 December 2023, last 18 September 2025).
+- Recorded at votes in the store: V (first 2 December 2019, last 18 September 2025).
 
-## Votes on our ground (149)
+## Votes on our ground (452)
 
-Recorded positions (149): “Nein” 79, “Ja” 46, “Nicht teilgenommen” 12, “Entschuldigt” 8, “Enthaltung” 4.
-By area (every vote): abortion: “Nein” 9, “Ja” 4, “Entschuldigt” 1, “Nicht teilgenommen” 1; assisted dying: “Enthaltung” 1, “Ja” 1, “Nein” 1; gender medicine and children: “Ja” 1, “Nein” 1; conversion practices: “Nein” 1; sex-based rights: “Nein” 17, “Nicht teilgenommen” 3, “Entschuldigt” 2, “Ja” 2; parental rights and education: “Nein” 4, “Ja” 2, “Entschuldigt” 1; free speech and civil liberties: “Ja” 6, “Nein” 5; religious freedom: “Nein” 6, “Ja” 4, “Nicht teilgenommen” 2, “Entschuldigt” 1; marriage and family: “Nein” 55, “Ja” 29, “Nicht teilgenommen” 6, “Entschuldigt” 5, “Enthaltung” 3; prostitution and trafficking: “Nein” 8, “Entschuldigt” 2, “Ja” 1; organ donation: “Ja” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 125 vote(s): with their party's majority 121, against it 4.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 14, against us 5 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (452): “Nein” 227, “Ja” 144, “Nicht teilgenommen” 36, “Entschuldigt” 32, “Enthaltung” 13.
+By area (every vote): abortion: “Nein” 12, “Ja” 6, “Entschuldigt” 2, “Nicht teilgenommen” 2; assisted dying: “Nein” 3, “Enthaltung” 1, “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Nein” 7, “Enthaltung” 3, “Ja” 2; conversion practices: “Nein” 6, “Enthaltung” 1, “Ja” 1; sex-based rights: “Nein” 38, “Ja” 11, “Entschuldigt” 4, “Nicht teilgenommen” 4, “Enthaltung” 1; parental rights and education: “Nein” 18, “Ja” 3, “Nicht teilgenommen” 3, “Entschuldigt” 1; free speech and civil liberties: “Nein” 12, “Ja” 8, “Nicht teilgenommen” 4, “Entschuldigt” 1; religious freedom: “Nein” 13, “Ja” 11, “Nicht teilgenommen” 3, “Entschuldigt” 2; marriage and family: “Nein” 138, “Ja” 98, “Entschuldigt” 26, “Nicht teilgenommen” 19, “Enthaltung” 6; surrogacy and embryology: “Enthaltung” 1, “Nein” 1, “Nicht teilgenommen” 1; prostitution and trafficking: “Nein” 14, “Ja” 4, “Nicht teilgenommen” 3, “Entschuldigt” 2; organ donation: “Ja” 8, “Nein” 7, “Enthaltung” 2, “Nicht teilgenommen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 371 vote(s): with their party's majority 357, against it 14.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 15, against us 8 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +64,14 @@ The latest 20:
 | 7 May 2025 | Nein | V (at the vote) | [Art. 36 Abs. 1 (gilt auch für Art. 205g Abs. 3); on: «Für eine zivilstandsunabhängige Individualbesteuerung (Steuergerechtigkeits-Initiativ…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026) · **watched** · their vote meant: for the committee minority's proposal (to hold to it) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 7 May 2025 | Nein | V (at the vote) | [Art. 110 Abs. 2 und 3 (gilt auch für Art. 114 Abs. 1, Art. 132a, Art. 140a, Art. 147 Abs 1 Einleitungssatz, Bst. d, Abs. 2 und Art. 151 Abs…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240026) · **watched** · their vote meant: for the committee minority's proposal (II Pamini) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-129 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+432 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Mar 2021 | [UNRWA-Skandale](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20213346) | 21.3346 | submitted by | religious freedom |
+| 2 Dec 2019 | [Einschränkung der Medienfreiheit am WEF](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20195562) | 19.5562 | submitted by | free speech and civil liberties |
 
 ## Notes
 

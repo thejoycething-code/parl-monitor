@@ -17,6 +17,13 @@ Group spells, as the source dates them: S (2 December 2019 to now).
 
 Party spells, as the source dates them: SP (2 December 2019 to now).
 
+## 5CA placement
+
+- free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 16 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ch-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: S (first 5 December 2023, last 2 October 2026).
@@ -24,7 +31,7 @@ Party spells, as the source dates them: SP (2 December 2019 to now).
 ## Votes on our ground (102)
 
 Recorded positions (102): “Ja” 40, “Präsident” 27, “Nein” 26, “Nicht teilgenommen” 5, “Entschuldigt” 4.
-By area (every vote): abortion: “Präsident” 7; assisted dying: “Nicht teilgenommen” 2, “Präsident” 1; gender medicine and children: “Ja” 1; sex-based rights: “Präsident” 9, “Entschuldigt” 2, “Nein” 2, “Ja” 1; parental rights and education: “Nein” 2; free speech and civil liberties: “Präsident” 6, “Nein” 3, “Ja” 2, “Nicht teilgenommen” 1; religious freedom: “Präsident” 1; marriage and family: “Ja” 37, “Nein” 20, “Präsident” 16, “Entschuldigt” 2, “Nicht teilgenommen” 2; prostitution and trafficking: “Präsident” 8.
+By area (every vote): abortion: “Präsident” 7; assisted dying: “Nicht teilgenommen” 2, “Präsident” 1; sex-based rights: “Präsident” 9, “Entschuldigt” 2, “Nein” 2, “Ja” 1; parental rights and education: “Nein” 2; free speech and civil liberties: “Präsident” 6, “Nein” 3, “Ja” 2, “Nicht teilgenommen” 1; religious freedom: “Präsident” 1; marriage and family: “Ja” 37, “Nein” 20, “Präsident” 16, “Entschuldigt” 2, “Nicht teilgenommen” 2; prostitution and trafficking: “Präsident” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 65, against it 1.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -33,7 +40,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Sep 2026 | Nein | S (at the vote) | [Abstimmung über die Motion; on: Geschlechtsspezifische Gewalt. Kein Opfer ohne Gerechtigkeit, kein Täter ohne Verurteilung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20254224) | sex-based rights, tier 2 |
-| 24 Sep 2026 | Ja | S (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | gender medicine and children, sex-based rights, tier 2 |
+| 24 Sep 2026 | Ja | S (at the vote) | [Abstimmung über die Motion; on: Gleichstellungsgesetz präzisieren](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233238) | sex-based rights, tier 2 |
 | 19 Jun 2026 | Ja | S (at the vote) | [Schlussabstimmung; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 4 Jun 2026 | Ja | S (at the vote) | [Art. 2; on: «Ja zu fairen Bundessteuern auch für Ehepaare - Diskriminierung der Ehe endlich abschaffen!». Volksinitiative](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250018) · bill's areas | marriage and family |
 | 20 Mar 2026 | Entschuldigt | S (at the vote) | [Schlussabstimmung; on: Ermöglichung von Doppelnamen bei der Heirat](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20170523) | marriage and family, tier 1 |
@@ -55,9 +62,19 @@ The latest 20:
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Mar 2023 | [Nach dem Ja zur AHV 21 ist es an der Zeit, die Lohngleichheit umzusetzen](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233213) | 23.3213 | submitted by | sex-based rights |
+| 30 Sep 2021 | [Schaffung einer Datengrundlage zu Unterhaltsentscheiden im Familienrecht](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214191) | 21.4191 | submitted by | parental rights and education, marriage and family |
+| 30 Sep 2021 | [Lohndiskriminierung von Frauen. Nur eine Frage der Methode?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20214190) | 21.4190 | submitted by | sex-based rights |
+| 10 Dec 2020 | [24-Stunden-Beratungsangebot für von Gewalt betroffene Personen gemäss Istanbul-Konvention](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204463) | 20.4463 | submitted by | sex-based rights |
+
+## Committees and groups (48)
 
 - **Committees:** Finanzkommission Ständerat (Präsident/in); Finanzkommission Ständerat Subkommission 1 (B+G/EFD) (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); Altersfragen (Mitglied); Arbeit (Mitglied); Behindertengleichstellung (Mitglied); Bergberufe (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Cyber (Mitglied); Digitale Nachhaltigkeit (Mitglied); Frauen (Mitglied); Gegen Rassismus (Mitglied); Gemeinnütziger Wohnungsbau (Präsident/in); Geschichte (Mitglied); Globale Gesundheit (Präsident/in); Internationale Zusammenarbeit (Mitglied); Kommunalpolitik (Mitglied); Kreislaufwirtschaft (Mitglied); Kultur (Mitglied); Landesausstellung (Mitglied); Mehrsprachigkeit CH (Mitglied); Menschenrechte (Mitglied); Migration (Mitglied); Musik PGM (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Präsident/in); Rock/Pop im Bundeshaus (Mitglied); Rotes Kreuz (Mitglied); Schifffahrt (Präsident/in); Schweiz - Afrika (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Grönland / Kalaallit Nunaat (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Kurdisches Volk (Mitglied); Schweiz - Lateinamerika (Mitglied); Schweiz - Sri Lanka (Mitglied); Schweiz - Ukraine (Co-Präsident/in); Schweiz - Vereinigtes Königreich (Mitglied); Schweiz - Vereinte Nationen (Mitglied); Sport (Mitglied); Städte (Co-Präsident/in); Textilwirtschaft (Mitglied); Weiterbildung (Mitglied); Zivildienst (Mitglied).
 - **Delegations:** Delegation für die Beziehungen zum Deutschen Bundestag (Mitglied); Ständige parlamentarische Delegation zur Teilnahme an Aktivitäten im Rahmen der OECD (Stellvertreter/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
