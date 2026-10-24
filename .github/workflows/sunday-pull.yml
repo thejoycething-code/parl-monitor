@@ -147,6 +147,13 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/backfill_pq_text.py --limit 400
+      - name: Questions still awaiting an answer
+        # tools/pull_pq_awaiting.py (24 October 2026): the sweep terms asked
+        # for answered=Unanswered, filtered by the taxonomy, into pq_awaiting,
+        # which the questions page lists under "Awaiting an answer".
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_pq_awaiting.py
       - name: Record bill committee attendance
         # Rosters from the PBC transcripts of the bills named in
         # config/vote_tracker.yaml (pbc_attendance). Idempotent: sittings

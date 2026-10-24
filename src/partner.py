@@ -589,7 +589,8 @@ def build_site(site_dir, week, partner_markdown, archive_weeks, pq_rows=None, pq
     """Write edition.html (latest) + archive/<week>.html + auth middleware,
     then the home page (write_home)."""
     os.makedirs(os.path.join(site_dir, "archive"), exist_ok=True)
-    build_questions_page(site_dir, week, pq_rows or [], background=pq_background)
+    # questions.html is src/questions_page.py's since 24 October 2026 (run
+    # before this by run_monday, and every deploy): not rewritten here.
     title = "Parliamentary Monitor - w/c {0}".format(week)
     page = to_html(partner_markdown, title)
 

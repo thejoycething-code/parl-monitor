@@ -348,6 +348,15 @@ def main():
             print(line)
     except Exception as exc:                                # noqa: BLE001
         print("country site: skipped ({0})".format(exc))
+    # The questions and answers page (src/questions_page.py, 24 October 2026):
+    # every parliament's written questions on our issues, full width.
+    from src import questions_page as _questions_page
+    try:
+        print("questions page: {0}".format(_questions_page.build(
+            os.path.join(ROOT, "partner_site"), pq_conn,
+            _intel.area_names(os.path.join(ROOT, "config", "taxonomy.yaml")))))
+    except Exception as exc:                                # noqa: BLE001
+        print("questions page: skipped ({0})".format(exc))
     pq_conn.close()
     site = partner.build_site(os.path.join(ROOT, "partner_site"), week, partner_md, weeks,
                               pq_rows=pq_edition.pq_rows,
