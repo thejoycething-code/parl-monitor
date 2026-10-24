@@ -11,6 +11,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: REPUBLICANOS (first 15 April 2026, last 14 July 2026).

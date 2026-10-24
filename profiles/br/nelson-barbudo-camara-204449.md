@@ -13,15 +13,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2019 to 31 January 2023 (legislature 56; PSL)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PL (first 21 May 2024, last 4 March 2026); PODE (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSL (first 22 February 2022, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 March 2022); PL (first 16 March 2022, last 4 March 2026); PODE (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (12)
+## Votes on our ground (20)
 
-Recorded positions (12): “Sim” 9, “Não” 3.
-By area (every vote): sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 6, “Não” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
+Recorded positions (20): “Sim” 15, “Não” 5.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 9, differed 2.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
 Every vote:
@@ -40,6 +45,14 @@ Every vote:
 | 26 Nov 2024 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas · party line: Sim | free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 26 Nov 2024 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 16 Oct 2024 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
+| 30 Aug 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
+| 30 Aug 2022 | Sim | PL (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
+| 18 May 2022 | Sim | PL (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179…”) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 18 May 2022 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 18 May 2022 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
+| 11 May 2022 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas · party line: Sim | religious freedom, tier 2 |
+| 23 Feb 2022 | Não | UNIÃO (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 23 Feb 2022 | Sim | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 211; não: 243; abstenção: 1; total: 455.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , ref…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Não | gambling and betting, tier 2 |
 
 ## Committees and groups (4)
 

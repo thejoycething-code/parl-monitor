@@ -13,17 +13,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2019 to 31 January 2023 (legislature 56; PSB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 22 February 2022, last 30 March 2022); REPUBLICANOS (first 31 March 2022, last 14 October 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (21)
 
-Recorded positions (10): “Sim” 8, “Não” 2.
-By area (every vote): sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 7, “Não” 1; drug decriminalisation: “Não” 1.
+Recorded positions (21): “Sim” 15, “Não” 6.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 9, “Não” 1; marriage and family: “Sim” 2; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 2, free vote 3.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -37,6 +43,18 @@ Every vote:
 | 28 May 2026 | Sim | REPUBLICANOS (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 28 May 2026 | Sim | REPUBLICANOS (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 26 May 2026 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
+| 30 Aug 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
+| 30 Aug 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
+| 11 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas | religious freedom, tier 2 |
+| 4 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas | religious freedom, tier 2 |
+| 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+| 24 Feb 2022 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+| 24 Feb 2022 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 24 Feb 2022 | Não | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 37. Sim: 162; não: 224; abstenção: 5; total: 391.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
+| 23 Feb 2022 | Sim | PSB (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei 442, de 1991, adotada pelo relator da Comissão Especial, ressalvados os Destaque…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

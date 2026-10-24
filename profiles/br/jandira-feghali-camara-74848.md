@@ -13,16 +13,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2003 to 31 January 2007 (legislature 52; PCdoB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: PCdoB (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (42)
+## Votes on our ground (68)
 
-Recorded positions (42): “Sim” 23, “Não” 19.
-By area (every vote): abortion: “Sim” 5, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Não” 5, “Sim” 4; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 37 vote(s): followed 33, differed 3, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5.
+Recorded positions (68): “Sim” 38, “Não” 27, “Obstrução” 3.
+By area (every vote): abortion: “Sim” 6, “Não” 5; sex-based rights: “Sim” 2; parental rights and education: “Sim” 8, “Não” 7, “Obstrução” 3; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 6, “Não” 5; marriage and family: “Não” 2, “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 61 vote(s): followed 57, differed 3, free vote 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,13 +49,13 @@ The latest 20:
 | 3 Mar 2026 | Não | PCdoB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | drug decriminalisation, tier 2 |
 | 12 Nov 2025 | Sim | PCdoB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | free speech and civil liberties, tier 2 |
 | 5 Nov 2025 | Não | PCdoB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 5 Nov 2025 | Não | PCdoB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Não | PCdoB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PCdoB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PCdoB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Não | PCdoB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PCdoB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | abortion, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (21)
 

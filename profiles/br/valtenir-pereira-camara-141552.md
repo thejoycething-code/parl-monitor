@@ -1,0 +1,39 @@
+# Valtenir Pereira
+
+Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
+
+- **Party:** MDB; latest seen in the member list
+- **Constituency or region:** MT
+- **Source id:** `camara-141552`
+
+## Length of service
+
+- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: MDB (first 8 March 2022, last 14 July 2022).
+
+## Votes on our ground (4)
+
+Recorded positions (4): “Sim” 3, “Não” 1.
+By area (every vote): parental rights and education: “Sim” 2, “Não” 1; religious freedom: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 1, differed 1, free vote 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 19 May 2022 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 18 May 2022 | Sim | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: to approve a procedural request (requerimento) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 18 May 2022 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Liberado | parental rights and education, tier 2 |
+| 4 May 2022 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas · party line: Sim | religious freedom, tier 2 |
+
+## Notes
+
+- Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -13,15 +13,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 30 December 2024 to 8 January 2025 (legislature 57; PSD); 28 November 2024 to 16 December 2024 (legislature 57; PSD); 3 January 2013 to 6 February 2024 (legislature 54, 55, 56, 57; PMDB / MDB / PSD)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSD (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: MDB (first 22 February 2022, last 31 March 2022); PSD (first 5 April 2022, last 14 October 2026).
 
-## Votes on our ground (21)
+## Votes on our ground (38)
 
-Recorded positions (21): “Sim” 17, “Não” 4.
-By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (38): “Sim” 27, “Não” 11.
+By area (every vote): abortion: “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 10, “Não” 1; marriage and family: “Sim” 3; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 15 vote(s): followed 15.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +54,7 @@ The latest 20:
 | 13 Sep 2023 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 1 Aug 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

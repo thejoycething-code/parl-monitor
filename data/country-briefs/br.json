@@ -1,4 +1,15 @@
 {
+ "br-altera-a-da-lei-n-13-756-de-12-de-dezembro-de-20-camara-83069-9": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f7fbba72653a63bff3f1d6af0de673fe34954642c727e597d8b2d2d986ffed5a",
+  "generated": "2026-10-24",
+  "key": "camara-83069-9",
+  "ready": false,
+  "sha": "0c331351bff14347f4906db0f4bbf7039cf9444bc7db2badb1710ab6bbbdfa55",
+  "title": "Altera a da Lei nº 13.756, de 12 de dezembro de 2018, para destinar percentual do produto da arrecadação dos operadores da loteria de apostas de quota fixa para o Fundo Nacional de Assistência Social - FNAS."
+ },
  "br-altera-a-lei-n-14-597-de-14-de-junho-de-2023-par-camara-83045-3": {
   "changelog": [
    "2026-10-10 tools/country_briefs.py drafted every cell"
@@ -9,5 +20,16 @@
   "ready": false,
   "sha": "0dcc17266f0ffb6ca1ba977a1b282d999c319f3e989b86e59eb05a506a0bc630",
   "title": "Altera a Lei nº 14.597, de 14 de junho de 2023, para proibir o patrocínio de atividade esportiva e a propaganda em eventos esportivos de aplicações de internet que divulguem conteúdo pornográfico."
+ },
+ "br-institui-a-semana-nacional-de-combate-a-ludopati-camara-83069-4": {
+  "changelog": [
+   "2026-10-24 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c56c19554a5c95edf7e322d1de5575424956e7ba1b8660f86160d0967c63fb8e",
+  "generated": "2026-10-24",
+  "key": "camara-83069-4",
+  "ready": false,
+  "sha": "b67f6d667d694695164d575290b1cc0aaaf944670d1253170c94e9037683223c",
+  "title": "Institui a \"Semana Nacional de Combate à Ludopatia e Proteção de Crianças e Adolescentes contra os Perigos dos Jogos de Azar\" e dá outras providências."
  }
 }

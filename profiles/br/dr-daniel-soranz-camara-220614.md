@@ -13,15 +13,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 4 February 2026 to 5 February 2026 (legislature 57; PSD); 22 December 2025 to 23 December 2025 (legislature 57; PSD); 24 November 2025 to 25 November 2025 (legislature 57; PSD); 7 November 2025 to 10 November 2025 (legislature 57; PSD); 7 February 2025 to 7 March 2025 (legislature 57; PSD); 22 January 2025 to 3 February 2025 (legislature 57; PSD); and 8 earlier period(s), the first from 1 February 2023
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSD (first 21 November 2023, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 21 March 2023, last 14 October 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (12)
 
-Recorded positions (10): “Sim” 6, “Não” 4.
-By area (every vote): sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Não” 4, “Sim” 4; drug decriminalisation: “Sim” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3.
+Recorded positions (12): “Sim” 8, “Não” 4.
+By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 2; religious freedom: “Não” 4, “Sim” 4; drug decriminalisation: “Sim” 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -37,6 +42,8 @@ Every vote:
 | 28 May 2026 | Sim | PSD (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 28 May 2026 | Sim | PSD (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 26 May 2026 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
+| 25 Apr 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 21 Mar 2023 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas | abortion, tier 2 |
 
 ## Committees and groups (17)
 

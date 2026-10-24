@@ -13,15 +13,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Periods:** 23 November 2023 to 1 February 2024 (Câmara dos Deputados; legislature 57; UNIÃO); 3 October 2023 to 21 November 2023 (Câmara dos Deputados; legislature 57; UNIÃO); 3 February 2023 to 17 July 2023 (Câmara dos Deputados; legislature 57; UNIÃO)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 31 May 2023, last 8 April 2026); PSDB (first 15 April 2026, last 14 October 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 8 April 2026); PSDB (first 15 April 2026, last 14 October 2026).
 
-## Votes on our ground (25)
+## Votes on our ground (27)
 
-Recorded positions (25): “Sim” 21, “Não” 4.
-By area (every vote): abortion: “Sim” 7, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; gambling and betting: “Sim” 1; drug decriminalisation: “Não” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (27): “Sim” 23, “Não” 4.
+By area (every vote): abortion: “Sim” 8, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; gambling and betting: “Sim” 1; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,7 +46,7 @@ The latest 20:
 | 26 May 2026 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
 | 16 Mar 2026 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
@@ -48,7 +55,7 @@ The latest 20:
 | 28 May 2025 | Não | UNIÃO (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (17)
 

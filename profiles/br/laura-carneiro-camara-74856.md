@@ -13,16 +13,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 12 August 2021 to 13 August 2021 (legislature 56; DEM); 23 June 2021 to 24 June 2021 (legislature 56; DEM); 1 January 2017 to 31 January 2019 (legislature 55; PMDB); 14 September 2016 to 29 November 2016 (legislature 55; PMDB); 20 July 2016 to 12 September 2016 (legislature 55; PMDB); 28 April 2016 to 12 July 2016 (legislature 55; PMDB); and 2 earlier period(s), the first from 1 February 2003
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSD (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: PSD (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (44)
+## Votes on our ground (46)
 
-Recorded positions (44): “Sim” 29, “Não” 15.
-By area (every vote): abortion: “Sim” 5, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 1; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 8, “Não” 3; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Sim” 2.
+Recorded positions (46): “Sim” 31, “Não” 15.
+By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 8, “Não” 3; marriage and family: “Sim” 2, “Não” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 2, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +54,7 @@ The latest 20:
 | 20 Aug 2025 | Não | PSD (at the vote) | [Aprovada a matéria destacada. Fica mantido o texto do Relator. Resultado: 27 votos "Sim", 18 votos "Não". Quórum de votação: 45 votos.; on:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas | free speech and civil liberties, tier 2 |
 | 12 Aug 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (51)
 
@@ -69,8 +74,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 25 of 25 sitting(s), 2026-02-04 to 2026-10-14.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 14 of 21 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-09-02.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 13 of 13 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-08-11.
+- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 6 of 6 sitting(s), 2026-05-12 to 2026-10-21.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 5 of 5 sitting(s), 2026-02-24 to 2026-05-26.
-- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 5 of 5 sitting(s), 2026-05-12 to 2026-10-14.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 2 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Comissão Especial sobre Competências Federativas em Segurança Pública (PEC 018/25)**: attended 1 of 1 sitting(s), 2026-03-04 to 2026-03-04.
 - 3 more body(ies) in the store.

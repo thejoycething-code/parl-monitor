@@ -4,15 +4,33 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PODE; latest seen in the member list
 - **Constituency or region:** PR
+- **Status:** not on the source's current list
 - **Source id:** `camara-220705`
 
 ## Length of service
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PODE (first 31 May 2023, last 31 May 2023).
+- Recorded at votes in the store: PODE (first 14 March 2023, last 31 May 2023).
+
+## Votes on our ground (2)
+
+Recorded positions (2): “Não” 1, “Sim” 1.
+By area (every vote): abortion: “Sim” 1; free speech and civil liberties: “Não” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 25 Apr 2023 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against granting urgency, so the bill would follow the normal, slower timetable (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 21 Mar 2023 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas | abortion, tier 2 |
 
 ## Committees and groups (8)
 

@@ -13,17 +13,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 5 April 2024 to 8 February 2026 (legislature 57; PL); 18 August 2022 to 2 December 2023 (legislature 56, 57; PL); 11 June 2020 to 17 April 2022 (legislature 56; PL); 1 February 2019 to 11 February 2020 (legislature 56; PR)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PL (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: PL (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (11)
+## Votes on our ground (22)
 
-Recorded positions (11): “Não” 6, “Sim” 5.
-By area (every vote): abortion: “Não” 1, “Sim” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 2.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 5, free vote 2.
+Recorded positions (22): “Não” 11, “Sim” 11.
+By area (every vote): abortion: “Sim” 3, “Não” 1; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Não” 1; marriage and family: “Sim” 4; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 6, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 9, free vote 9.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,6 +43,17 @@ Every vote:
 | 13 Sep 2023 | Não | PL (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 13 Sep 2023 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
 | 14 Jun 2023 | Sim | PL (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas · party line: Liberado | abortion, marriage and family, tier 2 |
+| 25 Apr 2023 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against granting urgency, so the bill would follow the normal, slower timetable (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 30 Aug 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
+| 30 Aug 2022 | Sim | PL (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas · party line: Sim | abortion, marriage and family, tier 2 |
+| 24 Feb 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+| 24 Feb 2022 | Sim | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Sim | gambling and betting, tier 2 |
+| 24 Feb 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 7. Sim: 166; não: 255; abstenção: 6; total: 427.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+| 24 Feb 2022 | Não | PL (at the vote) | [Mantido o texto. Sim: 234; não: 175; abstenção: 9; total: 418.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+| 24 Feb 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 6. Sim: 129; não: 265; abstenção: 7; total: 401.; on: PL 2234/2022: Revoga os dispositivos legais que men…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+| 24 Feb 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 355; não: 36; abstenção: 5; total: 396.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas · party line: Liberado | gambling and betting, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

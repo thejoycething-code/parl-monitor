@@ -13,18 +13,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2019 to 19 September 2024 (legislature 56, 57; PATRI / PL)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PL (first 31 May 2023, last 18 September 2024); PSB (first 12 February 2025, last 14 October 2026).
+- Recorded at votes in the store: PL (first 22 February 2022, last 18 September 2024); PSB (first 12 February 2025, last 14 October 2026).
 
-## Votes on our ground (20)
+## Votes on our ground (31)
 
-Recorded positions (20): “Sim” 14, “Não” 6.
-By area (every vote): abortion: “Sim” 3, “Não” 2; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 6; marriage and family: “Sim” 2; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 3, differed 7, free vote 1.
+Recorded positions (31): “Sim” 20, “Não” 11.
+By area (every vote): abortion: “Sim” 4, “Não” 2; parental rights and education: “Não” 3, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 6; marriage and family: “Sim” 2; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 22 vote(s): followed 5, differed 10, free vote 7.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -48,6 +53,8 @@ Every vote:
 | 30 Oct 2023 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas · party line: Sim | abortion, tier 2 |
 | 13 Sep 2023 | Não | PL (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 14 Jun 2023 | Sim | PL (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas · party line: Liberado | abortion, marriage and family, tier 2 |
+
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (26)
 

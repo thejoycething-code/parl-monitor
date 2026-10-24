@@ -13,16 +13,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2011 to 31 March 2026 (legislature 54, 55, 56, 57; PTdoB / AVANTE)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: AVANTE (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: AVANTE (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (18)
+## Votes on our ground (35)
 
-Recorded positions (18): “Sim” 13, “Não” 5.
-By area (every vote): abortion: “Sim” 3; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 3; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 1; drug decriminalisation: “Sim” 1.
+Recorded positions (35): “Sim” 19, “Não” 16.
+By area (every vote): abortion: “Sim” 3; sex-based rights: “Sim” 1; parental rights and education: “Não” 9, “Sim” 6; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 1; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 3; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 7 vote(s): followed 6, free vote 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -44,6 +49,10 @@ Every vote:
 | 13 Sep 2023 | Não | AVANTE (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 13 Sep 2023 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | AVANTE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
+| 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 19 May 2022 | Não | AVANTE (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+
+15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

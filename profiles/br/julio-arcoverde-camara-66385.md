@@ -13,14 +13,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2023 to 4 November 2025 (legislature 57; PP)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PP (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: PP (first 11 April 2023, last 14 October 2026).
 
-## Votes on our ground (24)
+## Votes on our ground (25)
 
-Recorded positions (24): “Sim” 16, “Não” 8.
-By area (every vote): abortion: “Sim” 5; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 2; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 2.
+Recorded positions (25): “Sim” 17, “Não” 8.
+By area (every vote): abortion: “Sim” 5; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 2; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +52,7 @@ The latest 20:
 | 13 Sep 2023 | Não | PP (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 13 Sep 2023 | Não | PP (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

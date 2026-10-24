@@ -13,15 +13,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2019 to 1 August 2025 (legislature 56, 57; PSC)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSC (first 13 June 2023, last 16 August 2023); PODE (first 22 August 2023, last 14 October 2026).
+- Recorded at votes in the store: PSC (first 22 February 2022, last 16 August 2023); PODE (first 22 August 2023, last 14 October 2026).
 
-## Votes on our ground (27)
+## Votes on our ground (44)
 
-Recorded positions (27): “Sim” 19, “Não” 8.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 1; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 6, “Não” 2; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (44): “Sim” 27, “Não” 17.
+By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 7, “Não” 2; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 6 vote(s): followed 6.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +54,7 @@ The latest 20:
 | 21 Dec 2023 | Não | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 307; não: 115; abstenção: 1; total: 423.; on: PL 3626/2023: Altera a Medida Pr…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Sim | PODE (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 120; não: 261; abstenção: 1; total: 382.; on: PL 3626/2023: Altera a Medida Provisória nº 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 

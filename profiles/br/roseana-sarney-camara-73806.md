@@ -11,14 +11,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: MDB (first 6 July 2023, last 12 August 2026).
+- Recorded at votes in the store: MDB (first 15 March 2023, last 12 August 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (9)
 
-Recorded positions (8): “Sim” 6, “Não” 2.
-By area (every vote): abortion: “Sim” 2; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
+Recorded positions (9): “Sim” 7, “Não” 2.
+By area (every vote): abortion: “Sim” 2; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -32,6 +37,7 @@ Every vote:
 | 13 Sep 2023 | Sim | MDB (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 13 Sep 2023 | Não | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 1 Aug 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
+| 25 Apr 2023 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster (read by the free session judge) | free speech and civil liberties, tier 2 |
 
 ## Committees and groups (2)
 

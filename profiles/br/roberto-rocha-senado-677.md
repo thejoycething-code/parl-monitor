@@ -1,0 +1,42 @@
+# Roberto Rocha
+
+Brazil, Senado Federal. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
+
+- **Party:** PTB; latest seen in the member list
+- **Constituency or region:** MA
+- **Status:** not on the source's current list
+- **Source id:** `senado-677`
+
+## Length of service
+
+- Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: PSB (first 11 May 2016, last 27 September 2017); S/Partido (first 3 October 2017, last 3 October 2017); PSDB (first 4 October 2017, last 30 March 2022); PTB (first 6 April 2022, last 20 December 2022).
+
+## Votes on our ground (7)
+
+Recorded positions (7): “Não” 3, “Sim” 3, “MIS” 1.
+By area (every vote): abortion: “Sim” 1; free speech and civil liberties: “Não” 3; religious freedom: “MIS” 1, “Sim” 1; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 31 Aug 2022 | Sim | PTB (at the vote) | [Votação nominal do Parágrafo único do art. 5º do Projeto de Lei de Conversão nº 23, de 2022, destacado.; on: MPV 1116/2022: Institui o Prog…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
+| 16 Nov 2021 | MIS | PSDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 134, de 2019, nos termos do Parecer.; on: PLP 134/2019: Estabelece as condições legais re…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
+| 30 Jun 2020 | Não | PSDB (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | Não | PSDB (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | Não | PSDB (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 4 Dec 2019 | Sim | PSDB (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: to extend a deadline (on the text “Altera a Lei Complementar 160 de 07 de agosto de 2017 permitindo que convênios…”) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 19 Apr 2017 | Sim | PSB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
+
+## Notes
+
+- Party: The party the vote record names at each vote. Beside each Câmara position, the orientation the party (or its federation) gave for that vote, as the Câmara publishes it (orientação de bancada): the only whip line any of these parliaments publishes.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

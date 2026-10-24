@@ -13,15 +13,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 2 October 2023 to 24 October 2023 (legislature 57; REPUBLICANOS); 13 July 2023 to 2 August 2023 (legislature 57; REPUBLICANOS); 18 April 2023 to 9 May 2023 (legislature 57; REPUBLICANOS); 1 February 2023 to 7 March 2023 (legislature 57; REPUBLICANOS); 1 February 2019 to 1 January 2023 (legislature 56; PRB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 1 August 2023, last 14 October 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (29)
+## Votes on our ground (55)
 
-Recorded positions (29): “Sim” 19, “Não” 10.
-By area (every vote): abortion: “Sim” 5, “Não” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 3, “Sim” 2; free speech and civil liberties: “Não” 3, “Sim” 1; religious freedom: “Sim” 8, “Não” 2; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Não” 1, “Sim” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+Recorded positions (55): “Sim” 33, “Não” 22.
+By area (every vote): abortion: “Sim” 7, “Não” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 11, “Sim” 6; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 10, “Não” 2; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,13 +48,13 @@ The latest 20:
 | 3 Mar 2026 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
 | 17 Dec 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovada a matéria destacada. Fica mantido o texto do Relator. Resultado: 44 votos "Sim", 14 votos "Não". Quórum de votação: 58 votos.; on:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1302214) · bill's areas | religious freedom, tier 2 |
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313…”) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (23)
 
@@ -65,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **Comissão do Esporte**: attended 26 of 28 sitting(s), 2026-02-04 to 2026-10-14.
 - **Comissão de Comunicação**: attended 19 of 20 sitting(s), 2026-02-04 to 2026-08-12.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 15 of 15 sitting(s), 2026-02-03 to 2026-08-12.
-- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 4 of 5 sitting(s), 2026-05-12 to 2026-10-14.
+- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 4 of 6 sitting(s), 2026-05-12 to 2026-10-21.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 of 2 sitting(s), 2026-08-12 to 2026-09-01.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 1 sitting(s) (not a member), 2026-03-10 to 2026-03-10.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.

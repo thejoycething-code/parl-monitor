@@ -12,16 +12,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2023 (Câmara dos Deputados; legislature 57; PSB; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSB (first 31 May 2023, last 7 April 2026); AVANTE (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSB (first 14 March 2023, last 7 April 2026); AVANTE (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (37)
+## Votes on our ground (38)
 
-Recorded positions (37): “Sim” 27, “Não” 10.
-By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 2; drug decriminalisation: “Sim” 2.
+Recorded positions (38): “Sim” 28, “Não” 10.
+By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Sim” 5; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 2; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 6 vote(s): followed 4, differed 1, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +53,7 @@ The latest 20:
 | 8 Oct 2025 | Não | PSB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 28 May 2025 | Sim | PSB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (33)
 

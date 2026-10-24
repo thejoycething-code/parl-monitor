@@ -11,14 +11,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PP (first 31 May 2023, last 11 July 2024).
+- Recorded at votes in the store: PP (first 21 March 2023, last 11 July 2024).
 
-## Votes on our ground (12)
+## Votes on our ground (14)
 
-Recorded positions (12): “Não” 8, “Sim” 4.
-By area (every vote): abortion: “Não” 2; sex-based rights: “Não” 1; parental rights and education: “Não” 1; marriage and family: “Não” 1; gambling and betting: “Não” 4, “Sim” 4.
+Recorded positions (14): “Não” 9, “Sim” 5.
+By area (every vote): abortion: “Não” 2, “Sim” 1; sex-based rights: “Não” 1; parental rights and education: “Não” 1; free speech and civil liberties: “Não” 1; marriage and family: “Não” 1; gambling and betting: “Não” 4, “Sim” 4.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -36,6 +42,8 @@ Every vote:
 | 13 Sep 2023 | Não | PP (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Não | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 | 14 Jun 2023 | Não | PP (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
+| 25 Apr 2023 | Não | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against granting urgency, so the bill would follow the normal, slower timetable (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 21 Mar 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas · party line: Sim | abortion, tier 2 |
 
 ## Committees and groups (27)
 

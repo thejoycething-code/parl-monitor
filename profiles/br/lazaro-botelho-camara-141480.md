@@ -11,14 +11,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PP (first 13 June 2023, last 16 July 2025).
+- Recorded at votes in the store: PP (first 7 July 2022, last 16 July 2025).
 
-## Votes on our ground (21)
+## Votes on our ground (25)
 
-Recorded positions (21): “Sim” 12, “Não” 9.
-By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 2.
+Recorded positions (25): “Sim” 16, “Não” 9.
+By area (every vote): abortion: “Sim” 7; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 2; marriage and family: “Sim” 3; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 2.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +51,7 @@ The latest 20:
 | 8 Aug 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 | 1 Aug 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 328; não: 48; total: 376.; on: PL 1037/2023: Altera a Lei nº 8.036, de 11 de m…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350875) · bill's areas | abortion, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

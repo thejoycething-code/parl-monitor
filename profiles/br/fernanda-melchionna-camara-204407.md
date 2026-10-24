@@ -12,16 +12,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2019 (Câmara dos Deputados; legislature 56, 57; PSOL; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: PSOL (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (39)
+## Votes on our ground (53)
 
-Recorded positions (39): “Sim” 21, “Não” 18.
-By area (every vote): abortion: “Sim” 6, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Não” 7, “Sim” 4; marriage and family: “Sim” 2; gambling and betting: “Sim” 2, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 33 vote(s): followed 32, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5.
+Recorded positions (53): “Não” 26, “Sim” 26, “Obstrução” 1.
+By area (every vote): abortion: “Não” 6, “Sim” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 4, “Sim” 3, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Não” 9, “Sim” 4; marriage and family: “Não” 2, “Sim” 2; gambling and betting: “Sim” 6, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 46, free vote 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,11 +50,11 @@ The latest 20:
 | 17 Dec 2025 | Não | PSOL (at the vote) | [Aprovado o Parecer, ressalvado o Destaque com o seguinte resultado: 41 votos "Sim", 15 votos "Não". Quórum de votação: 56 votos.; on: PL 18…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1302214) · bill's areas · party line (Fdr PSOL-REDE): Não | religious freedom, tier 2 |
 | 12 Nov 2025 | Sim | PSOL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas · party line (Fdr PSOL-REDE): Sim | free speech and civil liberties, tier 2 |
 | 5 Nov 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Não · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 5 Nov 2025 | Não | PSOL (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Não · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
+| 5 Nov 2025 | Não | PSOL (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PSOL (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSOL (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PSOL-REDE): Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

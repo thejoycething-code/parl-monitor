@@ -14,20 +14,25 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 Party spells, as the source dates them: REPUBLICANOS (31 January 2023 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: REPUBLICANOS (first 8 February 2023, last 15 October 2026).
 
-## Votes on our ground (6)
+## Votes on our ground (7)
 
-Recorded positions (6): “Sim” 5, “Não” 1.
-By area (every vote): abortion: “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Não” 1; gambling and betting: “Sim” 3.
+Recorded positions (7): “Sim” 5, “Não” 2.
+By area (every vote): abortion: “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Não” 1; gambling and betting: “Sim” 3, “Não” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 24 Mar 2026 | Sim | REPUBLICANOS (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
+| 17 Dec 2025 | Não | REPUBLICANOS (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | REPUBLICANOS (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
 | 12 Dec 2023 | Sim | REPUBLICANOS (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 12 Dec 2023 | Sim | REPUBLICANOS (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt amendment 147 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |

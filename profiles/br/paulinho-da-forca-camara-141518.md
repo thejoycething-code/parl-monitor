@@ -13,17 +13,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 30 November 2023 to 29 March 2024 (legislature 57; SOLIDARIEDADE); 1 February 2007 to 31 January 2023 (legislature 53, 54, 55, 56; PDT / SD / SOLIDARIEDADE)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOLIDARIEDADE (first 5 December 2023, last 14 October 2026).
+- Recorded at votes in the store: SOLIDARIEDADE (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (25)
 
-Recorded positions (15): “Sim” 14, “Não” 1.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 3, “Não” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 6; marriage and family: “Sim” 1; gambling and betting: “Sim” 1; drug decriminalisation: “Sim” 1.
+Recorded positions (25): “Sim” 18, “Não” 7.
+By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 3, “Sim” 3; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 7; marriage and family: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Sim” 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -42,6 +47,13 @@ Every vote:
 | 28 May 2025 | Sim | SOLIDARIEDADE (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 26 Nov 2024 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
+| 18 May 2022 | Não | SOLIDARIEDADE (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
+| 18 May 2022 | Não | SOLIDARIEDADE (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas | parental rights and education, tier 2 |
+| 4 May 2022 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas | religious freedom, tier 2 |
+| 24 Feb 2022 | Sim | SOLIDARIEDADE (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
+| 24 Feb 2022 | Não | SOLIDARIEDADE (at the vote) | [Rejeitada a Emenda de Plenário nº 11. Sim: 166; não: 240; abstenção: 6; total: 412.; on: PL 2234/2022: Revoga os dispositivos legais que me…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
+
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

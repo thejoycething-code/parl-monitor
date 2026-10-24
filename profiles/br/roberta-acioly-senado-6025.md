@@ -14,6 +14,10 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 Party spells, as the source dates them: REPUBLICANOS (11 March 2026 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: REPUBLICANOS (first 24 March 2026, last 15 October 2026).

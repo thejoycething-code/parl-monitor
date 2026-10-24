@@ -13,14 +13,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 13 November 2025 to 14 November 2025 (legislature 57; UNIÃO); 17 September 2025 to 18 September 2025 (legislature 57; UNIÃO); 5 December 2024 to 6 December 2024 (legislature 57; UNIÃO); 1 December 2023 to 4 December 2023 (legislature 57; UNIÃO); 1 February 2023 to 7 July 2023 (legislature 57; UNIÃO); 1 February 2015 to 31 January 2019 (legislature 55; PSB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 14 October 2026).
 
-## Votes on our ground (10)
+## Votes on our ground (11)
 
-Recorded positions (10): “Sim” 7, “Não” 3.
-By area (every vote): abortion: “Não” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Não” 1; drug decriminalisation: “Não” 1.
+Recorded positions (11): “Sim” 8, “Não” 3.
+By area (every vote): abortion: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Não” 1; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
 Every vote:
@@ -37,6 +42,7 @@ Every vote:
 | 28 May 2026 | Sim | UNIÃO (at the vote) | [Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 5, de 2023, na forma da Emenda Aglutinativa Substitutiva nº 3. Sim: 385…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: to approve PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)) in the first round (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 28 May 2026 | Sim | UNIÃO (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 14 Jun 2023 | Não | UNIÃO (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
+| 21 Mar 2023 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas · party line: Sim | abortion, tier 2 |
 
 ## Committees and groups (13)
 

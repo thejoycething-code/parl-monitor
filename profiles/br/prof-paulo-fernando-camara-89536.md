@@ -11,14 +11,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 31 May 2023, last 21 December 2023).
+- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 21 December 2023).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “Não” 6, “Sim” 6.
-By area (every vote): abortion: “Não” 3; sex-based rights: “Sim” 1; marriage and family: “Não” 1; gambling and betting: “Sim” 5, “Não” 3.
+Recorded positions (13): “Sim” 7, “Não” 6.
+By area (every vote): abortion: “Não” 3, “Sim” 1; sex-based rights: “Sim” 1; marriage and family: “Não” 1; gambling and betting: “Sim” 5, “Não” 3.
 
 Every vote:
 
@@ -36,6 +40,7 @@ Every vote:
 | 13 Sep 2023 | Sim | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 | 14 Jun 2023 | Não | REPUBLICANOS (at the vote) | [Aprovada a Medida Provisória nº 1.165 de 2023, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 353; não: 58; absten…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
+| 21 Mar 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 397; não: 1 ; total: 398.; on: PRC 31/2023: Altera o Regimento Interno da Câma…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349730) · bill's areas | abortion, tier 2 |
 
 ## Committees and groups (9)
 

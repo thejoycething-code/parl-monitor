@@ -13,6 +13,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 1 February 2003 to 31 January 2019 (legislature 52, 53, 54, 55; PFL / PR / PDT / PSD)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: PDT (first 1 July 2026, last 7 July 2026); DC (first 14 July 2026, last 14 October 2026).

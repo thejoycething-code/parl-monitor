@@ -13,6 +13,10 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Periods:** 30 June 2023 to 27 October 2023 (Câmara dos Deputados; legislature 57; PL)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: PL (first 5 July 2023, last 14 October 2026).

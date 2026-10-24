@@ -12,15 +12,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2015 (Câmara dos Deputados; legislature 55, 56, 57; PPS / CIDADANIA; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: CIDADANIA (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (24)
+## Votes on our ground (43)
 
-Recorded positions (24): “Sim” 20, “Não” 4.
-By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 5, “Não” 1; marriage and family: “Sim” 2; gambling and betting: “Sim” 4, “Não” 3.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
+Recorded positions (43): “Sim” 29, “Não” 14.
+By area (every vote): abortion: “Sim” 6, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 6, “Não” 3; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 6, “Não” 1; marriage and family: “Sim” 3, “Não” 1; gambling and betting: “Não” 8, “Sim” 8.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 16 vote(s): followed 16.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +53,7 @@ The latest 20:
 | 30 Oct 2023 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 30 Oct 2023 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (9)
 

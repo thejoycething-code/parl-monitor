@@ -11,6 +11,11 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
 - Recorded at votes in the store: UNIÃO (first 2 December 2025, last 9 February 2026); REPUBLICANOS (first 10 February 2026, last 18 March 2026); SOLIDARIEDADE (first 25 March 2026, last 28 May 2026).

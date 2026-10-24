@@ -13,18 +13,23 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 13 November 2025 to 19 November 2025 (legislature 57; PDT); 1 October 2023 to 6 January 2025 (legislature 57; PDT); 1 February 2019 to 31 May 2023 (legislature 56, 57; PDT)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PDT (first 4 October 2023, last 7 April 2026); PV (first 8 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PDT (first 22 February 2022, last 7 April 2026); PV (first 8 April 2026, last 14 October 2026).
 
-## Votes on our ground (19)
+## Votes on our ground (37)
 
-Recorded positions (19): “Sim” 12, “Não” 7.
-By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 2; religious freedom: “Não” 4, “Sim” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 2; drug decriminalisation: “Sim” 1.
-Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 8, differed 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4.
+Recorded positions (37): “Sim” 23, “Não” 14.
+By area (every vote): abortion: “Sim” 4, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 2, “Sim” 2; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 5, “Não” 4; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 7; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 23, differed 2.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -47,6 +52,9 @@ Every vote:
 | 21 Dec 2023 | Não | PDT (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 30 Oct 2023 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 30 Oct 2023 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
+| 25 Apr 2023 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 154 do RICD). Sim: 238; não: 192; total: 430.; on: PL 2630/2020: Institui a Lei Brasileira de Lib…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to grant urgency procedure to the bill regulating internet platforms and online disinformation (the "fake news" bill), so it could be taken up faster (read by the free session judge) | free speech and civil liberties, tier 2 |
+
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (26)
 

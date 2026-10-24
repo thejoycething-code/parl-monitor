@@ -15,14 +15,18 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 Party spells, as the source dates them: PSB (2 October 2013 to 3 July 2017); PODE (4 July 2017 to 7 April 2021); PL (8 April 2021 to 9 September 2026); S/Partido (10 September 2026 to now).
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PL (first 8 February 2023, last 3 September 2026); S/Partido (first 14 October 2026, last 15 October 2026).
+- Recorded at votes in the store: PSB (first 11 May 2016, last 27 June 2017); PODE (first 4 July 2017, last 7 April 2021); PL (first 8 April 2021, last 3 September 2026); S/Partido (first 14 October 2026, last 15 October 2026).
 
-## Votes on our ground (5)
+## Votes on our ground (12)
 
-Recorded positions (5): “Sim” 3, “Não” 2.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; marriage and family: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1.
+Recorded positions (12): “Sim” 7, “Não” 4, “P-NRV” 1.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “P-NRV” 1, “Sim” 1; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1.
 
 Every vote:
 
@@ -33,6 +37,13 @@ Every vote:
 | 12 Dec 2023 | Não | PL (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 12 Dec 2023 | Sim | PL (at the vote) | [Votação nominal da Emenda nº 139 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt amendment 139 to the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 20 Jun 2023 | Sim | PL (at the vote) | [Votação nominal da Emenda nº 131 à Medida Provisória nº 1.165, de 2023, destacada.; on: MPV 1165/2023: Institui a Estratégia Nacional de Fo…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351990) · bill's areas | abortion, marriage and family, tier 2 |
+| 31 Aug 2022 | Sim | PL (at the vote) | [Votação nominal do Parágrafo único do art. 5º do Projeto de Lei de Conversão nº 23, de 2022, destacado.; on: MPV 1116/2022: Institui o Prog…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
+| 16 Nov 2021 | Sim | PL (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 134, de 2019, nos termos do Parecer.; on: PLP 134/2019: Estabelece as condições legais re…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
+| 30 Jun 2020 | Sim | PODE (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de…”) on PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | Não | PODE (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 30 Jun 2020 | Não | PODE (at the vote) | [Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.; on: PL 2630/2020: Institu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
+| 4 Dec 2019 | P-NRV | PODE (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) | religious freedom, tier 1 |
+| 19 Apr 2017 | Sim | PSB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

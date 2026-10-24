@@ -12,15 +12,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2011 (Câmara dos Deputados; legislature 54, 55, 56, 57; PT / PROS; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: SOLIDARIEDADE (first 31 May 2023, last 13 May 2026); PSD (first 20 May 2026, last 14 October 2026).
+- Recorded at votes in the store: PROS (first 22 February 2022, last 22 March 2023); SOLIDARIEDADE (first 30 March 2023, last 13 May 2026); PSD (first 20 May 2026, last 14 October 2026).
 
-## Votes on our ground (29)
+## Votes on our ground (54)
 
-Recorded positions (29): “Sim” 24, “Não” 3, “Abstenção” 2.
-By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Abstenção” 1; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 5; marriage and family: “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 2, “Abstenção” 1; drug decriminalisation: “Sim” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
+Recorded positions (54): “Sim” 34, “Não” 18, “Abstenção” 2.
+By area (every vote): abortion: “Sim” 5; sex-based rights: “Sim” 2; parental rights and education: “Não” 9, “Sim” 6, “Abstenção” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 7; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 7, “Abstenção” 1; drug decriminalisation: “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 7, differed 5.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +53,7 @@ The latest 20:
 | 21 Dec 2023 | Sim | SOLIDARIEDADE (at the vote) | [Rejeitada a Emenda do Senado Federal nº 3. Sim: 120; não: 261; abstenção: 1; total: 382.; on: PL 3626/2023: Altera a Medida Provisória nº 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 21 Dec 2023 | Não | SOLIDARIEDADE (at the vote) | [Aprovadas as Emendas do Senado Federal nº 1 (na parte em que altera os arts. 1º e 14 do PL 3.626, de 2023); e das Emendas nºs 2, 4 a 7, 10…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (21)
 

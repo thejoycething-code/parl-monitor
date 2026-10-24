@@ -13,14 +13,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 19 October 2017 to 21 October 2017 (legislature 55; PPS); 19 October 2016 to 21 October 2016 (legislature 55; PPS); 14 April 2016 to 19 April 2016 (legislature 55; PPS); 19 October 2015 to 21 October 2015 (legislature 55; PPS); 7 July 2015 to 14 July 2015 (legislature 55; PPS); 31 January 2015 to 3 February 2015 (legislature 54, 55; PPS); and 1 earlier period(s), the first from 1 February 2007
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: CIDADANIA (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (32)
+## Votes on our ground (48)
 
-Recorded positions (32): “Sim” 23, “Não” 9.
-By area (every vote): abortion: “Sim” 5, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 4, “Não” 3; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 3; drug decriminalisation: “Não” 1.
+Recorded positions (48): “Sim” 31, “Não” 17.
+By area (every vote): abortion: “Sim” 7, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 3; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 5, “Não” 3; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 12.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2.
 
 The latest 20:
@@ -48,7 +54,7 @@ The latest 20:
 | 26 Nov 2024 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 27 Feb 2024 | Sim | CIDADANIA (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas | parental rights and education, tier 2 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (24)
 

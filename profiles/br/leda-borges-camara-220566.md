@@ -12,15 +12,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2023 (Câmara dos Deputados; legislature 57; PSDB; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 31 May 2023, last 25 March 2026); REPUBLICANOS (first 7 April 2026, last 14 October 2026).
+- Recorded at votes in the store: PSDB (first 14 March 2023, last 25 March 2026); REPUBLICANOS (first 7 April 2026, last 14 October 2026).
 
-## Votes on our ground (22)
+## Votes on our ground (23)
 
-Recorded positions (22): “Sim” 16, “Não” 6.
-By area (every vote): abortion: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 5, “Não” 1; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
+Recorded positions (23): “Sim” 17, “Não” 6.
+By area (every vote): abortion: “Sim” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 5, “Não” 1; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +52,7 @@ The latest 20:
 | 21 Dec 2023 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 106; não: 281; total: 387.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 200…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 13 Sep 2023 | Sim | PSDB (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.”) on the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (29)
 

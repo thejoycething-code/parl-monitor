@@ -11,14 +11,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - Not in the service source read (br-historico, 17 October 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 31 May 2023, last 24 March 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 24 March 2026).
 
-## Votes on our ground (24)
+## Votes on our ground (26)
 
-Recorded positions (24): “Sim” 19, “Não” 5.
-By area (every vote): abortion: “Sim” 5; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 1; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Sim” 1.
+Recorded positions (26): “Sim” 21, “Não” 5.
+By area (every vote): abortion: “Sim” 6; sex-based rights: “Sim” 1; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 1; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Sim” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +50,7 @@ The latest 20:
 | 13 Sep 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.”) on the text “Altera a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 5.768, de 20 de…” (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 13 Sep 2023 | Não | REPUBLICANOS (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (16)
 

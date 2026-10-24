@@ -12,14 +12,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 8 February 2011 (Câmara dos Deputados; legislature 54, 55, 56, 57; PSDB / PR / PSD; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PSD (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: PL (first 22 February 2022, last 23 March 2022); PSD (first 24 March 2022, last 14 October 2026).
 
-## Votes on our ground (29)
+## Votes on our ground (48)
 
-Recorded positions (29): “Sim” 25, “Não” 4.
-By area (every vote): abortion: “Sim” 6, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 6, “Não” 1; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 3, “Não” 1; drug decriminalisation: “Não” 1, “Sim” 1.
+Recorded positions (48): “Sim” 36, “Não” 12.
+By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 8, “Não” 7; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 2; drug decriminalisation: “Não” 1, “Sim” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 14, free vote 4.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
 
 The latest 20:
@@ -47,7 +53,7 @@ The latest 20:
 | 28 May 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PSD (at the vote) | [Aprovado o Substitutivo ao Projeto de Lei nº 3.224, de 2024, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (30)
 

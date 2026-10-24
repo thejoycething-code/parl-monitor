@@ -12,14 +12,19 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2011 (Câmara dos Deputados; legislature 54, 55, 56, 57; PMDB / PRB / REPUBLICANOS; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 31 May 2023, last 14 October 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 22 February 2022, last 14 October 2026).
 
-## Votes on our ground (21)
+## Votes on our ground (33)
 
-Recorded positions (21): “Artigo 17” 10, “Sim” 6, “Não” 5.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; parental rights and education: “Artigo 17” 3; free speech and civil liberties: “Artigo 17” 4, “Sim” 1; religious freedom: “Artigo 17” 2; marriage and family: “Artigo 17” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 3, “Artigo 17” 1.
+Recorded positions (33): “Sim” 13, “Artigo 17” 10, “Não” 10.
+By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; parental rights and education: “Artigo 17” 3, “Não” 1, “Sim” 1; free speech and civil liberties: “Artigo 17” 4, “Sim” 2; religious freedom: “Artigo 17” 2, “Sim” 2; marriage and family: “Artigo 17” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 6, “Artigo 17” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +51,7 @@ The latest 20:
 | 13 Sep 2023 | Não | REPUBLICANOS (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 8 Aug 2023 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 287; não: 95; abstenção: 1; total: 383.; on: PL 1246/2021: Dispõe sobre a cria…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2277019) · bill's areas | sex-based rights, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 

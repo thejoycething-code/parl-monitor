@@ -13,16 +13,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Earlier periods:** 19 April 2024 to 5 February 2026 (legislature 57; PRD); 1 February 2019 to 19 December 2023 (legislature 56, 57; PATRI / PATRIOTA)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PATRIOTA (first 31 May 2023, last 18 December 2023); PRD (first 24 April 2024, last 14 October 2026).
+- Recorded at votes in the store: PATRIOTA (first 22 February 2022, last 18 December 2023); PRD (first 24 April 2024, last 14 October 2026).
 
-## Votes on our ground (20)
+## Votes on our ground (38)
 
-Recorded positions (20): “Sim” 11, “Não” 9.
-By area (every vote): abortion: “Sim” 4, “Não” 2; parental rights and education: “Sim” 4; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 1; marriage and family: “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4.
+Recorded positions (38): “Sim” 21, “Não” 17.
+By area (every vote): abortion: “Sim” 5, “Não” 2; parental rights and education: “Sim” 6, “Não” 5; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 3; marriage and family: “Não” 1, “Sim” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 5.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 13 vote(s): followed 11, differed 2.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -46,6 +51,8 @@ Every vote:
 | 13 Sep 2023 | Não | PATRIOTA (at the vote) | [Aprovada a Emenda de Plenário nº 34. Sim: 203; não: 164; total: 367.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de ag…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | gambling and betting, tier 1 |
 | 13 Sep 2023 | Não | PATRIOTA (at the vote) | [Suprimido o texto. Sim: 222; não: 242; abstenção: 2; total: 466.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35, de 24 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 13 Sep 2023 | Não | PATRIOTA (at the vote) | [Rejeitada a Emenda de Plenário nº 26. Sim: 82; não: 342; abstenção: 8; total: 432.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-3…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
+
+18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (39)
 

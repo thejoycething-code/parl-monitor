@@ -12,14 +12,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - **Serving since:** 1 February 2023 (Câmara dos Deputados; legislature 57; PP; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
+## 5CA placement
+
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- From the sheets (data/5ca/br-5ca-*.csv).
+
 ## Party history
 
-- Recorded at votes in the store: PP (first 31 May 2023, last 3 September 2026).
+- Recorded at votes in the store: PP (first 21 March 2023, last 3 September 2026).
 
-## Votes on our ground (26)
+## Votes on our ground (27)
 
-Recorded positions (26): “Sim” 16, “Não” 10.
-By area (every vote): abortion: “Sim” 5; sex-based rights: “Sim” 2; parental rights and education: “Não” 4, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 6, “Não” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 1; drug decriminalisation: “Não” 1.
+Recorded positions (27): “Sim” 17, “Não” 10.
+By area (every vote): abortion: “Sim” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 4, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 6, “Não” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 1; drug decriminalisation: “Não” 1.
+Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
 The latest 20:
@@ -47,7 +53,7 @@ The latest 20:
 | 30 Oct 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 401; não: 37; total: 438.; on: PL 2275/2022: Dispõe sobre medidas para prevenç…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391621) · bill's areas | abortion, tier 2 |
 | 30 Oct 2023 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 55; total: 413.; on: PL 4968/2020: Altera a Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305739) · bill's areas | abortion, tier 2 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (34)
 
