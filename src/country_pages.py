@@ -1507,7 +1507,7 @@ def packs_library(code, packs):
     """The UK library page (debate_packs.render) over the country's packs,
     linked under /<code>/debate-packs/."""
     from src import brand, country_site, debate_packs, parties
-    page = debate_packs.render([row for _f, row in packs], None, "", {})
+    page = debate_packs.render([row for _f, row in packs], None, "", {}, root=None)    # no UK quote search or allies board
     # The library's key-debate box read the UK's feed (/debate-today.json) and
     # linked the UK's live page (found 22 October 2026): the country's own.
     if debate_packs.TODAY_JS not in page:
@@ -1515,12 +1515,11 @@ def packs_library(code, packs):
     page = page.replace(debate_packs.TODAY_JS, debate_packs.country_today_js(code))
     base = "/{0}/debate-packs/".format(code)
     page = page.replace('href="/debate-packs/', 'href="' + base)
-    page = page.replace("UK packs only for now. Footage is Parliament's, licensed by the Parliamentary Recording Unit: "
+    page = page.replace("UK packs only for now. Footage and thumbnails are Parliament's, licensed by the Parliamentary Recording Unit: "
                         "check its terms before a clip goes into anything public.",
                         "{0}'s packs: the pack, the members and the onside check, in the parliament's own "
                         "language. No clips or social for the countries yet.".format(country_site.name_of(code)))
-    lede = ("One pack per key debate in Parliament: the round-up, the onside check, the report, the videos, "
-            "the key quotes and the social posts.")
+    lede = "One pack per key debate in Parliament: the round-up, the report, the videos, the key quotes and the social posts."
     if lede not in page:
         raise ValueError("debate packs template changed: the lede is not the UK's")
     page = page.replace(lede, "One pack per key debate in {0}: the pack, the members and the onside check.".format(
