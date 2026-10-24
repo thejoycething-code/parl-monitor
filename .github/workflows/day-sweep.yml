@@ -98,6 +98,10 @@ jobs:
         # jobs/day-sweep.sh is shared with the Mac Mini runner. It publishes
         # whatever the sweep completed even when the sweep fails part-way.
         env:
+          # The script's raw pull: the recent day folders and member-photos,
+          # never the whole archive, which outgrows a runner's disk
+          # (24 October 2026: Chris, "Apply all these fixes").
+          RAW_PULL_ARGS: "--since-days 1 --include member-photos"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_DM_USER_ID: U05LJP0BT61

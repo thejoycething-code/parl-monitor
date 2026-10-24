@@ -71,8 +71,10 @@ jobs:
       # raw_state.py's pull), and this job freed it inline; the step is shared
       # by every workflow that pulls the store since (24 October 2026:
       # mx-weekly GitHub half ran out of disk). Python and Node (npx vercel)
-      # stay. This job pulls the whole archive: its pages read old folders
-      # (member-photos, hansard_search for the quotes).
+      # stay. Its pages read old folders (member-photos, the division and
+      # Hansard payloads), so its pull names them rather than taking the
+      # whole archive (RAW_PULL_ARGS below; 24 October 2026: Chris, "Apply
+      # all these fixes").
       - uses: ./.github/actions/free-disk
       - uses: actions/setup-python@v7
         with:
@@ -93,6 +95,14 @@ jobs:
         # inputs, the packs and briefs pages, the member photos, the sidebar
         # wrap, the Vercel deploy and the raw archive push, in that order.
         env:
+          # The script's raw pull, never the whole archive, which outgrows a
+          # runner's disk (24 October 2026: Chris, "Apply all these fixes"):
+          # the recent day folders; member-photos (the cards); the suite's
+          # fixture folders (2026-08-01, 2026-09-03, eu-probe-2026-09-01); and
+          # from every older folder only the UK history the pages glob (the
+          # division payloads for the vote counts, Hansard, questions, EDMs)
+          # and the suite's committee, Holyrood and Senedd fixtures.
+          RAW_PULL_ARGS: "--since-days 1 --include member-photos,2026-08-01,2026-09-03,eu-probe-2026-09-01 --feeds hansard_,pq_,edm_,division_,hansard-division_,committee_,holyrood_,senedd_"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: team_rpnwoDBcJ5Wz1K5P8UCTGY2k

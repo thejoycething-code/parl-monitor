@@ -62,6 +62,10 @@ jobs:
         run: python3 tools/db_state.py --pull
       - name: Member photos
         env:
+          # The script's raw pull: the recent day folders and member-photos,
+          # never the whole archive, which outgrows a runner's disk
+          # (24 October 2026: Chris, "Apply all these fixes"); the photos it already holds are member-photos.
+          RAW_PULL_ARGS: "--since-days 1 --include member-photos"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash jobs/member-photos.sh | tee /tmp/photos.log
       - name: Summary

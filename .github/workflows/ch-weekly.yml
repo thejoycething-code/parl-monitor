@@ -101,7 +101,10 @@ jobs:
       - name: Fetch the raw archive
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Members, businesses and votes (52nd legislature)
         # jobs/ch-weekly.sh is shared with the Mac Mini runner. Here it does
         # not publish (CH_PUBLISH=false); the two publish steps below run

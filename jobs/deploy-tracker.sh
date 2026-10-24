@@ -113,7 +113,11 @@ restore() {
 }
 trap restore EXIT
 
-python3 tools/raw_state.py --pull || exit 1
+# RAW_PULL_ARGS narrows the pull on a GitHub runner, where the whole
+# archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
+# "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
+# and pulls it all.
+python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 
 # Build the tracker, the country pages (the what-changed snapshots stay with
 # the Monday publish: --no-snapshot) and the countries' vote pages, so the

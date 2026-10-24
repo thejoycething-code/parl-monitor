@@ -2,12 +2,34 @@
 
     python3 tools/raw_state.py --pull     # before work
     python3 tools/raw_state.py --pull --since-days 1   # today's and yesterday's folders only
+    python3 tools/raw_state.py --pull --since-days 1 --include member-photos \
+        --feeds pq_,hansard_              # ... plus one whole undated folder, and
+                                          # those payloads from every older folder
     python3 tools/raw_state.py --push     # after work
 
---since-days is for a GitHub half (mx, us, br, gt weekly): its collectors
-read only today's folder, and a push touches only the folders held here,
-merging a published copy in before it uploads one, so the folders not
-pulled stay published as they are.
+--since-days is for a GitHub-hosted job (every workflow; the Mac Mini keeps
+the whole archive and pulls it all): its collectors read only today's
+folder, and a push touches only the folders held here, merging a published
+copy in before it uploads one, so the folders not pulled stay published as
+they are.
+
+--include NAME[,NAME] adds whole folders outside the window: the undated
+ones a job reads (member-photos: every page with a member card embeds its
+thumbnail; eu-probe-2026-09-01 and the 2026-08-01 fixtures the suite reads).
+
+--feeds PREFIX[,PREFIX] adds, from every OTHER published folder, only the
+files whose name starts with one ('division_cdetail-'; with a '*' it is an
+fnmatch pattern): the history a reader globs across day folders
+(data/raw/*/<feed>_*.json.gz) -- the UK's Hansard, questions and divisions,
+Canada's committee evidence, Slovakia's bill documents. Such a folder is held PARTIALLY: data/.raw-partial.json
+records what was unpacked, and a push leaves the published copy alone
+unless the run added a file to it (then it merges the published copy in
+first, as for any folder, and publishes the union). Each published folder's
+sidecar entry lists its feeds (`feeds`), so a --feeds pull downloads only the
+folders that hold one of them; an entry from before the index is downloaded
+and filtered, and the next push from a checkout that holds that folder whole
+(the Mini) writes its index. (24 October 2026: Chris, "Apply all these
+fixes".)
 
 Why. data/raw -- every API payload the collectors ever fetched, gzipped,
 one folder per day -- was tracked in git so provenance was durable. By
@@ -46,6 +68,7 @@ else the REST API with `github_token` from config/secrets.yaml.
 from __future__ import annotations
 
 import datetime
+import fnmatch
 import hashlib
 import io
 import json
@@ -63,6 +86,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
 SIDECAR = os.path.join(ROOT, "data", "raw.json")
 PULLED = os.path.join(ROOT, "data", ".raw-pulled")      # local: {folder: [digests held]}
+# local: {folder: {"sha256": published digest, "files": {rel: bytes}}} for the
+# folders a --feeds pull unpacked only in part (24 October 2026: Chris, "Apply
+# all these fixes").
+PARTIAL = os.path.join(ROOT, "data", ".raw-partial.json")
 REPO = "thejoycething-code/parl-monitor"
 TAG = "raw-archive"
 # GitHub's release-asset limit is 2 GiB; keep a margin for the tar headers.
@@ -97,6 +124,44 @@ def _files(path):
             if f == ".DS_Store":
                 continue
             yield os.path.relpath(os.path.join(root, f), path)
+
+
+def feed_of(rel):
+    """A file's feed: 'hansard_search-12.json.gz' -> 'hansard' (the archiver
+    writes <feed>_<slug>), a file in a subfolder ('de/123.jpg', member-photos)
+    -> 'de/'."""
+    rel = rel.replace(os.sep, "/")
+    if "/" in rel:
+        return rel.split("/", 1)[0] + "/"
+    return rel.split("_", 1)[0]
+
+
+def folder_feeds(path):
+    """The sorted feeds a folder holds: the sidecar's per-folder index."""
+    return sorted({feed_of(rel) for rel in _files(path)})
+
+
+def pattern_feed(pattern):
+    """The one feed a --feeds pattern can match ('pq_*' -> 'pq'), or None when
+    the pattern does not pin it ('*_doc-*'): then every folder may hold it."""
+    if "_" not in pattern:
+        return None
+    head = pattern.split("_", 1)[0]
+    if not head or any(c in head for c in "*?["):
+        return None
+    return head
+
+
+def feed_patterns(items):
+    """--feeds items as fnmatch patterns: a plain prefix ('pq_', 'division_')
+    matches every file it starts, so a workflow line or a job script's
+    $RAW_PULL_ARGS needs no shell quoting; a '*', '?' or '[' is kept as given."""
+    return [i if any(c in i for c in "*?[") else i + "*" for i in items or []]
+
+
+def matches(rel, patterns):
+    name = rel.replace(os.sep, "/")
+    return any(fnmatch.fnmatchcase(name, p) for p in patterns)
 
 
 def local_folders(raw=RAW):
@@ -143,6 +208,33 @@ def extract_union(tar_path, folder_path):
     return added
 
 
+def extract_matching(tar_path, folder_path, patterns):
+    """extract_union for the members whose name matches one of `patterns`,
+    and only those. -> {rel: bytes} of every matching member (unpacked now or
+    already here). The folder is made only when something matches."""
+    folder_path = os.path.abspath(folder_path)
+    got = {}
+    with tarfile.open(tar_path, "r") as tar:
+        for m in tar.getmembers():
+            if not m.isfile() or not matches(m.name, patterns):
+                continue
+            dest = os.path.normpath(os.path.join(folder_path, m.name))
+            if not dest.startswith(folder_path + os.sep):
+                raise ValueError("tar member escapes the folder: {0}".format(m.name))
+            got[m.name] = m.size
+            if os.path.exists(dest):
+                continue
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            with open(dest, "wb") as handle:
+                shutil.copyfileobj(tar.extractfile(m), handle)
+    return got
+
+
+def local_sizes(path):
+    return {rel.replace(os.sep, "/"): os.path.getsize(os.path.join(path, rel))
+            for rel in _files(path)}
+
+
 # -- sidecar and lineage -------------------------------------------------------
 
 def load_sidecar(path=SIDECAR):
@@ -180,6 +272,21 @@ def _hold(folder, digest):
         held[folder].append(digest)
     with open(PULLED, "w", encoding="utf-8") as handle:
         json.dump(held, handle)
+
+
+def load_partial():
+    if not os.path.exists(PARTIAL):
+        return {}
+    try:
+        with open(PARTIAL, encoding="utf-8") as handle:
+            return json.load(handle) or {}
+    except ValueError:
+        return {}
+
+
+def save_partial(data):
+    with open(PARTIAL, "w", encoding="utf-8") as handle:
+        json.dump(data, handle, sort_keys=True)
 
 
 def origin_sidecar():
@@ -322,8 +429,9 @@ def recent_folders(names, since_days, today=None):
     """-> (kept, skipped): the day folders dated today or in the `since_days`
     UTC days before it (a later date is kept too: a clock ahead of ours).
     Folders not named as a date (member-photos, probes) are skipped: a
-    collector's cache is today's folder (src/http.py _from_todays_archive),
-    and nothing a GitHub half runs reads an older one.
+    collector's cache is today's folder (src/http.py _from_todays_archive);
+    a job that reads an undated folder or older payloads names them with
+    --include and --feeds (select()).
 
     (24 October 2026: mx-weekly GitHub half ran out of disk.) Run
     40116859340 died in this pull with Errno 28: the archive is 7.7 GB in 78
@@ -340,6 +448,35 @@ def recent_folders(names, since_days, today=None):
     return kept, skipped
 
 
+def select(side, since_days=None, include=None, feeds=None, today=None):
+    """-> (whole, filtered, skipped) over the sidecar's folders.
+
+    whole: every folder without --since-days; with it, the recent day folders
+    plus the --include ones. filtered: with --feeds, each other folder that
+    may hold one of the feeds (its index says so, or it has no index yet).
+    skipped: the rest, left published as they are.
+    (24 October 2026: Chris, "Apply all these fixes".)"""
+    names = sorted(side)
+    if since_days is None:
+        return names, [], []
+    whole, rest = recent_folders(names, since_days, today=today)
+    include = set(include or [])
+    whole += [n for n in rest if n in include]
+    rest = [n for n in rest if n not in include]
+    filtered, skipped = [], []
+    wanted = [pattern_feed(p) for p in feeds or []]
+    for name in rest:
+        if not feeds:
+            skipped.append(name)
+            continue
+        index = (side.get(name) or {}).get("feeds")
+        if index is None or None in wanted or set(wanted) & set(index):
+            filtered.append(name)
+        else:
+            skipped.append(name)
+    return sorted(whole), filtered, skipped
+
+
 def disk_free_line(path=ROOT):
     try:
         usage = shutil.disk_usage(path)
@@ -348,7 +485,41 @@ def disk_free_line(path=ROOT):
     return "disk: {0:.1f} GB free of {1:.1f} GB".format(usage.free / 1e9, usage.total / 1e9)
 
 
-def pull(log=print, since_days=None, today=None):
+def print_df(log=print):
+    """`df -h` on a GitHub-hosted runner after a pull, so every job's log says
+    how much room the archive left (24 October 2026: Chris, "Apply all these
+    fixes"). Elsewhere the one-line disk_free_line() is enough."""
+    if not os.environ.get("GITHUB_ACTIONS") or not shutil.which("df"):
+        return
+    try:
+        out = subprocess.run(["df", "-h", ROOT], capture_output=True, text=True, timeout=30)
+        for line in (out.stdout or "").splitlines():
+            log("  " + line)
+    except Exception:
+        pass
+
+
+def _fetch_verified(folder, meta, tmp, log):
+    """-> the downloaded tar's path, verified against the sidecar; None when
+    the release has no asset; raises ValueError on a digest mismatch (the tar
+    is removed first)."""
+    dest = os.path.join(tmp, asset_name(folder))
+    if not download_asset(folder, dest):
+        log("  {0}: sidecar names it but the release has no asset -- left as is".format(folder))
+        return None
+    # Verify the ASSET against the pointer, never the union: a laptop
+    # may hold a same-named payload fetched at another time whose
+    # gzip header differs while the JSON inside is identical, and on
+    # 2026-09-07 that read as a "mismatch" on a perfectly good asset.
+    got = tar_digest(dest)
+    if got != meta["sha256"]:
+        os.remove(dest)
+        raise ValueError("SHA MISMATCH on {0}: sidecar {1}, asset {2}. Refusing to trust it; the "
+                         "folder is left as it was.".format(folder, meta["sha256"][:12], got[:12]))
+    return dest
+
+
+def pull(log=print, since_days=None, today=None, include=None, feeds=None):
     install_merge_driver()
     side = load_sidecar()["folders"]
     if not side:
@@ -361,39 +532,50 @@ def pull(log=print, since_days=None, today=None):
         return 1
     os.makedirs(RAW, exist_ok=True)
     fetched = kept = 0
-    wanted = sorted(side)
+    feeds = feed_patterns(feeds)
+    whole, filtered, skipped = select(side, since_days, include, feeds, today=today)
     if since_days is not None:
-        wanted, skipped = recent_folders(wanted, since_days, today=today)
-        if skipped:
-            log("  --since-days {0}: {1} older or undated folder(s) not pulled; a push "
-                "leaves their published copies as they are".format(since_days, len(skipped)))
+        missing = sorted(set(include or []) - set(side))
+        if missing:
+            log("  --include: {0} not published; nothing to pull for it".format(", ".join(missing)))
+        log("  --since-days {0}: {1} folder(s) whole, {2} filtered to {3}, {4} not pulled; a "
+            "push leaves their published copies as they are".format(
+                since_days, len(whole), len(filtered), ",".join(feeds or []) or "no feeds",
+                len(skipped)))
+    partial = load_partial()
+    partial_files = 0
     tmp = tempfile.mkdtemp(prefix="raw-pull-")
     try:
-        for folder in wanted:
+        for folder in whole + filtered:
             meta = side[folder]
             path = os.path.join(RAW, folder)
             if os.path.isdir(path) and folder_digest(path)[0] == meta["sha256"]:
                 kept += 1
                 _hold(folder, meta["sha256"])
+                partial.pop(folder, None)
                 continue
-            dest = os.path.join(tmp, asset_name(folder))
-            if not download_asset(folder, dest):
-                log("  {0}: sidecar names it but the release has no asset -- left as is".format(folder))
-                continue
-            # Verify the ASSET against the pointer, never the union: a laptop
-            # may hold a same-named payload fetched at another time whose
-            # gzip header differs while the JSON inside is identical, and on
-            # 2026-09-07 that read as a "mismatch" on a perfectly good asset.
             try:
-                got = tar_digest(dest)
-                if got != meta["sha256"]:
-                    log("SHA MISMATCH on {0}: sidecar {1}, asset {2}. Refusing to trust it; the "
-                        "folder is left as it was.".format(folder, meta["sha256"][:12], got[:12]))
-                    return 1
-                # The published tar is the union of everything anyone archived;
-                # local files that are not in it (this run's own new payloads,
-                # or a laptop's) stay, because nothing here deletes or overwrites.
-                extract_union(dest, path)
+                dest = _fetch_verified(folder, meta, tmp, log)
+            except ValueError as exc:
+                log(str(exc))
+                return 1
+            if dest is None:
+                continue
+            try:
+                if folder in filtered:
+                    got = extract_matching(dest, path, feeds)
+                    if got:
+                        rec = partial.get(folder)
+                        if rec and rec.get("sha256") == meta["sha256"]:
+                            got = dict(rec.get("files") or {}, **got)
+                        partial[folder] = {"sha256": meta["sha256"], "files": got}
+                        partial_files += len(got)
+                else:
+                    # The published tar is the union of everything anyone archived;
+                    # local files that are not in it (this run's own new payloads,
+                    # or a laptop's) stay, because nothing here deletes or overwrites.
+                    extract_union(dest, path)
+                    partial.pop(folder, None)
             finally:
                 # Each tar goes as soon as it is unpacked (24 October 2026:
                 # mx-weekly GitHub half ran out of disk): every tar used to
@@ -401,12 +583,20 @@ def pull(log=print, since_days=None, today=None):
                 # twice, 15 GB of a runner's ~14 GB free.
                 if os.path.exists(dest):
                     os.remove(dest)
-            _hold(folder, meta["sha256"])
+            if folder not in filtered:
+                # Never for a folder held in part: a push trusts a held digest
+                # and would publish the part over the whole.
+                _hold(folder, meta["sha256"])
             fetched += 1
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    log("raw archive pulled: {0} folder(s) fetched, {1} already current, {2} local folder(s); {3}."
-        .format(fetched, kept, len(local_folders()), disk_free_line()))
+        if partial or os.path.exists(PARTIAL):
+            save_partial(partial)
+    log("raw archive pulled: {0} folder(s) fetched, {1} already current, {2} local folder(s)"
+        "{3}; {4}.".format(fetched, kept, len(local_folders()),
+                            ", {0} file(s) held from older folders by feed".format(partial_files)
+                            if filtered else "", disk_free_line()))
+    print_df(log)
     return 0
 
 
@@ -445,19 +635,31 @@ def push(log=print):
             "moved-under-you check.")
         theirs = {}
     held = _held()
-    published = unchanged = merged = oversized = 0
+    partial = load_partial()
+    published = unchanged = merged = oversized = indexed = part_kept = 0
     now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     run = os.environ.get("GITHUB_RUN_ID") and "run " + os.environ["GITHUB_RUN_ID"] or "local"
     tmp = tempfile.mkdtemp(prefix="raw-push-")
     try:
         for folder in folders:
             path = os.path.join(RAW, folder)
-            digest, n, size = folder_digest(path)
-            if n == 0:
-                continue
             current = (side["folders"].get(folder) or {}).get("sha256")
             remote = (theirs.get(folder) or {}).get("sha256")
             published_sha = remote or current
+            # A FOLDER HELD IN PART (a --feeds pull, 24 October 2026: Chris,
+            # "Apply all these fixes") is exactly what was unpacked from the
+            # published copy: nothing to publish, and uploading it would
+            # replace the whole with the part. A file this run added (or one
+            # that differs) sends it down the ordinary path below, which
+            # merges the published copy in first.
+            rec = partial.get(folder)
+            if (rec and published_sha and rec.get("sha256") == published_sha
+                    and local_sizes(path) == rec.get("files")):
+                part_kept += 1
+                continue
+            digest, n, size = folder_digest(path)
+            if n == 0:
+                continue
             # MERGE BEFORE EVERY UPLOAD OF A FOLDER THAT IS ALREADY PUBLISHED
             # (3 October 2026), not only when it moved since our pull. A pull
             # fetches only changed folders, so a folder this checkout created
@@ -481,6 +683,12 @@ def push(log=print):
                     continue
             if digest == current and digest == (remote or current):
                 unchanged += 1
+                # The per-folder feed index (--feeds pulls read it) for an
+                # entry published before it existed: this copy IS the
+                # published content, so its feeds are the asset's.
+                if "feeds" not in side["folders"][folder]:
+                    side["folders"][folder]["feeds"] = folder_feeds(path)
+                    indexed += 1
                 continue
             tar_path = os.path.join(tmp, asset_name(folder))
             make_tar(path, tar_path)
@@ -503,15 +711,22 @@ def push(log=print):
             upload_asset(folder, tar_path)
             os.remove(tar_path)
             side["folders"][folder] = {"sha256": digest, "files": n, "bytes": size,
-                                       "published_utc": now, "published_by": run}
+                                       "published_utc": now, "published_by": run,
+                                       "feeds": folder_feeds(path)}
+            partial.pop(folder, None)
             _hold(folder, digest)
             published += 1
             log("  {0}: published ({1} files, {2:.1f} MB)".format(folder, n, size / 1e6))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     write_sidecar(side)
-    log("raw archive published: {0} folder(s) uploaded, {1} unchanged, {2} merged; sidecar "
-        "written -- COMMIT IT so the repo records this state.".format(published, unchanged, merged))
+    if partial or os.path.exists(PARTIAL):
+        save_partial(partial)
+    log("raw archive published: {0} folder(s) uploaded, {1} unchanged, {2} merged{3}{4}; sidecar "
+        "written -- COMMIT IT so the repo records this state.".format(
+            published, unchanged, merged,
+            ", {0} held in part left as published".format(part_kept) if part_kept else "",
+            ", {0} indexed".format(indexed) if indexed else ""))
     if oversized:
         log("RAW ARCHIVE INCOMPLETE: {0} folder(s) over the asset ceiling were not "
             "published.".format(oversized))
@@ -533,9 +748,32 @@ def since_days_arg(argv):
     return n
 
 
+def list_arg(argv, flag):
+    """`--include a,b` -> ['a', 'b'] (repeatable), absent -> None."""
+    out = None
+    for i, arg in enumerate(argv):
+        if arg != flag:
+            continue
+        if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
+            raise SystemExit("{0} needs a comma-separated list".format(flag))
+        out = (out or []) + [x.strip() for x in argv[i + 1].split(",") if x.strip()]
+    return out
+
+
+def pull_args(argv):
+    """-> (since_days, include, feeds). --include and --feeds narrow a
+    --since-days pull; without it every folder is pulled whole anyway."""
+    since_days = since_days_arg(argv)
+    include, feeds = list_arg(argv, "--include"), list_arg(argv, "--feeds")
+    if (include or feeds) and since_days is None:
+        raise SystemExit("--include and --feeds go with --since-days")
+    return since_days, include, feeds
+
+
 def main():
     if "--pull" in sys.argv:
-        return pull(since_days=since_days_arg(sys.argv))
+        since_days, include, feeds = pull_args(sys.argv)
+        return pull(since_days=since_days, include=include, feeds=feeds)
     if "--push" in sys.argv:
         return push()
     print(__doc__)

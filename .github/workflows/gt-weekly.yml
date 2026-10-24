@@ -120,7 +120,10 @@ jobs:
         # folder it uploads and leaves the folders not pulled as they are.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull --since-days 1
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
       - name: Initiatives, votes and deputies (Congreso); publish
         # jobs/gt-weekly.sh is shared with the Mac Mini runner. It publishes
         # the raw archive and then the store itself (tools/raw_state.py,

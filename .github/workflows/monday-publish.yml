@@ -110,7 +110,14 @@ jobs:
         if: env.SKIP != '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        # The UK history its readers glob across day folders: the tracker
+        # ledger and the UK vote pages read the Commons and Lords division
+        # payloads, the edition's render reads Hansard and the written
+        # questions, backfill_pq_links the questions.
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos --feeds hansard_,pq_,edm_,division_,hansard-division_
       - name: Link written questions
         if: env.SKIP != '1'
         # Offline: reads the archived payloads in data/raw, no API calls, one

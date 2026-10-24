@@ -80,9 +80,10 @@ class DigestAndTarTests(unittest.TestCase):
         uploaded = {}
         saved = {k: getattr(rs, k) for k in ("RAW", "ensure_release", "origin_sidecar", "load_sidecar",
                                              "write_sidecar", "_held", "_hold", "download_asset",
-                                             "upload_asset", "local_folders")}
+                                             "upload_asset", "local_folders", "PARTIAL")}
         try:
             rs.RAW = raw
+            rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
             rs.ensure_release = lambda *a, **k: True
             side = {"folders": {"2026-09-29": {"sha256": pub_digest, "files": 1}}}
             rs.origin_sidecar = lambda *a, **k: {"2026-09-29": {"sha256": pub_digest}}
@@ -115,9 +116,10 @@ class DigestAndTarTests(unittest.TestCase):
         side = {"folders": {}}
         saved = {k: getattr(rs, k) for k in ("RAW", "ensure_release", "origin_sidecar", "load_sidecar",
                                              "write_sidecar", "_held", "_hold", "upload_asset",
-                                             "local_folders", "ASSET_LIMIT")}
+                                             "local_folders", "ASSET_LIMIT", "PARTIAL")}
         try:
             rs.RAW = raw
+            rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
             rs.ASSET_LIMIT = 1024
             rs.ensure_release = lambda *a, **k: True
             rs.origin_sidecar = lambda *a, **k: {}
@@ -196,9 +198,10 @@ class PullDiskTests(unittest.TestCase):
             return True
 
         saved = {k: getattr(rs, k) for k in ("RAW", "load_sidecar", "install_merge_driver",
-                                             "_hold", "have_gh", "download_asset")}
+                                             "_hold", "have_gh", "download_asset", "PARTIAL")}
         try:
             rs.RAW = raw
+            rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
             rs.load_sidecar = lambda *a, **k: {"folders": side}
             rs.install_merge_driver = lambda: None
             rs._hold = lambda *a, **k: None
@@ -219,7 +222,7 @@ class PullDiskTests(unittest.TestCase):
         self.assertEqual(alive, [0, 0, 0], "an earlier tar was still on disk")
         for folder in downloaded:
             self.assertTrue(os.path.exists(os.path.join(raw, folder, folder + ".json.gz")))
-        self.assertIn("disk:", lines[-1])
+        self.assertTrue(any("disk:" in l for l in lines))
 
     def test_since_days_pulls_only_the_recent_day_folders(self):
         rc, raw, downloaded, _alive, lines = self._pull(
@@ -228,7 +231,8 @@ class PullDiskTests(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertEqual(downloaded, ["2026-10-23", "2026-10-24"])
         self.assertFalse(os.path.exists(os.path.join(raw, "2026-10-05")))
-        self.assertTrue(any("3 older or undated folder(s) not pulled" in l for l in lines))
+        self.assertTrue(any("2 folder(s) whole, 0 filtered to no feeds, 3 not pulled" in l
+                            for l in lines), lines)
 
     def test_without_since_days_every_folder_is_pulled(self):
         _rc, _raw, downloaded, _alive, _lines = self._pull(
@@ -244,9 +248,10 @@ class PullDiskTests(unittest.TestCase):
         rs.make_tar(src, tar)
         seen = []
         saved = {k: getattr(rs, k) for k in ("RAW", "load_sidecar", "install_merge_driver",
-                                             "_hold", "have_gh", "download_asset")}
+                                             "_hold", "have_gh", "download_asset", "PARTIAL")}
         try:
             rs.RAW = raw
+            rs.PARTIAL = os.path.join(tempfile.mkdtemp(), ".raw-partial.json")
             rs.load_sidecar = lambda *a, **k: {"folders": {"2026-10-24": {"sha256": "0" * 64}}}
             rs.install_merge_driver = lambda: None
             rs._hold = lambda *a, **k: None
@@ -275,6 +280,318 @@ class PullDiskTests(unittest.TestCase):
                 rs.since_days_arg(["raw_state.py", "--pull"] + bad)
 
 
+class SelectorTests(unittest.TestCase):
+    """24 October 2026 (Chris, "Apply all these fixes"): a GitHub job pulls
+    the recent day folders, the undated folders it names (--include) and,
+    from every older folder, only the feeds its readers glob (--feeds)."""
+
+    SIDE_NAMES = ("2026-10-05", "2026-10-20", "2026-10-23", "2026-10-24",
+                  "member-photos", "eu-probe-2026-09-01")
+
+    def _side(self, index=None):
+        return {n: dict({"sha256": n}, **({"feeds": index[n]} if index and n in index else {}))
+                for n in self.SIDE_NAMES}
+
+    def test_select_whole_filtered_and_skipped(self):
+        import datetime
+        whole, filtered, skipped = rs.select(
+            self._side(), 1, include=["member-photos"], feeds=["pq_*"],
+            today=datetime.date(2026, 10, 24))
+        self.assertEqual(whole, ["2026-10-23", "2026-10-24", "member-photos"])
+        self.assertEqual(filtered, ["2026-10-05", "2026-10-20", "eu-probe-2026-09-01"])
+        self.assertEqual(skipped, [])
+
+    def test_the_feed_index_spares_folders_without_the_feed(self):
+        import datetime
+        side = self._side({"2026-10-05": ["prov-ab", "us-states"], "2026-10-20": ["hansard", "pq"]})
+        _whole, filtered, skipped = rs.select(side, 1, feeds=["pq_*"],
+                                              today=datetime.date(2026, 10, 24))
+        self.assertNotIn("2026-10-05", filtered)
+        self.assertIn("2026-10-05", skipped)
+        self.assertIn("2026-10-20", filtered)
+        # No index yet: downloaded and filtered, never assumed empty.
+        self.assertIn("eu-probe-2026-09-01", filtered)
+        # A pattern that does not pin its feed reads every folder.
+        _w, filtered, _s = rs.select(side, 1, feeds=["*_doc-*"], today=datetime.date(2026, 10, 24))
+        self.assertIn("2026-10-05", filtered)
+
+    def test_without_since_days_everything_is_whole(self):
+        whole, filtered, skipped = rs.select(self._side(), None)
+        self.assertEqual(sorted(whole), sorted(self.SIDE_NAMES))
+        self.assertEqual((filtered, skipped), ([], []))
+
+    def test_feed_names_and_patterns(self):
+        self.assertEqual(rs.feed_of("hansard_search-12.json.gz"), "hansard")
+        self.assertEqual(rs.feed_of("hansard-division_hdetail-1.json.gz"), "hansard-division")
+        self.assertEqual(rs.feed_of("de/123.jpg"), "de/")
+        self.assertEqual(rs.feed_patterns(["pq_", "x_*"]), ["pq_*", "x_*"])
+        self.assertEqual(rs.pattern_feed("division_cdetail-*"), "division")
+        self.assertIsNone(rs.pattern_feed("*_doc-*"))
+        self.assertTrue(rs.matches("pq_detail-1.json.gz", ["pq_*"]))
+        self.assertFalse(rs.matches("pqx_1.json.gz", ["pq_*"]))
+
+    def test_pull_arguments(self):
+        self.assertEqual(rs.pull_args(["x", "--pull"]), (None, None, None))
+        self.assertEqual(
+            rs.pull_args(["x", "--pull", "--since-days", "1", "--include", "member-photos,a",
+                          "--feeds", "pq_,hansard_"]),
+            (1, ["member-photos", "a"], ["pq_", "hansard_"]))
+        with self.assertRaises(SystemExit):
+            rs.pull_args(["x", "--pull", "--feeds", "pq_"])          # needs --since-days
+        with self.assertRaises(SystemExit):
+            rs.pull_args(["x", "--pull", "--since-days", "1", "--include"])
+
+
+class FeedPullAndPushTests(unittest.TestCase):
+    """A folder pulled by feed is held in part, and a push never publishes
+    the part over the whole (24 October 2026: Chris, "Apply all these fixes")."""
+
+    OLD = {"pq_detail-1.json.gz": b"q1", "hansard_search-2.json.gz": b"h2",
+           "prov-ab_doc-3.pdf.gz": b"x" * 64}
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.raw = os.path.join(self.tmp, "raw")
+        os.makedirs(self.raw)
+        self.partial = os.path.join(self.tmp, ".raw-partial.json")
+        self.held = {}
+        self.published = _folder(self.OLD)
+        self.tar = os.path.join(self.tmp, "old.tar")
+        rs.make_tar(self.published, self.tar)
+        self.digest = rs.folder_digest(self.published)[0]
+        self.today = _folder({"today.json.gz": b"t"})
+        self.today_tar = os.path.join(self.tmp, "today.tar")
+        rs.make_tar(self.today, self.today_tar)
+        self.side = {"folders": {
+            "2026-10-05": {"sha256": self.digest, "files": 3, "published_utc": "2026-10-05T00:00:00Z"},
+            "2026-10-12": {"sha256": "z" * 64, "feeds": ["prov-ab"], "published_utc": "x"},
+            "2026-10-24": {"sha256": rs.folder_digest(self.today)[0], "published_utc": "y"}}}
+        self.downloads, self.uploads, self.lines = [], {}, []
+        names = ("RAW", "PARTIAL", "load_sidecar", "write_sidecar", "install_merge_driver", "_hold",
+                 "_held", "have_gh", "download_asset", "upload_asset", "ensure_release",
+                 "origin_sidecar", "local_folders")
+        self.saved = {k: getattr(rs, k) for k in names}
+        rs.RAW, rs.PARTIAL = self.raw, self.partial
+        # local_folders' default directory is bound when the module loads.
+        rs.local_folders = lambda *a, **k: sorted(
+            d for d in os.listdir(self.raw) if os.path.isdir(os.path.join(self.raw, d)))
+        rs.load_sidecar = lambda *a, **k: self.side
+        rs.write_sidecar = lambda *a, **k: None
+        rs.install_merge_driver = lambda: None
+        rs._hold = lambda folder, digest: self.held.setdefault(folder, []).append(digest)
+        rs._held = lambda: self.held
+        rs.have_gh = lambda: True
+        rs.ensure_release = lambda: True
+        rs.origin_sidecar = lambda: {k: dict(v) for k, v in self.side["folders"].items()}
+
+        def download(folder, dest):
+            self.downloads.append(folder)
+            shutil.copy(self.today_tar if folder == "2026-10-24" else self.tar, dest)
+            return True
+
+        def upload(folder, path):
+            import tarfile
+            with tarfile.open(path) as t:
+                self.uploads[folder] = sorted(m.name for m in t.getmembers() if m.isfile())
+        rs.download_asset, rs.upload_asset = download, upload
+
+    def tearDown(self):
+        for k, v in self.saved.items():
+            setattr(rs, k, v)
+
+    def _pull(self):
+        import datetime
+        return rs.pull(log=self.lines.append, since_days=1, feeds=["pq_", "hansard_"],
+                       include=["member-photos"], today=datetime.date(2026, 10, 24))
+
+    def test_only_the_named_feeds_land_and_the_folder_is_not_held(self):
+        self.assertEqual(self._pull(), 0)
+        self.assertEqual(sorted(os.listdir(os.path.join(self.raw, "2026-10-05"))),
+                         ["hansard_search-2.json.gz", "pq_detail-1.json.gz"])
+        self.assertNotIn("2026-10-12", self.downloads, "its index has no pq or hansard feed")
+        self.assertNotIn("2026-10-05", self.held, "a part must never pass for the published whole")
+        self.assertIn("2026-10-24", self.held)
+        with open(self.partial) as fh:
+            rec = json.load(fh)["2026-10-05"]
+        self.assertEqual(rec["sha256"], self.digest)
+        self.assertEqual(sorted(rec["files"]), ["hansard_search-2.json.gz", "pq_detail-1.json.gz"])
+        self.assertTrue(any("2 file(s) held from older folders by feed" in l for l in self.lines))
+
+    def test_a_push_leaves_a_folder_held_in_part_as_published(self):
+        self._pull()
+        self.downloads.clear()
+        with open(os.path.join(self.raw, "2026-10-24", "new.json.gz"), "wb") as fh:
+            fh.write(b"n")
+        self.assertEqual(rs.push(log=self.lines.append), 0)
+        self.assertNotIn("2026-10-05", self.uploads)
+        self.assertNotIn("2026-10-05", self.downloads)
+        self.assertIn("new.json.gz", self.uploads["2026-10-24"])
+        self.assertIn("feeds", self.side["folders"]["2026-10-24"])
+        self.assertTrue(any("1 held in part left as published" in l for l in self.lines))
+
+    def test_a_file_added_to_a_part_merges_the_published_whole_first(self):
+        self._pull()
+        with open(os.path.join(self.raw, "2026-10-05", "late.json.gz"), "wb") as fh:
+            fh.write(b"late")
+        rs.push(log=self.lines.append)
+        self.assertEqual(self.uploads["2026-10-05"],
+                         sorted(list(self.OLD) + ["late.json.gz"]))
+
+    def test_a_push_indexes_an_unchanged_folder_published_before_the_index(self):
+        os.makedirs(os.path.join(self.raw, "2026-10-05"))
+        for rel, data in self.OLD.items():
+            with open(os.path.join(self.raw, "2026-10-05", rel), "wb") as fh:
+                fh.write(data)
+        self.held["2026-10-05"] = [self.digest]
+        rs.push(log=self.lines.append)
+        self.assertEqual(self.side["folders"]["2026-10-05"]["feeds"], ["hansard", "pq", "prov-ab"])
+        self.assertNotIn("2026-10-05", self.uploads)
+
+    def test_df_is_printed_on_a_github_runner(self):
+        lines = []
+        old = os.environ.get("GITHUB_ACTIONS")
+        os.environ["GITHUB_ACTIONS"] = "true"
+        try:
+            rs.print_df(lines.append)
+        finally:
+            if old is None:
+                os.environ.pop("GITHUB_ACTIONS")
+            else:
+                os.environ["GITHUB_ACTIONS"] = old
+        if shutil.which("df"):
+            self.assertTrue(any("Filesystem" in l or "Size" in l for l in lines), lines)
+
+
+def _live(text):
+    """The lines of a workflow or script that run, not its comments."""
+    return [l for l in text.splitlines() if not l.lstrip().startswith("#")]
+
+
+def _scripts_run(text):
+    """jobs/*.sh a workflow actually runs (not the ones its comments name)."""
+    out = []
+    for line in _live(text):
+        out += re.findall(r"\bbash (jobs/[\w-]+\.sh)", line)
+    return sorted(set(out))
+
+
+def _pull_specs(name, text):
+    """[(where, argument string)] of every raw pull a GitHub run of this
+    workflow makes: its own steps, and each jobs/ script it runs, whose pull
+    takes $RAW_PULL_ARGS from the workflow."""
+    specs = []
+    for line in _live(text):
+        if "raw_state.py --pull" in line:
+            specs.append((name, line.split("raw_state.py", 1)[1]))
+    env = re.findall(r'^\s*RAW_PULL_ARGS:\s*"([^"]*)"', text, re.M)
+    for job in _scripts_run(text):
+        src = open(os.path.join(ROOT, job), encoding="utf-8").read()
+        for line in _live(src):
+            if "raw_state.py --pull" in line:
+                specs.append((name + " -> " + job, line.split("raw_state.py", 1)[1]
+                              .replace("${RAW_PULL_ARGS:-}", " ".join(env))))
+    return specs
+
+
+def _listed(args, flag):
+    out = []
+    for m in re.finditer(flag + r"\s+'?([\w.,*-]+)", args):
+        out += m.group(1).split(",")
+    return out
+
+
+class WorkflowPullTests(unittest.TestCase):
+    """No GitHub job pulls the whole raw archive again (24 October 2026:
+    Chris, "Apply all these fixes"). It was 7.7 GB in 78 folders, growing
+    some 3-4 GB a week, against the ~14 GB a hosted runner leaves free; the
+    Mac Mini keeps the archive and is not bound by this."""
+
+    def _workflows(self):
+        import glob
+        for path in sorted(glob.glob(os.path.join(WORKFLOWS, "*.yml"))):
+            yield os.path.basename(path), open(path, encoding="utf-8").read()
+
+    def test_every_github_pull_is_narrowed(self):
+        seen = 0
+        for name, text in self._workflows():
+            for where, args in _pull_specs(name, text):
+                seen += 1
+                self.assertIn("--since-days", args, where + ": a raw pull without --since-days "
+                              "takes the whole archive onto the runner")
+        self.assertGreater(seen, 40)
+
+    def test_a_shared_script_pulls_with_its_workflows_arguments(self):
+        """A jobs/ script that pulls takes $RAW_PULL_ARGS (unset on the Mini,
+        which pulls it all), and each workflow that runs it sets it."""
+        for name, text in self._workflows():
+            for job in _scripts_run(text):
+                src = open(os.path.join(ROOT, job), encoding="utf-8").read()
+                pulls = [l for l in _live(src) if "raw_state.py --pull" in l]
+                for line in pulls:
+                    self.assertIn("${RAW_PULL_ARGS:-}", line, job)
+                if pulls:
+                    self.assertTrue(re.search(r'RAW_PULL_ARGS:\s*"--since-days \d', text),
+                                    name + " runs " + job + " without RAW_PULL_ARGS")
+
+    def test_every_github_pull_holds_the_member_photos(self):
+        """Every page with a member card embeds the thumbnail from
+        data/raw/member-photos; without the folder it shows initials."""
+        for name, text in self._workflows():
+            for where, args in _pull_specs(name, text):
+                self.assertIn("member-photos", _listed(args, "--include"), where)
+
+    # Readers that glob a feed across every day folder, and the jobs that run
+    # them: the feeds their workflow's pull must name.
+    HISTORY = {
+        "run_weekly.py": ["pq_", "hansard_", "edm_"],          # stance, spoke, PQ answers
+        "run_monday.py": ["division_", "hansard-division_"],   # tracker ledger, UK vote pages
+        "tools/score_stance.py": ["pq_", "hansard_", "edm_"],
+        "tools/pull_pbc_attendance.py": ["hansard_"],
+        "tools/backfill_pq_links.py": ["pq_"],
+        "tools/backfill_pq_text.py": ["pq_"],
+        "tools/ledger_tracker_divisions.py": ["division_"],
+        "tools/retag_passages.py": ["pq_", "hansard_", "edm_"],
+        "tools/retag_items.py": ["eu-texts_"],
+        "tools/make_politicians.py": ["division_", "hansard-division_"],
+        "tools/member_intel.py ca": ["ca-committees_", "ca-secleg-regs_"],
+        "tools/sk_rollcalls.py --reclassify": ["sk-rollcalls_doc-"],
+    }
+
+    def test_the_history_readers_get_their_feeds(self):
+        for name, text in self._workflows():
+            run = "\n".join(_live(text) + [l for job in _scripts_run(text) for l in _live(
+                open(os.path.join(ROOT, job), encoding="utf-8").read())])
+            specs = _pull_specs(name, text)
+            if not specs:
+                continue
+            feeds = set()
+            for _where, args in specs:
+                feeds.update(_listed(args, "--feeds"))
+            for reader, wanted in self.HISTORY.items():
+                if reader in run:
+                    for feed in wanted:
+                        self.assertIn(feed, feeds, "{0} runs {1}, which reads {2} payloads from "
+                                      "older folders".format(name, reader, feed))
+
+    def test_the_deploy_gate_holds_the_suites_fixture_folders(self):
+        """The suite gates the deploy, and some tests read published folders
+        by name (data/raw/2026-08-01/...): the deploy's pull includes each."""
+        import glob
+        side = rs.load_sidecar()["folders"]
+        named = set()
+        for path in glob.glob(os.path.join(ROOT, "tests", "*.py")):
+            src = open(path, encoding="utf-8").read()
+            named.update(re.findall(r'"data", "raw", "([\w.-]+)"', src))
+            named.update(re.findall(r"data/raw/([\w-]+)/", src))
+        named &= set(side)
+        self.assertIn("2026-08-01", named)
+        text = open(os.path.join(WORKFLOWS, "deploy-tracker.yml"), encoding="utf-8").read()
+        include = set()
+        for _where, args in _pull_specs("deploy-tracker.yml", text):
+            include.update(_listed(args, "--include"))
+        self.assertEqual(sorted(named - include), [])
+
+
 class MergeDriverTests(unittest.TestCase):
     def test_union_of_folders_later_publish_wins(self):
         ours = {"folders": {"a": {"sha256": "o", "published_utc": "2026-09-07T10:00:00Z"},
@@ -285,6 +602,13 @@ class MergeDriverTests(unittest.TestCase):
         self.assertEqual(set(out["folders"]), {"a", "b", "c"})
         self.assertEqual(out["folders"]["b"]["sha256"], "tb")
         self.assertEqual(out["folders"]["a"]["sha256"], "o")
+
+    def test_the_same_publish_keeps_the_feed_index_from_either_side(self):
+        entry = {"sha256": "s", "published_utc": "2026-10-01T00:00:00Z"}
+        for ours, theirs in ((dict(entry, feeds=["pq"]), dict(entry)),
+                             (dict(entry), dict(entry, feeds=["pq"]))):
+            out = mrg.merge({"folders": {"f": ours}}, {"folders": {"f": theirs}})
+            self.assertEqual(out["folders"]["f"]["feeds"], ["pq"])
 
 
 class RepoWiringTests(unittest.TestCase):

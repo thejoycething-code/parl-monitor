@@ -37,6 +37,13 @@ def merge(ours, theirs):
             cur = folders.get(k)
             if cur is None or (v.get("published_utc") or "") > (cur.get("published_utc") or ""):
                 folders[k] = v
+            elif (v.get("published_utc") == cur.get("published_utc")
+                  and v.get("sha256") == cur.get("sha256")):
+                # The same publish on both sides, one of them carrying the
+                # per-folder feed index a push adds to an older entry (24
+                # October 2026: Chris, "Apply all these fixes"): keep both
+                # sides' fields rather than whichever side came last.
+                folders[k] = dict(cur, **v)
     out["folders"] = folders
     return out
 

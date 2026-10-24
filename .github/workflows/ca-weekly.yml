@@ -190,7 +190,12 @@ jobs:
         # argued case by case. It merges, never clobbers, so this is cheap.
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/raw_state.py --pull
+        # The recent day folders and member-photos (every page with a member
+        # card embeds its thumbnail), never the whole archive, which outgrows
+        # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
+        # The committee evidence and minutes member_intel ca derives seats
+        # from (src/ca_member_derived.py reads the newest copy in any folder).
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos --feeds ca-committees_,ca-secleg-regs_
       #
       # EVERY COLLECTOR RUNS WHATEVER THE ONE BEFORE DID. They exit 3 on a
       # gap (1 before 22 October 2026; jobs/ca-weekly.sh on the Mini reads 3

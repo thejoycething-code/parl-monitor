@@ -26,7 +26,11 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Day sweep}"
 LOGS="${DAY_SWEEP_LOGS:-/tmp}"
 SLOT="${DAY_SWEEP_SLOT:-$( [ "$(TZ=Europe/London date +%H)" -lt 12 ] && echo morning || echo evening )}"
 
-python3 tools/raw_state.py --pull || exit 1
+# RAW_PULL_ARGS narrows the pull on a GitHub runner, where the whole
+# archive outgrows the disk; its workflow sets it (24 October 2026: Chris,
+# "Apply all these fixes"). Unset on the Mac Mini, which keeps the archive
+# and pulls it all.
+python3 tools/raw_state.py --pull ${RAW_PULL_ARGS:-} || exit 1
 
 ARGS=()
 [ -n "${DAY_SWEEP_SINCE:-}" ] && ARGS+=(--since "$DAY_SWEEP_SINCE")
