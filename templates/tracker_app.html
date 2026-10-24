@@ -196,7 +196,6 @@ aside textarea { width:100%; min-height:5rem; border:1px solid var(--line); bord
     <div class="search"><input id="q" type="search" placeholder="Search everything we track" aria-label="Search"><kbd>/</kbd></div>
     <span class="spacer"></span>
     <a class="topbtn hide-s" href="#home" id="sinceBtn">What changed</a>
-    <a class="topbtn hide-s" href="#watch">Watch list</a>
     <a class="topbtn hide-s" href="/tracker/calendar.ics" title="Calendar feed for Outlook or Google">Calendar feed</a>
     <button class="topbtn hide-s" onclick="window.print()">Print or save PDF</button>
   </header>
@@ -249,7 +248,7 @@ function renderNav(view, type) {
 // ---------- rows ----------
 function rowHtml(i) {
   return `<div class="row">
-    <button class="star ${watched.has(i.id) ? 'on' : ''}" data-id="${esc(i.id)}" aria-label="Watch" title="Add to watch list">&#9733;</button>
+
     <div><div class="meta">${tag(i)}${typeChip(i)}${(i.areas || []).map(a => `<span class="area">${esc(a)}</span>`).join('')}${mv(i)}</div>
       <h4><a href="#item/${encodeURIComponent(i.id)}">${esc(i.title)}</a></h4>
       ${i.parent ? `<div class="meta">to the ${esc(i.parent)}</div>` : ''}${i.why ? `<p class="why">${esc(i.why)}</p>` : ''}</div>
@@ -282,7 +281,6 @@ function renderHome() {
         <div class="stat ${deadlines.filter(i => days(i.next) <= 21).length ? 'alert' : ''}"><b>${deadlines.filter(i => days(i.next) <= 21).length}</b><span>deadlines in the next 21 days</span></div>
         <div class="stat"><b>${upcoming.length}</b><span>dated items in the next 14 days</span></div>
         <div class="stat"><b>${DATA.changes.length}</b><span>changes since ${DATA.meta.since ? fmtD(DATA.meta.since) : 'the first build'}</span></div>
-        <div class="stat"><b>${newAm}</b><span>new amendments on watched bills</span></div>
         <div class="stat"><b>${pets[0] ? '+' + pets[0].gain.toLocaleString('en-GB') : '0'}</b><span>fastest petition this week</span></div>
       </div>
       <div class="panel span8"><h3>What changed ${unseen ? '<span class="mv new">since your last visit</span>' : ''}<span>${DATA.meta.since ? 'since the ' + fmtD(DATA.meta.since) + ' build' : 'first build: nothing to compare yet'}</span></h3>
@@ -296,7 +294,7 @@ function renderHome() {
           <div class="bar"><i style="width:${Math.min(100, p.signatures / p.target * 100).toFixed(1)}%"></i></div>
           <span class="small muted">${p.signatures.toLocaleString('en-GB')} of ${p.target.toLocaleString('en-GB')} ${p.target === 10000 ? 'for a Government response' : 'for a debate'}</span></div>`).join('') : '<p class="small muted">No weekly movement recorded yet.</p>'}</div>
     </div>
-    <p class="note">Your watch list, notes and the "since your last visit" marker are kept in this browser only. Subscribe to the <a href="/tracker/calendar.ics">calendar feed</a> or the <a href="/tracker/feed.xml">what-changed RSS</a>.</p>`;
+    <p class="note">Notes and the "since your last visit" marker are kept in this browser only. Subscribe to the <a href="/tracker/calendar.ics">calendar feed</a> or the <a href="/tracker/feed.xml">what-changed RSS</a>.</p>`;
 }
 
 // ---------- tracker ----------
@@ -319,7 +317,7 @@ function renderTracker() {
   const list = filtered();
   document.getElementById('v-tracker').innerHTML = `
     <h1>${esc(F.type === 'all' ? 'Everything we track' : name(F.type))}${F.area ? ': ' + esc(F.area) : ''}</h1>
-    <p class="sub">${list.length} item${list.length === 1 ? '' : 's'}${F.q ? ' matching "' + esc(F.q) + '"' : ''}. Star an item to put it on your watch list.</p>
+    <p class="sub">${list.length} item${list.length === 1 ? '' : 's'}${F.q ? ' matching "' + esc(F.q) + '"' : ''}.</p>
     <div class="toolbar">
       <div class="chips">${present.map(t => `<button data-type="${t}" class="${F.type === t ? 'on' : ''}">${esc(name(t))}</button>`).join('')}</div>
       <div class="right">
@@ -375,7 +373,7 @@ function renderItem(id) {
   el.innerHTML = `<div class="dwrap"><div>
     <div class="crumb"><a href="#tracker/${i.cc === 'uk' ? esc(i.type) : 'foreign'}">${esc(i.cc === 'uk' ? TYPES[i.type][1] : 'Other parliaments')}</a>${(i.areas || []).length ? ' / ' + (i.areas || []).map(a => `<a href="#tracker/all/${encodeURIComponent(a)}">${esc(a)}</a>`).join(', ') : ''}</div>
     <div class="dtitle"><h1>${esc(i.title)}</h1>
-      <div class="actions"><button class="star btn ${watched.has(i.id) ? 'on' : ''}" data-id="${esc(i.id)}">&#9733; ${watched.has(i.id) ? 'Watching' : 'Watch'}</button>
+      <div class="actions">
       ${i.next && days(i.next) >= 0 ? '<button class="btn" id="oneIcs">Add date to calendar</button>' : ''}
       ${i.url ? `<a class="btn" href="${esc(i.url)}" rel="noopener">Official record</a>` : ''}</div></div>
     <div class="meta">${tag(i)}${typeChip(i)}${mv(i)}</div>
@@ -429,7 +427,7 @@ function renderCalendar() {
 // ---------- router ----------
 function route() {
   const parts = (location.hash || '#home').slice(1).split('/').map(decodeURIComponent);
-  let view = ['home', 'tracker', 'watch', 'item', 'calendar'].includes(parts[0]) ? parts[0] : 'home';
+  let view = ['home', 'tracker', 'item', 'calendar'].includes(parts[0])      // no watch list for now (25 October 2026) ? parts[0] : 'home';
   if (view === 'tracker') { F.type = parts[1] && (TYPES[parts[1]] || parts[1] === 'foreign') ? parts[1] : 'all'; F.area = parts[2] || ''; F.limit = 60; renderTracker(); }
   if (view === 'home') renderHome();
   if (view === 'watch') renderWatch();

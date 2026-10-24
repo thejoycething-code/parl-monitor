@@ -137,7 +137,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0 40px;font
     <div><label for="fgr">PARTY OR GROUP</label><select id="fgr"><option value="">All</option></select></div>
     <div id="fre-box" hidden><label for="fre" id="fre-label">REGION</label><select id="fre"><option value="">All</option></select></div>
     <div id="fvk-box" hidden><label for="fvk" id="fvk-label">KIND OF VOTE</label><select id="fvk"><option value="">All</option></select></div>
-    <div class="check"><input type="checkbox" id="fw"><label for="fw" style="letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400">Watched only</label></div>
+    <div class="check" hidden><input type="checkbox" id="fw"><label for="fw" style="letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400">Watched only</label></div>
   </div>
 
   <div id="main"></div>
@@ -304,7 +304,7 @@ function memberLists(d) {
 
 function card(d, hl) {
   const chips = d.a.map(a => `<span class="chip">${esc(areaName(a))}</span>`).join("") +
-    (d.w ? `<span class="chip w">WATCHED</span>` : "") + (d.tier ? `<span class="chip">TIER ${d.tier}</span>` : "") +
+    (d.tier ? `<span class="chip">TIER ${d.tier}</span>` : "") +
     (d.xc || []).map(c => `<span class="chip">${esc(c)}</span>`).join("");
   const title = d.u ? `<a href="${esc(d.u)}"><i>${esc(d.t)}</i></a>` : `<i>${esc(d.t)}</i>`;
   const rb = d.rb.length
