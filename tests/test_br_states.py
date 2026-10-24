@@ -689,6 +689,34 @@ class SantaCatarina(unittest.TestCase):
               now=TODAY + "T11:00:00", workers=1)
         self.assertEqual(sum("page=" in u for u in client.urls), 1)
 
+    def test_first_page_retried_after_a_refusal(self):
+        # 24 October 2026 (Chris, "add the retry to Santa Catarina too"): one
+        # GitHub runner's address can be refused where the next is not.
+        import urllib.error
+        from unittest import mock
+        from src import http
+
+        class Refusing(FakeClient):
+            refusals = 1
+
+            def get_bytes(self, url, feed, slug, **kw):
+                if "page=1" in url and self.refusals:
+                    self.refusals -= 1
+                    self.urls.append(url)
+                    raise FetchError(url, feed, slug, 1, urllib.error.HTTPError(
+                        url, 403, "Forbidden", {}, None))
+                return super().get_bytes(url, feed, slug, **kw)
+
+        conn = store()
+        client = Refusing()
+        with mock.patch.object(http.time, "sleep") as slept:
+            S.run(conn, ["sc"], tax(), TODAY, drain.Budget(600), lambda: client,
+                  now=TODAY + "T10:00:00", workers=1)
+        self.assertEqual(sum("page=1" in u for u in client.urls), 2)
+        self.assertEqual(slept.call_args_list[0].args[0], 20)
+        n = conn.execute("SELECT COUNT(*) FROM brs_bills WHERE uf='sc'").fetchone()[0]
+        self.assertEqual(n, 5)
+
     def test_exclude_sources(self):
         self.assertIn("sc", S.SOURCE_ORDER)
         self.assertIn("sc", S.GITHUB_SOURCES)

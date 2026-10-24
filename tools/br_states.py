@@ -120,7 +120,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import brs_store, db, drain, filter as filt  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import GuardedClient, RobotsRefused  # noqa: E402
 
 FEED = "br-states"
@@ -2010,8 +2010,14 @@ def fetch_sc(client, ctx):
             res.gap("ALESC: time budget reached at page {0}".format(n))
             break
         try:
-            cards = parse_sc_cards(decode(client.get_bytes(SC_LIST.format(n), FEED,
-                                                           "sc-page-{0}".format(n), archive=False)))
+            # The first page is retried on a refusal, as the US states read on
+            # GitHub's side are: one runner's address can be refused where
+            # the next is not (24 October 2026: Chris, "add the retry to
+            # Santa Catarina too"). The later pages get one attempt each.
+            fetch = lambda: client.get_bytes(SC_LIST.format(n), FEED,
+                                             "sc-page-{0}".format(n), archive=False)
+            raw = retry_refused(client, fetch, "ALESC page 1") if n == 1 else fetch()
+            cards = parse_sc_cards(decode(raw))
         except FetchError as e:
             if not listed:
                 return _fail(res, "ALESC (Santa Catarina)", e)
