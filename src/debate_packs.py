@@ -400,18 +400,18 @@ def render(rows, built=None, coming="", today=None, site_dir=None, root=PACKS):
     live = ('<div class="dp-live"><span class="k">LIVE TODAY</span><b>No key debate on our issues today</b><small>{0}</small></div>').format(
         'Next: <a href="/debate-packs/prep/{0}.html">{1}</a>, {2}, {3}'.format(e(prep_slug(nxt[0]), quote=True), e(nxt[0]["title"]), e(nxt[0]["where"]), e(_day(nxt[0]["dates"][0])))
         if nxt else "Nothing announced on our issues in the next six weeks.")
-    search = ('<div class="dp-search"><b>Search every quote</b><input id="dp-q" type="search" placeholder="What did anyone say about palliative care, surrogacy…" '
+    search = "" if root is None else ('<div class="dp-search"><b>Search every quote</b><input id="dp-q" type="search" placeholder="What did anyone say about palliative care, surrogacy…" '
               'aria-label="Search every quote in every pack"><div class="dp-qr" id="dp-qr"></div></div>')
     cards = ('<div class="dp-cards">' + "".join(_card(p, names) for p in rows) + '</div>') if rows else \
         '<p class="dp-empty">No debate packs yet. The evening check makes one when a key debate happens.</p>'
-    allies, against = allies_board(root)
+    allies, against = allies_board(root) if root is not None else ([], [])
     from src import parties
 
     def lst(items):
         return "".join('<li><span>{0}{1}</span><em>{2} pack{3}</em></li>'.format(
             parties.tag(PARTY_NAMES.get(p, p)), profile_link(e(nm), k, h), n, "" if n == 1 else "s") for nm, p, k, h, n in
             sorted(items, key=lambda x: -x[4])) or '<li class="mu">None yet</li>'
-    board = ('<h2 class="dp-h2">Who speaks for us, and against</h2><p class="dp-sub">Across every pack, from the monitor\'s reading of what each '
+    board = "" if root is None else ('<h2 class="dp-h2">Who speaks for us, and against</h2><p class="dp-sub">Across every pack, from the monitor\'s reading of what each '
              'member said. Names open their profile.</p><div class="dp-allies"><div class="f"><h3>For us</h3><ul>{0}</ul></div>'
              '<div class="a"><h3>Against us</h3><ul>{1}</ul></div></div>').format(lst(allies), lst(against))
     return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
@@ -420,7 +420,7 @@ def render(rows, built=None, coming="", today=None, site_dir=None, root=PACKS):
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*//*__PARTY_CSS__*/" + CSS + CU_CSS + TODAY_CSS + LIB_CSS + "</style></head>"
             "<script>window.PK_TODAY = " + json.dumps(today or {}, ensure_ascii=False) + ";window.PK_QUOTES = " +
-            json.dumps(quote_index(root), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";</script>"
+            json.dumps(quote_index(root) if root is not None else [], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";</script>"
             "<body>" + head +
             '<p class="dp-lede">One pack per key debate in Parliament: the round-up, the report, the videos, the key quotes and the social posts.</p>' +
             '<div class="dp-top">' + live + search + '</div>' +
