@@ -173,7 +173,8 @@ const AB = DATA.ab_label || "abstentions";
 let shown = PAGE;
 
 // --- the head, from the data -------------------------------------------------
-document.title = `${DATA.name}: votes on our ground · CitizenGO`;
+// The name reads mid-sentence elsewhere ("How did the Scottish Parliament's…"); the tab title starts with a capital (24 October 2026).
+document.title = `${DATA.name.charAt(0).toUpperCase() + DATA.name.slice(1)}: votes on our ground · CitizenGO`;
 document.getElementById("tagline").textContent = `VOTING RECORDS · ${DATA.name.toUpperCase()}`;
 document.getElementById("kicker").textContent =
   `${DATA.name.toUpperCase()}${DATA.chambers.length ? " · " + DATA.chambers.join(", ").toUpperCase() : ""}`;
