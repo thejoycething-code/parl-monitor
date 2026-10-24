@@ -1,6 +1,6 @@
 # Peru: member profiles
 
-Store read 21 October 2026. 189 member(s) listed (sitting, or with a record), 60 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
+Store read 24 October 2026. 189 member(s) listed (sitting, or with a record), 62 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
@@ -78,13 +78,13 @@ Store read 21 October 2026. 189 member(s) listed (sitting, or with a record), 60
 | [García Huby, Fernando Alberto](garcia-huby-fernando-alberto-diputados-garcia-huby-fernando-alberto.md) | partido-del-buen-gobierno | Cámara de Diputados | callao | in the source: 2026-2031 |  | 1 |  |
 | Gatica Vega, Francisco Javier | fuerza-popular | Cámara de Diputados | san-martin | in the source: 2026-2031 |  |  |  |
 | Gavidia Rodríguez, Jorge Octavio | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
-| [Gonzales Delgado, Gabriel Robertino](gonzales-delgado-gabriel-robertino-diputados-gonzales-delgado-gabriel-rober.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 3 |  |
+| [Gonzales Delgado, Gabriel Robertino](gonzales-delgado-gabriel-robertino-diputados-gonzales-delgado-gabriel-rober.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 4 |  |
 | [Gonzales Polar, Edgar Dember](gonzales-polar-edgar-dember-diputados-gonzales-polar-edgar-dember.md) | partido-del-buen-gobierno | Cámara de Diputados | arequipa | in the source: 2026-2031 |  | 1 |  |
-| [Guevara Ramírez, Jessica Roxana](guevara-ramirez-jessica-roxana-diputados-guevara-ramirez-jessica-roxana.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 2 |  |
+| [Guevara Ramírez, Jessica Roxana](guevara-ramirez-jessica-roxana-diputados-guevara-ramirez-jessica-roxana.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 3 |  |
 | [Guillen Valencia, Héctor](guillen-valencia-hector-diputados-guillen-valencia-hector.md) | juntos-por-el-peru | Cámara de Diputados | huancavelica | in the source: 2026-2031 |  | 1 |  |
 | Hancco Hancco, Dina Irene | partido-civico-obras | Cámara de Diputados | puno | in the source: 2026-2031 |  |  |  |
 | [Hirache Pizarro, Gloria Charito](hirache-pizarro-gloria-charito-diputados-hirache-pizarro-gloria-charito.md) | partido-del-buen-gobierno | Cámara de Diputados | arequipa | in the source: 2026-2031 |  | 1 |  |
-| Holguin Aguirre, James Arturo | juntos-por-el-peru | Cámara de Diputados | madre-de-dios | in the source: 2026-2031 |  |  |  |
+| [Holguin Aguirre, James Arturo](holguin-aguirre-james-arturo-diputados-holguin-aguirre-james-arturo.md) | juntos-por-el-peru | Cámara de Diputados | madre-de-dios | in the source: 2026-2031 |  | 1 |  |
 | [Holguin Loaiza, Cesar Augusto](holguin-loaiza-cesar-augusto-diputados-holguin-loaiza-cesar-augusto.md) | ahora-nacion | Cámara de Diputados | cusco | in the source: 2026-2031 |  | 3 |  |
 | [Huamán Cornejo, Miguel Felix](huaman-cornejo-miguel-felix-diputados-huaman-cornejo-miguel-felix.md) | partido-del-buen-gobierno | Cámara de Diputados | piura | in the source: 2026-2031 |  | 1 |  |
 | [Huilca Flores, Indira Isabel](huilca-flores-indira-isabel-diputados-huilca-flores-indira-isabel.md) | ahora-nacion | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 2 |  |
@@ -92,7 +92,7 @@ Store read 21 October 2026. 189 member(s) listed (sitting, or with a record), 60
 | [Isla Rojas, Azucena](isla-rojas-azucena-diputados-isla-rojas-azucena.md) | juntos-por-el-peru | Cámara de Diputados | loreto | in the source: 2026-2031 |  | 1 |  |
 | Iturregui Byrne, Patricia Milagros | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | Jauregui Martínez de Aguayo, María de los Milagros Jackeline | renovacion-popular | Senado | lima-metropolitana | in the source: 2026-2031 |  |  |  |
-| [Jibaja Ramos, Luis Angel](jibaja-ramos-luis-angel-diputados-jibaja-ramos-luis-angel.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 2 |  |
+| [Jibaja Ramos, Luis Angel](jibaja-ramos-luis-angel-diputados-jibaja-ramos-luis-angel.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 3 |  |
 | Jiménez Heredia, David Julio | fuerza-popular | Senado | junin | in the source: 2026-2031 |  |  |  |
 | Juárez Gallegos, Carmen Patricia | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |
 | [Krklec Torres, Frank](krklec-torres-frank-diputados-krklec-torres-frank.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 5 |  |
@@ -130,8 +130,8 @@ Store read 21 October 2026. 189 member(s) listed (sitting, or with a record), 60
 | Osorio Palpán, Percy Herbert | juntos-por-el-peru | Senado | pasco | in the source: 2026-2031 |  |  |  |
 | Pacheco Quispe, Marco Antonio | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  |  |  |
 | Palma Mendoza, José Marvin | fuerza-popular | Cámara de Diputados | lambayeque | in the source: 2026-2031 |  |  |  |
-| [Palomino Casavilca, Catherin Norma](palomino-casavilca-catherin-norma-diputados-palomino-casavilca-catherin-no.md) | juntos-por-el-peru | Cámara de Diputados | huancavelica | in the source: 2026-2031 |  | 1 |  |
-| Palomino Pacheco, Amalia Emilia | juntos-por-el-peru | Cámara de Diputados | arequipa | in the source: 2026-2031 |  |  |  |
+| [Palomino Casavilca, Catherin Norma](palomino-casavilca-catherin-norma-diputados-palomino-casavilca-catherin-no.md) | juntos-por-el-peru | Cámara de Diputados | huancavelica | in the source: 2026-2031 |  | 2 |  |
+| [Palomino Pacheco, Amalia Emilia](palomino-pacheco-amalia-emilia-diputados-palomino-pacheco-amalia-emilia.md) | juntos-por-el-peru | Cámara de Diputados | arequipa | in the source: 2026-2031 |  | 1 |  |
 | [Paredes Navarro, Yenifer Noelia](paredes-navarro-yenifer-noelia-diputados-paredes-navarro-yenifer-noelia.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 1 |  |
 | Patiño Urco, Ana Bertha | fuerza-popular | Cámara de Diputados | junin | in the source: 2026-2031 |  |  |  |
 | [Paucara Paxi, Carmela](paucara-paxi-carmela-diputados-paucara-paxi-carmela.md) | fuerza-popular | Cámara de Diputados | piura | in the source: 2026-2031 |  | 1 |  |
@@ -183,7 +183,7 @@ Store read 21 October 2026. 189 member(s) listed (sitting, or with a record), 60
 | Ventura Ángel, Héctor José | fuerza-popular | Senado | tumbes | in the source: 2026-2031 |  |  |  |
 | Verano Saravia, Wilfredo | juntos-por-el-peru | Senado | cusco | in the source: 2026-2031 |  |  |  |
 | Vidaurre Floridas, César Manuel | fuerza-popular | Cámara de Diputados | loreto | in the source: 2026-2031 |  |  |  |
-| [Villanueva Calderón, Juan Amilcar](villanueva-calderon-juan-amilcar-diputados-villanueva-calderon-juan-amilc.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 2 |  |
+| [Villanueva Calderón, Juan Amilcar](villanueva-calderon-juan-amilcar-diputados-villanueva-calderon-juan-amilc.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 |  | 3 |  |
 | [Yalta Sotelo, Carlos Alberto](yalta-sotelo-carlos-alberto-diputados-yalta-sotelo-carlos-alberto.md) | renovacion-popular | Cámara de Diputados | callao | in the source: 2026-2031 |  | 4 |  |
 | Yamashiro Oré, Rafael Gustavo | fuerza-popular | Senado | ica | in the source: 2026-2031 |  |  |  |
 | [Yarrow Lumbreras, Norma Martina](yarrow-lumbreras-norma-martina-diputados-yarrow-lumbreras-norma-martina.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 |  | 2 |  |
@@ -193,15 +193,16 @@ Store read 21 October 2026. 189 member(s) listed (sitting, or with a record), 60
 | [Yuffra Lugo, Ana Luisa](yuffra-lugo-ana-luisa-diputados-yuffra-lugo-ana-luisa.md) | fuerza-popular | Cámara de Diputados | loreto | in the source: 2026-2031 |  | 1 |  |
 | [Zeballos Aponte, Jorge Arturo](zeballos-aponte-jorge-arturo-diputados-zeballos-aponte-jorge-arturo.md) | renovacion-popular | Cámara de Diputados | peruanos-en-el-extranjero | in the source: 2026-2031 |  | 5 |  |
 | Zegarra Sánchez, Carlos Alberto | fuerza-popular | Cámara de Diputados | ica | in the source: 2026-2031 |  |  |  |
-| [Zunini Yerren, Ernesto Alonzo](zunini-yerren-ernesto-alonzo-diputados-zunini-yerren-ernesto-alonzo.md) | juntos-por-el-peru | Cámara de Diputados | lambayeque | in the source: 2026-2031 |  | 3 |  |
+| [Zunini Yerren, Ernesto Alonzo](zunini-yerren-ernesto-alonzo-diputados-zunini-yerren-ernesto-alonzo.md) | juntos-por-el-peru | Cámara de Diputados | lambayeque | in the source: 2026-2031 |  | 4 |  |
 
 ## Notes
 
 - On our ground means what the Peru edition shows: the collector's classification (taxonomy and watchlist), the edition's noise rules and mutes, and the session judge's score where it has read the vote. Titles are the source's own, verbatim.
 - Party: The bancada the vote PDF names at each vote.
 - In the vote table, the party's basis: 'at the vote' (the record names it), 'as listed, not at the vote' (X6: the record names none), 'group's vote, X5' (the position is DERIVED from the group's vote, never recorded per member), or the party-history source that covers the day.
-- No verdicts: which way a vote cut for our side is a signed judgement (5CA) that this country does not have yet.
+- No verdicts: which way a vote cut for our side is a signed judgement (5CA) or an automatic verdict from our settled positions, and no vote here has either yet.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-pe.yaml (which wins); it is what the vote did, never whose side it was on.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; pe-roster read 17 October 2026: the current period on the member roster only; earlier periods are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-07. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- 5CA placement: the country's 5CA sheets (data/5ca/pe-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; pe-roster read 24 October 2026: the current period on the member roster only; earlier periods are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-10-22. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.
