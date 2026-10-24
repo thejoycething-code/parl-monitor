@@ -219,3 +219,26 @@ class CountrySidecar(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CalendarRoundTwo(unittest.TestCase):
+    """Christopher, 25 October 2026: the calendar picks (C2 chips, W1 week by hour, 7A with why)."""
+
+    def test_recess_reasons(self):
+        from src import tracker_app as ta
+        self.assertEqual(ta.recess_name("2026-11-05", "Recess - Commons", "Commons"), "November recess")
+        self.assertEqual(ta.recess_name("2026-12-18", "Recess - Lords", "Lords"), "Christmas recess")
+        self.assertEqual(ta.recess_name("2026-09-17", "Recess - Commons", "Commons"), "Conference recess")
+        self.assertEqual(ta.recess_name("2026-10-30", "Non-sitting Friday - Commons", "Commons"), "Non-sitting Friday")
+        self.assertEqual(ta.recess_name("2026-10-24", "Halloween 2026", "NI Assembly"), "Halloween recess")
+        self.assertEqual(ta.recess_name("2026-10-10", "S7M-00153", "Holyrood"), "October recess")
+
+    def test_template_has_the_views_and_no_watch_list(self):
+        import os
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "templates", "tracker_app.html"), encoding="utf-8") as h:
+            t = h.read()
+        for s in ("['weeks','Weeks'],['hours','Week by hour'],['agenda','Agenda'],['month','Month']", "['westminster','Westminster']",
+                  "cv-ad", "This view as a calendar file", "Prep sheet →"):
+            self.assertIn(s, t)
+        self.assertNotIn('href="#watch"', t)
+        self.assertIn("let view = ['home', 'tracker', 'item', 'calendar'].includes(parts[0]) ? parts[0] : 'home';", t)
