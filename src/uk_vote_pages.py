@@ -47,6 +47,7 @@ Read-only on the store and the config; fetches nothing; no AI call.
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import sqlite3
@@ -302,6 +303,7 @@ def build(conn, code, today, config_dir=None, max_divisions=cv.MAX_DIVISIONS):
                     for k in ("confirmed", "draft", "unread", "unplaceable")}
     divs.sort(key=lambda d: (d.get("date") or "", str(d["key"])), reverse=True)
     total = len(divs)
+    tallies = uk_tallies() if code == "uk" else {}
     idx_members, words, groups, bases = cv._Index(), cv._Index(), cv._Index(), cv._Index()
     member_rows, divisions = {}, []
     counts = {"recorded": 0, "derived": 0, "as_listed": 0, "awaiting": 0, "confirmed": 0,
@@ -336,7 +338,9 @@ def build(conn, code, today, config_dir=None, max_divisions=cv.MAX_DIVISIONS):
             house = d["house"]
             url = UK_URL[house].format(d["id"]) if house in UK_URL else None
             chamber = UK_CHAMBER[house]
-            y = n = ab = result = None
+            y, n = tallies.get(key, (None, None))
+            ab = None
+            result = None if y is None or n is None else ("Passed" if y > n else "Rejected")
         else:
             reading = _devolved_reading(src, entries.get(key))
             url, chamber = None, d.get("chamber")
@@ -404,6 +408,33 @@ def build(conn, code, today, config_dir=None, max_divisions=cv.MAX_DIVISIONS):
         # (render_page drops every "_" key).
         "_keys": [by_key[i] for i in range(len(idx_members.items))],
     }
+
+
+def uk_tallies(raw_dir=None):
+    """{division key: (ayes, noes)} from the House's own counts in the raw
+    archive (data/raw/<day>/): division_cdetail (Commons, "c<id>"),
+    division_ldetail (Lords, "l<id>", the authoritative content counts) and
+    hansard-division_hdetail (Commons before 9 March 2016, "h<id>"). The
+    ledger holds lobbies only, so without these the page could print only the
+    recorded positions counted, tellers left out (24 October 2026: the old
+    MP page's "270 to 286" had gone missing). Newest file per id wins."""
+    import glob
+    import gzip
+    raw_dir = raw_dir or os.path.join(ROOT, "data", "raw")
+    out = {}
+    for pattern, prefix, id_key, aye_key, no_key in (
+            ("division_cdetail-*.json.gz", "c", "DivisionId", "AyeCount", "NoCount"),
+            ("division_ldetail-*.json.gz", "l", "divisionId", "authoritativeContentCount", "authoritativeNotContentCount"),
+            ("hansard-division_hdetail-*.json.gz", "h", "Id", "AyesCount", "NoesCount")):
+        for path in sorted(glob.glob(os.path.join(raw_dir, "*", pattern))):
+            try:
+                with gzip.open(path, "rb") as handle:
+                    got = json.loads(handle.read().decode("utf-8"))
+            except Exception:                               # noqa: BLE001
+                continue
+            if got.get(id_key) and got.get(aye_key) is not None and got.get(no_key) is not None:
+                out["{0}{1}".format(prefix, got[id_key])] = (int(got[aye_key]), int(got[no_key]))
+    return out
 
 
 def _devolved_cards(conn, code, by_key, ros, today):

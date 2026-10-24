@@ -158,3 +158,51 @@ class IndexLinkTests(unittest.TestCase):
         self.assertIn("p[0].replace(/[^A-Za-z0-9_-]/g, '-') + '.html\"", src)
         self.assertIn('re.sub(r"[^A-Za-z0-9_-]", "-", person["key"])', src)
         self.assertNotIn("encodeURIComponent(p[0]) + '.html", src)
+
+
+class RestoredDetail(unittest.TestCase):
+    """Christopher, 24 October 2026: profiles were "missing quite a bit of the
+    detail that was there before such as a contact number and more"."""
+
+    def test_the_card_carries_role_result_full_date_groups_and_debates(self):
+        person = dict(PERSON, facts=dict(PERSON["facts"], maj=[5131, "2024", "DUP Hold"], since="6 May 2010",
+                                         grp=["Officer, APPG Dying Well"]))
+        o = politicians.card_input(person, CH)
+        self.assertEqual(o["post"], "Backbencher")                     # no government or opposition post
+        self.assertEqual(o["since"], "MP since 6 May 2010")
+        self.assertIn("· DUP Hold", o["lines"][0])
+        self.assertEqual(o["groups"], ["Officer, APPG Dying Well"])
+        self.assertEqual(o["spoke"], [1, "14 Oct 2026"])
+        self.assertEqual(politicians.card_input(dict(person, facts=dict(person["facts"], post="Minister")), CH)["post"], "Minister")
+
+    def test_votes_show_margin_tally_whip_context_and_outcome(self):
+        v = dict(PERSON["votes"][0], res="Rejected", y=270, n=286, whip="Free vote", ctx="The vote on the principle.",
+                 status="DEFEATED at Second Reading.")
+        page = politicians.profile_page(dict(PERSON, votes=[v]), CH)
+        self.assertIn("Rejected by 16 · 270 to 286 · Free vote", page)
+        self.assertIn("The vote on the principle.", page)
+        self.assertIn('<p class="pp-out">DEFEATED at Second Reading.</p>', page)
+
+    def test_tracker_notes_key_by_house_and_source(self):
+        notes = politicians.tracker_notes()
+        self.assertEqual(set(notes["c2428"]), {"whip", "ctx", "status"})
+        self.assertIn("c1877", notes)
+        self.assertTrue(any(k.startswith("h") for k in notes))
+
+
+class HouseTallies(unittest.TestCase):
+    def test_the_raw_archive_gives_the_houses_own_counts(self):
+        import gzip
+        import json as _json
+        import tempfile
+        from src import uk_vote_pages
+        with tempfile.TemporaryDirectory() as raw:
+            day = os.path.join(raw, "2026-09-11")
+            os.makedirs(day)
+            for name, payload in (("division_cdetail-2428.json.gz", {"DivisionId": 2428, "AyeCount": 270, "NoCount": 286}),
+                                  ("division_ldetail-981.json.gz", {"divisionId": 981, "authoritativeContentCount": 148,
+                                                                    "authoritativeNotContentCount": 100}),
+                                  ("hansard-division_hdetail-20438.json.gz", {"Id": 20438, "AyesCount": 211, "NoesCount": 288})):
+                with gzip.open(os.path.join(day, name), "wb") as handle:
+                    handle.write(_json.dumps(payload).encode())
+            self.assertEqual(uk_vote_pages.uk_tallies(raw), {"c2428": (270, 286), "l981": (148, 100), "h20438": (211, 288)})
