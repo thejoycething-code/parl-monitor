@@ -526,11 +526,11 @@
       "sha256": "c39e8bf08e3ae10a35b2a0e4c174ea4bd0758ee351f81fae128ff5fb7f885dea"
     },
     "2026-10-24": {
-      "bytes": 40974703,
-      "files": 4142,
+      "bytes": 42815470,
+      "files": 4281,
       "published_by": "local",
-      "published_utc": "2026-10-24T06:04:34Z",
-      "sha256": "85d32419df3fda7227b6a9b0da9766c269c46c04ca1500f122b6b94ec1170e49"
+      "published_utc": "2026-10-24T06:19:23Z",
+      "sha256": "990e5bf97d92bf8ace55067ce5302b834e528de358a9446fef3e270e9c4bc13d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
