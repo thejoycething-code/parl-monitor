@@ -1076,6 +1076,10 @@ null
 "Marc ANGEL",
 "Group of the Progressive Alliance of Socialists and Democrats in the European Parliament"
 ],
+"202352": [
+"Antoni COMÍN I OLIVERES",
+"Non-attached Members"
+],
 "204129": [
 "Nikolina BRNJAC",
 "Group of the European People's Party (Christian Democrats)"
@@ -3061,6 +3065,28 @@ null
 "procedure": "2023-0169",
 "tier": null,
 "title": "Protection of adults: jurisdiction, applicable law, recognition and enforcement of measures and cooperation",
+"triage_score": null
+},
+{
+"areas": "[10]",
+"body_read": "2026-10-22",
+"date": "2026-10-22",
+"identifier": "TA-10-2026-0364",
+"matched_terms": "[\"surrogate\"]",
+"procedure": "2026-2054",
+"tier": null,
+"title": "Cohesion policy in the EU’s eastern border regions: strengthening territorial resilience and cross-border cooperation",
+"triage_score": null
+},
+{
+"areas": "[7]",
+"body_read": "2026-10-24",
+"date": "2026-10-21",
+"identifier": "TA-10-2026-10-21-ANN01",
+"matched_terms": "[\"digital identity\", \"free speech\"]",
+"procedure": null,
+"tier": null,
+"title": "Amendments to the draft general budget of the European Union for the financial year 2027",
 "triage_score": null
 }
 ]
