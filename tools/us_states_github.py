@@ -81,7 +81,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, us_states_store as uss  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 from tools import us_states as ust  # noqa: E402
 from tools.us_states_direct import Counts, _hash, file_seen, note_file  # noqa: E402
@@ -330,8 +330,12 @@ def read_new_jersey(conn, client, tax, wl, today, log=print):
     notes = []
     # Votes first: they ride on the bills read below.
     votes = {}
+    # Each state's first request is its door, asked up to three times, 20 s
+    # then 60 s apart, when refused or unreachable, as the Senate's menu is
+    # (24 October 2026: Chris, "add the retry"). The pages behind it are not.
     try:
-        vstamps = listing_stamps(client.get_text(NJ_VOTES_DIR, FEED, "nj-votes", archive=False))
+        vstamps = listing_stamps(retry_refused(client, lambda: client.get_text(
+            NJ_VOTES_DIR, FEED, "nj-votes", archive=False), "New Jersey votes listing", log=log))
     except FetchError as exc:
         _gap(conn, today, "New Jersey votes listing refused ({0})".format(_why(exc)))
         vstamps = {}
@@ -350,8 +354,9 @@ def read_new_jersey(conn, client, tax, wl, today, log=print):
                 continue
     # The bills: read when the text export's stamp, or a vote file's, changed.
     try:
-        stamps = listing_stamps(client.get_text(NJ_DB_DIR.format(start), FEED, "nj-db",
-                                                archive=False))
+        stamps = listing_stamps(retry_refused(client, lambda: client.get_text(
+            NJ_DB_DIR.format(start), FEED, "nj-db", archive=False),
+            "New Jersey database listing", log=log))
     except FetchError as exc:
         _gap(conn, today, "New Jersey database listing refused ({0})".format(_why(exc)))
         c.note = "[gap] refused"
@@ -563,8 +568,10 @@ def read_massachusetts(conn, client, tax, wl, today, budget, max_bills=MA_MAX_BI
         c.note = "no Open States session for the {0}th General Court yet".format(court)
         return c
     try:
-        docs = _get_json(client, "{0}/GeneralCourts/{1}/Documents".format(MA_API, court),
-                         "ma-documents", timeout=240)
+        # The door (24 October 2026: Chris, "add the retry"; read_new_jersey).
+        docs = retry_refused(client, lambda: _get_json(
+            client, "{0}/GeneralCourts/{1}/Documents".format(MA_API, court),
+            "ma-documents", timeout=240), "Massachusetts documents list", log=log)
     except (FetchError, ValueError) as exc:
         _gap(conn, today, "Massachusetts documents list refused ({0})".format(_why(exc)))
         c.note = "[gap] refused"
@@ -744,8 +751,10 @@ def read_michigan(conn, client, tax, wl, today, budget, max_bills=MI_MAX_BILLS, 
     url = ("{0}/Search/ExecuteSearch?dateFromStr={1}&docTypes=Bills&dailyReport=todaysbillactivity"
            .format(MI_BASE, since))
     try:
-        moved = mi_search(client.get_text(url, FEED, "mi-search-" + since, archive=False,
-                                          timeout=120))
+        # The door (24 October 2026: Chris, "add the retry"; read_new_jersey).
+        moved = mi_search(retry_refused(client, lambda: client.get_text(
+            url, FEED, "mi-search-" + since, archive=False, timeout=120),
+            "Michigan activity search", log=log))
     except FetchError as exc:
         _gap(conn, today, "Michigan activity search refused ({0})".format(_why(exc)))
         c.note = "[gap] refused"

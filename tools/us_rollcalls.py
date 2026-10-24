@@ -101,7 +101,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, us_store  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
 FEED = "us-rollcalls"
@@ -556,7 +556,7 @@ def resolve_senators(d, lis_map):
 
 
 def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
-                log=print, limit=None, budget=None):
+                log=print, limit=None, budget=None, sleep=None):
     """Every Senate vote of the Congress not yet stored. Returns (stored, ours, gaps)."""
     # The Congress sitting on the RUN date, not at import: see us_store.congress_on.
     congress = congress if congress is not None else us_store.congress_on(today)
@@ -568,10 +568,13 @@ def pull_senate(conn, client, today, congress=None, tax=None, wl=None,
     for session, year in enumerate(congress_years(congress), start=1):
         if year > this_year:
             continue
+        # The menu is the Senate step's door: asked up to three times, 20 s
+        # then 60 s apart, when refused (24 October 2026: Chris, "add the retry").
         try:
-            numbers = parse_senate_menu(client.get_bytes(
+            numbers = parse_senate_menu(retry_refused(client, lambda: client.get_bytes(
                 SENATE_MENU.format(congress, session), FEED,
-                "senate-menu-{0}-{1}".format(congress, session), archive=False))
+                "senate-menu-{0}-{1}".format(congress, session), archive=False),
+                "Senate menu {0}-{1}".format(congress, session), sleep=sleep, log=log))
         except FetchError as exc:
             _gap(conn, today, "senate menu {0}-{1}: {2}".format(congress, session, exc))
             conn.commit()

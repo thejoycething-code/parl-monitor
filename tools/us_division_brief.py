@@ -45,7 +45,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import filter as filt, us_store, vote_brief  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, retry_refused  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import us_rollcalls as usr  # noqa: E402  (read-only: its parsers and classifier)
 
@@ -219,15 +219,19 @@ def house_votes(client, since, today, tax, wl, key=None, log=print):
     return out
 
 
-def senate_votes(client, since, today, tax, wl, log=print):
+def senate_votes(client, since, today, tax, wl, log=print, sleep=None):
     out, cache = [], {}
     congress = us_store.congress_on(today)
     for session, year in enumerate(usr.congress_years(congress), start=1):
         if year < int(since[:4]) or year > int(today[:4]):
             continue
+        # The menu is the run's door: asked up to three times, 20 s then 60 s
+        # apart, when refused (24 October 2026: Chris, "add the retry").
         try:
-            raw = client.get_bytes(usr.SENATE_MENU.format(congress, session), FEED,
-                                   "senate-menu-{0}-{1}".format(congress, session))
+            raw = retry_refused(client, lambda: client.get_bytes(
+                usr.SENATE_MENU.format(congress, session), FEED,
+                "senate-menu-{0}-{1}".format(congress, session)),
+                "Senate menu {0}-{1}".format(congress, session), sleep=sleep, log=log)
         except FetchError as exc:
             log("  [gap] Senate menu {0}-{1}: {2} (senate.gov refuses some networks; it "
                 "answers GitHub)".format(congress, session, str(exc)[:60]))
